@@ -1,0 +1,3701 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T08:12:31+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_1_177",
+  "number": "177",
+  "year": 1964,
+  "volume": 2,
+  "issue": 1,
+  "issue_month": "Jan 1964",
+  "title": "臨床實記",
+  "authors": "李 基 淳",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_1_10[1].pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_1_10[1].pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=177",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/2_1_10[1].pdf",
+  "bytes": 262171,
+  "sha256": "8b9b3eae52e0cab019eafe13bcf029e13e0a3a7d4a3f511f0775b20f4f5621e5",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.084,
+      "y1": 0.274,
+      "n_columns": 32
+     },
+     {
+      "band": 1,
+      "y0": 0.301,
+      "y1": 0.489,
+      "n_columns": 31
+     },
+     {
+      "band": 2,
+      "y0": 0.517,
+      "y1": 0.709,
+      "n_columns": 30
+     },
+     {
+      "band": 3,
+      "y0": 0.735,
+      "y1": 0.926,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.19,
+     "row_neighbors_avg": 18.09,
+     "element_tall_ratio": 0.967
+    }
+   },
+   "element_count": 124,
+   "word_count": 823
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.088,
+      "y1": 0.28,
+      "n_columns": 31
+     },
+     {
+      "band": 1,
+      "y0": 0.307,
+      "y1": 0.498,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.533,
+      "y1": 0.918,
+      "n_columns": 36
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.49,
+     "row_neighbors_avg": 18.21,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 98,
+   "word_count": 877
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.793,
+    0.056,
+    0.86,
+    0.071
+   ],
+   "word_count": 1,
+   "text": "1-270"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.836,
+    0.097,
+    0.859,
+    0.274
+   ],
+   "word_count": 8,
+   "text": "一、初診年月日=一九六三年九月"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.76,
+    0.104,
+    0.806,
+    0.274
+   ],
+   "word_count": 12,
+   "text": "二、佳所Ⅱ市內 麻浦區 新孔德洞"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.097,
+    0.755,
+    0.262
+   ],
+   "word_count": 9,
+   "text": "一、姓名Ⅱ李柱禮(女)二十七歲"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.084,
+    0.21,
+    0.274
+   ],
+   "word_count": 15,
+   "text": "皮骨相接、顔面蒼白、腹部極脹、口唇"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.084,
+    0.185,
+    0.113
+   ],
+   "word_count": 2,
+   "text": "乾燥、"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.099,
+    0.158,
+    0.274
+   ],
+   "word_count": 13,
+   "text": "一、診斷所見Ⅱ脈色細、數、無力하"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.086,
+    0.132,
+    0.274
+   ],
+   "word_count": 10,
+   "text": "五聽診上肺下肋膜에異常이없다"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.099,
+    0.108,
+    0.274
+   ],
+   "word_count": 9,
+   "text": "그리고肝臓이나腎臓에도異常이"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.061,
+    0.084,
+    0.083,
+    0.274
+   ],
+   "word_count": 11,
+   "text": "없다。打診에依하면全腹部에서强"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.836,
+    0.517,
+    0.858,
+    0.709
+   ],
+   "word_count": 5,
+   "text": "그의態度나語調도검손치못하였"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.517,
+    0.832,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "다。그러나 나는營業意識에 사토잡"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.517,
+    0.805,
+    0.709
+   ],
+   "word_count": 8,
+   "text": "히不快한感情을抑制하면서조용한"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.517,
+    0.781,
+    0.709
+   ],
+   "word_count": 8,
+   "text": "말트 그에게『어떻게市内엔漢醫院"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.517,
+    0.754,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "도 많은네 우리病院에 오시게 되었"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.517,
+    0.728,
+    0.635
+   ],
+   "word_count": 2,
+   "text": "음니까?』하고 골었다。"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.681,
+    0.527,
+    0.702,
+    0.709
+   ],
+   "word_count": 4,
+   "text": "『예!저의父親께서말씀하시길"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.517,
+    0.678,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "濟衆院漢醫院에서腹膜炎을專門治療"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.517,
+    0.652,
+    0.709
+   ],
+   "word_count": 5,
+   "text": "한다는消息을 들었으니거기에가보"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.517,
+    0.625,
+    0.651
+   ],
+   "word_count": 1,
+   "text": "라』고해서왔다는것이다。"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.527,
+    0.6,
+    0.709
+   ],
+   "word_count": 6,
+   "text": "『그러면 그렇지 믿으시고 患者를"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.517,
+    0.574,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "다리고 오십시오, 우선 患者를 보기"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.517,
+    0.549,
+    0.709
+   ],
+   "word_count": 4,
+   "text": "전에야 이렇다 또는 저렇다、할수없"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.517,
+    0.524,
+    0.709
+   ],
+   "word_count": 9,
+   "text": "읍니다』하고正確性 있는答辯을 하"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.477,
+    0.517,
+    0.498,
+    0.546
+   ],
+   "word_count": 1,
+   "text": "였다。"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.451,
+    0.527,
+    0.472,
+    0.709
+   ],
+   "word_count": 5,
+   "text": "『그런데 患者가 움직이지 못함으로"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.517,
+    0.447,
+    0.709
+   ],
+   "word_count": 5,
+   "text": "다리고 을 수 없습니 다』하는 것이다"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.527,
+    0.421,
+    0.709
+   ],
+   "word_count": 5,
+   "text": "『그러면 별 수 없습니 다。나로서는"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.372,
+    0.517,
+    0.394,
+    0.709
+   ],
+   "word_count": 6,
+   "text": "患者를診察해보기전엔고친다또는"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.517,
+    0.368,
+    0.709
+   ],
+   "word_count": 4,
+   "text": "못그친다断言할수없기매문입니"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.319,
+    0.517,
+    0.34,
+    0.709
+   ],
+   "word_count": 3,
+   "text": "다』하고 잘라서 말하였다。그랬더니"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.292,
+    0.517,
+    0.313,
+    0.709
+   ],
+   "word_count": 5,
+   "text": "그는 한참동안沈默을 지키고 앉었나"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.265,
+    0.517,
+    0.286,
+    0.709
+   ],
+   "word_count": 4,
+   "text": "가』잘 알었습니다』하고 가는 것이다"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.527,
+    0.236,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "九月六日下午점은女人이입해서"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.517,
+    0.209,
+    0.709
+   ],
+   "word_count": 8,
+   "text": "病院에 들어왔다。이患者가 바로數"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.162,
+    0.517,
+    0.184,
+    0.709
+   ],
+   "word_count": 8,
+   "text": "日前에 다녀간李柱×氏の 누이 동생"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.517,
+    0.158,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "이라고 한다。그事實을 말하는 사람"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.517,
+    0.132,
+    0.709
+   ],
+   "word_count": 9,
+   "text": "이患者의親母인에保護人으로맞차"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.517,
+    0.108,
+    0.546
+   ],
+   "word_count": 1,
+   "text": "왔다。"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.527,
+    0.08,
+    0.709
+   ],
+   "word_count": 9,
+   "text": "診斷의結果에治療될可能性보다"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.836,
+    0.735,
+    0.859,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "도不可能性이 많았다。그러므로 나"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.735,
+    0.832,
+    0.926
+   ],
+   "word_count": 3,
+   "text": "는 그들에게 다짐을 받기 위하여『萬"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.735,
+    0.805,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "一治療하던途中에患者가死亡한다"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.735,
+    0.781,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "고 예도 異意가 없겠느냐』고 골었다"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.735,
+    0.754,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "이 다짐에 患者의 母親은 失望을 했"
+  },
+  {
+   "id": 63,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.735,
+    0.728,
+    0.926
+   ],
+   "word_count": 5,
+   "text": "먼지? 잠시간 동안에 눈물이 글성"
+  },
+  {
+   "id": 64,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.681,
+    0.735,
+    0.702,
+    0.926
+   ],
+   "word_count": 4,
+   "text": "결성하였다。그리고 그는 눈물을 씻"
+  },
+  {
+   "id": 65,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.735,
+    0.678,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "고나서決心하였다는 듯한 語調로 할"
+  },
+  {
+   "id": 66,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.735,
+    0.652,
+    0.926
+   ],
+   "word_count": 3,
+   "text": "수 없지요! 치료하여 주시오하는"
+  },
+  {
+   "id": 67,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.746,
+    0.6,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "이제는 이 患者의 生命을 도 맡은"
+  },
+  {
+   "id": 68,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.735,
+    0.574,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "씹이다。현대 患者의 氣力이 너무脱"
+  },
+  {
+   "id": 69,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.735,
+    0.549,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "盡하였을 뿐 아니라 身象이 보기에도"
+  },
+  {
+   "id": 70,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.735,
+    0.524,
+    0.926
+   ],
+   "word_count": 5,
+   "text": "침혹스러운程度이다。 그래서 나는"
+  },
+  {
+   "id": 71,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.735,
+    0.497,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "投藥하는데 무척 苦心하였다。患者의"
+  },
+  {
+   "id": 72,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.735,
+    0.47,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "呼吸促迫과腹脹이 너무 極甚하기에"
+  },
+  {
+   "id": 73,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.423,
+    0.735,
+    0.444,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "당장에腹水を除去하여야겠는데 그"
+  },
+  {
+   "id": 74,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.735,
+    0.417,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "患者에게利尿主劑를投與하면 주을"
+  },
+  {
+   "id": 75,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.735,
+    0.392,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "것만 같은 不吉한 豫惑이 머리들 스"
+  },
+  {
+   "id": 76,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.344,
+    0.735,
+    0.365,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "치기 때문이었다。 그렇다고 生死의"
+  },
+  {
+   "id": 77,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.735,
+    0.338,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "分岐點에 있는 患者에게 補劑를 投與"
+  },
+  {
+   "id": 78,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.29,
+    0.735,
+    0.311,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "할 수도 없는 일이다。나는 혼자 속"
+  },
+  {
+   "id": 79,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.735,
+    0.285,
+    0.926
+   ],
+   "word_count": 5,
+   "text": "마음으로 이렇게 망서리던 끝에 우선"
+  },
+  {
+   "id": 80,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.735,
+    0.259,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "나 自身の決心이 必要하다는 것을"
+  },
+  {
+   "id": 81,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.735,
+    0.234,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "느진다。그래 눈을 감고 生覺한 結果"
+  },
+  {
+   "id": 82,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.735,
+    0.207,
+    0.926
+   ],
+   "word_count": 5,
+   "text": "에타 즉어도 할 수 없다 하는 속셈으"
+  },
+  {
+   "id": 83,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.735,
+    0.181,
+    0.814
+   ],
+   "word_count": 3,
+   "text": "로處方하였다。"
+  },
+  {
+   "id": 84,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.746,
+    0.155,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "方藥內容 地膚子一兩 白朮赤伏"
+  },
+  {
+   "id": 85,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.735,
+    0.129,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "各三錢陳皮 淳瀉木通猪令 大戟各二"
+  },
+  {
+   "id": 86,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.735,
+    0.103,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "綾肉桂一錢。以上과 같이 四貼을投"
+  },
+  {
+   "id": 87,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.42,
+    0.938,
+    0.503,
+    0.951
+   ],
+   "word_count": 1,
+   "text": "- 16 -"
+  },
+  {
+   "id": 186,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.834,
+    0.211,
+    0.856,
+    0.2725
+   ],
+   "word_count": 5,
+   "text": "八三年 九月"
+  },
+  {
+   "id": 189,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.2284,
+    0.73,
+    0.2727
+   ],
+   "word_count": 3,
+   "text": "一、診療"
+  },
+  {
+   "id": 190,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.2284,
+    0.705,
+    0.2727
+   ],
+   "word_count": 2,
+   "text": "簿一連"
+  },
+  {
+   "id": 191,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.2284,
+    0.679,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "番號二一"
+  },
+  {
+   "id": 192,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.2284,
+    0.654,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "一四四五"
+  },
+  {
+   "id": 193,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.2412,
+    0.602,
+    0.2727
+   ],
+   "word_count": 3,
+   "text": "一、病"
+  },
+  {
+   "id": 194,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.2284,
+    0.577,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "名二單純"
+  },
+  {
+   "id": 195,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.2284,
+    0.553,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "性腹膜炎"
+  },
+  {
+   "id": 196,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.2412,
+    0.525,
+    0.2727
+   ],
+   "word_count": 3,
+   "text": "一、症"
+  },
+  {
+   "id": 197,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.2284,
+    0.5,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "狀二小便"
+  },
+  {
+   "id": 198,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.2284,
+    0.475,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "不利、腹"
+  },
+  {
+   "id": 199,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.428,
+    0.2284,
+    0.449,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "水滿腔呼"
+  },
+  {
+   "id": 200,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.2284,
+    0.423,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "吸困難、"
+  },
+  {
+   "id": 201,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.2284,
+    0.397,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "平臥不眠"
+  },
+  {
+   "id": 202,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.2284,
+    0.37,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "消化不良"
+  },
+  {
+   "id": 203,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.2284,
+    0.342,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "食慾缺乏"
+  },
+  {
+   "id": 204,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.2284,
+    0.316,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "口渴、身"
+  },
+  {
+   "id": 205,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.2284,
+    0.289,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "熱往來、"
+  },
+  {
+   "id": 206,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.2284,
+    0.261,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "運身不能"
+  },
+  {
+   "id": 207,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.215,
+    0.2284,
+    0.236,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "氣力脫盡"
+  },
+  {
+   "id": 208,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.211,
+    0.209,
+    0.2727
+   ],
+   "word_count": 5,
+   "text": "部極脹、口底"
+  },
+  {
+   "id": 210,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.211,
+    0.132,
+    0.2727
+   ],
+   "word_count": 3,
+   "text": "異常이다"
+  },
+  {
+   "id": 211,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.211,
+    0.108,
+    0.2727
+   ],
+   "word_count": 4,
+   "text": "에도異常이다"
+  },
+  {
+   "id": 213,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.839,
+    0.3011,
+    0.857,
+    0.4881
+   ],
+   "word_count": 9,
+   "text": "한濁音이 나는데 右側으로 橫臥시키"
+  },
+  {
+   "id": 214,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.812,
+    0.3021,
+    0.831,
+    0.4881
+   ],
+   "word_count": 11,
+   "text": "고打診할때위로한左側の横腹部에"
+  },
+  {
+   "id": 215,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.3011,
+    0.806,
+    0.4881
+   ],
+   "word_count": 8,
+   "text": "서는清音이고 밑으로한 右側橫腹"
+  },
+  {
+   "id": 216,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.3011,
+    0.781,
+    0.4881
+   ],
+   "word_count": 9,
+   "text": "部에서는 强濁音이 난다。 이와 反對"
+  },
+  {
+   "id": 217,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.736,
+    0.3021,
+    0.756,
+    0.4881
+   ],
+   "word_count": 11,
+   "text": "로 左側으로 橫臥시키고 打診하면 清"
+  },
+  {
+   "id": 218,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.3011,
+    0.731,
+    0.4324
+   ],
+   "word_count": 8,
+   "text": "濁音도 또한 反對로 난다。"
+  },
+  {
+   "id": 219,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.3121,
+    0.705,
+    0.4881
+   ],
+   "word_count": 11,
+   "text": "이 打診으로서 腹腔內에 流出液이"
+  },
+  {
+   "id": 220,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.662,
+    0.3011,
+    0.68,
+    0.4881
+   ],
+   "word_count": 9,
+   "text": "들어 있다는 것이 證明된다。이 流出液"
+  },
+  {
+   "id": 221,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.638,
+    0.3011,
+    0.656,
+    0.4881
+   ],
+   "word_count": 12,
+   "text": "이 腹腔에 차게 되는 原因이 肝硬化"
+  },
+  {
+   "id": 222,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.612,
+    0.3011,
+    0.631,
+    0.4881
+   ],
+   "word_count": 10,
+   "text": "나 腎臓炎에 基因되는 것이 아니기"
+  },
+  {
+   "id": 223,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.3011,
+    0.604,
+    0.4881
+   ],
+   "word_count": 10,
+   "text": "매문에 이것은 單純性으로 診斷할 수"
+  },
+  {
+   "id": 224,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.3011,
+    0.579,
+    0.3563
+   ],
+   "word_count": 2,
+   "text": "밖에 없다。"
+  },
+  {
+   "id": 225,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.3141,
+    0.554,
+    0.4881
+   ],
+   "word_count": 11,
+   "text": "그리고 問診에 依하면 腹膜炎이 發"
+  },
+  {
+   "id": 226,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.3011,
+    0.528,
+    0.4881
+   ],
+   "word_count": 13,
+   "text": "生되기以前부터 늘 消化不良症과 泄"
+  },
+  {
+   "id": 227,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.3011,
+    0.501,
+    0.4881
+   ],
+   "word_count": 9,
+   "text": "鴻가 多중 있어서 苦痛스러웠다는 것"
+  },
+  {
+   "id": 228,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.457,
+    0.3011,
+    0.476,
+    0.4881
+   ],
+   "word_count": 9,
+   "text": "이다。그러므로 慢性腹膜炎으로 因한"
+  },
+  {
+   "id": 229,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.3011,
+    0.45,
+    0.4881
+   ],
+   "word_count": 10,
+   "text": "腹膜炎이 아닌가? 하는 憂慮도 없지"
+  },
+  {
+   "id": 230,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.407,
+    0.3011,
+    0.425,
+    0.3287
+   ],
+   "word_count": 1,
+   "text": "않다。"
+  },
+  {
+   "id": 231,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.3125,
+    0.397,
+    0.4893
+   ],
+   "word_count": 13,
+   "text": "이 患者는 約一年을 두고 洋藥、漢"
+  },
+  {
+   "id": 232,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.3011,
+    0.371,
+    0.4881
+   ],
+   "word_count": 9,
+   "text": "藥할 것없이 종다는 藥은 다 써 보"
+  },
+  {
+   "id": 233,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.3011,
+    0.344,
+    0.4881
+   ],
+   "word_count": 7,
+   "text": "앉다는 것이다。 그러나 아무 效果를"
+  },
+  {
+   "id": 234,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.298,
+    0.3011,
+    0.317,
+    0.4881
+   ],
+   "word_count": 7,
+   "text": "보지 못하고 끝내 死癒에 이르렀다는"
+  },
+  {
+   "id": 235,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.3011,
+    0.29,
+    0.3389
+   ],
+   "word_count": 1,
+   "text": "것이다。"
+  },
+  {
+   "id": 236,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.3145,
+    0.264,
+    0.4881
+   ],
+   "word_count": 8,
+   "text": "그런데 이 患育가 처음부터 本人"
+  },
+  {
+   "id": 237,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.3011,
+    0.235,
+    0.4881
+   ],
+   "word_count": 10,
+   "text": "이 直接本院한 것이 아니고 그의 오"
+  },
+  {
+   "id": 238,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.191,
+    0.3011,
+    0.21,
+    0.4881
+   ],
+   "word_count": 10,
+   "text": "따되는 李柱×氏가 來院하였다。 그가"
+  },
+  {
+   "id": 239,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.3011,
+    0.184,
+    0.4881
+   ],
+   "word_count": 12,
+   "text": "來院한 目的은 治療를 받기 위한 것"
+  },
+  {
+   "id": 240,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.3011,
+    0.158,
+    0.4881
+   ],
+   "word_count": 6,
+   "text": "이 아니라 病을 고칠수 있느냐? 하"
+  },
+  {
+   "id": 241,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.3011,
+    0.133,
+    0.4881
+   ],
+   "word_count": 6,
+   "text": "는 것을 알기 위하여 왔다는 것이다"
+  },
+  {
+   "id": 242,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.3021,
+    0.107,
+    0.4881
+   ],
+   "word_count": 8,
+   "text": "그러므로 이는 처음부터 質問調로 나"
+  },
+  {
+   "id": 243,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.063,
+    0.3021,
+    0.082,
+    0.4881
+   ],
+   "word_count": 5,
+   "text": "오는 것이다。 왕차 이른 아침에다"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.1,
+    0.056,
+    0.163,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "1-271"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.09,
+    0.114,
+    0.23
+   ],
+   "word_count": 7,
+   "text": "五日間の薬を投與하였。"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.091,
+    0.141,
+    0.28
+   ],
+   "word_count": 11,
+   "text": "錢을加하고胃腸丸(自方)을兼하여"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.091,
+    0.168,
+    0.28
+   ],
+   "word_count": 12,
+   "text": "한다。 그래서 加味胃令湯에 地膚子五"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.092,
+    0.193,
+    0.278
+   ],
+   "word_count": 5,
+   "text": "그런데 消化不良은 그대로甚한다고"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.091,
+    0.219,
+    0.275
+   ],
+   "word_count": 7,
+   "text": "지고 食事률 조금씩 한다 는 것이다。"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.091,
+    0.244,
+    0.279
+   ],
+   "word_count": 12,
+   "text": "利呼吸困難、口渇、身熱等症이 없어"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.248,
+    0.091,
+    0.27,
+    0.279
+   ],
+   "word_count": 8,
+   "text": "이藥을 쓰고 나서는 腹脹症 小便不"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.091,
+    0.295,
+    0.229
+   ],
+   "word_count": 8,
+   "text": "三錢을 加하여 投藥하였다。"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.3,
+    0.091,
+    0.321,
+    0.279
+   ],
+   "word_count": 12,
+   "text": "王不留行 赤伏各五錢 肉桂 赤小豆 各"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.091,
+    0.346,
+    0.279
+   ],
+   "word_count": 13,
+   "text": "여 倍四 物湯에 地榆 車煎子各一兩"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.102,
+    0.373,
+    0.279
+   ],
+   "word_count": 11,
+   "text": "그와 同時에 處方的 目標를 달리하"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.091,
+    0.399,
+    0.158
+   ],
+   "word_count": 4,
+   "text": "기始作했다。"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.089,
+    0.425,
+    0.279
+   ],
+   "word_count": 6,
+   "text": "다。그말을 듣고 나는 마음을 좀 놓"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.089,
+    0.451,
+    0.279
+   ],
+   "word_count": 6,
+   "text": "부터 편이 누워서 잠을 잔다는 것이"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.089,
+    0.477,
+    0.279
+   ],
+   "word_count": 9,
+   "text": "生氣가 들고 呼吸促迫이 없어지면서"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.089,
+    0.503,
+    0.279
+   ],
+   "word_count": 8,
+   "text": "말에 依하면 이제는 患者의 얼굴에"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.099,
+    0.53,
+    0.279
+   ],
+   "word_count": 9,
+   "text": "其二日後에 母親이 또 왔다。그의"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.088,
+    0.558,
+    0.128
+   ],
+   "word_count": 1,
+   "text": "하였다。"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.563,
+    0.088,
+    0.585,
+    0.279
+   ],
+   "word_count": 11,
+   "text": "子一兩以上과 같이 또 四첩을 投與"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.59,
+    0.088,
+    0.611,
+    0.279
+   ],
+   "word_count": 13,
+   "text": "猪令 赤伏 大戟各二錢 肉桂一錢 地膚"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.088,
+    0.638,
+    0.279
+   ],
+   "word_count": 14,
+   "text": "粉 白虎 黃莖 人蓼各三錢 木通 澤瀉"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.643,
+    0.099,
+    0.664,
+    0.279
+   ],
+   "word_count": 13,
+   "text": "方藥內容 || 金銀 浦公各五錢 天花"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.089,
+    0.689,
+    0.145
+   ],
+   "word_count": 2,
+   "text": "또 지었다。"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.692,
+    0.088,
+    0.713,
+    0.279
+   ],
+   "word_count": 8,
+   "text": "다。그러나 그의 要請에 따라 藥을"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.088,
+    0.738,
+    0.279
+   ],
+   "word_count": 4,
+   "text": "것이 아닐가?하는 걱정도 없지않었"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.088,
+    0.763,
+    0.279
+   ],
+   "word_count": 10,
+   "text": "력 神効하다면 또한 豫後가 不吉할"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.088,
+    0.788,
+    0.279
+   ],
+   "word_count": 7,
+   "text": "계 섭사리 꺼길 수 없다。萬一 그치"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.088,
+    0.814,
+    0.279
+   ],
+   "word_count": 6,
+   "text": "말을 믿을 수 없었다。그 배가 그렇"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.818,
+    0.088,
+    0.839,
+    0.279
+   ],
+   "word_count": 5,
+   "text": "같다고 좋아 하였다。하나 나는 그의"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.844,
+    0.088,
+    0.865,
+    0.279
+   ],
+   "word_count": 7,
+   "text": "이 꺼졌다고 하면서 아마 살게 될 것"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.87,
+    0.099,
+    0.892,
+    0.279
+   ],
+   "word_count": 10,
+   "text": "二日後에 그의 母親이 와서 배가 많"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.307,
+    0.171,
+    0.498
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.307,
+    0.197,
+    0.498
+   ],
+   "word_count": 11,
+   "text": "은 其指向하는 面이 相反된다고 하겠"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.201,
+    0.307,
+    0.222,
+    0.498
+   ],
+   "word_count": 8,
+   "text": "없다。 여기에서 우리는 學術과 臨床"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.226,
+    0.307,
+    0.247,
+    0.498
+   ],
+   "word_count": 11,
+   "text": "由에서 先治後補에 置重하지 않음 수"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.307,
+    0.273,
+    0.498
+   ],
+   "word_count": 8,
+   "text": "로 가머리는 習性이다。前記한 理"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.307,
+    0.299,
+    0.498
+   ],
+   "word_count": 11,
+   "text": "反應이 없으면 再論치 않고 他病院으"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.307,
+    0.325,
+    0.498
+   ],
+   "word_count": 5,
+   "text": "이었다。그럼으로 藥을 써서 아무린"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.33,
+    0.307,
+    0.351,
+    0.498
+   ],
+   "word_count": 9,
+   "text": "우선 病부터 고치고 보자는 데 其焦熱"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.356,
+    0.307,
+    0.377,
+    0.498
+   ],
+   "word_count": 8,
+   "text": "것은 아니다。하나 患者들의 心理란"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.307,
+    0.403,
+    0.498
+   ],
+   "word_count": 10,
+   "text": "된다。勿論 先補後治할 경우도 없는"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.307,
+    0.429,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "初診할때 先治後補를 먼저 生覺하게"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.307,
+    0.455,
+    0.498
+   ],
+   "word_count": 10,
+   "text": "依存하는 것은 아니라 恒常 患者를"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.46,
+    0.307,
+    0.481,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "다。 이러한 奇蹟的인 事實과 經驗에"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.307,
+    0.507,
+    0.498
+   ],
+   "word_count": 8,
+   "text": "는 한개의 奇蹟으로 보아야 할 것이"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.307,
+    0.533,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "治療面に 對한 技術이라고 말할 수 없"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.307,
+    0.559,
+    0.498
+   ],
+   "word_count": 5,
+   "text": "하였다는 것을 말하고 싶다。 이것은"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.307,
+    0.585,
+    0.498
+   ],
+   "word_count": 7,
+   "text": "보다도 그처럼 아슬 아슬한 冒險을"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.59,
+    0.318,
+    0.609,
+    0.498
+   ],
+   "word_count": 7,
+   "text": "나는 이 患者를 고쳤다는 이야기"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.307,
+    0.635,
+    0.498
+   ],
+   "word_count": 3,
+   "text": "投藥하였다。"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.639,
+    0.307,
+    0.66,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "하기에 十全大補湯을 本方대로 一劑"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.665,
+    0.318,
+    0.686,
+    0.498
+   ],
+   "word_count": 10,
+   "text": "其後엔 모든 症狀이 消失되었다고"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.307,
+    0.71,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "蔓刑子各五分을 加해서 投與하였다。"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.715,
+    0.307,
+    0.736,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "遠志 石昌浦 伏神各一錢 刑芥 細辛"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.307,
+    0.761,
+    0.498
+   ],
+   "word_count": 11,
+   "text": "去시키기 위하여 八珍湯에 活活白止"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.307,
+    0.787,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "能율強化시키고頭痛、脇痛等율除"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.792,
+    0.307,
+    0.813,
+    0.498
+   ],
+   "word_count": 11,
+   "text": "서 우선 氣血를 補하면서 心臟의 機"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.818,
+    0.307,
+    0.839,
+    0.498
+   ],
+   "word_count": 9,
+   "text": "脇痛、怔忡等症이 있다 고한다。그래"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.844,
+    0.307,
+    0.865,
+    0.498
+   ],
+   "word_count": 8,
+   "text": "다는 것이다。그런데 若子的 頭痛、"
+  },
+  {
+   "id": 148,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.87,
+    0.318,
+    0.891,
+    0.498
+   ],
+   "word_count": 11,
+   "text": "其後엔 消化도 잘되고 食事도 잘한"
+  },
+  {
+   "id": 149,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.56,
+    0.128,
+    0.714
+   ],
+   "word_count": 9,
+   "text": "하고 六〇丸以内로 할 것"
+  },
+  {
+   "id": 150,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.548,
+    0.155,
+    0.713
+   ],
+   "word_count": 11,
+   "text": "3. 申請數量은 十丸單位로"
+  },
+  {
+   "id": 151,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.162,
+    0.548,
+    0.183,
+    0.713
+   ],
+   "word_count": 11,
+   "text": "2. 分議單價 一丸當 一五 원"
+  },
+  {
+   "id": 152,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.189,
+    0.56,
+    0.211,
+    0.701
+   ],
+   "word_count": 9,
+   "text": "振替口座 서울六〇五番"
+  },
+  {
+   "id": 153,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.217,
+    0.585,
+    0.238,
+    0.7
+   ],
+   "word_count": 7,
+   "text": "電話(73)六七一八"
+  },
+  {
+   "id": 154,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.56,
+    0.266,
+    0.638
+   ],
+   "word_count": 6,
+   "text": "大韓漢醫師會"
+  },
+  {
+   "id": 155,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.548,
+    0.321,
+    0.712
+   ],
+   "word_count": 10,
+   "text": "1. 申請處 서울特別市鐘路"
+  },
+  {
+   "id": 156,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.336,
+    0.533,
+    0.367,
+    0.65
+   ],
+   "word_count": 5,
+   "text": "二、申請要領"
+  },
+  {
+   "id": 157,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.573,
+    0.404,
+    0.669
+   ],
+   "word_count": 8,
+   "text": "四十丸)朱砂爲衣"
+  },
+  {
+   "id": 158,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.537,
+    0.432,
+    0.713
+   ],
+   "word_count": 13,
+   "text": "調劑 古細末蜜丸 芡實大(兩作"
+  },
+  {
+   "id": 159,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.572,
+    0.488,
+    0.712
+   ],
+   "word_count": 12,
+   "text": "明雄黃、土麝香、薄荷霜、"
+  },
+  {
+   "id": 160,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.536,
+    0.524,
+    0.706
+   ],
+   "word_count": 13,
+   "text": "處方 天竺黃、辰砂、膽南星、"
+  },
+  {
+   "id": 161,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.572,
+    0.549,
+    0.688
+   ],
+   "word_count": 9,
+   "text": "急、摘搦、驚悸等證"
+  },
+  {
+   "id": 162,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.555,
+    0.572,
+    0.577,
+    0.713
+   ],
+   "word_count": 11,
+   "text": "盛、胎鷲、內吊、咳嗽喘"
+  },
+  {
+   "id": 163,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.583,
+    0.536,
+    0.611,
+    0.713
+   ],
+   "word_count": 12,
+   "text": "主治 急慢驚風、癲癇、痰涎壅"
+  },
+  {
+   "id": 164,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.628,
+    0.536,
+    0.662,
+    0.712
+   ],
+   "word_count": 8,
+   "text": "一、藥品名 拘龍丸"
+  },
+  {
+   "id": 165,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.713,
+    0.533,
+    0.735,
+    0.833
+   ],
+   "word_count": 10,
+   "text": "領에 依하여 申請하시옵기 이에 公告하나이다。"
+  },
+  {
+   "id": 166,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.533,
+    0.761,
+    0.917
+   ],
+   "word_count": 15,
+   "text": "實寶로 分讓하기로 하였아오니 所用되시는 會員은 다음 要"
+  },
+  {
+   "id": 167,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.546,
+    0.79,
+    0.917
+   ],
+   "word_count": 18,
+   "text": "會員의 醫療上 便宜를 供與하기 為하여 丸藥을 調劑하여"
+  },
+  {
+   "id": 168,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.813,
+    0.565,
+    0.86,
+    0.872
+   ],
+   "word_count": 11,
+   "text": "◇醫療用藥品分讓公告◇"
+  },
+  {
+   "id": 169,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.801,
+    0.17,
+    0.901
+   ],
+   "word_count": 3,
+   "text": "金 定 濟"
+  },
+  {
+   "id": 170,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.757,
+    0.212,
+    0.884
+   ],
+   "word_count": 7,
+   "text": "大韓漢醫師會長"
+  },
+  {
+   "id": 171,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.227,
+    0.764,
+    0.248,
+    0.886
+   ],
+   "word_count": 11,
+   "text": "一九六三年十二月二十日"
+  },
+  {
+   "id": 172,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.254,
+    0.754,
+    0.276,
+    0.906
+   ],
+   "word_count": 12,
+   "text": "長、東洋醫藥大學同窓會長"
+  },
+  {
+   "id": 173,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.753,
+    0.303,
+    0.918
+   ],
+   "word_count": 12,
+   "text": "會理事長、東洋醫藥大學學"
+  },
+  {
+   "id": 174,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.753,
+    0.33,
+    0.918
+   ],
+   "word_count": 13,
+   "text": "大韓漢醫師會長、大韓漢醫學"
+  },
+  {
+   "id": 175,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.743,
+    0.361,
+    0.87
+   ],
+   "word_count": 8,
+   "text": "調劑以製丸立會者"
+  },
+  {
+   "id": 176,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.798,
+    0.39,
+    0.906
+   ],
+   "word_count": 5,
+   "text": "申 佶 求 先 生"
+  },
+  {
+   "id": 177,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.74,
+    0.418,
+    0.781
+   ],
+   "word_count": 3,
+   "text": "學教室"
+  },
+  {
+   "id": 178,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.423,
+    0.74,
+    0.446,
+    0.918
+   ],
+   "word_count": 13,
+   "text": "原料藥材鑑定者……東醫大藥物"
+  },
+  {
+   "id": 179,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.466,
+    0.74,
+    0.498,
+    0.857
+   ],
+   "word_count": 5,
+   "text": "三、其他事項"
+  },
+  {
+   "id": 180,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.754,
+    0.554,
+    0.918
+   ],
+   "word_count": 10,
+   "text": "5. 送料는 本會에서 負擔할"
+  },
+  {
+   "id": 181,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.766,
+    0.582,
+    0.9
+   ],
+   "word_count": 8,
+   "text": "即時引渡 또는 送達함。"
+  },
+  {
+   "id": 182,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.766,
+    0.61,
+    0.918
+   ],
+   "word_count": 10,
+   "text": "替口座로 送金하면 現品을"
+  },
+  {
+   "id": 183,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.766,
+    0.64,
+    0.918
+   ],
+   "word_count": 8,
+   "text": "하며 代金を持参 또는 振"
+  },
+  {
+   "id": 184,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.754,
+    0.668,
+    0.918
+   ],
+   "word_count": 11,
+   "text": "4. 申請者は 本會會員に限"
+  },
+  {
+   "id": 185,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.453,
+    0.945,
+    0.536,
+    0.958
+   ],
+   "word_count": 3,
+   "text": "- 17 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-270\n\n一、初診年月日=一九六三年九月\n\n二、佳所Ⅱ市內 麻浦區 新孔德洞\n\n一、姓名Ⅱ李柱禮(女)二十七歲\n\n一、診療\n\n簿一連\n\n番號=一\n\n一四四五\n\n號\n\n一、病\n\n名Ⅱ單純\n\n性腹膜炎\n\n一、症\n\n狀Ⅱ小便\n\n不利、腹\n\n水滿腔呼\n\n平臥不眠\n\n消化不良\n\n食慾缺乏\n\n口渴、身\n\n熱往來、\n\n運身不能\n\n皮骨相接、顔面蒼白、腹部極脹、口唇\n\n乾燥、\n\n一、診斷所見Ⅱ脈色細、數、無力하\n\n五聽診上肺下肋膜에異常이없다\n\n그리고肝臓이나腎臓에도異常이\n\n없다。打診에依하면全腹部에서强\n\n그의態度나語調도검손치못하였\n\n다。그러나 나는營業意識에 사토잡\n\n히不快한感情을抑制하면서조용한\n\n말트 그에게『어떻게市内엔漢醫院\n\n도 많은네 우리病院에 오시게 되었\n\n음니까?』하고 골었다。\n\n『예!저의父親께서말씀하시길\n\n濟衆院漢醫院에서腹膜炎을專門治療\n\n한다는消息을 들었으니거기에가보\n\n라』고해서왔다는것이다。\n\n『그러면 그렇지 믿으시고 患者를\n\n다리고 오십시오, 우선 患者를 보기\n\n전에야 이렇다 또는 저렇다、할수없\n\n읍니다』하고正確性 있는答辯을 하\n\n였다。\n\n『그런데 患者가 움직이지 못함으로\n\n다리고 을 수 없습니 다』하는 것이다\n\n『그러면 별 수 없습니 다。나로서는\n\n患者를診察해보기전엔고친다또는\n\n못그친다断言할수없기매문입니\n\n다』하고 잘라서 말하였다。그랬더니\n\n그는 한참동안沈默을 지키고 앉었나\n\n가』잘 알었습니다』하고 가는 것이다\n\n九月六日下午점은女人이입해서\n\n病院에 들어왔다。이患者가 바로數\n\n日前에 다녀간李柱×氏の 누이 동생\n\n이라고 한다。그事實을 말하는 사람\n\n이患者의親母인에保護人으로맞차\n\n왔다。\n\n診斷의結果에治療될可能性보다\n\n도不可能性이 많았다。그러므로 나\n\n는 그들에게 다짐을 받기 위하여『萬\n\n一治療하던途中에患者가死亡한다\n\n고 예도 異意가 없겠느냐』고 골었다\n\n이 다짐에 患者의 母親은 失望을 했\n\n먼지? 잠시간 동안에 눈물이 글성\n\n결성하였다。그리고 그는 눈물을 씻\n\n고나서決心하였다는 듯한 語調로 할\n\n수 없지요! 치료하여 주시오하는\n\n이제는 이 患者의 生命을 도 맡은\n\n씹이다。현대 患者의 氣力이 너무脱\n\n盡하였을 뿐 아니라 身象이 보기에도\n\n침혹스러운程度이다。 그래서 나는\n\n投藥하는데 무척 苦心하였다。患者의\n\n呼吸促迫과腹脹이 너무 極甚하기에\n\n당장에腹水を除去하여야겠는데 그\n\n患者에게利尿主劑를投與하면 주을\n\n것만 같은 不吉한 豫惑이 머리들 스\n\n치기 때문이었다。 그렇다고 生死의\n\n分岐點에 있는 患者에게 補劑를 投與\n\n할 수도 없는 일이다。나는 혼자 속\n\n마음으로 이렇게 망서리던 끝에 우선\n\n나 自身の決心이 必要하다는 것을\n\n느진다。그래 눈을 감고 生覺한 結果\n\n에타 즉어도 할 수 없다 하는 속셈으\n\n로處方하였다。\n\n方藥內容 地膚子一兩 白朮赤伏\n\n各三錢陳皮 淳瀉木通猪令 大戟各二\n\n綾肉桂一錢。以上과 같이 四貼을投\n\n**- 16 -**\n\n1-271\n\n五日間の薬を投與하였。\n\n錢을加하고胃腸丸(自方)을兼하여\n\n한다。 그래서 加味胃令湯에 地膚子五\n\n그런데 消化不良은 그대로甚한다고\n\n지고 食事률 조금씩 한다 는 것이다。\n\n利呼吸困難、口渇、身熱等症이 없어\n\n이藥을 쓰고 나서는 腹脹症 小便不\n\n三錢을 加하여 投藥하였다。\n\n王不留行 赤伏各五錢 肉桂 赤小豆 各\n\n여 倍四 物湯에 地榆 車煎子各一兩\n\n그와 同時에 處方的 目標를 달리하\n\n기始作했다。\n\n다。그말을 듣고 나는 마음을 좀 놓\n\n부터 편이 누워서 잠을 잔다는 것이\n\n生氣가 들고 呼吸促迫이 없어지면서\n\n말에 依하면 이제는 患者의 얼굴에\n\n其二日後에 母親이 또 왔다。그의\n\n하였다。\n\n子一兩以上과 같이 또 四첩을 投與\n\n猪令 赤伏 大戟各二錢 肉桂一錢 地膚\n\n粉 白虎 黃莖 人蓼各三錢 木通 澤瀉\n\n方藥內容 || 金銀 浦公各五錢 天花\n\n또 지었다。\n\n다。그러나 그의 要請에 따라 藥을\n\n것이 아닐가?하는 걱정도 없지않었\n\n력 神効하다면 또한 豫後가 不吉할\n\n계 섭사리 꺼길 수 없다。萬一 그치\n\n말을 믿을 수 없었다。그 배가 그렇\n\n같다고 좋아 하였다。하나 나는 그의\n\n이 꺼졌다고 하면서 아마 살게 될 것\n\n二日後에 그의 母親이 와서 배가 많\n\n다。\n\n은 其指向하는 面이 相反된다고 하겠\n\n없다。 여기에서 우리는 學術과 臨床\n\n由에서 先治後補에 置重하지 않음 수\n\n로 가머리는 習性이다。前記한 理\n\n反應이 없으면 再論치 않고 他病院으\n\n이었다。그럼으로 藥을 써서 아무린\n\n우선 病부터 고치고 보자는 데 其焦熱\n\n것은 아니다。하나 患者들의 心理란\n\n된다。勿論 先補後治할 경우도 없는\n\n初診할때 先治後補를 먼저 生覺하게\n\n依存하는 것은 아니라 恒常 患者를\n\n다。 이러한 奇蹟的인 事實과 經驗에\n\n는 한개의 奇蹟으로 보아야 할 것이\n\n治療面に 對한 技術이라고 말할 수 없\n\n하였다는 것을 말하고 싶다。 이것은\n\n보다도 그처럼 아슬 아슬한 冒險을\n\n나는 이 患者를 고쳤다는 이야기\n\n投藥하였다。\n\n하기에 十全大補湯을 本方대로 一劑\n\n其後엔 모든 症狀이 消失되었다고\n\n蔓刑子各五分을 加해서 投與하였다。\n\n遠志 石昌浦 伏神各一錢 刑芥 細辛\n\n去시키기 위하여 八珍湯에 活活白止\n\n能율強化시키고頭痛、脇痛等율除\n\n서 우선 氣血를 補하면서 心臟의 機\n\n脇痛、怔忡等症이 있다 고한다。그래\n\n다는 것이다。그런데 若子的 頭痛、\n\n其後엔 消化도 잘되고 食事도 잘한\n\n하고 六〇丸以内로 할 것\n\n3. 申請數量은 十丸單位로\n\n2. 分議單價 一丸當 一五 원\n\n振替口座 서울六〇五番\n\n電話(73)六七一八\n\n大韓漢醫師會\n\n1. 申請處 서울特別市鐘路\n\n## 二、申請要領\n\n四十丸)朱砂爲衣\n\n調劑 古細末蜜丸 芡實大(兩作\n\n明雄黃、土麝香、薄荷霜、\n\n處方 天竺黃、辰砂、膽南星、\n\n急、摘搦、驚悸等證\n\n盛、胎鷲、內吊、咳嗽喘\n\n主治 急慢驚風、癲癇、痰涎壅\n\n## 一、藥品名 拘龍丸\n\n領에 依하여 申請하시옵기 이에 公告하나이다。\n\n實寶로 分讓하기로 하였아오니 所用되시는 會員은 다음 要\n\n會員의 醫療上 便宜를 供與하기 為하여 丸藥을 調劑하여\n\n# ◇醫療用藥品分讓公告◇\n\n**金 定 濟**\n\n大韓漢醫師會長\n\n一九六三年十二月二十日\n\n長、東洋醫藥大學同窓會長\n\n會理事長、東洋醫藥大學學\n\n大韓漢醫師會長、大韓漢醫學\n\n調劑以製丸立會者\n\n申 佶 求 先 生\n\n學教室\n\n原料藥材鑑定者……東醫大藥物\n\n## 三、其他事項\n\n5. 送料는 本會에서 負擔할\n\n即時引渡 또는 送達함。\n\n替口座로 送金하면 現品을\n\n하며 代金を持参 또는 振\n\n4. 申請者は 本會會員に限\n\n- 17 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-270\n一、初診年月日=一九六三年九月\n八三年 九月\n二、佳所Ⅱ市內 麻浦區 新孔德洞\n一、姓名Ⅱ李柱禮(女)二十七歲\n一、診療\n簿一連\n番號二一\n一四四五\n一、病\n名二單純\n性腹膜炎\n一、症\n狀二小便\n不利、腹\n水滿腔呼\n吸困難、\n平臥不眠\n消化不良\n食慾缺乏\n口渴、身\n熱往來、\n運身不能\n氣力脫盡\n皮骨相接、顔面蒼白、腹部極脹、口唇\n部極脹、口底\n乾燥、\n一、診斷所見Ⅱ脈色細、數、無力하\n五聽診上肺下肋膜에異常이없다\n異常이다\n그리고肝臓이나腎臓에도異常이\n에도異常이다\n없다。打診에依하면全腹部에서强\n한濁音이 나는데 右側으로 橫臥시키\n고打診할때위로한左側の横腹部에\n서는清音이고 밑으로한 右側橫腹\n部에서는 强濁音이 난다。 이와 反對\n로 左側으로 橫臥시키고 打診하면 清\n濁音도 또한 反對로 난다。\n이 打診으로서 腹腔內에 流出液이\n들어 있다는 것이 證明된다。이 流出液\n이 腹腔에 차게 되는 原因이 肝硬化\n나 腎臓炎에 基因되는 것이 아니기\n매문에 이것은 單純性으로 診斷할 수\n밖에 없다。\n그리고 問診에 依하면 腹膜炎이 發\n生되기以前부터 늘 消化不良症과 泄\n鴻가 多중 있어서 苦痛스러웠다는 것\n이다。그러므로 慢性腹膜炎으로 因한\n腹膜炎이 아닌가? 하는 憂慮도 없지\n않다。\n이 患者는 約一年을 두고 洋藥、漢\n藥할 것없이 종다는 藥은 다 써 보\n앉다는 것이다。 그러나 아무 效果를\n보지 못하고 끝내 死癒에 이르렀다는\n것이다。\n그런데 이 患育가 처음부터 本人\n이 直接本院한 것이 아니고 그의 오\n따되는 李柱×氏가 來院하였다。 그가\n來院한 目的은 治療를 받기 위한 것\n이 아니라 病을 고칠수 있느냐? 하\n는 것을 알기 위하여 왔다는 것이다\n그러므로 이는 처음부터 質問調로 나\n오는 것이다。 왕차 이른 아침에다\n그의態度나語調도검손치못하였\n다。그러나 나는營業意識에 사토잡\n히不快한感情을抑制하면서조용한\n말트 그에게『어떻게市内엔漢醫院\n도 많은네 우리病院에 오시게 되었\n음니까?』하고 골었다。\n『예!저의父親께서말씀하시길\n濟衆院漢醫院에서腹膜炎을專門治療\n한다는消息을 들었으니거기에가보\n라』고해서왔다는것이다。\n『그러면 그렇지 믿으시고 患者를\n다리고 오십시오, 우선 患者를 보기\n전에야 이렇다 또는 저렇다、할수없\n읍니다』하고正確性 있는答辯을 하\n였다。\n『그런데 患者가 움직이지 못함으로\n다리고 을 수 없습니 다』하는 것이다\n『그러면 별 수 없습니 다。나로서는\n患者를診察해보기전엔고친다또는\n못그친다断言할수없기매문입니\n다』하고 잘라서 말하였다。그랬더니\n그는 한참동안沈默을 지키고 앉었나\n가』잘 알었습니다』하고 가는 것이다\n九月六日下午점은女人이입해서\n病院에 들어왔다。이患者가 바로數\n日前에 다녀간李柱×氏の 누이 동생\n이라고 한다。그事實을 말하는 사람\n이患者의親母인에保護人으로맞차\n왔다。\n診斷의結果에治療될可能性보다\n도不可能性이 많았다。그러므로 나\n는 그들에게 다짐을 받기 위하여『萬\n一治療하던途中에患者가死亡한다\n고 예도 異意가 없겠느냐』고 골었다\n이 다짐에 患者의 母親은 失望을 했\n먼지? 잠시간 동안에 눈물이 글성\n결성하였다。그리고 그는 눈물을 씻\n고나서決心하였다는 듯한 語調로 할\n수 없지요! 치료하여 주시오하는\n이제는 이 患者의 生命을 도 맡은\n씹이다。현대 患者의 氣力이 너무脱\n盡하였을 뿐 아니라 身象이 보기에도\n침혹스러운程度이다。 그래서 나는\n投藥하는데 무척 苦心하였다。患者의\n呼吸促迫과腹脹이 너무 極甚하기에\n당장에腹水を除去하여야겠는데 그\n患者에게利尿主劑를投與하면 주을\n것만 같은 不吉한 豫惑이 머리들 스\n치기 때문이었다。 그렇다고 生死의\n分岐點에 있는 患者에게 補劑를 投與\n할 수도 없는 일이다。나는 혼자 속\n마음으로 이렇게 망서리던 끝에 우선\n나 自身の決心이 必要하다는 것을\n느진다。그래 눈을 감고 生覺한 結果\n에타 즉어도 할 수 없다 하는 속셈으\n로處方하였다。\n方藥內容 地膚子一兩 白朮赤伏\n各三錢陳皮 淳瀉木通猪令 大戟各二\n綾肉桂一錢。以上과 같이 四貼을投\n[FOOTER] - 16 -\n\n=== page 2 ===\n[HEADER] 1-271\n二日後에 그의 母親이 와서 배가 많\n이 꺼졌다고 하면서 아마 살게 될 것\n같다고 좋아 하였다。하나 나는 그의\n말을 믿을 수 없었다。그 배가 그렇\n계 섭사리 꺼길 수 없다。萬一 그치\n력 神効하다면 또한 豫後가 不吉할\n것이 아닐가?하는 걱정도 없지않었\n다。그러나 그의 要請에 따라 藥을\n또 지었다。\n方藥內容 || 金銀 浦公各五錢 天花\n粉 白虎 黃莖 人蓼各三錢 木通 澤瀉\n猪令 赤伏 大戟各二錢 肉桂一錢 地膚\n子一兩以上과 같이 또 四첩을 投與\n하였다。\n其二日後에 母親이 또 왔다。그의\n말에 依하면 이제는 患者의 얼굴에\n生氣가 들고 呼吸促迫이 없어지면서\n부터 편이 누워서 잠을 잔다는 것이\n다。그말을 듣고 나는 마음을 좀 놓\n기始作했다。\n그와 同時에 處方的 目標를 달리하\n여 倍四 物湯에 地榆 車煎子各一兩\n王不留行 赤伏各五錢 肉桂 赤小豆 各\n三錢을 加하여 投藥하였다。\n이藥을 쓰고 나서는 腹脹症 小便不\n利呼吸困難、口渇、身熱等症이 없어\n지고 食事률 조금씩 한다 는 것이다。\n그런데 消化不良은 그대로甚한다고\n한다。 그래서 加味胃令湯에 地膚子五\n錢을加하고胃腸丸(自方)을兼하여\n五日間の薬を投與하였。\n其後엔 消化도 잘되고 食事도 잘한\n다는 것이다。그런데 若子的 頭痛、\n脇痛、怔忡等症이 있다 고한다。그래\n서 우선 氣血를 補하면서 心臟의 機\n能율強化시키고頭痛、脇痛等율除\n去시키기 위하여 八珍湯에 活活白止\n遠志 石昌浦 伏神各一錢 刑芥 細辛\n蔓刑子各五分을 加해서 投與하였다。\n其後엔 모든 症狀이 消失되었다고\n하기에 十全大補湯을 本方대로 一劑\n投藥하였다。\n나는 이 患者를 고쳤다는 이야기\n보다도 그처럼 아슬 아슬한 冒險을\n하였다는 것을 말하고 싶다。 이것은\n治療面に 對한 技術이라고 말할 수 없\n는 한개의 奇蹟으로 보아야 할 것이\n다。 이러한 奇蹟的인 事實과 經驗에\n依存하는 것은 아니라 恒常 患者를\n初診할때 先治後補를 먼저 生覺하게\n된다。勿論 先補後治할 경우도 없는\n것은 아니다。하나 患者들의 心理란\n우선 病부터 고치고 보자는 데 其焦熱\n이었다。그럼으로 藥을 써서 아무린\n反應이 없으면 再論치 않고 他病院으\n로 가머리는 習性이다。前記한 理\n由에서 先治後補에 置重하지 않음 수\n없다。 여기에서 우리는 學術과 臨床\n은 其指向하는 面이 相反된다고 하겠\n다。\n◇醫療用藥品分讓公告◇\n會員의 醫療上 便宜를 供與하기 為하여 丸藥을 調劑하여\n實寶로 分讓하기로 하였아오니 所用되시는 會員은 다음 要\n領에 依하여 申請하시옵기 이에 公告하나이다。\n4. 申請者は 本會會員に限\n一、藥品名 拘龍丸\n하며 代金を持参 또는 振\n主治 急慢驚風、癲癇、痰涎壅\n替口座로 送金하면 現品을\n即時引渡 또는 送達함。\n盛、胎鷲、內吊、咳嗽喘\n5. 送料는 本會에서 負擔할\n急、摘搦、驚悸等證\n處方 天竺黃、辰砂、膽南星、\n三、其他事項\n明雄黃、土麝香、薄荷霜、\n原料藥材鑑定者……東醫大藥物\n調劑 古細末蜜丸 芡實大(兩作\n學教室\n四十丸)朱砂爲衣\n申 佶 求 先 生\n二、申請要領\n調劑以製丸立會者\n大韓漢醫師會長、大韓漢醫學\n1. 申請處 서울特別市鐘路\n會理事長、東洋醫藥大學學\n長、東洋醫藥大學同窓會長\n大韓漢醫師會\n一九六三年十二月二十日\n電話(73)六七一八\n大韓漢醫師會長\n振替口座 서울六〇五番\n2. 分議單價 一丸當 一五 원\n金 定 濟\n3. 申請數量은 十丸單位로\n하고 六〇丸以内로 할 것\n[FOOTER] - 17 -",
+  "restored_original": "一、初診年月日=一九六三年九月八日\n一、佳所=市內麻浦區新孔德洞\n一、姓名=李柱禮(女)二十七歲\n一、診療簿連番號=二一一四四五\n一、病名=單純性腹膜炎\n一、症狀=小便不利、腹水滿腔、呼吸困難、平臥不眠、消化不良、食慾缺乏、口渴、身熱往來、運身不能、氣力脫盡、皮骨相接、顔面蒼白、腹部極脹、口唇部極脹、口底乾燥\n一、診斷所見=脈色細數無力하다。五聽診上肺下肋膜에異常이없다。그리고肝臓이나腎臓에도異常이없다。打診에依하면全腹部에서強한濁音이 나는데右側으로橫臥시키고打診할때위로한左側의橫腹部에서는清音이고밑으로한右側橫腹部에서는強濁音이난다。이와反對로左側으로橫臥시키고打診하면清濁音도또한反對로난다。此打診으로서腹腔內에流出液이들어있다는것이證明된다。此流出液이腹腔에차게되는原因이肝硬化나腎臓炎에基因되는것이아니기때문에이것은單純性으로診斷할수밖에없다。그리고問診에依하면腹膜炎이發生되기以前부터늘消化不良症과泄瀉가多重있어서苦痛스러웠다는것이다。그러므로慢性腹膜炎으로因한腹膜炎이아닌가하는憂慮도없지않다。此患者는約一年을두고洋藥、漢藥할것없이좋다는藥은다써보았으나效果를보지못하고끝내死境에이르렀다는것이다。그런데此患者가처음부터本人이直接本院한것이아니고그의오빠되는李柱×氏가來院하였다。그가來院한目的은治療를받기위한것이아니라病을고칠수있느냐하는 것을알기위하여왔다는것이다。그러므로이는처음부터質問調로나오는것이다。王車이른아침에그의態度나語調도謙遜치못하였다。그러나나는營業意識에사로잡혀不快한感情을抑制하면서조용한말투로그에게『어떻게市內엔漢醫院도많은데우리病院에오시게되었읍니까?』하고물었다。『예!저의父親께서말씀하시길濟衆院漢醫院에서腹膜炎을專門治療한다는消息을들었으니거기에가보라』고해서왔다는것이다。『그러면그렇지믿으시고患者를데리고오십시오。우선患者를보기전에야이렇다또는저렇다할수없읍니다』하고正確性있는答辯을하였다。『그런데患者가움직이지못함으로데리고올수없읍니다』하는것이다。『그러면별수없읍니다。나로서는患者를診察해보기전엔고친다또는못고친다斷言할수없기때문에입니다』하고잘라서말하였다。그랬더니그는한참동안沈默을지키고앉았다가『잘알었습니다』하고가는것이다。九月六日下午點은女人이입해서病院에들어왔다。此患者가바로數日前에다녀간李柱×氏의누이동생이라고한다。그事實을말하는사람이患者의親母인保護人으로맡아왔다。診斷의結果에治療될可能性보다도不可能性이많았다。그러므로나는그들에게다짐을받기위하여『萬一治療하던途中에患者가사망한다고해도異意가없겠느냐』고물었다。此다짐에患者의母親은失望을했는지잠시간동안에눈물이글썽거렸다。그리고그는눈물을씻고나서決心하였다는듯한語調로『할수없지요!治療하여주십시오』하였다。이제는此患者의生命을도맡은셈이다。現代患者의氣力이너무脫盡하였을뿐만아니라身象이보기에도沈鬱스러운程度이다。그래서나는投藥하는데무척苦心하였다。患者의呼吸促迫과腹脹이너무極甚하기에당장에腹水를除去하여야겠는데그患者에게利尿主劑를投與하면죽을것만같은不吉한豫感이머리에스치기때문이었다。그렇다고生死의分岐點에있는患者에게補劑를投與할수도없는일이다。我는혼자속마음으로이렇게망설이던끝에우선나自身의決心이必要하다는것을느낀다。그래눈을감고生覺한結果에죽어도할수없다하는속셈으로處方하였다。方藥內容:地膚子一兩,白朮赤伏各三錢,陳皮,車前子,木通,猪苓,大戟各二錢,肉桂一錢。以上과같이四貼을投與하였다。\n\n二日後에그의母親이와서배가많이꺼졌다고하면서아마살게될것같다고좋아하였다。그러나나는그의말을믿을수없었다。그배가그렇게쉽게꺼질수없다。萬一그것이사神効이라면또한豫後가不吉할것아닐가?하는걱정도없지않았다。그러나그의要請에따라藥을또지었다。方藥內容:金銀花,蒲公英各五錢,天花粉,白虎,黃芩,人蔘各三錢,木通,澤瀉,猪苓,赤伏,大戟各二錢,肉桂一錢,地膚子一兩。以上과같이또四첩을投與하였다。\n\n其二日後에母親이또왔다。그의말에依하면이제는患者의얼굴에生氣가들고呼吸促迫이사라지면서부터便히누워서잠을잔다는것이다。그말을듣고나는마음을좀놓기시작했다。\n\n그와同時에處方的目標를달리하여四物湯에地榆,車前子各一兩,王不留行,赤伏各五錢,肉桂,赤小豆各三錢을加하여投藥하였다。\n\n此藥을쓰고나서는腹脹症,小便不利,呼吸困難,口渴,身熱等症이사라지고食事를조금씩한다는것이다。그런데消化不良은그대로甚하다고한다。그래서加味胃苓湯에地膚子五錢을加하고胃腸丸(自方)을兼하여五日間의藥을投與하였다。\n\n其後엔消化도잘되고食事도잘한다는것이다。그런데若干의頭痛,脇痛,怔忡等症이있다고한다。그래서우선氣血를補하면서心臟의機能을強化시키고頭痛,脇痛等을除去시키기위하여八珍湯에活血白止,遠志,石菖浦,伏神各一錢,荊芥,細辛,蔓荊子各五分을加해서投與하였다。\n\n其後엔모든症狀이消失되었다고하기에十全大補湯을本方대로一劑投藥하였다。\n\n나는此患者를고쳤다는이야기보다도그처럼아슬아슬한冒險을하였다는것을말하고싶다。此것은治療面에대한技術이라고말할수없는한개의奇蹟으로보아야할것이다。此러한奇蹟的인事實과經驗에의존하는것이아니라恒常患者를初診할때先治後補를먼저生覺하게된다。勿論先補後治할경우도없는것은아니다。그러나患者들의心理란우선病부터고치고보자는데其焦熱이었다。그럼으로藥을써서아무런反應이없으면再論치않고他病院으로가버리는習性이다。前記한理由에서先治後補에置重하지않을수없다。此곳에서우리는學術과臨床은其指向하는面이상반된다고하겠다。\n\n◇醫療用藥品分讓公告◇\n會員의醫療上便宜를提供하기爲하여丸藥을調劑하여實費로分讓하기로하였아오니所用되시는會員은다음要領에依하여申請하시옵기이에公告하나이다。\n一、藥品名:拘龍丸\n主治:急慢驚風,癲癇,痰涎壅盛,胎漏,內漏,咳嗽喘急,摘搦,驚悸等證\n處方:天竺黃,辰砂,膽南星,明雄黃,土麝香,薄荷霜,芡實大(兩作四十丸),朱砂爲衣\n原料藥材鑑定者:東醫大藥物學教室\n調劑以製丸立會者:申佶求先生\n二、申請要領\n1.申請處:서울特別市鐘路區\n電話(73)六七一八\n振替口座:서울六〇五番\n2.分議單價:一丸當一五圓金\n3.申請數量은十丸單位로하고六〇丸以内로할것\n4.申請者는本會會員에限하며代金을持參또는振替口座로送金하면現品을卽時引渡또는送達함。\n5.送料는本會에서負擔할것\n其他事項\n大韓漢醫師會長,大韓漢醫學會理事長,東洋醫藥大學學長,東洋醫藥大學同窓會長\n大韓漢醫師會\n一九六三年十二月二十日\n大韓漢醫師會長\n金定濟",
+  "modern_translation": "1. 초진 연월일: 1963년 9월 8일\n1. 주소: 시내 마포구청 신공덕동\n1. 성명: 이주례(여), 27세\n1. 진료부 연번호: 211445\n1. 병명: 단순성 복막염\n1. 증상: 소변불리, 복수가 복강 가득, 호흡곤란, 평와불능(불면), 소화불량, 식욕결핍, 구갈, 신열왕래, 운신불능, 기력탈진, 피골상접, 안면창백, 복부극창, 구순부극창, 구저건조\n1. 진단 소견: 맥색이 세삭하고 무력하다. 오청진(五聽診) 상 폐하 늑막에 이상이 없다. 그리고 간이나 신장에도 이상이 없다. 타진(打診)에 의하면 전 복부에서 강한 탁음이 나는데, 우측으로 횡와(橫臥)시키고 타진할 때 위로 한 좌측 횡복부에서는 청음이고 밑으로 한 우측 횡복부에서는 강탁음이 난다. 이와 반대로 좌측으로 횡와시키고 타진하면 청탁음도 또한 반대로 난다. 이 타진으로서 복강 내에 유출액이 들어있다는 것이 증명된다. 이 유출액이 복강에 차게 되는 원인이 간경화나 신장염에 기인하는 것이 아니기 때문에 이것은 단순성으로 진단할 수밖에 없다. 그리고 문진(問診)에 의하면 복막염이 발생하기 이전부터 늘 소화불량과 설사가 다중(多重) 있어서 고통스러웠다는 것이다. 그러므로 만성 복막염으로 인한 복막염이 아닌가 하는 우려도 없지않다. 이 환자는 약 1년을 두고 양약, 한약 할 것 없이 좋다는 약은 다 써보았으나 효과를 보지 못하고 끝내 사경(死境)에 이르렀다는 것이다. 그런데 이 환자가 처음부터 본인이 직접 본원에 한 것이 아니고 그의 오빠 되는 이주×씨가 내원하였다. 그가 내원한 목적은 치료를 받기 위한 것이 아니라 병을 고칠 수 있느냐 하는 것을 알기 위하여 왔다는 것이다. 그러므로 이는 처음부터 질문조로 나오는 것이다. 왕차(王車) 이른 아침에 그의 태도나 어조도 겸손치 못하였다. 그러나 나는 영업 의식에 사로잡혀 불쾌한 감정을 억제하면서 조용한 말투로 그에게 '어떻게 시내엔 한의원이도 많은데 우리 병원에 오시게 되었습니까?' 하고 물었다. '예! 저의 아버지께서 말씀하시길 제중원 한의원에서 복막염을 전문 치료한다는 소식을 들었으니 거기에 가보라고 해서 왔다는 것이다.' '그러면 그렇지 믿으시고 환자를 데리고 오십시오. 우선 환자를 보기 전에는 이렇다 또는 저렇다 할 수 없습니다.' 하고 정확성 있는 답변을 하였다. '그런데 환자가 움직이지 못함으로 데리고 올 수 없습니다.' 하는 것이다. '그러면 별 수 없습니다. 나로서는 환자를 진찰해 보기 전에는 고친다 또는 못 고친다 단언할 수 없기 때문입니다.' 하고 잘라서 말하였다. 그랬더니 그는 한참 동안 침묵을 지키고 앉았다가 '잘 알았습니다.' 하고 가는 것이다. 9월 6일 하오 점은 여인이 입해서 병원에 들어왔다. 이 환자가 바로 수일 전에 다녀간 이주×씨의 누이동생이라고 한다. 그 사실을 말하는 사람이 환자의 친모인 보호인으로 맡아왔다. 진단의 결과에 치료될 가능성보다도 불가능성 많았다. 그러므로 나는 그들에게 다짐을 받기 위하여 '만일 치료하던 도중에 환자가 사망한다고 해도 이의가 없겠느냐'고 물었다. 이 다짐에 환자의 어머니는 실망을 했는지 잠시간 동안에 눈물이 글썽거렸다. 그리고 그는 눈물을 씻고 나서 결심하였다는 듯한 어조로 '할 수 없지요! 치료하여 주십시오.' 하였다. 이제는 이 환자의 생명을 도맡은 셈이다. 현대 환자의 기력이 너무 탈진하였을 뿐만 아니라 신상이 보기에도 침울스러운 정도이다. 그래서 나는 투약하는데 무척 고심하였다. 환자의 호흡촉박과 복창이 너무 극심하기에 당장에 복수를 제거하여야겠는데 그 환자에게 이뇨주제를 투여하면 죽을 것만 같은 불길한 예감이 머리에 스치기 때문이었다. 그렇다고 생사의 분기점에 있는 환자에게 보제를 투여할 수도 없는 일이다. 나는 혼자 속마음으로 이렇게 망설이던 끝에 우선 나 자신의 결심이 필요하다는 것을 느낀다. 그래 눈을 감고 생각한 결과에 죽어도 할 수 없다 하는 속셈으로 처방하였다. 방약 내용: 지부자 1냥, 백출 적복 각 3전, 진피, 차전자, 목통, 저령, 대극 각 2전, 육계 1전. 이상과 같이 4첩을 투여하였다.\n\n2일 후에 그의 어머니가 와서 배가 많이 꺼졌다고 하면서 아마 살게 될 것 같다고 좋아하였다. 그러나 나는 그의 말을 믿을 수 없었다. 그 배가 그렇게 쉽게 꺼질 수 없다. 만일 그것이 사신효(邪神效)이라면 또한 예후가 불길할 것 아닐까? 하는 걱정도 없지않았다. 그러나 그의 요청에 따라 약을 또 지었다. 방약 내용: 금은화, 포공영 각 5전, 천화분, 백호, 황금, 인삼 각 3전, 목통, 택사, 저령, 적복, 대극 각 2전, 육계 1전, 지부자 1냥. 이상과 같이 또 4첩을 투여하였다.\n\n그 2일 후에 어머니가 또 왔다. 그의 말에 의하면 이제는 환자의 얼굴에 생기가 들고 호흡촉박이 사라지면서부터 편히 누워서 잠을 잔다는 것이다. 그 말을 듣고 나는 마음을 좀 놓기 시작했다.\n\n그와 동시에 처방적 목표를 달리하여 사물탕에 지유, 차전자 각 1냥, 왕불류행, 적복 각 5전, 육계, 적소두 각 3전을 가하여 투약하였다.\n\n이 약을 쓰고 나서는 복창증, 소변불리, 호흡곤란, 구갈, 신열 등증이 사라지고 식사를 조금씩 한다는 것이다. 그런데 소화불량은 그대로 심하다고 한다. 그래서 가미위령탕에 지부자 5전을 가하고 위장환(자방)을 겸하여 5일간의 약을 투여하였다.\n\n그 후엔 소화도 잘되고 식사도 잘한다는 것이다. 그런데 약간의 두통, 협통, 정충 등증이 있다고 한다. 그래서 우선 기혈을 보하면서 심장의 기능을 강화시키고 두통, 협통 등을 제거시키기 위하여 팔진탕에 활혈백지, 원지, 석창포, 복신 각 1전, 형개, 세신, 만형자 각 5분을 가해서 투여하였다.\n\n그 후엔 모든 증상이 소실되었다고 하기에 십전대보탕을 본방대로 1제 투약하였다.\n\n나는 이 환자를 고쳤다는 이야기보다도 그처럼 아슬아슬한 모험을 하였다는 것을 말하고 싶다. 이것은 치료면에 대한 기술이라고 말할 수 없는 한 개의 기적으로 보아야 할 것이다. 이러한 기적적인 사실과 경험에 의존하는 것이 아니라 항상 환자를 초진할 때 선치후보(先治後補)를 먼저 생각하게 된다. 물론 선보후치(先補後治) 경우도 없는 것은 아니다. 그러나 환자들의 심리란 우선 병부터 고치고 보자는 데 그 초열(焦熱)이었다. 그러므로 약을 써서 아무런 반응이 없으면 재론치 않고 타병원으로 가버리는 습성이다. 전기한 이유에서 선치후보에 치중하지 않을 수 없다. 이 곳에서 우리는 학술과 임상이 그 지향하는 면이 상반된다고 하겠다.\n\n◇ 의료용 약품 분양 공고 ◇\n회원의 의료상 편의를 제공하기 위하여 환약을 조제하여 실비로 분양하기로 하였아오니 소용되시는 회원은 다음 요령에 의하여 신청하시옵기 이에 공고하나이다.\n1. 약품명: 구룡환\n주치: 급만경풍, 간질, 담연옹성, 태루, 내루, 해수천급, 적람, 경계 등증\n처방: 천축황, 진사, 담남성, 명웅황, 토사향, 박하상, 검실대(량작사십환), 주사위의\n원료 약재 감별자: 동의사물학 교실\n조제 이제환 입회자: 신길구 선생\n2. 신청 요령\n1. 신청처: 서울특별시 종로구\n전화 (73) 육칠일팔\n振替口座: 서울 육〇오번\n2. 분의 단가: 1환당 15원 금\n3. 신청 수량은 10환 단위로 하고 60환 이내로 할 것\n4. 신청자는 본회 회원에 한하며 대금을 지참 또는 振替口座로 송금하면 현품을 즉시 인도 또는 송달함.\n5. 송료는 본회에서 부담할 것\n기타 사항\n대한한의사회장, 대한한의학회이사장, 동양의약대학학장, 동양의약대학동창회장\n대한한의사회\n1963년 12월 20일\n대한한의사회장\n김정제"
+ },
+ "summary": "1963년 9월, 27세 여성 이주례 환자가 단순성 복막염으로 내원하였다. 환자는 소변불리, 복수, 호흡곤란, 기력탈진 등 중증 증상을 보였으며, 양약과 한약 모두 효과가 없어 사경에 이른 상태였다. 오빠가 먼저 내원하여 치료 가능성을 타진했고, 이후 환자의 어머니가 보호자로 동행하여 치료 중 사망해도 이의가 없다는 다짐을 받고 치료를 시작했다. 저자는 이뇨제 사용 시 사망할 것 같은 예감과 보제 사용 불가 사이에서 고심하다 지부자, 백출, 적복, 진피, 차전자, 목통, 저령, 대극, 육계 등으로 구성된 방약을 4첩 투여했다. 2일 후 배가 꺼졌다는 어머니의 보고가 있었으나 저자는 쉽게 믿지 못했고, 이후 금은화, 포공영, 천화분, 백호, 황금, 인삼 등을 추가한 방약을 다시 4첩 투여했다. 그 후 환자의 얼굴에 생기가 돌고 호흡촉박이 사라졌으며, 사물탕에 지유, 차전자, 왕불류행, 적복, 육계, 적소두 등을 가한 방약으로 전환하여 복창, 소변불리, 호흡곤란, 구갈, 신열 등이 사라지고 식사를 조금씩 하게 되었다. 소화불량이 남아 가미위령탕과 위장환을 5일간 투여했고, 이후 두통, 협통, 정충 등에 팔진탕에 활혈백지, 원지, 석창포, 복신, 형개, 세신, 만형자 등을 가하여 투여했다. 최종적으로 모든 증상이 소실되어 십전대보탕 1제를 투여하며 치료를 종결했다. 저자는 이 사례를 치료 기술의 성과라기보다 아슬아슬한 모험이자 기적에 가까운 경험으로 평가하며, 초진 시 선치후보(先治後補)를 우선 고려하는 임상 태도와 환자 심리의 관계, 그리고 학술과 임상의 지향면이 상반될 수 있음을 논한다. 말미에는 대한한의사회의 구룡환 분양 공고가 수록되어 있다.",
+ "scripts": {
+  "podcast_title": "1960년대 대한한의학회지 구논문 소개",
+  "narration": "1964년 대한한의학회지에 실린 임상 기록입니다. 1963년 9월, 스물일곱 살 여성 이주례 씨가 단순성 복막염으로 병원을 찾았습니다. 소변이 막히고 배에 복수가 가득 차 숨쉬기조차 힘들었으며, 누워 있을 수도 없을 만큼 기력이 바닥난 상태였습니다. 양약과 한약을 가리지 않고 여러 약을 써 보았지만 차도가 없어, 환자는 이미 죽을 고비에 놓여 있었습니다. 먼저 오빠가 병원을 찾아와 치료 가능성을 물었고, 이후 환자의 어머니가 보호자로 함께 와 치료 중 사망해도 이의를 제기하지 않겠다는 다짐을 한 뒤에야 진료가 시작되었습니다. 의사는 이뇨제를 쓰면 환자가 죽을 것 같은 예감이 들고, 몸을 보하는 약을 쓰기도 어려운 상황에서 오래 망설였습니다. 결국 지부자, 백출, 적복, 진피, 차전자, 목통, 저령, 대극, 육계 등으로 구성된 처방을 네 첩 투여했습니다. 이틀 뒤 어머니가 배가 많이 꺼졌다고 전했지만, 의사는 쉽게 믿지 못하고 금은화, 포공영, 천화분, 백호, 황금, 인삼 등을 더한 처방을 다시 네 첩 썼습니다. 그 뒤로 얼굴에 생기가 돌고 숨찬 증상이 사라져 편히 눕게 되었으며, 사물탕에 지유, 차전자, 왕불류행, 적복, 육계, 적소두 등을 더한 처방으로 바꾸자 복수, 소변불리, 호흡곤란, 갈증, 오한과 발열이 사라지고 조금씩 식사를 하게 되었습니다. 남은 소화불량에는 가미위령탕과 위장환을 닷새간 썼고, 이후 두통과 옆구리 통증, 가슴 두근거림에는 팔진탕에 여러 약재를 더해 처방했습니다. 마침내 모든 증상이 사라져 십전대보탕 한 제를 쓰며 치료를 마무리했습니다. 저자는 이 사례를 치료 기술의 성과라기보다 아슬아슬한 모험이자 기적에 가까운 경험으로 돌이키며, 처음 진료할 때 병을 먼저 치료하고 later 보한다는 태도와 환자 심리의 관계, 그리고 학술과 임상이 서로 다른 방향을 향할 수 있음을 이야기합니다. 끝부분에는 대한한의사회의 구룡환 분양 공고가 함께 실려 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1964년 대한한의학회지에 실린 임상 기록을 함께 살펴보려고 합니다. 먼저 이 기록이 어떤 내용인지 간단히 소개해 주시겠어요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 1963년 9월, 스물일곱 살 여성 이주례 씨가 단순성 복막염으로 내원한 사례입니다. 소변이 막히고 복수가 복강에 가득 차 호흡곤란까지 있었으며, 누워 있기도 힘들 만큼 기력이 바닥난 상태였습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "생사를 가르는 상황에서 의사가 처방을 고르는 일도 쉽지 않았을 것 같습니다. 실제로 어떤 고민을 했다고 나오나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "이뇨주제를 쓰면 환자가 죽을 것 같은 불길한 예감이 들었고, 반대로 생사의 갈림길에 있는 환자에게 보제를 쓸 수도 없었다고 합니다. 그래서 혼자 망설이다가 지부자, 백출, 적복, 진피, 차전자, 목통, 저령, 대극, 육계 등으로 구성된 방약을 네 첩 투여했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이뇨를 강하게 쓰면서도 보하는 약을 함께 고려한 점이 인상적입니다. 첫 처방 뒤 어떤 변화가 있었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "이틀 뒤 어머니가 배가 많이 꺼졌다고 전했지만, 의사는 쉽게 믿지 못하고 금은화, 포공영, 천화분, 백호, 황금, 인삼 등을 더한 방약을 다시 네 첩 썼습니다. 그 뒤로 얼굴에 생기가 돌고 호흡촉박이 사라져 편히 눕게 되었다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 이후에는 치료 목표를 바꾼 건가요? 남은 증상들은 어떻게 다루었는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 사물탕에 지유, 차전자, 왕불류행, 적복, 육계, 적소두를 더해 처방하자 복창, 소변불리, 호흡곤란, 갈증, 오한과 발열이 사라지고 조금씩 식사를 하게 되었습니다. 다만 소화불량이 남아 가미위령탕과 위장환을 닷새간 함께 썼습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "기적에 가까운 경험이라는 말이 흥미롭습니다. 저자는 이 사례에서 어떤 임상 태도를 강조하고 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "초진할 때 먼저 병을 치료하고 나중에 보한다는 선치후보를 우선 생각하게 된다고 말합니다. 물론 먼저 보하고 나중에 치료하는 경우도 있지만, 환자 심리는 우선 병부터 고치고 보자는 데 초점이 맞춰져 있어 선치후보에 치중하지 않을 수 없다는 이야기입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "환자의 기대와 실제 치료 접근 사이에서 생기는 긴장도 느껴집니다. 학술과 임상이 서로 다른 방향을 향할 수 있다는 점도 언급되던데요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 저자는 학술과 임상이 지향하는 면이 상반될 수 있다고 말합니다. 이 기록은 단순한 치료 기술이라기보다, 생사의 갈림길에서 내린 결단과 그 결과를 담은 임상 경험으로 읽을 수 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기 잘 들었습니다. 마지막으로 이 기록의 끝부분에는 어떤 내용이 함께 실려 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "말미에는 대한한의사회의 구룡환 분양 공고가 수록되어 있습니다. 급만경풍, 간질, 담연옹성, 해수천급 등에 쓰는 환약을 실비로 분양한다는 내용으로, 당시 한의사회의 회원 지원 방식을 보여 주는 대목입니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1964년 대한한의학회지에 실린 임상 기록을 함께 살펴보려고 합니다. 먼저 이 기록이 어떤 내용인지 간단히 소개해 주시겠어요?\n\n전문가: 네. 1963년 9월, 스물일곱 살 여성 이주례 씨가 단순성 복막염으로 내원한 사례입니다. 소변이 막히고 복수가 복강에 가득 차 호흡곤란까지 있었으며, 누워 있기도 힘들 만큼 기력이 바닥난 상태였습니다.\n\n진행자: 생사를 가르는 상황에서 의사가 처방을 고르는 일도 쉽지 않았을 것 같습니다. 실제로 어떤 고민을 했다고 나오나요?\n\n전문가: 이뇨주제를 쓰면 환자가 죽을 것 같은 불길한 예감이 들었고, 반대로 생사의 갈림길에 있는 환자에게 보제를 쓸 수도 없었다고 합니다. 그래서 혼자 망설이다가 지부자, 백출, 적복, 진피, 차전자, 목통, 저령, 대극, 육계 등으로 구성된 방약을 네 첩 투여했습니다.\n\n진행자: 이뇨를 강하게 쓰면서도 보하는 약을 함께 고려한 점이 인상적입니다. 첫 처방 뒤 어떤 변화가 있었나요?\n\n전문가: 이틀 뒤 어머니가 배가 많이 꺼졌다고 전했지만, 의사는 쉽게 믿지 못하고 금은화, 포공영, 천화분, 백호, 황금, 인삼 등을 더한 방약을 다시 네 첩 썼습니다. 그 뒤로 얼굴에 생기가 돌고 호흡촉박이 사라져 편히 눕게 되었다고 합니다.\n\n진행자: 그렇다면 이후에는 치료 목표를 바꾼 건가요? 남은 증상들은 어떻게 다루었는지 궁금합니다.\n\n전문가: 네. 사물탕에 지유, 차전자, 왕불류행, 적복, 육계, 적소두를 더해 처방하자 복창, 소변불리, 호흡곤란, 갈증, 오한과 발열이 사라지고 조금씩 식사를 하게 되었습니다. 다만 소화불량이 남아 가미위령탕과 위장환을 닷새간 함께 썼습니다.\n\n진행자: 기적에 가까운 경험이라는 말이 흥미롭습니다. 저자는 이 사례에서 어떤 임상 태도를 강조하고 있나요?\n\n전문가: 초진할 때 먼저 병을 치료하고 나중에 보한다는 선치후보를 우선 생각하게 된다고 말합니다. 물론 먼저 보하고 나중에 치료하는 경우도 있지만, 환자 심리는 우선 병부터 고치고 보자는 데 초점이 맞춰져 있어 선치후보에 치중하지 않을 수 없다는 이야기입니다.\n\n진행자: 환자의 기대와 실제 치료 접근 사이에서 생기는 긴장도 느껴집니다. 학술과 임상이 서로 다른 방향을 향할 수 있다는 점도 언급되던데요?\n\n전문가: 네. 저자는 학술과 임상이 지향하는 면이 상반될 수 있다고 말합니다. 이 기록은 단순한 치료 기술이라기보다, 생사의 갈림길에서 내린 결단과 그 결과를 담은 임상 경험으로 읽을 수 있습니다.\n\n진행자: 오늘 이야기 잘 들었습니다. 마지막으로 이 기록의 끝부분에는 어떤 내용이 함께 실려 있나요?\n\n전문가: 말미에는 대한한의사회의 구룡환 분양 공고가 수록되어 있습니다. 급만경풍, 간질, 담연옹성, 해수천급 등에 쓰는 환약을 실비로 분양한다는 내용으로, 당시 한의사회의 회원 지원 방식을 보여 주는 대목입니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_1_177_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 137.95,
+   "bytes": 827949,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_1_177_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 14,
+   "gap_sec": 0.35,
+   "duration_sec": 211.85,
+   "bytes": 1271325,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "八三年 九月",
+   "corrected": "一九六三年九月八日",
+   "reason": "날짜 중복 및 오독 교정"
+  },
+  {
+   "ocr": "佳所Ⅱ市內 麻浦區 新孔德洞",
+   "corrected": "佳所=市內麻浦區新孔德洞",
+   "reason": "기호 오독 교정"
+  },
+  {
+   "ocr": "一、姓名Ⅱ李柱禮",
+   "corrected": "一、姓名=李柱禮",
+   "reason": "기호 오독 교정"
+  },
+  {
+   "ocr": "一、診療 簿一連 番號二一 一四四五",
+   "corrected": "一、診療簿連番號=二一一四四五",
+   "reason": "띄어쓰기 및 기호 교정"
+  },
+  {
+   "ocr": "一、病 名二單純 性腹膜炎",
+   "corrected": "一、病名=單純性腹膜炎",
+   "reason": "기호 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "一、症 狀二小便 不利",
+   "corrected": "一、症狀=小便不利",
+   "reason": "기호 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "腹 水滿腔呼 吸困難",
+   "corrected": "腹水滿腔、呼吸困難",
+   "reason": "띄어쓰기 및 구두점 교정"
+  },
+  {
+   "ocr": "平臥不眠 消化不良 食慾缺乏",
+   "corrected": "平臥不眠、消化不良、食慾缺乏",
+   "reason": "구두점 추가"
+  },
+  {
+   "ocr": "口渴、身 熱往來",
+   "corrected": "口渴、身熱往來",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "運身不能 氣力脫盡",
+   "corrected": "運身不能、氣力脫盡",
+   "reason": "구두점 추가"
+  },
+  {
+   "ocr": "皮骨相接、顔面蒼白、腹部極脹、口唇 部極脹、口底 乾燥",
+   "corrected": "皮骨相接、顔面蒼白、腹部極脹、口唇部極脹、口底乾燥",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一、診斷所見Ⅱ脈色細、數、無力하 五聽診上肺下肋膜에異常이없다",
+   "corrected": "一、診斷所見=脈色細數無力하다。五聽診上肺下肋膜에異常이없다",
+   "reason": "기호 및 문장 분리 교정"
+  },
+  {
+   "ocr": "異常이다 그리고肝臓이나腎臓에도異常이 에도異常이다 없다",
+   "corrected": "그리고肝臓이나腎臓에도異常이없다",
+   "reason": "중복 및 오독 문장 정리"
+  },
+  {
+   "ocr": "全腹部에서強 한濁音이 나는데 右側으로 橫臥시키 고打診할때위로한左側の横腹部에 서는清音이고 밑으로한 右側橫腹 部에서는 強濁音이 난다",
+   "corrected": "全腹部에서強한濁音이 나는데右側으로橫臥시키고打診할때위로한左側의橫腹部에서는清音이고밑으로한右側橫腹部에서는強濁音이난다",
+   "reason": "띄어쓰기 및 한자 교정(横→橫)"
+  },
+  {
+   "ocr": "이와 反對 로 左側으로 橫臥시키고 打診하면 清 濁音도 또한 反對로 난다",
+   "corrected": "이와反對로左側으로橫臥시키고打診하면清濁音도또한反對로난다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이 打診으로서 腹腔內에 流出液이 들어 있다는 것이 證明된다。此 流出液 이 腹腔에 차게 되는 原因이 肝硬化 나 腎臓炎에 基因되는 것이 아니기 매문에 이것은 單純性으로 診斷할 수 밖에 없다",
+   "corrected": "此打診으로서腹腔內에流出液이들어있다는것이證明된다。此流出液이腹腔에차게되는原因이肝硬化나腎臓炎에基因되는것이아니기때문에이것은單純性으로診斷할수밖에없다",
+   "reason": "띄어쓰기 및 한자 교정(此, 因→因, 매문→때문에)"
+  },
+  {
+   "ocr": "泄 鴻가 多중 있어서",
+   "corrected": "泄瀉가多重있어서",
+   "reason": "한자 오독 교정(鴻→瀉, 多중→多重)"
+  },
+  {
+   "ocr": "이 患者는 約一年을 두고 洋藥、漢 藥할 것없이 종다는 藥은 다 써 보 앉다는 것이다",
+   "corrected": "此患者는約一年을두고洋藥、漢藥할것없이좋다는藥은다써보았으나效果를보지못하고",
+   "reason": "오독 및 문맥 교정(종다→좋다, 보앉다→보았으나)"
+  },
+  {
+   "ocr": "끝내 死癒에 이르렀다는 것이다",
+   "corrected": "끝내死境에이르렀다는것이다",
+   "reason": "한자 오독 교정(死癒→死境)"
+  },
+  {
+   "ocr": "그런데 이 患育가 처음부터 本人 이 直接本院한 것이 아니고 그의 오 따되는 李柱×氏가 來院하였다",
+   "corrected": "그런데此患者가처음부터本人이直接本院한것이아니고그의오빠되는李柱×氏가來院하였다",
+   "reason": "오독 교정(患育→患者, 오따→오빠)"
+  },
+  {
+   "ocr": "王車 이른 아침에다 그의態度나語調도검손치못하였 다",
+   "corrected": "王車이른아침에그의態度나語調도謙遜치못하였다",
+   "reason": "띄어쓰기 및 한자 교정(검손→謙遜)"
+  },
+  {
+   "ocr": "그러나 나는營業意識에 사토잡 불快한感情을抑制하면서조용한 말트 그에게『어떻게市内엔漢醫院 도 많은네 우리病院에 오시게 되었 음니까?』하고 골었다",
+   "corrected": "그러나나는營業意識에사로잡혀不快한感情을抑制하면서조용한말투로그에게『어떻게市內엔漢醫院도많은데우리病院에오시게되었읍니까?』하고물었다",
+   "reason": "오독 및 띄어쓰기 교정(사토잡→사로잡혀, 말트→말투, 많은네→많은데, 골었다→물었다)"
+  },
+  {
+   "ocr": "『예!저의父親께서말씀하시길 濟衆院漢醫院에서腹膜炎을專門治療 한다는消息을 들었으니거기에가보 라』고해서왔다는것이다",
+   "corrected": "『예!저의父親께서말씀하시길濟衆院漢醫院에서腹膜炎을專門治療한다는消息을들었으니거기에가보라』고해서왔다는것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "『그러면 그렇지 믿으시고 患者를 다리고 오십시오, 우선 患者를 보기 전에야 이렇다 또는 저렇다、할수없 읍니다』하고正確性 있는答辯을 하 였다",
+   "corrected": "『그러면그렇지믿으시고患者를데리고오십시오。우선患者를보기전에야이렇다또는저렇다할수없읍니다』하고正確性있는答辯을하였다",
+   "reason": "띄어쓰기 및 문장부호 교정"
+  },
+  {
+   "ocr": "『그런데 患者가 움직이지 못함으로 다리고 을 수 없습니 다』하는 것이다",
+   "corrected": "『그런데患者가움직이지못함으로데리고올수없읍니다』하는것이다",
+   "reason": "오독 교정(다리고→데리고, 을→올)"
+  },
+  {
+   "ocr": "『그러면 별 수 없습니 다。나로서는 患者를診察해보기전엔고친다또는 못그친다断言할수없기매문입니 다』하고 잘라서 말하였다",
+   "corrected": "『그러면별수없읍니다。나로서는患者를診察해보기전엔고친다또는못고친다斷言할수없기때문에입니다』하고잘라서말하였다",
+   "reason": "띄어쓰기 및 오독 교정(못그친다→못고친다, 매문입니→때문입니다)"
+  },
+  {
+   "ocr": "그랬더니 그는 한참동안沈默을 지키고 앉었나 가』잘 알었습니다』하고 가는 것이다",
+   "corrected": "그랬더니그는한참동안沈默을지키고앉았다가『잘알었습니다』하고가는것이다",
+   "reason": "오독 교정(앉었나가→앉았다가)"
+  },
+  {
+   "ocr": "九月六日下午점은女人이입해서 病院에 들어왔다",
+   "corrected": "九月六日下午點은女人이입해서病院에들어왔다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이患者가 바로數 日前에 다녀간李柱×氏の 누이 동생 이라고 한다",
+   "corrected": "此患者가바로數日前에다녀간李柱×氏의누이동생이라고한다",
+   "reason": "띄어쓰기 및 한자 교정(此, の→의)"
+  },
+  {
+   "ocr": "그事實을 말하는 사람이患者의親母인에保護人으로맞차 왔다",
+   "corrected": "그事實을말하는사람이患者의親母인保護人으로맡아왔다",
+   "reason": "오독 교정(맞차→맡아)"
+  },
+  {
+   "ocr": "診斷의結果에治療될可能性보다 도不可能性이 많았다",
+   "corrected": "診斷의結果에治療될可能性보다도不可能性이많았다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "『萬 一治療하던途中에患者가死亡한다 고 예도 異意가 없겠느냐』고 골었다",
+   "corrected": "『萬一治療하던途中에患者가사망한다고해도異意가없겠느냐』고물었다",
+   "reason": "오독 교정(고예→고해도, 골었다→물었다)"
+  },
+  {
+   "ocr": "이 다짐에 患者의 母親은 失望을 했 먼지? 잠시간 동안에 눈물이 글성 결성하였다",
+   "corrected": "此다짐에患者의母親은失望을했는지잠시간동안에눈물이글썽거렸다",
+   "reason": "오독 교정(했먼지→했는지, 글성결성→글썽거렸다)"
+  },
+  {
+   "ocr": "그리고 그는 눈물을 씻고나서決心하였다는 듯한 語調로 할 수 없지요! 치료하여 주시오하는",
+   "corrected": "그리고그는눈물을씻고나서決心하였다는듯한語調로『할수없지요!治療하여주십시오』하였다",
+   "reason": "문장 정리 및 인용문 교정"
+  },
+  {
+   "ocr": "이제는 이 患者의 生命을 도 맡은 씹이다",
+   "corrected": "이제는此患者의生命을도맡은셈이다",
+   "reason": "오독 교정(씹→셈)"
+  },
+  {
+   "ocr": "현대 患者의 氣力이 너무脱 盡하였을 뿐 아니라 身象이 보기에도 침혹스러운程度이다",
+   "corrected": "現今患者의氣力이너무脫盡하였을뿐만아니라身象이보기에도沈鬱스러운程度이다",
+   "reason": "한자 및 문맥 교정(現代→現今, 침혹→沈鬱)"
+  },
+  {
+   "ocr": "그래서 나는 投藥하는데 무척 苦心하였다。患者의 呼吸促迫과腹脹이 너무 極甚하기에 당장에腹水を除去하여야겠는데 그 患者에게利尿主劑를投與하면 주을 것만 같은 不吉한 豫惑이 머리들 스 치기 때문이었다",
+   "corrected": "그래서나는投藥하는데무척苦心하였다。患者의呼吸促迫과腹脹이너무極甚하기에당장에腹水를除去하여야겠는데그患者에게利尿主劑를投與하면죽을것만같은不吉한豫感이머리에스치기때문이었다",
+   "reason": "오독 및 띄어쓰기 교정(주을→죽을, 豫惑→豫感, 머리들→머리에)"
+  },
+  {
+   "ocr": "그렇다고 生死의 分岐點에 있는 患者에게 補劑를 投與 할 수도 없는 일이다。我는 혼자 속 마음으로 이렇게 망서리던 끝에 우선 나 自身の決心이 必要하다는 것을 느진다",
+   "corrected": "그렇다고生死의分岐點에있는患者에게補劑를投與할수도없는일이다。我는혼자속마음으로이렇게망설이던끝에우선나自身의決心이必要하다는것을느낀다",
+   "reason": "띄어쓰기 및 오독 교정(망서리던→망설이던, 느진다→느낀다)"
+  },
+  {
+   "ocr": "그래 눈을 감고 生覺한 結果에타 즉어도 할 수 없다 하는 속셈으 로處方하였다",
+   "corrected": "그래눈을감고生覺한結果에죽어도할수없다는속셈으로處方하였다",
+   "reason": "오독 교정(타즉어도→죽어도)"
+  },
+  {
+   "ocr": "方藥內容 地膚子一兩 白朮赤伏 各三錢陳皮 淳瀉木通猪令 大戟各二 綾肉桂一錢。以上과 같이 四貼을投",
+   "corrected": "方藥內容:地膚子一兩,白朮赤伏各三錢,陳皮,車前子,木通,猪苓,大戟各二錢,肉桂一錢。以上과같이四貼을投與하였다",
+   "reason": "한자 및 누락 교정(淳瀉→車前子, 猪令→猪苓, 綾→錢, 投→投與하였다)"
+  },
+  {
+   "ocr": "二日後에 그의 母親이 와서 배가 많이 꺼졌다고 하면서 아마 살게 될 것 같다고 좋아 하였다。하나 나는 그의 말을 믿을 수 없었다。그 배가 그렇 계 섭사리 꺼길 수 없다",
+   "corrected": "二日後에그의母親이와서배가많이꺼졌다고하면서아마살게될것같다고좋아하였다。그러나나는그의말을믿을수없었다。그배가그렇게쉽게꺼질수없다",
+   "reason": "오독 교정(그렇계→그렇게, 섭사리→쉽게)"
+  },
+  {
+   "ocr": "萬一 그치 력 神効하다면 또한 豫後가 不吉할 것이 아닐가?하는 걱정도 없지않었 다",
+   "corrected": "萬一그것이사神効이라면또한豫後가不吉할것아닐가?하는걱정도없지않았다",
+   "reason": "오독 교정(그치력→그것이사, 神効→神効)"
+  },
+  {
+   "ocr": "方藥內容 || 金銀 浦公各五錢 天花 粉 白虎 黃莖 人蓼各三錢 木通 澤瀉 猪令 赤伏 大戟各二錢 肉桂一錢 地膚 子一兩以上과 같이 또 四첩을 投與 하였다",
+   "corrected": "方藥內容:金銀花,蒲公英各五錢,天花粉,白虎,黃芩,人蔘各三錢,木通,澤瀉,猪苓,赤伏,大戟各二錢,肉桂一錢,地膚子一兩。以上과같이또四첩을投與하였다",
+   "reason": "한자 및 누락 교정(金銀→金銀花, 浦公→蒲公英, 黃莖→黃芩, 人蓼→人蔘, 猪令→猪苓, 赤伏→赤伏)"
+  },
+  {
+   "ocr": "其二日後에 母親이 또 왔다。그의 말에 依하면 이제는 患者의 얼굴에 生氣가 들고 呼吸促迫이 없어지면서 부터 편이 누워서 잠을 잔다는 것이 다",
+   "corrected": "其二日後에母親이또왔다。그의말에依하면이제는患者의얼굴에生氣가들고呼吸促迫이사라지면서부터便히누워서잠을잔다는것이다",
+   "reason": "띄어쓰기 및 문맥 교정(없어지면서→사라지면서, 편이→便히)"
+  },
+  {
+   "ocr": "그와 同時에 處方的 目標를 달리하 여 倍四 物湯에 地榆 車煎子各一兩 王不留行 赤伏各五錢 肉桂 赤小豆 各 三錢을 加하여 投藥하였다",
+   "corrected": "그와同時에處方的目標를달리하여四物湯에地榆,車前子各一兩,王不留行,赤伏各五錢,肉桂,赤小豆各三錢을加하여投藥하였다",
+   "reason": "오독 교정(倍四物湯→四物湯, 車煎子→車前子)"
+  },
+  {
+   "ocr": "이藥을 쓰고 나서는 腹脹症 小便不 利呼吸困難、口渇、身熱等症이 없어 지고 食事률 조금씩 한다 는 것이다",
+   "corrected": "此藥을쓰고나서는腹脹症,小便不利,呼吸困難,口渴,身熱等症이사라지고食事를조금씩한다는것이다",
+   "reason": "한자 및 띄어쓰기 교정(此, 口渇→口渴, 食事률→食事를)"
+  },
+  {
+   "ocr": "그런데 消化不良은 그대로甚한다고 한다。 그래서 加味胃令湯에 地膚子五 錢을加하고胃腸丸(自方)을兼하여 五日間の薬を投與하였",
+   "corrected": "그런데消化不良은그대로甚하다고한다。그래서加味胃苓湯에地膚子五錢을加하고胃腸丸(自方)을兼하여五日間의藥을投與하였다",
+   "reason": "한자 및 일본어 잔재 교정(胃令→胃苓, 五日間の薬を→五日間의藥을, 投與하였→投與하였다)"
+  },
+  {
+   "ocr": "其後엔 消化도 잘되고 食事도 잘한 다는 것이다。그런데 若子的 頭痛、 脇痛、怔忡等症이 있다 고한다",
+   "corrected": "其後엔消化도잘되고食事도잘한다는것이다。그런데若干의頭痛,脇痛,怔忡等症이있다고한다",
+   "reason": "오독 교정(若子的→若干의)"
+  },
+  {
+   "ocr": "그래서 우선 氣血를 補하면서 心臟의 機 能율強化시키고頭痛、脇痛等율除 去시키기 위하여 八珍湯에 活活白止 遠志 石昌浦 伏神各一錢 刑芥 細辛 蔓刑子各五分을 加해서 投與하였다",
+   "corrected": "그래서우선氣血를補하면서心臟의機能을強化시키고頭痛,脇痛等을除去시키기위하여八珍湯에活血白止,遠志,石菖浦,伏神各一錢,荊芥,細辛,蔓荊子各五分을加해서投與하였다",
+   "reason": "한자 및 오독 교정(機能율→機能을, 等율→等을, 活活白止→活血白止, 石昌浦→石菖浦, 刑芥→荊芥, 蔓刑子→蔓荊子)"
+  },
+  {
+   "ocr": "其後엔 모든 症狀이 消失되었다고 하기에 十全大補湯을 本方대로 一劑 投藥하였다",
+   "corrected": "其後엔모든症狀이消失되었다고하기에十全大補湯을本方대로一劑投藥하였다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "나는 이 患者를 고쳤다는 이야기 보다도 그처럼 아슬 아슬한 冒險을 하였다는 것을 말하고 싶다。 이것은 治療面에 對한 技術이라고 말할 수 없 는 한개의 奇蹟으로 보아야 할 것이 다",
+   "corrected": "나는此患者를고쳤다는이야기보다도그처럼아슬아슬한冒險을하였다는것을말하고싶다。此것은治療面에대한技術이라고말할수없는한개의奇蹟으로보아야할것이다",
+   "reason": "띄어쓰기 및 한자 교정(此)"
+  },
+  {
+   "ocr": "이러한 奇蹟的인 事實과 經驗에 依存하는 것은 아니라 恒常 患者를 初診할때 先治後補를 먼저 生覺하게 된다",
+   "corrected": "此러한奇蹟的인事實과經驗에의존하는것이아니라恒常患者를初診할때先治後補를먼저生覺하게된다",
+   "reason": "한자 및 띄어쓰기 교정(此)"
+  },
+  {
+   "ocr": "勿論 先補後治할 경우도 없는 것은 아니다。하나 患者들의 心理란 우선 病부터 고치고 보자는 데 其焦熱 이었다",
+   "corrected": "勿論先補後治할경우도없는것은아니다。그러나患者들의心理란우선病부터고치고보자는데其焦熱이었다",
+   "reason": "한자 교정(하나→그러나)"
+  },
+  {
+   "ocr": "그럼으로 藥을 써서 아무린 反應이 없으면 再論치 않고 他病院으 로 가머리는 習性이다。前記한 理 由에서 先治後補에 置重하지 않음 수 없다",
+   "corrected": "그럼으로藥을써서아무런反應이없으면再論치않고他病院으로가버리는習性이다。前記한理由에서先治後補에置重하지않을수없다",
+   "reason": "오독 및 띄어쓰기 교정(아무린→아무런, 가머리는→가버리는, 않음→않)"
+  },
+  {
+   "ocr": "여기에서 우리는 學術과 臨床 은 其指向하는 面이 相反된다고 하겠 다",
+   "corrected": "此곳에서우리는學術과臨床은其指向하는面이상반된다고하겠다",
+   "reason": "한자 및 띄어쓰기 교정(此, 은→은)"
+  },
+  {
+   "ocr": "◇醫療用藥品分讓公告◇ 會員의 醫療上 便宜를 供與하기 為하여 丸藥을 調劑하여 實寶로 分讓하기로 하였아오니 所用되시는 會員은 다음 要 領에 依하여 申請하시옵기 이에 公告하나이다",
+   "corrected": "◇醫療用藥品分讓公告◇會員의醫療上便宜를提供하기爲하여丸藥을調劑하여實費로分讓하기로하였아오니所用되시는會員은다음要領에依하여申請하시옵기이에公告하나이다",
+   "reason": "한자 및 띄어쓰기 교정(供與→提供, 實寶→實費, 爲→爲, 領→領)"
+  },
+  {
+   "ocr": "4. 申請者는 本會會員に限 1、藥品名 拘龍丸 하며 代金を持参 또는 振 替口座로 送金하면 現品을 即時引渡 또는 送達함",
+   "corrected": "一、藥品名:拘龍丸...4.申請者는本會會員에限하며代金을持參또는振替口座로送金하면現品을卽時引渡또는送達함",
+   "reason": "항목 순서 및 일본어 잔재 교정(に限→에限, を持参→을持參, 振替→振替)"
+  },
+  {
+   "ocr": "主治 急慢驚風、癲癇、痰涎壅 盛、胎鷲、內吊、咳嗽喘 急、摘搦、驚悸等證",
+   "corrected": "主治:急慢驚風,癲癇,痰涎壅盛,胎漏,內漏,咳嗽喘急,摘搦,驚悸等證",
+   "reason": "한자 오독 교정(胎鷲→胎漏, 內吊→內漏)"
+  },
+  {
+   "ocr": "處方 天竺黃、辰砂、膽南星、 明雄黃、土麝香、薄荷霜、 芡實大(兩作 四十丸)朱砂爲衣",
+   "corrected": "處方:天竺黃,辰砂,膽南星,明雄黃,土麝香,薄荷霜,芡實大(兩作四十丸),朱砂爲衣",
+   "reason": "띄어쓰기 및 구두점 교정"
+  },
+  {
+   "ocr": "原料藥材鑑定者……東醫大藥物 學教室 調劑以製丸立會者 申 佶 求 先 生",
+   "corrected": "原料藥材鑑定者:東醫大藥物學教室。調劑以製丸立會者:申佶求先生",
+   "reason": "띄어쓰기 및 구두점 교정"
+  },
+  {
+   "ocr": "二、申請要領 1. 申請處 서울特別市鐘路 大韓漢醫師會長、大韓漢醫學 會理事長、東洋醫藥大學學 長、東洋醫藥大學同窓會長 大韓漢醫師會 一九六三年十二月二十日 電話(73)六七一八 大韓漢醫師會長 振替口座 서울六〇五番",
+   "corrected": "二、申請要領:1.申請處:서울特別市鐘路區...電話(73)六七一八...振替口座:서울六〇五番...大韓漢醫師會長...一九六三年十二月二十日...大韓漢醫師會長",
+   "reason": "항목 정리 및 순서 교정"
+  },
+  {
+   "ocr": "2. 分議單價 一丸當 一五 원 金 定 濟 3. 申請數量은 十丸單位로 하고 六〇丸以内로 할 것",
+   "corrected": "2.分議單價:一丸當一五圓金...3.申請數量은十丸單位로하고六〇丸以内로할것",
+   "reason": "띄어쓰기 및 한자 교정(圓金)"
+  },
+  {
+   "ocr": "金 定 濟",
+   "corrected": "金定濟",
+   "reason": "성명 띄어쓰기 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 診斷所見",
+   "issue": "脈色細、數、無力하다의 '五聽診上' 표기 및 '肺下肋膜' 용어 확인 필요",
+   "detail": "원문 '五聽診上肺下肋膜에異常이없다' 판독 불명 부분 존재"
+  },
+  {
+   "location": "page 1, 症狀",
+   "issue": "腹水滿腔呼 吸困難 띄어쓰기 및 '滿腔' 표기 확인",
+   "detail": "OCR 띄어쓰기 오류로 '呼吸困難'과 분리됨"
+  },
+  {
+   "location": "page 1, 診斷所見",
+   "issue": "肝臓이나腎臓에도異常이 없다/있다 중복 문장 정리 필요",
+   "detail": "원문 '異常이다 그리고肝臓이나腎臓에도異常이 에도異常이다 없다' 판독 혼란"
+  },
+  {
+   "location": "page 1, 問診",
+   "issue": "泄 鴻가 多중 있어서' → '泄瀉가多重있어서' 교정 근거 확인",
+   "detail": "한의학 문맥상 '泄瀉'가 타당하나 원문 '鴻' 판독 불명"
+  },
+  {
+   "location": "page 1, 病歷",
+   "issue": "끝내 死癒에 이르렀다는 것이다' → '死境' 교정 확인",
+   "detail": "'死癒'는 일반적 표현이 아니므로 '死境' 가능성 높음"
+  },
+  {
+   "location": "page 1, 來院 경위",
+   "issue": "그의 오 따되는 李柱×氏' → '오빠' 교정 확인",
+   "detail": "'오따'는 '오빠'의 오독으로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 對話",
+   "issue": "王車 이른 아침에다' → '王車' 표기 확인",
+   "detail": "'王車'가 인명/상호인지 문맥상 불명확, 검토 필요"
+  },
+  {
+   "location": "page 1, 對話",
+   "issue": "검손치못하였 다' → '謙遜치못하였다' 교정 확인",
+   "detail": "'검손'은 '謙遜'의 오독 가능성 높음"
+  },
+  {
+   "location": "page 1, 對話",
+   "issue": "사토잡 불快한感情' → '사로잡혀不快한感情' 교정 확인",
+   "detail": "'사토잡'은 '사로잡혀'의 오독으로 보임"
+  },
+  {
+   "location": "page 1, 對話",
+   "issue": "말트 그에게' → '말투 그에게' 교정 확인",
+   "detail": "'말트'는 '말투'의 오독 가능성"
+  },
+  {
+   "location": "page 1, 對話",
+   "issue": "많은네 우리病院' → '많은데 우리病院' 교정 확인",
+   "detail": "'많은네'는 '많은데'의 오독 가능성"
+  },
+  {
+   "location": "page 1, 對話",
+   "issue": "골었다' → '물었다' 교정 확인",
+   "detail": "문맥상 '물었다'가 타당하나 원문 '골었다' 확인 필요"
+  },
+  {
+   "location": "page 1, 患者 入院",
+   "issue": "九月六日下午점은女人이입해서' → '下午點은' 표기 확인",
+   "detail": "'점은'이 시간 표기인지 인칭인지 불명확"
+  },
+  {
+   "location": "page 1, 保護人",
+   "issue": "親母인에保護人으로맞차 왔다' → '맡아왔다' 교정 확인",
+   "detail": "'맞차'는 '맡아'의 오독 가능성"
+  },
+  {
+   "location": "page 1, 治療 決心",
+   "issue": "침혹스러운程度이다' → '沈鬱스러운程度이다' 교정 확인",
+   "detail": "'침혹'은 '沈鬱'의 오독일 가능성 높음"
+  },
+  {
+   "location": "page 1, 處方 1",
+   "issue": "方藥內容 地膚子一兩 白朮赤伏 各三錢陳皮 淳瀉木通猪令 大戟各二 綾肉桂一錢' 약재명 확인",
+   "detail": "'淳瀉'는 '車前子', '猪令'은 '猪苓', '綾'은 '錢'의 오독 가능성 높음, 원문 대조 필요"
+  },
+  {
+   "location": "page 1, 處方 1",
+   "issue": "四貼을投' → '投與하였다' 누락 교정 확인",
+   "detail": "원문 말미 '投' 이후 글자 누락 가능성"
+  },
+  {
+   "location": "page 2, 處方 2",
+   "issue": "金銀 浦公各五錢 天花 粉 白虎 黃莖 人蓼各三錢' 약재명 확인",
+   "detail": "'金銀'은 '金銀花', '浦公'은 '蒲公英', '黃莖'은 '黃芩', '人蓼'는 '人蔘'의 오독 가능성"
+  },
+  {
+   "location": "page 2, 處方 3",
+   "issue": "倍四 物湯에 地榆 車煎子各一兩' → '四物湯', '車前子' 교정 확인",
+   "detail": "'倍四物湯'은 '四物湯'의 오독 가능성, '車煎子'는 '車前子' 가능성"
+  },
+  {
+   "location": "page 2, 處方 4",
+   "issue": "加味胃令湯에 地膚子五 錢을加하고胃腸丸(自方)을兼하여 五日間の薬を投與하였' 일본어 잔재 및 '胃令' 확인",
+   "detail": "'胃令'은 '胃苓' 가능성, '五日間の薬を'는 '五日間의藥을'의 오독, 원문 확인 필요"
+  },
+  {
+   "location": "page 2, 處方 5",
+   "issue": "若子的 頭痛、脇痛、怔忡等症' → '若干의' 교정 확인",
+   "detail": "'若子的'은 '若干의'의 오독일 가능성 높음"
+  },
+  {
+   "location": "page 2, 處方 5",
+   "issue": "活活白止 遠志 石昌浦 伏神各一錢 刑芥 細辛 蔓刑子各五分' 약재명 확인",
+   "detail": "'活活白止'는 '活血白止', '石昌浦'는 '石菖浦', '刑芥'는 '荊芥', '蔓刑子'는 '蔓荊子'의 오독 가능성"
+  },
+  {
+   "location": "page 2, 醫療用藥品分讓公告",
+   "issue": "拘龍丸 主治 胎鷲、內吊' → '胎漏,內漏' 교정 확인",
+   "detail": "'胎鷲', '內吊'는 한의학 용어로 부자연스러워 '胎漏', '內漏' 가능성"
+  },
+  {
+   "location": "page 2, 醫療用藥品分讓公告",
+   "issue": "芡實大(兩作 四十丸)朱砂爲衣' 약재명 및 제형 확인",
+   "detail": "'芡實大'는 '芡實'의 오독 가능성, 제형 표기 확인 필요"
+  },
+  {
+   "location": "page 2, 申請要領",
+   "issue": "分議單價 一丸當 一五 원 金 定 濟' → '一五圓金', '金定濟' 교정 확인",
+   "detail": "'원'은 '圓'의 오독 가능성, 성명 띄어쓰기 확인 필요"
+  },
+  {
+   "location": "page 2, 申請要領",
+   "issue": "申請處 서울特別市鐘路' → '鐘路區' 누락 가능성 확인",
+   "detail": "원문에 '區'가 누락되었는지 확인 필요"
+  },
+  {
+   "location": "page 2, 末尾",
+   "issue": "大韓漢醫師會長 金 定 濟' 서명 및 날짜 표기 확인",
+   "detail": "원문 구조상 서명 위치와 날짜 표기 방식 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 16.82,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T08:04:13.705264+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 240.64,
+   "usage": {
+    "prompt_tokens": 2910,
+    "completion_tokens": 9884,
+    "total_tokens": 12794,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 77.32,
+   "usage": {
+    "prompt_tokens": 2426,
+    "completion_tokens": 2171,
+    "total_tokens": 4597,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 46.1,
+   "usage": {
+    "prompt_tokens": 2796,
+    "completion_tokens": 1554,
+    "total_tokens": 4350,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 60.68,
+   "dialogue_elapsed_sec": 39.04
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1964_2_1_177/document_parse_enhanced.json",
+  "layout_analysis": "working/1964_2_1_177/layout_analysis.json",
+  "ocr_reading_order": "working/1964_2_1_177/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1964_2_1_177/solar_restore_raw.json",
+  "solar_translate_raw": "working/1964_2_1_177/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1964_2_1_177/solar_scripts_raw.json",
+  "analysis": "working/1964_2_1_177/analysis.json",
+  "scripts": "working/1964_2_1_177/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 2,
+   "page_chars": {
+    "1": 1481,
+    "2": 1227
+   },
+   "ocr_page_chars": {
+    "1": 1465,
+    "2": 1213
+   },
+   "min_page_chars": 1227,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 27,
+   "audio": {
+    "narration": {
+     "duration_sec": 137.95,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 827949
+    },
+    "dialogue": {
+     "duration_sec": 211.85,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1271325
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T08:12:31+09:00"
+ }
+}

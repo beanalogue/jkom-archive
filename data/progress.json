@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T07:41:15+09:00",
+ "updated_at_kst": "2026-12-23T08:52:57+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -81,7 +81,7 @@
    "issue": 1,
    "month": "Jan 1964",
    "status": "in_progress",
-   "articles_done": 4,
+   "articles_done": 14,
    "articles_total": 22
   },
   {
@@ -3968,6 +3968,346 @@
    },
    "review_candidates_count": 25,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_173",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "173",
+   "title": "經驗方 公開의 辨",
+   "authors": "編 輯 室",
+   "kind": "article",
+   "pdf_filename": "2_1_14.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_14.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:45:12+09:00",
+   "archive_json": "data/articles/1964_2_1_173.json",
+   "audio": {
+    "narration_sec": 94.87,
+    "dialogue_sec": 219.94
+   },
+   "review_candidates_count": 26,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_174",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "174",
+   "title": "有毒植物 解說",
+   "authors": "權 五 增",
+   "kind": "article",
+   "pdf_filename": "2_1_13.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_13.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:50:07+09:00",
+   "archive_json": "data/articles/1964_2_1_174.json",
+   "audio": {
+    "narration_sec": 129.86,
+    "dialogue_sec": 210.91
+   },
+   "review_candidates_count": 29,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_175",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "175",
+   "title": "喫煙과 疾病(醫窓漫筆)",
+   "authors": "崔 衡 鍾",
+   "kind": "article",
+   "pdf_filename": "2_1_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_12.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:54:00+09:00",
+   "archive_json": "data/articles/1964_2_1_175.json",
+   "audio": {
+    "narration_sec": 113.33,
+    "dialogue_sec": 186.86
+   },
+   "review_candidates_count": 15,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_176",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "176",
+   "title": "胃臟疾患 治驗小考(木曜講座)",
+   "authors": "孟 華 燮",
+   "kind": "article",
+   "pdf_filename": "2_1_11[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_11[1].pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:04:09+09:00",
+   "archive_json": "data/articles/1964_2_1_176.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-23T08:04:09+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1964_2_1_177",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "177",
+   "title": "臨床實記",
+   "authors": "李 基 淳",
+   "kind": "article",
+   "pdf_filename": "2_1_10[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_10[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:12:31+09:00",
+   "archive_json": "data/articles/1964_2_1_177.json",
+   "audio": {
+    "narration_sec": 137.95,
+    "dialogue_sec": 211.85
+   },
+   "review_candidates_count": 27,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_179",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "179",
+   "title": "轉?症의 治驗例",
+   "authors": "朴 永 德",
+   "kind": "article",
+   "pdf_filename": "2_1_8[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_8[1].pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:23:10+09:00",
+   "archive_json": "data/articles/1964_2_1_179.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-23T08:23:10+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1964_2_1_180",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "180",
+   "title": "慢性胃臟病 治驗小考",
+   "authors": "張 慶 玉",
+   "kind": "article",
+   "pdf_filename": "2_1_7[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_7[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:29:43+09:00",
+   "archive_json": "data/articles/1964_2_1_180.json",
+   "audio": {
+    "narration_sec": 99.48,
+    "dialogue_sec": 141.91
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_181",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "181",
+   "title": "眼科奇病 治驗例",
+   "authors": "權 英 植",
+   "kind": "article",
+   "pdf_filename": "2_1_6[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_6[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:36:10+09:00",
+   "archive_json": "data/articles/1964_2_1_181.json",
+   "audio": {
+    "narration_sec": 74.33,
+    "dialogue_sec": 204.67
+   },
+   "review_candidates_count": 29,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_182",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "182",
+   "title": "感氣와 臨床",
+   "authors": "李 相 洽",
+   "kind": "article",
+   "pdf_filename": "2_1_5[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_5[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:41:19+09:00",
+   "archive_json": "data/articles/1964_2_1_182.json",
+   "audio": {
+    "narration_sec": 94.82,
+    "dialogue_sec": 193.27
+   },
+   "review_candidates_count": 21,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_183",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "183",
+   "title": "迎春隨想",
+   "authors": "宋 秉 泰",
+   "kind": "article",
+   "pdf_filename": "2_1_4[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_4[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:45:12+09:00",
+   "archive_json": "data/articles/1964_2_1_183.json",
+   "audio": {
+    "narration_sec": 101.64,
+    "dialogue_sec": 197.86
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_184",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "184",
+   "title": "換歲有感",
+   "authors": "朴 性 洙",
+   "kind": "article",
+   "pdf_filename": "2_1_3[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_3[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:49:06+09:00",
+   "archive_json": "data/articles/1964_2_1_184.json",
+   "audio": {
+    "narration_sec": 81.1,
+    "dialogue_sec": 217.25
+   },
+   "review_candidates_count": 30,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_185",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "185",
+   "title": "新年所望",
+   "authors": "李 羽 龍",
+   "kind": "article",
+   "pdf_filename": "2_1_2[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_2[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:52:57+09:00",
+   "archive_json": "data/articles/1964_2_1_185.json",
+   "audio": {
+    "narration_sec": 90.72,
+    "dialogue_sec": 213.43
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
@@ -3975,10 +4315,10 @@
   "issues_done": 1,
   "issues_in_progress": 8,
   "issues_todo": 192,
-  "articles_done": 52,
+  "articles_done": 62,
   "articles_text_only": 2,
-  "articles_in_progress": 16,
+  "articles_in_progress": 18,
   "articles_needs_check": 0,
-  "articles_total": 70
+  "articles_total": 82
  }
 }
