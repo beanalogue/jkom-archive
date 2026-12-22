@@ -631,6 +631,21 @@ def test_dry_run_and_guard_blocked():
 # --------------------------------------------------------------------------- #
 # 러너
 # --------------------------------------------------------------------------- #
+@test("reconcile: 수동 재처리로 복구된 논문은 failed 집계에서 제거")
+def test_reconcile_failed():
+    state = {"failed": {"1963_1_1_92": {"phase": "restore"}, "1963_1_1_94": {"phase": "tts"}},
+             "done": {}, "quarantined": {}}
+    progress = {"articles": [
+        {"id": "1963_1_1_92", "status": "done"},
+        {"id": "1963_1_1_94", "status": "in_progress"},
+    ]}
+    recovered = br.reconcile_failed_with_progress(state, progress)
+    check(recovered == ["1963_1_1_92"], "복구된 92번만 제거", recovered)
+    check(list(state["failed"].keys()) == ["1963_1_1_94"], "아직 in_progress 인 실패는 유지", state["failed"])
+    doc = br.build_status_doc(state, progress)
+    check(doc["total_failed"] == 1, "total_failed == 1", doc["total_failed"])
+
+
 def main() -> int:
     print(f"=== batch_runner 안전장치 단위 테스트 ({len(TESTS)}개 테스트) ===")
     for name, fn in TESTS:

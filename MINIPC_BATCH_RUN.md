@@ -135,7 +135,7 @@ cat working/.batch.lock                                   # 실행 중이면 PID
 wc -l logs/layout_shifts.jsonl logs/batch_failures.jsonl  # 형식 전환 / 실패 기록
 ls data/quarantine/                                       # 격리(needs_check) 목록
 ls data/articles | wc -l                                  # 아카이브 논문 수
-python3 scripts/test_batch_guards.py                      # 안전장치 자체 점검(19 tests, API 0건)
+python3 scripts/test_batch_guards.py                      # 안전장치 자체 점검(20 tests · 137 checks, API 0건)
 ```
 
 - `logs/batch_status.json`의 `last_run.finished_at_kst` 가 없으면 **지금 실행 중**.

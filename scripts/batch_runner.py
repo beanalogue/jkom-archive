@@ -707,6 +707,17 @@ def load_state(paths: dict, progress: dict) -> dict:
     return state
 
 
+def reconcile_failed_with_progress(state: dict, progress: dict) -> list[str]:
+    """수동 재처리 등으로 progress 가 done/text_only/needs_check 가 된 논문은 failed 집계에서 뺀다."""
+    status = {a.get("id"): a.get("status") for a in progress.get("articles", [])}
+    recovered = []
+    for aid in list(state.get("failed", {}).keys()):
+        if status.get(aid) in ("done", "text_only", "needs_check"):
+            state["failed"].pop(aid, None)
+            recovered.append(aid)
+    return recovered
+
+
 def build_status_doc(state: dict, progress: dict | None = None) -> dict:
     """피클 일일 점검이 이 JSON 하나만 읽고 바로 보고할 수 있는 요약 문서."""
     quarantined = []
@@ -927,6 +938,7 @@ def run_batch(args, paths: dict | None = None, log=print) -> int:
     try:
         progress = load_json(paths["progress"])
         state = load_state(paths, progress)
+        reconcile_failed_with_progress(state, progress)
 
         # ---------- 가드 (무료기간·키·모델 화이트리스트) ----------
         try:

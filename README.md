@@ -8,7 +8,7 @@
   1. **레이아웃 지문(`layout_signature`)**: 페이지별 세로/가로·띠 수(1/2/3/4+)·읽기방향(rtl/ltr)을 `v3_rtl`·`h2_ltr` 처럼 요약. 직전 정상 처리 논문과 달라지면 `logs/layout_shifts.jsonl`에 `{article_id, year, vol, no, prev_sig, new_sig, ts}` 기록.
   2. **품질 게이트(`needs_check` 격리)**: 페이지당 복원 글자 수 ≥ 250(1쪽 단신 120 · 1쪽 권두언 60 예외), 빈 페이지 비율 ≤ 0.2, 대체문자 비율 ≤ 0.02, 오디오 2종 존재·디코드 오류 0·길이 ≥ 20초, `review_candidates > 80`은 경고 태그. 불합격 논문은 `data/quarantine/{id}.json` + `progress.json` status `needs_check`로 격리하고 `build_site.py` 공개 목록에서 제외(다음 편 계속). 기존 `text_only`(133·230)는 오디오 심사 면제.
   3. **10편 묶음 배포** (`--publish-every 10`) + 상태 요약 `logs/batch_status.json` (일일 점검용: `total_done`, `total_quarantined`, `total_failed`, `layout_shifts_count`, `last_article_id`, `last_layout_signature`, `last_publish_at_kst`, `stopped_reason`).
-- `scripts/test_batch_guards.py` — batch_runner 안전장치 단위 테스트(19 tests · 134 checks, API 호출 0건)
+- `scripts/test_batch_guards.py` — batch_runner 안전장치 단위 테스트(20 tests · 137 checks, API 호출 0건)
 - `scripts/build_site.py` — `data/` → `site/data/` 빌드 (공개용 사본에서 로컬 내부경로 제거, 격리 논문 제외 + 잔재 정리)
 - `scripts/publish_site.sh` — `site/` → `main` 브랜치 배포 + 라이브 반영 확인 (`scripts/`·`data/`·`data/quarantine/`·`MINIPC_BATCH_RUN.md` → `automation` 동기화)
 - `scripts/verify_site.py` — Playwright 로컬 렌더링·오디오 검증
