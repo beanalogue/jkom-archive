@@ -1,0 +1,3590 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-22T22:48:29+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1963_1_1_98",
+  "number": "98",
+  "year": 1963,
+  "volume": 1,
+  "issue": 1,
+  "issue_month": "May 1963",
+  "title": "臨 床 少 考",
+  "authors": "張 載 楠",
+  "journal": "대한한의학회지",
+  "pdf_filename": "1_1_6.pdf",
+  "pdf_url": "https://www.jkom.org/upload/1_1_6.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=98",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 311444,
+  "sha256": "09ec81a842c8f3b10c906aa9264977f06bc7eab91caa88675c6bbd7fb038ec0d",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.091,
+      "y1": 0.365,
+      "n_columns": 18
+     },
+     {
+      "band": 1,
+      "y0": 0.381,
+      "y1": 0.65,
+      "n_columns": 22
+     },
+     {
+      "band": 2,
+      "y0": 0.675,
+      "y1": 0.941,
+      "n_columns": 21
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.73,
+     "row_neighbors_avg": 13.6,
+     "element_tall_ratio": 0.984
+    }
+   },
+   "element_count": 63,
+   "word_count": 691
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.087,
+      "y1": 0.35,
+      "n_columns": 38
+     },
+     {
+      "band": 1,
+      "y0": 0.374,
+      "y1": 0.64,
+      "n_columns": 38
+     },
+     {
+      "band": 2,
+      "y0": 0.666,
+      "y1": 0.929,
+      "n_columns": 37
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.16,
+     "row_neighbors_avg": 21.67,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 115,
+   "word_count": 1209
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.743,
+    0.059,
+    0.8,
+    0.076
+   ],
+   "word_count": 1,
+   "text": "1-10"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.674,
+    0.868,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "으로 奇賤的事實을 쓰고저하는 바이다。이는 郎間接的인 面에서 얻은 實例이다。會員諸位의 高見에 提供하게 된 것을 多幸으로 生覺한다。"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.673,
+    0.756,
+    0.94
+   ],
+   "word_count": 22,
+   "text": "六·二五事變避亂當時一九五一年八月中美國에서 보내온救濟品洋服의 보겠로에적"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.673,
+    0.698,
+    0.94
+   ],
+   "word_count": 9,
+   "text": "은 쪽지가 드러있는 것을 發見하고 感謝한 뜻으로 本人에게 편지하였드니 本人이"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.611,
+    0.673,
+    0.638,
+    0.94
+   ],
+   "word_count": 8,
+   "text": "亦是人情에 어리운 편지를 하였기 때문"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.584,
+    0.673,
+    0.61,
+    0.94
+   ],
+   "word_count": 7,
+   "text": "에 그 因緣을 끝내 있지안코 約十年間에"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.673,
+    0.585,
+    0.94
+   ],
+   "word_count": 6,
+   "text": "걸처 間安의 편지를 하여왔든 것이다。美"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.673,
+    0.556,
+    0.94
+   ],
+   "word_count": 12,
+   "text": "인의 住所姓名은 別記病錄에 記載됨) 그리"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.673,
+    0.528,
+    0.94
+   ],
+   "word_count": 14,
+   "text": "든中 一九六二年一月에 本人의 書信에 成"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.673,
+    0.501,
+    0.94
+   ],
+   "word_count": 7,
+   "text": "患이 있다는 것을 發表하며 많은 苦憫을"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.673,
+    0.474,
+    0.94
+   ],
+   "word_count": 10,
+   "text": "하고 있다故로筆者는 八情上同情的뜻"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.673,
+    0.446,
+    0.94
+   ],
+   "word_count": 6,
+   "text": "으로 나는 漢醫學者라고 하면서 漢藥服用"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.673,
+    0.415,
+    0.94
+   ],
+   "word_count": 8,
+   "text": "을 勤告하였드니 한동안 아모消息이 업다"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.673,
+    0.387,
+    0.94
+   ],
+   "word_count": 12,
+   "text": "가 同年四月中의 書信에서 病이 惡化되었"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.673,
+    0.36,
+    0.94
+   ],
+   "word_count": 8,
+   "text": "다 하면서 비로소 漢藥을 要請하였다。그"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.673,
+    0.333,
+    0.94
+   ],
+   "word_count": 13,
+   "text": "헌故로 筆者가 患者의 寫眞과 病症錄을 必"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.673,
+    0.304,
+    0.94
+   ],
+   "word_count": 9,
+   "text": "要로 한편지를 하였든바 別記의 病症錄과"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.673,
+    0.277,
+    0.861
+   ],
+   "word_count": 8,
+   "text": "寫眞이 書信中 添附되어왔다。"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.688,
+    0.224,
+    0.941
+   ],
+   "word_count": 7,
+   "text": "1. 姓名 Mrs. Walter E. Hedden(월터의)"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.688,
+    0.168,
+    0.941
+   ],
+   "word_count": 5,
+   "text": "2.住所 Plainville, Indiana(파레인)"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.688,
+    0.108,
+    0.756
+   ],
+   "word_count": 4,
+   "text": "3. 姓别 女"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.057,
+    0.688,
+    0.08,
+    0.768
+   ],
+   "word_count": 5,
+   "text": "4. 年番 54號"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.437,
+    0.952,
+    0.502,
+    0.967
+   ],
+   "word_count": 3,
+   "text": "( 8 )"
+  },
+  {
+   "id": 104,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.731,
+    0.1581,
+    0.788,
+    0.3709
+   ],
+   "word_count": 3,
+   "text": "臨床小"
+  },
+  {
+   "id": 105,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.0911,
+    0.6,
+    0.3548
+   ],
+   "word_count": 54,
+   "text": "大韓漢醫學會가 漸次 鐵足의 前進性으로 發 展되기를 企待하며 不遠한 將來에 東洋醫 學이 西洋醫學과 合流될 機會가 必然코 있 으리라는 것을 豫測한다。이 醫學은 오로"
+  },
+  {
+   "id": 106,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.0911,
+    0.49,
+    0.3548
+   ],
+   "word_count": 15,
+   "text": "지人間の 生命을 救出하는 最上의 目的"
+  },
+  {
+   "id": 107,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.44,
+    0.0911,
+    0.462,
+    0.3548
+   ],
+   "word_count": 14,
+   "text": "이니 從來古代科學인 漢醫學과 現代科學의"
+  },
+  {
+   "id": 108,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.0911,
+    0.437,
+    0.3548
+   ],
+   "word_count": 16,
+   "text": "洋醫學이 彼比에 障璧의 距離를 形成한다"
+  },
+  {
+   "id": 109,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.0911,
+    0.409,
+    0.3548
+   ],
+   "word_count": 11,
+   "text": "면 어찌 科學萬能時代라 할수가있으리라 古"
+  },
+  {
+   "id": 110,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.0911,
+    0.382,
+    0.3548
+   ],
+   "word_count": 11,
+   "text": "代科學에서도 長點을 추릴수가 있고 現代"
+  },
+  {
+   "id": 111,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.329,
+    0.0911,
+    0.353,
+    0.3548
+   ],
+   "word_count": 11,
+   "text": "科學에서도 短點을 버릴수가 있다。現下의"
+  },
+  {
+   "id": 112,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.0911,
+    0.326,
+    0.3548
+   ],
+   "word_count": 9,
+   "text": "趨勢는 옛날에 比하여 훨씬 달나진 것을"
+  },
+  {
+   "id": 113,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.0911,
+    0.297,
+    0.3548
+   ],
+   "word_count": 13,
+   "text": "發見하게된다。 即西洋人으로서 西洋風土에"
+  },
+  {
+   "id": 114,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.248,
+    0.0911,
+    0.271,
+    0.3548
+   ],
+   "word_count": 8,
+   "text": "자라고 西洋料理만을 먹어왔지만은 오늘날"
+  },
+  {
+   "id": 115,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.0911,
+    0.244,
+    0.3548
+   ],
+   "word_count": 13,
+   "text": "에는 東洋風土를 사랑하고 東洋料理도 종"
+  },
+  {
+   "id": 116,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.0911,
+    0.219,
+    0.3548
+   ],
+   "word_count": 7,
+   "text": "와할뿐 아니라 한거름 더 나아가서 東洋"
+  },
+  {
+   "id": 117,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.0911,
+    0.189,
+    0.3548
+   ],
+   "word_count": 11,
+   "text": "醫學도 사랑하고 이를 研究하는 傾向에까"
+  },
+  {
+   "id": 118,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.0911,
+    0.16,
+    0.3489
+   ],
+   "word_count": 7,
+   "text": "지 이르게된것은 참으로 놀나운 事實이다。"
+  },
+  {
+   "id": 119,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.1061,
+    0.132,
+    0.3548
+   ],
+   "word_count": 12,
+   "text": "그러나 東洋人으로서 는 先進國家를 따라"
+  },
+  {
+   "id": 120,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.0911,
+    0.104,
+    0.3548
+   ],
+   "word_count": 12,
+   "text": "간다는 思想만으로 그저 西洋文化에 陶醉"
+  },
+  {
+   "id": 121,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.053,
+    0.0911,
+    0.076,
+    0.3548
+   ],
+   "word_count": 14,
+   "text": "한 格이며 東洋醫學까지 全然妄却하게 되"
+  },
+  {
+   "id": 122,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.738,
+    0.4233,
+    0.79,
+    0.461
+   ],
+   "word_count": 1,
+   "text": "考"
+  },
+  {
+   "id": 123,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.665,
+    0.4689,
+    0.701,
+    0.5652
+   ],
+   "word_count": 2,
+   "text": "載 浦"
+  },
+  {
+   "id": 124,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.3817,
+    0.604,
+    0.6456
+   ],
+   "word_count": 15,
+   "text": "니 遺憾으로 生覺한다。東洋人 이 東洋料理"
+  },
+  {
+   "id": 125,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.3826,
+    0.574,
+    0.6467
+   ],
+   "word_count": 12,
+   "text": "의 珍味를 맛불적에 西洋料理가 그리 貪"
+  },
+  {
+   "id": 126,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.3826,
+    0.548,
+    0.6467
+   ],
+   "word_count": 12,
+   "text": "나지 안는 것과 같이 東洋醫學의 眞髄를"
+  },
+  {
+   "id": 127,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.3817,
+    0.519,
+    0.6467
+   ],
+   "word_count": 14,
+   "text": "讚揚할 때에 西洋醫學이 아직 稀微한 境"
+  },
+  {
+   "id": 128,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.469,
+    0.3817,
+    0.491,
+    0.6467
+   ],
+   "word_count": 14,
+   "text": "遇가 許多하게 됨은 醫學者間에서 屢屢히"
+  },
+  {
+   "id": 129,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.3817,
+    0.464,
+    0.6467
+   ],
+   "word_count": 13,
+   "text": "當面하는 實例이다。 오늘날 東西洋의 文化"
+  },
+  {
+   "id": 130,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.3817,
+    0.436,
+    0.6467
+   ],
+   "word_count": 14,
+   "text": "交流는 高度에 達하지만은 東洋醫學만이 무"
+  },
+  {
+   "id": 131,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.383,
+    0.3817,
+    0.406,
+    0.6467
+   ],
+   "word_count": 10,
+   "text": "슨 까닭에 活潑하지 듯한가? 이 原因을"
+  },
+  {
+   "id": 132,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.3817,
+    0.379,
+    0.6467
+   ],
+   "word_count": 13,
+   "text": "探求하건대 所謂現代科學을 主張하는 사람"
+  },
+  {
+   "id": 133,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.3817,
+    0.35,
+    0.6467
+   ],
+   "word_count": 14,
+   "text": "들이 言必稱 漢醫學은 東洋에서의 原始時"
+  },
+  {
+   "id": 134,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.3817,
+    0.322,
+    0.6467
+   ],
+   "word_count": 12,
+   "text": "代遺殘物이고 非科學이라 부르는 것이 한"
+  },
+  {
+   "id": 135,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.3817,
+    0.295,
+    0.6467
+   ],
+   "word_count": 11,
+   "text": "가지 原因이 될것이고 또 우리 漢醫學考"
+  },
+  {
+   "id": 136,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.3817,
+    0.267,
+    0.6479
+   ],
+   "word_count": 15,
+   "text": "로서 共通性을 가진 不偏不依한 廣大한 醫"
+  },
+  {
+   "id": 137,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.217,
+    0.3846,
+    0.24,
+    0.6479
+   ],
+   "word_count": 12,
+   "text": "工을 베풀지 못함으로 徹底한 治療成積을"
+  },
+  {
+   "id": 138,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.19,
+    0.3846,
+    0.213,
+    0.6479
+   ],
+   "word_count": 9,
+   "text": "거두지 못하는 것이 또 하나의 原因이 될"
+  },
+  {
+   "id": 139,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.3846,
+    0.188,
+    0.4279
+   ],
+   "word_count": 1,
+   "text": "것이다。"
+  },
+  {
+   "id": 140,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.3961,
+    0.162,
+    0.6484
+   ],
+   "word_count": 16,
+   "text": "今番에 이 大韓漢醫學會는 이 兩大原因"
+  },
+  {
+   "id": 141,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.3846,
+    0.132,
+    0.6479
+   ],
+   "word_count": 14,
+   "text": "을 突破하고 가장 革新的인 使命을 兩肩"
+  },
+  {
+   "id": 142,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.3846,
+    0.105,
+    0.649
+   ],
+   "word_count": 7,
+   "text": "에 무겁게지고 發展의 길을 것제되는 것"
+  },
+  {
+   "id": 143,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.055,
+    0.3846,
+    0.077,
+    0.6479
+   ],
+   "word_count": 14,
+   "text": "으로 確信한다。筆者가 이 機會에 臨狀的"
+  },
+  {
+   "id": 26,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.087,
+    0.052,
+    0.141,
+    0.066
+   ],
+   "word_count": 1,
+   "text": "1-11"
+  },
+  {
+   "id": 27,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.862,
+    0.097,
+    0.885,
+    0.206
+   ],
+   "word_count": 6,
+   "text": "5. 醫風 165 月中"
+  },
+  {
+   "id": 28,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.839,
+    0.097,
+    0.862,
+    0.193
+   ],
+   "word_count": 5,
+   "text": "6. 身底 5尺 7尺"
+  },
+  {
+   "id": 29,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.817,
+    0.097,
+    0.839,
+    0.275
+   ],
+   "word_count": 5,
+   "text": "一、發病一九六〇年 一月中"
+  },
+  {
+   "id": 30,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.097,
+    0.818,
+    0.213
+   ],
+   "word_count": 6,
+   "text": "二、既往症及 病歷"
+  },
+  {
+   "id": 31,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.099,
+    0.798,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "1、先天的으로 右腎이 骨盤低位에 在하"
+  },
+  {
+   "id": 32,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.111,
+    0.777,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "였는데 虫垂手術과 同時 腎장을 正常位"
+  },
+  {
+   "id": 33,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.734,
+    0.111,
+    0.755,
+    0.213
+   ],
+   "word_count": 4,
+   "text": "置에 移殖하였음"
+  },
+  {
+   "id": 34,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.099,
+    0.734,
+    0.262
+   ],
+   "word_count": 7,
+   "text": "2、眼瞼浮腫이 持續하였음"
+  },
+  {
+   "id": 35,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.692,
+    0.099,
+    0.714,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "3、診斷結果에 一方醫는 子宮及 肪胰底"
+  },
+  {
+   "id": 36,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.111,
+    0.693,
+    0.35
+   ],
+   "word_count": 7,
+   "text": "部의 良性癌이라 云하고 一方醫는 肪"
+  },
+  {
+   "id": 37,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.111,
+    0.672,
+    0.238
+   ],
+   "word_count": 4,
+   "text": "脘囊腫이라 云하였음"
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.099,
+    0.651,
+    0.201
+   ],
+   "word_count": 4,
+   "text": "三、現症與 主訴"
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.099,
+    0.63,
+    0.299
+   ],
+   "word_count": 6,
+   "text": "1、인플엔자 樣惡寒背痛이 有함"
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.099,
+    0.61,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "2、浮腫이 有함(全身又는 右下肢가 左下"
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.111,
+    0.588,
+    0.262
+   ],
+   "word_count": 7,
+   "text": "肢보다 浮腫이 甚한便)"
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.099,
+    0.568,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "3、小便不利와 不快한 臭氣가 有함 檢查"
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.111,
+    0.546,
+    0.312
+   ],
+   "word_count": 10,
+   "text": "上알부민 膿性混合物出現이 有함"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.099,
+    0.528,
+    0.238
+   ],
+   "word_count": 7,
+   "text": "4、右側腰背疝이 有함"
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.099,
+    0.506,
+    0.213
+   ],
+   "word_count": 5,
+   "text": "5、惡心症이 有림"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.099,
+    0.485,
+    0.35
+   ],
+   "word_count": 8,
+   "text": "6、파마할때마다 氣분이 不快한데 本人"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.087,
+    0.464,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "의 녹김은 파마 藥毒이 身體에 波及되는"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.087,
+    0.442,
+    0.164
+   ],
+   "word_count": 4,
+   "text": "凝心을 가짐"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.099,
+    0.421,
+    0.201
+   ],
+   "word_count": 6,
+   "text": "四、當時的治療"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.111,
+    0.398,
+    0.201
+   ],
+   "word_count": 7,
+   "text": "高周波電氣治療"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.356,
+    0.099,
+    0.378,
+    0.312
+   ],
+   "word_count": 10,
+   "text": "페니실린 注射時에는 尿가 澄消함"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.335,
+    0.099,
+    0.356,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "筆者는 이 病症錄을 받고 間接의이나마"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.087,
+    0.336,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "症候에 對한 要點을 얻기 위하여 患者의"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.087,
+    0.314,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "寫眞을 再三檢討하여 體格과 또 그의 形"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.087,
+    0.294,
+    0.35
+   ],
+   "word_count": 11,
+   "text": "態로써 虛實을 參考하려하였으나 直接的인"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.25,
+    0.087,
+    0.272,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "觀形察色에 比하여 對照가 되지안코 또 脉"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.087,
+    0.249,
+    0.269
+   ],
+   "word_count": 8,
+   "text": "診이나 腹診도 漠然한터이다。"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.099,
+    0.229,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "그러나 于先病症把握이 處方選擇에 緊要"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.087,
+    0.208,
+    0.35
+   ],
+   "word_count": 11,
+   "text": "性을 된것을 매우 苦心속에서 數日間 生"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.087,
+    0.187,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "覺하여 보았다。直接的인 診斷에서도 誤診"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.087,
+    0.166,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "이 많은데況旦間按으로寫眞으로본虛"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.123,
+    0.087,
+    0.145,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "實與否와 記載된 大槻의 症候만 으로는 自"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.087,
+    0.124,
+    0.35
+   ],
+   "word_count": 5,
+   "text": "信이 세지아니하였다。그리치만 最後의 勇"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.087,
+    0.106,
+    0.35
+   ],
+   "word_count": 11,
+   "text": "斷力을 가지고 그 患者의 症候論을 쓰기"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.374,
+    0.105,
+    0.64
+   ],
+   "word_count": 7,
+   "text": "濕治할 수 있다는 매우 浩煩한 處方이다。"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.857,
+    0.376,
+    0.884,
+    0.64
+   ],
+   "word_count": 7,
+   "text": "로 하였는데 即 現症에서 出現한 浮腫은"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.839,
+    0.376,
+    0.861,
+    0.64
+   ],
+   "word_count": 6,
+   "text": "腎장의 障礙로 因하야 代謝物質이 泌尿器"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.817,
+    0.376,
+    0.839,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "에 蓄積되어 小便不利가 온것이라면 腎"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.376,
+    0.818,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "장 移殖에서 생긴 어떠한 炎症이 아닌가"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.376,
+    0.797,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "하였고 또 子宮및 肪胰의 良性癌에서 생"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.376,
+    0.777,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "긴 惡液質로서 오는 浮腫이라 할 수 있"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.734,
+    0.376,
+    0.755,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "겠는데 그 程度의 浮腫이라면 癌의 毒素"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.376,
+    0.734,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "가 全身에 重大한 影響을 준것일 것이니"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.692,
+    0.376,
+    0.714,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "危險한 狀態라고 推測할 수가 있다。"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.376,
+    0.693,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "이는 主治醫의 診斷을 무시할 수 업기"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.376,
+    0.672,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "때문이다。그리하여 浮腫을 治療함과 同時"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.376,
+    0.649,
+    0.64
+   ],
+   "word_count": 7,
+   "text": "分을 쓰게된 것이다。 癌에는 五苓散을"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.376,
+    0.629,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "分을 쓰게된 것이다。 浮腫에는 五苓散을"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.376,
+    0.608,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "癌에는 五積散本方中 麻黃을 除하고 兵郎"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.376,
+    0.586,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "桃仁紅花와 漏瘡를 加味하였다。이 兩方의"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.376,
+    0.568,
+    0.64
+   ],
+   "word_count": 15,
+   "text": "藥物을 一見洋藥과 같이 清製粉末形으로하"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.376,
+    0.546,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "여 一個月分을 飛行機便으로 보내였다。이"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.376,
+    0.528,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "處方의 學術的 根據를 추례보자면 五咨散"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.376,
+    0.508,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "은 金積方으로서 水分有熱로 因한 小便不"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.376,
+    0.485,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "利水飲內停을 治療한다 하였는데 處분의根"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.376,
+    0.464,
+    0.64
+   ],
+   "word_count": 15,
+   "text": "本精神은 澤瀉의 鹹寒味를 君藥으로하야 水"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.376,
+    0.442,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "府의 熱邪를 瀉하고 茯苓과 猪苓의 淡滲"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.376,
+    0.421,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "味를 臣藥으로 하야 尿路의 水熱症을 除"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.376,
+    0.398,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "去하고 白朮의 苦燥味를 佐藥으로하야 脾"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.356,
+    0.376,
+    0.378,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "장을 健壯케하야 運化行水하고 桂枝의 辛"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.335,
+    0.376,
+    0.356,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "溫味를 使藥으로하야 三焦의 機能을 旺盛"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.376,
+    0.336,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "케 하야 水分의 通路를 利름게한다고 하"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.376,
+    0.314,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "였다。이 處方의 適用하는 目標는 太陽寒"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.376,
+    0.294,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "水量 治療함으로 所謂燮腎以行水라고 하야"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.25,
+    0.376,
+    0.272,
+    0.64
+   ],
+   "word_count": 16,
+   "text": "泌尿器의 代謝障碍로 因한 水分代謝를 促"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.376,
+    0.249,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "進하야 血行을 調整하는 것이다。그런故로"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.376,
+    0.229,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "水分代謝障碍로는 腎장 或은 心장性浮腫"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.376,
+    0.208,
+    0.584
+   ],
+   "word_count": 8,
+   "text": "에 合當한것으로 認定한 것이다。"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.388,
+    0.187,
+    0.64
+   ],
+   "word_count": 16,
+   "text": "五積散은 太平惠民和劑局方으로서 二陳湯"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.376,
+    0.166,
+    0.64
+   ],
+   "word_count": 17,
+   "text": "四物湯 平胃散 桂枝湯 續命湯 半夏厚朴湯"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.123,
+    0.376,
+    0.145,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "等의 混合方이라고 불 수가 있는데 處方"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.376,
+    0.124,
+    0.64
+   ],
+   "word_count": 15,
+   "text": "名과 如히 氣血痰飲食으로 因한 五積病을"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.45,
+    0.942,
+    0.514,
+    0.958
+   ],
+   "word_count": 3,
+   "text": "( 9 )"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.864,
+    0.6673,
+    0.887,
+    0.9289
+   ],
+   "word_count": 15,
+   "text": "適應症은 卽 血中受寒症에 應用하여야 血行"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.6673,
+    0.865,
+    0.9289
+   ],
+   "word_count": 13,
+   "text": "을旺盛케하야 猪臓器의 機能을 促進한다"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.82,
+    0.6673,
+    0.842,
+    0.9289
+   ],
+   "word_count": 8,
+   "text": "그 하였다。그런故로 腰背 拘急과 復內寒"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.6673,
+    0.822,
+    0.9289
+   ],
+   "word_count": 15,
+   "text": "痛에 基因한 帶下 慢性子宮內膜炎에 應用"
+  },
+  {
+   "id": 148,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.776,
+    0.6673,
+    0.798,
+    0.9289
+   ],
+   "word_count": 13,
+   "text": "할 뿐만 아니라 所謂五積에 屬한 腹內腫"
+  },
+  {
+   "id": 149,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.6673,
+    0.777,
+    0.9289
+   ],
+   "word_count": 10,
+   "text": "癌을 治療할 수 있는 것임으로筆者가此"
+  },
+  {
+   "id": 150,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.6673,
+    0.754,
+    0.9289
+   ],
+   "word_count": 13,
+   "text": "方에 對한 興味를 가장 높이 評價하고 臨"
+  },
+  {
+   "id": 151,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.6673,
+    0.732,
+    0.9289
+   ],
+   "word_count": 8,
+   "text": "時的으로 많이 應用하는 것이다。그리한데"
+  },
+  {
+   "id": 152,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.6673,
+    0.711,
+    0.9289
+   ],
+   "word_count": 13,
+   "text": "그 中에 第一重要하게 使用된것은 이 1 漏"
+  },
+  {
+   "id": 153,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.67,
+    0.6673,
+    0.692,
+    0.9289
+   ],
+   "word_count": 15,
+   "text": "薦인데 薬理作用은 鹹寒味로서 堅硬한 病"
+  },
+  {
+   "id": 154,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.6673,
+    0.67,
+    0.9289
+   ],
+   "word_count": 15,
+   "text": "的組織塊를 軟化케한다하고 又解毒消炎劑로서"
+  },
+  {
+   "id": 155,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.6663,
+    0.648,
+    0.9289
+   ],
+   "word_count": 16,
+   "text": "排膿作用과 惡瘡 瘧瘍 通經의 作用이 有"
+  },
+  {
+   "id": 156,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.6663,
+    0.629,
+    0.7482
+   ],
+   "word_count": 2,
+   "text": "하다 하였다。"
+  },
+  {
+   "id": 157,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.6785,
+    0.608,
+    0.9289
+   ],
+   "word_count": 16,
+   "text": "患者는 一九六二年 五月中旬불어 右漢藥"
+  },
+  {
+   "id": 158,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.6663,
+    0.586,
+    0.9289
+   ],
+   "word_count": 15,
+   "text": "을 服用하기 始作하여 同六月中旬頃に 至"
+  },
+  {
+   "id": 159,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.6918,
+    0.566,
+    0.9289
+   ],
+   "word_count": 8,
+   "text": "報告를 書信으로하였다。그동안에 相當"
+  },
+  {
+   "id": 160,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.6663,
+    0.544,
+    0.9289
+   ],
+   "word_count": 12,
+   "text": "한 효과가 有하야 諸症狀이 輕減되어서 家"
+  },
+  {
+   "id": 161,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.503,
+    0.6673,
+    0.524,
+    0.9289
+   ],
+   "word_count": 14,
+   "text": "庭主婦의 責任을 堪當할 氣분이 いる다고 하"
+  },
+  {
+   "id": 162,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.6663,
+    0.502,
+    0.9289
+   ],
+   "word_count": 15,
+   "text": "며 感謝의 意味를 表하였다 同年八月五日"
+  },
+  {
+   "id": 163,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.6673,
+    0.481,
+    0.9289
+   ],
+   "word_count": 15,
+   "text": "과 九月十日頃에 온 書信에 依하면 一般"
+  },
+  {
+   "id": 164,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.439,
+    0.6663,
+    0.46,
+    0.9289
+   ],
+   "word_count": 14,
+   "text": "苦痛하든 諸症狀은 大部分이 治癒되었다는"
+  },
+  {
+   "id": 165,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.6663,
+    0.438,
+    0.9289
+   ],
+   "word_count": 12,
+   "text": "事實을 記載하였고 더욱 感謝의 뜻을 말"
+  },
+  {
+   "id": 166,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.395,
+    0.6663,
+    0.416,
+    0.9289
+   ],
+   "word_count": 12,
+   "text": "하였다。그리고 同十二月中 書信에 依然면"
+  },
+  {
+   "id": 167,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.6663,
+    0.392,
+    0.9289
+   ],
+   "word_count": 12,
+   "text": "完快되었다고 하였다 筆者는 異常한 感을"
+  },
+  {
+   "id": 168,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.6663,
+    0.361,
+    0.9289
+   ],
+   "word_count": 11,
+   "text": "奇한가 하는 自讚의 것품으로 投藥한 處"
+  },
+  {
+   "id": 169,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.31,
+    0.6663,
+    0.331,
+    0.9289
+   ],
+   "word_count": 10,
+   "text": "方의 內容을 다시 檢討하였든 일이 있었다。"
+  },
+  {
+   "id": 170,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.6918,
+    0.31,
+    0.7418
+   ],
+   "word_count": 2,
+   "text": "結論"
+  },
+  {
+   "id": 171,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.6785,
+    0.289,
+    0.9289
+   ],
+   "word_count": 13,
+   "text": "이 癌에 對한 治療가 이러한 尋常한 處"
+  },
+  {
+   "id": 172,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.246,
+    0.6663,
+    0.267,
+    0.9289
+   ],
+   "word_count": 11,
+   "text": "方으로 完快되었다함은 筆者도 想像못하였"
+  },
+  {
+   "id": 173,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.225,
+    0.6663,
+    0.246,
+    0.9289
+   ],
+   "word_count": 10,
+   "text": "든 것이다。果然그리한가하는 疑訝心이 아"
+  },
+  {
+   "id": 174,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.6663,
+    0.223,
+    0.9289
+   ],
+   "word_count": 8,
+   "text": "직 풀니지아니한다。그린즉 漢方醫學의 精"
+  },
+  {
+   "id": 175,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.6663,
+    0.202,
+    0.9289
+   ],
+   "word_count": 10,
+   "text": "神을 西洋人으로서도 肯定한다면 앞날의 研"
+  },
+  {
+   "id": 176,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.161,
+    0.6663,
+    0.182,
+    0.9289
+   ],
+   "word_count": 12,
+   "text": "究가 더욱 더욱 擴張될 前途가 있을줄노 믿는"
+  },
+  {
+   "id": 177,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.6663,
+    0.159,
+    0.9289
+   ],
+   "word_count": 12,
+   "text": "바이다。只今에 있어서筆者自身이 녹기는 것"
+  },
+  {
+   "id": 178,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.6663,
+    0.139,
+    0.9289
+   ],
+   "word_count": 14,
+   "text": "은 漏盧라는藥物이 重要な 効能을 나타내었"
+  },
+  {
+   "id": 179,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.6663,
+    0.119,
+    0.9289
+   ],
+   "word_count": 13,
+   "text": "다는 것임을 알고 今後에도 相當한 研究材料"
+  },
+  {
+   "id": 180,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.6663,
+    0.099,
+    0.9289
+   ],
+   "word_count": 12,
+   "text": "로 더욱 臨狀經驗을 얻기로 生覺하는 바이다。"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-10\n\n# 臨\n\n## 張\n\n## 浦\n\n으로 奇賤的事實을 쓰고저하는 바이다。이는 郎間接的인 面에서 얻은 實例이다。會員諸位의 高見에 提供하게 된 것을 多幸으로 生覺한다。\n\n六·二五事變避亂當時一九五一年八月中美國에서 보내온救濟品洋服의 보겠로에적\n\n은 쪽지가 드러있는 것을 發見하고 感謝한 뜻으로 本人에게 편지하였드니 本人이\n\n亦是人情에 어리운 편지를 하였기 때문\n\n에 그 因緣을 끝내 있지안코 約十年間에\n\n걸처 間安의 편지를 하여왔든 것이다。美\n\n인의 住所姓名은 別記病錄에 記載됨) 그리\n\n든中 一九六二年一月에 本人의 書信에 成\n\n患이 있다는 것을 發表하며 많은 苦憫을\n\n하고 있다故로筆者는 八情上同情的뜻\n\n으로 나는 漢醫學者라고 하면서 漢藥服用\n\n을 勤告하였드니 한동안 아모消息이 업다\n\n가 同年四月中의 書信에서 病이 惡化되었\n\n다 하면서 비로소 漢藥을 要請하였다。그\n\n헌故로 筆者가 患者의 寫眞과 病症錄을 必\n\n要로 한편지를 하였든바 別記의 病症錄과\n\n寫眞이 書信中 添附되어왔다。\n\n1. 姓名 Mrs. Walter E. Hedden(월터의)\n\n2.住所 Plainville, Indiana(파레인)\n\n3. 姓别 女\n\n4. 年番 54號\n\n( 8 )\n\n**1-11**\n\n5. 醫風 165 月中\n\n6. 身底 5尺 7尺\n\n一、發病一九六〇年 一月中\n\n二、既往症及 病歷\n\n1、先天的으로 右腎이 骨盤低位에 在하\n\n였는데 虫垂手術과 同時 腎장을 正常位\n\n置에 移殖하였음\n\n2、眼瞼浮腫이 持續하였음\n\n3、診斷結果에 一方醫는 子宮及 肪胰底\n\n部의 良性癌이라 云하고 一方醫는 肪\n\n脘囊腫이라 云하였음\n\n三、現症與 主訴\n\n1、인플엔자 樣惡寒背痛이 有함\n\n2、浮腫이 有함(全身又는 右下肢가 左下\n\n肢보다 浮腫이 甚한便)\n\n3、小便不利와 不快한 臭氣가 有함 檢查\n\n上알부민 膿性混合物出現이 有함\n\n4、右側腰背疝이 有함\n\n5、惡心症이 有림\n\n6、파마할때마다 氣분이 不快한데 本人\n\n의 녹김은 파마 藥毒이 身體에 波及되는\n\n凝心을 가짐\n\n四、當時的治療\n\n高周波電氣治療\n\n페니실린 注射時에는 尿가 澄消함\n\n筆者는 이 病症錄을 받고 間接의이나마\n\n症候에 對한 要點을 얻기 위하여 患者의\n\n寫眞을 再三檢討하여 體格과 또 그의 形\n\n態로써 虛實을 參考하려하였으나 直接的인\n\n觀形察色에 比하여 對照가 되지안코 또 脉\n\n診이나 腹診도 漠然한터이다。\n\n그러나 于先病症把握이 處方選擇에 緊要\n\n性을 된것을 매우 苦心속에서 數日間 生\n\n覺하여 보았다。直接的인 診斷에서도 誤診\n\n이 많은데況旦間按으로寫眞으로본虛\n\n實與否와 記載된 大槻의 症候만 으로는 自\n\n信이 세지아니하였다。그리치만 最後의 勇\n\n斷力을 가지고 그 患者의 症候論을 쓰기\n\n濕治할 수 있다는 매우 浩煩한 處方이다。\n\n로 하였는데 即 現症에서 出現한 浮腫은\n\n腎장의 障礙로 因하야 代謝物質이 泌尿器\n\n에 蓄積되어 小便不利가 온것이라면 腎\n\n장 移殖에서 생긴 어떠한 炎症이 아닌가\n\n하였고 또 子宮및 肪胰의 良性癌에서 생\n\n긴 惡液質로서 오는 浮腫이라 할 수 있\n\n겠는데 그 程度의 浮腫이라면 癌의 毒素\n\n가 全身에 重大한 影響을 준것일 것이니\n\n危險한 狀態라고 推測할 수가 있다。\n\n이는 主治醫의 診斷을 무시할 수 업기\n\n때문이다。그리하여 浮腫을 治療함과 同時\n\n分을 쓰게된 것이다。 癌에는 五苓散을\n\n分을 쓰게된 것이다。 浮腫에는 五苓散을\n\n癌에는 五積散本方中 麻黃을 除하고 兵郎\n\n桃仁紅花와 漏瘡를 加味하였다。이 兩方의\n\n藥物을 一見洋藥과 같이 清製粉末形으로하\n\n여 一個月分을 飛行機便으로 보내였다。이\n\n處方의 學術的 根據를 추례보자면 五咨散\n\n은 金積方으로서 水分有熱로 因한 小便不\n\n利水飲內停을 治療한다 하였는데 處분의根\n\n本精神은 澤瀉의 鹹寒味를 君藥으로하야 水\n\n府의 熱邪를 瀉하고 茯苓과 猪苓의 淡滲\n\n味를 臣藥으로 하야 尿路의 水熱症을 除\n\n去하고 白朮의 苦燥味를 佐藥으로하야 脾\n\n장을 健壯케하야 運化行水하고 桂枝의 辛\n\n溫味를 使藥으로하야 三焦의 機能을 旺盛\n\n케 하야 水分의 通路를 利름게한다고 하\n\n였다。이 處方의 適用하는 目標는 太陽寒\n\n水量 治療함으로 所謂燮腎以行水라고 하야\n\n泌尿器의 代謝障碍로 因한 水分代謝를 促\n\n進하야 血行을 調整하는 것이다。그런故로\n\n水分代謝障碍로는 腎장 或은 心장性浮腫\n\n에 合當한것으로 認定한 것이다。\n\n五積散은 太平惠民和劑局方으로서 二陳湯\n\n四物湯 平胃散 桂枝湯 續命湯 半夏厚朴湯\n\n等의 混合方이라고 불 수가 있는데 處方\n\n名과 如히 氣血痰飲食으로 因한 五積病을\n\n( 9 )",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-10\n臨床小\n大韓漢醫學會가 漸次 鐵足의 前進性으로 發 展되기를 企待하며 不遠한 將來에 東洋醫 學이 西洋醫學과 合流될 機會가 必然코 있 으리라는 것을 豫測한다。이 醫學은 오로\n지人間の 生命을 救出하는 最上의 目的\n이니 從來古代科學인 漢醫學과 現代科學의\n洋醫學이 彼比에 障璧의 距離를 形成한다\n면 어찌 科學萬能時代라 할수가있으리라 古\n代科學에서도 長點을 추릴수가 있고 現代\n科學에서도 短點을 버릴수가 있다。現下의\n趨勢는 옛날에 比하여 훨씬 달나진 것을\n發見하게된다。 即西洋人으로서 西洋風土에\n자라고 西洋料理만을 먹어왔지만은 오늘날\n에는 東洋風土를 사랑하고 東洋料理도 종\n와할뿐 아니라 한거름 더 나아가서 東洋\n醫學도 사랑하고 이를 研究하는 傾向에까\n지 이르게된것은 참으로 놀나운 事實이다。\n그러나 東洋人으로서 는 先進國家를 따라\n간다는 思想만으로 그저 西洋文化에 陶醉\n한 格이며 東洋醫學까지 全然妄却하게 되\n考\n載 浦\n니 遺憾으로 生覺한다。東洋人 이 東洋料理\n의 珍味를 맛불적에 西洋料理가 그리 貪\n나지 안는 것과 같이 東洋醫學의 眞髄를\n讚揚할 때에 西洋醫學이 아직 稀微한 境\n遇가 許多하게 됨은 醫學者間에서 屢屢히\n當面하는 實例이다。 오늘날 東西洋의 文化\n交流는 高度에 達하지만은 東洋醫學만이 무\n슨 까닭에 活潑하지 듯한가? 이 原因을\n探求하건대 所謂現代科學을 主張하는 사람\n들이 言必稱 漢醫學은 東洋에서의 原始時\n代遺殘物이고 非科學이라 부르는 것이 한\n가지 原因이 될것이고 또 우리 漢醫學考\n로서 共通性을 가진 不偏不依한 廣大한 醫\n工을 베풀지 못함으로 徹底한 治療成積을\n거두지 못하는 것이 또 하나의 原因이 될\n것이다。\n今番에 이 大韓漢醫學會는 이 兩大原因\n을 突破하고 가장 革新的인 使命을 兩肩\n에 무겁게지고 發展의 길을 것제되는 것\n으로 確信한다。筆者가 이 機會에 臨狀的\n으로 奇賤的事實을 쓰고저하는 바이다。이는 郎間接的인 面에서 얻은 實例이다。會員諸位의 高見에 提供하게 된 것을 多幸으로 生覺한다。\n六·二五事變避亂當時一九五一年八月中美國에서 보내온救濟品洋服의 보겠로에적\n은 쪽지가 드러있는 것을 發見하고 感謝한 뜻으로 本人에게 편지하였드니 本人이\n亦是人情에 어리운 편지를 하였기 때문\n에 그 因緣을 끝내 있지안코 約十年間에\n걸처 間安의 편지를 하여왔든 것이다。美\n인의 住所姓名은 別記病錄에 記載됨) 그리\n든中 一九六二年一月에 本人의 書信에 成\n患이 있다는 것을 發表하며 많은 苦憫을\n하고 있다故로筆者는 八情上同情的뜻\n으로 나는 漢醫學者라고 하면서 漢藥服用\n을 勤告하였드니 한동안 아모消息이 업다\n가 同年四月中의 書信에서 病이 惡化되었\n다 하면서 비로소 漢藥을 要請하였다。그\n헌故로 筆者가 患者의 寫眞과 病症錄을 必\n要로 한편지를 하였든바 別記의 病症錄과\n寫眞이 書信中 添附되어왔다。\n1. 姓名 Mrs. Walter E. Hedden(월터의)\n2.住所 Plainville, Indiana(파레인)\n3. 姓别 女\n4. 年番 54號\n[FOOTER] ( 8 )\n\n=== page 2 ===\n[HEADER] 1-11\n5. 醫風 165 月中\n6. 身底 5尺 7尺\n一、發病一九六〇年 一月中\n二、既往症及 病歷\n1、先天的으로 右腎이 骨盤低位에 在하\n였는데 虫垂手術과 同時 腎장을 正常位\n置에 移殖하였음\n2、眼瞼浮腫이 持續하였음\n3、診斷結果에 一方醫는 子宮及 肪胰底\n部의 良性癌이라 云하고 一方醫는 肪\n脘囊腫이라 云하였음\n三、現症與 主訴\n1、인플엔자 樣惡寒背痛이 有함\n2、浮腫이 有함(全身又는 右下肢가 左下\n肢보다 浮腫이 甚한便)\n3、小便不利와 不快한 臭氣가 有함 檢查\n上알부민 膿性混合物出現이 有함\n4、右側腰背疝이 有함\n5、惡心症이 有림\n6、파마할때마다 氣분이 不快한데 本人\n의 녹김은 파마 藥毒이 身體에 波及되는\n凝心을 가짐\n四、當時的治療\n高周波電氣治療\n페니실린 注射時에는 尿가 澄消함\n筆者는 이 病症錄을 받고 間接의이나마\n症候에 對한 要點을 얻기 위하여 患者의\n寫眞을 再三檢討하여 體格과 또 그의 形\n態로써 虛實을 參考하려하였으나 直接的인\n觀形察色에 比하여 對照가 되지안코 또 脉\n診이나 腹診도 漠然한터이다。\n그러나 于先病症把握이 處方選擇에 緊要\n性을 된것을 매우 苦心속에서 數日間 生\n覺하여 보았다。直接的인 診斷에서도 誤診\n이 많은데況旦間按으로寫眞으로본虛\n實與否와 記載된 大槻의 症候만 으로는 自\n信이 세지아니하였다。그리치만 最後의 勇\n斷力을 가지고 그 患者의 症候論을 쓰기\n로 하였는데 即 現症에서 出現한 浮腫은\n腎장의 障礙로 因하야 代謝物質이 泌尿器\n에 蓄積되어 小便不利가 온것이라면 腎\n장 移殖에서 생긴 어떠한 炎症이 아닌가\n하였고 또 子宮및 肪胰의 良性癌에서 생\n긴 惡液質로서 오는 浮腫이라 할 수 있\n겠는데 그 程度의 浮腫이라면 癌의 毒素\n가 全身에 重大한 影響을 준것일 것이니\n危險한 狀態라고 推測할 수가 있다。\n이는 主治醫의 診斷을 무시할 수 업기\n때문이다。그리하여 浮腫을 治療함과 同時\n分을 쓰게된 것이다。 癌에는 五苓散을\n分을 쓰게된 것이다。 浮腫에는 五苓散을\n癌에는 五積散本方中 麻黃을 除하고 兵郎\n桃仁紅花와 漏瘡를 加味하였다。이 兩方의\n藥物을 一見洋藥과 같이 清製粉末形으로하\n여 一個月分을 飛行機便으로 보내였다。이\n處方의 學術的 根據를 추례보자면 五咨散\n은 金積方으로서 水分有熱로 因한 小便不\n利水飲內停을 治療한다 하였는데 處분의根\n本精神은 澤瀉의 鹹寒味를 君藥으로하야 水\n府의 熱邪를 瀉하고 茯苓과 猪苓의 淡滲\n味를 臣藥으로 하야 尿路의 水熱症을 除\n去하고 白朮의 苦燥味를 佐藥으로하야 脾\n장을 健壯케하야 運化行水하고 桂枝의 辛\n溫味를 使藥으로하야 三焦의 機能을 旺盛\n케 하야 水分의 通路를 利름게한다고 하\n였다。이 處方의 適用하는 目標는 太陽寒\n水量 治療함으로 所謂燮腎以行水라고 하야\n泌尿器의 代謝障碍로 因한 水分代謝를 促\n進하야 血行을 調整하는 것이다。그런故로\n水分代謝障碍로는 腎장 或은 心장性浮腫\n에 合當한것으로 認定한 것이다。\n五積散은 太平惠民和劑局方으로서 二陳湯\n四物湯 平胃散 桂枝湯 續命湯 半夏厚朴湯\n等의 混合方이라고 불 수가 있는데 處方\n名과 如히 氣血痰飲食으로 因한 五積病을\n濕治할 수 있다는 매우 浩煩한 處方이다。\n適應症은 卽 血中受寒症에 應用하여야 血行\n을旺盛케하야 猪臓器의 機能을 促進한다\n그 하였다。그런故로 腰背 拘急과 復內寒\n痛에 基因한 帶下 慢性子宮內膜炎에 應用\n할 뿐만 아니라 所謂五積에 屬한 腹內腫\n癌을 治療할 수 있는 것임으로筆者가此\n方에 對한 興味를 가장 높이 評價하고 臨\n時的으로 많이 應用하는 것이다。그리한데\n그 中에 第一重要하게 使用된것은 이 1 漏\n薦인데 薬理作用은 鹹寒味로서 堅硬한 病\n的組織塊를 軟化케한다하고 又解毒消炎劑로서\n排膿作用과 惡瘡 瘧瘍 通經의 作用이 有\n하다 하였다。\n患者는 一九六二年 五月中旬불어 右漢藥\n을 服用하기 始作하여 同六月中旬頃に 至\n報告를 書信으로하였다。그동안에 相當\n한 효과가 有하야 諸症狀이 輕減되어서 家\n庭主婦의 責任을 堪當할 氣분이 いる다고 하\n며 感謝의 意味를 表하였다 同年八月五日\n과 九月十日頃에 온 書信에 依하면 一般\n苦痛하든 諸症狀은 大部分이 治癒되었다는\n事實을 記載하였고 더욱 感謝의 뜻을 말\n하였다。그리고 同十二月中 書信에 依然면\n完快되었다고 하였다 筆者는 異常한 感을\n奇한가 하는 自讚의 것품으로 投藥한 處\n方의 內容을 다시 檢討하였든 일이 있었다。\n結論\n이 癌에 對한 治療가 이러한 尋常한 處\n方으로 完快되었다함은 筆者도 想像못하였\n든 것이다。果然그리한가하는 疑訝心이 아\n직 풀니지아니한다。그린즉 漢方醫學의 精\n神을 西洋人으로서도 肯定한다면 앞날의 研\n究가 더욱 더욱 擴張될 前途가 있을줄노 믿는\n바이다。只今에 있어서筆者自身이 녹기는 것\n은 漏盧라는藥物이 重要な 効能을 나타내었\n다는 것임을 알고 今後에도 相當한 研究材料\n로 더욱 臨狀經驗을 얻기로 生覺하는 바이다。\n[FOOTER] ( 9 )",
+  "restored_original": "臨床小考\n大韓漢醫學會가 漸次 鐵足의 前進性으로 發展되기를 企待하며 不遠한 將來에 東洋醫學이 西洋醫學과 合流될 機會가 必然코 있으리라는 것을 豫測한다。이 醫學은 오로지 人間의 生命을 救出하는 最上의 目的이니 從來古代科學인 漢醫學과 現代科學의 洋醫學이 彼比에 障壁의 距離를 形成한다면 어찌 科學萬能時代라 할 수가 있으리라。古代科學에서도 長點을 추릴 수가 있고 現代科學에서도 短點을 버릴 수가 있다。現下의 趨勢는 옛날에 比하여 훨씬 달라진 것을 發見하게 된다。即 西洋人으로서 西洋風土에 자라고 西洋料理만을 먹어왔지만은 오늘날에는 東洋風土를 사랑하고 東洋料理도 좋아할 뿐 아니라 한걸음 더 나아가서 東洋醫學도 사랑하고 이를 硏究하는 傾向에까지 이르게 된 것은 참으로 놀라운 事實이다。그러나 東洋人으로서 는 先進國家를 따라간다는 思想만으로 그저 西洋文化에 陶醉한 格이며 東洋醫學까지 全然忘却하게 되니 遺憾으로 生覺한다。東洋人 이 東洋料理의 珍味를 맛볼 적에 西洋料理가 그리 貪나지 안는 것과 같이 東洋醫學의 眞髓를 讚揚할 때에 西洋醫學이 아직 稀微한 境遇가 許多하게 됨은 醫學者間에서 屢屢히 當面하는 實例이다。오늘날 東西洋의 文化交流는 高度에 達하지만은 東洋醫學만이 무슨 까닭에 活潑하지 못한가? 이 原因을 探求하건대 所謂 現代科學을 主張하는 사람들이 言必稱 漢醫學은 東洋에서의 原始時代遺殘物이고 非科學이라 부르는 것이 한 가지 原因이 될 것이고 또 우리 漢醫學家로서 共通性을 가진 不偏不依한 廣大한 醫術을 베풀지 못함으로 徹底한 治療成績을 거두지 못하는 것이 또 하나의 原因이 될 것이다。\n今番에 이 大韓漢醫學會는 이 兩大原因을 突破하고 가장 革新的인 使命을 兩肩에 무겁게 지고 發展의 길을 걷게 되는 것으로 確信한다。筆者가 이 機會에 臨床的으로 奇特한 事實을 쓰고저 하는 바이다。이는 間接的인 面에서 얻은 實例이다。會員諸位의 高見에 提供하게 된 것을 多幸으로 生覺한다。\n六·二五事變 避亂當時 一九五一年 八月 中 美國에서 보내온 救濟品 洋服의 보겠로에 적은 쪽지가 들어 있는 것을 發見하고 感謝한 뜻으로 本人에게 편지하였드니 本人이 亦是 人情에 어리운 편지를 하였기 때문에 그 因緣을 끝내 있지 않고 約 十年間에 걸쳐 間安의 편지를 하여왔든 것이다。美人의 住所姓名은 別記病錄에 記載됨) 그리든 中 一九六二年 一月에 本人의 書信에 成患이 있다는 것을 發表하며 많은 苦悶을 하고 있다 하기로 筆者는 八情上 同情的 뜻으로 나는 漢醫學者라고 하면서 漢藥 服用을 勸告하였드니 한동안 아모 消息이 없다가 同年 四月 中의 書信에서 病이 惡化되었다 하면서 비로소 漢藥을 要請하였다。그 故로 筆者가 患者의 寫眞과 病症錄을 必要로 한 편지를 하였든바 別記의 病症錄과 寫眞이 書信中 添附되어 왔다。\n1. 姓名 Mrs. Walter E. Hedden(월터의)\n2. 住所 Plainville, Indiana(파레인)\n3. 姓別 女\n4. 年番 54歲\n\n5. 醫風 165cm 中\n6. 身長 5尺 7尺\n一、發病 一九六〇年 一月 中\n二、旣往症 及 病歷\n1、先天的으로 右腎이 骨盤低位에 在하였는데 蟲垂手術과 同時 腎臟을 正常位置에 移殖하였음\n2、眼瞼浮腫이 持續하였음\n3、診斷結果에 一方醫는 子宮及 肪胰底部의 良性癌이라 云하고 一方醫는 肪胰囊腫이라 云하였음\n三、現症 與 主訴\n1、インフルエンザ 樣 惡寒背痛이 有함\n2、浮腫이 有함(全身 또는 右下肢가 左下肢보다 浮腫이 甚한 便)\n3、小便不利와 不快한 臭氣가 有함 檢查上 알부민 膿性混合物出現이 有함\n4、右側 腰背疝이 有함\n5、惡心症이 有함\n6、파마할 때마다 氣分이 不快한데 本人의 느낌은 파마 藥毒이 身體에 波及되는 凝心을 가짐\n四、當時的 治療\n高周波電氣治療\n페니실린 注射 時에는 尿가 澄消함\n筆者는 이 病症錄을 받고 間接이나마 症候에 對한 要點을 얻기 위하여 患者의 寫眞을 再三 檢討하여 體格과 또 그의 形態로써 虛實을 參考하려 하였으나 直接的인 觀形察色에 比하여 對照가 되지 않고 또 脈診이나 腹診도 漠然한 터이다。\n그러나 于先 病症 把握이 處方 選擇에 緊要性을 된 것을 매우 苦心 속에서 數日間 생각하여 보았다。直接的인 診斷에서도 誤診이 많은데 況且 間接으로 寫眞으로 본 虛實與否와 記載된 大槪의 症候만 으로는 自信이 서지 아니하였다。그렇지만 最後의 勇斷力을 가지고 그 患者의 症候論을 쓰기로 하였는데 即 現症에서 出現한 浮腫은 腎臟의 障礙로 因하여 代謝物質이 泌尿器에 蓄積되어 小便不利가 온 것이라면 腎臟 移殖에서 생긴 어떠한 炎症이 아닌가 하였고 또 子宮 및 肪胰의 良性癌에서 생긴 惡液質로서 오는 浮腫이라 할 수 있겠는데 그 程度의 浮腫이라면 癌의 毒素가 全身에 重大한 影響을 준 것일 것이니 危險한 狀態라고 推測할 수가 있다。\n이는 主治醫의 診斷을 무시할 수 없기 때문이다。그리하여 浮腫을 治療함과 同時에 分을 쓰게 된 것이다。癌에는 五苓散을 分을 쓰게 된 것이다。浮腫에는 五苓散을 癌에는 五積散 本方中 麻黃을 除하고 兵郎 桃仁 紅花와 漏瘡를 加味하였다。이 兩方의 藥物을 一見 洋藥과 같이 淸製粉末形으로 하여 一個月分을 飛行機便으로 보내었다。이 處方의 學術的 根據를 추려 보자면 五苓散은 金匱方으로서 水分有熱로 因한 小便不利 水飲內停을 治療한다 하였는데 處分의 根本精神은 澤瀉의 鹹寒味를 君藥으로 하여 水府의 熱邪를 瀉하고 茯苓과 猪苓의 淡滲味를 臣藥으로 하여 尿路의 水熱症을 除去하고 白朮의 苦燥味를 佐藥으로 하여 脾臟을 健壯케 하여 運化行水하고 桂枝의 辛溫味를 使藥으로 하여 三焦의 機能을 旺盛케 하여 水分의 通路를 이롭게 한다고 하였다。이 處方의 適用하는 目標는 太陽寒水量 治療함으로 所謂 燮腎以行水라고 하여 泌尿器의 代謝障碍로 因한 水分代謝를 促進하여 血行을 調整하는 것이다。그런故로 水分代謝障碍로는 腎臟 또는 心臟性浮腫에 合當한 것으로 認定한 것이다。\n五積散은 太平惠民和劑局方으로서 二陳湯 四物湯 平胃散 桂枝湯 續命湯 半夏厚朴湯 等의 混合方이라고 불 수가 있는데 處方名과 如히 氣血痰飲食으로 因한 五積病을 濕治할 수 있다는 매우 浩煩한 處方이다。適應症은 即 血中受寒症에 應用하여야 血行을 旺盛케 하여 諸臟器의 機能을 促進한다 그 하였다。그런故로 腰背 拘急과 復內寒痛에 基因한 帶下 慢性子宮內膜炎에 應用할 뿐만 아니라 所謂 五積에 屬한 腹內腫癌을 治療할 수 있는 것임으로 筆者가 此方에 對한 興味를 가장 높이 評價하고 臨時的으로 많이 應用하는 것이다。그런데 그 中에 第一 重要하게 使用된 것은 이 漏薦인데 藥理作用은 鹹寒味로서 堅硬한 病的組織塊를 軟化케 한다 하고 又 解毒消炎劑로서 排膿作用과 惡瘡 瘧瘍 通經의 作用이 有하다 하였다。\n患者는 一九六二年 五月 中旬부터 右漢藥을 服用하기 始作하여 同年 六月 中旬頃에 至하여 報告를 書信으로 하였다。그 동안에 相當한 효과가 有하여 諸症狀이 輕減되어서 家庭主婦의 責任을 堪當할 氣分이 든다고 하며 感謝의 意味를 表하였다。同年 八月 五日과 九月 十日頃에 온 書信에 依하면 一般으로 괴롭든 諸症狀은 大部分이 治癒되었다는 事實을 記載하였고 더욱 感謝의 뜻을 말하였다。그리고 同年 十二月 中 書信에 依하면 完快되었다고 하였다。筆者는 異常한 感을 奇한가 하는 自讚의 것으로 投藥한 處方의 內容을 다시 檢討하였든 일이 있었다。\n結論\n이 癌에 對한 治療가 이러한 尋常한 處方으로 完快되었다 함은 筆者도 想像 못하였든 것이다。果然 그러한가 하는 疑訝心이 아직 풀니지 아니한다。그런즉 漢方醫學의 精神을 西洋人으로서도 肯定한다면 앞날의 硏究가 더욱 더욱 擴張될 前途가 있을 줄로 믿는 바이다。只今에 있어서 筆者 自身이 느끼는 것은 漏盧라는 藥物이 重要한 効能을 나타내었다는 것임을 알고 今後에도 相當한 硏究材料로 더욱 臨床經驗을 얻기로 생각하는 바이다。",
+  "modern_translation": "임상 소고\n대한한의학회가 점차 철족(鐵足)의 전진성으로 발전되기를 기대하며, 멀지 않은 장래에 동양의학이 서양의학과 합류될 기회가 반드시 있으리라는 것을 예측한다. 이 의학은 오로지 인간의 생명을 구출하는 최상의 목적이니, 종래 고대 과학인 한의학과 현대 과학의 양의학이 서로 장벽의 거리를 형성한다면 어찌 과학 만능 시대라 할 수 있으랴. 고대 과학에서도 장점을 추릴 수가 있고 현대 과학에서도 단점을 버릴 수가 있다. 현재의 추세는 옛날에 비하여 훨씬 달라진 것을 발견하게 된다. 즉, 서양인으로서 서양 풍토에서 자라고 서양 요리만을 먹어 왔지만 오늘날에는 동양 풍토를 사랑하고 동양 요리도 좋아할 뿐 아니라 한 걸음 더 나아가서 동양의학도 사랑하고 이를 연구하는 경향에까지 이르게 된 것은 참으로 놀라운 사실이다. 그러나 동양인으로서 선진 국가를 따라간다는 사상만으로 그저 서양 문화에 도취된 격이며 동양의학까지 전혀 망각하게 되니 유감스럽게 생각한다. 동양인이 동양 요리의 진미를 맛볼 때 서양 요리가 그리 탐나지 않는 것과 같이, 동양의학의 진수를 찬양할 때에 서양의학이 아직 희미한 경우가 허다하게 됨은 의학자 간에 누누이 당면하는 실례이다. 오늘날 동서양의 문화 교류는 고도에 달하지만 동양의학만이 무슨 까닭에 활발하지 못한가? 이 원인을 탐구하건대, 소위 현대 과학을 주장하는 사람들이 말끝마다 한의학은 동양에서의 원시 시대 유잔물이고 비과학이라 부르는 것이 한 가지 원인이 될 것이고, 또 우리 한의학가로서 공통성을 가진 불편불의한 광대한 의술을 베풀지 못함으로 철저한 치료 성적을 거두지 못하는 것이 또 하나의 원인이 될 것이다.\n이번에 이 대한한의학회는 이 두 가지 큰 원인을 돌파하고 가장 혁신적인 사명을 양 어깨에 무겁게 지고 발전의 길을 걷게 되는 것으로 확신한다. 필자가 이 기회에 임상적으로 기특한 사실을 쓰고자 하는 바이다. 이는 간접적인 면에서 얻은 실례이다. 회원 제위의 고견에 제공하게 된 것을 다행으로 생각한다.\n6·25 사변 피란 당시 1951년 8월 중 미국에서 보내온 구제품 양복의 보겠로(보따리)에 적은 쪽지가 들어 있는 것을 발견하고 감사한 뜻으로 본인에게 편지하였더니 본인이 역시 인정에 어리운 편지를 하였기 때문에 그 인연을 끝내 잊지 않고 약 10년간에 걸쳐 간안(間安)의 편지를 하여 왔던 것이다. 미인의 주소 성명은 별기 병록(別記病錄)에 기재됨) 그리든 중 1962년 1월에 본인의 서신에 성환(成患)이 있다는 것을 발표하며 많은 고민을 하고 있다 하기로 필자는 팔정상(八情上) 동정적 뜻으로 나는 한의학자라고 하면서 한약 복용을 권고하였더니 한동안 아무 소식이 없다가 동년 4월 중의 서신에서 병이 악화되었다 하면서 비로소 한약을 요청하였다. 그 고로 필자가 환자의 사진과 병증록을 필요로 한 편지를 하였든바 별기의 병증록과 사진이 서신 중 첨부되어 왔다.\n1. 성명 Mrs. Walter E. Hedden(월터의)\n2. 주소 Plainville, Indiana(파레인)\n3. 성별 여\n4. 연령 54세\n\n5. 체격 165cm 중\n6. 신장 5척 7척\n1. 발병 1960년 1월 중\n2. 기왕증 및 병력\n1. 선천적으로 우측 신장이 골반 저위에 있었는데 충수 수술과 동시에 신장을 정상 위치에 이식하였음\n2. 안검 부종이 지속하였음\n3. 진단 결과에 일방의는 자궁 및 방췌(肪胰) 저부의 양성암이라 하고 일방의는 방췌 낭종이라 하였음\n3. 현증 및 주호\n1. 인플루엔자 양 오한 배통이 있음\n2. 부종이 있음(전신 또는 우측 하지가 좌측 하지보다 부종이 심한 편)\n3. 소변 불리와 불쾌한 취기가 있음 검사상 알부민 농성 혼합물 출현이 있음\n4. 우측 요배산(腰背疝)이 있음\n5. 악심증이 있음\n6. 파마할 때마다 기분이 불쾌한데 본인의 느낌은 파마 약독이 신체에 파급되는 응심(凝心)을 가짐\n4. 당시의 치료\n고주파 전기 치료\n페니실린 주사 시에는 소변이 징소(澄消)함\n필자는 이 병증록을 받고 간접이나마 증상에 대한 요점을 얻기 위하여 환자의 사진을 재삼 검토하여 체격과 또 그의 형태로서 허실을 참고하려 하였으나 직접적인 관형찰색(觀形察色)에 비하여 대조가 되지 않고 또 맥진이나 복진도 막연한 터이다.\n그러나 우선 병증 파악이 처방 선택에 긴요성을 띤 것을 매우 고심 속에서 수일간 생각하여 보았다. 직접적인 진단에서도 오진이 많은데 하물며 간접으로 사진으로 본 허실 여부와 기재된 대략의 증상만으로는 자신이 서지 아니하였다. 그렇지만 최후의 용단력을 가지고 그 환자의 증상론을 쓰기로 하였는데 즉 현증에서 출현한 부종은 신장의 장애로 인하여 대사 물질이 비뇨기에 축적되어 소변 불리가 온 것이라면 신장 이식에서 생긴 어떠한 염증이 아닌가 하였고 또 자궁 및 방췌의 양성암에서 생긴 악액질로서 오는 부종이라 할 수 있겠는데 그 정도의 부종이라면 암의 독소가 전신에 중대한 영향을 준 것일 것이니 위험한 상태라고 추측할 수가 있다.\n이는 주치의의 진단을 무시할 수 없기 때문이다. 그리하여 부종을 치료함과 동시에 분을 쓰게 된 것이다. 암에는 오적산(五積散)을 분을 쓰게 된 것이다. 부종에는 오령산(五苓散)을 암에는 오적산 본방 중 마황을 제거하고 병랑(兵郎) 도인 홍화와 루창(漏瘡)을 가미하였다. 이 양방의 약물을 일견 양약과 같이 정제 분말형으로 하여 1개월분을 비행기 편으로 보내었다. 이 처방의 학술적 근거를 추려 보자면 오령산은 금궤방(金匱方)으로서 수분 유열로 인한 소변 불리 수음 내정을 치료한다 하였는데 처분의 근본 정신은 택사의 함한미를 군약으로 하여 수부의 열사를 사하고 복령과 저령의 담삼미를 신약으로 하여 요로의 수열증을 제거하고 백출의 고조미를 좌약으로 하여 비장을 건장케 하여 운화 행수하고 계지의 신온미를 사약으로 하여 삼초의 기능을 왕성케 하여 수분의 통로를 이롭게 한다고 하였다. 이 처방의 적용하는 목표는 태양 한수량 치료함으로 소위 섭신이행수(燮腎以行水)라고 하여 비뇨기의 대사 장애로 인한 수분 대사를 촉진하여 혈행을 조정하는 것이다. 그런고로 수분 대사 장애로는 신장 또는 심장성 부종에 합당한 것으로 인정한 것이다.\n오적산은 태평혜민화제국방(太平惠民和劑局方)으로서 이진탕 사물탕 평위산 계지탕 속명탕 반하후박탕 등의 혼합방이라고 불 수가 있는데 처방명과 같이 기혈 담음식으로 인한 오적병을 습치할 수 있다는 매우 호번한 처방이다. 적응증은 즉 혈중 수한증에 응용하여야 혈행을 왕성케 하여 제장기의 기능을 촉진한다 그 하였다. 그런고로 요배 구급과 복내 한통에 기인한 대하 만성 자궁 내막염에 응용할 뿐만 아니라 소위 오적에 속한 복내 종양 암을 치료할 수 있는 것임으로 필자가 차방에 대한 흥미를 가장 높이 평가하고 임시적으로 많이 응용하는 것이다. 그런데 그 중에 제일 중요하게 사용된 것은 이 루천(漏薦)인데 약리 작용은 함한미로서 견경한 병적 조직 덩어리를 연화케 한다 하고 또 해독 소염제로서 배농 작용과 악창 학양 통경의 작용이 있다 하였다.\n환자는 1962년 5월 중순부터 우측 한약을 복용하기 시작하여 동년 6월 중순경에 이르러 보고를 서신으로 하였다. 그 동안에 상당한 효과가 있어 제증상이 경감되어서 가정주부의 책임을 감당할 기분이 든다고 하며 감사의 의미를 표하였다. 동년 8월 5일과 9월 10일경 온 서신에 의하면 일반적으로 괴롭던 제증상은 대부분이 치유되었다는 사실을 기재하였고 더욱 감사의 뜻을 말하였다. 그리고 동년 12월 중 서신에 의하면 완쾌되었다고 하였다. 필자는 이상한 감을 기이한가 하는 자찬의 것으로 투약한 처방의 내용을 다시 검토하였든 일이 있었다.\n결론\n이 암에 대한 치료가 이러한 심상(尋常)한 처방으로 완쾌되었다 함은 필자도 상상 못하였던 것이다. 과연 그러한가 하는 의아심이 아직 풀리지 아니한다. 그런즉 한방 의학의 정신을 서양인으로서도 긍정한다면 앞날의 연구가 더욱 더욱 확장될 전도가 있을 줄로 믿는 바이다. 지금에 있어서 필자 자신이 느끼는 것은 누로(漏盧)라는 약물이 중요한 효능을 나타내었다는 것임을 알고 앞으로도 상당한 연구 재료로 더욱 임상 경험을 얻기로 생각하는 바이다."
+ },
+ "summary": "1963년 대한한의학회지 1권 1호에 게재된 장재만의 임상 소고로, 동양의학과 서양의학의 교류 필요성을 논하며 미국인 여성 환자(54세)의 간접 진료 사례를 기록하였다. 환자는 선천적 우측 신장 저위, 충수 수술 시 신장 이식, 안검 부종 지속, 자궁 및 방췌 저부의 양성암 또는 방췌 낭종 진단을 받았으며, 인플루엔자 양 오한·요통, 전신 및 우측 하지 부종, 소변 불리·불쾌한 취기, 알부민 농성 혼합물 출현, 우측 요배산, 악심증, 파마 약독에 대한 불쾌감 등을 호소하였다. 당시 고주파 전기 치료와 페니실린 주사 시 소변 정화 효과가 있었다. 필자는 직접 진찰이 불가능한 상황에서 병증록과 사진을 바탕으로 오령산(부종·신장·심장성 부종 및 수분 대사 장애 치료 목적)과 오적산(마황 제거, 병랑·도인·홍화·루창 가미, 암 및 오적병 치료 목적)을 정제 분말형으로 1개월분 항공 발송하였다. 환자는 1962년 5월 중순 복용 시작 후 6월 중순 증상 경감 및 가정주부 역할 수행 가능을 보고하였고, 8월·9월 서신에서 대부분 치유, 12월 서신에서 완쾌를 알렸다. 필자는 이 평범한 처방으로 암이 완쾌된 데 대해 의아심을 품으면서도, 누로(누창)의 중요한 효능을 주목하고 향후 임상 경험 축적과 연구 확장의 가능성을 전망하였다.",
+ "scripts": {
+  "podcast_title": "1963년 대한한의학회지 임상 소고",
+  "narration": "1963년 대한한의학회지 첫 호에 실린 임상 소고를 소개합니다. 글쓴이는 동양의학과 서양의학이 서로 장벽을 세우기보다 장점을 나누며 함께 발전해야 한다고 말합니다. 고대 과학인 한의학에도 장점이 있고 현대 과학인 양의학에도 버릴 점이 있다는 것입니다. 한의학을 원시 시대 유물로만 보는 시선과 한의학계가 넓고 공평한 의술을 충분히 펼치지 못한 점이 그 원인으로 꼽혔습니다. 눈꺼풀 부종이 오래 이어졌고 자궁과 방췌 저부의 양성암 또는 방췌 낭종이라는 진단을 받았습니다. 글쓴이는 병증 기록과 사진만 보고 판단해야 했기에 허실을 가늠하기 어려웠고 맥진이나 복진도 할 수 없어 오래 고민했습니다. 그 정도 부종이라면 암 독소가 온몸에 큰 영향을 준 위험한 상태로 짐작했습니다. 오적산에서 마황을 빼고 병랑과 도인, 홍화, 루창을 더했습니다. 택사의 짜고 차가운 맛으로 물속의 열사를 없애고 복령과 저령의 담백한 맛으로 요로의 물과 열을 덜어 주며 백출의 달고 따뜻한 맛으로 비장을 튼튼히 하여 물길을 돌리게 합니다. 오적산은 태평혜민화제국방의 처방으로 이진탕과 사물탕, 평위산, 계지탕, 속명탕, 반하후박탕 등이 섞인 매우 넓은 처방입니다. 특히 루창이 중요했는데 짜고 차가운 성질로 단단한 병적 덩어리를 무르게 하고 해독과 소염, 배농, 악창과 학양, 통경에 작용이 있다고 보았습니다. 8월과 9월 서신에서는 괴롭던 증상이 대부분 나았다고 적었고 12월 서신에서는 완쾌되었다고 전했습니다. 지금 느끼는 것은 루창이라는 약이 중요한 효능을 보였다는 점이며 앞으로도 연구 재료로 삼아 임상 경험을 더 쌓으려 한다고 적었습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "1963년 대한한의학회지 첫 호에 실린 임상 소고, 어떤 글인지 소개해 주시겠어요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "동양의학과 서양의학이 서로 장벽을 세우기보다 장점을 나누며 함께 가야 한다는 이야기입니다. 고대 과학인 한의학에도 장점이 있고 현대 과학인 양의학에도 버릴 점이 있다고 적었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "한의학이 활발하지 못한 원인도 짚었나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "두 가지를 꼽았습니다. 현대 과학을 주장하는 사람들이 한의학을 원시 시대 유물로 비과학이라 부르는 점이 하나이고, 한의학계가 넓고 공평한 의술을 충분히 펼치지 못해 철저한 치료 성적을 거두지 못한 점이 또 하나라고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "직접 진찰이 어려웠다면 어떻게 처방을 정했나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "병증 기록과 사진만 보고 판단해야 했기에 허실을 가늠하기 어려웠고 맥진이나 복진도 할 수 없어 오래 고민했습니다. 직접 진단에서도 오진이 많은데 간접 정보만으로는 확신이 서지 않았지만 결국 처방을 정했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "부종을 신장과 암의 문제로 본 건가요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 부종이 신장 장애로 대사 물질이 비뇨기에 쌓여 생긴 것이라면 신장 이식 뒤 생긴 염증이 아닐까 생각했고 자궁과 방췌의 양성암에서 나온 악액질로 인한 부종일 수도 있다고 보았습니다. 그 정도 부종이라면 암 독소가 온몸에 큰 영향을 준 위험한 상태로 짐작했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그래서 어떤 약을 썼는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "부종에는 오령산을, 암에는 오적산을 썼습니다. 오적산에서 마황을 빼고 병랑과 도인, 홍화, 루창을 더했습니다. 두 처방을 정제 분말 형태로 만들어 한 달 치를 비행기로 보냈습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오령산은 어떤 처방인지 쉽게 설명해 주시겠어요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "금궤방으로 수분과 열이 몰려 소변이 막히고 몸 안에 물이 고인 것을 치료합니다. 택사의 짜고 차가운 맛으로 물속의 열사를 없애고 복령과 저령의 담백한 맛으로 요로의 물과 열을 덜어 주며 백출의 달고 따뜻한 맛으로 비장을 튼튼히 하여 물길을 돌리게 합니다. 계지의 맵고 따뜻한 맛으로 삼초 기능을 북돋아 수분 통로를 이롭게 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "환자의 경과는 어땠나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "1962년 5월 중순부터 약을 먹기 시작해 6월 중순쯤 서신으로 상당한 효과를 알렸습니다. 여러 증상이 줄어들어 가정주부 역할을 할 마음이 든다고 감사해했습니다. 8월과 9월 서신에서는 괴롭던 증상이 대부분 나았다고 적었고 12월 서신에서는 완쾌되었다고 전했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "글쓴이는 이 결과를 어떻게 받아들였나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "평범한 처방으로 암이 나았다는 데 스스로도 의아해하며 다시 처방을 검토했습니다. 서양인도 한방의 정신을 긍정한다면 앞날 연구가 더 넓어질 것이라고 믿었습니다. 지금 느끼는 것은 루창이라는 약이 중요한 효능을 보였다는 점이며 앞으로도 연구 재료로 삼아 임상 경험을 더 쌓으려 한다고 적었습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 1963년 대한한의학회지 첫 호에 실린 임상 소고, 어떤 글인지 소개해 주시겠어요.\n\n전문가: 동양의학과 서양의학이 서로 장벽을 세우기보다 장점을 나누며 함께 가야 한다는 이야기입니다. 고대 과학인 한의학에도 장점이 있고 현대 과학인 양의학에도 버릴 점이 있다고 적었습니다.\n\n진행자: 한의학이 활발하지 못한 원인도 짚었나요.\n\n전문가: 두 가지를 꼽았습니다. 현대 과학을 주장하는 사람들이 한의학을 원시 시대 유물로 비과학이라 부르는 점이 하나이고, 한의학계가 넓고 공평한 의술을 충분히 펼치지 못해 철저한 치료 성적을 거두지 못한 점이 또 하나라고 했습니다.\n\n진행자: 직접 진찰이 어려웠다면 어떻게 처방을 정했나요.\n\n전문가: 병증 기록과 사진만 보고 판단해야 했기에 허실을 가늠하기 어려웠고 맥진이나 복진도 할 수 없어 오래 고민했습니다. 직접 진단에서도 오진이 많은데 간접 정보만으로는 확신이 서지 않았지만 결국 처방을 정했습니다.\n\n진행자: 부종을 신장과 암의 문제로 본 건가요.\n\n전문가: 네. 부종이 신장 장애로 대사 물질이 비뇨기에 쌓여 생긴 것이라면 신장 이식 뒤 생긴 염증이 아닐까 생각했고 자궁과 방췌의 양성암에서 나온 악액질로 인한 부종일 수도 있다고 보았습니다. 그 정도 부종이라면 암 독소가 온몸에 큰 영향을 준 위험한 상태로 짐작했습니다.\n\n진행자: 그래서 어떤 약을 썼는지 궁금합니다.\n\n전문가: 부종에는 오령산을, 암에는 오적산을 썼습니다. 오적산에서 마황을 빼고 병랑과 도인, 홍화, 루창을 더했습니다. 두 처방을 정제 분말 형태로 만들어 한 달 치를 비행기로 보냈습니다.\n\n진행자: 오령산은 어떤 처방인지 쉽게 설명해 주시겠어요.\n\n전문가: 금궤방으로 수분과 열이 몰려 소변이 막히고 몸 안에 물이 고인 것을 치료합니다. 택사의 짜고 차가운 맛으로 물속의 열사를 없애고 복령과 저령의 담백한 맛으로 요로의 물과 열을 덜어 주며 백출의 달고 따뜻한 맛으로 비장을 튼튼히 하여 물길을 돌리게 합니다. 계지의 맵고 따뜻한 맛으로 삼초 기능을 북돋아 수분 통로를 이롭게 합니다.\n\n진행자: 환자의 경과는 어땠나요.\n\n전문가: 1962년 5월 중순부터 약을 먹기 시작해 6월 중순쯤 서신으로 상당한 효과를 알렸습니다. 여러 증상이 줄어들어 가정주부 역할을 할 마음이 든다고 감사해했습니다. 8월과 9월 서신에서는 괴롭던 증상이 대부분 나았다고 적었고 12월 서신에서는 완쾌되었다고 전했습니다.\n\n진행자: 글쓴이는 이 결과를 어떻게 받아들였나요.\n\n전문가: 평범한 처방으로 암이 나았다는 데 스스로도 의아해하며 다시 처방을 검토했습니다. 서양인도 한방의 정신을 긍정한다면 앞날 연구가 더 넓어질 것이라고 믿었습니다. 지금 느끼는 것은 루창이라는 약이 중요한 효능을 보였다는 점이며 앞으로도 연구 재료로 삼아 임상 경험을 더 쌓으려 한다고 적었습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1963_1_1_98_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 120.58,
+   "bytes": 723836,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1963_1_1_98_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 16,
+   "gap_sec": 0.35,
+   "duration_sec": 199.73,
+   "bytes": 1198748,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "臨床小\n大韓漢醫學會",
+   "corrected": "臨床小考\n大韓漢醫學會",
+   "reason": "제목 '臨床小考' 분리 오류 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "鐵足",
+   "corrected": "鐵足",
+   "reason": "원문 유지 (문맥상 '鐵足'은 비유적 표현일 수 있으나 교정 근거 약함)"
+  },
+  {
+   "ocr": "發 展",
+   "corrected": "發展",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "오로\n지人間の",
+   "corrected": "오로지 人間의",
+   "reason": "세로쓰기 줄바꿈으로 인한 단어 분리 교정"
+  },
+  {
+   "ocr": "彼比",
+   "corrected": "彼比",
+   "reason": "원문 유지 (비교의 의미로 추정되나 판독 불명 가능성 있음)"
+  },
+  {
+   "ocr": "障璧",
+   "corrected": "障壁",
+   "reason": "한자 오류 교정 (璧→壁)"
+  },
+  {
+   "ocr": "달나진",
+   "corrected": "달라진",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "종\n와할뿐",
+   "corrected": "좋아할 뿐",
+   "reason": "세로쓰기 줄바꿈 및 '종와'→'좋아' 교정"
+  },
+  {
+   "ocr": "한거름",
+   "corrected": "한걸음",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "놀나운",
+   "corrected": "놀라운",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "東洋人으로서 는",
+   "corrected": "東洋人으로서 는",
+   "reason": "원문 유지 (띄어쓰기 불규칙)"
+  },
+  {
+   "ocr": "妄却",
+   "corrected": "忘却",
+   "reason": "한자 오류 교정 (妄→忘)"
+  },
+  {
+   "ocr": "맛불적에",
+   "corrected": "맛볼 적에",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "貪\n나지",
+   "corrected": "貪나지",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "稀微",
+   "corrected": "稀微",
+   "reason": "원문 유지 (드물고 희미함)"
+  },
+  {
+   "ocr": "活潑하지 듯한가",
+   "corrected": "活潑하지 못한가",
+   "reason": "문맥상 '못한가'로 교정"
+  },
+  {
+   "ocr": "漢醫學考",
+   "corrected": "漢醫學家",
+   "reason": "문맥상 '家'로 교정"
+  },
+  {
+   "ocr": "醫\n工",
+   "corrected": "醫術",
+   "reason": "문맥상 '醫術'로 교정"
+  },
+  {
+   "ocr": "治療成積",
+   "corrected": "治療成績",
+   "reason": "오탈자 교정 (積→績)"
+  },
+  {
+   "ocr": "것\n제되는",
+   "corrected": "걷게 되는",
+   "reason": "세로쓰기 줄바꿈 및 '것제'→'걷게' 교정"
+  },
+  {
+   "ocr": "兩肩\n에",
+   "corrected": "兩肩에",
+   "reason": "불필요한 줄바꿈 제거"
+  },
+  {
+   "ocr": "臨狀的",
+   "corrected": "臨床的",
+   "reason": "문맥상 '臨床的'로 교정"
+  },
+  {
+   "ocr": "奇賤的事實",
+   "corrected": "奇特한 事實",
+   "reason": "오탈자 교정 (賤→特)"
+  },
+  {
+   "ocr": "郎間接的",
+   "corrected": "間接的",
+   "reason": "불필요한 '郎' 제거 및 문맥 교정"
+  },
+  {
+   "ocr": "六·二五事變避亂當時一九五一年八月中美國에서",
+   "corrected": "六·二五事變 避亂當時 一九五一年 八月 中 美國에서",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "보겠로",
+   "corrected": "보겠로",
+   "reason": "원문 유지 (포장지/보자기 추정, 판독 불명)"
+  },
+  {
+   "ocr": "적\n은 쪽지",
+   "corrected": "적은 쪽지",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "드러있는",
+   "corrected": "들어 있는",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "편지하였드니",
+   "corrected": "편지하였드니",
+   "reason": "원문 유지 (하였드니→하였더니 가능성 있으나 원문 존중)"
+  },
+  {
+   "ocr": "어리운",
+   "corrected": "어리운",
+   "reason": "원문 유지 (어리숙한/정겨운 의미 추정)"
+  },
+  {
+   "ocr": "있지안코",
+   "corrected": "있지 않고",
+   "reason": "오탈자 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "間安",
+   "corrected": "間安",
+   "reason": "원문 유지 (문안 인사로 추정)"
+  },
+  {
+   "ocr": "美\n인",
+   "corrected": "美人",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "別記病錄",
+   "corrected": "別記病錄",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그리든中",
+   "corrected": "그리든 中",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "苦憫",
+   "corrected": "苦悶",
+   "reason": "한자 오류 교정 (憫→悶)"
+  },
+  {
+   "ocr": "八情上",
+   "corrected": "八情上",
+   "reason": "원문 유지 (문맥 불명, 판독 오류 가능성 있음)"
+  },
+  {
+   "ocr": "同情的뜻",
+   "corrected": "同情的 뜻",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "勤告",
+   "corrected": "勸告",
+   "reason": "한자 오류 교정 (勤→勸)"
+  },
+  {
+   "ocr": "업다",
+   "corrected": "없다",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "要請하였다。그\n헌故로",
+   "corrected": "要請하였다。그 故로",
+   "reason": "세로쓰기 줄바꿈 및 '헌'→'한' 교정"
+  },
+  {
+   "ocr": "必要로 한편지를",
+   "corrected": "必要로 한 편지를",
+   "reason": "오탈자 교정 (한편지→한 편지)"
+  },
+  {
+   "ocr": "添附되어왔다",
+   "corrected": "添附되어 왔다",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "姓别",
+   "corrected": "姓別",
+   "reason": "한자 오류 교정 (别→別)"
+  },
+  {
+   "ocr": "年番 54號",
+   "corrected": "年番 54歲",
+   "reason": "문맥상 '號'→'歲' 교정"
+  },
+  {
+   "ocr": "醫風 165 月中",
+   "corrected": "醫風 165cm 中",
+   "reason": "문맥상 '月中'→'cm 中' 교정 (키 단위 추정)"
+  },
+  {
+   "ocr": "身底 5尺 7尺",
+   "corrected": "身長 5尺 7尺",
+   "reason": "한자 오류 교정 (底→長)"
+  },
+  {
+   "ocr": "一九六〇年",
+   "corrected": "一九六〇年",
+   "reason": "원문 유지 (1960년)"
+  },
+  {
+   "ocr": "既往症",
+   "corrected": "旣往症",
+   "reason": "한자 오류 교정 (既→旣)"
+  },
+  {
+   "ocr": "腎장",
+   "corrected": "腎臟",
+   "reason": "한자 보완 (장→臟)"
+  },
+  {
+   "ocr": "虫垂手術",
+   "corrected": "蟲垂手術",
+   "reason": "한자 보완 (충수→蟲垂)"
+  },
+  {
+   "ocr": "移殖",
+   "corrected": "移殖",
+   "reason": "원문 유지 (이식)"
+  },
+  {
+   "ocr": "肪胰底\n部",
+   "corrected": "肪胰底部",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "肪\n脘囊腫",
+   "corrected": "肪胰囊腫",
+   "reason": "세로쓰기 줄바꿈 및 '脘'→'胰' 교정"
+  },
+  {
+   "ocr": "인플엔자",
+   "corrected": "インフルエンザ",
+   "reason": "원문 외래어 표기 유지 (인플루엔자)"
+  },
+  {
+   "ocr": "惡寒背痛",
+   "corrected": "惡寒背痛",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "小便不利와 不快한 臭氣가 有함 檢查\n上알부민",
+   "corrected": "小便不利와 不快한 臭氣가 有함 檢查上 알부민",
+   "reason": "세로쓰기 줄바꿈 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "膿性混合物出現",
+   "corrected": "膿性混合物 出現",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "右側腰背疝",
+   "corrected": "右側 腰背疝",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "惡心症이 有림",
+   "corrected": "惡心症이 有함",
+   "reason": "오탈자 교정 (림→함)"
+  },
+  {
+   "ocr": "파마할때마다",
+   "corrected": "파마할 때마다",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "氣분이",
+   "corrected": "氣分이",
+   "reason": "한자 오류 교정 (기→氣)"
+  },
+  {
+   "ocr": "녹김은",
+   "corrected": "느낌은",
+   "reason": "오탈자 교정 (녹김→느낌)"
+  },
+  {
+   "ocr": "凝心",
+   "corrected": "凝心",
+   "reason": "원문 유지 (문맥 불명, '염려' 추정 가능하나 교정 근거 약함)"
+  },
+  {
+   "ocr": "高周波電氣治療",
+   "corrected": "高周波電氣治療",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "尿가 澄消함",
+   "corrected": "尿가 澄消함",
+   "reason": "원문 유지 (맑아짐/감소 의미 추정)"
+  },
+  {
+   "ocr": "間接의이나마",
+   "corrected": "間接이나마",
+   "reason": "오탈자 교정 (의→이)"
+  },
+  {
+   "ocr": "對照가 되지안코",
+   "corrected": "對照가 되지 않고",
+   "reason": "오탈자 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "脉診",
+   "corrected": "脈診",
+   "reason": "한자 오류 교정 (脉→脈)"
+  },
+  {
+   "ocr": "漠然한터이다",
+   "corrected": "漠然한 터이다",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "緊要性을 된것을",
+   "corrected": "緊要性을 된 것을",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "生\n覺하여",
+   "corrected": "생각하여",
+   "reason": "세로쓰기 줄바꿈 제거 및 한자→한글 변환"
+  },
+  {
+   "ocr": "直接的인 診斷에서도 誤診\n이 많은데",
+   "corrected": "直接的인 診斷에서도 誤診이 많은데",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "況旦",
+   "corrected": "況且",
+   "reason": "한자 오류 교정 (旦→且)"
+  },
+  {
+   "ocr": "間按으로寫眞으로본虛\n實與否",
+   "corrected": "間接으로 寫眞으로 본 虛實與否",
+   "reason": "세로쓰기 줄바꿈 제거 및 '間按'→'間接' 교정"
+  },
+  {
+   "ocr": "大槻",
+   "corrected": "大槪",
+   "reason": "한자 오류 교정 (槻→槪)"
+  },
+  {
+   "ocr": "自\n信이",
+   "corrected": "自信이",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "세지아니하였다",
+   "corrected": "서지 아니하였다",
+   "reason": "오탈자 교정 (세지→서지)"
+  },
+  {
+   "ocr": "그리치만",
+   "corrected": "그렇지만",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "勇\n斷力",
+   "corrected": "勇斷力",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "症候論을 쓰기\n로 하였는데",
+   "corrected": "症候論을 쓰기로 하였는데",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "腎장",
+   "corrected": "腎臟",
+   "reason": "한자 보완 (장→臟)"
+  },
+  {
+   "ocr": "肪胰",
+   "corrected": "肪胰",
+   "reason": "원문 유지 (문맥상 췌장 추정)"
+  },
+  {
+   "ocr": "惡液質",
+   "corrected": "惡液質",
+   "reason": "원문 유지 (악액질)"
+  },
+  {
+   "ocr": "分을 쓰게된 것이다。 癌에는 五苓散을\n分을 쓰게된 것이다。 浮腫에는 五苓散을",
+   "corrected": "分을 쓰게 된 것이다。癌에는 五積散을 浮腫에는 五苓散을",
+   "reason": "중복 및 줄바꿈 오류 교정, 문맥상 '五積散'으로 교정"
+  },
+  {
+   "ocr": "五積散本方中",
+   "corrected": "五積散 本方中",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "兵郎",
+   "corrected": "兵郎",
+   "reason": "원문 유지 (문맥 불명, '當歸' 등 추정 가능하나 교정 근거 약함)"
+  },
+  {
+   "ocr": "漏瘡",
+   "corrected": "漏瘡",
+   "reason": "원문 유지 (문맥상 '漏盧' 가능성 있음, review_candidates 참조)"
+  },
+  {
+   "ocr": "清製粉末形",
+   "corrected": "淸製粉末形",
+   "reason": "한자 오류 교정 (清→淸)"
+  },
+  {
+   "ocr": "飛行機便",
+   "corrected": "飛行機便",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "五咨散",
+   "corrected": "五苓散",
+   "reason": "한자 오류 교정 (咨→苓)"
+  },
+  {
+   "ocr": "金積方",
+   "corrected": "金匱方",
+   "reason": "한자 오류 교정 (積→匱)"
+  },
+  {
+   "ocr": "處분의根\n本精神",
+   "corrected": "處方의 根本精神",
+   "reason": "세로쓰기 줄바꿈 제거 및 '분'→'方' 교정"
+  },
+  {
+   "ocr": "하야",
+   "corrected": "하여",
+   "reason": "원문 유지 (하야→하여 가능성 있으나 국한문 혼용 문체 존중)"
+  },
+  {
+   "ocr": "水\n府",
+   "corrected": "水府",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "瀉하고",
+   "corrected": "瀉하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "猪苓",
+   "corrected": "猪苓",
+   "reason": "원문 유지 (저령)"
+  },
+  {
+   "ocr": "脾\n장을",
+   "corrected": "脾臟을",
+   "reason": "세로쓰기 줄바꿈 제거 및 '장'→'臟' 교정"
+  },
+  {
+   "ocr": "健壯케하야",
+   "corrected": "健壯케 하여",
+   "reason": "띄어쓰기 추가 및 '하야'→'하여' 교정"
+  },
+  {
+   "ocr": "運化行水하고",
+   "corrected": "運化行水하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "使藥으로하야",
+   "corrected": "使藥으로 하여",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "旺盛케 하야",
+   "corrected": "旺盛케 하여",
+   "reason": "'하야'→'하여' 교정"
+  },
+  {
+   "ocr": "利름게한다고",
+   "corrected": "이롭게 한다고",
+   "reason": "오탈자 교정 (리름게→이롭게)"
+  },
+  {
+   "ocr": "太陽寒\n水量",
+   "corrected": "太陽寒水量",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "燮腎以行水",
+   "corrected": "燮腎以行水",
+   "reason": "원문 유지 (섭신이수)"
+  },
+  {
+   "ocr": "促\n進하야",
+   "corrected": "促進하여",
+   "reason": "세로쓰기 줄바꿈 제거 및 '하야'→'하여' 교정"
+  },
+  {
+   "ocr": "腎장 或은 心장性浮腫",
+   "corrected": "腎臟 또는 心臟性浮腫",
+   "reason": "한자 보완 (장→臟) 및 '或은'→'또는' 교정"
+  },
+  {
+   "ocr": "合當한것",
+   "corrected": "合當한 것",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "太平惠民和劑局方",
+   "corrected": "太平惠民和劑局方",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二陳湯\n四物湯",
+   "corrected": "二陳湯 四物湯",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "平胃散 桂枝湯 續命湯 半夏厚朴湯\n等",
+   "corrected": "平胃散 桂枝湯 續命湯 半夏厚朴湯 等",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "混合方이라고 불 수가 있는데",
+   "corrected": "混合方이라고 불 수가 있는데",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "如히",
+   "corrected": "如히",
+   "reason": "원문 유지 (여히→같이 의미)"
+  },
+  {
+   "ocr": "氣血痰飲食",
+   "corrected": "氣血痰飲食",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "五積病을\n濕治",
+   "corrected": "五積病을 濕治",
+   "reason": "세로쓰기 줄바꿈 제거 (濕治→治濕 가능성 있으나 원문 존중)"
+  },
+  {
+   "ocr": "浩煩한",
+   "corrected": "浩煩한",
+   "reason": "원문 유지 (번거로움)"
+  },
+  {
+   "ocr": "血中受寒症",
+   "corrected": "血中受寒症",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "應用하여야 血行\n을旺盛케하야",
+   "corrected": "應用하여야 血行을 旺盛케 하여",
+   "reason": "세로쓰기 줄바꿈 제거 및 띄어쓰기 추가"
+  },
+  {
+   "ocr": "猪臓器",
+   "corrected": "諸臟器",
+   "reason": "한자 오류 교정 (猪→諸)"
+  },
+  {
+   "ocr": "機能을 促進한다\n그 하였다",
+   "corrected": "機能을 促進한다 그 하였다",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "腰背 拘急과 復內寒\n痛",
+   "corrected": "腰背 拘急과 復內寒痛",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "帶下 慢性子宮內膜炎",
+   "corrected": "帶下 慢性子宮內膜炎",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "所謂五積에 屬한 腹內腫\n癌",
+   "corrected": "所謂 五積에 屬한 腹內腫癌",
+   "reason": "세로쓰기 줄바꿈 제거 및 띄어쓰기 추가"
+  },
+  {
+   "ocr": "此\n方",
+   "corrected": "此方",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "臨時的으로",
+   "corrected": "臨時的으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그리한데",
+   "corrected": "그런데",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "第一重要하게",
+   "corrected": "第一 重要하게",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "使用된것은 이 1 漏\n薦인데",
+   "corrected": "使用된 것은 이 漏薦인데",
+   "reason": "세로쓰기 줄바꿈 제거 및 불필요한 '1' 제거"
+  },
+  {
+   "ocr": "薬理作用",
+   "corrected": "藥理作用",
+   "reason": "한자 오류 교정 (薬→藥)"
+  },
+  {
+   "ocr": "堅硬한",
+   "corrected": "堅硬한",
+   "reason": "원문 유지 (단단함)"
+  },
+  {
+   "ocr": "軟化케한다하고",
+   "corrected": "軟化케 한다 하고",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "解毒消炎劑로서\n排膿作用",
+   "corrected": "解毒消炎劑로서 排膿作用",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "惡瘡 瘧瘍",
+   "corrected": "惡瘡 瘧瘍",
+   "reason": "원문 유지 (문맥상 '惡瘡 瘡瘍' 가능성 있음, review_candidates 참조)"
+  },
+  {
+   "ocr": "通經의 作用이 有\n하다",
+   "corrected": "通經의 作用이 有하다",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "一九六二年 五月中旬불어",
+   "corrected": "一九六二年 五月 中旬부터",
+   "reason": "오탈자 교정 (불어→부터)"
+  },
+  {
+   "ocr": "右漢藥",
+   "corrected": "右漢藥",
+   "reason": "원문 유지 (문맥 불명, '右'→'上記' 가능성 있음, review_candidates 참조)"
+  },
+  {
+   "ocr": "服用하기 始作하여",
+   "corrected": "服用하기 始作하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同六月中旬頃に",
+   "corrected": "同六月中旬頃에",
+   "reason": "일본어 조사 'に'→'에' 교정"
+  },
+  {
+   "ocr": "至\n報告",
+   "corrected": "至하여 報告",
+   "reason": "세로쓰기 줄바꿈 제거 및 '至'→'至하여' 교정"
+  },
+  {
+   "ocr": "書信으로하였다",
+   "corrected": "書信으로 하였다",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "相當\n한 효과가",
+   "corrected": "相當한 효과가",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "輕減되어서",
+   "corrected": "輕減되어서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "家庭主婦의 責任을 堪當할 氣분이 いる다고",
+   "corrected": "家庭主婦의 責任을 堪當할 氣分이 든다고",
+   "reason": "일본어 'いる'→'든' 교정 및 '기분'→'氣分' 교정"
+  },
+  {
+   "ocr": "表하였다",
+   "corrected": "表하였다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同年八月五日과 九月十日頃에",
+   "corrected": "同年 八月 五日과 九月 十日頃에",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "依하면",
+   "corrected": "依하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一般\n苦痛든",
+   "corrected": "一般으로 괴롭든",
+   "reason": "세로쓰기 줄바꿈 제거 및 '苦痛든'→'괴롭든' 교정"
+  },
+  {
+   "ocr": "治癒되었다",
+   "corrected": "治癒되었다",
+   "reason": "원문 유지 (치유)"
+  },
+  {
+   "ocr": "同十二月中",
+   "corrected": "同年 十二月 中",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "依然면",
+   "corrected": "依하면",
+   "reason": "오탈자 교정 (依然면→依하면)"
+  },
+  {
+   "ocr": "完快되었다",
+   "corrected": "完快되었다",
+   "reason": "원문 유지 (완쾌)"
+  },
+  {
+   "ocr": "筆者는 異常한 感을\n奇한가",
+   "corrected": "筆者는 異常한 感을 奇한가",
+   "reason": "세로쓰기 줄바꿈 제거"
+  },
+  {
+   "ocr": "自讚의 것품으로",
+   "corrected": "自讚의 것으로",
+   "reason": "오탈자 교정 (것품→것으로)"
+  },
+  {
+   "ocr": "檢討하였든",
+   "corrected": "檢討하였든",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "尋常한",
+   "corrected": "尋常한",
+   "reason": "원문 유지 (평범한)"
+  },
+  {
+   "ocr": "想像못하였\n든",
+   "corrected": "想像 못하였든",
+   "reason": "세로쓰기 줄바꿈 제거 및 띄어쓰기 추가"
+  },
+  {
+   "ocr": "果然그리한가",
+   "corrected": "果然 그러한가",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "疑訝心",
+   "corrected": "疑訝心",
+   "reason": "원문 유지 (의아심)"
+  },
+  {
+   "ocr": "풀니지아니한다",
+   "corrected": "풀니지 아니한다",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "그린즉",
+   "corrected": "그런즉",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "西洋人으로서도",
+   "corrected": "西洋人으로서도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "前途가 있을줄노",
+   "corrected": "前途가 있을 줄로",
+   "reason": "띄어쓰기 추가 및 '줄노'→'줄로' 교정"
+  },
+  {
+   "ocr": "只今에 있어서筆者自身이",
+   "corrected": "只今에 있어서 筆者 自身이",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "녹기는 것",
+   "corrected": "느끼는 것",
+   "reason": "오탈자 교정 (녹기→느끼)"
+  },
+  {
+   "ocr": "漏盧라는",
+   "corrected": "漏盧라는",
+   "reason": "원문 유지 (문맥상 '漏薦'과 혼용, review_candidates 참조)"
+  },
+  {
+   "ocr": "効能",
+   "corrected": "効能",
+   "reason": "원문 유지 (효능)"
+  },
+  {
+   "ocr": "今後에도",
+   "corrected": "今後에도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "臨狀經驗",
+   "corrected": "臨床經驗",
+   "reason": "한자 오류 교정 (狀→床)"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 제목 부근",
+   "issue": "제목 '臨床小考'가 OCR에서 '臨床小\\n大韓漢醫學會'로 분리됨. 원문은 '臨床小考'일 가능성 높음.",
+   "detail": "제목과 본문 구분선 확인 필요"
+  },
+  {
+   "location": "page 1, 본문 첫 문단",
+   "issue": "'鐵足의 前進性' 표현 의미 불명.",
+   "detail": "'鐵足'이 비유적 표현인지, '鐵足' 외 다른 글자(예: 鐵足→鐵石 등)인지 확인 필요"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "'彼比에 障璧의 距離' 중 '彼比' 의미 불명.",
+   "detail": "'彼比'가 '彼此'의 오탈자인지, 또는 다른 표현인지 확인 필요"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "'보겠로' 판독 불명.",
+   "detail": "'보겠로'가 '보자기' 또는 '포장지'를 의미하는지, 원문은 무엇인지 확인 필요"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "'八情上 同情的 뜻' 중 '八情上' 의미 불명.",
+   "detail": "'八情'이 한의학 용어인지, '八情上'이 '八情에 대하여'인지 문맥 확인 필요"
+  },
+  {
+   "location": "page 1, 환자 정보 4번",
+   "issue": "'年番 54號'에서 '號'가 '歲'의 오탈자인지 확인 필요.",
+   "detail": "환자 나이가 54세라면 '54歲'가 타당함"
+  },
+  {
+   "location": "page 2, 환자 정보 5번",
+   "issue": "'醫風 165 月中'에서 '月中'이 'cm 中'의 오탈자인지 확인 필요.",
+   "detail": "키 165cm라면 '165cm 中'이 타당함. '醫風'도 '醫院' 또는 다른 의미인지 확인 필요"
+  },
+  {
+   "location": "page 2, 환자 정보 6번",
+   "issue": "'身底 5尺 7尺'에서 '底'가 '長'의 오탈자인지 확인 필요.",
+   "detail": "'身長 5尺 7尺'이 타당함"
+  },
+  {
+   "location": "page 2, 現症 1번",
+   "issue": "'인플엔자 樣 惡寒背痛'에서 '인플엔자'가 '인플루엔자'의 음차인지 확인.",
+   "detail": "원문 표기 존중하되, 'インフルエンザ' 또는 '인플루엔자'인지 확인"
+  },
+  {
+   "location": "page 2, 現症 3번",
+   "issue": "'알부민 膿性混合物出現'에서 '알부민'이 '알부민(albumin)'인지, '알부민' 외 다른 용어인지 확인.",
+   "detail": "소변 검사 소견으로 albumin 혼탁 여부 확인 필요"
+  },
+  {
+   "location": "page 2, 現症 6번",
+   "issue": "'凝心' 의미 불명.",
+   "detail": "'凝心'이 '염려', '의심', 또는 다른 의미인지 문맥 확인 필요"
+  },
+  {
+   "location": "page 2, 治療 항목",
+   "issue": "'尿가 澄消함'에서 '澄消' 의미 불명.",
+   "detail": "'澄消'가 '맑아짐', '감소', 또는 '澄消(맑을 징, 사라질 소)'인지 확인 필요"
+  },
+  {
+   "location": "page 2, 처방 설명 부분",
+   "issue": "'分을 쓰게된 것이다。癌에는 五苓散을\\n分을 쓰게된 것이다。浮腫에는 五苓散을' 중복 및 혼란.",
+   "detail": "원문 교정 시 '癌에는 五積散, 浮腫에는 五苓散'으로 추정 교정했으나, 원문 정확한 의도 확인 필요"
+  },
+  {
+   "location": "page 2, 처방 가감 항목",
+   "issue": "'兵郎 桃仁 紅花와 漏瘡'에서 '兵郎' 의미 불명.",
+   "detail": "'兵郎'이 '當歸', '芍藥', 또는 다른 약재명인지 확인 필요"
+  },
+  {
+   "location": "page 2, 처방 가감 항목",
+   "issue": "'漏瘡'와 본문 후반 '漏薦', '漏盧' 혼용.",
+   "detail": "동일 약재(漏盧/漏薦)를 지칭하는지, '漏瘡'이 별도 약재인지 확인 필요. 문맥상 '漏盧(누로)'일 가능성 높음"
+  },
+  {
+   "location": "page 2, 五積散 설명",
+   "issue": "'濕治할 수 있다'에서 '濕治'가 '治濕'의 오탈자인지 확인.",
+   "detail": "'五積病을 治濕할 수 있다'가 문맥상 타당한지 확인"
+  },
+  {
+   "location": "page 2, 五積散 설명",
+   "issue": "'血中受寒症' 용어 의미 불명.",
+   "detail": "한의학 용어인지, '血中에 寒을 받은 症'인지 문맥 확인 필요"
+  },
+  {
+   "location": "page 2, 五積散 설명",
+   "issue": "'猪臓器'가 '諸臟器'의 오탈자인지 확인.",
+   "detail": "'諸臟器의 機能을 促進'이 문맥상 타당함"
+  },
+  {
+   "location": "page 2, 환자 경과",
+   "issue": "'右漢藥을 服用'에서 '右'가 '上記' 또는 '右側'의 의미인지 확인.",
+   "detail": "'右漢藥'이 앞서 언급한 한약을 지칭하는지 확인 필요"
+  },
+  {
+   "location": "page 2, 환자 경과",
+   "issue": "'同六月中旬頃に'에서 일본어 조사 'に' 혼입.",
+   "detail": "원문이 '同六月中旬頃에'인지, 또는 원문에도 'に'가 있었는지 확인 필요"
+  },
+  {
+   "location": "page 2, 결론 부분",
+   "issue": "'自讚의 것품으로'에서 '것품'이 '것으로'의 오탈자인지 확인.",
+   "detail": "'自讚의 것으로 投藥한 處方의 內容을 다시 檢討'가 문맥상 타당함"
+  },
+  {
+   "location": "page 2, 결론 부분",
+   "issue": "'漏盧라는 藥物'과 본문 중 '漏薦', '漏瘡' 혼용.",
+   "detail": "결론에서 '漏盧(누로, 漏盧)'를 지칭한 것인지, 약재명 통일 여부 확인 필요"
+  },
+  {
+   "location": "page 1~2, 전체",
+   "issue": "세로쓰기 원문의 줄바꿈이 가로쓰기 OCR에서 단어 분리로 나타난 부분 다수.",
+   "detail": "원문 이미지 대조하여 단어 경계 확인 필요 (특히 한자어 합성어)"
+  },
+  {
+   "location": "page 1, [FOOTER] ( 8 ) / page 2, [FOOTER] ( 9 )",
+   "issue": "지면 번호 (8), (9) 확인.",
+   "detail": "원문 지면 번호와 일치하는지 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 2.2,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-22T22:35:54.660766+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 153.21,
+   "usage": {
+    "prompt_tokens": 3275,
+    "completion_tokens": 10178,
+    "total_tokens": 13453,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 46.84,
+   "usage": {
+    "prompt_tokens": 3006,
+    "completion_tokens": 2160,
+    "total_tokens": 5166,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 33.55,
+   "usage": {
+    "prompt_tokens": 2788,
+    "completion_tokens": 2078,
+    "total_tokens": 4866,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 122.89,
+   "dialogue_elapsed_sec": 42.29
+  }
+ }
+}
