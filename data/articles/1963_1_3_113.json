@@ -1,0 +1,3345 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T02:10:36+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1963_1_3_113",
+  "number": "113",
+  "year": 1963,
+  "volume": 1,
+  "issue": 3,
+  "issue_month": "Jul 1963",
+  "title": "부인과의 임상적 고찰",
+  "authors": "장재남",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba63013.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba63013.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=113",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba63013.pdf",
+  "bytes": 209646,
+  "sha256": "c44b82c7b829f0d3bd30728a830dee9521e50569b57b806b7fd93be139188653",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.099,
+      "y1": 0.645,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.666,
+      "y1": 0.936,
+      "n_columns": 8
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 22.94,
+     "row_neighbors_avg": 9.49,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 38,
+   "word_count": 476
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.091,
+      "y1": 0.358,
+      "n_columns": 26
+     },
+     {
+      "band": 1,
+      "y0": 0.381,
+      "y1": 0.645,
+      "n_columns": 27
+     },
+     {
+      "band": 2,
+      "y0": 0.669,
+      "y1": 0.934,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 31.56,
+     "row_neighbors_avg": 18.83,
+     "element_tall_ratio": 0.976
+    }
+   },
+   "element_count": 84,
+   "word_count": 938
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.093,
+      "y1": 0.358,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.38,
+      "y1": 0.645,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.668,
+      "y1": 0.935,
+      "n_columns": 32
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.59,
+     "row_neighbors_avg": 20.84,
+     "element_tall_ratio": 0.978
+    }
+   },
+   "element_count": 92,
+   "word_count": 1056
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.881,
+    0.116,
+    0.917,
+    0.3
+   ],
+   "word_count": 7,
+   "text": "△臨床學 찌리 | 즈 ∨"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.811,
+    0.162,
+    0.857,
+    0.304
+   ],
+   "word_count": 4,
+   "text": "婦人科 의"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.731,
+    0.322,
+    0.779,
+    0.546
+   ],
+   "word_count": 9,
+   "text": "臨床的考察 (其二)"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.424,
+    0.708,
+    0.599
+   ],
+   "word_count": 3,
+   "text": "張 載 痛"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.667,
+    0.732,
+    0.932
+   ],
+   "word_count": 30,
+   "text": "脾爲陰土 胃爲陽土 傳統於衝任故 脾胃和 則 血自生 此所謂血自生於 水穀之清氣也 라하였다。"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.666,
+    0.938,
+    0.932
+   ],
+   "word_count": 60,
+   "text": "機能이 旺盛하여 짐으로써 經血이 時期 (成熟期)의으로 出現하는 것이다。其中最重 要한、것은 上爲乳汁下爲月水라는 것이다 現 代醫學에서 말하는 性腺홈몬과 乳腺홈몬과 의 相互間에 呼應한다는 것이 果然 漢方 醫學에 一致되는 것이다。"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.667,
+    0.76,
+    0.932
+   ],
+   "word_count": 21,
+   "text": "3、脾胃와 衝任 脾爲陰土 胃爲陽土 傳統於衝任故 脾胃和 則 血自生 此所謂血自生於 水穀之清氣也 라하였다。"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.587,
+    0.113,
+    0.625,
+    0.219
+   ],
+   "word_count": 5,
+   "text": "△月經篇 ∨"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.532,
+    0.132,
+    0.566,
+    0.282
+   ],
+   "word_count": 6,
+   "text": "一、月經의 種類"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.1,
+    0.517,
+    0.264
+   ],
+   "word_count": 12,
+   "text": "1、月信(每三旬一下故有信)"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.176,
+    0.487,
+    0.341
+   ],
+   "word_count": 11,
+   "text": "以上은 正常體質者の 月經"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.1,
+    0.46,
+    0.353
+   ],
+   "word_count": 16,
+   "text": "2、逆經(或倒經或代償月經)月經期の 吐血"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.112,
+    0.427,
+    0.152
+   ],
+   "word_count": 3,
+   "text": "衄血等"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.099,
+    0.401,
+    0.214
+   ],
+   "word_count": 9,
+   "text": "3、居經(三月一來)"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.1,
+    0.373,
+    0.214
+   ],
+   "word_count": 9,
+   "text": "4、避年(一年一來)"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.1,
+    0.346,
+    0.239
+   ],
+   "word_count": 11,
+   "text": "5、暗經(一平生無月經)"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.1,
+    0.321,
+    0.341
+   ],
+   "word_count": 19,
+   "text": "6、胎盛(或圻胎)受胎後每月行經而順產者"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.1,
+    0.292,
+    0.341
+   ],
+   "word_count": 17,
+   "text": "7、漏胎 受胎數月後忽然大出血胎不墮者"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.176,
+    0.266,
+    0.341
+   ],
+   "word_count": 11,
+   "text": "以上은 異常體質者の 月經"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.192,
+    0.128,
+    0.223,
+    0.282
+   ],
+   "word_count": 7,
+   "text": "二、月經의 生成"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.1,
+    0.174,
+    0.204
+   ],
+   "word_count": 6,
+   "text": "1、天癸와 月經"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.1,
+    0.147,
+    0.354
+   ],
+   "word_count": 13,
+   "text": "天癸라 함은 天眞氣가 壬癸北方水에 下"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.378,
+    0.149,
+    0.645
+   ],
+   "word_count": 10,
+   "text": "것은 性腺홈몬의 分泌機能을 云합이니 이"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.682,
+    0.158,
+    0.936
+   ],
+   "word_count": 16,
+   "text": "婦人病의 内科的原因은 大概이 時期에誘"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.67,
+    0.186,
+    0.917
+   ],
+   "word_count": 13,
+   "text": "이니 過勞와 驚動과 鬱怒는 禁物이다。"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.189,
+    0.67,
+    0.214,
+    0.936
+   ],
+   "word_count": 9,
+   "text": "敏하지서 모든 生活現象이 變調되는 것"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.67,
+    0.168,
+    0.936
+   ],
+   "word_count": 4,
+   "text": "이니 過勞와 驚動과 鬱怒는 禁物이다。"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.682,
+    0.156,
+    0.936
+   ],
+   "word_count": 15,
+   "text": "婦人病의 内科的原因은 大概이 時期에誘"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.377,
+    0.392,
+    0.399,
+    0.507
+   ],
+   "word_count": 7,
+   "text": "2、衝任脉과 月經"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.392,
+    0.372,
+    0.644
+   ],
+   "word_count": 17,
+   "text": "衝任脉 起於胞內 爲經絡之海 與心小腸爲"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.378,
+    0.344,
+    0.644
+   ],
+   "word_count": 18,
+   "text": "表裡 主上爲乳汁 下爲月水故 衝任之氣盛則"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.378,
+    0.318,
+    0.536
+   ],
+   "word_count": 8,
+   "text": "月水依時而下也 라하였다。"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.267,
+    0.392,
+    0.291,
+    0.644
+   ],
+   "word_count": 14,
+   "text": "이 衝任脉은 性腺의 系統으로서 心小腸"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.378,
+    0.264,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "과 함께 表裡的 機能을 營爲하여 上部로"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.378,
+    0.206,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "生成을 主管한다。그리고 心臟은 血行器官"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.378,
+    0.179,
+    0.644
+   ],
+   "word_count": 16,
+   "text": "小腸은 營養分吸收器官이다 衝任의 氣라는"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.378,
+    0.151,
+    0.644
+   ],
+   "word_count": 11,
+   "text": "것은 性腺홈몬의 分泌機能을 云합이니 이"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.487,
+    0.946,
+    0.552,
+    0.96
+   ],
+   "word_count": 3,
+   "text": "( 9 )"
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.786,
+    0.049,
+    0.841,
+    0.065
+   ],
+   "word_count": 1,
+   "text": "1-82"
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.82,
+    0.091,
+    0.87,
+    0.357
+   ],
+   "word_count": 13,
+   "text": "發되는 것이므로 絕對的인 攝生法이 必要"
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.792,
+    0.105,
+    0.814,
+    0.207
+   ],
+   "word_count": 4,
+   "text": "1. 月經과 排卵"
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.104,
+    0.787,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "卵巣에서 一種의 内分泌物質이 血中에"
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.092,
+    0.76,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "分泌되어 全身循環에 依하여 月經및 此에"
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.092,
+    0.732,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "隨伴하는 生體의 特殊機能을 營爲하나니"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.092,
+    0.705,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "即卵巣에서 卵子가 成熟排出된 時に 卵"
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.092,
+    0.677,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "胞亡 黃體로 變하며 子宮粘膜에서 週期的"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.628,
+    0.092,
+    0.65,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "變化를 惹起하여 經血을 出現하는 것이다。"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.6,
+    0.105,
+    0.622,
+    0.208
+   ],
+   "word_count": 6,
+   "text": "2. 月經과 受胎"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.105,
+    0.594,
+    0.357
+   ],
+   "word_count": 14,
+   "text": "次期月經初日(月經終止의) 다음날부터 十"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.092,
+    0.566,
+    0.357
+   ],
+   "word_count": 16,
+   "text": "二日乃至十九日까지의 八日間은 受胎期라고"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.092,
+    0.538,
+    0.357
+   ],
+   "word_count": 14,
+   "text": "한다。一旦受胎되면 月經은 閉止되고 卵巢"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.487,
+    0.092,
+    0.509,
+    0.357
+   ],
+   "word_count": 12,
+   "text": "홀몬은 分泌抑制되며 卵胞에서는 黃體홀"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.092,
+    0.479,
+    0.357
+   ],
+   "word_count": 13,
+   "text": "몬이 旺盛하여 子宮의 收縮을 防止하니"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.428,
+    0.092,
+    0.45,
+    0.262
+   ],
+   "word_count": 9,
+   "text": "이것이 生理的特殊條件이다。"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.396,
+    0.105,
+    0.418,
+    0.207
+   ],
+   "word_count": 6,
+   "text": "3. 月經과 脉候"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.105,
+    0.389,
+    0.357
+   ],
+   "word_count": 14,
+   "text": "生理的으로 心脉은 流利하고도 滑狀을 띠"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.094,
+    0.36,
+    0.357
+   ],
+   "word_count": 13,
+   "text": "고 肝脉은 弦狀이면서 軟하고 脾脉은 和"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.092,
+    0.33,
+    0.357
+   ],
+   "word_count": 13,
+   "text": "緩하면서도 徐徐히 動하고 腎脉은 大旺하"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.092,
+    0.303,
+    0.357
+   ],
+   "word_count": 12,
+   "text": "여 診指를 鼓動한다。이것이 所謂喜脉 即"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.253,
+    0.092,
+    0.275,
+    0.324
+   ],
+   "word_count": 10,
+   "text": "健康體로서의 楽觀을 가지는 脉이다。"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.202,
+    0.13,
+    0.232,
+    0.284
+   ],
+   "word_count": 7,
+   "text": "四、月經의 病理"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.158,
+    0.105,
+    0.179,
+    0.194
+   ],
+   "word_count": 6,
+   "text": "1. 心脾不和說"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.104,
+    0.15,
+    0.357
+   ],
+   "word_count": 16,
+   "text": "⑦ 心爲氣血之主요 脾爲氣血之本이니 愛"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.092,
+    0.12,
+    0.356
+   ],
+   "word_count": 14,
+   "text": "思로因하여 心神을 傷하면 血不歸元임으로"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.092,
+    0.091,
+    0.356
+   ],
+   "word_count": 10,
+   "text": "木生火가 되지못하여 貧血을 이르킨다 또"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.846,
+    0.381,
+    0.869,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "飲食과 勞倦으로 因하여 脾胃를 傷하면 母"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.819,
+    0.381,
+    0.842,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "令子虐郎火生土가 못되고 그로 因하여 肺"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.789,
+    0.381,
+    0.811,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "에서까지 養水の 機能을 喪失하는바 即"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.381,
+    0.785,
+    0.538
+   ],
+   "word_count": 6,
+   "text": "金生水가 못되는 것이다。"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.393,
+    0.76,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "④ 曲折多端한 尊懷를 心中에 숨겨두고"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.381,
+    0.732,
+    0.645
+   ],
+   "word_count": 10,
+   "text": "不自由로운 生活함을하며 이를 풀기 어려운"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.682,
+    0.381,
+    0.704,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "故로 結局心臓의 機能이 衰弱하여 脾臟을"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.653,
+    0.381,
+    0.675,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "補助하지 못함으로 水穀을 運化하지 못하"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.625,
+    0.381,
+    0.647,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "며 最終에는 血脉이 枯燥하여 月水가 不"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.381,
+    0.618,
+    0.425
+   ],
+   "word_count": 2,
+   "text": "下한다。"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.566,
+    0.394,
+    0.588,
+    0.482
+   ],
+   "word_count": 6,
+   "text": "2. 陰陽偏勝說"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.393,
+    0.56,
+    0.644
+   ],
+   "word_count": 15,
+   "text": "⑦ 陰氣가 勝陽氣則 胞寒氣冷하여 血不"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.381,
+    0.531,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "運行하여 月經이 乍少乍斷한다는 것이니 이"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.48,
+    0.381,
+    0.502,
+    0.644
+   ],
+   "word_count": 11,
+   "text": "것은 月經期後에 이러나는 病으로서 天寒"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.451,
+    0.381,
+    0.473,
+    0.644
+   ],
+   "word_count": 14,
+   "text": "地冷하여 水凝成氷할時の 影響을 받은까닭"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.424,
+    0.381,
+    0.446,
+    0.438
+   ],
+   "word_count": 1,
+   "text": "이라한다。"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.393,
+    0.418,
+    0.644
+   ],
+   "word_count": 15,
+   "text": "④ 陽氣가 勝陰氣則血氣가 流溢하여 月"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.381,
+    0.39,
+    0.644
+   ],
+   "word_count": 12,
+   "text": "經이 乍多或一月數下한다는 것이니 이것은"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.381,
+    0.363,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "月經期前에 이러나는 病으로서 天暑地熱하"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.381,
+    0.333,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "여 水溢沸騰할時の 影響을 받는 까닭이라"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.381,
+    0.304,
+    0.413
+   ],
+   "word_count": 1,
+   "text": "한다。"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.231,
+    0.419,
+    0.261,
+    0.608
+   ],
+   "word_count": 8,
+   "text": "五、月經不調을 이르"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.192,
+    0.455,
+    0.222,
+    0.555
+   ],
+   "word_count": 3,
+   "text": "키는 疾患"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.152,
+    0.394,
+    0.174,
+    0.47
+   ],
+   "word_count": 4,
+   "text": "(1) 月經痛"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.123,
+    0.394,
+    0.145,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "定義 月經痛은 月經期中에 이러나는 下"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.381,
+    0.116,
+    0.644
+   ],
+   "word_count": 17,
+   "text": "腹痛 및 腰痛等이다。其發生機轉은 月經期中"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.067,
+    0.381,
+    0.09,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "子宮筋肉의 收縮으로 오는 것이니 即 子宮"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.846,
+    0.669,
+    0.87,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "内의 血을 子宮外에 排出하기爲한것이다。"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.819,
+    0.669,
+    0.842,
+    0.934
+   ],
+   "word_count": 17,
+   "text": "換言하면 分娩時의 胎兒及其附屬物을 排出"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.792,
+    0.669,
+    0.814,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "키爲한 收縮 및 陣痛力과 同一한 것이니 此"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.669,
+    0.787,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "를 月經陣痛이라 할수 있는바 但月經陣痛"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.734,
+    0.669,
+    0.756,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "은 分娩陣痛에 比하여 輕微할뿐인 故로 生"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.705,
+    0.669,
+    0.727,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "理의으로 本人이 自覺하지 않고 看過함이"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.677,
+    0.669,
+    0.699,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "通例이니 即排出目的物인 經血이 抵抗이"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.669,
+    0.672,
+    0.934
+   ],
+   "word_count": 10,
+   "text": "없이 容易하게 排出되는 까닭이다。 今에"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.622,
+    0.669,
+    0.644,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "月經痛을 말하러하는 것은 本人이 苦痛을"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.669,
+    0.616,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "自覺하는 子宮筋의 強한 收縮을 起하는 것"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.669,
+    0.591,
+    0.702
+   ],
+   "word_count": 1,
+   "text": "이다。"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.543,
+    0.682,
+    0.564,
+    0.708
+   ],
+   "word_count": 2,
+   "text": "原因"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.681,
+    0.536,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "第一條件으로 子宮腔에서 排出될 經血이"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.669,
+    0.507,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "凝固物 或은 粘液又は 膜樣片일時 或은"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.669,
+    0.478,
+    0.858
+   ],
+   "word_count": 12,
+   "text": "子宮腔内の 腫瘤가 有할時이고"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.681,
+    0.451,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "第二條件으로 排出通路가 狹窄되어 內容"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.401,
+    0.669,
+    0.423,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "物排出이 困難할 遇遇 例전대 子宮内の 莖"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.373,
+    0.669,
+    0.395,
+    0.934
+   ],
+   "word_count": 17,
+   "text": "狀物의 發生과 或은 子宮位置異常等일時"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.345,
+    0.669,
+    0.367,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "強한 收縮力으로 排出하려는 境遇에 甚한"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.317,
+    0.669,
+    0.339,
+    0.809
+   ],
+   "word_count": 6,
+   "text": "痛感を 起하는 것이고"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.289,
+    0.681,
+    0.311,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "第三條件으로 子宮이 腹膜或靭帶 及其附"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.262,
+    0.669,
+    0.284,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "屬器의 炎症으로 因하여 癒着되었든가 其"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.669,
+    0.256,
+    0.934
+   ],
+   "word_count": 17,
+   "text": "他子宮筋腫 子宮内膜炎이 有할時에도 異常"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.669,
+    0.228,
+    0.858
+   ],
+   "word_count": 10,
+   "text": "收縮을 起하는 痛感이 有하고"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.681,
+    0.2,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "第四條件으로 神經過敏及 異常體質者에"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.669,
+    0.174,
+    0.777
+   ],
+   "word_count": 2,
+   "text": "이러나는 것이다。"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.124,
+    0.681,
+    0.145,
+    0.733
+   ],
+   "word_count": 4,
+   "text": "治療方針"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.682,
+    0.119,
+    0.759
+   ],
+   "word_count": 5,
+   "text": "1. 原因療法"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.682,
+    0.091,
+    0.832
+   ],
+   "word_count": 12,
+   "text": "2. 理學的療法(溫浴溫泉)"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.449,
+    0.947,
+    0.512,
+    0.963
+   ],
+   "word_count": 4,
+   "text": "( 1 0 )"
+  },
+  {
+   "id": 122,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.119,
+    0.059,
+    0.176,
+    0.074
+   ],
+   "word_count": 1,
+   "text": "1-83"
+  },
+  {
+   "id": 123,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.897,
+    0.104,
+    0.923,
+    0.306
+   ],
+   "word_count": 14,
+   "text": "3、對症療法(鎮靜劑、和血行血劑)"
+  },
+  {
+   "id": 124,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.117,
+    0.895,
+    0.281
+   ],
+   "word_count": 13,
+   "text": "가、起枕散(鎮痛和血吸收劑)"
+  },
+  {
+   "id": 125,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.117,
+    0.866,
+    0.219
+   ],
+   "word_count": 7,
+   "text": "나、折衝飲(同上)"
+  },
+  {
+   "id": 126,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.117,
+    0.839,
+    0.356
+   ],
+   "word_count": 18,
+   "text": "다、桂枝茯苓丸桃核承氣湯(治臍下血塊痛)"
+  },
+  {
+   "id": 127,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.117,
+    0.811,
+    0.293
+   ],
+   "word_count": 14,
+   "text": "라、當歸芍藥散(逐水清血止痛)"
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.117,
+    0.783,
+    0.281
+   ],
+   "word_count": 13,
+   "text": "마、小建中湯(溫中補虛鎮痛)"
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.106,
+    0.754,
+    0.219
+   ],
+   "word_count": 8,
+   "text": "(2) 經閉(無月經)"
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.106,
+    0.727,
+    0.357
+   ],
+   "word_count": 14,
+   "text": "定義 經閉라함은 妊娠婦 或은 授乳婦 或"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.094,
+    0.7,
+    0.357
+   ],
+   "word_count": 15,
+   "text": "은 老年期의 生理的無月經을 稱함이 아니"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.094,
+    0.673,
+    0.357
+   ],
+   "word_count": 17,
+   "text": "고 成熟期婦人의 無月經即 病的閉經을 云"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.093,
+    0.646,
+    0.138
+   ],
+   "word_count": 1,
+   "text": "이다。"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.106,
+    0.62,
+    0.357
+   ],
+   "word_count": 16,
+   "text": "이 病的無月經은 卵巢니 子宮에 解剖的"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.093,
+    0.59,
+    0.357
+   ],
+   "word_count": 17,
+   "text": "變化 或은 官能的障礙가 主要한原因이고 其"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.093,
+    0.562,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "他 慢性内科的 傳染病 및 神經疾患等이다。"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.106,
+    0.531,
+    0.133
+   ],
+   "word_count": 2,
+   "text": "原因"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.106,
+    0.504,
+    0.182
+   ],
+   "word_count": 4,
+   "text": "1、血滯經閉"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.104,
+    0.477,
+    0.357
+   ],
+   "word_count": 15,
+   "text": "外感風寒과 內傷七情이 轉結하거나 或은"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.424,
+    0.093,
+    0.448,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "痰瘀의 凝滞로서 血實過度로 因하여 經絡"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.093,
+    0.423,
+    0.313
+   ],
+   "word_count": 9,
+   "text": "을 遏閉함에 基因한 것이라 한다。"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.106,
+    0.395,
+    0.182
+   ],
+   "word_count": 5,
+   "text": "2、血枯經閉"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.104,
+    0.371,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "勞役傷氣와 飲食傷脾 或은 性機能의 耗"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.093,
+    0.342,
+    0.35
+   ],
+   "word_count": 11,
+   "text": "損으로 因하여 血虛火動한 까닭이라 한다。"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.106,
+    0.312,
+    0.169
+   ],
+   "word_count": 5,
+   "text": "症候及治方"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.106,
+    0.286,
+    0.351
+   ],
+   "word_count": 17,
+   "text": "1、血滯經閉、破血行氣開鬱劑를 應用한다。"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.119,
+    0.255,
+    0.209
+   ],
+   "word_count": 6,
+   "text": "(二) 寒入血室"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.106,
+    0.228,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "月經期中에 風寒에 傷한 症이니 子宮을"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.094,
+    0.201,
+    0.351
+   ],
+   "word_count": 13,
+   "text": "溫하게할 目的으로 大溫經湯을 投與한다。"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.147,
+    0.119,
+    0.17,
+    0.209
+   ],
+   "word_count": 7,
+   "text": "(二) 熱入血室"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.104,
+    0.142,
+    0.357
+   ],
+   "word_count": 15,
+   "text": "月經이 適來適斷하며 往來寒熱이니 肝氣"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.899,
+    0.38,
+    0.924,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "不舒로 因한症이다。小柴胡湯에 生薑牧丹芎"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.872,
+    0.38,
+    0.896,
+    0.526
+   ],
+   "word_count": 7,
+   "text": "藥을 加하여 投與한다。"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.844,
+    0.406,
+    0.868,
+    0.496
+   ],
+   "word_count": 7,
+   "text": "(三) 血滯腹痛"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.393,
+    0.84,
+    0.643
+   ],
+   "word_count": 16,
+   "text": "月經期前의 臍腹絞痛이니 四物湯에 桃仁"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.787,
+    0.38,
+    0.812,
+    0.6
+   ],
+   "word_count": 15,
+   "text": "紅花逢朮玄胡索香付子木香을 加한다。"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.406,
+    0.783,
+    0.496
+   ],
+   "word_count": 7,
+   "text": "(四) 七情鬱結"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.393,
+    0.756,
+    0.643
+   ],
+   "word_count": 15,
+   "text": "月經期에서 經閉되고 心氣가 鬱結不安한"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.704,
+    0.38,
+    0.729,
+    0.643
+   ],
+   "word_count": 11,
+   "text": "것이니 臨床上 흔히 보는 症候이다。分心"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.38,
+    0.701,
+    0.643
+   ],
+   "word_count": 16,
+   "text": "氣飲에서 羌活半夏桑白皮를 除去하고 芎歸"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.38,
+    0.672,
+    0.538
+   ],
+   "word_count": 10,
+   "text": "香附玄胡索黃芩을 加한다。"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.393,
+    0.645,
+    0.637
+   ],
+   "word_count": 17,
+   "text": "2、血枯經閉、補血潤燥清熱劑를 應用한다。"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.406,
+    0.616,
+    0.582
+   ],
+   "word_count": 13,
+   "text": "(二) 勞役傷氣 및 飲食傷脾는"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.393,
+    0.588,
+    0.644
+   ],
+   "word_count": 16,
+   "text": "腹痛腹鳴食慾減退 貧血의 症이니 補益湯"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.38,
+    0.562,
+    0.564
+   ],
+   "word_count": 11,
+   "text": "에 川芎生薑天花粉을 加한다。"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.406,
+    0.533,
+    0.644
+   ],
+   "word_count": 15,
+   "text": "(二) 虛弱體質로서 口燥有熱者는 逍遙"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.38,
+    0.504,
+    0.539
+   ],
+   "word_count": 9,
+   "text": "散에 黃芩梔子를 加한다。"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.406,
+    0.477,
+    0.644
+   ],
+   "word_count": 19,
+   "text": "(三) 通用溢經湯(辨證奇問方) 心肝脾의"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.424,
+    0.38,
+    0.448,
+    0.644
+   ],
+   "word_count": 19,
+   "text": "鬱症治方熱地白朮各一兩 山藥 當歸各五朮 白"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.38,
+    0.421,
+    0.644
+   ],
+   "word_count": 17,
+   "text": "芍藥 沙蓼各三朮 人蔘 山棗仁 牧丹皮各二"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.38,
+    0.395,
+    0.509
+   ],
+   "word_count": 8,
+   "text": "朮 柴胡 杜沖各一朮"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.394,
+    0.368,
+    0.483
+   ],
+   "word_count": 5,
+   "text": "(3) 月經過多"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.394,
+    0.342,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "定義 月經의 血量이 非常히 多量임을 意"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.289,
+    0.38,
+    0.313,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "味하는 것이니 大概正常月經은 四五日間持"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.38,
+    0.285,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "續하는 것이고 其量は 約 一〇〇cc 乃至"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.233,
+    0.38,
+    0.257,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "一二〇cc에 該当한 것이다。(其中眞血量은"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.38,
+    0.228,
+    0.427
+   ],
+   "word_count": 2,
+   "text": "五〇cc)"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.394,
+    0.2,
+    0.645
+   ],
+   "word_count": 17,
+   "text": "이 月經過多는 月經이 一旦閉止(一個月"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.38,
+    0.171,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "或二個月) 되었다가 月經期或은 月經期以外"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.38,
+    0.143,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "에 卒然히 多量の 出血이 有하여 大貧血"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.899,
+    0.668,
+    0.927,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "을 起하여 生命이 危篤하게 되는 일도 있"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.877,
+    0.668,
+    0.902,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "다。그런 故로 絕對的인 警戒를 하여야 되"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.852,
+    0.668,
+    0.875,
+    0.739
+   ],
+   "word_count": 2,
+   "text": "는 것이다。"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.681,
+    0.849,
+    0.708
+   ],
+   "word_count": 2,
+   "text": "原因"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.682,
+    0.826,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "1、流産 妊娠이 完全히 排出되지 못함"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.67,
+    0.799,
+    0.871
+   ],
+   "word_count": 12,
+   "text": "으로 子宮收縮이 不完全한 境遇"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.748,
+    0.682,
+    0.771,
+    0.933
+   ],
+   "word_count": 16,
+   "text": "2、骨盤充血 交媾過度 腎膀胱鬱血 子宮"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.668,
+    0.745,
+    0.883
+   ],
+   "word_count": 13,
+   "text": "後屈 骨盤內의 腫瘍이 有한 境遇"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.682,
+    0.719,
+    0.933
+   ],
+   "word_count": 17,
+   "text": "3、子宮筋肉의 收縮力微弱 子宮筋腫子宮"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.668,
+    0.699,
+    0.756
+   ],
+   "word_count": 5,
+   "text": "癒着 등의 境遇"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.681,
+    0.672,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "診斷 自覺的主訴에만 一任할것이 아니라"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.668,
+    0.648,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "他覺으로 첫째 正常月經血은 無凝固함이"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.668,
+    0.623,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "特性이지만은 大量의 凝固한 塊片을 發見"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.668,
+    0.598,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "하고 둘째 多量失血의 結果에 貧血狀態와"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.668,
+    0.572,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "衰弱感倦怠感을 呈하고 셋째로 月經帶에 使"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.668,
+    0.548,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "用한 綿類의 量이 前回보다 數倍以上일時"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.668,
+    0.523,
+    0.852
+   ],
+   "word_count": 9,
+   "text": "는 診斷的價值가 有한것이다。"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.681,
+    0.498,
+    0.733
+   ],
+   "word_count": 4,
+   "text": "治療方針"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.682,
+    0.474,
+    0.759
+   ],
+   "word_count": 5,
+   "text": "1、原因療法"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.424,
+    0.695,
+    0.448,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "(二) 流産으로因한 妊娠의 遺殘物除去"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.695,
+    0.423,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "(二) 骨盤充血을 起할만한 原因除去"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.682,
+    0.398,
+    0.759
+   ],
+   "word_count": 5,
+   "text": "2、對症療法"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.695,
+    0.375,
+    0.81
+   ],
+   "word_count": 9,
+   "text": "(二) 子宮筋收縮劑"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.695,
+    0.35,
+    0.772
+   ],
+   "word_count": 6,
+   "text": "(二) 補血法"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.301,
+    0.695,
+    0.325,
+    0.81
+   ],
+   "word_count": 9,
+   "text": "(三) 引り飲料禁止"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.695,
+    0.301,
+    0.786
+   ],
+   "word_count": 7,
+   "text": "(四) 便秘防止"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.682,
+    0.276,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "3、特殊條件 高血壓의 多血質者는 瀉血"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.67,
+    0.252,
+    0.935
+   ],
+   "word_count": 13,
+   "text": "法과 同一한 意味에서 放置하더라도 血壓"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.201,
+    0.67,
+    0.225,
+    0.841
+   ],
+   "word_count": 10,
+   "text": "下降의 好結果를 招來한다。"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.682,
+    0.2,
+    0.935
+   ],
+   "word_count": 15,
+   "text": "反對로 低血壓의 貧血者에는 急速히 補"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.67,
+    0.176,
+    0.866
+   ],
+   "word_count": 7,
+   "text": "血法을 講究하여야 되는것이다。"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.833,
+    0.147,
+    0.904
+   ],
+   "word_count": 6,
+   "text": "(次號繼續)"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.495,
+    0.945,
+    0.558,
+    0.96
+   ],
+   "word_count": 4,
+   "text": "( 1 1 )"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "## **△臨床學 찌리 | 즈 ∨**\n\n## **婦人科 의**\n\n## **臨床的考察 (其二)**\n\n**張 載 痛**\n\n脾爲陰土 胃爲陽土 傳統於衝任故 脾胃和 則 血自生 此所謂血自生於 水穀之清氣也 라하였다。\n\n機能이 旺盛하여 짐으로써 經血이 時期 (成熟期)의으로 出現하는 것이다。其中最重 要한、것은 上爲乳汁下爲月水라는 것이다 現 代醫學에서 말하는 性腺홈몬과 乳腺홈몬과 의 相互間에 呼應한다는 것이 果然 漢方 醫學에 一致되는 것이다。\n\n3、脾胃와 衝任 脾爲陰土 胃爲陽土 傳統於衝任故 脾胃和 則 血自生 此所謂血自生於 水穀之清氣也 라하였다。\n\n## **△月經篇 ∨**\n\n## **一、月經의 種類**\n\n1、月信(每三旬一下故有信)\n\n以上은 正常體質者の 月經\n\n2、逆經(或倒經或代償月經)月經期の 吐血\n\n衄血等\n\n3、居經(三月一來)\n\n4、避年(一年一來)\n\n5、暗經(一平生無月經)\n\n6、胎盛(或圻胎)受胎後每月行經而順產者\n\n7、漏胎 受胎數月後忽然大出血胎不墮者\n\n以上은 異常體質者の 月經\n\n## **二、月經의 生成**\n\n1、天癸와 月經\n\n天癸라 함은 天眞氣가 壬癸北方水에 下\n\n것은 性腺홈몬의 分泌機能을 云합이니 이\n\n婦人病의 内科的原因은 大概이 時期에誘\n\n이니 過勞와 驚動과 鬱怒는 禁物이다。\n\n敏하지서 모든 生活現象이 變調되는 것\n\n이니 過勞와 驚動과 鬱怒는 禁物이다。\n\n婦人病의 内科的原因은 大概이 時期에誘\n\n2、衝任脉과 月經\n\n衝任脉 起於胞內 爲經絡之海 與心小腸爲\n\n表裡 主上爲乳汁 下爲月水故 衝任之氣盛則\n\n月水依時而下也 라하였다。\n\n이 衝任脉은 性腺의 系統으로서 心小腸\n\n과 함께 表裡的 機能을 營爲하여 上部로\n\n生成을 主管한다。그리고 心臟은 血行器官\n\n小腸은 營養分吸收器官이다 衝任의 氣라는\n\n것은 性腺홈몬의 分泌機能을 云합이니 이\n\n( 9 )\n\n1-82\n\n發되는 것이므로 絕對的인 攝生法이 必要\n\n## 1. 月經과 排卵\n\n卵巣에서 一種의 内分泌物質이 血中에\n\n分泌되어 全身循環에 依하여 月經및 此에\n\n隨伴하는 生體의 特殊機能을 營爲하나니\n\n即卵巣에서 卵子가 成熟排出된 時に 卵\n\n胞亡 黃體로 變하며 子宮粘膜에서 週期的\n\n變化를 惹起하여 經血을 出現하는 것이다。\n\n## 2. 月經과 受胎\n\n次期月經初日(月經終止의) 다음날부터 十\n\n二日乃至十九日까지의 八日間은 受胎期라고\n\n한다。一旦受胎되면 月經은 閉止되고 卵巢\n\n홀몬은 分泌抑制되며 卵胞에서는 黃體홀\n\n몬이 旺盛하여 子宮의 收縮을 防止하니\n\n이것이 生理的特殊條件이다。\n\n## 3. 月經과 脉候\n\n生理的으로 心脉은 流利하고도 滑狀을 띠\n\n고 肝脉은 弦狀이면서 軟하고 脾脉은 和\n\n緩하면서도 徐徐히 動하고 腎脉은 大旺하\n\n여 診指를 鼓動한다。이것이 所謂喜脉 即\n\n健康體로서의 楽觀을 가지는 脉이다。\n\n## 四、月經의 病理\n\n### 1. 心脾不和說\n\n⑦ 心爲氣血之主요 脾爲氣血之本이니 愛\n\n思로因하여 心神을 傷하면 血不歸元임으로\n\n木生火가 되지못하여 貧血을 이르킨다 또\n\n飲食과 勞倦으로 因하여 脾胃를 傷하면 母\n\n令子虐郎火生土가 못되고 그로 因하여 肺\n\n에서까지 養水の 機能을 喪失하는바 即\n\n金生水가 못되는 것이다。\n\n④ 曲折多端한 尊懷를 心中에 숨겨두고\n\n不自由로운 生活함을하며 이를 풀기 어려운\n\n故로 結局心臓의 機能이 衰弱하여 脾臟을\n\n補助하지 못함으로 水穀을 運化하지 못하\n\n며 最終에는 血脉이 枯燥하여 月水가 不\n\n下한다。\n\n## 2. 陰陽偏勝說\n\n⑦ 陰氣가 勝陽氣則 胞寒氣冷하여 血不\n\n運行하여 月經이 乍少乍斷한다는 것이니 이\n\n것은 月經期後에 이러나는 病으로서 天寒\n\n地冷하여 水凝成氷할時の 影響을 받은까닭\n\n이라한다。\n\n④ 陽氣가 勝陰氣則血氣가 流溢하여 月\n\n經이 乍多或一月數下한다는 것이니 이것은\n\n月經期前에 이러나는 病으로서 天暑地熱하\n\n여 水溢沸騰할時の 影響을 받는 까닭이라\n\n한다。\n\n## 五、月經不調을 이르\n\n### 키는 疾患\n\n### (1) 月經痛\n\n定義 月經痛은 月經期中에 이러나는 下\n\n腹痛 및 腰痛等이다。其發生機轉은 月經期中\n\n子宮筋肉의 收縮으로 오는 것이니 即 子宮\n\n内의 血을 子宮外에 排出하기爲한것이다。\n\n換言하면 分娩時의 胎兒及其附屬物을 排出\n\n키爲한 收縮 및 陣痛力과 同一한 것이니 此\n\n를 月經陣痛이라 할수 있는바 但月經陣痛\n\n은 分娩陣痛에 比하여 輕微할뿐인 故로 生\n\n理의으로 本人이 自覺하지 않고 看過함이\n\n通例이니 即排出目的物인 經血이 抵抗이\n\n없이 容易하게 排出되는 까닭이다。 今에\n\n月經痛을 말하러하는 것은 本人이 苦痛을\n\n自覺하는 子宮筋의 強한 收縮을 起하는 것\n\n이다。\n\n## 原因\n\n第一條件으로 子宮腔에서 排出될 經血이\n\n凝固物 或은 粘液又は 膜樣片일時 或은\n\n子宮腔内の 腫瘤가 有할時이고\n\n第二條件으로 排出通路가 狹窄되어 內容\n\n物排出이 困難할 遇遇 例전대 子宮内の 莖\n\n狀物의 發生과 或은 子宮位置異常等일時\n\n強한 收縮力으로 排出하려는 境遇에 甚한\n\n痛感を 起하는 것이고\n\n第三條件으로 子宮이 腹膜或靭帶 及其附\n\n屬器의 炎症으로 因하여 癒着되었든가 其\n\n他子宮筋腫 子宮内膜炎이 有할時에도 異常\n\n收縮을 起하는 痛感이 有하고\n\n第四條件으로 神經過敏及 異常體質者에\n\n이러나는 것이다。\n\n治療方針\n\n1. 原因療法\n\n2. 理學的療法(溫浴溫泉)\n\n**( 1 0 )**\n\n**1-83**\n\n### 3、對症療法(鎮靜劑、和血行血劑)\n\n가、起枕散(鎮痛和血吸收劑)\n\n나、折衝飲(同上)\n\n다、桂枝茯苓丸桃核承氣湯(治臍下血塊痛)\n\n라、當歸芍藥散(逐水清血止痛)\n\n마、小建中湯(溫中補虛鎮痛)\n\n(2) 經閉(無月經)\n\n定義 經閉라함은 妊娠婦 或은 授乳婦 或\n\n은 老年期의 生理的無月經을 稱함이 아니\n\n고 成熟期婦人의 無月經即 病的閉經을 云\n\n이다。\n\n이 病的無月經은 卵巢니 子宮에 解剖的\n\n變化 或은 官能的障礙가 主要한原因이고 其\n\n他 慢性内科的 傳染病 및 神經疾患等이다。\n\n原因\n\n1、血滯經閉\n\n外感風寒과 內傷七情이 轉結하거나 或은\n\n痰瘀의 凝滞로서 血實過度로 因하여 經絡\n\n을 遏閉함에 基因한 것이라 한다。\n\n2、血枯經閉\n\n勞役傷氣와 飲食傷脾 或은 性機能의 耗\n\n損으로 因하여 血虛火動한 까닭이라 한다。\n\n症候及治方\n\n1、血滯經閉、破血行氣開鬱劑를 應用한다。\n\n(二) 寒入血室\n\n月經期中에 風寒에 傷한 症이니 子宮을\n\n溫하게할 目的으로 大溫經湯을 投與한다。\n\n(二) 熱入血室\n\n月經이 適來適斷하며 往來寒熱이니 肝氣\n\n不舒로 因한症이다。小柴胡湯에 生薑牧丹芎\n\n藥을 加하여 投與한다。\n\n(三) 血滯腹痛\n\n月經期前의 臍腹絞痛이니 四物湯에 桃仁\n\n紅花逢朮玄胡索香付子木香을 加한다。\n\n(四) 七情鬱結\n\n月經期에서 經閉되고 心氣가 鬱結不安한\n\n것이니 臨床上 흔히 보는 症候이다。分心\n\n氣飲에서 羌活半夏桑白皮를 除去하고 芎歸\n\n香附玄胡索黃芩을 加한다。\n\n2、血枯經閉、補血潤燥清熱劑를 應用한다。\n\n(二) 勞役傷氣 및 飲食傷脾는\n\n腹痛腹鳴食慾減退 貧血의 症이니 補益湯\n\n에 川芎生薑天花粉을 加한다。\n\n(二) 虛弱體質로서 口燥有熱者는 逍遙\n\n散에 黃芩梔子를 加한다。\n\n(三) 通用溢經湯(辨證奇問方) 心肝脾의\n\n鬱症治方熱地白朮各一兩 山藥 當歸各五朮 白\n\n芍藥 沙蓼各三朮 人蔘 山棗仁 牧丹皮各二\n\n朮 柴胡 杜沖各一朮\n\n(3) 月經過多\n\n定義 月經의 血量이 非常히 多量임을 意\n\n味하는 것이니 大概正常月經은 四五日間持\n\n續하는 것이고 其量は 約 一〇〇cc 乃至\n\n一二〇cc에 該当한 것이다。(其中眞血量은\n\n五〇cc)\n\n이 月經過多는 月經이 一旦閉止(一個月\n\n或二個月) 되었다가 月經期或은 月經期以外\n\n에 卒然히 多量の 出血이 有하여 大貧血\n\n을 起하여 生命이 危篤하게 되는 일도 있\n\n다。그런 故로 絕對的인 警戒를 하여야 되\n\n는 것이다。\n\n原因\n\n1、流産 妊娠이 完全히 排出되지 못함\n\n으로 子宮收縮이 不完全한 境遇\n\n2、骨盤充血 交媾過度 腎膀胱鬱血 子宮\n\n後屈 骨盤內의 腫瘍이 有한 境遇\n\n3、子宮筋肉의 收縮力微弱 子宮筋腫子宮\n\n癒着 등의 境遇\n\n診斷 自覺的主訴에만 一任할것이 아니라\n\n他覺으로 첫째 正常月經血은 無凝固함이\n\n特性이지만은 大量의 凝固한 塊片을 發見\n\n하고 둘째 多量失血의 結果에 貧血狀態와\n\n衰弱感倦怠感을 呈하고 셋째로 月經帶에 使\n\n用한 綿類의 量이 前回보다 數倍以上일時\n\n는 診斷的價值가 有한것이다。\n\n治療方針\n\n1、原因療法\n\n(二) 流産으로因한 妊娠의 遺殘物除去\n\n(二) 骨盤充血을 起할만한 原因除去\n\n2、對症療法\n\n(二) 子宮筋收縮劑\n\n(二) 補血法\n\n(三) 引り飲料禁止\n\n(四) 便秘防止\n\n3、特殊條件 高血壓의 多血質者는 瀉血\n\n法과 同一한 意味에서 放置하더라도 血壓\n\n下降의 好結果를 招來한다。\n\n反對로 低血壓의 貧血者에는 急速히 補\n\n血法을 講究하여야 되는것이다。\n\n(次號繼續)\n\n**( 1 1 )**",
+  "ocr_reading_order": "=== page 1 ===\n△臨床學 찌리 | 즈 ∨\n婦人科 의\n臨床的考察 (其二)\n張 載 痛\n△月經篇 ∨\n一、月經의 種類\n1、月信(每三旬一下故有信)\n以上은 正常體質者の 月經\n2、逆經(或倒經或代償月經)月經期の 吐血\n衄血等\n3、居經(三月一來)\n2、衝任脉과 月經\n4、避年(一年一來)\n衝任脉 起於胞內 爲經絡之海 與心小腸爲\n5、暗經(一平生無月經)\n表裡 主上爲乳汁 下爲月水故 衝任之氣盛則\n6、胎盛(或圻胎)受胎後每月行經而順產者\n月水依時而下也 라하였다。\n7、漏胎 受胎數月後忽然大出血胎不墮者\n이 衝任脉은 性腺의 系統으로서 心小腸\n以上은 異常體質者の 月經\n과 함께 表裡的 機能을 營爲하여 上部로\n二、月經의 生成\n生成을 主管한다。그리고 心臟은 血行器官\n小腸은 營養分吸收器官이다 衝任의 氣라는\n1、天癸와 月經\n것은 性腺홈몬의 分泌機能을 云합이니 이\n것은 性腺홈몬의 分泌機能을 云합이니 이\n天癸라 함은 天眞氣가 壬癸北方水에 下\n機能이 旺盛하여 짐으로써 經血이 時期 (成熟期)의으로 出現하는 것이다。其中最重 要한、것은 上爲乳汁下爲月水라는 것이다 現 代醫學에서 말하는 性腺홈몬과 乳腺홈몬과 의 相互間에 呼應한다는 것이 果然 漢方 醫學에 一致되는 것이다。\n3、脾胃와 衝任 脾爲陰土 胃爲陽土 傳統於衝任故 脾胃和 則 血自生 此所謂血自生於 水穀之清氣也 라하였다。\n脾爲陰土 胃爲陽土 傳統於衝任故 脾胃和 則 血自生 此所謂血自生於 水穀之清氣也 라하였다。\n敏하지서 모든 生活現象이 變調되는 것\n이니 過勞와 驚動과 鬱怒는 禁物이다。\n이니 過勞와 驚動과 鬱怒는 禁物이다。\n婦人病의 内科的原因은 大概이 時期에誘\n婦人病의 内科的原因은 大概이 時期에誘\n[FOOTER] ( 9 )\n\n=== page 2 ===\n[HEADER] 1-82\n發되는 것이므로 絕對的인 攝生法이 必要\n1. 月經과 排卵\n卵巣에서 一種의 内分泌物質이 血中에\n分泌되어 全身循環에 依하여 月經및 此에\n隨伴하는 生體의 特殊機能을 營爲하나니\n即卵巣에서 卵子가 成熟排出된 時に 卵\n胞亡 黃體로 變하며 子宮粘膜에서 週期的\n變化를 惹起하여 經血을 出現하는 것이다。\n2. 月經과 受胎\n次期月經初日(月經終止의) 다음날부터 十\n二日乃至十九日까지의 八日間은 受胎期라고\n한다。一旦受胎되면 月經은 閉止되고 卵巢\n홀몬은 分泌抑制되며 卵胞에서는 黃體홀\n몬이 旺盛하여 子宮의 收縮을 防止하니\n이것이 生理的特殊條件이다。\n3. 月經과 脉候\n生理的으로 心脉은 流利하고도 滑狀을 띠\n고 肝脉은 弦狀이면서 軟하고 脾脉은 和\n緩하면서도 徐徐히 動하고 腎脉은 大旺하\n여 診指를 鼓動한다。이것이 所謂喜脉 即\n健康體로서의 楽觀을 가지는 脉이다。\n四、月經의 病理\n1. 心脾不和說\n⑦ 心爲氣血之主요 脾爲氣血之本이니 愛\n思로因하여 心神을 傷하면 血不歸元임으로\n木生火가 되지못하여 貧血을 이르킨다 또\n飲食과 勞倦으로 因하여 脾胃를 傷하면 母\n令子虐郎火生土가 못되고 그로 因하여 肺\n에서까지 養水の 機能을 喪失하는바 即\n金生水가 못되는 것이다。\n④ 曲折多端한 尊懷를 心中에 숨겨두고\n不自由로운 生活함을하며 이를 풀기 어려운\n故로 結局心臓의 機能이 衰弱하여 脾臟을\n補助하지 못함으로 水穀을 運化하지 못하\n며 最終에는 血脉이 枯燥하여 月水가 不\n下한다。\n2. 陰陽偏勝說\n⑦ 陰氣가 勝陽氣則 胞寒氣冷하여 血不\n運行하여 月經이 乍少乍斷한다는 것이니 이\n것은 月經期後에 이러나는 病으로서 天寒\n地冷하여 水凝成氷할時の 影響을 받은까닭\n이라한다。\n④ 陽氣가 勝陰氣則血氣가 流溢하여 月\n經이 乍多或一月數下한다는 것이니 이것은\n月經期前에 이러나는 病으로서 天暑地熱하\n여 水溢沸騰할時の 影響을 받는 까닭이라\n한다。\n五、月經不調을 이르\n키는 疾患\n(1) 月經痛\n定義 月經痛은 月經期中에 이러나는 下\n腹痛 및 腰痛等이다。其發生機轉은 月經期中\n子宮筋肉의 收縮으로 오는 것이니 即 子宮\n内의 血을 子宮外에 排出하기爲한것이다。\n換言하면 分娩時의 胎兒及其附屬物을 排出\n키爲한 收縮 및 陣痛力과 同一한 것이니 此\n를 月經陣痛이라 할수 있는바 但月經陣痛\n은 分娩陣痛에 比하여 輕微할뿐인 故로 生\n理의으로 本人이 自覺하지 않고 看過함이\n通例이니 即排出目的物인 經血이 抵抗이\n없이 容易하게 排出되는 까닭이다。 今에\n月經痛을 말하러하는 것은 本人이 苦痛을\n自覺하는 子宮筋의 強한 收縮을 起하는 것\n이다。\n原因\n第一條件으로 子宮腔에서 排出될 經血이\n凝固物 或은 粘液又は 膜樣片일時 或은\n子宮腔内の 腫瘤가 有할時이고\n第二條件으로 排出通路가 狹窄되어 內容\n物排出이 困難할 遇遇 例전대 子宮内の 莖\n狀物의 發生과 或은 子宮位置異常等일時\n強한 收縮力으로 排出하려는 境遇에 甚한\n痛感を 起하는 것이고\n第三條件으로 子宮이 腹膜或靭帶 及其附\n屬器의 炎症으로 因하여 癒着되었든가 其\n他子宮筋腫 子宮内膜炎이 有할時에도 異常\n收縮을 起하는 痛感이 有하고\n第四條件으로 神經過敏及 異常體質者에\n이러나는 것이다。\n治療方針\n1. 原因療法\n2. 理學的療法(溫浴溫泉)\n[FOOTER] ( 1 0 )\n\n=== page 3 ===\n[HEADER] 1-83\n3、對症療法(鎮靜劑、和血行血劑)\n가、起枕散(鎮痛和血吸收劑)\n나、折衝飲(同上)\n다、桂枝茯苓丸桃核承氣湯(治臍下血塊痛)\n라、當歸芍藥散(逐水清血止痛)\n마、小建中湯(溫中補虛鎮痛)\n(2) 經閉(無月經)\n定義 經閉라함은 妊娠婦 或은 授乳婦 或\n은 老年期의 生理的無月經을 稱함이 아니\n고 成熟期婦人의 無月經即 病的閉經을 云\n이다。\n이 病的無月經은 卵巢니 子宮에 解剖的\n變化 或은 官能的障礙가 主要한原因이고 其\n他 慢性内科的 傳染病 및 神經疾患等이다。\n原因\n1、血滯經閉\n外感風寒과 內傷七情이 轉結하거나 或은\n痰瘀의 凝滞로서 血實過度로 因하여 經絡\n을 遏閉함에 基因한 것이라 한다。\n2、血枯經閉\n勞役傷氣와 飲食傷脾 或은 性機能의 耗\n損으로 因하여 血虛火動한 까닭이라 한다。\n症候及治方\n1、血滯經閉、破血行氣開鬱劑를 應用한다。\n(二) 寒入血室\n月經期中에 風寒에 傷한 症이니 子宮을\n溫하게할 目的으로 大溫經湯을 投與한다。\n(二) 熱入血室\n月經이 適來適斷하며 往來寒熱이니 肝氣\n不舒로 因한症이다。小柴胡湯에 生薑牧丹芎\n藥을 加하여 投與한다。\n(三) 血滯腹痛\n月經期前의 臍腹絞痛이니 四物湯에 桃仁\n紅花逢朮玄胡索香付子木香을 加한다。\n(四) 七情鬱結\n月經期에서 經閉되고 心氣가 鬱結不安한\n것이니 臨床上 흔히 보는 症候이다。分心\n氣飲에서 羌活半夏桑白皮를 除去하고 芎歸\n香附玄胡索黃芩을 加한다。\n2、血枯經閉、補血潤燥清熱劑를 應用한다。\n(二) 勞役傷氣 및 飲食傷脾는\n腹痛腹鳴食慾減退 貧血의 症이니 補益湯\n에 川芎生薑天花粉을 加한다。\n(二) 虛弱體質로서 口燥有熱者는 逍遙\n散에 黃芩梔子를 加한다。\n(三) 通用溢經湯(辨證奇問方) 心肝脾의\n鬱症治方熱地白朮各一兩 山藥 當歸各五朮 白\n芍藥 沙蓼各三朮 人蔘 山棗仁 牧丹皮各二\n朮 柴胡 杜沖各一朮\n(3) 月經過多\n定義 月經의 血量이 非常히 多量임을 意\n味하는 것이니 大概正常月經은 四五日間持\n續하는 것이고 其量は 約 一〇〇cc 乃至\n一二〇cc에 該当한 것이다。(其中眞血量은\n五〇cc)\n이 月經過多는 月經이 一旦閉止(一個月\n或二個月) 되었다가 月經期或은 月經期以外\n에 卒然히 多量の 出血이 有하여 大貧血\n을 起하여 生命이 危篤하게 되는 일도 있\n다。그런 故로 絕對的인 警戒를 하여야 되\n는 것이다。\n原因\n1、流産 妊娠이 完全히 排出되지 못함\n으로 子宮收縮이 不完全한 境遇\n2、骨盤充血 交媾過度 腎膀胱鬱血 子宮\n後屈 骨盤內의 腫瘍이 有한 境遇\n3、子宮筋肉의 收縮力微弱 子宮筋腫子宮\n癒着 등의 境遇\n診斷 自覺的主訴에만 一任할것이 아니라\n他覺으로 첫째 正常月經血은 無凝固함이\n特性이지만은 大量의 凝固한 塊片을 發見\n하고 둘째 多量失血의 結果에 貧血狀態와\n衰弱感倦怠感을 呈하고 셋째로 月經帶에 使\n用한 綿類의 量이 前回보다 數倍以上일時\n는 診斷的價值가 有한것이다。\n治療方針\n1、原因療法\n(二) 流産으로因한 妊娠의 遺殘物除去\n(二) 骨盤充血을 起할만한 原因除去\n2、對症療法\n(二) 子宮筋收縮劑\n(二) 補血法\n(三) 引り飲料禁止\n(四) 便秘防止\n3、特殊條件 高血壓의 多血質者는 瀉血\n法과 同一한 意味에서 放置하더라도 血壓\n下降의 好結果를 招來한다。\n反對로 低血壓의 貧血者에는 急速히 補\n血法을 講究하여야 되는것이다。\n(次號繼續)\n[FOOTER] ( 1 1 )",
+  "restored_original": "△臨床學 찌리 | 즈 ∨\n婦人科 의\n臨床的考察 (其二)\n張 載 痛\n△月經篇 ∨\n一、月經의 種類\n1、月信(每三旬一下故有信)\n以上은 正常體質者の 月經\n2、逆經(或倒經或代償月經)月經期の 吐血\n衄血等\n3、居經(三月一來)\n2、衝任脉과 月經\n4、避年(一年一來)\n衝任脉 起於胞內 爲經絡之海 與心小腸爲\n5、暗經(一平生無月經)\n表裡 主上爲乳汁 下爲月水故 衝任之氣盛則\n6、胎盛(或圻胎)受胎後每月行經而順產者\n月水依時而下也 라하였다。\n7、漏胎 受胎數月後忽然大出血胎不墮者\n以上은 異常體質者の 月經\n이 衝任脉은 性腺의 系統으로서 心小腸\n과 함께 表裡的 機能을 營爲하여 上部로\n二、月經의 生成\n生成을 主管한다。그리고 心臟은 血行器官\n小腸은 營養分吸收器官이다 衝任의 氣라는\n1、天癸와 月經\n것은 性腺홈몬의 分泌機能을 云합이니 이\n것은 性腺홈몬의 分泌機能을 云합이니 이\n天癸라 함은 天眞氣가 壬癸北方水에 下\n機能이 旺盛하여 짐으로써 經血이 時期 (成熟期)의으로 出現하는 것이다。其中最重 要한、것은 上爲乳汁下爲月水라는 것이다 現 代醫學에서 말하는 性腺홈몬과 乳腺홈몬과 의 相互間에 呼應한다는 것이 果然 漢方 醫學에 一致되는 것이다。\n3、脾胃와 衝任 脾爲陰土 胃爲陽土 傳統於衝任故 脾胃和 則 血自生 此所謂血自生於 水穀之清氣也 라하였다。\n脾爲陰土 胃爲陽土 傳統於衝任故 脾胃和 則 血自生 此所謂血自生於 水穀之清氣也 라하였다。\n敏하지서 모든 生活現象이 變調되는 것\n이니 過勞와 驚動과 鬱怒는 禁物이다。\n이니 過勞와 驚動과 鬱怒는 禁物이다。\n婦人病의 内科的原因은 大概이 時期에誘\n婦人病의 内科的原因은 大概이 時期에誘\n\n發되는 것이므로 絕對的인 攝生法이 必要\n1. 月經과 排卵\n卵巣에서 一種의 内分泌物質이 血中에\n分泌되어 全身循環에 依하여 月經및 此에\n隨伴하는 生體의 特殊機能을 營爲하나니\n即卵巣에서 卵子가 成熟排出된 時に 卵\n胞亡 黃體로 變하며 子宮粘膜에서 週期的\n變化를 惹起하여 經血을 出現하는 것이다。\n2. 月經과 受胎\n次期月經初日(月經終止의) 다음날부터 十\n二日乃至十九日까지의 八日間은 受胎期라고\n한다。一旦受胎되면 月經은 閉止되고 卵巢\n홀몬은 分泌抑制되며 卵胞에서는 黃體홀\n몬이 旺盛하여 子宮의 收縮을 防止하니\n이것이 生理的特殊條件이다。\n3. 月經과 脉候\n生理的으로 心脉은 流利하고도 滑狀을 띠\n고 肝脉은 弦狀이면서 軟하고 脾脉은 和\n緩하면서도 徐徐히 動하고 腎脉은 大旺하\n여 診指를 鼓動한다。이것이 所謂喜脉 即\n健康體로서의 楽觀을 가지는 脉이다。\n四、月經의 病理\n1. 心脾不和說\n⑦ 心爲氣血之主요 脾爲氣血之本이니 愛\n思로因하여 心神을 傷하면 血不歸元임으로\n木生火가 되지못하여 貧血을 이르킨다 또\n飲食과 勞倦으로 因하여 脾胃를 傷하면 母\n令子虐郎火生土가 못되고 그로 因하여 肺\n에서까지 養水の 機能을 喪失하는바 即\n金生水가 못되는 것이다。\n④ 曲折多端한 尊懷를 心中에 숨겨두고\n不自由로운 生活함을하며 이를 풀기 어려운\n故로 結局心臓의 機能이 衰弱하여 脾臟을\n補助하지 못함으로 水穀을 運化하지 못하\n며 最終에는 血脉이 枯燥하여 月水가 不\n下한다。\n2. 陰陽偏勝說\n⑦ 陰氣가 勝陽氣則 胞寒氣冷하여 血不\n運行하여 月經이 乍少乍斷한다는 것이니 이\n것은 月經期後에 이러나는 病으로서 天寒\n地冷하여 水凝成氷할時の 影響을 받은까닭\n이라한다。\n④ 陽氣가 勝陰氣則血氣가 流溢하여 月\n經이 乍多或一月數下한다는 것이니 이것은\n月經期前에 이러나는 病으로서 天暑地熱하\n여 水溢沸騰할時の 影響을 받는 까닭이라\n한다。\n五、月經不調을 이르\n키는 疾患\n(1) 月經痛\n定義 月經痛은 月經期中에 이러나는 下\n腹痛 및 腰痛等이다。其發生機轉은 月經期中\n子宮筋肉의 收縮으로 오는 것이니 即 子宮\n内의 血을 子宮外에 排出하기爲한것이다。\n換言하면 分娩時의 胎兒及其附屬物을 排出\n키爲한 收縮 및 陣痛力과 同一한 것이니 此\n를 月經陣痛이라 할수 있는바 但月經陣痛\n은 分娩陣痛에 比하여 輕微할뿐인 故로 生\n理의으로 本人이 自覺하지 않고 看過함이\n通例이니 即排出目的物인 經血이 抵抗이\n없이 容易하게 排出되는 까닭이다。 今에\n月經痛을 말하러하는 것은 本人이 苦痛을\n自覺하는 子宮筋의 強한 收縮을 起하는 것\n이다。\n原因\n第一條件으로 子宮腔에서 排出될 經血이\n凝固物 或은 粘液又は 膜樣片일時 或은\n子宮腔内の 腫瘤가 有할時이고\n第二條件으로 排出通路가 狹窄되어 內容\n物排出이 困難할 遇遇 例전대 子宮内の 莖\n狀物의 發生과 或은 子宮位置異常等일時\n強한 收縮力으로 排出하려는 境遇에 甚한\n痛感を 起하는 것이고\n第三條件으로 子宮이 腹膜或靭帶 及其附\n屬器의 炎症으로 因하여 癒着되었든가 其\n他子宮筋腫 子宮内膜炎이 有할時에도 異常\n收縮을 起하는 痛感이 有하고\n第四條件으로 神經過敏及 異常體質者에\n이러나는 것이다。\n治療方針\n1. 原因療法\n2. 理學的療法(溫浴溫泉)\n\n3、對症療法(鎮靜劑、和血行血劑)\n가、起枕散(鎮痛和血吸收劑)\n나、折衝飲(同上)\n다、桂枝茯苓丸桃核承氣湯(治臍下血塊痛)\n라、當歸芍藥散(逐水清血止痛)\n마、小建中湯(溫中補虛鎮痛)\n(2) 經閉(無月經)\n定義 經閉라함은 妊娠婦 或은 授乳婦 或\n은 老年期의 生理的無月經을 稱함이 아니\n고 成熟期婦人의 無月經即 病的閉經을 云\n이다。\n이 病的無月經은 卵巢니 子宮에 解剖的\n變化 或은 官能的障礙가 主要한原因이고 其\n他 慢性内科的 傳染病 및 神經疾患等이다。\n原因\n1、血滯經閉\n外感風寒과 內傷七情이 轉結하거나 或은\n痰瘀의 凝滞로서 血實過度로 因하여 經絡\n을 遏閉함에 基因한 것이라 한다。\n2、血枯經閉\n勞役傷氣와 飲食傷脾 或은 性機能의 耗\n損으로 因하여 血虛火動한 까닭이라 한다。\n症候及治方\n1、血滯經閉、破血行氣開鬱劑를 應用한다。\n(二) 寒入血室\n月經期中에 風寒에 傷한 症이니 子宮을\n溫하게할 目的으로 大溫經湯을 投與한다。\n(二) 熱入血室\n月經이 適來適斷하며 往來寒熱이니 肝氣\n不舒로 因한症이다。小柴胡湯에 生薑牧丹芎\n藥을 加하여 投與한다。\n(三) 血滯腹痛\n月經期前의 臍腹絞痛이니 四物湯에 桃仁\n紅花逢朮玄胡索香付子木香을 加한다。\n(四) 七情鬱結\n月經期에서 經閉되고 心氣가 鬱結不安한\n것이니 臨床上 흔히 보는 症候이다。分心\n氣飲에서 羌活半夏桑白皮를 除去하고 芎歸\n香附玄胡索黃芩을 加한다。\n2、血枯經閉、補血潤燥清熱劑를 應用한다。\n(二) 勞役傷氣 및 飲食傷脾는\n腹痛腹鳴食慾減退 貧血의 症이니 補益湯\n에 川芎生薑天花粉을 加한다。\n(二) 虛弱體質로서 口燥有熱者는 逍遙\n散에 黃芩梔子를 加한다。\n(三) 通用溢經湯(辨證奇問方) 心肝脾의\n鬱症治方熱地白朮各一兩 山藥 當歸各五朮 白\n芍藥 沙蓼各三朮 人蔘 山棗仁 牧丹皮各二\n朮 柴胡 杜沖各一朮\n(3) 月經過多\n定義 月經의 血量이 非常히 多量임을 意\n味하는 것이니 大概正常月經은 四五日間持\n續하는 것이고 其量は 約 一〇〇cc 乃至\n一二〇cc에 該当한 것이다。(其中眞血量은\n五〇cc)\n이 月經過多는 月經이 一旦閉止(一個月\n或二個月) 되었다가 月經期或은 月經期以外\n에 卒然히 多量の 出血이 有하여 大貧血\n을 起하여 生命이 危篤하게 되는 일도 있\n다。그런 故로 絕對的인 警戒를 하여야 되\n는 것이다。\n原因\n1、流産 妊娠이 完全히 排出되지 못함\n으로 子宮收縮이 不完全한 境遇\n2、骨盤充血 交媾過度 腎膀胱鬱血 子宮\n後屈 骨盤內의 腫瘍이 有한 境遇\n3、子宮筋肉의 收縮力微弱 子宮筋腫子宮\n癒着 등의 境遇\n診斷 自覺的主訴에만 一任할것이 아니라\n他覺으로 첫째 正常月經血은 無凝固함이\n特性이지만은 大量의 凝固한 塊片을 發見\n하고 둘째 多量失血의 結果에 貧血狀態와\n衰弱感倦怠感을 呈하고 셋째로 月經帶에 使\n用한 綿類의 量이 前回보다 數倍以上일時\n는 診斷的價值가 有한것이다。\n治療方針\n1、原因療法\n(二) 流産으로因한 妊娠의 遺殘物除去\n(二) 骨盤充血을 起할만한 原因除去\n2、對症療法\n(二) 子宮筋收縮劑\n(二) 補血法\n(三) 引り飲料禁止\n(四) 便秘防止\n3、特殊條件 高血壓의 多血質者는 瀉血\n法과 同一한 意味에서 放置하더라도 血壓\n下降의 好結果를 招來한다。\n反對로 低血壓의 貧血者에는 急速히 補\n血法을 講究하여야 되는것이다。\n(次號繼續)",
+  "modern_translation": "△임상학적 고찰 | 부인과의 임상적 고찰 (제2편)\n張載南\n△월경편 ∨\n1. 월경의 종류\n1) 월신(每三旬一下故有信)\n이상은 정상체질의 월경이다.\n2) 역경(或倒經或代償月經) 월경기의 토혈, 코피(衄血) 등이다.\n3) 거경(三月一來)\n2) 충임맥과 월경\n4) 피년(一年一來)\n충임맥은 포(胞) 안에서 일어나 경락의 바다가 되며, 심(心)·소장(小腸)과 함께 표리(表裏) 관계를 이룬다. 위로는 젖[乳汁]이 되고 아래로는 월경[月水]이 되므로, 충임(衝任)의 기가 왕성하면 월경이 시기에 맞추어 내려온다고 하였다.\n5) 암경(一平生無月經)\n6) 태성(或圻胎) 임신 후 매월 월경이 있으면서 순산하는 경우\n7) 누태(漏胎) 임신 수개월 후 갑자기 대량 출혈이 있으나 태아가 떨어지지 않는 경우\n이상은 이상체질의 월경이다.\n\n이 충임맥은 성선(性腺) 계통으로서 심·소장(小腸)과 함께 표리적 기능을 영위하며, 상부는 젖을 주관하고 하부는 월경을 주관한다. 그리고 심장은 혈행기관, 소장은 영양분 흡수기관이다. 충임의 기라는 것은 성선 호르몬의 분비기능을 말하는 것이니, 이 기능이 왕성해짐으로써 경혈이 시기(성숙기)에 출현하는 것이다. 그 중 가장 중요한 것은 '위로는 젖이 되고 아래로는 월경이 된다'는 것이다. 현대의학에서 말하는 성선 호르몬과 유선 호르몬 사이의 상호 호응이 과연 한의학에 일치되는 것이다.\n\n3. 비위와 충임 비는 음토(陰土), 위는 양토(陽土)로서 충임에 통속(統屬)되어 있으므로, 비위가 조화되면 혈이 저절로 생긴다. 이것이 이른바 '혈은 수곡의 청기(淸氣)에서 저절로 생긴다'는 것이다.\n\n민첩하지 못하여 모든 생활현상이 변조되는 것이니, 과로(過勞)와 경동(驚動), 울노(鬱怒)는 금물이다.\n부인병의 내과적 원인은 대개 시기에 유발되는 것이므로 절대적인 섭생법이 필요하다.\n\n1. 월경과 배란\n난소에서 일종의 내분비물질이 혈중으로 분비되어 전신 순환에 의하여 월경 및 이에 수반하는 생체의 특수 기능을 영위하나니, 즉 난소에서 난자가 성숙 배출될 때 난포가 황체로 변하며 자궁 점막에서 주기적 변화를 일으켜 경혈을 출현하는 것이다.\n\n2. 월경과 수태\n차기 월경 초일(월경 종료 다음 날) 다음날부터 12일 내지 19일까지의 8일간은 수태기라고 한다. 일단 수태되면 월경은 폐지되고 난소 호르몬은 분비 억제되며, 난포에서는 황체 호르몬이 왕성하여 자궁의 수축을 방지하니 이것이 생리적 특수 조건이다.\n\n3. 월경과 맥후(脈候)\n생리적으로 심맥은 유창하고 활(滑)한 상태를 띠며, 간맥은 현(弦)하면서도 연(軟)하고, 비맥은 화완(和緩)하면서도 서서히 움직이며, 신맥은 크게 왕성하여 진지를 고동(鼓動)한다. 이것이 이른바 희맥(喜脈), 즉 건강체로서의 낙관을 가지는 맥이다.\n\n4. 월경의 병리\n1. 심비불화설(心脾不和說)\n⑦ 심은 기혈의 주인이요 비는 기혈의 근본이니, 애사(愛思)로 인하여 심신을 상하면 혈이 귀원(歸元)하지 못하여 목생화(木生火)가 되지 못해 빈혈을 일으킨다. 또 음식과 노권(勞倦)으로 인하여 비위를 상하면 모령자학(母令子虐), 즉 화생토(火生土)가 못되고 그로 인하여 폐에서까지 양수(養水)의 기능을 상실하는바, 즉 금생수(金生水)가 못되는 것이다.\n④ 곡절다단한 회포(懷抱)를 마음속에 숨겨두고 부자유로운 생활을 하며 이를 풀기 어려운 고로 결국 심장의 기능이 쇠약하여 비장을 보조하지 못함으로 수곡을 운화하지 못하며 최종에는 혈맥이 건조하여 월경이 내리지 않는다.\n\n2. 음양편승설(陰陽偏勝說)\n⑦ 음기가 양기를 이기면 포한기랭(胞寒氣冷)하여 혈이 운행하지 못해 월경이 적었다 끊겼다 한다는 것이니, 이것은 월경기 후에 일어나는 병으로서 천한지랭(天寒地冷)하여 수응성빙(水凝成氷)할 때의 영향을 받은 까닭이라 한다.\n④ 양기가 음기를 이기면 혈기가 유일(流溢)하여 월경이 많았다가 한 달에 여러 번 내린다는 것이니, 이것은 월경기 전에 일어나는 병으로서 천서지열(天暑地熱)하여 수일비등(水溢沸騰)할 때의 영향을 받는 까닭이라 한다.\n\n5. 월경불조를 일으키는 질환\n(1) 월경통\n정의: 월경통은 월경기간 중에 일어나는 하복통 및 요통 등이다. 그 발생 기전은 월경기간 중 자궁 근육의 수축으로 오는 것이니, 즉 자궁 내의 혈을 자궁 밖으로 배출하기 위한 것이다. 환언하면 분만 시 태아 및 그 부속물을 배출하기 위한 수축 및 진통력과 동일한 것이니, 이를 월경진통이라 할 수 있는바, 다만 월경진통은 분만진통에 비하여 경미할 뿐이므로 생리적으로 본인이 자각하지 않고 간과함이 통례이다. 즉 배출 목적물인 경혈이 저항 없이 용이하게 배출되는 까닭이다. 지금 월경통을 말하려는 것은 본인이 고통을 자각하는 자궁근의 강한 수축을 일으키는 것이다.\n원인:\n제1조건: 자궁강에서 배출될 경혈이 응고물 혹은 점액 또는 막양편(膜樣片)일 때, 혹은 자궁강 내에 종양이 있을 때\n제2조건: 배출 통로가 협착되어 내용물 배출이 곤란할 경우, 예건대 자궁 내의 경장물(莖狀物) 발생과 혹은 자궁 위치 이상 등일 때 강한 수축력으로 배출하려는 경우에 심한 통감을 일으키는 것\n제3조건: 자궁이 복막이나 인대 및 그 부속기의 염증으로 인하여 유착되었든가, 기타 자궁근종, 자궁내막염이 있을 때에도 이상 수축을 일으키는 통감이 있고\n제4조건: 신경과민 및 이상체질자에게 일어나는 것이다.\n치료방침:\n1. 원인요법\n2. 물리적 요법(온욕, 온천)\n3. 대증요법(진정제, 화혈행혈제)\n가. 기침산(起枕散) (진통화혈흡수제)\n나. 접충음(折衝飲) (동상)\n다. 계지복령환(桂枝茯苓丸)·도핵승기탕(桃核承氣湯) (제하 혈괴통 치료)\n라. 당귀작약산(當歸芍藥散) (축수청혈지통)\n마. 소건중탕(小建中湯) (온중보허진통)\n\n(2) 경폐(무월경)\n정의: 경폐라 함은 임신부 혹은 수유부 혹은 노년기의 생리적 무월경을 칭함이 아니고 성숙기 부인의 무월경, 즉 병적 폐경을 말한다.\n이 병적 무월경은 난소나 자궁에 해부적 변화 혹은 기능적 장애가 주요한 원인이고 기타 만성 내과적 전염병과 신경질환 등이다.\n원인:\n1) 혈체경폐(血滯經閉)\n외감풍한과 내상칠정(內傷七情)이 전결(轉結)하거나 혹은 담어(痰瘀)의 응체(凝滯)로서 혈실과도(血實過度)로 인하여 경락을 알폐(遏閉)함에 기인한 것이라 한다.\n2) 혈고경폐(血枯經閉)\n노역상기(勞役傷氣)와 음식상비(飮食傷脾) 혹은 성기능의 소손으로 인하여 혈허화동(血虛火動)한 까닭이라 한다.\n증후 및 치방:\n1) 혈체경폐: 파혈행기개울제(破血行氣開鬱劑)를 응용한다.\n(가) 한입혈실(寒入血室)\n월경기간 중에 풍한에 상한 증후이니 자궁을 따뜻하게 할 목적으로 대온경탕(大溫經湯)을 투여한다.\n(나) 열입혈실(熱入血室)\n월경이 때맞춰 왔다 때맞춰 끊기며 왕래한열(往來寒熱)이니 간기불서(肝氣不舒)로 인한 증후이다. 소시호탕(小柴胡湯)에 생강, 목단, 천궁, 작약을 가하여 투여한다.\n(다) 혈체복통(血滯腹痛)\n월경기 전의 제복교통(臍腹絞痛)이니 사물탕(四物湯)에 도인, 홍화, 봉출(蓬朮), 현호색(玄胡索), 향부자(香附子), 목향을 가한다.\n(라) 칠정울결(七情鬱結)\n월경기에서 경폐되고 심기가 울결불안한 것이니 임상상 흔히 보는 증후이다. 분심기음(分心氣飲)에서 강활, 반하, 상백피를 제거하고 천궁, 당귀, 향부자, 현호색, 황금을 가한다.\n\n2) 혈고경폐: 보혈윤조청열제(補血潤燥清熱劑)를 응용한다.\n(가) 노역상기 및 음식상비\n복통, 복명, 식욕감퇴, 빈혈의 증후이니 보익탕(補益湯)에 천궁, 생강, 천화분(天花粉)을 가한다.\n(나) 허약체질로서 구조유열자(口燥有熱者)\n소요산(逍遙散)에 황금, 치자를 가한다.\n(다) 통용월경탕(通用月經湯) (변증기문방) 심·간·비의 울증 치방: 열지(熱地), 백출 각 1냥, 산약, 당귀 각 5돈, 백작약, 사요(沙蓼) 각 3돈, 인삼, 산조인, 목단피 각 2돈, 시호, 두충 각 1돈.\n\n(3) 월경과다\n정의: 월경의 혈량이 매우 다량임을 의미하는 것이니, 대개 정상 월경은 4~5일간 지속하는 것이고 그 양은 약 100cc 내지 120cc에 해당한다. (그 중 진혈량은 50cc)\n이 월경과다는 월경이 일단 폐지(한 달 혹은 두 달)되었다가 월경기 혹은 월경기 이외에 갑자기 다량의 출혈이 있어 대빈혈을 일으켜 생명이 위독하게 되는 일도 있다. 그런 고로 절대적인 경계를 하여야 되는 것이다.\n원인:\n1) 유산: 임신이 완전히 배출되지 못함으로 자궁 수축이 불완전한 경우\n2) 골반충혈: 교구과도(交媾過度), 신방광울혈(腎膀胱鬱血), 자궁후굴(子宮後屈), 골반 내 종양이 있는 경우\n3) 자궁근육의 수축력 미약: 자궁근종, 자궁유착 등의 경우\n진단: 자각적 주소에만 일임할 것이 아니라 타각으로 첫째 정상 월경혈은 무응고함이 특성이지만 대량의 응고된 괴편(塊片)을 발견하고, 둘째 다량 실혈의 결과로 빈혈 상태와 쇠약감·권태감을 나타내고, 셋째로 월경대에 사용한 면류의 양이 전회보다 수 배 이상일 때는 진단적 가치가 있는 것이다.\n치료방침:\n1. 원인요법\n(가) 유산으로 인한 임신의 유잔물 제거\n(나) 골반충혈을 일으킬 만한 원인 제거\n2. 대증요법\n(가) 자궁근 수축제\n(나) 보혈법\n(다) 인리음료(引り飮料) 금지\n(라) 변비 방지\n3. 특수 조건: 고혈압의 다혈질자는 사혈법과 동일한 의미에서 방치하더라도 혈압 하강의 호결과를 초래한다.\n반대로 저혈압의 빈혈자에게는 급속히 보혈법을 강구하여야 되는 것이다.\n(다음 호에 계속)"
+ },
+ "summary": "이 글은 1963년 장재남이 발표한 부인과 임상 고찰 제2편으로, 월경의 종류·충임맥과 월경의 관계·월경의 생성·월경통·폐경·월경과다 등 부인과 질환의 병리와 치료를 다룬다. 충임맥을 성선 계통으로 보고 심·소장과의 표리 관계, 비위의 혈 생성 역할을 강조하며, 현대 의학의 성선·유선 호르몬 개념과 한의학이 일치함을 언급한다. 월경통은 자궁 수축과 배출 장애, 폐경은 혈체·혈고, 월경과다는 유산·골반충혈·수축력 미약 등을 원인으로 분석하고, 각 증후별 처방(기침산, 계지복령환, 당귀작약산, 소건중탕, 대온경탕, 소시호탕 가미, 사물탕 가미, 분심기음 가미, 보익탕 가미, 소요산 가미, 월경탕 등)과 원인·대증 치료 방침을 제시한다. 월경 과다 시 빈혈과 생명 위험을 경고하며 고혈압·저혈압에 따른 차별화된 접근을 강조한다.",
+ "scripts": {
+  "podcast_title": "1963년 부인과 임상 고찰 제2편",
+  "narration": "1963년 장재남이 발표한 부인과 임상 고찰 제2편입니다. 이 글은 월경의 여러 종류와 충임맥이 월경에 미치는 영향을 중심으로, 부인병의 내과적 원인과 섭생법을 함께 다룹니다. 월경은 정상 체질에서 석 달마다 한 번씩 오는 경우부터, 임신 후에도 매월 월경이 있으면서 순산하는 태성, 임신 중 대량 출혈이 있으나 태아가 떨어지지 않는 누태까지 다양하게 분류됩니다. 저자는 충임맥을 성선 계통으로 보고, 심과 소장과 표리 관계를 이루며 위로는 젖을, 아래로는 월경을 주관한다고 설명합니다. 특히 충임의 기가 왕성해야 시기에 맞춰 경혈이 나타난다고 보았으며, 이는 현대 의학의 성선 호르몬과 유선 호르몬 사이의 상호 호응과 한의학이 일치한다고 말합니다. 비위는 음토와 양토로서 충임에 통속되므로, 비위가 조화되면 혈이 저절로 생긴다는 점도 강조합니다. 과로와 경동, 울노는 금물이며, 부인병은 시기에 따라 유발되므로 절대적인 섭생법이 필요하다고 덧붙입니다. 이어서 월경과 배란, 수태기, 맥후를 살피고, 심비불화와 음양편승을 월경의 병리로 제시합니다. 월경통은 자궁 근육의 강한 수축과 배출 장애에서 오며, 기침산, 계지복령환, 당귀작약산, 소건중탕 등으로 치료합니다. 경폐, 즉 병적 무월경은 혈체와 혈고로 나누어 대온경탕, 소시호탕 가미, 사물탕 가미, 분심기음 가미, 보익탕 가미, 소요산 가미, 월경탕 등을 씁니다. 월경과다는 유산, 골반충혈, 자궁근육 수축력 미약을 원인으로 보고, 빈혈과 생명 위험까지 경고하며 고혈압과 저혈압에 따라 다르게 접근해야 한다고 강조합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1963년 장재남 선생이 쓴 부인과의 임상적 고찰 제2편을 함께 살펴보려고 합니다. 이 글은 월경의 종류부터 여러 부인병까지 폭넓게 다루고 있는데요, 먼저 월경을 어떻게 분류했는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 글에서는 정상 체질과 이상 체질로 나누어 설명합니다. 정상 체질에는 석 달마다 한 번 오는 거경, 일 년에 한 번 오는 피년, 평생 월경이 없는 암경 같은 종류가 있고, 이상 체질에는 월경기 토혈이나 코피 같은 역경, 임신 후에도 매월 월경이 있으면서 순산하는 태성, 임신 수개월 뒤 대량 출혈이 있으나 태아가 떨어지지 않는 누태가 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그러니까 충임맥의 기능을 호르몬 분비처럼 이해한 것이군요. 그렇다면 혈이 생기는 데에는 비위가 어떤 역할을 한다고 보았나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "비는 음토, 위는 양토로서 충임에 통속되어 있으므로, 비위가 조화되면 혈이 저절로 생긴다고 했습니다. 이른바 혈은 수곡의 청기에서 저절로 생긴다는 것인데, 과로나 경동, 울노는 금물이고 부인병은 시기에 따라 유발되므로 절대적인 섭생법이 필요하다고 강조합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "섭생이 참 중요하겠네요. 이어서 월경과 배란, 수태의 관계도 다루는데요, 수태기는 어떻게 설명했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "난소에서 내분비물질이 혈중으로 분비되어 월경과 생체의 특수 기능을 영위한다고 봅니다. 난자가 성숙 배출될 때 난포가 황체로 변하고 자궁 점막에 주기적 변화를 일으켜 경혈이 나타난다는 것입니다. 수태기는 다음 월경 초일 다음날부터 12일에서 19일까지 8일간으로 보며, 수태되면 월경이 폐지되고 난소 호르몬 분비가 억제된다고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기를 들으니 1963년 글인데도 월경의 분류와 병리, 처방이 꽤 체계적으로 정리되어 있다는 느낌이 듭니다. 마지막으로 이 글이 특히 강조하는 점을 한 마디로 정리해 주실 수 있을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "충임맥을 성선 계통으로 보고 심·소장과의 표리 관계, 비위의 혈 생성 역할을 강조한 점, 그리고 현대 의학의 성선·유선 호르몬 개념과 한의학이 일치한다고 본 점이 핵심입니다. 월경통, 경폐, 월경과다를 각각 원인과 증후로 나누어 처방과 치료 방침을 제시하면서도, 월경과다에서는 빈혈과 생명 위험까지 경고하며 고혈압과 저혈압에 따라 다르게 접근해야 한다고 강조한 것이 인상적입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "네, 오늘 함께 살펴본 1963년 부인과의 임상적 고찰 제2편, 월경의 종류부터 여러 부인병의 병리와 치료까지 차분히 정리해 보았습니다. 함께해 주셔서 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1963년 장재남 선생이 쓴 부인과의 임상적 고찰 제2편을 함께 살펴보려고 합니다. 이 글은 월경의 종류부터 여러 부인병까지 폭넓게 다루고 있는데요, 먼저 월경을 어떻게 분류했는지 궁금합니다.\n\n전문가: 네, 이 글에서는 정상 체질과 이상 체질로 나누어 설명합니다. 정상 체질에는 석 달마다 한 번 오는 거경, 일 년에 한 번 오는 피년, 평생 월경이 없는 암경 같은 종류가 있고, 이상 체질에는 월경기 토혈이나 코피 같은 역경, 임신 후에도 매월 월경이 있으면서 순산하는 태성, 임신 수개월 뒤 대량 출혈이 있으나 태아가 떨어지지 않는 누태가 있습니다.\n\n진행자: 그러니까 충임맥의 기능을 호르몬 분비처럼 이해한 것이군요. 그렇다면 혈이 생기는 데에는 비위가 어떤 역할을 한다고 보았나요?\n\n전문가: 비는 음토, 위는 양토로서 충임에 통속되어 있으므로, 비위가 조화되면 혈이 저절로 생긴다고 했습니다. 이른바 혈은 수곡의 청기에서 저절로 생긴다는 것인데, 과로나 경동, 울노는 금물이고 부인병은 시기에 따라 유발되므로 절대적인 섭생법이 필요하다고 강조합니다.\n\n진행자: 섭생이 참 중요하겠네요. 이어서 월경과 배란, 수태의 관계도 다루는데요, 수태기는 어떻게 설명했나요?\n\n전문가: 난소에서 내분비물질이 혈중으로 분비되어 월경과 생체의 특수 기능을 영위한다고 봅니다. 난자가 성숙 배출될 때 난포가 황체로 변하고 자궁 점막에 주기적 변화를 일으켜 경혈이 나타난다는 것입니다. 수태기는 다음 월경 초일 다음날부터 12일에서 19일까지 8일간으로 보며, 수태되면 월경이 폐지되고 난소 호르몬 분비가 억제된다고 설명합니다.\n\n진행자: 오늘 이야기를 들으니 1963년 글인데도 월경의 분류와 병리, 처방이 꽤 체계적으로 정리되어 있다는 느낌이 듭니다. 마지막으로 이 글이 특히 강조하는 점을 한 마디로 정리해 주실 수 있을까요?\n\n전문가: 충임맥을 성선 계통으로 보고 심·소장과의 표리 관계, 비위의 혈 생성 역할을 강조한 점, 그리고 현대 의학의 성선·유선 호르몬 개념과 한의학이 일치한다고 본 점이 핵심입니다. 월경통, 경폐, 월경과다를 각각 원인과 증후로 나누어 처방과 치료 방침을 제시하면서도, 월경과다에서는 빈혈과 생명 위험까지 경고하며 고혈압과 저혈압에 따라 다르게 접근해야 한다고 강조한 것이 인상적입니다.\n\n진행자: 네, 오늘 함께 살펴본 1963년 부인과의 임상적 고찰 제2편, 월경의 종류부터 여러 부인병의 병리와 치료까지 차분히 정리해 보았습니다. 함께해 주셔서 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1963_1_3_113_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 116.06,
+   "bytes": 696621,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1963_1_3_113_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 9,
+   "gap_sec": 0.35,
+   "duration_sec": 177.0,
+   "bytes": 1062237,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "張 載 痛",
+   "corrected": "張 載 南",
+   "reason": "저자명이 장재남(張載南)이므로 '痛'은 '南'의 오기로 판단됨"
+  },
+  {
+   "ocr": "2、衝任脉과 月經",
+   "corrected": "2、衝任脉과 月經",
+   "reason": "번호가 1,3,4,5,6,7 사이에 2가 중복 배치되어 원문 구성상 오류 가능성 있음(판독 유지)"
+  },
+  {
+   "ocr": "胞亡 黃體",
+   "corrected": "胞壞 黃體",
+   "reason": "난포가 황체로 변한다는 문맥상 '亡'은 '壞(터질 괴)'의 오기로 보임"
+  },
+  {
+   "ocr": "例전대",
+   "corrected": "例컨대",
+   "reason": "예시 접속어로 '例컨대'가 자연스러움"
+  },
+  {
+   "ocr": "痛感を",
+   "corrected": "痛感을",
+   "reason": "일본어 조사 'を'가 혼입된 OCR 오류로 '을'로 교정"
+  },
+  {
+   "ocr": "敏하지서",
+   "corrected": "敏하지 못하여",
+   "reason": "문맥상 '敏하지 못하여' 또는 유사 표현이 누락/오독된 것으로 보임"
+  },
+  {
+   "ocr": "養水の",
+   "corrected": "養水의",
+   "reason": "일본어 조사 'の'가 혼입된 OCR 오류로 '의'로 교정"
+  },
+  {
+   "ocr": "尊懷",
+   "corrected": "尊懷",
+   "reason": "문맥상 '잡다한 생각/번민'을 뜻하는 표현으로 보이나 정확한 어휘는 확인 필요"
+  },
+  {
+   "ocr": "令子虐",
+   "corrected": "令子虐",
+   "reason": "원문 표기 유지, '母令子虐'은 '모손자학' 관련 표현으로 보이나 정확한 판독은 확인 필요"
+  },
+  {
+   "ocr": "逢朮",
+   "corrected": "蓬朮",
+   "reason": "활혈거어 약재명으로 '蓬朮(봉출)'이 타당함"
+  },
+  {
+   "ocr": "熱地白朮",
+   "corrected": "熱地白朮",
+   "reason": "처방 구성 기재로 보이나 '熱地'는 '熱地黃' 또는 '地黃'의 오기 가능성 있어 확인 필요"
+  },
+  {
+   "ocr": "各一兩",
+   "corrected": "各一兩",
+   "reason": "단위 '兩(냥)' 표기는 유지하되 근대 계량 표기 확인 필요"
+  },
+  {
+   "ocr": "各五朮",
+   "corrected": "各五錢",
+   "reason": "처방 용량 표기상 '五朮'는 '五錢'의 오기로 보임"
+  },
+  {
+   "ocr": "各三朮",
+   "corrected": "各三錢",
+   "reason": "위와 동일, '三朮'는 '三錢'의 오기로 보임"
+  },
+  {
+   "ocr": "各二朮",
+   "corrected": "各二錢",
+   "reason": "위와 동일, '二朮'는 '二錢'의 오기로 보임"
+  },
+  {
+   "ocr": "各一朮",
+   "corrected": "各一錢",
+   "reason": "위와 동일, '一朮'는 '一錢'의 오기로 보임"
+  },
+  {
+   "ocr": "引り飲料禁止",
+   "corrected": "引り飲料禁止",
+   "reason": "일본어 'り'가 혼입된 형태로 '引飮料禁止' 또는 유사 표현의 OCR 오류 가능성, 확인 필요"
+  },
+  {
+   "ocr": "其量は",
+   "corrected": "其量은",
+   "reason": "일본어 조사 'は'가 혼입된 OCR 오류로 '은'으로 교정"
+  },
+  {
+   "ocr": "一〇〇cc",
+   "corrected": "100cc",
+   "reason": "한자·아라비아숫자 혼용 표기를 현대식 표기로 정리"
+  },
+  {
+   "ocr": "一二〇cc",
+   "corrected": "120cc",
+   "reason": "위와 동일"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 저자명",
+   "issue": "저자 '張載痛'이 '張載南'의 오기일 가능성 높음. 원문 대조 필요.",
+   "detail": "장재남(張載南)으로 추정됨"
+  },
+  {
+   "location": "page 1 월경 종류 번호",
+   "issue": "1,2,3 다음 다시 2,4,5,6,7로 번호가 중복/불규칙함. 원문 조판 오류 여부 확인 필요.",
+   "detail": "居經(3) 다음 '2、衝任脉과 月經'이 삽입된 구성"
+  },
+  {
+   "location": "page 1 '敏하지서'",
+   "issue": "문맥이 끊겨 판독 불명. '敏하지 못하여' 등 누락 가능성.",
+   "detail": "앞뒤 문장과 연결 확인 필요"
+  },
+  {
+   "location": "page 1 '尊懷'",
+   "issue": "한의학 문맥에서 흔히 쓰이는 표현인지 확인 필요.",
+   "detail": "번민/잡념 관련 어휘 가능성"
+  },
+  {
+   "location": "page 1 '母令子虐'",
+   "issue": "'母令子虐' 표현의 정확한 한의학 용어 여부 확인 필요.",
+   "detail": "목생화/화생토 맥락의 서술"
+  },
+  {
+   "location": "page 2 '胞亡 黃體'",
+   "issue": "'胞亡'은 '胞壞' 또는 '胞破'일 가능성.",
+   "detail": "난포 파열 후 황체 형성 서술"
+  },
+  {
+   "location": "page 2 '例전대'",
+   "issue": "'例전대'는 '例컨대'의 오기로 보임.",
+   "detail": "예시 접속어 확인"
+  },
+  {
+   "location": "page 2 '痛感を'",
+   "issue": "일본어 조사 혼입. '痛感을'로 교정했으나 원문 표기 확인 필요.",
+   "detail": "OCR 문자 혼입 가능성"
+  },
+  {
+   "location": "page 2 '養水の'",
+   "issue": "일본어 조사 혼입. '養水의'로 교정.",
+   "detail": "금생수 맥락의 서술"
+  },
+  {
+   "location": "page 3 처방 '逢朮'",
+   "issue": "'逢朮'는 '蓬朮(봉출)'일 가능성 높음.",
+   "detail": "혈체어복통 처방 구성 약재"
+  },
+  {
+   "location": "page 3 처방 용량 '五朮/三朮/二朮/一朮'",
+   "issue": "'朮'가 '錢'의 오기일 가능성. 처방 용량 단위 확인 필요.",
+   "detail": "通用溢經湯 구성 용량"
+  },
+  {
+   "location": "page 3 '熱地白朮'",
+   "issue": "'熱地'가 '地黃' 또는 '熱地黃'의 오기 가능성.",
+   "detail": "처방 구성 약재명 확인"
+  },
+  {
+   "location": "page 3 '引り飲料禁止'",
+   "issue": "일본어 'り' 혼입. '引飮料禁止' 등 원문 확인 필요.",
+   "detail": "대증요법 항목"
+  },
+  {
+   "location": "page 3 '其量は'",
+   "issue": "일본어 조사 혼입. '其量은'으로 교정.",
+   "detail": "월경량 서술 부분"
+  },
+  {
+   "location": "page 3 '(二) 寒入血室 / (二) 熱入血室'",
+   "issue": "소제목 번호가 중복됨. '(一)/(二)' 등 원문 번호 체계 확인 필요.",
+   "detail": "혈체어혈 관련 증치 항목"
+  },
+  {
+   "location": "page 3 '大溫經湯'",
+   "issue": "처방명 '大溫經湯'의 정확한 문헌 출처/표기 확인 필요.",
+   "detail": "한입혈실 치료방"
+  },
+  {
+   "location": "page 3 '分心氣飲에서 羌活半夏桑白皮를 除去'",
+   "issue": "분심기음 가감 구성의 정확성 확인 필요.",
+   "detail": "칠정울결 치료방"
+  },
+  {
+   "location": "page 3 '(次號繼續)'",
+   "issue": "다음 호로 이어짐을 표시. 권호/면수 연속성 확인 필요.",
+   "detail": "1권 3호 이어짐 여부"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 14.81,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T02:03:47.453377+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 167.98,
+   "usage": {
+    "prompt_tokens": 3674,
+    "completion_tokens": 5116,
+    "total_tokens": 8790,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 78.69,
+   "usage": {
+    "prompt_tokens": 3484,
+    "completion_tokens": 2830,
+    "total_tokens": 6314,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 49.15,
+   "usage": {
+    "prompt_tokens": 3386,
+    "completion_tokens": 2232,
+    "total_tokens": 5618,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 64.17,
+   "dialogue_elapsed_sec": 29.56
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1963_1_3_113/document_parse_enhanced.json",
+  "layout_analysis": "working/1963_1_3_113/layout_analysis.json",
+  "ocr_reading_order": "working/1963_1_3_113/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1963_1_3_113/solar_restore_raw.json",
+  "solar_translate_raw": "working/1963_1_3_113/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1963_1_3_113/solar_scripts_raw.json",
+  "analysis": "working/1963_1_3_113/analysis.json",
+  "scripts": "working/1963_1_3_113/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 620,
+    "2": 1175,
+    "3": 1221
+   },
+   "ocr_page_chars": {
+    "1": 620,
+    "2": 1175,
+    "3": 1221
+   },
+   "min_page_chars": 620,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 18,
+   "audio": {
+    "narration": {
+     "duration_sec": 116.06,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 696621
+    },
+    "dialogue": {
+     "duration_sec": 177.0,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1062237
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T02:10:36+09:00"
+ }
+}
