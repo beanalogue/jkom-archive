@@ -26,6 +26,7 @@ SITE_DATA = SITE / "data"
 PILOT_ARCHIVE_DIR = WORK / "old-paper-upstage-pilot" / "out" / "archive"
 PROGRESS_PATH = DATA / "progress.json"
 QUARANTINE_DIR = DATA / "quarantine"
+TEMPLATE_DIR_CANDIDATES = [BASE / "site_template", BASE / "deploy-src" / "site_template"]
 
 REVIEW_NOTICE = "원문 판독·번역·음성은 AI 초안으로 검수 전입니다."
 
@@ -36,6 +37,40 @@ def now_kst() -> str:
 
 def load_json(p: Path):
     return json.loads(p.read_text(encoding="utf-8"))
+
+
+def find_template_dir() -> Path | None:
+    """정적 템플릿 폴더(site_template/) 탐색 — automation 체크아웃 기준 BASE/site_template,
+    미니PC 배치 폴더(~/jkom-archive) 기준 BASE/deploy-src/site_template."""
+    for d in TEMPLATE_DIR_CANDIDATES:
+        if (d / "index.html").exists():
+            return d
+    return None
+
+
+def sync_templates(verbose: bool = False) -> int:
+    """site_template/ 의 정적 템플릿(index.html·styles.css·app.js·favicon.svg·assets·fonts)을
+    site/ 로 복사한다. 데이터 사본(site/data/)은 건드리지 않으며, 템플릿 폴더가 없으면 건너뛴다.
+    → build_site.py 를 다시 돌려도 디자인이 최신 템플릿 그대로 유지된다."""
+    src = find_template_dir()
+    if not src:
+        if verbose:
+            print("[build_site] templates: site_template 없음 — 기존 site/ 템플릿 유지")
+        return 0
+    copied = 0
+    for p in sorted(src.rglob("*")):
+        if not p.is_file():
+            continue
+        rel = p.relative_to(src)
+        if rel.parts and rel.parts[0] == "data":
+            continue
+        dst = SITE / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(p, dst)
+        copied += 1
+    if verbose:
+        print(f"[build_site] templates synced ({copied} files) from {src}")
+    return copied
 
 
 def save_json(p: Path, obj) -> None:
@@ -117,9 +152,11 @@ def build(verbose: bool = False) -> dict:
     ensure_pilot_articles(progress)
     quarantined = collect_quarantined_ids(progress)
 
+    SITE.mkdir(parents=True, exist_ok=True)
     SITE_DATA.mkdir(parents=True, exist_ok=True)
     (SITE_DATA / "articles").mkdir(parents=True, exist_ok=True)
     (SITE_DATA / "audio").mkdir(parents=True, exist_ok=True)
+    sync_templates(verbose=verbose)
 
     # progress article 메타와 archive JSON 매칭
     prog_articles = {a["id"]: a for a in progress.get("articles", [])}
@@ -179,6 +216,8 @@ def build(verbose: bool = False) -> dict:
             "ocr_corrections_count": len(arch.get("ocr_corrections", [])),
             "summary": arch.get("summary", ""),
             "podcast_title": (arch.get("scripts") or {}).get("podcast_title", ""),
+            "blog_title": ((arch.get("blog") or {}).get("title") or ""),
+            "title_hanja": art.get("title_hanja", ""),
         })
 
     # 같은 호 안에서는 JKOM 게재번호 내림차순 = 지면(쪽)순. (게재번호는 뒤 페이지일수록 작다)

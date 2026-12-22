@@ -21,6 +21,13 @@ if [ ! -d "$DEPLOY/.git" ] || [ ! -d "$SRC/.git" ]; then
   echo "[publish] ERROR: deploy/ 또는 deploy-src/ git 체크아웃이 없습니다 ($ROOT)"; exit 1
 fi
 
+# ---------- 0) 원격과 동기화 ----------
+# 다른 곳(디자인 커밋 등)에서 main/automation 이 앞서 있으면 rebase 후 배포한다.
+git -C "$DEPLOY" pull --rebase --autostash -q origin main || {
+  echo "[publish] ERROR: deploy(main) 를 origin/main 위로 rebase 하지 못했습니다 — 충돌 확인 진행 필요"; exit 1;
+}
+git -C "$SRC" pull --rebase --autostash -q origin automation || echo "[publish] WARN: deploy-src(automation) rebase 실패 — automation push 생략될 수 있음"
+
 # ---------- 1) site/ → deploy/ (main) ----------
 python3 - "$ROOT/site" "$DEPLOY" <<'PY'
 import os, shutil, sys
