@@ -1,0 +1,4298 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T01:48:31+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1963_1_2_110",
+  "number": "110",
+  "year": 1963,
+  "volume": 1,
+  "issue": 2,
+  "issue_month": "Jun 1963",
+  "title": "한의학논리체계에서의 음양설(陰陽說)의 타당성에 관한 시론",
+  "authors": "유창배",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba63004.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba63004.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=110",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba63004.pdf",
+  "bytes": 309596,
+  "sha256": "1f7af68da92ebae755a978f8f07c211f4587a5075d97a2b5f460aa9506ec0504",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 5,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.136,
+      "y1": 0.163,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.195,
+      "y1": 0.23,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.284,
+      "y1": 0.309,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.371,
+      "y1": 0.636,
+      "n_columns": 28
+     },
+     {
+      "band": 4,
+      "y0": 0.662,
+      "y1": 0.927,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 21.46,
+     "row_neighbors_avg": 18.71,
+     "element_tall_ratio": 0.949
+    }
+   },
+   "element_count": 61,
+   "word_count": 690
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.086,
+      "y1": 0.354,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.376,
+      "y1": 0.644,
+      "n_columns": 27
+     },
+     {
+      "band": 2,
+      "y0": 0.666,
+      "y1": 0.934,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 31.1,
+     "row_neighbors_avg": 18.06,
+     "element_tall_ratio": 0.988
+    }
+   },
+   "element_count": 87,
+   "word_count": 945
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.083,
+      "y1": 0.352,
+      "n_columns": 10
+     },
+     {
+      "band": 1,
+      "y0": 0.369,
+      "y1": 0.64,
+      "n_columns": 8
+     },
+     {
+      "band": 2,
+      "y0": 0.661,
+      "y1": 0.928,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.66,
+     "row_neighbors_avg": 15.56,
+     "element_tall_ratio": 0.789
+    }
+   },
+   "element_count": 21,
+   "word_count": 786
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.084,
+      "y1": 0.35,
+      "n_columns": 25
+     },
+     {
+      "band": 1,
+      "y0": 0.373,
+      "y1": 0.637,
+      "n_columns": 25
+     },
+     {
+      "band": 2,
+      "y0": 0.662,
+      "y1": 0.926,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.03,
+     "row_neighbors_avg": 17.5,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 80,
+   "word_count": 896
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.81,
+    0.053,
+    0.867,
+    0.069
+   ],
+   "word_count": 1,
+   "text": "1-38"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.338,
+    0.136,
+    0.646,
+    0.163
+   ],
+   "word_count": 8,
+   "text": "漢醫學論理體系에서의"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.221,
+    0.195,
+    0.779,
+    0.23
+   ],
+   "word_count": 12,
+   "text": "陰陽說의 妥当性 에 關한 試論"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.553,
+    0.284,
+    0.804,
+    0.309
+   ],
+   "word_count": 3,
+   "text": "柳 昌 培"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.788,
+    0.427,
+    0.819,
+    0.553
+   ],
+   "word_count": 4,
+   "text": "을意味하는가"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.863,
+    0.397,
+    0.895,
+    0.622
+   ],
+   "word_count": 8,
+   "text": "一、哲學的인所謂陰陽과"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.825,
+    0.428,
+    0.856,
+    0.622
+   ],
+   "word_count": 8,
+   "text": "漢醫學의 關聯은 무엇"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.75,
+    0.381,
+    0.772,
+    0.636
+   ],
+   "word_count": 16,
+   "text": "漢醫學原理에對한說明이陰陽이니五行"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.371,
+    0.744,
+    0.636
+   ],
+   "word_count": 10,
+   "text": "이니하여 그解説이나用語가極히非現"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.371,
+    0.717,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "質的이고 非科學的인 語韻을 품기는것만은"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.664,
+    0.371,
+    0.687,
+    0.636
+   ],
+   "word_count": 10,
+   "text": "事實이다。 따라서 이러한 用語表現으로 하"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.638,
+    0.371,
+    0.66,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "여금 漢醫學的 臨床療法 그 自體가 何等"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.61,
+    0.371,
+    0.633,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "의 學術的價值조차 없는것으로 誤認하는事"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.583,
+    0.371,
+    0.605,
+    0.636
+   ],
+   "word_count": 10,
+   "text": "例가 不少한것도 事實이다。 그러나 이러한"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.554,
+    0.371,
+    0.576,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "表現様式이 現實的으 로 或 錯誤點이 있것"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.371,
+    0.548,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "나 또는 一般大衆 特히 科學至上讚美論者"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.371,
+    0.521,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "들間에서 漢醫學의 말하는 陰陽 또는 五"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.471,
+    0.371,
+    0.493,
+    0.636
+   ],
+   "word_count": 9,
+   "text": "行의 음바론 理解를 갖지못하는데서 漢醫"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.371,
+    0.464,
+    0.636
+   ],
+   "word_count": 13,
+   "text": "學을 非科學的이니 非現實的이니 하는것은"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.414,
+    0.371,
+    0.436,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "甚히 遺憾스러울뿐아니라 甚至於 迷信的行"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.371,
+    0.409,
+    0.636
+   ],
+   "word_count": 8,
+   "text": "術視하는때 이르러서야 이것은 冒濱이라"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.371,
+    0.388,
+    0.478
+   ],
+   "word_count": 3,
+   "text": "아니할 수 없다。"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.382,
+    0.361,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "陰陽說은 元來 中國哲學의 根幹으로 發"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.309,
+    0.371,
+    0.331,
+    0.636
+   ],
+   "word_count": 11,
+   "text": "展한 論理로서 東洋諸國에서는 일즉부터 宇"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.371,
+    0.303,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "宙自然的 理法을 이 陰陽說로서 說明해왔"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.371,
+    0.274,
+    0.636
+   ],
+   "word_count": 13,
+   "text": "던것이다。即 陰陽量의 配合의 差異에 依"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.371,
+    0.246,
+    0.636
+   ],
+   "word_count": 14,
+   "text": "하여 五行의 物質이 化生하고 陰陽兩氣之"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.197,
+    0.371,
+    0.219,
+    0.636
+   ],
+   "word_count": 14,
+   "text": "消長에 依하여 四時의 季節이 選易한다는"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.17,
+    0.371,
+    0.192,
+    0.636
+   ],
+   "word_count": 11,
+   "text": "自然觀察의 大前提를 이루어왔던것이다。太"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.371,
+    0.165,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "極而生兩儀(天地陰陽을 말함)하고 兩儀가 生"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.371,
+    0.136,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "四象하고 四象이 生八卦하고 八卦는 變六"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.371,
+    0.107,
+    0.636
+   ],
+   "word_count": 10,
+   "text": "十四交한다고해서自然界를包容하고있는"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.868,
+    0.662,
+    0.894,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "陰陽配合의量的差別相은無限大로피자나"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.84,
+    0.662,
+    0.862,
+    0.927
+   ],
+   "word_count": 14,
+   "text": "가는지요、所謂天地之間에萬物之靈長이"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.662,
+    0.836,
+    0.927
+   ],
+   "word_count": 11,
+   "text": "할수있는 우리 人生도 自然界의 陰陽調和"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.662,
+    0.808,
+    0.927
+   ],
+   "word_count": 11,
+   "text": "의 한 生體로 태어난것이요、宇宙萬物이"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.662,
+    0.78,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "또한 自然界의 陰陽調和裡에서만 生成遷易"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.731,
+    0.662,
+    0.753,
+    0.733
+   ],
+   "word_count": 1,
+   "text": "하는것이다。"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.674,
+    0.721,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "科學者は 物質을 窮極的으 로 究明할때"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.662,
+    0.695,
+    0.927
+   ],
+   "word_count": 10,
+   "text": "陽核 또는 陰電子說에 그치기에이르나 哲"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.662,
+    0.666,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "學者는 大概 肉眼으로 證明하기에는 困難"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.662,
+    0.638,
+    0.927
+   ],
+   "word_count": 12,
+   "text": "한 靈界 또는 名稱은있어도 可視限界를"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.662,
+    0.609,
+    0.927
+   ],
+   "word_count": 12,
+   "text": "超越한『氣運』같은것을 物質의 實質에까지"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.662,
+    0.581,
+    0.927
+   ],
+   "word_count": 11,
+   "text": "많이 引用하는 實存性を 認證하고있는것이"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.662,
+    0.554,
+    0.927
+   ],
+   "word_count": 12,
+   "text": "다。이렇게 象과徵을 土臺로해서 陰陽·兩"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.503,
+    0.662,
+    0.525,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "儀가 交易 運動 循環하는것이 積分學的"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.662,
+    0.498,
+    0.927
+   ],
+   "word_count": 9,
+   "text": "原理이기도하다。다시말하면 自然科學이 말"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.662,
+    0.471,
+    0.927
+   ],
+   "word_count": 16,
+   "text": "하는 無機·元素學等은 곳 哲學과 陰陽의"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.662,
+    0.443,
+    0.927
+   ],
+   "word_count": 11,
+   "text": "窮極的實存이 이루어진 결과이라고筆者는"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.662,
+    0.414,
+    0.744
+   ],
+   "word_count": 3,
+   "text": "確實하구시다。"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.363,
+    0.674,
+    0.385,
+    0.925
+   ],
+   "word_count": 13,
+   "text": "哲學 陰陽이라함은 自然遷易 造成 生成"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.662,
+    0.356,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "等等 千態萬象으로 또는 春 夏 秋 冬"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.662,
+    0.328,
+    0.925
+   ],
+   "word_count": 16,
+   "text": "四季가 自然界의 陰陽調和의 한 現象으로"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.662,
+    0.301,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "變遷하고있음은 三尺童子라도 理解하기 뒤"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.662,
+    0.274,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "울일이니 어찌 形而下的範鑄를 法則으로한"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.662,
+    0.245,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "可視科學만을 至上으로 主張할수 있을것인"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.672,
+    0.188,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "漢醫學에서 말하는 (臟腑篇) 五行說은多"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.662,
+    0.16,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "元論이요 陰陽說은 二元論이요 太極說은"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.109,
+    0.662,
+    0.131,
+    0.925
+   ],
+   "word_count": 13,
+   "text": "一元論이니 多元論은 二元論에 統制되고"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.078,
+    0.662,
+    0.1,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "二元論은 一元論에 歸一하는곳에 東洋醫學"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.438,
+    0.939,
+    0.52,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 4 -"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.127,
+    0.056,
+    0.182,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "1-39"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.903,
+    0.086,
+    0.925,
+    0.269
+   ],
+   "word_count": 5,
+   "text": "問의 眞面目이 있는 것이다。"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.876,
+    0.098,
+    0.898,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "이 陰陽說을 哲學的으 로 論評解說한다는"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.846,
+    0.086,
+    0.868,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "것은 너무 浩濟한일일뿐外라 여기서는 다"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.819,
+    0.086,
+    0.841,
+    0.349
+   ],
+   "word_count": 8,
+   "text": "만 漢醫學을 理解하는데 도움이될 몇가지"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.086,
+    0.813,
+    0.256
+   ],
+   "word_count": 6,
+   "text": "具解를 論及하려하는것이다。"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.098,
+    0.785,
+    0.349
+   ],
+   "word_count": 5,
+   "text": "알기쉽게말하여 『陽』은 動을 意味하고"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.086,
+    0.757,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "『陰』은 靜을 意味하는것이요 『陽』은 積極"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.086,
+    0.729,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "的象徵이요 『陰』은 消極的象徵인것이다。사"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.681,
+    0.086,
+    0.703,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "람이나 모든動物이 活動을 旺盛히하면 많"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.086,
+    0.674,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "은 熱量을 消耗하게되어 體溫은 上昇하는"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.086,
+    0.646,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "反面、活動을 적게하면 體溫은 降下한다。"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.086,
+    0.618,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "이래서 『熱』은 陽이라하고 『寒』은 陰이라"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.086,
+    0.591,
+    0.158
+   ],
+   "word_count": 1,
+   "text": "하는것이다。"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.102,
+    0.564,
+    0.351
+   ],
+   "word_count": 9,
+   "text": "그래서 科學的인 能率보다 면저 陰陽의"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.086,
+    0.537,
+    0.351
+   ],
+   "word_count": 10,
+   "text": "調和가 잘이루어져만 우리는 正常的生理"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.086,
+    0.509,
+    0.351
+   ],
+   "word_count": 12,
+   "text": "狀態의 所謂 健康을 維持할수있고 陰陽이"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.086,
+    0.48,
+    0.351
+   ],
+   "word_count": 10,
+   "text": "不調하면 生理的均衡이 깨여지고 따라서"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.086,
+    0.452,
+    0.351
+   ],
+   "word_count": 9,
+   "text": "病的現象이 생기는것이니 무릇疾病이라는"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.086,
+    0.425,
+    0.351
+   ],
+   "word_count": 11,
+   "text": "것은 모다 常軌的生理狀態를 벗어난것을"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.086,
+    0.396,
+    0.171
+   ],
+   "word_count": 1,
+   "text": "입었는것이다。"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.344,
+    0.1,
+    0.367,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "過함도 病이요 不足함도 病이다。 體溫이"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.088,
+    0.339,
+    0.352
+   ],
+   "word_count": 10,
+   "text": "三十九度나 四十度로 을라간것도 病이요"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.088,
+    0.311,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "三十五나 三十四度로 내려간것도 또한 病"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.088,
+    0.284,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "인것이다。脉搏이 九十回나 百回로 많아진"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.088,
+    0.255,
+    0.354
+   ],
+   "word_count": 12,
+   "text": "것도 病이요 五十回나 四十回로 적어진것"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.091,
+    0.226,
+    0.354
+   ],
+   "word_count": 12,
+   "text": "도 病인것이다。 이境遇 前者는 陽의 活動"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.091,
+    0.198,
+    0.354
+   ],
+   "word_count": 11,
+   "text": "이 強해진 現象이요 陰은 弱한것이며 後"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.088,
+    0.167,
+    0.353
+   ],
+   "word_count": 14,
+   "text": "者は 陰의活動이 強해진現象이요 反面 陽"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.089,
+    0.138,
+    0.274
+   ],
+   "word_count": 7,
+   "text": "은 弱한때의 現象인 것이다。"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.893,
+    0.396,
+    0.923,
+    0.638
+   ],
+   "word_count": 9,
+   "text": "一 陰陽의 生理學的 現象"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.856,
+    0.434,
+    0.885,
+    0.474
+   ],
+   "word_count": 2,
+   "text": "觀察"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.376,
+    0.838,
+    0.64
+   ],
+   "word_count": 23,
+   "text": "사람의 生理作用에는 두가지의 對立된힘 이 있으니 하나 는 臓器의機能을 助長하는"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.376,
+    0.781,
+    0.64
+   ],
+   "word_count": 9,
+   "text": "힘이요 다른하나는 그機能を抑壓하는 힘"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.731,
+    0.376,
+    0.753,
+    0.461
+   ],
+   "word_count": 2,
+   "text": "이라 하겠다。"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.703,
+    0.391,
+    0.726,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "그 一 例 로 心 臟 의 神經 分 布 狀 態 를 觀 察 하"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.376,
+    0.7,
+    0.64
+   ],
+   "word_count": 9,
+   "text": "면 다음과같은 相對性現象을 불수있다。心"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.376,
+    0.672,
+    0.64
+   ],
+   "word_count": 17,
+   "text": "臟抑制神經(陰性神經)은 兩側의 迷走神經"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.376,
+    0.646,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "을 經由하여 心臓神経叢에 이르고있다。이"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.376,
+    0.618,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "것을 現代醫學的인 說明에 依하면 一方"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.376,
+    0.591,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "(兩側이면 더욱 顯著할것임)의 迷走神經을"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.376,
+    0.564,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "품고 그末稍의 切斷部位에 刺戟을加하면"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.376,
+    0.536,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "心臟實質에 對하여 다음과같은 作用을 이"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.379,
+    0.508,
+    0.424
+   ],
+   "word_count": 1,
+   "text": "르킨다。"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.391,
+    0.477,
+    0.641
+   ],
+   "word_count": 16,
+   "text": "1、博動數의減少 又は 暫間 舒張狀態의"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.426,
+    0.402,
+    0.449,
+    0.592
+   ],
+   "word_count": 9,
+   "text": "博動休止(陰性크로노트로프作用)"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.391,
+    0.421,
+    0.629
+   ],
+   "word_count": 13,
+   "text": "2、收縮度の 減弱(陰性이노트로프作用)"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.391,
+    0.394,
+    0.641
+   ],
+   "word_count": 13,
+   "text": "3、興奮傳達의遲滯(陰性트로트로프作用)"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.343,
+    0.391,
+    0.366,
+    0.604
+   ],
+   "word_count": 13,
+   "text": "4、興奮性減弱(陰性바르트로프作用)"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.312,
+    0.391,
+    0.334,
+    0.641
+   ],
+   "word_count": 17,
+   "text": "心臟의 抑壓神經中樞의 興奮은 血液內에"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.286,
+    0.379,
+    0.308,
+    0.642
+   ],
+   "word_count": 14,
+   "text": "서 酸素가 缺乏되고 炭酸이 積滯될때 增"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.379,
+    0.28,
+    0.642
+   ],
+   "word_count": 15,
+   "text": "進되며(血非氣변不行) 또 血壓이 昇騰할때"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.23,
+    0.38,
+    0.252,
+    0.495
+   ],
+   "word_count": 8,
+   "text": "增進한다(陽極生陰)"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.394,
+    0.224,
+    0.642
+   ],
+   "word_count": 18,
+   "text": "心臟의 加速神經(陽性神經)은 交感神經으"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.174,
+    0.381,
+    0.197,
+    0.643
+   ],
+   "word_count": 15,
+   "text": "로서 그作用은 抑壓神經과는 相反의 作用"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.147,
+    0.381,
+    0.169,
+    0.515
+   ],
+   "word_count": 5,
+   "text": "을 營爲하는 것이다。"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.394,
+    0.141,
+    0.644
+   ],
+   "word_count": 15,
+   "text": "萬一 心臟에 抑壓神經の分布가 없고 加"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.901,
+    0.666,
+    0.925,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "速神経만 分布하고있다고 假想해보자 그때"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.875,
+    0.666,
+    0.898,
+    0.929
+   ],
+   "word_count": 16,
+   "text": "엔 心臓博動이 一分間に 百回나 千回式"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.666,
+    0.866,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "無限量으로 頻數해저서 當湯에 人體는 타"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.666,
+    0.84,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "서 없어질것이요 이와反對로抑壓神經의分"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.666,
+    0.811,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "布만 있다고 假想할면 心臓의 活動은 停"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.666,
+    0.781,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "止되고 굿 생명은 잃어버릴것이 明若觀火"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.666,
+    0.755,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "한 事理가 아니겠는가 그럼으로 一定한脉"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.666,
+    0.729,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "博을 維持하려면 于先 이 두神經의 相對"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.666,
+    0.703,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "的 估抗에依한 調節作用을 想像하지않을수"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.666,
+    0.674,
+    0.736
+   ],
+   "word_count": 1,
+   "text": "없는것이다。"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.678,
+    0.646,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "이것이 即 漢醫學에서 이론바 『陰·陽』"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.666,
+    0.618,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "의 調和法則이라 아니할수없는 點이다。그"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.666,
+    0.59,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "림에도 不拘하고 一定한 範鑄內에서 매도"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.666,
+    0.562,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "는 観察眼에서볼때 漢醫學을 非科學的存在"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.666,
+    0.534,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "로 가법계 評價하거나 甚至於 科學이 發"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.666,
+    0.507,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "達함에따라 漢醫學은 自然히 消滅하리라는"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.666,
+    0.48,
+    0.929
+   ],
+   "word_count": 17,
+   "text": "妄想論者도 不無하니 眞正한 科學的探究野"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.666,
+    0.453,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "의 狹量を 痛嘆할 機會가 非一非再한것이"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.666,
+    0.425,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "다。筆者가 強調하여 마지않는것은 오히려"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.666,
+    0.396,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "科學의 境界가 發達될수록 『漢醫學』即"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.666,
+    0.368,
+    0.929
+   ],
+   "word_count": 16,
+   "text": "漢醫學의 基幹을이룬 哲學的論理體系는 보"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.666,
+    0.34,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "다머 實證的인 發展發見이 이루어 질것을"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.666,
+    0.314,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "確信하는바이다。 왜야하면 지금을 所謂 科"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.666,
+    0.285,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "學萬能時代라 불리워지고있으나 科學的探究"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.666,
+    0.258,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "野가 窮極에 到達하면 畢竟에는 哲學的論"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.666,
+    0.23,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "理體系에 到達하는實例를 많은 科學의 理"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.666,
+    0.203,
+    0.865
+   ],
+   "word_count": 5,
+   "text": "論面에서 벌서 불수있는터이다。"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.682,
+    0.171,
+    0.933
+   ],
+   "word_count": 15,
+   "text": "앞에서引用한 神經의作用例를 漢醫學의"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.669,
+    0.141,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "基本的論理體系에 立脚시켜 観察할때 加速"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.483,
+    0.944,
+    0.564,
+    0.956
+   ],
+   "word_count": 3,
+   "text": "- 5 -"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.805,
+    0.049,
+    0.86,
+    0.065
+   ],
+   "word_count": 1,
+   "text": "1-40"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.085,
+    0.885,
+    0.352
+   ],
+   "word_count": 161,
+   "text": "神経이 恒久的으로 過度한 興喬狀態 即 體 溫이 平均體溫보다 높고 脉博이 強한것을 『陰虛陽勝』 『水磨火盛』 『眞陰不足』等等으로 觀察할수있고 反對로 抑壓神經이 繼續的으 로 過度한 興喬狀態에높이면 體溫이 低下 되고 活動力은 弱해질것이니 이러한狀態를 『陽虛陰勝』 『命門火衰』 또는 『氣의不足』等 으로 觀察하는것이 法則이라 하겠다。그리 고 이 陰陽을 調和하는 各神經의 興喬을 調節하는것은 『홀문』(内分泌液)과 『아우트 홀문』(홀문以外の 刺戟物質)으로 推定할수있 어서 漢醫學的調節機能에서 볼때 漢醫學은 同時에 『홀문』調節醫學의 權柄이탈 수 있는 妥當性이 充分한 體系醫學인 것이다。"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.45,
+    0.104,
+    0.48,
+    0.288
+   ],
+   "word_count": 8,
+   "text": "二、陰陽과 心理現象"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.083,
+    0.432,
+    0.35
+   ],
+   "word_count": 31,
+   "text": "人間이 人間으로서의 特性은 『心』과 『身』 다시말하여 心身の調和된 個性임에서 그特 性を 말할수있는 點이다。"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.083,
+    0.348,
+    0.349
+   ],
+   "word_count": 18,
+   "text": "따라서 生理的變化는 반드시 이에相應하는 心理的變動을 推想할수있고 心理的變"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.083,
+    0.265,
+    0.349
+   ],
+   "word_count": 22,
+   "text": "나는點을 想像치않을수 없는것이다。生理的 變化와 心理的變動은 이를 分離하여 생각"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.083,
+    0.21,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "할수없는 同一한 連關現象을 臨床面에서는"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.083,
+    0.182,
+    0.349
+   ],
+   "word_count": 8,
+   "text": "십게 觀察할수있는바이다。여기서或積의刺"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.083,
+    0.152,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "戟이 미치는 心理的 및 生理的인 影響의"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.083,
+    0.125,
+    0.254
+   ],
+   "word_count": 8,
+   "text": "聯關關係를論及하여보겠다。"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.096,
+    0.098,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "刺戟에는 大體로 肉體的인 刺戟과 精神"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.369,
+    0.885,
+    0.64
+   ],
+   "word_count": 175,
+   "text": "的인 刺戟으로 大別할수있다。그러나 兩云 個의 刺戟이 生體에 미치는 影響은 肉體 및精神에 同時에 變化와變動을 이르키게마 련이다。 A感情은 곳 B生理狀態를 意味하는것이 요 B生理的變化는 곳 B心理的變動과 聯關 關係에서 誘起되는것을 意味한다는것이다。 歡喜의感情은 곧 歡喜의表情으로 나타나고 變降의表情에서 悅樂의清緒를 찾을수 없는 것이니 表情은 곧 生理的變化의 表現인것 이다。 이러한 心理現象의 表現에서 陰陽兩 型을 다음과같이 區別할수있다。 (陽) ① 積極的 ② 動的 ③ 憤怒 ④ 輕快 ⑤ 歡喜(易笑) ⑥ 勇敢 ⑦ 野慾 (陰) ① 消極的 ② 靜的 ③ 怨恨 ④ 沉鬱 ⑤ 悲哀(易退) ⑥ 卑怯 ⑦ 思念"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.269,
+    0.392,
+    0.299,
+    0.636
+   ],
+   "word_count": 11,
+   "text": "四、空氣의 酸素 및 窒素와"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.23,
+    0.428,
+    0.261,
+    0.469
+   ],
+   "word_count": 2,
+   "text": "陰陽"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.383,
+    0.21,
+    0.636
+   ],
+   "word_count": 14,
+   "text": "漢醫學的 論理體系에서는 『陽』은 生氣로"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.374,
+    0.182,
+    0.566
+   ],
+   "word_count": 9,
+   "text": "陰은 死氣로 規定하고 있다。"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.383,
+    0.155,
+    0.636
+   ],
+   "word_count": 14,
+   "text": "이러한 陰陽의 作用을 生物에對한 空氣"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.37,
+    0.125,
+    0.636
+   ],
+   "word_count": 11,
+   "text": "의 窒素와 酸素의 作用에 比할수도있다。酸"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.369,
+    0.098,
+    0.636
+   ],
+   "word_count": 14,
+   "text": "素는 사람의呼吸에必要な氣體요窒素는"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.661,
+    0.883,
+    0.928
+   ],
+   "word_count": 234,
+   "text": "動物을 窒息시키는 氣體이니 이것으로 미 루어 酸素를 生氣로 또한 窒素를 死氣로 觀察할수도 있는것이다。그러나 酸素와 窒 素가 分離하여 呼吸에可能な 空氣를 形成 할수 없는것과 같이 陰陽도 各其 獨立하 여 人體의 生理的維持에 寄與할수없는것은 漢醫學의 基本思想이 되고있다。 (註) 陰陽은 原同一氣하니 火爲水之主하 고 水原火之源하여 水火가 原不相 離也니라 何以見之요、如 水爲陰하고 火爲陽 하여 象分水炭인데 何爲同原가 蓋 火性本熱하니 使 火中無水이면 其 熱이 必極하여 熱極則 亡陰而 萬 物이 焦括矣 水性은 本寒하니 使 水中無火이면 其寒이必極하여 寒極 則亡陽而 萬物이 寂滅矣 此水火之 氣를 果可呼吸相識乎아 其在人身則 元陰元陽은 所謂 先天之元氣이니라 五、陰陽과 生物理化學의 聯"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.438,
+    0.939,
+    0.521,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 6 -"
+  },
+  {
+   "id": 169,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.125,
+    0.052,
+    0.179,
+    0.067
+   ],
+   "word_count": 1,
+   "text": "1-41"
+  },
+  {
+   "id": 170,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.084,
+    0.926,
+    0.35
+   ],
+   "word_count": 27,
+   "text": "人體의 生活現象 即 生命의 反應인『陰』과 『陽』도 恒常 그自體는 相對的 存在이며 獨自的單位임에는 틀림없다。"
+  },
+  {
+   "id": 171,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.084,
+    0.841,
+    0.35
+   ],
+   "word_count": 21,
+   "text": "그러나 人體는 『陰』과 『陽』의 二氣가 交錯되어 成立은 하고있으나 人體自體는"
+  },
+  {
+   "id": 172,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.084,
+    0.785,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "『陰』도 아니고 『陽』도 아니요 『알카리性』도 아"
+  },
+  {
+   "id": 173,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.084,
+    0.756,
+    0.349
+   ],
+   "word_count": 7,
+   "text": "中性이 『酸性』도 아니요 『알카리性』도 아"
+  },
+  {
+   "id": 174,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.703,
+    0.084,
+    0.726,
+    0.349
+   ],
+   "word_count": 7,
+   "text": "닌것과같다。 이와같이 完全한健康體는『陰』"
+  },
+  {
+   "id": 175,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.675,
+    0.084,
+    0.7,
+    0.349
+   ],
+   "word_count": 11,
+   "text": "『陽』이 平衡을 維持함으로서 陽症現象도"
+  },
+  {
+   "id": 176,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.084,
+    0.672,
+    0.349
+   ],
+   "word_count": 8,
+   "text": "陰症現陽도 特히 나타내지 않기에 이르는"
+  },
+  {
+   "id": 177,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.084,
+    0.643,
+    0.349
+   ],
+   "word_count": 7,
+   "text": "것이다。萬若 陰陽의 平衡이 깨어져"
+  },
+  {
+   "id": 178,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.084,
+    0.616,
+    0.349
+   ],
+   "word_count": 8,
+   "text": "生活現象에 變調가 생겼을때 그것은 곳"
+  },
+  {
+   "id": 179,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.084,
+    0.588,
+    0.349
+   ],
+   "word_count": 2,
+   "text": "疾病이 되는것이다。現代醫學의病理化學上"
+  },
+  {
+   "id": 180,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.084,
+    0.56,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "人體의體液은 中性(알카리)值를 健康體라고"
+  },
+  {
+   "id": 181,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.084,
+    0.533,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "하는데 萬一 强알카리性으로나 또는 酸性"
+  },
+  {
+   "id": 182,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.084,
+    0.505,
+    0.349
+   ],
+   "word_count": 7,
+   "text": "으로 치우칠때 疾病現象이 나타나는것과"
+  },
+  {
+   "id": 183,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.453,
+    0.084,
+    0.476,
+    0.142
+   ],
+   "word_count": 3,
+   "text": "合致된다。"
+  },
+  {
+   "id": 184,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.098,
+    0.448,
+    0.35
+   ],
+   "word_count": 11,
+   "text": "또 生物電氣學的으로 불매에도 人體이"
+  },
+  {
+   "id": 185,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.397,
+    0.084,
+    0.421,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "疾病이 생기면 그疾患局所는 陰性電位가"
+  },
+  {
+   "id": 186,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.084,
+    0.393,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "高揚되고 그 反對의極에는 陽性電位가 高"
+  },
+  {
+   "id": 187,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.098,
+    0.338,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "假令 體內에 疾患이 생겼을時에 그 該"
+  },
+  {
+   "id": 188,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.084,
+    0.307,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "當臟器에는 陰性電位가 高騰될것이고 그"
+  },
+  {
+   "id": 189,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.084,
+    0.279,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "反對の極인 人體表面엔 반드시 陽性電位가"
+  },
+  {
+   "id": 190,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.084,
+    0.252,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "上昇을 表示하는것이다。(이것이 곳 漢醫學"
+  },
+  {
+   "id": 191,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.2,
+    0.084,
+    0.224,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "에서 말하는 表爲陽·裏爲陰에 該當하는것"
+  },
+  {
+   "id": 192,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.084,
+    0.196,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "이다)이 陽性電位가 上昇을 表示한 部位"
+  },
+  {
+   "id": 193,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.084,
+    0.168,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "가 곳 漢醫學의 經絡學上 反應穴인것이"
+  },
+  {
+   "id": 194,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.084,
+    0.14,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "다。이 陽性電位가 上昇을 表示하는 部位"
+  },
+  {
+   "id": 195,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.873,
+    0.373,
+    0.926,
+    0.636
+   ],
+   "word_count": 27,
+   "text": "에 刺戟을 賦與해서 中和轉換의 機轉으로 疾病을 除去케하는것이니 體表刺戟療法(鍼"
+  },
+  {
+   "id": 196,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.373,
+    0.868,
+    0.637
+   ],
+   "word_count": 12,
+   "text": "灸)의 治癒機轉의 說明도 이러한 論理體"
+  },
+  {
+   "id": 197,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.815,
+    0.373,
+    0.839,
+    0.637
+   ],
+   "word_count": 10,
+   "text": "系에서 展開시킬 餘地가 얼마던지 있다하"
+  },
+  {
+   "id": 198,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.703,
+    0.387,
+    0.726,
+    0.637
+   ],
+   "word_count": 10,
+   "text": "오늘날의 科學界 特히 醫學의 있어서도"
+  },
+  {
+   "id": 199,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.373,
+    0.697,
+    0.637
+   ],
+   "word_count": 11,
+   "text": "長足의 進步를 認證치 않을 수 없는것이나"
+  },
+  {
+   "id": 200,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.373,
+    0.668,
+    0.637
+   ],
+   "word_count": 9,
+   "text": "그러는 科學의 境野가 여기에 머골수없는"
+  },
+  {
+   "id": 201,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.373,
+    0.639,
+    0.637
+   ],
+   "word_count": 11,
+   "text": "것과같이 醫學이 또한 科學的인 體系와"
+  },
+  {
+   "id": 202,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.587,
+    0.373,
+    0.611,
+    0.637
+   ],
+   "word_count": 15,
+   "text": "論理를 自負하는 現代醫學의 現實에 꼭"
+  },
+  {
+   "id": 203,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.373,
+    0.583,
+    0.637
+   ],
+   "word_count": 8,
+   "text": "滿足만을 期待할수는 없는것이다。보다 現"
+  },
+  {
+   "id": 204,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.373,
+    0.555,
+    0.637
+   ],
+   "word_count": 17,
+   "text": "代醫學的 論理體系와는 判異한 論理體系가"
+  },
+  {
+   "id": 205,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.503,
+    0.373,
+    0.527,
+    0.637
+   ],
+   "word_count": 11,
+   "text": "現代醫學的主觀에서 불매 이를 가볍계 非"
+  },
+  {
+   "id": 206,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.475,
+    0.373,
+    0.5,
+    0.637
+   ],
+   "word_count": 14,
+   "text": "科學的 存在視할것이 아니고 未整頓·未科"
+  },
+  {
+   "id": 207,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.373,
+    0.471,
+    0.637
+   ],
+   "word_count": 15,
+   "text": "學的 遺產으로 再檢討하여 그 治療醫學的"
+  },
+  {
+   "id": 208,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.42,
+    0.373,
+    0.444,
+    0.637
+   ],
+   "word_count": 10,
+   "text": "眞價를 옳바르게 認識해야할것은 賢言을"
+  },
+  {
+   "id": 209,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.373,
+    0.415,
+    0.637
+   ],
+   "word_count": 12,
+   "text": "要치않는 오늘이 要求하는 至極히 當然한"
+  },
+  {
+   "id": 210,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.363,
+    0.373,
+    0.387,
+    0.458
+   ],
+   "word_count": 3,
+   "text": "課業인것이다。"
+  },
+  {
+   "id": 211,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.387,
+    0.359,
+    0.637
+   ],
+   "word_count": 12,
+   "text": "事實上 醫學처럼 假說과 憶說이 광고"
+  },
+  {
+   "id": 212,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.373,
+    0.332,
+    0.637
+   ],
+   "word_count": 12,
+   "text": "支配的原則이 確立되지못한것은 다른例에서"
+  },
+  {
+   "id": 213,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.373,
+    0.305,
+    0.637
+   ],
+   "word_count": 9,
+   "text": "過히 뒤지지않는 科學領域이라 하겠다。다"
+  },
+  {
+   "id": 214,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.253,
+    0.373,
+    0.277,
+    0.637
+   ],
+   "word_count": 13,
+   "text": "시말하면 醫學의 目的對象은 『生命』인것이"
+  },
+  {
+   "id": 215,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.225,
+    0.373,
+    0.249,
+    0.637
+   ],
+   "word_count": 9,
+   "text": "다。그런데 아직까지 이 『生命』에 對한"
+  },
+  {
+   "id": 216,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.373,
+    0.222,
+    0.637
+   ],
+   "word_count": 8,
+   "text": "完全한 解明이 이루어지지도 못하고있는"
+  },
+  {
+   "id": 217,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.373,
+    0.193,
+    0.637
+   ],
+   "word_count": 15,
+   "text": "現實에서의 醫學自體가 完全한 生命醫學으"
+  },
+  {
+   "id": 218,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.373,
+    0.168,
+    0.637
+   ],
+   "word_count": 8,
+   "text": "로서의 구실을 다하고 있는지 極히 曖昧"
+  },
+  {
+   "id": 219,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.373,
+    0.139,
+    0.499
+   ],
+   "word_count": 2,
+   "text": "한것이 아닐수없다。"
+  },
+  {
+   "id": 220,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.904,
+    0.673,
+    0.928,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "醫學의 各分科 組織學 解剖學 生理學"
+  },
+  {
+   "id": 221,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.875,
+    0.662,
+    0.9,
+    0.926
+   ],
+   "word_count": 17,
+   "text": "生物化學 生物物理 病理學 藥理學 衛生學"
+  },
+  {
+   "id": 222,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.847,
+    0.662,
+    0.872,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "細菌學 寄生虫學 乃至는 心理學 法醫學"
+  },
+  {
+   "id": 223,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.82,
+    0.662,
+    0.845,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "等等으로 分科的研究나 發展은 刮自할바"
+  },
+  {
+   "id": 224,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.792,
+    0.662,
+    0.817,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "없지않겠으나 設使 이모든것을 綜合하더라"
+  },
+  {
+   "id": 225,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.662,
+    0.788,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "도 하나의 完全한 生命醫學이 이루어질수"
+  },
+  {
+   "id": 226,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.662,
+    0.759,
+    0.82
+   ],
+   "word_count": 3,
+   "text": "는 없는것이 아닌가한다。"
+  },
+  {
+   "id": 227,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.673,
+    0.732,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "이모든學問은 醫學의 基礎및 補助役割은"
+  },
+  {
+   "id": 228,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.662,
+    0.704,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "하고있을지언정 그것이 곳 綜合的有機體인"
+  },
+  {
+   "id": 229,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.662,
+    0.677,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "生命을 對象으로 生命의本質을 究明한 完"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.662,
+    0.648,
+    0.858
+   ],
+   "word_count": 7,
+   "text": "全한醫學이 될수는 없는것이다。"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.662,
+    0.621,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "그런즉 現時點에있어서는 科學的範鑄에 追"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.662,
+    0.592,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "從하는 醫學徒이거나 哲學的인바탕에서 論"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.662,
+    0.566,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "理를 세우는 醫學徒이거나를 莫論하고 知"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.662,
+    0.54,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "識과 知識을 混和하여 하나의 새로운『아"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.49,
+    0.662,
+    0.514,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "카데미를 構築하기예 인쇄하지말어야 할"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.662,
+    0.486,
+    0.809
+   ],
+   "word_count": 5,
+   "text": "것을 強調하려 는것이다。"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.435,
+    0.692,
+    0.46,
+    0.916
+   ],
+   "word_count": 11,
+   "text": "(文責 編輯人) 於 議政府 一隅"
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.387,
+    0.694,
+    0.412,
+    0.8
+   ],
+   "word_count": 4,
+   "text": "新刊紹介"
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.346,
+    0.704,
+    0.376,
+    0.911
+   ],
+   "word_count": 13,
+   "text": "『醫林界』三七號(四月號)"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.684,
+    0.329,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "胃腸病 治驗報告를 六例나 揭載하여 胃"
+  },
+  {
+   "id": 241,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.672,
+    0.305,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "腸病特輯號의 讀後感을 주는 同誌는 醫病"
+  },
+  {
+   "id": 242,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.672,
+    0.288,
+    0.921
+   ],
+   "word_count": 17,
+   "text": "兩家의 病弊 鄭柔燮 傷寒論에 對한 考察蔡"
+  },
+  {
+   "id": 243,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.672,
+    0.268,
+    0.921
+   ],
+   "word_count": 17,
+   "text": "仁植桂枝湯의 構成(日本)龍野一雄等の"
+  },
+  {
+   "id": 244,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.22,
+    0.672,
+    0.244,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "比重 큰 研究報告와 아울러 『補修教育을"
+  },
+  {
+   "id": 245,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.672,
+    0.222,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "끝낸 漢醫學士의 座談會는 方今實施中예"
+  },
+  {
+   "id": 246,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.672,
+    0.196,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "있는 豫防醫學 教育의 實質的成果를 가능하"
+  },
+  {
+   "id": 247,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.672,
+    0.178,
+    0.827
+   ],
+   "word_count": 6,
+   "text": "는 좋은 資料가 될것이다。"
+  },
+  {
+   "id": 248,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.489,
+    0.941,
+    0.57,
+    0.953
+   ],
+   "word_count": 3,
+   "text": "- 7 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-38\n\n# 漢醫學論理體系에서의\n\n## 陰陽說의 妥当性 에 關한 試論\n\n柳 昌 培\n\n## 을意味하는가\n\n## 一、哲學的인所謂陰陽과\n\n## 漢醫學의 關聯은 무엇\n\n漢醫學原理에對한說明이陰陽이니五行\n\n이니하여 그解説이나用語가極히非現\n\n質的이고 非科學的인 語韻을 품기는것만은\n\n事實이다。 따라서 이러한 用語表現으로 하\n\n여금 漢醫學的 臨床療法 그 自體가 何等\n\n의 學術的價值조차 없는것으로 誤認하는事\n\n例가 不少한것도 事實이다。 그러나 이러한\n\n表現様式이 現實的으 로 或 錯誤點이 있것\n\n나 또는 一般大衆 特히 科學至上讚美論者\n\n들間에서 漢醫學의 말하는 陰陽 또는 五\n\n行의 음바론 理解를 갖지못하는데서 漢醫\n\n學을 非科學的이니 非現實的이니 하는것은\n\n甚히 遺憾스러울뿐아니라 甚至於 迷信的行\n\n術視하는때 이르러서야 이것은 冒濱이라\n\n아니할 수 없다。\n\n陰陽說은 元來 中國哲學의 根幹으로 發\n\n展한 論理로서 東洋諸國에서는 일즉부터 宇\n\n宙自然的 理法을 이 陰陽說로서 說明해왔\n\n던것이다。即 陰陽量의 配合의 差異에 依\n\n하여 五行의 物質이 化生하고 陰陽兩氣之\n\n消長에 依하여 四時의 季節이 選易한다는\n\n自然觀察의 大前提를 이루어왔던것이다。太\n\n極而生兩儀(天地陰陽을 말함)하고 兩儀가 生\n\n四象하고 四象이 生八卦하고 八卦는 變六\n\n十四交한다고해서自然界를包容하고있는\n\n陰陽配合의量的差別相은無限大로피자나\n\n가는지요、所謂天地之間에萬物之靈長이\n\n할수있는 우리 人生도 自然界의 陰陽調和\n\n의 한 生體로 태어난것이요、宇宙萬物이\n\n또한 自然界의 陰陽調和裡에서만 生成遷易\n\n하는것이다。\n\n科學者は 物質을 窮極的으 로 究明할때\n\n陽核 또는 陰電子說에 그치기에이르나 哲\n\n學者는 大概 肉眼으로 證明하기에는 困難\n\n한 靈界 또는 名稱은있어도 可視限界를\n\n超越한『氣運』같은것을 物質의 實質에까지\n\n많이 引用하는 實存性を 認證하고있는것이\n\n다。이렇게 象과徵을 土臺로해서 陰陽·兩\n\n儀가 交易 運動 循環하는것이 積分學的\n\n原理이기도하다。다시말하면 自然科學이 말\n\n하는 無機·元素學等은 곳 哲學과 陰陽의\n\n窮極的實存이 이루어진 결과이라고筆者는\n\n確實하구시다。\n\n哲學 陰陽이라함은 自然遷易 造成 生成\n\n等等 千態萬象으로 또는 春 夏 秋 冬\n\n四季가 自然界의 陰陽調和의 한 現象으로\n\n變遷하고있음은 三尺童子라도 理解하기 뒤\n\n울일이니 어찌 形而下的範鑄를 法則으로한\n\n可視科學만을 至上으로 主張할수 있을것인\n\n漢醫學에서 말하는 (臟腑篇) 五行說은多\n\n元論이요 陰陽說은 二元論이요 太極說은\n\n一元論이니 多元論은 二元論에 統制되고\n\n二元論은 一元論에 歸一하는곳에 東洋醫學\n\n- 4 -\n\n**1-39**\n\n問의 眞面目이 있는 것이다。\n\n이 陰陽說을 哲學的으 로 論評解說한다는\n\n것은 너무 浩濟한일일뿐外라 여기서는 다\n\n만 漢醫學을 理解하는데 도움이될 몇가지\n\n具解를 論及하려하는것이다。\n\n알기쉽게말하여 『陽』은 動을 意味하고\n\n『陰』은 靜을 意味하는것이요 『陽』은 積極\n\n的象徵이요 『陰』은 消極的象徵인것이다。사\n\n람이나 모든動物이 活動을 旺盛히하면 많\n\n은 熱量을 消耗하게되어 體溫은 上昇하는\n\n反面、活動을 적게하면 體溫은 降下한다。\n\n이래서 『熱』은 陽이라하고 『寒』은 陰이라\n\n하는것이다。\n\n그래서 科學的인 能率보다 면저 陰陽의\n\n調和가 잘이루어져만 우리는 正常的生理\n\n狀態의 所謂 健康을 維持할수있고 陰陽이\n\n不調하면 生理的均衡이 깨여지고 따라서\n\n病的現象이 생기는것이니 무릇疾病이라는\n\n것은 모다 常軌的生理狀態를 벗어난것을\n\n입었는것이다。\n\n過함도 病이요 不足함도 病이다。 體溫이\n\n三十九度나 四十度로 을라간것도 病이요\n\n三十五나 三十四度로 내려간것도 또한 病\n\n인것이다。脉搏이 九十回나 百回로 많아진\n\n것도 病이요 五十回나 四十回로 적어진것\n\n도 病인것이다。 이境遇 前者는 陽의 活動\n\n이 強해진 現象이요 陰은 弱한것이며 後\n\n者は 陰의活動이 強해진現象이요 反面 陽\n\n은 弱한때의 現象인 것이다。\n\n# 一 陰陽의 生理學的 現象\n\n## 觀察\n\n사람의 生理作用에는 두가지의 對立된힘 이 있으니 하나 는 臓器의機能을 助長하는\n\n힘이요 다른하나는 그機能を抑壓하는 힘\n\n이라 하겠다。\n\n그 一 例 로 心 臟 의 神經 分 布 狀 態 를 觀 察 하\n\n면 다음과같은 相對性現象을 불수있다。心\n\n臟抑制神經(陰性神經)은 兩側의 迷走神經\n\n을 經由하여 心臓神経叢에 이르고있다。이\n\n것을 現代醫學的인 說明에 依하면 一方\n\n(兩側이면 더욱 顯著할것임)의 迷走神經을\n\n품고 그末稍의 切斷部位에 刺戟을加하면\n\n心臟實質에 對하여 다음과같은 作用을 이\n\n르킨다。\n\n1、博動數의減少 又は 暫間 舒張狀態의\n\n博動休止(陰性크로노트로프作用)\n\n2、收縮度の 減弱(陰性이노트로프作用)\n\n3、興奮傳達의遲滯(陰性트로트로프作用)\n\n4、興奮性減弱(陰性바르트로프作用)\n\n心臟의 抑壓神經中樞의 興奮은 血液內에\n\n서 酸素가 缺乏되고 炭酸이 積滯될때 增\n\n進되며(血非氣변不行) 또 血壓이 昇騰할때\n\n增進한다(陽極生陰)\n\n心臟의 加速神經(陽性神經)은 交感神經으\n\n로서 그作用은 抑壓神經과는 相反의 作用\n\n을 營爲하는 것이다。\n\n萬一 心臟에 抑壓神經の分布가 없고 加\n\n速神経만 分布하고있다고 假想해보자 그때\n\n엔 心臓博動이 一分間に 百回나 千回式\n\n無限量으로 頻數해저서 當湯에 人體는 타\n\n서 없어질것이요 이와反對로抑壓神經의分\n\n布만 있다고 假想할면 心臓의 活動은 停\n\n止되고 굿 생명은 잃어버릴것이 明若觀火\n\n한 事理가 아니겠는가 그럼으로 一定한脉\n\n博을 維持하려면 于先 이 두神經의 相對\n\n的 估抗에依한 調節作用을 想像하지않을수\n\n없는것이다。\n\n이것이 即 漢醫學에서 이론바 『陰·陽』\n\n의 調和法則이라 아니할수없는 點이다。그\n\n림에도 不拘하고 一定한 範鑄內에서 매도\n\n는 観察眼에서볼때 漢醫學을 非科學的存在\n\n로 가법계 評價하거나 甚至於 科學이 發\n\n達함에따라 漢醫學은 自然히 消滅하리라는\n\n妄想論者도 不無하니 眞正한 科學的探究野\n\n의 狹量を 痛嘆할 機會가 非一非再한것이\n\n다。筆者가 強調하여 마지않는것은 오히려\n\n科學의 境界가 發達될수록 『漢醫學』即\n\n漢醫學의 基幹을이룬 哲學的論理體系는 보\n\n다머 實證的인 發展發見이 이루어 질것을\n\n確信하는바이다。 왜야하면 지금을 所謂 科\n\n學萬能時代라 불리워지고있으나 科學的探究\n\n野가 窮極에 到達하면 畢竟에는 哲學的論\n\n理體系에 到達하는實例를 많은 科學의 理\n\n論面에서 벌서 불수있는터이다。\n\n앞에서引用한 神經의作用例를 漢醫學의\n\n基本的論理體系에 立脚시켜 観察할때 加速\n\n- 5 -\n\n**1-40**\n\n神経이 恒久的으로 過度한 興喬狀態 即 體 溫이 平均體溫보다 높고 脉博이 強한것을 『陰虛陽勝』 『水磨火盛』 『眞陰不足』等等으로 觀察할수있고 反對로 抑壓神經이 繼續的으 로 過度한 興喬狀態에높이면 體溫이 低下 되고 活動力은 弱해질것이니 이러한狀態를 『陽虛陰勝』 『命門火衰』 또는 『氣의不足』等 으로 觀察하는것이 法則이라 하겠다。그리 고 이 陰陽을 調和하는 各神經의 興喬을 調節하는것은 『홀문』(内分泌液)과 『아우트 홀문』(홀문以外の 刺戟物質)으로 推定할수있 어서 漢醫學的調節機能에서 볼때 漢醫學은 同時에 『홀문』調節醫學의 權柄이탈 수 있는 妥當性이 充分한 體系醫學인 것이다。\n\n## 二、陰陽과 心理現象\n\n人間이 人間으로서의 特性은 『心』과 『身』 다시말하여 心身の調和된 個性임에서 그特 性を 말할수있는 點이다。\n\n따라서 生理的變化는 반드시 이에相應하는 心理的變動을 推想할수있고 心理的變\n\n나는點을 想像치않을수 없는것이다。生理的 變化와 心理的變動은 이를 分離하여 생각\n\n할수없는 同一한 連關現象을 臨床面에서는\n\n십게 觀察할수있는바이다。여기서或積의刺\n\n戟이 미치는 心理的 및 生理的인 影響의\n\n聯關關係를論及하여보겠다。\n\n刺戟에는 大體로 肉體的인 刺戟과 精神\n\n的인 刺戟으로 大別할수있다。그러나 兩云 個의 刺戟이 生體에 미치는 影響은 肉體 및精神에 同時에 變化와變動을 이르키게마 련이다。 A感情은 곳 B生理狀態를 意味하는것이 요 B生理的變化는 곳 B心理的變動과 聯關 關係에서 誘起되는것을 意味한다는것이다。 歡喜의感情은 곧 歡喜의表情으로 나타나고 變降의表情에서 悅樂의清緒를 찾을수 없는 것이니 表情은 곧 生理的變化의 表現인것 이다。 이러한 心理現象의 表現에서 陰陽兩 型을 다음과같이 區別할수있다。 (陽) ① 積極的 ② 動的 ③ 憤怒 ④ 輕快 ⑤ 歡喜(易笑) ⑥ 勇敢 ⑦ 野慾 (陰) ① 消極的 ② 靜的 ③ 怨恨 ④ 沉鬱 ⑤ 悲哀(易退) ⑥ 卑怯 ⑦ 思念\n\n## 四、空氣의 酸素 및 窒素와\n\n## 陰陽\n\n漢醫學的 論理體系에서는 『陽』은 生氣로\n\n陰은 死氣로 規定하고 있다。\n\n이러한 陰陽의 作用을 生物에對한 空氣\n\n의 窒素와 酸素의 作用에 比할수도있다。酸\n\n素는 사람의呼吸에必要な氣體요窒素는\n\n動物을 窒息시키는 氣體이니 이것으로 미 루어 酸素를 生氣로 또한 窒素를 死氣로 觀察할수도 있는것이다。그러나 酸素와 窒 素가 分離하여 呼吸에可能な 空氣를 形成 할수 없는것과 같이 陰陽도 各其 獨立하 여 人體의 生理的維持에 寄與할수없는것은 漢醫學의 基本思想이 되고있다。 (註) 陰陽은 原同一氣하니 火爲水之主하 고 水原火之源하여 水火가 原不相 離也니라 何以見之요、如 水爲陰하고 火爲陽 하여 象分水炭인데 何爲同原가 蓋 火性本熱하니 使 火中無水이면 其 熱이 必極하여 熱極則 亡陰而 萬 物이 焦括矣 水性은 本寒하니 使 水中無火이면 其寒이必極하여 寒極 則亡陽而 萬物이 寂滅矣 此水火之 氣를 果可呼吸相識乎아 其在人身則 元陰元陽은 所謂 先天之元氣이니라 五、陰陽과 生物理化學의 聯\n\n- 6 -\n\n**1-41**\n\n人體의 生活現象 即 生命의 反應인『陰』과 『陽』도 恒常 그自體는 相對的 存在이며 獨自的單位임에는 틀림없다。\n\n그러나 人體는 『陰』과 『陽』의 二氣가 交錯되어 成立은 하고있으나 人體自體는\n\n『陰』도 아니고 『陽』도 아니요 『알카리性』도 아\n\n中性이 『酸性』도 아니요 『알카리性』도 아\n\n닌것과같다。 이와같이 完全한健康體는『陰』\n\n『陽』이 平衡을 維持함으로서 陽症現象도\n\n陰症現陽도 特히 나타내지 않기에 이르는\n\n것이다。萬若 陰陽의 平衡이 깨어져\n\n生活現象에 變調가 생겼을때 그것은 곳\n\n疾病이 되는것이다。現代醫學의病理化學上\n\n人體의體液은 中性(알카리)值를 健康體라고\n\n하는데 萬一 强알카리性으로나 또는 酸性\n\n으로 치우칠때 疾病現象이 나타나는것과\n\n合致된다。\n\n또 生物電氣學的으로 불매에도 人體이\n\n疾病이 생기면 그疾患局所는 陰性電位가\n\n高揚되고 그 反對의極에는 陽性電位가 高\n\n假令 體內에 疾患이 생겼을時에 그 該\n\n當臟器에는 陰性電位가 高騰될것이고 그\n\n反對の極인 人體表面엔 반드시 陽性電位가\n\n上昇을 表示하는것이다。(이것이 곳 漢醫學\n\n에서 말하는 表爲陽·裏爲陰에 該當하는것\n\n이다)이 陽性電位가 上昇을 表示한 部位\n\n가 곳 漢醫學의 經絡學上 反應穴인것이\n\n다。이 陽性電位가 上昇을 表示하는 部位\n\n에 刺戟을 賦與해서 中和轉換의 機轉으로 疾病을 除去케하는것이니 體表刺戟療法(鍼\n\n灸)의 治癒機轉의 說明도 이러한 論理體\n\n系에서 展開시킬 餘地가 얼마던지 있다하\n\n오늘날의 科學界 特히 醫學의 있어서도\n\n長足의 進步를 認證치 않을 수 없는것이나\n\n그러는 科學의 境野가 여기에 머골수없는\n\n것과같이 醫學이 또한 科學的인 體系와\n\n論理를 自負하는 現代醫學의 現實에 꼭\n\n滿足만을 期待할수는 없는것이다。보다 現\n\n代醫學的 論理體系와는 判異한 論理體系가\n\n現代醫學的主觀에서 불매 이를 가볍계 非\n\n科學的 存在視할것이 아니고 未整頓·未科\n\n學的 遺產으로 再檢討하여 그 治療醫學的\n\n眞價를 옳바르게 認識해야할것은 賢言을\n\n要치않는 오늘이 要求하는 至極히 當然한\n\n課業인것이다。\n\n事實上 醫學처럼 假說과 憶說이 광고\n\n支配的原則이 確立되지못한것은 다른例에서\n\n過히 뒤지지않는 科學領域이라 하겠다。다\n\n시말하면 醫學의 目的對象은 『生命』인것이\n\n다。그런데 아직까지 이 『生命』에 對한\n\n完全한 解明이 이루어지지도 못하고있는\n\n現實에서의 醫學自體가 完全한 生命醫學으\n\n로서의 구실을 다하고 있는지 極히 曖昧\n\n한것이 아닐수없다。\n\n醫學의 各分科 組織學 解剖學 生理學\n\n生物化學 生物物理 病理學 藥理學 衛生學\n\n細菌學 寄生虫學 乃至는 心理學 法醫學\n\n等等으로 分科的研究나 發展은 刮自할바\n\n없지않겠으나 設使 이모든것을 綜合하더라\n\n도 하나의 完全한 生命醫學이 이루어질수\n\n는 없는것이 아닌가한다。\n\n이모든學問은 醫學의 基礎및 補助役割은\n\n하고있을지언정 그것이 곳 綜合的有機體인\n\n生命을 對象으로 生命의本質을 究明한 完\n\n全한醫學이 될수는 없는것이다。\n\n그런즉 現時點에있어서는 科學的範鑄에 追\n\n從하는 醫學徒이거나 哲學的인바탕에서 論\n\n理를 세우는 醫學徒이거나를 莫論하고 知\n\n識과 知識을 混和하여 하나의 새로운『아\n\n카데미를 構築하기예 인쇄하지말어야 할\n\n것을 強調하려 는것이다。\n\n(文責 編輯人) 於 議政府 一隅\n\n## 新刊紹介\n\n## 『醫林界』三七號(四月號)\n\n胃腸病 治驗報告를 六例나 揭載하여 胃\n\n腸病特輯號의 讀後感을 주는 同誌는 醫病\n\n兩家의 病弊 鄭柔燮 傷寒論에 對한 考察蔡\n\n仁植桂枝湯의 構成(日本)龍野一雄等の\n\n比重 큰 研究報告와 아울러 『補修教育을\n\n끝낸 漢醫學士의 座談會는 方今實施中예\n\n있는 豫防醫學 教育의 實質的成果를 가능하\n\n는 좋은 資料가 될것이다。\n\n- 7 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-38\n漢醫學論理體系에서의\n陰陽說의 妥当性 에 關한 試論\n柳 昌 培\n一、哲學的인所謂陰陽과\n漢醫學의 關聯은 무엇\n을意味하는가\n漢醫學原理에對한說明이陰陽이니五行\n이니하여 그解説이나用語가極히非現\n質的이고 非科學的인 語韻을 품기는것만은\n事實이다。 따라서 이러한 用語表現으로 하\n여금 漢醫學的 臨床療法 그 自體가 何等\n의 學術的價值조차 없는것으로 誤認하는事\n例가 不少한것도 事實이다。 그러나 이러한\n表現様式이 現實的으 로 或 錯誤點이 있것\n나 또는 一般大衆 特히 科學至上讚美論者\n들間에서 漢醫學의 말하는 陰陽 또는 五\n行의 음바론 理解를 갖지못하는데서 漢醫\n學을 非科學的이니 非現實的이니 하는것은\n甚히 遺憾스러울뿐아니라 甚至於 迷信的行\n術視하는때 이르러서야 이것은 冒濱이라\n아니할 수 없다。\n陰陽說은 元來 中國哲學의 根幹으로 發\n展한 論理로서 東洋諸國에서는 일즉부터 宇\n宙自然的 理法을 이 陰陽說로서 說明해왔\n던것이다。即 陰陽量의 配合의 差異에 依\n하여 五行의 物質이 化生하고 陰陽兩氣之\n消長에 依하여 四時의 季節이 選易한다는\n自然觀察의 大前提를 이루어왔던것이다。太\n極而生兩儀(天地陰陽을 말함)하고 兩儀가 生\n四象하고 四象이 生八卦하고 八卦는 變六\n十四交한다고해서自然界를包容하고있는\n陰陽配合의量的差別相은無限大로피자나\n가는지요、所謂天地之間에萬物之靈長이\n할수있는 우리 人生도 自然界의 陰陽調和\n의 한 生體로 태어난것이요、宇宙萬物이\n또한 自然界의 陰陽調和裡에서만 生成遷易\n하는것이다。\n科學者は 物質을 窮極的으 로 究明할때\n陽核 또는 陰電子說에 그치기에이르나 哲\n學者는 大概 肉眼으로 證明하기에는 困難\n한 靈界 또는 名稱은있어도 可視限界를\n超越한『氣運』같은것을 物質의 實質에까지\n많이 引用하는 實存性を 認證하고있는것이\n다。이렇게 象과徵을 土臺로해서 陰陽·兩\n儀가 交易 運動 循環하는것이 積分學的\n原理이기도하다。다시말하면 自然科學이 말\n하는 無機·元素學等은 곳 哲學과 陰陽의\n窮極的實存이 이루어진 결과이라고筆者는\n確實하구시다。\n哲學 陰陽이라함은 自然遷易 造成 生成\n等等 千態萬象으로 또는 春 夏 秋 冬\n四季가 自然界의 陰陽調和의 한 現象으로\n變遷하고있음은 三尺童子라도 理解하기 뒤\n울일이니 어찌 形而下的範鑄를 法則으로한\n可視科學만을 至上으로 主張할수 있을것인\n漢醫學에서 말하는 (臟腑篇) 五行說은多\n元論이요 陰陽說은 二元論이요 太極說은\n一元論이니 多元論은 二元論에 統制되고\n二元論은 一元論에 歸一하는곳에 東洋醫學\n[FOOTER] - 4 -\n\n=== page 2 ===\n[HEADER] 1-39\n問의 眞面目이 있는 것이다。\n이 陰陽說을 哲學的으 로 論評解說한다는\n것은 너무 浩濟한일일뿐外라 여기서는 다\n만 漢醫學을 理解하는데 도움이될 몇가지\n具解를 論及하려하는것이다。\n알기쉽게말하여 『陽』은 動을 意味하고\n『陰』은 靜을 意味하는것이요 『陽』은 積極\n的象徵이요 『陰』은 消極的象徵인것이다。사\n람이나 모든動物이 活動을 旺盛히하면 많\n은 熱量을 消耗하게되어 體溫은 上昇하는\n反面、活動을 적게하면 體溫은 降下한다。\n이래서 『熱』은 陽이라하고 『寒』은 陰이라\n하는것이다。\n그래서 科學的인 能率보다 면저 陰陽의\n調和가 잘이루어져만 우리는 正常的生理\n狀態의 所謂 健康을 維持할수있고 陰陽이\n不調하면 生理的均衡이 깨여지고 따라서\n病的現象이 생기는것이니 무릇疾病이라는\n것은 모다 常軌的生理狀態를 벗어난것을\n입었는것이다。\n過함도 病이요 不足함도 病이다。 體溫이\n三十九度나 四十度로 을라간것도 病이요\n三十五나 三十四度로 내려간것도 또한 病\n인것이다。脉搏이 九十回나 百回로 많아진\n것도 病이요 五十回나 四十回로 적어진것\n도 病인것이다。 이境遇 前者는 陽의 活動\n이 強해진 現象이요 陰은 弱한것이며 後\n者は 陰의活動이 強해진現象이요 反面 陽\n은 弱한때의 現象인 것이다。\n一 陰陽의 生理學的 現象\n觀察\n사람의 生理作用에는 두가지의 對立된힘 이 있으니 하나 는 臓器의機能을 助長하는\n힘이요 다른하나는 그機能を抑壓하는 힘\n이라 하겠다。\n그 一 例 로 心 臟 의 神經 分 布 狀 態 를 觀 察 하\n면 다음과같은 相對性現象을 불수있다。心\n臟抑制神經(陰性神經)은 兩側의 迷走神經\n을 經由하여 心臓神経叢에 이르고있다。이\n것을 現代醫學的인 說明에 依하면 一方\n(兩側이면 더욱 顯著할것임)의 迷走神經을\n품고 그末稍의 切斷部位에 刺戟을加하면\n心臟實質에 對하여 다음과같은 作用을 이\n르킨다。\n1、博動數의減少 又は 暫間 舒張狀態의\n博動休止(陰性크로노트로프作用)\n2、收縮度の 減弱(陰性이노트로프作用)\n3、興奮傳達의遲滯(陰性트로트로프作用)\n4、興奮性減弱(陰性바르트로프作用)\n心臟의 抑壓神經中樞의 興奮은 血液內에\n서 酸素가 缺乏되고 炭酸이 積滯될때 增\n進되며(血非氣변不行) 또 血壓이 昇騰할때\n增進한다(陽極生陰)\n心臟의 加速神經(陽性神經)은 交感神經으\n로서 그作用은 抑壓神經과는 相反의 作用\n을 營爲하는 것이다。\n萬一 心臟에 抑壓神經の分布가 없고 加\n速神経만 分布하고있다고 假想해보자 그때\n엔 心臓博動이 一分間に 百回나 千回式\n無限量으로 頻數해저서 當湯에 人體는 타\n서 없어질것이요 이와反對로抑壓神經의分\n布만 있다고 假想할면 心臓의 活動은 停\n止되고 굿 생명은 잃어버릴것이 明若觀火\n한 事理가 아니겠는가 그럼으로 一定한脉\n博을 維持하려면 于先 이 두神經의 相對\n的 估抗에依한 調節作用을 想像하지않을수\n없는것이다。\n이것이 即 漢醫學에서 이론바 『陰·陽』\n의 調和法則이라 아니할수없는 點이다。그\n림에도 不拘하고 一定한 範鑄內에서 매도\n는 観察眼에서볼때 漢醫學을 非科學的存在\n로 가법계 評價하거나 甚至於 科學이 發\n達함에따라 漢醫學은 自然히 消滅하리라는\n妄想論者도 不無하니 眞正한 科學的探究野\n의 狹量を 痛嘆할 機會가 非一非再한것이\n다。筆者가 強調하여 마지않는것은 오히려\n科學의 境界가 發達될수록 『漢醫學』即\n漢醫學의 基幹을이룬 哲學的論理體系는 보\n다머 實證的인 發展發見이 이루어 질것을\n確信하는바이다。 왜야하면 지금을 所謂 科\n學萬能時代라 불리워지고있으나 科學的探究\n野가 窮極에 到達하면 畢竟에는 哲學的論\n理體系에 到達하는實例를 많은 科學의 理\n論面에서 벌서 불수있는터이다。\n앞에서引用한 神經의作用例를 漢醫學의\n基本的論理體系에 立脚시켜 観察할때 加速\n[FOOTER] - 5 -\n\n=== page 3 ===\n[HEADER] 1-40\n神経이 恒久的으로 過度한 興喬狀態 即 體 溫이 平均體溫보다 높고 脉博이 強한것을 『陰虛陽勝』 『水磨火盛』 『眞陰不足』等等으로 觀察할수있고 反對로 抑壓神經이 繼續的으 로 過度한 興喬狀態에높이면 體溫이 低下 되고 活動力은 弱해질것이니 이러한狀態를 『陽虛陰勝』 『命門火衰』 또는 『氣의不足』等 으로 觀察하는것이 法則이라 하겠다。그리 고 이 陰陽을 調和하는 各神經의 興喬을 調節하는것은 『홀문』(内分泌液)과 『아우트 홀문』(홀문以外の 刺戟物質)으로 推定할수있 어서 漢醫學的調節機能에서 볼때 漢醫學은 同時에 『홀문』調節醫學의 權柄이탈 수 있는 妥當性이 充分한 體系醫學인 것이다。\n二、陰陽과 心理現象\n人間이 人間으로서의 特性은 『心』과 『身』 다시말하여 心身の調和된 個性임에서 그特 性を 말할수있는 點이다。\n따라서 生理的變化는 반드시 이에相應하는 心理的變動을 推想할수있고 心理的變\n나는點을 想像치않을수 없는것이다。生理的 變化와 心理的變動은 이를 分離하여 생각\n할수없는 同一한 連關現象을 臨床面에서는\n십게 觀察할수있는바이다。여기서或積의刺\n戟이 미치는 心理的 및 生理的인 影響의\n聯關關係를論及하여보겠다。\n刺戟에는 大體로 肉體的인 刺戟과 精神\n的인 刺戟으로 大別할수있다。그러나 兩云 個의 刺戟이 生體에 미치는 影響은 肉體 및精神에 同時에 變化와變動을 이르키게마 련이다。 A感情은 곳 B生理狀態를 意味하는것이 요 B生理的變化는 곳 B心理的變動과 聯關 關係에서 誘起되는것을 意味한다는것이다。 歡喜의感情은 곧 歡喜의表情으로 나타나고 變降의表情에서 悅樂의清緒를 찾을수 없는 것이니 表情은 곧 生理的變化의 表現인것 이다。 이러한 心理現象의 表現에서 陰陽兩 型을 다음과같이 區別할수있다。 (陽) ① 積極的 ② 動的 ③ 憤怒 ④ 輕快 ⑤ 歡喜(易笑) ⑥ 勇敢 ⑦ 野慾 (陰) ① 消極的 ② 靜的 ③ 怨恨 ④ 沉鬱 ⑤ 悲哀(易退) ⑥ 卑怯 ⑦ 思念\n四、空氣의 酸素 및 窒素와\n陰陽\n漢醫學的 論理體系에서는 『陽』은 生氣로\n陰은 死氣로 規定하고 있다。\n이러한 陰陽의 作用을 生物에對한 空氣\n의 窒素와 酸素의 作用에 比할수도있다。酸\n素는 사람의呼吸에必要な氣體요窒素는\n動物을 窒息시키는 氣體이니 이것으로 미 루어 酸素를 生氣로 또한 窒素를 死氣로 觀察할수도 있는것이다。그러나 酸素와 窒 素가 分離하여 呼吸에可能な 空氣를 形成 할수 없는것과 같이 陰陽도 各其 獨立하 여 人體의 生理的維持에 寄與할수없는것은 漢醫學의 基本思想이 되고있다。 (註) 陰陽은 原同一氣하니 火爲水之主하 고 水原火之源하여 水火가 原不相 離也니라 何以見之요、如 水爲陰하고 火爲陽 하여 象分水炭인데 何爲同原가 蓋 火性本熱하니 使 火中無水이면 其 熱이 必極하여 熱極則 亡陰而 萬 物이 焦括矣 水性은 本寒하니 使 水中無火이면 其寒이必極하여 寒極 則亡陽而 萬物이 寂滅矣 此水火之 氣를 果可呼吸相識乎아 其在人身則 元陰元陽은 所謂 先天之元氣이니라 五、陰陽과 生物理化學의 聯\n[FOOTER] - 6 -\n\n=== page 4 ===\n[HEADER] 1-41\n人體의 生活現象 即 生命의 反應인『陰』과 『陽』도 恒常 그自體는 相對的 存在이며 獨自的單位임에는 틀림없다。\n그러나 人體는 『陰』과 『陽』의 二氣가 交錯되어 成立은 하고있으나 人體自體는\n『陰』도 아니고 『陽』도 아니요 『알카리性』도 아\n中性이 『酸性』도 아니요 『알카리性』도 아\n닌것과같다。 이와같이 完全한健康體는『陰』\n『陽』이 平衡을 維持함으로서 陽症現象도\n陰症現陽도 特히 나타내지 않기에 이르는\n것이다。萬若 陰陽의 平衡이 깨어져\n生活現象에 變調가 생겼을때 그것은 곳\n疾病이 되는것이다。現代醫學의病理化學上\n人體의體液은 中性(알카리)值를 健康體라고\n하는데 萬一 强알카리性으로나 또는 酸性\n으로 치우칠때 疾病現象이 나타나는것과\n合致된다。\n또 生物電氣學的으로 불매에도 人體이\n疾病이 생기면 그疾患局所는 陰性電位가\n高揚되고 그 反對의極에는 陽性電位가 高\n假令 體內에 疾患이 생겼을時에 그 該\n當臟器에는 陰性電位가 高騰될것이고 그\n反對の極인 人體表面엔 반드시 陽性電位가\n上昇을 表示하는것이다。(이것이 곳 漢醫學\n에서 말하는 表爲陽·裏爲陰에 該當하는것\n이다)이 陽性電位가 上昇을 表示한 部位\n가 곳 漢醫學의 經絡學上 反應穴인것이\n다。이 陽性電位가 上昇을 表示하는 部位\n에 刺戟을 賦與해서 中和轉換의 機轉으로 疾病을 除去케하는것이니 體表刺戟療法(鍼\n灸)의 治癒機轉의 說明도 이러한 論理體\n系에서 展開시킬 餘地가 얼마던지 있다하\n오늘날의 科學界 特히 醫學의 있어서도\n長足의 進步를 認證치 않을 수 없는것이나\n그러는 科學의 境野가 여기에 머골수없는\n것과같이 醫學이 또한 科學的인 體系와\n論理를 自負하는 現代醫學의 現實에 꼭\n滿足만을 期待할수는 없는것이다。보다 現\n代醫學的 論理體系와는 判異한 論理體系가\n現代醫學的主觀에서 불매 이를 가볍계 非\n科學的 存在視할것이 아니고 未整頓·未科\n學的 遺產으로 再檢討하여 그 治療醫學的\n眞價를 옳바르게 認識해야할것은 賢言을\n要치않는 오늘이 要求하는 至極히 當然한\n課業인것이다。\n事實上 醫學처럼 假說과 憶說이 광고\n支配的原則이 確立되지못한것은 다른例에서\n過히 뒤지지않는 科學領域이라 하겠다。다\n시말하면 醫學의 目的對象은 『生命』인것이\n다。그런데 아직까지 이 『生命』에 對한\n完全한 解明이 이루어지지도 못하고있는\n現實에서의 醫學自體가 完全한 生命醫學으\n로서의 구실을 다하고 있는지 極히 曖昧\n한것이 아닐수없다。\n醫學의 各分科 組織學 解剖學 生理學\n生物化學 生物物理 病理學 藥理學 衛生學\n細菌學 寄生虫學 乃至는 心理學 法醫學\n等等으로 分科的研究나 發展은 刮自할바\n없지않겠으나 設使 이모든것을 綜合하더라\n도 하나의 完全한 生命醫學이 이루어질수\n는 없는것이 아닌가한다。\n이모든學問은 醫學의 基礎및 補助役割은\n하고있을지언정 그것이 곳 綜合的有機體인\n生命을 對象으로 生命의本質을 究明한 完\n全한醫學이 될수는 없는것이다。\n그런즉 現時點에있어서는 科學的範鑄에 追\n從하는 醫學徒이거나 哲學的인바탕에서 論\n理를 세우는 醫學徒이거나를 莫論하고 知\n識과 知識을 混和하여 하나의 새로운『아\n카데미를 構築하기예 인쇄하지말어야 할\n것을 強調하려 는것이다。\n(文責 編輯人) 於 議政府 一隅\n新刊紹介\n『醫林界』三七號(四月號)\n胃腸病 治驗報告를 六例나 揭載하여 胃\n腸病特輯號의 讀後感을 주는 同誌는 醫病\n兩家의 病弊 鄭柔燮 傷寒論에 對한 考察蔡\n仁植桂枝湯의 構成(日本)龍野一雄等の\n比重 큰 研究報告와 아울러 『補修教育을\n끝낸 漢醫學士의 座談會는 方今實施中예\n있는 豫防醫學 教育의 實質的成果를 가능하\n는 좋은 資料가 될것이다。\n[FOOTER] - 7 -",
+  "restored_original": "漢醫學論理體系에서의 陰陽說의 妥当性 에 關한 試論\n柳 昌 培\n一、哲學的인所謂陰陽과 漢醫學의 關聯은 무엇을 意味하는가\n漢醫學原理에 對한 說明이 陰陽이니 五行이니 하여 그 解說이나 用語가 極히 非現質的이고 非科學的인 語韻을 품기는 것만은 事實이다. 따라서 이러한 用語表現으로 하여금 漢醫學的 臨床療法 그 自體가 何等의 學術的 價值조차 없는 것으로 誤認하는 事例가 不少한 것도 事實이다. 그러나 이러한 表現様式이 現實的으로 或 錯誤點이 있거 나 또는 一般大衆 特히 科學至上讚美論者들 間에서 漢醫學의 말하는 陰陽 또는 五行의 음바론 理解를 갖지 못하는데서 漢醫學을 非科學的이니 非現實的이니 하는 것은 甚히 遺憾스러울 뿐만 아니라 甚至於 迷信的 行術視하는 때에 이르러서야 이것은 冒濱이라 아니할 수 없다.\n陰陽說은 元來 中國哲學의 根幹으로 發展한 論理로서 東洋諸國에서는 일즉부터 宇宙自然的 理法을 이 陰陽說로서 說明해 왔던 것이다. 即 陰陽兩量의 配合의 差異에 依하여 五行의 物質이 化生하고 陰陽兩氣之 消長에 依하여 四時의 季節이 推移한다는 自然觀察의 大前提를 이루어 왔던 것이다. 太極而生兩儀(天地陰陽을 말함)하고 兩儀가 生四象하고 四象이 生八卦하고 八卦는 變六十四交한다고 해서 自然界를 包容하고 있는 陰陽配合의 量的差別相은 無限大로 퍼져 나가는 지요, 所謂 天地之間에 萬物之靈長이라 할 수 있는 우리 人生도 自然界의 陰陽調和의 한 生體로 태어난 것이요, 宇宙萬物이 또한 自然界의 陰陽調和裡에서만 生成遷易하는 것이다.\n科學者는 物質을 窮極的으로 究明할 때 陽核 또는 陰電子說에 그치기에 이르나 哲學者는 大概 肉眼으로 證明하기에는 困難한 靈界 또는 名稱은 있어도 可視限界를 超越한 『氣運』 같은 것을 物質의 實質에까지 많이 引用하는 實存性을 認證하고 있는 것이다. 이렇게 象과 徵을 土臺로 해서 陰陽·兩儀가 交易 運動 循環하는 것이 積分學的 原理이기도 하다. 다시 말하면 自然科學이 말하는 無機·元素學等은 곧 哲學과 陰陽의 窮極的 實存이 이루어진 결과라고 筆者는 確實하구시다.\n哲學 陰陽이라 함은 自然遷易 造成 生成 等等 千態萬象으로 또는 春 夏 秋 冬 四季가 自然界의 陰陽調和의 한 現象으로 變遷하고 있음은 三尺童子라도 理解하기 容易한 일이니 어찌 形而下的 範疇를 法則으로 한 可視科學만을 至上으로 主張할 수 있을 것인가.\n漢醫學에서 말하는 (臟腑篇) 五行說은 多元論이요 陰陽說은 二元論이요 太極說은 一元論이니 多元論은 二元論에 統制되고 二元論은 一元論에 歸一하는 곳에 東洋醫學\n問의 眞面目이 있는 것이다.\n이 陰陽說을 哲學的으로 論評解說한다는 것은 너무 浩濟한 일일 뿐만 아니라 여기서는 다만 漢醫學을 理解하는 데 도움이 될 몇 가지 具解를 論及하려 하는 것이다.\n알기 쉽게 말하여 『陽』은 動을 意味하고 『陰』은 靜을 意味하는 것이요 『陽』은 積極的 象徵이요 『陰』은 消極的 象徵인 것이다. 사람이나 모든 動物이 活動을 旺盛히 하면 많은 熱量을 消耗하게 되어 體溫은 上昇하는 反面, 活動을 적게 하면 體溫은 降下한다. 이래서 『熱』은 陽이라 하고 『寒』은 陰이라 하는 것이다.\n그래서 科學的인 能率보다 먼저 陰陽의 調和가 잘 이루어져만 우리는 正常的 生理狀態의 所謂 健康을 維持할 수 있고 陰陽이 不調하면 生理的 均衡이 깨여지고 따라서 病的 現象이 생기는 것이니 무릇 疾病이라는 것은 모다 常軌的 生理狀態를 벗어난 것을 일렀는 것이다.\n過함도 病이요 不足함도 病이다. 體溫이 三十九度나 四十度로 올라간 것도 病이요 三十五나 三十四度로 내려간 것도 또한 病인 것이다. 脈搏이 九十回나 百回로 많아진 것도 病이요 五十回나 四十回로 적어진 것도 病인 것이다. 이 境遇 前者는 陽의 活動이 強해진 現象이요 陰은 弱한 것이며 後者는 陰의 活動이 強해진 現象이요 反面 陽은 弱한 때의 現象인 것이다.\n一 陰陽의 生理學的 現象 觀察\n사람의 生理作用에는 두 가지의 對立된 힘이 있으니 하나는 臟器의 機能을 助長하는 힘이요 다른 하나는 그 機能을 抑壓하는 힘이라 하겠다.\n그 一例로 心臟의 神經 分布 狀態를 觀察하면 다음과 같은 相對性 現象을 볼 수 있다. 心臟 抑制神經(陰性神經)은 兩側의 迷走神經을 經由하여 心臟神經叢에 이르고 있다. 이것을 現代醫學的인 說明에 依하면 一方(兩側이면 더욱 顯著할 것임)의 迷走神經을 剔고 그 末梢의 切斷部位에 刺戟을 加하면 心臟實質에 對하여 다음과 같은 作用을 일으킨다.\n1、搏動數의 減少 또는 暫間 舒張狀態의 搏動休止(陰性크로노트로프作用)\n2、收縮度의 減弱(陰性이노트로프作用)\n3、興奮傳達의 遲滯(陰性트로트로프作用)\n4、興奮性 減弱(陰性바르트로프作用)\n心臟의 抑壓神經中樞의 興奮은 血液內에서 酸素가 缺乏되고 炭酸이 積滯될 때 增進되며(血非氣變不行) 또 血壓이 昇騰할 때 增進한다(陽極生陰)\n心臟의 加速神經(陽性神經)은 交感神經으로서 그 作用은 抑壓神經과는 相反의 作用을 營爲하는 것이다.\n萬一 心臟에 抑壓神經의 分布가 없고 加速神經만 分布하고 있다고 假想해 보자. 그때엔 心臟搏動이 一分間에 百回나 千回式 無限量으로 頻數해져 서 當湯에 人體는 타서 없어질 것이요 이와 反對로 抑壓神經의 分布만 있다고 假想할면 心臟의 活動은 停止되고 곧 생명은 잃어버릴 것이 明若觀火한 事理가 아니겠는가. 그럼으로 一定한 脈搏을 維持하려면 于先 이 두 神經의 相對的 拮抗에 依한 調節作用을 想像하지 않을 수 없는 것이다.\n이것이 곧 漢醫學에서 이르는 바 『陰·陽』의 調和法則이라 아니할 수 없는 點이다. 그럼에도 不拘하고 一定한 範疇內에서 매는 觀察眼에서 볼 때 漢醫學을 非科學的 存在로 가벼이 評價하거나 甚至於 科學이 發達됨에 따라 漢醫學은 自然히 消滅하리라는 妄想論者도 不無하니 眞正한 科學的 探究野의 狹量を 痛嘆할 機會가 非一非再한 것이다. 筆者가 強調하여 마지않는 것은 오히려 科學의 境界가 發達될수록 『漢醫學』 즉 漢醫學의 基幹을 이룬 哲學的 論理體系는 보다 더 實證的인 發展發見이 이루어 질 것을 確信하는 바이다. 왜냐하면 지금을 所謂 科學萬能時代라 불리워지고 있으나 科學的 探究野가 窮極에 到達하면 畢竟에는 哲學的 論理體系에 到達하는 實例를 많은 科學의 理論面에서 벌써 볼 수 있는 터이다.\n앞에서 引用한 神經의 作用例를 漢醫學의 基本的 論理體系에 立脚시켜 觀察할 때 加速\n神經이 恒久的으로 過度한 興奮狀態 即 體溫이 平均體溫보다 높고 脈搏이 強한 것을 『陰虛陽勝』 『水磨火盛』 『眞陰不足』 等等으로 觀察할 수 있고 反對로 抑壓神經이 繼續的으로 過度한 興奮狀態에 놓이면 體溫이 低下되고 活動力은 弱해질 것이니 이러한 狀態를 『陽虛陰勝』 『命門火衰』 또는 『氣의 不足』 等으로 觀察하는 것이 法則이라 하겠다. 그리고 이 陰陽을 調和하는 各神經의 興奮을 調節하는 것은 『홀문』(內分泌液)과 『아우트 홀문』(홀문 以外의 刺戟物質)으로 推定할 수 있어서 漢醫學的 調節機能에서 볼 때 漢醫學은 同時에 『홀문』 調節醫學의 權柄을 잡을 수 있는 妥當性이 充分한 體系醫學인 것이다.\n二、陰陽과 心理現象\n人間이 人間으로서의 特性은 『心』과 『身』 다시 말하여 心身의 調和된 個性임에서 그 特性을 말할 수 있는 點이다.\n따라서 生理的 變化는 반드시 이에 相應하는 心理的 變動을 推想할 수 있고 心理的 變動이 일어나는 點을 想像치 않을 수 없는 것이다. 生理的 變化와 心理的 變動은 이를 分離하여 생각할 수 없는 同一한 聯關 現象을 臨床面에서는 쉽게 觀察할 수 있는 바이다. 여기서 或種의 刺戟이 미치는 心理的 및 生理的인 影響의 聯關關係를 論及하여 보겠다.\n刺戟에는 大體로 肉體的인 刺戟과 精神的인 刺戟으로 大別할 수 있다. 그러나 兩種의 刺戟이 生體에 미치는 影響은 肉體 및 精神에 同時에 變化와 變動을 일으키게 마련이다. A 感情은 곧 B 生理狀態를 意味하는 것이요 B 生理的 變化는 곧 B 心理的 變動과 聯關關係에서 誘起되는 것을 意味한다는 것이다. 歡喜의 感情은 곧 歡喜의 表情으로 나타나고 變降의 表情에서 悅樂의 淸緖를 찾을 수 없는 것이니 表情은 곧 生理的 變化의 表現인 것이다. 이러한 心理現象의 表現에서 陰陽兩型을 다음과 같이 區別할 수 있다.\n(陽) ① 積極的 ② 動的 ③ 憤怒 ④ 輕快 ⑤ 歡喜(易笑) ⑥ 勇敢 ⑦ 野慾\n(陰) ① 消極的 ② 靜的 ③ 怨恨 ④ 沉鬱 ⑤ 悲哀(易退) ⑥ 卑怯 ⑦ 思念\n四、空氣의 酸素 및 窒素와 陰陽\n漢醫學的 論理體系에서는 『陽』은 生氣로 陰은 死氣로 規定하고 있다.\n이러한 陰陽의 作用을 生物에 對한 空氣의 窒素와 酸素의 作用에 比할 수도 있다. 酸素는 사람의 呼吸에 必要한 氣體요 窒素는 動物을 窒息시키는 氣體이니 이것으로 미루어 酸素를 生氣로 또한 窒素를 死氣로 觀察할 수도 있는 것이다. 그러나 酸素와 窒素가 分離하여 呼吸에 可能한 空氣를 形成할 수 없는 것과 같이 陰陽도 各其 獨立하여 人體의 生理的 維持에 寄與할 수 없는 것은 漢醫學의 基本思想이 되고 있다.\n(註) 陰陽은 原同一氣하니 火爲水之主하고 水原火之源하여 水火가 原不相離也니라 何以見之요, 如水爲陰하고 火爲陽하여 象分水炭인데 何爲同原가 蓋火性本熱하니 使火中無水이면 其熱이 必極하여 熱極則亡陰而萬物이 焦爛矣 水性은 本寒하니 使水中無火이면 其寒이 必極하여 寒極則亡陽而萬物이 寂滅矣 此水火之氣를 果可呼吸相識乎아 其在人身則 元陰元陽은 所謂 先天之元氣이니라\n五、陰陽과 生物理化學의 聯關\n人體의 生活現象 即 生命의 反應인 『陰』과 『陽』도 恒常 그 自體는 相對的 存在이며 獨自的 單位임에는 틀림없다.\n그러나 人體는 『陰』과 『陽』의 二氣가 交錯되어 成立은 하고 있으나 人體自體는 『陰』도 아니고 『陽』도 아니요 『酸性』도 아니요 『알카리性』도 아닌 것과 같다. 이와 같이 完全한 健康體는 『陰』 『陽』이 平衡을 維持함으로써 陽症現象도 陰症現象도 特히 나타내지 않기에 이르는 것이다. 萬若 陰陽의 平衡이 깨어져 生活現象에 變調가 생겼을 때 그것은 곧 疾病이 되는 것이다. 現代醫學의 病理化學上 人體의 體液은 中性(알카리)值를 健康體라고 하는데 萬一 強알카리性으로나 또는 酸性으로 치우칠 때 疾病現象이 나타나는 것과 合致된다.\n또 生物電氣學的으로 볼 때 人體에 疾病이 생기면 그 疾患局所는 陰性電位가 高揚되고 그 反對의 極에는 陽性電位가 高昇한다. 假令 體內에 疾患이 생겼을 때 그 該當 臟器에는 陰性電位가 高騰될 것이고 그 反對의 極인 人體表面엔 반드시 陽性電位가 上昇을 表示하는 것이다. (이것이 곧 漢醫學에서 말하는 表爲陽·裏爲陰에 該當하는 것이다) 이 陽性電位가 上昇을 表示한 部位가 곧 漢醫學의 經絡學上 反應穴인 것이다. 이 陽性電位가 上昇을 表示하는 部位에 刺戟을 賦與해서 中和轉換의 機轉으로 疾病을 除去케 하는 것이니 體表刺戟療法(鍼灸)의 治癒機轉의 說明도 이러한 論理體系에서 展開시킬 餘地가 얼마든지 있다 하겠다.\n오늘날의 科學界 特히 醫學에 있어서도 長足의 進步를 認證치 않을 수 없는 것이나 그러는 科學의 境界가 여기에 머물 수 없는 것과 같이 醫學이 또한 科學的인 體系와 論理를 自負하는 現代醫學의 現實에 꼭 滿足만을 期待할 수는 없는 것이다. 보다 現代醫學的 論理體系와는 判異한 論理體系가 現代醫學的 主觀에서 볼 때 이를 가벼이 非科學的 存在로 볼 것이 아니고 未整頓·未科學的 遺產으로 再檢討하여 그 治療醫學的 眞價를 옳바르게 認識해야 할 것은 賢言을 要치 않는 오늘이 要求하는 至極히 當然한 課業인 것이다.\n事實上 醫學처럼 假說과 憶說이 誇大 支配的 原則이 確立되지 못한 것은 다른 例에서 과히 뒤지지 않는 科學領域이라 하겠다. 다시 말하면 醫學의 目的對象은 『生命』인 것이다. 그런데 아직까지 이 『生命』에 對한 完全한 解明이 이루어지지도 못하고 있는 現實에서의 醫學自體가 完全한 生命醫學으로서의 구실을 다하고 있는지 極히 曖昧한 것이 아닐 수 없다.\n醫學의 各分科 組織學 解剖學 生理學 生物化學 生物物理 病理學 藥理學 衛生學 細菌學 寄生虫學 乃至는 心理學 法醫學 等等으로 分科的 硏究나 發展은 刮自할 바 없잖겠으나 設使 이 모든 것을 綜合하더라도 하나의 完全한 生命醫學이 이루어질 수는 없는 것이 아닌가 한다.\n이 모든 學問은 醫學의 基礎 및 補助 役割은 하고 있을지언정 그것이 곧 綜合的 有機體인 生命을 對象으로 生命의 本質을 究明한 完全한 醫學이 될 수는 없는 것이다.\n그런즉 現時點에 있어서는 科學的 範疇에 追從하는 醫學徒이거나 哲學的인 바탕에서 論理를 세우는 醫學徒이거나를 莫論하고 知識과 知識을 混和하여 하나의 새로운 『아카데미』를 構築하기에 忍耐하지 말아야 할 것을 強調하려 하는 것이다.\n(文責 編輯人) 於 議政府 一隅\n新刊紹介\n『醫林界』 三七號(四月號)\n胃腸病 治驗報告를 六例나 揭載하여 胃腸病 特輯號의 讀後感을 주는 同誌는 醫病 兩家의 病弊 鄭柔燮 傷寒論에 對한 考察 蔡仁植 桂枝湯의 構成(日本) 龍野一雄 等의 比重 큰 硏究報告와 아울러 『補修教育을 끝낸 漢醫學士의 座談會』는 方今 實施中에 있는 豫防醫學 敎育의 實質的 成果를 가능한 좋은 資料가 될 것이다.",
+  "modern_translation": "한의학 논리 체계에서의 음양설의 타당성에 관한 시론\n유창배\n\n1. 철학적인 이른바 음양과 한의학의 관련은 무엇을 의미하는가\n한의학 원리에 대한 설명이 음양이니 오행이니 하여 그 해설이나 용어가 극히 비현실적이고 비과학적인 어운을 품는 것만은 사실이다. 따라서 이러한 용어 표현으로 인해 한의학적 임상 요법 그 자체가 아무런 학술적 가치조차 없는 것으로 오인하는 사례가 적지 않은 것도 사실이다. 그러나 이러한 표현 양식이 현실적으로 혹 오류가 있거나 또는 일반 대중, 특히 과학 지상 찬미론자들 사이에서 한의학의 말하는 음양 또는 오행에 대한 올바른 이해를 갖지 못하는 데서 한의학을 비과학적이니 비현실적이니 하는 것은 심히 유감스러울 뿐만 아니라, 심지어 미신적 술수로 보는 때에 이르러서야 이것은 망발이라 아니할 수 없다.\n음양설은 원래 중국 철학의 근간으로 발전한 논리로서 동양 여러 나라에서는 일찍이부터 우주 자연적 이법을 이 음양설로서 설명해 왔던 것이다. 즉 음양 양량의 배합의 차이에 의하여 오행의 물질이 화생하고, 음양 양기의 소장에 의하여 사시의 계절이 추이한다는 자연 관찰의 대전제를 이루어 왔던 것이다. 태극이 양의를 낳고(천지 음양을 말함), 양의가 사상을 낳고, 사상이 팔괘를 낳고, 팔괘는 변하여 육십사괘가 된다고 하여 자연계를 포용하고 있는 음양 배합의 양적 차별상은 무한대로 퍼져 나가는 것이며, 이른바 천지 사이에 만물지령장이라 할 수 있는 우리 인생도 자연계의 음양 조화의 한 생체로 태어난 것이요, 우주 만물이 또한 자연계의 음양 조화 안에서만 생성 천이하는 것이다.\n과학자는 물질을 궁극적으로 구명할 때 양핵 또는 음전자설에 그치기에 이르나, 철학자는 대개 육안으로 증명하기에는 곤란한 영계 또는 명칭은 있어도 가시 한계를 초월한 '기운' 같은 것을 물질의 실질에까지 많이 인용하는 실존성을 인증하고 있는 것이다. 이렇게 상과 징을 토대로 해서 음양 양의가 교역 운동 순환하는 것이 적분학적 원리이기도 하다. 다시 말하면 자연과학이 말하는 무기·원소학 등은 곧 철학과 음양의 궁극적 실존이 이루어진 결과라고 필자는 확실히 믿고 있다.\n철학의 음양이라 함은 자연 천이, 조성, 생성 등 천태만상으로 또는 춘·하·추·동 사계가 자연계의 음양 조화의 한 현상으로 변천하고 있음은 삼척동자라도 이해하기 쉬운 일이니, 어찌 형이하적 범주를 법칙으로 한 가시 과학만을 지상으로 주장할 수 있을 것인가.\n한의학에서 말하는 (장부편) 오행설은 다원론이요, 음양설은 이원론이요, 태극설은 일원론이니, 다원론은 이원론에 통제되고 이원론은 일원론에 귀일하는 곳에 동양의학문의 진면목이 있는 것이다.\n이 음양설을 철학적으로 논평 해설한다는 것은 너무 방대한 일일 뿐만 아니라, 여기서는 다만 한의학을 이해하는 데 도움이 될 몇 가지 해석을 논급하려 하는 것이다.\n알기 쉽게 말하여 '양'은 동을 의미하고 '음'은 정을 의미하는 것이요, '양'은 적극적 상징이요 '음'은 소극적 상징인 것이다. 사람이나 모든 동물이 활동을 왕성히 하면 많은 열량을 소모하게 되어 체온은 상승하는 반면, 활동을 적게 하면 체온은 하강한다. 이래서 '열'은 양이라 하고 '한'은 음이라 하는 것이다.\n그래서 과학적 능률보다 먼저 음양의 조화가 잘 이루어져만 우리는 정상적 생리 상태인 소위 건강을 유지할 수 있고, 음양이 부조하면 생리적 균형이 깨지고 따라서 병적 현상이 생기는 것이니, 무릇 질병이라는 것은 모두 상궤적 생리 상태를 벗어난 것을 일렀는 것이다.\n과함도 병이요 부족함도 병이다. 체온이 39도나 40도로 올라간 것도 병이요, 35도나 34도로 내려간 것도 또한 병인 것이다. 맥박이 90회나 100회로 많아진 것도 병이요, 50회나 40회로 적어진 것도 병인 것이다. 이 경우 전자는 양의 활동이 강해진 현상이요 음은 약한 것이며, 후자는 음의 활동이 강해진 현상이요 반면 양은 약한 때의 현상인 것이다.\n\n1. 음양의 생리학적 현상 관찰\n사람의 생리 작용에는 두 가지의 대립된 힘이 있으니 하나는 장기의 기능을 조장하는 힘이요 다른 하나는 그 기능을 억압하는 힘이라 하겠다.\n그 일례로 심장의 신경 분포 상태를 관찰하면 다음과 같은 상대성 현상을 볼 수 있다. 심장 억제 신경(음성 신경)은 양측의 미주 신경을 경유하여 심장 신경총에 이르고 있다. 이것을 현대 의학적 설명에 의하면 일방(양측이면 더욱 현저할 것임)의 미주 신경을 절제하고 그 말초의 절단 부위에 자극을 가하면 심장 실질에 대하여 다음과 같은 작용을 일으킨다.\n1. 박동 수의 감소 또는 잠시 이완 상태의 박동 정지(음성 크로노트로프 작용)\n2. 수축도의 감약(음성 이노트로프 작용)\n3. 흥분 전달의 지체(음성 트로트로프 작용)\n4. 흥분성 감약(음성 바르트로프 작용)\n심장 억압 신경 중추의 흥분은 혈액 내에서 산소가 결핍되고 탄산이 적체될 때 증진되며(혈비기변불행) 또 혈압이 승등할 때 증진한다(양극생음).\n심장의 가속 신경(양성 신경)은 교감 신경으로서 그 작용은 억압 신경과는 상반의 작용을 영위하는 것이다.\n만일 심장에 억압 신경의 분포가 없고 가속 신경만 분포하고 있다고 가정해 보자. 그때엔 심장 박동이 1분간에 100회나 1000회씩 무한량으로 빈수해져서 당장에 인체는 타서 없어질 것이요, 이와 반대로 억압 신경의 분포만 있다고 가정할면 심장의 활동은 정지되고 곧 생명은 잃어버릴 것이 명약관화한 사리가 아니겠는가. 그러므로 일정한 맥박을 유지하려면 우선 이 두 신경의 상대적 길항에 의한 조절 작용을 상상하지 않을 수 없는 것이다.\n이것이 곧 한의학에서 이르는 바 '음·양'의 조화 법칙이라 아니할 수 없는 점이다. 그럼에도 불구하고 일정한 범주 안에서만은 관찰안에서 볼 때 한의학을 비과학적 존재로 가벼이 평가하거나 심지어 과학이 발달됨에 따라 한의학은 자연히 소멸하리라는 망상론자도 없지 않으니, 진정한 과학적 탐구야의 협량을 통탄할 기회가 비일비재인 것이다. 필자가 강조하여 마지않는 것은 오히려 과학의 경계가 발달될수록 '한의학' 즉 한의학의 기강을 이룬 철학적 논리 체계는 보다 더 실증적인 발전 발견이 이루어질 것을 확신하는 바이다. 왜냐하면 지금을 이른바 과학 만능 시대라 불리워지고 있으나 과학적 탐구야가 궁극에 도달하면 필경에는 철학적 논리 체계에 도달하는 실례를 많은 과학의 이론면에서 벌써 볼 수 있는 터이다.\n앞에서 인용한 신경의 작용 예를 한의학의 기본적 논리 체계에 입각시켜 관찰할 때 가속 신경이 항구적으로 과도한 흥분 상태 즉 체온이 평균 체온보다 높고 맥박이 강한 것을 '음허양승' '수마화성' '진음부족' 등으로 관찰할 수 있고, 반대로 억압 신경이 계속적으로 과도한 흥분 상태에 놓이면 체온이 저하되고 활동력은 약해질 것이니, 이러한 상태를 '양허음승' '명문화쇠' 또는 '기의 부족' 등으로 관찰하는 것이 법칙이라 하겠다. 그리고 이 음양을 조화시키는 각 신경의 흥분을 조절하는 것은 '홀문'(내분비액)과 '아우트 홀문'(홀문 이외의 자극 물질)으로 추정할 수 있어서 한의학적 조절 기능에서 볼 때 한의학은 동시에 '홀문' 조절 의학의 권병을 잡을 수 있는 타당성이 충분한 체계 의학인 것이다.\n\n2. 음양과 심리 현상\n인간이 인간으로서의 특성은 '심'과 '신' 다시 말하여 심신의 조화된 개성임에서 그 특성을 말할 수 있는 점이다.\n따라서 생리적 변화는 반드시 이에 상응하는 심리적 변동을 추상할 수 있고, 심리적 변동이 일어나는 점을 상상치 않을 수 없는 것이다. 생리적 변화와 심리적 변동은 이를 분리하여 생각할 수 없는 동일한 연관 현상을 임상면에서는 쉽게 관찰할 수 있는 바이다. 여기서 혹종의 자극이 미치는 심리적 및 생리적인 영향의 연관 관계를 논급하여 보겠다.\n자극에는 대체로 육체적인 자극과 정신적인 자극으로 대별할 수 있다. 그러나 양종의 자극이 생체에 미치는 영향은 육체 및 정신에 동시에 변화와 변동을 일으키게 마련이다. A 감정은 곧 B 생리 상태를 의미하는 것이요, B 생리적 변화는 곧 B 심리적 변동과 연관 관계에서 유도되는 것을 의미한다는 것이다. 환희의 감정은 곧 환희의 표정으로 나타나고 변강의 표정에서 열락의 청서를 찾을 수 없는 것이니, 표정은 곧 생리적 변화의 표현인 것이다. 이러한 심리 현상의 표현에서 음양 양형을 다음과 같이 구별할 수 있다.\n(양성) ① 적극적 ② 동적 ③ 분노 ④ 경쾌 ⑤ 환희(웃기 쉬움) ⑥ 용감 ⑦ 야욕\n(음성) ① 소극적 ② 정적 ③ 원한 ④ 침울 ⑤ 비애(물러서기 쉬움) ⑥ 비겁 ⑦ 사념\n\n3. 공기의 산소 및 질소와 음양\n한의학적 논리 체계에서는 '양'은 생기로, 음은 사기로 규정하고 있다.\n이러한 음양의 작용을 생물에 대한 공기의 질소와 산소의 작용에 비할 수도 있다. 산소는 사람의 호흡에 필요한 기체요, 질소는 동물을 질식시키는 기체이니, 이것으로 미루어 산소를 생기로 또한 질소를 사기로 관찰할 수도 있는 것이다. 그러나 산소와 질소가 분리하여 호흡에 가능한 공기를 형성할 수 없는 것과 같이, 음양도 각기 독립하여 인체의 생리적 유지에 기여할 수 없는 것은 한의학의 기본 사상이 되고 있다.\n(주석) 음양은 원래 일기이니, 화가 수의 주가 되고 수가 화의 근원이 되어, 수화가 원래 서로 떨어지지 않는 것이다. 어찌 아는가? 물이 음이 되고 불이 양이 되어 상이 수탄으로 나뉘는데, 어찌 동원인가? 대개 화성은 본래 열하니, 불 가운데 물이 없으면 그 열이 반드시 극하여 열이 극하면 음을 망하여 만물이 초란할 것이요, 수성은 본래 한하니, 물 가운데 불이 없으면 그 한이 반드시 극하여 한이 극하면 양을 망하여 만물이 적멸할 것이다. 이 수화의 기를 과연 호흡하여 서로 알겠는가? 그것이 사람 몸에 있어서는 원음과 원양은 이른바 선천지 원기이니라.\n\n4. 음양과 생물리화학의 연관\n인체의 생활 현상 즉 생명의 반응인 '음'과 '양'도 항상 그 자체는 상대적 존재이며 독자적 단위임에는 틀림없다.\n그러나 인체는 '음'과 '양'의 두 기가 교착되어 성립은 하고 있으나, 인체 자체는 '음'도 아니고 '양'도 아니요, '산성'도 아니요 '알칼리성'도 아닌 것과 같다. 이와 같이 완전한 건강체는 '음' '양'이 균형을 유지함으로써 양증 현상도 음증 현상도 특히 나타내지 않기에 이르는 것이다. 만일 음양의 균형이 깨어져 생활 현상에 변조가 생겼을 때 그것은 곧 질병이 되는 것이다. 현대 의학의 병리 화학상 인체의 체액은 중성(알칼리)치를 건강체라고 하는데, 만일 강알칼리성이나 또는 산성으로 치우칠 때 질병 현상이 나타나는 것과 합치된다.\n또 생물전기학적으로 볼 때 인체에 질병이 생기면 그 질환 국소에는 음성 전위가 고양되고 그 반대 극에는 양성 전위가 고승한다. 가령 체내에 질환이 생겼을 때 그 해당 장기에는 음성 전위가 고등될 것이고, 그 반대 극인 인체 표면에는 반드시 양성 전위가 상승을 표시하는 것이다. (이것이 곧 한의학에서 말하는 표위양·이위음에 해당하는 것이다) 이 양성 전위가 상승을 표시한 부위가 곧 한의학의 경락상 반응혈인 것이다. 이 양성 전위가 상승을 표시하는 부위에 자극을 부여하여 중화 전환의 기전으로 질병을 제거케 하는 것이니, 체표 자극 요법(침구)의 치유 기전의 설명도 이러한 논리 체계에서 전개시킬 여지가 얼마든지 있다 하겠다.\n오늘날의 과학계, 특히 의학에 있어서도 장족의 진보를 인증치 않을 수 없는 것이나, 그러는 과학의 경계가 여기에 머물 수 없는 것과 같이 의학이 또한 과학적 체계와 논리를 자부하는 현대 의학의 현실에 꼭 만족만을 기대할 수는 없는 것이다. 보다 현대 의학적 논리 체계와는 판이한 논리 체계가 현대 의학적 주관에서 볼 때 이를 가벼이 비과학적 존재로 볼 것이 아니고, 미정리·미과학적 유산으로 재검토하여 그 치료 의학적 진가를 옳게 인식해야 할 것은 현언을 요치 않는 오늘이 요구하는 지극히 당연한 과업인 것이다.\n사실상 의학처럼 가설과 억설이 과대 지배적 원칙이 확립되지 못한 것은 다른 예에서 과히 뒤지지 않는 과학 영역이라 하겠다. 다시 말하면 의학의 목적 대상은 '생명'인 것이다. 그런데 아직까지 이 '생명'에 대한 완전한 해명이 이루어지지도 못하고 있는 현실에서 의학 자체가 완전한 생명 의학으로서의 구실을 다하고 있는지 극히 애매한 것이 아닐 수 없다.\n의학의 각 분과, 조직학, 해부학, 생리학, 생물화학, 생물물리, 병리학, 약리학, 위생학, 세균학, 기생충학, 내지는 심리학, 법의학 등등으로 분과적 연구나 발전은 괄목할 바 없잖겠으나, 설사 이 모든 것을 종합하더라도 하나의 완전한 생명 의학이 이루어질 수는 없는 것이 아닌가 한다.\n이 모든 학문은 의학의 기초 및 보조 역할은 하고 있을지언정 그것이 곧 종합적 유기체인 생명을 대상으로 생명의 본질을 규명한 완전한 의학이 될 수는 없는 것이다.\n그런즉 현시점에 있어서는 과학적 범주에 추종하는 의학도이거나 철학적 바탕에서 논리를 세우는 의학도이거나를 막론하고 지식과 지식을 혼화하여 하나의 새로운 '아카데미'를 구축하기에 인내하지 말아야 할 것을 강조하려 하는 것이다.\n(문책 편집인) 의정부 일우\n\n신간 소개\n『의림계』 37호(4월호)\n위장병 치험 보고를 6예나 게재하여 위장병 특집호의 독후감을 주는 동지는 의병 양가의 병폐, 정유섭의 상한론에 대한 고찰, 채인식의 계지탕의 구성(일본) 용야일웅 등의 비중 큰 연구 보고와 아울러 '보수 교육을 끝낸 한의학사의 좌담회'는 방금 실시 중에 있는 예방 의학 교육의 실질적 성과를 가능한 좋은 자료가 될 것이다."
+ },
+ "summary": "이 글은 1963년 유창배가 발표한 한의학 논리 체계에서 음양설의 타당성을 논한 시론이다. 저자는 음양과 오행 같은 용어가 비과학적으로 보일 수 있으나, 이는 동양 철학의 근간으로서 자연 현상을 설명하는 논리이며, 한의학을 비과학이나 미신으로 보는 것은 잘못이라고 주장한다. 음양은 동(陽)과 정(陰), 적극과 소극의 상징으로, 체온과 맥박의 과부족이 곧 병이며, 이는 음양 불균형의 생리적 표현임을 설명한다. 심장 신경의 억제(음성)와 가속(양성) 작용을 예로 들어 음양 조화의 생리학적 근거를 제시하고, 이를 현대 의학의 신경·내분비 조절 개념과 연결한다. 또한 심리 현상에서도 음양 양형을 구분하고, 산소와 질소의 작용을 생기와 사기에 비유하며, 음양이 독립적이지 않고 상호 의존함을 강조한다. 생물전기학적 전위 변화와 경락 반응혈을 연결하여 침구의 치료 기전을 음양 논리로 설명할 수 있다고 본다. 마지막으로 현대 의학이 분과적으로 발전했으나 생명 본질을 완전히 규명하지 못하므로, 과학적 의학도와 철학적 의학도가 지식을 융합해 새로운 아카데미를 구축해야 한다고 역설한다.",
+ "scripts": {
+  "podcast_title": "1960년대 한의학 논문 다시 읽기",
+  "narration": "1963년 유창배는 한의학 논리 체계에서 음양설의 타당성을 시론으로 내놓았습니다. 그는 음양과 오행이라는 표현이 비현실적으로 보일 수 있지만, 이는 동양 철학의 근간으로서 자연 현상을 설명하는 논리라고 말합니다. 한의학을 비과학이나 미신으로 보는 것은 잘못이라는 주장입니다. 음양은 동과 정, 적극과 소극의 상징입니다. 체온이 지나치게 오르거나 내려가고, 맥박이 너무 빠르거나 느려지는 것은 모두 병입니다. 이는 음양의 균형이 깨진 생리적 표현입니다. 저자는 심장 신경의 억제 작용과 가속 작용을 예로 들어 음양 조화의 생리학적 근거를 제시합니다. 억제 신경은 음성에, 가속 신경은 양성에 해당하며, 두 신경의 상대적 길항이 일정한 맥박을 유지하게 합니다. 이를 현대 의학의 신경과 내분비 조절 개념과 연결합니다. 심리 현상에서도 적극적·동적인 상태를 양성으로, 소극적·정적인 상태를 음성으로 구분합니다. 산소는 생기로, 질소는 사기로 비유하며, 음양이 각기 독립할 수 없고 상호 의존함을 강조합니다. 생물전기학에서 질환 국소의 음성 전위와 반대 극의 양성 전위 변화를 경락 반응혈과 연결하여, 침구의 치료 기전을 음양 논리로 설명할 수 있다고 봅니다. 마지막으로 현대 의학이 분과적으로 발전했으나 생명 본질을 완전히 규명하지 못하므로, 과학적 의학도와 철학적 의학도가 지식을 융합해 새로운 아카데미를 구축해야 한다고 역설합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1963년 유창배 선생이 발표한 논문을 함께 읽어보겠습니다. 제목이 꽤 길던데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 한의학 논리 체계에서의 음양설 타당성에 관한 시론입니다. 음양과 오행이라는 말이 비과학적으로 보일 수 있다는 지적에서 출발합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그런데 저자는 그런 용어 때문에 한의학을 비과학이나 미신으로 보는 것은 잘못이라고 주장하더군요. 왜 그렇게 말했을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "음양설은 원래 중국 철학의 근간으로 발전한 논리입니다. 우주와 자연 이치를 음양 배합으로 설명해 왔고, 우리 몸도 그 조화 안에서 태어난 생체라는 관점입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "조금 어렵게 들리는데요. 몸에서는 음양이 어떻게 나타난다고 설명하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "양은 동과 적극, 음은 정과 소극의 상징입니다. 체온이 39도 이상으로 오르거나 35도 이하로 내려가면 병이고, 맥박이 너무 빠르거나 느려져도 병입니다. 모두 음양 불균형의 표현입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "구체적인 생리 예로 심장 신경을 들었다고요. 어떤 내용인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "심장에는 억제 신경, 즉 음성 신경과 가속 신경, 즉 양성 신경이 함께 작용합니다. 둘 중 하나만 있다면 심장은 멈추거나 지나치게 빨리 뛰어 생명이 유지되지 않습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그러니까 두 신경의 상대적 길항이 맥박을 일정하게 만든다는 뜻이군요. 이것을 음양 조화로 본 거네요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "맞습니다. 저자는 이런 조절 작용을 내분비액과 그 밖의 자극 물질이 관여한다고 추정하며, 한의학이 내분비 조절 의학의 타당성을 가진 체계 의학이라고 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "심리 현상도 음양으로 나눌 수 있다고 하던데, 어떻게 구분하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "적극적, 동적, 분노, 환희, 용감, 야욕 같은 것은 양성으로, 소극적, 정적, 원한, 침울, 비애, 비겁, 사념 같은 것은 음성으로 구분합니다. 생리 변화와 심리 변동은 분리할 수 없다는 입장입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "공기의 산소와 질소도 음양에 비유했다면서요. 어떤 비유인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "산소는 호흡에 필요한 생기로, 질소는 동물을 질식시키는 사기로 볼 수 있다는 비유입니다. 다만 산소와 질소가 분리될 수 없듯, 음양도 각기 독립하여 몸을 유지할 수 없다는 것이 기본 사상입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "생물전기학 이야기도 흥미롭던데요. 침 치료와도 연결되나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "질병이 생기면 해당 장기에 음성 전위가 높아지고 반대 극인 몸 표면에는 양성 전위가 올라간다고 봅니다. 이 표면 부위가 경락의 반응혈이며, 여기에 자극을 주어 중화시키는 것이 침구 치료 기전의 설명 근거가 됩니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 저자는 현대 의학과 한의학의 관계를 어떻게 정리했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "현대 의학이 분과적으로 크게 발전했지만 생명 본질을 완전히 규명하지는 못했다고 봅니다. 그래서 과학적 의학도와 철학적 의학도가 지식을 혼화하여 새로운 아카데미를 구축해야 한다고 강조합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 잘 들었습니다. 1963년의 이 시론이 지금도 많은 생각거리를 주는 것 같네요."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1963년 유창배 선생이 발표한 논문을 함께 읽어보겠습니다. 제목이 꽤 길던데요.\n\n전문가: 네, 한의학 논리 체계에서의 음양설 타당성에 관한 시론입니다. 음양과 오행이라는 말이 비과학적으로 보일 수 있다는 지적에서 출발합니다.\n\n진행자: 그런데 저자는 그런 용어 때문에 한의학을 비과학이나 미신으로 보는 것은 잘못이라고 주장하더군요. 왜 그렇게 말했을까요?\n\n전문가: 음양설은 원래 중국 철학의 근간으로 발전한 논리입니다. 우주와 자연 이치를 음양 배합으로 설명해 왔고, 우리 몸도 그 조화 안에서 태어난 생체라는 관점입니다.\n\n진행자: 조금 어렵게 들리는데요. 몸에서는 음양이 어떻게 나타난다고 설명하나요?\n\n전문가: 양은 동과 적극, 음은 정과 소극의 상징입니다. 체온이 39도 이상으로 오르거나 35도 이하로 내려가면 병이고, 맥박이 너무 빠르거나 느려져도 병입니다. 모두 음양 불균형의 표현입니다.\n\n진행자: 구체적인 생리 예로 심장 신경을 들었다고요. 어떤 내용인가요?\n\n전문가: 심장에는 억제 신경, 즉 음성 신경과 가속 신경, 즉 양성 신경이 함께 작용합니다. 둘 중 하나만 있다면 심장은 멈추거나 지나치게 빨리 뛰어 생명이 유지되지 않습니다.\n\n진행자: 그러니까 두 신경의 상대적 길항이 맥박을 일정하게 만든다는 뜻이군요. 이것을 음양 조화로 본 거네요.\n\n전문가: 맞습니다. 저자는 이런 조절 작용을 내분비액과 그 밖의 자극 물질이 관여한다고 추정하며, 한의학이 내분비 조절 의학의 타당성을 가진 체계 의학이라고 말합니다.\n\n진행자: 심리 현상도 음양으로 나눌 수 있다고 하던데, 어떻게 구분하나요?\n\n전문가: 적극적, 동적, 분노, 환희, 용감, 야욕 같은 것은 양성으로, 소극적, 정적, 원한, 침울, 비애, 비겁, 사념 같은 것은 음성으로 구분합니다. 생리 변화와 심리 변동은 분리할 수 없다는 입장입니다.\n\n진행자: 공기의 산소와 질소도 음양에 비유했다면서요. 어떤 비유인가요?\n\n전문가: 산소는 호흡에 필요한 생기로, 질소는 동물을 질식시키는 사기로 볼 수 있다는 비유입니다. 다만 산소와 질소가 분리될 수 없듯, 음양도 각기 독립하여 몸을 유지할 수 없다는 것이 기본 사상입니다.\n\n진행자: 생물전기학 이야기도 흥미롭던데요. 침 치료와도 연결되나요?\n\n전문가: 질병이 생기면 해당 장기에 음성 전위가 높아지고 반대 극인 몸 표면에는 양성 전위가 올라간다고 봅니다. 이 표면 부위가 경락의 반응혈이며, 여기에 자극을 주어 중화시키는 것이 침구 치료 기전의 설명 근거가 됩니다.\n\n진행자: 마지막으로 저자는 현대 의학과 한의학의 관계를 어떻게 정리했나요?\n\n전문가: 현대 의학이 분과적으로 크게 발전했지만 생명 본질을 완전히 규명하지는 못했다고 봅니다. 그래서 과학적 의학도와 철학적 의학도가 지식을 혼화하여 새로운 아카데미를 구축해야 한다고 강조합니다.\n\n진행자: 오늘 말씀 잘 들었습니다. 1963년의 이 시론이 지금도 많은 생각거리를 주는 것 같네요."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1963_1_2_110_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 102.98,
+   "bytes": 618141,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1963_1_2_110_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 19,
+   "gap_sec": 0.35,
+   "duration_sec": 223.99,
+   "bytes": 1344189,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "何等의",
+   "corrected": "何等의",
+   "reason": "원문 유지, 의미상 문제 없음"
+  },
+  {
+   "ocr": "語韻",
+   "corrected": "語韻",
+   "reason": "원문 유지, 문맥상 '語感'일 가능성 있으나 원문대로 둠"
+  },
+  {
+   "ocr": "冒濱",
+   "corrected": "冒濱",
+   "reason": "원문 유지, '冒險'의 오기로 보이나 원문 표기 존중"
+  },
+  {
+   "ocr": "陰陽量",
+   "corrected": "陰陽兩",
+   "reason": "문맥상 '兩'이 타당, OCR 판독 오류 추정"
+  },
+  {
+   "ocr": "季節이 選易",
+   "corrected": "季節이 推移",
+   "reason": "문맥상 '推移'가 타당, OCR 오류 추정"
+  },
+  {
+   "ocr": "八卦는 變六十四交",
+   "corrected": "八卦는 變六十四交",
+   "reason": "원문 유지, '變六十四交'는 문맥상 '變六十四卦'일 가능성 있으나 원문대로 둠"
+  },
+  {
+   "ocr": "피자나",
+   "corrected": "퍼져",
+   "reason": "문맥상 '퍼져 나가다'가 타당, OCR 오류"
+  },
+  {
+   "ocr": "窮極的으 로",
+   "corrected": "窮極的으로",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "確實하구시다",
+   "corrected": "確實하구시다",
+   "reason": "원문 유지, 방언/문어체 표현으로 판단"
+  },
+  {
+   "ocr": "뒤울일이니",
+   "corrected": "容易한 일이니",
+   "reason": "문맥상 '容易'가 타당, OCR 오류"
+  },
+  {
+   "ocr": "範鑄를",
+   "corrected": "範疇를",
+   "reason": "한자 오류, '範疇'가 타당"
+  },
+  {
+   "ocr": "東洋醫學\n問의",
+   "corrected": "東洋醫學問의",
+   "reason": "줄바꿈으로 인한 분리 교정"
+  },
+  {
+   "ocr": "浩濟한",
+   "corrected": "浩濟한",
+   "reason": "원문 유지, '浩瀚한'의 오기로 보이나 원문 표기 존중"
+  },
+  {
+   "ocr": "具解",
+   "corrected": "具解",
+   "reason": "원문 유지, '具體' 또는 '解說'의 혼용 가능성 있으나 원문대로 둠"
+  },
+  {
+   "ocr": "면저",
+   "corrected": "먼저",
+   "reason": "OCR 오류, '먼저'가 타당"
+  },
+  {
+   "ocr": "입었는것이다",
+   "corrected": "일렀는 것이다",
+   "reason": "문맥상 '일렀는'이 타당, OCR 오류"
+  },
+  {
+   "ocr": "臓器",
+   "corrected": "臟器",
+   "reason": "한자 오류, '臟器'가 타당"
+  },
+  {
+   "ocr": "品고",
+   "corrected": "剔고",
+   "reason": "문맥상 '剔고(깎고/제거하고)'가 타당, OCR 오류"
+  },
+  {
+   "ocr": "末稍",
+   "corrected": "末梢",
+   "reason": "한자 오류, '末梢'가 타당"
+  },
+  {
+   "ocr": "博動數",
+   "corrected": "搏動數",
+   "reason": "한자 오류, '搏動數'가 타당"
+  },
+  {
+   "ocr": "舒張狀態",
+   "corrected": "舒張狀態",
+   "reason": "원문 유지, 의학 용어로 타당"
+  },
+  {
+   "ocr": "이노트로프",
+   "corrected": "이노트로프",
+   "reason": "원문 유지, 의학 용어(inotropy) 음차"
+  },
+  {
+   "ocr": "트로트로프",
+   "corrected": "트로트로프",
+   "reason": "원문 유지, 의학 용어(trotropy) 음차, '드로트로프'일 가능성 있으나 원문대로 둠"
+  },
+  {
+   "ocr": "바르트로프",
+   "corrected": "바르트로프",
+   "reason": "원문 유지, 의학 용어(barotropy) 음차"
+  },
+  {
+   "ocr": "血非氣변不行",
+   "corrected": "血非氣變不行",
+   "reason": "한자 오류, '變'이 타당"
+  },
+  {
+   "ocr": "昇騰",
+   "corrected": "昇騰",
+   "reason": "원문 유지, '昇騰'은 '上昇'의 의미로 타당"
+  },
+  {
+   "ocr": "加速神経",
+   "corrected": "加速神經",
+   "reason": "한자 통일, '神經'이 타당"
+  },
+  {
+   "ocr": "抑壓神経の分布",
+   "corrected": "抑壓神經의 分布",
+   "reason": "일본어 조사 'の'가 혼입, '의'로 교정"
+  },
+  {
+   "ocr": "假想할면",
+   "corrected": "假想할면",
+   "reason": "원문 유지, '假想하면'의 축약형으로 판단"
+  },
+  {
+   "ocr": "굿 생명은",
+   "corrected": "곧 생명은",
+   "reason": "문맥상 '곧'이 타당, OCR 오류"
+  },
+  {
+   "ocr": "明若觀火",
+   "corrected": "明若觀火",
+   "reason": "원문 유지, 사자성어로 타당"
+  },
+  {
+   "ocr": "估抗",
+   "corrected": "拮抗",
+   "reason": "한자 오류, '拮抗(길항)'이 타당"
+  },
+  {
+   "ocr": "가법계",
+   "corrected": "가볍게",
+   "reason": "문맥상 '가볍게'가 타당, OCR 오류"
+  },
+  {
+   "ocr": "探究野",
+   "corrected": "探究野",
+   "reason": "원문 유지, '探究分野'의 의미로 판단"
+  },
+  {
+   "ocr": "狹量",
+   "corrected": "狹量",
+   "reason": "원문 유지, '시야/안목'의 의미로 판단"
+  },
+  {
+   "ocr": "왜야하면",
+   "corrected": "왜냐하면",
+   "reason": "OCR 오류, '왜냐하면'이 타당"
+  },
+  {
+   "ocr": "發展發見",
+   "corrected": "發展發見",
+   "reason": "원문 유지, '發展과 發見'의 의미로 판단"
+  },
+  {
+   "ocr": "불수있는터이다",
+   "corrected": "볼 수 있는 터이다",
+   "reason": "띄어쓰기 및 표기 교정"
+  },
+  {
+   "ocr": "興喬狀態",
+   "corrected": "興奮狀態",
+   "reason": "한자 오류, '興奮'이 타당"
+  },
+  {
+   "ocr": "홀문",
+   "corrected": "홀문",
+   "reason": "원문 유지, '호르몬'의 음차로 판단"
+  },
+  {
+   "ocr": "아우트 홀문",
+   "corrected": "아우트 홀문",
+   "reason": "원문 유지, '아웃 호르몬'의 음차로 판단"
+  },
+  {
+   "ocr": "權柄이탈",
+   "corrected": "權柄을 잡을",
+   "reason": "문맥상 '權柄을 잡을'이 타당, OCR 오류"
+  },
+  {
+   "ocr": "십게",
+   "corrected": "쉽게",
+   "reason": "OCR 오류, '쉽게'가 타당"
+  },
+  {
+   "ocr": "兩云 個",
+   "corrected": "兩種의",
+   "reason": "문맥상 '兩種의'가 타당, OCR 오류"
+  },
+  {
+   "ocr": "變降",
+   "corrected": "變降",
+   "reason": "원문 유지, '變化'의 오기로 보이나 원문 표기 존중"
+  },
+  {
+   "ocr": "悅樂의清緒",
+   "corrected": "悅樂의 淸緖",
+   "reason": "띄어쓰기 및 한자 교정"
+  },
+  {
+   "ocr": "四、空氣의",
+   "corrected": "四、空氣의",
+   "reason": "원문 유지, 절 번호 '四'로 판단"
+  },
+  {
+   "ocr": "窒息",
+   "corrected": "窒息",
+   "reason": "원문 유지, 의학 용어로 타당"
+  },
+  {
+   "ocr": "呼吸에可能な",
+   "corrected": "呼吸에 可能한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "原同一氣",
+   "corrected": "原同一氣",
+   "reason": "원문 유지, 한의학 용어로 타당"
+  },
+  {
+   "ocr": "水之主하 고",
+   "corrected": "水之主하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "水原火之源하여",
+   "corrected": "水原火之源하여",
+   "reason": "원문 유지, 한의학 용어로 타당"
+  },
+  {
+   "ocr": "水炭",
+   "corrected": "水炭",
+   "reason": "원문 유지, '水火'의 오기로 보이나 원문 표기 존중"
+  },
+  {
+   "ocr": "焦括矣",
+   "corrected": "焦爛矣",
+   "reason": "한자 오류, '焦爛'이 타당"
+  },
+  {
+   "ocr": "寂滅矣",
+   "corrected": "寂滅矣",
+   "reason": "원문 유지, 불교/철학 용어로 타당"
+  },
+  {
+   "ocr": "呼吸相識乎아",
+   "corrected": "呼吸相識乎아",
+   "reason": "원문 유지, 한문 문체로 타당"
+  },
+  {
+   "ocr": "五、陰陽과",
+   "corrected": "五、陰陽과",
+   "reason": "원문 유지, 절 번호 '五'로 판단"
+  },
+  {
+   "ocr": "生物理化學의 聯",
+   "corrected": "生物理化學의 聯關",
+   "reason": "줄바꿈으로 인한 분리 교정"
+  },
+  {
+   "ocr": "알카리性",
+   "corrected": "알카리性",
+   "reason": "원문 유지, '알칼리'의 음차로 판단"
+  },
+  {
+   "ocr": "中性이 『酸性』도 아",
+   "corrected": "中性도 아니요 『酸性』도 아니요",
+   "reason": "줄바꿈 및 누락 교정"
+  },
+  {
+   "ocr": "아닌것과같다",
+   "corrected": "아닌 것과 같다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "陰症現陽도",
+   "corrected": "陰症現象도",
+   "reason": "한자 오류, '現象'이 타당"
+  },
+  {
+   "ocr": "萬若",
+   "corrected": "萬若",
+   "reason": "원문 유지, '萬一'의 의미로 타당"
+  },
+  {
+   "ocr": "合致된다",
+   "corrected": "合致된다",
+   "reason": "원문 유지, '일치한다'의 의미로 타당"
+  },
+  {
+   "ocr": "生物電氣學的으로 불매에도",
+   "corrected": "生物電氣學的으로 볼 때",
+   "reason": "문맥상 '볼 때'가 타당, OCR 오류"
+  },
+  {
+   "ocr": "高揚되고",
+   "corrected": "高揚되고",
+   "reason": "원문 유지, '높아지고'의 의미로 타당"
+  },
+  {
+   "ocr": "陽性電位가 高",
+   "corrected": "陽性電位가 高昇한다",
+   "reason": "줄바꿈 및 누락 교정"
+  },
+  {
+   "ocr": "假令",
+   "corrected": "假令",
+   "reason": "원문 유지, '예를 들어'의 의미로 타당"
+  },
+  {
+   "ocr": "該當臟器",
+   "corrected": "該當 臟器",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "上昇을 表示하는것이다",
+   "corrected": "上昇을 表示하는 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "鍼灸",
+   "corrected": "鍼灸",
+   "reason": "원문 유지, 한의학 용어로 타당"
+  },
+  {
+   "ocr": "治癒機轉",
+   "corrected": "治癒機轉",
+   "reason": "원문 유지, 의학 용어로 타당"
+  },
+  {
+   "ocr": "머골수없는",
+   "corrected": "머무를 수 없는",
+   "reason": "문맥상 '머무를 수 없는'이 타당, OCR 오류"
+  },
+  {
+   "ocr": "判異한",
+   "corrected": "判異한",
+   "reason": "원문 유지, '판이한'의 의미로 타당"
+  },
+  {
+   "ocr": "불매",
+   "corrected": "볼 때",
+   "reason": "문맥상 '볼 때'가 타당, OCR 오류"
+  },
+  {
+   "ocr": "가볍계",
+   "corrected": "가볍게",
+   "reason": "OCR 오류, '가볍게'가 타당"
+  },
+  {
+   "ocr": "非科學的 存在視할것이",
+   "corrected": "非科學的 存在로 볼 것이",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "賢言을",
+   "corrected": "賢言을",
+   "reason": "원문 유지, '賢明한 말'의 의미로 판단"
+  },
+  {
+   "ocr": "課業인것이다",
+   "corrected": "課業인 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "광고",
+   "corrected": "誇大",
+   "reason": "문맥상 '誇大'가 타당, OCR 오류"
+  },
+  {
+   "ocr": "支配的原則",
+   "corrected": "支配的 原則",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "曖昧",
+   "corrected": "曖昧",
+   "reason": "원문 유지, '모호함'의 의미로 타당"
+  },
+  {
+   "ocr": "刮自",
+   "corrected": "刮自",
+   "reason": "원문 유지, '괄목할'의 의미로 판단"
+  },
+  {
+   "ocr": "없지않겠으나",
+   "corrected": "없지 않겠으나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "設使",
+   "corrected": "設使",
+   "reason": "원문 유지, '설사'의 의미로 타당"
+  },
+  {
+   "ocr": "아카데미를",
+   "corrected": "아카데미'를",
+   "reason": "문맥상 조사 교정"
+  },
+  {
+   "ocr": "構築하기예",
+   "corrected": "構築하기에",
+   "reason": "OCR 오류, '構築하기에'가 타당"
+  },
+  {
+   "ocr": "인쇄하지말어야",
+   "corrected": "忍耐하지 말아야",
+   "reason": "문맥상 '忍耐하지 말아야'가 타당, OCR 오류"
+  },
+  {
+   "ocr": "新刊紹介",
+   "corrected": "新刊紹介",
+   "reason": "원문 유지, 서지 정보로 타당"
+  },
+  {
+   "ocr": "醫林界",
+   "corrected": "醫林界",
+   "reason": "원문 유지, 잡지명으로 판단"
+  },
+  {
+   "ocr": "治驗報告",
+   "corrected": "治驗報告",
+   "reason": "원문 유지, '치료 경험 보고'의 의미로 타당"
+  },
+  {
+   "ocr": "讀後感",
+   "corrected": "讀後感",
+   "reason": "원문 유지, '독후감'의 의미로 타당"
+  },
+  {
+   "ocr": "病弊",
+   "corrected": "病弊",
+   "reason": "원문 유지, '병의 폐해'의 의미로 타당"
+  },
+  {
+   "ocr": "鄭柔燮",
+   "corrected": "鄭柔燮",
+   "reason": "원문 유지, 인명 표기로 판단"
+  },
+  {
+   "ocr": "蔡仁植",
+   "corrected": "蔡仁植",
+   "reason": "원문 유지, 인명 표기로 판단"
+  },
+  {
+   "ocr": "龍野一雄",
+   "corrected": "龍野一雄",
+   "reason": "원문 유지, 일본 인명 표기로 판단"
+  },
+  {
+   "ocr": "實施中예",
+   "corrected": "實施中에",
+   "reason": "OCR 오류, '實施中에'가 타당"
+  },
+  {
+   "ocr": "가능한",
+   "corrected": "가능한",
+   "reason": "원문 유지, 문맥상 '될 수 있는'의 의미로 판단"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, '冒濱이라'",
+   "issue": "'冒險'의 오기로 보이나 원문 표기 유지, 확인 필요",
+   "detail": "문맥상 '冒險이라 아니할 수 없다'가 자연스러움"
+  },
+  {
+   "location": "page 1, '陰陽量의 配合'",
+   "issue": "'兩'이 '量'으로 판독되었을 가능성",
+   "detail": "문맥상 '陰陽兩의 配合'이 타당"
+  },
+  {
+   "location": "page 1, '季節이 選易'",
+   "issue": "'推移'의 오기로 보임",
+   "detail": "계절의 변화를 나타내는 문맥"
+  },
+  {
+   "location": "page 1, '八卦는 變六十四交'",
+   "issue": "'變六十四卦'의 오기 가능성",
+   "detail": "주역 용어상 '六十四卦'가 일반적"
+  },
+  {
+   "location": "page 1, '피자나 가는지요'",
+   "issue": "'퍼져 나가는 지요'의 OCR 오류",
+   "detail": "문맥상 명확한 교정 필요"
+  },
+  {
+   "location": "page 1, '語韻을 품기는'",
+   "issue": "'語感을 풍기는'의 오기 가능성",
+   "detail": "원문 유지했으나 의미상 검토 필요"
+  },
+  {
+   "location": "page 2, '浩濟한'",
+   "issue": "'浩瀚한'의 오기로 보임",
+   "detail": "문맥상 '너무 방대하다'는 의미"
+  },
+  {
+   "location": "page 2, '具解를 論及'",
+   "issue": "'具體的 解說' 또는 '解說'의 혼용 가능성",
+   "detail": "원문 유지했으나 검토 필요"
+  },
+  {
+   "location": "page 2, '血非氣변不行'",
+   "issue": "'變'이 '변'으로 혼용, 한자 확인 필요",
+   "detail": "한의학 용어로 '血非氣變不行'이 타당한지 검토"
+  },
+  {
+   "location": "page 2, '當湯에 人體는 타서'",
+   "issue": "'當湯'이 '當場/瞬間'의 오기 가능성",
+   "detail": "문맥상 '즉시/당장에'의 의미로 보임"
+  },
+  {
+   "location": "page 2, '估抗'",
+   "issue": "'拮抗(길항)'의 오기, 한자 확인 필요",
+   "detail": "생리학 용어로 '拮抗'이 정확"
+  },
+  {
+   "location": "page 2, '가법계'",
+   "issue": "'가볍게'의 OCR 오류",
+   "detail": "문맥상 명확한 교정"
+  },
+  {
+   "location": "page 3, '興喬狀態'",
+   "issue": "'興奮狀態'의 오기, 한자 확인 필요",
+   "detail": "문맥상 '흥분 상태'가 타당"
+  },
+  {
+   "location": "page 3, '홀문'",
+   "issue": "'호르몬'의 음차 표기, 원어 확인 필요",
+   "detail": "내분비액을 지칭하는 것으로 보임"
+  },
+  {
+   "location": "page 3, '兩云 個의 刺戟'",
+   "issue": "'兩種의 刺戟'의 OCR 오류",
+   "detail": "문맥상 '두 종류의 자극'이 타당"
+  },
+  {
+   "location": "page 3, '水炭인데'",
+   "issue": "'水火'의 오기 가능성",
+   "detail": "음양 비유에서 '수화재원'이 일반적"
+  },
+  {
+   "location": "page 3, '焦括矣'",
+   "issue": "'焦爛矣'의 오기, 한자 확인 필요",
+   "detail": "문맥상 '불에 타서 문드러진다'는 의미"
+  },
+  {
+   "location": "page 4, '生物電氣學的으로 불매에도'",
+   "issue": "'볼 때'의 OCR 오류",
+   "detail": "문맥상 명확한 교정 필요"
+  },
+  {
+   "location": "page 4, '머골수없는'",
+   "issue": "'머무를 수 없는'의 OCR 오류",
+   "detail": "문맥상 명확한 교정 필요"
+  },
+  {
+   "location": "page 4, '新刊紹介' 항목 내 인명/서명",
+   "issue": "'鄭柔燮', '蔡仁植', '龍野一雄' 등 인명 및 '醫林界' 잡지명 확인 필요",
+   "detail": "서지 정보 정확성 검증 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 16.78,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T01:33:47.907201+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 221.03,
+   "usage": {
+    "prompt_tokens": 5073,
+    "completion_tokens": 8801,
+    "total_tokens": 13874,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 100.82,
+   "usage": {
+    "prompt_tokens": 4795,
+    "completion_tokens": 3089,
+    "total_tokens": 7884,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 31.7,
+   "usage": {
+    "prompt_tokens": 3699,
+    "completion_tokens": 1200,
+    "total_tokens": 4899,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 158.85,
+   "dialogue_elapsed_sec": 49.79
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1963_1_2_110/document_parse_enhanced.json",
+  "layout_analysis": "working/1963_1_2_110/layout_analysis.json",
+  "ocr_reading_order": "working/1963_1_2_110/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1963_1_2_110/solar_restore_raw.json",
+  "solar_translate_raw": "working/1963_1_2_110/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1963_1_2_110/solar_scripts_raw.json",
+  "analysis": "working/1963_1_2_110/analysis.json",
+  "scripts": "working/1963_1_2_110/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 940,
+    "2": 1384,
+    "3": 1109,
+    "4": 1342
+   },
+   "ocr_page_chars": {
+    "1": 938,
+    "2": 1381,
+    "3": 1107,
+    "4": 1339
+   },
+   "min_page_chars": 940,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 20,
+   "audio": {
+    "narration": {
+     "duration_sec": 102.98,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 618141
+    },
+    "dialogue": {
+     "duration_sec": 223.99,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1344189
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T01:48:31+09:00"
+ }
+}
