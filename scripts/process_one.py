@@ -223,6 +223,8 @@ def recompute_progress(progress: dict) -> dict:
     a_full = sum(1 for a in articles if a.get("status") == "done")
     a_text = sum(1 for a in articles if a.get("status") == "text_only")
     a_prog = sum(1 for a in articles if a.get("status") == "in_progress")
+    # 품질 게이트 격리(needs_check)는 공개 목록에서 빠지므로 articles_total 에 넣지 않고 별도 집계한다.
+    a_q = sum(1 for a in articles if a.get("status") == "needs_check")
     progress["total_issues"] = len(progress["issues"])
     progress["stats"] = {
         "total_issues": len(progress["issues"]),
@@ -232,6 +234,7 @@ def recompute_progress(progress: dict) -> dict:
         "articles_done": a_full,
         "articles_text_only": a_text,
         "articles_in_progress": a_prog,
+        "articles_needs_check": a_q,
         "articles_total": a_full + a_text + a_prog,
     }
     progress["updated_at_kst"] = now_kst()

@@ -25,6 +25,7 @@ SITE = BASE / "site"
 SITE_DATA = SITE / "data"
 PILOT_ARCHIVE_DIR = WORK / "old-paper-upstage-pilot" / "out" / "archive"
 PROGRESS_PATH = DATA / "progress.json"
+QUARANTINE_DIR = DATA / "quarantine"
 
 REVIEW_NOTICE = "원문 판독·번역·음성은 AI 초안으로 검수 전입니다."
 
@@ -89,6 +90,18 @@ def ensure_pilot_articles(progress: dict) -> list[str]:
     return imported
 
 
+def collect_quarantined_ids(progress: dict) -> set[str]:
+    """공개 목록에서 뺄 논문 id — data/quarantine/{id}.json 이 있거나 progress status 가 needs_check."""
+    ids: set[str] = set()
+    if QUARANTINE_DIR.exists():
+        for p in QUARANTINE_DIR.glob("*.json"):
+            ids.add(p.stem)
+    for a in progress.get("articles", []):
+        if a.get("status") == "needs_check":
+            ids.add(a["id"])
+    return ids
+
+
 def sanitize_for_public(arch: dict) -> dict:
     """공개용 사본에서 로컬 내부경로(cache/pdfs, working/…)를 제거한다. 원본 arch는 건드리지 않는다."""
     out = json.loads(json.dumps(arch))
@@ -102,6 +115,7 @@ def sanitize_for_public(arch: dict) -> dict:
 def build(verbose: bool = False) -> dict:
     progress = load_json(PROGRESS_PATH)
     ensure_pilot_articles(progress)
+    quarantined = collect_quarantined_ids(progress)
 
     SITE_DATA.mkdir(parents=True, exist_ok=True)
     (SITE_DATA / "articles").mkdir(parents=True, exist_ok=True)
@@ -111,12 +125,21 @@ def build(verbose: bool = False) -> dict:
     prog_articles = {a["id"]: a for a in progress.get("articles", [])}
     cards = []
     copied_audio = 0
+    skipped_quarantined = []
 
     for p in sorted(ARTICLES_DIR.glob("*.json")):
         arch = load_json(p)
         aid = arch.get("article", {}).get("id") or p.stem
         art = arch["article"]
         pa = prog_articles.get(aid, {})
+
+        # 품질 게이트 격리(needs_check) — 공개 목록에 넣지 않고, 이전 빌드 잔재도 지운다.
+        if aid in quarantined:
+            skipped_quarantined.append(aid)
+            (SITE_DATA / "articles" / f"{aid}.json").unlink(missing_ok=True)
+            for key in ("narration", "dialogue"):
+                (SITE_DATA / "audio" / f"{aid}_{key}.mp3").unlink(missing_ok=True)
+            continue
 
         has_audio = bool(arch.get("audio", {}).get("narration")) and bool(arch.get("audio", {}).get("dialogue"))
         if has_audio:
@@ -182,8 +205,10 @@ def build(verbose: bool = False) -> dict:
             "articles_done": stats.get("articles_done", 0),
             "articles_text_only": stats.get("articles_text_only", 0),
             "articles_in_progress": stats.get("articles_in_progress", 0),
+            "articles_needs_check": stats.get("articles_needs_check", 0),
             "articles_total": stats.get("articles_total", 0),
         },
+        "quarantined_count": len(skipped_quarantined),
         "articles": cards,
         "issues": [
             {"id": i["id"], "year": i["year"], "volume": i["volume"], "issue": i["issue"],
@@ -195,19 +220,23 @@ def build(verbose: bool = False) -> dict:
     }
     save_json(SITE_DATA / "index.json", index)
 
-    # 옛 오디오 파일 정리(참조되지 않는 파일 제거)
+    # 옛 오디오·글 파일 정리(참조되지 않는 파일 제거 — 격리된 논문의 잔재 포함)
     referenced = set()
     for c in cards:
+        referenced.add(f"{c['id']}.json")
         if c["has_audio"]:
             referenced.add(f"{c['id']}_narration.mp3")
             referenced.add(f"{c['id']}_dialogue.mp3")
     for f in (SITE_DATA / "audio").glob("*.mp3"):
         if f.name not in referenced:
             f.unlink()
+    for f in (SITE_DATA / "articles").glob("*.json"):
+        if f.name not in referenced:
+            f.unlink()
 
     if verbose:
-        print(f"[build_site] articles={len(cards)} audio_copied={copied_audio} "
-              f"issues={len(index['issues'])} stats={index['progress']}")
+        print(f"[build_site] articles={len(cards)} quarantined={len(skipped_quarantined)} "
+              f"audio_copied={copied_audio} issues={len(index['issues'])} stats={index['progress']}")
     return index
 
 

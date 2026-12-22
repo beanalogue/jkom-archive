@@ -90,7 +90,17 @@ for sub in ("articles", "audio"):
     for p in (root / "data" / sub).glob("*"):
         if p.is_file():
             pairs.append((p, dst / "data" / sub / p.name))
+# 품질 게이트 격리(needs_check) 기록도 automation 브랜치에 백업한다.
+qdir = root / "data" / "quarantine"
+if qdir.exists():
+    for p in qdir.glob("*.json"):
+        pairs.append((p, dst / "data" / "quarantine" / p.name))
 pairs.append((root / "data" / "progress.json", dst / "data" / "progress.json"))
+# 미니PC 배치 실행 가이드도 스크립트와 함께 동기화
+for doc in ("MINIPC_BATCH_RUN.md",):
+    p = root / doc
+    if p.exists():
+        pairs.append((p, dst / doc))
 for s, d in pairs:
     d.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(s, d)
