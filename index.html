@@ -3,24 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0F766E">
-  <meta name="description" content="대한한의학회지(JKOM) 구논문을 제1권 1호부터 순차 전산화하는 공개 아카이브 초안 — 원문 복원, 현대어 번역, 1인 설명, 2인 라디오 대담.">
-  <title>대한한의학회지 구논문 아카이브 · S&amp;R Lab</title>
+  <title>대한한의학회지 구논문 디지털 아카이브 · JKOM Archive · S&amp;R Lab</title>
+  <meta name="description" content="대한한의학회지 구논문 아카이브 — 1963년 제1권 1호부터 순차 전산화한 공개 디지털 아카이브. 원문 복원(OCR), 현대어 번역, 핵심 요약, 1인 해설과 2인 라디오 대담 오디오. 원본 PDF는 jkom.org 공식 원문으로 연결합니다.">
+  <meta name="author" content="Stress &amp; Resilience Lab, Dong-eui University">
+  <meta name="theme-color" content="#FBF9F4">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / SNS 공유 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JKOM 구논문 디지털 아카이브">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="대한한의학회지 구논문 디지털 아카이브 — 1963– Archive · OCR · Modern Korean · AI Audio">
+  <meta property="og:description" content="제1권 1호의 지면부터 다시 읽는 한국 전통 의학 디지털 아카이브. 원문 복원 · 현대어 번역 · 1인 해설 · 2인 라디오 대담. 원본 PDF는 jkom.org로 연결합니다.">
+  <meta property="og:url" content="https://beanalogue.github.io/jkom-archive/">
+  <meta property="og:image" content="https://beanalogue.github.io/jkom-archive/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="한지 바탕 위에 대한한의학회지 구논문 디지털 아카이브 라는 제목과 낙관이 찍힌 표지">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="대한한의학회지 구논문 디지털 아카이브 · JKOM Archive">
+  <meta name="twitter:description" content="1963년 제1권 1호부터 — 원문 복원 · 현대어 번역 · 1인 해설 · 2인 라디오 대담 오디오. S&amp;R Lab.">
+  <meta name="twitter:image" content="https://beanalogue.github.io/jkom-archive/assets/og-cover.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#app">본문 바로가기</a>
+
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#/home" aria-label="S&amp;R Lab JKOM 구논문 아카이브 — 현황으로">
-        <span class="brand-mark" aria-hidden="true">S&amp;R</span>
+      <a class="brand" href="#/home" aria-label="대한한의학회지 구논문 디지털 아카이브 — 홈">
+        <span class="brand-seal" aria-hidden="true">典</span>
         <span class="brand-copy">
-          <strong>JKOM 구논문 아카이브</strong>
-          <span>S&amp;R Lab · 대한한의학회지 전산화 초안</span>
+          <strong>대한한의학회지 구논문 아카이브</strong>
+          <span>JKOM Archive · 1963– · S&amp;R Lab</span>
         </span>
       </a>
       <nav class="site-nav" aria-label="주요 메뉴">
-        <a href="#/home">현황·목록</a>
+        <a class="nav-link nav-archive" href="#/home">아카이브</a>
+        <button type="button" class="nav-link nav-browse" data-scroll-to="issues">연대별 보기</button>
+        <a class="nav-link nav-lab" href="https://sites.google.com/view/snr-lab/" target="_blank" rel="noopener">S&amp;R Lab ↗</a>
+        <button type="button" class="share-btn" id="share-link" aria-label="이 페이지 링크 복사" title="이 페이지 링크 복사">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.4 4.53"/><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07l1.43-1.43"/></svg>
+          <span>링크 복사</span>
+        </button>
       </nav>
     </div>
   </header>
@@ -30,11 +59,33 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p><strong>S&amp;R Lab</strong> · 대한한의학회지(JKOM) 구논문 전산화 아카이브 초안</p>
-      <p class="muted">원문 판독·번역·음성은 AI 초안으로 검수 전입니다. 원본 PDF는 jkom.org에서 확인하세요.</p>
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-top">
+          <span class="footer-seal" aria-hidden="true">典</span>
+          <div>
+            <strong>대한한의학회지 구논문 디지털 아카이브</strong>
+            <p class="footer-lab">Stress &amp; Resilience Lab · Dong-eui University</p>
+          </div>
+        </div>
+        <p class="footer-note">1963년 제1권 1호부터 대한한의학회지(Journal of Korean Medicine) 구논문을 원문 복원 · 현대어 번역 · 1인 해설 · 2인 라디오 대담으로 엮어 가는 공개 디지털 아카이브입니다.</p>
+      </div>
+      <div class="footer-col">
+        <h3>저작권 안내</h3>
+        <p>논문의 저작권은 대한한의학회 및 각 저자에게 있습니다. 원본 PDF는 재배포하지 않으며, 공식 <a href="https://www.jkom.org/" target="_blank" rel="noopener">jkom.org</a> 원문 링크로만 연결합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h3>AI 자동 처리 안내</h3>
+        <p>원문 판독(OCR)·현대어 번역·요약·음성 해설은 AI가 생성한 초안이며, 사람의 원문 대조 검수 전입니다. 인용과 연구에는 반드시 jkom.org 원문을 확인하세요.</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Stress &amp; Resilience Lab · Dong-eui University</span>
+      <span class="footer-tags">JKOM · 1963– Archive · OCR · Modern Korean · AI Audio</span>
     </div>
   </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <noscript><p class="wrap">이 페이지는 JavaScript가 필요합니다.</p></noscript>
   <script src="app.js"></script>
