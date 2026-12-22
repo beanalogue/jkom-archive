@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T06:44:56+09:00",
+ "updated_at_kst": "2026-12-23T07:41:15+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -71,7 +71,7 @@
    "issue": 7,
    "month": "Nov 1963",
    "status": "in_progress",
-   "articles_done": 2,
+   "articles_done": 8,
    "articles_total": 11
   },
   {
@@ -80,8 +80,8 @@
    "volume": 2,
    "issue": 1,
    "month": "Jan 1964",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 4,
    "articles_total": 22
   },
   {
@@ -3628,17 +3628,357 @@
    },
    "review_candidates_count": 133,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_7_158",
+   "year": 1963,
+   "volume": 1,
+   "issue": 7,
+   "number": "158",
+   "title": "순금주입으로 빈혈성 고혈압의 치험례",
+   "authors": "국명웅",
+   "kind": "article",
+   "pdf_filename": "ba63048.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63048.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T06:52:00+09:00",
+   "archive_json": "data/articles/1963_1_7_158.json",
+   "audio": {
+    "narration_sec": 102.62,
+    "dialogue_sec": 202.34
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_7_159",
+   "year": 1963,
+   "volume": 1,
+   "issue": 7,
+   "number": "159",
+   "title": "협옹(脇癰)(늑막염)에 대한 고찰",
+   "authors": "허재숙",
+   "kind": "article",
+   "pdf_filename": "ba63049.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63049.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T06:57:13+09:00",
+   "archive_json": "data/articles/1963_1_7_159.json",
+   "audio": {
+    "narration_sec": 96.58,
+    "dialogue_sec": 197.38
+   },
+   "review_candidates_count": 22,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_7_160",
+   "year": 1963,
+   "volume": 1,
+   "issue": 7,
+   "number": "160",
+   "title": "협옹(脇癰)(늑막염)의 치험례",
+   "authors": "이인락",
+   "kind": "article",
+   "pdf_filename": "ba63050.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63050.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:01:56+09:00",
+   "archive_json": "data/articles/1963_1_7_160.json",
+   "audio": {
+    "narration_sec": 114.74,
+    "dialogue_sec": 186.07
+   },
+   "review_candidates_count": 22,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_7_161",
+   "year": 1963,
+   "volume": 1,
+   "issue": 7,
+   "number": "161",
+   "title": "황금탕(黃芩湯) 급 황금가반하생강탕(黃芩加半夏生薑湯)의 치험례",
+   "authors": "맹화섭",
+   "kind": "article",
+   "pdf_filename": "ba63051.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63051.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:11:57+09:00",
+   "archive_json": "data/articles/1963_1_7_161.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-23T07:11:57+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1963_1_7_162",
+   "year": 1963,
+   "volume": 1,
+   "issue": 7,
+   "number": "162",
+   "title": "적병(積病)(위암) 치료의 1예",
+   "authors": "김갑철",
+   "kind": "article",
+   "pdf_filename": "ba63052.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63052.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:17:01+09:00",
+   "archive_json": "data/articles/1963_1_7_162.json",
+   "audio": {
+    "narration_sec": 119.74,
+    "dialogue_sec": 181.13
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_7_163",
+   "year": 1963,
+   "volume": 1,
+   "issue": 7,
+   "number": "163",
+   "title": "적리(赤痢)와 구(灸)",
+   "authors": "이구협",
+   "kind": "article",
+   "pdf_filename": "ba63053.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63053.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:20:08+09:00",
+   "archive_json": "data/articles/1963_1_7_163.json",
+   "audio": {
+    "narration_sec": 89.76,
+    "dialogue_sec": 144.62
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_7_164",
+   "year": 1963,
+   "volume": 1,
+   "issue": 7,
+   "number": "164",
+   "title": "맥학의 학술적 체계(하)",
+   "authors": "임연규",
+   "kind": "article",
+   "pdf_filename": "ba63054.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63054.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:26:00+09:00",
+   "archive_json": "data/articles/1963_1_7_164.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-23T07:26:00+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1963_1_7_165",
+   "year": 1963,
+   "volume": 1,
+   "issue": 7,
+   "number": "165",
+   "title": "위장병의 1예(Tif 원문 없슴)",
+   "authors": "차돌생",
+   "kind": "article",
+   "pdf_filename": "ba63055.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63055.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:29:37+09:00",
+   "archive_json": "data/articles/1963_1_7_165.json",
+   "audio": {
+    "narration_sec": 123.38,
+    "dialogue_sec": 171.0
+   },
+   "review_candidates_count": 19,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_169",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "169",
+   "title": "醫療法 第二號의 改正經緯",
+   "authors": "李 宗 泰",
+   "kind": "article",
+   "pdf_filename": "2_1_18.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_18.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:33:27+09:00",
+   "archive_json": "data/articles/1964_2_1_169.json",
+   "audio": {
+    "narration_sec": 89.76,
+    "dialogue_sec": 199.37
+   },
+   "review_candidates_count": 30,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_170",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "170",
+   "title": "紙上交換台",
+   "authors": "編 輯 室",
+   "kind": "article",
+   "pdf_filename": "2_1_17.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_17.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:36:04+09:00",
+   "archive_json": "data/articles/1964_2_1_170.json",
+   "audio": {
+    "narration_sec": 88.82,
+    "dialogue_sec": 135.48
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_171",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "171",
+   "title": "紙上硏究室 · 胃臟病의 一例에 答함",
+   "authors": "編 輯 室",
+   "kind": "article",
+   "pdf_filename": "2_1_16.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_16.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:38:27+09:00",
+   "archive_json": "data/articles/1964_2_1_171.json",
+   "audio": {
+    "narration_sec": 93.14,
+    "dialogue_sec": 230.59
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_172",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "172",
+   "title": "紙上硏究室(積病에 對하여)",
+   "authors": "鄭 成 洛",
+   "kind": "article",
+   "pdf_filename": "2_1_15.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_15.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T07:41:15+09:00",
+   "archive_json": "data/articles/1964_2_1_172.json",
+   "audio": {
+    "narration_sec": 129.26,
+    "dialogue_sec": 174.41
+   },
+   "review_candidates_count": 25,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 1,
-  "issues_in_progress": 7,
-  "issues_todo": 193,
-  "articles_done": 42,
+  "issues_in_progress": 8,
+  "issues_todo": 192,
+  "articles_done": 52,
   "articles_text_only": 2,
-  "articles_in_progress": 14,
+  "articles_in_progress": 16,
   "articles_needs_check": 0,
-  "articles_total": 58
+  "articles_total": 70
  }
 }
