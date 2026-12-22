@@ -454,7 +454,7 @@
             '<div class="hero-cta">' +
               listenCta +
               '<button type="button" class="btn btn-outline" data-scroll-to="issues">전체 연대 둘러보기</button>' +
-              '<a class="btn btn-text" href="https://beanalogue.com/" target="_blank" rel="noopener">연구실 소개 (S&amp;R Lab) ↗</a>' +
+              '<a class="btn btn-text" href="https://sites.google.com/view/snr-lab/" target="_blank" rel="noopener">연구실 소개 (S&amp;R Lab) ↗</a>' +
             '</div>' +
             '<p class="ai-badge">원문 판독·번역·음성은 AI 초안으로 검수 전입니다</p>' +
           '</div>' +

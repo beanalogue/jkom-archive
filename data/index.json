@@ -1,6 +1,6 @@
 {
  "schema": "jkom-archive-site-index/v1",
- "generated_at_kst": "2026-12-22T22:51:06+09:00",
+ "generated_at_kst": "2026-12-23T02:02:58+09:00",
  "site": {
   "title": "대한한의학회지 구논문 아카이브",
   "subtitle": "제1권 1호부터 순차 전산화 — 원문 복원 · 현대어 번역 · 1인 설명 · 2인 라디오 대담",
@@ -12,14 +12,43 @@
  "progress": {
   "total_issues": 201,
   "issues_done": 0,
-  "issues_in_progress": 3,
-  "issues_todo": 198,
-  "articles_done": 2,
+  "issues_in_progress": 5,
+  "issues_todo": 196,
+  "articles_done": 12,
   "articles_text_only": 2,
-  "articles_in_progress": 0,
-  "articles_total": 4
+  "articles_in_progress": 5,
+  "articles_needs_check": 0,
+  "articles_total": 19
  },
+ "quarantined_count": 0,
  "articles": [
+  {
+   "id": "1963_1_1_101",
+   "number": "101",
+   "year": 1963,
+   "volume": 1,
+   "issue": 1,
+   "issue_month": "May 1963",
+   "title": "東洋醫學 啓發을 爲하여 覺吾를 새롭게 하자",
+   "authors": "李 鐘 奎",
+   "pages": 1,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/1_1_3.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=101",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 77.09,
+    "dialogue_sec": 195.46
+   },
+   "review_candidates_count": 20,
+   "ocr_corrections_count": 22,
+   "summary": "이 글은 1963년 한의학 학술지의 창간을 맞아 동양 의학의 역사적 가치와 현대적 발전 필요성을 역설한 축사이다. 저자는 동양 의학이 중국과 한국에서 오랜 역사를 지니며 『의방유취』, 『동의보감』 등 문헌으로 우리 문화를 자랑해 왔음을 강조한다. 그러나 한의학계의 침체와 동양 의약 대학의 소멸 위기를 우려하며, 한의학을 중흥시키지 않으면 후손에 부끄러운 일이자 서구에서 활발히 연구되는 학문을 우리가 버리는 격이라고 지적한다. 서양 의학이 분석과 수치 계산에 치우쳐 인간 본질을 잃고 막다른 골목에 이른 반면, 동양 의학은 영지와 신비성을 바탕으로 한 근본적 차이가 있음을 대비한다. 르네상스 이후 기계와 과학 만능이 사람을 잃게 한 오늘날, 동양 의학을 과학적으로 연구해 세계에 알리면 일석이조의 효과가 있을 것이라 주장한다. 젊은 학도들의 총력 결집을 통해 머지않아 동양 의학이 세계적으로 등장할 것이라 전망하며, 대한한의학회(교정 불확실)의 학술지 발간을 축하하고 발전을 기원하는 내용으로 마무리된다.",
+   "podcast_title": "1963년 한의학 학술지 창간 축사",
+   "blog_title": "",
+   "title_hanja": ""
+  },
   {
    "id": "1963_1_1_99",
    "number": "99",
@@ -43,7 +72,9 @@
    "review_candidates_count": 20,
    "ocr_corrections_count": 82,
    "summary": "이 글은 1963년 맹화섭이 발표한 작약과 감초에 대한 한의학 고찰 논문이다. 작약은 쓰고 시며 약간 차고 독이 없어 폐·비·간 삼경에 작용하며, 수렴·진정·하강·양혈의 요약으로 감초·당귀·천궁·백출·인삼·황련·방풍·생강·대추 등과 배합하여 다양한 효능을 나타낸다고 설명한다. 감초는 달고 평하며 비경에 작용하여 중기를 화해하고 폐를 윤택하게 하며, 해독·조화·진통·완화의 효능이 있어 국로지칭·왕도지용으로 불리며, 이중탕·승기탕 등에서 상승·하강의 과속을 조절하는 역할을 한다. 저자는 상한론의 여러 처방에서 작약과 감초가 배합된 사례를 표위·표리·허실·심하·가슴·옆구리·배 속·심위·혈도·후롱·심흉 등 병소별로 분류하여, 작약은 결실과 경련을 풀고 병사를 완서·융탕·진고시키며, 감초는 급박과 이급·급통을 화완·융철·관도시킨다고 정리한다. 또한 작약감초탕을 갑사탕이라 부르며 복통의 기본약이자 소아 간기에 필수적이라고 강조하고, 맹장염·좌골신경통·산후 증상·위산과다·만성 대장염·한성 자궁염·동상 등 임상 경험례를 제시하며, 작약과 감초의 활용 범위가 매우 넓으므로 심도 있는 연구가 기대된다고 결론짓는다.",
-   "podcast_title": "1963년 한의학 논문 산책"
+   "podcast_title": "1963년 한의학 논문 산책",
+   "blog_title": "",
+   "title_hanja": ""
   },
   {
    "id": "1963_1_1_98",
@@ -68,7 +99,252 @@
    "review_candidates_count": 24,
    "ocr_corrections_count": 168,
    "summary": "1963년 대한한의학회지 1권 1호에 게재된 장재만의 임상 소고로, 동양의학과 서양의학의 교류 필요성을 논하며 미국인 여성 환자(54세)의 간접 진료 사례를 기록하였다. 환자는 선천적 우측 신장 저위, 충수 수술 시 신장 이식, 안검 부종 지속, 자궁 및 방췌 저부의 양성암 또는 방췌 낭종 진단을 받았으며, 인플루엔자 양 오한·요통, 전신 및 우측 하지 부종, 소변 불리·불쾌한 취기, 알부민 농성 혼합물 출현, 우측 요배산, 악심증, 파마 약독에 대한 불쾌감 등을 호소하였다. 당시 고주파 전기 치료와 페니실린 주사 시 소변 정화 효과가 있었다. 필자는 직접 진찰이 불가능한 상황에서 병증록과 사진을 바탕으로 오령산(부종·신장·심장성 부종 및 수분 대사 장애 치료 목적)과 오적산(마황 제거, 병랑·도인·홍화·루창 가미, 암 및 오적병 치료 목적)을 정제 분말형으로 1개월분 항공 발송하였다. 환자는 1962년 5월 중순 복용 시작 후 6월 중순 증상 경감 및 가정주부 역할 수행 가능을 보고하였고, 8월·9월 서신에서 대부분 치유, 12월 서신에서 완쾌를 알렸다. 필자는 이 평범한 처방으로 암이 완쾌된 데 대해 의아심을 품으면서도, 누로(누창)의 중요한 효능을 주목하고 향후 임상 경험 축적과 연구 확장의 가능성을 전망하였다.",
-   "podcast_title": "1963년 대한한의학회지 임상 소고"
+   "podcast_title": "1963년 대한한의학회지 임상 소고",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1963_1_1_97",
+   "number": "97",
+   "year": 1963,
+   "volume": 1,
+   "issue": 1,
+   "issue_month": "May 1963",
+   "title": "무게있는 學究誌가 되길",
+   "authors": "裵 元 植",
+   "pages": 1,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/1_1_7.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=97",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 89.28,
+    "dialogue_sec": 188.18
+   },
+   "review_candidates_count": 20,
+   "ocr_corrections_count": 49,
+   "summary": "1963년 대한한의학회지 창간호에 실린 배원식의 권두언이다. 저자는 학회지와 학회가 새 정관과 간부진 선임으로 발족한 것을 기뻐하면서도 때늦은 감회를 토로한다. 한의학의 오랜 역사와 문화적 가치를 인정하면서도, 발달한 현대 과학, 특히 병리해부학을 앞세운 서의학이 한의학의 현묘하고 심유한 영역을 침투·휩쓸어 온 현실을 지적한다. 서의학과 대등해지려면 신비주의적 장막을 걷고 과학을 도입·섭취해야 하며, 학회지는 이러한 시대적·현실적 요구에 부응하는 전략적 배치의 일환이 되어야 한다고 본다. 또한 그간 현묘하고 난해한 한의학을 일반 대중 매체에서 외면해 왔기에, 학회지가 학자와 학도에게 연구 발표 기회를 제공하고 비판과 연구 의욕을 북돋우며, 서의학과 상호 보완적으로 나아가 인술의 참값을 발휘하게 하는 학계의 유일한 보배로운 그릇이 되기를 바란다. 끝으로 학회지가 많은 동인의 꾸준한 지지와 채찍질 속에서 질책 속에서도 끊임없이 성장하기를 기원한다. 아울러 신간으로 대한침구(통권 2호)를 소개하며, 일본 침구학계 권위자 마나베 요오 박사의 글과 김사달 등 명사들의 집필이 실린 이 잡지가 침구 임상의 좋은 동반자가 될 것이라고 평한다.",
+   "podcast_title": "1963년 대한한의학회지 창간 권두언",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1963_1_1_96",
+   "number": "96",
+   "year": 1963,
+   "volume": 1,
+   "issue": 1,
+   "issue_month": "May 1963",
+   "title": "東洋醫大의 整備는 마땅히 解除되어야 한다.",
+   "authors": "李 學 濬",
+   "pages": 1,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/1_1_8.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=96",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 122.93,
+    "dialogue_sec": 169.46
+   },
+   "review_candidates_count": 77,
+   "ocr_corrections_count": 66,
+   "summary": "1963년 문교당국의 동양의약대학 정비 조치에 대해 동창회장 이학준이 해제를 촉구하는 글이다. 저자는 국민 보건 시책상 한의학의 의료 비중이 크고 국민 대중의 의존도가 높음을 근거로 든다. 국민의료법 개정에서 한방 전공 관련 조항을 공립 의대 과정으로 제한한 것은 겉으로는 한방 의학 발전 조치처럼 보이나, 실제로는 한방 의학 교육의 자유로운 환경을 말살한 조치라고 비판한다. 우리나라에서 연원이 깊은 한의학의 유일무이한 양성 기관인 동양의약대학을 폐지하는 것은 시대 역행이며, 이미 3천 명의 한의사가 활동 중이고 보건사회부도 한의사 대상 보수 교육을 실시한 사실을 지적한다. 한방 의학 교육을 국공립 의대에 국한하는 것은 헌법상의 교육 자주성에 위배되고 비민주적 행정이며, 법 개정 후 1년이 지나도록 국공립 의대에 한방과 설치 계획이 없는 것은 법 시행의 모순이라고 주장한다. 기존 동양의약대학을 부활시키고 국가가 보충·발전 지원 방향으로 적극 지원하는 것이 민주 대한민국의 국헌에 맞는 시책이라고 강조하며, 무모한 제약으로 한방 의학이 퇴보하고 민족 의료 체제가 거부되는 것은 국민 보건 향상에 차질을 초래할 뿐 현명한 정책이 아니라고 결론짓는다. 마지막으로 당국이 동양의약대학 정비 조치를 해제·부활하여 문교·보건 행정의 결함을 시정하고 전통 문화재가 세계 인류 문화에 공헌할 날을 기대한다고 호소한다.",
+   "podcast_title": "1963년 동양의약대학 정비 해제 촉구",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1963_1_1_94",
+   "number": "94",
+   "year": 1963,
+   "volume": 1,
+   "issue": 1,
+   "issue_month": "May 1963",
+   "title": "東洋醫學은 後進性을 脫皮해야 한다.",
+   "authors": "盧 重 暉",
+   "pages": 2,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/1_1_10.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=94",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 107.76,
+    "dialogue_sec": 191.09
+   },
+   "review_candidates_count": 15,
+   "ocr_corrections_count": 52,
+   "summary": "저자는 동양 의학의 폐지 조치와 후진성을 비판하며, 동양 의학에 대한 그릇된 객관적 인식을 바로잡아야 한다고 주장한다. 서양 의학을 현대식 디자인의 신사에, 동양 의학을 남루한 전통 복장의 사람에 비유하며, 외형적 모습이 아닌 본질적 가치를 평가해야 함을 강조한다. 동양 의학은 2천 년 이상의 역사를 지닌 독자적 사상 체계로, 초근목피나 오행설·음양론 자체가 전부는 아니라고 설명한다. 서양 의학도 고대에는 체액 병리설 등 동양과 유사한 전체적 의학 사상을 공유했으나, 16세기 이후 자연 과학과 기술 혁명으로 과학적 의학으로 변모했다. 동양 의학은 자연 과학의 세례를 받지 못했지만, 오랜 임상 경험을 바탕으로 발전해왔으며 치료 의학으로서의 실용적 가치가 널리 인정받고 있다. 저자는 동양 의학의 모든 학리를 현대적으로 재해석하고 재편성해야 하며, 독일·미국·일본·중국 등에서 이미 연구가 활발히 진행되고 있음을 지적한다. 마지막으로 동서의 문화가 융합하는 시대에 동양 의학 말살 운동은 한심하며, 동서 의학이 계속 분리될 수 없다고 결론짓는다.",
+   "podcast_title": "1963년 한의학회지 구논문 소개",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1963_1_1_92",
+   "number": "92",
+   "year": 1963,
+   "volume": 1,
+   "issue": 1,
+   "issue_month": "May 1963",
+   "title": "學界發展의 指針이 되라",
+   "authors": "李 學 濬",
+   "pages": 1,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/1_1_12.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=92",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 82.49,
+    "dialogue_sec": 211.03
+   },
+   "review_candidates_count": 10,
+   "ocr_corrections_count": 17,
+   "summary": "1962년 9월 대한한의사협회 정기총회에서 의료법에 따른 정관 개정안이 의결되었고, 신정관 제42조 제5항에 따른 학회 규정이 이사 및 시·도 회장 연석회의에서 통과되었다. 1962년 11월 이사 및 전국 지부장 연석회의에서 학회 규정 세칙이 통과되고 학회 임원이 선출되었다. 1963년 4월 전국 대의원 정기총회에서 학회 예산이 통과되었고, 정환모 회장에 의해 이사장 최규만, 부이사장 조명성, 이사 한동석·김기택·권영준·이상흡·김정제 등 임원 명단이 발표되었다. 1963년 4월 22일 제1회 이사회에서 부서 책임자 임명, 간사 임명, 명예회장 및 고문 추대, 연차 사업 계획 수립, 분과 위원회 구성, 정기 이사회 개최 일자 결정 등이 결의되었다. 동양약학대학 동창회장 이학준은 학회 발족과 회지 발행을 축하하며, 과거 학술지들이 용두사미로 폐지된 선례를 지적하고, 이번 회지가 전국 회원과 학도들의 협조로 한의학 발전의 지침이자 초석이 되기를 바란다고 밝혔다. 또한 일부 독지가의 힘만이 아니라 전 회원의 열의가 결집되어야 하며, 본인은 후진이자 동창회원으로서 학원의 더없는 동반자가 되길 바란다고 덧붙였다.",
+   "podcast_title": "1960년대 대한한의학회지 구논문 소개",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1963_1_2_110",
+   "number": "110",
+   "year": 1963,
+   "volume": 1,
+   "issue": 2,
+   "issue_month": "Jun 1963",
+   "title": "한의학논리체계에서의 음양설(陰陽說)의 타당성에 관한 시론",
+   "authors": "유창배",
+   "pages": 4,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/ba63004.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=110",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 102.98,
+    "dialogue_sec": 223.99
+   },
+   "review_candidates_count": 20,
+   "ocr_corrections_count": 98,
+   "summary": "이 글은 1963년 유창배가 발표한 한의학 논리 체계에서 음양설의 타당성을 논한 시론이다. 저자는 음양과 오행 같은 용어가 비과학적으로 보일 수 있으나, 이는 동양 철학의 근간으로서 자연 현상을 설명하는 논리이며, 한의학을 비과학이나 미신으로 보는 것은 잘못이라고 주장한다. 음양은 동(陽)과 정(陰), 적극과 소극의 상징으로, 체온과 맥박의 과부족이 곧 병이며, 이는 음양 불균형의 생리적 표현임을 설명한다. 심장 신경의 억제(음성)와 가속(양성) 작용을 예로 들어 음양 조화의 생리학적 근거를 제시하고, 이를 현대 의학의 신경·내분비 조절 개념과 연결한다. 또한 심리 현상에서도 음양 양형을 구분하고, 산소와 질소의 작용을 생기와 사기에 비유하며, 음양이 독립적이지 않고 상호 의존함을 강조한다. 생물전기학적 전위 변화와 경락 반응혈을 연결하여 침구의 치료 기전을 음양 논리로 설명할 수 있다고 본다. 마지막으로 현대 의학이 분과적으로 발전했으나 생명 본질을 완전히 규명하지 못하므로, 과학적 의학도와 철학적 의학도가 지식을 융합해 새로운 아카데미를 구축해야 한다고 역설한다.",
+   "podcast_title": "1960년대 한의학 논문 다시 읽기",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1963_1_2_109",
+   "number": "109",
+   "year": 1963,
+   "volume": 1,
+   "issue": 2,
+   "issue_month": "Jun 1963",
+   "title": "의림락수(醫林落穗)",
+   "authors": "한동석",
+   "pages": 2,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/ba63010.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=109",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 104.02,
+    "dialogue_sec": 183.38
+   },
+   "review_candidates_count": 25,
+   "ocr_corrections_count": 159,
+   "summary": "1963년 한동석이 대한한의학회지에 발표한 의림락수(醫林落穗)는 임상 현장에서 얻은 작은 깨달음(낙수)을 소홀히 하지 말고, 이를 생리·병리학적 뼈대와 살을 붙여 생생한 임상 교과서로 삼아야 한다는 주장을 담고 있다. 저자는 부종 증상이 한약 몇 첩으로 쉽게 빠졌다가 곧 재발하는 환자를 진료하며, 부종이 본원이 아니라 자궁 염증이 본병임을 간파한다. 혈중혈체와 혈중기체 중 감별이 필요했으나, 상초 증상이 전혀 없는 점에서 혈중기체로 단정하고 당귀사역탕에 치자 일전을 가미해 삼 일간 투여한다. 삼 일 후 기분 호전, 부종 소실, 오한·통증 소멸, 복진 시 자궁 부위 계란상 적괴와 압통만 남았으나, 십 일 후 재진 시 변화가 없어 저자는 충격을 받고 병리 추리의 오류를 의심한다. 이후 회음(會陰) 혈과 삼음 회통, 궐음경이 소음·태음을 감싸는 경락 분포, 복부 근(筋)의 사령관으로서 궐음경의 역할을 떠올려 간경(肝經)의 허물로 결론을 내린다. 처방을 사역탕에 황련 일흠, 오수유 삼분을 가미해 바꾸고 삼 일 후 재진 시 뚜렷한 호전을 확인하며, 치자가 상중초 울에는 능하지만 혈중 은복지기 울에는 무력함을 뼈저리게 느낀다. 저자는 달의들에게는 상식 이하의 문제일지 모르나 자신에게는 고뇌의 과정이었음을 토로하며, 의림의 낙수를 모으는 일이 부끄럽기도 하지만 많이 모으면 부자가 된다는 생각으로 유쾌함을 표한다.",
+   "podcast_title": "1963년 의림락수, 임상 낙수를 줍다",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1963_1_2_107",
+   "number": "107",
+   "year": 1963,
+   "volume": 1,
+   "issue": 2,
+   "issue_month": "Jun 1963",
+   "title": "회충에 대한 고찰",
+   "authors": "허재숙",
+   "pages": 2,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/ba63008.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=107",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 84.17,
+    "dialogue_sec": 173.18
+   },
+   "review_candidates_count": 20,
+   "ocr_corrections_count": 83,
+   "summary": "1963년 허재숙이 발표한 회충(蛔蟲)에 대한 한의학 고찰 논문이다. 저자는 회충이 단순히 구충제로 쉽게 치료된다는 일반적 인식과 달리, 회충이 위장에서 덩어리를 이루어 오래 기생하면 약물과 음식물의 살충 성분을 회피하며 위장만 손상시키고, 식도·유문 협착을 유발해 은진·소갈·황달·만성 위장병·신장염·복막염 등 다양한 잡병을 일으킬 수 있다고 보았다. 특히 회궐(蛔厥)이나 회적(蛔積)처럼 충체가 뭉친 경우 단순 살충제로는 치료가 어렵고, 원회(元蛔)·객회(客蛔) 운운하며 회충을 방치하는 태도도 비판하였다. 저자는 석회를 복용해 신장염·복막염이 완치된 사례를 소개하며, 회충 덩어리가 유문부를 막아 각종 증상을 유발하다가 석회가 적괴에 부착해 충체의 활동을 방해하고 소화 기능을 회복시켜 간접적으로 치료된 것으로 추정하였다. 또한 위 질환의 대부분이 회충의 작란(作亂) 때문이라 보며, 독극성 살충약의 폭용은 오히려 위장을 약하게 하고 충체를 자극하므로, 회적이 불안정해지는 원인(음식 손상, 칠정, 기후·거처 변화 등)을 교정하는 것이 근본 치료라고 주장하였다. 끝으로 기결식상·위허랭·제기통·칠정비체·양허위한·기허위약·우습소상 등 병증에 따른 통치처방들을 제시하였다.",
+   "podcast_title": "회충에 대한 고찰",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1963_1_3_112",
+   "number": "112",
+   "year": 1963,
+   "volume": 1,
+   "issue": 3,
+   "issue_month": "Jul 1963",
+   "title": "소갈병의 신치법",
+   "authors": "권영식",
+   "pages": 3,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/ba63012.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=112",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 67.8,
+    "dialogue_sec": 200.74
+   },
+   "review_candidates_count": 29,
+   "ocr_corrections_count": 143,
+   "summary": "1963년 대한한의학회지에 게재된 권영식의 논문으로, 소갈병(당뇨병)의 한방적 신치법을 논한 글이다. 저자는 소갈을 상소·중소·하소로 나누고, 그 원인을 고량비감과 주색노상에서 찾으며 부귀한 자의 병으로 보았다. 서양의학의 인슐린 치료를 초토관수(흙에 물 대기)에 비유하고, 한방의 치료는 산에 조림하듯 근본을 다스리는 치산치수라 주장하였다. 특히 금(金)을 경혈에 주입하는 치료법을 제시하였는데, 폐는 목장, 간은 금장이라는 억설(推理論)에 기초하여 금생수(金生水)의 원리로 갈증을 없앤다고 설명하였다. 소양인은 신유, 소음인은 비유, 태음인은 폐유에 먼저 금을 주입하고 영수보사는 피하라고 하였다. 금은 체내에서 일주일 만에 분쇄되고 삼 주일 만에 완전 용해되어 무해하다고 주장하며, 수천 명의 치료 경험을 근거로 들었다. 말미에는 학회 소식으로서 목요 임상 강좌 개최 안내를 수록하였다.",
+   "podcast_title": "1963년 소갈병 신치법",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1963_1_3_111",
+   "number": "111",
+   "year": 1963,
+   "volume": 1,
+   "issue": 3,
+   "issue_month": "Jul 1963",
+   "title": "신경통증에 오약순기산(烏藥順氣散)의 사용례",
+   "authors": "이현수",
+   "pages": 2,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/ba63011.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=111",
+   "status": "done",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 88.63,
+    "dialogue_sec": 183.02
+   },
+   "review_candidates_count": 26,
+   "ocr_corrections_count": 36,
+   "summary": "1963년 이현수가 발표한 임상 보고로, 신경통(주로 요통)에 오약순기산을 응용한 세 가지 사례를 다루고 있다. 저자는 신경통이 한방 고유의 병명은 아니지만, 양방의 신경통을 한방의 풍통증·통풍 등과 연관 지어 이해할 수 있다고 보았다. 첫 번째 사례는 26세 남성으로 군 복무 중 발생한 요통이 양방 치료로 호전되지 않아 오적산 변방(마황 제거, 소회향·목향·도인·홍화 등 가미)으로 치료하여 어혈이 풀리면서 통증이 점차 소실된 예이다. 두 번째 사례는 23세 석공으로, 좌섬요통에 오약순기산에서 백강잠을 빼고 재조·진감·오가피를 가미하여 순기·산어 효과를 기대하였고, 통증이 거의 소실되어 가족 전체가 한방 치료를 신뢰하게 된 예이다. 저자는 백강잠이 중추신경에, 재조가 말초신경(질폐요통)에 작용한다고 약성가를 근거로 해석하였으며, 오약순기산이 일체 풍담에 먼저 쓰는 처방임을 강조하였다. 세 번째 사례는 23세 독학생으로, 장작 패기 등 노동 중 발생한 요통이 우측 대퇴부로 방사되고 보행 불편을 호소한 경우로, 맥 부대·안색 창백·압통 불명확 등의 소견을 보였으며 오약순기산 변방을 투여하였으나 원문이 여기서 중단되어 결말은 확인되지 않는다. 전체적으로 좌섬·어혈 요통에 오약순기산 계열 처방을 응용한 경험과 약재별 작용 해석을 제시한 보고이다.",
+   "podcast_title": "한의학 고전 임상례 다시 읽기",
+   "blog_title": "",
+   "title_hanja": ""
   },
   {
    "id": "1963_1_4_133",
@@ -90,7 +366,9 @@
    "review_candidates_count": 27,
    "ocr_corrections_count": 84,
    "summary": "1963년 대한한의학회지 1권 4호에 실린 최형종의 목요임상강좌 「장조증(히스테리) 소고」이다. 장중경의 생애와 상한론·금궤옥함경의 의의를 먼저 소개하고, 장조증이 금궤옥함경에서 처음 언급된 병증으로서 생리보다 심리가 주원인이며 히스테리의 어원과 역사적 배경을 서술한다. 이어 상심·기 부족·장기 질환·유전의 네 가지 원인과 각 증상을 정리하고, 프랑스 의학자 자비의 비교표를 통해 히스테리·신경쇠약·노이로제의 증상을 대비한다. 마지막으로 감맥대조탕, 담죽엽탕, 분심기음, 익기총명탕, 영계출감탕 등 처방과 생활·식이·운동 요법을 제시한다.",
-   "podcast_title": ""
+   "podcast_title": "",
+   "blog_title": "1963년 한의계가 본 ‘히스테리’ — 장조증 소고를 다시 읽다",
+   "title_hanja": "臟躁症【히스테리】 小 考 (木曜講座講材)"
   },
   {
    "id": "1964_2_4_230",
@@ -112,7 +390,9 @@
    "review_candidates_count": 29,
    "ocr_corrections_count": 63,
    "summary": "1964년 대한한의학회지 2권 4호에 게재된 조충희의 '안면신경경련의 임상치험방(하)'이다. 45세 신경질 부인의 안면신경경련 증례를 다루며, 좌촌관척 미약, 우촌관 허력의 맥상을 근거로 가미익기탕(황기 밀구초 2전, 숙지황 당귀신 백작약 주초 천궁 백복령 각 1전, 인삼 백출 석창포 거모 유섬 활방풍 반하 간)을 10일 투약 후 경련이 소산진정되고, 20일 추가 투약으로 완전 치료된 치험을 보고한다. 저자는 본병이 민간 심산지대에서는 인식이 없어 미신의사 의혹이 있음을 배제타파하고 치험하였음을 밝히며, 천학피재한 경험방이나 참고되길 바란다고 소개한다.",
-   "podcast_title": ""
+   "podcast_title": "",
+   "blog_title": "1964년 안면신경경련 치험방: 가미익기탕으로 경련을 잡다",
+   "title_hanja": ""
   }
  ],
  "issues": [
@@ -123,7 +403,7 @@
    "issue": 1,
    "month": "May 1963",
    "status": "in_progress",
-   "articles_done": 2,
+   "articles_done": 7,
    "articles_total": 16
   },
   {
@@ -132,9 +412,9 @@
    "volume": 1,
    "issue": 2,
    "month": "Jun 1963",
-   "status": "todo",
-   "articles_done": 0,
-   "articles_total": null
+   "status": "in_progress",
+   "articles_done": 3,
+   "articles_total": 7
   },
   {
    "id": "1963_1_3",
@@ -142,9 +422,9 @@
    "volume": 1,
    "issue": 3,
    "month": "Jul 1963",
-   "status": "todo",
-   "articles_done": 0,
-   "articles_total": null
+   "status": "in_progress",
+   "articles_done": 2,
+   "articles_total": 8
   },
   {
    "id": "1963_1_4",
@@ -164,7 +444,7 @@
    "month": "Sep 1963",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 8
   },
   {
    "id": "1963_1_6",
@@ -174,7 +454,7 @@
    "month": "Oct 1963",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 11
   },
   {
    "id": "1963_1_7",
@@ -184,7 +464,7 @@
    "month": "Nov 1963",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 11
   },
   {
    "id": "1964_2_1",
@@ -194,7 +474,7 @@
    "month": "Jan 1964",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 22
   },
   {
    "id": "1964_2_2",
@@ -204,7 +484,7 @@
    "month": "Feb 1964",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 19
   },
   {
    "id": "1964_2_3",
@@ -214,7 +494,7 @@
    "month": "Mar 1964",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 18
   },
   {
    "id": "1964_2_4",
@@ -234,7 +514,7 @@
    "month": "Jul 1964",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 10
   },
   {
    "id": "1964_2_8",
@@ -244,7 +524,7 @@
    "month": "Oct 1964",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 15
   },
   {
    "id": "1965_3_1",
@@ -254,7 +534,7 @@
    "month": "Jan 1965",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 8
   },
   {
    "id": "1965_3_2",
@@ -264,7 +544,7 @@
    "month": "Mar 1965",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 26
   },
   {
    "id": "1965_3_3",
@@ -274,7 +554,7 @@
    "month": "Aug 1965",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 24
   },
   {
    "id": "1965_3_4",
@@ -284,7 +564,7 @@
    "month": "Sep 1965",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 17
   },
   {
    "id": "1965_3_5",
@@ -294,7 +574,7 @@
    "month": "Oct 1965",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 11
   },
   {
    "id": "1965_3_6",
@@ -304,7 +584,7 @@
    "month": "Dec 1965",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 11
   },
   {
    "id": "1966_4_1",
@@ -314,7 +594,7 @@
    "month": "Jan 1966",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 14
   },
   {
    "id": "1966_4_2",
@@ -324,7 +604,7 @@
    "month": "Feb 1966",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 12
   },
   {
    "id": "1966_4_3",
@@ -334,7 +614,7 @@
    "month": "May 1966",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 4
   },
   {
    "id": "1966_4_4",
@@ -344,7 +624,7 @@
    "month": "Jun 1966",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 9
   },
   {
    "id": "1966_4_5",
@@ -354,7 +634,7 @@
    "month": "Jul 1966",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 10
   },
   {
    "id": "1966_4_6",
@@ -364,7 +644,7 @@
    "month": "Aug 1966",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 9
   },
   {
    "id": "1966_4_7",
@@ -374,7 +654,7 @@
    "month": "Sep 1966",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 12
   },
   {
    "id": "1967_5_1",
@@ -384,7 +664,7 @@
    "month": "Mar 1967",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 8
   },
   {
    "id": "1969_6_1",
@@ -394,7 +674,7 @@
    "month": "Mar 1969",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 13
   },
   {
    "id": "1970_0_0",
@@ -404,7 +684,7 @@
    "month": "Mar 1970",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 20
   },
   {
    "id": "1971_8_1",
@@ -414,7 +694,7 @@
    "month": "Jul 1971",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 7
   },
   {
    "id": "1971_8_2",
@@ -424,7 +704,7 @@
    "month": "Aug 1971",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 8
   },
   {
    "id": "1971_8_3",
@@ -434,7 +714,7 @@
    "month": "Sep 1971",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 8
   },
   {
    "id": "1971_8_4",
@@ -444,7 +724,7 @@
    "month": "Oct 1971",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 6
   },
   {
    "id": "1971_8_5",
@@ -454,7 +734,7 @@
    "month": "Nov 1971",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 6
   },
   {
    "id": "1971_8_6",
@@ -464,7 +744,7 @@
    "month": "Dec 1971",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 5
   },
   {
    "id": "1972_0_0",
@@ -474,7 +754,7 @@
    "month": "Nov 1972",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 19
   },
   {
    "id": "1972_10_1",
@@ -484,7 +764,7 @@
    "month": "Jan 1972",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 4
   },
   {
    "id": "1972_20_2",
@@ -494,7 +774,7 @@
    "month": "Mar 1972",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 9
   },
   {
    "id": "1973_0_0",
@@ -504,7 +784,7 @@
    "month": "Feb 1973",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 5
   },
   {
    "id": "1974_11_1",
@@ -514,7 +794,7 @@
    "month": "Sep 1974",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 16
   },
   {
    "id": "1975_12_1",
@@ -524,7 +804,7 @@
    "month": "Mar 1975",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 18
   },
   {
    "id": "1975_12_2",
@@ -534,7 +814,7 @@
    "month": "Jul 1975",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 12
   },
   {
    "id": "1976_13_1",
@@ -544,7 +824,7 @@
    "month": "Aug 1976",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 17
   },
   {
    "id": "1977_14_1",
@@ -554,7 +834,7 @@
    "month": "Oct 1977",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 19
   },
   {
    "id": "1978_15_1",
@@ -564,7 +844,7 @@
    "month": "Dec 1978",
    "status": "todo",
    "articles_done": 0,
-   "articles_total": null
+   "articles_total": 22
   },
   {
    "id": "1980_16_1",
