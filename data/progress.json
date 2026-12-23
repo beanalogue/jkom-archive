@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T06:08:21+09:00",
+ "updated_at_kst": "2026-12-24T06:48:23+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -211,7 +211,7 @@
    "issue": 2,
    "month": "Feb 1966",
    "status": "in_progress",
-   "articles_done": 8,
+   "articles_done": 10,
    "articles_total": 12
   },
   {
@@ -220,8 +220,8 @@
    "volume": 4,
    "issue": 3,
    "month": "May 1966",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "done",
+   "articles_done": 4,
    "articles_total": 4
   },
   {
@@ -230,8 +230,8 @@
    "volume": 4,
    "issue": 4,
    "month": "Jun 1966",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 4,
    "articles_total": 9
   },
   {
@@ -9405,17 +9405,335 @@
    },
    "review_candidates_count": 62,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_382",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "382",
+   "title": "위장질환의 원인과 치료방법",
+   "authors": "정성락",
+   "kind": "article",
+   "pdf_filename": "ba66024.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66024.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:13:16+09:00",
+   "archive_json": "data/articles/1966_4_2_382.json",
+   "audio": {
+    "narration_sec": 76.75,
+    "dialogue_sec": 220.87
+   },
+   "review_candidates_count": 100,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_383",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "383",
+   "title": "임상방 공개(소아과1)",
+   "authors": "윤용빈",
+   "kind": "article",
+   "pdf_filename": "ba66025.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66025.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:15:42+09:00",
+   "archive_json": "data/articles/1966_4_2_383.json",
+   "audio": {
+    "narration_sec": 80.16,
+    "dialogue_sec": 210.12
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_384",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "384",
+   "title": "약의 용량",
+   "authors": "임좌빈",
+   "kind": "article",
+   "pdf_filename": "ba66026.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66026.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:18:23+09:00",
+   "archive_json": "data/articles/1966_4_2_384.json",
+   "batch_failure": {
+    "phase": "tts",
+    "returncode": 1,
+    "ts": "2026-12-24T06:18:23+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1966_4_3_385",
+   "year": 1966,
+   "volume": 4,
+   "issue": 3,
+   "number": "385",
+   "title": "황제내경(黃帝內經)의해(意解)(2)",
+   "authors": "안병국",
+   "kind": "article",
+   "pdf_filename": "ba66027.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66027.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:22:26+09:00",
+   "archive_json": "data/articles/1966_4_3_385.json",
+   "audio": {
+    "narration_sec": 122.76,
+    "dialogue_sec": 189.36
+   },
+   "review_candidates_count": 69,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_3_386",
+   "year": 1966,
+   "volume": 4,
+   "issue": 3,
+   "number": "386",
+   "title": "신씨본초학(3)",
+   "authors": "신길구",
+   "kind": "article",
+   "pdf_filename": "ba66028.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66028.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:26:32+09:00",
+   "archive_json": "data/articles/1966_4_3_386.json",
+   "audio": {
+    "narration_sec": 108.36,
+    "dialogue_sec": 188.71
+   },
+   "review_candidates_count": 32,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_3_387",
+   "year": 1966,
+   "volume": 4,
+   "issue": 3,
+   "number": "387",
+   "title": "향약구급방(鄕藥救急方)의 방중향약목(方中鄕藥目) 연구(3)",
+   "authors": "이덕봉",
+   "kind": "article",
+   "pdf_filename": "ba66029.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66029.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:29:16+09:00",
+   "archive_json": "data/articles/1966_4_3_387.json",
+   "audio": {
+    "narration_sec": 93.67,
+    "dialogue_sec": 177.17
+   },
+   "review_candidates_count": 75,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_3_388",
+   "year": 1966,
+   "volume": 4,
+   "issue": 3,
+   "number": "388",
+   "title": "Stress와 심장(4)",
+   "authors": "이수호",
+   "kind": "article",
+   "pdf_filename": "ba66030.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66030.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:31:31+09:00",
+   "archive_json": "data/articles/1966_4_3_388.json",
+   "audio": {
+    "narration_sec": 120.98,
+    "dialogue_sec": 214.7
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_4_389",
+   "year": 1966,
+   "volume": 4,
+   "issue": 4,
+   "number": "389",
+   "title": "한방생리학의 방법론연구(1)",
+   "authors": "윤길영",
+   "kind": "article",
+   "pdf_filename": "ba66031.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66031.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:36:02+09:00",
+   "archive_json": "data/articles/1966_4_4_389.json",
+   "audio": {
+    "narration_sec": 107.74,
+    "dialogue_sec": 203.47
+   },
+   "review_candidates_count": 110,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_4_390",
+   "year": 1966,
+   "volume": 4,
+   "issue": 4,
+   "number": "390",
+   "title": "경락에 관한 연구(2)",
+   "authors": "이창빈",
+   "kind": "article",
+   "pdf_filename": "ba66032.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66032.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:39:40+09:00",
+   "archive_json": "data/articles/1966_4_4_390.json",
+   "audio": {
+    "narration_sec": 76.32,
+    "dialogue_sec": 184.78
+   },
+   "review_candidates_count": 59,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_4_391",
+   "year": 1966,
+   "volume": 4,
+   "issue": 4,
+   "number": "391",
+   "title": "황제내경(黃帝內經)에 대한 연구(3)",
+   "authors": "안병국",
+   "kind": "article",
+   "pdf_filename": "ba66033.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66033.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:43:58+09:00",
+   "archive_json": "data/articles/1966_4_4_391.json",
+   "audio": {
+    "narration_sec": 83.69,
+    "dialogue_sec": 192.41
+   },
+   "review_candidates_count": 97,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_4_392",
+   "year": 1966,
+   "volume": 4,
+   "issue": 4,
+   "number": "392",
+   "title": "동양의학에 있어서의 호르몬요법에 관한 의사학적 연구(1)",
+   "authors": "한승연",
+   "kind": "article",
+   "pdf_filename": "ba66034.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66034.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:48:23+09:00",
+   "archive_json": "data/articles/1966_4_4_392.json",
+   "audio": {
+    "narration_sec": 91.32,
+    "dialogue_sec": 180.86
+   },
+   "review_candidates_count": 167,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
-  "issues_done": 5,
-  "issues_in_progress": 16,
-  "issues_todo": 180,
-  "articles_done": 240,
+  "issues_done": 6,
+  "issues_in_progress": 17,
+  "issues_todo": 178,
+  "articles_done": 250,
   "articles_text_only": 2,
-  "articles_in_progress": 13,
+  "articles_in_progress": 14,
   "articles_needs_check": 1,
-  "articles_total": 255
+  "articles_total": 266
  }
 }

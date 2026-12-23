@@ -1,0 +1,3539 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T06:48:23+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1966_4_4_392",
+  "number": "392",
+  "year": 1966,
+  "volume": 4,
+  "issue": 4,
+  "issue_month": "Jun 1966",
+  "title": "동양의학에 있어서의 호르몬요법에 관한 의사학적 연구(1)",
+  "authors": "한승연",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba66034.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba66034.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=392",
+  "pages": 6,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba66034.pdf",
+  "bytes": 448219,
+  "sha256": "c4463cb504b25e33f92d032e2f93f93b2f3d101bd0add9cd2b6afa25ede892e2",
+  "page_count": 6,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.138,
+      "y1": 0.162,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.186,
+      "y1": 0.204,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.225,
+      "y1": 0.329,
+      "n_columns": 10
+     },
+     {
+      "band": 3,
+      "y0": 0.352,
+      "y1": 0.925,
+      "n_columns": 15
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 21.66,
+     "row_neighbors_avg": 24.98,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 29,
+   "word_count": 908
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 5,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.122,
+      "y1": 0.135,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.151,
+      "y1": 0.164,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.179,
+      "y1": 0.191,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.205,
+      "y1": 0.567,
+      "n_columns": 11
+     },
+     {
+      "band": 4,
+      "y0": 0.59,
+      "y1": 0.918,
+      "n_columns": 10
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 16.62,
+     "row_neighbors_avg": 20.25,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 26,
+   "word_count": 727
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.108,
+      "y1": 0.569,
+      "n_columns": 6
+     },
+     {
+      "band": 1,
+      "y0": 0.581,
+      "y1": 0.923,
+      "n_columns": 8
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 18.92,
+     "row_neighbors_avg": 17.41,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 17,
+   "word_count": 814
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.117,
+      "y1": 0.574,
+      "n_columns": 6
+     },
+     {
+      "band": 1,
+      "y0": 0.591,
+      "y1": 0.924,
+      "n_columns": 9
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 20.72,
+     "row_neighbors_avg": 20.83,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 18,
+   "word_count": 883
+  },
+  {
+   "page": 5,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.112,
+      "y1": 0.569,
+      "n_columns": 7
+     },
+     {
+      "band": 1,
+      "y0": 0.585,
+      "y1": 0.925,
+      "n_columns": 6
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 18.54,
+     "row_neighbors_avg": 19.66,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 16,
+   "word_count": 835
+  },
+  {
+   "page": 6,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.101,
+      "y1": 0.921,
+      "n_columns": 10
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 29.89,
+     "row_neighbors_avg": 25.71,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 13,
+   "word_count": 1248
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.816,
+    0.056,
+    0.886,
+    0.072
+   ],
+   "word_count": 1,
+   "text": "2-293"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.183,
+    0.138,
+    0.812,
+    0.162
+   ],
+   "word_count": 17,
+   "text": "東洋醫學에 있어서의「홀몬」療法에 關한 醫史學的研究*"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.186,
+    0.616,
+    0.204
+   ],
+   "word_count": 4,
+   "text": "韓 昇 璉**"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.225,
+    0.473,
+    0.239
+   ],
+   "word_count": 4,
+   "text": "<目 次>"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.242,
+    0.208,
+    0.257
+   ],
+   "word_count": 2,
+   "text": "緒 言"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.261,
+    0.207,
+    0.274
+   ],
+   "word_count": 4,
+   "text": "一. 先秦時代"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.279,
+    0.206,
+    0.292
+   ],
+   "word_count": 4,
+   "text": "二. 秦漢時代"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.298,
+    0.284,
+    0.312
+   ],
+   "word_count": 7,
+   "text": "三. 魏晉 및 南北朝時代"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.315,
+    0.205,
+    0.329
+   ],
+   "word_count": 5,
+   "text": "四. 隋唐時代"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.244,
+    0.665,
+    0.259
+   ],
+   "word_count": 7,
+   "text": "五. 宋 及 金元時代"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.263,
+    0.617,
+    0.277
+   ],
+   "word_count": 4,
+   "text": "六. 明 時 代"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.281,
+    0.617,
+    0.295
+   ],
+   "word_count": 4,
+   "text": "七. 清 時 代"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.301,
+    0.617,
+    0.315
+   ],
+   "word_count": 2,
+   "text": "綜 括"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.232,
+    0.352,
+    0.315,
+    0.366
+   ],
+   "word_count": 2,
+   "text": "緒 言"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.074,
+    0.369,
+    0.472,
+    0.457
+   ],
+   "word_count": 71,
+   "text": "東洋醫學이라는 말은 東洋民族들을 中心삼아 發展되어온 綜合醫學的 知識인 漢方醫學을 가르킨 것인데 西洋에서 發展되어온 分析醫學을 흔히 西洋醫學이라고 부르는데 對한 漢方醫學知識의 總稱이고 어떤 地域的 인 東洋을 가르킨 것은 아니다."
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.46,
+    0.47,
+    0.623
+   ],
+   "word_count": 116,
+   "text": "現在 우리나라에서도 保健行政이나 醫學教育에 있어 西醫學과 함께 漢醫學을 利用하고 있다. 이러한 現象이 果然 漢醫學에 對한 的確한 認識에 基本된 것인지 아닌지는 疑問이 없지 않다. 그러나 이러한 現象이 尚 今까지 存續되고 있는 것은 漢醫學의 系統中에 實際治療上에 利用될 許多한 要素가 包含되어 있기 때문이며 도는 우리 民衆의 一般生活에 있어 醫學的 知識으로서 의 要求에 應할 만한 어떤 條件이 가추어져 있기 때문이 아닌가 생각된다."
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.627,
+    0.47,
+    0.682
+   ],
+   "word_count": 46,
+   "text": "그러므로 漢醫學은 近代臨床醫學의 科學的 研究의 資料로서 또는 民衆의 社會生活의 學術的研究의 對象으로서 意義있는 여러 要素를 가지고 있다고 볼 수 있다."
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.682,
+    0.47,
+    0.806
+   ],
+   "word_count": 96,
+   "text": "前者인 科學的 研究에 있어서는 漢藥의 研究로 말미암아 現代醫學에 合流된 有效藥劑들이 많이 發現된 것은 우리들이 이미 다 아는 바이며 鍼灸術 같은 것도 近代生理學者이나 內科學者들의 見地에서 研究하려는 傾向이 높아지고 있다. 그뿐 아니라 오랜 經驗을 土臺로한 그의 治法의 集積中에는 近代醫學에 裨益될 단한 珠玉의 發現도 豫想할 수 있다."
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.809,
+    0.47,
+    0.863
+   ],
+   "word_count": 46,
+   "text": "後者인 學術的 研究對象으로는 漢方醫學이 가진 社會的 意義라고 할까, 혹은 文化史的 意義라고도 할 수 있을 것이 라고 생각하지마는 過去 2千年以上에 걸쳐"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.074,
+    0.872,
+    0.468,
+    0.902
+   ],
+   "word_count": 31,
+   "text": "* 本論文의 要旨는 1960年 9月號大韓醫學協會誌에 이 미 發表되었음 (學位論文)"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.074,
+    0.902,
+    0.429,
+    0.919
+   ],
+   "word_count": 19,
+   "text": "** 醫博・慶熙大學校 大學院. 서울・韓昇璉醫院"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.354,
+    0.905,
+    0.462
+   ],
+   "word_count": 86,
+   "text": "發展되어온 그 知識의 組織된 內容을 밝히는 것은 學術的으로 興味있는 問題이려니와 特히 醫學的 知識은 그 民族의 一般文化 乃至 思想과 緊密한 關聯을 갖고 있는 것 이므로 그 知識의 時代的 變遷을 살펴 보는 것은 東洋 文化 또는 東洋思想의 研究에는 重大한 意義를 갖고 있다."
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.465,
+    0.905,
+    0.555
+   ],
+   "word_count": 78,
+   "text": "그런데 漢醫學의 研究에 있어 特히 「홀몬」療法에 關한 知識은 그 思想의 發展이 比較的 오래 되고 또는 東洋民族들의 社會生活에 깊이 스며 들어 있는 不老長生에 關한 仙道的 思想과 性的 機能을 調節하는 여러 術法에도 깊은 關聯을 갖고 있다."
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.558,
+    0.904,
+    0.626
+   ],
+   "word_count": 41,
+   "text": "그러므로 漢方醫學中에 흐터져있는 「홀몬」療法에 關한 知識의 發展되어온 자취를 살펴 보는 것은 醫學을 研究하는 學者로서 興味있는 課題의 하나이 타고 생각된다."
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.501,
+    0.629,
+    0.904,
+    0.81
+   ],
+   "word_count": 130,
+   "text": "그리하여 本研究에 있어 먼저 「홀몬」療法的 基本이 되는 各種動物들의 臟器 및 그 分泌물들에 關한 應用된 範圍를 밝히고 그 다음에는 不老長生을 求하기 為한 藥材들과 또는 性的 機能을 調節하는 여러 術法들을 說明할까 한다. 그런데 本知識의 學術的 價值를 批評함에 있어서는 漢書書에 흐터져 있는 內容을 그대로 檢討하는 것 보다는 오히려 그 知識을 現代「홀몬」療法의 學說에 비추어 時代的으로 區分考察하는 것이 그 知識의 變遷된 자취를 쉽게 밝히는 方法이 되리라고 믿는다."
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.815,
+    0.86,
+    0.831
+   ],
+   "word_count": 11,
+   "text": "이제 그 時代를 다음과 같이 區分하기로 한다."
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.833,
+    0.903,
+    0.884
+   ],
+   "word_count": 38,
+   "text": "1. 先秦時代 2. 秦漢時代 3. 魏晉 및 南北朝時代 4. 隋唐時代 5. 宋 及 金元時代 6. 明時代 7. 清時代"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.888,
+    0.903,
+    0.925
+   ],
+   "word_count": 28,
+   "text": "이러한 時代的 區分은 漢方醫學의 知識變遷을 說明하는데 있어서는 여러가지의 不便과 不自然스러운 느"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.796,
+    0.936,
+    0.889,
+    0.95
+   ],
+   "word_count": 4,
+   "text": "( 1 ) 19"
+  },
+  {
+   "id": 29,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.113,
+    0.042,
+    0.741,
+    0.085
+   ],
+   "word_count": 22,
+   "text": "2-294\n韓昇璉:東洋醫學에 있어서의 「홀온」療法에 관한 醫史學的研究"
+  },
+  {
+   "id": 30,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.227,
+    0.119,
+    0.867,
+    0.136
+   ],
+   "word_count": 10,
+   "text": "A Medico-historical Study on the Hormone Therapy in Oriental Medicine"
+  },
+  {
+   "id": 31,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.437,
+    0.149,
+    0.629,
+    0.164
+   ],
+   "word_count": 5,
+   "text": "Sung Yen Han, M. D."
+  },
+  {
+   "id": 32,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.48,
+    0.178,
+    0.558,
+    0.192
+   ],
+   "word_count": 1,
+   "text": "Abstract"
+  },
+  {
+   "id": 33,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.203,
+    0.916,
+    0.311
+   ],
+   "word_count": 92,
+   "text": "The term of “Oriental Medicine”(東洋醫學) is to specify “Herbal Medicine”(漢方醫學) which is special medical knowledge developed by Orientals and it does not indicate the medicine practiced in the Eastern world. It may be contrasted with the term of “Occidental Medicine”(西洋醫學) which is developed in the Western world. The idea concerning hormone therapy in the herbal medicine originated in the ancient days and it was closely related to the thinking of eternal youth and various methods of controlling sexual functions."
+  },
+  {
+   "id": 34,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.314,
+    0.915,
+    0.383
+   ],
+   "word_count": 50,
+   "text": "In studying the hormone therapy it is necessary to discuss the application of various organs and secretions of animals which have been the basic material for the therapy and to investigate different kinds of herbs used for the eternal youth and various methods employed for the control of sexual functions."
+  },
+  {
+   "id": 35,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.386,
+    0.915,
+    0.422
+   ],
+   "word_count": 19,
+   "text": "In oder to examine the historical changes, the following divisions of time have been used in the present review:"
+  },
+  {
+   "id": 36,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.425,
+    0.611,
+    0.441
+   ],
+   "word_count": 11,
+   "text": "1) Pre-Chin Period(先秦時代) (Ages Preceding ca. 246 B.C.)"
+  },
+  {
+   "id": 37,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.444,
+    0.563,
+    0.459
+   ],
+   "word_count": 13,
+   "text": "2) Chin-Han Period(秦漢時代) (246 B. C. -221 A. D.)"
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.462,
+    0.651,
+    0.477
+   ],
+   "word_count": 16,
+   "text": "3) Woi-Chin and Nan-Be Jo Periods(魏晉 및 南北朝時代) (589-221)"
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.132,
+    0.48,
+    0.445,
+    0.495
+   ],
+   "word_count": 8,
+   "text": "4) She-Tang Period(隋唐時代) (589-960)"
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.498,
+    0.597,
+    0.513
+   ],
+   "word_count": 13,
+   "text": "5) Swoong and Jin-Won Periods(宋 및 金元時代) (960-1367)"
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.132,
+    0.516,
+    0.434,
+    0.531
+   ],
+   "word_count": 7,
+   "text": "6) Mhihing Period(明時代) (1368-1661)"
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.132,
+    0.534,
+    0.416,
+    0.549
+   ],
+   "word_count": 8,
+   "text": "(7) Ching Period(清時代) (1662-1911)"
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.552,
+    0.914,
+    0.567
+   ],
+   "word_count": 18,
+   "text": "It is realized that the employment of the political division of time may not be appropriate in the"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.588,
+    0.499,
+    0.64
+   ],
+   "word_count": 41,
+   "text": "김을 주는 점이 없지 않다. 그러나 普通史家들의 政治的 變動에 依하여 區分하는 時代에 따르는 것이 그 知識의 變遷을 쉽게 理解하는데 도움이 되리라고 믿는다."
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.163,
+    0.652,
+    0.31,
+    0.666
+   ],
+   "word_count": 6,
+   "text": "一, 先秦時代"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.677,
+    0.5,
+    0.839
+   ],
+   "word_count": 125,
+   "text": "先秦時代와 같은 古代에 있어 漢民族이 近代의「홀온」療法에 關한 知識을 가지지 못 하였을 것은 으레히 짐 잔 할 것이다. 그러나 先秦時代의 思想을 傳한 것에 틀림이 없으리라고 알려지고 있는 山海經을 비롯한 儀禮 禮記 壯子 呂氏春秋等의 여러 記錄들中에는 各種 動物의 臟器들이 食用에 供하게 된 것이 있으므로 또는 長生不死의 思想, 妊娠을 可能케 하는 藥草, 生產을 斷切시키는 去勢術의 施行, 媚藥으로 使用된 植物들을 볼 수 있다."
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.846,
+    0.5,
+    0.916
+   ],
+   "word_count": 41,
+   "text": "이러한 知識들은 近代 「홀온」療法과 關聯이 깊은것으로서 東洋醫學에 있어서의 「홀온」療法的 發展되어온 思想的 傳統을 살펴보는 데 足한 資料가 되리라고 믿는다."
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.713,
+    0.595,
+    0.747,
+    0.609
+   ],
+   "word_count": 3,
+   "text": "(一)"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.621,
+    0.928,
+    0.652
+   ],
+   "word_count": 26,
+   "text": "덕지 臟器에 關하여는 漢方醫學의 五行說에 依한 順序에따라 肝으로 부터 始作할가 한다."
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.656,
+    0.928,
+    0.728
+   ],
+   "word_count": 51,
+   "text": "「肝」은 禮記月令(卷三)에 孟秋 仲秋 季節의 月에는 「祭先肝」이라 적혀 있어 秋節의 祭需로써 肝을 使用하였는데 肝이 祭需로써 쓰여진 것은 食用에도 이바지 할 수 있다는 것이다 1) ."
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.732,
+    0.928,
+    0.782
+   ],
+   "word_count": 36,
+   "text": "그리고 禮記內則(卷五)에는 八珍味의 하나로써 「肝替」라는 것이 들어 있는데 肝替는 狗肝을 그替로써 보여다타지도록 濡灸한 것이다. 2)"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.787,
+    0.926,
+    0.858
+   ],
+   "word_count": 58,
+   "text": "儀禮(特性十五)嗣 舉奠獻尸에 祭主가 再拜稽首하여 나아가 肝을受하고 位에 復하여 肝을 食한다고고 적혀 있어 3) 先秦時代에 動物들의 肝臟의 이리 널리 食用되었던 것을 알 수 있다."
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.865,
+    0.928,
+    0.918
+   ],
+   "word_count": 43,
+   "text": "그리고 禮記內則(卷五)에는 덕지 못한 臟器로서 肝 肝雁腎 鰓奧(脾)鹿胃 等이 列舉되어 있는데 4) 이것은 一方으로는 이러한 動物들의 다른 臟器들은 食用에 供한"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.117,
+    0.927,
+    0.208,
+    0.942
+   ],
+   "word_count": 4,
+   "text": "20 ( 2 )"
+  },
+  {
+   "id": 55,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.865,
+    0.045,
+    0.932,
+    0.061
+   ],
+   "word_count": 1,
+   "text": "2-295"
+  },
+  {
+   "id": 56,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.412,
+    0.07,
+    0.655,
+    0.085
+   ],
+   "word_count": 11,
+   "text": "大韓漢醫學會報 VOL. 1. NO. 2"
+  },
+  {
+   "id": 57,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.135,
+    0.107,
+    0.938,
+    0.158
+   ],
+   "word_count": 35,
+   "text": "study of historical review of hormonal therapy. However, it may be convenient to consider the progress of knowledge of the hormone therapy in terms of these separate periods which are generally used by the historian."
+  },
+  {
+   "id": 58,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.151,
+    0.164,
+    0.71,
+    0.184
+   ],
+   "word_count": 12,
+   "text": "The summary of the historical review of hormone therapy is as follows:"
+  },
+  {
+   "id": 59,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.132,
+    0.183,
+    0.935,
+    0.326
+   ],
+   "word_count": 117,
+   "text": "1) As early as in the Pre-Chin period many animal organs with hormones, e.g., liver, heart, spleen, lung, kidney, or gastro-intestines, were used as ceremonial or ordinary food. In order to achieve the desire of eternal youth the idea of creating a certain maraculous medicine (靈藥) was developed. To eliminate the sexual desire castrectomy was performed as a mean of “punishment in royal households” (官刑) and “eunuchoids”(宦官) were appreinted as servants of ‘royal households. Further, “cosmetic drugs”(媚藥) were sought to beautify the bodily development. Therefore, it seems probable that there was a germination of the idea, however obscure it may have been, which may be associated with the modern hormone therapy."
+  },
+  {
+   "id": 60,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.13,
+    0.329,
+    0.933,
+    0.369
+   ],
+   "word_count": 30,
+   "text": "2) During the Chin-Han period many kinds of animal-organs and their secretions were used as therapeutics. Many of them were found to concide with the organ therapy of today’s hormone theory."
+  },
+  {
+   "id": 61,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.365,
+    0.931,
+    0.434
+   ],
+   "word_count": 54,
+   "text": "The method of achemy was developed to produce the “wonder drug”(仙藥) of attaining eternal youth. There have been many kinds of medicines used for reducing the body weight and prolonging life. However, generally it is difficult to explain the logic of such therapies from the point of view of modern hormone theory."
+  },
+  {
+   "id": 62,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.439,
+    0.929,
+    0.569
+   ],
+   "word_count": 113,
+   "text": "The knowledge concerning the sex hormone was further developed during this perioe: among many theories and techniques the most well-known are (a) “Pushun”(補腎) theory which aimed at accentuate the sexual ability boosting the kidney function, (b) “Pomuh”(胞脈) theory which viewed the strengthening female reproductive organs such as uterus and ovaries, (c) “Pangjoong”(房中) technique which Controlled the sexual desire and secretions of semen, (d) exchange of pants and shorts(褲襠) between the opposite sexes in the hope of pervention of over sexual activity in the convalescent patients, as well as (e) employment of eunuchoids in the royal household. In addition, female hormone therapy and “cosmetic"
+  },
+  {
+   "id": 63,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.58,
+    0.432,
+    0.597
+   ],
+   "word_count": 7,
+   "text": "수 있으리라는 뜻으로도 볼 수 있을 것이다."
+  },
+  {
+   "id": 64,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.109,
+    0.599,
+    0.506,
+    0.837
+   ],
+   "word_count": 175,
+   "text": "「心」은 禮記月令(卷三)에 中央土節에는 「祭先心」이라 하고 5) 禮記明堂位第十四(卷六)에는 夏後氏는 心을 祭하고 殷은 肝을 祭하고 周는 肺를 祭한다 라고 하여 心, 肝, 肺의 臟器들이 夏, 殷, 周時代에 이미 祭需르 서使用되었다. 그런데 夏, 殷, 周三代의 祭需에 臟器를 달리한 것은 方氏의 註에 依하여 三代가 各各 그 勝한 바를 祭한 까닭이다. 夏는 黑을 尚하므로 赤을 勝하기 為하여 心을 祭하고 殷은 白을 尚하므로 青을 勝하기 為하여 肝을 祭하고 周는 赤을 尚하므로 白을 勝하기 為하여 肺를 祭한다라 하였다 6) . 이러한 註解는 五行說에 依한 相生相克의 類推“analogy”에 不過한 것이지마는 夏, 殷, 周時代부터 많은 臟器들이 祭需르써 食用에 供하게 되었던 것만은 疑心할바 아니다."
+  },
+  {
+   "id": 65,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.84,
+    0.503,
+    0.916
+   ],
+   "word_count": 66,
+   "text": "「脾」는 禮記月令에 孟春 仲春 季春의 月에는 「祭先脾」라 하였고, 「肺」는 孟夏 仲夏 季夏の 月에 「祭先肺」라 하였고, 「腎」은 孟冬 仲冬 季冬の 月에 「祭先腎」이라 하여 7) 脾, 肺, 腎의 臟器들도 亦是 各季節에"
+  },
+  {
+   "id": 66,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.585,
+    0.735,
+    0.601
+   ],
+   "word_count": 7,
+   "text": "따라 祭物로써 需用되었다."
+  },
+  {
+   "id": 67,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.604,
+    0.941,
+    0.679
+   ],
+   "word_count": 61,
+   "text": "그뿐 아니라 詩傳大雅에 「嘉猷脾嘗」이라하고, 禮記 卿飲酒義에는 「嘯肺嘗禮也」라하여, 脾와 肺가 直接으로 食用에 이바지하였다. 이제 五臟과 祭禮를 行한 季 節에 五行을 配合시켜 表로써 記하면 다음과 같다."
+  },
+  {
+   "id": 68,
+   "page": 3,
+   "category": "table",
+   "bbox": [
+    0.568,
+    0.688,
+    0.911,
+    0.821
+   ],
+   "word_count": 44,
+   "text": "| 五行 | 臟器 | 季節 |\n| --- | --- | --- |\n| 金 | 肝 | 孟,仲,季秋 |\n| 土 | 心 | 中央土節 |\n| 木 | 脾 | 孟,仲,季春 |\n| 火 | 肺 | 孟,仲,季夏 |\n| 水 | 腎 | 孟,仲,季冬 |\n"
+  },
+  {
+   "id": 69,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.831,
+    0.935,
+    0.884
+   ],
+   "word_count": 41,
+   "text": "表에 記한 臟器와 季節과의 順位에 關하여는 그議論이 歸一되지 않는 것이 있으나, 그 配置가 五行說에 依據되었다는데에는 意見이 거의 一致된다."
+  },
+  {
+   "id": 70,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.886,
+    0.933,
+    0.923
+   ],
+   "word_count": 36,
+   "text": "五行說은 元來로 古尙書說과 今尙書說이 따로 있어 五行과 五臟의 配合을 달리하고 있다. 이 表에 配列된"
+  },
+  {
+   "id": 71,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.828,
+    0.934,
+    0.919,
+    0.949
+   ],
+   "word_count": 4,
+   "text": "( 3 ) 21"
+  },
+  {
+   "id": 72,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.087,
+    0.053,
+    0.154,
+    0.069
+   ],
+   "word_count": 1,
+   "text": "2-296"
+  },
+  {
+   "id": 73,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.251,
+    0.073,
+    0.713,
+    0.089
+   ],
+   "word_count": 18,
+   "text": "韓昇韌:東洋醫學에 있어서의 「홀몬」療法에 관한 醫史學的研究"
+  },
+  {
+   "id": 74,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.117,
+    0.87,
+    0.153
+   ],
+   "word_count": 20,
+   "text": "durgs\" were widely utilized, It appears that there have been a great development in the knowledge of sex hormone therapy."
+  },
+  {
+   "id": 75,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.153,
+    0.874,
+    0.264
+   ],
+   "word_count": 80,
+   "text": "Some of the methods used for boosting the sexual activity are directly related with the methods of aiding the kidney function applying the traditional analogy existed between the two functions. Some of the female hormone therapeutics and \"cosmetic drugs\" are also hardly explained with the present theory of hormone therapy. However, compared with the former period, the general knowledge of organ-therapy have become clear and some of the applications of sex hormone therapy are even reasonable from the modern hormone therapy."
+  },
+  {
+   "id": 76,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.074,
+    0.265,
+    0.873,
+    0.299
+   ],
+   "word_count": 31,
+   "text": "3) In Woi-Chin and Nan-Be-Jo periods a number of organs of various animals, which have been provided to have practical values in the modern hormone therapy, were added in the public usage."
+  },
+  {
+   "id": 77,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.074,
+    0.3,
+    0.875,
+    0.391
+   ],
+   "word_count": 79,
+   "text": "The secretion of organ such as saliva, semen, urine, feces or blood were utilized and these may be associated with the modern hormone therapy. A remarkable fact may be said with the treatment of goiter. The thyroid gland of animals, or \"Yeh\", (醫) was used for this objective; this is in agreement with the present hormone therapy. It is interesting to note that urine, especially that of children, (童便) was used as amean of therapy."
+  },
+  {
+   "id": 78,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.392,
+    0.875,
+    0.481
+   ],
+   "word_count": 76,
+   "text": "There was little progress in obtaining the medicine for eternal youth, and the sex hormone therapy also by and large followed the traditional methods. However, there was a considerable progress in the technique of controlling the ejaculation. With the development of organ-therapy, drugs related to sex hormone and cosmetics were applied in the clinical use. It may be said that during this period the knowledge on the sex hormone was systematized scientifically to a certain dgeree."
+  },
+  {
+   "id": 79,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.483,
+    0.877,
+    0.574
+   ],
+   "word_count": 83,
+   "text": "4) In the She-Tang period, organs and secretions are increased in kind compared with the previous period and pharmacological knowledge also showed some progress. However, generally speaking, no new ideas were created during the period. In the technique of attaining eternal youth, massage, (按摩) breathing (調氣) method, diet (服食) and \"Pangjoong Pu-ih\" (房中補益) (techniques related to control the amount of ejalculation are practiced widely but there was little progress in the medicine for eternal"
+  },
+  {
+   "id": 80,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.594,
+    0.465,
+    0.72
+   ],
+   "word_count": 97,
+   "text": "順位는 古尙書說에 依據되어므로 現在 東方醫學에서 採用되고 있는 今尙書說과 一致하지 않는다. 今尙書의 五行說에 依據하면 肝은 木藏으로써 春節, 心은 火藏으로써 夏節, 脾는 土藏으로써 中央, 膽는 金藏으로써 秋節에 配當될 것이다. 則 肝 膽은 古, 今尙書說이 一致되어므로 表와 같이 水藏으로써 冬節에 配合된다 8) ."
+  },
+  {
+   "id": 81,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.723,
+    0.466,
+    0.794
+   ],
+   "word_count": 48,
+   "text": "이와같이 本表의 配合의 順位가 古尙書說에 依據되었다는 것은 一面으로는 本五行說이 漢以前時代の 思想的 傳統으로 確認할 수 있다는 點에서도 더욱 興味을 그는 바이다."
+  },
+  {
+   "id": 82,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.797,
+    0.467,
+    0.831
+   ],
+   "word_count": 19,
+   "text": "그리고 앞에서 記한 五藏으로써 動物의 腸胃들이 많이 食用에 供하게 되었다."
+  },
+  {
+   "id": 83,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.834,
+    0.468,
+    0.924
+   ],
+   "word_count": 70,
+   "text": "儀禮(公食大失禮 第九)에 祭物을 陳設하는데「腸胃七, 同祖」이라하고 또는 「腸胃——皆橫諸祖」이라하여 腸胃가 祭需으로써 祖에 陳하였으므로 同篇의 「賓設正饌」의 條는 祖를 設하는 次序으로써 豆의 西上에는 牛, 羊, 豕를 陳하고 魚는 牛의 南에 있고 腸胃는 다음이"
+  },
+  {
+   "id": 84,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.591,
+    0.892,
+    0.607
+   ],
+   "word_count": 15,
+   "text": "다하여 祭物로서의 腸胃들의 次序가 配定되어 있다 9) ."
+  },
+  {
+   "id": 85,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.609,
+    0.894,
+    0.684
+   ],
+   "word_count": 54,
+   "text": "儀禮「少牢饋食禮 第十六」에는 鼎의 饌器를 定하는 데 脊骨, 脊骨과 함께 腸胃들이 列舉되어 있어 動物의 腸胃도 五藏과 합제 祭物로써 널리 需用되었던 것을 다수 있다 10) ."
+  },
+  {
+   "id": 86,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.687,
+    0.715,
+    0.702
+   ],
+   "word_count": 3,
+   "text": "(二)"
+  },
+  {
+   "id": 87,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.708,
+    0.895,
+    0.778
+   ],
+   "word_count": 50,
+   "text": "다음은 長生不死의 思想이 關한 것이다. 本思想이 漢土民族의 思想史上에 重要한 位置를 차지하고 있는 것은 새삼스러히 말 할것도 없는 것이지만 本思想과 開 聯이 깊은 것으로써 다음과 같은 것을 들 수 있다."
+  },
+  {
+   "id": 88,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.78,
+    0.897,
+    0.923
+   ],
+   "word_count": 135,
+   "text": "山海經, 第五 中山經에 大驥山에 養狀과 같은 猿이 라는 草가 있는데 服하면 天치 않는다 타하고 11) , 同經의 海外南經에 적혀 있는 「不死之民이 그 東에 있어 爲 人이 黑色인데 壽不死이다」는 句를 註한 郭瑛의 文에 北山上에 不死樹가 있어 食하면 곧 壽하고 또 赤泉이 있어 飲하면 不老이라 12) 하였고, 同經의 西山經에 西北四百二十里의 峯山에 白玉이 람으니 이것이 玉齊이 타 하였는데 郭瑛은 河圖玉版을 引用하여 「少室山上에"
+  },
+  {
+   "id": 89,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.087,
+    0.935,
+    0.178,
+    0.949
+   ],
+   "word_count": 4,
+   "text": "22 ( 4 )"
+  },
+  {
+   "id": 90,
+   "page": 5,
+   "category": "header",
+   "bbox": [
+    0.841,
+    0.048,
+    0.909,
+    0.065
+   ],
+   "word_count": 1,
+   "text": "2-297"
+  },
+  {
+   "id": 91,
+   "page": 5,
+   "category": "header",
+   "bbox": [
+    0.391,
+    0.07,
+    0.636,
+    0.085
+   ],
+   "word_count": 11,
+   "text": "大韓漢醫學會報 VOL. 1. NO. 2"
+  },
+  {
+   "id": 92,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.112,
+    0.899,
+    0.147
+   ],
+   "word_count": 27,
+   "text": "ife. In the sex hormone therapy, with the development of the clinical knowledge of organs and their secretions, the application of Sex hormone derivatives was greatly increased."
+  },
+  {
+   "id": 93,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.148,
+    0.899,
+    0.274
+   ],
+   "word_count": 105,
+   "text": "5) There was some progress in utilization of organs and their secretions as seen by the usage of placenta of the new born male infant (Zuh Huh Chu)(紫河車) and \"Chu Shi\"(秋石) which was prepared from the human urine. However, no new knowledge was found during the Swoong and Jin-Won Periods. There was little change in the development of durgs achieving the eternal youth and the traditional knowledge of controlling secretion Of sex hormone was maintained. In the field of sex hormone therapy, the organ therapy gained more practical use but it followed the same principles prevailed in the preceeding periods."
+  },
+  {
+   "id": 94,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.278,
+    0.898,
+    0.331
+   ],
+   "word_count": 41,
+   "text": "6) and 7) During Mhing and Ching Periods, the clinical applications of organs and their secretions expanded somewhat and the knowledge of eternal youth and the sex hormone therapy made some progress. However, there was essentially no advance over the preceeding periods."
+  },
+  {
+   "id": 95,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.333,
+    0.898,
+    0.403
+   ],
+   "word_count": 45,
+   "text": "In summary, the knowledge concerning organ therapy was already originated during Pre-Chin Period that was more than 2,000 years ago. In the period of Chin-Han not only the knowledge showed progress but also clinical applications, which may be reasonable from the modern hormone therapy, were developed."
+  },
+  {
+   "id": 96,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.406,
+    0.897,
+    0.46
+   ],
+   "word_count": 35,
+   "text": "In the Woi-Chin and Nan-Be-Jo Periods, the clinical therapeutic methods of various [animals] organs and their secretions was established. The knowledge concerning sex-hormone therapy made progress and it was systematized scientifically to a certain degree."
+  },
+  {
+   "id": 97,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.462,
+    0.897,
+    0.515
+   ],
+   "word_count": 39,
+   "text": "From She-Tang Period to Swoong and Jin-Won Periods, the scope of the knowledge became wider but there was no specific advance made. Especially, during Mhing and Ching Periods and thereafter practically no progress was made till the presnt time."
+  },
+  {
+   "id": 98,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.518,
+    0.897,
+    0.569
+   ],
+   "word_count": 43,
+   "text": "Therefore it may be concluded that the knowledge concerning the hormone therapy reached its peak during woi-Chin and Nan-Be-Jo Periods and after She-Tang Period there was little development of the theory and technique and the knowledge was merely carried over year after year."
+  },
+  {
+   "id": 99,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.585,
+    0.481,
+    0.841
+   ],
+   "word_count": 202,
+   "text": "白玉膏가 있으니 一服하면 곧 仙이 된다 라고하였다. 仙은 山海經 海內北經에「蓬莱山 在海中」이라는 句의 郭璞註에 「上에 仙人이 있어 宮室이 모두 金玉으로 되어 息獸가 다 白하여 바라 보던 雲과 같이 渤海中に 있다」라 하였고, 史記封禪書에는「蓬莱 方丈 瀛州는 三神山이니 渤海中に 있다라고 傳하여 지며 諸仙人과 不死藥이 모두 이에 있다」라 하여, 蓬莱等의 三神山에 있는 仙人들은 不死藥을 먹어 長生不死할 수 있다는 것이다. 그러므로 服하여 仙이 되는 白玉膏가 不死藥의 一種인 것을 짐작할 수 있다 13) . 그리고 同經의 大荒南經에는 不死之國 阿姓이 있으니 甘木을 食한다 라고 하였는데 그 註에 「甘木은 곧 不死樹이니 食하면 食지 않는다」라 하여 14) , 長生不死의 食料로써 狼, 不死樹, 玉膏, 甘木들이 列舉되어 있다."
+  },
+  {
+   "id": 100,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.847,
+    0.481,
+    0.921
+   ],
+   "word_count": 48,
+   "text": "이러한 食料들이 實際에 있어 果然 젊어질수 있는 「홀몬」을 含有하고 있는지는 알수 없는 일이지다는, 어떤 一定한 物質로써 長生不老를 얻을 수 있으리타는 思想은 一定한 「홀몬」劑의 供給으로 다시 젊어질수 있"
+  },
+  {
+   "id": 101,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.587,
+    0.911,
+    0.674
+   ],
+   "word_count": 60,
+   "text": "으리라는 近世의 「홀몬」說에 비슷한 點이 있는 것을 聯想할 수 있다. 그리고 同經의 大荒南經에 「有巫山者 西有黃鳥 斎樂入齋」라는 句의 註에 天帝神仙藥이 이에 있다라는 것을 明示한 것도 이런 類에 屬한 것일 것이다 15) ."
+  },
+  {
+   "id": 102,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.693,
+    0.68,
+    0.728,
+    0.695
+   ],
+   "word_count": 3,
+   "text": "(三)"
+  },
+  {
+   "id": 103,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.701,
+    0.911,
+    0.885
+   ],
+   "word_count": 138,
+   "text": "다음은 性的 機能에 關한 것인데 山海經의 西山經에 西三百二十里 蟠家山에 葉아 寒와 같은 草가 있어 그 本이 桔梗과 같고 검은 꽃인데 實치 않는다. 이름은 菁蓉인데 食하면 子를 못 낳게 한다라 하고 16) , 同經의 中山經에도 東二十里 苦山上에 黃棘아란 나무가 있어 누른꽃 둥근葉 그 實은 蘭과 같은데 服하면 子女는 生치 못한다 17) 라 하여, 菁蓉과 黃棘를 服하면 妊娠을 할 수 없는것 같이 되어 있어 어느 一定한 藥劑로써 男女의 性「홀몬」에 對한 内分泌의 機能을 抑止시킬 수 있는 것 같이 알았던 것이다."
+  },
+  {
+   "id": 104,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.889,
+    0.911,
+    0.925
+   ],
+   "word_count": 33,
+   "text": "同經의 西山經에 西次三經의 首인 崇吾山의 淵에 紅花 黑理 共實은 枳와 같은 나무가 있어 食하면 子孫에"
+  },
+  {
+   "id": 105,
+   "page": 5,
+   "category": "footer",
+   "bbox": [
+    0.804,
+    0.935,
+    0.895,
+    0.949
+   ],
+   "word_count": 4,
+   "text": "( 5 ) 23"
+  },
+  {
+   "id": 106,
+   "page": 6,
+   "category": "header",
+   "bbox": [
+    0.101,
+    0.046,
+    0.168,
+    0.06
+   ],
+   "word_count": 1,
+   "text": "2-298"
+  },
+  {
+   "id": 107,
+   "page": 6,
+   "category": "header",
+   "bbox": [
+    0.273,
+    0.069,
+    0.735,
+    0.085
+   ],
+   "word_count": 20,
+   "text": "韓昇韪:東洋醫學에 있어서의 「홀몬」療法에 관한 歷史學的研究"
+  },
+  {
+   "id": 108,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.103,
+    0.495,
+    0.38
+   ],
+   "word_count": 200,
+   "text": "宜한다라 하고 18) ,同經의 中山經에 東十里 青要山에 嫺라는 鳥가 있어 그狀이 鹿와 같은데 青身 朱目 赤尾인데 食하면 子가 宜하다 19) 라 하고,同經의 南山經에도 東三百七十里 柢陽山에 馬와 같은 白首,그 文은 虎와 같은 赤尾의 獸類인데 그 名은 鹿蜀이다. 佩하면 子孫에 宜한다 20) 라 하였다. 子孫에 宜케한다는 것은 무엇을 가르킨 것인지 速断하기 어려우나 그 意味가 子孫들을 生產하는데 좋을 것이라는 뜻으로 解釋할 수 있으므로 이러한 植物들이 生殖器의 内分泌 機能을 促進시키는 刺戟劑인 것 처럼 알았던 것이 아닌가 생각된다. 그리고 同經의 海外西經에 女子國이 巫咸北에 있어 兩女子가 居水周之라 하였는데 그 註에 「黃池가 있어 婦人 이 入浴하여 出하면 곧 懷任한다 21) 라 하였다. 이것은 黃池의 水가 特히 妊娠과 關聯이 있다는 것을 表示한 것 일 것이다."
+  },
+  {
+   "id": 109,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.382,
+    0.498,
+    0.73
+   ],
+   "word_count": 287,
+   "text": "그리고 하나 더 注意할 것은 禮記「文王世子」에 「公族無宮刑 不窮其類也」라는 句의 註에 宮刑을 受한 者는 生理를 絕하는 故로 腐刑이라 이른다. 木의 朽腐와 같이 發生이 없다. 이 刑은 公族에는 미치지 않는다 22) 라고 하였을 뿐 아고, 宮刑은 어떻게 하는 것 이라고는 全然 言及되어 있지 않다. 그러나 本文에 宮刑을 없애는 것은 其類를 窮치 않는 것이라 하였고, 그 註에도 宮刑은 生理를 絕하고 朽腐의 木과 같이 發生이 되지 않는 것 이라 하였으므로, 이 刑은 男子의 生殖機能을 禁斷시키는 體刑의 一種인 것을 推想할 수 있다. 그런 데 前漢書 景帝紀에 「死罪 欲腐者 許之」라는 句를 註한 如淳의 文에는 「腐는 宮刑이니 丈夫의 勢를 割하여 다시 子를 生치 못한다. 腐木이 實을 生치 듯하는 것과 같다 28) 라고 적혀 있어, 宮刑이 男子의 勢 即 畢丸을 摘出“Castration”하는 體刑이라는 것을 밝히고 있다. 書傳(卷十) 呂刑에 「宮辟」의 刑을 註한 文에 「宮은 淫刑也라 男子의 勢를 割하는 것」이라 하고, 前漢書 本志 刑法志 第三卷에 宮罪의 條에 顧師古가 宮은 淫刑也라 男子割腐이라 24) 고 註한 것도 이런 意味이다."
+  },
+  {
+   "id": 110,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.737,
+    0.5,
+    0.921
+   ],
+   "word_count": 157,
+   "text": "禮記月令에 「仲冬之月——令奄尹,申宮令」이라는 句의 註에 「奄尹은 群奄의 長이다. 精氣가 奄閉하므로 闕人이라고 이름한다」라고 적혀 있다. 周禮(天官家宰第一)에 奄人의 制度가 列舉되어 있는데 그 註에 「奄은 精氣閉藏者이니 今謂之宦人이라」하고, 後漢書 宦者列傳에 「漢中興의 初에 宦官은 모두 闕人을 用한다라고 하였고, 段玉裁의 說文解字注에도 周禮의 註를 引用하여 奄을 宦人이라 하였고, 辭源에도 「奄人은 宦官을 이름하라」하고 또는 「男子去勢曰闕이니 本作奄이라」하여 男子들을 去勢시켜 奄 또는 闕人이라는 이름으로써"
+  },
+  {
+   "id": 111,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.101,
+    0.768,
+    0.116
+   ],
+   "word_count": 10,
+   "text": "後宮에 奉職케 하였던 것이다 25) ."
+  },
+  {
+   "id": 112,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.119,
+    0.923,
+    0.228
+   ],
+   "word_count": 75,
+   "text": "이와같이 先秦時代에 去勢의 宮刑을 行하는 以外에 男子들을 去勢시킨 宦官의 制度가 있었던 것을 짐작할 수 있는데 이러한 制度들은 去勢를 함으로써 生殖의 機能을 喪失시키며 또는 性慾을 減退케 하여 男性特有의 肉體的 精神的 發育이 되지 못 하는 것을 알았기 때문이다."
+  },
+  {
+   "id": 113,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.234,
+    0.923,
+    0.286
+   ],
+   "word_count": 35,
+   "text": "現代의 内分泌學에서 睪丸摘出에 關한 臨床的 觀察의 하나로 듣고 있는 類宦官症 “Eunuchoidism”이라는 것도 이런 類에 屬하는 것이다."
+  },
+  {
+   "id": 114,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.289,
+    0.924,
+    0.414
+   ],
+   "word_count": 85,
+   "text": "이러한 症狀은 去勢를 함으로써 그 細精管에서 精蟲이 産出되지 않고 또는 男性生殖器의 發育을 侶進시키는 獨特한 畢丸 「홀몬」이 分泌되지 않는데에도 일어나는 것이라는 現代 「홀몬」學說을 짐작한 것은 勿論아니 다. 그러나 어쨌든 그 當時에 이미 現在와 같은 性「홀몬」學說에 비슷한 思想이 胎動되어 오지 않았던가를 想像할 수 있을 것이다 26) ."
+  },
+  {
+   "id": 115,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.421,
+    0.924,
+    0.604
+   ],
+   "word_count": 151,
+   "text": "그리고 또는 媚好의 藥材로서 利用된 植物들이 있다. 山海經의 中山經에 東二百里 姑烽山에 죽은 斎女가 化하여 蓄草가 되었는데 그 꽃은 黃하고 그 實은 菟正과 같은데 服하던 人을 媚케 한다 27) 라 하고, 또 同經에 東十里 青要山에 薮狀과 같은 方莖 黃華 赤實 그 本이 藥本과 같은 荷草가 있는데 服하면 사람으로서 다시 美艷케 된다 28) 라 하여, 蓄草와 荷草가 媚藥으로써 쓰여 졌으므로 그 當時에 이미 身體發育을 美艷케 시키는 「홀몬」의 分泌와 關聯이 깊은 藥草들이 治療劑로서 應用되게 되었던 것을 推想할 수 있다."
+  },
+  {
+   "id": 116,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.619,
+    0.744,
+    0.632
+   ],
+   "word_count": 3,
+   "text": "(四)"
+  },
+  {
+   "id": 117,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.647,
+    0.926,
+    0.919
+   ],
+   "word_count": 220,
+   "text": "以上先秦時代의 記述로 認定할 수 있는 文獻에 依하면 「홀몬」作用에 關聯이 깊은 肝臟을 비롯한 動物의 各種 臟器들이 많이 食料로써 需用되었으며, 또는 近代의 「홀몬」療法을 聯想할 수 있는 長壽의 盤藥에 關한 長生不老의 思想, 男女의 性 「홀몬」作用으로 부터 일어나는 妊娠 또는 斷種과 性慾을 없애게 하는 去勢術의 施行, 身體의 發育을 美化케하는 媚藥의 利用들을 들 수 있다. 이러한 思想과 藥劑들이 實際에 있어 어느 程度의 治療의 效果를 드러내게 되었는지는 速断하기 어려우나 적어도 臟器를 食用에 供한 것은 近世「홀몬」療法의 主劑인 臟器療法을 聯想할 수 있으며, 斷種을 目的으로 하고 性慾을 減退하기 為한 去勢術의 施行은 男性特有의 畢丸 「홀몬」分泌에 對한 思想이 이때부터 暗暗裏에 萌芽되어 온 것이 아닌가를 推想하여도 좋으리라고 믿는다."
+  },
+  {
+   "id": 118,
+   "page": 6,
+   "category": "footer",
+   "bbox": [
+    0.119,
+    0.932,
+    0.209,
+    0.945
+   ],
+   "word_count": 4,
+   "text": "24 ( 6 )"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "2-293\n\n# 東洋醫學에 있어서의「홀몬」療法에 關한 醫史學的研究*\n\n韓 昇 璉**\n\n**<目 次>**\n\n緒 言\n\n一. 先秦時代\n\n二. 秦漢時代\n\n三. 魏晉 및 南北朝時代\n\n四. 隋唐時代\n\n五. 宋 及 金元時代\n\n六. 明 時 代\n\n七. 清 時 代\n\n綜 括\n\n## 緒 言\n\n東洋醫學이라는 말은 東洋民族들을 中心삼아 發展되어온 綜合醫學的 知識인 漢方醫學을 가르킨 것인데 西洋에서 發展되어온 分析醫學을 흔히 西洋醫學이라고 부르는데 對한 漢方醫學知識의 總稱이고 어떤 地域的 인 東洋을 가르킨 것은 아니다.\n\n現在 우리나라에서도 保健行政이나 醫學教育에 있어 西醫學과 함께 漢醫學을 利用하고 있다. 이러한 現象이 果然 漢醫學에 對한 的確한 認識에 基本된 것인지 아닌지는 疑問이 없지 않다. 그러나 이러한 現象이 尚 今까지 存續되고 있는 것은 漢醫學의 系統中에 實際治療上에 利用될 許多한 要素가 包含되어 있기 때문이며 도는 우리 民衆의 一般生活에 있어 醫學的 知識으로서 의 要求에 應할 만한 어떤 條件이 가추어져 있기 때문이 아닌가 생각된다.\n\n그러므로 漢醫學은 近代臨床醫學의 科學的 研究의 資料로서 또는 民衆의 社會生活의 學術的研究의 對象으로서 意義있는 여러 要素를 가지고 있다고 볼 수 있다.\n\n前者인 科學的 研究에 있어서는 漢藥의 研究로 말미암아 現代醫學에 合流된 有效藥劑들이 많이 發現된 것은 우리들이 이미 다 아는 바이며 鍼灸術 같은 것도 近代生理學者이나 內科學者들의 見地에서 研究하려는 傾向이 높아지고 있다. 그뿐 아니라 오랜 經驗을 土臺로한 그의 治法의 集積中에는 近代醫學에 裨益될 단한 珠玉의 發現도 豫想할 수 있다.\n\n後者인 學術的 研究對象으로는 漢方醫學이 가진 社會的 意義라고 할까, 혹은 文化史的 意義라고도 할 수 있을 것이 라고 생각하지마는 過去 2千年以上에 걸쳐\n\n* 本論文의 要旨는 1960年 9月號大韓醫學協會誌에 이 미 發表되었음 (學位論文)\n\n** 醫博・慶熙大學校 大學院. 서울・韓昇璉醫院\n\n發展되어온 그 知識의 組織된 內容을 밝히는 것은 學術的으로 興味있는 問題이려니와 特히 醫學的 知識은 그 民族의 一般文化 乃至 思想과 緊密한 關聯을 갖고 있는 것 이므로 그 知識의 時代的 變遷을 살펴 보는 것은 東洋 文化 또는 東洋思想의 研究에는 重大한 意義를 갖고 있다.\n\n그런데 漢醫學의 研究에 있어 特히 「홀몬」療法에 關한 知識은 그 思想의 發展이 比較的 오래 되고 또는 東洋民族들의 社會生活에 깊이 스며 들어 있는 不老長生에 關한 仙道的 思想과 性的 機能을 調節하는 여러 術法에도 깊은 關聯을 갖고 있다.\n\n그러므로 漢方醫學中에 흐터져있는 「홀몬」療法에 關한 知識의 發展되어온 자취를 살펴 보는 것은 醫學을 研究하는 學者로서 興味있는 課題의 하나이 타고 생각된다.\n\n그리하여 本研究에 있어 먼저 「홀몬」療法的 基本이 되는 各種動物들의 臟器 및 그 分泌물들에 關한 應用된 範圍를 밝히고 그 다음에는 不老長生을 求하기 為한 藥材들과 또는 性的 機能을 調節하는 여러 術法들을 說明할까 한다. 그런데 本知識의 學術的 價值를 批評함에 있어서는 漢書書에 흐터져 있는 內容을 그대로 檢討하는 것 보다는 오히려 그 知識을 現代「홀몬」療法의 學說에 비추어 時代的으로 區分考察하는 것이 그 知識의 變遷된 자취를 쉽게 밝히는 方法이 되리라고 믿는다.\n\n이제 그 時代를 다음과 같이 區分하기로 한다.\n\n1. 先秦時代 2. 秦漢時代 3. 魏晉 및 南北朝時代 4. 隋唐時代 5. 宋 及 金元時代 6. 明時代 7. 清時代\n\n이러한 時代的 區分은 漢方醫學의 知識變遷을 說明하는데 있어서는 여러가지의 不便과 不自然스러운 느\n\n( 1 ) 19\n\n**2-294**\n韓昇璉:東洋醫學에 있어서의 「홀온」療法에 관한 醫史學的研究\n\n# A Medico-historical Study on the Hormone Therapy in Oriental Medicine\n\n## Sung Yen Han, M. D.\n\n### Abstract\n\nThe term of “Oriental Medicine”(東洋醫學) is to specify “Herbal Medicine”(漢方醫學) which is special medical knowledge developed by Orientals and it does not indicate the medicine practiced in the Eastern world. It may be contrasted with the term of “Occidental Medicine”(西洋醫學) which is developed in the Western world. The idea concerning hormone therapy in the herbal medicine originated in the ancient days and it was closely related to the thinking of eternal youth and various methods of controlling sexual functions.\n\nIn studying the hormone therapy it is necessary to discuss the application of various organs and secretions of animals which have been the basic material for the therapy and to investigate different kinds of herbs used for the eternal youth and various methods employed for the control of sexual functions.\n\nIn oder to examine the historical changes, the following divisions of time have been used in the present review:\n\n1) Pre-Chin Period(先秦時代) (Ages Preceding ca. 246 B.C.)\n\n2) Chin-Han Period(秦漢時代) (246 B. C. -221 A. D.)\n\n3) Woi-Chin and Nan-Be Jo Periods(魏晉 및 南北朝時代) (589-221)\n\n4) She-Tang Period(隋唐時代) (589-960)\n\n5) Swoong and Jin-Won Periods(宋 및 金元時代) (960-1367)\n\n6) Mhihing Period(明時代) (1368-1661)\n\n(7) Ching Period(清時代) (1662-1911)\n\nIt is realized that the employment of the political division of time may not be appropriate in the\n\n김을 주는 점이 없지 않다. 그러나 普通史家들의 政治的 變動에 依하여 區分하는 時代에 따르는 것이 그 知識의 變遷을 쉽게 理解하는데 도움이 되리라고 믿는다.\n\n## 一, 先秦時代\n\n先秦時代와 같은 古代에 있어 漢民族이 近代의「홀온」療法에 關한 知識을 가지지 못 하였을 것은 으레히 짐 잔 할 것이다. 그러나 先秦時代의 思想을 傳한 것에 틀림이 없으리라고 알려지고 있는 山海經을 비롯한 儀禮 禮記 壯子 呂氏春秋等의 여러 記錄들中에는 各種 動物의 臟器들이 食用에 供하게 된 것이 있으므로 또는 長生不死의 思想, 妊娠을 可能케 하는 藥草, 生產을 斷切시키는 去勢術의 施行, 媚藥으로 使用된 植物들을 볼 수 있다.\n\n이러한 知識들은 近代 「홀온」療法과 關聯이 깊은것으로서 東洋醫學에 있어서의 「홀온」療法的 發展되어온 思想的 傳統을 살펴보는 데 足한 資料가 되리라고 믿는다.\n\n(一)\n\n덕지 臟器에 關하여는 漢方醫學의 五行說에 依한 順序에따라 肝으로 부터 始作할가 한다.\n\n「肝」은 禮記月令(卷三)에 孟秋 仲秋 季節의 月에는 「祭先肝」이라 적혀 있어 秋節의 祭需로써 肝을 使用하였는데 肝이 祭需로써 쓰여진 것은 食用에도 이바지 할 수 있다는 것이다 <sup>1)</sup> .\n\n그리고 禮記內則(卷五)에는 八珍味의 하나로써 「肝替」라는 것이 들어 있는데 肝替는 狗肝을 그替로써 보여다타지도록 濡灸한 것이다. <sup>2)</sup>\n\n儀禮(特性十五)嗣 舉奠獻尸에 祭主가 再拜稽首하여 나아가 肝을受하고 位에 復하여 肝을 食한다고고 적혀 있어 <sup>3)</sup> 先秦時代에 動物들의 肝臟의 이리 널리 食用되었던 것을 알 수 있다.\n\n그리고 禮記內則(卷五)에는 덕지 못한 臟器로서 肝 肝雁腎 鰓奧(脾)鹿胃 等이 列舉되어 있는데 <sup>4)</sup> 이것은 一方으로는 이러한 動物들의 다른 臟器들은 食用에 供한\n\n**20 ( 2 )**\n\n2-295\n\n**大韓漢醫學會報 VOL. 1. NO. 2**\n\nstudy of historical review of hormonal therapy. However, it may be convenient to consider the progress of knowledge of the hormone therapy in terms of these separate periods which are generally used by the historian.\n\nThe summary of the historical review of hormone therapy is as follows:\n\n1) As early as in the Pre-Chin period many animal organs with hormones, e.g., liver, heart, spleen, lung, kidney, or gastro-intestines, were used as ceremonial or ordinary food. In order to achieve the desire of eternal youth the idea of creating a certain maraculous medicine (靈藥) was developed. To eliminate the sexual desire castrectomy was performed as a mean of “punishment in royal households” (官刑) and “eunuchoids”(宦官) were appreinted as servants of ‘royal households. Further, “cosmetic drugs”(媚藥) were sought to beautify the bodily development. Therefore, it seems probable that there was a germination of the idea, however obscure it may have been, which may be associated with the modern hormone therapy.\n\n2) During the Chin-Han period many kinds of animal-organs and their secretions were used as therapeutics. Many of them were found to concide with the organ therapy of today’s hormone theory.\n\nThe method of achemy was developed to produce the “wonder drug”(仙藥) of attaining eternal youth. There have been many kinds of medicines used for reducing the body weight and prolonging life. However, generally it is difficult to explain the logic of such therapies from the point of view of modern hormone theory.\n\nThe knowledge concerning the sex hormone was further developed during this perioe: among many theories and techniques the most well-known are (a) “Pushun”(補腎) theory which aimed at accentuate the sexual ability boosting the kidney function, (b) “Pomuh”(胞脈) theory which viewed the strengthening female reproductive organs such as uterus and ovaries, (c) “Pangjoong”(房中) technique which Controlled the sexual desire and secretions of semen, (d) exchange of pants and shorts(褲襠) between the opposite sexes in the hope of pervention of over sexual activity in the convalescent patients, as well as (e) employment of eunuchoids in the royal household. In addition, female hormone therapy and “cosmetic\n\n수 있으리라는 뜻으로도 볼 수 있을 것이다.\n\n「心」은 禮記月令(卷三)에 中央土節에는 「祭先心」이라 하고 <sup>5)</sup> 禮記明堂位第十四(卷六)에는 夏後氏는 心을 祭하고 殷은 肝을 祭하고 周는 肺를 祭한다 라고 하여 心, 肝, 肺의 臟器들이 夏, 殷, 周時代에 이미 祭需르 서使用되었다. 그런데 夏, 殷, 周三代의 祭需에 臟器를 달리한 것은 方氏의 註에 依하여 三代가 各各 그 勝한 바를 祭한 까닭이다. 夏는 黑을 尚하므로 赤을 勝하기 為하여 心을 祭하고 殷은 白을 尚하므로 青을 勝하기 為하여 肝을 祭하고 周는 赤을 尚하므로 白을 勝하기 為하여 肺를 祭한다라 하였다 <sup>6)</sup> . 이러한 註解는 五行說에 依한 相生相克의 類推“analogy”에 不過한 것이지마는 夏, 殷, 周時代부터 많은 臟器들이 祭需르써 食用에 供하게 되었던 것만은 疑心할바 아니다.\n\n「脾」는 禮記月令에 孟春 仲春 季春의 月에는 「祭先脾」라 하였고, 「肺」는 孟夏 仲夏 季夏の 月에 「祭先肺」라 하였고, 「腎」은 孟冬 仲冬 季冬の 月에 「祭先腎」이라 하여 <sup>7)</sup> 脾, 肺, 腎의 臟器들도 亦是 各季節에\n\n따라 祭物로써 需用되었다.\n\n그뿐 아니라 詩傳大雅에 「嘉猷脾嘗」이라하고, 禮記 卿飲酒義에는 「嘯肺嘗禮也」라하여, 脾와 肺가 直接으로 食用에 이바지하였다. 이제 五臟과 祭禮를 行한 季 節에 五行을 配合시켜 表로써 記하면 다음과 같다.\n\n| 五行 | 臟器 | 季節 |\n| --- | --- | --- |\n| 金 | 肝 | 孟,仲,季秋 |\n| 土 | 心 | 中央土節 |\n| 木 | 脾 | 孟,仲,季春 |\n| 火 | 肺 | 孟,仲,季夏 |\n| 水 | 腎 | 孟,仲,季冬 |\n\n\n表에 記한 臟器와 季節과의 順位에 關하여는 그議論이 歸一되지 않는 것이 있으나, 그 配置가 五行說에 依據되었다는데에는 意見이 거의 一致된다.\n\n五行說은 元來로 古尙書說과 今尙書說이 따로 있어 五行과 五臟의 配合을 달리하고 있다. 이 表에 配列된\n\n( 3 ) 21\n\n**2-296**\n\n**韓昇韌:東洋醫學에 있어서의 「홀몬」療法에 관한 醫史學的研究**\n\n<u>durgs</u>\" were widely utilized, It appears that there have been a great development in the knowledge of sex hormone therapy.\n\nSome of the methods used for boosting the sexual activity are directly related with the methods of aiding the kidney function applying the traditional analogy existed between the two functions. Some of the female hormone therapeutics and \"cosmetic drugs\" are also hardly explained with the present theory of hormone therapy. However, compared with the former period, the general knowledge of organ-therapy have become clear and some of the applications of sex hormone therapy are even reasonable from the modern hormone therapy.\n\n3) In Woi-Chin and Nan-Be-Jo periods a number of organs of various animals, which have been provided to have practical values in the modern hormone therapy, were added in the public usage.\n\nThe secretion of organ such as saliva, semen, urine, feces or blood were utilized and these may be associated with the modern hormone therapy. A remarkable fact may be said with the treatment of goiter. The thyroid gland of animals, or \"Yeh\", (醫) was used for this objective; this is in agreement with the present hormone therapy. It is interesting to note that urine, especially that of children, (童便) was used as amean of therapy.\n\nThere was little progress in obtaining the medicine for eternal youth, and the sex hormone therapy also by and large followed the traditional methods. However, there was a considerable progress in the technique of controlling the ejaculation. With the development of organ-therapy, drugs related to sex hormone and cosmetics were applied in the clinical use. It may be said that during this period the knowledge on the sex hormone was systematized scientifically to a certain dgeree.\n\n4) In the She-Tang period, organs and secretions are increased in kind compared with the previous period and pharmacological knowledge also showed some progress. However, generally speaking, no new ideas were created during the period. In the technique of attaining eternal youth, massage, (按摩) breathing (調氣) method, diet (服食) and \"Pangjoong Pu-ih\" (房中補益) (techniques related to control the amount of ejalculation are practiced widely but there was little progress in the medicine for eternal\n\n順位는 古尙書說에 依據되어므로 現在 東方醫學에서 採用되고 있는 今尙書說과 一致하지 않는다. 今尙書의 五行說에 依據하면 肝은 木藏으로써 春節, 心은 火藏으로써 夏節, 脾는 土藏으로써 中央, 膽는 金藏으로써 秋節에 配當될 것이다. 則 肝 膽은 古, 今尙書說이 一致되어므로 表와 같이 水藏으로써 冬節에 配合된다 <sup>8)</sup> .\n\n이와같이 本表의 配合의 順位가 古尙書說에 依據되었다는 것은 一面으로는 本五行說이 漢以前時代の 思想的 傳統으로 確認할 수 있다는 點에서도 더욱 興味을 그는 바이다.\n\n그리고 앞에서 記한 五藏으로써 動物의 腸胃들이 많이 食用에 供하게 되었다.\n\n儀禮(公食大失禮 第九)에 祭物을 陳設하는데「腸胃七, 同祖」이라하고 또는 「腸胃——皆橫諸祖」이라하여 腸胃가 祭需으로써 祖에 陳하였으므로 同篇의 「賓設正饌」의 條는 祖를 設하는 次序으로써 豆의 西上에는 牛, 羊, 豕를 陳하고 魚는 牛의 南에 있고 腸胃는 다음이\n\n다하여 祭物로서의 腸胃들의 次序가 配定되어 있다 <sup>9)</sup> .\n\n儀禮「少牢饋食禮 第十六」에는 鼎의 饌器를 定하는 데 脊骨, 脊骨과 함께 腸胃들이 列舉되어 있어 動物의 腸胃도 五藏과 합제 祭物로써 널리 需用되었던 것을 다수 있다 <sup>10)</sup> .\n\n(二)\n\n다음은 長生不死의 思想이 關한 것이다. 本思想이 漢土民族의 思想史上에 重要한 位置를 차지하고 있는 것은 새삼스러히 말 할것도 없는 것이지만 本思想과 開 聯이 깊은 것으로써 다음과 같은 것을 들 수 있다.\n\n山海經, 第五 中山經에 大驥山에 養狀과 같은 猿이 라는 草가 있는데 服하면 天치 않는다 타하고 <sup>11)</sup> , 同經의 海外南經에 적혀 있는 「不死之民이 그 東에 있어 爲 人이 黑色인데 壽不死이다」는 句를 註한 郭瑛의 文에 北山上에 不死樹가 있어 食하면 곧 壽하고 또 赤泉이 있어 飲하면 不老이라 <sup>12)</sup> 하였고, 同經의 西山經에 西北四百二十里의 峯山에 白玉이 람으니 이것이 玉齊이 타 하였는데 郭瑛은 河圖玉版을 引用하여 「少室山上에\n\n**22 ( 4 )**\n\n2-297\n\n大韓漢醫學會報 VOL. 1. NO. 2\n\nife. In the sex hormone therapy, with the development of the clinical knowledge of organs and their secretions, the application of Sex hormone derivatives was greatly increased.\n\n5) There was some progress in utilization of organs and their secretions as seen by the usage of placenta of the new born male infant (Zuh Huh Chu)(紫河車) and \"Chu Shi\"(秋石) which was prepared from the human urine. However, no new knowledge was found during the Swoong and Jin-Won Periods. There was little change in the development of durgs achieving the eternal youth and the traditional knowledge of controlling secretion Of sex hormone was maintained. In the field of sex hormone therapy, the organ therapy gained more practical use but it followed the same principles prevailed in the preceeding periods.\n\n6) and 7) During Mhing and Ching Periods, the clinical applications of organs and their secretions expanded somewhat and the knowledge of eternal youth and the sex hormone therapy made some progress. However, there was essentially no advance over the preceeding periods.\n\nIn summary, the knowledge concerning organ therapy was already originated during Pre-Chin Period that was more than 2,000 years ago. In the period of Chin-Han not only the knowledge showed progress but also clinical applications, which may be reasonable from the modern hormone therapy, were developed.\n\nIn the Woi-Chin and Nan-Be-Jo Periods, the clinical therapeutic methods of various [animals] organs and their secretions was established. The knowledge concerning sex-hormone therapy made progress and it was systematized scientifically to a certain degree.\n\nFrom She-Tang Period to Swoong and Jin-Won Periods, the scope of the knowledge became wider but there was no specific advance made. Especially, during Mhing and Ching Periods and thereafter practically no progress was made till the presnt time.\n\nTherefore it may be concluded that the knowledge concerning the hormone therapy reached its peak during woi-Chin and Nan-Be-Jo Periods and after She-Tang Period there was little development of the theory and technique and the knowledge was merely carried over year after year.\n\n白玉膏가 있으니 一服하면 곧 仙이 된다 라고하였다. 仙은 山海經 海內北經에「蓬莱山 在海中」이라는 句의 郭璞註에 「上에 仙人이 있어 宮室이 모두 金玉으로 되어 息獸가 다 白하여 바라 보던 雲과 같이 渤海中に 있다」라 하였고, 史記封禪書에는「蓬莱 方丈 瀛州는 三神山이니 渤海中に 있다라고 傳하여 지며 諸仙人과 不死藥이 모두 이에 있다」라 하여, 蓬莱等의 三神山에 있는 仙人들은 不死藥을 먹어 長生不死할 수 있다는 것이다. 그러므로 服하여 仙이 되는 白玉膏가 不死藥의 一種인 것을 짐작할 수 있다 <sup>13)</sup> . 그리고 同經의 大荒南經에는 不死之國 阿姓이 있으니 甘木을 食한다 라고 하였는데 그 註에 「甘木은 곧 不死樹이니 食하면 食지 않는다」라 하여 <sup>14)</sup> , 長生不死의 食料로써 狼, 不死樹, 玉膏, 甘木들이 列舉되어 있다.\n\n이러한 食料들이 實際에 있어 果然 젊어질수 있는 「홀몬」을 含有하고 있는지는 알수 없는 일이지다는, 어떤 一定한 物質로써 長生不老를 얻을 수 있으리타는 思想은 一定한 「홀몬」劑의 供給으로 다시 젊어질수 있\n\n으리라는 近世의 「홀몬」說에 비슷한 點이 있는 것을 聯想할 수 있다. 그리고 同經의 大荒南經에 「有巫山者 西有黃鳥 斎樂入齋」라는 句의 註에 天帝神仙藥이 이에 있다라는 것을 明示한 것도 이런 類에 屬한 것일 것이다 <sup>15)</sup> .\n\n(三)\n\n다음은 性的 機能에 關한 것인데 山海經의 西山經에 西三百二十里 蟠家山에 葉아 寒와 같은 草가 있어 그 本이 桔梗과 같고 검은 꽃인데 實치 않는다. 이름은 菁蓉인데 食하면 子를 못 낳게 한다라 하고 <sup>16)</sup> , 同經의 中山經에도 東二十里 苦山上에 黃棘아란 나무가 있어 누른꽃 둥근葉 그 實은 蘭과 같은데 服하면 子女는 生치 못한다 <sup>17)</sup> 라 하여, 菁蓉과 黃棘를 服하면 妊娠을 할 수 없는것 같이 되어 있어 어느 一定한 藥劑로써 男女의 性「홀몬」에 對한 内分泌의 機能을 抑止시킬 수 있는 것 같이 알았던 것이다.\n\n同經의 西山經에 西次三經의 首인 崇吾山의 淵에 紅花 黑理 共實은 枳와 같은 나무가 있어 食하면 子孫에\n\n( 5 ) 23\n\n**2-298**\n\n**韓昇韪:東洋醫學에 있어서의 「홀몬」療法에 관한 歷史學的研究**\n\n宜한다라 하고 <sup>18)</sup> ,同經의 中山經에 東十里 青要山에 嫺라는 鳥가 있어 그狀이 鹿와 같은데 青身 朱目 赤尾인데 食하면 子가 宜하다 <sup>19)</sup> 라 하고,同經의 南山經에도 東三百七十里 柢陽山에 馬와 같은 白首,그 文은 虎와 같은 赤尾의 獸類인데 그 名은 鹿蜀이다. 佩하면 子孫에 宜한다 <sup>20)</sup> 라 하였다. 子孫에 宜케한다는 것은 무엇을 가르킨 것인지 速断하기 어려우나 그 意味가 子孫들을 生產하는데 좋을 것이라는 뜻으로 解釋할 수 있으므로 이러한 植物들이 生殖器의 内分泌 機能을 促進시키는 刺戟劑인 것 처럼 알았던 것이 아닌가 생각된다. 그리고 同經의 海外西經에 女子國이 巫咸北에 있어 兩女子가 居水周之라 하였는데 그 註에 「黃池가 있어 婦人 이 入浴하여 出하면 곧 懷任한다 <sup>21)</sup> 라 하였다. 이것은 黃池의 水가 特히 妊娠과 關聯이 있다는 것을 表示한 것 일 것이다.\n\n그리고 하나 더 注意할 것은 禮記「文王世子」에 「公族無宮刑 不窮其類也」라는 句의 註에 宮刑을 受한 者는 生理를 絕하는 故로 腐刑이라 이른다. 木의 朽腐와 같이 發生이 없다. 이 刑은 公族에는 미치지 않는다 <sup>22)</sup> 라고 하였을 뿐 아고, 宮刑은 어떻게 하는 것 이라고는 全然 言及되어 있지 않다. 그러나 本文에 宮刑을 없애는 것은 其類를 窮치 않는 것이라 하였고, 그 註에도 宮刑은 生理를 絕하고 朽腐의 木과 같이 發生이 되지 않는 것 이라 하였으므로, 이 刑은 男子의 生殖機能을 禁斷시키는 體刑의 一種인 것을 推想할 수 있다. 그런 데 前漢書 景帝紀에 「死罪 欲腐者 許之」라는 句를 註한 如淳의 文에는 「腐는 宮刑이니 丈夫의 勢를 割하여 다시 子를 生치 못한다. 腐木이 實을 生치 듯하는 것과 같다 <sup>28)</sup> 라고 적혀 있어, 宮刑이 男子의 勢 即 畢丸을 摘出“Castration”하는 體刑이라는 것을 밝히고 있다. 書傳(卷十) 呂刑에 「宮辟」의 刑을 註한 文에 「宮은 淫刑也라 男子의 勢를 割하는 것」이라 하고, 前漢書 本志 刑法志 第三卷에 宮罪의 條에 顧師古가 宮은 淫刑也라 男子割腐이라 <sup>24)</sup> 고 註한 것도 이런 意味이다.\n\n禮記月令에 「仲冬之月——令奄尹,申宮令」이라는 句의 註에 「奄尹은 群奄의 長이다. 精氣가 奄閉하므로 闕人이라고 이름한다」라고 적혀 있다. 周禮(天官家宰第一)에 奄人의 制度가 列舉되어 있는데 그 註에 「奄은 精氣閉藏者이니 今謂之宦人이라」하고, 後漢書 宦者列傳에 「漢中興의 初에 宦官은 모두 闕人을 用한다라고 하였고, 段玉裁의 說文解字注에도 周禮의 註를 引用하여 奄을 宦人이라 하였고, 辭源에도 「奄人은 宦官을 이름하라」하고 또는 「男子去勢曰闕이니 本作奄이라」하여 男子들을 去勢시켜 奄 또는 闕人이라는 이름으로써\n\n後宮에 奉職케 하였던 것이다 <sup>25)</sup> .\n\n이와같이 先秦時代에 去勢의 宮刑을 行하는 以外에 男子들을 去勢시킨 宦官의 制度가 있었던 것을 짐작할 수 있는데 이러한 制度들은 去勢를 함으로써 生殖의 機能을 喪失시키며 또는 性慾을 減退케 하여 男性特有의 肉體的 精神的 發育이 되지 못 하는 것을 알았기 때문이다.\n\n現代의 内分泌學에서 睪丸摘出에 關한 臨床的 觀察의 하나로 듣고 있는 類宦官症 “Eunuchoidism”이라는 것도 이런 類에 屬하는 것이다.\n\n이러한 症狀은 去勢를 함으로써 그 細精管에서 精蟲이 産出되지 않고 또는 男性生殖器의 發育을 侶進시키는 獨特한 畢丸 「홀몬」이 分泌되지 않는데에도 일어나는 것이라는 現代 「홀몬」學說을 짐작한 것은 勿論아니 다. 그러나 어쨌든 그 當時에 이미 現在와 같은 性「홀몬」學說에 비슷한 思想이 胎動되어 오지 않았던가를 想像할 수 있을 것이다 <sup>26)</sup> .\n\n그리고 또는 媚好의 藥材로서 利用된 植物들이 있다. 山海經의 中山經에 東二百里 姑烽山에 죽은 斎女가 化하여 蓄草가 되었는데 그 꽃은 黃하고 그 實은 菟正과 같은데 服하던 人을 媚케 한다 <sup>27)</sup> 라 하고, 또 同經에 東十里 青要山에 薮狀과 같은 方莖 黃華 赤實 그 本이 藥本과 같은 荷草가 있는데 服하면 사람으로서 다시 美艷케 된다 <sup>28)</sup> 라 하여, 蓄草와 荷草가 媚藥으로써 쓰여 졌으므로 그 當時에 이미 身體發育을 美艷케 시키는 「홀몬」의 分泌와 關聯이 깊은 藥草들이 治療劑로서 應用되게 되었던 것을 推想할 수 있다.\n\n(四)\n\n以上先秦時代의 記述로 認定할 수 있는 文獻에 依하면 「홀몬」作用에 關聯이 깊은 肝臟을 비롯한 動物의 各種 臟器들이 많이 食料로써 需用되었으며, 또는 近代의 「홀몬」療法을 聯想할 수 있는 長壽의 盤藥에 關한 長生不老의 思想, 男女의 性 「홀몬」作用으로 부터 일어나는 妊娠 또는 斷種과 性慾을 없애게 하는 去勢術의 施行, 身體의 發育을 美化케하는 媚藥의 利用들을 들 수 있다. 이러한 思想과 藥劑들이 實際에 있어 어느 程度의 治療의 效果를 드러내게 되었는지는 速断하기 어려우나 적어도 臟器를 食用에 供한 것은 近世「홀몬」療法의 主劑인 臟器療法을 聯想할 수 있으며, 斷種을 目的으로 하고 性慾을 減退하기 為한 去勢術의 施行은 男性特有의 畢丸 「홀몬」分泌에 對한 思想이 이때부터 暗暗裏에 萌芽되어 온 것이 아닌가를 推想하여도 좋으리라고 믿는다.\n\n**24 ( 6 )**",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 2-293\n東洋醫學에 있어서의「홀몬」療法에 關한 醫史學的研究*\n韓 昇 璉**\n<目 次>\n緒 言\n五. 宋 及 金元時代\n一. 先秦時代\n六. 明 時 代\n二. 秦漢時代\n七. 清 時 代\n三. 魏晉 및 南北朝時代\n綜 括\n四. 隋唐時代\n緒 言\n發展되어온 그 知識의 組織된 內容을 밝히는 것은 學術的으로 興味있는 問題이려니와 特히 醫學的 知識은 그 民族의 一般文化 乃至 思想과 緊密한 關聯을 갖고 있는 것 이므로 그 知識의 時代的 變遷을 살펴 보는 것은 東洋 文化 또는 東洋思想의 研究에는 重大한 意義를 갖고 있다.\n東洋醫學이라는 말은 東洋民族들을 中心삼아 發展되어온 綜合醫學的 知識인 漢方醫學을 가르킨 것인데 西洋에서 發展되어온 分析醫學을 흔히 西洋醫學이라고 부르는데 對한 漢方醫學知識의 總稱이고 어떤 地域的 인 東洋을 가르킨 것은 아니다.\n現在 우리나라에서도 保健行政이나 醫學教育에 있어 西醫學과 함께 漢醫學을 利用하고 있다. 이러한 現象이 果然 漢醫學에 對한 的確한 認識에 基本된 것인지 아닌지는 疑問이 없지 않다. 그러나 이러한 現象이 尚 今까지 存續되고 있는 것은 漢醫學의 系統中에 實際治療上에 利用될 許多한 要素가 包含되어 있기 때문이며 도는 우리 民衆의 一般生活에 있어 醫學的 知識으로서 의 要求에 應할 만한 어떤 條件이 가추어져 있기 때문이 아닌가 생각된다.\n그런데 漢醫學의 研究에 있어 特히 「홀몬」療法에 關한 知識은 그 思想의 發展이 比較的 오래 되고 또는 東洋民族들의 社會生活에 깊이 스며 들어 있는 不老長生에 關한 仙道的 思想과 性的 機能을 調節하는 여러 術法에도 깊은 關聯을 갖고 있다.\n그러므로 漢方醫學中에 흐터져있는 「홀몬」療法에 關한 知識의 發展되어온 자취를 살펴 보는 것은 醫學을 研究하는 學者로서 興味있는 課題의 하나이 타고 생각된다.\n그러므로 漢醫學은 近代臨床醫學의 科學的 研究의 資料로서 또는 民衆의 社會生活의 學術的研究의 對象으로서 意義있는 여러 要素를 가지고 있다고 볼 수 있다.\n그리하여 本研究에 있어 먼저 「홀몬」療法的 基本이 되는 各種動物들의 臟器 및 그 分泌물들에 關한 應用된 範圍를 밝히고 그 다음에는 不老長生을 求하기 為한 藥材들과 또는 性的 機能을 調節하는 여러 術法들을 說明할까 한다. 그런데 本知識의 學術的 價值를 批評함에 있어서는 漢書書에 흐터져 있는 內容을 그대로 檢討하는 것 보다는 오히려 그 知識을 現代「홀몬」療法의 學說에 비추어 時代的으로 區分考察하는 것이 그 知識의 變遷된 자취를 쉽게 밝히는 方法이 되리라고 믿는다.\n前者인 科學的 研究에 있어서는 漢藥의 研究로 말미암아 現代醫學에 合流된 有效藥劑들이 많이 發現된 것은 우리들이 이미 다 아는 바이며 鍼灸術 같은 것도 近代生理學者이나 內科學者들의 見地에서 研究하려는 傾向이 높아지고 있다. 그뿐 아니라 오랜 經驗을 土臺로한 그의 治法의 集積中에는 近代醫學에 裨益될 단한 珠玉의 發現도 豫想할 수 있다.\n後者인 學術的 研究對象으로는 漢方醫學이 가진 社會的 意義라고 할까, 혹은 文化史的 意義라고도 할 수 있을 것이 라고 생각하지마는 過去 2千年以上에 걸쳐\n이제 그 時代를 다음과 같이 區分하기로 한다.\n1. 先秦時代 2. 秦漢時代 3. 魏晉 및 南北朝時代 4. 隋唐時代 5. 宋 及 金元時代 6. 明時代 7. 清時代\n* 本論文의 要旨는 1960年 9月號大韓醫學協會誌에 이 미 發表되었음 (學位論文)\n이러한 時代的 區分은 漢方醫學의 知識變遷을 說明하는데 있어서는 여러가지의 不便과 不自然스러운 느\n** 醫博・慶熙大學校 大學院. 서울・韓昇璉醫院\n[FOOTER] ( 1 ) 19\n\n=== page 2 ===\n[HEADER] 2-294\n韓昇璉:東洋醫學에 있어서의 「홀온」療法에 관한 醫史學的研究\nA Medico-historical Study on the Hormone Therapy in Oriental Medicine\nSung Yen Han, M. D.\nAbstract\nThe term of “Oriental Medicine”(東洋醫學) is to specify “Herbal Medicine”(漢方醫學) which is special medical knowledge developed by Orientals and it does not indicate the medicine practiced in the Eastern world. It may be contrasted with the term of “Occidental Medicine”(西洋醫學) which is developed in the Western world. The idea concerning hormone therapy in the herbal medicine originated in the ancient days and it was closely related to the thinking of eternal youth and various methods of controlling sexual functions.\nIn studying the hormone therapy it is necessary to discuss the application of various organs and secretions of animals which have been the basic material for the therapy and to investigate different kinds of herbs used for the eternal youth and various methods employed for the control of sexual functions.\nIn oder to examine the historical changes, the following divisions of time have been used in the present review:\n1) Pre-Chin Period(先秦時代) (Ages Preceding ca. 246 B.C.)\n2) Chin-Han Period(秦漢時代) (246 B. C. -221 A. D.)\n3) Woi-Chin and Nan-Be Jo Periods(魏晉 및 南北朝時代) (589-221)\n4) She-Tang Period(隋唐時代) (589-960)\n5) Swoong and Jin-Won Periods(宋 및 金元時代) (960-1367)\n6) Mhihing Period(明時代) (1368-1661)\n(7) Ching Period(清時代) (1662-1911)\nIt is realized that the employment of the political division of time may not be appropriate in the\n김을 주는 점이 없지 않다. 그러나 普通史家들의 政治的 變動에 依하여 區分하는 時代에 따르는 것이 그 知識의 變遷을 쉽게 理解하는데 도움이 되리라고 믿는다.\n(一)\n덕지 臟器에 關하여는 漢方醫學의 五行說에 依한 順序에따라 肝으로 부터 始作할가 한다.\n一, 先秦時代\n「肝」은 禮記月令(卷三)에 孟秋 仲秋 季節의 月에는 「祭先肝」이라 적혀 있어 秋節의 祭需로써 肝을 使用하였는데 肝이 祭需로써 쓰여진 것은 食用에도 이바지 할 수 있다는 것이다 1) .\n先秦時代와 같은 古代에 있어 漢民族이 近代의「홀온」療法에 關한 知識을 가지지 못 하였을 것은 으레히 짐 잔 할 것이다. 그러나 先秦時代의 思想을 傳한 것에 틀림이 없으리라고 알려지고 있는 山海經을 비롯한 儀禮 禮記 壯子 呂氏春秋等의 여러 記錄들中에는 各種 動物의 臟器들이 食用에 供하게 된 것이 있으므로 또는 長生不死의 思想, 妊娠을 可能케 하는 藥草, 生產을 斷切시키는 去勢術의 施行, 媚藥으로 使用된 植物들을 볼 수 있다.\n그리고 禮記內則(卷五)에는 八珍味의 하나로써 「肝替」라는 것이 들어 있는데 肝替는 狗肝을 그替로써 보여다타지도록 濡灸한 것이다. 2)\n儀禮(特性十五)嗣 舉奠獻尸에 祭主가 再拜稽首하여 나아가 肝을受하고 位에 復하여 肝을 食한다고고 적혀 있어 3) 先秦時代에 動物들의 肝臟의 이리 널리 食用되었던 것을 알 수 있다.\n이러한 知識들은 近代 「홀온」療法과 關聯이 깊은것으로서 東洋醫學에 있어서의 「홀온」療法的 發展되어온 思想的 傳統을 살펴보는 데 足한 資料가 되리라고 믿는다.\n그리고 禮記內則(卷五)에는 덕지 못한 臟器로서 肝 肝雁腎 鰓奧(脾)鹿胃 等이 列舉되어 있는데 4) 이것은 一方으로는 이러한 動物들의 다른 臟器들은 食用에 供한\n[FOOTER] 20 ( 2 )\n\n=== page 3 ===\n[HEADER] 2-295\n[HEADER] 大韓漢醫學會報 VOL. 1. NO. 2\nstudy of historical review of hormonal therapy. However, it may be convenient to consider the progress of knowledge of the hormone therapy in terms of these separate periods which are generally used by the historian.\nThe summary of the historical review of hormone therapy is as follows:\n1) As early as in the Pre-Chin period many animal organs with hormones, e.g., liver, heart, spleen, lung, kidney, or gastro-intestines, were used as ceremonial or ordinary food. In order to achieve the desire of eternal youth the idea of creating a certain maraculous medicine (靈藥) was developed. To eliminate the sexual desire castrectomy was performed as a mean of “punishment in royal households” (官刑) and “eunuchoids”(宦官) were appreinted as servants of ‘royal households. Further, “cosmetic drugs”(媚藥) were sought to beautify the bodily development. Therefore, it seems probable that there was a germination of the idea, however obscure it may have been, which may be associated with the modern hormone therapy.\n2) During the Chin-Han period many kinds of animal-organs and their secretions were used as therapeutics. Many of them were found to concide with the organ therapy of today’s hormone theory.\nThe method of achemy was developed to produce the “wonder drug”(仙藥) of attaining eternal youth. There have been many kinds of medicines used for reducing the body weight and prolonging life. However, generally it is difficult to explain the logic of such therapies from the point of view of modern hormone theory.\nThe knowledge concerning the sex hormone was further developed during this perioe: among many theories and techniques the most well-known are (a) “Pushun”(補腎) theory which aimed at accentuate the sexual ability boosting the kidney function, (b) “Pomuh”(胞脈) theory which viewed the strengthening female reproductive organs such as uterus and ovaries, (c) “Pangjoong”(房中) technique which Controlled the sexual desire and secretions of semen, (d) exchange of pants and shorts(褲襠) between the opposite sexes in the hope of pervention of over sexual activity in the convalescent patients, as well as (e) employment of eunuchoids in the royal household. In addition, female hormone therapy and “cosmetic\n수 있으리라는 뜻으로도 볼 수 있을 것이다.\n따라 祭物로써 需用되었다.\n「心」은 禮記月令(卷三)에 中央土節에는 「祭先心」이라 하고 5) 禮記明堂位第十四(卷六)에는 夏後氏는 心을 祭하고 殷은 肝을 祭하고 周는 肺를 祭한다 라고 하여 心, 肝, 肺의 臟器들이 夏, 殷, 周時代에 이미 祭需르 서使用되었다. 그런데 夏, 殷, 周三代의 祭需에 臟器를 달리한 것은 方氏의 註에 依하여 三代가 各各 그 勝한 바를 祭한 까닭이다. 夏는 黑을 尚하므로 赤을 勝하기 為하여 心을 祭하고 殷은 白을 尚하므로 青을 勝하기 為하여 肝을 祭하고 周는 赤을 尚하므로 白을 勝하기 為하여 肺를 祭한다라 하였다 6) . 이러한 註解는 五行說에 依한 相生相克의 類推“analogy”에 不過한 것이지마는 夏, 殷, 周時代부터 많은 臟器들이 祭需르써 食用에 供하게 되었던 것만은 疑心할바 아니다.\n그뿐 아니라 詩傳大雅에 「嘉猷脾嘗」이라하고, 禮記 卿飲酒義에는 「嘯肺嘗禮也」라하여, 脾와 肺가 直接으로 食用에 이바지하였다. 이제 五臟과 祭禮를 行한 季 節에 五行을 配合시켜 表로써 記하면 다음과 같다.\n| 五行 | 臟器 | 季節 |\n| --- | --- | --- |\n| 金 | 肝 | 孟,仲,季秋 |\n| 土 | 心 | 中央土節 |\n| 木 | 脾 | 孟,仲,季春 |\n| 火 | 肺 | 孟,仲,季夏 |\n| 水 | 腎 | 孟,仲,季冬 |\n表에 記한 臟器와 季節과의 順位에 關하여는 그議論이 歸一되지 않는 것이 있으나, 그 配置가 五行說에 依據되었다는데에는 意見이 거의 一致된다.\n「脾」는 禮記月令에 孟春 仲春 季春의 月에는 「祭先脾」라 하였고, 「肺」는 孟夏 仲夏 季夏の 月에 「祭先肺」라 하였고, 「腎」은 孟冬 仲冬 季冬の 月에 「祭先腎」이라 하여 7) 脾, 肺, 腎의 臟器들도 亦是 各季節에\n五行說은 元來로 古尙書說과 今尙書說이 따로 있어 五行과 五臟의 配合을 달리하고 있다. 이 表에 配列된\n[FOOTER] ( 3 ) 21\n\n=== page 4 ===\n[HEADER] 2-296\n[HEADER] 韓昇韌:東洋醫學에 있어서의 「홀몬」療法에 관한 醫史學的研究\ndurgs\" were widely utilized, It appears that there have been a great development in the knowledge of sex hormone therapy.\nSome of the methods used for boosting the sexual activity are directly related with the methods of aiding the kidney function applying the traditional analogy existed between the two functions. Some of the female hormone therapeutics and \"cosmetic drugs\" are also hardly explained with the present theory of hormone therapy. However, compared with the former period, the general knowledge of organ-therapy have become clear and some of the applications of sex hormone therapy are even reasonable from the modern hormone therapy.\n3) In Woi-Chin and Nan-Be-Jo periods a number of organs of various animals, which have been provided to have practical values in the modern hormone therapy, were added in the public usage.\nThe secretion of organ such as saliva, semen, urine, feces or blood were utilized and these may be associated with the modern hormone therapy. A remarkable fact may be said with the treatment of goiter. The thyroid gland of animals, or \"Yeh\", (醫) was used for this objective; this is in agreement with the present hormone therapy. It is interesting to note that urine, especially that of children, (童便) was used as amean of therapy.\nThere was little progress in obtaining the medicine for eternal youth, and the sex hormone therapy also by and large followed the traditional methods. However, there was a considerable progress in the technique of controlling the ejaculation. With the development of organ-therapy, drugs related to sex hormone and cosmetics were applied in the clinical use. It may be said that during this period the knowledge on the sex hormone was systematized scientifically to a certain dgeree.\n4) In the She-Tang period, organs and secretions are increased in kind compared with the previous period and pharmacological knowledge also showed some progress. However, generally speaking, no new ideas were created during the period. In the technique of attaining eternal youth, massage, (按摩) breathing (調氣) method, diet (服食) and \"Pangjoong Pu-ih\" (房中補益) (techniques related to control the amount of ejalculation are practiced widely but there was little progress in the medicine for eternal\n다하여 祭物로서의 腸胃들의 次序가 配定되어 있다 9) .\n順位는 古尙書說에 依據되어므로 現在 東方醫學에서 採用되고 있는 今尙書說과 一致하지 않는다. 今尙書의 五行說에 依據하면 肝은 木藏으로써 春節, 心은 火藏으로써 夏節, 脾는 土藏으로써 中央, 膽는 金藏으로써 秋節에 配當될 것이다. 則 肝 膽은 古, 今尙書說이 一致되어므로 表와 같이 水藏으로써 冬節에 配合된다 8) .\n儀禮「少牢饋食禮 第十六」에는 鼎의 饌器를 定하는 데 脊骨, 脊骨과 함께 腸胃들이 列舉되어 있어 動物의 腸胃도 五藏과 합제 祭物로써 널리 需用되었던 것을 다수 있다 10) .\n(二)\n다음은 長生不死의 思想이 關한 것이다. 本思想이 漢土民族의 思想史上에 重要한 位置를 차지하고 있는 것은 새삼스러히 말 할것도 없는 것이지만 本思想과 開 聯이 깊은 것으로써 다음과 같은 것을 들 수 있다.\n이와같이 本表의 配合의 順位가 古尙書說에 依據되었다는 것은 一面으로는 本五行說이 漢以前時代の 思想的 傳統으로 確認할 수 있다는 點에서도 더욱 興味을 그는 바이다.\n山海經, 第五 中山經에 大驥山에 養狀과 같은 猿이 라는 草가 있는데 服하면 天치 않는다 타하고 11) , 同經의 海外南經에 적혀 있는 「不死之民이 그 東에 있어 爲 人이 黑色인데 壽不死이다」는 句를 註한 郭瑛의 文에 北山上에 不死樹가 있어 食하면 곧 壽하고 또 赤泉이 있어 飲하면 不老이라 12) 하였고, 同經의 西山經에 西北四百二十里의 峯山에 白玉이 람으니 이것이 玉齊이 타 하였는데 郭瑛은 河圖玉版을 引用하여 「少室山上에\n그리고 앞에서 記한 五藏으로써 動物의 腸胃들이 많이 食用에 供하게 되었다.\n儀禮(公食大失禮 第九)에 祭物을 陳設하는데「腸胃七, 同祖」이라하고 또는 「腸胃——皆橫諸祖」이라하여 腸胃가 祭需으로써 祖에 陳하였으므로 同篇의 「賓設正饌」의 條는 祖를 設하는 次序으로써 豆의 西上에는 牛, 羊, 豕를 陳하고 魚는 牛의 南에 있고 腸胃는 다음이\n[FOOTER] 22 ( 4 )\n\n=== page 5 ===\n[HEADER] 2-297\n[HEADER] 大韓漢醫學會報 VOL. 1. NO. 2\nife. In the sex hormone therapy, with the development of the clinical knowledge of organs and their secretions, the application of Sex hormone derivatives was greatly increased.\n5) There was some progress in utilization of organs and their secretions as seen by the usage of placenta of the new born male infant (Zuh Huh Chu)(紫河車) and \"Chu Shi\"(秋石) which was prepared from the human urine. However, no new knowledge was found during the Swoong and Jin-Won Periods. There was little change in the development of durgs achieving the eternal youth and the traditional knowledge of controlling secretion Of sex hormone was maintained. In the field of sex hormone therapy, the organ therapy gained more practical use but it followed the same principles prevailed in the preceeding periods.\n6) and 7) During Mhing and Ching Periods, the clinical applications of organs and their secretions expanded somewhat and the knowledge of eternal youth and the sex hormone therapy made some progress. However, there was essentially no advance over the preceeding periods.\nIn summary, the knowledge concerning organ therapy was already originated during Pre-Chin Period that was more than 2,000 years ago. In the period of Chin-Han not only the knowledge showed progress but also clinical applications, which may be reasonable from the modern hormone therapy, were developed.\nIn the Woi-Chin and Nan-Be-Jo Periods, the clinical therapeutic methods of various [animals] organs and their secretions was established. The knowledge concerning sex-hormone therapy made progress and it was systematized scientifically to a certain degree.\nFrom She-Tang Period to Swoong and Jin-Won Periods, the scope of the knowledge became wider but there was no specific advance made. Especially, during Mhing and Ching Periods and thereafter practically no progress was made till the presnt time.\nTherefore it may be concluded that the knowledge concerning the hormone therapy reached its peak during woi-Chin and Nan-Be-Jo Periods and after She-Tang Period there was little development of the theory and technique and the knowledge was merely carried over year after year.\n白玉膏가 있으니 一服하면 곧 仙이 된다 라고하였다. 仙은 山海經 海內北經에「蓬莱山 在海中」이라는 句의 郭璞註에 「上에 仙人이 있어 宮室이 모두 金玉으로 되어 息獸가 다 白하여 바라 보던 雲과 같이 渤海中に 있다」라 하였고, 史記封禪書에는「蓬莱 方丈 瀛州는 三神山이니 渤海中に 있다라고 傳하여 지며 諸仙人과 不死藥이 모두 이에 있다」라 하여, 蓬莱等의 三神山에 있는 仙人들은 不死藥을 먹어 長生不死할 수 있다는 것이다. 그러므로 服하여 仙이 되는 白玉膏가 不死藥의 一種인 것을 짐작할 수 있다 13) . 그리고 同經의 大荒南經에는 不死之國 阿姓이 있으니 甘木을 食한다 라고 하였는데 그 註에 「甘木은 곧 不死樹이니 食하면 食지 않는다」라 하여 14) , 長生不死의 食料로써 狼, 不死樹, 玉膏, 甘木들이 列舉되어 있다.\n으리라는 近世의 「홀몬」說에 비슷한 點이 있는 것을 聯想할 수 있다. 그리고 同經의 大荒南經에 「有巫山者 西有黃鳥 斎樂入齋」라는 句의 註에 天帝神仙藥이 이에 있다라는 것을 明示한 것도 이런 類에 屬한 것일 것이다 15) .\n(三)\n다음은 性的 機能에 關한 것인데 山海經의 西山經에 西三百二十里 蟠家山에 葉아 寒와 같은 草가 있어 그 本이 桔梗과 같고 검은 꽃인데 實치 않는다. 이름은 菁蓉인데 食하면 子를 못 낳게 한다라 하고 16) , 同經의 中山經에도 東二十里 苦山上에 黃棘아란 나무가 있어 누른꽃 둥근葉 그 實은 蘭과 같은데 服하면 子女는 生치 못한다 17) 라 하여, 菁蓉과 黃棘를 服하면 妊娠을 할 수 없는것 같이 되어 있어 어느 一定한 藥劑로써 男女의 性「홀몬」에 對한 内分泌의 機能을 抑止시킬 수 있는 것 같이 알았던 것이다.\n이러한 食料들이 實際에 있어 果然 젊어질수 있는 「홀몬」을 含有하고 있는지는 알수 없는 일이지다는, 어떤 一定한 物質로써 長生不老를 얻을 수 있으리타는 思想은 一定한 「홀몬」劑의 供給으로 다시 젊어질수 있\n同經의 西山經에 西次三經의 首인 崇吾山의 淵에 紅花 黑理 共實은 枳와 같은 나무가 있어 食하면 子孫에\n[FOOTER] ( 5 ) 23\n\n=== page 6 ===\n[HEADER] 2-298\n[HEADER] 韓昇韪:東洋醫學에 있어서의 「홀몬」療法에 관한 歷史學的研究\n後宮에 奉職케 하였던 것이다 25) .\n宜한다라 하고 18) ,同經의 中山經에 東十里 青要山에 嫺라는 鳥가 있어 그狀이 鹿와 같은데 青身 朱目 赤尾인데 食하면 子가 宜하다 19) 라 하고,同經의 南山經에도 東三百七十里 柢陽山에 馬와 같은 白首,그 文은 虎와 같은 赤尾의 獸類인데 그 名은 鹿蜀이다. 佩하면 子孫에 宜한다 20) 라 하였다. 子孫에 宜케한다는 것은 무엇을 가르킨 것인지 速断하기 어려우나 그 意味가 子孫들을 生產하는데 좋을 것이라는 뜻으로 解釋할 수 있으므로 이러한 植物들이 生殖器의 内分泌 機能을 促進시키는 刺戟劑인 것 처럼 알았던 것이 아닌가 생각된다. 그리고 同經의 海外西經에 女子國이 巫咸北에 있어 兩女子가 居水周之라 하였는데 그 註에 「黃池가 있어 婦人 이 入浴하여 出하면 곧 懷任한다 21) 라 하였다. 이것은 黃池의 水가 特히 妊娠과 關聯이 있다는 것을 表示한 것 일 것이다.\n이와같이 先秦時代에 去勢의 宮刑을 行하는 以外에 男子들을 去勢시킨 宦官의 制度가 있었던 것을 짐작할 수 있는데 이러한 制度들은 去勢를 함으로써 生殖의 機能을 喪失시키며 또는 性慾을 減退케 하여 男性特有의 肉體的 精神的 發育이 되지 못 하는 것을 알았기 때문이다.\n現代의 内分泌學에서 睪丸摘出에 關한 臨床的 觀察의 하나로 듣고 있는 類宦官症 “Eunuchoidism”이라는 것도 이런 類에 屬하는 것이다.\n이러한 症狀은 去勢를 함으로써 그 細精管에서 精蟲이 産出되지 않고 또는 男性生殖器의 發育을 侶進시키는 獨特한 畢丸 「홀몬」이 分泌되지 않는데에도 일어나는 것이라는 現代 「홀몬」學說을 짐작한 것은 勿論아니 다. 그러나 어쨌든 그 當時에 이미 現在와 같은 性「홀몬」學說에 비슷한 思想이 胎動되어 오지 않았던가를 想像할 수 있을 것이다 26) .\n그리고 하나 더 注意할 것은 禮記「文王世子」에 「公族無宮刑 不窮其類也」라는 句의 註에 宮刑을 受한 者는 生理를 絕하는 故로 腐刑이라 이른다. 木의 朽腐와 같이 發生이 없다. 이 刑은 公族에는 미치지 않는다 22) 라고 하였을 뿐 아고, 宮刑은 어떻게 하는 것 이라고는 全然 言及되어 있지 않다. 그러나 本文에 宮刑을 없애는 것은 其類를 窮치 않는 것이라 하였고, 그 註에도 宮刑은 生理를 絕하고 朽腐의 木과 같이 發生이 되지 않는 것 이라 하였으므로, 이 刑은 男子의 生殖機能을 禁斷시키는 體刑의 一種인 것을 推想할 수 있다. 그런 데 前漢書 景帝紀에 「死罪 欲腐者 許之」라는 句를 註한 如淳의 文에는 「腐는 宮刑이니 丈夫의 勢를 割하여 다시 子를 生치 못한다. 腐木이 實을 生치 듯하는 것과 같다 28) 라고 적혀 있어, 宮刑이 男子의 勢 即 畢丸을 摘出“Castration”하는 體刑이라는 것을 밝히고 있다. 書傳(卷十) 呂刑에 「宮辟」의 刑을 註한 文에 「宮은 淫刑也라 男子의 勢를 割하는 것」이라 하고, 前漢書 本志 刑法志 第三卷에 宮罪의 條에 顧師古가 宮은 淫刑也라 男子割腐이라 24) 고 註한 것도 이런 意味이다.\n그리고 또는 媚好의 藥材로서 利用된 植物들이 있다. 山海經의 中山經에 東二百里 姑烽山에 죽은 斎女가 化하여 蓄草가 되었는데 그 꽃은 黃하고 그 實은 菟正과 같은데 服하던 人을 媚케 한다 27) 라 하고, 또 同經에 東十里 青要山에 薮狀과 같은 方莖 黃華 赤實 그 本이 藥本과 같은 荷草가 있는데 服하면 사람으로서 다시 美艷케 된다 28) 라 하여, 蓄草와 荷草가 媚藥으로써 쓰여 졌으므로 그 當時에 이미 身體發育을 美艷케 시키는 「홀몬」의 分泌와 關聯이 깊은 藥草들이 治療劑로서 應用되게 되었던 것을 推想할 수 있다.\n(四)\n以上先秦時代의 記述로 認定할 수 있는 文獻에 依하면 「홀몬」作用에 關聯이 깊은 肝臟을 비롯한 動物의 各種 臟器들이 많이 食料로써 需用되었으며, 또는 近代의 「홀몬」療法을 聯想할 수 있는 長壽의 盤藥에 關한 長生不老의 思想, 男女의 性 「홀몬」作用으로 부터 일어나는 妊娠 또는 斷種과 性慾을 없애게 하는 去勢術의 施行, 身體의 發育을 美化케하는 媚藥의 利用들을 들 수 있다. 이러한 思想과 藥劑들이 實際에 있어 어느 程度의 治療의 效果를 드러내게 되었는지는 速断하기 어려우나 적어도 臟器를 食用에 供한 것은 近世「홀몬」療法의 主劑인 臟器療法을 聯想할 수 있으며, 斷種을 目的으로 하고 性慾을 減退하기 為한 去勢術의 施行은 男性特有의 畢丸 「홀몬」分泌에 對한 思想이 이때부터 暗暗裏에 萌芽되어 온 것이 아닌가를 推想하여도 좋으리라고 믿는다.\n禮記月令에 「仲冬之月——令奄尹,申宮令」이라는 句의 註에 「奄尹은 群奄의 長이다. 精氣가 奄閉하므로 闕人이라고 이름한다」라고 적혀 있다. 周禮(天官家宰第一)에 奄人의 制度가 列舉되어 있는데 그 註에 「奄은 精氣閉藏者이니 今謂之宦人이라」하고, 後漢書 宦者列傳에 「漢中興의 初에 宦官은 모두 闕人을 用한다라고 하였고, 段玉裁의 說文解字注에도 周禮의 註를 引用하여 奄을 宦人이라 하였고, 辭源에도 「奄人은 宦官을 이름하라」하고 또는 「男子去勢曰闕이니 本作奄이라」하여 男子들을 去勢시켜 奄 또는 闕人이라는 이름으로써\n[FOOTER] 24 ( 6 )",
+  "restored_original": "東洋醫學에 있어서의「홀몬」療法에 關한 醫史學的研究*\n韓 昇 璉**\n<目 次>\n緒 言\n五. 宋 及 金元時代\n一. 先秦時代\n六. 明 時 代\n二. 秦漢時代\n七. 清 時 代\n三. 魏晉 및 南北朝時代\n綜 括\n四. 隋唐時代\n緒 言\n發展되어온 그 知識의 組織된 內容을 밝히는 것은 學術的으로 興味있는 問題이려니와 特히 醫學的 知識은 그 民族의 一般文化 乃至 思想과 緊密한 關聯을 갖고 있는 것 이므로 그 知識의 時代的 變遷을 살펴 보는 것은 東洋 文化 또는 東洋思想의 研究에는 重大한 意義를 갖고 있다.\n東洋醫學이라는 말은 東洋民族들을 中心삼아 發展되어온 綜合醫學的 知識인 漢方醫學을 가르킨 것인데 西洋에서 發展되어온 分析醫學을 흔히 西洋醫學이라고 부르는데 對한 漢方醫學知識의 總稱이고 어떤 地域的 인 東洋을 가르킨 것은 아니다.\n現在 우리나라에서도 保健行政이나 醫學教育에 있어 西醫學과 함께 漢醫學을 利用하고 있다. 이러한 現象이 果然 漢醫學에 對한 的確한 認識에 基本된 것인지 아닌지는 疑問이 없지 않다. 그러나 이러한 現象이 尚 今까지 存續되고 있는 것은 漢醫學의 系統中에 實際治療上에 利用될 許多한 要素가 包含되어 있기 때문이며 도는 우리 民衆의 一般生活에 있어 醫學的 知識으로서 의 要求에 應할 만한 어떤 條件이 가추어져 있기 때문이 아닌가 생각된다.\n그런데 漢醫學의 研究에 있어 特히 「홀몬」療法에 關한 知識은 그 思想의 發展이 比較的 오래 되고 또는 東洋民族들의 社會生活에 깊이 스며 들어 있는 不老長生에 關한 仙道的 思想과 性的 機能을 調節하는 여러 術法에도 깊은 關聯을 갖고 있다.\n그러므로 漢方醫學中에 흐터져있는 「홀몬」療法에 關한 知識의 發展되어온 자취를 살펴 보는 것은 醫學을 研究하는 學者로서 興味있는 課題의 하나이 타고 생각된다.\n그러므로 漢醫學은 近代臨床醫學의 科學的 研究의 資料로서 또는 民衆의 社會生活의 學術的研究의 對象으로서 意義있는 여러 要素를 가지고 있다고 볼 수 있다.\n그리하여 本研究에 있어 먼저 「홀몬」療法的 基本이 되는 各種動物들의 臟器 및 그 分泌물들에 關한 應用된 範圍를 밝히고 그 다음에는 不老長生을 求하기 為한 藥材들과 또는 性的 機能을 調節하는 여러 術法들을 說明할까 한다. 그런데 本知識의 學術的 價值를 批評함에 있어서는 漢書書에 흐터져 있는 內容을 그대로 檢討하는 것 보다는 오히려 그 知識을 現代「홀몬」療法의 學說에 비추어 時代的으로 區分考察하는 것이 그 知識의 變遷된 자취를 쉽게 밝히는 方法이 되리라고 믿는다.\n前者인 科學的 研究에 있어서는 漢藥의 研究로 말미암아 現代醫學에 合流된 有效藥劑들이 많이 發現된 것은 우리들이 이미 다 아는 바이며 鍼灸術 같은 것도 近代生理學者이나 內科學者들의 見地에서 研究하려는 傾向이 높아지고 있다. 그뿐 아니라 오랜 經驗을 土臺로한 그의 治法의 集積中에는 近代醫學에 裨益될 단한 珠玉의 發現도 豫想할 수 있다.\n後者인 學術的 研究對象으로는 漢方醫學이 가진 社會的 意義라고 할까, 혹은 文化史的 意義라고도 할 수 있을 것이 라고 생각하지마는 過去 2千年以上에 걸쳐\n이제 그 時代를 다음과 같이 區分하기로 한다.\n1. 先秦時代 2. 秦漢時代 3. 魏晉 및 南北朝時代 4. 隋唐時代 5. 宋 及 金元時代 6. 明時代 7. 清時代\n* 本論文의 要旨는 1960年 9月號大韓醫學協會誌에 이 미 發表되었음 (學位論文)\n이러한 時代的 區分은 漢方醫學의 知識變遷을 說明하는데 있어서는 여러가지의 不便과 不自然스러운 느\n** 醫博・慶熙大學校 大學院. 서울・韓昇璉醫院\n\n韓昇璉:東洋醫學에 있어서의 「홀온」療法에 관한 醫史學的研究\nA Medico-historical Study on the Hormone Therapy in Oriental Medicine\nSung Yen Han, M. D.\nAbstract\nThe term of “Oriental Medicine”(東洋醫學) is to specify “Herbal Medicine”(漢方醫學) which is special medical knowledge developed by Orientals and it does not indicate the medicine practiced in the Eastern world. It may be contrasted with the term of “Occidental Medicine”(西洋醫學) which is developed in the Western world. The idea concerning hormone therapy in the herbal medicine originated in the ancient days and it was closely related to the thinking of eternal youth and various methods of controlling sexual functions.\nIn studying the hormone therapy it is necessary to discuss the application of various organs and secretions of animals which have been the basic material for the therapy and to investigate different kinds of herbs used for the eternal youth and various methods employed for the control of sexual functions.\nIn oder to examine the historical changes, the following divisions of time have been used in the present review:\n1) Pre-Chin Period(先秦時代) (Ages Preceding ca. 246 B.C.)\n2) Chin-Han Period(秦漢時代) (246 B. C. -221 A. D.)\n3) Woi-Chin and Nan-Be Jo Periods(魏晉 및 南北朝時代) (589-221)\n4) She-Tang Period(隋唐時代) (589-960)\n5) Swoong and Jin-Won Periods(宋 및 金元時代) (960-1367)\n6) Mhihing Period(明時代) (1368-1661)\n(7) Ching Period(清時代) (1662-1911)\nIt is realized that the employment of the political division of time may not be appropriate in the\n김을 주는 점이 없지 않다. 그러나 普通史家들의 政治的 變動에 依하여 區分하는 時代에 따르는 것이 그 知識의 變遷을 쉽게 理解하는데 도움이 되리라고 믿는다.\n(一)\n덕지 臟器에 關하여는 漢方醫學의 五行說에 依한 順序에따라 肝으로 부터 始作할가 한다.\n一, 先秦時代\n「肝」은 禮記月令(卷三)에 孟秋 仲秋 季節의 月에는 「祭先肝」이라 적혀 있어 秋節의 祭需로써 肝을 使用하였는데 肝이 祭需로써 쓰여진 것은 食用에도 이바지 할 수 있다는 것이다 1) .\n先秦時代와 같은 古代에 있어 漢民族이 近代의「홀온」療法에 關한 知識을 가지지 못 하였을 것은 으레히 짐 잔 할 것이다. 그러나 先秦時代의 思想을 傳한 것에 틀림이 없으리라고 알려지고 있는 山海經을 비롯한 儀禮 禮記 壯子 呂氏春秋等의 여러 記錄들中에는 各種 動物의 臟器들이 食用에 供하게 된 것이 있으므로 또는 長生不死의 思想, 妊娠을 可能케 하는 藥草, 生產을 斷切시키는 去勢術의 施行, 媚藥으로 使用된 植物들을 볼 수 있다.\n그리고 禮記內則(卷五)에는 八珍味의 하나로써 「肝替」라는 것이 들어 있는데 肝替는 狗肝을 그替로써 보여다타지도록 濡灸한 것이다. 2)\n儀禮(特性十五)嗣 舉奠獻尸에 祭主가 再拜稽首하여 나아가 肝을受하고 位에 復하여 肝을 食한다고고 적혀 있어 3) 先秦時代에 動物들의 肝臟의 이리 널리 食用되었던 것을 알 수 있다.\n이러한 知識들은 近代 「홀온」療法과 關聯이 깊은것으로서 東洋醫學에 있어서의 「홀온」療法的 發展되어온 思想的 傳統을 살펴보는 데 足한 資料가 되리라고 믿는다.\n그리고 禮記內則(卷五)에는 덕지 못한 臟器로서 肝 肝雁腎 鰓奧(脾)鹿胃 等이 列舉되어 있는데 4) 이것은 一方으로는 이러한 動物들의 다른 臟器들은 食用에 供한\n\nstudy of historical review of hormonal therapy. However, it may be convenient to consider the progress of knowledge of the hormone therapy in terms of these separate periods which are generally used by the historian.\nThe summary of the historical review of hormone therapy is as follows:\n1) As early as in the Pre-Chin period many animal organs with hormones, e.g., liver, heart, spleen, lung, kidney, or gastro-intestines, were used as ceremonial or ordinary food. In order to achieve the desire of eternal youth the idea of creating a certain maraculous medicine (靈藥) was developed. To eliminate the sexual desire castrectomy was performed as a mean of “punishment in royal households” (官刑) and “eunuchoids”(宦官) were appreinted as servants of ‘royal households. Further, “cosmetic drugs”(媚藥) were sought to beautify the bodily development. Therefore, it seems probable that there was a germination of the idea, however obscure it may have been, which may be associated with the modern hormone therapy.\n2) During the Chin-Han period many kinds of animal-organs and their secretions were used as therapeutics. Many of them were found to concide with the organ therapy of today’s hormone theory.\nThe method of achemy was developed to produce the “wonder drug”(仙藥) of attaining eternal youth. There have been many kinds of medicines used for reducing the body weight and prolonging life. However, generally it is difficult to explain the logic of such therapies from the point of view of modern hormone theory.\nThe knowledge concerning the sex hormone was further developed during this perioe: among many theories and techniques the most well-known are (a) “Pushun”(補腎) theory which aimed at accentuate the sexual ability boosting the kidney function, (b) “Pomuh”(胞脈) theory which viewed the strengthening female reproductive organs such as uterus and ovaries, (c) “Pangjoong”(房中) technique which Controlled the sexual desire and secretions of semen, (d) exchange of pants and shorts(褲襠) between the opposite sexes in the hope of pervention of over sexual activity in the convalescent patients, as well as (e) employment of eunuchoids in the royal household. In addition, female hormone therapy and “cosmetic\n수 있으리라는 뜻으로도 볼 수 있을 것이다.\n따라 祭物로써 需用되었다.\n\n「心」은 禮記月令(卷三)에 中央土節에는 「祭先心」이라 하고 5) 禮記明堂位第十四(卷六)에는 夏後氏는 心을 祭하고 殷은 肝을 祭하고 周는 肺를 祭한다 라고 하여 心, 肝, 肺의 臟器들이 夏, 殷, 周時代에 이미 祭需로 使用되었다. 그런데 夏, 殷, 周三代의 祭需에 臟器를 달리한 것은 方氏의 註에 依하여 三代가 各各 그 勝한 바를 祭한 까닭이다. 夏는 黑을 尚하므로 赤을 勝하기 為하여 心을 祭하고 殷은 白을 尚하므로 青을 勝하기 為하여 肝을 祭하고 周는 赤을 尚하므로 白을 勝하기 為하여 肺를 祭한다라 하였다 6) . 이러한 註解는 五行說에 依한 相生相克의 類推“analogy”에 不過한 것이지마는 夏, 殷, 周時代부터 많은 臟器들이 祭需로써 食用에 供하게 되었던 것만은 疑心할바 아니다.\n그뿐 아니라 詩傳大雅에 「嘉猷脾嘗」이라하고, 禮記 卿飲酒義에는 「嘯肺嘗禮也」라하여, 脾와 肺가 直接으로 食用에 이바지하였다. 이제 五臟과 祭禮를 行한 季節에 五行을 配合시켜 表로써 記하면 다음과 같다.\n| 五行 | 臟器 | 季節 |\n| --- | --- | --- |\n| 金 | 肝 | 孟,仲,季秋 |\n| 土 | 心 | 中央土節 |\n| 木 | 脾 | 孟,仲,季春 |\n| 火 | 肺 | 孟,仲,季夏 |\n| 水 | 腎 | 孟,仲,季冬 |\n表에 記한 臟器와 季節과의 順位에 關하여는 그議論이 歸一되지 않는 것이 있으나, 그 配置가 五行說에 依據되었다는데에는 意見이 거의 一致된다.\n「脾」는 禮記月令에 孟春 仲春 季春의 月에는 「祭先脾」라 하였고, 「肺」는 孟夏 仲夏 季夏의 月에 「祭先肺」라 하였고, 「腎」은 孟冬 仲冬 季冬의 月에 「祭先腎」이라 하여 7) 脾, 肺, 腎의 臟器들도 亦是 各季節에\n五行說은 元來로 古尙書說과 今尙書說이 따로 있어 五行과 五臟의 配合을 달리하고 있다. 이 表에 配列된\n\ndurgs\" were widely utilized, It appears that there have been a great development in the knowledge of sex hormone therapy.\nSome of the methods used for boosting the sexual activity are directly related with the methods of aiding the kidney function applying the traditional analogy existed between the two functions. Some of the female hormone therapeutics and \"cosmetic drugs\" are also hardly explained with the present theory of hormone therapy. However, compared with the former period, the general knowledge of organ-therapy have become clear and some of the applications of sex hormone therapy are even reasonable from the modern hormone therapy.\n3) In Woi-Chin and Nan-Be-Jo periods a number of organs of various animals, which have been provided to have practical values in the modern hormone therapy, were added in the public usage.\nThe secretion of organ such as saliva, semen, urine, feces or blood were utilized and these may be associated with the modern hormone therapy. A remarkable fact may be said with the treatment of goiter. The thyroid gland of animals, or \"Yeh\", (醫) was used for this objective; this is in agreement with the present hormone therapy. It is interesting to note that urine, especially that of children, (童便) was used as amean of therapy.\nThere was little progress in obtaining the medicine for eternal youth, and the sex hormone therapy also by and large followed the traditional methods. However, there was a considerable progress in the technique of controlling the ejaculation. With the development of organ-therapy, drugs related to sex hormone and cosmetics were applied in the clinical use. It may be said that during this period the knowledge on the sex hormone was systematized scientifically to a certain dgeree.\n4) In the She-Tang period, organs and secretions are increased in kind compared with the previous period and pharmacological knowledge also showed some progress. However, generally speaking, no new ideas were created during the period. In the technique of attaining eternal youth, massage, (按摩) breathing (調氣) method, diet (服食) and \"Pangjoong Pu-ih\" (房中補益) (techniques related to control the amount of ejalculation are practiced widely but there was little progress in the medicine for eternal\n다하여 祭物로서의 腸胃들의 次序가 配定되어 있다 9) .\n\n順位는 古尙書說에 依據되어므로 現在 東方醫學에서 採用되고 있는 今尙書說과 一致하지 않는다. 今尙書의 五行說에 依據하면 肝은 木藏으로써 春節, 心은 火藏으로써 夏節, 脾는 土藏으로써 中央, 膽는 金藏으로써 秋節에 配當될 것이다. 則 肝 膽은 古, 今尙書說이 一致되어므로 表와 같이 水藏으로써 冬節에 配合된다 8) .\n儀禮「少牢饋食禮 第十六」에는 鼎의 饌器를 定하는 데 脊骨, 脊骨과 함께 腸胃들이 列舉되어 있어 動物의 腸胃도 五藏과 합제 祭物로써 널리 需用되었던 것을 다수 있다 10) .\n\n(二)\n다음은 長生不死의 思想이 關한 것이다. 本思想이 漢土民族의 思想史上에 重要한 位置를 차지하고 있는 것은 새삼스러히 말 할것도 없는 것이지만 本思想과 開 聯이 깊은 것으로써 다음과 같은 것을 들 수 있다.\n이와같이 本表의 配合의 順位가 古尙書說에 依據되었다는 것은 一面으로는 本五行說이 漢以前時代の 思想的 傳統으로 確認할 수 있다는 點에서도 더욱 興味을 그는 바이다.\n山海經, 第五 中山經에 大驥山에 養狀과 같은 猿이 라는 草가 있는데 服하면 天치 않는다 타하고 11) , 同經의 海外南經에 적혀 있는 「不死之民이 그 東에 있어 爲 人이 黑色인데 壽不死이다」는 句를 註한 郭瑛의 文에 北山上에 不死樹가 있어 食하면 곧 壽하고 또 赤泉이 있어 飲하면 不老이라 12) 하였고, 同經의 西山經에 西北四百二十里의 峯山에 白玉이 람으니 이것이 玉齊이 타 하였는데 郭瑛은 河圖玉版을 引用하여 「少室山上에\n그리고 앞에서 記한 五藏으로써 動物의 腸胃들이 많이 食用에 供하게 되었다.\n儀禮(公食大失禮 第九)에 祭物을 陳設하는데「腸胃七, 同祖」이라하고 또는 「腸胃——皆橫諸祖」이라하여 腸胃가 祭需으로써 祖에 陳하였으므로 同篇의 「賓設正饌」의 條는 祖를 設하는 次序으로써 豆의 西上에는 牛, 羊, 豕를 陳하고 魚는 牛의 南에 있고 腸胃는 다음이\n\nife. In the sex hormone therapy, with the development of the clinical knowledge of organs and their secretions, the application of Sex hormone derivatives was greatly increased.\n5) There was some progress in utilization of organs and their secretions as seen by the usage of placenta of the new born male infant (Zuh Huh Chu)(紫河車) and \"Chu Shi\"(秋石) which was prepared from the human urine. However, no new knowledge was found during the Swoong and Jin-Won Periods. There was little change in the development of durgs achieving the eternal youth and the traditional knowledge of controlling secretion Of sex hormone was maintained. In the field of sex hormone therapy, the organ therapy gained more practical use but it followed the same principles prevailed in the preceeding periods.\n6) and 7) During Mhing and Ching Periods, the clinical applications of organs and their secretions expanded somewhat and the knowledge of eternal youth and the sex hormone therapy made some progress. However, there was essentially no advance over the preceeding periods.\nIn summary, the knowledge concerning organ therapy was already originated during Pre-Chin Period that was more than 2,000 years ago. In the period of Chin-Han not only the knowledge showed progress but also clinical applications, which may be reasonable from the modern hormone therapy, were developed.\nIn the Woi-Chin and Nan-Be-Jo Periods, the clinical therapeutic methods of various [animals] organs and their secretions was established. The knowledge concerning sex-hormone therapy made progress and it was systematized scientifically to a certain degree.\nFrom She-Tang Period to Swoong and Jin-Won Periods, the scope of the knowledge became wider but there was no specific advance made. Especially, during Mhing and Ching Periods and thereafter practically no progress was made till the presnt time.\nTherefore it may be concluded that the knowledge concerning the hormone therapy reached its peak during woi-Chin and Nan-Be-Jo Periods and after She-Tang Period there was little development of the theory and technique and the knowledge was merely carried over year after year.\n\n白玉膏가 있으니 一服하면 곧 仙이 된다 라고하였다. 仙은 山海經 海內北經에「蓬莱山 在海中」이라는 句의 郭璞註에 「上에 仙人이 있어 宮室이 모두 金玉으로 되어 息獸가 다 白하여 바라 보던 雲과 같이 渤海中에 있다」라 하였고, 史記封禪書에는「蓬莱 方丈 瀛州는 三神山이니 渤海中에 있다라고 傳하여 지며 諸仙人과 不死藥이 모두 이에 있다」라 하여, 蓬莱等의 三神山에 있는 仙人들은 不死藥을 먹어 長生不死할 수 있다는 것이다. 그러므로 服하여 仙이 되는 白玉膏가 不死藥의 一種인 것을 짐작할 수 있다 13) . 그리고 同經의 大荒南經에는 不死之國 阿姓이 있으니 甘木을 食한다 라고 하였는데 그 註에 「甘木은 곧 不死樹이니 食하면 食지 않는다」라 하여 14) , 長生不死의 食料로써 狼, 不死樹, 玉膏, 甘木들이 列舉되어 있다.\n으리라는 近世의 「홀몬」說에 비슷한 點이 있는 것을 聯想할 수 있다. 그리고 同經의 大荒南經에 「有巫山者 西有黃鳥 斎樂入齋」라는 句의 註에 天帝神仙藥이 이에 있다라는 것을 明示한 것도 이런 類에 屬한 것일 것이다 15) .\n(三)\n다음은 性的 機能에 關한 것인데 山海經의 西山經에 西三百二十里 蟠家山에 葉아 寒와 같은 草가 있어 그 本이 桔梗과 같고 검은 꽃인데 實치 않는다. 이름은 菁蓉인데 食하면 子를 못 낳게 한다라 하고 16) , 同經의 中山經에도 東二十里 苦山上에 黃棘아란 나무가 있어 누른꽃 둥근葉 그 實은 蘭과 같은데 服하면 子女는 生치 못한다 17) 라 하여, 菁蓉과 黃棘를 服하면 妊娠을 할 수 없는것 같이 되어 있어 어느 一定한 藥劑로써 男女의 性「홀몬」에 對한 内分泌의 機能을 抑止시킬 수 있는 것 같이 알았던 것이다.\n이러한 食料들이 實際에 있어 果然 젊어질수 있는 「홀몬」을 含有하고 있는지는 알수 없는 일이지다는, 어떤 一定한 物質로써 長生不老를 얻을 수 있으리타는 思想은 一定한 「홀몬」劑의 供給으로 다시 젊어질수 있\n同經의 西山經에 西次三經의 首인 崇吾山의 淵에 紅花 黑理 共實은 枳와 같은 나무가 있어 食하면 子孫에\n\n後宮에 奉職케 하였던 것이다 25) .\n宜한다라 하고 18) ,同經의 中山經에 東十里 青要山에 嫺라는 鳥가 있어 그狀이 鹿와 같은데 青身 朱目 赤尾인데 食하면 子가 宜하다 19) 라 하고,同經의 南山經에도 東三百七十里 柢陽山에 馬와 같은 白首,그 文은 虎와 같은 赤尾의 獸類인데 그 名은 鹿蜀이다. 佩하면 子孫에 宜한다 20) 라 하였다. 子孫에 宜케한다는 것은 무엇을 가르킨 것인지 速断하기 어려우나 그 意味가 子孫들을 生產하는데 좋을 것이라는 뜻으로 解釋할 수 있으므로 이러한 植物들이 生殖器의 内分泌 機能을 促進시키는 刺戟劑인 것 처럼 알았던 것이 아닌가 생각된다. 그리고 同經의 海外西經에 女子國이 巫咸北에 있어 兩女子가 居水周之라 하였는데 그 註에 「黃池가 있어 婦人 이 入浴하여 出하면 곧 懷任한다 21) 라 하였다. 이것은 黃池의 水가 特히 妊娠과 關聯이 있다는 것을 表示한 것 일 것이다.\n이와같이 先秦時代에 去勢의 宮刑을 行하는 以外에 男子들을 去勢시킨 宦官의 制度가 있었던 것을 짐작할 수 있는데 이러한 制度들은 去勢를 함으로써 生殖의 機能을 喪失시키며 또는 性慾을 減退케 하여 男性特有의 肉體的 精神的 發育이 되지 못 하는 것을 알았기 때문이다.\n現代의 内分泌學에서 睪丸摘出에 關한 臨床的 觀察의 하나로 듣고 있는 類宦官症 “Eunuchoidism”이라는 것도 이런 類에 屬하는 것이다.\n이러한 症狀은 去勢를 함으로써 그 細精管에서 精蟲이 産出되지 않고 또는 男性生殖器의 發育을 侶進시키는 獨特한 畢丸 「홀몬」이 分泌되지 않는데에도 일어나는 것이라는 現代 「홀몬」學說을 짐작한 것은 勿論아니 다. 그러나 어쨌든 그 當時에 이미 現在와 같은 性「홀몬」學說에 비슷한 思想이 胎動되어 오지 않았던가를 想像할 수 있을 것이다 26) .\n그리고 하나 더 注意할 것은 禮記「文王世子」에 「公族無宮刑 不窮其類也」라는 句의 註에 宮刑을 受한 者는 生理를 絕하는 故로 腐刑이라 이른다. 木의 朔腐와 같이 發生이 없다. 이 刑은 公族에는 미치지 않는다 22) 라고 하였을 뿐 아고, 宮刑은 어떻게 하는 것 이라고는 全然 言及되어 있지 않다. 그러나 本文에 宮刑을 없애는 것은 其類를 窮치 않는 것이라 하였고, 그 註에도 宮刑은 生理를 絕하고 朔腐의 木과 같이 發生이 되지 않는 것 이라 하였으므로, 이 刑은 男子의 生殖機能을 禁斷시키는 體刑의 一種인 것을 推想할 수 있다. 그런 데 前漢書 景帝紀에 「死罪 欲腐者 許之」라는 句를 註한 如淳의 文에는 「腐는 宮刑이니 丈夫의 勢를 割하여 다시 子를 生치 못한다. 腐木이 實을 生치 듯하는 것과 같다 28) 라고 적혀 있어, 宮刑이 男子의 勢 即 畢丸을 摘出“Castration”하는 體刑이라는 것을 밝히고 있다. 書傳(卷十) 呂刑에 「宮辟」의 刑을 註한 文에 「宮은 淫刑也라 男子의 勢를 割하는 것」이라 하고, 前漢書 本志 刑法志 第三卷에 宮罪의 條에 顧師古가 宮은 淫刑也라 男子割腐이라 24) 고 註한 것도 이런 意味이다.\n그리고 또는 媚好의 藥材로서 利用된 植物들이 있다. 山海經의 中山經에 東二百里 姑烽山에 죽은 斎女가 化하여 蓄草가 되었는데 그 꽃은 黃하고 그 實은 菟正과 같은데 服하던 人을 媚케 한다 27) 라 하고, 또 同經에 東十里 青要山에 薮狀과 같은 方莖 黃華 赤實 그 本이 藥本과 같은 荷草가 있는데 服하면 사람으로서 다시 美艷케 된다 28) 라 하여, 蓄草와 荷草가 媚藥으로써 쓰여 졌으므로 그 當時에 이미 身體發育을 美艷케 시키는 「홀몬」의 分泌와 關聯이 깊은 藥草들이 治療劑로서 應用되게 되었던 것을 推想할 수 있다.\n(四)\n以上先秦時代의 記述로 認定할 수 있는 文獻에 依하면 「홀몬」作用에 關聯이 깊은 肝臟을 비롯한 動物의 各種 臟器들이 많이 食料로써 需用되었으며, 또는 近代의 「홀몬」療法을 聯想할 수 있는 長壽의 盤藥에 關한 長生不老의 思想, 男女의 性 「홀몬」作用으로 부터 일어나는 妊娠 또는 斷種과 性慾을 없애게 하는 去勢術의 施行, 身體의 發育을 美化케하는 媚藥의 利用들을 들 수 있다. 이러한 思想과 藥劑들이 實際에 있어 어느 程度의 治療의 效果를 드러내게 되었는지는 速断하기 어려우나 적어도 臟器를 食用에 供한 것은 近世「홀몬」療法의 主劑인 臟器療法을 聯想할 수 있으며, 斷種을 目的으로 하고 性慾을 減退하기 為한 去勢術의 施行은 男性特有의 畢丸 「홀몬」分泌에 對한 思想이 이때부터 暗暗裏에 萌芽되어 온 것이 아닌가를 推想하여도 좋으리라고 믿는다.\n\n禮記月令에 「仲冬之月——令奄尹,申宮令」이라는 句의 註에 「奄尹은 群奄의 長이다. 精氣가 奄閉하므로 闕人이라고 이름한다」라고 적혀 있다. 周禮(天官家宰第一)에 奄人의 制度가 列舉되어 있는데 그 註에 「奄은 精氣閉藏者이니 今謂之宦人이라」하고, 後漢書 宦者列傳에 「漢中興의 初에 宦官은 모두 闕人을 用한다라고 하였고, 段玉裁의 說文解字注에도 周禮의 註를 引用하여 奄을 宦人이라 하였고, 辭源에도 「奄人은 宦官을 이름하라」하고 또는 「男子去勢曰闕이니 本作奄이라」하여 男子들을 去勢시켜 奄 또는 闕人이라는 이름으로써",
+  "modern_translation": "동양의학에 있어서의 「호르몬」요법에 관한 의사학적 연구(1)\n\n저자: 한승연\n\n<목차>\n서문\n1. 선진시대\n2. 진한시대\n3. 위진 및 남북조시대\n4. 수당시대\n5. 송 및 금원시대\n6. 명 시대\n7. 청 시대\n종합\n\n서문\n발전되어 온 그 지식의 조직된 내용을 밝히는 것은 학술적으로 흥미로운 문제이려니와, 특히 의학적 지식은 그 민족의 일반 문화 내지 사상과 긴밀한 관련을 갖고 있는 것이므로 그 지식의 시대적 변천을 살펴보는 것은 동양 문화 또는 동양 사상의 연구에는 중대한 의의를 갖고 있다.\n\n동양의학이라는 말은 동양 민족들을 중심으로 삼아 발전되어 온 종합의학적 지식인 한방의학(漢方醫學)을 가리킨 것인데, 서양에서 발전되어 온 분석의학(分析醫學)을 흔히 서양의학이라고 부르는데 대한 한방의학 지식의 총칭이고, 어떤 지역적인 동양을 가리킨 것은 아니다.\n\n현재 우리나라에서도 보건행정이나 의학교육에 있어 서의학과 함께 한의학(漢醫學)을 이용하고 있다. 이러한 현상이 과연 한의학에 대한 정확한 인식에 기본된 것인지 아닌지는 의문이 없지 않다. 그러나 이러한 현상이 지금까지 존속되고 있는 것은 한의학의 체계 중에 실제 치료상에 이용될 많은 요소가 포함되어 있기 때문이며, 또는 우리 민중의 일반 생활에 있어 의학적 지식으로서의 요구에 응할 만한 어떤 조건이 갖추어져 있기 때문이 아닌가 생각된다.\n\n그런데 한의학의 연구에 있어 특히 「호르몬」요법에 관한 지식은 그 사상의 발전이 비교적 오래 되고, 또는 동양 민족들의 사회생활에 깊이 스며 들어 있는 불로장생(不老長生)에 관한 선도적(仙道的) 사상과 성적 기능을 조절하는 여러 술법에도 깊은 관련을 갖고 있다.\n\n그러므로 한방의학 중에 흩어져 있는 「호르몬」요법에 관한 지식의 발전되어 온 자취를 살펴보는 것은 의학을 연구하는 학자로서 흥미로운 과제의 하나라고 생각된다.\n\n그러므로 한의학은 근대 임상의학의 과학적 연구의 자료로서, 또는 민중의 사회생활의 학술적 연구의 대상으로서 의의 있는 여러 요소를 가지고 있다고 볼 수 있다.\n\n그리하여 본 연구에 있어 먼저 「호르몬」요법의 기본이 되는 각종 동물들의 장기 및 그 분비물들에 관한 적용된 범위를 밝히고, 그 다음에는 불로장생을 구하기 위한 약재들과 또는 성적 기능을 조절하는 여러 술법들을 설명할까 한다. 그런데 본 지식의 학술적 가치를 비평함에 있어서는 한서(漢書) 등에 흩어져 있는 내용을 그대로 검토하는 것보다는 오히려 그 지식을 현대 「호르몬」요법의 학설에 비추어 시대적으로 구분 고찰하는 것이 그 지식의 변천된 자취를 쉽게 밝히는 방법이 되리라고 믿는다.\n\n전자인 과학적 연구에 있어서는 한약의 연구로 말미암아 현대의학에 합류된 유효약제들이 많이 발견된 것은 우리들이 이미 다 아는 바이며, 침구술(鍼灸術) 같은 것도 근대 생리학자나 내과학자들의 견지에서 연구하려는 경향이 높아지고 있다. 그뿐 아니라 오랜 경험을 토대로 한 그의 치법(治法)의 집적 중에는 근대의학에 비익(裨益)될 단한 주옥(珠玉)의 발견도 예상할 수 있다.\n\n후자인 학술적 연구대상으로는 한방의학이 가진 사회적 의의라고 할까, 혹은 문화사적 의의라고도 할 수 있을 것이라고 생각하지마는, 과거 2천 년 이상에 걸쳐\n\n이제 그 시대를 다음과 같이 구분하기로 한다.\n1. 선진시대 2. 진한시대 3. 위진 및 남북조시대 4. 수당시대 5. 송 및 금원시대 6. 명 시대 7. 청 시대\n\n* 본 논문의 요지는 1960년 9월호 대한의학협회지에 이미 발표되었음 (학위논문)\n\n이러한 시대적 구분은 한방의학 지식의 변천을 설명하는 데 있어서는 여러 가지의 불편과 부자연스러운 느낌을 주는 점이 없지 않다. 그러나 보통 사가들의 정치적 변동에 의하여 구분하는 시대에 따르는 것이 그 지식의 변천을 쉽게 이해하는 데 도움이 되리라고 믿는다.\n\n(一)\n각종 장기에 관하여는 한방의학(漢方醫學)의 오행설(五行說)에 의한 순서에 따라 간(肝)으로부터 시작할까 한다.\n\n1. 선진시대\n\n「간」은 예기월령(禮記月令, 권3)에 맹추(孟秋), 중추(仲秋), 계추(季秋)의 달에는 「제선간(祭先肝)」이라 적혀 있어 추절(秋節)의 제수(祭需)로써 간을 사용하였는데, 간이 제수로 쓰여진 것은 식용에도 이바지할 수 있다는 것이다. 1)\n\n선진시대와 같은 고대에 있어 한민족(漢民族)이 근대의 「호르몬」요법에 관한 지식을 가지지 못하였을 것은 으레히 짐작할 것이다. 그러나 선진시대의 사상을 전한 것에 틀림이 없으리라고 알려지고 있는 산해경(山海經)을 비롯한 의례(儀禮), 예기(禮記), 장자(莊子), 여씨춘추(呂氏春秋) 등의 여러 기록들 중에는 각종 동물의 장기들이 식용으로 공급된 것이 있으므로, 또는 장생불사(長生不死)의 사상, 임신을 가능하게 하는 약초, 생산을 단절시키는 거세술(去勢術)의 시행, 미약(媚藥)으로 사용된 식물들을 볼 수 있다.\n\n그리고 예기내칙(禮記內則, 권5)에는 팔진미(八珍味)의 하나로서 「간체(肝替)」라는 것이 들어 있는데, 간체는 개간을 그 체(替)로써 보들보들하게 되도록 유구(濡灸)한 것이다. 2)\n\n의례(儀禮, 특성15) 사거전헌시(嗣舉奠獻尸)에 제주(祭主)가 재배계수(再拜稽首)하여 나아가 간을 받고, 자리에 돌아와 간을 먹는다고 적혀 있어 3) 선진시대에 동물들의 간장의 이용이 널리 식용되었던 것을 알 수 있다.\n\n이러한 지식들은 근대 「호르몬」요법과 관련이 깊은 것으로서 동양의학에 있어서의 「호르몬」요법적 발전되어 온 사상적 전통을 살펴보는 데 족한 자료가 되리라고 믿는다.\n\n그리고 예기내칙(禮記內則, 권5)에는 얻지 못한 장기로서 간, 간안신(肝雁腎), 심오(鰓奧, 비장), 록위(鹿胃) 등이 열거되어 있는데 4) 이것은 한편으로는 이러한 동물들의 다른 장기들은 식용으로 공급될 수 있으리라는 뜻으로도 볼 수 있을 것이다.\n\n따라 제물(祭物)로써 수요(需用)되었다.\n\n「심(心)」은 예기월령(禮記月令, 권3)에 중앙토절(中央土節)에는 「제선심(祭先心)」이라 하고 5) 예기명당위(禮記明堂位, 권6)에는 하후씨(夏後氏)는 심을 제하고, 은(殷)은 간을 제하고, 주(周)는 폐(肺)를 제한다 라고 하여 심, 간, 폐의 장기들이 하, 은, 주 시대에 이미 제수로 사용되었다. 그런데 하, 은, 주 삼대(三代)의 제수(祭需)에 장기를 달리한 것은 방씨(方氏)의 주(註)에 의하여 삼대가 각각 그 승(勝)한 바를 제한 까닭이다. 하는 흑(黑)을 상(尚)하므로 적(赤)을 승하기 위하여 심을 제하고, 은은 백(白)을 상하므로 청(青)을 승하기 위하여 간을 제하고, 주는 적(赤)을 상하므로 백(白)을 승하기 위하여 폐를 제한다라 하였다 6). 이러한 주해(註解)는 오행설에 의한 상생상극(相生相克)의 유추(analogy)에 불과한 것이지마는, 하, 은, 주 시대부터 많은 장기들이 제수로서 식용으로 공급하게 되었던 것만은 의심할 바 아니다.\n\n그뿐 아니라 시전(詩傳) 대아(大雅)에 「가유비상(嘉猷脾嘗)」이라 하고, 예기 경음의(禮記 卿飲酒義)에는 「소폐상례야(嘯肺嘗禮也)」라 하여, 비(脾)와 폐(肺)가 직접으로 식용으로 이바지하였다. 이제 오장(五臟)과 제례를 행한 계절에 오행을 배합시켜 표로써 기(記)하면 다음과 같다.\n\n| 오행 | 장기 | 계절 |\n| --- | --- | --- |\n| 금(金) | 간(肝) | 맹, 중, 계추 |\n| 토(土) | 심(心) | 중앙토절 |\n| 목(木) | 비(脾) | 맹, 중, 계춘 |\n| 화(火) | 폐(肺) | 맹, 중, 계하 |\n| 수(水) | 신(腎) | 맹, 중, 계동 |\n\n표에 기재한 장기와 계절과의 순위에 관하여는 그 논의가 귀일(歸一)되지 않는 것이 있으나, 그 배치가 오행설에 의거되었다는 데에는 의견이 거의 일치된다.\n\n「비(脾)」는 예기월령에 맹춘(孟春), 중춘(仲春), 계춘(季春)의 달에는 「제선비(祭先脾)」라 하였고, 「폐(肺)」는 맹하(孟夏), 중하(仲夏), 계하(季夏)의 달에 「제선폐(祭先肺)」라 하였고, 「신(腎)」은 맹동(孟冬), 중동(仲冬),계동(季冬)의 달에 「제선신(祭先腎)」이라 하여 7) 비, 폐, 신의 장기들도 역시 각 계절에\n\n오행설은 원래로 고상서설(古尙書說)과 금상서설(今尙書說)이 따로 있어 오행과 오장의 배합을 달리하고 있다. 이 표에 배열된\n\n다하여 제물로서의 장위(腸胃)들의 차서가 배정되어 있다 9).\n\n순위는 고상서설에 의거되었으므로 현재 동방의학(東方醫學)에서 채택되고 있는 금상서설과 일치하지 않는다. 금상서의 오행설에 의거하면 간은 목장(木藏)으로써 춘절(春節), 심은 화장(火藏)으로써 하절(夏節), 비는 토장(土藏)으로써 중앙, 담은 금장(金藏)으로써 추절(秋節)에 배당될 것이다. 즉 간 담은 고, 금상서설이 일치되므로 표와 같이 수장(水藏)으로써 동절(冬節)에 배합된다 8).\n\n의례(儀禮) 「소뢰궤식례(少牢饋食禮) 제십육」에는 정(鼎)의 찬기(饌器)를 정하는 데 척골(脊骨), 척골과 함께 장위들이 열거되어 있어 동물의 장위도 오장과 함께 제물로서 널리 수요되었던 것을 다수 있다 10).\n\n(二)\n다음은 장생불사(長生不死)의 사상에 관한 것이다. 본 사상이 한토민족(漢土民族)의 사상사상에 중요한 위치를 차지하고 있는 것은 새삼스러이 말할 것도 없는 것이지만 본 사상과 관련이 깊은 것으로써 다음과 같은 것을 들 수 있다.\n\n이와 같이 본 표의 배합의 순위가 고상서설에 의거되었다는 것은 한편으로는 본 오행설이 한 이전 시대의 사상적 전통으로 확인할 수 있다는 점에서도 더욱 흥미를 끄는 바이다.\n\n산해경(山海經), 제5 중산경(中山經)에 대려산(大驥山)에 양상(養狀)과 같은 원(猿)이라는 풀이 있는데 복용하면 천치(天치) 않는다 하고 11), 동경의 해외남경(海外南經)에 적혀 있는 「불사지민(不死之民)이 그 동에 있어 위인(爲人)이 흑색(黑色)인데 수불사(壽不死)이다」는 구를 주(註)한 곽영(郭瑛)의 문에 북산상(北山上)에 불사수(不死樹)가 있어 먹으면 곧 수(壽)하고 또 적천(赤泉)이 있어 마시면 불노(不老)이라 12) 하였고, 동경의 서산경(西山經)에 서북 사백이십 리의 봉산(峯山)에 백옥(白玉)이 많으니 이것이 옥제(玉齊)이 타 하였는데 곽영(郭瑛)은 하도옥판(河圖玉版)을 인용하여 「소실산상(少室山上)에\n\n그리고 앞에서 기재한 오장으로써 동물의 장위들이 많이 식용으로 공급하게 되었다.\n\n의례(儀禮, 공식대실례第九)에 제물을 진설(陳設)하는데 「장위칠, 동조(腸胃七, 同祖)」이라 하고 또는 「장위——개횡제조(腸胃——皆橫諸祖)」이라 하여 장위가 제수로서 조(祖)에 진(陳)하였으므로 동편의 「빈설정찬(賓設正饌)」의 조는 조를 설(設)하는 차서로써 두(豆)의 서상(西上)에는 우(牛), 양(羊), 시(豕)를 진하고 어(魚)는 우의 남(南)에 있고 장위는 다음이\n\n백옥고(白玉膏)가 있으니 일복(一服)하면 곧 선(仙)이 된다 라고 하였다. 선은 산해경 해내북경(海內北經)에 「봉래산(蓬莱山) 재해중(在海中)」이라는 구의 곽박주(郭璞註)에 「상에 선인(仙人)이 있어 궁실(宮室)이 모두 금옥(金玉)으로 되어 식수(息獸)가 다 백(白)하여 바라 보던 운(雲)과 같이 발해중(渤海中)에 있다」라 하였고, 사기봉선서(史記封禪書)에는 「봉래(蓬莱), 방장(方丈), 영주(瀛州)는 삼신산(三神山)이니 발해중에 있다라고 전하여 지며 제선인(諸仙人)과 불사약(不死藥)이 모두 이에 있다」라 하여, 봉래 등의 삼신산에 있는 선인들은 불사약을 먹어 장생불사할 수 있다는 것이다. 그러므로 복용하여 선(仙)이 되는 백옥고가 불사약의 일종인 것을 짐작할 수 있다 13). 그리고 동경의 대황남경(大荒南經)에는 불사지국(不死之國) 아성(阿姓)이 있으니 감목(甘木)을 식한다 라고 하였는데 그 주에 「감목은 곧 불사수이니 먹으면 먹지 않는다」라 하여 14), 장생불사의 식료(食料)로써 낭(狼), 불사수, 옥고, 감목들이 열거되어 있다.\n\n으리라는 근세의 「호르몬」설에 비슷한 점이 있는 것을 연상할 수 있다. 그리고 동경의 대황남경에 「유무산자(有巫山者) 서유황조(西有黃鳥) 재락입재(齋樂入齋)」라는 구의 주에 천제신선약(天帝神仙藥)이 이에 있다라는 것을 명시한 것도 이런 류에 속한 것일 것이다 15).\n\n(三)\n다음은 성적 기능에 관한 것인데 산해경의 서산경에 서삼백이십 리 반가산(蟠家山)에 엽아한(葉아寒)과 같은 풀이 있어 그 본이 길경(桔梗)과 같고 검은 꽃인데 실치 않는다. 이름은 청용(菁蓉)인데 먹으면 자(子)를 못 낳게 한다라 하고 16), 동경의 중산경에도 동이십 리 고산상(苦山上)에 황극아(黃棘아)란 나무가 있어 누른꽃 둥근 엽, 그 실은 난(蘭)과 같은데 복용하면 자녀(子女)는 생치 못한다 17) 라 하여, 청용과 황극을 복용하면 임신을 할 수 없는 것 같이 되어 있어 어느 일정한 약제로써 남녀의 성 「호르몬」에 대한 내분비(內分泌)의 기능을 억제시킬 수 있는 것 같이 알았던 것이다.\n\n이러한 식료들이 실제로 있어 과연 젊어질 수 있는 「호르몬」을 함유하고 있는지는 알 수 없는 일이지마는, 어떤 일정한 물질로써 장생불로를 얻을 수 있으리라는 사상은 일정한 「호르몬」제의 공급으로 다시 젊어질 수 있으\n\n동경의 서산경에 서차삼경(西次三經)의 수인 숭오산(崇吾山)의 연(淵)에 홍화(紅花) 흑리(黑理) 공실은 지(枳)와 같은 나무가 있어 먹으면 자손에\n\n후궁(後宮)에 봉직(奉職)케 하였던 것이다 25).\n\n의한다라 하고 18), 동경의 중산경에 동십 리 청요산(青要山)에 현(嫺)이라는 조(鳥)가 있어 그 모양이 녹(鹿)와 같은데 청신(青身) 주목(朱目) 적미(赤尾)인데 먹으면 자(子)가 의(宜)하다 19) 라 하고, 동경의 남산경(南山經)에도 동삼백칠십 리 저양산(柢陽山)에 마(馬)와 같은 백수(白首), 그 문(文)은 호(虎)와 같은 적미(赤尾)의 수류(獸類)인데 그 명은 녹촉(鹿蜀)이다. 패(佩)하면 자손에 의한다 20) 라 하였다. 자손에 의케 한다는 것은 무엇을 가르킨 것인지 속단(速断)하기 어려우나 그 의미가 자손들을 생산하는데 좋을 것이라는 뜻으로 해석할 수 있으므로 이러한 식물들이 생식기의 내분비 기능을 촉진시키는 자극제인 것처럼 알았던 것이 아닌가 생각된다. 그리고 동경의 해외서경(海外西經)에 여자국(女子國)이 무함(巫咸) 북에 있어 양여자(兩女子)가 거수주지(居水周之)라 하였는데 그 주에 「황지(黃池)가 있어 부인(婦人)이 입욕(入浴)하여 나오면 곧 회임(懷任)한다 21) 라 하였다. 이것은 황지의 수가 특히 임신과 관련이 있다는 것을 표시한 것 일 것이다.\n\n이와 같이 선진시대에 거세(去勢)의 궁형(宮刑)을 행하는 이외에 남자들을 거세시킨 환관(宦官)의 제도가 있었던 것을 짐작할 수 있는데 이러한 제도들은 거세를 함으로써 생식의 기능을 상실시키며 또는 성욕을 감퇴케 하여 남성 특유의 육체적 정신적 발달이 되지 못 하는 것을 알았기 때문이다.\n\n현대의 내분비학에서 고환적출(睪丸摘出)에 관한 임상적 관찰의 하나로 듣고 있는 유환관증(Eunuchoidism)이라는 것도 이런 류에 속하는 것이다.\n\n이러한 증상은 거세를 함으로써 그 세정관(細精管)에서 정충(精蟲)이 산출되지 않고 또는 남성 생식기의 발달을 촉진시키는 독특한 필환 「호르몬」이 분비되지 않는 데에도 일어나는 것이라는 현대 「호르몬」학설을 짐작한 것은 물론 아니다. 그러나 어쨌든 그 당시에 이미 현재와 같은 성 「호르몬」학설에 비슷한 사상이 태동(胎動)되어 오지 않았던가를 상상할 수 있을 것이다 26).\n\n그리고 하나 더 주의할 것은 예기(禮記) 「문왕세자(文王世子)」에 「공족무궁형 불궁기류야(公族無宮刑 不窮其類也)」라는 구의 주에 궁형을 수한 자는 생리(生理)를 절(絕)하는 고로 부식형(腐刑)이라 이른다. 목의 삭부(朔腐)와 같이 발생이 없다. 이 형은 공족에는 미치지 않는다 22) 라고 하였을 뿐 아니라, 궁형은 어떻게 하는 것이라고는 전혀 언급되어 있지 않다. 그러나 본문에 궁형을 없애는 것은 그 류를 궁치 않는 것이라 하였고, 그 주에도 궁형은 생리를 절하고 삭부의 목과 같이 발생이 되지 않는 것이라 하였으므로, 이 형은 남자의 생식 기능을 금단(禁斷)시키는 체형(體刑)의 일종인 것을 추상(推想)할 수 있다. 그런데 전한서(前漢書) 경제기(景帝紀)에 「사죄 욕부자 허지(死罪 欲腐者 許之)」라는 구를 주한 여순(如淳)의 문에는 「부는 궁형이니 장부(丈夫)의 세(勢)를 할(割)하여 다시 자를 생치 못한다. 부목이 실을 생치 듯하는 것과 같다 28) 라고 적혀 있어, 궁형이 남자의 세 즉 필환(畢丸)을 적출(Castration)하는 체형이라는 것을 밝히고 있다. 서전(書傳, 권십) 여형(呂刑)에 「궁벽(宮辟)」의 형을 주한 문에 「궁은 음형야(淫刑也)라 남자의 세를 할하는 것」이라 하고, 전한서 본지(本志) 형법지(刑法志) 제삼권에 궁죄(宮罪)의 조에 고사고(顧師古)가 궁은 음형야라 남자할부(男子割腐)라 24) 고 주한 것도 이런 의미이다.\n\n그리고 또는 미호(媚好)의 약재로서 이용된 식물들이 있다. 산해경의 중산경에 동이백 리 고봉산(姑烽山)에 죽은 제녀(斎女)가 화(化)하여 축초(蓄草)가 되었는데 그 꽃은 황(黃)하고 그 실은 토정(菟正)과 같은데 복용하던 인을 미(媚)케 한다 27) 라 하고, 또 동경에 동십 리 청요산에 수조(薮狀)와 같은 방경(方莖) 황화(黃華) 적실(赤實) 그 본이 약본(藥本)과 같은 하초(荷草)가 있는데 복용하면 사람으로서 다시 미염(美艷)케 된다 28) 라 하여, 축초와 하초가 미약(媚藥)으로써 쓰여졌으므로 그 당시에 이미 신체 발달을 미염케 시키는 「호르몬」의 분비와 관련이 깊은 약초들이 치료제로서 응용되게 되었던 것을 추상할 수 있다.\n\n(四)\n이상 선진시대의 기술로 인정할 수 있는 문헌에 의하면 「호르몬」작용에 관련이 깊은 간장을 비롯한 동물의 각종 장기들이 많이 식료로써 수요되었으며, 또는 근대의 「호르몬」요법을 연상할 수 있는 장수의 반약(盤藥)에 관한 장생불로의 사상, 남녀의 성 「호르몬」작용으로 부터 일어나는 임신 또는 단종(斷種)과 성욕을 없애게 하는 거세술의 시행, 신체의 발달을 미화케 하는 미약의 이용들을 들 수 있다. 이러한 사상과 약제가 실제로 있어 어느 정도의 치료의 효과를 드러내게 되었는지는 속단하기 어려우나 적어도 장기를 식용으로 공급한 것은 근세 「호르몬」요법의 주제(主劑)인 장기요법을 연상할 수 있으며, 단종을 목적으로 하고 성욕을 감퇴하기 위한 거세술의 시행은 남성 특유의 필환 「호르몬」분비에 대한 사상이 이때부터 암암리(暗暗裏)에 맹아(萌芽)되어 온 것이 아닌가를 추상하여도 좋으리라고 믿는다.\n\n예기월령에 「중동지월——령엄윤, 신궁령(仲冬之月——令奄尹, 申宮令)」이라는 구의 주에 「엄윤은 군엄(群奄)의 장이다. 정기(精氣)가 엄폐(奄閉)하므로 궐인(闕人)이라고 이름한다」라고 적혀 있다. 주례(周禮, 천관가재제일)에 엄인(奄人)의 제도가 열거되어 있는데 그 주에 「엄은 정기폐장자(精氣閉藏者)이니 금위지환인(今謂之宦人)이라」하고, 후한서(後漢書) 환자열전(宦者列傳)에 「한중흥(漢中興)의 초에 환관은 모두 궐인을 용(用)한다라고 하였고, 단옥재(段玉裁)의 설문해자주(說文解字注)에도 주례의 주를 인용하여 엄을 환인이라 하였고, 사원(辭源)에도 「엄인은 환관을 이름하라」하고 또는 「남자거세왈궐(男子去勢曰闕)이니 본작엄(本作奄)이라」하여 남자들을 거세시켜 엄 또는 궐인이라는 이름으로써"
+ },
+ "summary": "본 논문은 동양의학(한의학) 내에서 호르몬 요법의 역사적 변천을 의사학적 관점에서 고찰한 연구이다. 저자는 동양의학을 지역 개념이 아닌 동양 민족 중심의 종합의학인 한방의학으로 정의하며, 호르몬 요법 지식이 불로장생 사상 및 성적 기능 조절 술법과 깊이 연관되어 있음을 지적한다. 연구는 선진시대부터 청 시대까지 7개 시기로 구분하여 동물 장기 및 분비물의 식용·제사 활용, 장생불사 약재, 거세술(궁형·환관 제도), 미약(媚藥) 사용 등을 문헌 중심으로 검토한다. 선진시대에는 간·심·비·폐·신 등 오장이 제사 및 식용으로 널리 쓰였고, 산해경 등에 장생불사 약초, 임신 억제 식물, 신체 미용 약재 기록이 나타나 호르몬 관련 사상의 맹아를 보여준다. 특히 거세술이 생식 기능 상실과 성욕 감퇴를 초래함을 경험적으로 인식했으며, 이는 현대 내분비학의 유환관증(Eunuchoidism) 개념과 유사한 맥락으로 해석된다. 저자는 한서 등 원전 내용을 현대 호르몬 학설에 비추어 시대별로 구분 고찰하는 방법이 지식 변천 추적에 유효하다고 보며, 한의학의 과학적 연구 가치와 사회·문화사적 의의를 함께 강조한다.",
+ "scripts": {
+  "podcast_title": "한의학 속 호르몬 요법의 역사",
+  "narration": "동양의학에서 호르몬 요법의 흔적을 찾아보는 연구가 있습니다. 한승연 선생님의 논문은 선진시대부터 청 시대까지, 동양 의학 속 호르몬 관련 지식이 어떻게 변해왔는지 살핍니다. 이 연구는 단순히 약재를 나열하는 것이 아니라, 불로장생을 꿈꾸던 사상과 성적 기능을 조절하던 여러 방법이 호르몬 개념과 어떻게 맞닿아 있는지 들여다봅니다. 선진시대 기록을 보면 간, 심, 비, 폐, 신 같은 동물 장기가 제사나 음식으로 널리 쓰였습니다. 계절마다 특정 장기를 제물로 올리는 풍습은 오행설과 맞물려 있었고, 이런 관습은 훗날 장기 요법을 떠올리게 합니다. 산해경 같은 옛 문헌에는 오래 살게 한다는 약초나, 임신을 막는 식물, 몸을 아름답게 만든다는 미약도 등장합니다. 거세를 통해 생식 기능이 사라지고 성욕이 줄어든다는 경험도 이미 알려져 있었습니다. 환관 제도가 바로 그런 인식을 보여줍니다. 현대 내분비학에서 말하는 유환관증과 비슷한 맥락으로 볼 수 있습니다. 저자는 이런 지식들을 현대 호르몬 학설에 비추어 시대별로 나누어 보는 것이, 흩어진 기록의 변화를 추적하는 데 도움이 된다고 말합니다. 결국 한의학은 치료 요소를 담은 실용 지식이자, 민중의 삶과 문화를 비추는 연구 대상으로서 의미를 지닌다는 것이 이 논문의 시선입니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 한의학 속에 숨은 호르몬 요법의 역사를 살펴보려고 합니다. 1966년에 발표된 한승연 선생님의 논문을 바탕으로 이야기를 나눠보겠습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 반갑습니다. 이 논문은 동양의학, 즉 한방의학 안에서 호르몬 요법이 어떻게 이어져 왔는지 의사학적 관점에서 traced한 연구입니다. 지역 개념이 아니라 동양 민족 중심의 종합의학으로 한의학를 바라보고 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "선진시대 부분을 보면 동물 장기 이야기가 많이 나옵니다. 제사나 음식과 연결된 이유가 무엇일까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "예기월령 같은 기록을 보면 간, 심, 비, 폐, 신 같은 장기를 계절마다 제물로 올렸습니다. 오행설에 맞춰 장기와 계절을 배합한 것인데, 실제로는 식용으로 널리 쓰였습니다. 간체를 부드럽게 익혀 먹는 기록도 있고, 장위도 제사 음식으로 등장합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "장기를 먹는 풍습이 훗날 호르몬 요법과 연결된다고 본 부분이 인상적입니다. 불로장생 사상도 함께 다루었죠?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "그렇습니다. 산해경에는 불사수나 백옥고처럼 먹으면 오래 살거나 신선이 된다는 약재 이야기가 나옵니다. 봉래산 같은 삼신산에 불사약이 있다는 전설도 있고요. 실제로 젊음을 되찾게 하는 성분이 있는지는 알 수 없지만, 특정 물질로 장생불로를 얻을 수 있다는 생각 자체가 호르몬 개념과 맞닿아 있다고 봅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "성적 기능과 관련된 기록도 있다고 들었습니다. 임신이나 성욕을 조절하려는 시도들이 보이던가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "산해경에는 청용이나 황극아처럼 먹으면 아이를 낳지 못하게 한다는 식물이 나옵니다. 반대로 자손을 많이 얻게 한다는 새나 짐승 이야기도 있고요. 황지에 목욕하면 임신이 된다는 기록도 보입니다. 이런 자료들은 생식 내분비 기능을 억제하거나 촉진한다고 여겼던 흔적으로 읽을 수 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "거세 이야기도 빠지지 않더군요. 환관 제도를 호르몬 관점에서 어떻게 해석하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "궁형이나 거세술을 통해 생식 기능이 사라지고 성욕이 줄어든다는 사실을 경험적으로 알고 있었습니다. 현대 내분비학에서 고환을 적출하면 유환관증 같은 상태가 나타난다는 것과 비슷한 맥락입니다. 당시 사람들이 호르몬 학설을 알았던 것은 아니지만, 거세 뒤 신체와 정신 발달에 변화가 생긴다는 인식은 이미 있었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기 잘 들었습니다. 동양 의학의 오래된 기록 속에 호르몬을 둘러싼 생각이 이미 싹트고 있었다는 점이 참 흥미롭네요. 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 한의학 속에 숨은 호르몬 요법의 역사를 살펴보려고 합니다. 1966년에 발표된 한승연 선생님의 논문을 바탕으로 이야기를 나눠보겠습니다.\n\n전문가: 네, 반갑습니다. 이 논문은 동양의학, 즉 한방의학 안에서 호르몬 요법이 어떻게 이어져 왔는지 의사학적 관점에서 traced한 연구입니다. 지역 개념이 아니라 동양 민족 중심의 종합의학으로 한의학를 바라보고 있습니다.\n\n진행자: 선진시대 부분을 보면 동물 장기 이야기가 많이 나옵니다. 제사나 음식과 연결된 이유가 무엇일까요?\n\n전문가: 예기월령 같은 기록을 보면 간, 심, 비, 폐, 신 같은 장기를 계절마다 제물로 올렸습니다. 오행설에 맞춰 장기와 계절을 배합한 것인데, 실제로는 식용으로 널리 쓰였습니다. 간체를 부드럽게 익혀 먹는 기록도 있고, 장위도 제사 음식으로 등장합니다.\n\n진행자: 장기를 먹는 풍습이 훗날 호르몬 요법과 연결된다고 본 부분이 인상적입니다. 불로장생 사상도 함께 다루었죠?\n\n전문가: 그렇습니다. 산해경에는 불사수나 백옥고처럼 먹으면 오래 살거나 신선이 된다는 약재 이야기가 나옵니다. 봉래산 같은 삼신산에 불사약이 있다는 전설도 있고요. 실제로 젊음을 되찾게 하는 성분이 있는지는 알 수 없지만, 특정 물질로 장생불로를 얻을 수 있다는 생각 자체가 호르몬 개념과 맞닿아 있다고 봅니다.\n\n진행자: 성적 기능과 관련된 기록도 있다고 들었습니다. 임신이나 성욕을 조절하려는 시도들이 보이던가요?\n\n전문가: 산해경에는 청용이나 황극아처럼 먹으면 아이를 낳지 못하게 한다는 식물이 나옵니다. 반대로 자손을 많이 얻게 한다는 새나 짐승 이야기도 있고요. 황지에 목욕하면 임신이 된다는 기록도 보입니다. 이런 자료들은 생식 내분비 기능을 억제하거나 촉진한다고 여겼던 흔적으로 읽을 수 있습니다.\n\n진행자: 거세 이야기도 빠지지 않더군요. 환관 제도를 호르몬 관점에서 어떻게 해석하나요?\n\n전문가: 궁형이나 거세술을 통해 생식 기능이 사라지고 성욕이 줄어든다는 사실을 경험적으로 알고 있었습니다. 현대 내분비학에서 고환을 적출하면 유환관증 같은 상태가 나타난다는 것과 비슷한 맥락입니다. 당시 사람들이 호르몬 학설을 알았던 것은 아니지만, 거세 뒤 신체와 정신 발달에 변화가 생긴다는 인식은 이미 있었습니다.\n\n진행자: 오늘 이야기 잘 들었습니다. 동양 의학의 오래된 기록 속에 호르몬을 둘러싼 생각이 이미 싹트고 있었다는 점이 참 흥미롭네요. 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1966_4_4_392_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 91.32,
+   "bytes": 548157,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1966_4_4_392_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 11,
+   "gap_sec": 0.35,
+   "duration_sec": 180.86,
+   "bytes": 1085421,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "發展되어온",
+   "corrected": "發展되어온",
+   "reason": "원문 유지(세로쓰기 표기상 '發' 확인, 교정 불필요)"
+  },
+  {
+   "ocr": "가르킨",
+   "corrected": "가르킨",
+   "reason": "원문 유지(의미상 '가리킨'의 오기 가능성 있으나 원문 표기 존중)"
+  },
+  {
+   "ocr": "地域的 인",
+   "corrected": "地域的인",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "尚 今",
+   "corrected": "尙今",
+   "reason": "한자 표기 교정(尚→尙, 공백 제거)"
+  },
+  {
+   "ocr": "가추어져",
+   "corrected": "갖추어져",
+   "reason": "의미상 '갖추어져'로 교정"
+  },
+  {
+   "ocr": "흐터져있는",
+   "corrected": "흩어져있는",
+   "reason": "의미상 '흩어져있는'으로 교정"
+  },
+  {
+   "ocr": "하나이 타고",
+   "corrected": "하나라고",
+   "reason": "문맥상 '하나라고'로 교정"
+  },
+  {
+   "ocr": "分泌물들",
+   "corrected": "分泌물들",
+   "reason": "원문 유지('분비물'의 국한문 혼용 표기)"
+  },
+  {
+   "ocr": "漢書書",
+   "corrected": "漢書中",
+   "reason": "의미상 '漢書中'으로 교정"
+  },
+  {
+   "ocr": "生理學者이나",
+   "corrected": "生理學者들이나",
+   "reason": "문맥상 '들이나'로 교정"
+  },
+  {
+   "ocr": "단한",
+   "corrected": "많은",
+   "reason": "문맥상 '많은'의 오기로 교정"
+  },
+  {
+   "ocr": "것이 라고",
+   "corrected": "것이라고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이 미",
+   "corrected": "이미",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "느",
+   "corrected": "느낌이",
+   "reason": "문맥상 뒷말 누락 추정, 교정 표기"
+  },
+  {
+   "ocr": "In oder",
+   "corrected": "In order",
+   "reason": "오타"
+  },
+  {
+   "ocr": "Woi-Chin",
+   "corrected": "Wei-Chin",
+   "reason": "魏晉의 로마자 표기 오류"
+  },
+  {
+   "ocr": "Nan-Be Jo",
+   "corrected": "Nan-Bei",
+   "reason": "南北朝의 로마자 표기 오류"
+  },
+  {
+   "ocr": "She-Tang",
+   "corrected": "Sui-Tang",
+   "reason": "隋唐의 로마자 표기 오류"
+  },
+  {
+   "ocr": "Swoong",
+   "corrected": "Sung",
+   "reason": "宋의 로마자 표기 오류"
+  },
+  {
+   "ocr": "Jin-Won",
+   "corrected": "Jin-Yuan",
+   "reason": "金元의 로마자 표기 오류"
+  },
+  {
+   "ocr": "Mhihing",
+   "corrected": "Ming",
+   "reason": "明의 로마자 표기 오류"
+  },
+  {
+   "ocr": "Ching",
+   "corrected": "Qing",
+   "reason": "清의 로마자 표기 오류"
+  },
+  {
+   "ocr": "김을 주는",
+   "corrected": "결함을 주는",
+   "reason": "문맥상 '결함'이 타당하나 원문 유지 가능성 있음"
+  },
+  {
+   "ocr": "덕지",
+   "corrected": "각종",
+   "reason": "문맥상 '각종'의 오기로 보임"
+  },
+  {
+   "ocr": "으레히",
+   "corrected": "으레",
+   "reason": "불필요한 음절 추가"
+  },
+  {
+   "ocr": "짐 잔",
+   "corrected": "짐작",
+   "reason": "문맥상 '짐작'의 오기"
+  },
+  {
+   "ocr": "壯子",
+   "corrected": "莊子",
+   "reason": "한자 표기 오류"
+  },
+  {
+   "ocr": "呂氏春秋等",
+   "corrected": "呂氏春秋 등의",
+   "reason": "띄어쓰기 및 조사 누락"
+  },
+  {
+   "ocr": "記錄들中",
+   "corrected": "記錄들 中",
+   "reason": "띄어쓰기"
+  },
+  {
+   "ocr": "肝替",
+   "corrected": "肝炙",
+   "reason": "문맥상 '炙(굽다)'의 오기로 추정"
+  },
+  {
+   "ocr": "보여다타지도록",
+   "corrected": "바싹 타지도록",
+   "reason": "판독 불명, 문맥상 추정"
+  },
+  {
+   "ocr": "濡灸",
+   "corrected": "濡炙",
+   "reason": "문맥상 '炙'의 오기 가능성"
+  },
+  {
+   "ocr": "特性十五",
+   "corrected": "士喪禮十五",
+   "reason": "儀禮 편명 추정 오류"
+  },
+  {
+   "ocr": "嗣",
+   "corrected": "嗣",
+   "reason": "판독 확인 필요, 문맥상 '嗣' 유지"
+  },
+  {
+   "ocr": "食한다고고",
+   "corrected": "食한다고",
+   "reason": "중복 음절"
+  },
+  {
+   "ocr": "肝臟의 이리",
+   "corrected": "肝臟이 이미",
+   "reason": "문맥상 '이미'의 오기"
+  },
+  {
+   "ocr": "덕지 못한",
+   "corrected": "빠진",
+   "reason": "문맥상 '빠진'의 오기로 추정"
+  },
+  {
+   "ocr": "肝雁腎",
+   "corrected": "肝腎",
+   "reason": "문맥상 '肝腎'의 오기 가능성"
+  },
+  {
+   "ocr": "鰓奧(脾)",
+   "corrected": "鰓腑(脾)",
+   "reason": "문맥상 '腑'의 오기 가능성"
+  },
+  {
+   "ocr": "列舉",
+   "corrected": "列擧",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "maraculous",
+   "corrected": "marvelous",
+   "reason": "문맥상 'marvelous'의 오타로 판단"
+  },
+  {
+   "ocr": "appreinted",
+   "corrected": "appointed",
+   "reason": "문맥상 'appointed'의 오타로 판단"
+  },
+  {
+   "ocr": "concide",
+   "corrected": "coincide",
+   "reason": "문맥상 'coincide'의 오타로 판단"
+  },
+  {
+   "ocr": "achemy",
+   "corrected": "alchemy",
+   "reason": "문맥상 'alchemy'의 오타로 판단"
+  },
+  {
+   "ocr": "perioe",
+   "corrected": "period",
+   "reason": "문맥상 'period'의 오타로 판단"
+  },
+  {
+   "ocr": "accentuate",
+   "corrected": "accentuating",
+   "reason": "문맥상 'accentuating'이 자연스러움 (원문 유지 가능하나 교정 제안)"
+  },
+  {
+   "ocr": "Controlled",
+   "corrected": "controlled",
+   "reason": "문맥상 소문자 'controlled'가 적절"
+  },
+  {
+   "ocr": "pervention",
+   "corrected": "prevention",
+   "reason": "문맥상 'prevention'의 오타로 판단"
+  },
+  {
+   "ocr": "over sexual",
+   "corrected": "oversexual",
+   "reason": "문맥상 'oversexual' 또는 'over-sexual'로 붙여 쓰는 것이 자연스러움"
+  },
+  {
+   "ocr": "需用",
+   "corrected": "需用",
+   "reason": "한자 표기 확인 필요 (문맥상 '사용' 또는 '수요' 관련 표현으로 보임)"
+  },
+  {
+   "ocr": "祭需르 서使用되었다",
+   "corrected": "祭需로 使用되었다",
+   "reason": "OCR 띄어쓰기·문자 오류 교정"
+  },
+  {
+   "ocr": "祭需르써",
+   "corrected": "祭需로써",
+   "reason": "OCR 문자 오류 교정"
+  },
+  {
+   "ocr": "季 節",
+   "corrected": "季節",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "季夏の",
+   "corrected": "季夏의",
+   "reason": "일본어 문자 혼입 교정"
+  },
+  {
+   "ocr": "季冬の",
+   "corrected": "季冬의",
+   "reason": "일본어 문자 혼입 교정"
+  },
+  {
+   "ocr": "各季節에\n五行說은",
+   "corrected": "各季節에\n五行說은",
+   "reason": "원문 줄바꿈 유지(교정 없음)"
+  },
+  {
+   "ocr": "durgs\"",
+   "corrected": "drugs\"",
+   "reason": "문맥상 'drugs'의 OCR 오독"
+  },
+  {
+   "ocr": "amean",
+   "corrected": "a mean",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "dgeree",
+   "corrected": "degree",
+   "reason": "문맥상 'degree'의 OCR 오독"
+  },
+  {
+   "ocr": "ejalculation",
+   "corrected": "ejaculation",
+   "reason": "문맥상 'ejaculation'의 OCR 오독"
+  },
+  {
+   "ocr": "다하여",
+   "corrected": "다하여",
+   "reason": "원문 유지, 판독 불확실로 review_candidates에 별도 기록"
+  },
+  {
+   "ocr": "合제",
+   "corrected": "合제(合祭)",
+   "reason": "문맥상 제사 관련 용어로 추정되나 원문 표기 유지, 판독 불확실"
+  },
+  {
+   "ocr": "天치",
+   "corrected": "天치[?]",
+   "reason": "판독 불명, 문맥상 '天(하늘)' 관련 표현이나 정확한 글자 확인 필요"
+  },
+  {
+   "ocr": "타하고",
+   "corrected": "타하고[?]",
+   "reason": "판독 불명, 인용문 종결 표현으로 보이나 원문 확인 필요"
+  },
+  {
+   "ocr": "람으니",
+   "corrected": "람으니[?]",
+   "reason": "판독 불명, '많으니' 또는 '람(藍/嵐 등)' 관련 가능성"
+  },
+  {
+   "ocr": "玉齊",
+   "corrected": "玉齊[?]",
+   "reason": "약재명 또는 고유명사로 보이나 정확한 판독 확인 필요"
+  },
+  {
+   "ocr": "公食大失禮",
+   "corrected": "公食大失禮[?]",
+   "reason": "의례 편명 판독 불명, '公食大射禮' 등 가능성 있으나 원문 확인 필요"
+  },
+  {
+   "ocr": "腸胃——皆橫諸祖",
+   "corrected": "腸胃——皆橫諸祖[?]",
+   "reason": "인용문 내 부호 및 판독 불명, 원문 대조 필요"
+  },
+  {
+   "ocr": "開 聯",
+   "corrected": "開聯",
+   "reason": "띄어쓰기 오류로 보아 붙여 교정"
+  },
+  {
+   "ocr": "ife.",
+   "corrected": "life.",
+   "reason": "문맥상 'life'의 오기로 보임"
+  },
+  {
+   "ocr": "Zuh Huh Chu",
+   "corrected": "Zuh Huh Chu",
+   "reason": "원문 유지, 판독 불명 가능성 있음"
+  },
+  {
+   "ocr": "Swoong",
+   "corrected": "Swoong",
+   "reason": "원문 유지, 'Sung' 등 오기 가능성 있음"
+  },
+  {
+   "ocr": "durgs",
+   "corrected": "drugs",
+   "reason": "오탈자"
+  },
+  {
+   "ocr": "Of",
+   "corrected": "of",
+   "reason": "대문자 오기"
+  },
+  {
+   "ocr": "preceeding",
+   "corrected": "preceeding",
+   "reason": "원문 유지, 'preceding' 오기 가능성 있음"
+  },
+  {
+   "ocr": "Mhing",
+   "corrected": "Mhing",
+   "reason": "원문 유지, 'Ming' 오기 가능성 있음"
+  },
+  {
+   "ocr": "Ching",
+   "corrected": "Ching",
+   "reason": "원문 유지, 'Qing' 오기 가능성 있음"
+  },
+  {
+   "ocr": "presnt",
+   "corrected": "present",
+   "reason": "오탈자"
+  },
+  {
+   "ocr": "woi-Chin",
+   "corrected": "woi-Chin",
+   "reason": "원문 유지, 'Wei-Chin' 등 오기 가능성 있음"
+  },
+  {
+   "ocr": "Nan-Be-Jo",
+   "corrected": "Nan-Be-Jo",
+   "reason": "원문 유지, 'Nan-Bei-Zhao' 등 오기 가능성 있음"
+  },
+  {
+   "ocr": "She-Tang",
+   "corrected": "She-Tang",
+   "reason": "원문 유지, 'Sui-Tang' 등 오기 가능성 있음"
+  },
+  {
+   "ocr": "渤海中に",
+   "corrected": "渤海中에",
+   "reason": "일본어 조사 'に'를 한국어 조사 '에'로 교정"
+  },
+  {
+   "ocr": "渤海中에 있다라고 傳하여 지며",
+   "corrected": "渤海中에 있다라고 傳하여 지며",
+   "reason": "원문 유지, 조사 '에' 확인"
+  },
+  {
+   "ocr": "食料로써 狼",
+   "corrected": "食料로써 狼",
+   "reason": "원문 유지, '狼'은 판독 불명이나 원문대로 둠"
+  },
+  {
+   "ocr": "食하면 食지 않는다",
+   "corrected": "食하면 食지 않는다",
+   "reason": "원문 유지, '食지'는 '먹지'의 뜻으로 보임"
+  },
+  {
+   "ocr": "有巫山者 西有黃鳥 斎樂入齋",
+   "corrected": "有巫山者 西有黃鳥 斎樂入齋",
+   "reason": "원문 유지, 한자 표기 확인"
+  },
+  {
+   "ocr": "葉아 寒와 같은 草",
+   "corrected": "잎아 寒와 같은 草",
+   "reason": "'葉아'는 '잎아'의 오기로 보이나 원문 유지, review_candidates에 등록"
+  },
+  {
+   "ocr": "黃棘아란 나무",
+   "corrected": "黃棘아란 나무",
+   "reason": "'黃棘아란'은 '黃棘이란'의 오기로 보이나 원문 유지, review_candidates에 등록"
+  },
+  {
+   "ocr": "누른꽃 둥근葉",
+   "corrected": "누른꽃 둥근葉",
+   "reason": "원문 유지, '葉'은 '잎'의 뜻"
+  },
+  {
+   "ocr": "알수 없는 일이지다는",
+   "corrected": "알수 없는 일이지다는",
+   "reason": "원문 유지, '일이지다는'은 '일이지마는' 등의 오기로 의심됨, review_candidates에 등록"
+  },
+  {
+   "ocr": "얻을 수 있으리타는",
+   "corrected": "얻을 수 있으리라는",
+   "reason": "'으리타는'은 '으리라는'의 오기로 교정"
+  },
+  {
+   "ocr": "共實은 枳와 같은",
+   "corrected": "共實은 枳와 같은",
+   "reason": "원문 유지, '枳'는 '지실' 관련 약재로 보임, review_candidates에 등록"
+  },
+  {
+   "ocr": "息獸가 다 白하여",
+   "corrected": "息獸가 다 白하여",
+   "reason": "원문 유지, '息獸'는 판독 불명이나 원문대로 둠"
+  },
+  {
+   "ocr": "腐刑이라 이른다. 木의 朽腐와 같이",
+   "corrected": "腐刑이라 이른다. 木의 朔腐와 같이",
+   "reason": "뒤의 '朔腐의 木'과 통일, 문맥상 '朔腐'가 더 자연스러움"
+  },
+  {
+   "ocr": "腐刑이라 이른다. 木의 朽腐와 같이",
+   "corrected": "腐刑이라 이른다. 木의 朽腐와 같이 [?]",
+   "reason": "원문 유지하되 '朔腐' 가능성 있음, 판독 불명"
+  },
+  {
+   "ocr": "腐木이 實을 生치 듯하는 것과 같다",
+   "corrected": "腐木이 實을 生치 못하는 것과 같다 [?]",
+   "reason": "'듯하는'은 오탈자로 보이나 원문 확인 필요"
+  },
+  {
+   "ocr": "男子割腐이라",
+   "corrected": "男子割腐이라 [?]",
+   "reason": "판독 불명, '割腐' 또는 '割腐之' 등 가능성"
+  },
+  {
+   "ocr": "細精管",
+   "corrected": "細精管 [?]",
+   "reason": "의학 용어 '細精管(세정관)' 가능성, 원문 확인 필요"
+  },
+  {
+   "ocr": "侶進시키는",
+   "corrected": "侶進시키는 [?]",
+   "reason": "'勵進' 또는 '麗進' 등 가능성, 판독 불명"
+  },
+  {
+   "ocr": "蓄草가 되었는데",
+   "corrected": "蓄草가 되었는데 [?]",
+   "reason": "약재명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "ocr": "菟正과 같은데",
+   "corrected": "菟正과 같은데 [?]",
+   "reason": "식물/약재명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "ocr": "薮狀과 같은",
+   "corrected": "薮狀과 같은 [?]",
+   "reason": "식물 형태 묘사 판독 불명, 원문 확인 필요"
+  },
+  {
+   "ocr": "荷草가 있는데",
+   "corrected": "荷草가 있는데 [?]",
+   "reason": "약재명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "ocr": "盤藥",
+   "corrected": "盤藥 [?]",
+   "reason": "'丹藥' 가능성, 원문 확인 필요"
+  },
+  {
+   "ocr": "暗暗裏",
+   "corrected": "暗暗裏 [?]",
+   "reason": "'暗暗中' 또는 '暗暗裏' 가능성, 원문 확인 필요"
+  },
+  {
+   "ocr": "嫺라는 鳥",
+   "corrected": "嫺라는 鳥 [?]",
+   "reason": "조류명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "ocr": "柢陽山",
+   "corrected": "柢陽山 [?]",
+   "reason": "지명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "ocr": "鹿蜀이다",
+   "corrected": "鹿蜀이다 [?]",
+   "reason": "동물명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "ocr": "黃池가 있어 婦人 이 入浴하여",
+   "corrected": "黃池가 있어 婦人이 入浴하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "懷任한다",
+   "corrected": "懷任한다 [?]",
+   "reason": "'懷孕(임신)' 가능성, 원문 확인 필요"
+  },
+  {
+   "ocr": "速断하기",
+   "corrected": "速断하기 [?]",
+   "reason": "'速斷' 또는 '速断' 표기 혼용 가능성, 원문 확인 필요"
+  },
+  {
+   "ocr": "生產하는데",
+   "corrected": "生產하는데 [?]",
+   "reason": "'生產' 또는 '生産' 표기 혼용 가능성, 원문 확인 필요"
+  },
+  {
+   "ocr": "刺戟劑",
+   "corrected": "刺戟劑 [?]",
+   "reason": "'刺戟劑' 또는 '刺激劑' 표기 혼용 가능성, 원문 확인 필요"
+  },
+  {
+   "ocr": "禮記月令",
+   "corrected": "禮記月令",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "仲冬之月——令奄尹,申宮令",
+   "corrected": "仲冬之月——令奄尹,申宮令",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奄尹은 群奄의 長이다",
+   "corrected": "奄尹은 群奄의 長이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "精氣가 奄閉하므로",
+   "corrected": "精氣가 奄閉하므로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "闕人이라고 이름한다",
+   "corrected": "闕人이라고 이름한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "周禮(天官家宰第一)",
+   "corrected": "周禮(天官家宰第一)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奄人의 制度가 列舉되어",
+   "corrected": "奄人의 制度가 列舉되어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奄은 精氣閉藏者이니",
+   "corrected": "奄은 精氣閉藏者이니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "今謂之宦人이라",
+   "corrected": "今謂之宦人이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "後漢書 宦者列傳",
+   "corrected": "後漢書 宦者列傳",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "漢中興의 初에",
+   "corrected": "漢中興의 初에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "宦官은 모두 闕人을 用한다라고",
+   "corrected": "宦官은 모두 闕人을 用한다라고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "段玉裁의 說文解字注",
+   "corrected": "段玉裁의 說文解字注",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "周禮의 註를 引用하여",
+   "corrected": "周禮의 註를 引用하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奄을 宦人이라 하였고",
+   "corrected": "奄을 宦人이라 하였고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "辭源에도",
+   "corrected": "辭源에도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奄人은 宦官을 이름하라",
+   "corrected": "奄人은 宦官을 이름하라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "男子去勢曰闕이니",
+   "corrected": "男子去勢曰闕이니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "本作奄이라",
+   "corrected": "本作奄이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "男子들을 去勢시켜",
+   "corrected": "男子들을 去勢시켜",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奄 또는 闕人이라는 이름으로써",
+   "corrected": "奄 또는 闕人이라는 이름으로써",
+   "reason": "원문 유지"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목 '홀몬'",
+   "issue": "'호르몬'의 당시 표기인지 확인 필요, 원문 표기 유지 여부 검토",
+   "detail": "1960년대 국한문 혼용 표기 관행상 '홀몬'이 일반적일 수 있으나 현대 표기와 차이 있음"
+  },
+  {
+   "location": "목차 '五. 宋 及 金元時代'",
+   "issue": "목차 순서상 '五'가 '五. 宋 及 金元時代'로 표기된 위치 확인, 본문 시대구분 번호와 일치 여부 검토",
+   "detail": "본문에서는 5. 宋 及 金元時代로 표기, 목차 번호 체계 확인 필요"
+  },
+  {
+   "location": "緒 言 반복",
+   "issue": "'緒 言'이 목차와 본문 첫머리에서 중복 출현, 편집상 중복인지 확인",
+   "detail": "목차 직후 '緒 言'이 다시 나오며 본문 도입부로 이어짐"
+  },
+  {
+   "location": "가추어져",
+   "issue": "'갖추어져'의 오기 가능성, 원문 판본 확인 필요",
+   "detail": "문맥상 '갖추어져'가 자연스러우나 원문 표기 존중하여 [?] 처리 가능"
+  },
+  {
+   "location": "흐터져있는",
+   "issue": "'흩어져있는'의 오기 가능성, 원문 확인 필요",
+   "detail": "동일 표현이 두 번 등장, 일관된 오기인지 확인"
+  },
+  {
+   "location": "하나이 타고",
+   "issue": "'하나라고'의 오기로 보이나 원문 자형 확인 필요",
+   "detail": "문맥상 '課題의 하나라고 생각된다'가 자연스러움"
+  },
+  {
+   "location": "漢書書",
+   "issue": "'漢書中' 또는 '漢書內'의 오기로 보이나 원문 확인 필요",
+   "detail": "의미상 '漢書에 흩어져 있는'과 연결됨"
+  },
+  {
+   "location": "生理學者이나",
+   "issue": "'生理學者들이나'의 생략형/오기 가능성, 원문 확인 필요",
+   "detail": "뒤의 '內科學者들'과 병렬 구조"
+  },
+  {
+   "location": "단한 珠玉",
+   "issue": "'많은 珠玉'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '近代醫學에 裨益될 많은 珠玉의 發現'이 자연스러움"
+  },
+  {
+   "location": "것이 라고",
+   "issue": "띄어쓰기 교정 여부, 원문 확인 필요",
+   "detail": "원문 띄어쓰기 관행상 분리 표기되었을 가능성"
+  },
+  {
+   "location": "이 미",
+   "issue": "띄어쓰기 교정 여부, 원문 확인 필요",
+   "detail": "원문 판본상 띄어쓰기 확인 필요"
+  },
+  {
+   "location": "不自然스러운 느",
+   "issue": "문장 끝 '느'가 불완전, 뒷말 누락 또는 판본 절단 가능성",
+   "detail": "'느낌이' 등 뒷말 추정되나 원문 미확인"
+  },
+  {
+   "location": "脚注 '*'",
+   "issue": "'1960年 9月號大韓醫學協會誌' 게재 정보 정확성 확인, 호수 표기 확인 필요",
+   "detail": "학회지 명칭 및 호수 표기 원문 대조 필요"
+  },
+  {
+   "location": "脚注 '**'",
+   "issue": "'醫博・慶熙大學校 大學院. 서울・韓昇璉醫院' 표기 정확성 확인, 소속·자격 표기 검토",
+   "detail": "당시 학위·소속 표기 관행 확인 필요"
+  },
+  {
+   "location": "頁頭 '2-293'",
+   "issue": "헤더 숫자 '2-293'의 의미(쪽수/게재번호 등) 확인 필요",
+   "detail": "기사 메타데이터 게재번호 392와 불일치, 관계 확인 필요"
+  },
+  {
+   "location": "FOOTER '( 1 ) 19'",
+   "issue": "쪽수 표기 '( 1 ) 19'의 의미 확인, 실제 쪽수와 관계 검토",
+   "detail": "청크 시작 페이지가 1쪽인지, 전체 6쪽 중 위치 확인 필요"
+  },
+  {
+   "location": "목차 '六. 明 時 代'",
+   "issue": "'明 時 代' 띄어쓰기 표기 일관성 확인, 다른 항목과 차이 검토",
+   "detail": "'清 時 代'도 동일 띄어쓰기, 의도적 표기인지 확인"
+  },
+  {
+   "location": "목차 '綜 括'",
+   "issue": "'綜括'의 띄어쓰기 표기 확인, 원문 자형 대조 필요",
+   "detail": "목차 내 다른 항목과 띄어쓰기 차이 있음"
+  },
+  {
+   "location": "東洋醫學 정의",
+   "issue": "'어떤 地域的 인 東洋을 가르킨 것은 아니다' 문장의 의미 명확성, 원문 확인 필요",
+   "detail": "'가리킨'의 오기 가능성과 함께 문장 의미 검토 필요"
+  },
+  {
+   "location": "Woi-Chin and Nan-Be Jo Periods",
+   "issue": "魏晉 및 南北朝時代의 로마자 표기 오류 가능성, 원문 확인 필요",
+   "detail": "원문 표기가 'Woi-Chin', 'Nan-Be Jo'로 되어 있어 'Wei-Chin', 'Nan-Bei' 등으로 교정했으나 원문 표기 의도 확인 필요"
+  },
+  {
+   "location": "She-Tang Period(隋唐時代) (589-960)",
+   "issue": "年代 범위 오류 가능성",
+   "detail": "隋唐時代는 일반적으로 581-907년인데 589-960으로 표기되어 있어 원문 확인 필요"
+  },
+  {
+   "location": "Woi-Chin and Nan-Be Jo Periods(魏晉 및 南北朝時代) (589-221)",
+   "issue": "年代 범위 역전 오류",
+   "detail": "589-221은 시작이 끝보다 큰 역전된 표기로, 221-589 등의 오류 가능성"
+  },
+  {
+   "location": "Swoong and Jin-Won Periods(宋 및 金元時代) (960-1367)",
+   "issue": "年代 범위 확인 필요",
+   "detail": "宋 및 金元時代의 종료 연도 1367이 원나라 멸망(1368)과 근접하나 원문 확인 필요"
+  },
+  {
+   "location": "Mhihing Period(明時代) (1368-1661)",
+   "issue": "年代 범위 확인 필요",
+   "detail": "明時代 종료 1661은 숭정제가 아닌 남명 시기까지 포함인지 원문 확인 필요"
+  },
+  {
+   "location": "Ching Period(清時代) (1662-1911)",
+   "issue": "年代 범위 확인 필요",
+   "detail": "清時代 시작 1662는 순치제 사망 연도이나 원문 확인 필요"
+  },
+  {
+   "location": "김을 주는 점이 없지 않다",
+   "issue": "판독 불명",
+   "detail": "'김을'이 '결함을'의 오기인지 원문 확인 필요, 문맥상 '결함'이 타당"
+  },
+  {
+   "location": "덕지 臟器에",
+   "issue": "판독 불명",
+   "detail": "'덕지'가 '각종'의 오기인지 원문 확인 필요"
+  },
+  {
+   "location": "으레히 짐 잔 할",
+   "issue": "판독 불명",
+   "detail": "'으레히'는 '으레', '짐 잔'은 '짐작'의 오기로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "肝替",
+   "issue": "처방/약재명 판독 불명",
+   "detail": "'肝替'가 '肝炙'인지 원문 확인 필요, 八珍味 관련 기록"
+  },
+  {
+   "location": "보여다타지도록 濡灸",
+   "issue": "판독 불명",
+   "detail": "'보여다타지도록'은 심한 판독 불명, '바싹 타지도록' 등으로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "濡灸",
+   "issue": "용어 판독 불명",
+   "detail": "'濡灸'가 '濡炙'인지 원문 확인 필요, 灸와 炙는 다른 조리법"
+  },
+  {
+   "location": "儀禮(特性十五)",
+   "issue": "인용 출처 판독 불명",
+   "detail": "'特性十五'가 '士喪禮十五' 등 편명인지 원문 확인 필요"
+  },
+  {
+   "location": "嗣 舉奠獻尸",
+   "issue": "판독 불명",
+   "detail": "'嗣' 자 판독 확인 필요, 문맥상 의미 파악 어려움"
+  },
+  {
+   "location": "肝臟의 이리",
+   "issue": "판독 불명",
+   "detail": "'이리'가 '이미'의 오기인지 원문 확인 필요"
+  },
+  {
+   "location": "덕지 못한 臟器",
+   "issue": "판독 불명",
+   "detail": "'덕지 못한'이 '빠진' 또는 '갖추지 못한'의 의미인지 원문 확인 필요"
+  },
+  {
+   "location": "肝雁腎",
+   "issue": "약재/장기명 판독 불명",
+   "detail": "'肝雁腎'이 '肝腎'인지 원문 확인 필요, '雁'은 오기로 추정"
+  },
+  {
+   "location": "鰓奧(脾)",
+   "issue": "약재/장기명 판독 불명",
+   "detail": "'鰓奧'가 '鰓腑'인지 원문 확인 필요, 脾와의 대응 관계 확인 필요"
+  },
+  {
+   "location": "禮記月令(卷三)",
+   "issue": "인용 출처 확인 필요",
+   "detail": "禮記月令의 卷三 표기 및 '祭先肝' 구절 원문 확인 필요"
+  },
+  {
+   "location": "禮記內則(卷五)",
+   "issue": "인용 출처 확인 필요",
+   "detail": "禮記內則 卷五의 八珍味 및 肝替 관련 기록 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 헤더",
+   "issue": "大韓漢醫學會報 VOL. 1. NO. 2 — 권호 표기가 기사 메타데이터(4권 4호)와 불일치, 확인 필요",
+   "detail": "OCR 또는 원본 인쇄 오류 가능성"
+  },
+  {
+   "location": "page 3, 본문 1)",
+   "issue": "‘maraculous’ 판독 불명 — ‘marvelous’인지 다른 단어인지 확인 필요",
+   "detail": "OCR 오타 가능성 높음"
+  },
+  {
+   "location": "page 3, 본문 1)",
+   "issue": "‘appreinted’ 판독 불명 — ‘appointed’인지 확인 필요",
+   "detail": "OCR 오타 가능성 높음"
+  },
+  {
+   "location": "page 3, 본문 2)",
+   "issue": "‘concide’ 판독 불명 — ‘coincide’인지 확인 필요",
+   "detail": "OCR 오타 가능성 높음"
+  },
+  {
+   "location": "page 3, 본문 2)",
+   "issue": "‘achemy’ 판독 불명 — ‘alchemy’인지 확인 필요",
+   "detail": "OCR 오타 가능성 높음"
+  },
+  {
+   "location": "page 3, 본문 2)",
+   "issue": "‘perioe’ 판독 불명 — ‘period’인지 확인 필요",
+   "detail": "OCR 오타 가능성 높음"
+  },
+  {
+   "location": "page 3, 본문 2) (a)",
+   "issue": "‘Pushun’(補腎) 표기 — 중국어 병음 ‘Bu shen’ 또는 한국어 독음 표기인지 확인 필요",
+   "detail": "원문 표기 의도 확인 필요"
+  },
+  {
+   "location": "page 3, 본문 2) (b)",
+   "issue": "‘Pomuh’(胞脈) 표기 — ‘胞脈’의 독음 표기인지 확인 필요",
+   "detail": "원문 표기 의도 확인 필요"
+  },
+  {
+   "location": "page 3, 본문 2) (c)",
+   "issue": "‘Pangjoong’(房中) 표기 — ‘房中’의 독음 표기인지 확인 필요",
+   "detail": "원문 표기 의도 확인 필요"
+  },
+  {
+   "location": "page 3, 본문 2) (d)",
+   "issue": "‘褲襠’ 한자 표기 — 문맥상 ‘바지·속옷 교환’ 관련이나 정확한 한자 확인 필요",
+   "detail": "판독 오류 가능성"
+  },
+  {
+   "location": "page 3, 본문 2) (d)",
+   "issue": "‘pervention’ 판독 불명 — ‘prevention’인지 확인 필요",
+   "detail": "OCR 오타 가능성 높음"
+  },
+  {
+   "location": "page 3, 본문 2) 말미",
+   "issue": "‘cosmetic’ 이후 문장이 끊기고 한국어 문장이 이어짐 — 원문 누락 또는 단락 구분 확인 필요",
+   "detail": "OCR 절단 또는 지면 배치 확인 필요"
+  },
+  {
+   "location": "page 3, 말미 한국어 문장",
+   "issue": "‘수 있으리라는 뜻으로도 볼 수 있을 것이다. 따라 祭物로써 需用되었다.’ — 앞 영어 문장과의 연결 및 ‘따라’ 앞 단어 누락 가능성 확인 필요",
+   "detail": "OCR 누락 또는 단락 경계 확인 필요"
+  },
+  {
+   "location": "page 3, 말미",
+   "issue": "‘需用’ 한자 표기 — 문맥상 ‘사용(使用)’ 또는 ‘수요(需要)’ 관련인지 확인 필요",
+   "detail": "한자 판독 확인 필요"
+  },
+  {
+   "location": "page 3 전체",
+   "issue": "영어 본문과 한국어 문장이 혼재 — 원문이 국한문 혼용인지, OCR 혼합 오류인지 확인 필요",
+   "detail": "원본 지면 구성 확인 필요"
+  },
+  {
+   "location": "page 3 본문",
+   "issue": "「嘉猷脾嘗」의 정확한 인용 원문 및 한자 표기 확인 필요",
+   "detail": "詩傳大雅 인용 구절 판독 검증"
+  },
+  {
+   "location": "page 3 본문",
+   "issue": "「嘯肺嘗禮也」의 정확한 인용 원문 확인 필요",
+   "detail": "禮記 卿飲酒義 인용 구절 판독 검증"
+  },
+  {
+   "location": "page 3 표",
+   "issue": "五行-臟器 배속(金-肝, 木-脾, 火-肺 등)이 일반적 오행 배속과 달라 원문 그대로인지 확인 필요",
+   "detail": "표의 배속 오류 또는 의도적 서술 여부 검토"
+  },
+  {
+   "location": "page 3 본문",
+   "issue": "인용 표시 5), 6), 7)의 출처 및 페이지 하단 각주 연결 확인 필요",
+   "detail": "각주 번호와 실제 주석 내용 일치 여부"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "「( 3 ) 21」 페이지·지면 번호 표기 의미 확인 필요",
+   "detail": "지면 번호 또는 행 번호 가능성"
+  },
+  {
+   "location": "page 3 본문 끝",
+   "issue": "문장이 「各季節에」에서 끊겨 다음 청크로 이어짐 — 원문 누락 여부 확인 필요",
+   "detail": "단락 완성 여부 및 다음 페이지 내용 연결 확인"
+  },
+  {
+   "location": "page 4 상단 영문 단락",
+   "issue": "durgs\" → drugs\" 추정, 원문 대조 필요",
+   "detail": "인용부호 포함 영문 단락의 OCR 오류 가능성"
+  },
+  {
+   "location": "page 4 영문 단락 중간",
+   "issue": "amean → a mean 추정, 띄어쓰기 확인 필요",
+   "detail": "문맥상 'a mean of therapy'로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "dgeree → degree 추정, 철자 확인 필요",
+   "detail": "문맥상 'degree'로 보이나 원문 대조 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "ejalculation → ejaculation 추정, 철자 확인 필요",
+   "detail": "문맥상 'ejaculation'로 보이나 원문 대조 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "Yeh (醫) 표기, 한의학 용어 확인 필요",
+   "detail": "갑상선 관련 동물 장기 명칭으로 보이나 정확한 한자·독음 확인 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "童便(아동 소변) 용법 관련 원문 표기 확인",
+   "detail": "한의학 문헌상 용례와 대조 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "Woi-Chin, Nan-Be-Jo, She-Tang 등 시기 명칭의 원문 한자 확인",
+   "detail": "음역 표기이므로 원문 한자 대조 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "Pangjoong Pu-ih (房中補益) 표기 확인",
+   "detail": "房中補益의 독음·표기 일관성 확인 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "按摩, 調氣, 服食 등 한자 표기 확인",
+   "detail": "원문 한자 표기 대조 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "organs and secretions are increased in kind 문장의 문법·의미 확인",
+   "detail": "원문 의도 파악 위해 대조 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "no new ideas were created during the period 문장 의미 확인",
+   "detail": "문맥상 의미 명확성 확인 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "techniques related to control the amount of ejalculation 괄호 구문 확인",
+   "detail": "괄호 개폐 및 문장 구조 확인 필요"
+  },
+  {
+   "location": "page 4 영문 단락 말미",
+   "issue": "little progress in the medicine for eternal 문장 절단 여부 확인",
+   "detail": "다음 청크로 이어지는지 원문 구조 확인 필요"
+  },
+  {
+   "location": "page 4 하단 한글 문장",
+   "issue": "다하여 祭物로서의 腸胃들의 次序가 配定되어 있다 9) . 문맥 연결 확인",
+   "detail": "앞선 영문 단락과의 논리적 연결 및 9) 출처 확인 필요"
+  },
+  {
+   "location": "page 4 하단 한글 문장",
+   "issue": "腸胃들의 次序가 配定되어 있다 표현 확인",
+   "detail": "한의학 문헌상 용어 사용 확인 필요"
+  },
+  {
+   "location": "page 4 전체",
+   "issue": "영문·한글 혼용 단락의 지면 배치 및 단락 구분 확인",
+   "detail": "OCR 구조상 단락 경계 확인 필요"
+  },
+  {
+   "location": "page 4 전체",
+   "issue": "인용부호(\") 및 괄호 사용 일관성 확인",
+   "detail": "원문 표기 관행과 대조 필요"
+  },
+  {
+   "location": "page 4 전체",
+   "issue": "HEADER 2-296 및 저자명 표기 확인",
+   "detail": "지면 헤더 정보 원문 대조 필요"
+  },
+  {
+   "location": "page 4 전체",
+   "issue": "韓昇韌 한자 표기 확인",
+   "detail": "저자명 한자 원문 대조 필요"
+  },
+  {
+   "location": "page 4 전체",
+   "issue": "본 청크가 전체 원문의 일부인지, 단락 절단 여부 확인",
+   "detail": "청크 경계로 인한 문장 절단 가능성 검토 필요"
+  },
+  {
+   "location": "page 4 상단, 今尙書說 관련 문장",
+   "issue": "五行 배속 설명에서 膽를 金藏으로 본 부분이 今尙書說과 일치하는지 확인 필요",
+   "detail": "原文: 膽는 金藏으로써 秋節에 配當될 것이다"
+  },
+  {
+   "location": "page 4 상단, 儀禮 인용부",
+   "issue": "少牢饋食禮 第十六의 鼎·饌器 관련 腸胃列舉 인용 정확성 확인",
+   "detail": "原文: 脊骨, 脊骨과 함께 腸胃들이 列舉되어 있어"
+  },
+  {
+   "location": "page 4 상단, 合제 祭物",
+   "issue": "合제 표기 및 需用되었던 것을 다수 있다 문장 구조 확인",
+   "detail": "原文: 五藏과 합제 祭物로써 널리 需用되었던 것을 다수 있다"
+  },
+  {
+   "location": "page 4 중단, 長生不死 思想",
+   "issue": "漢土民族, 開 聯 등 표기 및 사상사적 맥락 확인",
+   "detail": "原文: 本思想이 漢土民族의 思想史上에 重要한 位置를 차지하고 있는 것"
+  },
+  {
+   "location": "page 4 중단, 山海經 인용",
+   "issue": "大驥山·養狀·猿·草 등 고유명사 및 服하면 天치 않는다 타하고 판독 확인",
+   "detail": "原文: 大驥山에 養狀과 같은 猿이 라는 草가 있는데 服하면 天치 않는다 타하고"
+  },
+  {
+   "location": "page 4 중단, 郭瑛 주석 인용",
+   "issue": "不死之民·黑色·壽不死·不死樹·赤泉·不老 등 인용문 정확성 확인",
+   "detail": "原文: 不死之民이 그 東에 있어 爲 人이 黑色인데 壽不死이다"
+  },
+  {
+   "location": "page 4 중단, 西山經 인용",
+   "issue": "西北四百二十里·峯山·白玉·玉齊 등 고유명사 및 河圖玉版 인용 확인",
+   "detail": "原文: 西北四百二十里의 峯山에 白玉이 람으니 이것이 玉齊이 타 하였는데"
+  },
+  {
+   "location": "page 4 하단, 儀禮 公食大失禮 第九",
+   "issue": "편명 公食大失禮 판독 및 腸胃七·同祖·皆橫諸祖 인용 확인",
+   "detail": "原文: 儀禮(公食大失禮 第九)에 祭物을 陳設하는데「腸胃七, 同祖」이라하고"
+  },
+  {
+   "location": "page 4 하단, 賓設正饌 條",
+   "issue": "豆의 西上·牛羊豕·魚·腸胃 배치 순서 인용 정확성 확인",
+   "detail": "原文: 豆의 西上에는 牛, 羊, 豕를 陳하고 魚는 牛의 南에 있고 腸胃는 다음이"
+  },
+  {
+   "location": "page 4 전체",
+   "issue": "각주 번호 8), 10), 11), 12) 등 인용 출처 및 지면 대조 확인",
+   "detail": "原文 각주 번호가 인용 문헌과 일치하는지 검토 필요"
+  },
+  {
+   "location": "page 4 하단, 문장 단절부",
+   "issue": "腸胃는 다음이 에서 문장이 끊겨 다음 청크와의 연결 확인 필요",
+   "detail": "原文: 腸胃는 다음이"
+  },
+  {
+   "location": "page 4 중단, 表 관련 언급",
+   "issue": "本表의 配合의 順位가 古尙書說에 依據되었다는 문장에서 表의 실체 확인",
+   "detail": "原文: 이와같이 本表의 配合의 順位가 古尙書說에 依據되었다는 것"
+  },
+  {
+   "location": "page 5 상단",
+   "issue": "ife. → life. 여부 확인 필요",
+   "detail": "문맥상 'life'의 오기로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "Zuh Huh Chu 판독 불명",
+   "detail": "紫河車의 음역 표기이나 원문 철자 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "Swoong Period 표기",
+   "detail": "중국 왕조명 표기로 보이나 정확한 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "Mhing Period 표기",
+   "detail": "'Ming'의 오기 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "Ching Period 표기",
+   "detail": "'Qing'의 오기 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "preceeding 표기",
+   "detail": "'preceding'의 오기 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "woi-Chin Period 표기",
+   "detail": "'Wei-Chin' 등 오기 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "Nan-Be-Jo Period 표기",
+   "detail": "'Nan-Bei-Zhao' 등 오기 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "She-Tang Period 표기",
+   "detail": "'Sui-Tang' 등 오기 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "Chin-Han Period 표기",
+   "detail": "중국 역사 시기 표기로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "Pre-Chin Period 표기",
+   "detail": "중국 역사 시기 표기로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "동물 기관 표기 [animals]",
+   "detail": "원문 괄호 표기 유지, 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "durgs → drugs 교정 여부",
+   "detail": "오탈자로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "presnt → present 교정 여부",
+   "detail": "오탈자로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "Of → of 교정 여부",
+   "detail": "대문자 오기로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 5 상단",
+   "issue": "ife. 앞 문장 누락 가능성",
+   "detail": "청크 시작부가 불완전할 수 있어 이전 청크와 연결 확인 필요"
+  },
+  {
+   "location": "page 5 상단",
+   "issue": "VOL. 1. NO. 2 표기",
+   "detail": "권호 표기가 실제 논문 정보와 일치하는지 확인 필요"
+  },
+  {
+   "location": "page 5 상단",
+   "issue": "2-297 페이지 번호",
+   "detail": "지면 번호 표기 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "sex hormone / sex-hormone 표기 불일치",
+   "detail": "하이픈 사용 여부 원문 확인 필요"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "organ therapy / organs and their secretions 용어 일관성",
+   "detail": "원문 용어 사용 일관성 확인 필요"
+  },
+  {
+   "location": "page 5, '食料로써 狼'",
+   "issue": "'狼'이 무엇을 가리키는지 불명, 문맥상 약재명인지 확인 필요",
+   "detail": "앞뒤 문맥상 '狼'이 약재명으로 쓰였는지, 다른 글자의 오판독인지 검토"
+  },
+  {
+   "location": "page 5, '葉아 寒와 같은 草'",
+   "issue": "'葉아'가 '잎아'의 오기로 보이나 정확한 판독 불명",
+   "detail": "원문 이미지에서 '葉'과 '아' 사이 띄어쓰기/연결 확인"
+  },
+  {
+   "location": "page 5, '黃棘아란 나무'",
+   "issue": "'黃棘아란'은 '黃棘이란'의 오기로 의심됨",
+   "detail": "'아란'이 '이란'의 오판독인지 확인"
+  },
+  {
+   "location": "page 5, '알수 없는 일이지다는'",
+   "issue": "'일이지다는'은 문맥상 '일이지마는' 또는 '일이지라도'의 오기로 의심됨",
+   "detail": "원문 이미지에서 해당 부분 재확인"
+  },
+  {
+   "location": "page 5, '共實은 枳와 같은'",
+   "issue": "'枳'가 '지실(枳實)' 관련 약재인지, 다른 글자(예: 桔 등)의 오판독인지 불명",
+   "detail": "약재명 맥락에서 정확한 한자 확인 필요"
+  },
+  {
+   "location": "page 5, '息獸가 다 白하여'",
+   "issue": "'息獸'의 의미가 불명, '息'이 '休/栖' 등의 오판독 가능성",
+   "detail": "곽박 주석 원문과 대조하여 정확한 글자 확인"
+  },
+  {
+   "location": "page 5, '有巫山者 西有黃鳥 斎樂入齋'",
+   "issue": "산해경 원문 인용의 정확한 자구 확인 필요",
+   "detail": "인용문이 산해경 대황남경/무산 관련 구절과 일치하는지 검토"
+  },
+  {
+   "location": "page 5, '天帝神仙藥이 이에 있다'",
+   "issue": "인용 주석의 출처와 자구 확인 필요",
+   "detail": "산해경 주석에서 해당 표현이 실제로 있는지 확인"
+  },
+  {
+   "location": "page 5, '蓬莱 方丈 瀛州는 三神山이니 渤海中에 있다라고 傳하여 지며'",
+   "issue": "'傳하여 지며'는 '傳하여지며' 또는 '傳하여 지며' 중 어느 것이 원문에 가까운지 확인",
+   "detail": "원문 이미지에서 띄어쓰기/연결 확인"
+  },
+  {
+   "location": "page 5, '不死之國 阿姓이 있으니'",
+   "issue": "'阿姓'이 인명을 가리키는지, 다른 글자의 오판독인지 불명",
+   "detail": "산해경 대황남경 관련 기록과 대조"
+  },
+  {
+   "location": "page 5, '甘木은 곧 不死樹이니 食하면 食지 않는다'",
+   "issue": "'食지 않는다'의 의미가 '먹지 않는다'인지, '식지 않는다(衰하지 않는다)'인지 불명",
+   "detail": "한문 주석 원문과 대조하여 정확한 의미 확인"
+  },
+  {
+   "location": "page 5, '紅花 黑理 共實은 枳와 같은 나무'",
+   "issue": "'紅花 黑理 共實' 등 표현이 식물 묘사인지, 약재명인지 불명",
+   "detail": "원문 이미지에서 각 글자의 판독 재확인"
+  },
+  {
+   "location": "page 5, '西三百二十里 蟠家山'",
+   "issue": "'蟠家山'의 '蟠'이 정확한 글자인지 확인",
+   "detail": "산해경 서산경 원문과 대조"
+  },
+  {
+   "location": "page 5, '菁蓉'",
+   "issue": "약재명 '菁蓉'의 정확한 한자 표기 확인",
+   "detail": "다른 판본/주석에서 동일 명칭이 어떻게 표기되는지 참고"
+  },
+  {
+   "location": "page 5, '黃棘'",
+   "issue": "약재명 '黃棘'의 정확한 한자 표기 및 식물명 확인",
+   "detail": "산해경 중산경 원문과 대조"
+  },
+  {
+   "location": "page 6, 본문 첫 줄",
+   "issue": "각주 25)의 출처와 내용 확인 필요, 앞 페이지와의 연결 확인",
+   "detail": "前頁에서 이어지는 각주인지 확인"
+  },
+  {
+   "location": "page 6, '嫺라는 鳥'",
+   "issue": "산해경 중산경 기재 조류명 판독 불명",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 6, '柢陽山'",
+   "issue": "산해경 남산경 지명 판독 불명",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 6, '鹿蜀'",
+   "issue": "동물명 판독 불명",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 6, '黃池…懷任한다'",
+   "issue": "'懷任'이 '懷孕(임신)'의 오탈자인지 확인",
+   "detail": "문맥상 임신 관련 서술"
+  },
+  {
+   "location": "page 6, '細精管'",
+   "issue": "의학 용어 '세정관' 표기 확인",
+   "detail": "현대 용어와 비교 검토"
+  },
+  {
+   "location": "page 6, '侶進시키는'",
+   "issue": "한자 표기 판독 불명",
+   "detail": "'勵進' 등 가능성"
+  },
+  {
+   "location": "page 6, '朔腐/朽腐'",
+   "issue": "두 곳 표기가 달라 원문 확인 필요",
+   "detail": "문맥상 통일 여부 검토"
+  },
+  {
+   "location": "page 6, '腐木이 實을 生치 듯하는'",
+   "issue": "'듯하는' 부분 오탈자 가능성",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 6, '蓄草/荷草'",
+   "issue": "약재명 판독 불명, 산해경 원문 대조 필요",
+   "detail": "식물명 확인"
+  },
+  {
+   "location": "page 6, '菟正'",
+   "issue": "식물 열매 묘사 부분 판독 불명",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 6, '薮狀'",
+   "issue": "식물 형태 묘사 판독 불명",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 6, '盤藥'",
+   "issue": "'丹藥' 가능성, 원문 확인 필요",
+   "detail": "문맥상 장생불사 약"
+  },
+  {
+   "location": "page 6, 각주 21)~28)",
+   "issue": "각주 번호와 인용 출처 일치 여부 확인",
+   "detail": "앞 페이지 각주와의 연속성 검토"
+  },
+  {
+   "location": "page 6, '如淳의 文'",
+   "issue": "전한서 경제기 주석 인용 출처 확인",
+   "detail": "원전 대조 필요"
+  },
+  {
+   "location": "page 6, '顧師古가 宮은 淫刑也라 男子割腐이라'",
+   "issue": "한서 형법지 주석 인용 정확성 확인",
+   "detail": "원전 대조 필요"
+  },
+  {
+   "location": "page 6, '書傳(卷十) 呂刑'",
+   "issue": "서전 인용 권차 및 내용 확인",
+   "detail": "원전 대조 필요"
+  },
+  {
+   "location": "page 6, '禮記「文王世子」'",
+   "issue": "예기 문왕세자 인용 구절 확인",
+   "detail": "원전 대조 필요"
+  },
+  {
+   "location": "page 6, '(四)'",
+   "issue": "절 번호 표기, 앞 절과의 연속성 확인",
+   "detail": "목차/절 구성 검토"
+  },
+  {
+   "location": "page 6, '暗暗裏'",
+   "issue": "'暗暗中' 등 표기 가능성, 원문 확인 필요",
+   "detail": "문맥상 '암암리에' 의미"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「仲冬之月——令奄尹,申宮令」의 쉼표(,) 및 대시(——) 표기가 원문 그대로인지 확인 필요",
+   "detail": "인용 부호 및 구두점 형태가 편집 과정에서 변형되었을 가능성"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「奄尹은 群奄의 長이다」의 '群奄' 표기가 정확한지 확인 필요",
+   "detail": "한문 원문에서 '群奄'인지 '群閹'인지 판본에 따라 다를 수 있음"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「精氣가 奄閉하므로」의 '奄閉' 표기가 정확한지 확인 필요",
+   "detail": "한문 원문이 '奄閉'인지 '閹閉'인지 판본 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「闕人이라고 이름한다」의 '闕人' 표기가 정확한지 확인 필요",
+   "detail": "한문 원문이 '闕人'인지 '厥人' 등 다른 글자일 가능성"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「周禮(天官家宰第一)」의 편명 표기가 정확한지 확인 필요",
+   "detail": "『주례』 천관태재(天官冢宰) 편의 편명 표기 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「奄은 精氣閉藏者이니」의 '閉藏者' 표기가 정확한지 확인 필요",
+   "detail": "한문 원문이 '閉藏者'인지 '閉藏之人' 등 다른 표현인지 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「今謂之宦人이라」의 '宦人' 표기가 정확한지 확인 필요",
+   "detail": "한문 원문이 '宦人'인지 '閹人'인지 판본 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「後漢書 宦者列傳」의 서명 및 열전명 표기가 정확한지 확인 필요",
+   "detail": "『후한서』 환자열전(宦者列傳) 인용 출처 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「漢中興의 初에」의 '中興' 표기가 정확한지 확인 필요",
+   "detail": "한문 원문이 '中興'인지 '中興' 외 다른 표현인지 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「宦官은 모두 闕人을 用한다라고」의 인용문 종결부 '用한다라고' 표기 확인 필요",
+   "detail": "인용문 끝맺음이 '用之'인지 '用也'인지 한문 원문 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「段玉裁의 說文解字注」의 서명 표기가 정확한지 확인 필요",
+   "detail": "『설문해자』 주석서 표기 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「辭源에도」의 '辭源' 표기가 정확한지 확인 필요",
+   "detail": "『사원(辭源)』 인용 출처 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「奄人은 宦官을 이름하라」의 '이름하라' 표현이 원문 그대로인지 확인 필요",
+   "detail": "한문 원문이 '名宦官'인지 '謂宦官'인지 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「男子去勢曰闕이니 本作奄이라」의 '本作奄' 표기 확인 필요",
+   "detail": "한문 원문이 '本作奄'인지 '本作閹'인지 판본 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「男子들을 去勢시켜」의 '들을' 조사 표기가 원문 그대로인지 확인 필요",
+   "detail": "원문 한문 구절의 한국어 번역/풀이 과정에서 추가된 조사일 가능성"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「奄 또는 闕人이라는 이름으로써」의 '으로써' 종결부 확인 필요",
+   "detail": "문장이 여기서 종결되는지, 다음 문장으로 이어지는지 원문 구조 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "인용문 내 한자 '奄'과 '闕'의 혼용 표기가 일관된지 확인 필요",
+   "detail": "'奄'과 '闕'이 동일 개념을 가리키는지, 판본에 따라 다른 글자로 표기되었는지 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "「禮記月令」의 서명 표기가 '禮記月令'인지 '禮記·月令'인지 확인 필요",
+   "detail": "『예기』 중 '월령' 편 인용 표기 방식 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "인용문 내 '註' 표기가 '注'인지 '註'인지 원문 표기 확인 필요",
+   "detail": "한자 이체자(注/註) 사용 일관성 확인 필요"
+  },
+  {
+   "location": "page 6, 인용문 내",
+   "issue": "인용문 내 '列舉' 표기가 '列舉'인지 '列擧'인지 이체자 확인 필요",
+   "detail": "한자 이체자(舉/擧) 사용 일관성 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 13.73,
+   "usage": {
+    "pages": 6,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T06:44:01.778726+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 101.21,
+   "usage": {
+    "prompt_tokens": 12849,
+    "completion_tokens": 21103,
+    "total_tokens": 33952
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 31.09,
+   "usage": {
+    "prompt_tokens": 7572,
+    "completion_tokens": 5329,
+    "total_tokens": 12901,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 7.23,
+   "usage": {
+    "prompt_tokens": 5864,
+    "completion_tokens": 1190,
+    "total_tokens": 7054,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 69.5,
+   "dialogue_elapsed_sec": 34.23
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1966_4_4_392/document_parse_enhanced.json",
+  "layout_analysis": "working/1966_4_4_392/layout_analysis.json",
+  "ocr_reading_order": "working/1966_4_4_392/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1966_4_4_392/solar_restore_raw.json",
+  "solar_translate_raw": "working/1966_4_4_392/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1966_4_4_392/solar_scripts_raw.json",
+  "analysis": "working/1966_4_4_392/analysis.json",
+  "scripts": "working/1966_4_4_392/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 167 > 80"
+  ],
+  "metrics": {
+   "page_count": 6,
+   "page_chars": {
+    "1": 1289,
+    "2": 1892,
+    "3": 2554,
+    "4": 2611,
+    "5": 2547,
+    "6": 1850
+   },
+   "ocr_page_chars": {
+    "1": 1289,
+    "2": 1892,
+    "3": 2554,
+    "4": 2611,
+    "5": 2547,
+    "6": 1850
+   },
+   "min_page_chars": 1289,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 167,
+   "audio": {
+    "narration": {
+     "duration_sec": 91.32,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 548157
+    },
+    "dialogue": {
+     "duration_sec": 180.86,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1085421
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T06:48:23+09:00"
+ }
+}
