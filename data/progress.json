@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T13:38:09+09:00",
+ "updated_at_kst": "2026-12-23T14:46:14+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -91,7 +91,7 @@
    "issue": 2,
    "month": "Feb 1964",
    "status": "in_progress",
-   "articles_done": 9,
+   "articles_done": 13,
    "articles_total": 19
   },
   {
@@ -100,8 +100,8 @@
    "volume": 2,
    "issue": 3,
    "month": "Mar 1964",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 6,
    "articles_total": 18
   },
   {
@@ -4723,17 +4723,307 @@
    },
    "review_candidates_count": 49,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_2_203",
+   "year": 1964,
+   "volume": 2,
+   "issue": 2,
+   "number": "203",
+   "title": "醫者는 意也인가",
+   "authors": "鄭 常 浩",
+   "kind": "article",
+   "pdf_filename": "2_2_4[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_2_4[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T13:46:35+09:00",
+   "archive_json": "data/articles/1964_2_2_203.json",
+   "audio": {
+    "narration_sec": 99.17,
+    "dialogue_sec": 188.11
+   },
+   "review_candidates_count": 53,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_2_204",
+   "year": 1964,
+   "volume": 2,
+   "issue": 2,
+   "number": "204",
+   "title": "痢疾에 對한 體驗과 自我批判",
+   "authors": "李 文 鳳",
+   "kind": "article",
+   "pdf_filename": "2_2_3[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_2_3[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T13:54:35+09:00",
+   "archive_json": "data/articles/1964_2_2_204.json",
+   "audio": {
+    "narration_sec": 75.5,
+    "dialogue_sec": 172.99
+   },
+   "review_candidates_count": 64,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_2_205",
+   "year": 1964,
+   "volume": 2,
+   "issue": 2,
+   "number": "205",
+   "title": "나의 秘方 아닌 困方",
+   "authors": "洪 性 初",
+   "kind": "article",
+   "pdf_filename": "2_2_2[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_2_2[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T14:01:25+09:00",
+   "archive_json": "data/articles/1964_2_2_205.json",
+   "audio": {
+    "narration_sec": 129.53,
+    "dialogue_sec": 198.67
+   },
+   "review_candidates_count": 33,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_2_206",
+   "year": 1964,
+   "volume": 2,
+   "issue": 2,
+   "number": "206",
+   "title": "甲辰年의 指標",
+   "authors": "卷 頭 言",
+   "kind": "article",
+   "pdf_filename": "2_2_1[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_2_1[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T14:07:30+09:00",
+   "archive_json": "data/articles/1964_2_2_206.json",
+   "audio": {
+    "narration_sec": 102.31,
+    "dialogue_sec": 148.46
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_3_208",
+   "year": 1964,
+   "volume": 2,
+   "issue": 3,
+   "number": "208",
+   "title": "紙上 硏究室",
+   "authors": "編 輯 室",
+   "kind": "article",
+   "pdf_filename": "2_3_16.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_3_16.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T14:13:58+09:00",
+   "archive_json": "data/articles/1964_2_3_208.json",
+   "audio": {
+    "narration_sec": 100.97,
+    "dialogue_sec": 192.19
+   },
+   "review_candidates_count": 53,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_3_209",
+   "year": 1964,
+   "volume": 2,
+   "issue": 3,
+   "number": "209",
+   "title": "編輯部에 進言함",
+   "authors": "郭 鍊 謨",
+   "kind": "article",
+   "pdf_filename": "2_3_15.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_3_15.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T14:19:35+09:00",
+   "archive_json": "data/articles/1964_2_3_209.json",
+   "audio": {
+    "narration_sec": 96.67,
+    "dialogue_sec": 214.75
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_3_210",
+   "year": 1964,
+   "volume": 2,
+   "issue": 3,
+   "number": "210",
+   "title": "經驗方 公開",
+   "authors": "趙 忠 熙",
+   "kind": "article",
+   "pdf_filename": "2_3_15[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_3_15[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T14:24:41+09:00",
+   "archive_json": "data/articles/1964_2_3_210.json",
+   "audio": {
+    "narration_sec": 103.7,
+    "dialogue_sec": 218.95
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_3_211",
+   "year": 1964,
+   "volume": 2,
+   "issue": 3,
+   "number": "211",
+   "title": "臨床報告",
+   "authors": "李 基 淳",
+   "kind": "article",
+   "pdf_filename": "2_3_14.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_3_14.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T14:32:06+09:00",
+   "archive_json": "data/articles/1964_2_3_211.json",
+   "audio": {
+    "narration_sec": 87.82,
+    "dialogue_sec": 208.34
+   },
+   "review_candidates_count": 39,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_3_212",
+   "year": 1964,
+   "volume": 2,
+   "issue": 3,
+   "number": "212",
+   "title": "産後諸痙 治驗例",
+   "authors": "趙 忠 熙",
+   "kind": "article",
+   "pdf_filename": "2_3_13.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_3_13.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T14:39:08+09:00",
+   "archive_json": "data/articles/1964_2_3_212.json",
+   "audio": {
+    "narration_sec": 112.99,
+    "dialogue_sec": 178.99
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_3_213",
+   "year": 1964,
+   "volume": 2,
+   "issue": 3,
+   "number": "213",
+   "title": "産後諸? 治驗例",
+   "authors": "黃 桂 先",
+   "kind": "article",
+   "pdf_filename": "2_3_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_3_12.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T14:46:14+09:00",
+   "archive_json": "data/articles/1964_2_3_213.json",
+   "audio": {
+    "narration_sec": 134.98,
+    "dialogue_sec": 195.77
+   },
+   "review_candidates_count": 39,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 5,
-  "issues_in_progress": 5,
-  "issues_todo": 191,
-  "articles_done": 90,
+  "issues_in_progress": 6,
+  "issues_todo": 190,
+  "articles_done": 100,
   "articles_text_only": 2,
   "articles_in_progress": 2,
   "articles_needs_check": 0,
-  "articles_total": 94
+  "articles_total": 104
  }
 }

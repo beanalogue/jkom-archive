@@ -1,0 +1,3868 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T14:13:58+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_3_208",
+  "number": "208",
+  "year": 1964,
+  "volume": 2,
+  "issue": 3,
+  "issue_month": "Mar 1964",
+  "title": "紙上 硏究室",
+  "authors": "編 輯 室",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_3_16.pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_3_16.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=208",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/2_3_16.pdf",
+  "bytes": 273442,
+  "sha256": "1dbd91b627d1f304d30967d5d9b900823d9ebbf1a08283b590a049fff56e5ab3",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.082,
+      "y1": 0.488,
+      "n_columns": 43
+     },
+     {
+      "band": 1,
+      "y0": 0.513,
+      "y1": 0.709,
+      "n_columns": 26
+     },
+     {
+      "band": 2,
+      "y0": 0.732,
+      "y1": 0.926,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.14,
+     "row_neighbors_avg": 18.29,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 97,
+   "word_count": 931
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.089,
+      "y1": 0.282,
+      "n_columns": 24
+     },
+     {
+      "band": 1,
+      "y0": 0.311,
+      "y1": 0.499,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.522,
+      "y1": 0.714,
+      "n_columns": 23
+     },
+     {
+      "band": 3,
+      "y0": 0.752,
+      "y1": 0.918,
+      "n_columns": 23
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.22,
+     "row_neighbors_avg": 17.78,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 101,
+   "word_count": 828
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.778,
+    0.053,
+    0.844,
+    0.069
+   ],
+   "word_count": 1,
+   "text": "1-352"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.645,
+    0.082,
+    0.683,
+    0.226
+   ],
+   "word_count": 6,
+   "text": "第二卷 第二號"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.588,
+    0.095,
+    0.623,
+    0.206
+   ],
+   "word_count": 5,
+   "text": "林惠根氏의"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.547,
+    0.127,
+    0.582,
+    0.251
+   ],
+   "word_count": 5,
+   "text": "提案에 答함"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.497,
+    0.089,
+    0.53,
+    0.274
+   ],
+   "word_count": 7,
+   "text": "答一 字海 金文星"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.46,
+    0.097,
+    0.486,
+    0.274
+   ],
+   "word_count": 11,
+   "text": "令胤 光淑君의 病弱으로 心慮"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.433,
+    0.084,
+    0.457,
+    0.274
+   ],
+   "word_count": 10,
+   "text": "하시는 貴下의 苦衷을 同感하와"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.084,
+    0.427,
+    0.274
+   ],
+   "word_count": 12,
+   "text": "敢히 愚見을 發表하 오니 參考하"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.084,
+    0.399,
+    0.174
+   ],
+   "word_count": 2,
+   "text": "시기 바랍니다。"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.097,
+    0.373,
+    0.274
+   ],
+   "word_count": 12,
+   "text": "光淑君의 發病原因을 考察하고"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.084,
+    0.345,
+    0.275
+   ],
+   "word_count": 13,
+   "text": "現病症狀과 體質 性格脈診等を"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.084,
+    0.317,
+    0.275
+   ],
+   "word_count": 12,
+   "text": "推察하면 四象醫學的으로 判斷할"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.084,
+    0.288,
+    0.275
+   ],
+   "word_count": 8,
+   "text": "매 少陰人型이라 斟酌됩니다。少"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.237,
+    0.084,
+    0.261,
+    0.275
+   ],
+   "word_count": 12,
+   "text": "陰人曰 腎大脾少로 寒臟腑를"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.084,
+    0.232,
+    0.275
+   ],
+   "word_count": 11,
+   "text": "禀賦받은者이니 그心理状態七"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.084,
+    0.203,
+    0.275
+   ],
+   "word_count": 15,
+   "text": "大概溫順冷情怠惰(肉體的)善笑"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.084,
+    0.173,
+    0.275
+   ],
+   "word_count": 13,
+   "text": "(浪喜) 嫉妬輕舉妄動社交不足害"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.084,
+    0.145,
+    0.275
+   ],
+   "word_count": 11,
+   "text": "他中傷等性質을 多分히 가졌으며"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.084,
+    0.117,
+    0.275
+   ],
+   "word_count": 10,
+   "text": "外形은 面貌가 月形같이 등그나"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.084,
+    0.09,
+    0.275
+   ],
+   "word_count": 12,
+   "text": "或長形(馬狀)도이고肌肉은浮軟"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.84,
+    0.513,
+    0.865,
+    0.704
+   ],
+   "word_count": 14,
+   "text": "進、胃酸不定?尿赤、陽氣不足、"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.812,
+    0.514,
+    0.836,
+    0.704
+   ],
+   "word_count": 11,
+   "text": "下脚無力 身體衰弱이라하니 四象"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.514,
+    0.808,
+    0.704
+   ],
+   "word_count": 13,
+   "text": "方의 補中益氣湯에 白芍藥炒一錢"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.514,
+    0.78,
+    0.704
+   ],
+   "word_count": 12,
+   "text": "을 加味한것과 當歸白何烏寬中湯"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.514,
+    0.753,
+    0.704
+   ],
+   "word_count": 12,
+   "text": "에 益智仁去皮研一錢半大棗十個"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.701,
+    0.514,
+    0.725,
+    0.704
+   ],
+   "word_count": 11,
+   "text": "률 增味하야 相間煎服하면 少陰"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.674,
+    0.514,
+    0.698,
+    0.704
+   ],
+   "word_count": 12,
+   "text": "人애限하여一個月內에必有大"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.514,
+    0.669,
+    0.704
+   ],
+   "word_count": 6,
+   "text": "効일티이오니試用하여 보시기바"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.59,
+    0.528,
+    0.614,
+    0.669
+   ],
+   "word_count": 9,
+   "text": "處方을 參考로 摘記하면"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.514,
+    0.585,
+    0.704
+   ],
+   "word_count": 14,
+   "text": "補中益氣湯||黃芪 人蔘各三錢 白"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.514,
+    0.559,
+    0.704
+   ],
+   "word_count": 13,
+   "text": "亢當歸陳皮 灸甘草 江芍藥炒各"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.507,
+    0.514,
+    0.531,
+    0.645
+   ],
+   "word_count": 9,
+   "text": "一錢 藿香 蘇葉各五分"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.48,
+    0.528,
+    0.503,
+    0.704
+   ],
+   "word_count": 13,
+   "text": "當歸白何烏寬中湯||當歸 白何"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.514,
+    0.475,
+    0.704
+   ],
+   "word_count": 12,
+   "text": "首烏 良干 乾干 陳皮 青皮 香附"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.424,
+    0.514,
+    0.448,
+    0.704
+   ],
+   "word_count": 14,
+   "text": "子便糖各一錢 益智仁去皮研一錢"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.514,
+    0.42,
+    0.67
+   ],
+   "word_count": 11,
+   "text": "半|二錢 大棗品十個以上"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.542,
+    0.39,
+    0.62
+   ],
+   "word_count": 5,
+   "text": "釜山草梁山幕"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.59,
+    0.362,
+    0.693
+   ],
+   "word_count": 7,
+   "text": "廣濟局漢醫院長"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.274,
+    0.552,
+    0.305,
+    0.707
+   ],
+   "word_count": 5,
+   "text": "答二 許 在 淑"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.529,
+    0.258,
+    0.707
+   ],
+   "word_count": 13,
+   "text": "會報第二卷二號 紙上研究室에"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.518,
+    0.23,
+    0.707
+   ],
+   "word_count": 13,
+   "text": "揭載된 慶南 林惠根氏の 提案인"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.518,
+    0.202,
+    0.707
+   ],
+   "word_count": 12,
+   "text": "林光淑의 胸脇痛症에 對하여 諸"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.518,
+    0.173,
+    0.707
+   ],
+   "word_count": 11,
+   "text": "症狀を 綜合하여 生覺해본 結果"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.518,
+    0.145,
+    0.707
+   ],
+   "word_count": 13,
+   "text": "肝、膽の 經絡에 醇血結滯로 執"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.518,
+    0.117,
+    0.707
+   ],
+   "word_count": 11,
+   "text": "症되어二十貼內外에完治될것을"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.066,
+    0.518,
+    0.09,
+    0.709
+   ],
+   "word_count": 10,
+   "text": "自信하고 處方을 記呈하오니 試"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.844,
+    0.732,
+    0.867,
+    0.875
+   ],
+   "word_count": 4,
+   "text": "用하여 보시기 바랍니다。"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.746,
+    0.839,
+    0.922
+   ],
+   "word_count": 13,
+   "text": "柴胡遣遙散||柴胡三錢 黃芩 二"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.732,
+    0.81,
+    0.922
+   ],
+   "word_count": 12,
+   "text": "錢 半夏 當歸 茯神 白朮 白芍藥"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.732,
+    0.782,
+    0.922
+   ],
+   "word_count": 13,
+   "text": "甘草 各一錢 梔子 牧丹皮 各七分"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.732,
+    0.753,
+    0.922
+   ],
+   "word_count": 12,
+   "text": "生干 三片 大召 二枚 水煎 空心"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.674,
+    0.759,
+    0.698,
+    0.901
+   ],
+   "word_count": 10,
+   "text": "서울特別市龍山區普光洞"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.822,
+    0.669,
+    0.911
+   ],
+   "word_count": 6,
+   "text": "以濟漢醫院長"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.583,
+    0.769,
+    0.614,
+    0.925
+   ],
+   "word_count": 5,
+   "text": "答三 吳 興 根"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.748,
+    0.566,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "患者 林光淑君의 年齡 性品 知"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.734,
+    0.538,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "能等を 參酌하여 불적에 思慮過多"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.734,
+    0.509,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "로 傷心하여 이러난 心氣症(心"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.734,
+    0.481,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "臓노이로제)가 아닌가 生覺됨니"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.734,
+    0.452,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "다。平行棒을하다가 胸脇痛을"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.734,
+    0.423,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "誘發하였다고하나 運動으로 因한"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.734,
+    0.394,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "無理에서 오는 疼痛이였다면 이"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.343,
+    0.734,
+    0.367,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "미 解決되었을 問題였고보니 心"
+  },
+  {
+   "id": 63,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.734,
+    0.34,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "氣症에서 오는 心臟部鈍痛이 아"
+  },
+  {
+   "id": 64,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.29,
+    0.734,
+    0.313,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "닌가 生覺됩니다다。 다시 말해서"
+  },
+  {
+   "id": 65,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.262,
+    0.734,
+    0.285,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "洋醫學的인 見地에서 觀察하여"
+  },
+  {
+   "id": 66,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.734,
+    0.257,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "心臟神經症(心臟노이로제)가 아"
+  },
+  {
+   "id": 67,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.734,
+    0.229,
+    0.926
+   ],
+   "word_count": 5,
+   "text": "닌가 生覺합니다。 이노이로제야"
+  },
+  {
+   "id": 68,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.734,
+    0.199,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "말로 全身障害를 가져오게되며"
+  },
+  {
+   "id": 69,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.734,
+    0.172,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "漢醫學에서 말하는 氣血不足또는"
+  },
+  {
+   "id": 70,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.734,
+    0.144,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "氣不足症에 該當되는 것으로 一"
+  },
+  {
+   "id": 71,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.734,
+    0.117,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "定한 臟器의 疾患과 달라서 精神"
+  },
+  {
+   "id": 72,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.066,
+    0.734,
+    0.09,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "的要素가 絕對的임으로 藥物治療"
+  },
+  {
+   "id": 73,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.426,
+    0.94,
+    0.508,
+    0.952
+   ],
+   "word_count": 3,
+   "text": "- 26 -"
+  },
+  {
+   "id": 147,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.763,
+    0.2721,
+    0.821,
+    0.4055
+   ],
+   "word_count": 3,
+   "text": "研究室"
+  },
+  {
+   "id": 148,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.2988,
+    0.7,
+    0.4876
+   ],
+   "word_count": 11,
+   "text": "淺薄한데 或間厚者도있고 胸襟之"
+  },
+  {
+   "id": 149,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.2993,
+    0.672,
+    0.4874
+   ],
+   "word_count": 13,
+   "text": "包勢孤弱而肪肪之坐勢盛壯하야立"
+  },
+  {
+   "id": 150,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.623,
+    0.2998,
+    0.645,
+    0.4874
+   ],
+   "word_count": 9,
+   "text": "而躁險하고 行而似伏이라하였으"
+  },
+  {
+   "id": 151,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.2993,
+    0.618,
+    0.4881
+   ],
+   "word_count": 11,
+   "text": "나 男子에는 筆者經驗에 依하면"
+  },
+  {
+   "id": 152,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.2993,
+    0.591,
+    0.4881
+   ],
+   "word_count": 12,
+   "text": "或其反對現狀으로兩脚을大地에"
+  },
+  {
+   "id": 153,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.2993,
+    0.564,
+    0.4874
+   ],
+   "word_count": 7,
+   "text": "팍 붙이고 上體를 端正히하여야 고"
+  },
+  {
+   "id": 154,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.2998,
+    0.538,
+    0.4883
+   ],
+   "word_count": 4,
+   "text": "개를 들고 뚜벅뚜벅 걷는이도있"
+  },
+  {
+   "id": 155,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.3016,
+    0.508,
+    0.4883
+   ],
+   "word_count": 10,
+   "text": "으니 이것은 腎大(强)의 機能을"
+  },
+  {
+   "id": 156,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.46,
+    0.2998,
+    0.482,
+    0.4883
+   ],
+   "word_count": 5,
+   "text": "發揮하는것이 아닐까 생각하며"
+  },
+  {
+   "id": 157,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.433,
+    0.3016,
+    0.455,
+    0.4883
+   ],
+   "word_count": 8,
+   "text": "또한 少陰人은 腎大脾少라하여"
+  },
+  {
+   "id": 158,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.405,
+    0.3016,
+    0.427,
+    0.4883
+   ],
+   "word_count": 10,
+   "text": "腎은 恒常強하고 脾는 恒常弱하"
+  },
+  {
+   "id": 159,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.3007,
+    0.4,
+    0.4883
+   ],
+   "word_count": 6,
+   "text": "다는것이 아니라 그러한 病的狀"
+  },
+  {
+   "id": 160,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.3007,
+    0.372,
+    0.4883
+   ],
+   "word_count": 6,
+   "text": "態를 가져올素質을 가졌다는것이"
+  },
+  {
+   "id": 161,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.3016,
+    0.346,
+    0.4883
+   ],
+   "word_count": 8,
+   "text": "며 腎大라하여 陽氣가 늘 종다는"
+  },
+  {
+   "id": 162,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.3016,
+    0.318,
+    0.4883
+   ],
+   "word_count": 7,
+   "text": "것도 아니고 오히려 深樂性を數"
+  },
+  {
+   "id": 163,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.3016,
+    0.29,
+    0.4883
+   ],
+   "word_count": 11,
+   "text": "發하여 性交가 잦아 虛陽을 動하"
+  },
+  {
+   "id": 164,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.3016,
+    0.262,
+    0.4883
+   ],
+   "word_count": 9,
+   "text": "여 變態性慾者로 不治에 이르기"
+  },
+  {
+   "id": 165,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.21,
+    0.3035,
+    0.232,
+    0.4883
+   ],
+   "word_count": 8,
+   "text": "도하니 少陰人の注意할바이다。"
+  },
+  {
+   "id": 166,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.3024,
+    0.204,
+    0.4883
+   ],
+   "word_count": 12,
+   "text": "却說光淑君의 體質을 少陰人으"
+  },
+  {
+   "id": 167,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.3031,
+    0.175,
+    0.4883
+   ],
+   "word_count": 10,
+   "text": "토 불때 現病症이 서울大學病院"
+  },
+  {
+   "id": 168,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.3016,
+    0.147,
+    0.4883
+   ],
+   "word_count": 11,
+   "text": "診斷이 精神分裂症이라하여釜山"
+  },
+  {
+   "id": 169,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.3031,
+    0.119,
+    0.4883
+   ],
+   "word_count": 14,
+   "text": "大學病院精神科에入院月餘而無"
+  },
+  {
+   "id": 170,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.3031,
+    0.091,
+    0.4883
+   ],
+   "word_count": 11,
+   "text": "効果라하고 그自覺症으로 貪欲不"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.097,
+    0.057,
+    0.162,
+    0.072
+   ],
+   "word_count": 1,
+   "text": "1-353"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.84,
+    0.089,
+    0.895,
+    0.282
+   ],
+   "word_count": 12,
+   "text": "단으로는 잘治療리지않고 精神治 療가併行되어야합니다。 精神療"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.812,
+    0.09,
+    0.837,
+    0.282
+   ],
+   "word_count": 12,
+   "text": "法은說得療法 導地療法(遠境愛"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.091,
+    0.809,
+    0.282
+   ],
+   "word_count": 12,
+   "text": "化)呼吸療法(丹前呼吸 常動呼"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.091,
+    0.781,
+    0.282
+   ],
+   "word_count": 8,
+   "text": "吸)作薬療法等이었음이그만은 이"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.091,
+    0.752,
+    0.282
+   ],
+   "word_count": 8,
+   "text": "것은 紙面關係로 說明하기어렵"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.701,
+    0.091,
+    0.724,
+    0.282
+   ],
+   "word_count": 11,
+   "text": "습니다。精神療法專門家와相談"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.091,
+    0.697,
+    0.282
+   ],
+   "word_count": 7,
+   "text": "하시기 바랍니다、藥物로는 酒醫"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.091,
+    0.669,
+    0.282
+   ],
+   "word_count": 12,
+   "text": "湯合歸脾湯하고 香付子 烏藥 日"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.091,
+    0.642,
+    0.282
+   ],
+   "word_count": 14,
+   "text": "黃連麥門冬(去心)等を適宜加減"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.091,
+    0.614,
+    0.282
+   ],
+   "word_count": 6,
+   "text": "하였읍니다。그리고 柴胡加龍骨"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.091,
+    0.588,
+    0.282
+   ],
+   "word_count": 9,
+   "text": "牧蠣粉湯에도 效果를 브는수가"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.091,
+    0.56,
+    0.149
+   ],
+   "word_count": 1,
+   "text": "말습니다。"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.104,
+    0.532,
+    0.282
+   ],
+   "word_count": 8,
+   "text": "筆者가 經談한으로 문구로 花"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.094,
+    0.501,
+    0.282
+   ],
+   "word_count": 10,
+   "text": "히 表明한 者라도 二週日乃至三"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.094,
+    0.474,
+    0.258
+   ],
+   "word_count": 5,
+   "text": "週日に 快意의 不음니다。 今"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.425,
+    0.118,
+    0.447,
+    0.22
+   ],
+   "word_count": 7,
+   "text": "水原市池洞四二四"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.386,
+    0.155,
+    0.411,
+    0.268
+   ],
+   "word_count": 6,
+   "text": "更生漢醫院長"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.104,
+    0.364,
+    0.194
+   ],
+   "word_count": 7,
+   "text": "八紙上研究室V"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.283,
+    0.104,
+    0.314,
+    0.271
+   ],
+   "word_count": 7,
+   "text": "腎積에對하여 答함"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.234,
+    0.136,
+    0.26,
+    0.268
+   ],
+   "word_count": 5,
+   "text": "星初 朴 仁 彬"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.185,
+    0.106,
+    0.208,
+    0.275
+   ],
+   "word_count": 9,
+   "text": "小腸氣、膀胱氣、腎氣、木腎、"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.157,
+    0.094,
+    0.18,
+    0.282
+   ],
+   "word_count": 10,
+   "text": "腎癰、偏墜、癱瘓、奔豚、痼痛等"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.094,
+    0.15,
+    0.282
+   ],
+   "word_count": 10,
+   "text": "으로 病名이 많으나 同根異枝格"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.095,
+    0.121,
+    0.282
+   ],
+   "word_count": 9,
+   "text": "으로 標末을 말한이지實은 肝經"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.869,
+    0.522,
+    0.893,
+    0.714
+   ],
+   "word_count": 9,
+   "text": "蟾蜍毒 三溪交穴、鍼灸俱効이나"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.524,
+    0.866,
+    0.714
+   ],
+   "word_count": 9,
+   "text": "患者の 強弱을 보아 施治하시오"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.815,
+    0.536,
+    0.838,
+    0.712
+   ],
+   "word_count": 12,
+   "text": "患者の 三陰之 發病時日으로 보인"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.524,
+    0.81,
+    0.714
+   ],
+   "word_count": 8,
+   "text": "完全根治가 된구하기는 經驗일가"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.524,
+    0.782,
+    0.714
+   ],
+   "word_count": 6,
+   "text": "하여 前記處方으로 隨症服用하곤"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.524,
+    0.755,
+    0.652
+   ],
+   "word_count": 6,
+   "text": "爲元得効일까 합니다。"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.704,
+    0.549,
+    0.726,
+    0.69
+   ],
+   "word_count": 7,
+   "text": "忠南公州郡維鳩面石南里"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.673,
+    0.609,
+    0.697,
+    0.7
+   ],
+   "word_count": 6,
+   "text": "壽山漢醫院長"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.591,
+    0.557,
+    0.623,
+    0.618
+   ],
+   "word_count": 2,
+   "text": "提言"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.546,
+    0.539,
+    0.569,
+    0.613
+   ],
+   "word_count": 3,
+   "text": "白内障"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.537,
+    0.539,
+    0.714
+   ],
+   "word_count": 9,
+   "text": "本眼科病은 白腎가 黑腎을 內"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.524,
+    0.511,
+    0.707
+   ],
+   "word_count": 9,
+   "text": "遮하여 生起하는 病으로 不痛、"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.459,
+    0.524,
+    0.482,
+    0.714
+   ],
+   "word_count": 10,
+   "text": "不痒、無疾無跡하고 烏末가 轉白"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.524,
+    0.452,
+    0.714
+   ],
+   "word_count": 11,
+   "text": "하지나 桑菜豆色하여 全不說物計"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.524,
+    0.425,
+    0.714
+   ],
+   "word_count": 10,
+   "text": "고 但只 明暗단 現得하는 證狀으"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.524,
+    0.399,
+    0.714
+   ],
+   "word_count": 9,
+   "text": "로서 洋方에서는 轉白된 運子(即"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.347,
+    0.524,
+    0.37,
+    0.714
+   ],
+   "word_count": 9,
+   "text": "水晶體)를 別出하고=린즈=眼鏡"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.319,
+    0.524,
+    0.342,
+    0.714
+   ],
+   "word_count": 8,
+   "text": "을 使用케하는데 漢方으로는 治"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.524,
+    0.314,
+    0.714
+   ],
+   "word_count": 9,
+   "text": "療할 수 없는지 오、藥物또는 線으"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.262,
+    0.524,
+    0.285,
+    0.714
+   ],
+   "word_count": 11,
+   "text": "로 治療할수 있는 方法을 斯泉種"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.233,
+    0.524,
+    0.256,
+    0.714
+   ],
+   "word_count": 7,
+   "text": "成家에 商議하시여 下술하여 주"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.205,
+    0.524,
+    0.228,
+    0.639
+   ],
+   "word_count": 4,
+   "text": "심을 你望하나이다。"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.173,
+    0.557,
+    0.197,
+    0.702
+   ],
+   "word_count": 5,
+   "text": "公州鄭成洛"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.769,
+    0.14,
+    0.918
+   ],
+   "word_count": 8,
+   "text": "振替口座서울二九一番"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.842,
+    0.753,
+    0.872,
+    0.832
+   ],
+   "word_count": 3,
+   "text": "遂刊行"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.779,
+    0.768,
+    0.826,
+    0.918
+   ],
+   "word_count": 5,
+   "text": "經驗集成方"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.765,
+    0.754,
+    0.918
+   ],
+   "word_count": 9,
+   "text": "今般當院에서는 漢方醫療"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.701,
+    0.752,
+    0.724,
+    0.918
+   ],
+   "word_count": 10,
+   "text": "인 特效經驗方을 發刊코자"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.752,
+    0.697,
+    0.918
+   ],
+   "word_count": 8,
+   "text": "印刷에 불였던 바 豫想하던"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.752,
+    0.669,
+    0.918
+   ],
+   "word_count": 9,
+   "text": "紙面이 조금不足될 듯 하여"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.752,
+    0.642,
+    0.918
+   ],
+   "word_count": 8,
+   "text": "全國의 同道 諸賢의 秘藏하"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.752,
+    0.614,
+    0.918
+   ],
+   "word_count": 8,
+   "text": "신 經驗方 數例式을 보내주"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.752,
+    0.586,
+    0.918
+   ],
+   "word_count": 10,
+   "text": "시련 持히 本 冊字에 生光이"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.752,
+    0.556,
+    0.812
+   ],
+   "word_count": 1,
+   "text": "있나이다。"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.766,
+    0.527,
+    0.918
+   ],
+   "word_count": 11,
+   "text": "進而 此經驗方은 七百餘種"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.754,
+    0.501,
+    0.918
+   ],
+   "word_count": 10,
+   "text": "의 秘方을 精選收錄한 것이"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.754,
+    0.472,
+    0.918
+   ],
+   "word_count": 7,
+   "text": "오여 經驗方을 보내주신先"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.754,
+    0.442,
+    0.918
+   ],
+   "word_count": 8,
+   "text": "생에게는 本 冊字를 特價配"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.754,
+    0.412,
+    0.918
+   ],
+   "word_count": 6,
+   "text": "付 하겠나이다。然하와 尤先"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.754,
+    0.385,
+    0.918
+   ],
+   "word_count": 8,
+   "text": "諸賢의 書面注文에 依하여"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.754,
+    0.357,
+    0.918
+   ],
+   "word_count": 8,
+   "text": "限定版으로 發刊코저 하오니"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.754,
+    0.329,
+    0.918
+   ],
+   "word_count": 9,
+   "text": "左記住所로 連絡하여 주시"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.754,
+    0.299,
+    0.869
+   ],
+   "word_count": 2,
+   "text": "면 감사하겠나이다。"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.766,
+    0.258,
+    0.883
+   ],
+   "word_count": 8,
+   "text": "서울特別市東大門區"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.207,
+    0.804,
+    0.229,
+    0.904
+   ],
+   "word_count": 4,
+   "text": "昌信洞匹六六의一"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.766,
+    0.184,
+    0.906
+   ],
+   "word_count": 8,
+   "text": "信一漢醫院 尹完重"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.45,
+    0.944,
+    0.532,
+    0.957
+   ],
+   "word_count": 3,
+   "text": "- 27 -"
+  },
+  {
+   "id": 171,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.873,
+    0.3111,
+    0.901,
+    0.4993
+   ],
+   "word_count": 8,
+   "text": "의湯、熱、寒이腎、衛、任、督"
+  },
+  {
+   "id": 172,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.3111,
+    0.866,
+    0.4991
+   ],
+   "word_count": 10,
+   "text": "程에 어떻게 寓之流入하여 病을"
+  },
+  {
+   "id": 173,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.815,
+    0.3111,
+    0.838,
+    0.498
+   ],
+   "word_count": 3,
+   "text": "들들들들나인가 구클론 이라고"
+  },
+  {
+   "id": 174,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.3111,
+    0.808,
+    0.3552
+   ],
+   "word_count": 1,
+   "text": "붙니다。"
+  },
+  {
+   "id": 175,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.3233,
+    0.782,
+    0.498
+   ],
+   "word_count": 15,
+   "text": "彼患者의 症狀中」 漢囊腫張의 左右區別"
+  },
+  {
+   "id": 176,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.3111,
+    0.755,
+    0.498
+   ],
+   "word_count": 10,
+   "text": "仁云」하는데서 筆者는 奔張症이"
+  },
+  {
+   "id": 177,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.705,
+    0.3111,
+    0.728,
+    0.498
+   ],
+   "word_count": 7,
+   "text": "라고 하기브그 寒痂症이 아닐까"
+  },
+  {
+   "id": 178,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.3111,
+    0.7,
+    0.4041
+   ],
+   "word_count": 3,
+   "text": "思料하는바이다。"
+  },
+  {
+   "id": 179,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.3233,
+    0.673,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "大小便과 陰囊腫張의 左右區別"
+  },
+  {
+   "id": 180,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.623,
+    0.3111,
+    0.646,
+    0.498
+   ],
+   "word_count": 11,
+   "text": "(右偏墜로推測)이 明示가 되었으"
+  },
+  {
+   "id": 181,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.3111,
+    0.618,
+    0.498
+   ],
+   "word_count": 9,
+   "text": "변 더욱參酌이 되짓는데 提示하"
+  },
+  {
+   "id": 182,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.3111,
+    0.59,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "신範圍에서 直接經驗治療한 處"
+  },
+  {
+   "id": 183,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.3111,
+    0.561,
+    0.498
+   ],
+   "word_count": 10,
+   "text": "方균 略記하는바니 多少의 參考"
+  },
+  {
+   "id": 184,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.3111,
+    0.532,
+    0.4859
+   ],
+   "word_count": 5,
+   "text": "가 되신다면 幸할까 하나이다。"
+  },
+  {
+   "id": 185,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.3273,
+    0.504,
+    0.498
+   ],
+   "word_count": 11,
+   "text": "一、結理가 上衝時는 五積散去"
+  },
+  {
+   "id": 186,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.3111,
+    0.476,
+    0.498
+   ],
+   "word_count": 10,
+   "text": "黃 如小言者三錢 肉桂二錢"
+  },
+  {
+   "id": 187,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.427,
+    0.3111,
+    0.449,
+    0.498
+   ],
+   "word_count": 14,
+   "text": "烏頭銀一錢 吳茱萸炒七分 (山查"
+  },
+  {
+   "id": 188,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.3111,
+    0.421,
+    0.4238
+   ],
+   "word_count": 9,
+   "text": "烏梅 沒藥隨意加減)"
+  },
+  {
+   "id": 189,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.3251,
+    0.392,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "二、一捻金散 玄胡索 川練肉"
+  },
+  {
+   "id": 190,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.3111,
+    0.364,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "全虫炒 茴香炒 等分末 每二錢熱"
+  },
+  {
+   "id": 191,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.315,
+    0.3111,
+    0.336,
+    0.3487
+   ],
+   "word_count": 3,
+   "text": "酒調下"
+  },
+  {
+   "id": 192,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.3251,
+    0.309,
+    0.498
+   ],
+   "word_count": 10,
+   "text": "三、積地가 衝心하면서 小便不"
+  },
+  {
+   "id": 193,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.26,
+    0.3111,
+    0.281,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "通又는 不順하면 五苓散 加小茵"
+  },
+  {
+   "id": 194,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.233,
+    0.3111,
+    0.254,
+    0.3743
+   ],
+   "word_count": 5,
+   "text": "香三十五錢"
+  },
+  {
+   "id": 195,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.3251,
+    0.226,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "四、結塊가 下腹部로 蟹靜되었"
+  },
+  {
+   "id": 196,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.3111,
+    0.2,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "을 時는 暖肝煎 加吳頭煨 乾干煊"
+  },
+  {
+   "id": 197,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.3111,
+    0.172,
+    0.498
+   ],
+   "word_count": 14,
+   "text": "各一錢 吳茱萸炒七分 爲效程度로"
+  },
+  {
+   "id": 198,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.123,
+    0.313,
+    0.144,
+    0.3625
+   ],
+   "word_count": 4,
+   "text": "久服可함"
+  },
+  {
+   "id": 199,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.3251,
+    0.116,
+    0.4932
+   ],
+   "word_count": 13,
+   "text": "五、鍼灸는 上衝痛時 承山穴、"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-352\n\n# 紙上研究室\n\n## 第二卷 第二號\n\n## 林惠根氏의\n\n## 提案에 答함\n\n## 答一 字海 金文星\n\n令胤 光淑君의 病弱으로 心慮\n\n하시는 貴下의 苦衷을 同感하와\n\n敢히 愚見을 發表하 오니 參考하\n\n시기 바랍니다。\n\n光淑君의 發病原因을 考察하고\n\n現病症狀과 體質 性格脈診等を\n\n推察하면 四象醫學的으로 判斷할\n\n매 少陰人型이라 斟酌됩니다。少\n\n陰人曰 腎大脾少로 寒臟腑를\n\n禀賦받은者이니 그心理状態七\n\n大概溫順冷情怠惰(肉體的)善笑\n\n(浪喜) 嫉妬輕舉妄動社交不足害\n\n他中傷等性質을 多分히 가졌으며\n\n外形은 面貌가 月形같이 등그나\n\n或長形(馬狀)도이고肌肉은浮軟\n\n進、胃酸不定?尿赤、陽氣不足、\n\n下脚無力 身體衰弱이라하니 四象\n\n方의 補中益氣湯에 白芍藥炒一錢\n\n을 加味한것과 當歸白何烏寬中湯\n\n에 益智仁去皮研一錢半大棗十個\n\n률 增味하야 相間煎服하면 少陰\n\n人애限하여一個月內에必有大\n\n効일티이오니試用하여 보시기바\n\n處方을 參考로 摘記하면\n\n補中益氣湯||黃芪 人蔘各三錢 白\n\n亢當歸陳皮 灸甘草 江芍藥炒各\n\n一錢 藿香 蘇葉各五分\n\n當歸白何烏寬中湯||當歸 白何\n\n首烏 良干 乾干 陳皮 青皮 香附\n\n子便糖各一錢 益智仁去皮研一錢\n\n半|二錢 大棗品十個以上\n\n釜山草梁山幕\n\n廣濟局漢醫院長\n\n## 答二 許 在 淑\n\n會報第二卷二號 紙上研究室에\n\n揭載된 慶南 林惠根氏の 提案인\n\n林光淑의 胸脇痛症에 對하여 諸\n\n症狀を 綜合하여 生覺해본 結果\n\n肝、膽の 經絡에 醇血結滯로 執\n\n症되어二十貼內外에完治될것을\n\n自信하고 處方을 記呈하오니 試\n\n用하여 보시기 바랍니다。\n\n柴胡遣遙散||柴胡三錢 黃芩 二\n\n錢 半夏 當歸 茯神 白朮 白芍藥\n\n甘草 各一錢 梔子 牧丹皮 各七分\n\n生干 三片 大召 二枚 水煎 空心\n\n서울特別市龍山區普光洞\n\n以濟漢醫院長\n\n## 答三 吳 興 根\n\n患者 林光淑君의 年齡 性品 知\n\n能等を 參酌하여 불적에 思慮過多\n\n로 傷心하여 이러난 心氣症(心\n\n臓노이로제)가 아닌가 生覺됨니\n\n다。平行棒을하다가 胸脇痛을\n\n誘發하였다고하나 運動으로 因한\n\n無理에서 오는 疼痛이였다면 이\n\n미 解決되었을 問題였고보니 心\n\n氣症에서 오는 心臟部鈍痛이 아\n\n닌가 生覺됩니다다。 다시 말해서\n\n洋醫學的인 見地에서 觀察하여\n\n心臟神經症(心臟노이로제)가 아\n\n닌가 生覺합니다。 이노이로제야\n\n말로 全身障害를 가져오게되며\n\n漢醫學에서 말하는 氣血不足또는\n\n氣不足症에 該當되는 것으로 一\n\n定한 臟器의 疾患과 달라서 精神\n\n的要素가 絕對的임으로 藥物治療\n\n- 26 -\n\n**1-353**\n\n단으로는 잘治療리지않고 精神治 療가併行되어야합니다。 精神療\n\n法은說得療法 導地療法(遠境愛\n\n化)呼吸療法(丹前呼吸 常動呼\n\n吸)作薬療法等이었음이그만은 이\n\n것은 紙面關係로 說明하기어렵\n\n습니다。精神療法專門家와相談\n\n하시기 바랍니다、藥物로는 酒醫\n\n湯合歸脾湯하고 香付子 烏藥 日\n\n黃連麥門冬(去心)等を適宜加減\n\n하였읍니다。그리고 柴胡加龍骨\n\n牧蠣粉湯에도 效果를 브는수가\n\n말습니다。\n\n筆者가 經談한으로 문구로 花\n\n히 表明한 者라도 二週日乃至三\n\n週日に 快意의 不음니다。 今\n\n## 水原市池洞四二四\n\n## 更生漢醫院長\n\n八紙上研究室V\n\n## 腎積에對하여 答함\n\n## 星初 朴 仁 彬\n\n小腸氣、膀胱氣、腎氣、木腎、\n\n腎癰、偏墜、癱瘓、奔豚、痼痛等\n\n으로 病名이 많으나 同根異枝格\n\n으로 標末을 말한이지實은 肝經\n\n五、鍼灸는上衝痛時承山穴、\n\n蟾蜍毒 三溪交穴、鍼灸俱効이나\n\n患者の 強弱을 보아 施治하시오\n\n患者の 三陰之 發病時日으로 보인\n\n完全根治가 된구하기는 經驗일가\n\n하여 前記處方으로 隨症服用하곤\n\n爲元得効일까 합니다。\n\n## 忠南公州郡維鳩面石南里\n\n## 壽山漢醫院長\n\n## 提言\n\n## 白内障\n\n本眼科病은 白腎가 黑腎을 內\n\n遮하여 生起하는 病으로 不痛、\n\n不痒、無疾無跡하고 烏末가 轉白\n\n하지나 桑菜豆色하여 全不說物計\n\n고 但只 明暗단 現得하는 證狀으\n\n로서 洋方에서는 轉白된 運子(即\n\n水晶體)를 別出하고=린즈=眼鏡\n\n을 使用케하는데 漢方으로는 治\n\n療할 수 없는지 오、藥物또는 線으\n\n로 治療할수 있는 方法을 斯泉種\n\n成家에 商議하시여 下술하여 주\n\n심을 你望하나이다。\n\n## 公州鄭成洛\n\n振替口座서울二九一番\n\n## 遂刊行\n\n## 經驗集成方\n\n今般當院에서는 漢方醫療\n\n인 特效經驗方을 發刊코자\n\n印刷에 불였던 바 豫想하던\n\n紙面이 조금不足될 듯 하여\n\n全國의 同道 諸賢의 秘藏하\n\n신 經驗方 數例式을 보내주\n\n시련 持히 本 冊字에 生光이\n\n있나이다。\n\n進而 此經驗方은 七百餘種\n\n의 秘方을 精選收錄한 것이\n\n오여 經驗方을 보내주신先\n\n생에게는 本 冊字를 特價配\n\n付 하겠나이다。然하와 尤先\n\n諸賢의 書面注文에 依하여\n\n限定版으로 發刊코저 하오니\n\n左記住所로 連絡하여 주시\n\n면 감사하겠나이다。\n\n서울特別市東大門區\n\n昌信洞匹六六의一\n\n信一漢醫院 尹完重\n\n- 27 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-352\n研究室\n淺薄한데 或間厚者도있고 胸襟之\n第二卷 第二號\n包勢孤弱而肪肪之坐勢盛壯하야立\n而躁險하고 行而似伏이라하였으\n林惠根氏의\n나 男子에는 筆者經驗에 依하면\n或其反對現狀으로兩脚을大地에\n提案에 答함\n팍 붙이고 上體를 端正히하여야 고\n개를 들고 뚜벅뚜벅 걷는이도있\n答一 字海 金文星\n으니 이것은 腎大(强)의 機能을\n令胤 光淑君의 病弱으로 心慮\n發揮하는것이 아닐까 생각하며\n하시는 貴下의 苦衷을 同感하와\n또한 少陰人은 腎大脾少라하여\n敢히 愚見을 發表하 오니 參考하\n腎은 恒常強하고 脾는 恒常弱하\n다는것이 아니라 그러한 病的狀\n시기 바랍니다。\n光淑君의 發病原因을 考察하고\n態를 가져올素質을 가졌다는것이\n며 腎大라하여 陽氣가 늘 종다는\n現病症狀과 體質 性格脈診等を\n것도 아니고 오히려 深樂性を數\n推察하면 四象醫學的으로 判斷할\n發하여 性交가 잦아 虛陽을 動하\n매 少陰人型이라 斟酌됩니다。少\n여 變態性慾者로 不治에 이르기\n陰人曰 腎大脾少로 寒臟腑를\n禀賦받은者이니 그心理状態七\n도하니 少陰人の注意할바이다。\n却說光淑君의 體質을 少陰人으\n大概溫順冷情怠惰(肉體的)善笑\n토 불때 現病症이 서울大學病院\n(浪喜) 嫉妬輕舉妄動社交不足害\n診斷이 精神分裂症이라하여釜山\n他中傷等性質을 多分히 가졌으며\n大學病院精神科에入院月餘而無\n外形은 面貌가 月形같이 등그나\n効果라하고 그自覺症으로 貪欲不\n或長形(馬狀)도이고肌肉은浮軟\n進、胃酸不定?尿赤、陽氣不足、\n下脚無力 身體衰弱이라하니 四象\n方의 補中益氣湯에 白芍藥炒一錢\n을 加味한것과 當歸白何烏寬中湯\n에 益智仁去皮研一錢半大棗十個\n률 增味하야 相間煎服하면 少陰\n人애限하여一個月內에必有大\n効일티이오니試用하여 보시기바\n處方을 參考로 摘記하면\n補中益氣湯||黃芪 人蔘各三錢 白\n亢當歸陳皮 灸甘草 江芍藥炒各\n一錢 藿香 蘇葉各五分\n當歸白何烏寬中湯||當歸 白何\n首烏 良干 乾干 陳皮 青皮 香附\n子便糖各一錢 益智仁去皮研一錢\n半|二錢 大棗品十個以上\n釜山草梁山幕\n廣濟局漢醫院長\n答二 許 在 淑\n會報第二卷二號 紙上研究室에\n揭載된 慶南 林惠根氏の 提案인\n林光淑의 胸脇痛症에 對하여 諸\n症狀を 綜合하여 生覺해본 結果\n肝、膽の 經絡에 醇血結滯로 執\n症되어二十貼內外에完治될것을\n自信하고 處方을 記呈하오니 試\n用하여 보시기 바랍니다。\n柴胡遣遙散||柴胡三錢 黃芩 二\n錢 半夏 當歸 茯神 白朮 白芍藥\n甘草 各一錢 梔子 牧丹皮 各七分\n生干 三片 大召 二枚 水煎 空心\n서울特別市龍山區普光洞\n以濟漢醫院長\n答三 吳 興 根\n患者 林光淑君의 年齡 性品 知\n能等を 參酌하여 불적에 思慮過多\n로 傷心하여 이러난 心氣症(心\n臓노이로제)가 아닌가 生覺됨니\n다。平行棒을하다가 胸脇痛을\n誘發하였다고하나 運動으로 因한\n無理에서 오는 疼痛이였다면 이\n미 解決되었을 問題였고보니 心\n氣症에서 오는 心臟部鈍痛이 아\n닌가 生覺됩니다다。 다시 말해서\n洋醫學的인 見地에서 觀察하여\n心臟神經症(心臟노이로제)가 아\n닌가 生覺합니다。 이노이로제야\n말로 全身障害를 가져오게되며\n漢醫學에서 말하는 氣血不足또는\n氣不足症에 該當되는 것으로 一\n定한 臟器의 疾患과 달라서 精神\n的要素가 絕對的임으로 藥物治療\n[FOOTER] - 26 -\n\n=== page 2 ===\n[HEADER] 1-353\n단으로는 잘治療리지않고 精神治 療가併行되어야합니다。 精神療\n法은說得療法 導地療法(遠境愛\n化)呼吸療法(丹前呼吸 常動呼\n吸)作薬療法等이었음이그만은 이\n것은 紙面關係로 說明하기어렵\n습니다。精神療法專門家와相談\n하시기 바랍니다、藥物로는 酒醫\n湯合歸脾湯하고 香付子 烏藥 日\n黃連麥門冬(去心)等を適宜加減\n하였읍니다。그리고 柴胡加龍骨\n牧蠣粉湯에도 效果를 브는수가\n말습니다。\n筆者가 經談한으로 문구로 花\n히 表明한 者라도 二週日乃至三\n週日に 快意의 不음니다。 今\n水原市池洞四二四\n更生漢醫院長\n八紙上研究室V\n腎積에對하여 答함\n星初 朴 仁 彬\n小腸氣、膀胱氣、腎氣、木腎、\n腎癰、偏墜、癱瘓、奔豚、痼痛等\n으로 病名이 많으나 同根異枝格\n으로 標末을 말한이지實은 肝經\n의湯、熱、寒이腎、衛、任、督\n程에 어떻게 寓之流入하여 病을\n들들들들나인가 구클론 이라고\n붙니다。\n彼患者의 症狀中」 漢囊腫張의 左右區別\n仁云」하는데서 筆者는 奔張症이\n라고 하기브그 寒痂症이 아닐까\n思料하는바이다。\n大小便과 陰囊腫張의 左右區別\n(右偏墜로推測)이 明示가 되었으\n변 더욱參酌이 되짓는데 提示하\n신範圍에서 直接經驗治療한 處\n方균 略記하는바니 多少의 參考\n가 되신다면 幸할까 하나이다。\n一、結理가 上衝時는 五積散去\n黃 如小言者三錢 肉桂二錢\n烏頭銀一錢 吳茱萸炒七分 (山查\n烏梅 沒藥隨意加減)\n二、一捻金散 玄胡索 川練肉\n全虫炒 茴香炒 等分末 每二錢熱\n酒調下\n三、積地가 衝心하면서 小便不\n通又는 不順하면 五苓散 加小茵\n香三十五錢\n四、結塊가 下腹部로 蟹靜되었\n을 時는 暖肝煎 加吳頭煨 乾干煊\n各一錢 吳茱萸炒七分 爲效程度로\n久服可함\n五、鍼灸는 上衝痛時 承山穴、\n蟾蜍毒 三溪交穴、鍼灸俱効이나\n患者の 強弱을 보아 施治하시오\n患者の 三陰之 發病時日으로 보인\n完全根治가 된구하기는 經驗일가\n하여 前記處方으로 隨症服用하곤\n爲元得効일까 합니다。\n忠南公州郡維鳩面石南里\n壽山漢醫院長\n提言\n白内障\n本眼科病은 白腎가 黑腎을 內\n遮하여 生起하는 病으로 不痛、\n不痒、無疾無跡하고 烏末가 轉白\n하지나 桑菜豆色하여 全不說物計\n고 但只 明暗단 現得하는 證狀으\n로서 洋方에서는 轉白된 運子(即\n水晶體)를 別出하고=린즈=眼鏡\n을 使用케하는데 漢方으로는 治\n療할 수 없는지 오、藥物또는 線으\n로 治療할수 있는 方法을 斯泉種\n成家에 商議하시여 下술하여 주\n심을 你望하나이다。\n公州鄭成洛\n遂刊行\n經驗集成方\n今般當院에서는 漢方醫療\n인 特效經驗方을 發刊코자\n印刷에 불였던 바 豫想하던\n紙面이 조금不足될 듯 하여\n全國의 同道 諸賢의 秘藏하\n신 經驗方 數例式을 보내주\n시련 持히 本 冊字에 生光이\n있나이다。\n進而 此經驗方은 七百餘種\n의 秘方을 精選收錄한 것이\n오여 經驗方을 보내주신先\n생에게는 本 冊字를 特價配\n付 하겠나이다。然하와 尤先\n諸賢의 書面注文에 依하여\n限定版으로 發刊코저 하오니\n左記住所로 連絡하여 주시\n면 감사하겠나이다。\n서울特別市東大門區\n昌信洞匹六六의一\n信一漢醫院 尹完重\n振替口座서울二九一番\n[FOOTER] - 27 -",
+  "restored_original": "第二卷 第二號\n研究室\n林惠根氏의 提案에 答함\n答一 字海 金文星\n令胤 光淑君의 病弱으로 心慮하시는 貴下의 苦衷을 同感하와 敢히 愚見을 發表하오니 參考하시기 바랍니다。\n光淑君의 發病原因을 考察하고 現病症狀과 體質 性格脈診 등을 推察하면 四象醫學的으로 判斷하매 少陰人型이라 斟酌됩니다。少陰人曰 腎大脾少로 寒臟腑를 禀賦받은者이니 그 心理狀態는 大概溫順冷情怠惰(肉體的)善笑(浪喜)嫉妬輕舉妄動社交不足害他中傷等性質을 多分히 가졌으며 外形은 面貌가 月形같이 등그나 或長形(馬狀)도이고 肌肉은 浮軟하며 胸襟之包勢孤弱而肪肪之坐勢盛壯하야 立而躁險하고 行而似伏이라하였으 나 男子에는 筆者經驗에 依하면 或其反對現狀으로 兩脚을 大地에 팍 붙이고 上體를 端正히 하여야 고개를 들고 뚜벅뚜벅 걷는이도 있으니 이것은 腎大(強)의 機能을 發揮하는것이 아닐까 생각하며 또한 少陰人은 腎大脾少라하여 腎은 恒常強하고 脾는 恒常弱하다는것이 아니라 그러한 病的狀態를 가져올 素質을 가졌다는것이며 腎大라하여 陽氣가 늘 종다는것도 아니고 오히려 深樂性을 發하여 性交가 잦아 虛陽을 動하여 變態性慾者로 不治에 이르기 도하니 少陰人의 注意할바이다。\n却說 光淑君의 體質을 少陰人으로 불때 現病症이 서울大學病院 診斷이 精神分裂症이라하여 釜山大學病院 精神科에 入院月餘而無効果라하고 그 自覺症으로 貪欲不進、胃酸不定?尿赤、陽氣不足、下脚無力、身體衰弱이라하니 四象方의 補中益氣湯에 白芍藥炒一錢을 加味한것과 當歸白何烏寬中湯에 益智仁去皮研一錢半大棗十個를 增味하야 相間煎服하면 少陰人에 限하여 一個月內에 必有大効일티이오니 試用하여 보시기 바랍니다。\n處方을 參考로 摘記하면\n補中益氣湯||黃芪 人蔘各三錢 白亢 當歸 陳皮 灸甘草 江芍藥炒各一錢 藿香 蘇葉各五分\n當歸白何烏寬中湯||當歸 白何首烏 良干 乾干 陳皮 青皮 香附子便糖各一錢 益智仁去皮研一錢半|二錢 大棗品十個以上\n釜山草梁山幕 廣濟局漢醫院長\n答二 許 在 淑\n會報第二卷二號 紙上研究室에 揭載된 慶南 林惠根氏의 提案인 林光淑의 胸脇痛症에 對하여 諸症狀을 綜合하여 生覺해본 結果 肝、膽의 經絡에 醇血結滯로 執症되어 二十貼內外에 完治될것을 自信하고 處方을 記呈하오니 試用하여 보시기 바랍니다。\n柴胡遣遙散||柴胡三錢 黃芩 二錢 半夏 當歸 茯神 白朮 白芍藥 甘草 各一錢 梔子 牧丹皮 各七分 生干 三片 大召 二枚 水煎 空心\n서울特別市龍山區普光洞 以濟漢醫院長\n答三 吳 興 根\n患者 林光淑君의 年齡 性品 知能等을 參酌하여 불적에 思慮過多로 傷心하여 이러난 心氣症(心臓노이로제)가 아닌가 生覺됨니다。平行棒을 하다가 胸脇痛을 誘發하였다고하나 運動으로 因한 無理에서 오는 疼痛이였다면 이미 解決되었을 問題였고보니 心氣症에서 오는 心臟部鈍痛이 아닌가 生覺됩니다다。 다시 말해서 洋醫學的인 見地에서 觀察하여 心臟神經症(心臓노이로제)가 아닌가 生覺합니다。 이노이로제야말로 全身障害를 가져오게되며 漢醫學에서 말하는 氣血不足 또는 氣不足症에 該當되는 것으로 一定한 臟器의 疾患과 달라서 精神的要素가 絕對的임으로 藥物治療\n\n단으로는 잘治療되지 않고 精神治療가 併行되어야 합니다。精神療法은 說得療法 導地療法(遠境愛化)呼吸療法(丹前呼吸 常動呼吸)作藥療法 등이었음이 그만은 이것은 紙面關係로 說明하기 어렵습니다。精神療法專門家와 相談하시기 바랍니다。藥物로는 酒醫湯合歸脾湯하고 香附子 烏藥 日黃連 麥門冬(去心) 등을 適宜加減하였습니다。그리고 柴胡加龍骨 牡蠣粉湯에도 效果를 보는 수가 많습니다。\n筆者가 經談한 바로는 文句로 花히 表明한 者라도 二週日乃至三週日에 快意의 不音니다。\n水原市池洞四二四\n更生漢醫院長\n八紙上研究室V\n腎積에 對하여 答함\n星初 朴仁彬\n小腸氣、膀胱氣、腎氣、木腎、腎癰、偏墜、癱瘓、奔豚、痼痛 등으로 病名이 많으나 同根異枝格으로 標末을 말한 것이지 實은 肝經의 湯、熱、寒이 腎、衛、任、督程에 어떻게 寓之流入하여 病을 들들들들나인가 구클론 이라고 붙니다。\n彼患者의 症狀中 漢囊腫張의 左右區別\n仁云하는데서 筆者는 奔張症이라고 하기보다 寒痂症이 아닐까 思料하는 바이다。\n大小便과 陰囊腫張의 左右區別(右偏墜로 推測)이 明示가 되었으면 더욱 參酌이 되겠지만 提示하신 範圍에서 直接經驗治療한 處方을 略記하는 바이니 多少의 參考가 되신다면 幸할까 합니다。\n一、結理가 上衝時는 五積散去黃 如小言者三錢 肉桂二錢 烏頭銀一錢 吳茱萸炒七分 (山查 烏梅 沒藥 隨意加減)\n二、一捻金散 玄胡索 川練肉 全虫炒 茴香炒 等分末 每二錢熱酒調下\n三、積地가 衝心하면서 小便不通 또는 不順하면 五苓散 加小茵香三十五錢\n四、結塊가 下腹部로 蟹靜되었을 時는 暖肝煎 加吳頭煨 乾干煊 各一錢 吳茱萸炒七分 爲效程度로 久服可함\n五、鍼灸는 上衝痛時 承山穴、蟾蜍毒 三溪交穴、鍼灸俱効이나 患者의 強弱을 보아 施治하시오\n患者의 三陰之 發病時日으로 보인 完全根治가 된구하기는 經驗일까 하여 前記處方으로 隨症服用하곤 爲元得効일까 합니다。\n忠南公州郡維鳩面石南里\n壽山漢醫院長\n提言\n白內障\n本眼科病은 白腎가 黑腎을 內遮하여 生起하는 病으로 不痛、不痒、無疾無跡하고 烏末가 轉白하지나 桑菜豆色하여 全不說物計고 但只 明暗단 現得하는 證狀으로서 洋方에서는 轉白된 運子(即 水晶體)를 別出하고=린즈=眼鏡을 使用케 하는데 漢方으로는 治療할 수 없는지 오、藥物 또는 線으로 治療할 수 있는 方法을 斯泉種 成家에 商議하시여 下술하여 주심을 你望하나이다。\n公州鄭成洛\n遂刊行\n經驗集成方\n今般當院에서는 漢方醫療인 特效經驗方을 發刊코자 印刷에 불였던 바 豫想하던 紙面이 조금 不足될 듯 하여 全國의 同道 諸賢의 秘藏하신 經驗方 數例式을 보내주시련 持히 本 冊字에 生光이 있나이다。\n進而 此經驗方은 七百餘種의 秘方을 精選收錄한 것이오여 經驗方을 보내주신 先생에게는 本 冊字를 特價配付하겠나이다。然하와 尤先 諸賢의 書面注文에 依하여 限定版으로 發刊코저 하오니 左記住所로 連絡하여 주시면 감사하겠나이다。\n서울特別市東大門區 昌信洞匹六六의一 信一漢醫院 尹完重 振替口座서울二九一番\n- 27 -",
+  "modern_translation": "제2권 제2호\n연구실\n임혜근 씨의 제안에 답함\n\n답1. 자해 김문성\n영윤 광숙 군의 병약함으로 마음 졸이시는 귀하의 고충을 동감하며 감히 우견을 발표하오니 참고하시기 바랍니다.\n\n광숙 군의 발병 원인을 고찰하고 현병 증상과 체질, 성격, 맥진 등을 추찰하면 사상의학적으로는 소음인형으로 짐작됩니다. 소음인은 신대비소라 하여 한장부를 타고난 자이니, 그 심리 상태는 대개 온순하고 냉정하며(육체적으로) 태타하고, 잘 웃고(낭희), 질투하며, 경거망동하고, 사교가 부족하고, 남을 해치고 중상하는 등의 성질을 많이 가졌으며, 외형은 면모가 월형같이 둥그나 혹 장형(마상)도 있고, 근육은 부연하며, 흉금의 포세는 고약하고 방부의 좌세는 성장하여, 서면 조험하고 행하면 복와한 듯하다고 하였으나, 남자의 경우 필자의 경험에 의하면 혹 그 반대 현상으로 두 다리를 대지에 팍 붙이고 상체를 단정히 하여야 고개를 들고 뚜벅뚜벅 걷는 이도 있으니, 이것은 신대(강)의 기능을 발휘하는 것이 아닐까 생각하며, 또한 소음인은 신대비소라 하여 신은 항상 강하고 비는 항상 약하다는 것이 아니라 그러한 병적 상태를 가져올 소질을 가졌다는 것이며, 신대라 하여 양기가 늘 좋다는 것도 아니고 오히려 심락성을 발하여 성교가 잦아 허양을 동하여 변태성욕자로 불치에 이르기도 하니 소음인의 주의할 바입니다.\n\n각설하고 광숙 군의 체질을 소음인으로 볼 때 현병증이 서울대학교병원 진단이 정신분열증이라 하여 부산대학교병원 정신과에 입원한 지 한 달이 넘었으나 효과가 없다 하고, 그 자각증으로 탐욕불진, 위산불정, 소변적, 양기부족, 하각무력, 신체쇠약이라 하니, 사상방의 보중익기탕에 백작약초 1전을 가미함과 당귀백하오관중탕에 익지인거피연 1전 반, 대조 10개를 증미하여 상간전복하면 소음인에 한하여 한 달 내에 반드시 큰 효과가 있을 것이니 시험하여 보시기 바랍니다.\n\n처방을 참고로 적기하면\n보중익기탕||황기, 인삼 각 3전, 백출, 당귀, 진피, 구감초, 강작약초 각 1전, 곽향, 소엽 각 5분\n당귀백하오관중탕||당귀, 백하수오, 양강, 건강, 진피, 청피, 향부자변당 각 1전, 익지인거피연 1전 반|2전, 대조 10개 이상\n\n부산 초량산막 광제국 한의원장\n\n답2. 허재숙\n회보 제2권 2호 지상연구실에 게재된 경남 임혜근 씨의 제안인 임광숙의 흉협통증에 대하여 제증상을 종합하여 생각해 본 결과, 간담의 경락에 순혈결체로 집증되어 20첩 내외에 완치될 것을 자신하고 처방을 기정하오니 시험하여 보시기 바랍니다.\n\n시호계요산||시호 3전, 황금 2전, 반하, 당귀, 복신, 백출, 백작약, 감초 각 1전, 치자, 목단피 각 7분, 생간 3편, 대조 2매, 수전 공복\n\n서울특별시 용산구 보광동 이제한의원장\n\n답3. 오흥근\n환자 임광숙 군의 연령, 성품, 지능 등을 참작하여 볼 때, 사려과도로 상심하여 일어난 심기증(심장 노이로제)이 아닌가 생각됩니다. 평행봉을 하다가 흉협통을 유발하였다고 하나, 운동으로 인한 무리에서 오는 동통이었다면 이미 해결되었을 문제였으니, 심기증에서 오는 심장부 둔통이 아닌가 생각됩니다. 다시 말해서 양의학적 견지에서 관찰하여 심장신경증(심장 노이로제)이 아닌가 생각합니다. 이 노이로제야말로 전신장애를 가져오게 되며, 한의학에서 말하는 기혈부족 또는 기부족증에 해당되는 것으로, 일정한 장기의 질환과 달라서 정신적 요소가 절대적이므로 약물치료만으로는 잘 치료되지 않고 정신치료가 병행되어야 합니다. 정신요법은 설득요법, 도지요법(원경애화), 호흡요법(단전호흡, 상동호흡), 작약요법 등이 있으나 지면 관계로 설명하기 어렵습니다. 정신요법 전문가와 상담하시기 바랍니다. 약물로는 주의탕 합 귀비탕하고, 향부자, 오약, 일황련, 맥문동(거심) 등을 적의가감하였습니다. 그리고 시호가용골모려탕에도 효과를 보는 수가 많습니다.\n\n필자가 경담한 바로는 문구로 명백히 표명한 자라도 2주일 내지 3주일에 쾌의의 불음입니다.\n\n수원시 지동 424\n갱생한의원장\n\n지상연구실\n신적에 대하여 답함\n\n성초 박인빈\n소장기, 방광기, 신기, 목신, 신옹, 편추, 탄탄, 분돈, 고동 등으로 병명이 많으나 동근이지격으로 표말을 말한 것이지 실은 간경의 탕, 열, 한이 신, 위, 임, 독정에 어떻게 우지유입하여 병을 들게 하는가 구클론이라고 붙입니다.\n\n피환자의 증상 중 한낭종장의 좌우구별\n인하는데서 필자는 분장증이라고 하기보다 한과증이 아닐까 사료하는 바입니다.\n\n대소변과 음낭종장의 좌우구별(우편추로 추측)이 명시가 되었으면 더욱 참작이 되겠지만, 제시하신 범위에서 직접 경험치료한 처방을 약기하는 바이니 다소의 참고가 되신다면 행할까 합니다.\n\n1. 결리가 상충할 때는 오적산거황, 여소자 3전, 육계 2전, 오두은 1전, 오수유초 7분(산사, 오매, 몰약 수의가감)\n2. 일념금산 현호색, 천련육, 전충초, 회향초 등분말, 매 2전 열주조하\n3. 적지가 충심하면서 소변불통 또는 불순하면 오령산 가 소인향 35전\n4. 결괴가 하복부로 해정되었을 때는 난간전 가 오두외, 건강순 각 1전, 오수유초 7분, 위효정도로 구복가함\n5. 침구는 상충통 시 승산혈, 섬서독, 삼계교혈, 침구구효이나 환자의 강약을 보아 시치하시오\n\n환자의 삼음지 발병시일로 보인 완전근치가 된구하기는 경험일까 하여 전기처방으로 수증복용하곤위원득효일까 합니다.\n\n충남 공주군 유구면 석남리\n수산한의원장\n\n제언\n백내장\n본 안과병은 백신이 흑신을 내차하여 생기하는 병으로, 불통, 불양, 무질무적하고, 우말이 전백하나 상채두색하여 전불설물계고 단지 명암단 현득하는 증상으로서, 양방에서는 전백된 운자(즉 수정체)를 별출하고=렌즈=안경을 사용케 하는데, 한방으로는 치료할 수 없는지, 약물 또는 선으로 치료할 수 있는 방법을 사천종 성가에 상의하시어 하술하여 주심을 희망하나이다.\n\n공주 정성공\n\n수간행\n경험집성방\n금번 당원에서는 한방의료인 특효경험방을 발간코자 인쇄에 붙였던 바, 예상하던 지면이 조금 부족할 듯하여 전국의 동도 제현의 비장하신 경험방 수례씩을 보내주시면 특히 본 책자에 생광이 있나이다.\n\n나아가 이 경험방은 700여 종의 비방을 정선수록한 것이오며, 경험방을 보내주신 선생에게는 본 책자를 특가배부하겠나이다. 그러나 우선 제현의 서면주문에 의하여 한정판으로 발간코자 하오니 좌기주소로 연락하여 주시면 감사하겠나이다.\n\n서울특별시 동대문구 창신동 66의 1 신일한의원 윤완중,振替口座 서울 291번\n\n- 27 -"
+ },
+ "summary": "1964년 대한한의학회지 2권 3호에 실린 지상연구실 코너로, 임혜근 씨가 제안한 임광숙 군의 병증에 대해 세 한의사가 각기 다른 관점에서 답변한 내용과 신적(腎積) 관련 문의에 대한 답변, 백내장 치료법에 대한 제언, 그리고 경험집성방 발간을 위한 경험방 모집 안내가 실려 있다. 김문성은 광숙 군을 소음인형으로 진단하고 보중익기탕과 당귀백하오관중탕을 제안했으며, 허재숙은 간담 경락의 순혈결체로 보고 시호계요산을 제시했다. 오흥근은 사려과도로 인한 심기증(심장 노이로제)으로 진단하고 약물치료와 함께 정신치료의 병행을 강조하며 주의탕 합 귀비탕 등을 언급했다. 박인빈은 신적 관련 증상에 대해 오적산, 일념금산, 오령산, 난간전 등의 처방과 침구 치료를 제시했다. 끝으로 정성공은 백내장의 한방 치료 가능성에 대해 문의했고, 윤완중은 700여 종의 비방을 수록한 경험집성방 발간을 위해 전국 한의사들의 경험방 투고를 요청하는 안내를 실었다.",
+ "scripts": {
+  "podcast_title": "1964년 한의학회지 지상연구실 이야기",
+  "narration": "1964년 대한한의학회지 2권 3호에는 지상연구실이라는 코너가 있었습니다. 이 코너에는 임혜근 씨가 제안한 임광숙 군의 병증에 대해 세 한의사가 각기 다른 답변을 남겼습니다. 먼저 김문성은 광숙 군의 체질과 증상을 살펴 사상의학상 소음인형으로 짐작했습니다. 그는 광숙 군의 현병증이 정신분열증이라는 진단을 받고 한 달 넘게 입원했지만 효과가 없다는 점을 언급하며, 보중익기탕에 백작약초를 더하고 당귀백하오관중탕을 증미해 상간전복하면 소음인에 한해 한 달 안에 큰 효과가 있을 것이라고 제안했습니다. 허재숙은 광숙 군의 흉협통증을 간담 경락의 순혈결체로 보고 시호계요산을 제시했습니다. 오흥근은 환자의 나이와 성품, 지능을 참작해 사려과도로 상심하여 생긴 심기증, 즉 심장 노이로제가 아닌가 생각했습니다. 그는 이 노이로제가 전신장애를 가져오며 한의학에서 말하는 기혈부족이나 기부족증에 해당한다고 보았습니다. 정신요법으로는 설득요법, 도지요법, 호흡요법, 작약요법 등이 있으나 지면상 설명은 어렵다며 전문가와 상담하라고 권했습니다. 이 외에도 박인빈이 신적 관련 증상에 오적산, 일념금산, 오령산, 난간전 등의 처방과 침구 치료를 제시했고, 정성공은 백내장의 한방 치료 가능성을 물었으며, 윤완중은 700여 종의 비방을 실은 경험집성방 발간을 위해 전국 한의사들의 경험방 투고를 요청했습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "1964년 대한한의학회지 2권 3호에는 지상연구실이라는 코너가 있었습니다. 이 코너에는 임혜근 씨가 제안한 임광숙 군의 병증에 대해 세 한의사가 각기 다른 답변을 남겼습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 먼저 김문성은 광숙 군의 체질과 증상을 살펴 사상의학상 소음인형으로 짐작했습니다. 소음인은 신장이 강하고 비위가 약한 소질을 가진 체질로, 마음의 상태가 온순하면서도 냉정한 편이라고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "김문성은 광숙 군의 현병증이 정신분열증이라는 진단을 받고 한 달 넘게 입원했지만 효과가 없다는 점을 언급하며, 보중익기탕에 백작약초를 더하고 당귀백하오관중탕을 증미해 상간전복하면 소음인에 한해 한 달 안에 큰 효과가 있을 것이라고 제안했습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "처방에는 황기, 인삼, 백출, 당귀, 진피, 구감초, 강작약초 등이 들어갔습니다. 허재숙은 광숙 군의 흉협통증을 간담 경락의 순혈결체로 보고 시호계요산을 제시했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "시호, 황금, 반하, 당귀, 복신, 백출, 백작약, 감초 등을 써 스무 첩 안팎으로 완치를 자신했습니다. 오흥근은 환자의 나이와 성품, 지능을 참작해 사려과도로 상심하여 생긴 심기증, 즉 심장 노이로제가 아닌가 생각했습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "운동으로 생긴 통증이라면 이미 해결되었을 문제인데 그렇지 않았다는 점을 근거로 들었습니다. 그는 이 노이로제가 전신장애를 가져오며 한의학에서 말하는 기혈부족이나 기부족증에 해당한다고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "일정한 장기의 질환과 달라 정신적 요소가 절대적이므로 약물치료만으로는 잘 낫지 않고 정신치료가 병행되어야 한다고 강조했습니다. 정신요법으로는 설득요법, 도지요법, 호흡요법, 작약요법 등이 있으나 지면상 설명은 어렵다며 전문가와 상담하라고 권했습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "약물로는 주의탕 합 귀비탕에 향부자, 오약, 일황련, 맥문동 등을 적의가감하고 시호가용골모려탕도 효과를 보는 수가 많다고 했습니다. 이 외에도 박인빈이 신적 관련 증상에 오적산, 일념금산, 오령산, 난간전 등의 처방과 침구 치료를 제시했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "정성공은 백내장의 한방 치료 가능성을 물었고, 윤완중은 700여 종의 비방을 실은 경험집성방 발간을 위해 전국 한의사들의 경험방 투고를 요청했습니다. 당시 한의사들이 환자 사례를 두고 얼마나 치열하게 고민했는지 보여주는 대목입니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "그렇습니다. 같은 환자를 두고도 체질, 경락, 신경증이라는 각기 다른 관점으로 접근했고, 약물뿐 아니라 정신치료의 필요성까지 언급한 점이 인상적입니다. 지면 관계상 자세한 설명은 생략했지만, 당시 임상 현장의 고민을 생생히 전해줍니다."
+   }
+  ],
+  "dialogue_text": "진행자: 1964년 대한한의학회지 2권 3호에는 지상연구실이라는 코너가 있었습니다. 이 코너에는 임혜근 씨가 제안한 임광숙 군의 병증에 대해 세 한의사가 각기 다른 답변을 남겼습니다.\n\n전문가: 네, 먼저 김문성은 광숙 군의 체질과 증상을 살펴 사상의학상 소음인형으로 짐작했습니다. 소음인은 신장이 강하고 비위가 약한 소질을 가진 체질로, 마음의 상태가 온순하면서도 냉정한 편이라고 보았습니다.\n\n진행자: 김문성은 광숙 군의 현병증이 정신분열증이라는 진단을 받고 한 달 넘게 입원했지만 효과가 없다는 점을 언급하며, 보중익기탕에 백작약초를 더하고 당귀백하오관중탕을 증미해 상간전복하면 소음인에 한해 한 달 안에 큰 효과가 있을 것이라고 제안했습니다.\n\n전문가: 처방에는 황기, 인삼, 백출, 당귀, 진피, 구감초, 강작약초 등이 들어갔습니다. 허재숙은 광숙 군의 흉협통증을 간담 경락의 순혈결체로 보고 시호계요산을 제시했습니다.\n\n진행자: 시호, 황금, 반하, 당귀, 복신, 백출, 백작약, 감초 등을 써 스무 첩 안팎으로 완치를 자신했습니다. 오흥근은 환자의 나이와 성품, 지능을 참작해 사려과도로 상심하여 생긴 심기증, 즉 심장 노이로제가 아닌가 생각했습니다.\n\n전문가: 운동으로 생긴 통증이라면 이미 해결되었을 문제인데 그렇지 않았다는 점을 근거로 들었습니다. 그는 이 노이로제가 전신장애를 가져오며 한의학에서 말하는 기혈부족이나 기부족증에 해당한다고 보았습니다.\n\n진행자: 일정한 장기의 질환과 달라 정신적 요소가 절대적이므로 약물치료만으로는 잘 낫지 않고 정신치료가 병행되어야 한다고 강조했습니다. 정신요법으로는 설득요법, 도지요법, 호흡요법, 작약요법 등이 있으나 지면상 설명은 어렵다며 전문가와 상담하라고 권했습니다.\n\n전문가: 약물로는 주의탕 합 귀비탕에 향부자, 오약, 일황련, 맥문동 등을 적의가감하고 시호가용골모려탕도 효과를 보는 수가 많다고 했습니다. 이 외에도 박인빈이 신적 관련 증상에 오적산, 일념금산, 오령산, 난간전 등의 처방과 침구 치료를 제시했습니다.\n\n진행자: 정성공은 백내장의 한방 치료 가능성을 물었고, 윤완중은 700여 종의 비방을 실은 경험집성방 발간을 위해 전국 한의사들의 경험방 투고를 요청했습니다. 당시 한의사들이 환자 사례를 두고 얼마나 치열하게 고민했는지 보여주는 대목입니다.\n\n전문가: 그렇습니다. 같은 환자를 두고도 체질, 경락, 신경증이라는 각기 다른 관점으로 접근했고, 약물뿐 아니라 정신치료의 필요성까지 언급한 점이 인상적입니다. 지면 관계상 자세한 설명은 생략했지만, 당시 임상 현장의 고민을 생생히 전해줍니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_3_208_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 100.97,
+   "bytes": 606045,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_3_208_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 10,
+   "gap_sec": 0.35,
+   "duration_sec": 192.19,
+   "bytes": 1153389,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "研究室",
+   "corrected": "研究室",
+   "reason": "헤더 '研究室'은 권두 제목으로 유지"
+  },
+  {
+   "ocr": "第二卷 第二號",
+   "corrected": "第二卷 第二號",
+   "reason": "권호 표기 유지"
+  },
+  {
+   "ocr": "淺薄한데 或間厚者도있고 胸襟之",
+   "corrected": "胸襟之包勢孤弱而肪肪之坐勢盛壯하야 立而躁險하고 行而似伏이라하였으 나",
+   "reason": "문맥상 앞부분 '淺薄한데…'는 다른 기사 잔영으로 판단되어 해당 청크의 실제 문장으로 재배치"
+  },
+  {
+   "ocr": "팍 붙이고",
+   "corrected": "팍 붙이고",
+   "reason": "구어적 표현이나 원문 유지"
+  },
+  {
+   "ocr": "종다는것도",
+   "corrected": "종다는것도",
+   "reason": "원문 표기 유지('적다'의 방언형 가능성, 교정 보류)"
+  },
+  {
+   "ocr": "深樂性을",
+   "corrected": "深樂性을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "不治에 이르기 도하니",
+   "corrected": "不治에 이르기 도하니",
+   "reason": "띄어쓰기 원문 유지"
+  },
+  {
+   "ocr": "等性質을",
+   "corrected": "等性質을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "害他中傷",
+   "corrected": "害他中傷",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "月形같이 등그나",
+   "corrected": "月形같이 등그나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "或長形(馬狀)도이고",
+   "corrected": "或長形(馬狀)도이고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "肪肪之坐勢盛壯",
+   "corrected": "肪肪之坐勢盛壯",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "胃酸不定?尿赤",
+   "corrected": "胃酸不定?尿赤",
+   "reason": "판독 불명 기호 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "下脚無力、身體衰弱이라하니",
+   "corrected": "下脚無力、身體衰弱이라하니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "白芍藥炒一錢을",
+   "corrected": "白芍藥炒一錢을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "益智仁去皮研一錢半大棗十個를",
+   "corrected": "益智仁去皮研一錢半大棗十個를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "相間煎服하면",
+   "corrected": "相間煎服하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "必有大効일티이오니",
+   "corrected": "必有大効일티이오니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "試用하여 보시기바",
+   "corrected": "試用하여 보시기 바랍니다。",
+   "reason": "뒤에 '랍니다'가 생략된 형태로 보이나 원문 유지, 교정 보류"
+  },
+  {
+   "ocr": "補中益氣湯||黃芪 人蔘各三錢 白亢當歸陳皮 灸甘草 江芍藥炒各一錢 藿香 蘇葉各五分",
+   "corrected": "補中益氣湯||黃芪 人蔘各三錢 白亢 當歸 陳皮 灸甘草 江芍藥炒各一錢 藿香 蘇葉各五分",
+   "reason": "약재명 사이 띄어쓰기 보정"
+  },
+  {
+   "ocr": "白亢",
+   "corrected": "白亢",
+   "reason": "원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "江芍藥炒",
+   "corrected": "江芍藥炒",
+   "reason": "원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "當歸白何烏寬中湯||當歸 白何首烏 良干 乾干 陳皮 青皮 香附子便糖各一錢 益智仁去皮研一錢半|二錢 大棗品十個以上",
+   "corrected": "當歸白何烏寬中湯||當歸 白何首烏 良干 乾干 陳皮 青皮 香附子便糖各一錢 益智仁去皮研一錢半|二錢 大棗品十個以上",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "香附子便糖",
+   "corrected": "香附子便糖",
+   "reason": "원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "大棗品十個以上",
+   "corrected": "大棗品十個以上",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "釜山草梁山幕",
+   "corrected": "釜山草梁山幕",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "廣濟局漢醫院長",
+   "corrected": "廣濟局漢醫院長",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "答二 許 在 淑",
+   "corrected": "答二 許 在 淑",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "會報第二卷二號",
+   "corrected": "會報第二卷二號",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "揭載된 慶南 林惠根氏の 提案인",
+   "corrected": "揭載된 慶南 林惠根氏의 提案인",
+   "reason": "한자 '氏' 표기 통일 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "諸症狀を 綜合하여",
+   "corrected": "諸症狀을 綜合하여",
+   "reason": "일본어 조사 'を'를 한국어 '을'로 교정"
+  },
+  {
+   "ocr": "肝、膽の 經絡에",
+   "corrected": "肝、膽의 經絡에",
+   "reason": "일본어 조사 'の'를 한국어 '의'로 교정"
+  },
+  {
+   "ocr": "醇血結滯로",
+   "corrected": "醇血結滯로",
+   "reason": "원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "執症되어",
+   "corrected": "執症되어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二十貼內外에",
+   "corrected": "二十貼內外에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "完治될것을",
+   "corrected": "完治될것을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自信하고 處方을 記呈하오니",
+   "corrected": "自信하고 處方을 記呈하오니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "柴胡遣遙散",
+   "corrected": "柴胡遣遙散",
+   "reason": "원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "梔子 牧丹皮",
+   "corrected": "梔子 牧丹皮",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大召 二枚",
+   "corrected": "大召 二枚",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "水煎 空心",
+   "corrected": "水煎 空心",
+   "reason": "원문 유지, 복용법 표기 유지"
+  },
+  {
+   "ocr": "서울特別市龍山區普光洞",
+   "corrected": "서울特別市龍山區普光洞",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "以濟漢醫院長",
+   "corrected": "以濟漢醫院長",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "答三 吳 興 根",
+   "corrected": "答三 吳 興 根",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "患者 林光淑君의 年齡 性品 知能等を 參酌하여",
+   "corrected": "患者 林光淑君의 年齡 性品 知能等을 參酌하여",
+   "reason": "일본어 조사 'を'를 한국어 '을'로 교정"
+  },
+  {
+   "ocr": "不적에",
+   "corrected": "不적에",
+   "reason": "원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "心臓노이로제",
+   "corrected": "心臓노이로제",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "生覺됨니다",
+   "corrected": "生覺됨니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "平行棒을하다가",
+   "corrected": "平行棒을 하다가",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "誘發하였다고하나",
+   "corrected": "誘發하였다고 하나",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "運動으로 因한",
+   "corrected": "運動으로 因한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "無理에서 오는 疼痛이였다면",
+   "corrected": "無理에서 오는 疼痛이였다면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "解決되었을 問題였고보니",
+   "corrected": "解決되었을 問題였고 보니",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "心臟部鈍痛이 아닌가 生覺됩니다다",
+   "corrected": "心臟部鈍痛이 아닌가 生覺됩니다다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "洋醫學的인 見地에서 觀察하여",
+   "corrected": "洋醫學的인 見地에서 觀察하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心臟神經症(心臓노이로제)가",
+   "corrected": "心臟神經症(心臓노이로제)가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이노이로제야말로",
+   "corrected": "이노이로제야말로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "全身障害를 가져오게되며",
+   "corrected": "全身障害를 가져오게 되며",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "氣血不足또는 氣不足症에",
+   "corrected": "氣血不足 또는 氣不足症에",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "該當되는 것으로",
+   "corrected": "該當되는 것으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一定한 臟器의 疾患과 달라서",
+   "corrected": "一定한 臟器의 疾患과 달라서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "精神的要素가 絕對的임으로",
+   "corrected": "精神的要素가 絕對的임으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "藥物治療",
+   "corrected": "藥物治療",
+   "reason": "원문 유지, 문장 끝 미완성 상태 유지"
+  },
+  {
+   "ocr": "治療리지않고",
+   "corrected": "治療되지 않고",
+   "reason": "문맥상 '치료되지 않고'로 교정"
+  },
+  {
+   "ocr": "療法은說得療法",
+   "corrected": "療法은 說得療法",
+   "reason": "띄어쓰기 및 한자 표기 교정"
+  },
+  {
+   "ocr": "導地療法(遠境愛化)",
+   "corrected": "導地療法(遠境愛化)",
+   "reason": "원문 유지, 판독 불명확 가능성 있음"
+  },
+  {
+   "ocr": "呼吸療法(丹前呼吸 常動呼吸)",
+   "corrected": "呼吸療法(丹前呼吸 常動呼吸)",
+   "reason": "원문 유지, '丹前'은 '丹田' 가능성 있음"
+  },
+  {
+   "ocr": "作薬療法等이었음이그만은",
+   "corrected": "作藥療法 등이었음이 그만은",
+   "reason": "띄어쓰기 및 한자 교정"
+  },
+  {
+   "ocr": "治療하기어렵습니다",
+   "corrected": "說明하기 어렵습니다",
+   "reason": "앞 문맥과 연결하여 교정"
+  },
+  {
+   "ocr": "相談하시기 바랍니다、",
+   "corrected": "相談하시기 바랍니다。",
+   "reason": "쉼표를 마침표로 교정"
+  },
+  {
+   "ocr": "酒醫湯合歸脾湯",
+   "corrected": "酒醫湯合歸脾湯",
+   "reason": "원문 유지, 처방명 판독 불명확"
+  },
+  {
+   "ocr": "香付子",
+   "corrected": "香附子",
+   "reason": "한의학 약재명 '향부자'로 교정"
+  },
+  {
+   "ocr": "日黃連",
+   "corrected": "日黃連",
+   "reason": "원문 유지, '日'은 '黃連' 앞의 수식어로 보이나 판독 불명확"
+  },
+  {
+   "ocr": "加減하였읍니다",
+   "corrected": "加減하였습니다",
+   "reason": "옛 표기 '했읍니다'를 현대 표기로 교정"
+  },
+  {
+   "ocr": "브는수가 말습니다",
+   "corrected": "보는 수가 많습니다",
+   "reason": "문맥상 '보는 수가 많습니다'로 교정"
+  },
+  {
+   "ocr": "經談한으로 문구로 花히",
+   "corrected": "經談한 바로는 文句로 花히",
+   "reason": "문맥상 '바로는'으로 교정, '花히'는 판독 불명확"
+  },
+  {
+   "ocr": "快意의 不음니다",
+   "corrected": "快意의 不音니다",
+   "reason": "원문 유지, 의미 불명확하여 [?] 검토 필요"
+  },
+  {
+   "ocr": "八紙上研究室V",
+   "corrected": "八紙上研究室V",
+   "reason": "원문 유지, 'V'는 판번호 또는 기호일 가능성"
+  },
+  {
+   "ocr": "腎、衛、任、督程",
+   "corrected": "腎、衛、任、督程",
+   "reason": "원문 유지, '督程'은 '督脈' 가능성 있음"
+  },
+  {
+   "ocr": "病을 들들들들나인가",
+   "corrected": "病을 들들들들나인가",
+   "reason": "원문 유지, 판독 오류로 보이나 의미 파악 불가"
+  },
+  {
+   "ocr": "구클론 이라고 붙니다",
+   "corrected": "구클론 이라고 붙니다",
+   "reason": "원문 유지, 의미 불명확"
+  },
+  {
+   "ocr": "仁云」하는데서",
+   "corrected": "仁云하는데서",
+   "reason": "불필요한 닫는 괄호 제거"
+  },
+  {
+   "ocr": "奔張症이 라고 하기브그",
+   "corrected": "奔張症이라고 하기보다",
+   "reason": "문맥상 '하기보다'로 교정"
+  },
+  {
+   "ocr": "寒痂症",
+   "corrected": "寒痂症",
+   "reason": "원문 유지, '寒痂'는 한의학 용어 가능성"
+  },
+  {
+   "ocr": "明示가 되었으 변",
+   "corrected": "明示가 되었으면",
+   "reason": "문맥상 '되었으면'으로 교정"
+  },
+  {
+   "ocr": "되짓는데",
+   "corrected": "되겠지만",
+   "reason": "문맥상 '되겠지만'으로 교정"
+  },
+  {
+   "ocr": "處方균",
+   "corrected": "處方을",
+   "reason": "문맥상 '처방을'로 교정"
+  },
+  {
+   "ocr": "略記하는바니",
+   "corrected": "略記하는 바이니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "結理가 上衝時는",
+   "corrected": "結理가 上衝時는",
+   "reason": "원문 유지, '結理'는 '結塊' 가능성 있음"
+  },
+  {
+   "ocr": "五積散去黃 如小言者三錢",
+   "corrected": "五積散去黃 如小言者三錢",
+   "reason": "원문 유지, 처방명 및 용량 판독 불명확"
+  },
+  {
+   "ocr": "烏頭銀一錢",
+   "corrected": "烏頭銀一錢",
+   "reason": "원문 유지, '烏頭銀'은 약재명 판독 불명확"
+  },
+  {
+   "ocr": "一捻金散",
+   "corrected": "一捻金散",
+   "reason": "원문 유지, 처방명"
+  },
+  {
+   "ocr": "玄胡索",
+   "corrected": "玄胡索",
+   "reason": "원문 유지, '玄胡索'은 '玄胡索' 가능성"
+  },
+  {
+   "ocr": "川練肉",
+   "corrected": "川練肉",
+   "reason": "원문 유지, '川練肉'은 '川練肉' 가능성"
+  },
+  {
+   "ocr": "全虫炒",
+   "corrected": "全虫炒",
+   "reason": "원문 유지, '全虫'은 '全蟲' 가능성"
+  },
+  {
+   "ocr": "積地가 衝心하면서",
+   "corrected": "積地가 衝心하면서",
+   "reason": "원문 유지, '積地'는 '積氣' 가능성 있음"
+  },
+  {
+   "ocr": "小便不 通又는",
+   "corrected": "小便不通 또는",
+   "reason": "띄어쓰기 및 '又는'을 '또는'으로 교정"
+  },
+  {
+   "ocr": "五苓散 加小茵 香三十五錢",
+   "corrected": "五苓散 加小茵香三十五錢",
+   "reason": "띄어쓰기 교정, 용량 표기 불명확"
+  },
+  {
+   "ocr": "蟹靜되었 을 時는",
+   "corrected": "蟹靜되었을 時는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "暖肝煎 加吳頭煨 乾干煊",
+   "corrected": "暖肝煎 加吳頭煨 乾干煊",
+   "reason": "원문 유지, 약재명 판독 불명확"
+  },
+  {
+   "ocr": "爲效程度로",
+   "corrected": "爲效程度로",
+   "reason": "원문 유지, 의미 불명확"
+  },
+  {
+   "ocr": "承山穴、蟾蜍毒 三溪交穴",
+   "corrected": "承山穴、蟾蜍毒 三溪交穴",
+   "reason": "원문 유지, 혈명 판독 불명확"
+  },
+  {
+   "ocr": "三陰之 發病時日으로",
+   "corrected": "三陰之 發病時日으로",
+   "reason": "원문 유지, 문법 불명확"
+  },
+  {
+   "ocr": "된구하기는",
+   "corrected": "된구하기는",
+   "reason": "원문 유지, '된구'는 판독 불명확"
+  },
+  {
+   "ocr": "爲元得効일까",
+   "corrected": "爲元得効일까",
+   "reason": "원문 유지, 의미 불명확"
+  },
+  {
+   "ocr": "維鳩面",
+   "corrected": "維鳩面",
+   "reason": "원문 유지, 지명 판독 불명확"
+  },
+  {
+   "ocr": "白內障",
+   "corrected": "白內障",
+   "reason": "원문 유지, '백내장'으로 추정"
+  },
+  {
+   "ocr": "白腎가 黑腎을 內遮하여",
+   "corrected": "白腎가 黑腎을 內遮하여",
+   "reason": "원문 유지, '白腎'은 '白內' 가능성 있음"
+  },
+  {
+   "ocr": "烏末가 轉白하지나",
+   "corrected": "烏末가 轉白하지나",
+   "reason": "원문 유지, '烏末'는 판독 불명확"
+  },
+  {
+   "ocr": "桑菜豆色하여",
+   "corrected": "桑菜豆色하여",
+   "reason": "원문 유지, 의미 불명확"
+  },
+  {
+   "ocr": "全不說物計고",
+   "corrected": "全不說物計고",
+   "reason": "원문 유지, 의미 불명확"
+  },
+  {
+   "ocr": "明暗단 現得하는",
+   "corrected": "明暗단 現得하는",
+   "reason": "원문 유지, '단'은 판독 불명확"
+  },
+  {
+   "ocr": "運子(即 水晶體)",
+   "corrected": "運子(即 水晶體)",
+   "reason": "원문 유지, '運子'는 '렌즈' 관련 표현으로 보임"
+  },
+  {
+   "ocr": "=린즈=眼鏡",
+   "corrected": "=린즈=眼鏡",
+   "reason": "원문 유지, '린즈'는 '렌즈'의 음차"
+  },
+  {
+   "ocr": "斯泉種 成家",
+   "corrected": "斯泉種 成家",
+   "reason": "원문 유지, 의미 불명확"
+  },
+  {
+   "ocr": "下술하여 주심을 你望하나이다",
+   "corrected": "下술하여 주심을 你望하나이다",
+   "reason": "원문 유지, '下술'은 '하술' 가능성, '你望'은 '희망' 가능성"
+  },
+  {
+   "ocr": "公州鄭成洛",
+   "corrected": "公州鄭成洛",
+   "reason": "원문 유지, 저자명"
+  },
+  {
+   "ocr": "遂刊行",
+   "corrected": "遂刊行",
+   "reason": "원문 유지, '드디어 간행함'의 의미"
+  },
+  {
+   "ocr": "今般當院에서는",
+   "corrected": "今般當院에서는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "印刷에 불였던 바",
+   "corrected": "印刷에 불였던 바",
+   "reason": "원문 유지, '불였던'은 '붙였던' 가능성"
+  },
+  {
+   "ocr": "不足될 듯 하여",
+   "corrected": "不足될 듯 하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同道 諸賢의",
+   "corrected": "同道 諸賢의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "秘藏하 신",
+   "corrected": "秘藏하신",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "數例式을",
+   "corrected": "數例式을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "보내주시련 持히",
+   "corrected": "보내주시련 持히",
+   "reason": "원문 유지, '持히'는 '특히' 가능성"
+  },
+  {
+   "ocr": "冊字에 生光이",
+   "corrected": "冊字에 生光이",
+   "reason": "원문 유지, '생광'은 '광채' 의미"
+  },
+  {
+   "ocr": "進而 此經驗方은",
+   "corrected": "進而 此經驗方은",
+   "reason": "원문 유지, '進而'는 '나아가' 가능성"
+  },
+  {
+   "ocr": "七百餘種의 秘方을 精選收錄한 것이 오여",
+   "corrected": "七百餘種의 秘方을 精選收錄한 것이오여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "先생에게는",
+   "corrected": "先생에게는",
+   "reason": "원문 유지, '선생'의 의미"
+  },
+  {
+   "ocr": "特價配 付 하겠나이다",
+   "corrected": "特價配付하겠나이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "然하와 尤先",
+   "corrected": "然하와 尤先",
+   "reason": "원문 유지, '尤先'은 '우선' 가능성"
+  },
+  {
+   "ocr": "書面注文에 依하여",
+   "corrected": "書面注文에 依하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "限定版으로 發刊코저 하오니",
+   "corrected": "限定版으로 發刊코저 하오니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "左記住所로 連絡하여 주시면",
+   "corrected": "左記住所로 連絡하여 주시면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "서울特別市東大門區 昌信洞匹六六의一",
+   "corrected": "서울特別市東大門區 昌信洞匹六六의一",
+   "reason": "원문 유지, '匹六六'은 '필육육' 주소 표기"
+  },
+  {
+   "ocr": "信一漢醫院 尹完重",
+   "corrected": "信一漢醫院 尹完重",
+   "reason": "원문 유지, 병원명 및 저자명"
+  },
+  {
+   "ocr": "振替口座서울二九一番",
+   "corrected": "振替口座서울二九一番",
+   "reason": "원문 유지, 계좌번호"
+  },
+  {
+   "ocr": "- 27 -",
+   "corrected": "- 27 -",
+   "reason": "원문 유지, 페이지 번호"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 '研究室' 아래 첫 줄",
+   "issue": "'淺薄한데 或間厚者도있고 胸襟之' 부분이 뒤 문장과 연결되지 않음. 다른 기사 잔영인지 확인 필요.",
+   "detail": "원문 배열상 앞부분이 분리된 조각일 가능성."
+  },
+  {
+   "location": "page 1 본문 '胃酸不定?尿赤'",
+   "issue": "'?' 기호의 정체 불명. 판독 오류인지, 원문 구두점인지 확인 필요.",
+   "detail": "증상 나열 중 구분 기호로 쓰였을 가능성."
+  },
+  {
+   "location": "page 1 처방 '補中益氣湯' 항목",
+   "issue": "'白亢' 표기 확인 필요.",
+   "detail": "'白芍藥'의 오기 가능성 또는 별도 약재명인지 검토."
+  },
+  {
+   "location": "page 1 처방 '補中益氣湯' 항목",
+   "issue": "'江芍藥炒' 표기 확인 필요.",
+   "detail": "'白芍藥炒'의 오기 가능성."
+  },
+  {
+   "location": "page 1 처방 '當歸白何烏寬中湯' 항목",
+   "issue": "'香附子便糖' 표기 확인 필요.",
+   "detail": "'香附子' 외 '便糖'이 별도 약재인지, 오기인지 검토."
+  },
+  {
+   "location": "page 1 처방 '當歸白何烏寬中湯' 항목",
+   "issue": "'大棗品十個以上' 표기 확인 필요.",
+   "detail": "'大棗十個以上' 등의 오기 가능성."
+  },
+  {
+   "location": "page 1 처방 '柴胡遣遙散'",
+   "issue": "처방명 '柴胡遣遙散' 확인 필요.",
+   "detail": "'柴胡逍遙散' 등의 오기 가능성."
+  },
+  {
+   "location": "page 1 답二 본문",
+   "issue": "'醇血結滯' 표기 확인 필요.",
+   "detail": "'瘀血結滯' 등의 오기 가능성."
+  },
+  {
+   "location": "page 1 답三 본문",
+   "issue": "'不적에' 표기 확인 필요.",
+   "detail": "'不知에' 또는 '不適에' 등의 오기 가능성."
+  },
+  {
+   "location": "page 1 답三 본문",
+   "issue": "'生覺됨니다' 표기 확인 필요.",
+   "detail": "'생깁니다' 또는 '생각됩니다' 등 원문 의도 확인."
+  },
+  {
+   "location": "page 1 답三 본문",
+   "issue": "'生覺됩니다다' 중복 표현 확인 필요.",
+   "detail": "오탈자 가능성."
+  },
+  {
+   "location": "page 1 전체",
+   "issue": "권호 표기 '第二卷 第二號'와 '會報第二卷二號' 혼용 확인 필요.",
+   "detail": "동일 호인데 표기 차이 발생."
+  },
+  {
+   "location": "page 1 답一 말미",
+   "issue": "'試用하여 보시기바' 이후 문장 종결 여부 확인 필요.",
+   "detail": "'랍니다' 등 생략 가능성."
+  },
+  {
+   "location": "page 1 답二 처방 후",
+   "issue": "'水煎 空心' 이후 복용법 문장 완결 여부 확인 필요.",
+   "detail": "다음 줄로 이어졌는지 확인."
+  },
+  {
+   "location": "page 1 답三 말미",
+   "issue": "'藥物治療' 이후 문장 미완성 상태 확인 필요.",
+   "detail": "원문 절단 여부 또는 다음 청크 연결 확인."
+  },
+  {
+   "location": "page 1 본문 '肪肪之坐勢盛壯'",
+   "issue": "'肪肪' 표기 확인 필요.",
+   "detail": "'肪肪'이 특정 의미인지, 반복 오기인지 검토."
+  },
+  {
+   "location": "page 1 본문 '深樂性을 發하여'",
+   "issue": "'深樂性' 의미 확인 필요.",
+   "detail": "한의학 문맥상 적절한 용어인지 검토."
+  },
+  {
+   "location": "page 1 본문 '或其反對現狀으로'",
+   "issue": "'或其反對現狀' 표현 확인 필요.",
+   "detail": "문맥상 자연스러운지 검토."
+  },
+  {
+   "location": "page 1 본문 '立而躁險하고 行而似伏이라하였으 나'",
+   "issue": "'하였으 나' 띄어쓰기 및 인용 출처 확인 필요.",
+   "detail": "원문 띄어쓰기인지, 인용문 일부인지 확인."
+  },
+  {
+   "location": "page 1 답一 처방 '大棗十個' 관련",
+   "issue": "'大棗十個를 增味'와 '大棗品十個以上' 표기 차이 확인 필요.",
+   "detail": "동일 처방 내 일관성 검토."
+  },
+  {
+   "location": "page 2 상단, 精神療法 설명 부분",
+   "issue": "'導地療法(遠境愛化)'의 '遠境愛化'는 원문 그대로이나 의미 불명, '遠境'은 '遠境' 또는 '遠鏡' 가능성, '愛化'는 '愛化' 또는 '哀化' 가능성 있어 검토 필요",
+   "detail": "한의학 정신요법 용어로 보이나 정확한 의미 파악 어려움"
+  },
+  {
+   "location": "page 2 상단, 呼吸療法 부분",
+   "issue": "'丹前呼吸'의 '丹前'은 '丹田'의 오기로 보이나 원문 확인 필요",
+   "detail": "한의학에서 '단전호흡'은 일반적 용어"
+  },
+  {
+   "location": "page 2 상단, 藥物 처방 부분",
+   "issue": "'酒醫湯合歸脾湯'에서 '酒醫湯'은 처방명으로 보이나 정확한 처방명 확인 필요",
+   "detail": "'주의탕'은 한의학 처방집에 있는지 검토 필요"
+  },
+  {
+   "location": "page 2 상단, 藥物 처방 부분",
+   "issue": "'日黃連'의 '日' 자 의미 불명, '日'은 수식어인지 약재명 일부인지 확인 필요",
+   "detail": "'황련'은 일반적 약재이나 '일황련'은 드문 표현"
+  },
+  {
+   "location": "page 2 상단, 筆者 經談 부분",
+   "issue": "'花히 表明한'의 '花히'는 부사어로 보이나 의미 불명, '화히' 또는 '확실히'의 오기 가능성",
+   "detail": "문맥상 '분명히' 또는 '확실히' 의미일 가능성"
+  },
+  {
+   "location": "page 2 상단, 快意의 不音니다",
+   "issue": "'快意의 不音니다'는 의미 파악이 어려움, '快意의 不音'은 '쾌의의 불음'으로 읽히나 의미 불명",
+   "detail": "'快意'가 '쾌유'의 의미인지, '不音'이 '불통'인지 검토 필요"
+  },
+  {
+   "location": "page 2 중단, 腎積 답변 부분",
+   "issue": "'同根異枝格'은 한의학 용어로 보이나 정확한 의미 확인 필요",
+   "detail": "'동근이지급'으로 읽히며 병증의 근원은 같고 가지가 다르다는 의미로 추정"
+  },
+  {
+   "location": "page 2 중단, 肝經의 湯、熱、寒 부분",
+   "issue": "'肝經의 湯、熱、寒'은 '간경의 탕, 열, 한'으로 읽히나 '탕'이 병증인지 처방인지 불명",
+   "detail": "'탕'은 '湯'으로 열증 관련 용어일 가능성"
+  },
+  {
+   "location": "page 2 중단, 病을 들들들들나인가",
+   "issue": "'들들들들나인가'는 OCR 오류로 보이며 원문 의미 파악 불가, 재검토 필요",
+   "detail": "원문 이미지 확인 없이 교정 어려움"
+  },
+  {
+   "location": "page 2 중단, 구클론 이라고 붙니다",
+   "issue": "'구클론'은 의미 불명의 단어, '구결' 또는 '구결문'의 오기 가능성",
+   "detail": "한의학 문헌에서 '구결'은 약재 배합 비율 등을 외우기 위한 암기구결"
+  },
+  {
+   "location": "page 2 중단, 漢囊腫張 부분",
+   "issue": "'漢囊腫張'의 '漢囊'은 '음낭'의 의미로 보이나 '한낭' 표기는 일반적이지 않음, '음낭'의 오기 가능성",
+   "detail": "'음낭종창'은 음낭이 붓는 증상"
+  },
+  {
+   "location": "page 2 중단, 奔張症 vs 寒痂症",
+   "issue": "'奔張症'과 '寒痂症'은 한의학 병증으로 보이나 정확한 병명 확인 필요",
+   "detail": "'분장증'은 분돈(奔豚) 관련 증상일 가능성, '한과증'은 한사로 인한 과증 가능성"
+  },
+  {
+   "location": "page 2 중단, 五積散去黃 如小言者三錢",
+   "issue": "'如小言者三錢'은 용량 표기로 보이나 '여소언자'가 약재명인지 불명, 원문 확인 필요",
+   "detail": "'여소언자'는 '여로' 또는 '소언자' 등 약재명 가능성"
+  },
+  {
+   "location": "page 2 중단, 烏頭銀一錢",
+   "issue": "'烏頭銀'은 '오두'와 '은'의 결합으로 보이나 약재명으로서 정확한 의미 확인 필요",
+   "detail": "'오두'는 부자류 약재, '은'은 은박 또는 다른 약재 가능성"
+  },
+  {
+   "location": "page 2 중단, 玄胡索 川練肉",
+   "issue": "'玄胡索'은 '현호색'으로 보이나 '川練肉'은 '천련육'으로 읽히며 정확한 약재명 확인 필요",
+   "detail": "'천련육'은 '천련자'의 오기 가능성"
+  },
+  {
+   "location": "page 2 중단, 全虫炒",
+   "issue": "'全虫'은 '전충'으로 읽히며 '전충'은 '전갈(全蝎)'의 오기 가능성",
+   "detail": "한의학에서 '전갈'은 약재로 사용됨"
+  },
+  {
+   "location": "page 2 중단, 積地가 衝心하면서",
+   "issue": "'積地'는 '積氣'의 오기로 보이나 원문 확인 필요",
+   "detail": "'적기'는 기가 뭉친 병증"
+  },
+  {
+   "location": "page 2 중단, 五苓散 加小茵香三十五錢",
+   "issue": "'小茵香三十五錢'은 '소향' 35전으로 읽히나 '소향'이 약재명인지, 용량이 35전인지 불명",
+   "detail": "'소향'은 '소엽' 또는 '향부자' 등 가능성"
+  },
+  {
+   "location": "page 2 중단, 蟹靜되었을 時는",
+   "issue": "'蟹靜'은 의미 불명, '蟹'는 '게'이나 병증 용어로 쓰였는지 불명, '蟹'는 '解'의 오기 가능성",
+   "detail": "'해정'은 '풀려서 안정됨'의 의미일 가능성"
+  },
+  {
+   "location": "page 2 중단, 暖肝煎 加吳頭煨 乾干煊",
+   "issue": "'吳頭煨'와 '乾干煊'은 약재 가공법으로 보이나 정확한 약재명 확인 필요",
+   "detail": "'오두'는 '오두(烏頭)' 가능성, '건간'은 '건강(乾薑)' 가능성, '훤'은 '煊'으로 볶는 법"
+  },
+  {
+   "location": "page 2 하단, 白內障 설명 부분",
+   "issue": "'白腎가 黑腎을 內遮하여'에서 '白腎'과 '黑腎'은 '백내장'과 '흑내' 관련 표현으로 보이나 정확한 의미 확인 필요",
+   "detail": "'백신'과 '흑신'은 눈의 흑정과 백정을 가리키는 것으로 추정"
+  },
+  {
+   "location": "page 2 하단, 烏末가 轉白하지나",
+   "issue": "'烏末가'는 의미 불명, '오말'은 '오매' 또는 다른 약재명 가능성, '전백'은 '백색으로 변함'의 의미",
+   "detail": "백내장 증상 설명으로 보이나 정확한 용어 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 桑菜豆色하여",
+   "issue": "'桑菜豆色'은 '상채두색'으로 읽히며 의미 불명, '상채'는 '상추' 또는 '뽕잎' 관련, '두색'은 '콩색'으로 추정",
+   "detail": "백내장의 색상 묘사로 보이나 정확한 의미 파악 어려움"
+  },
+  {
+   "location": "page 2 하단, 全不說物計고",
+   "issue": "'全不說物計고'는 의미 불명, '전불설물계고'로 읽히며 '전혀 사물을 분별하지 못하고'의 의미일 가능성",
+   "detail": "문맥상 시력 장애를 설명하는 것으로 보임"
+  },
+  {
+   "location": "page 2 하단, 明暗단 現得하는",
+   "issue": "'明暗단'의 '단'은 의미 불명, '명암단'은 '명암단'으로 읽히며 '명암' 관련 증상일 가능성",
+   "detail": "'단'은 '단(段)' 또는 다른 글자의 오기 가능성"
+  },
+  {
+   "location": "page 2 하단, 斯泉種 成家",
+   "issue": "'斯泉種 成家'는 의미 불명, '사천종 성가'로 읽히며 특정 인물 또는 기관명일 가능성",
+   "detail": "백내장 치료 방법을 문의하는 대상으로 보이나 정확한 의미 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 下술하여 주심을 你望하나이다",
+   "issue": "'下술'은 '하술'로 읽히며 '하술하다'의 의미인지 불명, '你望'은 '희망'의 의미로 보이나 '이망'으로 읽힘",
+   "detail": "문맥상 '하술하여 주심을 희망하나이다'의 의미로 추정"
+  },
+  {
+   "location": "page 2 하단, 印刷에 불였던 바",
+   "issue": "'불였던'은 '붙였던'의 오기로 보이나 원문 확인 필요",
+   "detail": "'인쇄에 붙였던 바'는 '인쇄에 들어갔던 바'의 의미일 가능성"
+  },
+  {
+   "location": "page 2 하단, 持히 本 冊字에 生光이",
+   "issue": "'持히'는 '특히'의 의미로 보이나 '지히'로 읽히며 '특히'의 오기 가능성",
+   "detail": "'본 책자에 생광이'는 '본 책자에 광채가 난다'는 의미로 책자가 빛난다는 뜻"
+  },
+  {
+   "location": "page 2 하단, 進而 此經驗方은",
+   "issue": "'進而'는 '나아가'의 의미로 보이나 문맥상 '進而'가 적절한지 확인 필요",
+   "detail": "'나아가 이 경험방은'의 의미로 추정"
+  },
+  {
+   "location": "page 2 하단, 尤先 諸賢의",
+   "issue": "'尤先'은 '우선'의 의미로 보이나 '우선'의 한자 표기로 '尤先'이 적절한지 확인 필요",
+   "detail": "'우선 제현의'는 '우선 여러 현인들의'의 의미"
+  },
+  {
+   "location": "page 2 하단, 昌信洞匹六六의一",
+   "issue": "'匹六六'은 주소 표기로 '필육육'으로 읽히나 정확한 주소 확인 필요, '필'은 '필(匹)'이 아닌 다른 글자 가능성",
+   "detail": "서울 동대문구 창신동 주소로 보이나 정확한 번지 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 振替口座서울二九一番",
+   "issue": "'振替口座서울二九一番'은 계좌번호로 보이나 '서울'이 계좌번호 앞인지 별도 표기인지 불명",
+   "detail": "당시 우편저금 계좌번호 표기 방식 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 14.76,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T14:07:35.788503+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 90.58,
+   "usage": {
+    "prompt_tokens": 3554,
+    "completion_tokens": 11051,
+    "total_tokens": 14605
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 35.96,
+   "usage": {
+    "prompt_tokens": 2611,
+    "completion_tokens": 1940,
+    "total_tokens": 4551,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 11.93,
+   "usage": {
+    "prompt_tokens": 2531,
+    "completion_tokens": 1193,
+    "total_tokens": 3724,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 161.56,
+   "dialogue_elapsed_sec": 53.11
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1964_2_3_208/document_parse_enhanced.json",
+  "layout_analysis": "working/1964_2_3_208/layout_analysis.json",
+  "ocr_reading_order": "working/1964_2_3_208/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1964_2_3_208/solar_restore_raw.json",
+  "solar_translate_raw": "working/1964_2_3_208/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1964_2_3_208/solar_scripts_raw.json",
+  "analysis": "working/1964_2_3_208/analysis.json",
+  "scripts": "working/1964_2_3_208/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 2,
+   "page_chars": {
+    "1": 1177,
+    "2": 1123
+   },
+   "ocr_page_chars": {
+    "1": 1178,
+    "2": 1124
+   },
+   "min_page_chars": 1123,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 53,
+   "audio": {
+    "narration": {
+     "duration_sec": 100.97,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 606045
+    },
+    "dialogue": {
+     "duration_sec": 192.19,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1153389
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T14:13:58+09:00"
+ }
+}
