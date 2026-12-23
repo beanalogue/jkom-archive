@@ -1,0 +1,4669 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T11:35:52+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1963_1_2_108",
+  "number": "108",
+  "year": 1963,
+  "volume": 1,
+  "issue": 2,
+  "issue_month": "Jun 1963",
+  "title": "충수염에 대하여 한방의의 취할 태도",
+  "authors": "장재남",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba63009.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba63009.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=108",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 244222,
+  "sha256": "db0d9d335fa09ba06314677cca126b1e2f4a9c3a1d67ccfd7a370760c39ecf68",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.089,
+      "y1": 0.643,
+      "n_columns": 42
+     },
+     {
+      "band": 1,
+      "y0": 0.666,
+      "y1": 0.932,
+      "n_columns": 30
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.56,
+     "row_neighbors_avg": 17.73,
+     "element_tall_ratio": 0.958
+    }
+   },
+   "element_count": 74,
+   "word_count": 879
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.084,
+      "y1": 0.35,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.374,
+      "y1": 0.639,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.662,
+      "y1": 0.928,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 27.22,
+     "row_neighbors_avg": 19.27,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 86,
+   "word_count": 1015
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.09,
+      "y1": 0.36,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.38,
+      "y1": 0.648,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.671,
+      "y1": 0.938,
+      "n_columns": 23
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 31.32,
+     "row_neighbors_avg": 18.18,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 81,
+   "word_count": 979
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.12,
+    0.045,
+    0.178,
+    0.061
+   ],
+   "word_count": 1,
+   "text": "1-55"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.834,
+    0.174,
+    0.881,
+    0.394
+   ],
+   "word_count": 4,
+   "text": "虫垂炎에 대하여"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.089,
+    0.641,
+    0.353
+   ],
+   "word_count": 38,
+   "text": "虫垂라함은 廻盲部末端에 連續된 虫樣部 로서 垂直位置를 形成하고 腸間膜에 依하 여 保存되었는데 옛날에는 此를 虫樣突起"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.089,
+    0.558,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "라고 하였다。解剖學的觀察에依하면形"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.089,
+    0.529,
+    0.353
+   ],
+   "word_count": 9,
+   "text": "狀이 一定치안어 大小不同하기도 하고 或"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.089,
+    0.501,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "은畸型으로 螺旋狀屈曲을 이룬것도 있을"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.089,
+    0.471,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "뿐아니라 그 腔口가 넓어서 腸內容物이 容易"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.089,
+    0.441,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "히 出入하는 것도 있고 反對로 腔口가 좁"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.089,
+    0.411,
+    0.353
+   ],
+   "word_count": 14,
+   "text": "아서 內容物이 進入하면 排出이 容易치안은"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.089,
+    0.384,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "것도 있다。그런故로 定型的 又は 非定型"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.333,
+    0.089,
+    0.356,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "으로 指稱되고 그 生理的 機能에 있어"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.089,
+    0.328,
+    0.353
+   ],
+   "word_count": 7,
+   "text": "서 아직 確定되지 안었으나 오늘날까지의"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.089,
+    0.301,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "過程에 이른것은 腸榮養에 必要한 콜론을"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.09,
+    0.272,
+    0.198
+   ],
+   "word_count": 4,
+   "text": "分泌한다고 한다。"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.104,
+    0.244,
+    0.355
+   ],
+   "word_count": 13,
+   "text": "虫垂炎的 病的 原因은 혼이 食物의 不"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.09,
+    0.218,
+    0.356
+   ],
+   "word_count": 16,
+   "text": "攝生又는 寄生虫 魚骨 果實核 或은 大腸"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.09,
+    0.19,
+    0.356
+   ],
+   "word_count": 16,
+   "text": "菌 其他化膿性細菌等의 侵入으로 因하야 誘"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.09,
+    0.161,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "發하는 것인데 世間에서 一般的으로 盲腸"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.089,
+    0.134,
+    0.353
+   ],
+   "word_count": 8,
+   "text": "炎이라고 부르는 것이 通俗化되었다。그리"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.899,
+    0.69,
+    0.922,
+    0.768
+   ],
+   "word_count": 3,
+   "text": "八二〇頁에서"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.679,
+    0.896,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "以上과같이 姑息的으 로 健脾和胃를 爲主"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.666,
+    0.867,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "로 해서 健康을 回復시킨 後 數年間 殺"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.666,
+    0.839,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "虫藥을 一切 쓰지않다가 어느時期에던卒"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.666,
+    0.811,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "然하게 動軀를 하면 最劇甚痛時 蟲體가 積"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.666,
+    0.783,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "塊內에서 半以上 出身開口하였을 時期를 捕"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.666,
+    0.754,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "捉하여 拔根處方을 擇用할 것이나 이때에"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.666,
+    0.732,
+    0.847
+   ],
+   "word_count": 8,
+   "text": "勸獎할 處方은 다음과 같다。"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.681,
+    0.678,
+    0.706,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "苦練根皮 七錢 使君子 五錢 甘草 三錢"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.653,
+    0.666,
+    0.678,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "生姜 五片 煎湯에 兵椰末 三錢으로 調服"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.666,
+    0.655,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "하되 一日 二貼을 頓服하고 約十時間 食"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.666,
+    0.631,
+    0.929
+   ],
+   "word_count": 16,
+   "text": "事를 全廢하면 其翌日엔 蟲積이 總死出하"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.584,
+    0.666,
+    0.608,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "기에 이른다。 그러나 數十年經過한 蟲積일"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.666,
+    0.58,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "境遇 蟲頭가 積塊內에서 不出하였던 苦于"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.666,
+    0.552,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "數가 藥液을 吸食치 못한 關係로 胃內에"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.666,
+    0.524,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "서 殘留寄生하여 數年後에 다시 蛔厥을更"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.666,
+    0.499,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "發하는 境遇도 不無하나 前症에 比하여 干"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.666,
+    0.473,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "先 痛勢는 半減일것이요 更히 二貼만 服"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.666,
+    0.444,
+    0.849
+   ],
+   "word_count": 8,
+   "text": "用하면 完全 驅除될 것이다。"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.679,
+    0.418,
+    0.931
+   ],
+   "word_count": 10,
+   "text": "本處方應用時に 한가지 留意해들 것은 處"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.365,
+    0.668,
+    0.39,
+    0.931
+   ],
+   "word_count": 16,
+   "text": "方中に 使君子的量이 많은 關係로 間或呢"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.337,
+    0.668,
+    0.362,
+    0.931
+   ],
+   "word_count": 10,
+   "text": "逆(말곡진)이 五六時間 繼續하는 수가있으니"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.668,
+    0.339,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "忍耐할 것을 미리 注意시켜야 할 것이다。"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.289,
+    0.681,
+    0.313,
+    0.931
+   ],
+   "word_count": 11,
+   "text": "특히 留意할 것은 적어도 이處方을應"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.668,
+    0.284,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "用하기에 앞서 一年間程度는 一切의 麻醉"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.668,
+    0.256,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "劑나 刺戟있는 殺蟲劑를 使用처 않었어야"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.669,
+    0.226,
+    0.801
+   ],
+   "word_count": 6,
+   "text": "失敗가 없는 法이다。"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.173,
+    0.683,
+    0.197,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "또 極히 虛弱한 患者의계 投藥하기에는"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.669,
+    0.169,
+    0.932
+   ],
+   "word_count": 15,
+   "text": "性能이 激한 處万인 까닭에 拔根處方의 慎"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.669,
+    0.14,
+    0.814
+   ],
+   "word_count": 6,
+   "text": "用을 添記하는 바이다。"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.489,
+    0.941,
+    0.555,
+    0.957
+   ],
+   "word_count": 4,
+   "text": "( 2 1 )"
+  },
+  {
+   "id": 219,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.312,
+    0.642,
+    0.3556
+   ],
+   "word_count": 29,
+   "text": "그러 고면 樣突起 依하 虫樣部 고 이 容易 있을 가 중 非定型 치안은 가 중 있어 대 지 의 홀문을 하 야 誘 大 腸 不 의 物"
+  },
+  {
+   "id": 220,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.735,
+    0.312,
+    0.881,
+    0.3709
+   ],
+   "word_count": 3,
+   "text": "對하 醫"
+  },
+  {
+   "id": 221,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.84,
+    0.3669,
+    0.872,
+    0.6346
+   ],
+   "word_count": 1,
+   "text": "여"
+  },
+  {
+   "id": 222,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.735,
+    0.3686,
+    0.781,
+    0.6351
+   ],
+   "word_count": 5,
+   "text": "의取할態度"
+  },
+  {
+   "id": 223,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.667,
+    0.4441,
+    0.701,
+    0.5968
+   ],
+   "word_count": 3,
+   "text": "張 載 南"
+  },
+  {
+   "id": 224,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.618,
+    0.3783,
+    0.64,
+    0.6389
+   ],
+   "word_count": 16,
+   "text": "나 嚴密히 區分하여 盲腸炎과 虫垂炎을 大"
+  },
+  {
+   "id": 225,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.3783,
+    0.61,
+    0.6389
+   ],
+   "word_count": 9,
+   "text": "別하지 안으면 아니되는 것이니 即最初불"
+  },
+  {
+   "id": 226,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.3783,
+    0.582,
+    0.6389
+   ],
+   "word_count": 14,
+   "text": "어 盲腸炎을 發하는 境遇는 稀少하고 大"
+  },
+  {
+   "id": 227,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.3783,
+    0.554,
+    0.6389
+   ],
+   "word_count": 13,
+   "text": "多數는 虫垂炎을 發하게 되며 或은 虫"
+  },
+  {
+   "id": 228,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.3783,
+    0.526,
+    0.6389
+   ],
+   "word_count": 15,
+   "text": "垂炎이 蔓延되어 盲腸의 周圍炎을 發하는"
+  },
+  {
+   "id": 229,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.3783,
+    0.498,
+    0.5104
+   ],
+   "word_count": 6,
+   "text": "境遇가 頻繁한것이다。"
+  },
+  {
+   "id": 230,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.3917,
+    0.471,
+    0.6411
+   ],
+   "word_count": 15,
+   "text": "臨床的 症候를 急性과 慢性으로 分類할"
+  },
+  {
+   "id": 231,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.3783,
+    0.444,
+    0.6411
+   ],
+   "word_count": 13,
+   "text": "수가 있다。 突然히 食傷症과 같이 心下部"
+  },
+  {
+   "id": 232,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.394,
+    0.3783,
+    0.416,
+    0.6411
+   ],
+   "word_count": 15,
+   "text": "의 疼痛및 嘔吐로써 始發되며 右下腹部의"
+  },
+  {
+   "id": 233,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.3783,
+    0.389,
+    0.6411
+   ],
+   "word_count": 12,
+   "text": "劇容을 이르켜 臍部와 膽囊部に 放散하며"
+  },
+  {
+   "id": 234,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.3783,
+    0.361,
+    0.6411
+   ],
+   "word_count": 16,
+   "text": "發熱과 惡寒이 有하고 腹壁은 多少緊張되"
+  },
+  {
+   "id": 235,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.31,
+    0.3812,
+    0.332,
+    0.6417
+   ],
+   "word_count": 16,
+   "text": "며 甚至於右下肢의 屈伸이 不自由롭게 된"
+  },
+  {
+   "id": 236,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.284,
+    0.3812,
+    0.306,
+    0.4006
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 237,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.3937,
+    0.28,
+    0.6426
+   ],
+   "word_count": 16,
+   "text": "如上의 症候가 急性인 時는 漸次極其하"
+  },
+  {
+   "id": 238,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.3812,
+    0.251,
+    0.6426
+   ],
+   "word_count": 15,
+   "text": "게 進行되고 慢性에 移行될時에는 徐徐히"
+  },
+  {
+   "id": 239,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.3812,
+    0.221,
+    0.4389
+   ],
+   "word_count": 3,
+   "text": "緩和된다。"
+  },
+  {
+   "id": 240,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.3966,
+    0.196,
+    0.6434
+   ],
+   "word_count": 13,
+   "text": "그런던 此에 類似症鑑別이 重要하니 右"
+  },
+  {
+   "id": 241,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.3812,
+    0.168,
+    0.6434
+   ],
+   "word_count": 18,
+   "text": "側卵巣炎 化膿性膽囊炎 腎結石疝痛 腎盂炎"
+  },
+  {
+   "id": 242,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.3812,
+    0.139,
+    0.6411
+   ],
+   "word_count": 16,
+   "text": "子宮外妊娠의 破裂等이 相當히 注目됨으로←"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.816,
+    0.04,
+    0.872,
+    0.056
+   ],
+   "word_count": 1,
+   "text": "1-56"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.875,
+    0.084,
+    0.9,
+    0.35
+   ],
+   "word_count": 7,
+   "text": "臨床上 더욱 興味를 가지게 되는 것이다"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.088,
+    0.87,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "漢方醫學의 腸嚥이 虫垂炎에 該當하다이"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.086,
+    0.844,
+    0.35
+   ],
+   "word_count": 8,
+   "text": "할 수가 있는가 하는 問題에 있어서 腸"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.086,
+    0.816,
+    0.35
+   ],
+   "word_count": 8,
+   "text": "癰은 症候學上 小腹腫瘡 다시 말하면 臍"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.086,
+    0.788,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "下에 結毒性凝塊가 有하여 按하면 痛感이"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.086,
+    0.76,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "極甚하고 時時로 發熱과 惡寒이 有하며 化"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.086,
+    0.73,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "膿되지 안은者は 其脉이 遅緊하고 化膿된"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.086,
+    0.701,
+    0.28
+   ],
+   "word_count": 6,
+   "text": "者は 其脉이 洪數하다 하였다。"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.097,
+    0.674,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "이제 이를 洋醫學에 比較하여 본다면 臍"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.086,
+    0.645,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "下의 結毒性凝塊가 按하면 痛甚이라는 것"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.086,
+    0.617,
+    0.335
+   ],
+   "word_count": 6,
+   "text": "은 마크바네氏壓痛點이라고 할것인가?"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.097,
+    0.59,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "具體的인 學術根據를 차저보기 困難하다"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.084,
+    0.562,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "設或漢方醫學的見地에서 腸응을 虫垂炎이나"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.084,
+    0.534,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "盲腸炎에 結附시키려 하더라도 너무나 腰"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.084,
+    0.505,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "昧하고 따라서 早期診斷法이라 認定할 수"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.084,
+    0.476,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "가 업고 다만 不充分한 晚期診斷의 一例"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.097,
+    0.424,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "왜냐하면 무슨炎症이든지 發熱惡寒은必發"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.373,
+    0.084,
+    0.395,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "症이고 其脉의 遲緊洪數은 그저 炎症의程"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.084,
+    0.367,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "度를 推斷할 수는 있으나 眞性虫垂炎으로"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.084,
+    0.342,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "서 小腹腫瘡라는 症候가 마크바|비氏 壓"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.084,
+    0.314,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "痛點에 나타나서 視診이나 觸診에서 感知"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.084,
+    0.285,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "될 境遇에는 이미 化膿性虫垂炎이나 感知"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.084,
+    0.257,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "穿孔性限局性腹膜炎을 形成한 徵兆가 틀넘"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.084,
+    0.228,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "업는 것이니 何暇에 其脉의 遅緊과 洪數"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.084,
+    0.199,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "을 論할 餘地가 있으라 그런故로 小腹腫"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.084,
+    0.174,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "痞를 發見한 後에야 虫垂炎으로 診斷한다"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.123,
+    0.084,
+    0.144,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "면 晚時之歎을 免치못할 것이니 우리는"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.084,
+    0.116,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "臨床上 恒常警戒하여야 될것을 強調하는바"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.875,
+    0.374,
+    0.897,
+    0.408
+   ],
+   "word_count": 1,
+   "text": "이다。"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.386,
+    0.866,
+    0.639
+   ],
+   "word_count": 14,
+   "text": "再三말하지니와 虫垂炎自體가 急性疾患이"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.374,
+    0.836,
+    0.639
+   ],
+   "word_count": 13,
+   "text": "라 生死를 決定하는 것인즉 萬一에 早期"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.374,
+    0.808,
+    0.639
+   ],
+   "word_count": 13,
+   "text": "診斷의 時期를 노치면 治療하기가 困難한"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.374,
+    0.78,
+    0.518
+   ],
+   "word_count": 5,
+   "text": "것을 銘心하여야 한다。"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.386,
+    0.751,
+    0.639
+   ],
+   "word_count": 12,
+   "text": "現下 우리는 古典에 指示한 腸응의 症"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.701,
+    0.374,
+    0.722,
+    0.639
+   ],
+   "word_count": 8,
+   "text": "候를 固執할 것이 아니라 한거름 더 나"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.374,
+    0.695,
+    0.639
+   ],
+   "word_count": 12,
+   "text": "아가서 새로히 早期診斷法을 澈底히 闇明"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.374,
+    0.666,
+    0.639
+   ],
+   "word_count": 13,
+   "text": "하여 洋醫學的 診斷法에 못지않는 理論을"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.617,
+    0.374,
+    0.638,
+    0.639
+   ],
+   "word_count": 7,
+   "text": "確立하지 안으면 아니될 것이니 그러케하"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.374,
+    0.61,
+    0.639
+   ],
+   "word_count": 12,
+   "text": "기爲하여서는 반다시 現代醫學的 基礎學"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.374,
+    0.583,
+    0.639
+   ],
+   "word_count": 12,
+   "text": "을 土臺로하여 加一層檢討하여가지고 漢方"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.374,
+    0.556,
+    0.639
+   ],
+   "word_count": 17,
+   "text": "醫學의 新面目을 發揮시켜 獨特한醫道를擴"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.374,
+    0.53,
+    0.506
+   ],
+   "word_count": 2,
+   "text": "張하여야 것이다。"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.385,
+    0.501,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "虫垂炎の 鑑別診斷に 있어서 似而非格인"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.451,
+    0.374,
+    0.472,
+    0.638
+   ],
+   "word_count": 12,
+   "text": "疾患이 許多하니만치 重要한 것은 嘔吐症"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.395,
+    0.374,
+    0.416,
+    0.568
+   ],
+   "word_count": 7,
+   "text": "先入感を 가지게 되는 것이다。"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.385,
+    0.388,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "大概 虫垂炎은 嘔吐와 同時에 廻盲部の疼"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.374,
+    0.361,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "痛을 自覺하며 外部의 按壓을 灘하려 하"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.374,
+    0.332,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "지만은 急性胃炎은 惡心嘔吐에 따라 自覺"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.374,
+    0.304,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "症으로 心下部의 疼痛壓迫感이 有하며 胃의"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.374,
+    0.276,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "不消化食物이다|吐出되면嘔吐는停止된다"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.374,
+    0.249,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "腸閉塞症은 所謂吐糞症으로서 嘔吐에 葵便"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.374,
+    0.22,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "이 吐出되고 閉塞部上方의 膨脹이 現著하"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.374,
+    0.193,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "며 蠕動이 亢進되고 放氣는 涌치 안는다"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.374,
+    0.165,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "急性臍囊炎은 嘔吐가 有하나 右季肋部の自"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.374,
+    0.136,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "發痛或은 壓痛을 起하라 右眉脚部に 放散"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.374,
+    0.11,
+    0.506
+   ],
+   "word_count": 6,
+   "text": "하고 黄疸이 有하다。"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.866,
+    0.662,
+    0.89,
+    0.928
+   ],
+   "word_count": 16,
+   "text": "卵巢炎은 嘔吐는 缺如하고 下腹部의 疼痛"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.839,
+    0.662,
+    0.861,
+    0.846
+   ],
+   "word_count": 9,
+   "text": "은 通經에 依하야 緩解되다。"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.674,
+    0.832,
+    0.928
+   ],
+   "word_count": 16,
+   "text": "腎盂炎은 嘔吐가 缺如하고 尿意頻數과尿"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.662,
+    0.804,
+    0.896
+   ],
+   "word_count": 14,
+   "text": "量減少와 血液或은 膿液을 混在한다。"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.754,
+    0.674,
+    0.775,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "腎結石症은 或時嘔吐는 有하지만은 結石"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.726,
+    0.662,
+    0.748,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "이 尿管을 閉鎖함으로 이러나는 發作性疼"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.662,
+    0.72,
+    0.909
+   ],
+   "word_count": 14,
+   "text": "痛이 有하야 肪膀胱 및 陰部에 放散한다。"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.674,
+    0.693,
+    0.928
+   ],
+   "word_count": 17,
+   "text": "子宮外妊娠은 嘔吐外에 急性貧血症을 呈"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.643,
+    0.662,
+    0.664,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "하고 「다그라스腔」內의 血瘤를 觸知한다"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.585,
+    0.674,
+    0.608,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "筆者가 過去에 診断上錯誤가 有하였든:"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.662,
+    0.579,
+    0.807
+   ],
+   "word_count": 5,
+   "text": "二의 例를 들기로한다。"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.674,
+    0.552,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "지금으로 부터 二年前에 姪女가 二女를"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.503,
+    0.662,
+    0.524,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "出生한지 二年後일인데 夜間에 突發的으르"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.662,
+    0.495,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "胃痛과 腹痛이 其하여 嘔吐가 有하고 類"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.445,
+    0.662,
+    0.466,
+    0.871
+   ],
+   "word_count": 10,
+   "text": "面은 蒼白하여지고 轉輾反側한다。"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.674,
+    0.438,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "月經與否를 問한즉 前月에 月經이 비치"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.662,
+    0.412,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "을 程度이었다 하며 記憶이 不分明하게 말"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.363,
+    0.662,
+    0.385,
+    0.928
+   ],
+   "word_count": 11,
+   "text": "하고 發病前日예 外食으로 暴食하였다한다"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.335,
+    0.662,
+    0.356,
+    0.928
+   ],
+   "word_count": 9,
+   "text": "설마 妊娠은 아니되었으러니 하고 看過할"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.662,
+    0.328,
+    0.928
+   ],
+   "word_count": 9,
+   "text": "문이며 明確한 診斷을 내리지 못한채 不"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.662,
+    0.3,
+    0.928
+   ],
+   "word_count": 17,
+   "text": "得己 附近의 洋醫師를 招請하여 診察을 要求"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.662,
+    0.273,
+    0.928
+   ],
+   "word_count": 11,
+   "text": "하였든바 胃痙攣이라는 診斷을 받고 銀靜"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.662,
+    0.244,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "劑와 鎮痛劑를 投與하였으나 何等의 効果"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.662,
+    0.216,
+    0.896
+   ],
+   "word_count": 11,
+   "text": "가 업고 漸次 右下腹痛이 甚하였다。"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.674,
+    0.187,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "虫垂炎을 疑心하였으나 그도 安心이 되"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.662,
+    0.161,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "지안어서 最後에 성모病院產婦人科에 入院"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.662,
+    0.132,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "시키고 診斷을 받은 結果에 그때는 별서"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.662,
+    0.104,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "「다그라氏腔」内에 血瘤가 膨満한 故로 即"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.449,
+    0.938,
+    0.514,
+    0.953
+   ],
+   "word_count": 4,
+   "text": "( 2 2 )"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.136,
+    0.05,
+    0.191,
+    0.066
+   ],
+   "word_count": 1,
+   "text": "1-57"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.887,
+    0.091,
+    0.942,
+    0.356
+   ],
+   "word_count": 25,
+   "text": "席에서 子宮外妊娠이 判明되어 帝王切開術 로써 救出하였다。 또 最近의 일이다。"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.857,
+    0.102,
+    0.885,
+    0.356
+   ],
+   "word_count": 13,
+   "text": "筆者의 三女가 當年十一歲로서 發病日에"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.091,
+    0.855,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "暴食한 事實이 있었는데 四五時間後에 惡"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.091,
+    0.826,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "心嘔吐가 有함으로 다만 消化劑를服用식"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.773,
+    0.091,
+    0.799,
+    0.356
+   ],
+   "word_count": 10,
+   "text": "혔드니 即時吐出하고 그날밤 就寝하면서 매"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.091,
+    0.771,
+    0.356
+   ],
+   "word_count": 10,
+   "text": "우 苦憫하고 嘔吐가 繼續되며 따라서 腹"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.09,
+    0.742,
+    0.248
+   ],
+   "word_count": 5,
+   "text": "痛이 劇甚하다는 것이다。"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.102,
+    0.714,
+    0.356
+   ],
+   "word_count": 13,
+   "text": "家族들의 病에는 本是冷情함으로 尋常히"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.659,
+    0.091,
+    0.684,
+    0.161
+   ],
+   "word_count": 3,
+   "text": "看過하였다。"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.102,
+    0.658,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "患兒는翌日朝飯을 먹지못하고登校授"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.603,
+    0.091,
+    0.629,
+    0.356
+   ],
+   "word_count": 10,
+   "text": "業中예 嘔吐가 發하는 것을 참지못하고 집"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.091,
+    0.601,
+    0.356
+   ],
+   "word_count": 10,
+   "text": "에 도라었는데 다시 消化劑를 服用시켜도"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.091,
+    0.574,
+    0.356
+   ],
+   "word_count": 16,
+   "text": "嘔吐는 屢屢히 發하고 右下腹部의 疼痛은"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.091,
+    0.546,
+    0.356
+   ],
+   "word_count": 11,
+   "text": "더욱 甚하여저 손을 廻盲部に 대며 疼痛"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.091,
+    0.518,
+    0.2
+   ],
+   "word_count": 6,
+   "text": "部位를 明示한다。"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.107,
+    0.49,
+    0.358
+   ],
+   "word_count": 9,
+   "text": "그때에야 筆者는 비로소 清神을 차리며"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.093,
+    0.462,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "虫垂炎이라는 感을 가지고 詳細히 診察한"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.093,
+    0.433,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "즉 마크바|비氏 壓痛點에 疼痛이 甚할뿐"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.093,
+    0.405,
+    0.358
+   ],
+   "word_count": 10,
+   "text": "아직 腫瘤는 觸知되지 않았으나 이로써 虫"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.093,
+    0.377,
+    0.358
+   ],
+   "word_count": 17,
+   "text": "垂炎을 確證하고 爲先廻盲部에 氷鬚法을施"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.093,
+    0.35,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "하고 漢方治療를 全力하였지만은 嘔吐로 因"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.093,
+    0.323,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "하여 藥物을 即時吐出하니 效果를 企待할"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.247,
+    0.107,
+    0.269,
+    0.36
+   ],
+   "word_count": 14,
+   "text": "不得已 外科醫에게 依賴하여 手術을 斷"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.094,
+    0.235,
+    0.152
+   ],
+   "word_count": 2,
+   "text": "行하였다。"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.109,
+    0.208,
+    0.36
+   ],
+   "word_count": 11,
+   "text": "이제야 虫垂炎에서 오는 嘔吐가 早期診"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.097,
+    0.18,
+    0.36
+   ],
+   "word_count": 13,
+   "text": "斷에 必要한 것을 切實히 깨닷고 嘔吐를"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.097,
+    0.152,
+    0.36
+   ],
+   "word_count": 13,
+   "text": "이르키는 諸疾患의 鑑別上 臨床的으 로 重"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.917,
+    0.38,
+    0.944,
+    0.638
+   ],
+   "word_count": 11,
+   "text": "大한 慣値가 있는 것을認定하는 것이다。"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.89,
+    0.393,
+    0.915,
+    0.643
+   ],
+   "word_count": 15,
+   "text": "虫垂炎治療에 있어서 早期的인 外科處置"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.859,
+    0.38,
+    0.885,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "를 必要條件으로 하야 熱이 下降하지 않"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.831,
+    0.38,
+    0.857,
+    0.643
+   ],
+   "word_count": 15,
+   "text": "코 局所의 疼痛이 劇甚하며 白血球가 増"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.38,
+    0.828,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "加되면 手術을 敢行한다는 것은 現代醫學"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.773,
+    0.38,
+    0.799,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "家에서 主張하는 것이다。漢方醫學의 方針"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.38,
+    0.77,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "은 假想的治療는 許容되지 안커니와 重點은"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.38,
+    0.742,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "骨盤內臟器의 充血을 除去하려는 것이니 即"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.38,
+    0.714,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "血結盲腸 血蓄肪脫 血聚卵巢 血聚腰筋 血"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.661,
+    0.38,
+    0.686,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "聚子宮을 莫論하고 破血行血和血의 目的을"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.634,
+    0.38,
+    0.659,
+    0.501
+   ],
+   "word_count": 4,
+   "text": "達成케하는 것이다。"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.606,
+    0.395,
+    0.632,
+    0.643
+   ],
+   "word_count": 16,
+   "text": "그런故로 大黃牧丹皮湯 桂枝茯苓丸 桃核"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.579,
+    0.38,
+    0.604,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "承氣湯 陽毒白虎湯 葛根承氣湯 等을 對症"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.38,
+    0.574,
+    0.489
+   ],
+   "word_count": 4,
+   "text": "禁劑하는 것이다。"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.522,
+    0.395,
+    0.548,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "以上治療法은 嘔吐가 發하는 患者에게는"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.494,
+    0.38,
+    0.519,
+    0.643
+   ],
+   "word_count": 10,
+   "text": "不適한 것이니 앞날의 發明이 있기를 苦"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.466,
+    0.38,
+    0.489,
+    0.427
+   ],
+   "word_count": 2,
+   "text": "待한다。"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.394,
+    0.462,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "其他特殊治療라 할만한 것은 針術法인데"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.382,
+    0.434,
+    0.645
+   ],
+   "word_count": 17,
+   "text": "小腸俞 大腸俞 氣海俞 地機穴 合容穴의 刺"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.381,
+    0.382,
+    0.405,
+    0.528
+   ],
+   "word_count": 6,
+   "text": "針을 施行하는 것이다。"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.353,
+    0.395,
+    0.377,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "이 針術法은 現代醫學의 外科處置에 匹"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.382,
+    0.35,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "敵하는 것이니 百%의 効果的 成功을 거"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.382,
+    0.322,
+    0.554
+   ],
+   "word_count": 3,
+   "text": "돌날이 빨리오기를 바란다。"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.27,
+    0.398,
+    0.295,
+    0.647
+   ],
+   "word_count": 15,
+   "text": "그런故로 漢方醫學家로서 虫垂炎에 對하"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.384,
+    0.267,
+    0.647
+   ],
+   "word_count": 14,
+   "text": "야 오직 其未備한 診察法을 是正하고 輕"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.384,
+    0.239,
+    0.647
+   ],
+   "word_count": 12,
+   "text": "率한 處置法을 삼가야 하겠고 또 現代醫"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.185,
+    0.384,
+    0.21,
+    0.648
+   ],
+   "word_count": 16,
+   "text": "學의 外科手術을 讚揚하는 同時에 東西醫"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.384,
+    0.181,
+    0.648
+   ],
+   "word_count": 14,
+   "text": "學이 析長補短함으로써 完全한 發展이 있"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.384,
+    0.153,
+    0.557
+   ],
+   "word_count": 6,
+   "text": "을 것을 要望하는 바이다。"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.8,
+    0.674,
+    0.946,
+    0.934
+   ],
+   "word_count": 33,
+   "text": "學 大告 藥公會 同 洋窓 東 서울特別市 東大門區安岩洞山一〇 여 줄것을 바람(參考)本會事務所"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.706,
+    0.77,
+    0.821
+   ],
+   "word_count": 9,
+   "text": "東洋醫藥大學同志會"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.682,
+    0.719,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "하고 現代生活的 環境에 마주어 漢方醫"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.67,
+    0.682,
+    0.694,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "藥의 利用度를 높히고자 各種有名處方的"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.682,
+    0.666,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "丸藥、散藥을 依法清製하여 廉價로 頒布"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.682,
+    0.639,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "할計劃에서 目下製藥을 推進中에 있음、"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.671,
+    0.609,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "⑨ 母校 學報의 同志會欄에 揭載할 原稿"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.684,
+    0.582,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "를 募集하고 있으니 會員의 많은 投稿"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.684,
+    0.554,
+    0.784
+   ],
+   "word_count": 3,
+   "text": "를 바라고 있음"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.684,
+    0.526,
+    0.934
+   ],
+   "word_count": 17,
+   "text": "內容은 學術、隨筆、餘話等 字數의 制限"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.684,
+    0.495,
+    0.734
+   ],
+   "word_count": 2,
+   "text": "이 없음"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.672,
+    0.469,
+    0.936
+   ],
+   "word_count": 16,
+   "text": "⑨ 本會主催로 五月六日 韓一館에서 大韓"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.683,
+    0.44,
+    0.936
+   ],
+   "word_count": 18,
+   "text": "漢醫師會、大韓漢藥協會、MC國際漢醫學會"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.684,
+    0.411,
+    0.936
+   ],
+   "word_count": 17,
+   "text": "母校財團理事長 및 母校學長 同志會長等"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.684,
+    0.383,
+    0.936
+   ],
+   "word_count": 14,
+   "text": "各機關의 代表者 連席懇談會를 갖추었던바"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.684,
+    0.356,
+    0.936
+   ],
+   "word_count": 13,
+   "text": "이자리에서 母校再建推進을 為한 七人委"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.303,
+    0.684,
+    0.327,
+    0.936
+   ],
+   "word_count": 15,
+   "text": "員會를 構成하고 現在 猛烈한 活動을 展"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.672,
+    0.298,
+    0.936
+   ],
+   "word_count": 16,
+   "text": "開中에 있으며 全國同窓會員의 積極的인 協"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.672,
+    0.268,
+    0.786
+   ],
+   "word_count": 4,
+   "text": "助를 바라고 있음"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.673,
+    0.241,
+    0.937
+   ],
+   "word_count": 16,
+   "text": "今般 無醫村에 配置된 指定業務從事該"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.686,
+    0.213,
+    0.938
+   ],
+   "word_count": 18,
+   "text": "當會員의 名單이 江原、濟州、忠北、全羅"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.686,
+    0.185,
+    0.938
+   ],
+   "word_count": 14,
+   "text": "南北의 各道가 本會에 入手되지 않고 있"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.132,
+    0.674,
+    0.156,
+    0.843
+   ],
+   "word_count": 8,
+   "text": "어 連絡을 要望하고 있음、"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.503,
+    0.941,
+    0.568,
+    0.955
+   ],
+   "word_count": 4,
+   "text": "( 2 3 )"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-55\n\n# 虫垂炎에 대하여\n\n## 漢方醫의取할態度\n\n**張載 浦**\n\n虫垂라함은 廻盲部末端에 連續된 虫樣部 로서 垂直位置를 形成하고 腸間膜에 依하 여 保存되었는데 옛날에는 此를 虫樣突起\n\n라고 하였다。解剖學的觀察에依하면形\n\n狀이 一定치안어 大小不同하기도 하고 或\n\n은畸型으로 螺旋狀屈曲을 이룬것도 있을\n\n뿐아니라 그 腔口가 넓어서 腸內容物이 容易\n\n히 出入하는 것도 있고 反對로 腔口가 좁\n\n아서 內容物이 進入하면 排出이 容易치안은\n\n것도 있다。그런故로 定型的 又は 非定型\n\n으로 指稱되고 그 生理的 機能에 있어\n\n서 아직 確定되지 안었으나 오늘날까지의\n\n過程에 이른것은 腸榮養에 必要한 콜론을\n\n分泌한다고 한다。\n\n虫垂炎的 病的 原因은 혼이 食物의 不\n\n攝生又는 寄生虫 魚骨 果實核 或은 大腸\n\n菌 其他化膿性細菌等의 侵入으로 因하야 誘\n\n發하는 것인데 世間에서 一般的으로 盲腸\n\n炎이라고 부르는 것이 通俗化되었다。그리\n\n八二〇頁에서\n\n以上과같이 姑息的으 로 健脾和胃를 爲主\n\n로 해서 健康을 回復시킨 後 數年間 殺\n\n虫藥을 一切 쓰지않다가 어느時期에던卒\n\n然하게 動軀를 하면 最劇甚痛時 蟲體가 積\n\n塊內에서 半以上 出身開口하였을 時期를 捕\n\n捉하여 拔根處方을 擇用할 것이나 이때에\n\n勸獎할 處方은 다음과 같다。\n\n苦練根皮 七錢 使君子 五錢 甘草 三錢\n\n生姜 五片 煎湯에 兵椰末 三錢으로 調服\n\n하되 一日 二貼을 頓服하고 約十時間 食\n\n事를 全廢하면 其翌日엔 蟲積이 總死出하\n\n기에 이른다。 그러나 數十年經過한 蟲積일\n\n境遇 蟲頭가 積塊內에서 不出하였던 苦于\n\n數가 藥液을 吸食치 못한 關係로 胃內에\n\n서 殘留寄生하여 數年後에 다시 蛔厥을更\n\n發하는 境遇도 不無하나 前症에 比하여 干\n\n先 痛勢는 半減일것이요 更히 二貼만 服\n\n用하면 完全 驅除될 것이다。\n\n本處方應用時に 한가지 留意해들 것은 處\n\n方中に 使君子的量이 많은 關係로 間或呢\n\n逆(말곡진)이 五六時間 繼續하는 수가있으니\n\n忍耐할 것을 미리 注意시켜야 할 것이다。\n\n특히 留意할 것은 적어도 이處方을應\n\n用하기에 앞서 一年間程度는 一切의 麻醉\n\n劑나 刺戟있는 殺蟲劑를 使用처 않었어야\n\n失敗가 없는 法이다。\n\n또 極히 虛弱한 患者의계 投藥하기에는\n\n性能이 激한 處万인 까닭에 拔根處方의 慎\n\n用을 添記하는 바이다。\n\n( 2 1 )\n\n1-56\n\n臨床上 더욱 興味를 가지게 되는 것이다\n\n漢方醫學의 腸嚥이 虫垂炎에 該當하다이\n\n할 수가 있는가 하는 問題에 있어서 腸\n\n癰은 症候學上 小腹腫瘡 다시 말하면 臍\n\n下에 結毒性凝塊가 有하여 按하면 痛感이\n\n極甚하고 時時로 發熱과 惡寒이 有하며 化\n\n膿되지 안은者は 其脉이 遅緊하고 化膿된\n\n者は 其脉이 洪數하다 하였다。\n\n이제 이를 洋醫學에 比較하여 본다면 臍\n\n下의 結毒性凝塊가 按하면 痛甚이라는 것\n\n은 마크바네氏壓痛點이라고 할것인가?\n\n具體的인 學術根據를 차저보기 困難하다\n\n設或漢方醫學的見地에서 腸응을 虫垂炎이나\n\n盲腸炎에 結附시키려 하더라도 너무나 腰\n\n昧하고 따라서 早期診斷法이라 認定할 수\n\n가 업고 다만 不充分한 晚期診斷의 一例\n\n왜냐하면 무슨炎症이든지 發熱惡寒은必發\n\n症이고 其脉의 遲緊洪數은 그저 炎症의程\n\n度를 推斷할 수는 있으나 眞性虫垂炎으로\n\n서 小腹腫瘡라는 症候가 마크바|비氏 壓\n\n痛點에 나타나서 視診이나 觸診에서 感知\n\n될 境遇에는 이미 化膿性虫垂炎이나 感知\n\n穿孔性限局性腹膜炎을 形成한 徵兆가 틀넘\n\n업는 것이니 何暇에 其脉의 遅緊과 洪數\n\n을 論할 餘地가 있으라 그런故로 小腹腫\n\n痞를 發見한 後에야 虫垂炎으로 診斷한다\n\n면 晚時之歎을 免치못할 것이니 우리는\n\n臨床上 恒常警戒하여야 될것을 強調하는바\n\n이다。\n\n再三말하지니와 虫垂炎自體가 急性疾患이\n\n라 生死를 決定하는 것인즉 萬一에 早期\n\n診斷의 時期를 노치면 治療하기가 困難한\n\n것을 銘心하여야 한다。\n\n現下 우리는 古典에 指示한 腸응의 症\n\n候를 固執할 것이 아니라 한거름 더 나\n\n아가서 새로히 早期診斷法을 澈底히 闇明\n\n하여 洋醫學的 診斷法에 못지않는 理論을\n\n確立하지 안으면 아니될 것이니 그러케하\n\n기爲하여서는 반다시 現代醫學的 基礎學\n\n을 土臺로하여 加一層檢討하여가지고 漢方\n\n醫學의 新面目을 發揮시켜 獨特한醫道를擴\n\n張하여야 것이다。\n\n虫垂炎の 鑑別診斷に 있어서 似而非格인\n\n疾患이 許多하니만치 重要한 것은 嘔吐症\n\n先入感を 가지게 되는 것이다。\n\n大概 虫垂炎은 嘔吐와 同時에 廻盲部の疼\n\n痛을 自覺하며 外部의 按壓을 灘하려 하\n\n지만은 急性胃炎은 惡心嘔吐에 따라 自覺\n\n症으로 心下部의 疼痛壓迫感이 有하며 胃의\n\n不消化食物이다|吐出되면嘔吐는停止된다\n\n腸閉塞症은 所謂吐糞症으로서 嘔吐에 葵便\n\n이 吐出되고 閉塞部上方의 膨脹이 現著하\n\n며 蠕動이 亢進되고 放氣는 涌치 안는다\n\n急性臍囊炎은 嘔吐가 有하나 右季肋部の自\n\n發痛或은 壓痛을 起하라 右眉脚部に 放散\n\n하고 黄疸이 有하다。\n\n卵巢炎은 嘔吐는 缺如하고 下腹部의 疼痛\n\n은 通經에 依하야 緩解되다。\n\n腎盂炎은 嘔吐가 缺如하고 尿意頻數과尿\n\n量減少와 血液或은 膿液을 混在한다。\n\n腎結石症은 或時嘔吐는 有하지만은 結石\n\n이 尿管을 閉鎖함으로 이러나는 發作性疼\n\n痛이 有하야 肪膀胱 및 陰部에 放散한다。\n\n子宮外妊娠은 嘔吐外에 急性貧血症을 呈\n\n하고 「다그라스腔」內의 血瘤를 觸知한다\n\n筆者가 過去에 診断上錯誤가 有하였든:\n\n二의 例를 들기로한다。\n\n지금으로 부터 二年前에 姪女가 二女를\n\n出生한지 二年後일인데 夜間에 突發的으르\n\n胃痛과 腹痛이 其하여 嘔吐가 有하고 類\n\n面은 蒼白하여지고 轉輾反側한다。\n\n月經與否를 問한즉 前月에 月經이 비치\n\n을 程度이었다 하며 記憶이 不分明하게 말\n\n하고 發病前日예 外食으로 暴食하였다한다\n\n설마 妊娠은 아니되었으러니 하고 看過할\n\n문이며 明確한 診斷을 내리지 못한채 不\n\n得己 附近의 洋醫師를 招請하여 診察을 要求\n\n하였든바 胃痙攣이라는 診斷을 받고 銀靜\n\n劑와 鎮痛劑를 投與하였으나 何等의 効果\n\n가 업고 漸次 右下腹痛이 甚하였다。\n\n虫垂炎을 疑心하였으나 그도 安心이 되\n\n지안어서 最後에 성모病院產婦人科에 入院\n\n시키고 診斷을 받은 結果에 그때는 별서\n\n「다그라氏腔」内에 血瘤가 膨満한 故로 即\n\n( 2 2 )\n\n**1-57**\n\n席에서 子宮外妊娠이 判明되어 帝王切開術 로써 救出하였다。 또 最近의 일이다。\n\n筆者의 三女가 當年十一歲로서 發病日에\n\n暴食한 事實이 있었는데 四五時間後에 惡\n\n心嘔吐가 有함으로 다만 消化劑를服用식\n\n혔드니 即時吐出하고 그날밤 就寝하면서 매\n\n우 苦憫하고 嘔吐가 繼續되며 따라서 腹\n\n痛이 劇甚하다는 것이다。\n\n家族들의 病에는 本是冷情함으로 尋常히\n\n看過하였다。\n\n患兒는翌日朝飯을 먹지못하고登校授\n\n業中예 嘔吐가 發하는 것을 참지못하고 집\n\n에 도라었는데 다시 消化劑를 服用시켜도\n\n嘔吐는 屢屢히 發하고 右下腹部의 疼痛은\n\n더욱 甚하여저 손을 廻盲部に 대며 疼痛\n\n部位를 明示한다。\n\n그때에야 筆者는 비로소 清神을 차리며\n\n虫垂炎이라는 感을 가지고 詳細히 診察한\n\n즉 마크바|비氏 壓痛點에 疼痛이 甚할뿐\n\n아직 腫瘤는 觸知되지 않았으나 이로써 虫\n\n垂炎을 確證하고 爲先廻盲部에 氷鬚法을施\n\n하고 漢方治療를 全力하였지만은 嘔吐로 因\n\n하여 藥物을 即時吐出하니 效果를 企待할\n\n不得已 外科醫에게 依賴하여 手術을 斷\n\n行하였다。\n\n이제야 虫垂炎에서 오는 嘔吐가 早期診\n\n斷에 必要한 것을 切實히 깨닷고 嘔吐를\n\n이르키는 諸疾患의 鑑別上 臨床的으 로 重\n\n大한 慣値가 있는 것을認定하는 것이다。\n\n虫垂炎治療에 있어서 早期的인 外科處置\n\n를 必要條件으로 하야 熱이 下降하지 않\n\n코 局所의 疼痛이 劇甚하며 白血球가 増\n\n加되면 手術을 敢行한다는 것은 現代醫學\n\n家에서 主張하는 것이다。漢方醫學의 方針\n\n은 假想的治療는 許容되지 안커니와 重點은\n\n骨盤內臟器의 充血을 除去하려는 것이니 即\n\n血結盲腸 血蓄肪脫 血聚卵巢 血聚腰筋 血\n\n聚子宮을 莫論하고 破血行血和血의 目的을\n\n達成케하는 것이다。\n\n그런故로 大黃牧丹皮湯 桂枝茯苓丸 桃核\n\n承氣湯 陽毒白虎湯 葛根承氣湯 等을 對症\n\n禁劑하는 것이다。\n\n以上治療法은 嘔吐가 發하는 患者에게는\n\n不適한 것이니 앞날의 發明이 있기를 苦\n\n待한다。\n\n其他特殊治療라 할만한 것은 針術法인데\n\n小腸俞 大腸俞 氣海俞 地機穴 合容穴의 刺\n\n針을 施行하는 것이다。\n\n이 針術法은 現代醫學의 外科處置에 匹\n\n敵하는 것이니 百%의 効果的 成功을 거\n\n돌날이 빨리오기를 바란다。\n\n그런故로 漢方醫學家로서 虫垂炎에 對하\n\n야 오직 其未備한 診察法을 是正하고 輕\n\n率한 處置法을 삼가야 하겠고 또 現代醫\n\n學의 外科手術을 讚揚하는 同時에 東西醫\n\n學이 析長補短함으로써 完全한 發展이 있\n\n을 것을 要望하는 바이다。\n\n學 大告 藥公會 同 洋窓 東 서울特別市 東大門區安岩洞山一〇 여 줄것을 바람(參考)本會事務所\n\n東洋醫藥大學同志會\n\n하고 現代生活的 環境에 마주어 漢方醫\n\n藥의 利用度를 높히고자 各種有名處方的\n\n丸藥、散藥을 依法清製하여 廉價로 頒布\n\n할計劃에서 目下製藥을 推進中에 있음、\n\n⑨ 母校 學報의 同志會欄에 揭載할 原稿\n\n를 募集하고 있으니 會員의 많은 投稿\n\n를 바라고 있음\n\n內容은 學術、隨筆、餘話等 字數의 制限\n\n이 없음\n\n⑨ 本會主催로 五月六日 韓一館에서 大韓\n\n漢醫師會、大韓漢藥協會、MC國際漢醫學會\n\n母校財團理事長 및 母校學長 同志會長等\n\n各機關의 代表者 連席懇談會를 갖추었던바\n\n이자리에서 母校再建推進을 為한 七人委\n\n員會를 構成하고 現在 猛烈한 活動을 展\n\n開中에 있으며 全國同窓會員의 積極的인 協\n\n助를 바라고 있음\n\n今般 無醫村에 配置된 指定業務從事該\n\n當會員의 名單이 江原、濟州、忠北、全羅\n\n南北의 各道가 本會에 入手되지 않고 있\n\n어 連絡을 要望하고 있음、\n\n( 2 3 )",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-55\n虫垂炎에 대하여\n對하 醫\n여\n의取할態度\n張 載 南\n그러 고면 樣突起 依하 虫樣部 고 이 容易 있을 가 중 非定型 치안은 가 중 있어 대 지 의 홀문을 하 야 誘 大 腸 不 의 物\n虫垂라함은 廻盲部末端에 連續된 虫樣部 로서 垂直位置를 形成하고 腸間膜에 依하 여 保存되었는데 옛날에는 此를 虫樣突起\n나 嚴密히 區分하여 盲腸炎과 虫垂炎을 大\n別하지 안으면 아니되는 것이니 即最初불\n어 盲腸炎을 發하는 境遇는 稀少하고 大\n라고 하였다。解剖學的觀察에依하면形\n多數는 虫垂炎을 發하게 되며 或은 虫\n狀이 一定치안어 大小不同하기도 하고 或\n垂炎이 蔓延되어 盲腸의 周圍炎을 發하는\n은畸型으로 螺旋狀屈曲을 이룬것도 있을\n境遇가 頻繁한것이다。\n뿐아니라 그 腔口가 넓어서 腸內容物이 容易\n臨床的 症候를 急性과 慢性으로 分類할\n수가 있다。 突然히 食傷症과 같이 心下部\n히 出入하는 것도 있고 反對로 腔口가 좁\n의 疼痛및 嘔吐로써 始發되며 右下腹部의\n아서 內容物이 進入하면 排出이 容易치안은\n劇容을 이르켜 臍部와 膽囊部に 放散하며\n것도 있다。그런故로 定型的 又は 非定型\n發熱과 惡寒이 有하고 腹壁은 多少緊張되\n으로 指稱되고 그 生理的 機能에 있어\n며 甚至於右下肢의 屈伸이 不自由롭게 된\n서 아직 確定되지 안었으나 오늘날까지의\n다。\n過程에 이른것은 腸榮養에 必要한 콜론을\n如上의 症候가 急性인 時는 漸次極其하\n分泌한다고 한다。\n게 進行되고 慢性에 移行될時에는 徐徐히\n虫垂炎的 病的 原因은 혼이 食物의 不\n緩和된다。\n攝生又는 寄生虫 魚骨 果實核 或은 大腸\n그런던 此에 類似症鑑別이 重要하니 右\n菌 其他化膿性細菌等의 侵入으로 因하야 誘\n側卵巣炎 化膿性膽囊炎 腎結石疝痛 腎盂炎\n發하는 것인데 世間에서 一般的으로 盲腸\n子宮外妊娠의 破裂等이 相當히 注目됨으로←\n炎이라고 부르는 것이 通俗化되었다。그리\n八二〇頁에서\n以上과같이 姑息的으 로 健脾和胃를 爲主\n로 해서 健康을 回復시킨 後 數年間 殺\n虫藥을 一切 쓰지않다가 어느時期에던卒\n然하게 動軀를 하면 最劇甚痛時 蟲體가 積\n塊內에서 半以上 出身開口하였을 時期를 捕\n捉하여 拔根處方을 擇用할 것이나 이때에\n勸獎할 處方은 다음과 같다。\n苦練根皮 七錢 使君子 五錢 甘草 三錢\n生姜 五片 煎湯에 兵椰末 三錢으로 調服\n하되 一日 二貼을 頓服하고 約十時間 食\n事를 全廢하면 其翌日엔 蟲積이 總死出하\n기에 이른다。 그러나 數十年經過한 蟲積일\n境遇 蟲頭가 積塊內에서 不出하였던 苦于\n數가 藥液을 吸食치 못한 關係로 胃內에\n서 殘留寄生하여 數年後에 다시 蛔厥을更\n發하는 境遇도 不無하나 前症에 比하여 干\n先 痛勢는 半減일것이요 更히 二貼만 服\n用하면 完全 驅除될 것이다。\n本處方應用時に 한가지 留意해들 것은 處\n方中に 使君子的量이 많은 關係로 間或呢\n逆(말곡진)이 五六時間 繼續하는 수가있으니\n忍耐할 것을 미리 注意시켜야 할 것이다。\n특히 留意할 것은 적어도 이處方을應\n用하기에 앞서 一年間程度는 一切의 麻醉\n劑나 刺戟있는 殺蟲劑를 使用처 않었어야\n失敗가 없는 法이다。\n또 極히 虛弱한 患者의계 投藥하기에는\n性能이 激한 處万인 까닭에 拔根處方의 慎\n用을 添記하는 바이다。\n[FOOTER] ( 2 1 )\n\n=== page 2 ===\n[HEADER] 1-56\n臨床上 더욱 興味를 가지게 되는 것이다\n漢方醫學의 腸嚥이 虫垂炎에 該當하다이\n할 수가 있는가 하는 問題에 있어서 腸\n癰은 症候學上 小腹腫瘡 다시 말하면 臍\n下에 結毒性凝塊가 有하여 按하면 痛感이\n極甚하고 時時로 發熱과 惡寒이 有하며 化\n膿되지 안은者は 其脉이 遅緊하고 化膿된\n者は 其脉이 洪數하다 하였다。\n이제 이를 洋醫學에 比較하여 본다면 臍\n下의 結毒性凝塊가 按하면 痛甚이라는 것\n은 마크바네氏壓痛點이라고 할것인가?\n具體的인 學術根據를 차저보기 困難하다\n設或漢方醫學的見地에서 腸응을 虫垂炎이나\n盲腸炎에 結附시키려 하더라도 너무나 腰\n昧하고 따라서 早期診斷法이라 認定할 수\n가 업고 다만 不充分한 晚期診斷의 一例\n왜냐하면 무슨炎症이든지 發熱惡寒은必發\n症이고 其脉의 遲緊洪數은 그저 炎症의程\n度를 推斷할 수는 있으나 眞性虫垂炎으로\n서 小腹腫瘡라는 症候가 마크바|비氏 壓\n痛點에 나타나서 視診이나 觸診에서 感知\n될 境遇에는 이미 化膿性虫垂炎이나 感知\n穿孔性限局性腹膜炎을 形成한 徵兆가 틀넘\n업는 것이니 何暇에 其脉의 遅緊과 洪數\n을 論할 餘地가 있으라 그런故로 小腹腫\n痞를 發見한 後에야 虫垂炎으로 診斷한다\n면 晚時之歎을 免치못할 것이니 우리는\n臨床上 恒常警戒하여야 될것을 強調하는바\n이다。\n再三말하지니와 虫垂炎自體가 急性疾患이\n라 生死를 決定하는 것인즉 萬一에 早期\n診斷의 時期를 노치면 治療하기가 困難한\n것을 銘心하여야 한다。\n現下 우리는 古典에 指示한 腸응의 症\n候를 固執할 것이 아니라 한거름 더 나\n아가서 새로히 早期診斷法을 澈底히 闇明\n하여 洋醫學的 診斷法에 못지않는 理論을\n確立하지 안으면 아니될 것이니 그러케하\n기爲하여서는 반다시 現代醫學的 基礎學\n을 土臺로하여 加一層檢討하여가지고 漢方\n醫學의 新面目을 發揮시켜 獨特한醫道를擴\n張하여야 것이다。\n虫垂炎の 鑑別診斷に 있어서 似而非格인\n疾患이 許多하니만치 重要한 것은 嘔吐症\n先入感を 가지게 되는 것이다。\n大概 虫垂炎은 嘔吐와 同時에 廻盲部の疼\n痛을 自覺하며 外部의 按壓을 灘하려 하\n지만은 急性胃炎은 惡心嘔吐에 따라 自覺\n症으로 心下部의 疼痛壓迫感이 有하며 胃의\n不消化食物이다|吐出되면嘔吐는停止된다\n腸閉塞症은 所謂吐糞症으로서 嘔吐에 葵便\n이 吐出되고 閉塞部上方의 膨脹이 現著하\n며 蠕動이 亢進되고 放氣는 涌치 안는다\n急性臍囊炎은 嘔吐가 有하나 右季肋部の自\n發痛或은 壓痛을 起하라 右眉脚部に 放散\n하고 黄疸이 有하다。\n卵巢炎은 嘔吐는 缺如하고 下腹部의 疼痛\n은 通經에 依하야 緩解되다。\n腎盂炎은 嘔吐가 缺如하고 尿意頻數과尿\n量減少와 血液或은 膿液을 混在한다。\n腎結石症은 或時嘔吐는 有하지만은 結石\n이 尿管을 閉鎖함으로 이러나는 發作性疼\n痛이 有하야 肪膀胱 및 陰部에 放散한다。\n子宮外妊娠은 嘔吐外에 急性貧血症을 呈\n하고 「다그라스腔」內의 血瘤를 觸知한다\n筆者가 過去에 診断上錯誤가 有하였든:\n二의 例를 들기로한다。\n지금으로 부터 二年前에 姪女가 二女를\n出生한지 二年後일인데 夜間에 突發的으르\n胃痛과 腹痛이 其하여 嘔吐가 有하고 類\n面은 蒼白하여지고 轉輾反側한다。\n月經與否를 問한즉 前月에 月經이 비치\n을 程度이었다 하며 記憶이 不分明하게 말\n하고 發病前日예 外食으로 暴食하였다한다\n설마 妊娠은 아니되었으러니 하고 看過할\n문이며 明確한 診斷을 내리지 못한채 不\n得己 附近의 洋醫師를 招請하여 診察을 要求\n하였든바 胃痙攣이라는 診斷을 받고 銀靜\n劑와 鎮痛劑를 投與하였으나 何等의 効果\n가 업고 漸次 右下腹痛이 甚하였다。\n虫垂炎을 疑心하였으나 그도 安心이 되\n지안어서 最後에 성모病院產婦人科에 入院\n시키고 診斷을 받은 結果에 그때는 별서\n「다그라氏腔」内에 血瘤가 膨満한 故로 即\n[FOOTER] ( 2 2 )\n\n=== page 3 ===\n[HEADER] 1-57\n席에서 子宮外妊娠이 判明되어 帝王切開術 로써 救出하였다。 또 最近의 일이다。\n筆者의 三女가 當年十一歲로서 發病日에\n暴食한 事實이 있었는데 四五時間後에 惡\n心嘔吐가 有함으로 다만 消化劑를服用식\n혔드니 即時吐出하고 그날밤 就寝하면서 매\n우 苦憫하고 嘔吐가 繼續되며 따라서 腹\n痛이 劇甚하다는 것이다。\n家族들의 病에는 本是冷情함으로 尋常히\n看過하였다。\n患兒는翌日朝飯을 먹지못하고登校授\n業中예 嘔吐가 發하는 것을 참지못하고 집\n에 도라었는데 다시 消化劑를 服用시켜도\n嘔吐는 屢屢히 發하고 右下腹部의 疼痛은\n더욱 甚하여저 손을 廻盲部に 대며 疼痛\n部位를 明示한다。\n그때에야 筆者는 비로소 清神을 차리며\n虫垂炎이라는 感을 가지고 詳細히 診察한\n즉 마크바|비氏 壓痛點에 疼痛이 甚할뿐\n아직 腫瘤는 觸知되지 않았으나 이로써 虫\n垂炎을 確證하고 爲先廻盲部에 氷鬚法을施\n하고 漢方治療를 全力하였지만은 嘔吐로 因\n하여 藥物을 即時吐出하니 效果를 企待할\n不得已 外科醫에게 依賴하여 手術을 斷\n行하였다。\n이제야 虫垂炎에서 오는 嘔吐가 早期診\n斷에 必要한 것을 切實히 깨닷고 嘔吐를\n이르키는 諸疾患의 鑑別上 臨床的으 로 重\n大한 慣値가 있는 것을認定하는 것이다。\n虫垂炎治療에 있어서 早期的인 外科處置\n를 必要條件으로 하야 熱이 下降하지 않\n코 局所의 疼痛이 劇甚하며 白血球가 増\n加되면 手術을 敢行한다는 것은 現代醫學\n家에서 主張하는 것이다。漢方醫學의 方針\n은 假想的治療는 許容되지 안커니와 重點은\n骨盤內臟器의 充血을 除去하려는 것이니 即\n血結盲腸 血蓄肪脫 血聚卵巢 血聚腰筋 血\n聚子宮을 莫論하고 破血行血和血의 目的을\n達成케하는 것이다。\n그런故로 大黃牧丹皮湯 桂枝茯苓丸 桃核\n承氣湯 陽毒白虎湯 葛根承氣湯 等을 對症\n禁劑하는 것이다。\n以上治療法은 嘔吐가 發하는 患者에게는\n不適한 것이니 앞날의 發明이 있기를 苦\n待한다。\n其他特殊治療라 할만한 것은 針術法인데\n小腸俞 大腸俞 氣海俞 地機穴 合容穴의 刺\n針을 施行하는 것이다。\n이 針術法은 現代醫學의 外科處置에 匹\n敵하는 것이니 百%의 効果的 成功을 거\n돌날이 빨리오기를 바란다。\n그런故로 漢方醫學家로서 虫垂炎에 對하\n야 오직 其未備한 診察法을 是正하고 輕\n率한 處置法을 삼가야 하겠고 또 現代醫\n學의 外科手術을 讚揚하는 同時에 東西醫\n學이 析長補短함으로써 完全한 發展이 있\n을 것을 要望하는 바이다。\n學 大告 藥公會 同 洋窓 東 서울特別市 東大門區安岩洞山一〇 여 줄것을 바람(參考)本會事務所\n東洋醫藥大學同志會\n하고 現代生活的 環境에 마주어 漢方醫\n藥의 利用度를 높히고자 各種有名處方的\n丸藥、散藥을 依法清製하여 廉價로 頒布\n할計劃에서 目下製藥을 推進中에 있음、\n⑨ 母校 學報의 同志會欄에 揭載할 原稿\n를 募集하고 있으니 會員의 많은 投稿\n를 바라고 있음\n內容은 學術、隨筆、餘話等 字數의 制限\n이 없음\n⑨ 本會主催로 五月六日 韓一館에서 大韓\n漢醫師會、大韓漢藥協會、MC國際漢醫學會\n母校財團理事長 및 母校學長 同志會長等\n各機關의 代表者 連席懇談會를 갖추었던바\n이자리에서 母校再建推進을 為한 七人委\n員會를 構成하고 現在 猛烈한 活動을 展\n開中에 있으며 全國同窓會員의 積極的인 協\n助를 바라고 있음\n今般 無醫村에 配置된 指定業務從事該\n當會員의 名單이 江原、濟州、忠北、全羅\n南北의 各道가 本會에 入手되지 않고 있\n어 連絡을 要望하고 있음、\n[FOOTER] ( 2 3 )",
+  "restored_original": "虫垂炎에 대하여 漢方醫의 取할 態度\n張 載 南\n虫垂라 함은 回盲部 末端에 連續된 虫樣部로서 垂直位置를 形成하고 腸間膜에 依하여 保存되었는데 옛날에는 此를 虫樣突起라 하였다。解剖學的 觀察에 依하면 形狀이 一定치 않아 大小不同하기도 하고 或은 畸型으로 螺旋狀 屈曲을 이룬 것도 있을 뿐 아니라 그 腔口가 넓어서 腸內容物이 容易히 出入하는 것도 있고 反對로 腔口가 좁아서 內容物이 進入하면 排出이 容易치 않은 것도 있다。그런故로 定型的 또는 非定型으로 指稱되고 그 生理的 機能에 있어서 아직 確定되지 않았으나 오늘날까지의 過程에 이른 것은 腸榮養에 必要한 콜론을 分泌한다고 한다。\n虫垂炎的 病的 原因은 흔히 食物의 不攝生 또는 寄生蟲 魚骨 果實核 或은 大腸菌 其他 化膿性細菌 等의 侵入으로 因하여 誘發하는 것인데 世間에서 一般的으로 盲腸炎이라고 부르는 것이 通俗化되었다。그리하여 嚴密히 區分하여 盲腸炎과 虫垂炎을 大別하지 않으면 아니 되는 것이니 即 最初부터 盲腸炎을 發하는 境遇는 稀少하고 大多數는 虫垂炎을 發하게 되며 或은 虫垂炎이 蔓延되어 盲腸의 周圍炎을 發하는 境遇가 頻繁한 것이다。\n臨床的 症候를 急性과 慢性으로 分類할 수가 있다。 突然히 食傷症과 같이 心下部의 疼痛 및 嘔吐로써 始發되며 右下腹部의 劇痛을 일으켜 臍部와 膽囊部에 放散하며 發熱과 惡寒이 있고 腹壁은 多少 緊張되며 甚至於 右下肢의 屈伸이 不自由롭게 된다。\n如上의 症候가 急性인 時는 漸次 極其하게 進行되고 慢性에 移行될 時에는 徐徐히 緩和된다。\n그런즉 此에 類似症 鑑別이 重要하니 右側 卵巢炎 化膿性 膽囊炎 腎結石 疝痛 腎盂炎 子宮外 妊娠의 破裂 等이 相當히 注目됨으로 ← 八二〇頁에서\n以上과 같이 姑息的으로 健脾和胃를 爲主로 해서 健康을 回復시킨 後 數年間 殺蟲藥을 一切 쓰지 않다가 어느 時期에든 卒然하게 動軀를 하면 最劇甚痛時 蟲體가 積塊 內에서 半以上 出身 開口하였을 時期를 捕捉하여 拔根處方을 擇用할 것이나 이때에 勸獎할 處方은 다음과 같다。\n苦練根皮 七錢 使君子 五錢 甘草 三錢 生姜 五片 煎湯에 兵椰末 三錢으로 調服하되 一日 二貼을 頓服하고 約十時間 食事를 全廢하면 其翌日엔 蟲積이 總死出하기에 이른다。 그러나 數十年 經過한 蟲積일 境遇 蟲頭가 積塊 內에서 不出하였던 苦于 數가 藥液을 吸食치 못한 關係로 胃內에서 殘留 寄生하여 數年後에 다시 蛔厥을 更發하는 境遇도 不無하나 前症에 比하여 干先 痛勢는 半減일 것이요 更히 二貼만 服用하면 完全 驅除될 것이다。\n本 處方 應用時에 한 가지 留意해 둘 것은 處方 中에 使君子의 量이 많은 關係로 間或 呢逆(말곡진)이 五六時間 繼續하는 수가 있으니 忍耐할 것을 미리 注意시켜야 할 것이다。\n특히 留意할 것은 적어도 이 處方을 應用하기에 앞서 一年間 程度는 一切의 麻醉劑나 刺戟 있는 殺蟲劑를 使用치 않았어야 失敗가 없는 法이다。\n또 極히 虛弱한 患者에게 投藥하기에는 性能이 激한 處方인 까닭에 拔根處方의 愼用을 添記하는 바이다。\n( 2 1 )\n\n臨床上 더욱 興味를 가지게 되는 것이다\n漢方醫學의 腸癰이 虫垂炎에 該當하다이\n할 수가 있는가 하는 問題에 있어서 腸\n癰은 症候學上 小腹腫瘡 다시 말하면 臍\n下에 結毒性凝塊가 有하여 按하면 痛感이\n極甚하고 時時로 發熱과 惡寒이 有하며 化\n膿되지 안은 者는 其脉이 遅緊하고 化膿된\n者는 其脉이 洪數하다 하였다。\n이제 이를 洋醫學에 比較하여 본다면 臍\n下의 結毒性凝塊가 按하면 痛甚이라는 것\n은 마크바네氏壓痛點이라고 할것인가?\n具體的인 學術根據를 차저보기 困難하다\n設或漢方醫學的見地에서 腸癰을 虫垂炎이나\n盲腸炎에 結附시키려 하더라도 너무나 模\n糊하고 따라서 早期診斷法이라 認定할 수\n가 업고 다만 不充分한 晚期診斷의 一例\n왜냐하면 무슨炎症이든지 發熱惡寒은必發\n症이고 其脉의 遲緊洪數은 그저 炎症의程\n度를 推斷할 수는 있으나 眞性虫垂炎으로\n서 小腹腫瘡라는 症候가 마크바네氏 壓\n痛點에 나타나서 視診이나 觸診에서 感知\n될 境遇에는 이미 化膿性虫垂炎이나 感知\n穿孔性限局性腹膜炎을 形成한 徵兆가 틀넘\n업는 것이니 何暇에 其脉의 遲緊과 洪數\n을 論할 餘地가 있으라 그런故로 小腹腫\n痞를 發見한 後에야 虫垂炎으로 診斷한다\n면 晚時之歎을 免치못할 것이니 우리는\n臨床上 恒常警戒하여야 될것을 強調하는바\n이다。\n再三말하지이니 虫垂炎自體가 急性疾患이\n라 生死를 決定하는 것인즉 萬一에 早期\n診斷의 時期를 노치면 治療하기가 困難한\n것을 銘心하여야 한다。\n現下 우리는 古典에 指示한 腸癰의 症\n候를 固執할 것이 아니라 한거름 더 나\n아가서 새로히 早期診斷法을 澈底히 闇明\n하여 洋醫學的 診斷法에 못지않는 理論을\n確立하지 안으면 아니될 것이니 그러케하\n기爲하여서는 반다시 現代醫學的 基礎學\n을 土臺로하여 加一層檢討하여가지고 漢方\n醫學의 新面目을 發揮시켜 獨特한醫道를擴\n張하여야 할 것이다。\n虫垂炎의 鑑別診斷에 있어서 似而非格인\n疾患이 許多하니만치 重要한 것은 嘔吐症\n先入感을 가지게 되는 것이다。\n大概 虫垂炎은 嘔吐와 同時에 廻盲部の疼\n痛을 自覺하며 外部의 按壓을 避하려 하\n지만은 急性胃炎은 惡心嘔吐에 따라 自覺\n症으로 心下部의 疼痛壓迫感이 有하며 胃의\n不消化食物이 吐出되면 嘔吐는停止된다\n腸閉塞症은 所謂吐糞症으로서 嘔吐에 葦便\n이 吐出되고 閉塞部上方의 膨脹이 現著하\n며 蠕動이 亢進되고 放氣는 涌치 안는다\n急性臍囊炎은 嘔吐가 有하나 右季肋部の自\n發痛或은 壓痛을 起하라 右眉脚部에 放散\n하고 黄疸이 有하다。\n卵巢炎은 嘔吐는 缺如하고 下腹部의 疼痛\n은 通經에 依하야 緩解되다。\n腎盂炎은 嘔吐가 缺如하고 尿意頻數과 尿\n量減少와 血液或은 膿液을 混在한다。\n腎結石症은 或時嘔吐는 有하지만은 結石\n이 尿管을 閉鎖함으로 이러나는 發作性疼\n痛이 有하야 肪膀胱 및 陰部에 放散한다。\n子宮外妊娠은 嘔吐外에 急性貧血症을 呈\n하고 「다그라스腔」內의 血瘤를 觸知한다\n筆者가 過去에 診断上錯誤가 有하였든\n二의 例를 들기로한다。\n지금으로 부터 二年前에 姪女가 二女를\n出生한지 二年後일인데 夜間에 突發的으르\n胃痛과 腹痛이 其하여 嘔吐가 有하고 類\n面은 蒼白하여지고 轉輾反側한다。\n月經與否를 問한즉 前月에 月經이 비치\n을 程度이었다 하며 記憶이 不分明하게 말\n하고 發病前日예 外食으로 暴食하였다한다\n설마 妊娠은 아니되었으러니 하고 看過할\n문이며 明確한 診斷을 내리지 못한채 不\n得已 附近의 洋醫師를 招請하여 診察을 要求\n하였든바 胃痙攣이라는 診斷을 받고 銀靜\n劑와 鎮痛劑를 投與하였으나 何等의 効果\n가 업고 漸次 右下腹痛이 甚하였다。\n虫垂炎을 疑心하였으나 그도 安心이 되\n지안어서 最後에 성모病院產婦人科에 入院\n시키고 診斷을 받은 結果에 그때는 별서\n「다그라氏腔」内에 血瘤가 膨満한 故로 即\n\n席에서 子宮外妊娠이 判明되어 帝王切開術 로써 救出하였다。 또 最近의 일이다。\n筆者의 三女가 當年十一歲로서 發病日에\n暴食한 事實이 있었는데 四五時間後에 惡\n心嘔吐가 有함으로 다만 消化劑를服用식\n혔드니 即時吐出하고 그날밤 就寝하면서 매\n우 苦憫하고 嘔吐가 繼續되며 따라서 腹\n痛이 劇甚하다는 것이다。\n家族들의 病에는 本是冷情함으로 尋常히\n看過하였다。\n患兒는翌日朝飯을 먹지못하고登校授\n業中예 嘔吐가 發하는 것을 참지못하고 집\n에 도라었는데 다시 消化劑를 服用시켜도\n嘔吐는 屢屢히 發하고 右下腹部의 疼痛은\n더욱 甚하여저 손을 廻盲部에 대며 疼痛\n部位를 明示한다。\n그때에야 筆者는 비로소 清神을 차리며\n虫垂炎이라는 感을 가지고 詳細히 診察한\n즉 마크바|비氏 壓痛點에 疼痛이 甚할뿐\n아직 腫瘤는 觸知되지 않았으나 이로써 虫\n垂炎을 確證하고 爲先廻盲部에 氷鬚法을施\n하고 漢方治療를 全力하였지만은 嘔吐로 因\n하여 藥物을 即時吐出하니 效果를 企待할\n不得已 外科醫에게 依賴하여 手術을 斷\n行하였다。\n이제야 虫垂炎에서 오는 嘔吐가 早期診\n斷에 必要한 것을 切實히 깨닷고 嘔吐를\n이르키는 諸疾患의 鑑別上 臨床的으 로 重\n大한 慣値가 있는 것을認定하는 것이다。\n虫垂炎治療에 있어서 早期的인 外科處置\n를 必要條件으로 하야 熱이 下降하지 않\n코 局所의 疼痛이 劇甚하며 白血球가 増\n加되면 手術을 敢行한다는 것은 現代醫學\n家에서 主張하는 것이다。漢方醫學의 方針\n은 假想的治療는 許容되지 안커니와 重點은\n骨盤內臟器의 充血을 除去하려는 것이니 即\n血結盲腸 血蓄肪脫 血聚卵巢 血聚腰筋 血\n聚子宮을 莫論하고 破血行血和血의 目的을\n達成케하는 것이다。\n그런故로 大黃牧丹皮湯 桂枝茯苓丸 桃核\n承氣湯 陽毒白虎湯 葛根承氣湯 等을 對症\n禁劑하는 것이다。\n以上治療法은 嘔吐가 發하는 患者에게는\n不適한 것이니 앞날의 發明이 있기를 苦\n待한다。\n其他特殊治療라 할만한 것은 針術法인데\n小腸俞 大腸俞 氣海俞 地機穴 合容穴의 刺\n針을 施行하는 것이다。\n이 針術法은 現代醫學의 外科處置에 匹\n敵하는 것이니 百%의 効果的 成功을 거\n돌날이 빨리오기를 바란다。\n그런故로 漢方醫學家로서 虫垂炎에 對하\n야 오직 其未備한 診察法을 是正하고 輕\n率한 處置法을 삼가야 하겠고 또 現代醫\n學의 外科手術을 讚揚하는 同時에 東西醫\n學이 析長補短함으로써 完全한 發展이 있\n을 것을 要望하는 바이다。\n學 大告 藥公會 同 洋窓 東 서울特別市 東大門區安岩洞山一〇 여 줄것을 바람(參考)本會事務所\n東洋醫藥大學同志會\n하고 現代生活的 環境에 마주어 漢方醫\n藥의 利用度를 높히고자 各種有名處方的\n丸藥、散藥을 依法清製하여 廉價로 頒布\n할計劃에서 目下製藥을 推進中에 있음、\n⑨ 母校 學報의 同志會欄에 揭載할 原稿\n를 募集하고 있으니 會員의 많은 投稿\n를 바라고 있음\n內容은 學術、隨筆、餘話等 字數의 制限\n이 없음\n⑨ 本會主催로 五月六日 韓一館에서 大韓\n漢醫師會、大韓漢藥協會、MC國際漢醫學會\n母校財團理事長 및 母校學長 同志會長等\n各機關의 代表者 連席懇談會를 갖추었던바\n이자리에서 母校再建推進을 為한 七人委\n員會를 構成하고 現在 猛烈한 活動을 展\n開中에 있으며 全國同窓會員의 積極的인 協\n助를 바라고 있음\n今般 無醫村에 配置된 指定業務從事該\n當會員의 名單이 江原、濟州、忠北、全羅\n南北의 各道가 本會에 入手되지 않고 있\n어 連絡을 要望하고 있음、",
+  "modern_translation": "충수염에 대하여 한방의가 취할 태도\n장재남\n\n충수라 함은 회맹부 말단에 연속된 충양부로서 수직 위치를 형성하고 장간막에 의하여 보존되었는데 옛날에는 이를 충양돌기라 하였다. 해부학적 관찰에 의하면 형상이 일정치 않아 대소 다르기도 하고 혹은 기형으로 나선상 굴곡을 이룬 것도 있을 뿐 아니라 그 강구(腔口)가 넓어서 장내 내용물이 용이하게 출입하는 것도 있고 반대로 강구가 좁아서 내용물이 진입하면 배출이 용이치 않은 것도 있다. 그런 고로 정형적 또는 비정형적으로 지칭되고 그 생리적 기능에 있어서 아직 확정되지 않았으나 오늘날까지의 과정에 이른 것은 장영양에 필요한 콜론을 분비한다고 한다.\n\n충수염적 병의 원인은 흔히 음식의 불섭생 또는 기생충, 어골, 과실핵 혹은 대장균 기타 화농성 세균 등의 침입으로 인하여 유발하는 것인데 세간에서 일반적으로 맹장염이라고 부르는 것이 통속화되었다. 그리하여 엄밀히 구분하여 맹장염과 충수염을 대별하지 않으면 아니 되는 것이니 즉 처음부터 맹장염을 발하는 경우는 희소하고 대다수는 충수염을 발하게 되며 혹은 충수염이 만연되어 맹장의 주위염을 발하는 경우가 빈번한 것이다.\n\n임상적 증후를 급성과 만성으로 분류할 수가 있다. 돌연히 식상증과 같이 심하부의 동통 및 구토로써 시발되며 우하복부의 극통을 일으켜 제부와 담낭부에 방산하며 발열과 오한이 있고 복벽은 다소 긴장되며 심지어 우하지의 굴신이 부자유롭게 된다.\n\n여상의 증후가 급성인 때는 점차 극기하게 진행되고 만성에 이행될 때는 서서히 완화된다.\n\n그런즉 이에 유사증 감별이 중요하니 우측 난소염, 화농성 담낭염, 신결석, 산통, 신우염, 자궁외 임신의 파열 등이 상당히 주목됨으로 ← 820쪽에서\n\n이상과 같이 고식적으로 건비화위를 위주로 해서 건강을 회복시킨 후 수 년간 살충약을 일체 쓰지 않다가 어느 시기에든 졸연하게 동구를 하면 최극심통시 충체가 적괴 내에서 반 이상 출신 개구하였을 시기를 포착하여 발근처방을 택용할 것이나 이때에 권장할 처방은 다음과 같다.\n고련근피 7전, 사군자 5전, 감초 3전, 생강 5편을 전탕에 병여말 3전으로 조복하되 1일 2첩을 돈복하고 약 10시간 식사를 전폐하면 그 익일엔 충적이 총사출하기에 이른다. 그러나 수십 년 경과한 충적일 경우 충두가 적괴 내에서 불출하였던 고로 수가 약액을 흡식치 못한 관계로 위내에서 잔류 기생하여 수년 후에 다시 회궐을 재발하는 경우도 불무하나 전증에 비하여 우선 통세는 반감일 것이요 다시 2첩만 복용하면 완전 구제될 것이다.\n본 처방 응용시에 한 가지 유의해 둘 것은 처방 중에 사군자의 양이 많은 관계로 간혹 구역(말곡진)이 5~6시간 계속하는 수가 있으니 인내할 것을 미리 주의시켜야 할 것이다.\n특히 유의할 것은 적어도 이 처방을 응용하기에 앞서 1년간 정도는 일체의 마취제나 자극 있는 살충제를 사용하지 않았어야 실패가 없는 법이다.\n또 극히 허약한 환자에게 투약하기에는 성능이격한 처방인 까닭에 발근처방의 신용(愼用)을 첨기하는 바이다.\n(21)\n\n임상상 더욱 흥미를 가지게 되는 것이다\n한방의학에서 장옹이 충수염에 해당한다고 할 수가 있는가 하는 문제에 있어서 장옹은 증후학상 소복종창 다시 말하면 제하에 결독성응괴가 유하여 안하면 통감이 극심하고 시시로 발열과 오한이 유하며 화농되지 않은 자는 그 맥이 지긴하고 화농된 자는 그 맥이 홍삭하다 하였다.\n이제 이를 양의학에 비교하여 본다면 제하의 결독성응괴가 안하면 통심이라는 것은 마크바네씨 압통점이라고 할 것인가? 구체적인 학술근거를 찾아보기 곤란하다. 설령 한방의학적 견지에서 장옹을 충수염이나 맹장염에 결부시키려 하더라도 너무나 모호하고 따라서 조기진단법이라 인정할 수가 없고 다만 불충분한 만기진단의 일례 왜냐하면 무슨 염증이든지 발열오한은 필발증이고 그 맥의 지긴홍삭은 그저 염증의 정도를 추단할 수는 있으나 진성 충수염으로서 소복종창이라는 증후는 마크바네씨 압통점에 나타나서 시진이나 촉진에서 감지될 경우에는 이미 화농성 충수염이나 감지 천공성 국한성 복막염을 형성한 징조가 틀림없는 것이니 어느 겨를에 그 맥의 지긴과 홍삭을 논할 여지가 있으랴. 그런 고로 소복종비를 발견한 후에야 충수염으로 진단한다면 만기지탄을 면치 못할 것이니 우리는 임상상 항상 경계하여야 될 것을 강조하는 바이다.\n재삼 말하지 아니니 충수염 자체가 급성질환이라 생사를 결정하는 것인즉 만일에 조기진단의 시기를 놓치면 치료하기가 곤란한 것을 명심하여야 한다.\n현하 우리는 고전에 지시한 장옹의 증후를 고집할 것이 아니라 한 걸음 더 나아가서 새로이 조기진단법을 철저히 명찰하여 양의학적 진단법에 못지않는 이론을 확립하지 않으면 아니 될 것이니 그렇게 하기 위하여는 반드시 현대의학적 기초학을 토대로 하여 가일층 검토하여 가지고 한방의학이 신면목을 발휘시켜 독특한 의도를 확장하여야 할 것이다.\n충수염의 감별진단에 있어서 사이비격인 질환이 허다하니만큼 중요한 것은 구토증에 선입감을 가지게 되는 것이다.\n대개 충수염은 구토와 동시에 회맹부의 동통을 자각하며 외부의 안압을 피하려 하지만은 급성위염은 악심구토에 따라 자각증으로 심하부의 동통압박감이 유하며 위의 불소화식물이 토출되면 구토는 정지된다. 장폐색증은 소위 토분증으로서 구토에 위변이 토출되고 폐색부 상방의 팽창이 현저하며 연동이 항진되고 방기는 용치 않는다. 급성제낭염은 구토가 유하나 우계륵부의 자발통 혹은 압통을 일으켜 우미각부에 방산하고 황달이 유하다. 난소염은 구토는 결여하고 하복부의 동통은 통경에 의하여 완화되다. 신우염은 구토가 결여하고 요의빈수와 요량감소와 혈액 혹은 농액을 혼재한다. 신결석증은 혹시 구토는 유하지만은 결석이 요관을 폐쇄함으로 일어나는 발작성 동통이 유하여 방광 및 음부에 방산한다. 자궁외임신은 구토 외에 급성빈혈증을 정하고 다그라스강 내의 혈류를 촉지한다.\n필자가 과거에 진단상 착오가 있었던 2의 예를 들기로 한다.\n지금으로부터 2년 전에 조카딸이 2녀를 출생한 지 2년 후일인데 야간에 돌발적으로 위통과 복통이 그러하여 구토가 유하고 얼굴은 창백하여지고 전전반측한다. 월경여부를 문한즉 전월에 월경이 비쳤을 정도이었다 하며 기억이 불분명하게 말하고 발병전일에 외식으로 폭식하였다 한다. 설마 임신은 아니되었으려니 하고 간과할 것이며 명확한 진단을 내리지 못한 채 부득이 부근의 양의를 초청하여 진찰을 요구하였든바 위경련이라는 진단을 받고 은정제(진정제)와 진통제를 투여하였으나 하등의 효과가 없고 점차 우하복통이 심하였다. 충수염을 의심하였으나 그도 안심이 되지 않아서 최후에 성모병원 산부인과에 입원시키고 진단을 받은 결과에 그때는 벌써 다그라씨강 내에 혈류가 팽만한 고로 즉석에서 자궁외임신이 판명되어 제왕절개술로써 구출하였다. 또 최근의 일이다.\n필자의 셋째 딸이 당년 11세로서 발병일에 폭식한 사실이 있었는데 4~5시간 후에 악심구토가 유함으로 다만 소화제를 복용시켰더니 즉시 토출하고 그날 밤 취침하면서 매우 고민하며 구토가 계속되며 따라서 복통이 극심하다는 것이다. 가족들의 병에는 본래 냉정함으로 심상히 간과하였다. 환아는 익일 조반을 먹지 못하고 등교 수업 중에 구토가 발하는 것을 참지 못하고 집에 돌아왔는데 다시 소화제를 복용시켜도 구토는 누누히 발하고 우하복부의 동통은 더욱 심하여져 손을 회맹부에 대며 동통 부위를 명시한다. 그때에야 필자는 비로소 정신을 차리며 충수염이라는 감을 가지고 상세히 진찰한 즉 마크바네씨 압통점에 동통이 심할 뿐 아직 종괴는 촉지되지 않았으나 이로써 충수염을 확증하고 우선 회맹부에 빙수법을 시행하고 한방치료를 전력하였지만은 구토로 인하여 약물을 즉시 토출하니 효과를 기댈 수 없어 부득이 외과의에게 의뢰하여 수술을 단행하였다. 이제야 충수염에서 오는 구토가 조기진단에 필요한 것을 절실히 깨닫고 구토를 일으키는 제 질환의 감별상 임상적으로 중대한 가치가 있는 것을 인정하는 것이다.\n충수염 치료에 있어서 조기적인 외과처치를 필요조건으로 하여 열이 하강하지 않고 국소의 동통이 극심하며 백혈구가 증가하면 수술을 감행한다는 것은 현대의학가에서 주장하는 것이다. 한방의학 방침은 가상적 치료는 허용되지 않거니와 중점은 골반내 장기의 충혈을 제거하려는 것이니 즉 혈결맹장, 혈축방탈, 혈취난소, 혈취요근, 혈취자궁을 막론하고 파혈행혈화혈의 목적을 달성케 하는 것이다. 그런 고로 대황목단피탕, 계지복령환, 도핵승기탕, 양독백호탕, 갈근승기탕 등을 대증금제하는 것이다. 이상 치료법은 구토가 발하는 환자에게는 부적합한 것이니 앞날의 발명이 있기를 고대한다.\n기타 특수치료라 할만한 것은 침술법인데 소장수, 대장수, 기해수, 지기혈, 합용혈의 자침을 시행하는 것이다. 이 침술법은 현대의학 외과처치에 필적하는 것이니 100% 효과적 성공을 거둘 날이 빨리 오기를 바란다.\n그런 고로 한방의학가로서 충수염에 대하여 오직 그 미비한 진찰법을 시정하고 경솔한 처치법을 삼가야 하겠고 또 현대의학 외과수술을 찬양하는 동시에 동서의학이 장점만 취하고 단점을 보완함으로써 완전한 발전이 있을 것을 요망하는 바이다.\n\n(광고) 동양약공회 동양창 동 서울특별시 동대문구 안암동 산10\n여 줄것을 바람(참고) 본회 사무소\n동양의약대학동지회\n하고 현대생활적 환경에 맞추어 한방약의 이용도를 높이고자 각종 유명처방의 환약, 산약을 의법청제하여 염가로 반포할 계획에서 목하 제약을 추진중에 있음.\n⑨ 모교 학보의 동지회란에 게재할 원고를 모집하고 있으니 회원의 많은 투고를 바라고 있음\n내용은 학술, 수필, 여화 등 자수의 제한이 없음\n⑨ 본회 주최로 5월 6일 한일관에서 대한한의사회, 대한한약협회, MC국제한의학회, 모교재단이사장 및 모교학장 동지회장외 각 기관의 대표자 연석간담회를 갖추었던바 이 자리에서 모교 재건 추진을 위한 7인위원회를 구성하고 현재 맹렬한 활동을 전개중에 있으며 전국 동창회원의 적극적인 협조를 바라고 있음\n금번 무의촌에 배치된 지정업무종사 해당 회원의 명단이 강원, 제주, 충북, 전라남북의 각 도가 본회에 입수되지 않고 있어 연락을 요망하고 있음."
+ },
+ "summary": "1963년 장재남이 발표한 이 글은 충수염(맹장염)에 대한 한방의의 진단과 치료 태도를 논한다. 저자는 충수염의 해부학적 특징과 원인, 급성·만성 증후를 설명하며 맹장염과 충수염을 엄밀히 구분할 필요성을 강조한다. 한방에서 장옹(腸癰)을 충수염에 대응시키려는 시도는 증후학적 근거가 모호하여 조기진단법으로 인정하기 어렵고, 이미 화농이나 천공 단계에서야 발견될 위험이 크다고 비판한다. 따라서 고전적 장옹 증후에 집착하지 말고 현대의학적 기초 위에 조기진단법을 확립해야 한다고 주장한다. 구토는 충수염 조기진단의 중요한 단서이며, 저자는 조카딸과 셋째 딸의 실제 오진 사례를 통해 감별진단의 중요성을 실증한다. 치료 측면에서는 급성기에는 외과적 수술이 필요하며, 한방 치료는 골반 내 장기 충혈을 제거하는 파혈행혈(破血行血) 목적의 처방(대황목단피탕, 계지복령환 등)을 쓰지만 구토 환자에게는 부적합하다고 밝힌다. 침술(소장수·대장수·기해수 등)도 외과처치에 필적할 가능성이 있다고 기대한다. 결론적으로 한방의는 미비한 진찰법을 시정하고 경솔한 처치를 삼가며, 동서의학의 장점을 보완해 완전한 발전을 도모해야 한다고 제언한다.",
+ "scripts": {
+  "podcast_title": "1963년 한방 논문 다시 읽기",
+  "narration": "1963년 장재남이 대한한의학회지에 발표한 충수염에 대한 한방의의 취할 태도를 살펴보겠습니다. 저자는 충수염이 생기는 자리와 모양, 그리고 음식이나 기생충, 세균 같은 원인으로 생긴다고 설명합니다. 흔히 맹장염이라 부르지만 실제로는 충수염이 먼저 생기고 맹장 주변으로 퍼지는 경우가 많다고 구분을 강조합니다. 급성은 갑자기 명치 아래 통증과 구토, 오른쪽 아랫배의 심한 통증이 나타나고 열과 오한이 따르며, 만성은 천천히 약해집니다. 한방에서 장옹, 즉 배 아래 단단한 멍울과 심한 통증, 발열과 오한을 충수염과 맞추려는 시도는 근거가 모호해서 조기진단으로 보기 어렵다고 비판합니다. 이미 화농이나 천공이 생긴 뒤에야 발견되면 늦다는 것입니다. 저자는 구토가 충수염 조기진단의 중요한 단서라고 말하며, 조카딸과 열한 살 셋째 딸을 오진했던 실제 경험을 들려줍니다. 급성기에는 열이 내리지 않고 통증이 심하며 백혈구가 늘면 수술이 필요하다는 현대의학 입장을 인정하고, 한방은 골반 안 장기의 충혈을 풀어주는 파혈행혈 목적의 처방을 쓰지만 구토가 있는 환자에게는 맞지 않는다고 밝힙니다. 침술도 외과 처치에 맞먹는 효과를 낼 날이 오길 기대합니다. 결국 한방의는 부족한 진찰법을 고치고 성급한 처치를 삼가며, 동서 의학의 장점을 보완해 완전한 발전을 이루어야 한다고 제안합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1963년 장재남이 대한한의학회지에 발표한 충수염에 대한 한방의의 취할 태도를 함께 읽어보겠습니다. 먼저 충수염이 무엇인지부터 쉽게 설명해 주시겠어요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "충수는 오른쪽 아랫배에 있는 작은 주머니 같은 기관입니다. 저자는 이 모양이 일정하지 않고 입구가 넓거나 좁을 수 있다고 말합니다. 원인은 음식 관리 부족이나 기생충, 생선 뼈, 과일 씨앗, 세균 침입 등이고, 흔히 맹장염이라 부르지만 실제로는 충수염이 먼저 생기고 맹장 주변으로 퍼지는 경우가 많다고 구분을 강조합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그런데 한방에서 장옹이라는 병증을 충수염과 연결하려는 시도가 있었다고요. 저자는 이 점을 어떻게 보았나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "장옹은 배 아래가 붓고 단단한 멍울이 만져지며 통증이 심하고 발열과 오한이 따르는 병증입니다. 저자는 이것을 충수염이나 맹장염에 맞추려는 시도가 너무 모호해서 조기진단법으로 인정하기 어렵다고 비판합니다. 이미 화농이나 천공이 생긴 뒤에야 발견되면 늦다는 것입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 한방의는 어떤 태도를 가져야 한다고 말하나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "고전에 적힌 장옹 증상만 고집하지 말고, 현대의학적 기초를 토대로 조기진단법을 새로 확립해야 한다고 주장합니다. 충수염은 급성 질환이라 생사가 달린 문제이므로 조기진단 시기를 놓치면 치료가 어렵다는 점을 늘 경계해야 한다고 강조합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "구토가 조기진단의 중요한 단서라고 말한 부분이 인상적이었어요. 실제 경험도 들려주셨다고요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 구토가 충수염 조기진단에 큰 가치가 있다고 말합니다. 조카딸은 처음에 위경련으로 오진했다가 자궁외임신으로 밝혀져 수술했고, 열한 살 셋째 딸은 폭식 후 구토와 오른쪽 아랫배 통증이 심해져 충수염으로 확인하고 수술했습니다. 두 사례를 통해 감별진단의 중요성을 실증한 것입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 저자가 한방의에게 당부한 결론을 정리해 주시겠어요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "한방의는 부족한 진찰법을 고치고 성급한 처치를 삼가야 하며, 현대의학 외과수술을 인정하면서도 동서 의학의 장점만 취하고 단점을 보완해 완전한 발전을 이루어야 한다고 제언합니다. 결국 서로 보완하며 나아가야 한다는 메시지입니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1963년 장재남이 대한한의학회지에 발표한 충수염에 대한 한방의의 취할 태도를 함께 읽어보겠습니다. 먼저 충수염이 무엇인지부터 쉽게 설명해 주시겠어요.\n\n전문가: 충수는 오른쪽 아랫배에 있는 작은 주머니 같은 기관입니다. 저자는 이 모양이 일정하지 않고 입구가 넓거나 좁을 수 있다고 말합니다. 원인은 음식 관리 부족이나 기생충, 생선 뼈, 과일 씨앗, 세균 침입 등이고, 흔히 맹장염이라 부르지만 실제로는 충수염이 먼저 생기고 맹장 주변으로 퍼지는 경우가 많다고 구분을 강조합니다.\n\n진행자: 그런데 한방에서 장옹이라는 병증을 충수염과 연결하려는 시도가 있었다고요. 저자는 이 점을 어떻게 보았나요.\n\n전문가: 장옹은 배 아래가 붓고 단단한 멍울이 만져지며 통증이 심하고 발열과 오한이 따르는 병증입니다. 저자는 이것을 충수염이나 맹장염에 맞추려는 시도가 너무 모호해서 조기진단법으로 인정하기 어렵다고 비판합니다. 이미 화농이나 천공이 생긴 뒤에야 발견되면 늦다는 것입니다.\n\n진행자: 그렇다면 한방의는 어떤 태도를 가져야 한다고 말하나요.\n\n전문가: 고전에 적힌 장옹 증상만 고집하지 말고, 현대의학적 기초를 토대로 조기진단법을 새로 확립해야 한다고 주장합니다. 충수염은 급성 질환이라 생사가 달린 문제이므로 조기진단 시기를 놓치면 치료가 어렵다는 점을 늘 경계해야 한다고 강조합니다.\n\n진행자: 구토가 조기진단의 중요한 단서라고 말한 부분이 인상적이었어요. 실제 경험도 들려주셨다고요.\n\n전문가: 저자는 구토가 충수염 조기진단에 큰 가치가 있다고 말합니다. 조카딸은 처음에 위경련으로 오진했다가 자궁외임신으로 밝혀져 수술했고, 열한 살 셋째 딸은 폭식 후 구토와 오른쪽 아랫배 통증이 심해져 충수염으로 확인하고 수술했습니다. 두 사례를 통해 감별진단의 중요성을 실증한 것입니다.\n\n진행자: 마지막으로 저자가 한방의에게 당부한 결론을 정리해 주시겠어요.\n\n전문가: 한방의는 부족한 진찰법을 고치고 성급한 처치를 삼가야 하며, 현대의학 외과수술을 인정하면서도 동서 의학의 장점만 취하고 단점을 보완해 완전한 발전을 이루어야 한다고 제언합니다. 결국 서로 보완하며 나아가야 한다는 메시지입니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1963_1_2_108_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 96.67,
+   "bytes": 580269,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1963_1_2_108_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 10,
+   "gap_sec": 0.35,
+   "duration_sec": 154.49,
+   "bytes": 927165,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "對하 醫",
+   "corrected": "漢方醫의 取할 態度",
+   "reason": "제목 판독 오류 교정"
+  },
+  {
+   "ocr": "그러 고면 樣突起 依하 虫樣部 고 이 容易 있을 가 중 非定型 치안은 가 중 있어 대 지 의 홀문을 하 야 誘 大 腸 不 의 物",
+   "corrected": "虫垂라 함은 回盲部 末端에 連續된 虫樣部로서 垂直位置를 形成하고 腸間膜에 依하여 保存되었는데 옛날에는 此를 虫樣突起라 하였다。解剖學的 觀察에 依하면 形狀이 一定치 않아 大小不同하기도 하고 或은 畸型으로 螺旋狀 屈曲을 이룬 것도 있을 뿐 아니라 그 腔口가 넓어서 腸內容物이 容易히 出入하는 것도 있고 反對로 腔口가 좁아서 內容物이 進入하면 排出이 容易치 않은 것도 있다。그런故로 定型的 또는 非定型으로 指稱되고 그 生理的 機能에 있어서 아직 確定되지 않았으나 오늘날까지의 過程에 이른 것은 腸榮養에 必要한 콜론을 分泌한다고 한다。",
+   "reason": "첫 단락 OCR 판독 혼란 교정"
+  },
+  {
+   "ocr": "虫樣突起 나 嚴密히 區分하여 盲腸炎과 虫垂炎을 大 別하지 안으면 아니되는 것이니 即最初불 어 盲腸炎을 發하는 境遇는 稀少하고 大 라고 하였다。",
+   "corrected": "此를 虫樣突起라 하였다。解剖學的 觀察에 依하면 形狀이 一定치 않아 大小不同하기도 하고 或은 畸型으로 螺旋狀 屈曲을 이룬 것도 있을 뿐 아니라 그 腔口가 넓어서 腸內容物이 容易히 出入하는 것도 있고 反對로 腔口가 좁아서 內容物이 進入하면 排出이 容易치 않은 것도 있다。그런故로 定型的 또는 非定型으로 指稱되고 그 生理的 機能에 있어서 아직 確定되지 않았으나 오늘날까지의 過程에 이른 것은 腸榮養에 必要한 콜론을 分泌한다고 한다。",
+   "reason": "문장 순서·누락 교정"
+  },
+  {
+   "ocr": "臨床的 症候를 急性과 慢性으로 分類할 수가 있다。 突然히 食傷症과 같이 心下部 히 出入하는 것도 있고 反對로 腔口가 좁 아서 內容物이 進入하면 排出이 容易치안은 것도 있다。그런故로 定型的 又は 非定型 으로 指稱되고 그 生理的 機能에 있어 서 아직 確定되지 안았으나 오늘날까지의 過程에 이른것은 腸榮養에 必要한 콜론을 分泌한다고 한다。",
+   "corrected": "臨床的 症候를 急性과 慢性으로 分類할 수가 있다。 突然히 食傷症과 같이 心下部의 疼痛 및 嘔吐로써 始發되며 右下腹部의 劇痛을 일으켜 臍部와 膽囊部에 放散하며 發熱과 惡寒이 있고 腹壁은 多少 緊張되며 甚至於 右下肢의 屈伸이 不自由롭게 된다。",
+   "reason": "증상 단락 판독 오류 교정"
+  },
+  {
+   "ocr": "히 出入하는 것도 있고 反對로 腔口가 좁 아서 內容物이 進入하면 排出이 容易치안은 것도 있다。그런故로 定型的 又は 非定型 으로 指稱되고 그 生理的 機能에 있어 서 아직 確定되지 안았으나 오늘날까지의 過程에 이른것은 腸榮養에 必要한 콜론을 分泌한다고 한다。",
+   "corrected": "腔口가 좁아서 內容物이 進入하면 排出이 容易치 않은 것도 있다。그런故로 定型的 또는 非定型으로 指稱되고 그 生理的 機能에 있어서 아직 確定되지 않았으나 오늘날까지의 過程에 이른 것은 腸榮養에 必要한 콜론을 分泌한다고 한다。",
+   "reason": "腔口 관련 문장 교정"
+  },
+  {
+   "ocr": "如上의 症候가 急性인 時는 漸次極其하 게 進行되고 慢性에 移行될時에는 徐徐히 緩和된다。",
+   "corrected": "如上의 症候가 急性인 時는 漸次 極其하게 進行되고 慢性에 移行될 時에는 徐徐히 緩和된다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그런던 此에 類似症鑑別이 重要하니 右 側卵巢炎 化膿性膽囊炎 腎結石疝痛 腎盂炎 子宮外妊娠의 破裂等이 相當히 注目됨으로← 八二〇頁에서",
+   "corrected": "그런즉 此에 類似症 鑑別이 重要하니 右側 卵巢炎 化膿性 膽囊炎 腎結石 疝痛 腎盂炎 子宮外 妊娠의 破裂 等이 相當히 注目됨으로 ← 八二〇頁에서",
+   "reason": "유사증 감별 단락 교정"
+  },
+  {
+   "ocr": "以上과같이 姑息的으 로 健脾和胃를 爲主 로 해서 健康을 回復시킨 後 數年間 殺 虫藥을 一切 쓰지않다가 어느時期에던卒 然하게 動軀를 하면 最劇甚痛時 蟲體가 積 塊內에서 半以上 出身開口하였을 時期를 捕 捉하여 拔根處方을 擇用할 것이나 이때에 勸 獎할 處方은 다음과 같다。",
+   "corrected": "以上과 같이 姑息的으로 健脾和胃를 爲主로 해서 健康을 回復시킨 後 數年間 殺蟲藥을 一切 쓰지 않다가 어느 時期에든 卒然하게 動軀를 하면 最劇甚痛時 蟲體가 積塊 內에서 半以上 出身 開口하였을 時期를 捕捉하여 拔根處方을 擇用할 것이나 이때에 勸獎할 處方은 다음과 같다。",
+   "reason": "처방 도입부 교정"
+  },
+  {
+   "ocr": "苦練根皮 七錢 使君子 五錢 甘草 三錢 生姜 五片 煎湯에 兵椰末 三錢으로 調服 하되 一日 二貼을 頓服하고 約十時間 食 事를 全廢하면 其翌日엔 蟲積이 總死出하 기에 이른다。",
+   "corrected": "苦練根皮 七錢 使君子 五錢 甘草 三錢 生姜 五片 煎湯에 兵椰末 三錢으로 調服하되 一日 二貼을 頓服하고 約十時間 食事를 全廢하면 其翌日엔 蟲積이 總死出하기에 이른다。",
+   "reason": "처방 문장 교정"
+  },
+  {
+   "ocr": "그러나 數十年經過한 蟲積일 境遇 蟲頭가 積塊內에서 不出하였던 苦于 數가 藥液을 吸食치 못한 關係로 胃內에 서 殘留寄生하여 數年後에 다시 蛔厥을更 發하는 境遇도 不無하나 前症에 比하여 干 先 痛勢는 半減일것이요 更히 二貼만 服 用하면 完全 驅除될 것이다。",
+   "corrected": "그러나 數十年 經過한 蟲積일 境遇 蟲頭가 積塊 內에서 不出하였던 苦于 數가 藥液을 吸食치 못한 關係로 胃內에서 殘留 寄生하여 數年後에 다시 蛔厥을 更發하는 境遇도 不無하나 前症에 比하여 干先 痛勢는 半減일 것이요 更히 二貼만 服用하면 完全 驅除될 것이다。",
+   "reason": "재발 설명 문장 교정"
+  },
+  {
+   "ocr": "本處方應用時に 한가지 留意해들 것은 處 方중에 使君子的量이 많은 關係로 間或呢 逆(말곡진)이 五六時間 繼續하는 수가있으니 忍耐할 것을 미리 注意시켜야 할 것이다。",
+   "corrected": "本 處方 應用時에 한 가지 留意해 둘 것은 處方 中에 使君子의 量이 많은 關係로 間或 呢逆(말곡진)이 五六時間 繼續하는 수가 있으니 忍耐할 것을 미리 注意시켜야 할 것이다。",
+   "reason": "주의 사항 문장 교정"
+  },
+  {
+   "ocr": "특히 留意할 것은 적어도 이處方을應 用하기에 앞서 一年間程度는 一切의 麻醉 劑나 刺戟있는 殺蟲劑를 使用처 않었어야 失敗가 없는 法이다。",
+   "corrected": "특히 留意할 것은 적어도 이 處方을 應用하기에 앞서 一年間 程度는 一切의 麻醉劑나 刺戟 있는 殺蟲劑를 使用치 않았어야 失敗가 없는 法이다。",
+   "reason": "사용 금지 조건 문장 교정"
+  },
+  {
+   "ocr": "또 極히 虛弱한 患者의계 投藥하기에는 性能이 激한 處万인 까닭에 拔根處方의 慎 用을 添記하는 바이다。",
+   "corrected": "또 極히 虛弱한 患者에게 投藥하기에는 性能이 激한 處方인 까닭에 拔根處方의 愼用을 添記하는 바이다。",
+   "reason": "허약 환자 주의사항 문장 교정"
+  },
+  {
+   "ocr": "虫垂라함은",
+   "corrected": "虫垂라 함은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "回盲部末端에",
+   "corrected": "回盲部 末端에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "腸間膜에의하 여",
+   "corrected": "腸間膜에 依하여",
+   "reason": "띄어쓰기·表記 교정"
+  },
+  {
+   "ocr": "保存되었는데",
+   "corrected": "保存되었는데",
+   "reason": "원문 유지(교정 불필요, 표기 확인)"
+  },
+  {
+   "ocr": "此를 虫樣突起 나",
+   "corrected": "此를 虫樣突起라",
+   "reason": "助詞 교정"
+  },
+  {
+   "ocr": "大 別하지 안으면",
+   "corrected": "大別하지 않으면",
+   "reason": "띄어쓰기·表記 교정"
+  },
+  {
+   "ocr": "即最初불 어",
+   "corrected": "即 最初부터",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "大 라고 하였다。",
+   "corrected": "大多數는 虫垂炎을 發하게 되며 或은 虫垂炎이 蔓延되어 盲腸의 周圍炎을 發하는 境遇가 頻繁한 것이다。",
+   "reason": "잘린 문장 복원"
+  },
+  {
+   "ocr": "形 狀이 一定치안어",
+   "corrected": "形狀이 一定치 않아",
+   "reason": "띄어쓰기·表記 교정"
+  },
+  {
+   "ocr": "大小不同하기도 하고 或 은畸型으로",
+   "corrected": "大小不同하기도 하고 或은 畸型으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "螺旋狀屈曲을 이룬것도 있을",
+   "corrected": "螺旋狀 屈曲을 이룬 것도 있을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "容易 히 出入하는 것도 있고",
+   "corrected": "容易히 出入하는 것도 있고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "排出이 容易치안은 것도 있다。",
+   "corrected": "排出이 容易치 않은 것도 있다。",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "非定型 으로 指稱되고",
+   "corrected": "非定型으로 指稱되고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "機能에 있어 서",
+   "corrected": "機能에 있어서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "안았으나",
+   "corrected": "않았으나",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "콜론을 分泌한다고 한다。",
+   "corrected": "콜론을 分泌한다고 한다。",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "混이 食物의 不 攝生",
+   "corrected": "흔히 食物의 不攝生",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "大腸 菌 其他化膿性細菌等",
+   "corrected": "大腸菌 其他 化膿性細菌 等",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "因하야",
+   "corrected": "因하여",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "通俗化되었다。그리 하여",
+   "corrected": "通俗化되었다。그리하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大 別하지 안으면 아니되는 것이니",
+   "corrected": "大別하지 않으면 아니 되는 것이니",
+   "reason": "띄어쓰기·表記 교정"
+  },
+  {
+   "ocr": "稀少하고 大 多數는",
+   "corrected": "稀少하고 大多數는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "周圍炎을 發하는 境遇가 頻繁한것이다。",
+   "corrected": "周圍炎을 發하는 境遇가 頻繁한 것이다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "臨床的 症候를 急性과 慢性으로 分類할 수가 있다。",
+   "corrected": "臨床的 症候를 急性과 慢性으로 分類할 수가 있다。",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "心下部 의 疼痛및 嘔吐로써",
+   "corrected": "心下部의 疼痛 및 嘔吐로써",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "右下腹部의 劇容을 이르켜",
+   "corrected": "右下腹部의 劇痛을 일으켜",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "臍部와 膽囊部に 放散하며",
+   "corrected": "臍部와 膽囊部에 放散하며",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "發熱과 惡寒이 有하고",
+   "corrected": "發熱과 惡寒이 있고",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "腹壁은 多少緊張되 며",
+   "corrected": "腹壁은 多少 緊張되며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "甚至於右下肢의 屈伸이 不自由롭게 된 다。",
+   "corrected": "甚至於 右下肢의 屈伸이 不自由롭게 된다。",
+   "reason": "띄어쓰기·表記 교정"
+  },
+  {
+   "ocr": "漸次極其하 게 進行되고",
+   "corrected": "漸次 極其하게 進行되고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "徐徐히 緩和된다。",
+   "corrected": "徐徐히 緩和된다。",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "그런던",
+   "corrected": "그런즉",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "類似症鑑別이",
+   "corrected": "類似症 鑑別이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "右 側卵巢炎",
+   "corrected": "右側 卵巢炎",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "化膿性膽囊炎",
+   "corrected": "化膿性 膽囊炎",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "腎結石疝痛",
+   "corrected": "腎結石 疝痛",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "腎盂炎 子宮外妊娠의",
+   "corrected": "腎盂炎 子宮外 妊娠의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "破裂等이",
+   "corrected": "破裂 等이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "注目됨으로←",
+   "corrected": "注目됨으로 ←",
+   "reason": "기호 교정"
+  },
+  {
+   "ocr": "八二〇頁에서",
+   "corrected": "八二〇頁에서",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "以上과같이",
+   "corrected": "以上과 같이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "姑息的으 로",
+   "corrected": "姑息的으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "爲主 로 해서",
+   "corrected": "爲主로 해서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "回復시킨",
+   "corrected": "回復시킨",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "數年間 殺 虫藥을",
+   "corrected": "數年間 殺蟲藥을",
+   "reason": "띄어쓰기·表記 교정"
+  },
+  {
+   "ocr": "쓰지않다가",
+   "corrected": "쓰지 않다가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "어느時期에던卒 然하게",
+   "corrected": "어느 時期에든 卒然하게",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "動軀를 하면",
+   "corrected": "動軀를 하면",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "最劇甚痛時",
+   "corrected": "最劇甚痛時",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "蟲體가 積 塊內에서",
+   "corrected": "蟲體가 積塊 內에서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "半以上 出身開口하였을",
+   "corrected": "半以上 出身 開口하였을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "時期를 捕 捉하여",
+   "corrected": "時期를 捕捉하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "拔根處方을 擇用할 것이나",
+   "corrected": "拔根處方을 擇用할 것이나",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "이때에 勸 獎할 處方은",
+   "corrected": "이때에 勸獎할 處方은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "苦練根皮 七錢 使君子 五錢 甘草 三錢 生姜 五片",
+   "corrected": "苦練根皮 七錢 使君子 五錢 甘草 三錢 生姜 五片",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "煎湯에 兵椰末 三錢으로",
+   "corrected": "煎湯에 兵椰末 三錢으로",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "調服 하되",
+   "corrected": "調服하되",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一日 二貼을 頓服하고",
+   "corrected": "一日 二貼을 頓服하고",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "約十時間 食 事를 全廢하면",
+   "corrected": "約十時間 食事를 全廢하면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "其翌日엔 蟲積이 總死出하 기에 이른다。",
+   "corrected": "其翌日엔 蟲積이 總死出하기에 이른다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "數十年經過한",
+   "corrected": "數十年 經過한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "蟲積일 境遇",
+   "corrected": "蟲積일 境遇",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "積塊內에서",
+   "corrected": "積塊 內에서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不出하였던 苦于 數가",
+   "corrected": "不出하였던 苦于 數가",
+   "reason": "원문 유지(교정 불필요, 판독 확인 필요)"
+  },
+  {
+   "ocr": "藥液을 吸食치 못한 關係로",
+   "corrected": "藥液을 吸食치 못한 關係로",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "胃內에 서 殘留寄生하여",
+   "corrected": "胃內에서 殘留 寄生하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "數年後에 다시 蛔厥을更 發하는",
+   "corrected": "數年後에 다시 蛔厥을 更發하는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不無하나",
+   "corrected": "不無하나",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "前症에 比하여 干 先 痛勢는",
+   "corrected": "前症에 比하여 干先 痛勢는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "半減일것이요",
+   "corrected": "半減일 것이요",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "更히 二貼만 服 用하면",
+   "corrected": "更히 二貼만 服用하면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "完全 驅除될 것이다。",
+   "corrected": "完全 驅除될 것이다。",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "本處方應用時に",
+   "corrected": "本 處方 應用時에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "留意해들 것은",
+   "corrected": "留意해 둘 것은",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "處 方중에",
+   "corrected": "處方 中에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "使君子的量이",
+   "corrected": "使君子의 量이",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "間或呢 逆(말곡진)이",
+   "corrected": "間或 呢逆(말곡진)이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "五六時間 繼續하는 수가있으니",
+   "corrected": "五六時間 繼續하는 수가 있으니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "忍耐할 것을 미리 注意시켜야 할 것이다。",
+   "corrected": "忍耐할 것을 미리 注意시켜야 할 것이다。",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "이處方을應 用하기에",
+   "corrected": "이 處方을 應用하기에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一年間程度는",
+   "corrected": "一年間 程度는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一切의 麻醉 劑나",
+   "corrected": "一切의 麻醉劑나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "刺戟있는",
+   "corrected": "刺戟 있는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "殺蟲劑를 使用처 않었어야",
+   "corrected": "殺蟲劑를 使用치 않았어야",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "失敗가 없는 法이다。",
+   "corrected": "失敗가 없는 法이다。",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "極히 虛弱한 患者의계",
+   "corrected": "極히 虛弱한 患者에게",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "投藥하기에는",
+   "corrected": "投藥하기에는",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "性能이 激한 處万인",
+   "corrected": "性能이 激한 處方인",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "拔根處方의 慎 用을",
+   "corrected": "拔根處方의 愼用을",
+   "reason": "表記 교정"
+  },
+  {
+   "ocr": "( 2 1 )",
+   "corrected": "( 2 1 )",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "腸嚥",
+   "corrected": "腸癰",
+   "reason": "문맥상 腸癰(腸癰)이 맞음"
+  },
+  {
+   "ocr": "該當하다이",
+   "corrected": "該當하다이",
+   "reason": "원문 유지, 띄어쓰기/오탈자 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "腫瘡",
+   "corrected": "腫瘡",
+   "reason": "원문 유지, 腫痞와 혼용 가능성 있으나 원문대로 둠"
+  },
+  {
+   "ocr": "안은",
+   "corrected": "안은",
+   "reason": "원문 유지, '안은 者'는 '안된 者' 가능성 있으나 단정 어려움"
+  },
+  {
+   "ocr": "차저보기",
+   "corrected": "차저보기",
+   "reason": "원문 유지, '찾아보기'의 오기 가능성"
+  },
+  {
+   "ocr": "腸응",
+   "corrected": "腸癰",
+   "reason": "腸癰의 OCR 오기"
+  },
+  {
+   "ocr": "腰昧",
+   "corrected": "模糊",
+   "reason": "문맥상 '模糊(애매함)'가 타당"
+  },
+  {
+   "ocr": "업고",
+   "corrected": "업고",
+   "reason": "원문 유지, '없고'의 오기 가능성"
+  },
+  {
+   "ocr": "무슨炎症이든지",
+   "corrected": "무슨炎症이든지",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "必發症",
+   "corrected": "必發症",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "遲緊洪數은",
+   "corrected": "遲緊洪數은",
+   "reason": "원문 유지, '遲緊과 洪數은' 가능성"
+  },
+  {
+   "ocr": "小腹腫瘡라는",
+   "corrected": "小腹腫瘡라는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "마크바|비氏",
+   "corrected": "마크바네氏",
+   "reason": "맥버니(McBurney) 점, 앞부분과 통일"
+  },
+  {
+   "ocr": "感知穿孔性",
+   "corrected": "感知穿孔性",
+   "reason": "원문 유지, '感知'는 '이미' 또는 '천공' 관련 오기 가능성"
+  },
+  {
+   "ocr": "틀넘",
+   "corrected": "틀넘",
+   "reason": "원문 유지, '틀림없이' 등의 축약 가능성"
+  },
+  {
+   "ocr": "小腹腫痞",
+   "corrected": "小腹腫痞",
+   "reason": "원문 유지, 앞서의 腫瘡과 혼용"
+  },
+  {
+   "ocr": "再三말하지이니",
+   "corrected": "再三말하지이니",
+   "reason": "원문 유지, '再三 말하지이니'의 붙여쓰기"
+  },
+  {
+   "ocr": "노치면",
+   "corrected": "노치면",
+   "reason": "원문 유지, '놓치면'의 오기 가능성"
+  },
+  {
+   "ocr": "銘心하여야",
+   "corrected": "銘心하여야",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "闇明",
+   "corrected": "闇明",
+   "reason": "원문 유지, '밝혀'의 한자어 표기 가능성"
+  },
+  {
+   "ocr": "아니될 것이니",
+   "corrected": "아니될 것이니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그러케하기爲하여서는",
+   "corrected": "그러케하기爲하여서는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "반다시",
+   "corrected": "반다시",
+   "reason": "원문 유지, '반드시'의 오기 가능성"
+  },
+  {
+   "ocr": "土臺로하여",
+   "corrected": "土臺로하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "擴張하여야 것이다",
+   "corrected": "擴張하여야 할 것이다",
+   "reason": "문맥상 '할' 누락 가능성"
+  },
+  {
+   "ocr": "虫垂炎の",
+   "corrected": "虫垂炎의",
+   "reason": "일본어 조사 'の' 혼입, '의'로 교정"
+  },
+  {
+   "ocr": "似而非格인",
+   "corrected": "似而非格인",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "嘔吐症先入感を",
+   "corrected": "嘔吐症先入感을",
+   "reason": "일본어 조사 'を' 혼입, '을'로 교정"
+  },
+  {
+   "ocr": "灘하려",
+   "corrected": "避하려",
+   "reason": "문맥상 '피하려(避)'가 타당"
+  },
+  {
+   "ocr": "不消化食物이다|吐出되면",
+   "corrected": "不消化食物이 吐出되면",
+   "reason": "OCR 구분자 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "葵便",
+   "corrected": "葦便",
+   "reason": "문맥상 '葦便(변)' 가능성, '葵'는 오독"
+  },
+  {
+   "ocr": "放氣는 涌치 안는다",
+   "corrected": "放氣는 涌치 안는다",
+   "reason": "원문 유지, '湧치'의 오기 가능성"
+  },
+  {
+   "ocr": "起하라",
+   "corrected": "起하라",
+   "reason": "원문 유지, '일으켜' 등의 축약 가능성"
+  },
+  {
+   "ocr": "右眉脚部",
+   "corrected": "右眉脚部",
+   "reason": "원문 유지, '右脇脚部' 등 가능성"
+  },
+  {
+   "ocr": "黄疸",
+   "corrected": "黄疸",
+   "reason": "원문 유지, '黃疸'의 약자 표기"
+  },
+  {
+   "ocr": "缺如하고",
+   "corrected": "缺如하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "尿意頻數과",
+   "corrected": "尿意頻數과",
+   "reason": "원문 유지, '頻數'은 '頻數(빈삭)'"
+  },
+  {
+   "ocr": "血液或은 膿液을 混在한다",
+   "corrected": "血液或은 膿液을 混在한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "肪膀胱",
+   "corrected": "肪膀胱",
+   "reason": "원문 유지, '肪'은 '膀'의 오기 가능성"
+  },
+  {
+   "ocr": "或時",
+   "corrected": "或時",
+   "reason": "원문 유지, '或은'의 오기 가능성"
+  },
+  {
+   "ocr": "子宮外妊娠은",
+   "corrected": "子宮外妊娠은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "「다그라스腔」",
+   "corrected": "「다그라스腔」",
+   "reason": "원문 유지, 'Douglas腔'의 음차"
+  },
+  {
+   "ocr": "診断上錯誤",
+   "corrected": "診断上錯誤",
+   "reason": "원문 유지, '診斷上錯誤'의 약자 표기"
+  },
+  {
+   "ocr": "有하였든:",
+   "corrected": "有하였든",
+   "reason": "콜론 제거, 문장 부호 오기"
+  },
+  {
+   "ocr": "二의 例",
+   "corrected": "二의 例",
+   "reason": "원문 유지, '두 예'의 의미"
+  },
+  {
+   "ocr": "姪女가 二女를",
+   "corrected": "姪女가 二女를",
+   "reason": "원문 유지, '두 딸' 의미"
+  },
+  {
+   "ocr": "出生한지",
+   "corrected": "出生한지",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "突發的으르",
+   "corrected": "突發的으르",
+   "reason": "원문 유지, '突發的으로'의 오기 가능성"
+  },
+  {
+   "ocr": "胃痛과 腹痛이 其하여",
+   "corrected": "胃痛과 腹痛이 其하여",
+   "reason": "원문 유지, '甚하여' 등 가능성"
+  },
+  {
+   "ocr": "類面은",
+   "corrected": "類面은",
+   "reason": "원문 유지, '안색(顔色)' 관련 오기 가능성"
+  },
+  {
+   "ocr": "轉輾反側한다",
+   "corrected": "轉輾反側한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "月經이 비치을 程度",
+   "corrected": "月經이 비치을 程度",
+   "reason": "원문 유지, '비쳤을' 가능성"
+  },
+  {
+   "ocr": "發病前日예",
+   "corrected": "發病前日예",
+   "reason": "원문 유지, '前日에' 가능성"
+  },
+  {
+   "ocr": "看過할 문이며",
+   "corrected": "看過할 문이며",
+   "reason": "원문 유지, '무심이며' 등 가능성"
+  },
+  {
+   "ocr": "銀靜劑",
+   "corrected": "銀靜劑",
+   "reason": "원문 유지, '鎭靜劑' 가능성"
+  },
+  {
+   "ocr": "何等의 効果",
+   "corrected": "何等의 効果",
+   "reason": "원문 유지, '效果'의 약자 표기"
+  },
+  {
+   "ocr": "漸次",
+   "corrected": "漸次",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "성모病院產婦人科",
+   "corrected": "성모病院產婦人科",
+   "reason": "원문 유지, '聖母病院産婦人科' 가능성"
+  },
+  {
+   "ocr": "별서",
+   "corrected": "별서",
+   "reason": "원문 유지, '벌써'의 오기 가능성"
+  },
+  {
+   "ocr": "「다그라氏腔」",
+   "corrected": "「다그라氏腔」",
+   "reason": "원문 유지, 앞 '다그라스腔'과 표기 불일치"
+  },
+  {
+   "ocr": "膨満한",
+   "corrected": "膨満한",
+   "reason": "원문 유지, '膨滿한'의 약자 표기"
+  },
+  {
+   "ocr": "故로 即",
+   "corrected": "故로 即",
+   "reason": "원문 유지, 문장 미완성 상태"
+  },
+  {
+   "ocr": "席에서",
+   "corrected": "席에서",
+   "reason": "원문 유지, 문맥상 '席에서'로 판독됨"
+  },
+  {
+   "ocr": "마크바|비氏",
+   "corrected": "막바비氏",
+   "reason": "OCR 구분자 '|' 제거 및 한자음 교정"
+  },
+  {
+   "ocr": "氷鬚法",
+   "corrected": "氷鬚法",
+   "reason": "원문 유지, 한의학 용어 가능성"
+  },
+  {
+   "ocr": "效果를 企待할",
+   "corrected": "效果를 企待할",
+   "reason": "원문 유지, 문맥상 '기대할'로 읽힘"
+  },
+  {
+   "ocr": "不得已",
+   "corrected": "不得已",
+   "reason": "원문 유지, '부득이'의 한자 표기"
+  },
+  {
+   "ocr": "臨床的으 로",
+   "corrected": "臨床的으로",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "慣値",
+   "corrected": "慣値",
+   "reason": "원문 유지, '가치'의 한자 표기 가능성"
+  },
+  {
+   "ocr": "血蓄肪脫",
+   "corrected": "血蓄肪脫",
+   "reason": "원문 유지, 한의학 용어 가능성"
+  },
+  {
+   "ocr": "對症禁劑",
+   "corrected": "對症禁劑",
+   "reason": "원문 유지, '대증금제'로 읽힘"
+  },
+  {
+   "ocr": "合容穴",
+   "corrected": "合谷穴",
+   "reason": "경혈명 '합곡혈'의 오기로 판단"
+  },
+  {
+   "ocr": "效果的",
+   "corrected": "效果的",
+   "reason": "원문 유지, '효과적'의 한자 표기"
+  },
+  {
+   "ocr": "學 大告 藥公會 同 洋窓 東",
+   "corrected": "學大告藥公會同洋窓東",
+   "reason": "OCR 줄바꿈 및 띄어쓰기 오류 교정, 광고 문구로 판단"
+  },
+  {
+   "ocr": "山一〇",
+   "corrected": "山一〇",
+   "reason": "원문 유지, 주소 표기 '산10'으로 읽힘"
+  },
+  {
+   "ocr": "여 줄것을 바람(參考)",
+   "corrected": "여 줄것을 바람(參考)",
+   "reason": "원문 유지, '여'는 '이'의 오기로 추정되나 원문 유지"
+  },
+  {
+   "ocr": "⑨",
+   "corrected": "⑨",
+   "reason": "원문 유지, 목록 기호로 판단"
+  },
+  {
+   "ocr": "依法清製",
+   "corrected": "依法清製",
+   "reason": "원문 유지, '의법정제'로 읽힘"
+  },
+  {
+   "ocr": "MC國際漢醫學會",
+   "corrected": "MC國際漢醫學會",
+   "reason": "원문 유지, 'MC'는 영문 약자로 판단"
+  },
+  {
+   "ocr": "七人委",
+   "corrected": "七人委",
+   "reason": "원문 유지, '7인 위원회'의 줄임말로 판단"
+  },
+  {
+   "ocr": "全羅南北",
+   "corrected": "全羅南北",
+   "reason": "원문 유지, '전라남북'으로 읽힘"
+  },
+  {
+   "ocr": "從事該",
+   "corrected": "從事該",
+   "reason": "원문 유지, '종사해당'으로 읽힘"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목부",
+   "issue": "제목 '對하 醫 여 의取할態度'는 OCR 판독이 심하게 흐트러져 있음. '漢方醫의 取할 態度'로 교정했으나 원문 재확인 필요.",
+   "detail": "제목 행이 세로쓰기·배치 오류로 깨졌을 가능성."
+  },
+  {
+   "location": "첫 단락 초반",
+   "issue": "원문 첫 줄이 '그러 고면 樣突起 依하 虫樣部…'로 심하게 깨져 있어 전체 문장 복원이 추측에 의존함.",
+   "detail": "원본 PDF에서 해당 영역 확대 확인 필요."
+  },
+  {
+   "location": "첫 단락 중반",
+   "issue": "'大 라고 하였다。' 이후 문장이 끊겨 이후 단락과 순서를 재배열했음.",
+   "detail": "원문 지면 순서 확정 필요."
+  },
+  {
+   "location": "첫 단락 후반",
+   "issue": "'콜론을 分泌한다고 한다。'의 '콜론'이 원문 표기인지, '콜론(colon)'의 음차인지 확인 필요.",
+   "detail": "당시 의학용어 표기 관행 확인 권장."
+  },
+  {
+   "location": "증상 단락",
+   "issue": "'劇容'은 문맥상 '劇痛'으로 교정했으나 원문이 '劇容'일 가능성도 배제할 수 없음.",
+   "detail": "원본 대조 확인."
+  },
+  {
+   "location": "증상 단락",
+   "issue": "'右下肢의 屈伸이 不自由롭게 된 다。'의 '된 다' 띄어쓰기와 종결 형태 확인.",
+   "detail": "원문 띄어쓰기 관행 확인."
+  },
+  {
+   "location": "유사증 감별 단락",
+   "issue": "'그런던'을 '그런즉'으로 교정했으나 원문 표기 확인 필요.",
+   "detail": "한자·한글 혼용 표기 확인."
+  },
+  {
+   "location": "유사증 감별 단락",
+   "issue": "'← 八二〇頁에서' 기호가 인용 출처인지, 지면 지시인지 불명확.",
+   "detail": "인용 출처 및 지면 번호 의미 확인."
+  },
+  {
+   "location": "처방 도입부",
+   "issue": "'動軀'의 의미가 '動軀(몸을 움직임)'인지, 다른 한자어인지 확인 필요.",
+   "detail": "한의학 문맥상 용어 확인."
+  },
+  {
+   "location": "처방 내용",
+   "issue": "'兵椰末'의 실체가 '병예(兵椰)'의 가루인지, 다른 약재명인지 확인 필요.",
+   "detail": "처방 약재명 원문 대조."
+  },
+  {
+   "location": "처방 내용",
+   "issue": "'總死出하기에 이른다' 표현이 어색하여 원문 표기인지 교정 허용 범위인지 검토 필요.",
+   "detail": "원문 표현 유지 여부 판단."
+  },
+  {
+   "location": "재발 설명 단락",
+   "issue": "'苦于 數'가 '苦于數'인지, 다른 단어인지 판독 불명.",
+   "detail": "해당 구절 원문 확대 확인."
+  },
+  {
+   "location": "재발 설명 단락",
+   "issue": "'干先 痛勢는 半減'의 '干先'이 '우선/먼저'의 의미인지 확인 필요.",
+   "detail": "한자어 의미 확인."
+  },
+  {
+   "location": "주의 사항 단락",
+   "issue": "'呢逆(말곡진)'에서 '말곡진'의 뜻과 괄호 표기 원문 여부 확인 필요.",
+   "detail": "한의학 용어 및 괄호 표기 확인."
+  },
+  {
+   "location": "사용 금지 조건 단락",
+   "issue": "'使用처 않었어야'를 '使用치 않았어야'로 교정했으나 원문 표기 확인 필요.",
+   "detail": "한글 표기 관행 확인."
+  },
+  {
+   "location": "허약 환자 단락",
+   "issue": "'處万인'을 '處方인'으로 교정했으나 원문이 '處万'일 가능성 확인 필요.",
+   "detail": "한자 판독 재확인."
+  },
+  {
+   "location": "허약 환자 단락",
+   "issue": "'慎用'을 '愼用'으로 교정했으나 원문 한자가 '慎'인지 '愼'인지 확인 필요.",
+   "detail": "한자 자형 확인."
+  },
+  {
+   "location": "FOOTER",
+   "issue": "'( 2 1 )'가 페이지 번호·권호 표시인지, 다른 의미인지 불명확.",
+   "detail": "지면 하단 표기 의미 확인."
+  },
+  {
+   "location": "전체",
+   "issue": "세로쓰기 원문의 읽기 순서 복원이 완벽하지 않을 수 있어 단락 간 순서 재검토 필요.",
+   "detail": "전체 지면 구조 재확인."
+  },
+  {
+   "location": "전체",
+   "issue": "한자·한글 혼용 및 옛 표기법(예: '안으면', '않었어야')이 많아 교정 범위와 원문 보존 범위 판단 필요.",
+   "detail": "시대 표기법 고려 교정 기준 확인."
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "腸嚥→腸癰 판독, 원문에 '腸嚥'으로 보이나 문맥상 腸癰이 타당하므로 확인 필요",
+   "detail": "腸癰은 症候學上 小腹腫瘡..."
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "該當하다이 표기, '該當하다'에 '이'가 붙은 형태, 원문 확인 필요",
+   "detail": "虫垂炎에 該當하다이 할 수가 있는가"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "小腹腫瘡와 小腹腫痞 혼용, 동일 증후인지 용어 구분 확인 필요",
+   "detail": "앞부분 腫瘡, 뒷부분 腫痞"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "마크바네氏/마크바|비氏 표기 불일치, 맥버니(McBurney) 점 음차 확인 필요",
+   "detail": "마크바네氏壓痛點 / 마크바|비氏 壓痛點"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "腰昧 판독, '模糊'의 오기인지 원문 확인 필요",
+   "detail": "너무나 腰昧하고"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "感知穿孔性限局性腹膜炎 중 '感知' 판독, '이미' 또는 다른 표현인지 확인 필요",
+   "detail": "이미 化膿性虫垂炎이나 感知穿孔性..."
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "腸閉塞症 설명 중 '葵便' 판독, '葦便' 또는 '糞便' 관련 확인 필요",
+   "detail": "嘔吐에 葵便이 吐出되고"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "急性臍囊炎 설명 중 '起하라' 판독, 서술어 형태 확인 필요",
+   "detail": "右季肋部の自發痛或은 壓痛을 起하라"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "右眉脚部 판독, 해부학적 부위 표기 확인 필요",
+   "detail": "右眉脚部에 放散하고"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "肪膀胱 판독, '膀胱' 앞에 '肪'이 붙은 형태, 오기 여부 확인 필요",
+   "detail": "肪膀胱 및 陰部에 放散한다"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "「다그라스腔」과 「다그라氏腔」 표기 불일치, 동일 구조인지 확인 필요",
+   "detail": "Douglas腔 음차 표기 차이"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "診断上錯誤가 有하였든: 의 콜론, 원문 부호인지 OCR 오류인지 확인 필요",
+   "detail": "筆者가 過去에 診断上錯誤가 有하였든:"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "姪女가 二女를 出生한지 二年後일인데 문장 구조, '두 딸을 출산한 지 2년 후' 의미 확인 필요",
+   "detail": "姪女가 二女를 出生한지 二年後일인데"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "胃痛과 腹痛이 其하여 판독, '甚하여' 등 누락 가능성 확인 필요",
+   "detail": "胃痛과 腹痛이 其하여 嘔吐가 有하고"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "類面은 蒼白하여지고 판독, '面色' 또는 '안색' 관련 오기 여부 확인 필요",
+   "detail": "類面은 蒼白하여지고"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "銀靜劑 판독, '鎭靜劑' 또는 다른 약제명인지 확인 필요",
+   "detail": "銀靜劑와 鎮痛劑를 投與"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "성모病院產婦人科 표기, '聖母病院産婦人科'인지 고유명사 확인 필요",
+   "detail": "성모病院產婦人科에 入院"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "별서 판독, '벌써'의 오기인지 원문 확인 필요",
+   "detail": "그때는 별서 「다그라氏腔」内에"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "末尾 '故로 即'에서 문장 미완성, 다음 청크 연결 확인 필요",
+   "detail": "血瘤가 膨満한 故로 即"
+  },
+  {
+   "location": "page 3, 상단",
+   "issue": "마크바|비氏 壓痛點 — '막바비씨' 또는 'McBurney' 지점 판독 불명, 확인 필요",
+   "detail": "충수염 압통점으로 McBurney 지점을 가리키는 것으로 보이나 한자 표기 및 OCR 구분자 '|' 처리 확인 필요"
+  },
+  {
+   "location": "page 3, 중간",
+   "issue": "氷鬚法 — 한의학 용어인지 판독 불명, 확인 필요",
+   "detail": "회맹부에 시행했다고 하나 '빙수법'의 정확한 의미 확인 필요"
+  },
+  {
+   "location": "page 3, 중간",
+   "issue": "血蓄肪脫 — 한의학 용어 판독 불명, 확인 필요",
+   "detail": "골반내장기 충혈 관련 용어로 보이나 정확한 약재/병명 확인 필요"
+  },
+  {
+   "location": "page 3, 중간",
+   "issue": "合容穴 — 경혈명 '합곡혈(合谷穴)'의 오기로 의심, 확인 필요",
+   "detail": "소장수, 대장수, 기해수, 지기혈, 합곡혈, 용혈 등으로 추정되나 원문 '합용혈' 확인 필요"
+  },
+  {
+   "location": "page 3, 하단 광고란",
+   "issue": "學 大告 藥公會 同 洋窓 東 — OCR 줄바꿈 및 띄어쓰기 오류 심함, 원문 확인 필요",
+   "detail": "광고 문구로 보이나 정확한 문구 복원 필요"
+  },
+  {
+   "location": "page 3, 하단",
+   "issue": "山一〇 — 주소 표기 '산10'의 한자 표기 확인 필요",
+   "detail": "서울특별시 동대문구 안암동 산10으로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 하단",
+   "issue": "여 줄것을 바람(參考) — '여'가 '이'의 오기로 의심, 확인 필요",
+   "detail": "문맥상 '이 줄것을 바람'으로 읽히나 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 하단",
+   "issue": "MC國際漢醫學會 — 'MC'의 의미 확인 필요",
+   "detail": "영문 약자로 보이나 정확한 단체명 확인 필요"
+  },
+  {
+   "location": "page 3, 하단",
+   "issue": "⑨ 기호 — 목록 기호로 보이나 정확한 의미 확인 필요",
+   "detail": "두 곳에서 사용되었으며 번호 체계 확인 필요"
+  },
+  {
+   "location": "page 3, 하단",
+   "issue": "從事該當會員 — '해당회원'의 한자 표기 확인 필요",
+   "detail": "'종사해당회원'으로 읽히나 띄어쓰기 및 표기 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 18.84,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T01:15:50.226575+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 131.55,
+   "usage": {
+    "prompt_tokens": 5529,
+    "completion_tokens": 15286,
+    "total_tokens": 20815
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 37.49,
+   "usage": {
+    "prompt_tokens": 4098,
+    "completion_tokens": 2579,
+    "total_tokens": 6677,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 23.87,
+   "usage": {
+    "prompt_tokens": 3178,
+    "completion_tokens": 1412,
+    "total_tokens": 4590,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 104.71,
+   "dialogue_elapsed_sec": 37.37
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1115,
+    "2": 1346,
+    "3": 1225
+   },
+   "ocr_page_chars": {
+    "1": 1129,
+    "2": 1362,
+    "3": 1240
+   },
+   "min_page_chars": 1115,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 49,
+   "audio": {
+    "narration": {
+     "duration_sec": 96.67,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 580269
+    },
+    "dialogue": {
+     "duration_sec": 154.49,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 927165
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T11:35:52+09:00"
+ }
+}

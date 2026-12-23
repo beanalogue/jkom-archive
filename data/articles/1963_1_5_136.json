@@ -1,0 +1,4777 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T11:54:20+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1963_1_5_136",
+  "number": "136",
+  "year": 1963,
+  "volume": 1,
+  "issue": 5,
+  "issue_month": "Sep 1963",
+  "title": "한의학의 재인식(상)",
+  "authors": "이상흡",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba63026.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba63026.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=136",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 259952,
+  "sha256": "ea26e1ab6c6c09f95b06067fcccb1f5643e7718b422f013523ea7806a4f06ac2",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.083,
+      "y1": 0.641,
+      "n_columns": 45
+     },
+     {
+      "band": 1,
+      "y0": 0.659,
+      "y1": 0.927,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 27.13,
+     "row_neighbors_avg": 17.6,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 74,
+   "word_count": 795
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.085,
+      "y1": 0.353,
+      "n_columns": 25
+     },
+     {
+      "band": 1,
+      "y0": 0.377,
+      "y1": 0.643,
+      "n_columns": 26
+     },
+     {
+      "band": 2,
+      "y0": 0.663,
+      "y1": 0.931,
+      "n_columns": 4
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 36.57,
+     "row_neighbors_avg": 20.81,
+     "element_tall_ratio": 0.945
+    }
+   },
+   "element_count": 57,
+   "word_count": 1061
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.095,
+      "y1": 0.36,
+      "n_columns": 31
+     },
+     {
+      "band": 1,
+      "y0": 0.374,
+      "y1": 0.641,
+      "n_columns": 30
+     },
+     {
+      "band": 2,
+      "y0": 0.659,
+      "y1": 0.924,
+      "n_columns": 31
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.08,
+     "row_neighbors_avg": 22.11,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 94,
+   "word_count": 1106
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.794,
+    0.056,
+    0.861,
+    0.072
+   ],
+   "word_count": 1,
+   "text": "1-146"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.82,
+    0.162,
+    0.881,
+    0.476
+   ],
+   "word_count": 7,
+   "text": "漢醫學の再認識"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.667,
+    0.083,
+    0.721,
+    0.349
+   ],
+   "word_count": 20,
+   "text": "恒用하는 말에 失性이니 失真이니 하는 말 있다。郎自身の 本性을 잃었다는 것、眞"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.637,
+    0.083,
+    0.663,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "精神이 없다는 말이다。失性으로變하여 가면"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.083,
+    0.634,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "雜된 것이 되고 완전히變하면 미친 것이 되"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.584,
+    0.083,
+    0.608,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "여서 本然의 그 참다운 精神을 찾아 볼 수 없"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.083,
+    0.579,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "게 된다。또는 그 穩全한 精神이 있음으로서"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.083,
+    0.551,
+    0.293
+   ],
+   "word_count": 10,
+   "text": "特殊性、貴重品이라는 이름이 있다。"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.096,
+    0.523,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "近來 漢方醫學의 存在를 살피보면 科學時代"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.083,
+    0.493,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "에 沈滯의 退步를 거듭한 나머지 數千年을 이"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.083,
+    0.465,
+    0.349
+   ],
+   "word_count": 11,
+   "text": "어나리는 東洋의 固有한 陰陽原理를 떠나서"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.083,
+    0.438,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "그 무엇으로 變하여 지나 않을가 하는 杞憂"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.083,
+    0.41,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "도 없지 않다。 왜냐하면 漢方醫學은 그 思考方"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.356,
+    0.083,
+    0.381,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "式이 西醫學과 根本的 으로 다르게 되여서 生"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.083,
+    0.352,
+    0.349
+   ],
+   "word_count": 16,
+   "text": "理、病理、藥理等 모든部門이 陰陽理를 本性"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.083,
+    0.324,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "으로 하는學問이기 때문에 이 陰陽說을 否認"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.271,
+    0.083,
+    0.296,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "하고 或은 迷信으로 돌리어 廢棄를 主張하며"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.083,
+    0.268,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "或은 符號的使用으로 認識하야 本然의 原理原"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.083,
+    0.239,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "則을 떠나서 一箇의 標識文으로 使用하려는"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.083,
+    0.211,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "等으로 指向을 못잡고 混亂한 現狀이니 말이"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.097,
+    0.121,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "研究는 限이 없다。研究할 수록 새로운 知"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.067,
+    0.083,
+    0.092,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "識을 가지게 되고 發展의 길이 열리게 되는"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.374,
+    0.121,
+    0.42
+   ],
+   "word_count": 1,
+   "text": "것이다。"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.661,
+    0.885,
+    0.927
+   ],
+   "word_count": 53,
+   "text": "두가지로서 그 本性이 다르다。陰陽學은 上古 로부터 나려오는 東洋의 道德的 學問이니所 謂 仁義禮智信이라는 心性論도 이 陰陽의 原 理로 된 것이요 心肝脾肺腎의 醫學上 五藏生"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.749,
+    0.661,
+    0.772,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "理論도 이 陰陽原理에 根據한 것이다。決코"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.661,
+    0.744,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "架空的이나 符號式으로 使用하는 것이 아니다"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.661,
+    0.718,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "어디까지나 現實主義요 一毫도 虛僞가 없음을"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.666,
+    0.661,
+    0.69,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "나는 確證하려 한다。저 五行生克說은 趣旨가"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.637,
+    0.661,
+    0.662,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "다른 것이니 이것을 原理로 認識하면 絕對로"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.661,
+    0.633,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "不可한 것이며 또는 陰陽을 神秘하게 어렵게"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.661,
+    0.604,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "生覺하야 聖人이 아니면 알지 못한다고 誤解"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.661,
+    0.575,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "해도 아니된다。陰陽은 아주 條理있고 系統있"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.661,
+    0.544,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "는 平易한 學問으로 神구던지 배울수 있는 것"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.661,
+    0.515,
+    0.926
+   ],
+   "word_count": 18,
+   "text": "이니 先賢의 訓辭에「平易從容、自表而裡、及"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.661,
+    0.487,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "其實之萬事一理[라 하는 글이 있다。要컨대"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.661,
+    0.461,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "研究의 時日을 가지면 다 알수 있다는 말이다"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.41,
+    0.674,
+    0.433,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "그런데 이 陰陽은 累千年을 나려오며 使用"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.659,
+    0.405,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "한 결과가 아주 복잡하게 되여서 初心者는 그"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.659,
+    0.377,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "것이 무엇인지 알수 없게 되어 있다。또는 事"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.659,
+    0.349,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "實上 迷信의 占術용으로 흘려서 이것이 漢醫"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.298,
+    0.659,
+    0.321,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "學中애 混同되어 있는 것을 分別하여야 된다"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.271,
+    0.659,
+    0.294,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "고 본다。이것이 非科學의 稱號를 받는 것이"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.659,
+    0.266,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "다。그러므로 나는 漢醫書에서 나오는 陰陽說"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.659,
+    0.238,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "中에서 正統的 原理論과 占法용으로 混同된"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.659,
+    0.21,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "雜說陰陽은 細密이 分離하야 깨끗이 整理하여"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.659,
+    0.182,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "아 된다고 본다。筆者本來無識한意見으로서"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.13,
+    0.659,
+    0.153,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "敢히曰可曰否를 말하는 것은 極히 陳擺한 일"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.659,
+    0.125,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "이오나 일찌기이에 對한 管見이 있어서 그의"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.661,
+    0.098,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "一端을 적어보려 하니諸先生은 아낌없는 批"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.435,
+    0.939,
+    0.518,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 2 -"
+  },
+  {
+   "id": 199,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.825,
+    0.462,
+    0.879,
+    0.4739
+   ],
+   "word_count": 1,
+   "text": "[Unreadable]"
+  },
+  {
+   "id": 200,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.75,
+    0.475,
+    0.785,
+    0.6039
+   ],
+   "word_count": 5,
+   "text": "相洽(上)"
+  },
+  {
+   "id": 201,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.697,
+    0.4713,
+    0.721,
+    0.6408
+   ],
+   "word_count": 10,
+   "text": "그 연구 自體가 그 根本的 原"
+  },
+  {
+   "id": 202,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.4646,
+    0.692,
+    0.6398
+   ],
+   "word_count": 6,
+   "text": "지 말고 이것에서 더 나은 훌륭"
+  },
+  {
+   "id": 203,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.4646,
+    0.664,
+    0.6398
+   ],
+   "word_count": 4,
+   "text": "것아 보자고 하는것이 아닌가?"
+  },
+  {
+   "id": 204,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.4646,
+    0.636,
+    0.6398
+   ],
+   "word_count": 11,
+   "text": "十年來에 經驗과 實績을 쌓아가"
+  },
+  {
+   "id": 205,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.584,
+    0.4646,
+    0.605,
+    0.6398
+   ],
+   "word_count": 10,
+   "text": "다。但後人의 研究力이 없어"
+  },
+  {
+   "id": 206,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.4646,
+    0.577,
+    0.6398
+   ],
+   "word_count": 7,
+   "text": "는 것이며 또는 그의 本性을"
+  },
+  {
+   "id": 207,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.4646,
+    0.549,
+    0.6398
+   ],
+   "word_count": 7,
+   "text": "하려 하는 데서도 研究가 아니"
+  },
+  {
+   "id": 208,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.5,
+    0.4646,
+    0.521,
+    0.6398
+   ],
+   "word_count": 10,
+   "text": "敢로 幸어나 그 本性을 일치 않"
+  },
+  {
+   "id": 209,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.47,
+    0.4646,
+    0.492,
+    0.6398
+   ],
+   "word_count": 11,
+   "text": "研究하고 科學的으로 再認識하"
+  },
+  {
+   "id": 210,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.4646,
+    0.464,
+    0.6398
+   ],
+   "word_count": 6,
+   "text": "보태고 荒唐한 것은 제처서"
+  },
+  {
+   "id": 211,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.414,
+    0.4646,
+    0.436,
+    0.6398
+   ],
+   "word_count": 8,
+   "text": "있으며 良藥의 発見이 생기년"
+  },
+  {
+   "id": 212,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.4646,
+    0.407,
+    0.6398
+   ],
+   "word_count": 8,
+   "text": "功도 功이려니와 失性이 아니"
+  },
+  {
+   "id": 213,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.4646,
+    0.379,
+    0.5699
+   ],
+   "word_count": 3,
+   "text": "되지 않을가 한다。"
+  },
+  {
+   "id": 214,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.33,
+    0.4646,
+    0.352,
+    0.6398
+   ],
+   "word_count": 8,
+   "text": "知識이 있어야 한다。基礎知識"
+  },
+  {
+   "id": 215,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.4646,
+    0.324,
+    0.6398
+   ],
+   "word_count": 6,
+   "text": "줄의 글뜻조차 理解치 못하는"
+  },
+  {
+   "id": 216,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.4646,
+    0.296,
+    0.6398
+   ],
+   "word_count": 6,
+   "text": "研究를 한다 할 것인가。더구"
+  },
+  {
+   "id": 217,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.245,
+    0.4646,
+    0.267,
+    0.6398
+   ],
+   "word_count": 11,
+   "text": "해야 窮理會心의 勤苦工夫는"
+  },
+  {
+   "id": 218,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.217,
+    0.4646,
+    0.239,
+    0.6398
+   ],
+   "word_count": 7,
+   "text": "섭사리 무슨 秘方이나 하나 얻"
+  },
+  {
+   "id": 219,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.4646,
+    0.21,
+    0.6398
+   ],
+   "word_count": 7,
+   "text": "잘된 經驗 方이나 만났으면 하"
+  },
+  {
+   "id": 220,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.4646,
+    0.182,
+    0.6398
+   ],
+   "word_count": 10,
+   "text": "心만 가지도 큰 深奥한 眞理를"
+  },
+  {
+   "id": 221,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.4646,
+    0.151,
+    0.6398
+   ],
+   "word_count": 8,
+   "text": "究는 億萬年 가도 이루지 못할"
+  },
+  {
+   "id": 222,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.4646,
+    0.094,
+    0.6398
+   ],
+   "word_count": 10,
+   "text": "이요 陰陽은 陰陽이니 儼然한"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.102,
+    0.047,
+    0.167,
+    0.063
+   ],
+   "word_count": 1,
+   "text": "1-147"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.83,
+    0.085,
+    0.914,
+    0.353
+   ],
+   "word_count": 24,
+   "text": "評과 共鳴을 던져서 沈滯한 斯學을 再建하여\n누구에게도 落後가 되지 않도록 懇切히 바란다。"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.776,
+    0.099,
+    0.803,
+    0.353
+   ],
+   "word_count": 17,
+   "text": "孔子繫辭傳에 曰、伏義氏가 仰觀俯察하여"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.748,
+    0.087,
+    0.775,
+    0.353
+   ],
+   "word_count": 18,
+   "text": "始畫奇偶라 하고尙書洪範에 曰、在昔鯨이 汩陳"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.087,
+    0.744,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "其五行이라 하는句節이 있는데 이것이 陰陽"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.087,
+    0.716,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "五行説이 있는 始初로 思料한다。이에 이런"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.662,
+    0.086,
+    0.687,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "陰陽説은 依據없이 이룬 것이 아니오 그러한"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.086,
+    0.658,
+    0.353
+   ],
+   "word_count": 9,
+   "text": "原理를表現하는證據物이 있어서된것이다。"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.605,
+    0.086,
+    0.631,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "이것이 即河洛理數라 하는 것이니 이것이 陰"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.086,
+    0.602,
+    0.353
+   ],
+   "word_count": 15,
+   "text": "陽學的鼻祖로正統이 되는 것이며陰陽을研"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.086,
+    0.574,
+    0.353
+   ],
+   "word_count": 7,
+   "text": "究하려면 이외에는 다른 것이 없다。 이것이"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.086,
+    0.546,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "다시 後世로 나려오며 많은 術士들이 五行生"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.086,
+    0.518,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "克說로解釋되어現在까지流行되고 있는것"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.086,
+    0.49,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "이니 또한占術法으로専用되어 있음을 알"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.098,
+    0.431,
+    0.353
+   ],
+   "word_count": 17,
+   "text": "河洛理數는陰陽의生成理를無言表示한것"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.086,
+    0.402,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "이며實理를 말하는現實的主義다。조금이라"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.086,
+    0.374,
+    0.353
+   ],
+   "word_count": 14,
+   "text": "도虛僞的迷信論이 아니다。占法術者들은 다"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.322,
+    0.086,
+    0.347,
+    0.353
+   ],
+   "word_count": 16,
+   "text": "시이河洛理數를 또根據하여各種占術書를"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.086,
+    0.318,
+    0.353
+   ],
+   "word_count": 14,
+   "text": "創案하여 놓았으니 그大綱을列舉하면周易、"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.086,
+    0.288,
+    0.353
+   ],
+   "word_count": 14,
+   "text": "火珠林、太乙、奇門、三傳四課等으로되며이"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.086,
+    0.259,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "外에도許多히 있고 또는 이것占書內容들이"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.207,
+    0.086,
+    0.231,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "共通性이 있어서漢醫書中에도引用合용으로"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.18,
+    0.086,
+    0.204,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "되어있다。그中에도 가장顯著한 것이問題의"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.086,
+    0.177,
+    0.353
+   ],
+   "word_count": 15,
+   "text": "難經이며黃帝素問이나仲景傷寒에도이占法"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.086,
+    0.148,
+    0.314
+   ],
+   "word_count": 11,
+   "text": "說이 合用 包含의어 있음을 알 수 있다。"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.086,
+    0.121,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "漢醫書에 사용하는 陰陽說은 쉬운 文字들이"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.887,
+    0.377,
+    0.913,
+    0.643
+   ],
+   "word_count": 16,
+   "text": "다。即男女寒熱表裡虛實出入升降進退"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.86,
+    0.377,
+    0.885,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "左右浮沈强弱集散動靜氣血明暗水火金"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.832,
+    0.377,
+    0.857,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "木等으로되고陰陽이合實한原理를中氣라"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.803,
+    0.377,
+    0.828,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "하며 이 中氣를 五行의 土라 하고 이것을 臟"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.377,
+    0.8,
+    0.643
+   ],
+   "word_count": 15,
+   "text": "腑生理에脾胃呼稱한다。以上十六對用語"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.377,
+    0.771,
+    0.643
+   ],
+   "word_count": 16,
+   "text": "만 가지고研究에足하며所謂相生相克說은論"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.377,
+    0.742,
+    0.643
+   ],
+   "word_count": 12,
+   "text": "하려하지 않는다。生克說은 本是占法에 基"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.377,
+    0.714,
+    0.643
+   ],
+   "word_count": 11,
+   "text": "本知識으로 되여서 있는 것이니醫學에는 使"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.661,
+    0.377,
+    0.686,
+    0.643
+   ],
+   "word_count": 11,
+   "text": "用할必要가 없는 것으로생각한다。生克說은"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.377,
+    0.658,
+    0.643
+   ],
+   "word_count": 15,
+   "text": "그理由가陰陽二氣에過不及을調節하는理"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.605,
+    0.377,
+    0.631,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "論에 不過하나 現實과는差異가 있고 또는臓"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.577,
+    0.377,
+    0.602,
+    0.643
+   ],
+   "word_count": 15,
+   "text": "腑五行生理가陰陽의相對性原理가있어서이"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.377,
+    0.574,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "것이調節되는 것이며 더구나 漢方治療方式은"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.377,
+    0.546,
+    0.636
+   ],
+   "word_count": 10,
+   "text": "한가지 五行調節法이라고 하여 좋을 것이다。"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.377,
+    0.518,
+    0.643
+   ],
+   "word_count": 21,
+   "text": "內經에 曰、寒者熱之、熱者寒之、散者收之、損"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.377,
+    0.49,
+    0.643
+   ],
+   "word_count": 19,
+   "text": "者益之、調其氣、使之平也等の 말이調節治療"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.377,
+    0.462,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "法이다。何必異說에 生克理論을引用할必要"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.377,
+    0.376,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "水升火降이 잘되면百病이不生하고健康이"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.322,
+    0.377,
+    0.347,
+    0.643
+   ],
+   "word_count": 10,
+   "text": "총다는 것이 漢方理論이다。이에 對하야 一言"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.387,
+    0.29,
+    0.643
+   ],
+   "word_count": 10,
+   "text": "人身을 五行으로 말한다고 하어서 五行이"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.377,
+    0.261,
+    0.643
+   ],
+   "word_count": 15,
+   "text": "身中에서別途로 있는 것이 아니다。五臟六腑皮肉"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.377,
+    0.236,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "氣血이 即五行이다。氣血臟腑의 生理組織과"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.377,
+    0.208,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "血液循環의 上下活動이 모두陰陽五行의 原理"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.377,
+    0.18,
+    0.643
+   ],
+   "word_count": 15,
+   "text": "로解釋되고病理도陰陽生理에依據하야"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.377,
+    0.152,
+    0.643
+   ],
+   "word_count": 16,
+   "text": "障害點을 말하며藥理도亦是陰陽二氣의不"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.377,
+    0.123,
+    0.643
+   ],
+   "word_count": 16,
+   "text": "和한 것을同一한陰陽二氣의氣味로 이것을調"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.466,
+    0.942,
+    0.549,
+    0.955
+   ],
+   "word_count": 2,
+   "text": "- 3 -"
+  },
+  {
+   "id": 223,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.863,
+    0.6664,
+    0.915,
+    0.9311
+   ],
+   "word_count": 25,
+   "text": "節治療하는 것이다。故로 漢醫書는 陰陽을 除하면 거의 다른 말이 없을 程度로 되어 있다。"
+  },
+  {
+   "id": 224,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.608,
+    0.6655,
+    0.853,
+    0.93
+   ],
+   "word_count": 92,
+   "text": "陰陽原理가 水는 下에 있고 火는 上에 있는 것이 本性이지만 一箇의 生物形體가 되면 火는 下로 오고 水는 上으로 가서 서로 互交가 되어지는 原則이 있다。이렇게 水火陰陽이 互交가 되면 活動性이 생긴다。 이것을 生이라 한 다。 生體가 죽으면 火는 本來 제자리 上으로 도라가서 飛散으로 가버린다。 故로 水火陰陽 이 交合하면 生이요 分離하면 死이니 이것이 陰陽生死의 大義다。"
+  },
+  {
+   "id": 225,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.6655,
+    0.601,
+    0.9288
+   ],
+   "word_count": 108,
+   "text": "故로 人身臓腑의 生理를 보면 陰水의 腎臓 은 位置가 下에 在하지만 그 陰水의 血液은 上으로 올라가서 心臓에 있게 되고 陽火의 心 臟은 位置가 上에 在하지만 그 陽火의 溫氣는 下로 나려가서 腎臓에 있게 된다。 水는 血液 이 요 陰寒이 本性이며 火는 溫氣요 陽熱이 本 性이니 水火가 結合하면 水血液의 陰寒성이 火溫氣의 陽熱성을 받아서 血液이 溫和하게 되고 流動性을 이룬다。"
+  },
+  {
+   "id": 226,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.663,
+    0.345,
+    0.9269
+   ],
+   "word_count": 123,
+   "text": "故로 漢方에서 血을 治療할때에 順氣爲先으로 陽火氣를 먼저 調治해야 血行을 利롭게 한다。 血液은 循環만 잘되면 順理인 까닭이다。 또는 氣를 治療할 때에 血을 同調해야 陽火氣 의 結合體를 튼튼히 한다。 陽火氣는 炎上이 本性이며 陰水에 結合力이 不足하면 陽火飛 升이 憂慮됨으로 陽氣를 補하려면 水の 陰血 을 同時에 補해야 陽火의 根據를 健實히 하는 것이다。 陽火가 下焦에 善伏하여 있는 것은"
+  },
+  {
+   "id": 105,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.807,
+    0.059,
+    0.872,
+    0.073
+   ],
+   "word_count": 1,
+   "text": "1-148"
+  },
+  {
+   "id": 106,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.862,
+    0.092,
+    0.886,
+    0.359
+   ],
+   "word_count": 12,
+   "text": "陰水の結合力이健全한까닭이다。萬一에陰"
+  },
+  {
+   "id": 107,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.837,
+    0.094,
+    0.862,
+    0.359
+   ],
+   "word_count": 12,
+   "text": "水力이不足하면 陽火熱이 熾盛하야 도리어"
+  },
+  {
+   "id": 108,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.81,
+    0.094,
+    0.835,
+    0.359
+   ],
+   "word_count": 14,
+   "text": "陰血이枯渴하고百病이發生하며終乃는自"
+  },
+  {
+   "id": 109,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.094,
+    0.808,
+    0.353
+   ],
+   "word_count": 15,
+   "text": "焚其宅으로結合體가崩敗하야死亡에至한다。"
+  },
+  {
+   "id": 110,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.094,
+    0.784,
+    0.328
+   ],
+   "word_count": 9,
+   "text": "內經에曰壯火食氣라하니即이것이다。"
+  },
+  {
+   "id": 111,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.106,
+    0.757,
+    0.359
+   ],
+   "word_count": 7,
+   "text": "陽火가下하야腎中을宅으로하고있음은"
+  },
+  {
+   "id": 112,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.095,
+    0.734,
+    0.359
+   ],
+   "word_count": 11,
+   "text": "腎을代表하야 말한것이다。陽火가下濟하면"
+  },
+  {
+   "id": 113,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.095,
+    0.708,
+    0.359
+   ],
+   "word_count": 16,
+   "text": "下焦는全部陽火의一氣가되고下焦各機關에"
+  },
+  {
+   "id": 114,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.653,
+    0.095,
+    0.678,
+    0.196
+   ],
+   "word_count": 5,
+   "text": "主要原因이된다。"
+  },
+  {
+   "id": 115,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.108,
+    0.659,
+    0.359
+   ],
+   "word_count": 13,
+   "text": "一、腎臟二、命門三、小腸四、生殖器"
+  },
+  {
+   "id": 116,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.605,
+    0.108,
+    0.631,
+    0.359
+   ],
+   "word_count": 13,
+   "text": "陽火가腎으로降火함은 곧陰水의降下다。"
+  },
+  {
+   "id": 117,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.583,
+    0.095,
+    0.608,
+    0.359
+   ],
+   "word_count": 13,
+   "text": "腎은水藏이므로全身의水氣는腎으로모인"
+  },
+  {
+   "id": 118,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.095,
+    0.586,
+    0.359
+   ],
+   "word_count": 11,
+   "text": "다。故로降火하년利水가되고利水하변降"
+  },
+  {
+   "id": 119,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.095,
+    0.56,
+    0.359
+   ],
+   "word_count": 14,
+   "text": "火가된다。伏苓、木通、澤舍、燈心等的藥이"
+  },
+  {
+   "id": 120,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.095,
+    0.535,
+    0.359
+   ],
+   "word_count": 18,
+   "text": "利水降火劑이고傷寒五苓散症이太陽表症이本"
+  },
+  {
+   "id": 121,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.095,
+    0.508,
+    0.359
+   ],
+   "word_count": 12,
+   "text": "經으로入하야邪熱이血脈에있음으로五苓"
+  },
+  {
+   "id": 122,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.095,
+    0.48,
+    0.359
+   ],
+   "word_count": 17,
+   "text": "散으로降火利水하야膀胱經의邪熱을小便으"
+  },
+  {
+   "id": 123,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.427,
+    0.095,
+    0.452,
+    0.359
+   ],
+   "word_count": 17,
+   "text": "로排泄한다。 五苓散中의肉桂는血液循環을"
+  },
+  {
+   "id": 124,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.095,
+    0.401,
+    0.359
+   ],
+   "word_count": 13,
+   "text": "一、臍下三寸을丹田이라하나니人生生命의"
+  },
+  {
+   "id": 125,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.108,
+    0.371,
+    0.284
+   ],
+   "word_count": 8,
+   "text": "根源이라하는命門의位置다。"
+  },
+  {
+   "id": 126,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.319,
+    0.119,
+    0.345,
+    0.359
+   ],
+   "word_count": 12,
+   "text": "命門은 陽火가 根據하고 秘藏하여 있는"
+  },
+  {
+   "id": 127,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.108,
+    0.317,
+    0.359
+   ],
+   "word_count": 11,
+   "text": "자리다。이자리는 곧臍腹下에中間의小腸"
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.108,
+    0.29,
+    0.359
+   ],
+   "word_count": 14,
+   "text": "位置에該當이된다。이陽火氣는飲食食物의"
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.108,
+    0.266,
+    0.359
+   ],
+   "word_count": 17,
+   "text": "消化、榮養物의升發即小腸生理作用의能"
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.218,
+    0.108,
+    0.242,
+    0.359
+   ],
+   "word_count": 11,
+   "text": "力を 이루어 주는原氣가 된다。또命門陽"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.108,
+    0.215,
+    0.359
+   ],
+   "word_count": 14,
+   "text": "火는鹽溫의發生地로서肝臟을通하고있"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.108,
+    0.193,
+    0.359
+   ],
+   "word_count": 12,
+   "text": "고一名을三焦相火 또는 毫火라 한다。命"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.108,
+    0.169,
+    0.359
+   ],
+   "word_count": 16,
+   "text": "門의位置를後世人들이兩腎中間或은右"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.108,
+    0.141,
+    0.359
+   ],
+   "word_count": 14,
+   "text": "腎等으로云云하나余는合當한理論으로"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.108,
+    0.119,
+    0.359
+   ],
+   "word_count": 11,
+   "text": "認證치않는다。證據없이牽強附合한말에"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.108,
+    0.096,
+    0.359
+   ],
+   "word_count": 10,
+   "text": "지나지않는다。草木은盤根이있고人身은"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.859,
+    0.385,
+    0.887,
+    0.637
+   ],
+   "word_count": 14,
+   "text": "命門이 있어서生命이維持하니命門은 곧"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.377,
+    0.846,
+    0.637
+   ],
+   "word_count": 14,
+   "text": "一、任脉의臍下一寸五分을氣海라한다。氣"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.385,
+    0.815,
+    0.637
+   ],
+   "word_count": 17,
+   "text": "海라는名稱도同一한命門丹田의陽火氣가"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.385,
+    0.786,
+    0.53
+   ],
+   "word_count": 5,
+   "text": "任脉으로通하는자리다。"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.736,
+    0.377,
+    0.759,
+    0.637
+   ],
+   "word_count": 16,
+   "text": "一、生殖器的陽氣作用을한다。命門陽火가"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.385,
+    0.731,
+    0.543
+   ],
+   "word_count": 9,
+   "text": "健實하면陽力이強壯하다。"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.385,
+    0.704,
+    0.637
+   ],
+   "word_count": 15,
+   "text": "以上과 같이下焦의陽火는善히秘藏하고"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.374,
+    0.68,
+    0.637
+   ],
+   "word_count": 14,
+   "text": "있음으로서生理調和가健實하다。內經曰、陰"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.374,
+    0.657,
+    0.637
+   ],
+   "word_count": 17,
+   "text": "平陽秘、精神乃治라할은水火陰陽의結合力"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.374,
+    0.615,
+    0.637
+   ],
+   "word_count": 11,
+   "text": "우리國語에陰蒸을불(火)이라하고舉丸"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.374,
+    0.588,
+    0.637
+   ],
+   "word_count": 14,
+   "text": "을 불알(火卵、生殖의眞種子)恥骨을불두덩"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.374,
+    0.561,
+    0.637
+   ],
+   "word_count": 10,
+   "text": "등으로부른다下焦陽火를指稱한말이니上"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.374,
+    0.536,
+    0.637
+   ],
+   "word_count": 9,
+   "text": "古原始로부터陰陽學으로 이루어진말이아"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.374,
+    0.51,
+    0.637
+   ],
+   "word_count": 9,
+   "text": "닌가한다。또 얼굴(頰面)이라는 말은 精神을"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.459,
+    0.374,
+    0.482,
+    0.637
+   ],
+   "word_count": 5,
+   "text": "(열)이라 하고腦를(골)이라하는데 열이 있"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.436,
+    0.374,
+    0.46,
+    0.637
+   ],
+   "word_count": 10,
+   "text": "는 골이라 하는 뜻이다。精神感覺은 腦에 있"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.374,
+    0.437,
+    0.637
+   ],
+   "word_count": 10,
+   "text": "다는 말이니 우리 말이 이렇게醫學的으로 된"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.374,
+    0.41,
+    0.637
+   ],
+   "word_count": 12,
+   "text": "것은 자못興味가 있다。腦는骨로도通한다。"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.359,
+    0.385,
+    0.382,
+    0.637
+   ],
+   "word_count": 12,
+   "text": "이와같이下焦의陽火는그作用하는生理"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.374,
+    0.355,
+    0.637
+   ],
+   "word_count": 13,
+   "text": "部分이 各各 다르게 있어도醫書는但只腎字"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.374,
+    0.328,
+    0.637
+   ],
+   "word_count": 14,
+   "text": "一箇로通稱하여 있다。漢醫書의文句는 거의"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.374,
+    0.304,
+    0.637
+   ],
+   "word_count": 9,
+   "text": "이런式으로 모두되어서 보는 사람의理解를"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.253,
+    0.374,
+    0.277,
+    0.637
+   ],
+   "word_count": 17,
+   "text": "要한다。水火陰陽의臓府生理가下溫上涼으로"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.374,
+    0.255,
+    0.637
+   ],
+   "word_count": 8,
+   "text": "되었음으로下焦는恒常温한것을좋아하고"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.374,
+    0.227,
+    0.524
+   ],
+   "word_count": 6,
+   "text": "또는凉해야養生이된다。"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.385,
+    0.205,
+    0.637
+   ],
+   "word_count": 15,
+   "text": "故로心肺は恒常清涼하고肝腎は温燉하"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.374,
+    0.178,
+    0.637
+   ],
+   "word_count": 17,
+   "text": "며脾胃中氣는不寒不熱의平和한氣運을가"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.374,
+    0.159,
+    0.637
+   ],
+   "word_count": 12,
+   "text": "지야陰陽生理의알맞는生理가되고無病健"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.374,
+    0.128,
+    0.463
+   ],
+   "word_count": 3,
+   "text": "康體를이문다。"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.081,
+    0.516,
+    0.105,
+    0.592
+   ],
+   "word_count": 4,
+   "text": "(次號繼續)"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.852,
+    0.689,
+    0.888,
+    0.902
+   ],
+   "word_count": 9,
+   "text": "漢醫學發展에朗報!"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.671,
+    0.849,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "醫師韓昇璉氏漢醫學研究에關한論文으로"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.803,
+    0.659,
+    0.826,
+    0.785
+   ],
+   "word_count": 8,
+   "text": "博士學位을獲得하기。"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.776,
+    0.671,
+    0.802,
+    0.924
+   ],
+   "word_count": 14,
+   "text": "지난八月三〇日下午二時서울大學校에서"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.659,
+    0.764,
+    0.924
+   ],
+   "word_count": 15,
+   "text": "堂에서舉行되었는바韓昇璉氏外三十三名이"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.659,
+    0.741,
+    0.924
+   ],
+   "word_count": 15,
+   "text": "博士學位를 받았는데韓昇璉氏는漢醫師韓昌"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.659,
+    0.719,
+    0.924
+   ],
+   "word_count": 12,
+   "text": "律先生의令胤으로서일찌기平壤醫專을나았"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.659,
+    0.699,
+    0.924
+   ],
+   "word_count": 16,
+   "text": "고 서울警察病院内科科長東洋醫大教授를"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.659,
+    0.678,
+    0.924
+   ],
+   "word_count": 18,
+   "text": "歷任한漢醫學學者이며漢醫學을研究하여博士"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.628,
+    0.659,
+    0.652,
+    0.924
+   ],
+   "word_count": 10,
+   "text": "學位를 받은 것은 우리나라에서臨矢인 만금"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.659,
+    0.614,
+    0.829
+   ],
+   "word_count": 12,
+   "text": "다。韓博士의學位論文內容은"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.671,
+    0.588,
+    0.924
+   ],
+   "word_count": 14,
+   "text": "主論文 東方醫學에 있어서의臟器 및 其他"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.708,
+    0.566,
+    0.924
+   ],
+   "word_count": 16,
+   "text": "動物體成分療法에關한醫史學的研究"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.722,
+    0.518,
+    0.898
+   ],
+   "word_count": 12,
+   "text": "二、東醫寶鑑의書誌學的研"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.722,
+    0.495,
+    0.924
+   ],
+   "word_count": 12,
+   "text": "三、近世朝鮮에 있어서의醫療保健"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.451,
+    0.746,
+    0.473,
+    0.841
+   ],
+   "word_count": 7,
+   "text": "事業과救荒政策"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.393,
+    0.693,
+    0.428,
+    0.846
+   ],
+   "word_count": 3,
+   "text": "交 換 台"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.365,
+    0.671,
+    0.388,
+    0.923
+   ],
+   "word_count": 18,
+   "text": "「前路」數年前에漢醫師數百名이示威하면"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.659,
+    0.366,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "서 結核은 漢藥으로 治療할 수 있다고 『메타』"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.659,
+    0.344,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "까지 撒布한事實이想起되는데木曜講座에"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.3,
+    0.659,
+    0.324,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "肺結核을治療한臨床報告を講어주시면感"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.659,
+    0.301,
+    0.739
+   ],
+   "word_count": 2,
+   "text": "謝하겠습니다。"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.671,
+    0.282,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "또한가지要求는木曜講座는臨床講座라고"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.659,
+    0.259,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "알고 있는데實際로는學術講義가 많은時間"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.659,
+    0.237,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "을消費하고 있으니 이를是正하여『患者某氏"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.659,
+    0.215,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "病이 어명한症勢를何藥을써서治療했다』는"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.659,
+    0.192,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "實地治驗を報告하여 주시면 종짓고 學會報"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.659,
+    0.172,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "에도理論이나推想論로라治験談을많이揭"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.659,
+    0.148,
+    0.802
+   ],
+   "word_count": 4,
+   "text": "載하여 주시기 바랍니다。"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.671,
+    0.128,
+    0.859
+   ],
+   "word_count": 11,
+   "text": "「以下略」學會の繁榮을 빌면서。"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.802,
+    0.104,
+    0.907
+   ],
+   "word_count": 5,
+   "text": "서울 廟洞 沈生"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.451,
+    0.949,
+    0.532,
+    0.96
+   ],
+   "word_count": 2,
+   "text": "— 4 —"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-146\n\n# 漢醫學の再認識\n\n**李相洽(上)**\n\n恒用하는 말에 失性이니 失真이니 하는 말 있다。郎自身の 本性을 잃었다는 것、眞\n\n精神이 없다는 말이다。失性으로變하여 가면\n\n雜된 것이 되고 완전히變하면 미친 것이 되\n\n여서 本然의 그 참다운 精神을 찾아 볼 수 없\n\n게 된다。또는 그 穩全한 精神이 있음으로서\n\n特殊性、貴重品이라는 이름이 있다。\n\n近來 漢方醫學의 存在를 살피보면 科學時代\n\n에 沈滯의 退步를 거듭한 나머지 數千年을 이\n\n어나리는 東洋의 固有한 陰陽原理를 떠나서\n\n그 무엇으로 變하여 지나 않을가 하는 杞憂\n\n도 없지 않다。 왜냐하면 漢方醫學은 그 思考方\n\n式이 西醫學과 根本的 으로 다르게 되여서 生\n\n理、病理、藥理等 모든部門이 陰陽理를 本性\n\n으로 하는學問이기 때문에 이 陰陽說을 否認\n\n하고 或은 迷信으로 돌리어 廢棄를 主張하며\n\n或은 符號的使用으로 認識하야 本然의 原理原\n\n則을 떠나서 一箇의 標識文으로 使用하려는\n\n等으로 指向을 못잡고 混亂한 現狀이니 말이\n\n研究는 限이 없다。研究할 수록 새로운 知\n\n識을 가지게 되고 發展의 길이 열리게 되는\n\n것이다。\n\n科學은 科學이요 陰陽은 陰陽으니 微然한\n\n두가지로서 그 本性이 다르다。陰陽學은 上古 로부터 나려오는 東洋의 道德的 學問이니所 謂 仁義禮智信이라는 心性論도 이 陰陽의 原 理로 된 것이요 心肝脾肺腎의 醫學上 五藏生\n\n理論도 이 陰陽原理에 根據한 것이다。決코\n\n架空的이나 符號式으로 使用하는 것이 아니다\n\n어디까지나 現實主義요 一毫도 虛僞가 없음을\n\n나는 確證하려 한다。저 五行生克說은 趣旨가\n\n다른 것이니 이것을 原理로 認識하면 絕對로\n\n不可한 것이며 또는 陰陽을 神秘하게 어렵게\n\n生覺하야 聖人이 아니면 알지 못한다고 誤解\n\n해도 아니된다。陰陽은 아주 條理있고 系統있\n\n는 平易한 學問으로 神구던지 배울수 있는 것\n\n이니 先賢의 訓辭에「平易從容、自表而裡、及\n\n其實之萬事一理[라 하는 글이 있다。要컨대\n\n研究의 時日을 가지면 다 알수 있다는 말이다\n\n그런데 이 陰陽은 累千年을 나려오며 使用\n\n한 결과가 아주 복잡하게 되여서 初心者는 그\n\n것이 무엇인지 알수 없게 되어 있다。또는 事\n\n實上 迷信의 占術용으로 흘려서 이것이 漢醫\n\n學中애 混同되어 있는 것을 分別하여야 된다\n\n고 본다。이것이 非科學의 稱號를 받는 것이\n\n다。그러므로 나는 漢醫書에서 나오는 陰陽說\n\n中에서 正統的 原理論과 占法용으로 混同된\n\n雜說陰陽은 細密이 分離하야 깨끗이 整理하여\n\n아 된다고 본다。筆者本來無識한意見으로서\n\n敢히曰可曰否를 말하는 것은 極히 陳擺한 일\n\n이오나 일찌기이에 對한 管見이 있어서 그의\n\n一端을 적어보려 하니諸先生은 아낌없는 批\n\n- 2 -\n\n**1-147**\n\n評과 共鳴을 던져서 沈滯한 斯學을 再建하여\n누구에게도 落後가 되지 않도록 懇切히 바란다。\n\n孔子繫辭傳에 曰、伏義氏가 仰觀俯察하여\n\n始畫奇偶라 하고尙書洪範에 曰、在昔鯨이 汩陳\n\n其五行이라 하는句節이 있는데 이것이 陰陽\n\n五行説이 있는 始初로 思料한다。이에 이런\n\n陰陽説은 依據없이 이룬 것이 아니오 그러한\n\n原理를表現하는證據物이 있어서된것이다。\n\n이것이 即河洛理數라 하는 것이니 이것이 陰\n\n陽學的鼻祖로正統이 되는 것이며陰陽을研\n\n究하려면 이외에는 다른 것이 없다。 이것이\n\n다시 後世로 나려오며 많은 術士들이 五行生\n\n克說로解釋되어現在까지流行되고 있는것\n\n이니 또한占術法으로専用되어 있음을 알\n\n河洛理數는陰陽의生成理를無言表示한것\n\n이며實理를 말하는現實的主義다。조금이라\n\n도虛僞的迷信論이 아니다。占法術者들은 다\n\n시이河洛理數를 또根據하여各種占術書를\n\n創案하여 놓았으니 그大綱을列舉하면周易、\n\n火珠林、太乙、奇門、三傳四課等으로되며이\n\n外에도許多히 있고 또는 이것占書內容들이\n\n共通性이 있어서漢醫書中에도引用合용으로\n\n되어있다。그中에도 가장顯著한 것이問題의\n\n難經이며黃帝素問이나仲景傷寒에도이占法\n\n說이 合用 包含의어 있음을 알 수 있다。\n\n漢醫書에 사용하는 陰陽說은 쉬운 文字들이\n\n다。即男女寒熱表裡虛實出入升降進退\n\n左右浮沈强弱集散動靜氣血明暗水火金\n\n木等으로되고陰陽이合實한原理를中氣라\n\n하며 이 中氣를 五行의 土라 하고 이것을 臟\n\n腑生理에脾胃呼稱한다。以上十六對用語\n\n만 가지고研究에足하며所謂相生相克說은論\n\n하려하지 않는다。生克說은 本是占法에 基\n\n本知識으로 되여서 있는 것이니醫學에는 使\n\n用할必要가 없는 것으로생각한다。生克說은\n\n그理由가陰陽二氣에過不及을調節하는理\n\n論에 不過하나 現實과는差異가 있고 또는臓\n\n腑五行生理가陰陽의相對性原理가있어서이\n\n것이調節되는 것이며 더구나 漢方治療方式은\n\n한가지 五行調節法이라고 하여 좋을 것이다。\n\n內經에 曰、寒者熱之、熱者寒之、散者收之、損\n\n者益之、調其氣、使之平也等の 말이調節治療\n\n法이다。何必異說에 生克理論을引用할必要\n\n水升火降이 잘되면百病이不生하고健康이\n\n총다는 것이 漢方理論이다。이에 對하야 一言\n\n人身을 五行으로 말한다고 하어서 五行이\n\n身中에서別途로 있는 것이 아니다。五臟六腑皮肉\n\n氣血이 即五行이다。氣血臟腑의 生理組織과\n\n血液循環의 上下活動이 모두陰陽五行의 原理\n\n로解釋되고病理도陰陽生理에依據하야\n\n障害點을 말하며藥理도亦是陰陽二氣의不\n\n和한 것을同一한陰陽二氣의氣味로 이것을調\n\n- 3 -\n\n1-148\n\n陰水の結合力이健全한까닭이다。萬一에陰\n\n水力이不足하면 陽火熱이 熾盛하야 도리어\n\n陰血이枯渴하고百病이發生하며終乃는自\n\n焚其宅으로結合體가崩敗하야死亡에至한다。\n\n內經에曰壯火食氣라하니即이것이다。\n\n陽火가下하야腎中을宅으로하고있음은\n\n腎을代表하야 말한것이다。陽火가下濟하면\n\n下焦는全部陽火의一氣가되고下焦各機關에\n\n主要原因이된다。\n\n一、腎臟二、命門三、小腸四、生殖器\n\n陽火가腎으로降火함은 곧陰水의降下다。\n\n腎은水藏이므로全身의水氣는腎으로모인\n\n다。故로降火하년利水가되고利水하변降\n\n火가된다。伏苓、木通、澤舍、燈心等的藥이\n\n利水降火劑이고傷寒五苓散症이太陽表症이本\n\n經으로入하야邪熱이血脈에있음으로五苓\n\n散으로降火利水하야膀胱經의邪熱을小便으\n\n로排泄한다。 五苓散中의肉桂는血液循環을\n\n一、臍下三寸을丹田이라하나니人生生命의\n\n根源이라하는命門의位置다。\n\n命門은 陽火가 根據하고 秘藏하여 있는\n\n자리다。이자리는 곧臍腹下에中間의小腸\n\n位置에該當이된다。이陽火氣는飲食食物의\n\n消化、榮養物의升發即小腸生理作用의能\n\n力を 이루어 주는原氣가 된다。또命門陽\n\n火는鹽溫의發生地로서肝臟을通하고있\n\n고一名을三焦相火 또는 毫火라 한다。命\n\n門의位置를後世人들이兩腎中間或은右\n\n腎等으로云云하나余는合當한理論으로\n\n認證치않는다。證據없이牽強附合한말에\n\n지나지않는다。草木은盤根이있고人身은\n\n命門이 있어서生命이維持하니命門은 곧\n\n一、任脉의臍下一寸五分을氣海라한다。氣\n\n海라는名稱도同一한命門丹田의陽火氣가\n\n任脉으로通하는자리다。\n\n一、生殖器的陽氣作用을한다。命門陽火가\n\n健實하면陽力이強壯하다。\n\n以上과 같이下焦의陽火는善히秘藏하고\n\n있음으로서生理調和가健實하다。內經曰、陰\n\n平陽秘、精神乃治라할은水火陰陽의結合力\n\n우리國語에陰蒸을불(火)이라하고舉丸\n\n을 불알(火卵、生殖의眞種子)恥骨을불두덩\n\n등으로부른다下焦陽火를指稱한말이니上\n\n古原始로부터陰陽學으로 이루어진말이아\n\n닌가한다。또 얼굴(頰面)이라는 말은 精神을\n\n(열)이라 하고腦를(골)이라하는데 열이 있\n\n는 골이라 하는 뜻이다。精神感覺은 腦에 있\n\n다는 말이니 우리 말이 이렇게醫學的으로 된\n\n것은 자못興味가 있다。腦는骨로도通한다。\n\n이와같이下焦의陽火는그作用하는生理\n\n部分이 各各 다르게 있어도醫書는但只腎字\n\n一箇로通稱하여 있다。漢醫書의文句는 거의\n\n이런式으로 모두되어서 보는 사람의理解를\n\n要한다。水火陰陽의臓府生理가下溫上涼으로\n\n되었음으로下焦는恒常温한것을좋아하고\n\n또는凉해야養生이된다。\n\n故로心肺は恒常清涼하고肝腎は温燉하\n\n며脾胃中氣는不寒不熱의平和한氣運을가\n\n지야陰陽生理의알맞는生理가되고無病健\n\n康體를이문다。\n\n## (次號繼續)\n\n## 漢醫學發展에朗報!\n\n醫師韓昇璉氏漢醫學研究에關한論文으로\n\n博士學位을獲得하기。\n\n지난八月三〇日下午二時서울大學校에서\n\n堂에서舉行되었는바韓昇璉氏外三十三名이\n\n博士學位를 받았는데韓昇璉氏는漢醫師韓昌\n\n律先生의令胤으로서일찌기平壤醫專을나았\n\n고 서울警察病院内科科長東洋醫大教授를\n\n歷任한漢醫學學者이며漢醫學을研究하여博士\n\n學位를 받은 것은 우리나라에서臨矢인 만금\n\n다。韓博士의學位論文內容은\n\n主論文 東方醫學에 있어서의臟器 및 其他\n\n動物體成分療法에關한醫史學的研究\n\n二、東醫寶鑑의書誌學的研\n\n三、近世朝鮮에 있어서의醫療保健\n\n事業과救荒政策\n\n## 交 換 台\n\n「前路」數年前에漢醫師數百名이示威하면\n\n서 結核은 漢藥으로 治療할 수 있다고 『메타』\n\n까지 撒布한事實이想起되는데木曜講座에\n\n肺結核을治療한臨床報告を講어주시면感\n\n謝하겠습니다。\n\n또한가지要求는木曜講座는臨床講座라고\n\n알고 있는데實際로는學術講義가 많은時間\n\n을消費하고 있으니 이를是正하여『患者某氏\n\n病이 어명한症勢를何藥을써서治療했다』는\n\n實地治驗を報告하여 주시면 종짓고 學會報\n\n에도理論이나推想論로라治験談을많이揭\n\n載하여 주시기 바랍니다。\n\n「以下略」學會の繁榮을 빌면서。\n\n서울 廟洞 沈生\n\n— 4 —",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-146\n[HEADER] [Unreadable]\n漢醫學の再認識\n相洽(上)\n恒用하는 말에 失性이니 失真이니 하는 말 있다。郎自身の 本性을 잃었다는 것、眞\n그 연구 自體가 그 根本的 原\n지 말고 이것에서 더 나은 훌륭\n것아 보자고 하는것이 아닌가?\n精神이 없다는 말이다。失性으로變하여 가면\n十年來에 經驗과 實績을 쌓아가\n雜된 것이 되고 완전히變하면 미친 것이 되\n여서 本然의 그 참다운 精神을 찾아 볼 수 없\n다。但後人의 研究力이 없어\n게 된다。또는 그 穩全한 精神이 있음으로서\n는 것이며 또는 그의 本性을\n特殊性、貴重品이라는 이름이 있다。\n하려 하는 데서도 研究가 아니\n近來 漢方醫學의 存在를 살피보면 科學時代\n敢로 幸어나 그 本性을 일치 않\n에 沈滯의 退步를 거듭한 나머지 數千年을 이\n研究하고 科學的으로 再認識하\n어나리는 東洋의 固有한 陰陽原理를 떠나서\n보태고 荒唐한 것은 제처서\n그 무엇으로 變하여 지나 않을가 하는 杞憂\n있으며 良藥의 発見이 생기년\n도 없지 않다。 왜냐하면 漢方醫學은 그 思考方\n功도 功이려니와 失性이 아니\n式이 西醫學과 根本的 으로 다르게 되여서 生\n되지 않을가 한다。\n理、病理、藥理等 모든部門이 陰陽理를 本性\n知識이 있어야 한다。基礎知識\n으로 하는學問이기 때문에 이 陰陽說을 否認\n줄의 글뜻조차 理解치 못하는\n하고 或은 迷信으로 돌리어 廢棄를 主張하며\n研究를 한다 할 것인가。더구\n或은 符號的使用으로 認識하야 本然의 原理原\n해야 窮理會心의 勤苦工夫는\n則을 떠나서 一箇의 標識文으로 使用하려는\n섭사리 무슨 秘方이나 하나 얻\n等으로 指向을 못잡고 混亂한 現狀이니 말이\n잘된 經驗 方이나 만났으면 하\n心만 가지도 큰 深奥한 眞理를\n究는 億萬年 가도 이루지 못할\n研究는 限이 없다。研究할 수록 새로운 知\n것이다。\n이요 陰陽은 陰陽이니 儼然한\n識을 가지게 되고 發展의 길이 열리게 되는\n두가지로서 그 本性이 다르다。陰陽學은 上古 로부터 나려오는 東洋의 道德的 學問이니所 謂 仁義禮智信이라는 心性論도 이 陰陽의 原 理로 된 것이요 心肝脾肺腎의 醫學上 五藏生\n理論도 이 陰陽原理에 根據한 것이다。決코\n架空的이나 符號式으로 使用하는 것이 아니다\n어디까지나 現實主義요 一毫도 虛僞가 없음을\n나는 確證하려 한다。저 五行生克說은 趣旨가\n다른 것이니 이것을 原理로 認識하면 絕對로\n不可한 것이며 또는 陰陽을 神秘하게 어렵게\n生覺하야 聖人이 아니면 알지 못한다고 誤解\n해도 아니된다。陰陽은 아주 條理있고 系統있\n는 平易한 學問으로 神구던지 배울수 있는 것\n이니 先賢의 訓辭에「平易從容、自表而裡、及\n其實之萬事一理[라 하는 글이 있다。要컨대\n研究의 時日을 가지면 다 알수 있다는 말이다\n그런데 이 陰陽은 累千年을 나려오며 使用\n한 결과가 아주 복잡하게 되여서 初心者는 그\n것이 무엇인지 알수 없게 되어 있다。또는 事\n實上 迷信의 占術용으로 흘려서 이것이 漢醫\n學中애 混同되어 있는 것을 分別하여야 된다\n고 본다。이것이 非科學의 稱號를 받는 것이\n다。그러므로 나는 漢醫書에서 나오는 陰陽說\n中에서 正統的 原理論과 占法용으로 混同된\n雜說陰陽은 細密이 分離하야 깨끗이 整理하여\n아 된다고 본다。筆者本來無識한意見으로서\n敢히曰可曰否를 말하는 것은 極히 陳擺한 일\n이오나 일찌기이에 對한 管見이 있어서 그의\n一端을 적어보려 하니諸先生은 아낌없는 批\n[FOOTER] - 2 -\n\n=== page 2 ===\n[HEADER] 1-147\n評과 共鳴을 던져서 沈滯한 斯學을 再建하여\n누구에게도 落後가 되지 않도록 懇切히 바란다。\n孔子繫辭傳에 曰、伏義氏가 仰觀俯察하여\n始畫奇偶라 하고尙書洪範에 曰、在昔鯨이 汩陳\n其五行이라 하는句節이 있는데 이것이 陰陽\n五行説이 있는 始初로 思料한다。이에 이런\n陰陽説은 依據없이 이룬 것이 아니오 그러한\n原理를表現하는證據物이 있어서된것이다。\n이것이 即河洛理數라 하는 것이니 이것이 陰\n陽學的鼻祖로正統이 되는 것이며陰陽을研\n究하려면 이외에는 다른 것이 없다。 이것이\n다시 後世로 나려오며 많은 術士들이 五行生\n克說로解釋되어現在까지流行되고 있는것\n이니 또한占術法으로専用되어 있음을 알\n河洛理數는陰陽의生成理를無言表示한것\n이며實理를 말하는現實的主義다。조금이라\n도虛僞的迷信論이 아니다。占法術者들은 다\n시이河洛理數를 또根據하여各種占術書를\n創案하여 놓았으니 그大綱을列舉하면周易、\n火珠林、太乙、奇門、三傳四課等으로되며이\n外에도許多히 있고 또는 이것占書內容들이\n共通性이 있어서漢醫書中에도引用合용으로\n되어있다。그中에도 가장顯著한 것이問題의\n難經이며黃帝素問이나仲景傷寒에도이占法\n說이 合用 包含의어 있음을 알 수 있다。\n漢醫書에 사용하는 陰陽說은 쉬운 文字들이\n다。即男女寒熱表裡虛實出入升降進退\n左右浮沈强弱集散動靜氣血明暗水火金\n木等으로되고陰陽이合實한原理를中氣라\n하며 이 中氣를 五行의 土라 하고 이것을 臟\n腑生理에脾胃呼稱한다。以上十六對用語\n만 가지고研究에足하며所謂相生相克說은論\n하려하지 않는다。生克說은 本是占法에 基\n本知識으로 되여서 있는 것이니醫學에는 使\n用할必要가 없는 것으로생각한다。生克說은\n그理由가陰陽二氣에過不及을調節하는理\n論에 不過하나 現實과는差異가 있고 또는臓\n腑五行生理가陰陽의相對性原理가있어서이\n것이調節되는 것이며 더구나 漢方治療方式은\n한가지 五行調節法이라고 하여 좋을 것이다。\n內經에 曰、寒者熱之、熱者寒之、散者收之、損\n者益之、調其氣、使之平也等の 말이調節治療\n法이다。何必異說에 生克理論을引用할必要\n水升火降이 잘되면百病이不生하고健康이\n총다는 것이 漢方理論이다。이에 對하야 一言\n人身을 五行으로 말한다고 하어서 五行이\n身中에서別途로 있는 것이 아니다。五臟六腑皮肉\n氣血이 即五行이다。氣血臟腑의 生理組織과\n血液循環의 上下活動이 모두陰陽五行의 原理\n로解釋되고病理도陰陽生理에依據하야\n障害點을 말하며藥理도亦是陰陽二氣의不\n和한 것을同一한陰陽二氣의氣味로 이것을調\n節治療하는 것이다。故로 漢醫書는 陰陽을 除하면 거의 다른 말이 없을 程度로 되어 있다。\n陰陽原理가 水는 下에 있고 火는 上에 있는 것이 本性이지만 一箇의 生物形體가 되면 火는 下로 오고 水는 上으로 가서 서로 互交가 되어지는 原則이 있다。이렇게 水火陰陽이 互交가 되면 活動性이 생긴다。 이것을 生이라 한 다。 生體가 죽으면 火는 本來 제자리 上으로 도라가서 飛散으로 가버린다。 故로 水火陰陽 이 交合하면 生이요 分離하면 死이니 이것이 陰陽生死의 大義다。\n故로 人身臓腑의 生理를 보면 陰水의 腎臓 은 位置가 下에 在하지만 그 陰水의 血液은 上으로 올라가서 心臓에 있게 되고 陽火의 心 臟은 位置가 上에 在하지만 그 陽火의 溫氣는 下로 나려가서 腎臓에 있게 된다。 水는 血液 이 요 陰寒이 本性이며 火는 溫氣요 陽熱이 本 性이니 水火가 結合하면 水血液의 陰寒성이 火溫氣의 陽熱성을 받아서 血液이 溫和하게 되고 流動性을 이룬다。\n故로 漢方에서 血을 治療할때에 順氣爲先으로 陽火氣를 먼저 調治해야 血行을 利롭게 한다。 血液은 循環만 잘되면 順理인 까닭이다。 또는 氣를 治療할 때에 血을 同調해야 陽火氣 의 結合體를 튼튼히 한다。 陽火氣는 炎上이 本性이며 陰水에 結合力이 不足하면 陽火飛 升이 憂慮됨으로 陽氣를 補하려면 水の 陰血 을 同時에 補해야 陽火의 根據를 健實히 하는 것이다。 陽火가 下焦에 善伏하여 있는 것은\n[FOOTER] - 3 -\n\n=== page 3 ===\n[HEADER] 1-148\n陰水の結合力이健全한까닭이다。萬一에陰\n水力이不足하면 陽火熱이 熾盛하야 도리어\n陰血이枯渴하고百病이發生하며終乃는自\n焚其宅으로結合體가崩敗하야死亡에至한다。\n內經에曰壯火食氣라하니即이것이다。\n陽火가下하야腎中을宅으로하고있음은\n腎을代表하야 말한것이다。陽火가下濟하면\n下焦는全部陽火의一氣가되고下焦各機關에\n主要原因이된다。\n一、腎臟二、命門三、小腸四、生殖器\n陽火가腎으로降火함은 곧陰水의降下다。\n腎은水藏이므로全身의水氣는腎으로모인\n다。故로降火하년利水가되고利水하변降\n火가된다。伏苓、木通、澤舍、燈心等的藥이\n利水降火劑이고傷寒五苓散症이太陽表症이本\n經으로入하야邪熱이血脈에있음으로五苓\n散으로降火利水하야膀胱經의邪熱을小便으\n로排泄한다。 五苓散中의肉桂는血液循環을\n一、臍下三寸을丹田이라하나니人生生命의\n根源이라하는命門의位置다。\n命門은 陽火가 根據하고 秘藏하여 있는\n자리다。이자리는 곧臍腹下에中間의小腸\n位置에該當이된다。이陽火氣는飲食食物의\n消化、榮養物의升發即小腸生理作用의能\n力を 이루어 주는原氣가 된다。또命門陽\n火는鹽溫의發生地로서肝臟을通하고있\n고一名을三焦相火 또는 毫火라 한다。命\n門의位置를後世人들이兩腎中間或은右\n腎等으로云云하나余는合當한理論으로\n認證치않는다。證據없이牽強附合한말에\n지나지않는다。草木은盤根이있고人身은\n命門이 있어서生命이維持하니命門은 곧\n一、任脉의臍下一寸五分을氣海라한다。氣\n海라는名稱도同一한命門丹田의陽火氣가\n任脉으로通하는자리다。\n一、生殖器的陽氣作用을한다。命門陽火가\n健實하면陽力이強壯하다。\n以上과 같이下焦의陽火는善히秘藏하고\n있음으로서生理調和가健實하다。內經曰、陰\n平陽秘、精神乃治라할은水火陰陽의結合力\n우리國語에陰蒸을불(火)이라하고舉丸\n을 불알(火卵、生殖의眞種子)恥骨을불두덩\n등으로부른다下焦陽火를指稱한말이니上\n古原始로부터陰陽學으로 이루어진말이아\n닌가한다。또 얼굴(頰面)이라는 말은 精神을\n(열)이라 하고腦를(골)이라하는데 열이 있\n는 골이라 하는 뜻이다。精神感覺은 腦에 있\n다는 말이니 우리 말이 이렇게醫學的으로 된\n것은 자못興味가 있다。腦는骨로도通한다。\n이와같이下焦의陽火는그作用하는生理\n部分이 各各 다르게 있어도醫書는但只腎字\n一箇로通稱하여 있다。漢醫書의文句는 거의\n이런式으로 모두되어서 보는 사람의理解를\n要한다。水火陰陽의臓府生理가下溫上涼으로\n되었음으로下焦는恒常温한것을좋아하고\n또는凉해야養生이된다。\n故로心肺は恒常清涼하고肝腎は温燉하\n며脾胃中氣는不寒不熱의平和한氣運을가\n지야陰陽生理의알맞는生理가되고無病健\n康體를이문다。\n(次號繼續)\n漢醫學發展에朗報!\n醫師韓昇璉氏漢醫學研究에關한論文으로\n博士學位을獲得하기。\n지난八月三〇日下午二時서울大學校에서\n堂에서舉行되었는바韓昇璉氏外三十三名이\n博士學位를 받았는데韓昇璉氏는漢醫師韓昌\n律先生의令胤으로서일찌기平壤醫專을나았\n고 서울警察病院内科科長東洋醫大教授를\n歷任한漢醫學學者이며漢醫學을研究하여博士\n學位를 받은 것은 우리나라에서臨矢인 만금\n다。韓博士의學位論文內容은\n主論文 東方醫學에 있어서의臟器 및 其他\n動物體成分療法에關한醫史學的研究\n二、東醫寶鑑의書誌學的研\n三、近世朝鮮에 있어서의醫療保健\n事業과救荒政策\n交 換 台\n「前路」數年前에漢醫師數百名이示威하면\n서 結核은 漢藥으로 治療할 수 있다고 『메타』\n까지 撒布한事實이想起되는데木曜講座에\n肺結核을治療한臨床報告を講어주시면感\n謝하겠습니다。\n또한가지要求는木曜講座는臨床講座라고\n알고 있는데實際로는學術講義가 많은時間\n을消費하고 있으니 이를是正하여『患者某氏\n病이 어명한症勢를何藥을써서治療했다』는\n實地治驗を報告하여 주시면 종짓고 學會報\n에도理論이나推想論로라治験談을많이揭\n載하여 주시기 바랍니다。\n「以下略」學會の繁榮을 빌면서。\n서울 廟洞 沈生\n[FOOTER] — 4 —",
+  "restored_original": "漢醫學의 再認識\n相洽(上)\n恒用하는 말에 失性이니 失真이니 하는 말 있다。郎自身の 本性을 잃었다는 것、眞\n그 연구 自體가 그 根本的 原\n지 말고 이것에서 더 나은 훌륭\n것아 보자고 하는것이 아닌가?\n精神이 없다는 말이다。失性으로變하여 가면\n十年來에 經驗과 實績을 쌓아가\n雜된 것이 되고 완전히變하면 미친 것이 되\n여서 本然의 그 참다운 精神을 찾아 볼 수 없\n다。但後人의 研究力이 없어\n게 된다。또는 그 穩全한 精神이 있음으로서\n는 것이며 또는 그의 本性을\n特殊性、貴重品이라는 이름이 있다。\n하려 하는 데서도 研究가 아니\n近來 漢方醫學의 存在를 살피보면 科學時代\n敢로 幸어나 그 本性을 일치 않\n에 沈滯의 退步를 거듭한 나머지 數千年을 이\n研究하고 科學的으로 再認識하\n어나리는 東洋의 固有한 陰陽原理를 떠나서\n보태고 荒唐한 것은 제처서\n그 무엇으로 變하여 지나 않을가 하는 杞憂\n있으며 良藥의 発見이 생기년\n도 없지 않다。 왜냐하면 漢方醫學은 그 思考方\n功도 功이려니와 失性이 아니\n式이 西醫學과 根本的 으로 다르게 되여서 生\n되지 않을가 한다。\n理、病理、藥理等 모든部門이 陰陽理를 本性\n知識이 있어야 한다。基礎知識\n으로 하는學問이기 때문에 이 陰陽說을 否認\n줄의 글뜻조차 理解치 못하는\n하고 或은 迷信으로 돌리어 廢棄를 主張하며\n研究를 한다 할 것인가。더구\n或은 符號的使用으로 認識하야 本然의 原理原\n해야 窮理會心의 勤苦工夫는\n則을 떠나서 一箇의 標識文으로 使用하려는\n섭사리 무슨 秘方이나 하나 얻\n等으로 指向을 못잡고 混亂한 現狀이니 말이\n잘된 經驗 方이나 만났으면 하\n心만 가지도 큰 深奥한 眞理를\n究는 億萬年 가도 이루지 못할\n研究는 限이 없다。研究할 수록 새로운 知\n이요 陰陽은 陰陽이니 儼然한\n識을 가지게 되고 發展의 길이 열리게 되는\n두가지로서 그 本性이 다르다。陰陽學은 上古 로부터 나려오는 東洋의 道德的 學問이니所 謂 仁義禮智信이라는 心性論도 이 陰陽의 原 理로 된 것이요 心肝脾肺腎의 醫學上 五藏生\n理論도 이 陰陽原理에 根據한 것이다。決코\n架空的이나 符號式으로 使用하는 것이 아니다\n어디까지나 現實主義요 一毫도 虛僞가 없음을\n나는 確證하려 한다。저 五行生克說은 趣旨가\n다른 것이니 이것을 原理로 認識하면 絕對로\n不可한 것이며 또는 陰陽을 神秘하게 어렵게\n生覺하야 聖人이 아니면 알지 못한다고 誤解\n해도 아니된다。陰陽은 아주 條理있고 系統있\n는 平易한 學問으로 神구던지 배울수 있는 것\n이니 先賢의 訓辭에「平易從容、自表而裡、及\n其實之萬事一理[라 하는 글이 있다。要컨대\n研究의 時日을 가지면 다 알수 있다는 말이다\n그런데 이 陰陽은 累千年을 나려오며 使用\n한 결과가 아주 복잡하게 되여서 初心者는 그\n것이 무엇인지 알수 없게 되어 있다。또는 事\n實上 迷信의 占術용으로 흘려서 이것이 漢醫\n學中애 混同되어 있는 것을 分別하여야 된다\n고 본다。이것이 非科學의 稱號를 받는 것이\n다。그러므로 나는 漢醫書에서 나오는 陰陽說\n中에서 正統的 原理論과 占法용으로 混同된\n雜說陰陽은 細密이 分離하야 깨끗이 整理하여\n아 된다고 본다。筆者本來無識한意見으로서\n敢히曰可曰否를 말하는 것은 極히 陳擺한 일\n이오나 일찌기이에 對한 管見이 있어서 그의\n一端을 적어보려 하니諸先生은 아낌없는 批\n\n評과 共鳴을 던져서 沈滯한 斯學을 再建하여\n누구에게도 落後가 되지 않도록 懇切히 바란다。\n孔子繫辭傳에 曰、伏義氏가 仰觀俯察하여\n始畫奇偶라 하고尙書洪範에 曰、在昔鯨이 汩陳\n其五行이라 하는句節이 있는데 이것이 陰陽\n五行説이 있는 始初로 思料한다。이에 이런\n陰陽説은 依據없이 이룬 것이 아니오 그러한\n原理를表現하는證據物이 있어서된것이다。\n이것이 即河洛理數라 하는 것이니 이것이 陰\n陽學的鼻祖로正統이 되는 것이며陰陽을研\n究하려면 이외에는 다른 것이 없다。 이것이\n다시 後世로 나려오며 많은 術士들이 五行生\n克說로解釋되어現在까지流行되고 있는것\n이니 또한占術法으로専用되어 있음을 알\n河洛理數는陰陽의生成理를無言表示한것\n이며實理를 말하는現實的主義다。조금이라\n도虛僞的迷信論이 아니다。占法術者들은 다\n시이河洛理數를 또根據하여各種占術書를\n創案하여 놓았으니 그大綱을列舉하면周易、\n火珠林、太乙、奇門、三傳四課等으로되며이\n外에도許多히 있고 또는 이것占書內容들이\n共通性이 있어서漢醫書中에도引用合용으로\n되어있다。그中에도 가장顯著한 것이問題의\n難經이며黃帝素問이나仲景傷寒에도이占法\n說이 合用 包含의어 있음을 알 수 있다。\n漢醫書에 사용하는 陰陽說은 쉬운 文字들이\n다。即男女寒熱表裡虛實出入升降進退\n左右浮沈强弱集散動靜氣血明暗水火金\n木等으로되고陰陽이合實한原理를中氣라\n하며 이 中氣를 五行의 土라 하고 이것을 臟\n腑生理에脾胃呼稱한다。以上十六對用語\n만 가지고研究에足하며所謂相生相克說은論\n하려하지 않는다。生克說은 本是占法에 基\n本知識으로 되여서 있는 것이니醫學에는 使\n用할必要가 없는 것으로생각한다。生克說은\n그理由가陰陽二氣에過不及을調節하는理\n論에 不過하나 現實과는差異가 있고 또는臓\n腑五行生理가陰陽의相對性原理가있어서이\n것이調節되는 것이며 더구나 漢方治療方式은\n한가지 五行調節法이라고 하여 좋을 것이다。\n內經에 曰、寒者熱之、熱者寒之、散者收之、損\n者益之、調其氣、使之平也等の 말이調節治療\n法이다。何必異說에 生克理論을引用할必要\n水升火降이 잘되면百病이不生하고健康이\n총다는 것이 漢方理論이다。이에 對하야 一言\n人身을 五行으로 말한다고 하어서 五行이\n身中에서別途로 있는 것이 아니다。五臟六腑皮肉\n氣血이 即五行이다。氣血臟腑의 生理組織과\n血液循環의 上下活動이 모두陰陽五行의 原理\n로解釋되고病理도陰陽生理에依據하야\n障害點을 말하며藥理도亦是陰陽二氣의不\n和한 것을同一한陰陽二氣의氣味로 이것을調\n節治療하는 것이다。故로 漢醫書는 陰陽을 除하면 거의 다른 말이 없을 程度로 되어 있다。\n陰陽原理가 水는 下에 있고 火는 上에 있는 것이 本性이지만 一箇의 生物形體가 되면 火는 下로 오고 水는 上으로 가서 서로 互交가 되어지는 原則이 있다。이렇게 水火陰陽이 互交가 되면 活動性이 생긴다。 이것을 生이라 한 다。 生體가 죽으면 火는 本來 제자리 上으로 도라가서 飛散으로 가버린다。 故로 水火陰陽 이 交合하면 生이요 分離하면 死이니 이것이 陰陽生死의 大義다。\n故로 人身臓腑의 生理를 보면 陰水의 腎臓 은 位置가 下에 在하지만 그 陰水의 血液은 上으로 올라가서 心臓에 있게 되고 陽火의 心 臟은 位置가 上에 在하지만 그 陽火의 溫氣는 下로 나려가서 腎臓에 있게 된다。 水는 血液 이 요 陰寒이 本性이며 火는 溫氣요 陽熱이 本 性이니 水火가 結合하면 水血液의 陰寒성이 火溫氣의 陽熱성을 받아서 血液이 溫和하게 되고 流動性을 이룬다。\n故로 漢方에서 血을 治療할때에 順氣爲先으로 陽火氣를 먼저 調治해야 血行을 利롭게 한다。 血液은 循環만 잘되면 順理인 까닭이다。 또는 氣를 治療할 때에 血을 同調해야 陽火氣 의 結合體를 튼튼히 한다。 陽火氣는 炎上이 本性이며 陰水에 結合力이 不足하면 陽火飛 升이 憂慮됨으로 陽氣를 補하려면 水の 陰血 을 同時에 補해야 陽火의 根據를 健實히 하는 것이다。 陽火가 下焦에 善伏하여 있는 것은\n\n陰水의 結合力이 健全한 까닭이다。萬一에 陰\n水力이 不足하면 陽火熱이 熾盛하야 도리어\n陰血이 枯渴하고 百病이 發生하며 終乃는 自\n焚其宅으로 結合體가 崩敗하야 死亡에 至한다。\n內經에 曰 壯火食氣라 하니 即이 것이다。\n陽火가 下하야 腎中을 宅으로 하고 있음은\n腎을 代表하야 말한 것이다。陽火가 下濟하면\n下焦는 全部 陽火의 一氣가 되고 下焦 各機關에\n主要原因이 된다。\n一、腎臟 二、命門 三、小腸 四、生殖器\n陽火가 腎으로 降火함은 곧 陰水의 降下다。\n腎은 水藏이므로 全身의 水氣는 腎으로 모인다。\n故로 降火하면 利水가 되고 利水하면 降火가 된다。\n伏苓、木通、澤舍、燈心 等의 藥이 利水降火劑이고\n傷寒 五苓散 症이 太陽 表症이 本經으로 入하야\n邪熱이 血脈에 있음으로 五苓散으로 降火利水하야\n膀胱經의 邪熱을 小便으로 排泄한다。\n五苓散 中의 肉桂는 血液循環을\n一、臍下 三寸을 丹田이라 하나니 人生 生命의\n根源이라 하는 命門의 位置다。\n命門은 陽火가 根據하고 秘藏하여 있는\n자리다。 이 자리는 곧 臍腹下에 中間의 小腸\n位置에 該當이 된다。 이 陽火氣는 飲食 食物의\n消化、榮養物의 升發 即 小腸 生理作用의 能力을\n이루어 주는 原氣가 된다。 또 命門 陽火는\n鹽溫의 發生地로서 肝臟을 通하고 있고\n一名을 三焦 相火 또는 毫火라 한다。 命\n門의 位置를 後世人들이 兩腎 中間 或은 右\n腎 等으로 云云하나 余는 合當한 理論으로\n認證치 않는다。 證據없이 牽強附合한 말에\n지나지 않는다。 草木은 盤根이 있고 人身은\n命門이 있어서 生命이 維持하니 命門은 곧\n一、任脉의 臍下 一寸 五分을 氣海라 한다。 氣\n海라는 名稱도 同一한 命門 丹田의 陽火氣가\n任脉으로 通하는 자리다。\n一、生殖器的 陽氣 作用을 한다。 命門 陽火가\n健實하면 陽力이 強壯하다。\n以上과 같이 下焦의 陽火는 善히 秘藏하고\n있음으로서 生理調和가 健實하다。 內經曰、陰\n平陽秘、精神乃治라 할은 水火 陰陽의 結合力\n우리 國語에 陰蒸을 불(火)이라 하고 舉丸\n을 불알(火卵、生殖의 眞種子) 恥骨을 불두덩\n등으로 부른다 下焦 陽火를 指稱한 말이니 上\n古 原始로부터 陰陽學으로 이루어진 말이 아닌가 한다。\n또 얼굴(頰面)이라는 말은 精神을\n(열)이라 하고 腦를(골)이라 하는데 열이 있는\n골이라 하는 뜻이다。 精神 感覺은 腦에 있다는\n말이니 우리 말이 이렇게 醫學的으로 된 것은\n자못 興味가 있다。 腦는 骨로도 通한다。\n이와 같이 下焦의 陽火는 그 作用하는 生理\n部分이 各各 다르게 있어도 醫書는 但只 腎字\n一箇로 通稱하여 있다。 漢醫書의 文句는 거의\n이런 式으로 모두되어서 보는 사람의 理解를\n要한다。 水火 陰陽의 臟府 生理가 下溫 上涼으로\n되었음으로 下焦는 恒常 溫한 것을 좋아하고\n또는 凉해야 養生이 된다。\n故로 心肺는 恒常 清涼하고 肝腎은 溫燉하며\n脾胃 中氣는 不寒不熱의 平和한 氣運을 가져\n陰陽 生理의 알맞는 生理가 되고 無病 健康體를\n이룬다。\n(次號 繼續)\n漢醫學 發展에 朗報!\n醫師 韓昇璉氏 漢醫學 硏究에 關한 論文으로\n博士學位를 獲得하기。\n지난 八月 三〇日 下午 二時 서울大學校에서\n堂에서 舉行되었는바 韓昇璉氏 外 三十三名이\n博士學位를 받았는데 韓昇璉氏는 漢醫師 韓昌\n律先生의 令胤으로서 일찌기 平壤醫專을 나았\n고 서울 警察病院 內科 科長 東洋醫大 敎授를\n歷任한 漢醫學 學者이며 漢醫學을 硏究하여 博士\n學位를 받은 것은 우리나라에서 臨矢인 만금\n다。 韓博士의 學位論文 內容은\n主論文 東方醫學에 있어서의 臟器 및 其他\n動物體 成分療法에 關한 醫史學的 硏究\n二、東醫寶鑑의 書誌學的 硏\n三、近世 朝鮮에 있어서의 醫療 保健\n事業과 救荒 政策\n交 換 台\n「前路」 數年前에 漢醫師 數百名이 示威하면서\n結核은 漢藥으로 治療할 수 있다고 『메타』\n까지 撒布한 事實이 想起되는데 木曜講座에\n肺結核을 治療한 臨床報告를 講어주시면 感\n謝하겠습니다。\n또한 가지 要求는 木曜講座는 臨床講座라고\n알고 있는데 實際로는 學術講義가 많은 時間을\n消費하고 있으니 이를 是正하여 『患者 某氏\n病이 어명한 症勢를 何藥을 써서 治療했다』는\n實地 治驗을 報告하여 주시면 종짓고 學會報\n에도 理論이나 推想論으로 治験談을 많이 揭\n載하여 주시기 바랍니다。\n「以下 略」 學會의 繁榮을 빌면서。\n서울 廟洞 沈生",
+  "modern_translation": "한의학의 재인식 (상)\n이상흡 (상)\n\n항상 쓰는 말에 ‘실성(失性)’이니 ‘실진(失真)’이니 하는 말이 있다. 곧 자기 자신의 본성을 잃었다는 것, 진(真) 그 연구 자체가 그 근본적 원리를 잃어버렸다는 것, 정신(精神)이 없다는 말이다. 실성(失性)으로 변하여 가면 잡된 것이 되고 완전히 변하면 미친 것이 된다. 십 년 동안 경험과 실적을 쌓아 와서 본래의 그 참다운 정신을 찾아볼 수 없게 되는 것이다. 다만 후인의 연구력이 없어서는 것이며, 또는 그의 본성을 하려 하는 데서도 연구가 아니게 되는 것이며, 감히 그 본성을 잃지 않고 연구하고 과학적으로 재인식해 보고, 보태고 황당한 것은 제쳐서 더 나은 훌륭한 것을 보자고 하는 것이 아닌가?\n\n근래 한방의학(漢方醫學)의 존재를 살펴보면 과학시대에 침체의 퇴보를 거듭한 나머지 수천 년을 이어 내려온 동양의 고유한 음양(陰陽) 원리를 떠나서 그 무엇으로 변하여 지나 않을까 하는 기우(杞憂)도 없지 않다. 왜냐하면 한의학은 그 사고방식이 서의학(西醫學)과 근본적으로 다르게 되어서 생리, 병리, 약리 등 모든 부문이 음양리를 본성으로 하는 학문이기 때문에 이 음양설을 부인하거나 혹은 미신으로 돌려 폐기를 주장하며, 혹은 부호적 사용으로 인식하여 본래의 원리 원칙을 떠나 한 개의 표지문(標識文)으로 사용하려는 등으로 지향(指向)을 못 잡고 혼란한 현상이니 말심(말心)만 가지도 큰 심오(深奧)한 진리를 연구는 억만 년 가도 이루지 못할 것이요, 연구는 한이 없다. 연구할수록 새로운 지식을 가지게 되고 발전의 길이 열리게 되는 것이다. 음양은 음양이니 엄연한 두 가지로서 그 본성이 다르다. 음양학은 상고(上古)로부터 내려온 동양의 도덕적 학문이니, 소위 인의예지신(仁義禮智信)이라는 심성론(心性論)도 이 음양의 원리로 된 것이요, 심(心)·간(肝)·비(脾)·폐(肺)·신(腎)의 의학상 오장(五臟) 생리 이론도 이 음양 원리에 근거한 것이다. 결코 가공적(架空的)이나 부호식으로 사용하는 것이 아니다. 어디까지나 현실주의요 일호(一毫)도 허위가 없음을 나는 확증하려 한다. 저 오행(五行) 생극(生克)설은 취지가 다른 것이니 이것을 원리로 인식하면 절대로 불가한 것이며, 또는 음양을 신비하게 어렵게 생각하여 성인(聖人)이 아니면 알지 못한다고 오해해도 아니 된다. 음양은 아주 조리(條理) 있고 계통 있는 평이한 학문으로 신(神) 구든지 배울 수 있는 것이니, 선현(先賢)의 훈사(訓辭)에 ‘평이종용(平易從容), 자표이리(自表而裡), 급기실지만사일리(及其實之萬事一理)’라는 글이 있다. 요컨대 연구의 시일을 가지면 다 알 수 있다는 말이다.\n\n그런데 이 음양은 수천 년을 내려오며 사용한 결과가 아주 복잡하게 되어서 초심자(初心者)는 그것이 무엇인지 알 수 없게 되어 있다. 또는 사실상 미신의 점술(占術)용으로 흘려서 이것이 한의학 중에 혼동되어 있는 것을 분별하여야 된다고 본다. 이것이 비과학(非科學)의 칭호를 받는 것이다. 그러므로 나는 한의서에서 나오는 음양설 중에서 정통적 원리 이론과 점법(占法)용으로 혼동된 잡설(雜說) 음양은 세밀히 분리하여 깨끗이 정리하여야 된다고 본다. 필자 본래 무식한 의견으로서 감히 왈가왈부(曰可曰否)를 말하는 것은 극히 진부(陳擺)한 일이오나 일찍이 이에 대한 관견(管見)이 있어서 그의 일단(一端)을 적어보려 하니, 제선생(諸先生)은 아낌없는 비평과 공명(共鳴)을 던져서 침체된 이 학문을 재건하여 누구에게도 낙후(落後)가 되지 않도록 간절히 바란다.\n\n공자(孔子) 계사전(繫辭傳)에 이르기를, 복희씨(伏羲氏)가 앙관부찰(仰觀俯察)하여 시획기우(始畫奇偶)라 하고, 상서(尙書) 홍범(洪範)에 이르기를, 재석(在昔) 경(鯨)이 골진(汩陳) 그 오행(五行)이라 하는 구절(句節)이 있는데, 이것이 음양 오행설이 있는 시초(始初)로 사료(思料)한다. 이에 이런 음양설은 의거(依據) 없이 이룬 것이 아니오, 그러한 원리를 표현하는 증거물(證據物)이 있어서 된 것이다. 이것이 즉 하락리수(河洛理數)라 하는 것이니, 이것이 음양학적 비조(鼻祖)로 정통(正統)이 되는 것이며, 음양을 연구하려면 이외에는 다른 것이 없다. 이것이 다시 후세(後世)로 내려오며 많은 술사(術士)들이 오행 생극설로 해석되어 현재까지 유행되고 있는 것이니, 또한 점술법(占術法)으로 전용(專用)되어 있음을 알 수 있다.\n\n하락리수는 음양의 생성리(生成理)를 무언(無言) 표시(表示)한 것이며, 실리(實理)를 말하는 현실적주의(現實的主義)다. 조금이라도 허위적(虛僞的) 미신론(迷信論)이 아니다. 점법술자(占法術者)들은 다시 이 하락리수를 또 근거하여 각종 점술서(占術書)를 창안(創案)하여 놓았으니, 그 대강(大綱)을 열거(列擧)하면 주역(周易), 화주림(火珠林), 태을(太乙), 기문(奇門), 삼전사과(三傳四課) 등으로 되며, 이외에도 허다히 있고, 또는 이 점서(占書) 내용들이 공통성(共通性)이 있어서 한의서 중에도 인용 합용(引用合用)으로 되어 있다. 그 중에도 가장 현저한 것이 문제의 난경(難經)이며, 황제소문(黃帝素問)이나 중경상한(仲景傷寒)에도 이 점법설이 합용(合用) 포함(包含)되어 있음을 알 수 있다.\n\n한의서에 사용하는 음양설은 쉬운 문자들이다. 즉 남녀(男女), 한열(寒熱), 표리(表裡), 허실(虛實), 출입(出入), 승강(升降), 진퇴(進退), 좌우(左右), 부침(浮沈), 강약(强弱), 집산(集散), 동정(動靜), 기혈(氣血), 명암(明暗), 수화(水火), 금목(金木) 등으로 되고, 음양이 합실(合實)한 원리를 중기(中氣)라 하며, 이 중기를 오행의 토(土)라 하고, 이것을 장부(臟腑) 생리에 비위(脾胃) 호칭(呼稱)한다. 이상 십육 대 용어(十六對用語)만 가지고 연구에 족하며, 소위 상생(相生) 상극(相克)설은 논하려 하지 않는다. 생극설은 본시 점법(占法)에 기본 지식으로 되어 있어서 있는 것이니, 의학에는 사용할 필요가 없는 것으로 생각한다. 생극설은 그 이유가 음양이기(陰陽二氣)에 과불급(過不及)을 조절하는 이론에 불과하나 현실과는 차이가 있고, 또는 장부 오행 생리가 음양의 상대성(相對性) 원리가 있어서 이것이 조절되는 것이며, 더구나 한방 치료 방식은 한 가지 오행 조절법이라고 하여 좋을 것이다. 내경(內經)에 이르기를, ‘한자열지(寒者熱之), 열자한지(熱者寒之), 산자수지(散者收之), 손자익지(損者益之), 조기기(調其氣), 사지평야(使之平也)’ 등의 말이 조절 치료법이다. 하필(何必) 이설(異說)에 생극 이론을 인용할 필요가 있겠는가. 수승화강(水升火降)이 잘되면 백병(百病)이 불생(不生)하고 건강이 총(總)다는 것이 한방이 론이다. 이에 대하여 일언(一言)하자면, 인신(人身)을 오행으로 말한다고 하여서 오행이 신중에 별도로 있는 것이 아니다. 오장육부(五臟六腑), 피육(皮肉), 기혈(氣血)이 즉 오행이다. 기혈 장부의 생리 조직과 혈액 순환의 상하 활동이 모두 음양 오행의 원리로 해석되고, 병리도 음양 생리에 의거하여 장애점(障害點)을 말하며, 약리도 역시 음양 이기의 불화한 것을 동일한 음양 이기의 기미(氣味)로 이것을 조절 치료하는 것이다. 고로 한의서는 음양을 제하면 거의 다른 말이 없을 정도로 되어 있다.\n\n음양 원리가 수는 하에 있고 화는 상에 있는 것이 본성이지만, 한 개의 생물 형체가 되면 화는 하로 오고 수는 상으로 가서 서로 호교(互交)가 되어지는 원칙이 있다. 이렇게 수화 음양이 호교가 되면 활동성이 생긴다. 이것을 생(生)이라 한다. 생체가 죽으면 화는 본래 제자리 상으로 돌아가서 비산(飛散)으로 가버린다. 고로 수화 음양이 교합(交合)하면 생이요 분리하면 사(死)이니, 이것이 음양 생사(生死)의 대의(大義)다.\n\n고로 인신 장부의 생리를 보면, 음수(陰水)의 신장(腎臟)은 위치가 하에 있지만 그 음수의 혈액은 상으로 올라가서 심장(心臟)에 있게 되고, 양화(陽火)의 심장은 위치가 상에 있지만 그 양화의 온기(溫氣)는 하로 내려가서 신장에 있게 된다. 수는 혈액이요 음한(陰寒)이 본성이며, 화는 온기요 양열(陽熱)이 본성이니, 수화가 결합하면 수 혈액의 음한성이 화 온기의 양열성을 받아서 혈액이 온화(溫和)하게 되고 유동성(流動性)을 이룬다.\n\n고로 한방에서 혈을 치료할 때에 순기위선(順氣爲先)으로 양화기를 먼저 조치(調治)해야 혈행(血行)을 이롭게 한다. 혈액은 순환만 잘되면 순리(順理)인 까닭이다. 또는 기를 치료할 때에 혈을 동조(同調)해야 양화기의 결합체를 튼튼히 한다. 양화기는 염상(炎上)이 본성이며, 음수에 결합력이 부족하면 양화 비승(飛升)이 우려(憂慮)됨으로, 양기를 보하려면 수의 음혈을 동시에 보해야 양화의 근거를 견실(健實)히 하는 것이다. 양화가 하초(下焦)에 선복(善伏)하여 있는 것은 음수의 결합력이 건전한 까닭이다. 만일 음수력이 부족하면 양화열이 치성(熾盛)하여 도리어 음혈이 고갈(枯渴)하고 백병이 발생하며, 종내(終乃)는 자분기댁(自焚其宅)으로 결합체가 붕괴(崩壞)하여 사망에 이른다. 내경에 이르기를, ‘장화식기(壯火食氣)’라 하니, 즉 이 것이다. 양화가 하하여 신중(腎中)을 댁(宅)으로 하고 있음은 신을 대표하여 말한 것이다. 양화가 하제(下濟)하면 하초는 전부 양화의 일기가 되고, 하초 각 기관에 주요 원인이 된다.\n\n일(一), 신장(腎臟)\n이(二), 명문(命門)\n삼(三), 소장(小腸)\n사(四), 생식기(生殖器)\n\n양화가 신으로 강화(降火)함은 곧 음수의 강하(降下)다. 신은 수장(水藏)이므로 전신의 수기(水氣)는 신으로 모인다. 고로 강화하면 이수(利水)가 되고, 이수하면 강화(降火)가 된다. 복령(茯苓), 목통(木通), 택사(澤舍), 등심(燈心) 등의 약이 이수강화제(利水降火劑)이고, 상한(傷寒) 오령산(五苓散) 증이 태양 표증(表症)이 본경(本經)으로 입(入)하여 사열(邪熱)이 혈맥(血脈)에 있음으로 오령산으로 강화이수하여 방광경(膀胱經)의 사열을 소변(小便)으로 배설(排泄)한다. 오령산 중의 육계(肉桂)는 혈액 순환을\n\n일(一), 제하(臍下) 삼촌(三寸)을 단전(丹田)이라 하나니, 인생 생명의 근원이 라 하는 명문의 위치다.\n명문은 양화가 근거(根據)하고 비장(秘藏)하여 있는 자리다. 이 자리는 곧 제복하(臍腹下)에 중간의 소장 위치에 해당이 된다. 이 양화기는 음식(飮食) 식료(食料)의 소화, 영양물(榮養物)의 승발(升發) 즉 소장 생리 작용의 능력을 이루어 주는 원기(原氣)가 된다. 또 명문 양화는 염온(鹽溫)의 발생지로서 간장을 통하고 있고, 일명(一名)을 삼초(三焦) 상화(相火) 또는 화화(毫火)라 한다. 명문의 위치를 후세인들이 양신 중간 혹은 우신(右腎) 등으로 운운(云云)하나, 여(余)는 합당한 이론으로 인증(認證)치 않는다. 증거 없이 견강부회(牽強附合)한 말에 지나지 않는다. 초목은 반근(盤根)이 있고, 인신은 명문이 있어서 생명이 유지하니, 명문은 곧\n\n일(一), 임맥(任脈)의 제하 일촌(一寸) 오분(五分)을 기해(氣海)라 한다. 기해라는 명칭도 동일한 명문 단전의 양화기가 임맥으로 통하는 자리다.\n일(一), 생식기적(生殖器的) 양기(陽氣) 작용을 한다. 명문 양화가 견실하면 양력이 강장(強壯)하다.\n\n이상과 같이 하초의 양화는 선히 비장하고 있음으로서 생리 조화가 견실하다. 내경에 이르기를, ‘음평양비(陰平陽秘), 정신내치(精神乃治)’라 함은 수화 음양의 결합력\n\n우리 국어에 음증(陰蒸)을 불(火)이라 하고, 거환(舉丸)을 불알(火卵, 생식의 진종자(眞種子)), 치골(恥骨)을 불두덩 등으로 부른다. 하초 양화를 지칭한 말이니, 상고 원시로부터 음양학으로 이루어진 말이 아닌가 한다.\n\n또 얼굴(頰面)이라는 말은 정신을 (열)이라 하고, 뇌를(골)이라 하는데 열이 있는 골이라 하는 뜻이다. 정신 감각은 뇌에 있다는 말이니, 우리 말이 이렇게 의학적(醫學的)으로 된 것은 자못 흥미가 있다. 뇌는 골로도 통한다.\n\n이와 같이 하초의 양화는 그 작용하는 생리 부분이 각각 다르게 있어도 의서(醫書)는 단지 신장(腎字) 한 개로 통칭하여 있다. 한의서의 문구는 거의 이런 식으로 모두 되어서 보는 사람의 이해를 요한다. 수화 음양의 장부 생리가 하온(下溫) 상량(上涼)으로 되었음 으로 하초는 항상 온한 것을 좋아하고, 또는 량(涼)해야 양생(養生)이 된다.\n\n고로 심폐(心肺)는 항상 청량(清涼)하고, 간신은 온돈(溫燉)하며, 비위 중기는 불한불열(不寒不熱)의 평화한 기운을 가져 음양 생리의 알맞는 생리가 되고, 무병 건강체를 이룬다.\n\n(다음 호에 계속)\n\n한의학 발전에 낭보(朗報)!\n의사 한승련(韓昇璉) 씨 한의학 연구에 관한 논문으로 박사 학위를 획득하다.\n지난 8월 30일 오후 2시 서울대학교에서 당에서 거행되었는바, 한승련 씨 외 33명이 박사 학위를 받았는데, 한승련 씨는 한의 사 한창률(韓昌律) 선생의 영윤(令胤)으로서 일찍이 평양 의전(醫專)을 나왔고, 서울 경찰병원 내과 과장, 동양 의대 교수를 역임한 한의학 학자이며, 한의학을 연구하여 박사 학위를 받은 것은 우리나라에서 임사(臨矢)인 만큼 다. 한 박사의 학위 논문 내용은\n\n주논문: 동방 의학에 있어서의 장기 및 기타 동물체 성분 요법에 관한 의사학적(醫史學的) 연구\n이(二), 동의보감(東醫寶鑑)의 서지학적 연구\n삼(三), 근세 조선에 있어서의 의료 보건 사업과 구황(救荒) 정책\n\n교환대(交換臺)\n‘전로(前路)’ 수년 전에 한의사 수백 명이 시위하면서 결핵은 한약으로 치료할 수 있다고 ‘메타’까지 살포한 사실이 상기되는데, 목요 강좌에 폐결핵을 치료한 임상 보고를 강어(講語)주시면 감사하겠습니다.\n또한 가지 요구는 목요 강좌는 임상 강좌라고 알고 있는데 실제로는 학술 강의가 많은 시간을 소비하고 있으니 이를 시정하여 ‘환자 모씨 병이 어명한 증세를 하약(何藥)을 써서 치료했다’는 실지 치험(治驗)을 보고하여 주시면 종짓고 학회보에도 이론이나 추산론(推想論)으로 치험담(治驗談)을 많이 게재하여 주시기 바랍니다.\n‘이하 략(以下 略)’ 학회의 번영을 빌면서.\n서울 묘동(廟洞) 심생(沈生)"
+ },
+ "summary": "이 글은 1963년 이상흡이 발표한 한의학의 재인식(상)으로, 한의학이 과학시대에 침체되고 음양 원리가 미신이나 점술과 혼동되는 현실을 우려하며 정통 음양 이론의 재정립을 주장한다. 저자는 음양이 단순한 부호가 아니라 생리·병리·약리의 근본 원리이며, 오행 생극설은 점법에서 유래한 것으로 의학에 불필요하다고 본다. 하락리수를 음양학의 정통 비조로 제시하고, 한의서의 음양 용어를 쉬운 문자들로 설명하며 수화 음양의 교합과 생사 원리, 하초 양화의 생리 작용을 상세히 논한다. 명문·단전·기해 등 하초 양화의 위치와 기능을 서술하고, 심폐는 청량, 간신은 온돈, 비위는 평화의 생리 상태를 강조한다. 말미에는 한승련 박사의 한의학 박사 학위 취득 소식과 목요 강좌의 임상 보고 확대를 요청하는 독자의 글이 실려 있다.",
+ "scripts": {
+  "podcast_title": "1963년 한의학의 재인식, 음양 원리를 다시 보다",
+  "narration": "1963년 대한한의학회지에는 한의학의 재인식이라는 글이 실렸습니다. 이 글은 과학 시대에 한의학이 침체되고 음양 원리가 미신이나 점술과 혼동되는 현실을 우려하며 정통 음양 이론의 재정립을 주장합니다. 저자는 음양이 단순한 부호가 아니라 생리, 병리, 약리 모든 부문의 근본 원리라고 말합니다. 오행 생극설은 점법에서 유래한 것으로 의학에는 불필요하다고 봅니다. 대신 하락리수를 음양학의 정통 비조로 제시하며 한의서에 나오는 음양 용어를 쉬운 문자들로 설명합니다. 수화 음양의 교합과 생사 원리, 하초 양화의 생리 작용을 상세히 논하며 명문, 단전, 기해 같은 하초 양화의 위치와 기능을 서술합니다. 심폐는 청량하고 간신은 온돈하며 비위는 평화의 생리 상태를 강조합니다. 말미에는 한승련 박사의 한의학 박사 학위 취득 소식과 목요 강좌의 임상 보고 확대를 요청하는 독자 글이 실려 있습니다. 이 글은 한의학의 근본 원리를 다시 바라보고 침체에서 벗어나려는 당대의 고민을 담고 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1963년 대한한의학회지에 실린 한의학의 재인식이라는 글을 함께 살펴보려고 합니다. 이 글은 어떤 문제의식에서 시작되었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 글은 과학 시대에 한의학이 침체되고 음양 원리가 미신이나 점술과 혼동되는 현실을 우려하며 정통 음양 이론의 재정립을 주장합니다. 저자는 한의학의 근본 원리가 흔들리고 있다고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 저자가 말하는 음양 원리는 단순한 부호가 아니라 어떤 의미를 갖는다고 설명하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "음양은 생리, 병리, 약리 모든 부문의 근본 원리이며 결코 가공적이거나 부호식으로 사용하는 것이 아니라고 말합니다. 저자는 현실주의요 일호도 허위가 없다고 확증하려 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오행 생극설에 대해서는 어떤 입장을 취하는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "오행 생극설은 점법에서 유래한 것으로 의학에는 사용할 필요가 없다고 봅니다. 생극설은 음양이기 과불급을 조절하는 이론에 불과하나 현실과는 차이가 있다고 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 음양학의 정통 비조로는 무엇을 제시하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "하락리수를 음양학의 비조이자 정통으로 제시합니다. 이것은 음양의 생성리를 무언으로 표시한 실리를 말하는 현실적주의이며 미신론이 아니라고 강조합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "한의서에 나오는 음양 용어는 어떻게 설명하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "남녀, 한열, 표리, 허실, 출입, 승강, 진퇴, 좌우, 부침, 강약, 집산, 동정, 기혈, 명암, 수화, 금목 같은 쉬운 문자들로 되어 있다고 설명합니다. 이 십육 대 용어만 가지고 연구에 족하다고 봅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "수화와 음양의 교합에 대해서는 어떤 원리를 말하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "수는 하에 있고 화는 상에 있는 것이 본성이지만 생물 형체가 되면 화는 하로 오고 수는 상으로 가서 서로 호교하는 원칙이 있다고 말합니다. 수화 음양이 교합하면 생이요 분리하면 사라고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "하초 양화의 생리 작용은 어떻게 서술하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "신장, 명문, 소장, 생식기를 하초의 양화 작용 부위로 봅니다. 명문 양화는 식료 소화와 영양물 승발의 원기가 되며 염온의 발생지로서 간장을 통한다고 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "심폐와 간신, 비위의 생리 상태는 어떻게 구분하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "심폐는 항상 청량하고 간신은 온돈하며 비위 중기는 불한불열의 평화한 기운을 가져 음양 생리의 알맞는 생리가 되고 무병 건강체를 이룬다고 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이 글의 말미에는 어떤 소식이 실려 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "한승련 박사가 한의학 연구로 박사 학위를 받았다는 소식과 목요 강좌에 임상 보고를 더 많이 해 달라는 독자 요구가 실려 있습니다. 학회보에도 치험담을 많이 게재하길 바라는 마음이 담겨 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기를 들으니 음양 원리를 다시 바라보려는 당대의 고민이 느껴집니다. 다음 시간에는 이 글의 하편을 함께 살펴보기로 하겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1963년 대한한의학회지에 실린 한의학의 재인식이라는 글을 함께 살펴보려고 합니다. 이 글은 어떤 문제의식에서 시작되었나요?\n\n전문가: 네, 이 글은 과학 시대에 한의학이 침체되고 음양 원리가 미신이나 점술과 혼동되는 현실을 우려하며 정통 음양 이론의 재정립을 주장합니다. 저자는 한의학의 근본 원리가 흔들리고 있다고 보았습니다.\n\n진행자: 그렇다면 저자가 말하는 음양 원리는 단순한 부호가 아니라 어떤 의미를 갖는다고 설명하나요?\n\n전문가: 음양은 생리, 병리, 약리 모든 부문의 근본 원리이며 결코 가공적이거나 부호식으로 사용하는 것이 아니라고 말합니다. 저자는 현실주의요 일호도 허위가 없다고 확증하려 합니다.\n\n진행자: 오행 생극설에 대해서는 어떤 입장을 취하는지 궁금합니다.\n\n전문가: 오행 생극설은 점법에서 유래한 것으로 의학에는 사용할 필요가 없다고 봅니다. 생극설은 음양이기 과불급을 조절하는 이론에 불과하나 현실과는 차이가 있다고 말합니다.\n\n진행자: 그렇다면 음양학의 정통 비조로는 무엇을 제시하나요?\n\n전문가: 하락리수를 음양학의 비조이자 정통으로 제시합니다. 이것은 음양의 생성리를 무언으로 표시한 실리를 말하는 현실적주의이며 미신론이 아니라고 강조합니다.\n\n진행자: 한의서에 나오는 음양 용어는 어떻게 설명하나요?\n\n전문가: 남녀, 한열, 표리, 허실, 출입, 승강, 진퇴, 좌우, 부침, 강약, 집산, 동정, 기혈, 명암, 수화, 금목 같은 쉬운 문자들로 되어 있다고 설명합니다. 이 십육 대 용어만 가지고 연구에 족하다고 봅니다.\n\n진행자: 수화와 음양의 교합에 대해서는 어떤 원리를 말하나요?\n\n전문가: 수는 하에 있고 화는 상에 있는 것이 본성이지만 생물 형체가 되면 화는 하로 오고 수는 상으로 가서 서로 호교하는 원칙이 있다고 말합니다. 수화 음양이 교합하면 생이요 분리하면 사라고 설명합니다.\n\n진행자: 하초 양화의 생리 작용은 어떻게 서술하나요?\n\n전문가: 신장, 명문, 소장, 생식기를 하초의 양화 작용 부위로 봅니다. 명문 양화는 식료 소화와 영양물 승발의 원기가 되며 염온의 발생지로서 간장을 통한다고 말합니다.\n\n진행자: 심폐와 간신, 비위의 생리 상태는 어떻게 구분하나요?\n\n전문가: 심폐는 항상 청량하고 간신은 온돈하며 비위 중기는 불한불열의 평화한 기운을 가져 음양 생리의 알맞는 생리가 되고 무병 건강체를 이룬다고 말합니다.\n\n진행자: 이 글의 말미에는 어떤 소식이 실려 있나요?\n\n전문가: 한승련 박사가 한의학 연구로 박사 학위를 받았다는 소식과 목요 강좌에 임상 보고를 더 많이 해 달라는 독자 요구가 실려 있습니다. 학회보에도 치험담을 많이 게재하길 바라는 마음이 담겨 있습니다.\n\n진행자: 오늘 이야기를 들으니 음양 원리를 다시 바라보려는 당대의 고민이 느껴집니다. 다음 시간에는 이 글의 하편을 함께 살펴보기로 하겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1963_1_5_136_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 74.69,
+   "bytes": 448365,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1963_1_5_136_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 19,
+   "gap_sec": 0.35,
+   "duration_sec": 207.86,
+   "bytes": 1247421,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "漢醫學の再認識",
+   "corrected": "漢醫學의 再認識",
+   "reason": "일본어 'の'를 한국어 '의'로 교정"
+  },
+  {
+   "ocr": "相洽(上)",
+   "corrected": "相洽(上)",
+   "reason": "저자명 '이상흡'의 한자 표기 유지, 원문대로 둠"
+  },
+  {
+   "ocr": "郎自身の 本性을 잃었다는 것、眞",
+   "corrected": "郎自身의 本性을 잃었다는 것、眞",
+   "reason": "일본어 '自'를 한국어 '自'로 교정"
+  },
+  {
+   "ocr": "그 연구 自體가 그 根本的 原",
+   "corrected": "그 연구 自體가 그 根本的 原",
+   "reason": "원문 유지, 문맥상 '原理'의 앞부분으로 추정되나 판독 불명으로 교정 보류"
+  },
+  {
+   "ocr": "지 말고 이것에서 더 나은 훌륭",
+   "corrected": "지 말고 이것에서 더 나은 훌륭",
+   "reason": "원문 유지, 문맥상 '더 나은 훌륭한 것' 등으로 추정되나 판독 불명으로 교정 보류"
+  },
+  {
+   "ocr": "것아 보자고 하는것이 아닌가?",
+   "corrected": "것아 보자고 하는것이 아닌가?",
+   "reason": "원문 유지, '것아'는 '것을'의 오기로 추정되나 판독 불명으로 교정 보류"
+  },
+  {
+   "ocr": "精神이 없다는 말이다。失性으로變하여 가면",
+   "corrected": "精神이 없다는 말이다。失性으로 變하여 가면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "十年來에 經驗과 實績을 쌓아가",
+   "corrected": "十年來에 經驗과 實績을 쌓아가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "雜된 것이 되고 완전히變하면 미친 것이 되",
+   "corrected": "雜된 것이 되고 완전히 變하면 미친 것이 되",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "여서 本然의 그 참다운 精神을 찾아 볼 수 없",
+   "corrected": "여서 本然의 그 참다운 精神을 찾아 볼 수 없",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다。但後人의 研究力이 없어",
+   "corrected": "다。但 後人의 研究力이 없어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "는 것이며 또는 그의 本性을",
+   "corrected": "는 것이며 또는 그의 本性을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "特殊性、貴重品이라는 이름이 있다。",
+   "corrected": "特殊性、貴重品이라는 이름이 있다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하려 하는 데서도 研究가 아니",
+   "corrected": "하려 하는 데서도 研究가 아니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "近來 漢方醫學의 存在를 살피보면 科學時代",
+   "corrected": "近來 漢方醫學의 存在를 살피보면 科學時代",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "에 沈滯의 退步를 거듭한 나머지 數千年을 이",
+   "corrected": "에 沈滯의 退步를 거듭한 나머지 數千年을 이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "어나리는 東洋의 固有한 陰陽原理를 떠나서",
+   "corrected": "어나리는 東洋의 固有한 陰陽原理를 떠나서",
+   "reason": "원문 유지, '어나리는'은 '이어나리는'의 축약/오기로 추정되나 교정 보류"
+  },
+  {
+   "ocr": "그 무엇으로 變하여 지나 않을가 하는 杞憂",
+   "corrected": "그 무엇으로 變하여 지나 않을가 하는 杞憂",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "도 없지 않다。 왜냐하면 漢方醫學은 그 思考方",
+   "corrected": "도 없지 않다。왜냐하면 漢方醫學은 그 思考方",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "式이 西醫學과 根本的 으로 다르게 되여서 生",
+   "corrected": "式이 西醫學과 根本的으로 다르게 되여서 生",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "理、病理、藥理等 모든部門이 陰陽理를 本性",
+   "corrected": "理、病理、藥理等 모든 部門이 陰陽理를 本性",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "으로 하는學問이기 때문에 이 陰陽說을 否認",
+   "corrected": "으로 하는 學問이기 때문에 이 陰陽說을 否認",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "하고 或은 迷信으로 돌리어 廢棄를 主張하며",
+   "corrected": "하고 或은 迷信으로 돌리어 廢棄를 主張하며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "或은 符號的使用으로 認識하야 本然의 原理原",
+   "corrected": "或은 符號的 使用으로 認識하야 本然의 原理原",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "則을 떠나서 一箇의 標識文으로 使用하려는",
+   "corrected": "則을 떠나서 一箇의 標識文으로 使用하려는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "等으로 指向을 못잡고 混亂한 現狀이니 말이",
+   "corrected": "等으로 指向을 못잡고 混亂한 現狀이니 말이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心만 가지도 큰 深奥한 眞理를",
+   "corrected": "心만 가지도 큰 深奥한 眞理를",
+   "reason": "원문 유지, '가지도'는 '가지고도'의 오기로 추정되나 교정 보류"
+  },
+  {
+   "ocr": "究는 億萬年 가도 이루지 못할",
+   "corrected": "究는 億萬年 가도 이루지 못할",
+   "reason": "원문 유지, '究'는 '研究'의 앞부분으로 추정되나 판독 불명으로 교정 보류"
+  },
+  {
+   "ocr": "研究는 限이 없다。研究할 수록 새로운 知",
+   "corrected": "研究는 限이 없다。研究할 수록 새로운 知",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이요 陰陽은 陰陽이니 儼然한",
+   "corrected": "이요 陰陽은 陰陽이니 儼然한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "두가지로서 그 本性이 다르다。陰陽學은 上古 로부터 나려오는 東洋의 道德的 學問이니所 謂 仁義禮智信이라는 心性論도 이 陰陽의 原 理로 된 것이요 心肝脾肺腎의 醫學上 五藏生",
+   "corrected": "두가지로서 그 本性이 다르다。陰陽學은 上古로부터 나려오는 東洋의 道德的 學問이니 所謂 仁義禮智信이라는 心性論도 이 陰陽의 原理로 된 것이요 心肝脾肺腎의 醫學上 五藏生",
+   "reason": "띄어쓰기 교정 및 '所 謂'→'所謂', '原 理'→'原理' 교정"
+  },
+  {
+   "ocr": "理論도 이 陰陽原理에 根據한 것이다。決코",
+   "corrected": "理論도 이 陰陽原理에 根據한 것이다。決코",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "架空的이나 符號式으로 使用하는 것이 아니다",
+   "corrected": "架空的이나 符號式으로 使用하는 것이 아니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "어디까지나 現實主義요 一毫도 虛僞가 없음을",
+   "corrected": "어디까지나 現實主義요 一毫도 虛僞가 없음을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "나는 確證하려 한다。저 五行生克說은 趣旨가",
+   "corrected": "나는 確證하려 한다。저 五行生克說은 趣旨가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다른 것이니 이것을 原理로 認識하면 絕對로",
+   "corrected": "다른 것이니 이것을 原理로 認識하면 絕對로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "不可한 것이며 또는 陰陽을 神秘하게 어렵게",
+   "corrected": "不可한 것이며 또는 陰陽을 神秘하게 어렵게",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "生覺하야 聖人이 아니면 알지 못한다고 誤解",
+   "corrected": "生覺하야 聖人이 아니면 알지 못한다고 誤解",
+   "reason": "원문 유지, '生覺'은 '생각'의 한자 표기"
+  },
+  {
+   "ocr": "해도 아니된다。陰陽은 아주 條理있고 系統있",
+   "corrected": "해도 아니된다。陰陽은 아주 條理있고 系統있",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "는 平易한 學問으로 神구던지 배울수 있는 것",
+   "corrected": "는 平易한 學問으로 神구던지 배울수 있는 것",
+   "reason": "원문 유지, '神구던지'는 '누구던지'의 오기로 추정되나 판독 불명으로 교정 보류"
+  },
+  {
+   "ocr": "이니 先賢의 訓辭에「平易從容、自表而裡、及",
+   "corrected": "이니 先賢의 訓辭에「平易從容、自表而裡、及",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "其實之萬事一理[라 하는 글이 있다。要컨대",
+   "corrected": "其實之萬事一理[라 하는 글이 있다。要컨대",
+   "reason": "원문 유지, '['는 ']'의 오기로 추정되나 교정 보류"
+  },
+  {
+   "ocr": "研究의 時日을 가지면 다 알수 있다는 말이다",
+   "corrected": "研究의 時日을 가지면 다 알수 있다는 말이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그런데 이 陰陽은 累千年을 나려오며 使用",
+   "corrected": "그런데 이 陰陽은 累千年을 나려오며 使用",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "한 결과가 아주 복잡하게 되여서 初心者는 그",
+   "corrected": "한 결과가 아주 복잡하게 되여서 初心者는 그",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "것이 무엇인지 알수 없게 되어 있다。또는 事",
+   "corrected": "것이 무엇인지 알수 없게 되어 있다。또는 事",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "實上 迷信의 占術용으로 흘려서 이것이 漢醫",
+   "corrected": "實上 迷信의 占術용으로 흘려서 이것이 漢醫",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "學中애 混同되어 있는 것을 分別하여야 된다",
+   "corrected": "學中애 混同되어 있는 것을 分別하여야 된다",
+   "reason": "원문 유지, '中애'는 '中에'의 오기로 추정되나 교정 보류"
+  },
+  {
+   "ocr": "고 본다。이것이 非科學의 稱號를 받는 것이",
+   "corrected": "고 본다。이것이 非科學의 稱號를 받는 것이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다。그러므로 나는 漢醫書에서 나오는 陰陽說",
+   "corrected": "다。그러므로 나는 漢醫書에서 나오는 陰陽說",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "中에서 正統的 原理論과 占法용으로 混同된",
+   "corrected": "中에서 正統的 原理論과 占法용으로 混同된",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "雜說陰陽은 細密이 分離하야 깨끗이 整理하여",
+   "corrected": "雜說陰陽은 細密이 分離하야 깨끗이 整理하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "아 된다고 본다。筆者本來無識한意見으로서",
+   "corrected": "아 된다고 본다。筆者 本來無識한 意見으로서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "敢히曰可曰否를 말하는 것은 極히 陳擺한 일",
+   "corrected": "敢히 曰可曰否를 말하는 것은 極히 陳擺한 일",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이오나 일찌기이에 對한 管見이 있어서 그의",
+   "corrected": "이오나 일찌기 이에 對한 管見이 있어서 그의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一端을 적어보려 하니諸先生은 아낌없는 批",
+   "corrected": "一端을 적어보려 하니 諸先生은 아낌없는 批",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "共鳴",
+   "corrected": "共鳴",
+   "reason": "문맥상 '공명(共鳴)'으로 유지, 오탈자 여부 확인 필요"
+  },
+  {
+   "ocr": "沈滯",
+   "corrected": "沈滯",
+   "reason": "문맥상 '침체(沈滯)'로 유지"
+  },
+  {
+   "ocr": "落後",
+   "corrected": "落後",
+   "reason": "문맥상 '낙후(落後)'로 유지"
+  },
+  {
+   "ocr": "懇切",
+   "corrected": "懇切",
+   "reason": "문맥상 '간절(懇切)'로 유지"
+  },
+  {
+   "ocr": "繫辭傳",
+   "corrected": "繫辭傳",
+   "reason": "주역 계사전(繫辭傳) 표기로 유지"
+  },
+  {
+   "ocr": "伏義氏",
+   "corrected": "伏羲氏",
+   "reason": "복희(伏羲) 표기가 일반적이나 원문 한자 유지, 교정 표기 병기"
+  },
+  {
+   "ocr": "始畫奇偶",
+   "corrected": "始畫奇偶",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "尙書洪範",
+   "corrected": "尙書洪範",
+   "reason": "상서 홍범(尙書洪範) 표기로 유지"
+  },
+  {
+   "ocr": "在昔鯨이",
+   "corrected": "在昔洪範이",
+   "reason": "상서 홍범 문맥상 '홍(洪)'이 '경(鯨)'으로 오독된 것으로 판단"
+  },
+  {
+   "ocr": "汩陳",
+   "corrected": "汩陳",
+   "reason": "문맥상 유지, 판독 확인 필요"
+  },
+  {
+   "ocr": "句節",
+   "corrected": "句節",
+   "reason": "문맥상 '구절(句節)'로 유지"
+  },
+  {
+   "ocr": "思料",
+   "corrected": "思料",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "依據없이",
+   "corrected": "依據없이",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "證據物",
+   "corrected": "證據物",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "있어서된것이다",
+   "corrected": "있어서 된 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "河洛理數",
+   "corrected": "河洛理數",
+   "reason": "하락리수(河洛理數) 표기로 유지"
+  },
+  {
+   "ocr": "鼻祖",
+   "corrected": "鼻祖",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "正統",
+   "corrected": "正統",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "研",
+   "corrected": "研",
+   "reason": "문맥상 유지, 판독 확인 필요"
+  },
+  {
+   "ocr": "後世로 나려오며",
+   "corrected": "後世로 내려오며",
+   "reason": "'나려오며'는 '내려오며'의 오기로 판단"
+  },
+  {
+   "ocr": "生克說",
+   "corrected": "生克說",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "解釋되어",
+   "corrected": "解釋되어",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "専用되어",
+   "corrected": "專用되어",
+   "reason": "'전용(專用)' 표기가 일반적이나 원문 유지, 교정 표기 병기"
+  },
+  {
+   "ocr": "알",
+   "corrected": "알 수 있다",
+   "reason": "문맥상 서술 보완(판독 누락 가능성)"
+  },
+  {
+   "ocr": "無言表示",
+   "corrected": "無言表示",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "實理",
+   "corrected": "實理",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "現實的主義",
+   "corrected": "現實的主義",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "虛僞的迷信論",
+   "corrected": "虛僞的迷信論",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "根據하여",
+   "corrected": "根據하여",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "創案하여",
+   "corrected": "創案하여",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "列舉",
+   "corrected": "列舉",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "火珠林",
+   "corrected": "火珠林",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "太乙",
+   "corrected": "太乙",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "奇門",
+   "corrected": "奇門",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "三傳四課",
+   "corrected": "三傳四課",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "許多히",
+   "corrected": "許多히",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "共通性",
+   "corrected": "共通性",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "引用合용",
+   "corrected": "引用兼用",
+   "reason": "'합용(合용)'은 '겸용(兼用)'의 오기로 판단"
+  },
+  {
+   "ocr": "難經",
+   "corrected": "難經",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "黃帝素問",
+   "corrected": "黃帝素問",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "仲景傷寒",
+   "corrected": "仲景傷寒",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "合用 包含의어",
+   "corrected": "合用 包含되어",
+   "reason": "'包含의어'는 '包含되어'의 오기로 판단"
+  },
+  {
+   "ocr": "男女寒熱表裡虛實出入升降進退",
+   "corrected": "男女寒熱表裡虛實出入升降進退",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "左右浮沈强弱集散動靜氣血明暗水火金木",
+   "corrected": "左右浮沈强弱集散動靜氣血明暗水火金木",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "合實한",
+   "corrected": "合實한",
+   "reason": "문맥상 유지, 판독 확인 필요"
+  },
+  {
+   "ocr": "中氣",
+   "corrected": "中氣",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "脾胃呼稱",
+   "corrected": "脾胃呼稱",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "十六對用語",
+   "corrected": "十六對用語",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "相生相克說",
+   "corrected": "相生相克說",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "本是",
+   "corrected": "本是",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "基本知識",
+   "corrected": "基本知識",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "되여서",
+   "corrected": "되어서",
+   "reason": "'되여서'는 '되어서'의 오기로 판단"
+  },
+  {
+   "ocr": "使用할必要",
+   "corrected": "使用할 必要",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "過不及",
+   "corrected": "過不及",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "臓腑",
+   "corrected": "臟腑",
+   "reason": "'장(臓)'은 '장(臟)'의 오기로 판단"
+  },
+  {
+   "ocr": "相對性原理",
+   "corrected": "相對性原理",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "漢方治療方式",
+   "corrected": "漢方治療方式",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "五行調節法",
+   "corrected": "五行調節法",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "寒者熱之",
+   "corrected": "寒者熱之",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "散者收之",
+   "corrected": "散者收之",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "損者益之",
+   "corrected": "損者益之",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "調其氣",
+   "corrected": "調其氣",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "使之平也",
+   "corrected": "使之平也",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "何必異說",
+   "corrected": "何必異說",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "生克理論",
+   "corrected": "生克理論",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "水升火降",
+   "corrected": "水升火降",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "百病이不生",
+   "corrected": "百病이 不生",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "健康이 총다는",
+   "corrected": "健康이 總하다는",
+   "reason": "'총다는'은 '總하다는'의 오기로 판단"
+  },
+  {
+   "ocr": "人身을 五行으로 말한다고 하어서",
+   "corrected": "人身을 五行으로 말한다고 하여서",
+   "reason": "'하어서'는 '하여서'의 오기로 판단"
+  },
+  {
+   "ocr": "別途로",
+   "corrected": "別途로",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "五臟六腑皮肉氣血",
+   "corrected": "五臟六腑皮肉氣血",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "生理組織",
+   "corrected": "生理組織",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "血液循環",
+   "corrected": "血液循環",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "上下活動",
+   "corrected": "上下活動",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "解釋되고",
+   "corrected": "解釋되고",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "病理도",
+   "corrected": "病理도",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "障害點",
+   "corrected": "障害點",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "藥理도",
+   "corrected": "藥理도",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "不和한",
+   "corrected": "不和한",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "氣味로",
+   "corrected": "氣味로",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "調節治療",
+   "corrected": "調節治療",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "陰陽을 除하면",
+   "corrected": "陰陽을 除하면",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "程度로",
+   "corrected": "程度로",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "水는 下에 있고 火는 上에 있는 것이 本性",
+   "corrected": "水는 下에 있고 火는 上에 있는 것이 本性",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "一箇의 生物形體",
+   "corrected": "一箇의 生物形體",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "互交",
+   "corrected": "互交",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "互交가 되어지는 原則",
+   "corrected": "互交가 되어지는 原則",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "活動性이 생긴다",
+   "corrected": "活動性이 생긴다",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "生이라 한 다",
+   "corrected": "生이라 한다",
+   "reason": "'한 다'는 '한다'의 띄어쓰기 오류로 판단"
+  },
+  {
+   "ocr": "生體가 죽으면",
+   "corrected": "生體가 죽으면",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "本來 제자리 上으로 도라가서",
+   "corrected": "本來 제자리 上으로 돌아가서",
+   "reason": "'도라가서'는 '돌아가서'의 오기로 판단"
+  },
+  {
+   "ocr": "飛散으로 가버린다",
+   "corrected": "飛散으로 가버린다",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "交合하면 生이요 分離하면 死",
+   "corrected": "交合하면 生이요 分離하면 死",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "陰陽生死의 大義",
+   "corrected": "陰陽生死의 大義",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "人身臓腑의 生理",
+   "corrected": "人身臟腑의 生理",
+   "reason": "'장(臓)'은 '장(臟)'의 오기로 판단"
+  },
+  {
+   "ocr": "陰水의 腎臓 은",
+   "corrected": "陰水의 腎臟은",
+   "reason": "'신장(腎臓)'은 '신장(腎臟)'의 오기로 판단, 띄어쓰기 교정"
+  },
+  {
+   "ocr": "位置가 下에 在하지만",
+   "corrected": "位置가 下에 在하지만",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "心臓에 있게 되고",
+   "corrected": "心臟에 있게 되고",
+   "reason": "'심장(心臓)'은 '심장(心臟)'의 오기로 판단"
+  },
+  {
+   "ocr": "陽火의 心 臟은",
+   "corrected": "陽火의 心臟은",
+   "reason": "띄어쓰기 교정 및 '心臟'으로 통일"
+  },
+  {
+   "ocr": "溫氣는 下로 나려가서",
+   "corrected": "溫氣는 下로 내려가서",
+   "reason": "'나려가서'는 '내려가서'의 오기로 판단"
+  },
+  {
+   "ocr": "腎臓에 있게 된다",
+   "corrected": "腎臟에 있게 된다",
+   "reason": "'신장(腎臓)'은 '신장(腎臟)'의 오기로 판단"
+  },
+  {
+   "ocr": "水는 血液 이 요",
+   "corrected": "水는 血液이요",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "陰寒이 本性이며",
+   "corrected": "陰寒이 本性이며",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "火는 溫氣요 陽熱이 本 性",
+   "corrected": "火는 溫氣요 陽熱이 本性",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "水火가 結合하면",
+   "corrected": "水火가 結合하면",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "水血液의 陰寒성이",
+   "corrected": "水血液의 陰寒性이",
+   "reason": "'陰寒성'은 '陰寒性'으로 표기 교정"
+  },
+  {
+   "ocr": "火溫氣의 陽熱성을",
+   "corrected": "火溫氣의 陽熱性을",
+   "reason": "'陽熱성'은 '陽熱性'으로 표기 교정"
+  },
+  {
+   "ocr": "血液이 溫和하게 되고",
+   "corrected": "血液이 溫和하게 되고",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "流動性을 이룬다",
+   "corrected": "流動性을 이룬다",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "血을 治療할때에",
+   "corrected": "血을 治療할 때에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "順氣爲先으로",
+   "corrected": "順氣爲先으로",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "陽火氣를 먼저 調治해야",
+   "corrected": "陽火氣를 먼저 調治해야",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "血行을 利롭게 한다",
+   "corrected": "血行을 利롭게 한다",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "血液은 循環만 잘되면",
+   "corrected": "血液은 循環만 잘되면",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "順理인 까닭이다",
+   "corrected": "順理인 까닭이다",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "氣를 治療할 때에",
+   "corrected": "氣를 治療할 때에",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "血을 同調해야",
+   "corrected": "血을 同調해야",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "陽火氣 의 結合體를",
+   "corrected": "陽火氣의 結合體를",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "炎上이 本性이며",
+   "corrected": "炎上이 本性이며",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "結合力이 不足하면",
+   "corrected": "結合力이 不足하면",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "陽火飛 升이 憂慮됨으로",
+   "corrected": "陽火飛升이 憂慮됨으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "陽氣를 補하려면",
+   "corrected": "陽氣를 補하려면",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "水の 陰血 을",
+   "corrected": "水의 陰血을",
+   "reason": "'水の'는 '水의' 오기로 판단, 띄어쓰기 교정"
+  },
+  {
+   "ocr": "同時에 補해야",
+   "corrected": "同時에 補해야",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "陽火의 根據를 健實히",
+   "corrected": "陽火의 根據를 健實히",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "下焦에 善伏하여 있는 것은",
+   "corrected": "下焦에 善伏하여 있는 것은",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "陰水の結合力",
+   "corrected": "陰水의 結合力",
+   "reason": "일본어 の가 혼입된 OCR 오류로 보임"
+  },
+  {
+   "ocr": "萬一에陰",
+   "corrected": "萬一에 陰",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "陰水力이不足하면",
+   "corrected": "陰水力이 不足하면",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "陽火熱이熾盛하야",
+   "corrected": "陽火熱이 熾盛하야",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "陰血이枯渴하고百病이發生하며終乃는自",
+   "corrected": "陰血이 枯渴하고 百病이 發生하며 終乃는 自",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "焚其宅으로結合體가崩敗하야死亡에至한다",
+   "corrected": "焚其宅으로 結合體가 崩敗하야 死亡에 至한다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "內經에曰壯火食氣라하니即이것이다",
+   "corrected": "內經에 曰 壯火食氣라 하니 即이 것이다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "陽火가下하야腎中을宅으로하고있음은",
+   "corrected": "陽火가 下하야 腎中을 宅으로 하고 있음은",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "腎을代表하야말한것이다",
+   "corrected": "腎을 代表하야 말한 것이다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "陽火가下濟하면下焦는全部陽火의一氣가되고下焦各機關에主要原因이된다",
+   "corrected": "陽火가 下濟하면 下焦는 全部 陽火의 一氣가 되고 下焦 各機關에 主要原因이 된다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "一、腎臟二、命門三、小腸四、生殖器",
+   "corrected": "一、腎臟 二、命門 三、小腸 四、生殖器",
+   "reason": "항목 간 띄어쓰기 교정"
+  },
+  {
+   "ocr": "陽火가腎으로降火함은곧陰水의降下다",
+   "corrected": "陽火가 腎으로 降火함은 곧 陰水의 降下다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "腎은水藏이므로全身의水氣는腎으로모인",
+   "corrected": "腎은 水藏이므로 全身의 水氣는 腎으로 모인다",
+   "reason": "띄어쓰기 누락 및 종결어미 교정"
+  },
+  {
+   "ocr": "故로降火하년利水가되고利水하변降火가된다",
+   "corrected": "故로 降火하면 利水가 되고 利水하면 降火가 된다",
+   "reason": "하년→하면, 하변→하면의 오탈자 교정"
+  },
+  {
+   "ocr": "伏苓、木通、澤舍、燈心等的藥이利水降火劑이고",
+   "corrected": "伏苓、木通、澤舍、燈心 等의 藥이 利水降火劑이고",
+   "reason": "等的→等의 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "傷寒五苓散症이太陽表症이本經으로入하야邪熱이血脈에있음으로五苓散으로降火利水하야膀胱經의邪熱을小便으로排泄한다",
+   "corrected": "傷寒 五苓散 症이 太陽 表症이 本經으로 入하야 邪熱이 血脈에 있음으로 五苓散으로 降火利水하야 膀胱經의 邪熱을 小便으로 排泄한다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "五苓散中의肉桂는血液循環을",
+   "corrected": "五苓散 中의 肉桂는 血液循環을",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "一、臍下三寸을丹田이라하나니人生生命의根源이라하는命門의位置다",
+   "corrected": "一、臍下 三寸을 丹田이라 하나니 人生 生命의 根源이라 하는 命門의 位置다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "命門은陽火가根據하고秘藏하여있는자리다",
+   "corrected": "命門은 陽火가 根據하고 秘藏하여 있는 자리다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "이자리는곧臍腹下에中間의小腸位置에該當이된다",
+   "corrected": "이 자리는 곧 臍腹下에 中間의 小腸 位置에 該當이 된다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "이陽火氣는飲食食物의消化、榮養物의升發即小腸生理作用의能力을이루어주는原氣가된다",
+   "corrected": "이 陽火氣는 飲食 食物의 消化、榮養物의 升發 即 小腸 生理作用의 能力을 이루어 주는 原氣가 된다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "또命門陽火는鹽溫의發生地로서肝臟을通하고있",
+   "corrected": "또 命門 陽火는 鹽溫의 發生地로서 肝臟을 通하고 있",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "고一名을三焦相火또는毫火라한다",
+   "corrected": "고 一名을 三焦 相火 또는 毫火라 한다",
+   "reason": "띄어쓰기 누락 교정 (앞줄과 연결)"
+  },
+  {
+   "ocr": "命門의位置를後世人들이兩腎中間或은右腎等으로云云하나余는合當한理論으로認證치않는다",
+   "corrected": "命門의 位置를 後世人들이 兩腎 中間 或은 右腎 等으로 云云하나 余는 合當한 理論으로 認證치 않는다",
+   "reason": "띄어쓰기 누락 및 않는다→않는다 교정"
+  },
+  {
+   "ocr": "證據없이牽強附合한말에지나지않는다",
+   "corrected": "證據없이 牽強附合한 말에 지나지 않는다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "草木은盤根이있고人身은命門이있어서生命이維持하니命門은곧",
+   "corrected": "草木은 盤根이 있고 人身은 命門이 있어서 生命이 維持하니 命門은 곧",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "一、任脉의臍下一寸五分을氣海라한다",
+   "corrected": "一、任脉의 臍下 一寸 五分을 氣海라 한다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "氣海라는名稱도同一한命門丹田의陽火氣가任脉으로通하는자리다",
+   "corrected": "氣海라는 名稱도 同一한 命門 丹田의 陽火氣가 任脉으로 通하는 자리다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "一、生殖器的陽氣作用을한다",
+   "corrected": "一、生殖器的 陽氣 作用을 한다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "命門陽火가健實하면陽力이強壯하다",
+   "corrected": "命門 陽火가 健實하면 陽力이 強壯하다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "以上과같이下焦의陽火는善히秘藏하고있음으로서生理調和가健實하다",
+   "corrected": "以上과 같이 下焦의 陽火는 善히 秘藏하고 있음으로서 生理調和가 健實하다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "內經曰、陰平陽秘、精神乃治라할은水火陰陽의結合力",
+   "corrected": "內經曰、陰平陽秘、精神乃治라 할은 水火 陰陽의 結合力",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "우리國語에陰蒸을불(火)이라하고舉丸을불알(火卵、生殖의眞種子)恥骨을불두덩등으로부른다",
+   "corrected": "우리 國語에 陰蒸을 불(火)이라 하고 舉丸을 불알(火卵、生殖의 眞種子) 恥骨을 불두덩 등으로 부른다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "下焦陽火를指稱한말이니上古原始로부터陰陽學으로이루어진말이아닌가한다",
+   "corrected": "下焦 陽火를 指稱한 말이니 上古 原始로부터 陰陽學으로 이루어진 말이 아닌가 한다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "또얼굴(頰面)이라는말은精神을(열)이라하고腦를(골)이라하는데열이있는골이라하는뜻이다",
+   "corrected": "또 얼굴(頰面)이라는 말은 精神을 (열)이라 하고 腦를(골)이라 하는데 열이 있는 골이라 하는 뜻이다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "精神感覺은腦에있다는말이니우리말이이렇게醫學的으로된것은자못興味가있다",
+   "corrected": "精神 感覺은 腦에 있다는 말이니 우리 말이 이렇게 醫學的으로 된 것은 자못 興味가 있다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "腦는骨로도通한다",
+   "corrected": "腦는 骨로도 通한다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "이와같이下焦의陽火는그作用하는生理部分이各各다르게있어도醫書는但只腎字一箇로通稱하여있다",
+   "corrected": "이와 같이 下焦의 陽火는 그 作用하는 生理 部分이 各各 다르게 있어도 醫書는 但只 腎字 一箇로 通稱하여 있다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "漢醫書의文句는거의이런式으로모두되어서보는사람의理解를要한다",
+   "corrected": "漢醫書의 文句는 거의 이런 式으로 모두되어서 보는 사람의 理解를 要한다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "水火陰陽의臓府生理가下溫上涼으로되었음으로下焦는恒常温한것을좋아하고또는凉해야養生이된다",
+   "corrected": "水火 陰陽의 臟府 生理가 下溫 上涼으로 되었음으로 下焦는 恒常 溫한 것을 좋아하고 또는 凉해야 養生이 된다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "故로心肺は恒常清涼하고肝腎は温燉하며脾胃中氣는不寒不熱의平和한氣運을가",
+   "corrected": "故로 心肺는 恒常 清涼하고 肝腎은 溫燉하며 脾胃 中氣는 不寒不熱의 平和한 氣運을 가져",
+   "reason": "일본어 は→는 교정 및 띄어쓰기, 가→가져 교정"
+  },
+  {
+   "ocr": "지야陰陽生理의알맞는生理가되고無病健康體를이문다",
+   "corrected": "陰陽 生理의 알맞는 生理가 되고 無病 健康體를 이룬다",
+   "reason": "지야→가져의 오탈자 및 이문다→이룬다 교정, 앞줄과 연결"
+  },
+  {
+   "ocr": "漢醫學發展에朗報",
+   "corrected": "漢醫學 發展에 朗報",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "醫師韓昇璉氏漢醫學研究에關한論文으로博士學位을獲得하기",
+   "corrected": "醫師 韓昇璉氏 漢醫學 硏究에 關한 論文으로 博士學位를 獲得하기",
+   "reason": "띄어쓰기 누락 및 位을→위를 교정"
+  },
+  {
+   "ocr": "지난八月三〇日下午二時서울大學校에서堂에서舉行되었는바韓昇璉氏外三十三名이博士學位를받았는데",
+   "corrected": "지난 八月 三〇日 下午 二時 서울大學校에서 堂에서 舉行되었는바 韓昇璉氏 外 三十三名이 博士學位를 받았는데",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "韓昇璉氏는漢醫師韓昌律先生의令胤으로서일찌기平壤醫專을나았",
+   "corrected": "韓昇璉氏는 漢醫師 韓昌律先生의 令胤으로서 일찌기 平壤醫專을 나았",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "고서울警察病院内科科長東洋醫大教授를歷任한漢醫學學者이며漢醫學을研究하여博士學位를받은것은우리나라에서臨矢인만금다",
+   "corrected": "고 서울 警察病院 內科 科長 東洋醫大 敎授를 歷任한 漢醫學 學者이며 漢醫學을 硏究하여 博士學位를 받은 것은 우리나라에서 臨矢인 만금 다",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "韓博士의學位論文內容은",
+   "corrected": "韓博士의 學位論文 內容은",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "主論文東方醫學에 있어서의臟器및其他動物體成分療法에關한醫史學的研究",
+   "corrected": "主論文 東方醫學에 있어서의 臟器 및 其他 動物體 成分療法에 關한 醫史學的 硏究",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "二、東醫寶鑑의書誌學的研",
+   "corrected": "二、東醫寶鑑의 書誌學的 硏",
+   "reason": "띄어쓰기 누락 교정 (研은 硏究의 약자로 보임)"
+  },
+  {
+   "ocr": "三、近世朝鮮에 있어서의醫療保健事業과救荒政策",
+   "corrected": "三、近世 朝鮮에 있어서의 醫療 保健 事業과 救荒 政策",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "交換台",
+   "corrected": "交 換 台",
+   "reason": "원문 표기 유지, 띄어쓰기 교정"
+  },
+  {
+   "ocr": "「前路」數年前에漢醫師數百名이示威하면서結核은漢藥으로治療할수있다고『메타』까지撒布한事實이想起되는데木曜講座에肺結核을治療한臨床報告を講어주시면感謝하겠습니다",
+   "corrected": "「前路」 數年前에 漢醫師 數百名이 示威하면서 結核은 漢藥으로 治療할 수 있다고 『메타』까지 撒布한 事實이 想起되는데 木曜講座에 肺結核을 治療한 臨床報告를 講어주시면 感謝하겠습니다",
+   "reason": "띄어쓰기 누락 및 일본어 を→를 교정"
+  },
+  {
+   "ocr": "또한가지要求는木曜講座는臨床講座라고알고있는데實際로는學術講義가많은時間을消費하고있으니이를是正하여『患者某氏病이어명한症勢를何藥을써서治療했다』는實地治驗を報告하여주시면종짓고學會報에도理論이나推想論로라治験談을많이揭載하여주시기바랍니다",
+   "corrected": "또한 가지 要求는 木曜講座는 臨床講座라고 알고 있는데 實際로는 學術講義가 많은 時間을 消費하고 있으니 이를 是正하여 『患者 某氏 病이 어명한 症勢를 何藥을 써서 治療했다』는 實地 治驗을 報告하여 주시면 종짓고 學會報에도 理論이나 推想論으로 治験談을 많이 揭載하여 주시기 바랍니다",
+   "reason": "띄어쓰기 누락 및 일본어 を→을 교정, 종짓고→종짓고 유지(의미 불명)"
+  },
+  {
+   "ocr": "「以下略」學會の繁榮을빌면서",
+   "corrected": "「以下 略」 學會의 繁榮을 빌면서",
+   "reason": "띄어쓰기 누락 및 일본어 の→의 교정"
+  },
+  {
+   "ocr": "서울廟洞沈生",
+   "corrected": "서울 廟洞 沈生",
+   "reason": "띄어쓰기 누락 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 제목부",
+   "issue": "제목 '漢醫學の再認識'에서 'の'는 일본어 문자로, 한국어 '의'의 오식인지 확인 필요",
+   "detail": "원문 제목이 국한문 혼용인지 일본어 영향인지 검토"
+  },
+  {
+   "location": "page 1 저자명",
+   "issue": "저자 '相洽(上)'의 한자 표기가 '이상흡'과 일치하는지 확인 필요",
+   "detail": "원문 서명과 메타데이터 저자명 대조"
+  },
+  {
+   "location": "page 1 첫 문단",
+   "issue": "'그 연구 自體가 그 根本的 原' / '지 말고 이것에서 더 나은 훌륭' / '것아 보자고 하는것이 아닌가?' 부분의 문장 연결이 불명확",
+   "detail": "OCR 줄바꿈으로 인한 문장 분절 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "page 1 '어나리는'",
+   "issue": "'數千年을 이어나리는'인지 '이어나리는'의 축약/오기인지 판독 불명",
+   "detail": "문맥상 '이어나리는'이 자연스러우나 원문 확인 필요"
+  },
+  {
+   "location": "page 1 '것아'",
+   "issue": "'것아 보자고'는 '것을 보자고'의 오기로 추정되나 원문 확인 필요",
+   "detail": "오탈자 가능성"
+  },
+  {
+   "location": "page 1 '心만 가지도'",
+   "issue": "'心만 가지도 큰 深奥한 眞理를'에서 '가지도'가 '가지고도'의 오기인지 판독 불명",
+   "detail": "문맥상 '가지고도'가 자연스러움"
+  },
+  {
+   "location": "page 1 '究는 億萬年'",
+   "issue": "'究는'은 '研究는'의 앞부분 절단으로 보이나 판독 불명",
+   "detail": "앞줄과의 연결 확인 필요"
+  },
+  {
+   "location": "page 1 '神구던지'",
+   "issue": "'神구던지 배울수 있는'에서 '神구던지'는 '누구던지'의 오기로 추정되나 판독 불명",
+   "detail": "오탈자 가능성"
+  },
+  {
+   "location": "page 1 인용문 '['",
+   "issue": "'其實之萬事一理[라'에서 '['는 ']'의 오기로 보이나 원문 확인 필요",
+   "detail": "인용 부호 짝 확인"
+  },
+  {
+   "location": "page 1 '學中애'",
+   "issue": "'漢醫學中애'는 '漢醫學中에'의 오기로 추정되나 원문 확인 필요",
+   "detail": "오탈자 가능성"
+  },
+  {
+   "location": "page 1 '陳擺한'",
+   "issue": "'陳擺한 일'에서 '擺'가 '陳腐한(陳腐)'의 오기인지 확인 필요",
+   "detail": "한자 표기 오류 가능성, '陳腐'가 문맥상 자연스러움"
+  },
+  {
+   "location": "page 1 인용문 출처",
+   "issue": "'平易從容、自表而裡、及其實之萬事一理'의 출전 출처 확인 필요",
+   "detail": "선현 훈사의 구체적 출처 검토"
+  },
+  {
+   "location": "page 1 '五藏生'",
+   "issue": "'五藏生理論'도'에서 '生'이 다음 줄 '理論'과 연결되는지 확인 필요",
+   "detail": "줄바꿈으로 인한 분절 가능성"
+  },
+  {
+   "location": "page 1 하단",
+   "issue": "마지막 '批'에서 문장이 중단되어 다음 청크로 이어짐, 완결 여부 확인 필요",
+   "detail": "청크 경계 확인"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "'共鳴' 표기가 문맥상 적절한지 확인 필요 (共鳴/共鳴 외 다른 표기 가능성)",
+   "detail": "원문 '共鳴'이 '공명'으로 읽히나, 문맥상 '공명(共鳴)'이 맞는지 검토"
+  },
+  {
+   "location": "page 2, '在昔鯨이 汩陳'",
+   "issue": "'鯨(경)'이 '洪(홍)'의 오독 가능성, 상서 홍범 문맥과 대조 필요",
+   "detail": "상서 홍범(洪範) 구절과 연결하여 '在昔洪範이 汩陳'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, '句節이 있는데'",
+   "issue": "'句節'인지 '句節'인지 판독 확인",
+   "detail": "문맥상 '구절(句節)'로 보았으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '伏義氏'",
+   "issue": "'伏羲氏'인지 '伏義氏'인지 한자 확인",
+   "detail": "복희(伏羲) 표기가 일반적이나 원문 유지, 원문 자형 대조 필요"
+  },
+  {
+   "location": "page 2, '専用되어'",
+   "issue": "'專用'인지 '専用'인지 한자 확인",
+   "detail": "문맥상 '전용(專用)'이 일반적이나 원문 표기 유지, 대조 필요"
+  },
+  {
+   "location": "page 2, '알' 이후 문장",
+   "issue": "'알' 뒤에 서술어 누락 가능성",
+   "detail": "'알 수 있다'로 보완했으나 원문 누락 여부 확인 필요"
+  },
+  {
+   "location": "page 2, '引用合용'",
+   "issue": "'合용'이 '兼用'의 오기인지에 대한 원문 확인",
+   "detail": "'인용겸용(引用兼用)'으로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '包含의어'",
+   "issue": "'包含의어'가 '包含되어'의 오기인지에 대한 원문 확인",
+   "detail": "'포함되어'로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '合實한 原理'",
+   "issue": "'合實'이 '合實'인지 다른 표기인지 확인",
+   "detail": "문맥상 유지했으나 한자 판독 확인 필요"
+  },
+  {
+   "location": "page 2, '生克說은 本是占法에 基本知識으로 되여서'",
+   "issue": "'되여서'가 '되어서'의 오기인지에 대한 원문 확인",
+   "detail": "'되어서'로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '臓腑'",
+   "issue": "'臓'이 '臟'의 오기인지에 대한 원문 확인",
+   "detail": "'臟腑'로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '健康이 총다는'",
+   "issue": "'총다는'이 '總하다는'의 오기인지에 대한 원문 확인",
+   "detail": "'總하다는'으로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '하어서'",
+   "issue": "'하어서'가 '하여서'의 오기인지에 대한 원문 확인",
+   "detail": "'하여서'로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '生이라 한 다'",
+   "issue": "'한 다'가 '한다'의 띄어쓰기 오류인지 확인",
+   "detail": "'한다'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, '도라가서'",
+   "issue": "'도라가서'가 '돌아가서'의 오기인지에 대한 원문 확인",
+   "detail": "'돌아가서'로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '腎臓/心臓/腎臓'",
+   "issue": "'臓' 표기가 '臟'인지 원문 확인",
+   "detail": "'腎臟/心臟/腎臟'으로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '水の 陰血'",
+   "issue": "'水の'가 '水의' 오기인지에 대한 원문 확인",
+   "detail": "'水의'로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 2, '陽火飛 升'",
+   "issue": "'飛 升' 띄어쓰기가 원문 그대로인지 확인",
+   "detail": "'飛升'으로 붙여 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, '水는 血液 이 요'",
+   "issue": "'이 요' 띄어쓰기가 원문 그대로인지 확인",
+   "detail": "'血液이요'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, '陰寒성/陽熱성'",
+   "issue": "'성' 표기가 '性'인지 원문 확인",
+   "detail": "'陰寒性/陽熱性'으로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 3 상단, 伏苓、木通、澤舍、燈心",
+   "issue": "澤舍는 澤瀉의 오탈자 가능성 높음(한의학 약재명)",
+   "detail": "원문 澤舍를 澤瀉로 교정할지 확인 필요"
+  },
+  {
+   "location": "page 3, 五苓散中의肉桂는血液循環을",
+   "issue": "문장이 '血液循環을'에서 끊겨 뒷말 누락 가능성",
+   "detail": "뒤에 이어질 서술어 확인 필요"
+  },
+  {
+   "location": "page 3, 鹽溫의發生地",
+   "issue": "鹽溫이 鹽分/溫氣 관련 표현인지 판독 불명",
+   "detail": "문맥상 鹽溫의 의미 확인 필요"
+  },
+  {
+   "location": "page 3, 三焦相火 또는 毫火",
+   "issue": "毫火는 微火의 오탈자 가능성",
+   "detail": "三焦相火와 함께 쓰인 毫火의 정확한 표기 확인"
+  },
+  {
+   "location": "page 3, 認證치않는다",
+   "issue": "認證은 認定/認知의 오탈자 가능성",
+   "detail": "문맥상 認證이 적절한지 확인"
+  },
+  {
+   "location": "page 3, 命門은 곧 一、任脉의",
+   "issue": "命門 설명 중 '一、'이 다시 항목 번호처럼 들어가 어색함",
+   "detail": "원문 구조상 항목 번호 중복 여부 확인"
+  },
+  {
+   "location": "page 3, 心肺は恒常清涼하고肝腎は温燉하며",
+   "issue": "일본어 は가 혼입됨, 温燉은 溫燉/溫存 등 확인",
+   "detail": "는/は 교정 및 溫燉의 정확한 한자 확인"
+  },
+  {
+   "location": "page 3, 脾胃中氣는不寒不熱의平和한氣運을가 지야",
+   "issue": "가 지야→가져의 오탈자로 보이나 원문 띄어쓰기 이상",
+   "detail": "가 지야 부분의 원문 판독 확인"
+  },
+  {
+   "location": "page 3, 陰蒸을 불(火)이라 하고",
+   "issue": "陰蒸이 陰盛/陰火 등 다른 글자의 오탈자 가능성",
+   "detail": "국어의 '불'과의 연결을 고려한 정확한 한자 확인"
+  },
+  {
+   "location": "page 3, 舉丸을 불알(火卵)",
+   "issue": "舉丸은 睾丸의 오탈자 가능성 높음",
+   "detail": "생식기 관련 문맥상 睾丸 여부 확인"
+  },
+  {
+   "location": "page 3, 韓昇璉氏外三十三名",
+   "issue": "外는 '외'로 읽히나 '韓昇璉氏 외 三十三名' 의미인지 확인",
+   "detail": "띄어쓰기 및 의미 확인"
+  },
+  {
+   "location": "page 3, 平壤醫專을 나았",
+   "issue": "나았은 '나왔/졸업' 의미의 오탈자 가능성",
+   "detail": "나았→나왔/나왔다 교정 여부 확인"
+  },
+  {
+   "location": "page 3, 臨矢인 만금 다",
+   "issue": "臨矢는 臨床/先驗 등 오탈자 가능성, 만금 다도 어색함",
+   "detail": "臨矢와 '만금 다' 표현 확인 필요"
+  },
+  {
+   "location": "page 3, 東醫寶鑑의書誌學的研",
+   "issue": "研이 硏究의 약자인지, 뒷말 누락인지 확인",
+   "detail": "書誌學的 硏究 완성 여부 확인"
+  },
+  {
+   "location": "page 3, 交換台",
+   "issue": "交換台의 의미 불명, 交換臺/게시판 등 가능성",
+   "detail": "문맥상 交換台의 정확한 의미 확인"
+  },
+  {
+   "location": "page 3, 『메타』",
+   "issue": "『메타』가 잡지/매체명인지, 메타분석 관련인지 불명",
+   "detail": "撒布한 『메타』의 실체 확인"
+  },
+  {
+   "location": "page 3, 講어주시면",
+   "issue": "講어주시면은 講義해 주시면/말씀해 주시면 등의 오기 가능성",
+   "detail": "講어주시면의 정확한 표현 확인"
+  },
+  {
+   "location": "page 3, 종짓고",
+   "issue": "종짓고는 의미 불명, '종짓고/좋고' 등 오기 가능성",
+   "detail": "종짓고의 의미 및 교정 여부 확인"
+  },
+  {
+   "location": "page 3, 理論이나推想論로라治験談을",
+   "issue": "推想論로라→推想論으로/推想論으로라 등 어색한 연결",
+   "detail": "推想論로라 부분의 원문 판독 확인"
+  },
+  {
+   "location": "page 3, 서울 廟洞 沈生",
+   "issue": "沈生은 필명/서명이나 沈生이 인명으로 적절한지 확인",
+   "detail": "署名의 정확한 표기 확인"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 16.86,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T04:17:43.457453+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 404.2,
+   "usage": {
+    "prompt_tokens": 5354,
+    "completion_tokens": 17945,
+    "total_tokens": 23299
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 109.19,
+   "usage": {
+    "prompt_tokens": 4160,
+    "completion_tokens": 3877,
+    "total_tokens": 8037,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 33.54,
+   "usage": {
+    "prompt_tokens": 4458,
+    "completion_tokens": 1101,
+    "total_tokens": 5559,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 103.75,
+   "dialogue_elapsed_sec": 56.02
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1181,
+    "2": 1463,
+    "3": 1526
+   },
+   "ocr_page_chars": {
+    "1": 1182,
+    "2": 1465,
+    "3": 1528
+   },
+   "min_page_chars": 1181,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 54,
+   "audio": {
+    "narration": {
+     "duration_sec": 74.69,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 448365
+    },
+    "dialogue": {
+     "duration_sec": 207.86,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1247421
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T11:54:21+09:00"
+ }
+}
