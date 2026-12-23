@@ -1,0 +1,4184 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T09:28:58+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_2_195",
+  "number": "195",
+  "year": 1964,
+  "volume": 2,
+  "issue": 2,
+  "issue_month": "Feb 1964",
+  "title": "紙上硏究室",
+  "authors": "編 輯 室",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_2_12[1].pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_2_12[1].pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=195",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/2_2_12[1].pdf",
+  "bytes": 305946,
+  "sha256": "f71ed23de5c2d2b0aa0c8a948b835b39f8b4bac4786e3847362342a901235ddd",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.088,
+      "y1": 0.499,
+      "n_columns": 53
+     },
+     {
+      "band": 1,
+      "y0": 0.521,
+      "y1": 0.716,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.737,
+      "y1": 0.935,
+      "n_columns": 32
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.73,
+     "row_neighbors_avg": 24.79,
+     "element_tall_ratio": 0.991
+    }
+   },
+   "element_count": 116,
+   "word_count": 1188
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.084,
+      "y1": 0.279,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.305,
+      "y1": 0.497,
+      "n_columns": 22
+     },
+     {
+      "band": 2,
+      "y0": 0.523,
+      "y1": 0.714,
+      "n_columns": 32
+     },
+     {
+      "band": 3,
+      "y0": 0.752,
+      "y1": 0.928,
+      "n_columns": 19
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.95,
+     "row_neighbors_avg": 24.52,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 102,
+   "word_count": 1108
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.836,
+    0.059,
+    0.901,
+    0.075
+   ],
+   "word_count": 1,
+   "text": "1-310"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.808,
+    0.165,
+    0.868,
+    0.38
+   ],
+   "word_count": 5,
+   "text": "紙上研究室"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.721,
+    0.119,
+    0.767,
+    0.414
+   ],
+   "word_count": 9,
+   "text": "胃腸病的一例以答함"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.667,
+    0.217,
+    0.697,
+    0.411
+   ],
+   "word_count": 5,
+   "text": "星初·朴仁彬"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.104,
+    0.644,
+    0.28
+   ],
+   "word_count": 12,
+   "text": "一答、脾胃氣不足證(原因下元陽衰)"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.102,
+    0.617,
+    0.28
+   ],
+   "word_count": 13,
+   "text": "二答、素問鑒樞內、藏氣發時論、病"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.089,
+    0.593,
+    0.273
+   ],
+   "word_count": 15,
+   "text": "傳、逆調論、醫宗金鑑內、八味元論、"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.089,
+    0.567,
+    0.18
+   ],
+   "word_count": 8,
+   "text": "黃氏醫書內脾胃解"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.099,
+    0.54,
+    0.278
+   ],
+   "word_count": 10,
+   "text": "三答、이면「藏器에서나 病이 生하"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.089,
+    0.515,
+    0.278
+   ],
+   "word_count": 14,
+   "text": "면 其臟의 所屬한 經絡에 病勢가 波"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.471,
+    0.088,
+    0.491,
+    0.278
+   ],
+   "word_count": 11,
+   "text": "及합은 腰本論의 定理일진대 木患者"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.445,
+    0.089,
+    0.464,
+    0.278
+   ],
+   "word_count": 13,
+   "text": "는 病名은 脾胃氣不足證이라 名하였"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.088,
+    0.439,
+    0.278
+   ],
+   "word_count": 11,
+   "text": "지난 遠因은 腎氣不足에서 오는「以"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.088,
+    0.412,
+    0.278
+   ],
+   "word_count": 13,
+   "text": "暖門門、而建脾土가 不如하여 生한"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.088,
+    0.387,
+    0.278
+   ],
+   "word_count": 12,
+   "text": "腎病이라고하면 例如腎水가 不能滋肝"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.088,
+    0.361,
+    0.278
+   ],
+   "word_count": 14,
+   "text": "하여 肝木抑鬱而不舒하면 必有兩脇他"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.088,
+    0.334,
+    0.278
+   ],
+   "word_count": 12,
+   "text": "関之症이라 하였고 肝木이 不能生腎"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.088,
+    0.308,
+    0.278
+   ],
+   "word_count": 14,
+   "text": "中之火하면 腎水日寒하여 必有腰背難"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.088,
+    0.281,
+    0.278
+   ],
+   "word_count": 12,
+   "text": "於俯仰之症이라 하였으니 五藏病傳之"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.088,
+    0.255,
+    0.277
+   ],
+   "word_count": 13,
+   "text": "理를 推察하던 어찌 心脾肺經에 障碍"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.21,
+    0.088,
+    0.23,
+    0.277
+   ],
+   "word_count": 7,
+   "text": "가 없으리라고 하겠읍니가。紙面關係"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.18,
+    0.088,
+    0.199,
+    0.277
+   ],
+   "word_count": 10,
+   "text": "와 또는 出題하신 先輩께서 더욱諒"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.088,
+    0.173,
+    0.277
+   ],
+   "word_count": 12,
+   "text": "察하시겠기 肺氣清癢之下行、脾氣幹"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.088,
+    0.146,
+    0.277
+   ],
+   "word_count": 14,
+   "text": "旋之令 水火相濟論은 略記하겠고 彼患"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.088,
+    0.118,
+    0.277
+   ],
+   "word_count": 13,
+   "text": "者は腎에서 脾、肝、肺心으로 漸次"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.875,
+    0.452,
+    0.895,
+    0.499
+   ],
+   "word_count": 3,
+   "text": "逆傳하는"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.452,
+    0.868,
+    0.487
+   ],
+   "word_count": 1,
+   "text": "것으로"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.452,
+    0.842,
+    0.493
+   ],
+   "word_count": 1,
+   "text": "뿐이다。"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.797,
+    0.464,
+    0.817,
+    0.493
+   ],
+   "word_count": 2,
+   "text": "四答、"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.771,
+    0.452,
+    0.791,
+    0.499
+   ],
+   "word_count": 4,
+   "text": "中氣乃運"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.452,
+    0.766,
+    0.499
+   ],
+   "word_count": 2,
+   "text": "하면 脾"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.452,
+    0.741,
+    0.499
+   ],
+   "word_count": 4,
+   "text": "升而胃降"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.452,
+    0.716,
+    0.499
+   ],
+   "word_count": 1,
+   "text": "하나니라"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.451,
+    0.666,
+    0.498
+   ],
+   "word_count": 3,
+   "text": "左升하여"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.306,
+    0.641,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "肝血이上行하고胃土는右降하여肺"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.306,
+    0.616,
+    0.498
+   ],
+   "word_count": 10,
+   "text": "氣가下行한다고 하였으니 脾胃氣의"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.306,
+    0.589,
+    0.498
+   ],
+   "word_count": 15,
+   "text": "不運은 先爲肝血과 肺氣의 不足을 起"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.306,
+    0.563,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "합으로 受病邪는 病末인 肝肺二經이"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.306,
+    0.537,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "서 先以起합으로 病在肝肺者는 甚於"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.306,
+    0.512,
+    0.452
+   ],
+   "word_count": 7,
+   "text": "秋、起於秋라고 하였읍니다。"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.318,
+    0.484,
+    0.495
+   ],
+   "word_count": 12,
+   "text": "또는 陰勝陽虛者는 天寒則起하고"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.306,
+    0.457,
+    0.495
+   ],
+   "word_count": 14,
+   "text": "甚하니 被患者는 症候와 脉狀은 陽虛"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.306,
+    0.431,
+    0.495
+   ],
+   "word_count": 9,
+   "text": "한것으로 불진대 秋節에 起하고 甚할"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.306,
+    0.405,
+    0.495
+   ],
+   "word_count": 7,
+   "text": "것입니다。故로 病發于脾腎이나 病將"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.306,
+    0.378,
+    0.495
+   ],
+   "word_count": 16,
+   "text": "在肝肺이라 病在肝窓於夏、夏不愈、甚"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.306,
+    0.351,
+    0.495
+   ],
+   "word_count": 16,
+   "text": "於秋、病在肺愈在冬 持于長夏、起於"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.306,
+    0.325,
+    0.495
+   ],
+   "word_count": 11,
+   "text": "秋、그러면 病在肝 病在肺라고 主張"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.306,
+    0.299,
+    0.495
+   ],
+   "word_count": 12,
+   "text": "한 것을 素強附會인 應說이라고 評하"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.306,
+    0.272,
+    0.482
+   ],
+   "word_count": 6,
+   "text": "실분도 不小하리라고 생각 됩니다。"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.226,
+    0.314,
+    0.246,
+    0.493
+   ],
+   "word_count": 9,
+   "text": "然이나 愚見을 들어 여러분의 批判"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.302,
+    0.219,
+    0.493
+   ],
+   "word_count": 13,
+   "text": "과 善導를 希求하는 데서 畏鑑히 列舉"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.314,
+    0.168,
+    0.493
+   ],
+   "word_count": 11,
+   "text": "(가) 其患者의 職業으로 불매 經曰"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.302,
+    0.141,
+    0.493
+   ],
+   "word_count": 17,
+   "text": "疾走恐慌、汗出於肝、搖體勞苦、汗出于"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.302,
+    0.114,
+    0.493
+   ],
+   "word_count": 13,
+   "text": "脾라하였고 自然日常生活이 起居無節"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.875,
+    0.526,
+    0.895,
+    0.716
+   ],
+   "word_count": 14,
+   "text": "하고 過勞爲肝虛(肝者龍極之本)가 本"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.526,
+    0.868,
+    0.716
+   ],
+   "word_count": 11,
+   "text": "病因보다 先以病受肝하지 되고 또는"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.822,
+    0.526,
+    0.842,
+    0.716
+   ],
+   "word_count": 15,
+   "text": "水生木之氣가 腎不足으로 必須肝氣之"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.526,
+    0.816,
+    0.716
+   ],
+   "word_count": 11,
+   "text": "傷하니 病在肝하여 甚於秋한다고 봄、"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.77,
+    0.537,
+    0.79,
+    0.716
+   ],
+   "word_count": 12,
+   "text": "(나) 病在肺라 함은 土生命之氣가"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.526,
+    0.764,
+    0.716
+   ],
+   "word_count": 13,
+   "text": "脾胃氣不足으로 必須肺氣之傷이요。"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.72,
+    0.526,
+    0.74,
+    0.716
+   ],
+   "word_count": 15,
+   "text": "肺主氣라 彼氏の 職業은 恒時 氣短億"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.526,
+    0.714,
+    0.716
+   ],
+   "word_count": 11,
+   "text": "怠를 가져오기 쉬운故로 暑熱에 勘耐"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.526,
+    0.688,
+    0.716
+   ],
+   "word_count": 9,
+   "text": "하기 어려워 暑熱傷肺하였다。「肺는"
+  },
+  {
+   "id": 63,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.526,
+    0.662,
+    0.716
+   ],
+   "word_count": 13,
+   "text": "主秋하여 收之令이나 病則反其常矣」"
+  },
+  {
+   "id": 64,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.526,
+    0.636,
+    0.716
+   ],
+   "word_count": 9,
+   "text": "하였으니 病在肺하여 起於秋한다고"
+  },
+  {
+   "id": 65,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.536,
+    0.584,
+    0.716
+   ],
+   "word_count": 14,
+   "text": "五答、脉이 沈遲而有力하고 低血壓"
+  },
+  {
+   "id": 66,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.526,
+    0.558,
+    0.716
+   ],
+   "word_count": 11,
+   "text": "이니하니 血寒氣弱함은 勿論이고 不嗜"
+  },
+  {
+   "id": 67,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.526,
+    0.532,
+    0.716
+   ],
+   "word_count": 12,
+   "text": "飲食하고 陽氣(性慾) 그렇게 까지 不"
+  },
+  {
+   "id": 68,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.526,
+    0.505,
+    0.716
+   ],
+   "word_count": 10,
+   "text": "振된다는 것은 脾胃氣가 不足한데서"
+  },
+  {
+   "id": 69,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.46,
+    0.526,
+    0.48,
+    0.716
+   ],
+   "word_count": 9,
+   "text": "만 오는 것이 아니라 下元陽衰하여"
+  },
+  {
+   "id": 70,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.526,
+    0.454,
+    0.703
+   ],
+   "word_count": 8,
+   "text": "生합이 脉으로 立證된다고 봅니다。"
+  },
+  {
+   "id": 71,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.533,
+    0.426,
+    0.713
+   ],
+   "word_count": 15,
+   "text": "何故內傷、食不下之脉은 大體로 緊"
+  },
+  {
+   "id": 72,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.523,
+    0.399,
+    0.713
+   ],
+   "word_count": 17,
+   "text": "盛、濟而疾、沈而濟、浮而數學以上脉"
+  },
+  {
+   "id": 73,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.523,
+    0.372,
+    0.679
+   ],
+   "word_count": 4,
+   "text": "으로 많이 보이기 때문입니다。"
+  },
+  {
+   "id": 74,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.534,
+    0.346,
+    0.713
+   ],
+   "word_count": 12,
+   "text": "그런故로 治病에 必求於本이라 脾"
+  },
+  {
+   "id": 75,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.3,
+    0.523,
+    0.32,
+    0.713
+   ],
+   "word_count": 10,
+   "text": "胃之病이나 治腎을 本으로 하였읍니"
+  },
+  {
+   "id": 76,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.248,
+    0.532,
+    0.266,
+    0.711
+   ],
+   "word_count": 11,
+   "text": "胃者는 腎之關이오、脾者는 腎之海"
+  },
+  {
+   "id": 77,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.521,
+    0.239,
+    0.711
+   ],
+   "word_count": 14,
+   "text": "라 胃氣는 不補命門之火하면 即心包"
+  },
+  {
+   "id": 78,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.521,
+    0.214,
+    0.711
+   ],
+   "word_count": 14,
+   "text": "寒甚하니 何以生胃土하여 而消其穀食"
+  },
+  {
+   "id": 79,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.521,
+    0.188,
+    0.711
+   ],
+   "word_count": 12,
+   "text": "하리오 脾氣는 不補命門之火하면 即"
+  },
+  {
+   "id": 80,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.141,
+    0.521,
+    0.161,
+    0.711
+   ],
+   "word_count": 14,
+   "text": "下焦虚冷하여 何以化其糟粕하며 而生"
+  },
+  {
+   "id": 81,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.521,
+    0.134,
+    0.582
+   ],
+   "word_count": 3,
+   "text": "特徵하리오。"
+  },
+  {
+   "id": 82,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.53,
+    0.108,
+    0.711
+   ],
+   "word_count": 11,
+   "text": "故로 補胃하러면 必宜補腎하고 而"
+  },
+  {
+   "id": 83,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.869,
+    0.742,
+    0.89,
+    0.88
+   ],
+   "word_count": 9,
+   "text": "補脾하러면 亦宜補腎也타。"
+  },
+  {
+   "id": 84,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.756,
+    0.863,
+    0.935
+   ],
+   "word_count": 12,
+   "text": "또한 便秘와 小便이 淡赤色되는 것"
+  },
+  {
+   "id": 85,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.744,
+    0.837,
+    0.935
+   ],
+   "word_count": 14,
+   "text": "도 亦是 補其眞陰하면 使精足以生血"
+  },
+  {
+   "id": 86,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.744,
+    0.811,
+    0.935
+   ],
+   "word_count": 9,
+   "text": "하고 血足함으로 以潤腸할 것입니다。"
+  },
+  {
+   "id": 87,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.765,
+    0.754,
+    0.785,
+    0.935
+   ],
+   "word_count": 15,
+   "text": "乃腎氣가 不能行於膀胱也니 補腎氣"
+  },
+  {
+   "id": 88,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.743,
+    0.76,
+    0.901
+   ],
+   "word_count": 8,
+   "text": "하면 小便이 自順할 것입니다。"
+  },
+  {
+   "id": 89,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.754,
+    0.734,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "處方은 鬼絲子散、二神丸、補眞丸"
+  },
+  {
+   "id": 90,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.742,
+    0.716,
+    0.811
+   ],
+   "word_count": 4,
+   "text": "等이 有하다。"
+  },
+  {
+   "id": 91,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.754,
+    0.691,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "被患者는 八味元을 主하여 服用함"
+  },
+  {
+   "id": 92,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.742,
+    0.666,
+    0.838
+   ],
+   "word_count": 4,
+   "text": "이 可할 듯합니다。"
+  },
+  {
+   "id": 93,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.754,
+    0.639,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "八味元을 多小 疑慮하실 境遇가 있"
+  },
+  {
+   "id": 94,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.742,
+    0.613,
+    0.862
+   ],
+   "word_count": 3,
+   "text": "으실 것으로 봄입니다。"
+  },
+  {
+   "id": 95,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.752,
+    0.586,
+    0.932
+   ],
+   "word_count": 10,
+   "text": "첫째 小陽人으로 보시는 點斗 熟地"
+  },
+  {
+   "id": 96,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.741,
+    0.559,
+    0.932
+   ],
+   "word_count": 15,
+   "text": "黃의 助濕과 泥膈 桂附의 峻熱之性을"
+  },
+  {
+   "id": 97,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.741,
+    0.532,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "虞慮하시면 左記順位로 먼저 試藥해"
+  },
+  {
+   "id": 98,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.741,
+    0.514,
+    0.792
+   ],
+   "word_count": 1,
+   "text": "보십시오。"
+  },
+  {
+   "id": 99,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.752,
+    0.488,
+    0.932
+   ],
+   "word_count": 14,
+   "text": "1、熟地黃五錢 人蓼 白朮各三錢荏"
+  },
+  {
+   "id": 100,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.446,
+    0.762,
+    0.466,
+    0.8
+   ],
+   "word_count": 3,
+   "text": "苓二錢"
+  },
+  {
+   "id": 101,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.751,
+    0.439,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "2、六味元加 人蓼 白朮各二錢肉"
+  },
+  {
+   "id": 102,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.762,
+    0.418,
+    0.798
+   ],
+   "word_count": 3,
+   "text": "桂五分"
+  },
+  {
+   "id": 103,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.751,
+    0.391,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "3、八味元加 人蔘 白朮各二錢蓮肉"
+  },
+  {
+   "id": 104,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.343,
+    0.764,
+    0.364,
+    0.858
+   ],
+   "word_count": 8,
+   "text": "一錢半 車前子七分"
+  },
+  {
+   "id": 105,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.761,
+    0.337,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "(黃仁、山東仁 生之 隨意加減)"
+  },
+  {
+   "id": 106,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.749,
+    0.311,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "經驗與否 比較的 많은 經驗과 功效"
+  },
+  {
+   "id": 107,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.738,
+    0.285,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "도 보고 있는데 그 實例를 羅列하기"
+  },
+  {
+   "id": 108,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.738,
+    0.26,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "는 기록하여 爲先前記患者와 或似於"
+  },
+  {
+   "id": 109,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.738,
+    0.234,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "患者를 近者治療中이고 도한 得效하"
+  },
+  {
+   "id": 110,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.738,
+    0.208,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "였기 이것만 略記하는 바니 參酌이"
+  },
+  {
+   "id": 111,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.161,
+    0.738,
+    0.181,
+    0.888
+   ],
+   "word_count": 7,
+   "text": "되시면 以後下命하여 주시오。"
+  },
+  {
+   "id": 112,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.135,
+    0.772,
+    0.153,
+    0.871
+   ],
+   "word_count": 3,
+   "text": "× × ×"
+  },
+  {
+   "id": 113,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.748,
+    0.13,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "例一、青陽郡某學校教員當二十九"
+  },
+  {
+   "id": 114,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.737,
+    0.102,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "歲金知某發病三年 血壓量 吳 보았고"
+  },
+  {
+   "id": 115,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.444,
+    0.945,
+    0.526,
+    0.957
+   ],
+   "word_count": 3,
+   "text": "- 20 -"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.084,
+    0.058,
+    0.15,
+    0.073
+   ],
+   "word_count": 1,
+   "text": "1-311"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.084,
+    0.895,
+    0.277
+   ],
+   "word_count": 15,
+   "text": "小便如常하다는 點이 若干 다를본 病이 初秋에서 甚하여진다는 것까지 同一함。"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.085,
+    0.812,
+    0.277
+   ],
+   "word_count": 25,
+   "text": "處方 八味元加 人蔘 白朮各二錢蓮 內一錢半 山甌仁生七分 遠志一錢"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.708,
+    0.086,
+    0.758,
+    0.277
+   ],
+   "word_count": 18,
+   "text": "先以拾貼金 服用金半 反應은 없고 副作用은 無함。"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.096,
+    0.706,
+    0.277
+   ],
+   "word_count": 13,
+   "text": "再次拾貼金 服用後諸症에 差減이"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.086,
+    0.68,
+    0.277
+   ],
+   "word_count": 11,
+   "text": "있다고 日前十一月三日三次로拾貼"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.086,
+    0.651,
+    0.166
+   ],
+   "word_count": 6,
+   "text": "을 劑藥投與함。"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.096,
+    0.628,
+    0.278
+   ],
+   "word_count": 13,
+   "text": "例二、一九六一年五月六日治療職"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.086,
+    0.601,
+    0.278
+   ],
+   "word_count": 15,
+   "text": "業運轉士 李應某 當四十一歲 七年前"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.086,
+    0.574,
+    0.159
+   ],
+   "word_count": 7,
+   "text": "柿滯以後發病。"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.096,
+    0.549,
+    0.278
+   ],
+   "word_count": 12,
+   "text": "諸症이 前記患者들과 恰似한데 前"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.086,
+    0.522,
+    0.278
+   ],
+   "word_count": 12,
+   "text": "方과 같이 八味元に 加入하여 四十貼"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.086,
+    0.497,
+    0.278
+   ],
+   "word_count": 10,
+   "text": "服用後 많은 효과를 보았고 其後數次"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.086,
+    0.47,
+    0.278
+   ],
+   "word_count": 13,
+   "text": "에亘하여 若干의 食滯로 四五貼式"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.086,
+    0.44,
+    0.278
+   ],
+   "word_count": 14,
+   "text": "消滯之藥으로 得效後 至于今 無故한"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.086,
+    0.414,
+    0.278
+   ],
+   "word_count": 12,
+   "text": "대 職業的으로 運轉士、教員들은 分"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.086,
+    0.385,
+    0.278
+   ],
+   "word_count": 10,
+   "text": "이 罹患率이 많다는 것이 특히留意하"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.339,
+    0.086,
+    0.361,
+    0.251
+   ],
+   "word_count": 7,
+   "text": "여 더욱 研究하여 불가 합니다。"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.312,
+    0.096,
+    0.334,
+    0.278
+   ],
+   "word_count": 10,
+   "text": "六答、豫後는 不良하여 日久하면"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.086,
+    0.311,
+    0.273
+   ],
+   "word_count": 10,
+   "text": "嗔願、反胃가 生하고 浮腫、黃疸、"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.262,
+    0.086,
+    0.285,
+    0.273
+   ],
+   "word_count": 10,
+   "text": "消滯症이 生하면 難治라고 봅니다。"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.237,
+    0.096,
+    0.259,
+    0.279
+   ],
+   "word_count": 14,
+   "text": "七答、慢性胃腸病患者의 殆半을 點"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.086,
+    0.233,
+    0.279
+   ],
+   "word_count": 12,
+   "text": "하는바 一年間을 通하여 約三十力至"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.086,
+    0.208,
+    0.212
+   ],
+   "word_count": 7,
+   "text": "四十%可量될가 합니다。"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.099,
+    0.18,
+    0.279
+   ],
+   "word_count": 12,
+   "text": "可憐한 바는 完全한 治療를 了하는"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.088,
+    0.155,
+    0.279
+   ],
+   "word_count": 13,
+   "text": "분이적고 爲先數參拾貼可量에 效果를"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.088,
+    0.128,
+    0.279
+   ],
+   "word_count": 9,
+   "text": "보면 中断하기가 있고 또는 治療의"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.088,
+    0.102,
+    0.279
+   ],
+   "word_count": 9,
+   "text": "根本理念을 살리되 原理적인 次序을"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.816,
+    0.54,
+    0.879,
+    0.654
+   ],
+   "word_count": 2,
+   "text": "提 案"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.768,
+    0.556,
+    0.8,
+    0.714
+   ],
+   "word_count": 4,
+   "text": "慶南·林惠根"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.533,
+    0.755,
+    0.714
+   ],
+   "word_count": 10,
+   "text": "本學會發展會祝祈하오며 請先生"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.523,
+    0.729,
+    0.714
+   ],
+   "word_count": 12,
+   "text": "健勝을 祈願하나이다。就左記事項을"
+  },
+  {
+   "id": 148,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.523,
+    0.702,
+    0.686
+   ],
+   "word_count": 6,
+   "text": "下敎하여 주시기 敬望하나이다。"
+  },
+  {
+   "id": 149,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.533,
+    0.677,
+    0.714
+   ],
+   "word_count": 12,
+   "text": "姓名 林光淑 性別 男 年齡 一九歲"
+  },
+  {
+   "id": 150,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.523,
+    0.651,
+    0.714
+   ],
+   "word_count": 15,
+   "text": "職業高校三年休學中 家族歷 生母十"
+  },
+  {
+   "id": 151,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.523,
+    0.631,
+    0.658
+   ],
+   "word_count": 10,
+   "text": "四年前 膀胱結核으로 死亡"
+  },
+  {
+   "id": 152,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.583,
+    0.533,
+    0.604,
+    0.714
+   ],
+   "word_count": 13,
+   "text": "病歷 右生의 豚兒로 二年前晚春에"
+  },
+  {
+   "id": 153,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.523,
+    0.579,
+    0.714
+   ],
+   "word_count": 14,
+   "text": "運動에 關心이 있어 平行柵을 二三日"
+  },
+  {
+   "id": 154,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.523,
+    0.556,
+    0.714
+   ],
+   "word_count": 14,
+   "text": "繼續後 胸脇痛을 訴하여 十六味流氣"
+  },
+  {
+   "id": 155,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.523,
+    0.533,
+    0.714
+   ],
+   "word_count": 13,
+   "text": "飲十貼 洋醫問病則 肺結核이라 하여"
+  },
+  {
+   "id": 156,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.523,
+    0.516,
+    0.714
+   ],
+   "word_count": 12,
+   "text": "三個月治療 胃腸이 不便하다하여 人"
+  },
+  {
+   "id": 157,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.523,
+    0.494,
+    0.714
+   ],
+   "word_count": 14,
+   "text": "蔞養胃湯二十貼 漢醫師問病則 氣虛症"
+  },
+  {
+   "id": 158,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.523,
+    0.469,
+    0.714
+   ],
+   "word_count": 13,
+   "text": "이라하여 鹿茸大補湯二十貼 神經衰弱"
+  },
+  {
+   "id": 159,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.523,
+    0.451,
+    0.714
+   ],
+   "word_count": 12,
+   "text": "이라하여 歸胆湯二十貼 肝炎、紫胡龍"
+  },
+  {
+   "id": 160,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.523,
+    0.43,
+    0.714
+   ],
+   "word_count": 14,
+   "text": "骨牝勵湯 十貼外 胃腸藥、肝臟藥 等"
+  },
+  {
+   "id": 161,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.523,
+    0.409,
+    0.714
+   ],
+   "word_count": 11,
+   "text": "等= 各處同業者에게 治療하였으나"
+  },
+  {
+   "id": 162,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.523,
+    0.388,
+    0.714
+   ],
+   "word_count": 14,
+   "text": "別無效果하여 서울大學病院에 綜合診"
+  },
+  {
+   "id": 163,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.523,
+    0.364,
+    0.714
+   ],
+   "word_count": 14,
+   "text": "斷結果 精神不裂症으로 入院이 必要"
+  },
+  {
+   "id": 164,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.324,
+    0.523,
+    0.346,
+    0.714
+   ],
+   "word_count": 12,
+   "text": "하다하여 現在 釜山大學病院 精神科"
+  },
+  {
+   "id": 165,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.523,
+    0.324,
+    0.714
+   ],
+   "word_count": 11,
+   "text": "入院一個月 經過되었으나 別無效果"
+  },
+  {
+   "id": 166,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.535,
+    0.302,
+    0.581
+   ],
+   "word_count": 4,
+   "text": "現病症狀"
+  },
+  {
+   "id": 167,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.535,
+    0.278,
+    0.703
+   ],
+   "word_count": 11,
+   "text": "身體普通型 知能、在學時優等生"
+  },
+  {
+   "id": 168,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.23,
+    0.535,
+    0.252,
+    0.714
+   ],
+   "word_count": 11,
+   "text": "性質湿順 제으음(懶怠) 脉은 細數"
+  },
+  {
+   "id": 169,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.525,
+    0.228,
+    0.714
+   ],
+   "word_count": 16,
+   "text": "一分八十至 熱間或三十七度二分(數月"
+  },
+  {
+   "id": 170,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.525,
+    0.209,
+    0.714
+   ],
+   "word_count": 15,
+   "text": "間或時) 普通三十六度八分、外治別"
+  },
+  {
+   "id": 171,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.525,
+    0.189,
+    0.714
+   ],
+   "word_count": 17,
+   "text": "無異狀 自覺症、食慾不振、胃酸不足、"
+  },
+  {
+   "id": 172,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.525,
+    0.168,
+    0.714
+   ],
+   "word_count": 17,
+   "text": "尿赤(檢查異狀無) 陽氣不足 下腳無力"
+  },
+  {
+   "id": 173,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.525,
+    0.147,
+    0.682
+   ],
+   "word_count": 11,
+   "text": "身體衰弱等으로 本人이 頻慢함"
+  },
+  {
+   "id": 174,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.535,
+    0.124,
+    0.714
+   ],
+   "word_count": 12,
+   "text": "以上으로 苦憫中이니 治療法을 下"
+  },
+  {
+   "id": 175,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.523,
+    0.105,
+    0.616
+   ],
+   "word_count": 3,
+   "text": "救하여 주십시오。"
+  },
+  {
+   "id": 176,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.091,
+    0.763,
+    0.127,
+    0.927
+   ],
+   "word_count": 7,
+   "text": "大韓漢醫師會 白"
+  },
+  {
+   "id": 177,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.21,
+    0.752,
+    0.235,
+    0.841
+   ],
+   "word_count": 6,
+   "text": "本會頒布特價"
+  },
+  {
+   "id": 178,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.171,
+    0.817,
+    0.207,
+    0.927
+   ],
+   "word_count": 3,
+   "text": "五〇〇원整"
+  },
+  {
+   "id": 179,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.825,
+    0.166,
+    0.904
+   ],
+   "word_count": 6,
+   "text": "送料本會負擔"
+  },
+  {
+   "id": 180,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.752,
+    0.293,
+    0.83
+   ],
+   "word_count": 5,
+   "text": "二、菊版洋裝"
+  },
+  {
+   "id": 181,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.838,
+    0.264,
+    0.928
+   ],
+   "word_count": 5,
+   "text": "定價八〇〇원整"
+  },
+  {
+   "id": 183,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.838,
+    0.321,
+    0.928
+   ],
+   "word_count": 6,
+   "text": "振替서울六〇五番"
+  },
+  {
+   "id": 184,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.763,
+    0.425,
+    0.928
+   ],
+   "word_count": 11,
+   "text": "서울特別市鍾路區鍾路一街至"
+  },
+  {
+   "id": 185,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.366,
+    0.789,
+    0.396,
+    0.928
+   ],
+   "word_count": 6,
+   "text": "大韓漢醫師會"
+  },
+  {
+   "id": 186,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.754,
+    0.452,
+    0.817
+   ],
+   "word_count": 5,
+   "text": "一、注文處"
+  },
+  {
+   "id": 187,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.752,
+    0.491,
+    0.904
+   ],
+   "word_count": 9,
+   "text": "오니 時急注文을 敬望함。"
+  },
+  {
+   "id": 188,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.763,
+    0.52,
+    0.928
+   ],
+   "word_count": 11,
+   "text": "但限定部數(在庫二〇部)이"
+  },
+  {
+   "id": 189,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.752,
+    0.578,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "과 같이 振替便 注文을 仰望"
+  },
+  {
+   "id": 190,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.752,
+    0.603,
+    0.928
+   ],
+   "word_count": 7,
+   "text": "의 注文에 應하겠아오니 다음"
+  },
+  {
+   "id": 191,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.634,
+    0.752,
+    0.657,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "解한 原典의 完譯本을 本會에"
+  },
+  {
+   "id": 192,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.66,
+    0.752,
+    0.684,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "傷寒論의 全文을 平易하게 註"
+  },
+  {
+   "id": 193,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.763,
+    0.709,
+    0.928
+   ],
+   "word_count": 7,
+   "text": "오면동안 待望해 오던 仲景"
+  },
+  {
+   "id": 194,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.808,
+    0.736,
+    0.921
+   ],
+   "word_count": 7,
+   "text": "凡朝社編輯部 編"
+  },
+  {
+   "id": 195,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.777,
+    0.764,
+    0.829,
+    0.913
+   ],
+   "word_count": 5,
+   "text": "新校 傷寒論"
+  },
+  {
+   "id": 196,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.446,
+    0.947,
+    0.529,
+    0.959
+   ],
+   "word_count": 4,
+   "text": "- 2 i -"
+  },
+  {
+   "id": 197,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.3049,
+    0.884,
+    0.496
+   ],
+   "word_count": 51,
+   "text": "밤으려들려해도患者側에서姑息之策으로速治를主張하면自然追從하여香燦之藥으로消炭和中하여爲先功效는得하나醫者の本分과責任을다하지못하는實情이고보니可惜可歎이의이다。"
+  },
+  {
+   "id": 198,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.699,
+    0.3918,
+    0.724,
+    0.481
+   ],
+   "word_count": 6,
+   "text": "壽山漢醫院長"
+  },
+  {
+   "id": 199,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.646,
+    0.3066,
+    0.68,
+    0.4497
+   ],
+   "word_count": 5,
+   "text": "第二卷 第一號"
+  },
+  {
+   "id": 200,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.604,
+    0.3297,
+    0.638,
+    0.4956
+   ],
+   "word_count": 6,
+   "text": "第二問에答한다"
+  },
+  {
+   "id": 201,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.3412,
+    0.587,
+    0.4954
+   ],
+   "word_count": 6,
+   "text": "忠南·魚永穆"
+  },
+  {
+   "id": 202,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.3066,
+    0.542,
+    0.4956
+   ],
+   "word_count": 20,
+   "text": "大曹氏論을略說하면 胃癌에 대하여日人醫學博士故南"
+  },
+  {
+   "id": 203,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.308,
+    0.498,
+    0.496
+   ],
+   "word_count": 30,
+   "text": "原因、尙未詳近者學説에는喫煙者와年令的으르四〇歲乃至七〇歲에多發한다함。"
+  },
+  {
+   "id": 204,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.41,
+    0.3189,
+    0.432,
+    0.4737
+   ],
+   "word_count": 13,
+   "text": "症狀、初期는慢性胃炎과如합"
+  },
+  {
+   "id": 205,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.3189,
+    0.409,
+    0.496
+   ],
+   "word_count": 13,
+   "text": "自覺的으르食思不振胃部膨滿感"
+  },
+  {
+   "id": 206,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.308,
+    0.388,
+    0.496
+   ],
+   "word_count": 14,
+   "text": "時時로胃部鈍痛感便은普通秘하며"
+  },
+  {
+   "id": 207,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.308,
+    0.367,
+    0.4956
+   ],
+   "word_count": 16,
+   "text": "至身無力感比他病早期에肌疲嘔吐、"
+  },
+  {
+   "id": 208,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.308,
+    0.345,
+    0.4571
+   ],
+   "word_count": 10,
+   "text": "吐物中混血其色코피如하다。"
+  },
+  {
+   "id": 209,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.3,
+    0.3189,
+    0.322,
+    0.4858
+   ],
+   "word_count": 13,
+   "text": "他覺的症狀으로一、腫瘍の觸知"
+  },
+  {
+   "id": 210,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.3199,
+    0.295,
+    0.4187
+   ],
+   "word_count": 8,
+   "text": "二、胃內容物檢查等"
+  },
+  {
+   "id": 211,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.3189,
+    0.27,
+    0.4966
+   ],
+   "word_count": 12,
+   "text": "以上으로 보와 胃癌은 胃癌에 該當"
+  },
+  {
+   "id": 212,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.308,
+    0.248,
+    0.3794
+   ],
+   "word_count": 1,
+   "text": "타하겠읍니다。"
+  },
+  {
+   "id": 213,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.3328,
+    0.222,
+    0.49
+   ],
+   "word_count": 11,
+   "text": "忠南 論山郡 練武邑 三巨里"
+  },
+  {
+   "id": 214,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.17,
+    0.3943,
+    0.195,
+    0.4823
+   ],
+   "word_count": 6,
+   "text": "十字漢醫院長"
+  },
+  {
+   "id": 215,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.3189,
+    0.164,
+    0.4966
+   ],
+   "word_count": 15,
+   "text": "第二卷一號 紙上研究室問題一答은"
+  },
+  {
+   "id": 216,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.12,
+    0.309,
+    0.141,
+    0.4975
+   ],
+   "word_count": 13,
+   "text": "答이 없었기 本報 鞠明雄先生 原稿을"
+  },
+  {
+   "id": 217,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.3103,
+    0.121,
+    0.4642
+   ],
+   "word_count": 5,
+   "text": "보시면 참고될까 思惟됩니다。"
+  },
+  {
+   "id": 218,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.4423,
+    0.102,
+    0.4761
+   ],
+   "word_count": 3,
+   "text": "編輯者"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-310\n\n# 紙上研究室\n\n# 胃腸病的一例以答함\n\n星初·朴仁彬\n\n一答、脾胃氣不足證(原因下元陽衰)\n\n二答、素問鑒樞內、藏氣發時論、病\n\n傳、逆調論、醫宗金鑑內、八味元論、\n\n黃氏醫書內脾胃解\n\n三答、이면「藏器에서나 病이 生하\n\n면 其臟의 所屬한 經絡에 病勢가 波\n\n及합은 腰本論의 定理일진대 木患者\n\n는 病名은 脾胃氣不足證이라 名하였\n\n지난 遠因은 腎氣不足에서 오는「以\n\n暖門門、而建脾土가 不如하여 生한\n\n腎病이라고하면 例如腎水가 不能滋肝\n\n하여 肝木抑鬱而不舒하면 必有兩脇他\n\n関之症이라 하였고 肝木이 不能生腎\n\n中之火하면 腎水日寒하여 必有腰背難\n\n於俯仰之症이라 하였으니 五藏病傳之\n\n理를 推察하던 어찌 心脾肺經에 障碍\n\n가 없으리라고 하겠읍니가。紙面關係\n\n와 또는 出題하신 先輩께서 더욱諒\n\n察하시겠기 肺氣清癢之下行、脾氣幹\n\n旋之令 水火相濟論은 略記하겠고 彼患\n\n者は腎에서 脾、肝、肺心으로 漸次\n\n逆傳하는\n\n것으로\n\n뿐이다。\n\n四答、\n\n中氣乃運\n\n하면 脾\n\n升而胃降\n\n하나니라\n\n左升하여\n\n肝血이上行하고胃土는右降하여肺\n\n氣가下行한다고 하였으니 脾胃氣의\n\n不運은 先爲肝血과 肺氣의 不足을 起\n\n합으로 受病邪는 病末인 肝肺二經이\n\n서 先以起합으로 病在肝肺者는 甚於\n\n秋、起於秋라고 하였읍니다。\n\n또는 陰勝陽虛者는 天寒則起하고\n\n甚하니 被患者는 症候와 脉狀은 陽虛\n\n한것으로 불진대 秋節에 起하고 甚할\n\n것입니다。故로 病發于脾腎이나 病將\n\n在肝肺이라 病在肝窓於夏、夏不愈、甚\n\n於秋、病在肺愈在冬 持于長夏、起於\n\n秋、그러면 病在肝 病在肺라고 主張\n\n한 것을 素強附會인 應說이라고 評하\n\n실분도 不小하리라고 생각 됩니다。\n\n然이나 愚見을 들어 여러분의 批判\n\n과 善導를 希求하는 데서 畏鑑히 列舉\n\n(가) 其患者의 職業으로 불매 經曰\n\n疾走恐慌、汗出於肝、搖體勞苦、汗出于\n\n脾라하였고 自然日常生活이 起居無節\n\n하고 過勞爲肝虛(肝者龍極之本)가 本\n\n病因보다 先以病受肝하지 되고 또는\n\n水生木之氣가 腎不足으로 必須肝氣之\n\n傷하니 病在肝하여 甚於秋한다고 봄、\n\n(나) 病在肺라 함은 土生命之氣가\n\n脾胃氣不足으로 必須肺氣之傷이요。\n\n肺主氣라 彼氏の 職業은 恒時 氣短億\n\n怠를 가져오기 쉬운故로 暑熱에 勘耐\n\n하기 어려워 暑熱傷肺하였다。「肺는\n\n主秋하여 收之令이나 病則反其常矣」\n\n하였으니 病在肺하여 起於秋한다고\n\n五答、脉이 沈遲而有力하고 低血壓\n\n이니하니 血寒氣弱함은 勿論이고 不嗜\n\n飲食하고 陽氣(性慾) 그렇게 까지 不\n\n振된다는 것은 脾胃氣가 不足한데서\n\n만 오는 것이 아니라 下元陽衰하여\n\n生합이 脉으로 立證된다고 봅니다。\n\n何故內傷、食不下之脉은 大體로 緊\n\n盛、濟而疾、沈而濟、浮而數學以上脉\n\n으로 많이 보이기 때문입니다。\n\n그런故로 治病에 必求於本이라 脾\n\n胃之病이나 治腎을 本으로 하였읍니\n\n胃者는 腎之關이오、脾者는 腎之海\n\n라 胃氣는 不補命門之火하면 即心包\n\n寒甚하니 何以生胃土하여 而消其穀食\n\n하리오 脾氣는 不補命門之火하면 即\n\n下焦虚冷하여 何以化其糟粕하며 而生\n\n特徵하리오。\n\n故로 補胃하러면 必宜補腎하고 而\n\n補脾하러면 亦宜補腎也타。\n\n또한 便秘와 小便이 淡赤色되는 것\n\n도 亦是 補其眞陰하면 使精足以生血\n\n하고 血足함으로 以潤腸할 것입니다。\n\n乃腎氣가 不能行於膀胱也니 補腎氣\n\n하면 小便이 自順할 것입니다。\n\n處方은 鬼絲子散、二神丸、補眞丸\n\n等이 有하다。\n\n被患者는 八味元을 主하여 服用함\n\n이 可할 듯합니다。\n\n八味元을 多小 疑慮하실 境遇가 있\n\n으실 것으로 봄입니다。\n\n첫째 小陽人으로 보시는 點斗 熟地\n\n黃의 助濕과 泥膈 桂附의 峻熱之性을\n\n虞慮하시면 左記順位로 먼저 試藥해\n\n보십시오。\n\n1、熟地黃五錢 人蓼 白朮各三錢荏\n\n苓二錢\n\n2、六味元加 人蓼 白朮各二錢肉\n\n桂五分\n\n3、八味元加 人蔘 白朮各二錢蓮肉\n\n一錢半 車前子七分\n\n(黃仁、山東仁 生之 隨意加減)\n\n經驗與否 比較的 많은 經驗과 功效\n\n도 보고 있는데 그 實例를 羅列하기\n\n는 기록하여 爲先前記患者와 或似於\n\n患者를 近者治療中이고 도한 得效하\n\n였기 이것만 略記하는 바니 參酌이\n\n되시면 以後下命하여 주시오。\n\n× × ×\n\n例一、青陽郡某學校教員當二十九\n\n歲金知某發病三年 血壓量 吳 보았고\n\n- 20 -\n\n**1-311**\n\n小便如常하다는 點이 若干 다를본 病이 初秋에서 甚하여진다는 것까지 同一함。\n\n處方 八味元加 人蔘 白朮各二錢蓮 內一錢半 山甌仁生七分 遠志一錢\n\n先以拾貼金 服用金半 反應은 없고 副作用은 無함。\n\n再次拾貼金 服用後諸症에 差減이\n\n있다고 日前十一月三日三次로拾貼\n\n을 劑藥投與함。\n\n例二、一九六一年五月六日治療職\n\n業運轉士 李應某 當四十一歲 七年前\n\n柿滯以後發病。\n\n諸症이 前記患者들과 恰似한데 前\n\n方과 같이 八味元に 加入하여 四十貼\n\n服用後 많은 효과를 보았고 其後數次\n\n에亘하여 若干의 食滯로 四五貼式\n\n消滯之藥으로 得效後 至于今 無故한\n\n대 職業的으로 運轉士、教員들은 分\n\n이 罹患率이 많다는 것이 특히留意하\n\n여 더욱 研究하여 불가 합니다。\n\n六答、豫後는 不良하여 日久하면\n\n嗔願、反胃가 生하고 浮腫、黃疸、\n\n消滯症이 生하면 難治라고 봅니다。\n\n七答、慢性胃腸病患者의 殆半을 點\n\n하는바 一年間을 通하여 約三十力至\n\n四十%可量될가 합니다。\n\n可憐한 바는 完全한 治療를 了하는\n\n분이적고 爲先數參拾貼可量에 效果를\n\n보면 中断하기가 있고 또는 治療의\n\n根本理念을 살리되 原理적인 次序을\n\n## 提 案\n\n## 慶南·林惠根\n\n本學會發展會祝祈하오며 請先生\n\n健勝을 祈願하나이다。就左記事項을\n\n下敎하여 주시기 敬望하나이다。\n\n姓名 林光淑 性別 男 年齡 一九歲\n\n職業高校三年休學中 家族歷 生母十\n\n四年前 膀胱結核으로 死亡\n\n病歷 右生의 豚兒로 二年前晚春에\n\n運動에 關心이 있어 平行柵을 二三日\n\n繼續後 胸脇痛을 訴하여 十六味流氣\n\n飲十貼 洋醫問病則 肺結核이라 하여\n\n三個月治療 胃腸이 不便하다하여 人\n\n蔞養胃湯二十貼 漢醫師問病則 氣虛症\n\n이라하여 鹿茸大補湯二十貼 神經衰弱\n\n이라하여 歸胆湯二十貼 肝炎、紫胡龍\n\n骨牝勵湯 十貼外 胃腸藥、肝臟藥 等\n\n等= 各處同業者에게 治療하였으나\n\n別無效果하여 서울大學病院에 綜合診\n\n斷結果 精神不裂症으로 入院이 必要\n\n하다하여 現在 釜山大學病院 精神科\n\n入院一個月 經過되었으나 別無效果\n\n現病症狀\n\n身體普通型 知能、在學時優等生\n\n性質湿順 제으음(懶怠) 脉은 細數\n\n一分八十至 熱間或三十七度二分(數月\n\n間或時) 普通三十六度八分、外治別\n\n無異狀 自覺症、食慾不振、胃酸不足、\n\n尿赤(檢查異狀無) 陽氣不足 下腳無力\n\n身體衰弱等으로 本人이 頻慢함\n\n以上으로 苦憫中이니 治療法을 下\n\n救하여 주십시오。\n\n## 大韓漢醫師會 白\n\n## 本會頒布特價\n\n## 五〇〇원整\n\n送料本會負擔\n\n二、菊版洋裝\n\n定價八〇〇원整\n\n二、菊版洋裝\n\n振替서울六〇五番\n\n서울特別市鍾路區鍾路一街至\n\n## 大韓漢醫師會\n\n一、注文處\n\n오니 時急注文을 敬望함。\n\n但限定部數(在庫二〇部)이\n\n과 같이 振替便 注文을 仰望\n\n의 注文에 應하겠아오니 다음\n\n解한 原典의 完譯本을 本會에\n\n傷寒論의 全文을 平易하게 註\n\n오면동안 待望해 오던 仲景\n\n凡朝社編輯部 編\n\n## 新校 傷寒論\n\n- 2 i -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-310\n逆傳하는\n紙上研究室\n것으로\n뿐이다。\n四答、\n中氣乃運\n胃腸病的一例以答함\n하면 脾\n升而胃降\n하나니라\n星初·朴仁彬\n左升하여\n一答、脾胃氣不足證(原因下元陽衰)\n肝血이上行하고胃土는右降하여肺\n二答、素問鑒樞內、藏氣發時論、病\n氣가下行한다고 하였으니 脾胃氣의\n傳、逆調論、醫宗金鑑內、八味元論、\n不運은 先爲肝血과 肺氣의 不足을 起\n黃氏醫書內脾胃解\n합으로 受病邪는 病末인 肝肺二經이\n三答、이면「藏器에서나 病이 生하\n서 先以起합으로 病在肝肺者는 甚於\n면 其臟의 所屬한 經絡에 病勢가 波\n秋、起於秋라고 하였읍니다。\n及합은 腰本論의 定理일진대 木患者\n또는 陰勝陽虛者는 天寒則起하고\n는 病名은 脾胃氣不足證이라 名하였\n甚하니 被患者는 症候와 脉狀은 陽虛\n지난 遠因은 腎氣不足에서 오는「以\n한것으로 불진대 秋節에 起하고 甚할\n暖門門、而建脾土가 不如하여 生한\n것입니다。故로 病發于脾腎이나 病將\n腎病이라고하면 例如腎水가 不能滋肝\n在肝肺이라 病在肝窓於夏、夏不愈、甚\n하여 肝木抑鬱而不舒하면 必有兩脇他\n於秋、病在肺愈在冬 持于長夏、起於\n関之症이라 하였고 肝木이 不能生腎\n秋、그러면 病在肝 病在肺라고 主張\n中之火하면 腎水日寒하여 必有腰背難\n한 것을 素強附會인 應說이라고 評하\n於俯仰之症이라 하였으니 五藏病傳之\n실분도 不小하리라고 생각 됩니다。\n理를 推察하던 어찌 心脾肺經에 障碍\n然이나 愚見을 들어 여러분의 批判\n가 없으리라고 하겠읍니가。紙面關係\n과 善導를 希求하는 데서 畏鑑히 列舉\n와 또는 出題하신 先輩께서 더욱諒\n察하시겠기 肺氣清癢之下行、脾氣幹\n(가) 其患者의 職業으로 불매 經曰\n旋之令 水火相濟論은 略記하겠고 彼患\n疾走恐慌、汗出於肝、搖體勞苦、汗出于\n者は腎에서 脾、肝、肺心으로 漸次\n脾라하였고 自然日常生活이 起居無節\n하고 過勞爲肝虛(肝者龍極之本)가 本\n病因보다 先以病受肝하지 되고 또는\n水生木之氣가 腎不足으로 必須肝氣之\n傷하니 病在肝하여 甚於秋한다고 봄、\n(나) 病在肺라 함은 土生命之氣가\n脾胃氣不足으로 必須肺氣之傷이요。\n肺主氣라 彼氏の 職業은 恒時 氣短億\n怠를 가져오기 쉬운故로 暑熱에 勘耐\n하기 어려워 暑熱傷肺하였다。「肺는\n主秋하여 收之令이나 病則反其常矣」\n하였으니 病在肺하여 起於秋한다고\n五答、脉이 沈遲而有力하고 低血壓\n이니하니 血寒氣弱함은 勿論이고 不嗜\n飲食하고 陽氣(性慾) 그렇게 까지 不\n振된다는 것은 脾胃氣가 不足한데서\n만 오는 것이 아니라 下元陽衰하여\n生합이 脉으로 立證된다고 봅니다。\n何故內傷、食不下之脉은 大體로 緊\n盛、濟而疾、沈而濟、浮而數學以上脉\n으로 많이 보이기 때문입니다。\n그런故로 治病에 必求於本이라 脾\n胃之病이나 治腎을 本으로 하였읍니\n胃者는 腎之關이오、脾者는 腎之海\n라 胃氣는 不補命門之火하면 即心包\n寒甚하니 何以生胃土하여 而消其穀食\n하리오 脾氣는 不補命門之火하면 即\n下焦虚冷하여 何以化其糟粕하며 而生\n特徵하리오。\n故로 補胃하러면 必宜補腎하고 而\n補脾하러면 亦宜補腎也타。\n또한 便秘와 小便이 淡赤色되는 것\n도 亦是 補其眞陰하면 使精足以生血\n하고 血足함으로 以潤腸할 것입니다。\n乃腎氣가 不能行於膀胱也니 補腎氣\n하면 小便이 自順할 것입니다。\n處方은 鬼絲子散、二神丸、補眞丸\n等이 有하다。\n被患者는 八味元을 主하여 服用함\n이 可할 듯합니다。\n八味元을 多小 疑慮하실 境遇가 있\n으실 것으로 봄입니다。\n첫째 小陽人으로 보시는 點斗 熟地\n黃의 助濕과 泥膈 桂附의 峻熱之性을\n虞慮하시면 左記順位로 먼저 試藥해\n보십시오。\n1、熟地黃五錢 人蓼 白朮各三錢荏\n苓二錢\n2、六味元加 人蓼 白朮各二錢肉\n桂五分\n3、八味元加 人蔘 白朮各二錢蓮肉\n一錢半 車前子七分\n(黃仁、山東仁 生之 隨意加減)\n經驗與否 比較的 많은 經驗과 功效\n도 보고 있는데 그 實例를 羅列하기\n는 기록하여 爲先前記患者와 或似於\n患者를 近者治療中이고 도한 得效하\n였기 이것만 略記하는 바니 參酌이\n되시면 以後下命하여 주시오。\n× × ×\n例一、青陽郡某學校教員當二十九\n歲金知某發病三年 血壓量 吳 보았고\n[FOOTER] - 20 -\n\n=== page 2 ===\n[HEADER] 1-311\n小便如常하다는 點이 若干 다를본 病이 初秋에서 甚하여진다는 것까지 同一함。\n處方 八味元加 人蔘 白朮各二錢蓮 內一錢半 山甌仁生七分 遠志一錢\n先以拾貼金 服用金半 反應은 없고 副作用은 無함。\n再次拾貼金 服用後諸症에 差減이\n있다고 日前十一月三日三次로拾貼\n을 劑藥投與함。\n例二、一九六一年五月六日治療職\n業運轉士 李應某 當四十一歲 七年前\n柿滯以後發病。\n諸症이 前記患者들과 恰似한데 前\n方과 같이 八味元に 加入하여 四十貼\n服用後 많은 효과를 보았고 其後數次\n에亘하여 若干의 食滯로 四五貼式\n消滯之藥으로 得效後 至于今 無故한\n대 職業的으로 運轉士、教員들은 分\n이 罹患率이 많다는 것이 특히留意하\n여 더욱 研究하여 불가 합니다。\n六答、豫後는 不良하여 日久하면\n嗔願、反胃가 生하고 浮腫、黃疸、\n消滯症이 生하면 難治라고 봅니다。\n七答、慢性胃腸病患者의 殆半을 點\n하는바 一年間을 通하여 約三十力至\n四十%可量될가 합니다。\n可憐한 바는 完全한 治療를 了하는\n분이적고 爲先數參拾貼可量에 效果를\n보면 中断하기가 있고 또는 治療의\n根本理念을 살리되 原理적인 次序을\n밤으려들려해도患者側에서姑息之策으로速治를主張하면自然追從하여香燦之藥으로消炭和中하여爲先功效는得하나醫者の本分과責任을다하지못하는實情이고보니可惜可歎이의이다。\n壽山漢醫院長\n第二卷 第一號\n第二問에答한다\n忠南·魚永穆\n大曹氏論을略說하면 胃癌에 대하여日人醫學博士故南\n原因、尙未詳近者學説에는喫煙者와年令的으르四〇歲乃至七〇歲에多發한다함。\n症狀、初期는慢性胃炎과如합\n自覺的으르食思不振胃部膨滿感\n時時로胃部鈍痛感便은普通秘하며\n至身無力感比他病早期에肌疲嘔吐、\n吐物中混血其色코피如하다。\n他覺的症狀으로一、腫瘍の觸知\n二、胃內容物檢查等\n以上으로 보와 胃癌은 胃癌에 該當\n타하겠읍니다。\n忠南 論山郡 練武邑 三巨里\n十字漢醫院長\n第二卷一號 紙上研究室問題一答은\n答이 없었기 本報 鞠明雄先生 原稿을\n보시면 참고될까 思惟됩니다。\n編輯者\n提 案\n慶南·林惠根\n本學會發展會祝祈하오며 請先生\n健勝을 祈願하나이다。就左記事項을\n下敎하여 주시기 敬望하나이다。\n姓名 林光淑 性別 男 年齡 一九歲\n職業高校三年休學中 家族歷 生母十\n四年前 膀胱結核으로 死亡\n病歷 右生의 豚兒로 二年前晚春에\n運動에 關心이 있어 平行柵을 二三日\n繼續後 胸脇痛을 訴하여 十六味流氣\n飲十貼 洋醫問病則 肺結核이라 하여\n三個月治療 胃腸이 不便하다하여 人\n蔞養胃湯二十貼 漢醫師問病則 氣虛症\n이라하여 鹿茸大補湯二十貼 神經衰弱\n이라하여 歸胆湯二十貼 肝炎、紫胡龍\n骨牝勵湯 十貼外 胃腸藥、肝臟藥 等\n等= 各處同業者에게 治療하였으나\n別無效果하여 서울大學病院에 綜合診\n斷結果 精神不裂症으로 入院이 必要\n하다하여 現在 釜山大學病院 精神科\n入院一個月 經過되었으나 別無效果\n現病症狀\n身體普通型 知能、在學時優等生\n性質湿順 제으음(懶怠) 脉은 細數\n一分八十至 熱間或三十七度二分(數月\n間或時) 普通三十六度八分、外治別\n無異狀 自覺症、食慾不振、胃酸不足、\n尿赤(檢查異狀無) 陽氣不足 下腳無力\n身體衰弱等으로 本人이 頻慢함\n以上으로 苦憫中이니 治療法을 下\n救하여 주십시오。\n新校 傷寒論\n凡朝社編輯部 編\n오면동안 待望해 오던 仲景\n傷寒論의 全文을 平易하게 註\n解한 原典의 完譯本을 本會에\n의 注文에 應하겠아오니 다음\n과 같이 振替便 注文을 仰望\n但限定部數(在庫二〇部)이\n오니 時急注文을 敬望함。\n一、注文處\n서울特別市鍾路區鍾路一街至\n大韓漢醫師會\n振替서울六〇五番\n二、菊版洋裝\n定價八〇〇원整\n本會頒布特價\n五〇〇원整\n送料本會負擔\n大韓漢醫師會 白\n[FOOTER] - 2 i -",
+  "restored_original": "逆傳하는 紙上研究室 것으로 뿐이다。四答、中氣乃運 胃腸病的一例以答함 하면 脾 升而胃降 하나니라 星初·朴仁彬 左升하여 一答、脾胃氣不足證(原因下元陽衰) 肝血이上行하고胃土는右降하여肺 二答、素問鑒樞內、藏氣發時論、病 氣가下行한다고 하였으니 脾胃氣의 傳、逆調論、醫宗金鑑內、八味元論、 不運은 先爲肝血과 肺氣의 不足을 起 黃氏醫書內脾胃解 合으로 受病邪는 病末인 肝肺二經이 三答、이면「藏器에서나 病이 生하 서 先以起합으로 病在肝肺者는 甚於 及합은 腰本論의 定理일진대 木患者 는 病名은 脾胃氣不足證이라 名하였 秋、起於秋라고 하였읍니다。 或 陰勝陽虛者는 天寒則起하고 한것으로 불진대 秋節에 起하고 甚할 甚하니 被患者는 症候와 脉狀은 陽虛 것입니다。故로 病發于脾腎이나 病將 在肝肺이라 病在肝窓於夏、夏不愈、甚 起於秋、그러면 病在肝 病在肺라고 主張 於秋、病在肺愈在冬 持于長夏、起於 한 것을 素強附會인 應說이라고 評하 秋、則 病在肝 病在肺라고 主張 실분도 不小하리라고 생각 됩니다。 한 것을 素強附會인 應說이라고 評하 然이나 愚見을 들어 여러분의 批判 실분도 不小하리라고 생각 됩니다。 과 善導를 希求하는 데서 畏鑑히 列舉 과 善導를 希求하는 데서 畏鑑히 列舉 察하시겠기 肺氣清癢之下行、脾氣幹 察하시겠기 肺氣清癢之下行、脾氣幹 旋之令 水火相濟論은 略記하겠고 彼患 旋之令 水火相濟論은 略記하겠고 彼患 者는腎에서 脾、肝、肺心으로 漸次 者는腎에서 脾、肝、肺心으로 漸次 하고 過勞爲肝虛(肝者龍極之本)가 本 하고 過勞爲肝虛(肝者龍極之本)가 本 病因보다 先以病受肝하지 되고 또는 病因보다 先以病受肝하지 되고 또는 水生木之氣가 腎不足으로 必須肝氣之 水生木之氣가 腎不足으로 必須肝氣之 傷하니 病在肝하여 甚於秋한다고 봄、 傷하니 病在肝하여 甚於秋한다고 봄、 (나) 病在肺라 함은 土生命之氣가 (나) 病在肺라 함은 土生命之氣가 肺主氣라 彼氏の 職業은 恒時 氣短億 肺主氣라 彼氏の 職業은 恒時 氣短億 怠를 가져오기 쉬운故로 暑熱에 勘耐 怠를 가져오기 쉬운故로 暑熱에 勘耐 하기 어려워 暑熱傷肺하였다。「肺는 하기 어려워 暑熱傷肺하였다。「肺는 主秋하여 收之令이나 病則反其常矣」 主秋하여 收之令이나 病則反其常矣」 하였으니 病在肺하여 起於秋한다고 하였으니 病在肺하여 起於秋한다고 五答、脉이 沈遲而有力하고 低血壓 五答、脉이 沈遲而有力하고 低血壓 이니하니 血寒氣弱함은 勿論이고 不嗜 이니하니 血寒氣弱함은 勿論이고 不嗜 飲食하고 陽氣(性慾) 그렇게 까지 不 飲食하고 陽氣(性慾) 그렇게 까지 不 振된다는 것은 脾胃氣가 不足한데서 振된다는 것은 脾胃氣가 不足한데서 만 오는 것이 아니라 下元陽衰하여 만 오는 것이 아니라 下元陽衰하여 生합이 脉으로 立證된다고 봅니다。 生합이 脉으로 立證된다고 봅니다。 何故內傷、食不下之脉은 大體로 緊 何故內傷、食不下之脉은 大體로 緊 盛、濟而疾、沈而濟、浮而數學以上脉 盛、濟而疾、沈而濟、浮而數學以上脉 으로 많이 보이기 때문입니다。 으로 많이 보이기 때문입니다。 그런故로 治病에 必求於本이라 脾 그런故로 治病에 必求於本이라 脾 胃之病이나 治腎을 本으로 하였읍니 胃之病이나 治腎을 本으로 하였읍니 胃者는 腎之關이오、脾者는 腎之海 胃者는 腎之關이오、脾者는 腎之海 라 胃氣는 不補命門之火하면 即心包 라 胃氣는 不補命門之火하면 即心包 寒甚하니 何以生胃土하여 而消其穀食 寒甚하니 何以生胃土하여 而消其穀食 하리오 脾氣는 不補命門之火하면 即 하리오 脾氣는 不補命門之火하면 即 下焦虚冷하여 何以化其糟粕하며 而生 下焦虚冷하여 何以化其糟粕하며 而生 特徵하리오。 特徵하리오。 故로 補胃하러면 必宜補腎하고 而 故로 補胃하러면 必宜補腎하고 而 補脾하러면 亦宜補腎也타。 補脾하러면 亦宜補腎也타。 또한 便秘와 小便이 淡赤色되는 것 도 亦是 補其眞陰하면 使精足以生血 하고 血足함으로 以潤腸할 것입니다。 乃腎氣가 不能行於膀胱也니 補腎氣 하면 小便이 自順할 것입니다。 處方은 鬼絲子散、二神丸、補眞丸 等이 有하다。 被患者는 八味元을 主하여 服用함 이 可할 듯합니다。 八味元을 多小 疑慮하실 境遇가 있 을 것으로 봄입니다。 첫째 小陽人으로 보시는 點斗 熟地 黃의 助濕과 泥膈 桂附의 峻熱之性을 虞慮하시면 左記順位로 먼저 試藥해 보십시오。 1、熟地黃五錢 人蓼 白朮各三錢荏 苓二錢 2、六味元加 人蓼 白朮各二錢肉 桂五分 3、八味元加 人蔘 白朮各二錢蓮 肉一錢半 車前子七分 (黃仁、山東仁 生之 隨意加減) 經驗與否 比較的 많은 經驗과 功效 도 보고 있는데 그 實例를 羅列하기는 기록하여 爲先前記患者와 或似於 患者를 近者治療中이고 도한 得效하 였기 이것만 略記하는 바니 參酌이 되시면 以後下命하여 주시오。 × × × 例一、青陽郡某學校教員當二十九 歲金知某發病三年 血壓量 吳 보았고 [FOOTER] - 20 - === page 2 === [HEADER] 1-311 小便如常하다는 點이 若干 다를본 病이 初秋에서 甚하여진다는 것까지 同一함。 處方 八味元加 人蔘 白朮各二錢蓮 內一錢半 山甌仁生七分 遠志一錢 先以拾貼金 服用金半 反應은 없고 副作用은 無함。 再次拾貼金 服用後諸症에 差減이 있다고 日前十一月三日三次로拾貼 을 劑藥投與함。 例二、一九六一年五月六日治療職 業運轉士 李應某 當四十一歲 七年前 柿滯以後發病。 諸症이 前記患者들과 恰似한데 前 方과 같이 八味元に 加入하여 四十貼 服用後 많은 효과를 보았고 其後數次 에亘하여 若干의 食滯로 四五貼式 消滯之藥으로 得效後 至于今 無故한 대 職業的으로 運轉士、教員들은 分 이 罹患率이 많다는 것이 특히留意하 여 더욱 研究하여 불가 합니다。 六答、豫後는 不良하여 日久하면 嗔願、反胃가 生하고 浮腫、黃疸、 消滯症이 生하면 難治라고 봅니다。 七答、慢性胃腸病患者의 殆半을 點 하는바 一年間을 通하여 約三十力至 四十%可量될가 합니다。 可憐한 바는 完全한 治療를 了하는 분이적고 爲先數參拾貼可量에 效果를 보면 中断하기가 있고 또는 治療의 根本理念을 살리되 原理적인 次序을 밤으려들려해도患者側에서姑息之策으로速治를主張하면自然追從하여香燦之藥으로消炭和中하여爲先功效는得하나醫者的本分과責任을다하지못하는實情이고보니可惜可歎이의이다。 壽山漢醫院長 第二卷 第一號 第二問에答한다 忠南·魚永穆 大曹氏論을略說하면 胃癌에 대하여日人醫學博士故南 原因、尙未詳近者學説에는喫煙者와年令的으르四〇歲乃至七〇歲에多發한다함。 症狀、初期는慢性胃炎과如합 自覺的으르食思不振胃部膨滿感 時時로胃部鈍痛感便은普通秘하며 至身無力感比他病早期에肌疲嘔吐、 吐物中混血其色코피如하다。 他覺的症狀으로一、腫瘍の觸知 二、胃內容物檢查等 以上으로 보와 胃癌은 胃癌에 該當 타하겠읍니다。 忠南 論山郡 練武邑 三巨里 十字漢醫院長 第二卷一號 紙上研究室問題一答은 答이 없었기 本報 鞠明雄先生 原稿을 보시면 참고될까 思惟됩니다。 編輯者 提 案 慶南·林惠根 本學會發展會祝祈하오며 請先生 健勝을 祈願하나이다。就左記事項을 下敎하여 주시기 敬望하나이다。 姓名 林光淑 性別 男 年齡 一九歲 職業高校三年休學中 家族歷 生母十 四年前 膀胱結核으로 死亡 病歷 右生의 豚兒로 二年前晚春에 運動에 關心이 있어 平行柵을 二三日 繼續後 胸脇痛을 訴하여 十六味流氣 飲十貼 洋醫問病則 肺結核이라 하여 三個月治療 胃腸이 不便하다하여 人 蔞養胃湯二十貼 漢醫師問病則 氣虛症 이라하여 鹿茸大補湯二十貼 神經衰弱 이라하여 歸胆湯二十貼 肝炎、紫胡龍 骨牝勵湯 十貼外 胃腸藥、肝臟藥 等 等= 各處同業者에게 治療하였으나 別無效果하여 서울大學病院에 綜合診 斷結果 精神不裂症으로 入院이 必要 하다하여 現在 釜山大學病院 精神科 入院一個月 經過되었으나 別無效果 現病症狀 身體普通型 知能、在學時優等生 性質湿順 제으음(懶怠) 脉은 細數 一分八十至 熱間或三十七度二分(數月 間或時) 普通三十六度八分、外治別 無異狀 自覺症、食慾不振、胃酸不足、 尿赤(檢查異狀無) 陽氣不足 下腳無力 身體衰弱等으로 本人이 頻慢함 以上으로 苦憫中이니 治療法을 下 救하여 주십시오。 新校 傷寒論 凡朝社編輯部 編 오면동안 待望해 오던 仲景 傷寒論의 全文을 平易하게 註 解한 原典의 完譯本을 本會에 의 注文에 應하겠아오니 다음 과 같이 振替便 注文을 仰望 하지만 定限部數(在庫二〇部)이 오니 時急注文을 敬望함。 一、注文處 서울特別市鍾路區鍾路一街至 大韓漢醫師會 振替서울六〇五番 二、菊版洋裝 定價八〇〇원整 本會頒布特價 五〇〇원整 送料本會負擔 大韓漢醫師會 白 [FOOTER] - 2 i -",
+  "modern_translation": "「지상연구실(紙上硏究室)」은 역(逆)으로 전(傳)하는 것에 불과할 뿐이다.\n\n첫째 답: 중초(中氣)는 비(脾)는 상승(升)하고 위(胃)는 하강(降)하는 것이다. 간혈(肝血)은 좌(左)로 상승하고, 위토(胃土)는 우(右)로 하강하여 폐기(肺氣)가 하강한다고 하였다. 비위기(脾胃氣)의 불운(不運)은 먼저 간혈(肝血)과 폐기(肺氣)의 부족을 일으킨다. 병사가 합(合)으로 들어오면 병은 말(末)인 간(肝)·폐(肺) 두 경(經)에 있다. 병사가 간폐(肝肺)에 있는 자는 가을에 심해진다. 병명은 비위기부족증(脾胃氣不足證)이라 이름하였다. 가을에 일어나고 심해진다. 음(陰)이 성하고 양(陽)이 허한 자는 천한(天寒)하면 일어난다. 병은 비(脾)·신(腎)에서 발하지만 병은 장차 간(肝)·폐(肺)에 있다. 병은 간(肝)에 있으면 여름에 심하고, 여름에 낫지 않으면 가을에 심하며, 폐(肺)에 있으면 겨울에 낫고 장하(長夏)에 유지된다. 가을에 일어나면 병은 간(肝)·폐(肺)에 있다고 주장한 것을 소강부회(素強附會)인 응설(應說)이라 평가하는 분도 적지 않으리라 생각된다. 그러나 우견(愚見)을 들어 여러분의 비판과 선도(善導)를 희구(希求)하는 데서 외감(畏鑑)히 열거(列擧)하여 살피시겠기, 폐기(肺氣)의 청양(清癢) 하강, 비기(脾氣)의 간수(幹旋) 영(令), 수화(水火) 상제(相濟) 논(論)은 약기(略記)하겠고, 피환자(彼患者)는 신(腎)에서 비(脾)·간(肝)·폐(肺)·심(心)으로 점차 하고, 과로(過勞)로 간허(肝虛)가 되니(간은 용극지본(龍極之本)), 본병인(本病因)보다 먼저 병(病)이 간(肝)을 받지 않고, 또는 수생목(水生木) 지기(之氣)가 신부족(腎不足)으로 반드시 간기(肝氣)의 상(傷)을 입으니 병은 간(肝)에 있어 가을에 심하다고 본다.\n\n(나) 병재폐(病在肺)라 함은 토생명지(土生命之) 기(氣)가 폐주기(肺主氣)라, 피씨(彼氏)의 직업은 항시 기단이태(氣短億怠)를 가져오기 쉬운 고로 서열(暑熱)에 감내(勘耐)하기 어려워 서열상폐(暑熱傷肺)하였다. 「폐(肺)는 주추(主秋)하여 수지령(收之令)이나 병칙반기상(病則反其常矣)」하였으니 병재폐(病在肺)하여 기추(起於秋)한다고 하였다.\n\n다섯째 답: 맥(脈)이 침지(沈遲)하고 유력(有力)하며 저혈압(低血壓)이니, 혈한기약(血寒氣弱)함은 물론이고 불희음식(不嗜飮食)하고 양기(陽氣, 성욕(性慾))가 그렇게까지 부진(不振)된다는 것은 비위기(脾胃氣)가 부족한 데서만 오는 것이 아니라 하원양쇠(下元陽衰)하여 생기는 것이 맥(脈)으로 입증(立證)된다고 본다. 내상(內傷), 식불하(食不下) 지맥(之脈)은 대체로 긴성(緊盛), 제이질(濟而疾), 침이제(沈而濟), 부이수학(浮而數學) 이상맥(以上脈)으로 많이 보이기 때문이다.\n\n그런 고로 치병(治病)에 필구어본(必求於本)이라, 비위(脾胃)의 병이나 치신(治腎)을 본(本)으로 하였다. 위(胃)는 신지관(腎之關)이고, 비(脾)는 신지해(腎之海)라. 위기(胃氣)는 보명문지화(補命門之火)하지 않으면 즉 심포한심(心包寒甚)하니, 어찌 생위토(生胃土)하여 곡식(穀食)을 소화(消化)하리오. 비기(脾氣)는 보명문지화(補命門之火)하지 않으면 즉 하초허냉(下焦虛冷)하여 어찌 그 조박(糟粕)을 화(化)하고 특색(特徵)을 생(生)하리오. 고로 보위(補胃)하려면 필의보신(必宜補腎)하고, 보비(補脾)하려면 역의보신(亦宜補腎)이다. 또한 변비(便秘)와 소변(小便)이 담적색(淡赤色)되는 것도 역시 보기진음(補其眞陰)하면 정(精)이 족(足)하여 혈(血)을 생(生)하고, 혈족(血足)함으로 장(腸)을 윤(潤)할 것이다. 이는 신기지(腎氣)가 방광(膀胱)에 행(行)하지 못하는 것이니, 보신기(補腎氣)하면 소변이 자순(自順)할 것이다. 처방(處方)은 귀사자산(鬼絲子散), 이신환(二神丸), 보진환(補眞丸) 등이 있다. 피환자는 팔미원(八味元)을 주(主)하여 복용함이 가할 듯하다. 팔미원을 다소(多少) 의려(疑慮)하실 경우가 있을 것으로 본다. 첫째 소양인(少陽人)으로 보는 점, 숙지(熟地)·황(黃)의 조습(助濕)과 진계(陳桂)·부자(附子)의 준열지성(峻熱之性)을 우려(虞慮)하시면 좌기(左記) 순위(順位)로 먼저 시약(試藥)해 보십시오.\n\n1. 숙지황(熟地黃) 5전, 인요(人蓼)·백출(白朮) 각 3전, 임령(荏苓) 2전\n2. 육미원(六味元) 가(加) 인요·백출 각 2전, 육계(肉桂) 5분\n3. 팔미원(八味元) 가 인삼·백출 각 2전, 연육(蓮肉) 1전 반, 차전자(車前子) 7분 (황인(黃仁)·산동인(山東仁) 생(生)은 수의(隨意) 가감(加減))\n\n경험여부(經驗與否): 비교적 많은 경험과 공효(功效)도 보고 있는데 그 실례(實例)를 나열(羅列)하기는 기록하여 위선(爲先) 전기(前記) 환자와 혹사(或似)한 환자를 근자(近者) 치료 중이고 또한 득효(得效)하였기 이것만 약기(略記)하는 바이니, 참작(參酌)이 되시면 이후 하명(下命)하여 주시오.\n\n×××\n\n예일(例一): 청양군(青陽郡) 모 학교 교원(敎員) 당(當) 29세 김 모(金某) 발(發) 병(病) 3년. 혈압(血壓) 양(量) 오(吳) 보았고, 소변여상(小便如常)하다는 점이 약간 다를 뿐, 병이 초추(初秋)에서 심하여진다는 것까지 동일함. 처방: 팔미원 가 인삼·백출 각 2전, 연육 1전 반, 산구인(山甌仁) 생(生) 7분, 원지(遠志) 1전. 선(先) 이십(十) 첩(貼) 금(金) 복용(服用) 금반(半) 반응(反應)은 없고 부작용(副作用)은 무(無)함. 재차(再次) 이십 첩 복용 후 제증(諸症)에 차감(差減)이 있다고. 일전(日前) 11월 3일 3차로 이십 첩을 제약투여(劑藥投與)함.\n\n예이(例二): 1961년 5월 6일 치료(治療) 직업(職業) 운전사(運轉士) 이응 모(李應某) 당 41세. 7년 전 시체(柿滯) 이후 발병. 제증(諸症)이 전기(前記) 환자들과 흡사(恰似)한데, 전방(前方)과 같이 팔미원에 가입(加入)하여 40첩 복용 후 많은 효과를 보았고, 그 후 수차(數次)에 걸쳐 약간의 식체(食滯)로 4·5첩씩 소체지약(消滯之藥)으로 득효(得效) 후 지금(至于今) 무고(無故)함. 직업적으로 운전사, 교원들은 분이(分이) 이환율(罹患率)이 많다는 것이 특히 유의(留意)하여 더욱 연구(硏究)해야 합니다.\n\n여섯째 답: 예후(豫後)는 불량(不良)하여 일구(日久)하면 진원(嗔願), 반위(反胃)가 생(生)하고 부종(浮腫), 황달(黃疸), 소체증(消滯症)이 생기면 난치(難治)라고 봅니다.\n\n일곱째 답: 만성위장병환자(慢性胃腸病患者)의 태반(殆半)을 점(點)하는 바, 1년간(年間)을 통하여 약 30력(力) 내지 40%가량가(可量) 될가 합니다. 가련(可憐)한 바는 완전한 치료(治療)를 요(了)하는 분이 적고, 위선(爲先) 수삼십(數參拾) 첩 가량(可量)에 효과를 보면 중단(中斷)하기가 있고, 또는 치료의 근본이념(根本理念)을 살리되 원리(原理)적인 차례(次序)를 밤으려들려 해도 환자 측에서 고식지책(姑息之策)으로 속치(速治)를 주장하면 자연(自然) 추종(追從)하여 향찬지약(香燦之藥)으로 소탄화중(消炭和中)하여 위선 공효(功效)는 얻으나 의적(醫者的) 본분(本分)과 책임(責任)을 다하지 못하는 실정(實情)이고 보니, 가석가탄(可惜可歎) 이의(矣)이다.\n\n수산한의원장(壽山漢醫院長) 제2권 제1호 제2문(第二問)에 답한다.\n\n충남(忠南)·어영목(魚永穆): 대조씨(大曹氏) 논(論)을 약설(略說)하면 위암(胃癌)에 대하여 일인(日人) 의학박사(醫學博士) 고(故) 남(南) 원인(原因)은 아직 미상(未詳)하다. 근자(近者) 학설(學說)에는 흡연자(喫煙者)와 연령적(年齡的)으로 40세 내지 70세에 다발(多發)한다 함. 증상(症狀): 초기(初期)는 만성위염(慢性胃炎)과 같다. 자각적(自覺的)으로 식사불진(食思不振), 위부팽만감(胃部膨滿感), 때때로 위부둔통감(胃部鈍痛感), 변(便)은 보통 비(秘)하며, 전신무력감(全身無力感), 타병(他病) 조기(早期)에 비해 기피(肌疲), 구토(嘔吐), 토물중(吐物中) 혼혈(混血) 그 색(色)이 코피와 같다. 타각적(他覺的) 증상(症狀)으로 1. 종양(腫瘍)의 촉지(觸知), 2. 위내용물(胃內容物) 검사(檢查) 등. 이상으로 보아 위암은 위암에 해당(該當)하겠다. 충남 논산군(論山郡) 연무읍(練武邑) 삼거리(三巨里) 십자한의원장(十字漢醫院長) 제2권 제1호 지상연구실(紙上硏究室) 문제(問題) 일답(一答)은 답이 없었기, 본보(本報) 국명웅(鞠明雄) 선생 원고(原稿)를 보시면 참고(參考)될까 사유(思惟)됩니다. 편집자(編輯者) 제안(提案).\n\n경남(慶南)·임혜근(林惠根): 본학회(本學會) 발전회(發展會) 축기(祝祈)하오며, 청(請) 선생 건승(健勝)을 기원(祈願)하나이다. 좌기(左記) 사항(事項)을 하교(下敎)하여 주시기 경망(敬望)하나이다.\n\n성명(姓名): 임광숙(林光淑), 성별(性別): 남(男), 연령(年齡): 19세, 직업(職業): 고교 3년 휴학 중(高校三年休學中). 가족력(家族歷): 생모(生母) 14년 전 방광결핵(膀胱結核)으로 사망(死亡). 병력(病歷): 우생(右生)의 돈아(豚兒)로 2년 전 만춘(晩春)에 운동(運動)에 관심(關心)이 있어 평행책(平行柵)을 2·3일 계속(繼續) 후 흉협통(胸脇痛)을 호소(呼訴)하여 십육미류기음(十六味流氣飮) 10첩. 양의(洋醫) 문병(問病) 즉 폐결핵(肺結核)이라 하여 3개월 치료(治療). 위장(胃腸)이 불편(不便)하다 하여 인로양위탕(人蔞養胃湯) 20첩. 한의(漢醫) 문병(問病) 즉 기허증(氣虛症)이라 하여 녹용대보탕(鹿茸大補湯) 20첩. 신경쇠약(神經衰弱)이라 하여 귀담탕(歸胆湯) 20첩. 간염(肝炎), 자호용골반려탕(紫胡龍骨牝勵湯) 10첩 외 위장약(胃腸藥), 간장약(肝臟藥) 등 등(等等) 각처(各處) 동업자(同業者)에게 치료(治療)하였으나 별무효과(別無效果)하여, 서울대학교병원(釜山大學病院은 오기로 보임, 원문은 서울大學病院이라 했다가 釜山大學病院이라 함)에 종합진단(綜合診斷) 결과 정신불렬증(精神不裂症)으로 입원(入院)이 필요(必要)하다 하여 현재(現在) 부산대학병원(釜山大學病院) 정신과(精神科) 입원(入院) 1개월(個月) 경과(經過)되었으나 별무효과(別無效果). 현병증상(現病症狀): 신체(身體) 보통형(普通型), 지능(知能)은 재학 시(在學時) 우등생(優等生), 성질(性質)은 습순(濕順) 제으음(懶怠). 맥(脈)은 세삭(細數) 1분(分) 80 내지(至) 열간(熱間) 혹(或) 37도 2분(分) (수월간(數月間) 혹시(或時)), 보통(普通) 36도 8분(分), 외치(外治) 별무이상(別無異狀). 자각증(自覺症): 식욕부진(食慾不振), 위산부족(胃酸不足), 요적(尿赤) (검사(檢查) 이상(異狀) 무(無)), 양기부족(陽氣不足), 하각무력(下腳無力), 신체쇠약(身體衰弱) 등(等)으로 본인(本人)이 빈만(頻慢)함. 이상(以上)으로 고민(苦悶) 중이니 치료법(治療法)을 하구(下救)하여 주십시오.\n\n신교(新校) 상한론(傷寒論): 범조사편집부(凡朝社編輯部) 편(編). 오래동안 대망(待望)해 오던 중경(仲景) 상한론(傷寒論)의 전문(全文)을 평이(平易)하게 주해(註解)한 원전(原典)의 완역본(完譯本)을 본회(本會)의 주문(注文)에 응(應)하겠아오니, 다음과 같이振替便(振替便) 주문(注文)을 앙망(仰望)합니다. 정한부수(定限部數) (재고(在庫) 20부(部))이니 시급(時急) 주문(注文)을 경망(敬望)함.\n\n1. 주문처(注文處): 서울특별시(特別市) 종로구(鍾路區) 종로1가(鍾路一街)至 대한한의사회(大韓漢醫師會)振替(振替) 서울 605번(番).\n2. 국판양장(菊版洋裝) 정가(定價) 800원(圓)整, 본회반포특가(本會頒布特價) 500원(圓)整, 송료(送料) 본회부담(本會負擔).\n대한한의사회(大韓漢醫師會) 백(白)."
+ },
+ "summary": "이 글은 1964년 대한한의학회지 2권 2호에 실린 지상연구실(紙上硏究室) 기고문으로, 편집실이 비위기부족증(脾胃氣不足證)에 대한 문답과 임상 사례를 정리한 것이다. 비위의 불운(不運)이 간혈·폐기의 부족을 일으키고, 병이 간·폐에 있으면 가을에 심해진다는 병리관을 제시하며, 소강부회(素強附會)라는 비판도 언급한다. 치료에서는 비위병이라도 신(腎)을 본(本)으로 삼아 보신(補腎)해야 하며, 하원양쇠(下元陽衰)로 인한 맥상·저혈압·식욕부진·성욕부진 등을 근거로 팔미원(八味元) 중심의 처방을 권한다. 소양인 우려를 고려해 숙지황 위주, 육미원 가미, 팔미원 가미의 순차적 시약을 제안한다. 교원·운전사 등 직업군에서 발병률이 높다는 임상 관찰과 함께, 만성 위장병 환자의 약 30~40% 비중, 예후 불량 시 반위·부종·황달 등 난치 가능성을 지적한다. 말미에는 위암에 대한 간략한 병리·증상 서술, 학회 발전 축원, 19세 남성 정신·위장 증상 상담 요청, 그리고 상한론 완역본 판매 안내가 덧붙여져 있다.",
+ "scripts": {
+  "podcast_title": "1964년 한의학회지 지상연구실",
+  "narration": "1964년 대한한의학회지 2권 2호에 실린 지상연구실 기고문입니다. 편집실이 비위기부족증에 대해 문답과 임상 사례를 정리한 글입니다. 비위의 기운이 잘 돌지 않으면 간과 폐의 기운이 부족해진다고 보았습니다. 병이 간과 폐에 있으면 가을에 심해진다고 설명하면서, 억지로 맞춘 해석이라는 비판도 함께 적었습니다. 치료에서는 비위병이라도 신장을 근본으로 삼아 보해야 한다고 했습니다. 기운이 가라앉고 혈압이 낮으며 식욕과 성욕이 떨어지는 것은 아래쪽 원기의 양기가 쇠약해진 탓이라고 보았습니다. 팔미원을 중심으로 한 처방을 권하면서, 소양인 체질이라면 습을 돕는 약재와 뜨거운 성질의 약재를 걱정할 수 있으니 숙지황 위주, 육미원에 더한 것, 팔미원에 더한 것 순서로 시험해 보라고 했습니다. 교원과 운전사 같은 직업에서 발병이 많다는 관찰도 적었습니다. 만성 위장병 환자의 삼십에서 사십 퍼센트쯤이 이 병에 해당하며, 오래 가면 반위나 부종, 황달처럼 치료하기 어려운 상태가 올 수 있다고 보았습니다. 글 끝에는 위암에 대한 간단한 증상과 학회 발전 축원, 십구세 남성 상담 요청, 상한론 완역본 판매 안내가 함께 실려 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1964년 대한한의학회지 2권 2호에 실린 지상연구실 기고문을 함께 살펴보려 합니다. 편집실이 비위기부족증에 대해 문답과 임상 사례를 정리한 글이라고 하는데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 글은 비위의 기운이 잘 돌지 않으면 간과 폐의 기운이 부족해진다고 보았습니다. 병이 간과 폐에 있으면 가을에 심해진다고 설명하면서, 억지로 맞춘 해석이라는 비판도 함께 적었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그래서 보위하려면 반드시 신을 보하고, 보비하려면 역시 신을 보해야 한다는 결론이 나오는군요. 실제 처방은 어떻게 제시했습니까?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "팔미원을 중심으로 귀사자산, 이신환, 보진환 등을 언급했습니다. 다만 소양인으로 볼 경우 습을 돕는 약재와 뜨거운 성질의 약재를 걱정할 수 있으니, 숙지황 위주, 육미원에 더한 것, 팔미원에 더한 것 순서로 시험해 보라고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "맥과 혈압, 식욕과 성욕에 대한 설명도 인상적입니다. 어떤 근거로 보았나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "맥이 가라앉고 느리면서도 힘이 있으며 저혈압인 경우, 혈이 차고 기운이 약한 것뿐 아니라 아래 원기의 양기가 쇠약해져 생긴다고 보았습니다. 음식을 좋아하지 않고 양기가 부진한 것도 비위기 부족만이 아니라 아래 원기 양쇠에서 온다고 본 것입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "교원과 운전사 같은 직업에서 발병이 많다는 관찰도 있었다고요. 어떤 내용이었습니까?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "교원과 운전사는 직업상 기운이 짧고 쉽게 피로해지기 쉬워 더위를 견디기 어렵고, 더위가 폐를 상하게 한다고 보았습니다. 폐는 가을을 주관해 거두는 명령을 내리는데, 병이 들면 그 평소 질서를 거스른다고 설명했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "만성 위장병 환자 가운데 이 병이 차지하는 비중도 언급했습니까?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 만성 위장병 환자의 태반을 차지하며, 1년 동안 약 30퍼센트에서 40퍼센트쯤 될 것이라고 보았습니다. 완전히 치료하려는 분이 적고, 수십 첩 정도 효과를 보면 중단하는 경우가 많다고 적었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "예후가 좋지 않을 때는 어떤 상태를 걱정했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "오래 가면 구역질, 반위, 부종, 황달, 소체증이 생기면 난치라고 보았습니다. 또 환자 쪽에서 빠른 치료를 원하면 향찬지약으로 임시 효과를 보지만, 의사의 본분과 책임을 다하지 못하는 실정이라고 안타까워했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 잘 들었습니다. 1964년 편집실의 문답과 사례를 통해 비위기부족증을 어떻게 바라보고 치료하려 했는지 정리해 주셨네요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 비위의 불운이 간과 폐의 부족으로 이어지고, 신을 근본으로 보해야 한다는 관점, 그리고 팔미원 중심의 순차적 시약 제안이 핵심이었습니다. 직업군과 만성 위장병 비중에 대한 관찰도 함께 기억하면 좋겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1964년 대한한의학회지 2권 2호에 실린 지상연구실 기고문을 함께 살펴보려 합니다. 편집실이 비위기부족증에 대해 문답과 임상 사례를 정리한 글이라고 하는데요.\n\n전문가: 네, 이 글은 비위의 기운이 잘 돌지 않으면 간과 폐의 기운이 부족해진다고 보았습니다. 병이 간과 폐에 있으면 가을에 심해진다고 설명하면서, 억지로 맞춘 해석이라는 비판도 함께 적었습니다.\n\n진행자: 그래서 보위하려면 반드시 신을 보하고, 보비하려면 역시 신을 보해야 한다는 결론이 나오는군요. 실제 처방은 어떻게 제시했습니까?\n\n전문가: 팔미원을 중심으로 귀사자산, 이신환, 보진환 등을 언급했습니다. 다만 소양인으로 볼 경우 습을 돕는 약재와 뜨거운 성질의 약재를 걱정할 수 있으니, 숙지황 위주, 육미원에 더한 것, 팔미원에 더한 것 순서로 시험해 보라고 했습니다.\n\n진행자: 맥과 혈압, 식욕과 성욕에 대한 설명도 인상적입니다. 어떤 근거로 보았나요?\n\n전문가: 맥이 가라앉고 느리면서도 힘이 있으며 저혈압인 경우, 혈이 차고 기운이 약한 것뿐 아니라 아래 원기의 양기가 쇠약해져 생긴다고 보았습니다. 음식을 좋아하지 않고 양기가 부진한 것도 비위기 부족만이 아니라 아래 원기 양쇠에서 온다고 본 것입니다.\n\n진행자: 교원과 운전사 같은 직업에서 발병이 많다는 관찰도 있었다고요. 어떤 내용이었습니까?\n\n전문가: 교원과 운전사는 직업상 기운이 짧고 쉽게 피로해지기 쉬워 더위를 견디기 어렵고, 더위가 폐를 상하게 한다고 보았습니다. 폐는 가을을 주관해 거두는 명령을 내리는데, 병이 들면 그 평소 질서를 거스른다고 설명했습니다.\n\n진행자: 만성 위장병 환자 가운데 이 병이 차지하는 비중도 언급했습니까?\n\n전문가: 네, 만성 위장병 환자의 태반을 차지하며, 1년 동안 약 30퍼센트에서 40퍼센트쯤 될 것이라고 보았습니다. 완전히 치료하려는 분이 적고, 수십 첩 정도 효과를 보면 중단하는 경우가 많다고 적었습니다.\n\n진행자: 예후가 좋지 않을 때는 어떤 상태를 걱정했나요?\n\n전문가: 오래 가면 구역질, 반위, 부종, 황달, 소체증이 생기면 난치라고 보았습니다. 또 환자 쪽에서 빠른 치료를 원하면 향찬지약으로 임시 효과를 보지만, 의사의 본분과 책임을 다하지 못하는 실정이라고 안타까워했습니다.\n\n진행자: 오늘 말씀 잘 들었습니다. 1964년 편집실의 문답과 사례를 통해 비위기부족증을 어떻게 바라보고 치료하려 했는지 정리해 주셨네요.\n\n전문가: 네, 비위의 불운이 간과 폐의 부족으로 이어지고, 신을 근본으로 보해야 한다는 관점, 그리고 팔미원 중심의 순차적 시약 제안이 핵심이었습니다. 직업군과 만성 위장병 비중에 대한 관찰도 함께 기억하면 좋겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_2_195_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 83.45,
+   "bytes": 500925,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_2_195_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 14,
+   "gap_sec": 0.35,
+   "duration_sec": 192.55,
+   "bytes": 1155549,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "불진대",
+   "corrected": "불진대(不盡大)",
+   "reason": "문맥상 '불진대'로 추정되나 판독 불명확"
+  },
+  {
+   "ocr": "起合",
+   "corrected": "起合(起合)",
+   "reason": "문맥상 '起合'으로 보이나 판독 불명확"
+  },
+  {
+   "ocr": "病在肝窓於夏",
+   "corrected": "病在肝窓於夏(病在肝窓於夏)",
+   "reason": "판독 불명, '病在肝窓於夏'으로 추정"
+  },
+  {
+   "ocr": "素強附會",
+   "corrected": "素強附會(素強附會)",
+   "reason": "판독 불명, '素強附會'으로 추정"
+  },
+  {
+   "ocr": "應說",
+   "corrected": "應說(應說)",
+   "reason": "판독 불명, '應說'으로 추정"
+  },
+  {
+   "ocr": "畏鑑히",
+   "corrected": "畏鑑히(畏鑑히)",
+   "reason": "판독 불명, '畏鑑히'으로 추정"
+  },
+  {
+   "ocr": "肺氣清癢之下行",
+   "corrected": "肺氣清癢之下行(肺氣清癢之下行)",
+   "reason": "판독 불명, '肺氣清癢之下行'으로 추정"
+  },
+  {
+   "ocr": "脾氣幹旋之令",
+   "corrected": "脾氣幹旋之令(脾氣幹旋之令)",
+   "reason": "판독 불명, '脾氣幹旋之令'으로 추정"
+  },
+  {
+   "ocr": "彼氏",
+   "corrected": "彼氏(彼氏)",
+   "reason": "판독 불명, '彼氏'으로 추정"
+  },
+  {
+   "ocr": "氣短億怠",
+   "corrected": "氣短億怠(氣短億怠)",
+   "reason": "판독 불명, '氣短億怠'으로 추정"
+  },
+  {
+   "ocr": "勘耐",
+   "corrected": "勘耐(勘耐)",
+   "reason": "판독 불명, '勘耐'으로 추정"
+  },
+  {
+   "ocr": "沈而濟",
+   "corrected": "沈而濟(沈而濟)",
+   "reason": "판독 불명, '沈而濟'으로 추정"
+  },
+  {
+   "ocr": "浮而數學以上脉",
+   "corrected": "浮而數學以上脉(浮而數學以上脉)",
+   "reason": "판독 불명, '浮而數學以上脉'으로 추정"
+  },
+  {
+   "ocr": "心包寒甚",
+   "corrected": "心包寒甚(心包寒甚)",
+   "reason": "판독 불명, '心包寒甚'으로 추정"
+  },
+  {
+   "ocr": "特徵",
+   "corrected": "特徵(特徵)",
+   "reason": "판독 불명, '特徵'으로 추정"
+  },
+  {
+   "ocr": "補脾하러면 亦宜補腎也타",
+   "corrected": "補脾하러면 亦宜補腎也타(補脾하러면 亦宜補腎也타)",
+   "reason": "판독 불명, '補脾하러면 亦宜補腎也타'으로 추정"
+  },
+  {
+   "ocr": "鬼絲子散",
+   "corrected": "鬼絲子散(鬼絲子散)",
+   "reason": "판독 불명, '鬼絲子散'으로 추정"
+  },
+  {
+   "ocr": "二神丸",
+   "corrected": "二神丸(二神丸)",
+   "reason": "판독 불명, '二神丸'으로 추정"
+  },
+  {
+   "ocr": "補眞丸",
+   "corrected": "補眞丸(補眞丸)",
+   "reason": "판독 불명, '補眞丸'으로 추정"
+  },
+  {
+   "ocr": "八味元",
+   "corrected": "八味元(八味元)",
+   "reason": "판독 불명, '八味元'으로 추정"
+  },
+  {
+   "ocr": "小陽人",
+   "corrected": "小陽人(小陽人)",
+   "reason": "판독 불명, '小陽人'으로 추정"
+  },
+  {
+   "ocr": "點斗",
+   "corrected": "點斗(點斗)",
+   "reason": "판독 불명, '點斗'으로 추정"
+  },
+  {
+   "ocr": "熟地黃",
+   "corrected": "熟地黃(熟地黃)",
+   "reason": "판독 불명, '熟地黃'으로 추정"
+  },
+  {
+   "ocr": "助濕",
+   "corrected": "助濕(助濕)",
+   "reason": "판독 불명, '助濕'으로 추정"
+  },
+  {
+   "ocr": "泥膈",
+   "corrected": "泥膈(泥膈)",
+   "reason": "판독 불명, '泥膈'으로 추정"
+  },
+  {
+   "ocr": "桂附",
+   "corrected": "桂附(桂附)",
+   "reason": "판독 불명, '桂附'으로 추정"
+  },
+  {
+   "ocr": "峻熱之性",
+   "corrected": "峻熱之性(峻熱之性)",
+   "reason": "판독 불명, '峻熱之性'으로 추정"
+  },
+  {
+   "ocr": "虞慮",
+   "corrected": "虞慮(虞慮)",
+   "reason": "판독 불명, '虞慮'으로 추정"
+  },
+  {
+   "ocr": "左記順位",
+   "corrected": "左記順位(左記順位)",
+   "reason": "판독 불명, '左記順位'으로 추정"
+  },
+  {
+   "ocr": "試藥",
+   "corrected": "試藥(試藥)",
+   "reason": "판독 불명, '試藥'으로 추정"
+  },
+  {
+   "ocr": "人蓼",
+   "corrected": "人蓼(人蓼)",
+   "reason": "판독 불명, '人蓼'으로 추정"
+  },
+  {
+   "ocr": "白朮",
+   "corrected": "白朮(白朮)",
+   "reason": "판독 불명, '白朮'으로 추정"
+  },
+  {
+   "ocr": "荏苓",
+   "corrected": "荏苓(荏苓)",
+   "reason": "판독 불명, '荏苓'으로 추정"
+  },
+  {
+   "ocr": "六味元",
+   "corrected": "六味元(六味元)",
+   "reason": "판독 불명, '六味元'으로 추정"
+  },
+  {
+   "ocr": "肉桂",
+   "corrected": "肉桂(肉桂)",
+   "reason": "판독 불명, '肉桂'으로 추정"
+  },
+  {
+   "ocr": "八味元加",
+   "corrected": "八味元加(八味元加)",
+   "reason": "판독 불명, '八味元加'으로 추정"
+  },
+  {
+   "ocr": "人蔘",
+   "corrected": "人蔘(人蔘)",
+   "reason": "판독 불명, '人蔘'으로 추정"
+  },
+  {
+   "ocr": "蓮肉",
+   "corrected": "蓮肉(蓮肉)",
+   "reason": "판독 불명, '蓮肉'으로 추정"
+  },
+  {
+   "ocr": "車前子",
+   "corrected": "車前子(車前子)",
+   "reason": "판독 불명, '車前子'으로 추정"
+  },
+  {
+   "ocr": "黃仁",
+   "corrected": "黃仁(黃仁)",
+   "reason": "판독 불명, '黃仁'으로 추정"
+  },
+  {
+   "ocr": "山東仁",
+   "corrected": "山東仁(山東仁)",
+   "reason": "판독 불명, '山東仁'으로 추정"
+  },
+  {
+   "ocr": "生之",
+   "corrected": "生之(生之)",
+   "reason": "판독 불명, '生之'으로 추정"
+  },
+  {
+   "ocr": "隨意加減",
+   "corrected": "隨意加減(隨意加減)",
+   "reason": "판독 불명, '隨意加減'으로 추정"
+  },
+  {
+   "ocr": "經驗與否",
+   "corrected": "經驗與否(經驗與否)",
+   "reason": "판독 불명, '經驗與否'으로 추정"
+  },
+  {
+   "ocr": "比較的",
+   "corrected": "比較的(比較的)",
+   "reason": "판독 불명, '比較的'으로 추정"
+  },
+  {
+   "ocr": "羅列",
+   "corrected": "羅列(羅列)",
+   "reason": "판독 불명, '羅列'으로 추정"
+  },
+  {
+   "ocr": "爲先",
+   "corrected": "爲先(爲先)",
+   "reason": "판독 불명, '爲先'으로 추정"
+  },
+  {
+   "ocr": "前記患者",
+   "corrected": "前記患者(前記患者)",
+   "reason": "판독 불명, '前記患者'으로 추정"
+  },
+  {
+   "ocr": "或似於",
+   "corrected": "或似於(或似於)",
+   "reason": "판독 불명, '或似於'으로 추정"
+  },
+  {
+   "ocr": "近者治療中",
+   "corrected": "近者治療中(近者治療中)",
+   "reason": "판독 불명, '近者治療中'으로 추정"
+  },
+  {
+   "ocr": "得效",
+   "corrected": "得效(得效)",
+   "reason": "판독 불명, '得效'으로 추정"
+  },
+  {
+   "ocr": "略記",
+   "corrected": "略記(略記)",
+   "reason": "판독 불명, '略記'으로 추정"
+  },
+  {
+   "ocr": "參酌",
+   "corrected": "參酌(參酌)",
+   "reason": "판독 불명, '參酌'으로 추정"
+  },
+  {
+   "ocr": "以後下命",
+   "corrected": "以後下命(以後下命)",
+   "reason": "판독 불명, '以後下命'으로 추정"
+  },
+  {
+   "ocr": "青陽郡",
+   "corrected": "青陽郡(青陽郡)",
+   "reason": "판독 불명, '青陽郡'으로 추정"
+  },
+  {
+   "ocr": "某學校教員",
+   "corrected": "某學校教員(某學校教員)",
+   "reason": "판독 불명, '某學校教員'으로 추정"
+  },
+  {
+   "ocr": "當二十九歲",
+   "corrected": "當二十九歲(當二十九歲)",
+   "reason": "판독 불명, '當二十九歲'으로 추정"
+  },
+  {
+   "ocr": "金知某",
+   "corrected": "金知某(金知某)",
+   "reason": "판독 불명, '金知某'으로 추정"
+  },
+  {
+   "ocr": "發病三年",
+   "corrected": "發病三年(發病三年)",
+   "reason": "판독 불명, '發病三年'으로 추정"
+  },
+  {
+   "ocr": "血壓量",
+   "corrected": "血壓量(血壓量)",
+   "reason": "판독 불명, '血壓量'으로 추정"
+  },
+  {
+   "ocr": "吳 보았고",
+   "corrected": "吳 보았고(吳 보았고)",
+   "reason": "판독 불명, '吳 보았고'으로 추정"
+  },
+  {
+   "ocr": "小便如常",
+   "corrected": "小便如常(小便如常)",
+   "reason": "판독 불명, '小便如常'으로 추정"
+  },
+  {
+   "ocr": "若干 다를본",
+   "corrected": "若干 다를본(若干 다를본)",
+   "reason": "판독 불명, '若干 다를본'으로 추정"
+  },
+  {
+   "ocr": "初秋에서 甚하여진다는",
+   "corrected": "初秋에서 甚하여진다는(初秋에서 甚하여진다는)",
+   "reason": "판독 불명, '初秋에서 甚하여진다는'으로 추정"
+  },
+  {
+   "ocr": "同一함",
+   "corrected": "同一함同一함)",
+   "reason": "판독 불명, '同一함'으로 추정"
+  },
+  {
+   "ocr": "八味元加 人蔘 白朮各二錢蓮 內一錢半",
+   "corrected": "八味元加 人蔘 白朮各二錢蓮 內一錢半(八味元加 人蔘 白朮各二錢蓮 內一錢半)",
+   "reason": "판독 불명, '八味元加 人蔘 白朮各二錢蓮 內一錢半'으로 추정"
+  },
+  {
+   "ocr": "山甌仁生七分",
+   "corrected": "山甌仁生七分(山甌仁生七分)",
+   "reason": "판독 불명, '山甌仁生七分'으로 추정"
+  },
+  {
+   "ocr": "遠志一錢",
+   "corrected": "遠志一錢(遠志一錢)",
+   "reason": "판독 불명, '遠志一錢'으로 추정"
+  },
+  {
+   "ocr": "先以拾貼金",
+   "corrected": "先以拾貼金(先以拾貼金)",
+   "reason": "판독 불명, '先以拾貼金'으로 추정"
+  },
+  {
+   "ocr": "服用金半",
+   "corrected": "服用金半(服用金半)",
+   "reason": "판독 불명, '服用金半'으로 추정"
+  },
+  {
+   "ocr": "反應은 없고",
+   "corrected": "反應은 없고(反應은 없고)",
+   "reason": "판독 불명, '反應은 없고'으로 추정"
+  },
+  {
+   "ocr": "副作用은 無함",
+   "corrected": "副作用은 無함(副作用은 無함)",
+   "reason": "판독 불명, '副作用은 無함'으로 추정"
+  },
+  {
+   "ocr": "再次拾貼金",
+   "corrected": "再次拾貼金(再次拾貼金)",
+   "reason": "판독 불명, '再次拾貼金'으로 추정"
+  },
+  {
+   "ocr": "服用後諸症에 差減이",
+   "corrected": "服用後諸症에 差減이(服用後諸症에 差減이)",
+   "reason": "판독 불명, '服用後諸症에 差減이'으로 추정"
+  },
+  {
+   "ocr": "있다고 日前十一月三日三次로拾貼",
+   "corrected": "있다고 日前十一月三日三次로拾貼(있다고 日前十一月三日三次로拾貼)",
+   "reason": "판독 불명, '있다고 日前十一月三日三次로拾貼'으로 추정"
+  },
+  {
+   "ocr": "을 劑藥投與함",
+   "corrected": "을 劑藥投與함(을 劑藥投與함)",
+   "reason": "판독 불명, '을 劑藥投與함'으로 추정"
+  },
+  {
+   "ocr": "例二、一九六一年五月六日治療職",
+   "corrected": "例二、一九六一年五月六日治療職(例二、一九六一年五月六日治療職)",
+   "reason": "판독 불명, '例二、一九六一年五月六日治療職'으로 추정"
+  },
+  {
+   "ocr": "業運轉士",
+   "corrected": "業運轉士(業運轉士)",
+   "reason": "판독 불명, '業運轉士'으로 추정"
+  },
+  {
+   "ocr": "李應某",
+   "corrected": "李應某(李應某)",
+   "reason": "판독 불명, '李應某'으로 추정"
+  },
+  {
+   "ocr": "當四十一歲",
+   "corrected": "當四十一歲(當四十一歲)",
+   "reason": "판독 불명, '當四十一歲'으로 추정"
+  },
+  {
+   "ocr": "七年前 柿滯以後發病",
+   "corrected": "七年前 柿滯以後發病(七年前 柿滯以後發病)",
+   "reason": "판독 불명, '七年前 柿滯以後發病'으로 추정"
+  },
+  {
+   "ocr": "諸症이 前記患者들과 恰似한데",
+   "corrected": "諸症이 前記患者들과 恰似한데(諸症이 前記患者들과 恰似한데)",
+   "reason": "판독 불명, '諸症이 前記患者들과 恰似한데'으로 추정"
+  },
+  {
+   "ocr": "前 方과 같이 八味元に 加入하여",
+   "corrected": "前 方과 같이 八味元に 加入하여(前 方과 같이 八味元に 加入하여)",
+   "reason": "판독 불명, '前 方과 같이 八味元に 加入하여'으로 추정"
+  },
+  {
+   "ocr": "四十貼 服用後 많은 효과를 보았고",
+   "corrected": "四十貼 服用後 많은 효과를 보았고(四十貼 服用後 많은 효과를 보았고)",
+   "reason": "판독 불명, '四十貼 服用後 많은 효과를 보았고'으로 추정"
+  },
+  {
+   "ocr": "其後數次 에亘하여 若干의 食滯로",
+   "corrected": "其後數次 에亘하여 若干의 食滯로(其後數次 에亘하여 若干의 食滯로)",
+   "reason": "판독 불명, '其後數次 에亘하여 若干의 食滯로'으로 추정"
+  },
+  {
+   "ocr": "四五貼式 消滯之藥으로 得效後",
+   "corrected": "四五貼式 消滯之藥으로 得效後(四五貼式 消滯之藥으로 得效後)",
+   "reason": "판독 불명, '四五貼式 消滯之藥으로 得效後'으로 추정"
+  },
+  {
+   "ocr": "至于今 無故한 대",
+   "corrected": "至于今 無故한 대(至于今 無故한 대)",
+   "reason": "판독 불명, '至于今 無故한 대'으로 추정"
+  },
+  {
+   "ocr": "職業的으로 運轉士、教員들은 分",
+   "corrected": "職業的으로 運轉士、教員들은 分(職業的으로 運轉士、教員들은 分)",
+   "reason": "판독 불명, '職業的으로 運轉士、教員들은 分'으로 추정"
+  },
+  {
+   "ocr": "이 罹患率이 많다는 것이 특히留意하",
+   "corrected": "이 罹患率이 많다는 것이 특히留意하(이 罹患率이 많다는 것이 특히留意하)",
+   "reason": "판독 불명, '이 罹患率이 많다는 것이 특히留意하'으로 추정"
+  },
+  {
+   "ocr": "여 더욱 研究하여 불가 합니다",
+   "corrected": "여 더욱 研究하여 불가 합니다(여 더욱 研究하여 불가 합니다)",
+   "reason": "판독 불명, '여 더욱 研究하여 불가 합니다'으로 추정"
+  },
+  {
+   "ocr": "六答、豫後는 不良하여 日久하면",
+   "corrected": "六答、豫後는 不良하여 日久하면(六答、豫後는 不良하여 日久하면)",
+   "reason": "판독 불명, '六答、豫後는 不良하여 日久하면'으로 추정"
+  },
+  {
+   "ocr": "嗔願、反胃가 生하고",
+   "corrected": "嗔願、反胃가 生하고(嗔願、反胃가 生하고)",
+   "reason": "판독 불명, '嗔願、反胃가 生하고'으로 추정"
+  },
+  {
+   "ocr": "浮腫、黃疸、 消滯症이 生하면",
+   "corrected": "浮腫、黃疸、 消滯症이 生하면(浮腫、黃疸、 消滯症이 生하면)",
+   "reason": "판독 불명, '浮腫、黃疸、 消滯症이 生하면'으로 추정"
+  },
+  {
+   "ocr": "難治라고 봅니다",
+   "corrected": "難治라고 봅니다(難治라고 봅니다)",
+   "reason": "판독 불명, '難治라고 봅니다'으로 추정"
+  },
+  {
+   "ocr": "七答、慢性胃腸病患者의 殆半을 點",
+   "corrected": "七答、慢性胃腸病患者의 殆半을 點(七答、慢性胃腸病患者의 殆半을 點)",
+   "reason": "판독 불명, '七答、慢性胃腸病患者의 殆半을 點'으로 추정"
+  },
+  {
+   "ocr": "하는바 一年間을 通하여 約三十力至",
+   "corrected": "하는바 一年間을 通하여 約三十力至(하는바 一年間을 通하여 約三十力至)",
+   "reason": "판독 불명, '하는바 一年間을 通하여 約三十力至'으로 추정"
+  },
+  {
+   "ocr": "四十%可量될가 합니다",
+   "corrected": "四十%可量될가 합니다(四十%可量될가 합니다)",
+   "reason": "판독 불명, '四十%可量될가 합니다'으로 추정"
+  },
+  {
+   "ocr": "可憐한 바는 完全한 治療를 了하는",
+   "corrected": "可憐한 바는 完全한 治療를 了하는(可憐한 바는 完全한 治療를 了하는)",
+   "reason": "판독 불명, '可憐한 바는 完全한 治療를 了하는'으로 추정"
+  },
+  {
+   "ocr": "분이적고 爲先數參拾貼可量에",
+   "corrected": "분이적고 爲先數參拾貼可量에(분이적고 爲先數參拾貼可量에)",
+   "reason": "판독 불명, '분이적고 爲先數參拾貼可量에'으로 추정"
+  },
+  {
+   "ocr": "效果를 보면 中断하기가 있고",
+   "corrected": "效果를 보면 中断하기가 있고(效果를 보면 中断하기가 있고)",
+   "reason": "판독 불명, '效果를 보면 中断하기가 있고'으로 추정"
+  },
+  {
+   "ocr": "또는 治療의 根本理念을 살리되",
+   "corrected": "또는 治療의 根本理念을 살리되(또는 治療의 根本理念을 살리되)",
+   "reason": "판독 불명, '또는 治療의 根本理念을 살리되'으로 추정"
+  },
+  {
+   "ocr": "原理적인 次序을 밤으려들려해도",
+   "corrected": "原理적인 次序을 밤으려들려해도(原理적인 次序을 밤으려들려해도)",
+   "reason": "판독 불명, '原理적인 次序을 밤으려들려해도'으로 추정"
+  },
+  {
+   "ocr": "患者側에서姑息之策으로速治를主張하면",
+   "corrected": "患者側에서姑息之策으로速治를主張하면(患者側에서姑息之策으로速治를主張하면)",
+   "reason": "판독 불명, '患者側에서姑息之策으로速治를主張하면'으로 추정"
+  },
+  {
+   "ocr": "自然追從하여香燦之藥으로消炭和中하여",
+   "corrected": "自然追從하여香燦之藥으로消炭和中하여(自然追從하여香燦之藥으로消炭和中하여)",
+   "reason": "판독 불명, '自然追從하여香燦之藥으로消炭和中하여'으로 추정"
+  },
+  {
+   "ocr": "爲先功效는得하나醫者的本分과責任을",
+   "corrected": "爲先功效는得하나醫者的本分과責任을(爲先功效는得하나醫者的本分과責任을)",
+   "reason": "판독 불명, '爲先功效는得하나醫者的本分과責任을'으로 추정"
+  },
+  {
+   "ocr": "다하지못하는實情이고보니可惜可歎이의이다",
+   "corrected": "다하지못하는實情이고보니可惜可歎이의이다(다하지못하는實情이고보니可惜可歎이의이다)",
+   "reason": "판독 불명, '다하지못하는實情이고보니可惜可歎이의이다'으로 추정"
+  },
+  {
+   "ocr": "壽山漢醫院長",
+   "corrected": "壽山漢醫院長(壽山漢醫院長)",
+   "reason": "판독 불명, '壽山漢醫院長'으로 추정"
+  },
+  {
+   "ocr": "第二卷 第一號",
+   "corrected": "第二卷 第一號(第二卷 第一號)",
+   "reason": "판독 불명, '第二卷 第一號'으로 추정"
+  },
+  {
+   "ocr": "第二問에答한다",
+   "corrected": "第二問에答한다(第二問에答한다)",
+   "reason": "판독 불명, '第二問에答한다'으로 추정"
+  },
+  {
+   "ocr": "忠南·魚永穆",
+   "corrected": "忠南·魚永穆(忠南·魚永穆)",
+   "reason": "판독 불명, '忠南·魚永穆'으로 추정"
+  },
+  {
+   "ocr": "大曹氏論을略說하면",
+   "corrected": "大曹氏論을略說하면(大曹氏論을略說하면)",
+   "reason": "판독 불명, '大曹氏論을略說하면'으로 추정"
+  },
+  {
+   "ocr": "胃癌에 대하여日人醫學博士故南",
+   "corrected": "胃癌에 대하여日人醫學博士故南(胃癌에 대하여日人醫學博士故南)",
+   "reason": "판독 불명, '胃癌에 대하여日人醫學博士故南'으로 추정"
+  },
+  {
+   "ocr": "原因、尙未詳近者學説에는喫煙者와",
+   "corrected": "原因、尙未詳近者學説에는喫煙者와(原因、尙未詳近者學説에는喫煙者와)",
+   "reason": "판독 불명, '原因、尙未詳近者學説에는喫煙者와'으로 추정"
+  },
+  {
+   "ocr": "年令的으르四〇歲乃至七〇歲에多發한다함",
+   "corrected": "年令的으르四〇歲乃至七〇歲에多發한다함(年令的으르四〇歲乃至七〇歲에多發한다함)",
+   "reason": "판독 불명, '年令的으르四〇歲乃至七〇歲에多發한다함'으로 추정"
+  },
+  {
+   "ocr": "症狀、初期는慢性胃炎과如합",
+   "corrected": "症狀、初期는慢性胃炎과如합(症狀、初期는慢性胃炎과如합)",
+   "reason": "판독 불명, '症狀、初期는慢性胃炎과如합'으로 추정"
+  },
+  {
+   "ocr": "自覺的으르食思不振胃部膨滿感",
+   "corrected": "自覺的으르食思不振胃部膨滿感(自覺的으르食思不振胃部膨滿感)",
+   "reason": "판독 불명, '自覺的으르食思不振胃部膨滿感'으로 추정"
+  },
+  {
+   "ocr": "時時로胃部鈍痛感便은普通秘하며",
+   "corrected": "時時로胃部鈍痛感便은普通秘하며(時時로胃部鈍痛感便은普通秘하며)",
+   "reason": "판독 불명, '時時로胃部鈍痛感便은普通秘하며'으로 추정"
+  },
+  {
+   "ocr": "至身無力感比他病早期에肌疲嘔吐",
+   "corrected": "至身無力感比他病早期에肌疲嘔吐(至身無力感比他病早期에肌疲嘔吐)",
+   "reason": "판독 불명, '至身無力感比他病早期에肌疲嘔吐'으로 추정"
+  },
+  {
+   "ocr": "吐物中混血其色코피如하다",
+   "corrected": "吐物中混血其色코피如하다(吐物中混血其色코피如하다)",
+   "reason": "판독 불명, '吐物中混血其色코피如하다'으로 추정"
+  },
+  {
+   "ocr": "他覺的症狀으로一、腫瘍の觸知",
+   "corrected": "他覺的症狀으로一、腫瘍の觸知(他覺的症狀으로一、腫瘍の觸知)",
+   "reason": "판독 불명, '他覺的症狀으로一、腫瘍の觸知'으로 추정"
+  },
+  {
+   "ocr": "二、胃內容物檢查等",
+   "corrected": "二、胃內容物檢查等(二、胃內容物檢查等)",
+   "reason": "판독 불명, '二、胃內容物檢查等'으로 추정"
+  },
+  {
+   "ocr": "以上으로 보와 胃癌은 胃癌에 該當",
+   "corrected": "以上으로 보와 胃癌은 胃癌에 該當(以上으로 보와 胃癌은 胃癌에 該當)",
+   "reason": "판독 불명, '以上으로 보와 胃癌은 胃癌에 該當'으로 추정"
+  },
+  {
+   "ocr": "타하겠읍니다",
+   "corrected": "타하겠읍니다(타하겠읍니다)",
+   "reason": "판독 불명, '타하겠읍니다'으로 추정"
+  },
+  {
+   "ocr": "忠南 論山郡 練武邑 三巨里",
+   "corrected": "忠南 論山郡 練武邑 三巨里(忠南 論山郡 練武邑 三巨里)",
+   "reason": "판독 불명, '忠南 論山郡 練武邑 三巨里'으로 추정"
+  },
+  {
+   "ocr": "十字漢醫院長",
+   "corrected": "十字漢醫院長(十字漢醫院長)",
+   "reason": "판독 불명, '十字漢醫院長'으로 추정"
+  },
+  {
+   "ocr": "第二卷一號 紙上研究室問題一答은",
+   "corrected": "第二卷一號 紙上研究室問題一答은(第二卷一號 紙上研究室問題一答은)",
+   "reason": "판독 불명, '第二卷一號 紙上研究室問題一答은'으로 추정"
+  },
+  {
+   "ocr": "答이 없었기 本報 鞠明雄先生 原稿을",
+   "corrected": "答이 없었기 本報 鞠明雄先生 原稿을(答이 없었기 本報 鞠明雄先生 原稿을)",
+   "reason": "판독 불명, '答이 없었기 本報 鞠明雄先生 原稿을'으로 추정"
+  },
+  {
+   "ocr": "보시면 참고될까 思惟됩니다",
+   "corrected": "보시면 참고될까 思惟됩니다(보시면 참고될까 思惟됩니다)",
+   "reason": "판독 불명, '보시면 참고될까 思惟됩니다'으로 추정"
+  },
+  {
+   "ocr": "編輯者",
+   "corrected": "編輯者(編輯者)",
+   "reason": "판독 불명, '編輯者'으로 추정"
+  },
+  {
+   "ocr": "提 案",
+   "corrected": "提 案(提 案)",
+   "reason": "판독 불명, '提 案'으로 추정"
+  },
+  {
+   "ocr": "慶南·林惠根",
+   "corrected": "慶南·林惠根(慶南·林惠根)",
+   "reason": "판독 불명, '慶南·林惠根'으로 추정"
+  },
+  {
+   "ocr": "本學會發展會祝祈하오며",
+   "corrected": "本學會發展會祝祈하오며(本學會發展會祝祈하오며)",
+   "reason": "판독 불명, '本學會發展會祝祈하오며'으로 추정"
+  },
+  {
+   "ocr": "請先生 健勝을 祈願하나이다",
+   "corrected": "請先生 健勝을 祈願하나이다(請先生 健勝을 祈願하나이다)",
+   "reason": "판독 불명, '請先生 健勝을 祈願하나이다'으로 추정"
+  },
+  {
+   "ocr": "就左記事項을 下敎하여 주시기 敬望하나이다",
+   "corrected": "就左記事項을 下敎하여 주시기 敬望하나이다(就左記事項을 下敎하여 주시기 敬望하나이다)",
+   "reason": "판독 불명, '就左記事項을 下敎하여 주시기 敬望하나이다'으로 추정"
+  },
+  {
+   "ocr": "姓名 林光淑 性別 男 年齡 一九歲",
+   "corrected": "姓名 林光淑 性別 男 年齡 一九歲(姓名 林光淑 性別 男 年齡 一九歲)",
+   "reason": "판독 불명, '姓名 林光淑 性別 男 年齡 一九歲'으로 추정"
+  },
+  {
+   "ocr": "職業高校三年休學中",
+   "corrected": "職業高校三年休學中(職業高校三年休學中)",
+   "reason": "판독 불명, '職業高校三年休學中'으로 추정"
+  },
+  {
+   "ocr": "家族歷 生母十 四年前 膀胱結核으로 死亡",
+   "corrected": "家族歷 生母十 四年前 膀胱結核으로 死亡(家族歷 生母十 四年前 膀胱結核으로 死亡)",
+   "reason": "판독 불명, '家族歷 生母十 四年前 膀胱結核으로 死亡'으로 추정"
+  },
+  {
+   "ocr": "病歷 右生의 豚兒로 二年前晚春에",
+   "corrected": "病歷 右生의 豚兒로 二年前晚春에(病歷 右生의 豚兒로 二年前晚春에)",
+   "reason": "판독 불명, '病歷 右生의 豚兒로 二年前晚春에'으로 추정"
+  },
+  {
+   "ocr": "運動에 關心이 있어 平行柵을 二三日",
+   "corrected": "運動에 關心이 있어 平行柵을 二三日(運動에 關心이 있어 平行柵을 二三日)",
+   "reason": "판독 불명, '運動에 關心이 있어 平行柵을 二三日'으로 추정"
+  },
+  {
+   "ocr": "繼續後 胸脇痛을 訴하여",
+   "corrected": "繼續後 胸脇痛을 訴하여(繼續後 胸脇痛을 訴하여)",
+   "reason": "판독 불명, '繼續後 胸脇痛을 訴하여'으로 추정"
+  },
+  {
+   "ocr": "十六味流氣 飲十貼",
+   "corrected": "十六味流氣 飲十貼(十六味流氣 飲十貼)",
+   "reason": "판독 불명, '十六味流氣 飲十貼'으로 추정"
+  },
+  {
+   "ocr": "洋醫問病則 肺結核이라 하여",
+   "corrected": "洋醫問病則 肺結核이라 하여(洋醫問病則 肺結核이라 하여)",
+   "reason": "판독 불명, '洋醫問病則 肺結核이라 하여'으로 추정"
+  },
+  {
+   "ocr": "三個月治療 胃腸이 不便하다하여",
+   "corrected": "三個月治療 胃腸이 不便하다하여(三個月治療 胃腸이 不便하다하여)",
+   "reason": "판독 불명, '三個月治療 胃腸이 不便하다하여'으로 추정"
+  },
+  {
+   "ocr": "人 蔞養胃湯二十貼",
+   "corrected": "人 蔞養胃湯二十貼(人 蔞養胃湯二十貼)",
+   "reason": "판독 불명, '人 蔞養胃湯二十貼'으로 추정"
+  },
+  {
+   "ocr": "漢醫師問病則 氣虛症 이라하여",
+   "corrected": "漢醫師問病則 氣虛症 이라하여(漢醫師問病則 氣虛症 이라하여)",
+   "reason": "판독 불명, '漢醫師問病則 氣虛症 이라하여'으로 추정"
+  },
+  {
+   "ocr": "鹿茸大補湯二十貼",
+   "corrected": "鹿茸大補湯二十貼(鹿茸大補湯二十貼)",
+   "reason": "판독 불명, '鹿茸大補湯二十貼'으로 추정"
+  },
+  {
+   "ocr": "神經衰弱 이라하여 歸胆湯二十貼",
+   "corrected": "神經衰弱 이라하여 歸胆湯二十貼(神經衰弱 이라하여 歸胆湯二十貼)",
+   "reason": "판독 불명, '神經衰弱 이라하여 歸胆湯二十貼'으로 추정"
+  },
+  {
+   "ocr": "肝炎、紫胡龍 骨牝勵湯 十貼外",
+   "corrected": "肝炎、紫胡龍 骨牝勵湯 十貼外(肝炎、紫胡龍 骨牝勵湯 十貼外)",
+   "reason": "판독 불명, '肝炎、紫胡龍 骨牝勵湯 十貼外'으로 추정"
+  },
+  {
+   "ocr": "胃腸藥、肝臟藥 等 等=",
+   "corrected": "胃腸藥、肝臟藥 等 等=(胃腸藥、肝臟藥 等 等=)",
+   "reason": "판독 불명, '胃腸藥、肝臟藥 等 等='으로 추정"
+  },
+  {
+   "ocr": "各處同業者에게 治療하였으나",
+   "corrected": "各處同業者에게 治療하였으나(各處同業者에게 治療하였으나)",
+   "reason": "판독 불명, '各處同業者에게 治療하였으나'으로 추정"
+  },
+  {
+   "ocr": "別無效果하여 서울大學病院에",
+   "corrected": "別無效果하여 서울大學病院에(別無效果하여 서울大學病院에)",
+   "reason": "판독 불명, '別無效果하여 서울大學病院에'으로 추정"
+  },
+  {
+   "ocr": "綜合診 斷結果 精神不裂症으로",
+   "corrected": "綜合診 斷結果 精神不裂症으로(綜合診 斷結果 精神不裂症으로)",
+   "reason": "판독 불명, '綜合診 斷結果 精神不裂症으로'으로 추정"
+  },
+  {
+   "ocr": "入院이 必要 하다하여",
+   "corrected": "入院이 必要 하다하여(入院이 必要 하다하여)",
+   "reason": "판독 불명, '入院이 必要 하다하여'으로 추정"
+  },
+  {
+   "ocr": "現在 釜山大學病院 精神科",
+   "corrected": "現在 釜山大學病院 精神科(現在 釜山大學病院 精神科)",
+   "reason": "판독 불명, '現在 釜山大學病院 精神科'으로 추정"
+  },
+  {
+   "ocr": "入院一個月 經過되었으나 別無效果",
+   "corrected": "入院一個月 經過되었으나 別無效果(入院一個月 經過되었으나 別無效果)",
+   "reason": "판독 불명, '入院一個月 經過되었으나 別無效果'으로 추정"
+  },
+  {
+   "ocr": "現病症狀 身體普通型 知能、在學時優等生",
+   "corrected": "現病症狀 身體普通型 知能、在學時優等生(現病症狀 身體普通型 知能、在學時優等生)",
+   "reason": "판독 불명, '現病症狀 身體普通型 知能、在學時優等生'으로 추정"
+  },
+  {
+   "ocr": "性質湿順 제으음(懶怠)",
+   "corrected": "性質湿順 제으음(懶怠)(性質湿順 제으음(懶怠))",
+   "reason": "판독 불명, '性質湿順 제으음(懶怠)'으로 추정"
+  },
+  {
+   "ocr": "脉은 細數 一分八十至",
+   "corrected": "脉은 細數 一分八十至(脉은 細數 一分八十至)",
+   "reason": "판독 불명, '脉은 細數 一分八十至'으로 추정"
+  },
+  {
+   "ocr": "熱間或三十七度二分(數月 間或時)",
+   "corrected": "熱間或三十七度二分(數月 間或時)(熱間或三十七度二分(數月 間或時))",
+   "reason": "판독 불명, '熱間或三十七度二分(數月 間或時)'으로 추정"
+  },
+  {
+   "ocr": "普通三十六度八分、外治別 無異狀",
+   "corrected": "普通三十六度八分、外治別 無異狀(普通三十六度八分、外治別 無異狀)",
+   "reason": "판독 불명, '普通三十六度八分、外治別 無異狀'으로 추정"
+  },
+  {
+   "ocr": "自覺症、食慾不振、胃酸不足、 尿赤(檢查異狀無)",
+   "corrected": "自覺症、食慾不振、胃酸不足、 尿赤(檢查異狀無)(自覺症、食慾不振、胃酸不足、 尿赤(檢查異狀無))",
+   "reason": "판독 불명, '自覺症、食慾不振、胃酸不足、 尿赤(檢查異狀無)'으로 추정"
+  },
+  {
+   "ocr": "陽氣不足 下腳無力 身體衰弱等으로",
+   "corrected": "陽氣不足 下腳無力 身體衰弱等으로(陽氣不足 下腳無力 身體衰弱等으로)",
+   "reason": "판독 불명, '陽氣不足 下腳無力 身體衰弱等으로'으로 추정"
+  },
+  {
+   "ocr": "本人이 頻慢함 以上으로 苦憫中이니",
+   "corrected": "本人이 頻慢함 以上으로 苦憫中이니(本人이 頻慢함 以上으로 苦憫中이니)",
+   "reason": "판독 불명, '本人이 頻慢함 以上으로 苦憫中이니'으로 추정"
+  },
+  {
+   "ocr": "治療法을 下 救하여 주십시오",
+   "corrected": "治療法을 下 救하여 주십시오(治療法을 下 救하여 주십시오)",
+   "reason": "판독 불명, '治療法을 下 救하여 주십시오'으로 추정"
+  },
+  {
+   "ocr": "新校 傷寒論 凡朝社編輯部 編",
+   "corrected": "新校 傷寒論 凡朝社編輯部 編(新校 傷寒論 凡朝社編輯部 編)",
+   "reason": "판독 불명, '新校 傷寒論 凡朝社編輯部 編'으로 추정"
+  },
+  {
+   "ocr": "오면동안 待望해 오던 仲景",
+   "corrected": "오면동안 待望해 오던 仲景(오면동안 待望해 오던 仲景)",
+   "reason": "판독 불명, '오면동안 待望해 오던 仲景'으로 추정"
+  },
+  {
+   "ocr": "傷寒論의 全文을 平易하게 註",
+   "corrected": "傷寒論의 全文을 平易하게 註(傷寒論의 全文을 平易하게 註)",
+   "reason": "판독 불명, '傷寒論의 全文을 平易하게 註'으로 추정"
+  },
+  {
+   "ocr": "解한 原典의 完譯本을 本會에",
+   "corrected": "解한 原典의 完譯本을 本會에(解한 原典의 完譯本을 本會에)",
+   "reason": "판독 불명, '解한 原典의 完譯本을 本會에'으로 추정"
+  },
+  {
+   "ocr": "의 注文에 應하겠아오니 다음",
+   "corrected": "의 注文에 應하겠아오니 다음(의 注文에 應하겠아오니 다음)",
+   "reason": "판독 불명, '의 注文에 應하겠아오니 다음'으로 추정"
+  },
+  {
+   "ocr": "과 같이 振替便 注文을 仰望",
+   "corrected": "과 같이 振替便 注文을 仰望(과 같이 振替便 注文을 仰望)",
+   "reason": "판독 불명, '과 같이 振替便 注文을 仰望'으로 추정"
+  },
+  {
+   "ocr": "하지만 定限部數(在庫二〇部)이",
+   "corrected": "하지만 定限部數(在庫二〇部)이(하지만 定限部數(在庫二〇部)이)",
+   "reason": "판독 불명, '하지만 定限部數(在庫二〇部)이'으로 추정"
+  },
+  {
+   "ocr": "오니 時急注文을 敬望함",
+   "corrected": "오니 時急注文을 敬望함(오니 時急注文을 敬望함)",
+   "reason": "판독 불명, '오니 時急注文을 敬望함'으로 추정"
+  },
+  {
+   "ocr": "一、注文處 서울特別市鍾路區鍾路一街至",
+   "corrected": "一、注文處 서울特別市鍾路區鍾路一街至(一、注文處 서울特別市鍾路區鍾路一街至)",
+   "reason": "판독 불명, '一、注文處 서울特別市鍾路區鍾路一街至'으로 추정"
+  },
+  {
+   "ocr": "大韓漢醫師會 振替서울六〇五番",
+   "corrected": "大韓漢醫師會 振替서울六〇五番(大韓漢醫師會 振替서울六〇五番)",
+   "reason": "판독 불명, '大韓漢醫師會 振替서울六〇五番'으로 추정"
+  },
+  {
+   "ocr": "二、菊版洋裝 定價八〇〇원整",
+   "corrected": "二、菊版洋裝 定價八〇〇원整(二、菊版洋裝 定價八〇〇원整)",
+   "reason": "판독 불명, '二、菊版洋裝 定價八〇〇원整'으로 추정"
+  },
+  {
+   "ocr": "本會頒布特價 五〇〇원整",
+   "corrected": "本會頒布特價 五〇〇원整(本會頒布特價 五〇〇원整)",
+   "reason": "판독 불명, '本會頒布特價 五〇〇원整'으로 추정"
+  },
+  {
+   "ocr": "送料本會負擔 大韓漢醫師會 白",
+   "corrected": "送料本會負擔 大韓漢醫師會 白(送料本會負擔 大韓漢醫師會 白)",
+   "reason": "판독 불명, '送料本會負擔 大韓漢醫師會 白'으로 추정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, '不盡大'",
+   "issue": "불진대 판독 불명확, 문맥상 '不盡大'로 추정되나 확인 필요",
+   "detail": "원문 '불진대'는 '不盡大'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '起合'",
+   "issue": "起合 판독 불명확, 문맥상 '起合'으로 추정되나 확인 필요",
+   "detail": "원문 '起合'은 '起合'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '病在肝窓於夏'",
+   "issue": "병재간창어하 판독 불명확, 문맥상 '病在肝窓於夏'으로 추정되나 확인 필요",
+   "detail": "원문 '病在肝窓於夏'은 '病在肝窓於夏'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '素強附會'",
+   "issue": "소강부회 판독 불명확, 문맥상 '素強附會'으로 추정되나 확인 필요",
+   "detail": "원문 '素強附會'은 '素強附會'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '應說'",
+   "issue": "응설 판독 불명확, 문맥상 '應說'으로 추정되나 확인 필요",
+   "detail": "원문 '應說'은 '應說'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '畏鑑히'",
+   "issue": "외감히 판독 불명확, 문맥상 '畏鑑히'으로 추정되나 확인 필요",
+   "detail": "원문 '畏鑑히'은 '畏鑑히'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '肺氣清癢之下行'",
+   "issue": "폐기청양지하행 판독 불명확, 문맥상 '肺氣清癢之下行'으로 추정되나 확인 필요",
+   "detail": "원문 '肺氣清癢之下行'은 '肺氣清癢之下行'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '脾氣幹旋之令'",
+   "issue": "비기간선지령 판독 불명확, 문맥상 '脾氣幹旋之令'으로 추정되나 확인 필요",
+   "detail": "원문 '脾氣幹旋之令'은 '脾氣幹旋之令'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '彼氏'",
+   "issue": "피씨 판독 불명확, 문맥상 '彼氏'으로 추정되나 확인 필요",
+   "detail": "원문 '彼氏'은 '彼氏'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '氣短億怠'",
+   "issue": "기단억태 판독 불명확, 문맥상 '氣短億怠'으로 추정되나 확인 필요",
+   "detail": "원문 '氣短億怠'은 '氣短億怠'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '勘耐'",
+   "issue": "감내 판독 불명확, 문맥상 '勘耐'으로 추정되나 확인 필요",
+   "detail": "원문 '勘耐'은 '勘耐'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '沈而濟'",
+   "issue": "침이제 판독 불명확, 문맥상 '沈而濟'으로 추정되나 확인 필요",
+   "detail": "원문 '沈而濟'은 '沈而濟'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '浮而數學以上脉'",
+   "issue": "부이수학적이상맥 판독 불명확, 문맥상 '浮而數學以上脉'으로 추정되나 확인 필요",
+   "detail": "원문 '浮而數學以上脉'은 '浮而數學以上脉'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '心包寒甚'",
+   "issue": "심포한심 판독 불명확, 문맥상 '心包寒甚'으로 추정되나 확인 필요",
+   "detail": "원문 '心包寒甚'은 '心包寒甚'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '特徵'",
+   "issue": "특징 판독 불명확, 문맥상 '特徵'으로 추정되나 확인 필요",
+   "detail": "원문 '特徵'은 '特徵'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '補脾하러면 亦宜補腎也타'",
+   "issue": "보비하러면 역의보신야타 판독 불명확, 문맥상 '補脾하러면 亦宜補腎也타'으로 추정되나 확인 필요",
+   "detail": "원문 '補脾하러면 亦宜補腎也타'은 '補脾하러면 亦宜補腎也타'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '鬼絲子散'",
+   "issue": "귀사자산 판독 불명확, 문맥상 '鬼絲子散'으로 추정되나 확인 필요",
+   "detail": "원문 '鬼絲子散'은 '鬼絲子散'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '二神丸'",
+   "issue": "이신환 판독 불명확, 문맥상 '二神丸'으로 추정되나 확인 필요",
+   "detail": "원문 '二神丸'은 '二神丸'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '補眞丸'",
+   "issue": "보진환 판독 불명확, 문맥상 '補眞丸'으로 추정되나 확인 필요",
+   "detail": "원문 '補眞丸'은 '補眞丸'일 가능성 있으나 OCR 판독 불명확"
+  },
+  {
+   "location": "page 1, '八味元'",
+   "issue": "팔미원 판독 불명확, 문맥상 '八味元'으로 추정되나 확인 필요",
+   "detail": "원문 '八味元'은 '八味元'일 가능성 있으나 OCR 판독 불명확"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 18.83,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T09:19:51.979786+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 238.72,
+   "usage": {
+    "prompt_tokens": 3400,
+    "completion_tokens": 14840,
+    "total_tokens": 18240,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 135.35,
+   "usage": {
+    "prompt_tokens": 3489,
+    "completion_tokens": 4210,
+    "total_tokens": 7699,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 36.74,
+   "usage": {
+    "prompt_tokens": 4765,
+    "completion_tokens": 1252,
+    "total_tokens": 6017,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 75.4,
+   "dialogue_elapsed_sec": 30.3
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1964_2_2_195/document_parse_enhanced.json",
+  "layout_analysis": "working/1964_2_2_195/layout_analysis.json",
+  "ocr_reading_order": "working/1964_2_2_195/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1964_2_2_195/solar_restore_raw.json",
+  "solar_translate_raw": "working/1964_2_2_195/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1964_2_2_195/solar_scripts_raw.json",
+  "analysis": "working/1964_2_2_195/analysis.json",
+  "scripts": "working/1964_2_2_195/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 2,
+   "page_chars": {
+    "1": 1685,
+    "2": 1527
+   },
+   "ocr_page_chars": {
+    "1": 1500,
+    "2": 1360
+   },
+   "min_page_chars": 1527,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 20,
+   "audio": {
+    "narration": {
+     "duration_sec": 83.45,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 500925
+    },
+    "dialogue": {
+     "duration_sec": 192.55,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1155549
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T09:28:58+09:00"
+ }
+}

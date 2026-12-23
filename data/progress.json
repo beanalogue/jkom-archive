@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T08:52:57+09:00",
+ "updated_at_kst": "2026-12-23T09:39:27+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -81,7 +81,7 @@
    "issue": 1,
    "month": "Jan 1964",
    "status": "in_progress",
-   "articles_done": 14,
+   "articles_done": 15,
    "articles_total": 22
   },
   {
@@ -90,8 +90,8 @@
    "volume": 2,
    "issue": 2,
    "month": "Feb 1964",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 3,
    "articles_total": 19
   },
   {
@@ -4308,17 +4308,183 @@
    },
    "review_candidates_count": 20,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_1_186",
+   "year": 1964,
+   "volume": 2,
+   "issue": 1,
+   "number": "186",
+   "title": "新年辭",
+   "authors": "金 定 濟",
+   "kind": "article",
+   "pdf_filename": "2_1_2[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_1_2[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T08:57:43+09:00",
+   "archive_json": "data/articles/1964_2_1_186.json",
+   "audio": {
+    "narration_sec": 83.5,
+    "dialogue_sec": 182.88
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_2_191",
+   "year": 1964,
+   "volume": 2,
+   "issue": 2,
+   "number": "191",
+   "title": "내가 治療하였던 頭痛의 一例",
+   "authors": "全 鳳 和",
+   "kind": "article",
+   "pdf_filename": "2_2_16[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_2_16[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T09:03:22+09:00",
+   "archive_json": "data/articles/1964_2_2_191.json",
+   "audio": {
+    "narration_sec": 112.18,
+    "dialogue_sec": 174.86
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_2_192",
+   "year": 1964,
+   "volume": 2,
+   "issue": 2,
+   "number": "192",
+   "title": "有毒植沕 解設",
+   "authors": "權 五 增",
+   "kind": "article",
+   "pdf_filename": "2_2_15[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_2_15[1].pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-23T09:13:58+09:00",
+   "archive_json": "data/articles/1964_2_2_192.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-23T09:13:58+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1964_2_2_194",
+   "year": 1964,
+   "volume": 2,
+   "issue": 2,
+   "number": "194",
+   "title": "胃痙攣 治驗例",
+   "authors": "金 昇 起",
+   "kind": "article",
+   "pdf_filename": "2_2_13[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_2_13[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T09:19:48+09:00",
+   "archive_json": "data/articles/1964_2_2_194.json",
+   "audio": {
+    "narration_sec": 72.41,
+    "dialogue_sec": 141.31
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_2_195",
+   "year": 1964,
+   "volume": 2,
+   "issue": 2,
+   "number": "195",
+   "title": "紙上硏究室",
+   "authors": "編 輯 室",
+   "kind": "article",
+   "pdf_filename": "2_2_12[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_2_12[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T09:28:58+09:00",
+   "archive_json": "data/articles/1964_2_2_195.json",
+   "audio": {
+    "narration_sec": 83.45,
+    "dialogue_sec": 192.55
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_2_196",
+   "year": 1964,
+   "volume": 2,
+   "issue": 2,
+   "number": "196",
+   "title": "流産後에 미치는 全身的 影響",
+   "authors": "姜 孝 信",
+   "kind": "article",
+   "pdf_filename": "2_2_11[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/2_2_11[1].pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-23T09:39:27+09:00",
+   "archive_json": "data/articles/1964_2_2_196.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-23T09:39:27+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 1,
-  "issues_in_progress": 8,
-  "issues_todo": 192,
-  "articles_done": 62,
+  "issues_in_progress": 9,
+  "issues_todo": 191,
+  "articles_done": 66,
   "articles_text_only": 2,
-  "articles_in_progress": 18,
+  "articles_in_progress": 20,
   "articles_needs_check": 0,
-  "articles_total": 82
+  "articles_total": 88
  }
 }

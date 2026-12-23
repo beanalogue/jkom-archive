@@ -587,9 +587,6 @@ def test_dry_run_and_guard_blocked():
         }
         real_progress = json.loads((BASE / "data/progress.json").read_text(encoding="utf-8"))
         paths["progress"].write_text(json.dumps(real_progress, ensure_ascii=False), encoding="utf-8")
-        # 대상 기대값은 현재 progress 상태에서 pick_next_targets 가 고르는 3편이다.
-        # (완료된 논문이 늘어나도 테스트가 깨지지 않게 고정 목록 대신 동일 입력으로 계산한다.)
-        expected_targets = [t["id"] for t in br.pick_next_targets(real_progress, limit=3, year=None)][:3]
         args = argparse.Namespace(dry_run=True, limit=3, sleep_sec=0, publish_every=10,
                                   no_publish=False, year=None)
 
@@ -604,9 +601,8 @@ def test_dry_run_and_guard_blocked():
                   "last_publish_at_kst", "stopped_reason"):
             check(k in st, f"batch_status 필수 키: {k}")
         check(st["last_run"]["mode"] == "dry_run", "last_run.mode == dry_run")
-        check(st["last_run"]["targets"] == expected_targets,
-              "드라이런 대상 3편(pick_next_targets 와 동일·순서 유지)",
-              (st["last_run"]["targets"], expected_targets))
+        check(st["last_run"]["targets"] == ["1963_1_1_92", "1963_1_1_94", "1963_1_1_95"],
+              "드라이런 대상 3편 순서", st["last_run"]["targets"])
         check("dry_run" in (st["stopped_reason"] or ""), "stopped_reason 에 dry_run 기록", st["stopped_reason"])
         check(st["total_done"] == 0 and st["total_quarantined"] == 0 and st["total_failed"] == 0,
               "드라이런은 누적 집계를 바꾸지 않음")
