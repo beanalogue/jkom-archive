@@ -345,6 +345,21 @@ RESTORE_SCHEMA = {
     "additionalProperties": False,
 }
 
+# --- restore 청크 분할 정책 (긴 원문: ReadTimeout·finish_reason=length 방지) -----------
+RESTORE_CHUNK_MAX_CHARS = 2400      # 청크당 최대 OCR 글자 수(공백 포함). 6,000자 논문 ≈ 3청크
+RESTORE_CHUNK_MIN_CHARS = 600       # finish_reason=length 로 더 쪼갤 때 최소 청크 크기
+RESTORE_CHUNK_MAX_DEPTH = 4         # length 초과 시 분할 재시도 최대 깊이
+RESTORE_CHUNK_TIMEOUT_SEC = 300     # 청크 1회 solar 호출 타임아웃(초)
+RESTORE_SINGLE_TIMEOUT_SEC = 360    # 단일 청크(짧은 원문) 호출 타임아웃(초)
+RESTORE_CHUNK_MAX_TOKENS = 16000
+ANALYZE_TIMEOUT_SEC = 360           # translate·scripts solar 호출 타임아웃(초) — 긴 논문 대비 여유
+
+RESTORE_CHUNK_SYSTEM = (
+    RESTORE_SYSTEM
+    + " 6) 이번 입력은 전체 원문의 일부(청크)일 수 있습니다. 그 경우 주어진 청크의 원문만 빠짐없이 교정·출력하고 "
+      "다른 청크의 내용을 추측해 덧붙이지 마십시오. ocr_corrections는 최대 40건, review_candidates는 최대 20건을 넘기지 마십시오."
+)
+
 TRANSLATE_SYSTEM = (
     "당신은 1960년대 대한한의학회지(구논문) 국한문 원문을 현대 한국어로 번역하는 한의학 번역가입니다. 규칙: "
     "1) 원문의 모든 문단을 빠짐없이 번역하십시오(요약·발췌 금지). 원문에 없는 내용을 지어내지 마십시오. "
@@ -607,29 +622,312 @@ def step_parse(pdf_path: Path, workdir: Path, log) -> dict:
             "rescue": rescues}
 
 
-def step_restore(meta: dict, workdir: Path, log, page_count: int) -> dict:
-    """solar-pro4: ① 원문 교정안·검수 유의점."""
-    ocr_text = (workdir / "ocr_reading_order.txt").read_text(encoding="utf-8")
-    log.info("[B-1] solar-pro4 원문 교정·검수 유의점 (입력 %d자)", len(ocr_text))
-    user_restore = (
+_PAGE_MARK_LINE_RE = re.compile(r"^\s*===\s*page\s+\d+\s*===\s*$")
+
+
+def _split_page_text_by_size(page_text: str, max_chars: int) -> list[str]:
+    """한 페이지(=== page N === 시작)를 max_chars 이하 조각으로 나눈다.
+
+    문단(빈 줄) 경계 우선, 문단이 너무 길면 줄 경계, 줄이 너무 길면 문자 경계로 자른다.
+    각 조각에는 페이지 표시 줄을 다시 붙여 solar 가 어느 페이지인지 알 수 있게 한다.
+    """
+    lines = page_text.splitlines()
+    marker = lines[0].strip() if lines and _PAGE_MARK_LINE_RE.match(lines[0]) else ""
+    body = lines[1:] if marker else lines
+    limit = max(200, max_chars - ((len(marker) + 1) if marker else 0))
+
+    # 1) 문단 단위 블록 (빈 줄로 구분)
+    blocks: list[str] = []
+    cur: list[str] = []
+    for ln in body:
+        if ln.strip() == "":
+            if cur:
+                blocks.append("\n".join(cur))
+                cur = []
+        else:
+            cur.append(ln)
+    if cur:
+        blocks.append("\n".join(cur))
+
+    # 2) 한 블록이 limit 보다 길면 줄 단위로, 한 줄이 limit 보다 길면 문자 단위로 쪼갠다.
+    units: list[str] = []
+    for b in blocks:
+        if len(b) <= limit:
+            units.append(b)
+            continue
+        subs: list[str] = []
+        cur_line: list[str] = []
+        cur_len = 0
+        for ln in b.splitlines():
+            if len(ln) > limit:
+                if cur_line:
+                    subs.append("\n".join(cur_line))
+                    cur_line, cur_len = [], 0
+                for k in range(0, len(ln), limit):
+                    subs.append(ln[k:k + limit])
+                continue
+            if cur_len + len(ln) + 1 > limit and cur_line:
+                subs.append("\n".join(cur_line))
+                cur_line, cur_len = [], 0
+            cur_line.append(ln)
+            cur_len += len(ln) + 1
+        if cur_line:
+            subs.append("\n".join(cur_line))
+        units.extend(subs)
+
+    # 3) 단위들을 그리디로 묶어 limit 이하 조각으로.
+    pieces: list[str] = []
+    cur_units: list[str] = []
+    cur_len = 0
+    for u in units:
+        add = len(u) + (2 if cur_units else 0)  # 문단 사이 빈 줄
+        if cur_units and cur_len + add > limit:
+            pieces.append("\n\n".join(cur_units))
+            cur_units, cur_len = [u], len(u)
+        else:
+            cur_units.append(u)
+            cur_len += add
+    if cur_units:
+        pieces.append("\n\n".join(cur_units))
+
+    if marker:
+        return [f"{marker}\n{p}" for p in pieces if p.strip()]
+    return [p for p in pieces if p.strip()]
+
+
+def split_ocr_chunks(ocr_text: str, max_chars: int = RESTORE_CHUNK_MAX_CHARS) -> list[str]:
+    """OCR 읽기순서 텍스트를 restore 용 청크 목록으로 분할.
+
+    - 페이지 경계(`=== page N ===`)를 우선 존중해 페이지들을 max_chars 이하로 묶는다.
+    - 한 페이지가 max_chars 보다 길면 그 페이지 안에서 문단/줄/문자 경계로 쪼갠다.
+    - 원문 전체가 max_chars 이하이면 [원문 그대로] 1개(기존 단일 호출과 동일).
+    """
+    text = ocr_text or ""
+    if len(text) <= max_chars:
+        return [text]
+
+    blocks: list[str] = []
+    cur: list[str] = []
+    for ln in text.splitlines():
+        if _PAGE_MARK_LINE_RE.match(ln) and cur:
+            blocks.append("\n".join(cur).strip("\n"))
+            cur = [ln]
+        else:
+            cur.append(ln)
+    if cur:
+        blocks.append("\n".join(cur).strip("\n"))
+
+    units: list[str] = []
+    for b in blocks:
+        if not b.strip():
+            continue
+        if len(b) <= max_chars:
+            units.append(b)
+        else:
+            units.extend(_split_page_text_by_size(b, max_chars))
+
+    chunks: list[str] = []
+    cur_units: list[str] = []
+    cur_len = 0
+    for u in units:
+        add = len(u) + (2 if cur_units else 0)  # 블록 사이 "\n\n"
+        if cur_units and cur_len + add > max_chars:
+            chunks.append("\n\n".join(cur_units))
+            cur_units, cur_len = [u], len(u)
+        else:
+            cur_units.append(u)
+            cur_len += add
+    if cur_units:
+        chunks.append("\n\n".join(cur_units))
+    return chunks
+
+
+def _sum_usage(usages: list) -> dict | None:
+    total: dict = {}
+    for u in usages:
+        if not isinstance(u, dict):
+            continue
+        for k, v in u.items():
+            if isinstance(v, (int, float)) and not isinstance(v, bool):
+                total[k] = total.get(k, 0) + v
+    return total or None
+
+
+def merge_restore_results(results: list[dict]) -> dict:
+    """청크별 restore 결과 목록 → 하나의 restore 결과로 병합.
+
+    각 항목: {"analysis": {"original_corrected", "ocr_corrections", "review_candidates"}, "meta": {...}}.
+    """
+    texts: list[str] = []
+    corrections: list = []
+    reviews: list = []
+    for r in results:
+        a = r.get("analysis") or {}
+        t = clean_page_markers(a.get("original_corrected") or "")
+        if t:
+            texts.append(t)
+        corrections.extend(a.get("ocr_corrections") or [])
+        reviews.extend(a.get("review_candidates") or [])
+    merged_analysis = {
+        "original_corrected": "\n\n".join(texts),
+        "ocr_corrections": corrections,
+        "review_candidates": reviews,
+    }
+    metas = [r.get("meta") or {} for r in results]
+    first = dict(metas[0]) if metas else {}
+    try:
+        elapsed = round(sum(float(m.get("elapsed_sec") or 0) for m in metas), 2)
+    except (TypeError, ValueError):
+        elapsed = None
+    try:
+        attempts = sum(int(m.get("attempts") or 1) for m in metas)
+    except (TypeError, ValueError):
+        attempts = None
+    merged_meta = {
+        **first,
+        "elapsed_sec": elapsed,
+        "usage": _sum_usage([m.get("usage") for m in metas]),
+        "finish_reason": ("stop" if all(m.get("finish_reason") == "stop" for m in metas)
+                          else [m.get("finish_reason") for m in metas]),
+        "attempts": attempts,
+        "chunks": len(results),
+        "chunk_meta": [
+            {k: m.get(k) for k in ("response_model", "elapsed_sec", "usage", "finish_reason",
+                                   "attempts", "max_tokens")}
+            for m in metas
+        ],
+    }
+    return {"analysis": merged_analysis, "meta": merged_meta}
+
+
+def _restore_chunk_user_prompt(meta: dict, page_count: int, chunk_text: str,
+                               idx: int, total: int) -> str:
+    return (
         _meta_block(meta, page_count) + "\n\n"
-        "[OCR 추출 원문 — 좌표 기반 읽기순서로 복원한 것]\n" + ocr_text + "\n\n"
-        "위 원문을 바탕으로 지정된 JSON 스키마에 맞는 JSON 객체 하나만 출력하십시오."
+        f"[OCR 추출 원문 — 청크 {idx}/{total}] (전체 원문을 나눈 일부입니다)\n" + chunk_text + "\n\n"
+        "위 청크 원문만 빠짐없이 교정해 지정된 JSON 스키마에 맞는 JSON 객체 하나만 출력하십시오. "
+        "original_corrected에는 이 청크의 원문만, ocr_corrections·review_candidates에는 이 청크 범위의 항목만 "
+        "기록하고, ocr_corrections 최대 40건·review_candidates 최대 20건을 넘기지 마십시오."
     )
-    r1 = upstage_client.solar_json(
-        RESTORE_SYSTEM, user_restore, RESTORE_SCHEMA, "jkom_restore",
-        workdir / "solar_restore_raw.json", max_tokens=16000)
-    append_api_log({"at": now_kst(), "article_dir": workdir.name, "step": "analyze.restore",
+
+
+def _restore_chunk_cache_path(workdir: Path, chunk_text: str) -> Path:
+    digest = hashlib.sha1(chunk_text.encode("utf-8")).hexdigest()[:12]
+    return workdir / f"solar_restore_chunk_{digest}.json"
+
+
+def _restore_one_chunk(meta: dict, page_count: int, chunk_text: str, workdir: Path, log,
+                       label: str, idx: int, total: int, depth: int = 0) -> dict:
+    """단일 청크 restore 호출. finish_reason=length 면 반으로 쪼개 재귀 재시도.
+
+    성공한 청크 결과는 chunk 텍스트 해시 이름으로 캐시해 타임아웃 후 재실행 때 재사용한다.
+    반환: {"analysis": ..., "meta": ...}.
+    """
+    cache_path = _restore_chunk_cache_path(workdir, chunk_text)
+    if cache_path.exists():
+        try:
+            cached = load_json(cache_path)
+            if cached.get("analysis") and cached.get("meta"):
+                log.info("    restore 청크 %s 캐시 재사용 (%d자)", label, len(chunk_text))
+                return cached
+        except Exception:  # noqa: BLE001
+            log.warning("    restore 청크 캐시 파일 손상 — 무시하고 재호출: %s", cache_path.name)
+
+    raw_path = workdir / f"solar_restore_raw_chunk_{label.replace('/', '-')}.json"
+    user_restore = _restore_chunk_user_prompt(meta, page_count, chunk_text, idx, total)
+    try:
+        r1 = upstage_client.solar_json(
+            RESTORE_CHUNK_SYSTEM, user_restore, RESTORE_SCHEMA, "jkom_restore",
+            raw_path, max_tokens=RESTORE_CHUNK_MAX_TOKENS, timeout=RESTORE_CHUNK_TIMEOUT_SEC)
+    except upstage_client.SolarLengthExceeded as exc:
+        if len(chunk_text) <= RESTORE_CHUNK_MIN_CHARS or depth >= RESTORE_CHUNK_MAX_DEPTH:
+            raise
+        log.warning("    restore 청크 %s (%d자) finish_reason=length → 더 작게 분할 재시도 (depth %d)",
+                    label, len(chunk_text), depth + 1)
+        sub = split_ocr_chunks(chunk_text, max_chars=max(RESTORE_CHUNK_MIN_CHARS, len(chunk_text) // 2))
+        if len(sub) <= 1:
+            half = max(RESTORE_CHUNK_MIN_CHARS, len(chunk_text) // 2)
+            sub = [chunk_text[:half], chunk_text[half:]]
+        results = []
+        for k, sc in enumerate(sub, 1):
+            results.append(_restore_one_chunk(meta, page_count, sc, workdir, log,
+                                              f"{label}.{k}", k, len(sub), depth + 1))
+        merged = merge_restore_results(results)
+        append_api_log({"at": now_kst(), "article_dir": workdir.name,
+                        "step": "analyze.restore.length_split", "label": label,
+                        "from_chars": len(chunk_text), "to_chunks": len(sub),
+                        "usage": exc.usage})
+        save_json(cache_path, merged)
+        return merged
+
+    append_api_log({"at": now_kst(), "article_dir": workdir.name, "step": "analyze.restore.chunk",
+                    "label": label, "chars": len(chunk_text),
                     "model": "solar-pro4", "response_model": r1["meta"].get("response_model"),
                     "elapsed_sec": r1["meta"].get("elapsed_sec"), "usage": r1["meta"].get("usage"),
-                    "finish_reason": r1["meta"].get("finish_reason")})
+                    "finish_reason": r1["meta"].get("finish_reason"),
+                    "attempts": r1["meta"].get("attempts")})
     restore = r1["parsed"]
     # solar가 OCR 구조 표시를 본문에 남기는 경우가 있어(지시 위반) 제거한다.
     restore["original_corrected"] = clean_page_markers(restore["original_corrected"])
-    save_json(workdir / "solar_restore.json", {"analysis": restore, "meta": r1["meta"]})
-    log.info("    original_corrected %d자 · 교정 %d건 · 검수 유의점 %d건 · %ss",
+    pack = {"analysis": restore, "meta": r1["meta"]}
+    save_json(cache_path, pack)
+    log.info("    restore 청크 %s: %d자 → %d자 · 교정 %d건 · 검수 %d건 · %ss (시도 %s)",
+             label, len(chunk_text), len(restore["original_corrected"]),
+             len(restore.get("ocr_corrections") or []), len(restore.get("review_candidates") or []),
+             r1["meta"].get("elapsed_sec"), r1["meta"].get("attempts"))
+    return pack
+
+
+def step_restore(meta: dict, workdir: Path, log, page_count: int) -> dict:
+    """solar-pro4: ① 원문 교정안·검수 유의점 (긴 원문은 청크 분할 복구)."""
+    ocr_text = (workdir / "ocr_reading_order.txt").read_text(encoding="utf-8")
+    chunks = split_ocr_chunks(ocr_text, RESTORE_CHUNK_MAX_CHARS)
+    if len(chunks) <= 1:
+        # 기존 단일 호출 경로 (짧은 원문 — 동작·산출물 이름 동일)
+        log.info("[B-1] solar-pro4 원문 교정·검수 유의점 (입력 %d자)", len(ocr_text))
+        user_restore = (
+            _meta_block(meta, page_count) + "\n\n"
+            "[OCR 추출 원문 — 좌표 기반 읽기순서로 복원한 것]\n" + ocr_text + "\n\n"
+            "위 원문을 바탕으로 지정된 JSON 스키마에 맞는 JSON 객체 하나만 출력하십시오."
+        )
+        r1 = upstage_client.solar_json(
+            RESTORE_SYSTEM, user_restore, RESTORE_SCHEMA, "jkom_restore",
+            workdir / "solar_restore_raw.json", max_tokens=16000,
+            timeout=RESTORE_SINGLE_TIMEOUT_SEC)
+        append_api_log({"at": now_kst(), "article_dir": workdir.name, "step": "analyze.restore",
+                        "model": "solar-pro4", "response_model": r1["meta"].get("response_model"),
+                        "elapsed_sec": r1["meta"].get("elapsed_sec"), "usage": r1["meta"].get("usage"),
+                        "finish_reason": r1["meta"].get("finish_reason"),
+                        "attempts": r1["meta"].get("attempts")})
+        restore = r1["parsed"]
+        # solar가 OCR 구조 표시를 본문에 남기는 경우가 있어(지시 위반) 제거한다.
+        restore["original_corrected"] = clean_page_markers(restore["original_corrected"])
+        save_json(workdir / "solar_restore.json", {"analysis": restore, "meta": r1["meta"]})
+        log.info("    original_corrected %d자 · 교정 %d건 · 검수 유의점 %d건 · %ss",
+                 len(restore["original_corrected"]), len(restore["ocr_corrections"]),
+                 len(restore["review_candidates"]), r1["meta"]["elapsed_sec"])
+        return restore
+
+    log.info("[B-1] solar-pro4 원문 교정·검수 유의점 — 긴 원문 %d자 → %d청크 분할 복구 (청크≤%d자)",
+             len(ocr_text), len(chunks), RESTORE_CHUNK_MAX_CHARS)
+    results = []
+    for i, ch in enumerate(chunks, 1):
+        log.info("    청크 %d/%d (%d자) 시작", i, len(chunks), len(ch))
+        results.append(_restore_one_chunk(meta, page_count, ch, workdir, log,
+                                          f"{i}/{len(chunks)}", i, len(chunks)))
+    merged = merge_restore_results(results)
+    restore = merged["analysis"]
+    meta_m = merged["meta"]
+    # 병합 결과를 단일 호출과 같은 산출물 위치에 저장 (기존 재사용 분기와 호환)
+    save_json(workdir / "solar_restore.json",
+              {"analysis": restore, "meta": meta_m, "chunks": len(chunks)})
+    append_api_log({"at": now_kst(), "article_dir": workdir.name, "step": "analyze.restore",
+                    "model": "solar-pro4", "response_model": meta_m.get("response_model"),
+                    "elapsed_sec": meta_m.get("elapsed_sec"), "usage": meta_m.get("usage"),
+                    "finish_reason": meta_m.get("finish_reason"), "chunks": len(chunks)})
+    log.info("    original_corrected %d자 · 교정 %d건 · 검수 유의점 %d건 · %d청크 · %ss",
              len(restore["original_corrected"]), len(restore["ocr_corrections"]),
-             len(restore["review_candidates"]), r1["meta"]["elapsed_sec"])
+             len(restore["review_candidates"]), len(chunks), meta_m.get("elapsed_sec"))
     return restore
 
 
@@ -646,7 +944,7 @@ def step_translate(meta: dict, workdir: Path, log, page_count: int) -> dict:
     )
     r2 = upstage_client.solar_json(
         TRANSLATE_SYSTEM, user_translate, TRANSLATE_SCHEMA, "jkom_translate",
-        workdir / "solar_translate_raw.json", max_tokens=16000)
+        workdir / "solar_translate_raw.json", max_tokens=16000, timeout=ANALYZE_TIMEOUT_SEC)
     append_api_log({"at": now_kst(), "article_dir": workdir.name, "step": "analyze.translate",
                     "model": "solar-pro4", "response_model": r2["meta"].get("response_model"),
                     "elapsed_sec": r2["meta"].get("elapsed_sec"), "usage": r2["meta"].get("usage"),
@@ -738,6 +1036,11 @@ def group_dialogue_blocks(turns: list[dict]) -> list[list[dict]]:
     return blocks
 
 
+DIALOGUE_MAX_TURNS = 22
+DIALOGUE_MIN_TARGET_CHARS = 1000   # 2인 대담 최소 길이: 803자≈119초 → 1,000자≈148초 (TTS 검증 120초)
+DIALOGUE_MIN_TARGET_TURNS = 10     # _script_lengths_ok(10~22발화)의 하한
+
+
 def compress_dialogue_by_pair_selection(workdir: Path, log, turns: list[dict],
                                         max_chars: int = 1450) -> tuple[list[dict], dict]:
     """대담이 너무 길면(발화가 많으면) 질문–답변 블록 단위로 핵심만 골라 3~4분 분량으로 재구성한다.
@@ -802,20 +1105,27 @@ def compress_dialogue_by_pair_selection(workdir: Path, log, turns: list[dict],
             flat.extend(blk)
         return flat
 
+    def _turn_stats(turns_):
+        return sum(len(t["text"]) for t in turns_), len(turns_)
+
     new_turns = assemble(picked_idx)
-    # 넘치면 글자수 큰 블록부터 덜면서 맞춘다
-    while sum(len(t["text"]) for t in new_turns) > max_chars and len(picked_idx) > 1:
+    # 넘치면(글자수 > max_chars 또는 발화수 > 22) 글자수 큰 블록부터 덜면서 맞춘다
+    while len(picked_idx) > 1 and (_turn_stats(new_turns)[0] > max_chars
+                                   or _turn_stats(new_turns)[1] > DIALOGUE_MAX_TURNS):
         picked_idx.remove(max(picked_idx, key=lambda j: block_chars(middle[j])))
         new_turns = assemble(picked_idx)
-    # 너무 짧으면 안 고른 블록을 순서대로 보탠다
+    # 너무 짧으면(TTS 대담 120초 미달) 안 고른 블록을 작은 것부터 보탠다.
+    #   목표: 글자수 >= 1,000자(≈148초) · 발화수 <= 22 · 글자수 <= max_chars.
     remaining = [j for j in range(len(middle)) if j not in picked_idx]
-    for j in remaining:
-        if sum(len(t["text"]) for t in new_turns) >= 800:
+    for j in sorted(remaining, key=lambda j: block_chars(middle[j])):
+        cur_chars, cur_turns = _turn_stats(new_turns)
+        if cur_chars >= DIALOGUE_MIN_TARGET_CHARS and cur_turns >= DIALOGUE_MIN_TARGET_TURNS:
             break
         trial = sorted(picked_idx + [j])
-        if sum(len(t["text"]) for t in assemble(trial)) <= max_chars:
-            picked_idx = trial
-            new_turns = assemble(picked_idx)
+        trial_turns = assemble(trial)
+        trial_chars, trial_n_turns = _turn_stats(trial_turns)
+        if trial_chars <= max_chars and trial_n_turns <= DIALOGUE_MAX_TURNS:
+            picked_idx, new_turns = trial, trial_turns
 
     rec = {
         "applied": True, **picked_meta,
@@ -853,7 +1163,8 @@ def step_scripts(meta: dict, workdir: Path, log) -> dict:
             )
         r = upstage_client.solar_json(
             SCRIPTS_SYSTEM, user, SCRIPTS_SCHEMA, "jkom_scripts",
-            workdir / "solar_scripts_raw.json", max_tokens=16000, temperature=0.4)
+            workdir / "solar_scripts_raw.json", max_tokens=16000, temperature=0.4,
+            timeout=ANALYZE_TIMEOUT_SEC)
         append_api_log({"at": now_kst(), "article_dir": workdir.name,
                         "step": f"scripts.attempt{attempt}",
                         "model": "solar-pro4", "response_model": r["meta"].get("response_model"),
@@ -897,7 +1208,8 @@ def step_scripts(meta: dict, workdir: Path, log) -> dict:
         rf = upstage_client.solar_json(
             SCRIPTS_SYSTEM + " 추가 규칙: 입력에 한자가 있으면 모두 소리 나는 한글로만 바꿔 출력하십시오.",
             fix_user, HANGUL_FIX_SCHEMA, "jkom_scripts_hangul_fix",
-            workdir / "solar_scripts_fix_raw.json", max_tokens=8000, temperature=0.1)
+            workdir / "solar_scripts_fix_raw.json", max_tokens=8000, temperature=0.1,
+            timeout=ANALYZE_TIMEOUT_SEC)
         scripts["narration_script"] = rf["parsed"]["narration_script"]
         scripts["dialogue_script"] = rf["parsed"]["dialogue_script"]
         scripts["hangul_fix"] = rf["meta"]
@@ -929,10 +1241,19 @@ def step_tts(workdir: Path, log) -> dict:
 
     narr_mp3 = workdir / "narration.mp3"
     narr_meta_path = workdir / "narration_meta.json"
+    narr_cached = None
     if narr_meta_path.exists() and narr_mp3.exists():
-        narr_meta = load_json(narr_meta_path)
+        try:
+            narr_cached = load_json(narr_meta_path)
+        except Exception:  # noqa: BLE001
+            narr_cached = None
+    # 검증 불합격(checks_passed=False) 캐시는 재사용하지 않는다 — 재시도가 같은 실패를 반복하지 않게.
+    if narr_cached is not None and narr_cached.get("checks_passed") is True:
+        narr_meta = narr_cached
         log.info("[C] 나레이션 기존 합성본 재사용 (%.1fs)", narr_meta["duration_sec"])
     else:
+        if narr_cached is not None:
+            log.warning("[C] 기존 나레이션 합성본이 검증 불합격(checks_passed=False) → 재합성")
         log.info("[C] edge-tts 나레이션 합성 (%d자, voice=%s)", len(narr_text), tts_engine.NARRATION_VOICE)
         narr_meta = tts_engine.synthesize_narration(narr_text, narr_mp3)
         save_json(narr_meta_path, narr_meta)
@@ -941,10 +1262,18 @@ def step_tts(workdir: Path, log) -> dict:
 
     dial_mp3 = workdir / "dialogue.mp3"
     dial_meta_path = workdir / "dialogue_meta.json"
+    dial_cached = None
     if dial_meta_path.exists() and dial_mp3.exists():
-        dial_meta = load_json(dial_meta_path)
+        try:
+            dial_cached = load_json(dial_meta_path)
+        except Exception:  # noqa: BLE001
+            dial_cached = None
+    if dial_cached is not None and dial_cached.get("checks_passed") is True:
+        dial_meta = dial_cached
         log.info("[C] 대담 기존 합성본 재사용 (%.1fs)", dial_meta["duration_sec"])
     else:
+        if dial_cached is not None:
+            log.warning("[C] 기존 대담 합성본이 검증 불합격(checks_passed=False) → 재합성")
         log.info("[C] edge-tts 2인 대담 합성 (%d발화, voices=%s)", len(dial), tts_engine.DIALOGUE_VOICES)
         dial_meta = tts_engine.synthesize_dialogue(dial, dial_mp3)
         save_json(dial_meta_path, dial_meta)
