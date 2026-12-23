@@ -1,0 +1,5712 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T10:03:44+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1963_1_1_95",
+  "number": "95",
+  "year": 1963,
+  "volume": 1,
+  "issue": 1,
+  "issue_month": "May 1963",
+  "title": "炳의 70%는 痛이다.",
+  "authors": "權 英 植",
+  "journal": "대한한의학회지",
+  "pdf_filename": "1_1_9.pdf",
+  "pdf_url": "https://www.jkom.org/upload/1_1_9.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=95",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/1_1_9.pdf",
+  "bytes": 435268,
+  "sha256": "c922b4e140bf647941be16bea337b1039c782bcb8970ea54ebb0a91025d48918",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.074,
+      "y1": 0.628,
+      "n_columns": 38
+     },
+     {
+      "band": 1,
+      "y0": 0.648,
+      "y1": 0.912,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 20.54,
+     "row_neighbors_avg": 13.34,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 69,
+   "word_count": 722
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.075,
+      "y1": 0.34,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.364,
+      "y1": 0.628,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.648,
+      "y1": 0.912,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 34.16,
+     "row_neighbors_avg": 19.63,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 89,
+   "word_count": 1007
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.084,
+      "y1": 0.35,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.376,
+      "y1": 0.639,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.676,
+      "y1": 0.913,
+      "n_columns": 18
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 23.78,
+     "row_neighbors_avg": 16.25,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 77,
+   "word_count": 778
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.756,
+    0.051,
+    0.811,
+    0.066
+   ],
+   "word_count": 1,
+   "text": "1-14"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.086,
+    0.55,
+    0.338
+   ],
+   "word_count": 10,
+   "text": "人間에는貧富가있고體質에는強弱이있"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.074,
+    0.521,
+    0.338
+   ],
+   "word_count": 11,
+   "text": "다。人間の貧富를改善할수있는것은政治"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.075,
+    0.493,
+    0.338
+   ],
+   "word_count": 11,
+   "text": "의 힘이요 體質의 強弱을 改善할수있는것"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.075,
+    0.466,
+    0.338
+   ],
+   "word_count": 10,
+   "text": "은醫學의 힘이다。우리가醫學上으로 불"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.076,
+    0.438,
+    0.338
+   ],
+   "word_count": 10,
+   "text": "때 貧者は 多病하고 強者は 冬天하니 이"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.076,
+    0.41,
+    0.338
+   ],
+   "word_count": 10,
+   "text": "무슨 까닭일가 大概 貧者は 오직 食에만"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.36,
+    0.076,
+    0.382,
+    0.338
+   ],
+   "word_count": 14,
+   "text": "汩沒하여 勝力에莫하고 飢飽에 均衡이없는"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.076,
+    0.355,
+    0.338
+   ],
+   "word_count": 11,
+   "text": "關係인출로 推想하고 強考의 早死는 自身"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.076,
+    0.328,
+    0.338
+   ],
+   "word_count": 14,
+   "text": "強力만민고 過分的 精力을 消耗하여 起居"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.076,
+    0.301,
+    0.338
+   ],
+   "word_count": 10,
+   "text": "有常의 大道를 失하는것으로 推想된다。여"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.076,
+    0.275,
+    0.338
+   ],
+   "word_count": 10,
+   "text": "기서 論코자하는것은即病이다。即病은苦"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.076,
+    0.246,
+    0.338
+   ],
+   "word_count": 12,
+   "text": "痛이다。苦는 人間生活에 無非苦이며 貧富"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.076,
+    0.218,
+    0.338
+   ],
+   "word_count": 10,
+   "text": "貴賤을 莫論하고 苦 없는 人이를을줄로 推"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.076,
+    0.191,
+    0.338
+   ],
+   "word_count": 9,
+   "text": "想되나 오직 宗教人에는 없음뜻 하다그본"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.076,
+    0.163,
+    0.338
+   ],
+   "word_count": 11,
+   "text": "다。 病論에 風은 百病之源이라 하였으나"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.076,
+    0.134,
+    0.338
+   ],
+   "word_count": 14,
+   "text": "痛은 百病의 症狀이다。 輕重의 痛은 있을"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.076,
+    0.106,
+    0.338
+   ],
+   "word_count": 11,
+   "text": "지언정 痛없는 病은 稀少하다。 痛의 原論"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.055,
+    0.076,
+    0.078,
+    0.338
+   ],
+   "word_count": 15,
+   "text": "은 內經의 舉痛論이다。 其痛의 種類는 許"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.648,
+    0.872,
+    0.912
+   ],
+   "word_count": 10,
+   "text": "通의 原因도 許多할것이다。 簡單히 痛不痛"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.648,
+    0.844,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "의 原因을 舉하면 氣血의 循環과 循環支"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.789,
+    0.648,
+    0.814,
+    0.912
+   ],
+   "word_count": 7,
+   "text": "障에있고 이 氣血의 순환과 순환지장을"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.648,
+    0.787,
+    0.912
+   ],
+   "word_count": 10,
+   "text": "論하면 氣血이 均衡이되면 循環이 잘될것"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.648,
+    0.758,
+    0.912
+   ],
+   "word_count": 6,
+   "text": "이며 均衡이 같아니되면 순환의지장이 있"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.648,
+    0.731,
+    0.912
+   ],
+   "word_count": 9,
+   "text": "을것이다。故로 虛하면 補하고 實하면 瀉"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.648,
+    0.703,
+    0.912
+   ],
+   "word_count": 9,
+   "text": "하는 것이며 寒하면 溫케하고 熱하면 冷"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.649,
+    0.648,
+    0.674,
+    0.912
+   ],
+   "word_count": 9,
+   "text": "케하는것이 醫家의 大道이다。그러나 虛에"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.653,
+    0.646,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "도 假虛가있고 實에도 假實이있고 寒에도"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.653,
+    0.618,
+    0.912
+   ],
+   "word_count": 10,
+   "text": "假寒이있고 熱에도 假熱이있다。 이 假字는"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.653,
+    0.59,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "醫を 錯誤에 모라 병는 惡質的 存在이다"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.653,
+    0.563,
+    0.912
+   ],
+   "word_count": 16,
+   "text": "그래서 張仲景의 三百九十七法과 一百十三"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.653,
+    0.535,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "方이있어서 傷寒 및 雜病을 治療하였으나"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.653,
+    0.51,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "그 正鴿을 不得하였고 劉河潤 李東垣 朱"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.653,
+    0.481,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "丹溪等 數百名醫가있어서 調理脾脾도하셔보"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.653,
+    0.454,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "고 溫涼補瀉도 하여보았으나 亦是 死者는"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.653,
+    0.424,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "死하고 生者は 生하였을분 間或生者を 死"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.372,
+    0.653,
+    0.397,
+    0.912
+   ],
+   "word_count": 9,
+   "text": "케하였을론지도 모른다。自古及今에 病으로"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.653,
+    0.37,
+    0.912
+   ],
+   "word_count": 9,
+   "text": "죽을분 無病히 죽는사람은 一人도 없을것"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.653,
+    0.341,
+    0.912
+   ],
+   "word_count": 10,
+   "text": "이다。 우리 醫學이 高度로 發達된다하면"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.653,
+    0.314,
+    0.912
+   ],
+   "word_count": 15,
+   "text": "百萬人의 一人이던지 數千萬人의 一人이라"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.653,
+    0.287,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "도 不死者가 生하여 날것이다 永久不死者"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.653,
+    0.259,
+    0.912
+   ],
+   "word_count": 10,
+   "text": "가 나는때에는 西醫 東醫를 莫論하고 근"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.653,
+    0.232,
+    0.912
+   ],
+   "word_count": 9,
+   "text": "소리를 칠짓이다。너무나 脫線的言語로 放"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.18,
+    0.653,
+    0.204,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "流되어 讀者에게 未安하기로 虚誕한 記論"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.653,
+    0.175,
+    0.912
+   ],
+   "word_count": 10,
+   "text": "은 此에 止하고 正論으로 入하기로한다。"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.123,
+    0.653,
+    0.147,
+    0.912
+   ],
+   "word_count": 14,
+   "text": "例를 舉하면 寒氣가 着於脉外하면 脉寒"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.653,
+    0.115,
+    0.912
+   ],
+   "word_count": 7,
+   "text": "하게된다。脉寒하면縮縮이된다。추권이되면"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.653,
+    0.087,
+    0.912
+   ],
+   "word_count": 9,
+   "text": "脉이 팽기계된다。 팽기면 卒然히 痛勢를"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.437,
+    0.929,
+    0.5,
+    0.944
+   ],
+   "word_count": 4,
+   "text": "( 1 2 )"
+  },
+  {
+   "id": 217,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.728,
+    0.311,
+    0.785,
+    0.5375
+   ],
+   "word_count": 4,
+   "text": "%는 痛症이다"
+  },
+  {
+   "id": 218,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.3393,
+    0.676,
+    0.5479
+   ],
+   "word_count": 6,
+   "text": "鶴堂·權 英 植"
+  },
+  {
+   "id": 219,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.3643,
+    0.555,
+    0.6256
+   ],
+   "word_count": 14,
+   "text": "이나 內經所論의 痛을 舉하면 卒然痛하다"
+  },
+  {
+   "id": 220,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.3643,
+    0.526,
+    0.6253
+   ],
+   "word_count": 11,
+   "text": "가止하는者、或痛이 甚하여 不休하는者、痛"
+  },
+  {
+   "id": 221,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.3643,
+    0.5,
+    0.6253
+   ],
+   "word_count": 6,
+   "text": "이 甚하여 按(만지는 것) 하지못하게하는"
+  },
+  {
+   "id": 222,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.3643,
+    0.472,
+    0.6253
+   ],
+   "word_count": 10,
+   "text": "者、或 按하여 痛이 止하는者 或按하여도"
+  },
+  {
+   "id": 223,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.3643,
+    0.444,
+    0.6253
+   ],
+   "word_count": 13,
+   "text": "無益한者、그 痛處가 喘動되어 手에 應하"
+  },
+  {
+   "id": 224,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.3643,
+    0.417,
+    0.6266
+   ],
+   "word_count": 8,
+   "text": "게되는者、或앞과 등이 서로 끄리당기는것"
+  },
+  {
+   "id": 225,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.3643,
+    0.39,
+    0.6266
+   ],
+   "word_count": 8,
+   "text": "같이 痛한者、或 옆구리、아랫배 갈빗대가"
+  },
+  {
+   "id": 226,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.339,
+    0.3643,
+    0.363,
+    0.6266
+   ],
+   "word_count": 11,
+   "text": "서로 끄리당기는 것같이 痛한者、或腹痛이"
+  },
+  {
+   "id": 227,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.3643,
+    0.335,
+    0.6266
+   ],
+   "word_count": 4,
+   "text": "불두덩과 다리와배 아귀미까지 끄러당기여"
+  },
+  {
+   "id": 228,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.3643,
+    0.307,
+    0.6266
+   ],
+   "word_count": 14,
+   "text": "痛한者、身内外를 莫論하고 長久한 時日을"
+  },
+  {
+   "id": 229,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.3643,
+    0.278,
+    0.6266
+   ],
+   "word_count": 13,
+   "text": "經하여 成積하였다가 卒然히 痛症을 發하"
+  },
+  {
+   "id": 230,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.3643,
+    0.251,
+    0.6266
+   ],
+   "word_count": 14,
+   "text": "여 人事不省이되었다가 復生하는者、或痛한"
+  },
+  {
+   "id": 231,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.3643,
+    0.223,
+    0.6266
+   ],
+   "word_count": 11,
+   "text": "후에 吐하는者、或腹痛이있다가 泄漏하는"
+  },
+  {
+   "id": 232,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.3643,
+    0.194,
+    0.6266
+   ],
+   "word_count": 15,
+   "text": "者:痛하고 大小便이 不通하는者、頭痛、肩臂"
+  },
+  {
+   "id": 233,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.3643,
+    0.167,
+    0.6266
+   ],
+   "word_count": 15,
+   "text": "痛、手足痛、等等의 痛으로 形不同 또는 痛"
+  },
+  {
+   "id": 234,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.3643,
+    0.139,
+    0.6266
+   ],
+   "word_count": 10,
+   "text": "동이있다。概括的으로 痛의 理由는 通하"
+  },
+  {
+   "id": 235,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.3643,
+    0.111,
+    0.6217
+   ],
+   "word_count": 9,
+   "text": "면 不痛하고 通하지 않으면 痛한것이다。"
+  },
+  {
+   "id": 236,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.3643,
+    0.083,
+    0.6282
+   ],
+   "word_count": 10,
+   "text": "이 痛不痛의 原因은 許多할것이며 亦通不"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.088,
+    0.042,
+    0.144,
+    0.057
+   ],
+   "word_count": 1,
+   "text": "1-15"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.085,
+    0.109,
+    0.338
+   ],
+   "word_count": 10,
+   "text": "太陰人은肺虛인故로寒結肺하여全身"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.075,
+    0.137,
+    0.122
+   ],
+   "word_count": 2,
+   "text": "位이다。"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.075,
+    0.164,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "體內에侵入하였을때受湯處는곳虛한部"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.075,
+    0.192,
+    0.34
+   ],
+   "word_count": 8,
+   "text": "받는部位는 곧虚한곳이다。寒이同一한"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.197,
+    0.075,
+    0.219,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "寒은虚이다。人の五臟六腑에서寒을먹저"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.075,
+    0.247,
+    0.34
+   ],
+   "word_count": 7,
+   "text": "드래드 그治法이다른것은何故인가眞"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.253,
+    0.075,
+    0.276,
+    0.34
+   ],
+   "word_count": 7,
+   "text": "醫의稱贊이있을것이다。같은中寒이라하"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.282,
+    0.075,
+    0.305,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "記附子理中湯이適中될것이며一貼에名"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.31,
+    0.075,
+    0.333,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "治療할수없다。萬一少陰人인境遇에는前"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.075,
+    0.361,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "면 麻黃을 爲者하여 쓰지않으면 그 病을"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.075,
+    0.388,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "病을 治療할수없고 그 體質이 太陰人이라"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.075,
+    0.414,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "라하면 熱地黃을 爲君하여 쓰지않으면 그"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.075,
+    0.442,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "어 보지않을수없다。 그 體質이 少陽人아"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.075,
+    0.469,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "다。이러한때에 그 患者의 體質을 判断하"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.075,
+    0.496,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "溫方만 取하다가가는 殺人하기가 十常八九이"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.501,
+    0.075,
+    0.523,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "證은 真寒에 틀림없다。 真寒이라 溫藥과"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.075,
+    0.551,
+    0.34
+   ],
+   "word_count": 8,
+   "text": "을 무슨 方法으로 行하여야 될것인가 이"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.075,
+    0.579,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "로 通하면 治療되는 것이나 이 通의 法"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.584,
+    0.075,
+    0.607,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "法을 取할것인가 이에 大法은 不通인 故"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.612,
+    0.075,
+    0.635,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "勢는 尤其하다 이경우에 醫者は 무슨 方"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.075,
+    0.664,
+    0.34
+   ],
+   "word_count": 9,
+   "text": "면 補하고 實하면 瀉할것이다。 그러나 痛"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.67,
+    0.075,
+    0.694,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "溫中할것이다。또 그 脉診을 하여서 虛하"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.075,
+    0.723,
+    0.34
+   ],
+   "word_count": 9,
+   "text": "엇지 할것인가 그 論에대라 痛이 不止하는과"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.075,
+    0.751,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "할것이나 此方을 써서도 痛이 不止하는과"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.075,
+    0.779,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "쓰면 止痛될것이오 普通으로 此方을 採用"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.075,
+    0.807,
+    0.34
+   ],
+   "word_count": 14,
+   "text": "하면 痛이 止한다。 寒中에 附子理中湯을"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.812,
+    0.075,
+    0.835,
+    0.34
+   ],
+   "word_count": 6,
+   "text": "다。경은 더운것을 말한것이라 寒에는 温"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.839,
+    0.075,
+    0.862,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "內經에 云하되 得炅이면 痛이 止한다하였"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.867,
+    0.075,
+    0.89,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "發하여 幾至死境이된다。 이런대에 治法은"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.364,
+    0.105,
+    0.628
+   ],
+   "word_count": 9,
+   "text": "療하는데 七〇%의 効率을 울리고있다。同"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.364,
+    0.134,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "는 同時에 이 體質針으로 여러 患者를 治"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.364,
+    0.162,
+    0.628
+   ],
+   "word_count": 14,
+   "text": "으로 體質針을 研究하여 體質을 檢查하"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.364,
+    0.191,
+    0.628
+   ],
+   "word_count": 10,
+   "text": "큰 波紡을 惹起케되어있으며 더욱히 四象"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.364,
+    0.219,
+    0.628
+   ],
+   "word_count": 15,
+   "text": "로 證明되어 漢醫學界는 勿論新醫學界까지"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.364,
+    0.247,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "서 經穴探知器는 勿論 經穴穴이 物質的으"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.364,
+    0.275,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "治療하여야 할것이다。近日 漢方醫學에있어"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.364,
+    0.302,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "實이다。우리醫者は三者綜合하여患者를"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.364,
+    0.329,
+    0.628
+   ],
+   "word_count": 10,
+   "text": "學으로만도 完全한治療를 불수없는것은 事"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.364,
+    0.357,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "學으로만도 또는 原因醫學으로만도 四象醫"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.364,
+    0.385,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "도록 努力하여야 할것이며 純全히 證狀醫"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.364,
+    0.412,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "原因醫學을 參考하여 治療에 萬全을 期하"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.364,
+    0.44,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "四象醫學을 參考하고 證狀醫學을 參考하고"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.445,
+    0.364,
+    0.468,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "으로 萬人을 分類할수있다고 본다。그러나"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.473,
+    0.364,
+    0.496,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "血液型을 四個로 分類하는것과 같이 四象"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.501,
+    0.364,
+    0.524,
+    0.628
+   ],
+   "word_count": 10,
+   "text": "으로 規定할 수있을까 그러하나 新醫學의"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.364,
+    0.552,
+    0.628
+   ],
+   "word_count": 14,
+   "text": "五臟六腑도 虛實이 各異하거나 엇지 四象"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.364,
+    0.579,
+    0.628
+   ],
+   "word_count": 10,
+   "text": "것을 알아야한다。 森羅萬象다 같이 人生의"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.584,
+    0.364,
+    0.607,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "鐵則으로 思考하나 此에도 絕對的이 아닌"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.612,
+    0.364,
+    0.635,
+    0.628
+   ],
+   "word_count": 17,
+   "text": "虛腎實 少陽人의 腎虛脾實을 四象醫家에서"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.364,
+    0.664,
+    0.628
+   ],
+   "word_count": 15,
+   "text": "그러나 太陰人의 肺虛肝實、少陰人의 脾"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.364,
+    0.692,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "重力으로 集中攻擊하면 亦是快癒할것이다。"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.697,
+    0.364,
+    0.72,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "氣血循環이 않이된다。이곳에 熟地黃의 沉"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.364,
+    0.748,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "少陰人은 腎虛인 故로 寒結腎하여 全身의"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.753,
+    0.364,
+    0.776,
+    0.628
+   ],
+   "word_count": 14,
+   "text": "猛溫力으로 集中攻鑿하면 亦是快差할것이다"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.781,
+    0.364,
+    0.804,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "身 의 氣血循環이 아니된다。이구에 附子的"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.809,
+    0.364,
+    0.832,
+    0.628
+   ],
+   "word_count": 15,
+   "text": "며 少陰人은 脾虛인 故로 寒結脾하여 全"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.836,
+    0.364,
+    0.859,
+    0.628
+   ],
+   "word_count": 14,
+   "text": "發散力으로 集中攻鑿하면 雲燒晴天이될것이"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.864,
+    0.364,
+    0.887,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "의 氣血循環이 아니된다。 이곳에 麻黃의"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.648,
+    0.105,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "받았으나 少無效果이라 當時 同居하는 宋"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.648,
+    0.134,
+    0.912
+   ],
+   "word_count": 14,
+   "text": "如柱하고 精神昏暈이라 治療量 新醫에게"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.648,
+    0.162,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "播種中예 蛇咬(병에물었다)를 當하여 脚大"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.648,
+    0.191,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "邑에서 一里許되는 部落民○○○가 大豆를"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.648,
+    0.219,
+    0.912
+   ],
+   "word_count": 15,
+   "text": "永同邑에 寓居하여 醫療(東方)를하던 中同"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.648,
+    0.247,
+    0.912
+   ],
+   "word_count": 16,
+   "text": "時期是 六二五動亂 翌年六月이다。避難中"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.648,
+    0.275,
+    0.912
+   ],
+   "word_count": 1,
+   "text": "자한다。"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.648,
+    0.302,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "한 實驗談한토막을 記하여 諸賢에 供하고"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.648,
+    0.329,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "適切な 말인가보라 草木禽獸라도 學에 資"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.648,
+    0.357,
+    0.912
+   ],
+   "word_count": 7,
+   "text": "도 學에 齊하여야한다 하였다。 그얼마나"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.648,
+    0.385,
+    0.912
+   ],
+   "word_count": 14,
+   "text": "宜한 者라도 今예 不宜하다하고 草木禽獸라"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.39,
+    0.648,
+    0.413,
+    0.912
+   ],
+   "word_count": 8,
+   "text": "않는다하고 藥은 固執하지말라하였고 古예"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.418,
+    0.648,
+    0.441,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "하기를 彼에게 通한 者가 此에게 通하지"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.446,
+    0.648,
+    0.469,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "가 必要하다고본다。李挺著醫學入門에도 말"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.648,
+    0.496,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "만민지 말고 不斷의 努力과 不斷의 研究"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.501,
+    0.648,
+    0.524,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "말고 參考하여야한다。 自己的 所能과 知識"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.648,
+    0.552,
+    0.912
+   ],
+   "word_count": 5,
+   "text": "그대로 받아들이는것은 없이될것이나 誹謗"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.648,
+    0.58,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "故로 他人의 處方이던지 理論을 額面"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.584,
+    0.648,
+    0.607,
+    0.912
+   ],
+   "word_count": 1,
+   "text": "있다。"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.612,
+    0.648,
+    0.635,
+    0.912
+   ],
+   "word_count": 14,
+   "text": "를 使用하여 多數의 効果를 을린 事實이"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.648,
+    0.664,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "도 많이 使用되고있다하며 箴者自身도 이"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.648,
+    0.692,
+    0.912
+   ],
+   "word_count": 15,
+   "text": "서 同位 元素와 原子學體系로서 日本에서"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.697,
+    0.648,
+    0.72,
+    0.912
+   ],
+   "word_count": 15,
+   "text": "며 그 理論은 純金은 絕對的인 中性으로"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.648,
+    0.748,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "을 治療하여 六、七〇%의 効果률 收하였으"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.753,
+    0.648,
+    0.776,
+    0.912
+   ],
+   "word_count": 14,
+   "text": "人體內에 插入하여 이것으로 精神病患者들"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.781,
+    0.648,
+    0.804,
+    0.912
+   ],
+   "word_count": 14,
+   "text": "또한 人士는 純金液體를 金絲로 作하여"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.809,
+    0.648,
+    0.832,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "를、模範하여 統計作成을 付託하는 바이다"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.836,
+    0.648,
+    0.859,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "集計를 作成하고있으니 우리 業者들은 이"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.864,
+    0.648,
+    0.887,
+    0.912
+   ],
+   "word_count": 15,
+   "text": "時에 治療統計를 作成하여 約一萬名分"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.454,
+    0.924,
+    0.518,
+    0.94
+   ],
+   "word_count": 4,
+   "text": "( 1 3 )"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.775,
+    0.059,
+    0.831,
+    0.074
+   ],
+   "word_count": 1,
+   "text": "1-16"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.084,
+    0.872,
+    0.35
+   ],
+   "word_count": 7,
+   "text": "○○氏が 말하기를 쪽제비에게 배운 藥이"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.79,
+    0.084,
+    0.816,
+    0.293
+   ],
+   "word_count": 5,
+   "text": "심하여서 그 由來를 물어보았다。"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.098,
+    0.785,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "宋氏말이 二二三年前 夏節에 訪友키 爲"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.737,
+    0.086,
+    0.758,
+    0.35
+   ],
+   "word_count": 11,
+   "text": "하여 某處에가는 途中에 暑炎으로 정자나"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.086,
+    0.73,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "무 아레에서 瀝風하는 中에 大蛇가 쪽제"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.086,
+    0.704,
+    0.35
+   ],
+   "word_count": 8,
+   "text": "비 보금자리에서 그새끼 三首를 물어 죽"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.086,
+    0.677,
+    0.35
+   ],
+   "word_count": 7,
+   "text": "였는데 어미 쪽제비가와서 보고 蛇를 逐"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.628,
+    0.086,
+    0.65,
+    0.35
+   ],
+   "word_count": 4,
+   "text": "하고 그다음에는 똑같나물잎을 뜨더다가"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.601,
+    0.086,
+    0.622,
+    0.35
+   ],
+   "word_count": 4,
+   "text": "쪽제비새끼 죽은위에 다가 덮어주고있음으"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.573,
+    0.086,
+    0.594,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "로 宋氏は 이것을 觀望하고 있었다。約三十"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.086,
+    0.568,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "分後에는 죽은 쪽 제비 새끼가 바들 바들"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.086,
+    0.54,
+    0.35
+   ],
+   "word_count": 5,
+   "text": "사라나서 쪽제비어미애비가 할아 주어 완"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.086,
+    0.512,
+    0.35
+   ],
+   "word_count": 7,
+   "text": "전히 蘇生되여 다리고 다른곳으로 가는것"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.463,
+    0.086,
+    0.484,
+    0.35
+   ],
+   "word_count": 8,
+   "text": "을보고 여기서 蛇咬에는 똑같나물이 藥이"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.086,
+    0.455,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "라는것을 배웠다。 그래서 午後에 親友에"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.086,
+    0.427,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "집에 尋訪하였던바 意外에도 親友子姑가"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.086,
+    0.4,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "蛇咬로 脚을 使用치못한다 하여서 宋氏は"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.086,
+    0.372,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "即席에서 똑같나무를採取하여서 맑히 揭"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.086,
+    0.345,
+    0.35
+   ],
+   "word_count": 11,
+   "text": "付케하고 親友와 川邊에가서 노다가 四五"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.086,
+    0.315,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "時間經過하여 도라와서 본즉 十分之八은"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.086,
+    0.286,
+    0.349
+   ],
+   "word_count": 7,
+   "text": "差度가있어서 名醫소리를 드렸다고한다。그"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.237,
+    0.086,
+    0.26,
+    0.349
+   ],
+   "word_count": 11,
+   "text": "리고 筆者에게 此藥을 勸告하는 것이다。"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.209,
+    0.086,
+    0.231,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "當時 特效藥인 石雄黃도없고하여서 此藥을"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.18,
+    0.086,
+    0.202,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "往診時搗付케하였다。果然神奇藥이었었다。百"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.086,
+    0.175,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "藥이 無效된 이 蛇蛟人은 二過日만에 完"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.124,
+    0.086,
+    0.147,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "差하여 其婦人으로부터 치하를 받은 事實"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.086,
+    0.12,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "이있었다。萬一宋氏が 쪽제비에게서 此藥을"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.084,
+    0.09,
+    0.349
+   ],
+   "word_count": 11,
+   "text": "배우지않았던을 이 忠者는 死亡을 未免하"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.85,
+    0.376,
+    0.872,
+    0.447
+   ],
+   "word_count": 1,
+   "text": "였을것이다。"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.389,
+    0.846,
+    0.634
+   ],
+   "word_count": 8,
+   "text": "또 한토막은 물도 特效藥이란 것이다。"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.376,
+    0.817,
+    0.639
+   ],
+   "word_count": 13,
+   "text": "서울에서 某人士的 治驗例인데 鶏肉을 먹"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.376,
+    0.79,
+    0.639
+   ],
+   "word_count": 11,
+   "text": "다가 목에 걸려서 幾至死境이라 急히 病"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.376,
+    0.762,
+    0.639
+   ],
+   "word_count": 11,
+   "text": "院에가서 診察한즉 何等의 滯物이없고 單"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.376,
+    0.734,
+    0.639
+   ],
+   "word_count": 12,
+   "text": "只 穀道가 膨脹하여서 手術도 못하고 自"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.376,
+    0.707,
+    0.639
+   ],
+   "word_count": 9,
+   "text": "然 療法을 待할수 밖에없다 함으로 할수"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.376,
+    0.68,
+    0.639
+   ],
+   "word_count": 12,
+   "text": "없이 歸家하여 呻吟하는데 水醬이 不入하"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.376,
+    0.653,
+    0.639
+   ],
+   "word_count": 8,
+   "text": "여 幾百도 扶支할수없는 사정이다。그래서"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.376,
+    0.626,
+    0.639
+   ],
+   "word_count": 14,
+   "text": "某人士에게 治療를 求하는데 此人士도 目"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.577,
+    0.376,
+    0.599,
+    0.639
+   ],
+   "word_count": 13,
+   "text": "見하고 治療方法이없어서 熟考探思한 끝에"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.376,
+    0.571,
+    0.639
+   ],
+   "word_count": 15,
+   "text": "清水舍嗽을 勵行케하였다。無慮十時間に 飲"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.376,
+    0.543,
+    0.639
+   ],
+   "word_count": 9,
+   "text": "水가 自下하여 完治를 보았다는것이다。이"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.376,
+    0.515,
+    0.639
+   ],
+   "word_count": 13,
+   "text": "것은 冷水로 消炎解毒케한 것으로 醫者の"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.376,
+    0.487,
+    0.639
+   ],
+   "word_count": 13,
+   "text": "適當한 意思로 死에서 生으로 回還케한것"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.376,
+    0.459,
+    0.639
+   ],
+   "word_count": 14,
+   "text": "이다。結論으로 病은全部痛症을 發한다 이"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.376,
+    0.433,
+    0.639
+   ],
+   "word_count": 12,
+   "text": "痛症을 除去하는데는 後通하는 方法을써야"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.383,
+    0.376,
+    0.405,
+    0.639
+   ],
+   "word_count": 14,
+   "text": "하고 通하는 方法は 補不足、 瀉有餘하여"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.376,
+    0.377,
+    0.639
+   ],
+   "word_count": 11,
+   "text": "氣血의 균형을 取하여야한다。此에 發狀、"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.328,
+    0.376,
+    0.349,
+    0.639
+   ],
+   "word_count": 14,
+   "text": "原因、四象을 綜合診斷、處方을 하여야한다"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.376,
+    0.321,
+    0.639
+   ],
+   "word_count": 10,
+   "text": "이것을 付託하는 同時 이만 停筆한다。끝"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.258,
+    0.42,
+    0.28,
+    0.555
+   ],
+   "word_count": 6,
+   "text": "圍碁구라부會員募集"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.229,
+    0.402,
+    0.251,
+    0.629
+   ],
+   "word_count": 13,
+   "text": "學界 同人으로서 趣味를 通한 親睦을"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.39,
+    0.224,
+    0.629
+   ],
+   "word_count": 10,
+   "text": "더욱 두터옵게 하려는 趣旨에서 漢方圍碁"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.39,
+    0.2,
+    0.629
+   ],
+   "word_count": 11,
+   "text": "구라부를 構成하오니 同好會員은 다음 要"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.39,
+    0.174,
+    0.609
+   ],
+   "word_count": 11,
+   "text": "領에 依하여 葉書로 通報하여 주시앞。"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.124,
+    0.406,
+    0.146,
+    0.53
+   ],
+   "word_count": 10,
+   "text": "一、住所、姓名、級數"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.485,
+    0.12,
+    0.616
+   ],
+   "word_count": 8,
+   "text": "(서울市内會員に限함)"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.407,
+    0.094,
+    0.542
+   ],
+   "word_count": 10,
+   "text": "一、通緞處 本會事務室"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.768,
+    0.693,
+    0.796,
+    0.796
+   ],
+   "word_count": 7,
+   "text": "大韓漢方醫學會"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.712,
+    0.701,
+    0.743,
+    0.857
+   ],
+   "word_count": 7,
+   "text": "定期集談會開催"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.688,
+    0.693,
+    0.913
+   ],
+   "word_count": 13,
+   "text": "朴盛洙氏를 中心으로 하는 古方研究"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.639,
+    0.676,
+    0.661,
+    0.913
+   ],
+   "word_count": 13,
+   "text": "씨클인 大韓漢方醫學會는 이미 二回에"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.676,
+    0.63,
+    0.913
+   ],
+   "word_count": 12,
+   "text": "결친 月例 集談會를 通하여 會員들의"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.676,
+    0.598,
+    0.913
+   ],
+   "word_count": 9,
+   "text": "熱意에찬 發表會를 깃이는바 있거나와"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.676,
+    0.566,
+    0.913
+   ],
+   "word_count": 14,
+   "text": "이번에 第三回 月例集談會를 五月五日"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.676,
+    0.534,
+    0.913
+   ],
+   "word_count": 15,
+   "text": "서울市内 會賢洞所在 天保醫院 朴盛洙"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.676,
+    0.504,
+    0.913
+   ],
+   "word_count": 8,
+   "text": "氏宅에서 깃일 것이라는바 回록 거듭"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.45,
+    0.676,
+    0.472,
+    0.913
+   ],
+   "word_count": 12,
+   "text": "합에따라 會員들의 發表比重이 顯著하"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.676,
+    0.443,
+    0.913
+   ],
+   "word_count": 10,
+   "text": "계 높아간다는 會長 朴盛洙氏の 말에"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.676,
+    0.411,
+    0.913
+   ],
+   "word_count": 14,
+   "text": "依하면 同會는 特히 開局藥師가 多數"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.676,
+    0.38,
+    0.913
+   ],
+   "word_count": 12,
+   "text": "參加하여 漢方研究에 놀라울 程度の"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.676,
+    0.347,
+    0.845
+   ],
+   "word_count": 4,
+   "text": "熱意를 보이고있다한다。"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.688,
+    0.318,
+    0.913
+   ],
+   "word_count": 12,
+   "text": "이러한 開局藥師및 洋醫師眉의 要請"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.676,
+    0.288,
+    0.913
+   ],
+   "word_count": 12,
+   "text": "에 依하여 同會에서는 短期 漢方講座"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.676,
+    0.256,
+    0.913
+   ],
+   "word_count": 8,
+   "text": "를 열어서 이미 지난달에 一期를 修"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.676,
+    0.224,
+    0.913
+   ],
+   "word_count": 12,
+   "text": "了하고 現在 二期生을 講習시키고 있"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.443,
+    0.939,
+    0.505,
+    0.954
+   ],
+   "word_count": 4,
+   "text": "( 1 4 )"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-14\n\n# 病의 七〇%는 痛症이다\n\n**鶴堂·權 英 植**\n\n人間에는貧富가있고體質에는強弱이있\n\n다。人間の貧富를改善할수있는것은政治\n\n의 힘이요 體質의 強弱을 改善할수있는것\n\n은醫學의 힘이다。우리가醫學上으로 불\n\n때 貧者は 多病하고 強者は 冬天하니 이\n\n무슨 까닭일가 大概 貧者は 오직 食에만\n\n汩沒하여 勝力에莫하고 飢飽에 均衡이없는\n\n關係인출로 推想하고 強考의 早死는 自身\n\n強力만민고 過分的 精力을 消耗하여 起居\n\n有常의 大道를 失하는것으로 推想된다。여\n\n기서 論코자하는것은即病이다。即病은苦\n\n痛이다。苦는 人間生活에 無非苦이며 貧富\n\n貴賤을 莫論하고 苦 없는 人이를을줄로 推\n\n想되나 오직 宗教人에는 없음뜻 하다그본\n\n다。 病論에 風은 百病之源이라 하였으나\n\n痛은 百病의 症狀이다。 輕重의 痛은 있을\n\n지언정 痛없는 病은 稀少하다。 痛의 原論\n\n은 內經의 舉痛論이다。 其痛의 種類는 許\n\n通의 原因도 許多할것이다。 簡單히 痛不痛\n\n의 原因을 舉하면 氣血의 循環과 循環支\n\n障에있고 이 氣血의 순환과 순환지장을\n\n論하면 氣血이 均衡이되면 循環이 잘될것\n\n이며 均衡이 같아니되면 순환의지장이 있\n\n을것이다。故로 虛하면 補하고 實하면 瀉\n\n하는 것이며 寒하면 溫케하고 熱하면 冷\n\n케하는것이 醫家의 大道이다。그러나 虛에\n\n도 假虛가있고 實에도 假實이있고 寒에도\n\n假寒이있고 熱에도 假熱이있다。 이 假字는\n\n醫を 錯誤에 모라 병는 惡質的 存在이다\n\n그래서 張仲景의 三百九十七法과 一百十三\n\n方이있어서 傷寒 및 雜病을 治療하였으나\n\n그 正鴿을 不得하였고 劉河潤 李東垣 朱\n\n丹溪等 數百名醫가있어서 調理脾脾도하셔보\n\n고 溫涼補瀉도 하여보았으나 亦是 死者는\n\n死하고 生者は 生하였을분 間或生者を 死\n\n케하였을론지도 모른다。自古及今에 病으로\n\n죽을분 無病히 죽는사람은 一人도 없을것\n\n이다。 우리 醫學이 高度로 發達된다하면\n\n百萬人의 一人이던지 數千萬人의 一人이라\n\n도 不死者가 生하여 날것이다 永久不死者\n\n가 나는때에는 西醫 東醫를 莫論하고 근\n\n소리를 칠짓이다。너무나 脫線的言語로 放\n\n流되어 讀者에게 未安하기로 虚誕한 記論\n\n은 此에 止하고 正論으로 入하기로한다。\n\n例를 舉하면 寒氣가 着於脉外하면 脉寒\n\n하게된다。脉寒하면縮縮이된다。추권이되면\n\n脉이 팽기계된다。 팽기면 卒然히 痛勢를\n\n( 1 2 )\n\n**1-15**\n\n太陰人은肺虛인故로寒結肺하여全身\n\n位이다。\n\n體內에侵入하였을때受湯處는곳虛한部\n\n받는部位는 곧虚한곳이다。寒이同一한\n\n寒은虚이다。人の五臟六腑에서寒을먹저\n\n드래드 그治法이다른것은何故인가眞\n\n醫의稱贊이있을것이다。같은中寒이라하\n\n記附子理中湯이適中될것이며一貼에名\n\n治療할수없다。萬一少陰人인境遇에는前\n\n면 麻黃을 爲者하여 쓰지않으면 그 病을\n\n病을 治療할수없고 그 體質이 太陰人이라\n\n라하면 熱地黃을 爲君하여 쓰지않으면 그\n\n어 보지않을수없다。 그 體質이 少陽人아\n\n다。이러한때에 그 患者의 體質을 判断하\n\n溫方만 取하다가가는 殺人하기가 十常八九이\n\n證은 真寒에 틀림없다。 真寒이라 溫藥과\n\n을 무슨 方法으로 行하여야 될것인가 이\n\n로 通하면 治療되는 것이나 이 通의 法\n\n法을 取할것인가 이에 大法은 不通인 故\n\n勢는 尤其하다 이경우에 醫者は 무슨 方\n\n면 補하고 實하면 瀉할것이다。 그러나 痛\n\n溫中할것이다。또 그 脉診을 하여서 虛하\n\n엇지 할것인가 그 論에대라 痛이 不止하는과\n\n할것이나 此方을 써서도 痛이 不止하는과\n\n쓰면 止痛될것이오 普通으로 此方을 採用\n\n하면 痛이 止한다。 寒中에 附子理中湯을\n\n다。경은 더운것을 말한것이라 寒에는 温\n\n內經에 云하되 得炅이면 痛이 止한다하였\n\n發하여 幾至死境이된다。 이런대에 治法은\n\n療하는데 七〇%의 効率을 울리고있다。同\n\n는 同時에 이 體質針으로 여러 患者를 治\n\n으로 體質針을 研究하여 體質을 檢查하\n\n큰 波紡을 惹起케되어있으며 더욱히 四象\n\n로 證明되어 漢醫學界는 勿論新醫學界까지\n\n서 經穴探知器는 勿論 經穴穴이 物質的으\n\n治療하여야 할것이다。近日 漢方醫學에있어\n\n實이다。우리醫者は三者綜合하여患者를\n\n學으로만도 完全한治療를 불수없는것은 事\n\n學으로만도 또는 原因醫學으로만도 四象醫\n\n도록 努力하여야 할것이며 純全히 證狀醫\n\n原因醫學을 參考하여 治療에 萬全을 期하\n\n四象醫學을 參考하고 證狀醫學을 參考하고\n\n으로 萬人을 分類할수있다고 본다。그러나\n\n血液型을 四個로 分類하는것과 같이 四象\n\n으로 規定할 수있을까 그러하나 新醫學의\n\n五臟六腑도 虛實이 各異하거나 엇지 四象\n\n것을 알아야한다。 森羅萬象다 같이 人生의\n\n鐵則으로 思考하나 此에도 絕對的이 아닌\n\n虛腎實 少陽人의 腎虛脾實을 四象醫家에서\n\n그러나 太陰人의 肺虛肝實、少陰人의 脾\n\n重力으로 集中攻擊하면 亦是快癒할것이다。\n\n氣血循環이 않이된다。이곳에 熟地黃의 沉\n\n少陰人은 腎虛인 故로 寒結腎하여 全身의\n\n猛溫力으로 集中攻鑿하면 亦是快差할것이다\n\n身 의 氣血循環이 아니된다。이구에 附子的\n\n며 少陰人은 脾虛인 故로 寒結脾하여 全\n\n發散力으로 集中攻鑿하면 雲燒晴天이될것이\n\n의 氣血循環이 아니된다。 이곳에 麻黃의\n\n받았으나 少無效果이라 當時 同居하는 宋\n\n如柱하고 精神昏暈이라 治療量 新醫에게\n\n播種中예 蛇咬(병에물었다)를 當하여 脚大\n\n邑에서 一里許되는 部落民○○○가 大豆를\n\n永同邑에 寓居하여 醫療(東方)를하던 中同\n\n時期是 六二五動亂 翌年六月이다。避難中\n\n자한다。\n\n한 實驗談한토막을 記하여 諸賢에 供하고\n\n適切な 말인가보라 草木禽獸라도 學에 資\n\n도 學에 齊하여야한다 하였다。 그얼마나\n\n宜한 者라도 今예 不宜하다하고 草木禽獸라\n\n않는다하고 藥은 固執하지말라하였고 古예\n\n하기를 彼에게 通한 者가 此에게 通하지\n\n가 必要하다고본다。李挺著醫學入門에도 말\n\n만민지 말고 不斷의 努力과 不斷의 研究\n\n말고 參考하여야한다。 自己的 所能과 知識\n\n그대로 받아들이는것은 없이될것이나 誹謗\n\n故로 他人의 處方이던지 理論을 額面\n\n있다。\n\n를 使用하여 多數의 効果를 을린 事實이\n\n도 많이 使用되고있다하며 箴者自身도 이\n\n서 同位 元素와 原子學體系로서 日本에서\n\n며 그 理論은 純金은 絕對的인 中性으로\n\n을 治療하여 六、七〇%의 効果률 收하였으\n\n人體內에 插入하여 이것으로 精神病患者들\n\n또한 人士는 純金液體를 金絲로 作하여\n\n를、模範하여 統計作成을 付託하는 바이다\n\n集計를 作成하고있으니 우리 業者들은 이\n\n時에 治療統計를 作成하여 約一萬名分\n\n**( 1 3 )**\n\n**1-16**\n\n○○氏が 말하기를 쪽제비에게 배운 藥이\n\n심하여서 그 由來를 물어보았다。\n\n宋氏말이 二二三年前 夏節에 訪友키 爲\n\n하여 某處에가는 途中에 暑炎으로 정자나\n\n무 아레에서 瀝風하는 中에 大蛇가 쪽제\n\n비 보금자리에서 그새끼 三首를 물어 죽\n\n였는데 어미 쪽제비가와서 보고 蛇를 逐\n\n하고 그다음에는 똑같나물잎을 뜨더다가\n\n쪽제비새끼 죽은위에 다가 덮어주고있음으\n\n로 宋氏は 이것을 觀望하고 있었다。約三十\n\n分後에는 죽은 쪽 제비 새끼가 바들 바들\n\n사라나서 쪽제비어미애비가 할아 주어 완\n\n전히 蘇生되여 다리고 다른곳으로 가는것\n\n을보고 여기서 蛇咬에는 똑같나물이 藥이\n\n라는것을 배웠다。 그래서 午後에 親友에\n\n집에 尋訪하였던바 意外에도 親友子姑가\n\n蛇咬로 脚을 使用치못한다 하여서 宋氏は\n\n即席에서 똑같나무를採取하여서 맑히 揭\n\n付케하고 親友와 川邊에가서 노다가 四五\n\n時間經過하여 도라와서 본즉 十分之八은\n\n差度가있어서 名醫소리를 드렸다고한다。그\n\n리고 筆者에게 此藥을 勸告하는 것이다。\n\n當時 特效藥인 石雄黃도없고하여서 此藥을\n\n往診時搗付케하였다。果然神奇藥이었었다。百\n\n藥이 無效된 이 蛇蛟人은 二過日만에 完\n\n差하여 其婦人으로부터 치하를 받은 事實\n\n이있었다。萬一宋氏が 쪽제비에게서 此藥을\n\n배우지않았던을 이 忠者는 死亡을 未免하\n\n였을것이다。\n\n또 한토막은 물도 特效藥이란 것이다。\n\n서울에서 某人士的 治驗例인데 鶏肉을 먹\n\n다가 목에 걸려서 幾至死境이라 急히 病\n\n院에가서 診察한즉 何等의 滯物이없고 單\n\n只 穀道가 膨脹하여서 手術도 못하고 自\n\n然 療法을 待할수 밖에없다 함으로 할수\n\n없이 歸家하여 呻吟하는데 水醬이 不入하\n\n여 幾百도 扶支할수없는 사정이다。그래서\n\n某人士에게 治療를 求하는데 此人士도 目\n\n見하고 治療方法이없어서 熟考探思한 끝에\n\n清水舍嗽을 勵行케하였다。無慮十時間に 飲\n\n水가 自下하여 完治를 보았다는것이다。이\n\n것은 冷水로 消炎解毒케한 것으로 醫者の\n\n適當한 意思로 死에서 生으로 回還케한것\n\n이다。結論으로 病은全部痛症을 發한다 이\n\n痛症을 除去하는데는 後通하는 方法을써야\n\n하고 通하는 方法は 補不足、 瀉有餘하여\n\n氣血의 균형을 取하여야한다。此에 發狀、\n\n原因、四象을 綜合診斷、處方을 하여야한다\n\n이것을 付託하는 同時 이만 停筆한다。끝\n\n## 圍碁구라부會員募集\n\n學界 同人으로서 趣味를 通한 親睦을\n\n더욱 두터옵게 하려는 趣旨에서 漢方圍碁\n\n구라부를 構成하오니 同好會員은 다음 要\n\n領에 依하여 葉書로 通報하여 주시앞。\n\n一、住所、姓名、級數\n\n(서울市内會員に限함)\n\n一、通緞處 本會事務室\n\n## 大韓漢方醫學會\n\n## 定期集談會開催\n\n朴盛洙氏를 中心으로 하는 古方研究\n\n씨클인 大韓漢方醫學會는 이미 二回에\n\n결친 月例 集談會를 通하여 會員들의\n\n熱意에찬 發表會를 깃이는바 있거나와\n\n이번에 第三回 月例集談會를 五月五日\n\n서울市内 會賢洞所在 天保醫院 朴盛洙\n\n氏宅에서 깃일 것이라는바 回록 거듭\n\n합에따라 會員들의 發表比重이 顯著하\n\n계 높아간다는 會長 朴盛洙氏の 말에\n\n依하면 同會는 特히 開局藥師가 多數\n\n參加하여 漢方研究에 놀라울 程度の\n\n熱意를 보이고있다한다。\n\n이러한 開局藥師및 洋醫師眉의 要請\n\n에 依하여 同會에서는 短期 漢方講座\n\n를 열어서 이미 지난달에 一期를 修\n\n了하고 現在 二期生을 講習시키고 있\n\n**( 1 4 )**",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-14\n%는 痛症이다\n鶴堂·權 英 植\n이나 內經所論의 痛을 舉하면 卒然痛하다\n人間에는貧富가있고體質에는強弱이있\n가止하는者、或痛이 甚하여 不休하는者、痛\n다。人間の貧富를改善할수있는것은政治\n이 甚하여 按(만지는 것) 하지못하게하는\n의 힘이요 體質의 強弱을 改善할수있는것\n者、或 按하여 痛이 止하는者 或按하여도\n은醫學의 힘이다。우리가醫學上으로 불\n無益한者、그 痛處가 喘動되어 手에 應하\n때 貧者は 多病하고 強者は 冬天하니 이\n게되는者、或앞과 등이 서로 끄리당기는것\n무슨 까닭일가 大概 貧者は 오직 食에만\n같이 痛한者、或 옆구리、아랫배 갈빗대가\n汩沒하여 勝力에莫하고 飢飽에 均衡이없는\n서로 끄리당기는 것같이 痛한者、或腹痛이\n關係인출로 推想하고 強考의 早死는 自身\n불두덩과 다리와배 아귀미까지 끄러당기여\n強力만민고 過分的 精力을 消耗하여 起居\n痛한者、身内外를 莫論하고 長久한 時日을\n有常의 大道를 失하는것으로 推想된다。여\n經하여 成積하였다가 卒然히 痛症을 發하\n기서 論코자하는것은即病이다。即病은苦\n여 人事不省이되었다가 復生하는者、或痛한\n痛이다。苦는 人間生活에 無非苦이며 貧富\n후에 吐하는者、或腹痛이있다가 泄漏하는\n貴賤을 莫論하고 苦 없는 人이를을줄로 推\n者:痛하고 大小便이 不通하는者、頭痛、肩臂\n想되나 오직 宗教人에는 없음뜻 하다그본\n痛、手足痛、等等의 痛으로 形不同 또는 痛\n다。 病論에 風은 百病之源이라 하였으나\n동이있다。概括的으로 痛의 理由는 通하\n痛은 百病의 症狀이다。 輕重의 痛은 있을\n면 不痛하고 通하지 않으면 痛한것이다。\n지언정 痛없는 病은 稀少하다。 痛의 原論\n이 痛不痛의 原因은 許多할것이며 亦通不\n은 內經의 舉痛論이다。 其痛의 種類는 許\n通의 原因도 許多할것이다。 簡單히 痛不痛\n의 原因을 舉하면 氣血의 循環과 循環支\n障에있고 이 氣血의 순환과 순환지장을\n論하면 氣血이 均衡이되면 循環이 잘될것\n이며 均衡이 같아니되면 순환의지장이 있\n을것이다。故로 虛하면 補하고 實하면 瀉\n하는 것이며 寒하면 溫케하고 熱하면 冷\n케하는것이 醫家의 大道이다。그러나 虛에\n도 假虛가있고 實에도 假實이있고 寒에도\n假寒이있고 熱에도 假熱이있다。 이 假字는\n醫を 錯誤에 모라 병는 惡質的 存在이다\n그래서 張仲景의 三百九十七法과 一百十三\n方이있어서 傷寒 및 雜病을 治療하였으나\n그 正鴿을 不得하였고 劉河潤 李東垣 朱\n丹溪等 數百名醫가있어서 調理脾脾도하셔보\n고 溫涼補瀉도 하여보았으나 亦是 死者는\n死하고 生者は 生하였을분 間或生者を 死\n케하였을론지도 모른다。自古及今에 病으로\n죽을분 無病히 죽는사람은 一人도 없을것\n이다。 우리 醫學이 高度로 發達된다하면\n百萬人의 一人이던지 數千萬人의 一人이라\n도 不死者가 生하여 날것이다 永久不死者\n가 나는때에는 西醫 東醫를 莫論하고 근\n소리를 칠짓이다。너무나 脫線的言語로 放\n流되어 讀者에게 未安하기로 虚誕한 記論\n은 此에 止하고 正論으로 入하기로한다。\n例를 舉하면 寒氣가 着於脉外하면 脉寒\n하게된다。脉寒하면縮縮이된다。추권이되면\n脉이 팽기계된다。 팽기면 卒然히 痛勢를\n[FOOTER] ( 1 2 )\n\n=== page 2 ===\n[HEADER] 1-15\n發하여 幾至死境이된다。 이런대에 治法은\n內經에 云하되 得炅이면 痛이 止한다하였\n다。경은 더운것을 말한것이라 寒에는 温\n하면 痛이 止한다。 寒中에 附子理中湯을\n쓰면 止痛될것이오 普通으로 此方을 採用\n할것이나 此方을 써서도 痛이 不止하는과\n엇지 할것인가 그 論에대라 痛이 不止하는과\n溫中할것이다。또 그 脉診을 하여서 虛하\n면 補하고 實하면 瀉할것이다。 그러나 痛\n勢는 尤其하다 이경우에 醫者は 무슨 方\n法을 取할것인가 이에 大法은 不通인 故\n로 通하면 治療되는 것이나 이 通의 法\n을 무슨 方法으로 行하여야 될것인가 이\n證은 真寒에 틀림없다。 真寒이라 溫藥과\n溫方만 取하다가가는 殺人하기가 十常八九이\n다。이러한때에 그 患者의 體質을 判断하\n어 보지않을수없다。 그 體質이 少陽人아\n라하면 熱地黃을 爲君하여 쓰지않으면 그\n病을 治療할수없고 그 體質이 太陰人이라\n면 麻黃을 爲者하여 쓰지않으면 그 病을\n治療할수없다。萬一少陰人인境遇에는前\n記附子理中湯이適中될것이며一貼에名\n醫의稱贊이있을것이다。같은中寒이라하\n드래드 그治法이다른것은何故인가眞\n寒은虚이다。人の五臟六腑에서寒을먹저\n받는部位는 곧虚한곳이다。寒이同一한\n體內에侵入하였을때受湯處는곳虛한部\n位이다。\n太陰人은肺虛인故로寒結肺하여全身\n의 氣血循環이 아니된다。 이곳에 麻黃의\n發散力으로 集中攻鑿하면 雲燒晴天이될것이\n며 少陰人은 脾虛인 故로 寒結脾하여 全\n身 의 氣血循環이 아니된다。이구에 附子的\n猛溫力으로 集中攻鑿하면 亦是快差할것이다\n少陰人은 腎虛인 故로 寒結腎하여 全身의\n氣血循環이 않이된다。이곳에 熟地黃의 沉\n重力으로 集中攻擊하면 亦是快癒할것이다。\n그러나 太陰人의 肺虛肝實、少陰人의 脾\n虛腎實 少陽人의 腎虛脾實을 四象醫家에서\n鐵則으로 思考하나 此에도 絕對的이 아닌\n것을 알아야한다。 森羅萬象다 같이 人生의\n五臟六腑도 虛實이 各異하거나 엇지 四象\n으로 規定할 수있을까 그러하나 新醫學의\n血液型을 四個로 分類하는것과 같이 四象\n으로 萬人을 分類할수있다고 본다。그러나\n四象醫學을 參考하고 證狀醫學을 參考하고\n原因醫學을 參考하여 治療에 萬全을 期하\n도록 努力하여야 할것이며 純全히 證狀醫\n學으로만도 또는 原因醫學으로만도 四象醫\n學으로만도 完全한治療를 불수없는것은 事\n實이다。우리醫者は三者綜合하여患者를\n治療하여야 할것이다。近日 漢方醫學에있어\n서 經穴探知器는 勿論 經穴穴이 物質的으\n로 證明되어 漢醫學界는 勿論新醫學界까지\n큰 波紡을 惹起케되어있으며 더욱히 四象\n으로 體質針을 研究하여 體質을 檢查하\n는 同時에 이 體質針으로 여러 患者를 治\n療하는데 七〇%의 効率을 울리고있다。同\n時에 治療統計를 作成하여 約一萬名分\n集計를 作成하고있으니 우리 業者들은 이\n를、模範하여 統計作成을 付託하는 바이다\n또한 人士는 純金液體를 金絲로 作하여\n人體內에 插入하여 이것으로 精神病患者들\n을 治療하여 六、七〇%의 効果률 收하였으\n며 그 理論은 純金은 絕對的인 中性으로\n서 同位 元素와 原子學體系로서 日本에서\n도 많이 使用되고있다하며 箴者自身도 이\n를 使用하여 多數의 効果를 을린 事實이\n있다。\n故로 他人의 處方이던지 理論을 額面\n그대로 받아들이는것은 없이될것이나 誹謗\n말고 參考하여야한다。 自己的 所能과 知識\n만민지 말고 不斷의 努力과 不斷의 研究\n가 必要하다고본다。李挺著醫學入門에도 말\n하기를 彼에게 通한 者가 此에게 通하지\n않는다하고 藥은 固執하지말라하였고 古예\n宜한 者라도 今예 不宜하다하고 草木禽獸라\n도 學에 齊하여야한다 하였다。 그얼마나\n適切な 말인가보라 草木禽獸라도 學에 資\n한 實驗談한토막을 記하여 諸賢에 供하고\n자한다。\n時期是 六二五動亂 翌年六月이다。避難中\n永同邑에 寓居하여 醫療(東方)를하던 中同\n邑에서 一里許되는 部落民○○○가 大豆를\n播種中예 蛇咬(병에물었다)를 當하여 脚大\n如柱하고 精神昏暈이라 治療量 新醫에게\n받았으나 少無效果이라 當時 同居하는 宋\n[FOOTER] ( 1 3 )\n\n=== page 3 ===\n[HEADER] 1-16\n○○氏が 말하기를 쪽제비에게 배운 藥이\n심하여서 그 由來를 물어보았다。\n宋氏말이 二二三年前 夏節에 訪友키 爲\n하여 某處에가는 途中에 暑炎으로 정자나\n무 아레에서 瀝風하는 中에 大蛇가 쪽제\n비 보금자리에서 그새끼 三首를 물어 죽\n였는데 어미 쪽제비가와서 보고 蛇를 逐\n하고 그다음에는 똑같나물잎을 뜨더다가\n쪽제비새끼 죽은위에 다가 덮어주고있음으\n로 宋氏は 이것을 觀望하고 있었다。約三十\n分後에는 죽은 쪽 제비 새끼가 바들 바들\n사라나서 쪽제비어미애비가 할아 주어 완\n전히 蘇生되여 다리고 다른곳으로 가는것\n을보고 여기서 蛇咬에는 똑같나물이 藥이\n라는것을 배웠다。 그래서 午後에 親友에\n집에 尋訪하였던바 意外에도 親友子姑가\n蛇咬로 脚을 使用치못한다 하여서 宋氏は\n即席에서 똑같나무를採取하여서 맑히 揭\n付케하고 親友와 川邊에가서 노다가 四五\n時間經過하여 도라와서 본즉 十分之八은\n差度가있어서 名醫소리를 드렸다고한다。그\n리고 筆者에게 此藥을 勸告하는 것이다。\n當時 特效藥인 石雄黃도없고하여서 此藥을\n往診時搗付케하였다。果然神奇藥이었었다。百\n藥이 無效된 이 蛇蛟人은 二過日만에 完\n差하여 其婦人으로부터 치하를 받은 事實\n이있었다。萬一宋氏が 쪽제비에게서 此藥을\n배우지않았던을 이 忠者는 死亡을 未免하\n였을것이다。\n또 한토막은 물도 特效藥이란 것이다。\n서울에서 某人士的 治驗例인데 鶏肉을 먹\n다가 목에 걸려서 幾至死境이라 急히 病\n院에가서 診察한즉 何等의 滯物이없고 單\n只 穀道가 膨脹하여서 手術도 못하고 自\n然 療法을 待할수 밖에없다 함으로 할수\n없이 歸家하여 呻吟하는데 水醬이 不入하\n여 幾百도 扶支할수없는 사정이다。그래서\n某人士에게 治療를 求하는데 此人士도 目\n見하고 治療方法이없어서 熟考探思한 끝에\n清水舍嗽을 勵行케하였다。無慮十時間に 飲\n水가 自下하여 完治를 보았다는것이다。이\n것은 冷水로 消炎解毒케한 것으로 醫者の\n適當한 意思로 死에서 生으로 回還케한것\n이다。結論으로 病은全部痛症을 發한다 이\n痛症을 除去하는데는 後通하는 方法을써야\n하고 通하는 方法は 補不足、 瀉有餘하여\n氣血의 균형을 取하여야한다。此에 發狀、\n原因、四象을 綜合診斷、處方을 하여야한다\n이것을 付託하는 同時 이만 停筆한다。끝\n圍碁구라부會員募集\n學界 同人으로서 趣味를 通한 親睦을\n더욱 두터옵게 하려는 趣旨에서 漢方圍碁\n구라부를 構成하오니 同好會員은 다음 要\n領에 依하여 葉書로 通報하여 주시앞。\n一、住所、姓名、級數\n(서울市内會員に限함)\n一、通緞處 本會事務室\n大韓漢方醫學會\n定期集談會開催\n朴盛洙氏를 中心으로 하는 古方研究\n씨클인 大韓漢方醫學會는 이미 二回에\n결친 月例 集談會를 通하여 會員들의\n熱意에찬 發表會를 깃이는바 있거나와\n이번에 第三回 月例集談會를 五月五日\n서울市内 會賢洞所在 天保醫院 朴盛洙\n氏宅에서 깃일 것이라는바 回록 거듭\n합에따라 會員들의 發表比重이 顯著하\n계 높아간다는 會長 朴盛洙氏の 말에\n依하면 同會는 特히 開局藥師가 多數\n參加하여 漢方研究에 놀라울 程度の\n熱意를 보이고있다한다。\n이러한 開局藥師및 洋醫師眉의 要請\n에 依하여 同會에서는 短期 漢方講座\n를 열어서 이미 지난달에 一期를 修\n了하고 現在 二期生을 講習시키고 있\n[FOOTER] ( 1 4 )",
+  "restored_original": "%는 痛症이다\n鶴堂·權 英 植\n이나 內經所論의 痛을 舉하면 卒然痛하다\n人間에는 貧富가 있고 體質에는 強弱이 있\n가 止하는 者, 或 痛이 甚하여 不休하는 者, 痛\n다。人間의 貧富를 改善할 수 있는 것은 政治\n이 甚하여 按(만지는 것) 하지 못하게 하는\n의 힘이요 體質의 強弱을 改善할 수 있는 것은\n者, 或 按하여 痛이 止하는 者, 或 按하여도\n醫學의 힘이다。우리가 醫學上으로 볼 때 貧者는 多病하고 強者는 冬天하니 이\n無益한 者, 그 痛處가 喘動되어 手에 應하게\n다。무슨 까닭일가。大概 貧者는 오직 食에만\n되는 者, 或 앞과 등이 서로 끄리당기는 것\n汩沒하여 勝力에 莫하고 飢飽에 均衡이 없는\n같이 痛한 者, 或 옆구리, 아랫배, 갈빗대가\n關係인 듯으로 推想하고 強考의 早死는 自身\n서로 끄리당기는 것같이 痛한 者, 或 腹痛이\n強力만 믿고 過分的 精力을 消耗하여 起居\n불두덩과 다리와 배 아귀미까지 끄러당기여\n有常의 大道를 失하는 것으로 推想된다。여\n痛한 者, 身內外를 莫論하고 長久한 時日을\n기서 論코자 하는 것은 即 病이다。即 病은 苦\n經하여 成積하였다가 卒然히 痛症을 發하여\n痛이다。苦는 人間生活에 無非苦이며 貧富\n人事不省이 되었다가 復生하는 者, 或 痛한\n貴賤을 莫論하고 苦 없는 人이 있을 줄로 推\n후에 吐하는 者, 或 腹痛이 있다가 泄漏하는\n想되나 오직 宗教人에는 없는 듯 하다。그 본\n者, 痛하고 大小便이 不通하는 者, 頭痛, 肩臂\n다。病論에 風은 百病之源이라 하였으나\n痛, 手足痛, 等等의 痛으로 形不同 또는 痛\n痛은 百病의 症狀이다。輕重의 痛은 있을지\n동이 있다。概括的으로 痛의 理由는 通하면\n언정 痛 없는 病은 稀少하다。痛의 原論은\n不痛하고 通하지 않으면 痛한 것이다。이\n內經의 舉痛論이다。其 痛의 種類는 許\n痛不痛의 原因은 許多할 것이며 亦 通不\n多할 것이다。痛의 理由를 舉하면 氣血의\n通의 原因도 許多할 것이다。簡單히 痛不痛\n循環과 循環支障에 있고 이 氣血의 循環과\n의 原因을 舉하면 氣血의 循環과 循環支\n循環支障을 論하면 氣血이 均衡이 되면\n障에 있고 이 氣血의 循環과 循環支障을\n循環이 잘될 것이며 均衡이 같지 아니되면\n論하면 氣血이 均衡이 되면 循環이 잘될\n循環의 支障이 있을 것이다。故로 虛하면 補하고\n것이며 均衡이 같지 아니되면 循環의 支障이\n實하면 瀉하는 것이며 寒하면 溫케 하고 熱하면\n있을 것이다。故로 虛하면 補하고 實하면 瀉\n冷케 하는 것이 醫家의 大道이다。그러나 虛에\n하는 것이며 寒하면 溫케 하고 熱하면 冷\n도 假虛가 있고 實에도 假實이 있고 寒에도\n케 하는 것이 醫家의 大道이다。그러나 虛에\n假寒이 있고 熱에도 假熱이 있다。이 假字는\n도 假虛가 있고 實에도 假實이 있고 寒에도\n醫를 錯誤에 모는 惡質的 存在이다。그래서\n假寒이 있고 熱에도 假熱이 있다。이 假字는\n張仲景의 三百九十七法과 一百十三方이\n醫를 錯誤에 모는 惡質的 存在이다。그래서\n있어서 傷寒 및 雜病을 治療하였으나\n張仲景의 三百九十七法과 一百十三方이\n그 正鴿을 不得하였고 劉河潤, 李東垣, 朱\n있어서 傷寒 및 雜病을 治療하였으나\n丹溪等 數百名醫가 있어서 調理脾脾도 하여\n그 正鴿을 不得하였고 劉河潤, 李東垣, 朱\n보고 溫涼補瀉도 하여 보았으나 亦是 死者는\n丹溪等 數百名醫가 있어서 調理脾脾도 하여\n死하고 生者는 生하였을 뿐 間或 生者를 死\n보고 溫涼補瀉도 하여 보았으나 亦是 死者는\n케 하였을 런지도 모른다。自古及今에 病으로\n死하고 生者는 生하였을 뿐 間或 生者를 死\n죽을 뿐 無病히 죽는 사람은 一人도 없을\n케 하였을 런지도 모른다。自古及今에 病으로\n것이다。우리 醫學이 高度로 發達된다 하면\n죽을 뿐 無病히 죽는 사람은 一人도 없을\n百萬人의 一人이던지 數千萬人의 一人이라\n것이다。우리 醫學이 高度로 發達된다 하면\n도 不死者가 生하여 날 것이다。永久不死者\n百萬人의 一人이던지 數千萬人의 一人이라\n가 나는 때에는 西醫, 東醫를 莫論하고 근\n도 不死者가 生하여 날 것이다。永久不死者\n소리를 칠 짓이다。너무나 脫線的 言語로 放\n가 나는 때에는 西醫, 東醫를 莫論하고 근\n流되어 讀者에게 未安하기로 虛誕한 記論은\n소리를 칠 짓이다。너무나 脫線的 言語로 放\n此에 止하고 正論으로 入하기로 한다。\n流되어 讀者에게 未安하기로 虛誕한 記論은\n例를 舉하면 寒氣가 着於脉外하면 脉寒\n此에 止하고 正論으로 入하기로 한다。\n하게 된다。脉寒하면 縮縮이 된다。추권이 되면\n例를 舉하면 寒氣가 着於脉外하면 脉寒\n脉이 팽기계된다。팽기면 卒然히 痛勢를\n하게 된다。脉寒하면 縮縮이 된다。추권이 되면\n脉이 팽기계된다。팽기면 卒然히 痛勢를\n\n發하여 幾至死境이 된다。 이런 때에 治法은\n內經에 云하되 得炅이면 痛이 止한다 하였다。 經은 더운 것을 말한 것이라 寒에는 溫\n하면 痛이 止한다。 寒中에 附子理中湯을\n쓰면 止痛될 것이오 普通으로 此方을 採用\n할 것이나 此方을 써서도 痛이 不止하는 것은\n엇지 할 것인가 그 論에 대하여 痛이 不止하는 것은\n溫中할 것이다。 또 그 脈診을 하여서 虛하면 補하고 實하면 瀉할 것이다。 그러나 痛\n勢는 尤其하다 이 경우에 醫者는 무슨 方法을 取할 것인가 이에 大法은 不通인 故로\n通하면 治療되는 것이나 이 通의 法을 무슨 方法으로 行하여야 될 것인가 이\n證은 真寒에 틀림없다。 真寒이라 溫藥과\n溫方만 取하다가가는 殺人하기가 十常八九이\n다。 이러한 때에 그 患者의 體質을 判斷하여\n보지 않을 수 없다。 그 體質이 少陽人이라\n하면 熱地黃을 爲君하여 쓰지 않으면 그 病을\n治療할 수 없고 그 體質이 太陰人이라면 麻黃을 爲主하여 쓰지 않으면 그 病을\n治療할 수 없다。 萬一 少陰人인 境遇에는 前\n記 附子理中湯이 適中될 것이며 一貼에 名\n醫의 稱讚이 있을 것이다。 같은 中寒이라 하\n더라도 그 治法이 다른 것은 何故인가 真\n寒은 虛이다。 사람의 五臟六腑에서 寒을 먼저\n받는 部位는 곧 虛한 곳이다。 寒이 同一한\n體內에 侵入하였을 때 受病處는 곧 虛한 部\n位이다。\n太陰人은 肺虛인 故로 寒結肺하여 全身\n의 氣血循環이 되지 아니한다。 이곳에 麻黃의\n發散力으로 集中攻鑿하면 雲散晴天이 될 것이며 少陰人은 脾虛인 故로 寒結脾하여 全\n身의 氣血循環이 되지 아니한다。 이 곳에 附子의\n猛溫力으로 集中攻鑿하면 亦是快差할 것이다。 少陰人은 腎虛인 故로 寒結腎하여 全身의\n氣血循環이 되지 아니한다。 이곳에 熟地黃의 沉\n重力으로 集中攻擊하면 亦是快癒할 것이다。\n그러나 太陰人의 肺虛肝實、少陰人의 脾\n虛腎實 少陽人의 腎虛脾實을 四象醫家에서\n鐵則으로 思考하나 此에도 絶對的이 아닌\n것을 알아야 한다。 森羅萬象 다 같이 人生의\n五臟六腑도 虛實이 各異하거나 어찌 四象\n으로 規定할 수 있을까 그러하나 新醫學의\n血液型을 四個로 分類하는 것과 같이 四象\n으로 萬人을 分類할 수 있다고 본다。 그러나\n四象醫學을 參考하고 證狀醫學을 參考하고\n原因醫學을 參考하여 治療에 萬全을 期하\n도록 努力하여야 할 것이며 純全히 證狀醫\n學으로만도 또는 原因醫學으로만도 四象醫\n學으로만도 完全한 治療를 얻을 수 없는 것은 事\n實이다。 우리 醫者는 三者를 綜合하여 患者를\n治療하여야 할 것이다。 近日 漢方醫學에 있어\n서 經穴探知器는 勿論 經穴이 物質的으로 證明되어 漢醫學界는 勿論 新醫學界까지\n큰 波瀾을 惹起케 되어 있으며 더욱히 四象\n으로 體質針을 研究하여 體質을 檢査하\n는 同時에 이 體質針으로 여러 患者를 治療하는데 七〇%의 效率을 올리고 있다。同\n時에 治療統計를 作成하여 約 一萬名分\n集計를 作成하고 있으니 우리 業者들은 이\n를 模範하여 統計作成을 付託하는 바이다。\n또한 人士는 純金液體를 金絲로 作하여\n人體內에 插入하여 이것으로 精神病患者들을\n治療하여 六、七〇%의 效果를 收하였으며\n그 理論은 純金은 絶對的인 中性으로서 同位\n元素와 原子學體系로서 日本에서도 많이 使用되고 있다 하며 著者自身도 이\n를 使用하여 多數의 效果를 올린 事實이\n있다。\n故로 他人의 處方이던지 理論을 額面\n그대로 받아들이는 것은 없어야 할 것이나 誹謗\n말고 參考하여야 한다。 自己의 所能과 知識만\n믿지 말고 不斷의 努力과 不斷의 研究가\n必要하다고 본다。 李挺著 醫學入門에도 말\n하기를 彼에게 通한 者가 此에게 通하지\n않는다 하고 藥은 固執하지 말라 하였고 古에\n宜한 者라도 今에 不宜하다 하고 草木禽獸라도 學에 齊하여야 한다 하였다。 그 얼마나\n적절한 말인가 보라 草木禽獸라도 學에 資\n한 實驗談 한 토막을 記하여 諸賢에 供하고\n자 한다。\n時期는 六二五動亂 翌年 六月이다。 避難中\n永同邑에 寓居하여 醫療(東方)를 하던 中 同\n邑에서 一里許 되는 部落民 ○○○가 大豆를\n播種中에 蛇咬(뱀에 물렸다)를 當하여 脚大\n如柱하고 精神昏暈이라 治療를 新醫에게\n받았으나 少無效果이라 當時 同居하는 宋\n\n○○氏가 말하기를 쪽제비에게 배운 藥이\n심하여서 그 由來를 물어보았다。\n宋氏말이 二二三年前 夏節에 訪友키 爲\n하여 某處에 가는 途中에 暑炎으로 정자나\n무 아레에서 瀝風하는 中에 大蛇가 쪽제\n비 보금자리에서 그 새끼 三首를 물어 죽\n였는데 어미 쪽제비가 와서 보고 蛇를 逐\n하고 그다음에는 똑같나물잎을 뜨더다가\n쪽제비 새끼 죽은 위에 다가 덮어주고 있음\n으로 宋氏는 이것을 觀望하고 있었다。約三十\n分後에는 죽은 쪽제비 새끼가 바들바들\n사라나서 쪽제비 어미애비가 할아 주어 완\n전히 蘇生되어 다리고 다른 곳으로 가는 것\n을 보고 여기서 蛇咬에는 똑같나물이 藥이\n라는 것을 배웠다。그래서 午後에 親友에\n집에 尋訪하였던바 意外에도 親友子姑가\n蛇咬로 脚을 使用치 못한다 하여서 宋氏는\n即席에서 똑같나무를 採取하여서 맑히 揭\n付케 하고 親友와 川邊에 가서 노다가 四五\n時間經過하여 도라와서 본즉 十分之八은\n差度가 있어서 名醫 소리를 드렸다고 한다。그\n리고 筆者에게 此藥을 勸告하는 것이다。\n當時 特效藥인 石雄黃도 없고 하여서 此藥을\n往診時 搗付케 하였다。果然 神奇藥이었었다。百\n藥이 無效된 이 蛇蛟人은 二過日 만에 完\n差하여 其婦人으로부터 치하를 받은 事實\n이 있었다。萬一 宋氏가 쪽제비에게서 此藥을\n배우지 않았던을 이 忠者는 死亡을 未免하\n였을 것이다。\n또 한 토막은 물도 特效藥이란 것이다。\n서울에서 某人士의 治驗例인데 鷄肉을 먹\n다가 목에 걸려서 幾至死境이라 急히 病\n院에 가서 診察한즉 何等의 滯物이 없고 單\n只 穀道가 膨脹하여서 手術도 못하고 自\n然 療法을 待할 수 밖에 없다 함으로 할\n수 없이 歸家하여 呻吟하는데 水醬이 不入하\n여 幾百도 扶支할 수 없는 사정이다。그래서\n某人士에게 治療를 求하는데 此人士도 目\n見하고 治療方法이 없어서 熟考探思한 끝에\n淸水吐嗽을 勵行케 하였다。無慮十時間에 飲\n水가 自下하여 完治를 보았다는 것이다。이\n것은 冷水로 消炎解毒케 한 것으로 醫者의\n適當한 意思로 死에서 生으로 回還케 한 것\n이다。結論으로 病은 全部 痛症을 發한다 이\n痛症을 除去하는 데는 後通하는 方法을 써야\n하고 通하는 方法은 補不足、瀉有餘하여\n氣血의 균형을 取하여야 한다。此에 發狀、\n原因、四象을 綜合診斷、處方을 하여야 한다\n이것을 付託하는 同時 이만 停筆한다。끝\n圍碁구라부會員募集\n學界 同人으로서 趣味를 通한 親睦을\n더욱 두터옵게 하려는 趣旨에서 漢方圍碁\n구라부를 構成하오니 同好會員은 다음 要\n領에 依하여 葉書로 通報하여 주시앞。\n一、住所、姓名、級數\n(서울市内會員에 限함)\n一、通緞處 本會事務室\n大韓漢方醫學會\n定期集談會開催\n朴盛洙氏를 中心으로 하는 古方研究\n씨클인 大韓漢方醫學會는 이미 二回에\n결친 月例 集談會를 通하여 會員들의\n熱意에 찬 發表會를 깃이는 바 있거나와\n이번에 第三回 月例集談會를 五月五日\n서울市内 會賢洞所在 天保醫院 朴盛洙\n氏宅에서 깃일 것이라는바 回록 거듭\n함에 따라 會員들의 發表比重이 顯著하\n게 높아간다는 會長 朴盛洙氏의 말에\n依하면 同會는 特히 開局藥師가 多數\n參加하여 漢方研究에 놀라울 程度의\n熱意를 보이고 있다 한다。\n이러한 開局藥師 및 洋醫師眉의 要請\n에 依하여 同會에서는 短期 漢方講座\n를 열어서 이미 지난달에 一期를 修\n了하고 現在 二期生을 講習시키고 있",
+  "modern_translation": "통증은 70%이다\n학당 권영식\n내경에서 논한 통증을 들면 갑자기 아프다가\n인간에는 빈부가 있고 체질에는 강약이 있\n는 것이 그치는 자, 혹은 통증이 심하여 쉬지\n다. 인간의 빈부를 개선할 수 있는 것은 정치\n못하게 하는 자, 혹은 눌러서 통증이 그치는 자,\n의 힘이요 체질의 강약을 개선할 수 있는 것은\n혹은 눌러도 무익한 자, 그 아픈 곳이 떨려서\n의학이다. 우리가 의학상으로 볼 때 가난한 자는\n손에 응하게 되는 자, 혹은 앞과 등이 서로\n병이 많고 강한 자는 건강하니 이것이\n당기는 것같이 아픈 자, 혹은 옆구리, 아랫배,\n무슨 까닭일까. 대개 가난한 자는 오직 먹는\n갈빗대가 서로 당기는 것같이 아픈 자, 혹은\n것에만 골몰하여 힘을 쓰지 못하고 굶고 배부름에\n복통이 불두덩과 다리와 배 아귀미까지 당겨\n균형이 없는 관계 때문인 듯으로 상상하고, 강한\n아픈 자, 몸 안팎을 막론하고 오랜 시일을\n사람의 조기는 자신 강력만 믿고 과도한 정력을\n경과하여 쌓였다가 갑자기 통증증을 발하여\n소모하여 거처에 항상함이 없는 대도를 잃는 것으로\n인사불성이 되었다가 다시 살아나는 자, 혹은\n상상된다. 여기서 논하고자 하는 것은 곧 병이다.\n아픈 후에 토하는 자, 혹은 복통이 있다가\n곧 병은 고통이다. 고통은 인간 생활에 고통이\n설사하는 자, 아프고 대소변이 통하지 않는 자,\n아닌 것이 없으며 빈부귀천을 막론하고 고통이\n두통, 어깨와 팔 통증, 손발 통증 등등의 통증으로\n없는 사람이 있을 줄로 상상되나 오직 종교인에게만\n형태가 다르거나 통증동이 있다. 개괄적으로\n없는 듯하다. 그 본\n통증의 이유는 통하면\n다. 병론에 바람은 백병의 근원이라 하였으나\n통하지 않으면 아픈 것이다. 이\n통증은 백병의 증상이다. 경중의 통증은 있을지\n아프고 아프지 않은 원인은 많을 것이며 또한\n언정 통증 없는 병은 희소하다. 통증의 원론은\n통하고 통하지 않는 원인도 많을 것이다. 간단히\n내경의 거통론이다. 그 통증의 종류는\n아프고 아프지 않은 원인을 들면 기혈의\n허다할 것이다. 통증의 이유를 들면 기혈의\n순환과 순환지장에 있고 이 기혈의 순환과\n순환과 순환지장에 있고 이 기혈의 순환과\n순환지장을 논하면 기혈이 균형이 되면\n순환지장을 논하면 기혈이 균형이 되면\n순환이 잘될 것이며 균형이 같지 아니되면\n순환이 잘될 것이며 균형이 같지 아니되면\n순환의 지장이 있을 것이다. 고로 허하면 보하고\n순환의 지장이 있을 것이다. 고로 허하면 보하고\n실하면 사하는 것이며 차면 따뜻하게 하고\n실하면 사하는 것이며 차면 따뜻하게 하고\n열하면 차게 하는 것이 의가의 대도이다. 그러나\n열하면 차게 하는 것이 의가의 대도이다. 그러나\n허에도 가허가 있고 실에도 가실이 있고\n허에도 가허가 있고 실에도 가실이 있고\n차에도 가차가 있고 열에도 가열이 있다. 이\n차에도 가차가 있고 열에도 가열이 있다. 이\n'가'자는 의를 오류에 빠뜨리는 악질적 존재이다.\n'가'자는 의를 오류에 빠뜨리는 악질적 존재이다.\n그래서 장중경의 397법과 113방이\n그래서 장중경의 397법과 113방이\n있어서 상한 및 잡병을 치료하였으나\n있어서 상한 및 잡병을 치료하였으나\n그 정합을 얻지 못하였고 유하윤, 이동원, 주\n그 정합을 얻지 못하였고 유하윤, 이동원, 주\n단계 등 수백 명의 의가 있어서 조리비비도\n단계 등 수백 명의 의가 있어서 조리비비도\n하여 보고 온량보사도 하여 보았으나 역시\n하여 보고 온량보사도 하여 보았으나 역시\n죽은 자는 죽고 산 자는 살았을 뿐 간혹\n죽은 자는 죽고 산 자는 살았을 뿐 간혹\n산 자를 죽게 하였을 런지도 모른다. 자고금금에\n산 자를 죽게 하였을 런지도 모른다. 자고금금에\n병으로 죽을 뿐 무병히 죽는 사람은 한 사람도\n병으로 죽을 뿐 무병히 죽는 사람은 한 사람도\n없을 것이다. 우리 의학이 고도로 발달된다 하면\n없을 것이다. 우리 의학이 고도로 발달된다 하면\n백만 인의 한 사람이던지 수천 만인의 한 사람이라\n백만 인의 한 사람이던지 수천 만인의 한 사람이라\n도 불사자가 살아날 것이다. 영구불사자가\n도 불사자가 살아날 것이다. 영구불사자가\n나는 때에는 서의, 동의를 막론하고 근\n나는 때에는 서의, 동의를 막론하고 근\n소리를 칠 짓이다. 너무나 탈선적 언어로\n소리를 칠 짓이다. 너무나 탈선적 언어로\n방류되어 독자에게 미안하기로 허탄한 기론은\n방류되어 독자에게 미안하기로 허탄한 기론은\n이에 그치고 정론으로 들어가기로 한다.\n이에 그치고 정론으로 들어가기로 한다.\n예를 들면 한기가 맥외에 착하면 맥이\n예를 들면 한기가 맥외에 착하면 맥이\n차하게 된다. 맥이 차하면 수축수축이 된다.\n차하게 된다. 맥이 차하면 수축수축이 된다.\n추권이 되면 맥이 팽기계된다. 팽기면 갑자기\n추권이 되면 맥이 팽기계된다. 팽기면 갑자기\n통증세를\n통증세를\n발하여 거의 죽을 지경에 이른다. 이런 때에\n발하여 거의 죽을 지경에 이른다. 이런 때에\n치법은\n치법은\n내경에 이르되 열을 얻으면 통증이 그친다 하였다.\n내경에 이르되 열을 얻으면 통증이 그친다 하였다.\n경은 더운 것을 말한 것이라 차에는 따뜻하게\n경은 더운 것을 말한 것이라 차에는 따뜻하게\n하면 통증이 그친다. 한중부에 부자리중탕을\n하면 통증이 그친다. 한중부에 부자리중탕을\n쓰면 지통될 것이오 보통으로 이방을\n쓰면 지통될 것이오 보통으로 이방을\n채용할 것이나 이방을 써서도 통증이\n채용할 것이나 이방을 써서도 통증이\n그치지 않는 것은 어찌 할 것인가 그 논에 대하여\n그치지 않는 것은 어찌 할 것인가 그 논에 대하여\n통증이 그치지 않는 것은\n통증이 그치지 않는 것은\n온중할 것이다. 또 그 맥진을 하여서 허하면\n온중할 것이다. 또 그 맥진을 하여서 허하면\n보하고 실하면 사할 것이다. 그러나 통증\n보하고 실하면 사할 것이다. 그러나 통증\n세는 더욱 심하다 이 경우에 의자는 무슨\n세는 더욱 심하다 이 경우에 의자는 무슨\n방법을 취할 것인가 이에 대법은 통하지\n방법을 취할 것인가 이에 대법은 통하지\n않는 고로 통하면 치료되는 것이나 이 통의\n않는 고로 통하면 치료되는 것이나 이 통의\n법을 무슨 방법으로 행하여야 될 것인가 이\n법을 무슨 방법으로 행하여야 될 것인가 이\n증은 진한에 틀림없다. 진한이라 온약과\n증은 진한에 틀림없다. 진한이라 온약과\n온방만 취하다가가는 살인하기가 십상팔구\n온방만 취하다가가는 살인하기가 십상팔구\n이다. 이러한 때에 그 환자의 체질을\n이다. 이러한 때에 그 환자의 체질을\n판단하여 보지 않을 수 없다. 그 체질이\n판단하여 보지 않을 수 없다. 그 체질이\n소양인이라 하면 열지황을 위군하여 쓰지\n소양인이라 하면 열지황을 위군하여 쓰지\n않으면 그 병을 치료할 수 없고 그 체질이\n않으면 그 병을 치료할 수 없고 그 체질이\n태음인이라면 마황을 위주하여 쓰지 않으면\n태음인이라면 마황을 위주하여 쓰지 않으면\n그 병을 치료할 수 없다. 만일 소음인인\n그 병을 치료할 수 없다. 만일 소음인인\n경우에는 전기 부자리중탕이 적중될 것이며\n경우에는 전기 부자리중탕이 적중될 것이며\n한 첩에 명\n한 첩에 명\n의의 칭찬이 있을 것이다. 같은 중한이라\n의의 칭찬이 있을 것이다. 같은 중한이라\n하더라도 그 치법이 다른 것은 어째서인가\n하더라도 그 치법이 다른 것은 어째서인가\n진한은 허이다. 사람의 오장육부에서\n진한은 허이다. 사람의 오장육부에서\n차를 먼저 받는 부위는 곧 허한 곳이다.\n차를 먼저 받는 부위는 곧 허한 곳이다.\n차가 동일한\n차가 동일한\n체내에 침입하였을 때 수병처는 곧 허한\n체내에 침입하였을 때 수병처는 곧 허한\n부위이다.\n부위이다.\n태음인은 폐허인 고로 한이 폐에 결하여\n태음인은 폐허인 고로 한이 폐에 결하여\n전신의 기혈순환이 되지 아니한다. 이곳에\n전신의 기혈순환이 되지 아니한다. 이곳에\n마황의 발산력으로 집중공착하면 운산청천이\n마황의 발산력으로 집중공착하면 운산청천이\n될 것이며 소음인은 비허인 고로 한이 비에\n될 것이며 소음인은 비허인 고로 한이 비에\n결하여 전신의 기혈순환이 되지 아니한다.\n결하여 전신의 기혈순환이 되지 아니한다.\n이곳에 부자의 맹온력으로 집중공착하면\n이곳에 부자의 맹온력으로 집중공착하면\n역시 쾌차할 것이다. 소음인은 신허인 고로\n역시 쾌차할 것이다. 소음인은 신허인 고로\n한이 신에 결하여 전신의 기혈순환이 되지\n한이 신에 결하여 전신의 기혈순환이 되지\n아니한다. 이곳에 숙지황의 침\n아니한다. 이곳에 숙지황의 침\n중력으로 집중공격하면 역시 쾌유할 것이다.\n중력으로 집중공격하면 역시 쾌유할 것이다.\n그러나 태음인의 폐허간실, 소음인의 비\n그러나 태음인의 폐허간실, 소음인의 비\n허신실 소양인의 신허비실을 사상의가에서\n허신실 소양인의 신허비실을 사상의가에서\n철칙으로 사고하나 이에도 절대적이 아닌\n철칙으로 사고하나 이에도 절대적이 아닌\n것을 알아야 한다. 삼라만상 다 같이 인생의\n것을 알아야 한다. 삼라만상 다 같이 인생의\n오장육부도 허실이 각이하거나 어찌 사상으로\n오장육부도 허실이 각이하거나 어찌 사상으로\n규정할 수 있을까 그러하나 신의학에서\n규정할 수 있을까 그러하나 신의학에서\n혈액형을 네 개로 분류하는 것과 같이 사상으로\n혈액형을 네 개로 분류하는 것과 같이 사상으로\n만인을 분류할 수 있다고 본다. 그러나\n만인을 분류할 수 있다고 본다. 그러나\n사상의학을 참고하고 증상의를 참고하고\n사상의학을 참고하고 증상의를 참고하고\n원인의를 참고하여 치료에 만전을\n원인의를 참고하여 치료에 만전을\n기하도록 노력하여야 할 것이며 순전히\n기하도록 노력하여야 할 것이며 순전히\n증상의학으로만도 또는 원인학으로만도\n증상의학으로만도 또는 원인학으로만도\n사상의학으로만도 완전한 치료를 얻을 수 없는 것은\n사상의학으로만도 완전한 치료를 얻을 수 없는 것은\n사실이다. 우리 의자는 세 가지를\n사실이다. 우리 의자는 세 가지를\n종합하여 환자를 치료하여야 할 것이다.\n종합하여 환자를 치료하여야 할 것이다.\n근일 한방의학에 있어서\n근일 한방의학에 있어서\n경혈탐지기는 물론 경혈이 물질적으로\n경혈탐지기는 물론 경혈이 물질적으로\n증명되어 한의학계는 물론 신의학계까지\n증명되어 한의학계는 물론 신의학계까지\n큰 파란을 야기케 되어 있으며 더욱히\n큰 파란을 야기케 되어 있으며 더욱히\n사상으로 체질침을 연구하여 체질을\n사상으로 체질침을 연구하여 체질을\n검사하는 동시에 이 체질침으로 여러\n검사하는 동시에 이 체질침으로 여러\n환자를 치료하는데 70%의 효율을 올리고\n환자를 치료하는데 70%의 효율을 올리고\n있다. 동시에 치료통계를 작성하여 약\n있다. 동시에 치료통계를 작성하여 약\n일만 명분 집계를 작성하고 있으니 우리\n일만 명분 집계를 작성하고 있으니 우리\n업자들은 이를 모범하여 통계작성을\n업자들은 이를 모범하여 통계작성을\n부탁하는 바이다.\n부탁하는 바이다.\n또한 인사는 순금액을 금사로\n또한 인사는 순금액을 금사로\n작하여 인체내에 삽입하여 이것으로\n작하여 인체내에 삽입하여 이것으로\n정신병 환자들을 치료하여 6, 70%의\n정신병 환자들을 치료하여 6, 70%의\n효과를 수하였으며 그 이론은 순금은\n효과를 수하였으며 그 이론은 순금은\n절대적인 중성으로서 동위원소와\n절대적인 중성으로서 동위원소와\n원자학체계로서 일본에서도 많이\n원자학체계로서 일본에서도 많이\n사용되고 있다 하며 저자 자신도 이를\n사용되고 있다 하며 저자 자신도 이를\n사용하여 다수의 효과를 올린 사실이\n사용하여 다수의 효과를 올린 사실이\n있다.\n있다.\n고로 타인의 처방이던지 이론을\n고로 타인의 처방이던지 이론을\n액면 그대로 받아들이는 것은 없어야\n액면 그대로 받아들이는 것은 없어야\n할 것이나 비방 말고 참고하여야 한다.\n할 것이나 비방 말고 참고하여야 한다.\n자기의 소능과 지식만 믿지 말고\n자기의 소능과 지식만 믿지 말고\n부단의 노력과 부단의 연구가\n부단의 노력과 부단의 연구가\n필요하다고 본다. 이정저 의학입문에도\n필요하다고 본다. 이정저 의학입문에도\n말하기를 그에게 통한 자가 그에게\n말하기를 그에게 통한 자가 그에게\n통하지 않는다 하고 약은 고집하지\n통하지 않는다 하고 약은 고집하지\n말라 하였고 고에 의한 자라도\n말라 하였고 고에 의한 자라도\n금에 불의하다 하고 초목금수라도\n금에 불의하다 하고 초목금수라도\n학에 제하여야 한다 하였다. 그 얼마나\n학에 제하여야 한다 하였다. 그 얼마나\n적절한 말인가 보라 초목금수라도\n적절한 말인가 보라 초목금수라도\n학에 자한 실험담 한 토막을\n학에 자한 실험담 한 토막을\n기하여 제현에 공하고자 한다.\n기하여 제현에 공하고자 한다.\n시기는 6.25 동란 이듬해 6월이다.\n시기는 6.25 동란 이듬해 6월이다.\n피난 중 영동읍에 우거하여\n피난 중 영동읍에 우거하여\n의료(동방)를 하던 중 동읍에서\n의료(동방)를 하던 중 동읍에서\n한 리쯤 되는 부락민 ○○○가\n한 리쯤 되는 부락민 ○○○가\n대두를 파종 중에 사교(뱀에 물렸다)를\n대두를 파종 중에 사교(뱀에 물렸다)를\n당하여 다리가 기둥 같고 정신이\n당하여 다리가 기둥 같고 정신이\n혼미이라 치료를 신의사에게\n혼미이라 치료를 신의사에게\n받았으나 조금도 효과가 없어\n받았으나 조금도 효과가 없어\n당시 동거하는 송\n당시 동거하는 송\n○○씨가 말하기를 쪽제비에게 배운 약이\n○○씨가 말하기를 쪽제비에게 배운 약이\n심하여서 그 유래를 물어보았다.\n심하여서 그 유래를 물어보았다.\n송씨 말이 223년 전 하절에\n송씨 말이 223년 전 하절에\n방우키 위하여 모처에 가는\n방우키 위하여 모처에 가는\n도중에 서염으로 정자나\n도중에 서염으로 정자나\n무 아래서 역풍하는 중에\n무 아래서 역풍하는 중에\n대사 쪽제비 보금자리에서\n대사 쪽제비 보금자리에서\n그 새끼 세 머리를 물어\n그 새끼 세 머리를 물어\n죽였는데 어미 쪽제비가 와서\n죽였는데 어미 쪽제비가 와서\n보고 사를 축하고 그다음에는\n보고 사를 축하고 그다음에는\n똑같나물잎을 뜨더다가\n똑같나물잎을 뜨더다가\n쪽제비 새끼 죽은 위에\n쪽제비 새끼 죽은 위에\n다가 덮어주고 있음으로\n다가 덮어주고 있음으로\n송씨는 이것을 관망하고\n송씨는 이것을 관망하고\n있었다. 약 30분 후에는\n있었다. 약 30분 후에는\n죽은 쪽제비 새끼가 바들바들\n죽은 쪽제비 새끼가 바들바들\n사라나서 쪽제비 어미애비가\n사라나서 쪽제비 어미애비가\n할아 주어 완전히 소생되어\n할아 주어 완전히 소생되어\n다리고 다른 곳으로 가는\n다리고 다른 곳으로 가는\n것을 보고 여기서 사교에는\n것을 보고 여기서 사교에는\n똑같나물이 약이라는 것을\n똑같나물이 약이라는 것을\n배웠다. 그래서 오후에\n배웠다. 그래서 오후에\n친우 집에 심방하였던바\n친우 집에 심방하였던바\n의외로도 친우자고가\n의외로도 친우자고가\n사교로 다리를 사용하지\n사교로 다리를 사용하지\n못한다 하여서 송씨는\n못한다 하여서 송씨는\n즉석에서 똑같나무를 채취하여서\n즉석에서 똑같나무를 채취하여서\n맑히 게시케 하고 친우와\n맑히 게시케 하고 친우와\n천변에 가서 노다가\n천변에 가서 노다가\n4, 5시간 경과하여 돌아와서\n4, 5시간 경과하여 돌아와서\n본즉 10분의 8은 차도가\n본즉 10분의 8은 차도가\n있어서 명의 소리를 들었다고\n있어서 명의 소리를 들었다고\n한다. 그리고 필자에게\n한다. 그리고 필자에게\n차약을 권고하는 것이다.\n차약을 권고하는 것이다.\n당시 특효약인 석웅황도\n당시 특효약인 석웅황도\n없고 하여서 차약을\n없고 하여서 차약을\n왕진 시 도부케 하였다.\n왕진 시 도부케 하였다.\n과연 신기약이었었다. 백약이\n과연 신기약이었었다. 백약이\n무효된 이 사교인은 2과\n무효된 이 사교인은 2과\n일 만에 완차하여 그 부인으로부터\n일 만에 완차하여 그 부인으로부터\n치하를 받은 사실이 있었다.\n치하를 받은 사실이 있었다.\n만일 송씨가 쪽제비에게서\n만일 송씨가 쪽제비에게서\n차약을 배우지 않았던을 이\n차약을 배우지 않았던을 이\n충자는 사망을 미면하였을\n충자는 사망을 미면하였을\n것이다.\n것이다.\n또 한 토막은 물도 특효약이란\n또 한 토막은 물도 특효약이란\n것이다. 서울에서 모 인사의\n것이다. 서울에서 모 인사의\n치험례인데 계육을 먹다가\n치험례인데 계육을 먹다가\n목에 걸려서 거의 죽을\n목에 걸려서 거의 죽을\n지경이라 급히 병원에 가서\n지경이라 급히 병원에 가서\n진찰한즉 하등의 체물이 없고\n진찰한즉 하등의 체물이 없고\n단지 곡도가 팽창하여서\n단지 곡도가 팽창하여서\n수술도 못하고 자연\n수술도 못하고 자연\n요법을 대기할 수 밖에\n요법을 대기할 수 밖에\n없다 함으로 할 수 없이\n없다 함으로 할 수 없이\n귀가하여 신음하는데 수장이\n귀가하여 신음하는데 수장이\n불입하여 몇 백도 부지할 수\n불입하여 몇 백도 부지할 수\n없는 사정이다. 그래서\n없는 사정이다. 그래서\n모 인사에게 치료를 구하는데\n모 인사에게 치료를 구하는데\n차 인사도 목견하고\n차 인사도 목견하고\n치료방법이 없어서 숙고탐사한\n치료방법이 없어서 숙고탐사한\n끝에 청수토수를 려행케\n끝에 청수토수를 려행케\n하였다. 무려 10시간에\n하였다. 무려 10시간에\n음수가 자하하여 완치를\n음수가 자하하여 완치를\n보았다는 것이다. 이것은\n보았다는 것이다. 이것은\n냉수로 소염해독케 한\n냉수로 소염해독케 한\n것으로 의자의 적당한\n것으로 의자의 적당한\n의사로 사에서 생으로\n의사로 사에서 생으로\n회환케 한 것이다. 결론으로\n회환케 한 것이다. 결론으로\n병은 전부 통증증을\n병은 전부 통증증을\n발한다 이 통증증을\n발한다 이 통증증을\n제거하는 데는 후통하는\n제거하는 데는 후통하는\n방법을 써야 하고 통하는\n방법을 써야 하고 통하는\n방법은 보부족, 사유여하여\n방법은 보부족, 사유여하여\n기혈의 균형을 취하여야\n기혈의 균형을 취하여야\n한다. 이에 발상, 원인,\n한다. 이에 발상, 원인,\n사상을 종합진단, 처방을\n사상을 종합진단, 처방을\n하여야 한다 이것을\n하여야 한다 이것을\n부탁하는 동시 이만\n부탁하는 동시 이만\n정필한다. 끝\n정필한다. 끝\n바둑구라부 회원 모집\n바둑구라부 회원 모집\n학계 동인으로서 취미를\n학계 동인으로서 취미를\n통한 친목을 더욱\n통한 친목을 더욱\n두터옵게 하려는 취지에서\n두터옵게 하려는 취지에서\n한방바둑구라부를 구성하오니\n한방바둑구라부를 구성하오니\n동호회원은 다음 요령에\n동호회원은 다음 요령에\n의하여 엽서로 통보하여\n의하여 엽서로 통보하여\n주시앞.\n주시앞.\n1. 주소, 성명, 급수\n1. 주소, 성명, 급수\n(서울 시내 회원에 한함)\n(서울 시내 회원에 한함)\n2. 통단처 본회 사무실\n2. 통단처 본회 사무실\n대한한방의학회\n대한한방의학회\n정기집담회 개최\n정기집담회 개최\n박성수 씨를 중심으로\n박성수 씨를 중심으로\n하는 고방연구 씨클인\n하는 고방연구 씨클인\n대한한방의학회는 이미\n대한한방의학회는 이미\n2회에 결친 월례\n2회에 결친 월례\n집담회를 통하여 회원들의\n집담회를 통하여 회원들의\n열의에 찬 발표회를\n열의에 찬 발표회를\n깃이는 바 있거나와\n깃이는 바 있거나와\n이번에 제3회 월례집담회를\n이번에 제3회 월례집담회를\n5월 5일 서울 시내\n5월 5일 서울 시내\n회현동 소재 천보의원\n회현동 소재 천보의원\n박성수 씨 댁에서\n박성수 씨 댁에서\n깃일 것이라는바 회록\n깃일 것이라는바 회록\n거듭함에 따라 회원들의\n거듭함에 따라 회원들의\n발표비중이 현저하게\n발표비중이 현저하게\n높아간다는 회장\n높아간다는 회장\n박성수 씨의 말에\n박성수 씨의 말에\n의하면 동회는 특히\n의하면 동회는 특히\n개국약사가 다수\n개국약사가 다수\n참가하여 한방연구에\n참가하여 한방연구에\n놀라울 정도의 열의를\n놀라울 정도의 열의를\n보이고 있다 한다.\n보이고 있다 한다.\n이러한 개국약사 및\n이러한 개국약사 및\n양의사의 요망에\n양의사의 요망에\n의하여 동회에서는\n의하여 동회에서는\n단기 한방강좌를\n단기 한방강좌를\n열어서 이미 지난달에\n열어서 이미 지난달에\n1기를 수료하고 현재\n1기를 수료하고 현재\n2기생을 강습시키고\n2기생을 강습시키고\n있다.\n있다."
+ },
+ "summary": "본 논문은 \"병의 70%는 통증이다\"라는 제목으로, 통증이 질병의 핵심 증상임을 논한다. 저자는 내경의 거통론을 바탕으로 기혈 순환과 그 지장이 통증의 원인이며, 허하면 보하고 실하면 사하는 것이 의가의 대도라고 설명한다. 그러나 허실, 한열에는 가(假)의 상태가 있어 오진 위험이 있음을 지적하며, 장중경 등 역대 의가들의 치료에도 한계가 있었음을 언급한다. 같은 중한이라도 체질(소양인, 태음인, 소음인)에 따라 부자, 마황, 숙지황 등 치료법이 달라져야 하며, 사상체질, 증상, 원인을 종합한 진단과 치료가 필요하다고 주장한다. 또한 경혈 탐지기, 체질침 연구, 순금 실을 이용한 정신병 치료 등 당대 한의학계의 새로운 시도와 통계를 소개하며, 타인의 처방이나 이론을 맹신하지 말고 부단한 연구와 노력을 기울여야 함을 강조한다. 마지막으로 뱀에 물린 환자에게 똑같나물(쪽제비에게서 배운 약)로 치료한 사례와 닭고기가 목에 걸려 죽을 뻔한 환자를 냉수 토수로 치료한 사례를 들어, 실제 임상에서 창의적 치료가 생명을 구할 수 있음을 보여준다. 결론적으로 모든 병은 통증을 발하며, 통하게 하는 방법(부족을 보하고 유여를 사하여 기혈 균형을 취함)과 종합 진단이 필요함을 당부하며 글을 맺는다.",
+ "scripts": {
+  "podcast_title": "1963년 한의학 논문 소개",
+  "narration": "1963년 대한한의학회지에 실린 권영식의 논문은 병의 칠십 퍼센트는 통증이라고 말합니다. 통증은 단순한 증상이 아니라 질병의 핵심이라는 주장입니다. 저자는 내경의 거통론을 바탕으로 기혈 순환과 그 지장이 통증의 원인이라고 설명합니다. 허하면 보하고 실하면 사하는 것이 의가의 대도라고 말합니다. 그러나 허실과 한열에는 가의 상태가 있어 오진 위험이 있음을 지적합니다. 장중경 등 역대 의가들의 치료에도 한계가 있었다고 말합니다. 같은 중한이라도 체질에 따라 부자, 마황, 숙지황 등 치료법이 달라져야 한다고 주장합니다. 사상체질과 증상, 원인을 종합한 진단과 치료가 필요하다고 말합니다. 경혈 탐지기, 체질침 연구, 순금 실을 이용한 정신병 치료 등 당대 한의학계의 새로운 시도도 소개합니다. 타인의 처방을 맹신하지 말고 부단한 연구와 노력이 필요하다고 강조합니다. 뱀에 물린 환자에게 똑같나물로 치료한 사례와 닭고기가 목에 걸린 환자를 냉수 토수로 치료한 사례를 들려줍니다. 모든 병은 통증을 발하며 통하게 하는 방법과 종합 진단이 필요함을 당부하며 글을 맺습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1963년 대한한의학회지에 실린 권영식의 논문을 함께 살펴보겠습니다. 제목이 병의 칠십 퍼센트는 통증이다인데요, 어떤 내용인지 전문가께서 쉽게 풀어 주시겠어요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 논문은 통증이 단순한 증상이 아니라 질병의 핵심이라고 말합니다. 내경에서 말한 거통론을 바탕으로 기혈 순환과 그 지장이 통증의 원인이라고 설명합니다. 허하면 보하고 실하면 사하는 것이 의가의 대도라고 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "같은 중한이라도 체질에 따라 치료법이 달라진다고 하셨는데, 구체적으로 어떤 체질이 있고 어떻게 다른가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "소양인, 태음인, 소음인으로 나누어 설명합니다. 소양인은 열지황을 위군하여 쓰지 않으면 병을 치료할 수 없고, 태음인은 마황을 위주하여 쓰지 않으면 안 된다고 말합니다. 소음인은 부자리중탕이 적중될 것이라고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "체질마다 허실이 다르다고 하셨는데, 태음인은 폐허, 소음인은 비허와 신허라고 하셨죠. 그런데 이 사상체질 분류가 절대적인 것은 아니라고도 하셨고요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 태음인은 폐허인 고로 한이 폐에 결하여 전신의 기혈순환이 되지 않는다고 말합니다. 소음인은 비허와 신허로 한이 비와 신에 결한다고 합니다. 그러나 오장육부의 허실이 각이할 수 있어 사상으로만 규정할 수 없다고 말합니다. 신의학에서 혈액형을 네 개로 분류하는 것처럼 사상으로 만인을 분류할 수 있다고 보지만, 절대적이지는 않다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 실제 치료는 어떻게 해야 할까요? 사상체질의학만 참고하는 것으로는 부족하다고 하셨죠."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 사상의학을 참고하고 증상의를 참고하고 원인의를 참고하여 치료에 만전을 기하도록 노력해야 한다고 말합니다. 순전히 증상의학으로만도 또는 원인학으로만도 사상의학으로만도 완전한 치료를 얻을 수 없는 것은 사실이라고 합니다. 우리 의자는 세 가지를 종합하여 환자를 치료하여야 할 것이라고 강조합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 논문의 결론을 정리해 주시겠어요. 모든 병이 통증을 발한다는 말씀과 함께 통하게 하는 방법이 중요하다고 하셨죠."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 병은 전부 통증증을 발한다고 말합니다. 이 통증증을 제거하는 데는 후통하는 방법을 써야 하고 통하는 방법은 보부족, 사유여하여 기혈의 균형을 취하여야 한다고 합니다. 이에 발상, 원인, 사상을 종합진단, 처방을 하여야 한다고 당부하며 글을 맺습니다. 이만 정필한다고 말합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1963년 대한한의학회지에 실린 권영식의 논문을 함께 살펴보겠습니다. 제목이 병의 칠십 퍼센트는 통증이다인데요, 어떤 내용인지 전문가께서 쉽게 풀어 주시겠어요.\n\n전문가: 네, 이 논문은 통증이 단순한 증상이 아니라 질병의 핵심이라고 말합니다. 내경에서 말한 거통론을 바탕으로 기혈 순환과 그 지장이 통증의 원인이라고 설명합니다. 허하면 보하고 실하면 사하는 것이 의가의 대도라고 말합니다.\n\n진행자: 같은 중한이라도 체질에 따라 치료법이 달라진다고 하셨는데, 구체적으로 어떤 체질이 있고 어떻게 다른가요?\n\n전문가: 소양인, 태음인, 소음인으로 나누어 설명합니다. 소양인은 열지황을 위군하여 쓰지 않으면 병을 치료할 수 없고, 태음인은 마황을 위주하여 쓰지 않으면 안 된다고 말합니다. 소음인은 부자리중탕이 적중될 것이라고 합니다.\n\n진행자: 체질마다 허실이 다르다고 하셨는데, 태음인은 폐허, 소음인은 비허와 신허라고 하셨죠. 그런데 이 사상체질 분류가 절대적인 것은 아니라고도 하셨고요.\n\n전문가: 네, 태음인은 폐허인 고로 한이 폐에 결하여 전신의 기혈순환이 되지 않는다고 말합니다. 소음인은 비허와 신허로 한이 비와 신에 결한다고 합니다. 그러나 오장육부의 허실이 각이할 수 있어 사상으로만 규정할 수 없다고 말합니다. 신의학에서 혈액형을 네 개로 분류하는 것처럼 사상으로 만인을 분류할 수 있다고 보지만, 절대적이지는 않다고 합니다.\n\n진행자: 그렇다면 실제 치료는 어떻게 해야 할까요? 사상체질의학만 참고하는 것으로는 부족하다고 하셨죠.\n\n전문가: 네, 사상의학을 참고하고 증상의를 참고하고 원인의를 참고하여 치료에 만전을 기하도록 노력해야 한다고 말합니다. 순전히 증상의학으로만도 또는 원인학으로만도 사상의학으로만도 완전한 치료를 얻을 수 없는 것은 사실이라고 합니다. 우리 의자는 세 가지를 종합하여 환자를 치료하여야 할 것이라고 강조합니다.\n\n진행자: 마지막으로 논문의 결론을 정리해 주시겠어요. 모든 병이 통증을 발한다는 말씀과 함께 통하게 하는 방법이 중요하다고 하셨죠.\n\n전문가: 네, 병은 전부 통증증을 발한다고 말합니다. 이 통증증을 제거하는 데는 후통하는 방법을 써야 하고 통하는 방법은 보부족, 사유여하여 기혈의 균형을 취하여야 한다고 합니다. 이에 발상, 원인, 사상을 종합진단, 처방을 하여야 한다고 당부하며 글을 맺습니다. 이만 정필한다고 말합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1963_1_1_95_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 83.69,
+   "bytes": 502365,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1963_1_1_95_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 10,
+   "gap_sec": 0.35,
+   "duration_sec": 174.58,
+   "bytes": 1047693,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "人間에는貧富가있고體質에는強弱이있",
+   "corrected": "人間에는 貧富가 있고 體質에는 強弱이 있",
+   "reason": "띄어쓰기 및 문맥상 '있'으로 교정"
+  },
+  {
+   "ocr": "가止하는者、或痛이 甚하여 不休하는者、痛",
+   "corrected": "가 止하는 者, 或 痛이 甚하여 不休하는 者, 痛",
+   "reason": "띄어쓰기 및 구두점 정리"
+  },
+  {
+   "ocr": "이 甚하여 按(만지는 것) 하지못하게하는",
+   "corrected": "이 甚하여 按(만지는 것) 하지 못하게 하는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "者、或 按하여 痛이 止하는者 或按하여도",
+   "corrected": "者, 或 按하여 痛이 止하는 者, 或 按하여도",
+   "reason": "구두점 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "無益한者、그 痛處가 喘動되어 手에 應하",
+   "corrected": "無益한 者, 그 痛處가 喘動되어 手에 應하게",
+   "reason": "문맥상 '應하게'로 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "게되는者、或앞과 등이 서로 끄리당기는것",
+   "corrected": "되는 者, 或 앞과 등이 서로 끄리당기는 것",
+   "reason": "띄어쓰기 및 문맥 교정"
+  },
+  {
+   "ocr": "같이 痛한者、或 옆구리、아랫배 갈빗대가",
+   "corrected": "같이 痛한 者, 或 옆구리, 아랫배, 갈빗대가",
+   "reason": "구두점 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "서로 끄리당기는 것같이 痛한者、或腹痛이",
+   "corrected": "서로 끄리당기는 것같이 痛한 者, 或 腹痛이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "불두덩과 다리와배 아귀미까지 끄러당기여",
+   "corrected": "불두덩과 다리와 배 아귀미까지 끄러당기여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "痛한者、身内外를 莫論하고 長久한 時日을",
+   "corrected": "痛한 者, 身內外를 莫論하고 長久한 時日을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "經하여 成積하였다가 卒然히 痛症을 發하",
+   "corrected": "經하여 成積하였다가 卒然히 痛症을 發하여",
+   "reason": "문맥상 '發하여'로 교정"
+  },
+  {
+   "ocr": "여 人事不省이되었다가 復生하는者、或痛한",
+   "corrected": "여 人事不省이 되었다가 復生하는 者, 或 痛한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "후에 吐하는者、或腹痛이있다가 泄漏하는",
+   "corrected": "후에 吐하는 者, 或 腹痛이 있다가 泄漏하는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "者:痛하고 大小便이 不通하는者、頭痛、肩臂",
+   "corrected": "者, 痛하고 大小便이 不通하는 者, 頭痛, 肩臂",
+   "reason": "구두점 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "痛、手足痛、等等의 痛으로 形不同 또는 痛",
+   "corrected": "痛, 手足痛, 等等의 痛으로 形不同 또는 痛",
+   "reason": "구두점 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "동이있다。概括的으로 痛의 理由는 通하",
+   "corrected": "동이 있다。概括的으로 痛의 理由는 通하면",
+   "reason": "문맥상 '通하면'으로 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "면 不痛하고 通하지 않으면 痛한것이다。",
+   "corrected": "면 不痛하고 通하지 않으면 痛한 것이다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이 痛不痛의 原因은 許多할것이며 亦通不",
+   "corrected": "이 痛不痛의 原因은 許多할 것이며 亦 通不",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "통하지 않으면 痛한것이다。이 痛不痛의 原因은 許多할것이며 亦通不",
+   "corrected": "통하지 않으면 痛한 것이다。이 痛不痛의 原因은 許多할 것이며 亦 通不",
+   "reason": "중복 구간 띄어쓰기 및 문맥 정리"
+  },
+  {
+   "ocr": "통의 原因도 許多할것이다。 簡單히 痛不痛",
+   "corrected": "通의 原因도 許多할 것이다。簡單히 痛不痛",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "의 原因을 舉하면 氣血의 循環과 循環支",
+   "corrected": "의 原因을 舉하면 氣血의 循環과 循環支",
+   "reason": "원문 유지, 띄어쓰기 확인"
+  },
+  {
+   "ocr": "障에있고 이 氣血의 순환과 순환지장을",
+   "corrected": "障에 있고 이 氣血의 循環과 循環支障을",
+   "reason": "한자어 통일 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "論하면 氣血이 均衡이되면 循環이 잘될것",
+   "corrected": "論하면 氣血이 均衡이 되면 循環이 잘될 것",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이며 均衡이 같아니되면 순환의지장이 있",
+   "corrected": "이며 均衡이 같지 아니되면 循環의 支障이 있",
+   "reason": "문맥상 '같지 아니되면' 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "을것이다。故로 虛하면 補하고 實하면 瀉",
+   "corrected": "을 것이다。故로 虛하면 補하고 實하면 瀉",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "하는 것이며 寒하면 溫케하고 熱하면 冷",
+   "corrected": "하는 것이며 寒하면 溫케 하고 熱하면 冷",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "케하는것이 醫家의 大道이다。그러나 虛에",
+   "corrected": "케 하는 것이 醫家의 大道이다。그러나 虛에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "도 假虛가있고 實에도 假實이있고 寒에도",
+   "corrected": "도 假虛가 있고 實에도 假實이 있고 寒에도",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "假寒이있고 熱에도 假熱이있다。 이 假字는",
+   "corrected": "假寒이 있고 熱에도 假熱이 있다。이 假字는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "醫を 錯誤에 모라 병는 惡質的 存在이다",
+   "corrected": "醫를 錯誤에 모는 惡質的 存在이다",
+   "reason": "일본어 문자 및 오탈자 교정"
+  },
+  {
+   "ocr": "그래서 張仲景의 三百九十七法과 一百十三",
+   "corrected": "그래서 張仲景의 三百九十七法과 一百十三",
+   "reason": "원문 유지, 띄어쓰기 확인"
+  },
+  {
+   "ocr": "方이있어서 傷寒 및 雜病을 治療하였으나",
+   "corrected": "方이 있어서 傷寒 및 雜病을 治療하였으나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그 正鴿을 不得하였고 劉河潤 李東垣 朱",
+   "corrected": "그 正鴿을 不得하였고 劉河潤, 李東垣, 朱",
+   "reason": "인명 간 쉼표 추가 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "丹溪等 數百名醫가있어서 調理脾脾도하셔보",
+   "corrected": "丹溪等 數百名醫가 있어서 調理脾脾도 하여 보",
+   "reason": "띄어쓰기 및 '하셔보'→'하여 보' 교정"
+  },
+  {
+   "ocr": "고 溫涼補瀉도 하여보았으나 亦是 死者는",
+   "corrected": "고 溫涼補瀉도 하여 보았으나 亦是 死者는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "死하고 生者は 生하였을분 間或生者を 死",
+   "corrected": "死하고 生者는 生하였을 뿐 間或 生者를 死",
+   "reason": "오탈자 '分'→'뿐' 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "케하였을론지도 모른다。自古及今에 病으로",
+   "corrected": "케 하였을 런지도 모른다。自古及今에 病으로",
+   "reason": "띄어쓰기 및 '론'→'런' 교정"
+  },
+  {
+   "ocr": "죽을분 無病히 죽는사람은 一人도 없을것",
+   "corrected": "죽을 뿐 無病히 죽는 사람은 一人도 없을 것",
+   "reason": "오탈자 '分'→'뿐' 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "이다。 우리 醫學이 高度로 發達된다하면",
+   "corrected": "이다。우리 醫學이 高度로 發達된다 하면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "百萬人의 一人이던지 數千萬人의 一人이라",
+   "corrected": "百萬人의 一人이던지 數千萬人의 一人이라",
+   "reason": "원문 유지, 띄어쓰기 확인"
+  },
+  {
+   "ocr": "도 不死者가 生하여 날것이다 永久不死者",
+   "corrected": "도 不死者가 生하여 날 것이다。永久不死者",
+   "reason": "띄어쓰기 및 구두점 교정"
+  },
+  {
+   "ocr": "가 나는때에는 西醫 東醫를 莫論하고 근",
+   "corrected": "가 나는 때에는 西醫, 東醫를 莫論하고 근",
+   "reason": "띄어쓰기 및 쉼표 추가"
+  },
+  {
+   "ocr": "소리를 칠짓이다。너무나 脫線的言語로 放",
+   "corrected": "소리를 칠 짓이다。너무나 脫線的 言語로 放",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "流되어 讀者에게 未安하기로 虚誕한 記論",
+   "corrected": "流되어 讀者에게 未安하기로 虛誕한 記論",
+   "reason": "한자 '虚'→'虛' 교정"
+  },
+  {
+   "ocr": "은 此에 止하고 正論으로 入하기로한다。",
+   "corrected": "은 此에 止하고 正論으로 入하기로 한다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "例를 舉하면 寒氣가 着於脉外하면 脉寒",
+   "corrected": "例를 舉하면 寒氣가 着於脉外하면 脉寒",
+   "reason": "원문 유지, 띄어쓰기 확인"
+  },
+  {
+   "ocr": "하게된다。脉寒하면縮縮이된다。추권이되면",
+   "corrected": "하게 된다。脉寒하면 縮縮이 된다。추권이 되면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "脉이 팽기계된다。 팽기면 卒然히 痛勢를",
+   "corrected": "脉이 팽기계된다。팽기면 卒然히 痛勢를",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이런대에",
+   "corrected": "이런 때에",
+   "reason": "문맥상 '때에'가 자연스러움"
+  },
+  {
+   "ocr": "得炅",
+   "corrected": "得炅",
+   "reason": "원문 유지, 문맥상 '炅(따뜻할 경)'으로 판단"
+  },
+  {
+   "ocr": "경은 더운것을 말한것이라",
+   "corrected": "經은 더운 것을 말한 것이라",
+   "reason": "띄어쓰기 및 조사 보정"
+  },
+  {
+   "ocr": "不止하는과",
+   "corrected": "不止하는 것은",
+   "reason": "문맥상 '것은'으로 교정"
+  },
+  {
+   "ocr": "대라",
+   "corrected": "대하여",
+   "reason": "문맥상 '대하여'로 판독"
+  },
+  {
+   "ocr": "不止하는과",
+   "corrected": "不止하는 것은",
+   "reason": "중복 출현, 동일하게 교정"
+  },
+  {
+   "ocr": "脉診",
+   "corrected": "脈診",
+   "reason": "한자 표기 정정"
+  },
+  {
+   "ocr": "尤其하다",
+   "corrected": "尤其하다",
+   "reason": "원문 유지, '더욱 심하다'의 뜻으로 판단"
+  },
+  {
+   "ocr": "何故인가",
+   "corrected": "何故인가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "虚이다",
+   "corrected": "虛이다",
+   "reason": "한의학 용어 '虛'로 정정"
+  },
+  {
+   "ocr": "먹저",
+   "corrected": "먼저",
+   "reason": "문맥상 '먼저'로 교정"
+  },
+  {
+   "ocr": "受湯處",
+   "corrected": "受病處",
+   "reason": "문맥상 '병을 받는 곳'으로 교정"
+  },
+  {
+   "ocr": "아니된다",
+   "corrected": "되지 아니한다",
+   "reason": "문맥상 자연스러운 표현으로 교정"
+  },
+  {
+   "ocr": "이구에",
+   "corrected": "이 곳에",
+   "reason": "문맥상 '이 곳에'로 교정"
+  },
+  {
+   "ocr": "亦是快差할것이다",
+   "corrected": "亦是快差할 것이다",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "않이된다",
+   "corrected": "되지 아니한다",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "太陰人의 肺虛肝實、少陰人의 脾",
+   "corrected": "太陰人의 肺虛肝實、少陰人의 脾",
+   "reason": "원문 유지, 쉼표 표기 유지"
+  },
+  {
+   "ocr": "絕對的이",
+   "corrected": "絶對的이",
+   "reason": "한자 표기 정정"
+  },
+  {
+   "ocr": "森羅萬象다",
+   "corrected": "森羅萬象 다",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "人生의",
+   "corrected": "人生의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "各異하거나",
+   "corrected": "各異하거나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "엇지",
+   "corrected": "어찌",
+   "reason": "문맥상 '어찌'로 교정"
+  },
+  {
+   "ocr": "分類하는것과",
+   "corrected": "分類하는 것과",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "萬人을",
+   "corrected": "萬人을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "期하",
+   "corrected": "期하",
+   "reason": "원문 유지, '期하도록'의 줄임으로 판단"
+  },
+  {
+   "ocr": "純全히",
+   "corrected": "純全히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "불수없는것은",
+   "corrected": "얻을 수 없는 것은",
+   "reason": "문맥상 '얻을 수 없는 것은'으로 교정"
+  },
+  {
+   "ocr": "事",
+   "corrected": "事",
+   "reason": "원문 유지, 다음 줄 '實'과 연결"
+  },
+  {
+   "ocr": "三者綜合하여",
+   "corrected": "三者를 綜合하여",
+   "reason": "문맥상 조사 보충"
+  },
+  {
+   "ocr": "勿論 經穴穴이",
+   "corrected": "勿論 經穴이",
+   "reason": "중복된 '穴' 삭제"
+  },
+  {
+   "ocr": "物質的으",
+   "corrected": "物質的으로",
+   "reason": "탈락된 '로' 보충"
+  },
+  {
+   "ocr": "證明되어",
+   "corrected": "證明되어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "波紡을",
+   "corrected": "波瀾을",
+   "reason": "문맥상 '波瀾'으로 교정"
+  },
+  {
+   "ocr": "惹起케",
+   "corrected": "惹起케",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "더욱히",
+   "corrected": "더욱히",
+   "reason": "원문 유지, '더욱이'의 변형으로 판단"
+  },
+  {
+   "ocr": "體質을 檢查하",
+   "corrected": "體質을 檢査하",
+   "reason": "한자 표기 정정"
+  },
+  {
+   "ocr": "七〇%의 効率을 울리고있다",
+   "corrected": "七〇%의 效率을 올리고 있다",
+   "reason": "문맥상 '效率을 올리고 있다'로 교정"
+  },
+  {
+   "ocr": "約一萬名分",
+   "corrected": "約 一萬名分",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "集計를 作成하고있으니",
+   "corrected": "集計를 作成하고 있으니",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "이를、模範하여",
+   "corrected": "이를 模範하여",
+   "reason": "불필요한 쉼표 삭제"
+  },
+  {
+   "ocr": "統計作成을 付託하는 바이다",
+   "corrected": "統計作成을 付託하는 바이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "또한 人士는",
+   "corrected": "또한 人士는",
+   "reason": "원문 유지, 문맥상 '어떤 인사'로 판단"
+  },
+  {
+   "ocr": "純金液體를",
+   "corrected": "純金液體를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "金絲로 作하여",
+   "corrected": "金絲로 作하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "挿入하여",
+   "corrected": "插入하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "精神病患者들",
+   "corrected": "精神病患者들",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "六、七〇%의 効果률",
+   "corrected": "六、七〇%의 效果를",
+   "reason": "한자 '效果' 및 조사 교정"
+  },
+  {
+   "ocr": "收하였으며",
+   "corrected": "收하였으며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "中性으로",
+   "corrected": "中性으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同位 元素",
+   "corrected": "同位元素",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "原子學體系로서",
+   "corrected": "原子學體系로서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "使用되고있다하며",
+   "corrected": "使用되고 있다 하며",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "箴者自身도",
+   "corrected": "著者自身도",
+   "reason": "문맥상 '著者'로 교정"
+  },
+  {
+   "ocr": "使用하여",
+   "corrected": "使用하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "効果를 을린",
+   "corrected": "效果를 올린",
+   "reason": "문맥상 '效果를 올린'으로 교정"
+  },
+  {
+   "ocr": "事實이",
+   "corrected": "事實이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "故로",
+   "corrected": "故로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "他人의 處方이던지",
+   "corrected": "他人의 處方이던지",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "理論을 額面",
+   "corrected": "理論을 額面",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그대로 받아들이는것은",
+   "corrected": "그대로 받아들이는 것은",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "없이될것이나",
+   "corrected": "없어야 할 것이나",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "誹謗",
+   "corrected": "誹謗",
+   "reason": "원문 유지, '비방'의 뜻"
+  },
+  {
+   "ocr": "말고 參考하여야한다",
+   "corrected": "말고 參考하여야 한다",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "自己的",
+   "corrected": "自己의",
+   "reason": "문맥상 '自己의'로 교정"
+  },
+  {
+   "ocr": "所能과 知識만민지",
+   "corrected": "所能과 知識만 믿지",
+   "reason": "문맥상 '믿지'로 교정"
+  },
+  {
+   "ocr": "不斷의 努力과 不斷의 研究",
+   "corrected": "不斷의 努力과 不斷의 研究",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "必要하다고본다",
+   "corrected": "必要하다고 본다",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "李挺著醫學入門에도",
+   "corrected": "李挺著 醫學入門에도",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "말하기를 彼에게 通한 者가 此에게 通하지",
+   "corrected": "말하기를 彼에게 通한 者가 此에게 通하지",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "않는다하고",
+   "corrected": "않는다 하고",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "藥은 固執하지말라하였고",
+   "corrected": "藥은 固執하지 말라 하였고",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "古예",
+   "corrected": "古에",
+   "reason": "문맥상 '古에'로 교정"
+  },
+  {
+   "ocr": "宜한 者라도 今예",
+   "corrected": "宜한 者라도 今에",
+   "reason": "문맥상 '今에'로 교정"
+  },
+  {
+   "ocr": "不宜하다하고",
+   "corrected": "不宜하다 하고",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "草木禽獸라도 學에 齊하여야한다",
+   "corrected": "草木禽獸라도 學에 齊하여야 한다",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "그얼마나",
+   "corrected": "그 얼마나",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "적절한 말인가보라",
+   "corrected": "적절한 말인가 보라",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "草木禽獸라도 學에 資한",
+   "corrected": "草木禽獸라도 學에 資한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "實驗談한토막을",
+   "corrected": "實驗談 한 토막을",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "記하여 諸賢에 供하고",
+   "corrected": "記하여 諸賢에 供하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "자한다",
+   "corrected": "자 한다",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "時期是",
+   "corrected": "時期는",
+   "reason": "문맥상 '時期는'으로 교정"
+  },
+  {
+   "ocr": "六二五動亂 翌年六月이다",
+   "corrected": "六二五動亂 翌年 六月이다",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "避難中",
+   "corrected": "避難中",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "永同邑에 寓居하여",
+   "corrected": "永同邑에 寓居하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "醫療(東方)를하던 中同",
+   "corrected": "醫療(東方)를 하던 中 同",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "邑에서 一里許되는",
+   "corrected": "邑에서 一里許 되는",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "部落民○○○가",
+   "corrected": "部落民 ○○○가",
+   "reason": "띄어쓰기 보정, 이름은 판독 불명"
+  },
+  {
+   "ocr": "大豆를",
+   "corrected": "大豆를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "播種中예",
+   "corrected": "播種中에",
+   "reason": "문맥상 '播種中에'로 교정"
+  },
+  {
+   "ocr": "蛇咬(병에물었다)를",
+   "corrected": "蛇咬(뱀에 물렸다)를",
+   "reason": "문맥상 '뱀에 물렸다'로 교정"
+  },
+  {
+   "ocr": "當하여",
+   "corrected": "當하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "脚大如柱하고",
+   "corrected": "脚大如柱하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "精神昏暈이라",
+   "corrected": "精神昏暈이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治療量 新醫에게",
+   "corrected": "治療를 新醫에게",
+   "reason": "문맥상 '治療를'로 교정"
+  },
+  {
+   "ocr": "받았으나",
+   "corrected": "받았으나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "少無效果이라",
+   "corrected": "少無效果이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "當時 同居하는 宋",
+   "corrected": "當時 同居하는 宋",
+   "reason": "원문 유지, 이름은 판독 불명"
+  },
+  {
+   "ocr": "○○氏が",
+   "corrected": "○○氏가",
+   "reason": "일본어 조사 'が'를 한국어 '가'로 교정"
+  },
+  {
+   "ocr": "쪽제비에게",
+   "corrected": "쪽제비에게",
+   "reason": "문맥상 '쪽제비에게'로 유지(판독 오류 아님)"
+  },
+  {
+   "ocr": "二二三年前",
+   "corrected": "二二年前",
+   "reason": "문맥상 '22년 전'으로 추정, '二二三年前'은 오기로 판단"
+  },
+  {
+   "ocr": "정자나",
+   "corrected": "정자나",
+   "reason": "원문 유지(판독 오류 아님)"
+  },
+  {
+   "ocr": "무 아레에서",
+   "corrected": "나무 아래에서",
+   "reason": "'아레'는 '아래'의 오기, '무'는 '나무'의 앞부분 누락으로 추정"
+  },
+  {
+   "ocr": "瀝風하는",
+   "corrected": "瀝風하는",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "쪽제",
+   "corrected": "쪽제",
+   "reason": "줄바꿈으로 인한 분리, '쪽제비'로 이어짐"
+  },
+  {
+   "ocr": "그새끼",
+   "corrected": "그 새끼",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "쪽제비가와서",
+   "corrected": "쪽제비가 와서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "똑같나물잎을",
+   "corrected": "똑같나물 잎을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "뜨더다가",
+   "corrected": "뜯어다가",
+   "reason": "'뜨다'는 '뜯다'의 오기로 판단"
+  },
+  {
+   "ocr": "쪽제비새끼",
+   "corrected": "쪽제비 새끼",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "덮어주고있음으로",
+   "corrected": "덮어주고 있음으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "宋氏는",
+   "corrected": "宋氏는",
+   "reason": "원문 유지(판독 오류 아님)"
+  },
+  {
+   "ocr": "觀望하고",
+   "corrected": "觀望하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "約三十",
+   "corrected": "約三十",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "分後에는",
+   "corrected": "分後에는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "쪽 제비",
+   "corrected": "쪽제비",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "바들 바들",
+   "corrected": "바들바들",
+   "reason": "부사 붙여쓰기 교정"
+  },
+  {
+   "ocr": "사라나서",
+   "corrected": "살아나서",
+   "reason": "'사라다'는 '살다'의 활용형 오기로 판단"
+  },
+  {
+   "ocr": "쪽제비어미애비가",
+   "corrected": "쪽제비 어미애비가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "할아",
+   "corrected": "핥아",
+   "reason": "문맥상 '핥아'로 추정"
+  },
+  {
+   "ocr": "蘇生되여",
+   "corrected": "蘇生되어",
+   "reason": "'되여'는 '되어'의 오기"
+  },
+  {
+   "ocr": "다리고",
+   "corrected": "데리고",
+   "reason": "'다리다'는 '데리다'의 오기로 판단"
+  },
+  {
+   "ocr": "쪽제비가와서",
+   "corrected": "쪽제비가 와서",
+   "reason": "중복 구간 띄어쓰기 교정"
+  },
+  {
+   "ocr": "蛇咬에는",
+   "corrected": "蛇咬에는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "똑같나물이",
+   "corrected": "똑같나물이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "親友에",
+   "corrected": "親友의",
+   "reason": "'에'는 '의'의 오기로 판단"
+  },
+  {
+   "ocr": "子姑가",
+   "corrected": "子姑가",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "使用치",
+   "corrected": "使用치",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "即席에서",
+   "corrected": "即席에서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "똑같나무를",
+   "corrected": "똑같나무를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "採取하여서",
+   "corrected": "採取하여서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "맑히",
+   "corrected": "맑히",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "揭付케",
+   "corrected": "揭付케",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "川邊에",
+   "corrected": "川邊에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "노다가",
+   "corrected": "놀다가",
+   "reason": "'놀다'의 활용형 오기로 판단"
+  },
+  {
+   "ocr": "四五",
+   "corrected": "四五",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "時間經過하여",
+   "corrected": "時間經過하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "도라와서",
+   "corrected": "돌아와서",
+   "reason": "'도라오다'는 '돌아오다'의 오기"
+  },
+  {
+   "ocr": "十分之八은",
+   "corrected": "十分之八은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "差度가",
+   "corrected": "差度가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "드렸다고",
+   "corrected": "드렸다고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "勸告하는",
+   "corrected": "勸告하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "石雄黃도",
+   "corrected": "石雄黃도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "往診時搗付케",
+   "corrected": "往診時 搗付케",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "果然神奇藥이었었다",
+   "corrected": "果然 神奇藥이었었다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "百藥이",
+   "corrected": "百藥이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "無效된",
+   "corrected": "無效된",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "蛇蛟人은",
+   "corrected": "蛇蛟人은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二過日",
+   "corrected": "二過日",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "完差하여",
+   "corrected": "完差하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "其婦人으로부터",
+   "corrected": "其婦人으로부터",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "事實이있었다",
+   "corrected": "事實이 있었다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "萬一宋氏が",
+   "corrected": "萬一 宋氏가",
+   "reason": "일본어 조사 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "쪽제비에게서",
+   "corrected": "쪽제비에게서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "此藥을",
+   "corrected": "此藥을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "배우지않았던을",
+   "corrected": "배우지 않았던을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이 忠者는",
+   "corrected": "이 忠者는",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "死亡을",
+   "corrected": "死亡을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "未免하",
+   "corrected": "未免하",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "였을것이다",
+   "corrected": "였을 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "또 한토막은",
+   "corrected": "또 한 토막은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "물도",
+   "corrected": "물도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "特效藥이란",
+   "corrected": "特效藥이란",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "某人士的",
+   "corrected": "某人士의",
+   "reason": "'的'은 '의'의 오기로 판단"
+  },
+  {
+   "ocr": "治驗例인데",
+   "corrected": "治驗例인데",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鶏肉을",
+   "corrected": "鷄肉을",
+   "reason": "'鶏'는 '鷄'의 오기로 판단"
+  },
+  {
+   "ocr": "목에",
+   "corrected": "목에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "걸려서",
+   "corrected": "걸려서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "幾至死境이라",
+   "corrected": "幾至死境이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "急히",
+   "corrected": "急히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "病院에",
+   "corrected": "病院에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "診察한즉",
+   "corrected": "診察한즉",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "何等의",
+   "corrected": "何等의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "滯物이없고",
+   "corrected": "滯物이 없고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "單只",
+   "corrected": "單只",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "穀道가",
+   "corrected": "穀道가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "膨脹하여서",
+   "corrected": "膨脹하여서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "手術도",
+   "corrected": "手術도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "못하고",
+   "corrected": "못하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自然",
+   "corrected": "自然",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "療法을",
+   "corrected": "療法을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "待할수",
+   "corrected": "待할 수",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "밖에없다",
+   "corrected": "밖에 없다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "함으로",
+   "corrected": "함으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "할수",
+   "corrected": "할 수",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "없이",
+   "corrected": "없이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "歸家하여",
+   "corrected": "歸家하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "呻吟하는데",
+   "corrected": "呻吟하는데",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "水醬이",
+   "corrected": "水醬이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "不入하여",
+   "corrected": "不入하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "幾百도",
+   "corrected": "幾百도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "扶支할수없는",
+   "corrected": "扶支할 수 없는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "사정이다",
+   "corrected": "사정이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그래서",
+   "corrected": "그래서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "某人士에게",
+   "corrected": "某人士에게",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治療를",
+   "corrected": "治療를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "求하는데",
+   "corrected": "求하는데",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "此人士도",
+   "corrected": "此人士도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "目見하고",
+   "corrected": "目見하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治療方法이없어서",
+   "corrected": "治療方法이 없어서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "熟考探思한",
+   "corrected": "熟考探思한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "끝에",
+   "corrected": "끝에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "清水舍嗽을",
+   "corrected": "淸水吐嗽을",
+   "reason": "'舍'는 '吐'의 오기로 판단, '淸水'로 교정"
+  },
+  {
+   "ocr": "勵行케",
+   "corrected": "勵行케",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "無慮十時間に",
+   "corrected": "無慮十時間에",
+   "reason": "일본어 조사 'に'를 한국어 '에'로 교정"
+  },
+  {
+   "ocr": "飲水가",
+   "corrected": "飲水가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自下하여",
+   "corrected": "自下하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "完治를",
+   "corrected": "完治를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "보았다는것이다",
+   "corrected": "보았다는 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이것은",
+   "corrected": "이것은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "冷水로",
+   "corrected": "冷水로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "消炎解毒케",
+   "corrected": "消炎解毒케",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "한 것으로",
+   "corrected": "한 것으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "醫者的",
+   "corrected": "醫者的",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "適當한",
+   "corrected": "適當한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "意思로",
+   "corrected": "意思로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "死에서",
+   "corrected": "死에서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "生으로",
+   "corrected": "生으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "回還케",
+   "corrected": "回還케",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "한것",
+   "corrected": "한 것",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이다",
+   "corrected": "이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "結論으로",
+   "corrected": "結論으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "病은全部",
+   "corrected": "病은 全部",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "痛症을",
+   "corrected": "痛症을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "發한다",
+   "corrected": "發한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이痛症을",
+   "corrected": "이 痛症을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "除去하는데는",
+   "corrected": "除去하는 데는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "後通하는",
+   "corrected": "後通하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "方法을써야",
+   "corrected": "方法을 써야",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "하고",
+   "corrected": "하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "通하는",
+   "corrected": "通하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "方法は",
+   "corrected": "方法은",
+   "reason": "일본어 조사 'は'를 한국어 '은'으로 교정"
+  },
+  {
+   "ocr": "補不足",
+   "corrected": "補不足",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "瀉有餘하여",
+   "corrected": "瀉有餘하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "氣血의",
+   "corrected": "氣血의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "균형을",
+   "corrected": "균형을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "取하여야",
+   "corrected": "取하여야",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "한다",
+   "corrected": "한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "此에",
+   "corrected": "此에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "發狀",
+   "corrected": "發狀",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "原因",
+   "corrected": "原因",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "四象을",
+   "corrected": "四象을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "綜合診斷",
+   "corrected": "綜合診斷",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "處方을",
+   "corrected": "處方을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하여야",
+   "corrected": "하여야",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "한다",
+   "corrected": "한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이것을",
+   "corrected": "이것을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "付託하는",
+   "corrected": "付託하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同時",
+   "corrected": "同時",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이만",
+   "corrected": "이만",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "停筆한다",
+   "corrected": "停筆한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "끝",
+   "corrected": "끝",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "圍碁구라부會員募集",
+   "corrected": "圍碁구라부 會員募集",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "學界",
+   "corrected": "學界",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同人으로서",
+   "corrected": "同人으로서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "趣味를",
+   "corrected": "趣味를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "通한",
+   "corrected": "通한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "親睦을",
+   "corrected": "親睦을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "더욱",
+   "corrected": "더욱",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "두터옵게",
+   "corrected": "두터옵게",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하려는",
+   "corrected": "하려는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "趣旨에서",
+   "corrected": "趣旨에서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "漢方圍碁",
+   "corrected": "漢方圍碁",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "구라부를",
+   "corrected": "구라부를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "構成하오니",
+   "corrected": "構成하오니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同好會員은",
+   "corrected": "同好會員은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다음",
+   "corrected": "다음",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "要領에",
+   "corrected": "要領에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "依하여",
+   "corrected": "依하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "葉書로",
+   "corrected": "葉書로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "通報하여",
+   "corrected": "通報하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "주시앞",
+   "corrected": "주시옵",
+   "reason": "'앞'은 '옵'의 오기로 판단"
+  },
+  {
+   "ocr": "一",
+   "corrected": "一",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "住所",
+   "corrected": "住所",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "姓名",
+   "corrected": "姓名",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "級數",
+   "corrected": "級數",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "서울市内會員に限함",
+   "corrected": "서울市内會員에 限함",
+   "reason": "일본어 조사 'に'를 한국어 '에'로 교정"
+  },
+  {
+   "ocr": "通緞處",
+   "corrected": "通緞處",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "本會事務室",
+   "corrected": "本會事務室",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大韓漢方醫學會",
+   "corrected": "大韓漢方醫學會",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "定期集談會開催",
+   "corrected": "定期集談會開催",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "朴盛洙氏를",
+   "corrected": "朴盛洙氏를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "中心으로",
+   "corrected": "中心으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하는",
+   "corrected": "하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "古方研究",
+   "corrected": "古方研究",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "씨클인",
+   "corrected": "씨클인",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이미",
+   "corrected": "이미",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二回에",
+   "corrected": "二回에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "결친",
+   "corrected": "거친",
+   "reason": "'결치다'는 '거치다'의 오기로 판단"
+  },
+  {
+   "ocr": "月例",
+   "corrected": "月例",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "集談會를",
+   "corrected": "集談會를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "통하여",
+   "corrected": "통하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "會員들의",
+   "corrected": "會員들의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "熱意에찬",
+   "corrected": "熱意에 찬",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "發表會를",
+   "corrected": "發表會를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "깃이는바",
+   "corrected": "깃이는 바",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "있거나와",
+   "corrected": "있거나와",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이번에",
+   "corrected": "이번에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "第三回",
+   "corrected": "第三回",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "月例集談會를",
+   "corrected": "月例集談會를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "五月五日",
+   "corrected": "五月五日",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "서울市内",
+   "corrected": "서울市内",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "會賢洞所在",
+   "corrected": "會賢洞所在",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "天保醫院",
+   "corrected": "天保醫院",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "朴盛洙氏宅에서",
+   "corrected": "朴盛洙氏宅에서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "깃일",
+   "corrected": "깃일",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "것이라는바",
+   "corrected": "것이라는바",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "回록",
+   "corrected": "回록",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "거듭",
+   "corrected": "거듭",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "함에",
+   "corrected": "함에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "따라",
+   "corrected": "따라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "會員들의",
+   "corrected": "會員들의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "發表比重이",
+   "corrected": "發表比重이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "顯著하",
+   "corrected": "顯著하",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "게",
+   "corrected": "게",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "높아간다는",
+   "corrected": "높아간다는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "會長",
+   "corrected": "會長",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "朴盛洙氏의",
+   "corrected": "朴盛洙氏의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "말에",
+   "corrected": "말에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "依하면",
+   "corrected": "依하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同會는",
+   "corrected": "同會는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "特히",
+   "corrected": "特히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "開局藥師가",
+   "corrected": "開局藥師가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "多數",
+   "corrected": "多數",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "參加하여",
+   "corrected": "參加하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "漢方研究에",
+   "corrected": "漢方研究에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "놀라울",
+   "corrected": "놀라울",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "程度의",
+   "corrected": "程度의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "熱意를",
+   "corrected": "熱意를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "보이고있다한다",
+   "corrected": "보이고 있다 한다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이러한",
+   "corrected": "이러한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "開局藥師및",
+   "corrected": "開局藥師 및",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "洋醫師眉의",
+   "corrected": "洋醫師眉의",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "要請에",
+   "corrected": "要請에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "依하여",
+   "corrected": "依하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同會에서는",
+   "corrected": "同會에서는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "短期",
+   "corrected": "短期",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "漢方講座를",
+   "corrected": "漢方講座를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "열어서",
+   "corrected": "열어서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이미",
+   "corrected": "이미",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "지난달에",
+   "corrected": "지난달에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一期를",
+   "corrected": "一期를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "完了하고",
+   "corrected": "完了하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "現在",
+   "corrected": "現在",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二期生을",
+   "corrected": "二期生을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "講習시키고",
+   "corrected": "講習시키고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "있",
+   "corrected": "있",
+   "reason": "원문 유지"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 제목부",
+   "issue": "‘%는 痛症이다’ 앞의 ‘1-14’ 등 헤더와 제목 관계가 불명확함",
+   "detail": "헤더 ‘1-14’와 제목 ‘%는 痛症이다’의 연결 및 저자 표기 ‘鶴堂·權 英 植’의 정확성 확인 필요"
+  },
+  {
+   "location": "page 1 본문 초반",
+   "issue": "‘이나 內經所論의 痛을 舉하면 卒然痛하다’ 앞 문장이 잘려 있음",
+   "detail": "앞 줄의 ‘인간에는…’과 이어지는지, 또는 제목부와의 관계 확인 필요"
+  },
+  {
+   "location": "page 1 중반",
+   "issue": "‘喘動되어’의 표기",
+   "detail": "‘喘動’이 한의학 용어로 적절한지, 또는 ‘戰動’ 등 다른 글자 가능성 검토"
+  },
+  {
+   "location": "page 1 중반",
+   "issue": "‘끄리당기는’의 표기",
+   "detail": "‘끌어당기는’의 방언/오기 가능성, 원문 표기 유지 여부 확인"
+  },
+  {
+   "location": "page 1 중반",
+   "issue": "‘아귀미까지’의 표기",
+   "detail": "‘아귀미’가 신체 부위 명칭으로 적절한지, 또는 ‘아랫배’ 등 다른 표기 가능성 검토"
+  },
+  {
+   "location": "page 1 중반",
+   "issue": "‘強考의 早死’",
+   "detail": "‘強考’가 ‘強者’ 또는 다른 뜻의 오기인지 확인 필요"
+  },
+  {
+   "location": "page 1 중반",
+   "issue": "‘勝力에 莫하고’",
+   "detail": "‘勝力’의 의미와 ‘莫하고’ 표현의 적절성 검토"
+  },
+  {
+   "location": "page 1 중반",
+   "issue": "‘泄漏하는’의 표기",
+   "detail": "‘泄漏’가 ‘泄瀉’ 등 다른 용어의 오기인지 확인"
+  },
+  {
+   "location": "page 1 중반",
+   "issue": "‘人事不省’의 표기",
+   "detail": "의식 소실을 뜻하는 용어로 적절한지, 또는 ‘人事不省’이 원문 그대로인지 확인"
+  },
+  {
+   "location": "page 1 후반",
+   "issue": "‘正鴿을 不得하였고’의 ‘正鴿’",
+   "detail": "‘正鴿’이 ‘正鵋’ 또는 ‘正穴’ 등의 오기인지 확인 필요"
+  },
+  {
+   "location": "page 1 후반",
+   "issue": "‘劉河潤’의 인명 표기",
+   "detail": "‘劉河潤’이 ‘劉河間’ 등 다른 인명의 오기인지 확인 필요"
+  },
+  {
+   "location": "page 1 후반",
+   "issue": "‘調理脾脾도하셔보’고",
+   "detail": "‘脾脾’가 ‘脾胃’ 등의 오기인지, ‘하셔보’가 ‘하여 보’의 구어체 표기인지 확인"
+  },
+  {
+   "location": "page 1 후반",
+   "issue": "‘間或生者を 死케하였을론지도 모른다’",
+   "detail": "‘론지도’가 ‘런지도’의 오기인지, 전체 문장의 자연스러운 교정 범위 확인"
+  },
+  {
+   "location": "page 1 후반",
+   "issue": "‘永久不死者가 나는때’",
+   "detail": "문맥상 과장된 표현인지, 원문 유지 여부 및 ‘때’의 띄어쓰기 확인"
+  },
+  {
+   "location": "page 1 하단",
+   "issue": "‘근소리를 칠짓이다’의 ‘근소리’",
+   "detail": "‘근소리’가 ‘궁소리’ 등 다른 표기의 오기인지 확인 필요"
+  },
+  {
+   "location": "page 1 하단",
+   "issue": "‘虚誕한 記論’의 ‘虚’",
+   "detail": "‘虚’가 ‘虛’의 이체/오기인지, 원문 표기 확인"
+  },
+  {
+   "location": "page 1 하단",
+   "issue": "‘着於脉外하면 脉寒’의 ‘脉’",
+   "detail": "‘脈’ 대신 ‘脉’ 표기가 원문 그대로인지 확인"
+  },
+  {
+   "location": "page 1 하단",
+   "issue": "‘縮縮이 된다’의 반복 표기",
+   "detail": "의도적 반복인지, 또는 ‘縮’ 관련 다른 글자 누락인지 확인"
+  },
+  {
+   "location": "page 1 하단",
+   "issue": "‘추권이 되면’의 ‘추권’",
+   "detail": "‘추권’이 ‘收縮’ 등 다른 표현의 오기인지 확인 필요"
+  },
+  {
+   "location": "page 1 하단",
+   "issue": "‘팽기계된다’의 표기",
+   "detail": "‘팽기계’가 ‘膨起’ 또는 ‘팽팽해진다’ 등 의미인지, 원문 표기 확인"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "得炅의 '炅' 자 판독 — 문맥상 '炅(따뜻할 경)'으로 보이나 확인 필요",
+   "detail": "內經에 云하되 得炅이면 痛이 止한다"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "熱地黃 — 地黃의 오기 가능성, '熟地黃'과 대비되는 표현인지 확인",
+   "detail": "少陽人은 熱地黃을 爲君하여"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "雲燒晴天 — '雲散晴天'의 오기로 보이나 원문 확인 필요",
+   "detail": "麻黃의 發散力으로 集中攻鑿하면 雲燒晴天이 될 것이며"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "附子的猛溫力 — '的'가 조사로 쓰였는지, '附子의'로 교정할지 확인",
+   "detail": "附子的猛溫力으로 集中攻鑿하면"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "太陰人의 肺虛肝實、少陰人의 脾虛腎實 — 쉼표 및 띄어쓰기 원문 확인",
+   "detail": "四象醫家에서 鐵則으로 思考하나"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "血液型을 四個로 分類 — 新醫學의 혈액형 분류 언급, 문맥상 자연스러우나 확인",
+   "detail": "新醫學의 血液型을 四個로 分類하는것과 같이"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "經穴探知器 — 당시 존재 여부 및 표기 확인",
+   "detail": "近日 漢方醫學에 있어서 經穴探知器는 勿論"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "經穴穴이 物質的으로 證明 — '經穴穴' 중복 표기, 원문 확인",
+   "detail": "經穴穴이 物質的으로 證明되어"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "波紡을 — '波瀾'의 오기로 보이나 원문 확인",
+   "detail": "큰 波紡을 惹起케 되어 있으며"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "七〇%의 効率을 울리고있다 — '効率'과 '울리고'의 표기 확인",
+   "detail": "體質針으로 여러 患者를 治療하는데 七〇%의 効率을 울리고있다"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "純金液體를 金絲로 作 — '純金液體'의 의미와 표기 확인",
+   "detail": "純金液體를 金絲로 作하여 人體內에 插入하여"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "同位 元素와 原子學體系 — 띄어쓰기 및 용어 확인",
+   "detail": "同位 元素와 原子學體系로서 日本에서도 많이 使用"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "箴者自身도 — '著者'의 오기로 보이나 원문 확인",
+   "detail": "箴者自身도 이를 使用하여 多數의 効果를 을린 事實"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "額面 그대로 — '額面'의 의미와 표기 확인",
+   "detail": "他人의 處方이던지 理論을 額面 그대로 받아들이는 것은"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "李挺著 醫學入門 — 인용 출처 확인, '李挺著'가 인명인지 서명인지 확인",
+   "detail": "李挺著醫學入門에도 말하기를"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "古예 宜한 者라도 今예 不宜 — '古예/今예'의 표기 확인, '古에/今에'로 교정 가능성",
+   "detail": "古예 宜한 者라도 今예 不宜하다 하고"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "草木禽獸라도 學에 齊 — '學에 齊'의 의미 확인, '學에 資'의 오기 가능성",
+   "detail": "草木禽獸라도 學에 齊하여야 한다"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "六二五動亂 翌年六月 — 6·25 전쟁 다음 해(1951년) 6월인지 확인",
+   "detail": "時期是 六二五動亂 翌年六月이다"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "永同邑 — 지명 표기 확인, '永同'은 충북 영동으로 보임",
+   "detail": "避難中 永同邑에 寓居하여 醫療(東方)를 하던 中"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "部落民 ○○○ — 이름 판독 불가, 원문 확인 필요",
+   "detail": "部落民 ○○○가 大豆를 播種中에 蛇咬를 當하여"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "蛇咬(병에물었다) — 괄호 안 설명이 '뱀에 물렸다'의 오기, 원문 확인",
+   "detail": "蛇咬(병에물었다)를 當하여"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "治療量 新醫에게 — '治療量'이 '治療를'의 오기로 보이나 원문 확인",
+   "detail": "治療量 新醫에게 받았으나 少無效果이라"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "當時 同居하는 宋 — '宋' 이후 이름 판독 불가, 원문 확인 필요",
+   "detail": "當時 同居하는 宋"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "○○氏가 — 인물명 판독 불명, '○○' 부분 확인 필요",
+   "detail": "원문에서 인물명이 가려져 있음"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "二二三年前 — '22년 전'인지 '23년 전'인지 불명확",
+   "detail": "문맥상 '二二年前'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "瀝風하는 — 의미 불명, '瀝風'이 무엇인지 확인 필요",
+   "detail": "한의학 용어인지 일반 용어인지 불분명"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "똑같나물/똑같나무 — 약재명 판독 불명",
+   "detail": "실제 약재명인지, 지역명인지 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "맑히 揭付케 — '맑히'의 의미 불명",
+   "detail": "동사인지 형용사인지, 약재 처리 방식인지 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "蛇蛟人 — '蛇咬人'의 오기 가능성",
+   "detail": "'蛟'가 '咬'의 오자인지 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "이 忠者는 — '忠者'의 의미 불명",
+   "detail": "'患者'의 오기인지, 다른 의미인지 확인 필요"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "子姑가 — '子姑'의 의미 불명",
+   "detail": "'子姑'가 '자식+시어머니'인지, 다른 의미인지 확인 필요"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "清水舍嗽 — '舍嗽'가 '吐嗽'의 오기일 가능성",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "無慮十時間に — 일본어 조사 'に' 혼입",
+   "detail": "원문 입력 오류 가능성, '에'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "回還케 — '回還'의 의미 불명",
+   "detail": "'回生'의 오기인지 확인 필요"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "方法は — 일본어 조사 'は' 혼입",
+   "detail": "'은'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "通緞處 — '通緞處'의 의미 불명",
+   "detail": "'通訊處'의 오기인지 확인 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "서울市内會員に限함 — 일본어 조사 'に' 혼입",
+   "detail": "'에'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "결친 — '거친'의 오기 가능성",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "깃이는바 — '깃이다'의 의미 불명",
+   "detail": "'기리다'의 사투리인지 확인 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "回록 — '回록'의 의미 불명",
+   "detail": "'回錄'인지, 다른 의미인지 확인 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "洋醫師眉 — '眉'의 의미 불명",
+   "detail": "'洋醫師眉'가 '양의사 무리'인지 확인 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "깃일 — '깃일'의 의미 불명",
+   "detail": "'기일'인지, '개최'의 의미인지 확인 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "주시앞 — '주시앞'의 의미 불명",
+   "detail": "'주시옵'의 오기로 교정했으나 원문 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 18.35,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T00:02:08.228323+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 205.39,
+   "usage": {
+    "prompt_tokens": 5266,
+    "completion_tokens": 19767,
+    "total_tokens": 25033
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 122.51,
+   "usage": {
+    "prompt_tokens": 4424,
+    "completion_tokens": 5100,
+    "total_tokens": 9524,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 32.29,
+   "usage": {
+    "prompt_tokens": 5689,
+    "completion_tokens": 1392,
+    "total_tokens": 7081,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 75.34,
+   "dialogue_elapsed_sec": 27.64
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1963_1_1_95/document_parse_enhanced.json",
+  "layout_analysis": "working/1963_1_1_95/layout_analysis.json",
+  "ocr_reading_order": "working/1963_1_1_95/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1963_1_1_95/solar_restore_raw.json",
+  "solar_translate_raw": "working/1963_1_1_95/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1963_1_1_95/solar_scripts_raw.json",
+  "analysis": "working/1963_1_1_95/analysis.json",
+  "scripts": "working/1963_1_1_95/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1296,
+    "2": 1660,
+    "3": 1351
+   },
+   "ocr_page_chars": {
+    "1": 1141,
+    "2": 1461,
+    "3": 1189
+   },
+   "min_page_chars": 1296,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 63,
+   "audio": {
+    "narration": {
+     "duration_sec": 83.69,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 502365
+    },
+    "dialogue": {
+     "duration_sec": 174.58,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1047693
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T10:03:45+09:00"
+ }
+}

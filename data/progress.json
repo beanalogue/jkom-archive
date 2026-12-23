@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T09:39:27+09:00",
+ "updated_at_kst": "2026-12-23T10:24:50+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -11,7 +11,7 @@
    "issue": 1,
    "month": "May 1963",
    "status": "in_progress",
-   "articles_done": 7,
+   "articles_done": 8,
    "articles_total": 16
   },
   {
@@ -51,7 +51,7 @@
    "issue": 5,
    "month": "Sep 1963",
    "status": "in_progress",
-   "articles_done": 4,
+   "articles_done": 6,
    "articles_total": 8
   },
   {
@@ -2175,31 +2175,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1963_1_1_95",
-   "year": 1963,
-   "volume": 1,
-   "issue": 1,
-   "number": "95",
-   "title": "炳의 70%는 痛이다.",
-   "authors": "權 英 植",
-   "kind": "article",
-   "pdf_filename": "1_1_9.pdf",
-   "pdf_url": "https://www.jkom.org/upload/1_1_9.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T00:12:33+09:00",
-   "archive_json": "data/articles/1963_1_1_95.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T00:12:33+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1963_1_1_96",
    "year": 1963,
    "volume": 1,
@@ -3104,59 +3079,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1963_1_5_139",
-   "year": 1963,
-   "volume": 1,
-   "issue": 5,
-   "number": "139",
-   "title": "시호제(柴胡劑)의 임상치료에 대하여",
-   "authors": "채인식",
-   "kind": "article",
-   "pdf_filename": "ba63029.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63029.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T04:50:03+09:00",
-   "archive_json": "data/articles/1963_1_5_139.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T04:50:03+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
-   "id": "1963_1_5_140",
-   "year": 1963,
-   "volume": 1,
-   "issue": 5,
-   "number": "140",
-   "title": "산부인과의 임상적 고찰(2)",
-   "authors": "장재남",
-   "kind": "article",
-   "pdf_filename": "ba63030.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63030.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done",
-    "restore": "done",
-    "translate": "done",
-    "scripts": "done"
-   },
-   "updated_at_kst": "2026-12-23T04:53:53+09:00",
-   "archive_json": "data/articles/1963_1_5_140.json",
-   "batch_failure": {
-    "phase": "tts",
-    "returncode": 1,
-    "ts": "2026-12-23T04:53:53+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1963_1_5_141",
    "year": 1963,
    "volume": 1,
@@ -3267,31 +3189,6 @@
    },
    "review_candidates_count": 20,
    "quality_verdict": "PASS"
-  },
-  {
-   "id": "1963_1_6_145",
-   "year": 1963,
-   "volume": 1,
-   "issue": 6,
-   "number": "145",
-   "title": "피부병(습진, 건선)의 치험례",
-   "authors": "권영식",
-   "kind": "article",
-   "pdf_filename": "ba63034.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63034.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T05:17:47+09:00",
-   "archive_json": "data/articles/1963_1_6_145.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T05:17:47+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
   },
   {
    "id": "1963_1_6_146",
@@ -4474,6 +4371,118 @@
     "attempts": 2,
     "status": "failed_retry"
    }
+  },
+  {
+   "id": "1963_1_1_95",
+   "year": 1963,
+   "volume": 1,
+   "issue": 1,
+   "number": "95",
+   "title": "炳의 70%는 痛이다.",
+   "authors": "權 英 植",
+   "kind": "article",
+   "pdf_filename": "1_1_9.pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_1_9.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T10:03:45+09:00",
+   "archive_json": "data/articles/1963_1_1_95.json",
+   "audio": {
+    "narration_sec": 83.69,
+    "dialogue_sec": 174.58
+   },
+   "review_candidates_count": 63,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_5_139",
+   "year": 1963,
+   "volume": 1,
+   "issue": 5,
+   "number": "139",
+   "title": "시호제(柴胡劑)의 임상치료에 대하여",
+   "authors": "채인식",
+   "kind": "article",
+   "pdf_filename": "ba63029.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63029.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T10:11:48+09:00",
+   "archive_json": "data/articles/1963_1_5_139.json",
+   "audio": {
+    "narration_sec": 113.66,
+    "dialogue_sec": 181.87
+   },
+   "review_candidates_count": 83,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_5_140",
+   "year": 1963,
+   "volume": 1,
+   "issue": 5,
+   "number": "140",
+   "title": "산부인과의 임상적 고찰(2)",
+   "authors": "장재남",
+   "kind": "article",
+   "pdf_filename": "ba63030.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63030.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T10:14:25+09:00",
+   "archive_json": "data/articles/1963_1_5_140.json",
+   "audio": {
+    "narration_sec": 123.19,
+    "dialogue_sec": 189.24
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_6_145",
+   "year": 1963,
+   "volume": 1,
+   "issue": 6,
+   "number": "145",
+   "title": "피부병(습진, 건선)의 치험례",
+   "authors": "권영식",
+   "kind": "article",
+   "pdf_filename": "ba63034.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63034.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-23T10:24:50+09:00",
+   "archive_json": "data/articles/1963_1_6_145.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-23T10:24:50+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
   }
  ],
  "stats": {
@@ -4481,9 +4490,9 @@
   "issues_done": 1,
   "issues_in_progress": 9,
   "issues_todo": 191,
-  "articles_done": 66,
+  "articles_done": 69,
   "articles_text_only": 2,
-  "articles_in_progress": 20,
+  "articles_in_progress": 17,
   "articles_needs_check": 0,
   "articles_total": 88
  }
