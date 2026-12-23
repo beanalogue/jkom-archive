@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T18:09:09+09:00",
+ "updated_at_kst": "2026-12-23T19:25:31+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -131,7 +131,7 @@
    "issue": 8,
    "month": "Oct 1964",
    "status": "in_progress",
-   "articles_done": 1,
+   "articles_done": 11,
    "articles_total": 15
   },
   {
@@ -5911,6 +5911,324 @@
    },
    "review_candidates_count": 40,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_257",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "257",
+   "title": "위암치험례",
+   "authors": "허재숙",
+   "kind": "article",
+   "pdf_filename": "ba64053.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64053.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T18:17:27+09:00",
+   "archive_json": "data/articles/1964_2_8_257.json",
+   "audio": {
+    "narration_sec": 100.2,
+    "dialogue_sec": 165.1
+   },
+   "review_candidates_count": 44,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_258",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "258",
+   "title": "침치단견(鍼治短見)",
+   "authors": "안정익",
+   "kind": "article",
+   "pdf_filename": "ba64054.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64054.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done"
+   },
+   "updated_at_kst": "2026-12-23T18:18:58+09:00",
+   "archive_json": "data/articles/1964_2_8_258.json",
+   "batch_failure": {
+    "phase": "tts",
+    "returncode": 1,
+    "ts": "2026-12-23T18:18:58+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1964_2_8_259",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "259",
+   "title": "양방에서 본 교장증(交腸症)과 내가 본 교장증(交腸症)",
+   "authors": "반창균",
+   "kind": "article",
+   "pdf_filename": "ba64055.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64055.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T18:25:18+09:00",
+   "archive_json": "data/articles/1964_2_8_259.json",
+   "audio": {
+    "narration_sec": 97.46,
+    "dialogue_sec": 204.65
+   },
+   "review_candidates_count": 39,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_260",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "260",
+   "title": "성신경에 작용하는 약초의 분류해설",
+   "authors": "권오증",
+   "kind": "article",
+   "pdf_filename": "ba64056.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64056.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T18:32:11+09:00",
+   "archive_json": "data/articles/1964_2_8_260.json",
+   "audio": {
+    "narration_sec": 95.64,
+    "dialogue_sec": 240.5
+   },
+   "review_candidates_count": 38,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_261",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "261",
+   "title": "뇌막염병-그 원인과 치료방법",
+   "authors": "박용모",
+   "kind": "article",
+   "pdf_filename": "ba64057.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64057.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T18:39:20+09:00",
+   "archive_json": "data/articles/1964_2_8_261.json",
+   "audio": {
+    "narration_sec": 100.66,
+    "dialogue_sec": 177.34
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_247",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "247",
+   "title": "사상의학설비판(상)",
+   "authors": "이을호",
+   "kind": "article",
+   "pdf_filename": "ba64043.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64043.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T18:53:53+09:00",
+   "archive_json": "data/articles/1964_2_8_247.json",
+   "audio": {
+    "narration_sec": 84.91,
+    "dialogue_sec": 181.46
+   },
+   "review_candidates_count": 144,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_248",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "248",
+   "title": "하월천식의 치험례",
+   "authors": "권영식",
+   "kind": "article",
+   "pdf_filename": "ba64044.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64044.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T18:58:48+09:00",
+   "archive_json": "data/articles/1964_2_8_248.json",
+   "audio": {
+    "narration_sec": 94.66,
+    "dialogue_sec": 167.57
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_249",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "249",
+   "title": "황제내경(黃帝內經)강의(1)",
+   "authors": "한동석",
+   "kind": "article",
+   "pdf_filename": "ba64045.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64045.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T19:05:35+09:00",
+   "archive_json": "data/articles/1964_2_8_249.json",
+   "audio": {
+    "narration_sec": 73.58,
+    "dialogue_sec": 200.02
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_250",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "250",
+   "title": "병리학으로 본 고혈압",
+   "authors": "김장헌",
+   "kind": "article",
+   "pdf_filename": "ba64046.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64046.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T19:11:18+09:00",
+   "archive_json": "data/articles/1964_2_8_250.json",
+   "audio": {
+    "narration_sec": 117.22,
+    "dialogue_sec": 193.61
+   },
+   "review_candidates_count": 17,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_251",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "251",
+   "title": "본태성고혈압의 최근치료경향",
+   "authors": "유석형",
+   "kind": "article",
+   "pdf_filename": "ba64047.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64047.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T19:19:48+09:00",
+   "archive_json": "data/articles/1964_2_8_251.json",
+   "audio": {
+    "narration_sec": 128.69,
+    "dialogue_sec": 220.03
+   },
+   "review_candidates_count": 90,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_8_252",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "252",
+   "title": "동양의학으로 본 고혈압",
+   "authors": "조명성",
+   "kind": "article",
+   "pdf_filename": "ba64048.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64048.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T19:25:31+09:00",
+   "archive_json": "data/articles/1964_2_8_252.json",
+   "audio": {
+    "narration_sec": 99.91,
+    "dialogue_sec": 208.61
+   },
+   "review_candidates_count": 39,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
@@ -5918,10 +6236,10 @@
   "issues_done": 5,
   "issues_in_progress": 8,
   "issues_todo": 188,
-  "articles_done": 130,
+  "articles_done": 140,
   "articles_text_only": 2,
-  "articles_in_progress": 3,
+  "articles_in_progress": 4,
   "articles_needs_check": 0,
-  "articles_total": 135
+  "articles_total": 146
  }
 }
