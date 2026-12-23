@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T07:31:27+09:00",
+ "updated_at_kst": "2026-12-24T08:07:08+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -240,8 +240,8 @@
    "volume": 4,
    "issue": 5,
    "month": "Jul 1966",
-   "status": "in_progress",
-   "articles_done": 5,
+   "status": "done",
+   "articles_done": 10,
    "articles_total": 10
   },
   {
@@ -250,8 +250,8 @@
    "volume": 4,
    "issue": 6,
    "month": "Aug 1966",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 5,
    "articles_total": 9
   },
   {
@@ -10013,17 +10013,307 @@
    },
    "review_candidates_count": 89,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_5_403",
+   "year": 1966,
+   "volume": 4,
+   "issue": 5,
+   "number": "403",
+   "title": "중경상한론(仲景傷寒論)에 대한 연구",
+   "authors": "김정수",
+   "kind": "article",
+   "pdf_filename": "ba66045.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66045.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T07:36:46+09:00",
+   "archive_json": "data/articles/1966_4_5_403.json",
+   "audio": {
+    "narration_sec": 106.99,
+    "dialogue_sec": 213.46
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_5_404",
+   "year": 1966,
+   "volume": 4,
+   "issue": 5,
+   "number": "404",
+   "title": "우주자연과 생명체(1)",
+   "authors": "이수호",
+   "kind": "article",
+   "pdf_filename": "ba66046.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66046.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T07:40:26+09:00",
+   "archive_json": "data/articles/1966_4_5_404.json",
+   "audio": {
+    "narration_sec": 95.78,
+    "dialogue_sec": 167.45
+   },
+   "review_candidates_count": 67,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_5_405",
+   "year": 1966,
+   "volume": 4,
+   "issue": 5,
+   "number": "405",
+   "title": "감초(甘草)에 대하여",
+   "authors": "임덕성",
+   "kind": "article",
+   "pdf_filename": "ba66047.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66047.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T07:43:50+09:00",
+   "archive_json": "data/articles/1966_4_5_405.json",
+   "audio": {
+    "narration_sec": 86.42,
+    "dialogue_sec": 196.8
+   },
+   "review_candidates_count": 69,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_5_406",
+   "year": 1966,
+   "volume": 4,
+   "issue": 5,
+   "number": "406",
+   "title": "사상의학에 대한 소고",
+   "authors": "김인중",
+   "kind": "article",
+   "pdf_filename": "ba66048.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66048.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T07:47:53+09:00",
+   "archive_json": "data/articles/1966_4_5_406.json",
+   "audio": {
+    "narration_sec": 68.86,
+    "dialogue_sec": 154.03
+   },
+   "review_candidates_count": 109,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_5_407",
+   "year": 1966,
+   "volume": 4,
+   "issue": 5,
+   "number": "407",
+   "title": "부인 36병에 대한 소고",
+   "authors": "강효신",
+   "kind": "article",
+   "pdf_filename": "ba66049.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66049.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T07:50:49+09:00",
+   "archive_json": "data/articles/1966_4_5_407.json",
+   "audio": {
+    "narration_sec": 104.62,
+    "dialogue_sec": 204.55
+   },
+   "review_candidates_count": 30,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_6_408",
+   "year": 1966,
+   "volume": 4,
+   "issue": 6,
+   "number": "408",
+   "title": "녹용(鹿茸)수침액의 유리아미노산에 대하여",
+   "authors": "용재익",
+   "kind": "article",
+   "pdf_filename": "ba66050.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66050.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T07:53:11+09:00",
+   "archive_json": "data/articles/1966_4_6_408.json",
+   "audio": {
+    "narration_sec": 80.04,
+    "dialogue_sec": 178.49
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_6_409",
+   "year": 1966,
+   "volume": 4,
+   "issue": 6,
+   "number": "409",
+   "title": "동양의학에 있어서의 호르몬요법에 관한 의사학적 연구(3)",
+   "authors": "한승연",
+   "kind": "article",
+   "pdf_filename": "ba66051.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66051.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T07:57:53+09:00",
+   "archive_json": "data/articles/1966_4_6_409.json",
+   "audio": {
+    "narration_sec": 85.25,
+    "dialogue_sec": 201.72
+   },
+   "review_candidates_count": 121,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_6_410",
+   "year": 1966,
+   "volume": 4,
+   "issue": 6,
+   "number": "410",
+   "title": "황제내경(黃帝內經)에 대한 연구(5)",
+   "authors": "안병국",
+   "kind": "article",
+   "pdf_filename": "ba66052.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66052.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T08:01:14+09:00",
+   "archive_json": "data/articles/1966_4_6_410.json",
+   "audio": {
+    "narration_sec": 90.1,
+    "dialogue_sec": 199.2
+   },
+   "review_candidates_count": 71,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_6_411",
+   "year": 1966,
+   "volume": 4,
+   "issue": 6,
+   "number": "411",
+   "title": "한국해군정상건강수병의 뇨중 17-Ketosteroid 배설량 급(及) 침(Stress)자극으로인한 정상 건강인의 뇨중 17-Kefo-Steroid 배설량에 대한 관찰",
+   "authors": "송태석",
+   "kind": "article",
+   "pdf_filename": "ba66053.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66053.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T08:04:00+09:00",
+   "archive_json": "data/articles/1966_4_6_411.json",
+   "audio": {
+    "narration_sec": 91.01,
+    "dialogue_sec": 220.2
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_6_412",
+   "year": 1966,
+   "volume": 4,
+   "issue": 6,
+   "number": "412",
+   "title": "한방생리학의 방법론 연구(3)",
+   "authors": "윤길영",
+   "kind": "article",
+   "pdf_filename": "ba66054.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66054.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T08:07:08+09:00",
+   "archive_json": "data/articles/1966_4_6_412.json",
+   "audio": {
+    "narration_sec": 79.54,
+    "dialogue_sec": 169.82
+   },
+   "review_candidates_count": 48,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
-  "issues_done": 7,
+  "issues_done": 8,
   "issues_in_progress": 17,
-  "issues_todo": 177,
-  "articles_done": 260,
+  "issues_todo": 176,
+  "articles_done": 270,
   "articles_text_only": 2,
   "articles_in_progress": 14,
   "articles_needs_check": 1,
-  "articles_total": 276
+  "articles_total": 286
  }
 }

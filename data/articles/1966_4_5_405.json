@@ -1,0 +1,3019 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T07:43:50+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1966_4_5_405",
+  "number": "405",
+  "year": 1966,
+  "volume": 4,
+  "issue": 5,
+  "issue_month": "Jul 1966",
+  "title": "감초(甘草)에 대하여",
+  "authors": "임덕성",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba66047.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba66047.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=405",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba66047.pdf",
+  "bytes": 259448,
+  "sha256": "c1a4d17da5183ea9567447c302b653925ce3ea095f21a990bd6bf7f3486f4ec5",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 5,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.122,
+      "y1": 0.142,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.161,
+      "y1": 0.175,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.207,
+      "y1": 0.222,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.254,
+      "y1": 0.693,
+      "n_columns": 18
+     },
+     {
+      "band": 4,
+      "y0": 0.709,
+      "y1": 0.921,
+      "n_columns": 8
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 16.92,
+     "row_neighbors_avg": 18.32,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 32,
+   "word_count": 741
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.111,
+      "y1": 0.923,
+      "n_columns": 23
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 22.14,
+     "row_neighbors_avg": 20.76,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 26,
+   "word_count": 935
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.114,
+      "y1": 0.93,
+      "n_columns": 39
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 24.31,
+     "row_neighbors_avg": 20.34,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 42,
+   "word_count": 978
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.116,
+      "y1": 0.38,
+      "n_columns": 13
+     },
+     {
+      "band": 1,
+      "y0": 0.459,
+      "y1": 0.49,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.538,
+      "y1": 0.896,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 13.58,
+     "row_neighbors_avg": 12.71,
+     "element_tall_ratio": 0.581
+    }
+   },
+   "element_count": 46,
+   "word_count": 454
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.853,
+    0.043,
+    0.921,
+    0.059
+   ],
+   "word_count": 1,
+   "text": "2-379"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.39,
+    0.066,
+    0.628,
+    0.081
+   ],
+   "word_count": 12,
+   "text": "大韓漢醫學會報 : Vol. 1, No. 3"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.306,
+    0.12,
+    0.707,
+    0.143
+   ],
+   "word_count": 5,
+   "text": "A study of Glycyrrhizae Radix"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.432,
+    0.158,
+    0.589,
+    0.176
+   ],
+   "word_count": 2,
+   "text": "(甘草에 對하여)"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.407,
+    0.206,
+    0.607,
+    0.224
+   ],
+   "word_count": 4,
+   "text": "任 德 盛*"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.113,
+    0.268,
+    0.204,
+    0.284
+   ],
+   "word_count": 3,
+   "text": "1. 序 論"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.287,
+    0.204,
+    0.303
+   ],
+   "word_count": 3,
+   "text": "2. 本 論"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.289,
+    0.346,
+    0.304
+   ],
+   "word_count": 7,
+   "text": "a. 植物學的 考察"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.305,
+    0.346,
+    0.32
+   ],
+   "word_count": 7,
+   "text": "b. 地理學的 考察"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.322,
+    0.425,
+    0.354
+   ],
+   "word_count": 13,
+   "text": "c. 藥理學的 考察 {가. 氣味 나. 成分"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.353,
+    0.204,
+    0.369
+   ],
+   "word_count": 3,
+   "text": "3. 結 論"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.128,
+    0.389,
+    0.232,
+    0.405
+   ],
+   "word_count": 3,
+   "text": "1. 序 論"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.416,
+    0.49,
+    0.489
+   ],
+   "word_count": 45,
+   "text": "甘草는 콩科에 屬하는 Glcyrrhizae URalensis Fischer et P.C 또는 同屬의 뿌리와 根莖을 말리거나 或은 껍질을 벗겨서 藥用에 使用하는데 原來 Spain産을 第一 좋은 것으로, 그리고 Russia産은 다 今으로 알아준다."
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.491,
+    0.489,
+    0.561
+   ],
+   "word_count": 41,
+   "text": "유럽 一部, 中央 Asia, 中國, 滿州 蒙古等地에서 產出되었고, 우리나라의 北部地方인 京 京 北 部 和 南部地方은 창원 海 南 地에서 李朝時代 수입하여 재 배한 일이 있다고 한다."
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.564,
+    0.488,
+    0.615
+   ],
+   "word_count": 29,
+   "text": "그때에 수입하여 재배하였던 甘草는 只 今은 없고 서울大學校 生藥研究所에 鄭台鉉先生이 재배하는 甘草가 몇百坪에 자라고 있다."
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.618,
+    0.452,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "甘草는 種子와 根莖을 가지고 번식시키고 있다."
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.637,
+    0.486,
+    0.709
+   ],
+   "word_count": 34,
+   "text": "今年에도 本人이 鄭先生과 만나서 甘草를 보았는데 良好하게 成長하고 있었다. 앞으로 우리나라에서도 널리 보급하면 국내에서 外貨節約에도 큰 도움이 될 것이다."
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.713,
+    0.486,
+    0.764
+   ],
+   "word_count": 24,
+   "text": "特히 甘草는 砂質壤土에서 잘 자라며 根莖이 옆으로 많이 뻗고 자라기 때문에 단단한 땅은 번식에 좋지 못하다."
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.767,
+    0.486,
+    0.895
+   ],
+   "word_count": 112,
+   "text": "甘草라면 俗言에 “藥房에 甘草가 빠져”하듯이 漢方即 東洋醫藥의 臨床醫에 처방중 8割을 차지하고 있기 때문이다. 그 理由는 黃道淵의 저서 “方藥合編”을 例로서 調查하면 그 配合回數가 上統에서 元처방 123方 中에 78回, 中統의 元處方 181方中에 92回, 下統의 元處方 163方中에 121回 合計 467方中에 291回에 걸쳐서 使用된 것을 알 수 있다."
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.252,
+    0.923,
+    0.285
+   ],
+   "word_count": 13,
+   "text": "이것만 보더라도 甘草는 거의 藥物配合에 등장하였던 것이다."
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.287,
+    0.925,
+    0.469
+   ],
+   "word_count": 127,
+   "text": "甘草는 矯味 矯臭藥으로 洋方에서 鎮痛 鎮 癒作用과 한 成分인 Saponin에 依하여 有毒成分의 作用을 緩和시킬 것이라는 막연한 생각이 1949年 Rever氏에 依하여 消化性 潰瘍, 胃, 十二지장 궤양, 食中毒 담마진 濕疹등의 치료에 널리 사용되는 醫藥品으로 등장하였고, 1950年 Mal bugsen氏의 실험적 연구 결과 Na + 體 內 貯溜 및 K + 의 脫失을 促進시키며 또 靜脈壓의 상승을 가져오는 作用을 알게 되어 副腎皮質 R과 연결 시키어 검토한 결과 11-Pesoxy corti costeron의 作用과 一致되고 있다는 것이 明白하여졌다."
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.471,
+    0.923,
+    0.505
+   ],
+   "word_count": 10,
+   "text": "이것은 모두 Ammonium Glycyrrhiziate 또는 Glycyrrhizin의 제품에 依한 것이다."
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.507,
+    0.921,
+    0.562
+   ],
+   "word_count": 27,
+   "text": "漢醫學에서는 藥用에 即 人體의 질병치료, 예방等에 사용하는 동물, 식물, 광물等の 의약품을 총칭하여 本 草라고 한다."
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.565,
+    0.92,
+    0.6
+   ],
+   "word_count": 21,
+   "text": "神農本草經을 보면 甘草는 氣味가 平無毒하고 甘(달 다)하다 하였다."
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.602,
+    0.92,
+    0.692
+   ],
+   "word_count": 73,
+   "text": "漢方에서는 人體의 五藏 六腑의 邪氣를 退治하고 筋 肉을 튼튼히 하며 解毒 温中 下氣 煩滿 短氣 咳嗽 止 渴 諸火를 緩和시키고, 去咽痛 補虛 養陰血 補脾胃 潤 肺 清熱 小兒胎毒 通經等の 作用이 있다고 記錄되어 있다."
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.552,
+    0.707,
+    0.659,
+    0.723
+   ],
+   "word_count": 3,
+   "text": "2. 本 論"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.549,
+    0.734,
+    0.684,
+    0.749
+   ],
+   "word_count": 7,
+   "text": "a. 植物學的 考察"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.758,
+    0.919,
+    0.829
+   ],
+   "word_count": 34,
+   "text": "甘草는 Faliaceae(콩과)에 屬하는 Glycyrrhiziae ur- alenris Fischer et Pelandoll 또는 glyrrhizae glabra L.Var gland Regel et Herder 또는 同屬 식물의 뿌리와 根莖을 그대로 或은 Cork를 벗겨서 건조한 것이다."
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.832,
+    0.918,
+    0.867
+   ],
+   "word_count": 20,
+   "text": "그런데 只 今 시장에서 판매되어 使用되고 있는 甘草는 美甘과 元甘으로 분류하고 있다."
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.87,
+    0.918,
+    0.923
+   ],
+   "word_count": 35,
+   "text": "元甘은 1號, 2號, 3號로 굵기에 따라 구분되어 있고 美甘草보다 甘味가 훨씬 좋아 價格에도 큰 차이가 있다. 漢醫師인 나로서도 자세히 판단하기란 힘이 든다."
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.088,
+    0.903,
+    0.241,
+    0.919
+   ],
+   "word_count": 7,
+   "text": "*서울·任德盛漢醫院"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.808,
+    0.932,
+    0.901,
+    0.948
+   ],
+   "word_count": 4,
+   "text": "( 1 ) 37"
+  },
+  {
+   "id": 32,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.106,
+    0.043,
+    0.175,
+    0.059
+   ],
+   "word_count": 1,
+   "text": "2-380"
+  },
+  {
+   "id": 33,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.348,
+    0.069,
+    0.654,
+    0.084
+   ],
+   "word_count": 9,
+   "text": "任德盛 : A study of Glycyrrhizae Radix"
+  },
+  {
+   "id": 34,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.111,
+    0.492,
+    0.201
+   ],
+   "word_count": 41,
+   "text": "그러나 형태학적으로 差가 있다. 지금부터 5年前 부산항에는 甘草가 수입되어 왔는데 이것이 적성산 甘草 即 中共産이 아닌가 하여 중앙의과대학 本草學 教室에 의뢰하여 회신 했던바도 있으나 매우 힘든 것 중의 하나다."
+  },
+  {
+   "id": 35,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.204,
+    0.492,
+    0.292
+   ],
+   "word_count": 45,
+   "text": "美甘의 性狀은 外面이 暗褐色으로 Cork를 가지고 있다. 굵기는 직경이 15~20mm로 군데 군데 芽(싹)가 붙어 있고 橫斷面に 있어서 黃色의 皮部는 髓와 같이 황갈색의 本部와 명로히 구별되고 두께는 약 1.5mm이다."
+  },
+  {
+   "id": 36,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.295,
+    0.49,
+    0.367
+   ],
+   "word_count": 41,
+   "text": "Lüpe視에서 髓는 한결 같이 담색조직으로 本部는 大小의 導管이 생기며 髓에서 방사상으로 배열되어 있다 황색의 외부에는 갈색의 직선 또는 波曲線이 점차로 小點이 되어서 방사상으로 表皮에 이어 닿는다."
+  },
+  {
+   "id": 37,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.369,
+    0.488,
+    0.476
+   ],
+   "word_count": 64,
+   "text": "外周는 波形을 나타내는 곳도 있다. 맛은 甘味에 若干 苦味를 띠고 있다. 元甘의 性狀은 외면이 暗灰褐色의 鱗片狀 cork를 가지고 굵기는 直徑이 7~15mm이다 皮目이 있고 形成層輪에서 黃色 木部는 황갈색 피부와 구별되고 피부의 두께는 대략 일정하며 약 1mm이다."
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.479,
+    0.487,
+    0.514
+   ],
+   "word_count": 16,
+   "text": "質은 가벼우며 성기다. 맛은 매우 甘味가 있고 苦味도 약간 검하고 있다."
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.118,
+    0.525,
+    0.254,
+    0.541
+   ],
+   "word_count": 7,
+   "text": "b. 地理學的 考察"
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.551,
+    0.487,
+    0.713
+   ],
+   "word_count": 118,
+   "text": "현재 一般的으로 알려져 있는 原植物은 Apain 이탈리아와 南佛에서 栽培되고, 歐洲藥典品인 (1) glycyrrhiza glabra L. 소련, 항가리, 中央 Asia 等地에서 產出되며, 獨美藥典品인 (2) glycyrrhiza glabra L. Var glandulifera Regel et Herder 23 , 中國北部 滿州 蒙古에서 產出되며 大韓藥典 및 日本 第六藥局方 收載品인 (3) Glycyrrhiza Uralensis Fischer et P. C 그리고 그 밖의 滿州産인 (4) Glycyrrhiza echinaba L 3 . 로 이들 甘草 모두가 地理的 分布를 달리하고 있다."
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.716,
+    0.485,
+    0.807
+   ],
+   "word_count": 58,
+   "text": "藥用에 使用하는 모든 甘草는 기본 식물에 따르는 産地名에 따라 불리워지고, 약용에 제공되는 地下部및 그의 調製方法도 産地에 따라 항상 一定하여 各상품은 고유한 外觀을 가지고 있다. 産地와 原植物을 문헌상으로 보면 아래와 같다."
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.814,
+    0.369,
+    0.83
+   ],
+   "word_count": 13,
+   "text": "産地名; Spain Russia 中華民國 滿州."
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.832,
+    0.482,
+    0.867
+   ],
+   "word_count": 14,
+   "text": "原植物名;Glycynhiza G. glabraVar G. glarra Var G.echinatay glabra gladalifera glandulifera"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.87,
+    0.387,
+    0.886
+   ],
+   "word_count": 10,
+   "text": "地下部;根莖. 根 根莖. 根 根"
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.889,
+    0.387,
+    0.905
+   ],
+   "word_count": 7,
+   "text": "集用部;根莖(根) 根(根莖) 根. 根莖 根"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.907,
+    0.4,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "外觀;皮付 (皮付)皮去 (皮去)皮去 皮付"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.1,
+    0.931,
+    0.191,
+    0.947
+   ],
+   "word_count": 4,
+   "text": "88 ( 2 )"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.555,
+    0.111,
+    0.805,
+    0.127
+   ],
+   "word_count": 6,
+   "text": "(괄호내는 소량 산출되는데 不過)"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.556,
+    0.138,
+    0.689,
+    0.153
+   ],
+   "word_count": 7,
+   "text": "c. 薬理學的 考察"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.545,
+    0.164,
+    0.667,
+    0.18
+   ],
+   "word_count": 3,
+   "text": "(가) 氣 味"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.187,
+    0.92,
+    0.221
+   ],
+   "word_count": 15,
+   "text": "氣味라는 것은 東洋醫藥에서 藥의 成分을 말하는 것과 같다."
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.224,
+    0.921,
+    0.257
+   ],
+   "word_count": 26,
+   "text": "現代醫學에서는 藤의 成分에 따라 투여하지만 漢方은 氣味色形에 따라 그 藥効가 다르다."
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.523,
+    0.261,
+    0.921,
+    0.295
+   ],
+   "word_count": 26,
+   "text": "故로 氣味論에서 보는 藥効와 成分的인 面に 發見된 藥効를 比較 서술코자 한다."
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.299,
+    0.92,
+    0.35
+   ],
+   "word_count": 33,
+   "text": "甘草는 土中의 陽氣를 禀賦하고 生長하였는데 氣薄厚味하고 상승도 하고 하강도 하는 作用이 있어서 陽中의 陽이라고 한다."
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.354,
+    0.917,
+    0.718
+   ],
+   "word_count": 233,
+   "text": "土中의 和平한 味를 가지고 있어서 緩和 滋潤劑로서 喉乾(목이 마른 상태) 咽頭痛 喀痰不利 乾欝 腹部拘攣 作痛小兒의 熱을 緩和시키고, 모든 藥物을 協助緩和하여 相爭하지 않게 하므로 中和劑에 配合하면 臟腑의 氣血 一切 勞傷 虛損을 補益하고 發汗劑에 配合하면 肌表(skin)의 寒과 熱을 없애고, 熱劑에 配합하면 熱을 緩和하며 寒劑에 配합하면 그 寒을 없애고, 涼劑에 配합하면 内外의 邪熱(邪氣가 일으키는 熱——外部로부터 人體에 침습되는 Virus기타의 細菌및 病을 일으키는 것을한방에서는 邪氣라고 한다)을 瀉하고(없앤다), 寒과 熱이 서로 혼합된 약물에 配합하면 그 形형을 유지하고 峻劑에 配합하면 正氣를 緩和하여, 乾干 附子等の 약과 함께 僭上하는 것이 없고 芒硝 大黃等の 약과 配합하여도 峻下하는 일이 없으며 滋潤劑에 配合하면 陰血을 補養하고 津液(Hormon)을 生成함으로써 각종 처방제의 완화제가 되어서 劇烈性 약물의 부작용을 減少케 하거나 或은 緩和하며 피부의 면역성을 증가 함으로 跌打損傷으로 因한 創傷과 癰腫(Carbuncle boil)을 치료한다. 그리고 각종 약품의 中毒과 식물의 中毒을 해독하는 작용이 있다."
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.721,
+    0.912,
+    0.885
+   ],
+   "word_count": 104,
+   "text": "감초의 甘温(현대적으로는 성분과 같은 술어로서 漢方的 술어)은 능히 큰 열을 없애는데 生用하면 氣가 平하여 脾胃의 不足을 補益하고, 크게 心腕의 火(熱과 다른 술어로서 신경성 即 七情에 依하여 생기는 것)을 없애며 外科의 증상과 清火 利咽喉 해독의 약효가 있고 炙하면(불에 노랗게 구우면) 氣가 温하여 三焦(上中下焦)元氣의 부족을 補하거나 表寒을 발산하고 邪 熱을 없애며 蜜淡炙하면(꿀에 발라서 구우면) 正氣를 완화하고 陰血을 보양한다."
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.888,
+    0.905,
+    0.923
+   ],
+   "word_count": 19,
+   "text": "漢方은 이와 같이 陰陽의 調和를 이루므로서 질병 치료에 모두 사용하는 例가 많다."
+  },
+  {
+   "id": 58,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.832,
+    0.047,
+    0.9,
+    0.064
+   ],
+   "word_count": 1,
+   "text": "2-381"
+  },
+  {
+   "id": 59,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.375,
+    0.071,
+    0.619,
+    0.086
+   ],
+   "word_count": 11,
+   "text": "大韓漢醫學會報 : Vol. 1. No. 3"
+  },
+  {
+   "id": 60,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.115,
+    0.482,
+    0.169
+   ],
+   "word_count": 35,
+   "text": "心臓의 火가 脾臟을 침범하여 腹中이 急痛하거나 腹直筋이 急縮하는 者에는 마당히 倍以上의 감초(용량 3分 ~2錢)을 사용한다."
+  },
+  {
+   "id": 61,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.173,
+    0.482,
+    0.207
+   ],
+   "word_count": 11,
+   "text": "甘草와 배합하므로 나타나는 약효작용과 處方을 다음에 쓴다."
+  },
+  {
+   "id": 62,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.211,
+    0.381,
+    0.226
+   ],
+   "word_count": 16,
+   "text": "甘草+肉豆蔻=冷熱性 赤百痢疾,覆乳"
+  },
+  {
+   "id": 63,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.229,
+    0.459,
+    0.244
+   ],
+   "word_count": 22,
+   "text": "甘草+百芍藥=補脾 治痙攣(治者는 治療量·意味)"
+  },
+  {
+   "id": 64,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.248,
+    0.443,
+    0.262
+   ],
+   "word_count": 16,
+   "text": "“ +人蔘 乾干 肉桂=温中(腹部를 따뜻하게)"
+  },
+  {
+   "id": 65,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.266,
+    0.482,
+    0.3
+   ],
+   "word_count": 22,
+   "text": "“ +桔梗 玄蔘 牛蒡子 天花粉=清利咽喉 . 治虚熱 (가짜열)"
+  },
+  {
+   "id": 66,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.303,
+    0.397,
+    0.318
+   ],
+   "word_count": 17,
+   "text": "甘草+黄連 木通 白芍藥 生地黄=治心火"
+  },
+  {
+   "id": 67,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.321,
+    0.419,
+    0.336
+   ],
+   "word_count": 16,
+   "text": "“+黄連 白芍藥 滑石 升麻=解毒性 帶下"
+  },
+  {
+   "id": 68,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.34,
+    0.318,
+    0.355
+   ],
+   "word_count": 13,
+   "text": "甘草+黑小豆=藥物中毒 治療"
+  },
+  {
+   "id": 69,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.359,
+    0.397,
+    0.373
+   ],
+   "word_count": 17,
+   "text": "甘草+麥門冬 生地黄 玄蔘=清火 生津液"
+  },
+  {
+   "id": 70,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.377,
+    0.468,
+    0.392
+   ],
+   "word_count": 22,
+   "text": "甘草+桔梗 前胡 牛蒡子 杷枇葉=宣肺 化痰(去痰)"
+  },
+  {
+   "id": 71,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.395,
+    0.31,
+    0.409
+   ],
+   "word_count": 12,
+   "text": "甘草+大黄 芒硝=滑腸 通便"
+  },
+  {
+   "id": 72,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.412,
+    0.474,
+    0.427
+   ],
+   "word_count": 19,
+   "text": "“+附子 白朮 桂皮=風濕痛 惡風 汗出 小便不利"
+  },
+  {
+   "id": 73,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.431,
+    0.351,
+    0.446
+   ],
+   "word_count": 13,
+   "text": "(1) 甘草散 治小兒 痢疾 口渴不止"
+  },
+  {
+   "id": 74,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.45,
+    0.484,
+    0.501
+   ],
+   "word_count": 37,
+   "text": "甘草炙 微赤 烏梅肉微炒 各一兩 訥梨勤二枚猥用皮粉末로 만들어 每服 一錢씩 服用시키며 大小兒에 따라 적당하게"
+  },
+  {
+   "id": 75,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.504,
+    0.485,
+    0.539
+   ],
+   "word_count": 24,
+   "text": "(2) 益黄散 (1名 益元散 六一散) 治小兒 吐瀉下利 泄瀉 煩熱"
+  },
+  {
+   "id": 76,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.542,
+    0.311,
+    0.557
+   ],
+   "word_count": 12,
+   "text": "滑石六兩 甘草末一兩을 混合"
+  },
+  {
+   "id": 77,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.56,
+    0.356,
+    0.575
+   ],
+   "word_count": 12,
+   "text": "每服三錢씩 服用하면 特効가 있다."
+  },
+  {
+   "id": 78,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.582,
+    0.228,
+    0.598
+   ],
+   "word_count": 3,
+   "text": "(나) 成 分"
+  },
+  {
+   "id": 79,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.604,
+    0.487,
+    0.713
+   ],
+   "word_count": 56,
+   "text": "성분은 glycyrrhizin(C 42 H 66 O 18 )이 6~14% 含有되어 있는데 加水分解에 의하여 glycyrrhetinic acid (C 30 H 10 O 7 )와 2分子의 glucuronic acid(C 6 H 10 O 7 )로 된다. Glycyrrhetinic acid는 Eugenia Caryophyllata Thunberg의 一成分인 Oleanolic acid와 類似構造를 갖고 있다."
+  },
+  {
+   "id": 80,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.718,
+    0.487,
+    0.828
+   ],
+   "word_count": 58,
+   "text": "이외에도 Grabric acid(C 30 H 46 O 5 ), 蔗糖이 2.4~6.5% Mannitol, 苦味質인 Glycymarin, Flavon Glycoside인 Liquiritin(C 20 H 22 O 9 ) 또 Isoliquirtin(C 21 H 24 O 9 ), Liquiritoside, 능금산등을 含有하고 있다. 특히 洋方에서는 丸劑의 賦形劑 丸衣로 쓰는 경우가 많이 있다."
+  },
+  {
+   "id": 81,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.834,
+    0.486,
+    0.869
+   ],
+   "word_count": 24,
+   "text": "그리고 副腎皮質 홀몬에 작용하는 大別하면 即 鑛質 corticoid作用과 糖質 corticoid作用이 있다."
+  },
+  {
+   "id": 82,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.873,
+    0.486,
+    0.909
+   ],
+   "word_count": 16,
+   "text": "鑛質 corticoid은 皮質의 球狀帶에서 分泌되는 홀몬으로 그 작용을 요약하면"
+  },
+  {
+   "id": 83,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.914,
+    0.486,
+    0.93
+   ],
+   "word_count": 16,
+   "text": "(1) Na+ 및 水分의 體內 貯溜를 촉진시키고 K+의"
+  },
+  {
+   "id": 84,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.114,
+    0.764,
+    0.128
+   ],
+   "word_count": 4,
+   "text": "배설을 촉진시키는 광질대사 작용"
+  },
+  {
+   "id": 85,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.131,
+    0.915,
+    0.183
+   ],
+   "word_count": 35,
+   "text": "(2) 水分의 貯溜에 依하여 부종을 일으키고 또 毛細血管의 透過性을 亢進시키기 때문에 炎症을 促進시키는 催炎作用."
+  },
+  {
+   "id": 86,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.19,
+    0.915,
+    0.223
+   ],
+   "word_count": 22,
+   "text": "(3) 動物의 生命을 維持시키는 作用 等이며 D. O. C 나 Aldosteron이 여기에 속하는 Hormon이다."
+  },
+  {
+   "id": 87,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.226,
+    0.913,
+    0.26
+   ],
+   "word_count": 27,
+   "text": "糖質 corticoid는 腦下垂體 前葉의 ACTH의 刺戟에 依하여 皮質의 束狀帶에서 分泌되는 홀몬으로"
+  },
+  {
+   "id": 88,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.267,
+    0.915,
+    0.32
+   ],
+   "word_count": 32,
+   "text": "(1) 糖新生 即 蛋白質에서 포도당의 生成을 増進시키며 血糖値를 높이고 肝臓 glycogen量을 증가시키는 糖質代謝作用"
+  },
+  {
+   "id": 89,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.324,
+    0.829,
+    0.339
+   ],
+   "word_count": 14,
+   "text": "(2) 局所의 炎症을 消失시키는 消炎作用"
+  },
+  {
+   "id": 90,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.342,
+    0.871,
+    0.357
+   ],
+   "word_count": 12,
+   "text": "(3) Allergy 症狀을 緩解하는 抗 Allergy作用"
+  },
+  {
+   "id": 91,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.361,
+    0.889,
+    0.375
+   ],
+   "word_count": 13,
+   "text": "(4) 好 Eosin性 白血球 減少作用을 가지고 있다."
+  },
+  {
+   "id": 92,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.378,
+    0.917,
+    0.448
+   ],
+   "word_count": 32,
+   "text": "cortisone, hydrocortisone이 主要 홀몬이다. ACTH의 作用은 糖質 corticoid의 分泌를 促進시키지만 好 Eosin性 白血球를 減少시키는 정도는 Cortisone보다 強力하다."
+  },
+  {
+   "id": 93,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.456,
+    0.917,
+    0.527
+   ],
+   "word_count": 50,
+   "text": "cholesterol, Ascorbic acid 含量의 減少를 招來한다. 이상과 같은 副腎皮質 홀몬과 甘草는 構造狀에서나 作用面에서 特히 (desoxycortico steione) D.O.C 類似作用이 많은 研究者에 依해서 發表되었다."
+  },
+  {
+   "id": 94,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.533,
+    0.918,
+    0.606
+   ],
+   "word_count": 53,
+   "text": "Ghycyrrhizine은 正常人에 對해서 Na+와 水分의 蓄積과 K+의 배설을 増進시키며 兩側 副腎을 摘出した Addison氏病 患者나 Simmond氏病, cushing病 患者에서도 같은 結果가 있음을 보고했다."
+  },
+  {
+   "id": 95,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.613,
+    0.919,
+    0.685
+   ],
+   "word_count": 46,
+   "text": "甘草는 鎮痛作用을 가지고 있다. 실제로 Denmark나 獨逸에서는 甘草가 胃나 十二指腸 潰瘍의 治療 및 tet-rachloroethylene alchol에 依한 肝臟 障害에 有効하게 利用되고 있다."
+  },
+  {
+   "id": 96,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.69,
+    0.92,
+    0.837
+   ],
+   "word_count": 79,
+   "text": "그리고 甘草 및 Glycyrrhizine의 解毒作用에 관하여 다음과 같은 보고가 있었다. 日本의 坂口氏は 감초두여(mouse) 및 正常(마우스)서 strychnine, caffeine chloral hydrate 및 urethane을 투여 해서 致死率 및 死亡할때 까지의 時間을 比較해서 甘草의 解毒有無를 검사하여 chloral hydrate, strychine등에서 현저한 解毒作用이 있음을 보고했고, glycyrrhizin에서도 亦是같은 解毒作用을 認定했다."
+  },
+  {
+   "id": 97,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.555,
+    0.848,
+    0.66,
+    0.865
+   ],
+   "word_count": 3,
+   "text": "3. 結 論"
+  },
+  {
+   "id": 98,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.874,
+    0.919,
+    0.928
+   ],
+   "word_count": 31,
+   "text": "이상과 같이 本草는 東洋醫學의 治療藥으로서 여러 가지 效能을 나타내고 있다. 그야말로 팔방미인격으로 쓰이는 것은 上記와 같이 나타내고 있다."
+  },
+  {
+   "id": 99,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.809,
+    0.936,
+    0.904,
+    0.951
+   ],
+   "word_count": 4,
+   "text": "( 3 ) 30"
+  },
+  {
+   "id": 100,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.091,
+    0.053,
+    0.16,
+    0.069
+   ],
+   "word_count": 1,
+   "text": "2-382"
+  },
+  {
+   "id": 101,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.351,
+    0.072,
+    0.656,
+    0.088
+   ],
+   "word_count": 9,
+   "text": "任德盛 : A study of Glycyrrhizae Radix"
+  },
+  {
+   "id": 102,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.118,
+    0.482,
+    0.21
+   ],
+   "word_count": 47,
+   "text": "이와 같은 효과를 漢方에서는 數千年前に 氣味와 色形, 그리고 경험에 의하여 사용하였던 것이 지금에 와서는 成分과 공통점이 나타나고 있는 것을 알았을 때 現代人으로서 그 自體를 좀더 研究해볼 필요성을 느끼게 된다."
+  },
+  {
+   "id": 103,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.211,
+    0.482,
+    0.304
+   ],
+   "word_count": 62,
+   "text": "漢醫學에서 제약의 해독 완화 補脾胃 通經 急迫症狀 潤肺 止痛 驚癇 降火등에 使用되고 있는데 洋醫學에서는 副腎皮質 홀몬 作用과 鎮痛 解毒作用 그리고 shock 防止 또는 Antibiotics의 부작용을 방지한다는 점등을 고려해 볼때 치료약으로써 크게 기대되는 바이다."
+  },
+  {
+   "id": 104,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.307,
+    0.482,
+    0.38
+   ],
+   "word_count": 35,
+   "text": "glycyrrhizine을 분말로 만들어 經口 투여하면 혀에서 오랫동안 甘味를 지속시킴으로 타액의 분비를 촉진시키고 胃의 내벽이나 筋肉은 parotin에 依하여 亢進되므로 결국 食欲增進의 효과가 나타난다."
+  },
+  {
+   "id": 105,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.116,
+    0.911,
+    0.185
+   ],
+   "word_count": 29,
+   "text": "漢方에서 여러가지의 藥効와 治療의 실증을 좀더 깊이 파고 들어가서 찾아내면 지금 현재의 未知 成分이 밝혀지므로 因하여 인류에게 기여되는바 크다고 생각한다."
+  },
+  {
+   "id": 106,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.545,
+    0.196,
+    0.612,
+    0.211
+   ],
+   "word_count": 3,
+   "text": "参考文献"
+  },
+  {
+   "id": 107,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.221,
+    0.68,
+    0.236
+   ],
+   "word_count": 8,
+   "text": "1. 本草學 申佶求 著"
+  },
+  {
+   "id": 108,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.24,
+    0.635,
+    0.254
+   ],
+   "word_count": 6,
+   "text": "2. 神農本草經"
+  },
+  {
+   "id": 109,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.26,
+    0.619,
+    0.274
+   ],
+   "word_count": 5,
+   "text": "3. 東醫寶鑑"
+  },
+  {
+   "id": 110,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.279,
+    0.619,
+    0.292
+   ],
+   "word_count": 5,
+   "text": "4. 醫學入門"
+  },
+  {
+   "id": 111,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.297,
+    0.712,
+    0.311
+   ],
+   "word_count": 10,
+   "text": "5. 藥用植物學 林基興 著"
+  },
+  {
+   "id": 112,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.315,
+    0.712,
+    0.329
+   ],
+   "word_count": 10,
+   "text": "6. 生藥學 李善宙 李容柱"
+  },
+  {
+   "id": 113,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.333,
+    0.697,
+    0.347
+   ],
+   "word_count": 9,
+   "text": "7. 植物圖鑑 鄭台鉉 著"
+  },
+  {
+   "id": 114,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.349,
+    0.888,
+    0.364
+   ],
+   "word_count": 5,
+   "text": "8. Kazuyuki takeuchi, Endocrinol japan(1958)"
+  },
+  {
+   "id": 115,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.287,
+    0.459,
+    0.7,
+    0.49
+   ],
+   "word_count": 7,
+   "text": "醫文社圖書案内"
+  },
+  {
+   "id": 116,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.602,
+    0.203,
+    0.658
+   ],
+   "word_count": 6,
+   "text": "醫療器製 月刊雜誌"
+  },
+  {
+   "id": 118,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.639,
+    0.26,
+    0.843
+   ],
+   "word_count": 14,
+   "text": "서울特別市東大門區回基洞一六番地"
+  },
+  {
+   "id": 119,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.577,
+    0.294,
+    0.842
+   ],
+   "word_count": 19,
+   "text": "※弊社로直接購入할時は定價의二割割引함"
+  },
+  {
+   "id": 120,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.553,
+    0.327,
+    0.693
+   ],
+   "word_count": 9,
+   "text": "3、經穴探知器(小型)"
+  },
+  {
+   "id": 121,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.552,
+    0.359,
+    0.654
+   ],
+   "word_count": 7,
+   "text": "2、超短波快癒器"
+  },
+  {
+   "id": 122,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.552,
+    0.414,
+    0.784
+   ],
+   "word_count": 27,
+   "text": "1、良導絡器附、良導絡과自律神經良導 絡의應用診察카드一〇〇枚"
+  },
+  {
+   "id": 123,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.424,
+    0.538,
+    0.445,
+    0.553
+   ],
+   "word_count": 0,
+   "text": "●"
+  },
+  {
+   "id": 124,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.551,
+    0.484,
+    0.666
+   ],
+   "word_count": 8,
+   "text": "6、針灸醫學大圖譜"
+  },
+  {
+   "id": 125,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.551,
+    0.517,
+    0.685
+   ],
+   "word_count": 9,
+   "text": "5、針灸治療之新研究"
+  },
+  {
+   "id": 126,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.551,
+    0.549,
+    0.678
+   ],
+   "word_count": 9,
+   "text": "4、最新王艸方藥合編"
+  },
+  {
+   "id": 127,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.551,
+    0.581,
+    0.677
+   ],
+   "word_count": 9,
+   "text": "3、漢方後世要方解說"
+  },
+  {
+   "id": 128,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.551,
+    0.611,
+    0.627
+   ],
+   "word_count": 5,
+   "text": "2、漢方醫學"
+  },
+  {
+   "id": 129,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.622,
+    0.551,
+    0.644,
+    0.671
+   ],
+   "word_count": 8,
+   "text": "1、漢方診療的實際"
+  },
+  {
+   "id": 130,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.551,
+    0.721,
+    0.666
+   ],
+   "word_count": 8,
+   "text": "3、大韓針灸學會誌"
+  },
+  {
+   "id": 131,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.731,
+    0.551,
+    0.754,
+    0.646
+   ],
+   "word_count": 6,
+   "text": "2、漢方の臨床"
+  },
+  {
+   "id": 132,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.551,
+    0.787,
+    0.696
+   ],
+   "word_count": 10,
+   "text": "1、良導絡斗自律神經誌"
+  },
+  {
+   "id": 133,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.841,
+    0.574,
+    0.874,
+    0.756
+   ],
+   "word_count": 9,
+   "text": "△刊行物 및 製品紹介"
+  },
+  {
+   "id": 134,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.099,
+    0.94,
+    0.191,
+    0.955
+   ],
+   "word_count": 2,
+   "text": "40 ( 3 )"
+  },
+  {
+   "id": 135,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.156,
+    0.762,
+    0.19,
+    0.8934
+   ],
+   "word_count": 4,
+   "text": "表 鄭民鉉"
+  },
+  {
+   "id": 136,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.762,
+    0.293,
+    0.8421
+   ],
+   "word_count": 4,
+   "text": "二割割引함"
+  },
+  {
+   "id": 137,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.8095,
+    0.328,
+    0.8957
+   ],
+   "word_count": 4,
+   "text": "四、五〇〇원"
+  },
+  {
+   "id": 138,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.8095,
+    0.361,
+    0.8957
+   ],
+   "word_count": 3,
+   "text": "三、五〇〇원"
+  },
+  {
+   "id": 139,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.373,
+    0.762,
+    0.415,
+    0.784
+   ],
+   "word_count": 3,
+   "text": "○枚導"
+  },
+  {
+   "id": 140,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.8095,
+    0.405,
+    0.8957
+   ],
+   "word_count": 2,
+   "text": "七、〇〇〇원"
+  },
+  {
+   "id": 141,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.8083,
+    0.487,
+    0.8957
+   ],
+   "word_count": 5,
+   "text": "一、二五〇원"
+  },
+  {
+   "id": 142,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.8083,
+    0.519,
+    0.8957
+   ],
+   "word_count": 3,
+   "text": "四五〇원"
+  },
+  {
+   "id": 143,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.8083,
+    0.552,
+    0.8957
+   ],
+   "word_count": 2,
+   "text": "三〇〇원"
+  },
+  {
+   "id": 144,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.8083,
+    0.584,
+    0.8957
+   ],
+   "word_count": 2,
+   "text": "七〇〇원"
+  },
+  {
+   "id": 145,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.8083,
+    0.614,
+    0.8957
+   ],
+   "word_count": 3,
+   "text": "二五〇원"
+  },
+  {
+   "id": 146,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.623,
+    0.8054,
+    0.646,
+    0.8957
+   ],
+   "word_count": 3,
+   "text": "四五〇원"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "2-379\n\n大韓漢醫學會報 : Vol. 1, No. 3\n\n# A study of Glycyrrhizae Radix\n\n## (甘草에 對하여)\n\n任 德 盛*\n\n### 1. 序 論\n\n**2. 本 論**\n\na. 植物學的 考察\n\nb. 地理學的 考察\n\nc. 藥理學的 考察 {가. 氣味 나. 成分\n\n**3. 結 論**\n\n## 1. 序 論\n\n甘草는 콩科에 屬하는 Glcyrrhizae URalensis Fischer et P.C 또는 同屬의 뿌리와 根莖을 말리거나 或은 껍질을 벗겨서 藥用에 使用하는데 原來 Spain産을 第一 좋은 것으로, 그리고 Russia産은 다 今으로 알아준다.\n\n유럽 一部, 中央 Asia, 中國, 滿州 蒙古等地에서 產出되었고, 우리나라의 北部地方인 京 京 北 部 和 南部地方은 창원 海 南 地에서 李朝時代 수입하여 재 배한 일이 있다고 한다.\n\n그때에 수입하여 재배하였던 甘草는 只 今은 없고 서울大學校 生藥研究所에 鄭台鉉先生이 재배하는 甘草가 몇百坪에 자라고 있다.\n\n甘草는 種子와 根莖을 가지고 번식시키고 있다.\n\n今年에도 本人이 鄭先生과 만나서 甘草를 보았는데 良好하게 成長하고 있었다. 앞으로 우리나라에서도 널리 보급하면 국내에서 外貨節約에도 큰 도움이 될 것이다.\n\n特히 甘草는 砂質壤土에서 잘 자라며 根莖이 옆으로 많이 뻗고 자라기 때문에 단단한 땅은 번식에 좋지 못하다.\n\n甘草라면 俗言에 “藥房에 甘草가 빠져”하듯이 漢方即 東洋醫藥의 臨床醫에 처방중 8割을 차지하고 있기 때문이다. 그 理由는 黃道淵의 저서 “方藥合編”을 例로서 調查하면 그 配合回數가 上統에서 元처방 123方 中에 78回, 中統의 元處方 181方中에 92回, 下統의 元處方 163方中에 121回 合計 467方中에 291回에 걸쳐서 使用된 것을 알 수 있다.\n\n이것만 보더라도 甘草는 거의 藥物配合에 등장하였던 것이다.\n\n甘草는 矯味 矯臭藥으로 洋方에서 鎮痛 鎮 癒作用과 한 成分인 Saponin에 依하여 有毒成分의 作用을 緩和시킬 것이라는 막연한 생각이 1949年 Rever氏에 依하여 消化性 潰瘍, 胃, 十二지장 궤양, 食中毒 담마진 濕疹등의 치료에 널리 사용되는 醫藥品으로 등장하였고, 1950年 Mal bugsen氏의 실험적 연구 결과 Na <sup>+</sup> 體 內 貯溜 및 K <sup>+</sup> 의 脫失을 促進시키며 또 靜脈壓의 상승을 가져오는 作用을 알게 되어 副腎皮質 R과 연결 시키어 검토한 결과 11-Pesoxy corti costeron의 作用과 一致되고 있다는 것이 明白하여졌다.\n\n이것은 모두 Ammonium Glycyrrhiziate 또는 Glycyrrhizin의 제품에 依한 것이다.\n\n漢醫學에서는 藥用에 即 人體의 질병치료, 예방等에 사용하는 동물, 식물, 광물等の 의약품을 총칭하여 本 草라고 한다.\n\n神農本草經을 보면 甘草는 氣味가 平無毒하고 甘(달 다)하다 하였다.\n\n漢方에서는 人體의 五藏 六腑의 邪氣를 退治하고 筋 肉을 튼튼히 하며 解毒 温中 下氣 煩滿 短氣 咳嗽 止 渴 諸火를 緩和시키고, 去咽痛 補虛 養陰血 補脾胃 潤 肺 清熱 小兒胎毒 通經等の 作用이 있다고 記錄되어 있다.\n\n### 2. 本 論\n\n#### a. 植物學的 考察\n\n甘草는 Faliaceae(콩과)에 屬하는 Glycyrrhiziae ur- alenris Fischer et Pelandoll 또는 glyrrhizae glabra L.Var gland Regel et Herder 또는 同屬 식물의 뿌리와 根莖을 그대로 或은 Cork를 벗겨서 건조한 것이다.\n\n그런데 只 今 시장에서 판매되어 使用되고 있는 甘草는 美甘과 元甘으로 분류하고 있다.\n\n元甘은 1號, 2號, 3號로 굵기에 따라 구분되어 있고 美甘草보다 甘味가 훨씬 좋아 價格에도 큰 차이가 있다. 漢醫師인 나로서도 자세히 판단하기란 힘이 든다.\n\n*서울·任德盛漢醫院\n\n( 1 ) 37\n\n**2-380**\n\n**任德盛 : A study of Glycyrrhizae Radix**\n\n그러나 형태학적으로 差가 있다. 지금부터 5年前 부산항에는 甘草가 수입되어 왔는데 이것이 적성산 甘草 即 中共産이 아닌가 하여 중앙의과대학 本草學 教室에 의뢰하여 회신 했던바도 있으나 매우 힘든 것 중의 하나다.\n\n美甘의 性狀은 外面이 暗褐色으로 Cork를 가지고 있다. 굵기는 직경이 15~20mm로 군데 군데 芽(싹)가 붙어 있고 橫斷面に 있어서 黃色의 皮部는 髓와 같이 황갈색의 本部와 명로히 구별되고 두께는 약 1.5mm이다.\n\nLüpe視에서 髓는 한결 같이 담색조직으로 本部는 大小의 導管이 생기며 髓에서 방사상으로 배열되어 있다 황색의 외부에는 갈색의 직선 또는 波曲線이 점차로 小點이 되어서 방사상으로 表皮에 이어 닿는다.\n\n外周는 波形을 나타내는 곳도 있다. 맛은 甘味에 若干 苦味를 띠고 있다. 元甘의 性狀은 외면이 暗灰褐色의 鱗片狀 cork를 가지고 굵기는 直徑이 7~15mm이다 皮目이 있고 形成層輪에서 黃色 木部는 황갈색 피부와 구별되고 피부의 두께는 대략 일정하며 약 1mm이다.\n\n質은 가벼우며 성기다. 맛은 매우 甘味가 있고 苦味도 약간 검하고 있다.\n\n## b. 地理學的 考察\n\n현재 一般的으로 알려져 있는 原植物은 Apain 이탈리아와 南佛에서 栽培되고, 歐洲藥典品인 (1) glycyrrhiza glabra L. 소련, 항가리, 中央 Asia 等地에서 產出되며, 獨美藥典品인 (2) glycyrrhiza glabra L. Var glandulifera Regel et Herder <sup>23</sup> , 中國北部 滿州 蒙古에서 產出되며 大韓藥典 및 日本 第六藥局方 收載品인 (3) Glycyrrhiza Uralensis Fischer et P. C 그리고 그 밖의 滿州産인 (4) Glycyrrhiza echinaba L <sup>3</sup> . 로 이들 甘草 모두가 地理的 分布를 달리하고 있다.\n\n藥用에 使用하는 모든 甘草는 기본 식물에 따르는 産地名에 따라 불리워지고, 약용에 제공되는 地下部및 그의 調製方法도 産地에 따라 항상 一定하여 各상품은 고유한 外觀을 가지고 있다. 産地와 原植物을 문헌상으로 보면 아래와 같다.\n\n産地名; Spain Russia 中華民國 滿州.\n\n原植物名;Glycynhiza G. glabraVar G. glarra Var G.echinatay glabra gladalifera glandulifera\n\n地下部;根莖. 根 根莖. 根 根\n\n集用部;根莖(根) 根(根莖) 根. 根莖 根\n\n外觀;皮付 (皮付)皮去 (皮去)皮去 皮付\n\n**88 ( 2 )**\n\n(괄호내는 소량 산출되는데 不過)\n\n## c. 薬理學的 考察\n\n### (가) 氣 味\n\n氣味라는 것은 東洋醫藥에서 藥의 成分을 말하는 것과 같다.\n\n現代醫學에서는 藤의 成分에 따라 투여하지만 漢方은 氣味色形에 따라 그 藥効가 다르다.\n\n故로 氣味論에서 보는 藥効와 成分的인 面に 發見된 藥効를 比較 서술코자 한다.\n\n甘草는 土中의 陽氣를 禀賦하고 生長하였는데 氣薄厚味하고 상승도 하고 하강도 하는 作用이 있어서 陽中의 陽이라고 한다.\n\n土中의 和平한 味를 가지고 있어서 緩和 滋潤劑로서 喉乾(목이 마른 상태) 咽頭痛 喀痰不利 乾欝 腹部拘攣 作痛小兒의 熱을 緩和시키고, 모든 藥物을 協助緩和하여 相爭하지 않게 하므로 中和劑에 配合하면 臟腑의 氣血 一切 勞傷 虛損을 補益하고 發汗劑에 配合하면 肌表(skin)의 寒과 熱을 없애고, 熱劑에 配합하면 熱을 緩和하며 寒劑에 配합하면 그 寒을 없애고, 涼劑에 配합하면 内外의 邪熱(邪氣가 일으키는 熱——外部로부터 人體에 침습되는 Virus기타의 細菌및 病을 일으키는 것을한방에서는 邪氣라고 한다)을 瀉하고(없앤다), 寒과 熱이 서로 혼합된 약물에 配합하면 그 形형을 유지하고 峻劑에 配합하면 正氣를 緩和하여, 乾干 附子等の 약과 함께 僭上하는 것이 없고 芒硝 大黃等の 약과 配합하여도 峻下하는 일이 없으며 滋潤劑에 配合하면 陰血을 補養하고 津液(Hormon)을 生成함으로써 각종 처방제의 완화제가 되어서 劇烈性 약물의 부작용을 減少케 하거나 或은 緩和하며 피부의 면역성을 증가 함으로 跌打損傷으로 因한 創傷과 癰腫(Carbuncle boil)을 치료한다. 그리고 각종 약품의 中毒과 식물의 中毒을 해독하는 작용이 있다.\n\n감초의 甘温(현대적으로는 성분과 같은 술어로서 漢方的 술어)은 능히 큰 열을 없애는데 生用하면 氣가 平하여 脾胃의 不足을 補益하고, 크게 心腕의 火(熱과 다른 술어로서 신경성 即 七情에 依하여 생기는 것)을 없애며 外科의 증상과 清火 利咽喉 해독의 약효가 있고 炙하면(불에 노랗게 구우면) 氣가 温하여 三焦(上中下焦)元氣의 부족을 補하거나 表寒을 발산하고 邪 熱을 없애며 蜜淡炙하면(꿀에 발라서 구우면) 正氣를 완화하고 陰血을 보양한다.\n\n漢方은 이와 같이 陰陽의 調和를 이루므로서 질병 치료에 모두 사용하는 例가 많다.\n\n2-381\n\n**大韓漢醫學會報 : Vol. 1. No. 3**\n\n心臓의 火가 脾臟을 침범하여 腹中이 急痛하거나 腹直筋이 急縮하는 者에는 마당히 倍以上의 감초(용량 3分 ~2錢)을 사용한다.\n\n甘草와 배합하므로 나타나는 약효작용과 處方을 다음에 쓴다.\n\n甘草+肉豆蔻=冷熱性 赤百痢疾,覆乳\n\n甘草+百芍藥=補脾 治痙攣(治者는 治療量·意味)\n\n“ +人蔘 乾干 肉桂=温中(腹部를 따뜻하게)\n\n“ +桔梗 玄蔘 牛蒡子 天花粉=清利咽喉 . 治虚熱 (가짜열)\n\n甘草+黄連 木通 白芍藥 生地黄=治心火\n\n“+黄連 白芍藥 滑石 升麻=解毒性 帶下\n\n甘草+黑小豆=藥物中毒 治療\n\n甘草+麥門冬 生地黄 玄蔘=清火 生津液\n\n甘草+桔梗 前胡 牛蒡子 杷枇葉=宣肺 化痰(去痰)\n\n甘草+大黄 芒硝=滑腸 通便\n\n“+附子 白朮 桂皮=風濕痛 惡風 汗出 小便不利\n\n(1) 甘草散 治小兒 痢疾 口渴不止\n\n甘草炙 微赤 烏梅肉微炒 各一兩 訥梨勤二枚猥用皮粉末로 만들어 每服 一錢씩 服用시키며 大小兒에 따라 적당하게\n\n(2) 益黄散 (1名 益元散 六一散) 治小兒 吐瀉下利 泄瀉 煩熱\n\n滑石六兩 甘草末一兩을 混合\n\n每服三錢씩 服用하면 特効가 있다.\n\n(나) 成 分\n\n성분은 glycyrrhizin(C <sub>42</sub> H <sub>66</sub> O <sub>18</sub> )이 6~14% 含有되어 있는데 加水分解에 의하여 glycyrrhetinic acid (C <sub>30</sub> H <sub>10</sub> O <sub>7</sub> )와 2分子의 glucuronic acid(C <sub>6</sub> H <sub>10</sub> O <sub>7</sub> )로 된다. Glycyrrhetinic acid는 Eugenia Caryophyllata Thunberg의 一成分인 Oleanolic acid와 類似構造를 갖고 있다.\n\n이외에도 Grabric acid(C <sub>30</sub> H <sub>46</sub> O <sub>5</sub> ), 蔗糖이 2.4~6.5% Mannitol, 苦味質인 Glycymarin, Flavon Glycoside인 Liquiritin(C <sub>20</sub> H <sub>22</sub> O <sub>9</sub> ) 또 Isoliquirtin(C <sub>21</sub> H <sub>24</sub> O <sub>9</sub> ), Liquiritoside, 능금산등을 含有하고 있다. 특히 洋方에서는 丸劑의 賦形劑 丸衣로 쓰는 경우가 많이 있다.\n\n그리고 副腎皮質 홀몬에 작용하는 大別하면 即 鑛質 corticoid作用과 糖質 corticoid作用이 있다.\n\n鑛質 corticoid은 皮質의 球狀帶에서 分泌되는 홀몬으로 그 작용을 요약하면\n\n(1) Na<sup>+</sup> 및 水分의 體內 貯溜를 촉진시키고 K<sup>+</sup>의\n\n배설을 촉진시키는 광질대사 작용\n\n(2) 水分의 貯溜에 依하여 부종을 일으키고 또 毛細血管의 透過性을 亢進시키기 때문에 炎症을 促進시키는 催炎作用.\n\n(3) 動物의 生命을 維持시키는 作用 等이며 D. O. C 나 Aldosteron이 여기에 속하는 Hormon이다.\n\n糖質 corticoid는 腦下垂體 前葉의 ACTH의 刺戟에 依하여 皮質의 束狀帶에서 分泌되는 홀몬으로\n\n(1) 糖新生 即 蛋白質에서 포도당의 生成을 増進시키며 血糖値를 높이고 肝臓 glycogen量을 증가시키는 糖質代謝作用\n\n(2) 局所의 炎症을 消失시키는 消炎作用\n\n(3) Allergy 症狀을 緩解하는 抗 Allergy作用\n\n(4) 好 Eosin性 白血球 減少作用을 가지고 있다.\n\ncortisone, hydrocortisone이 主要 홀몬이다. ACTH의 作用은 糖質 corticoid의 分泌를 促進시키지만 好 Eosin性 白血球를 減少시키는 정도는 Cortisone보다 強力하다.\n\ncholesterol, Ascorbic acid 含量의 減少를 招來한다. 이상과 같은 副腎皮質 홀몬과 甘草는 構造狀에서나 作用面에서 特히 (desoxycortico steione) D.O.C 類似作用이 많은 研究者에 依해서 發表되었다.\n\nGhycyrrhizine은 正常人에 對해서 Na<sup>+</sup>와 水分의 蓄積과 K<sup>+</sup>의 배설을 増進시키며 兩側 副腎을 摘出した Addison氏病 患者나 Simmond氏病, cushing病 患者에서도 같은 結果가 있음을 보고했다.\n\n甘草는 鎮痛作用을 가지고 있다. 실제로 Denmark나 獨逸에서는 甘草가 胃나 十二指腸 潰瘍의 治療 및 tet-rachloroethylene alchol에 依한 肝臟 障害에 有効하게 利用되고 있다.\n\n그리고 甘草 및 Glycyrrhizine의 解毒作用에 관하여 다음과 같은 보고가 있었다. 日本의 坂口氏は 감초두여(mouse) 및 正常(마우스)서 strychnine, caffeine chloral hydrate 및 urethane을 투여 해서 致死率 및 死亡할때 까지의 時間을 比較해서 甘草의 解毒有無를 검사하여 chloral hydrate, strychine등에서 현저한 解毒作用이 있음을 보고했고, glycyrrhizin에서도 亦是같은 解毒作用을 認定했다.\n\n### 3. 結 論\n\n이상과 같이 本草는 東洋醫學의 治療藥으로서 여러 가지 效能을 나타내고 있다. 그야말로 팔방미인격으로 쓰이는 것은 上記와 같이 나타내고 있다.\n\n**( 3 ) 30**\n\n**2-382**\n\n**任德盛 : A study of Glycyrrhizae Radix**\n\n이와 같은 효과를 漢方에서는 數千年前に 氣味와 色形, 그리고 경험에 의하여 사용하였던 것이 지금에 와서는 成分과 공통점이 나타나고 있는 것을 알았을 때 現代人으로서 그 自體를 좀더 研究해볼 필요성을 느끼게 된다.\n\n漢醫學에서 제약의 해독 완화 補脾胃 通經 急迫症狀 潤肺 止痛 驚癇 降火등에 使用되고 있는데 洋醫學에서는 副腎皮質 홀몬 作用과 鎮痛 解毒作用 그리고 shock 防止 또는 Antibiotics의 부작용을 방지한다는 점등을 고려해 볼때 치료약으로써 크게 기대되는 바이다.\n\nglycyrrhizine을 분말로 만들어 經口 투여하면 혀에서 오랫동안 甘味를 지속시킴으로 타액의 분비를 촉진시키고 胃의 내벽이나 筋肉은 parotin에 依하여 亢進되므로 결국 食欲增進의 효과가 나타난다.\n\n漢方에서 여러가지의 藥効와 治療의 실증을 좀더 깊이 파고 들어가서 찾아내면 지금 현재의 未知 成分이 밝혀지므로 因하여 인류에게 기여되는바 크다고 생각한다.\n\n### 参考文献\n\n1. 本草學 申佶求 著\n\n2. 神農本草經\n\n3. 東醫寶鑑\n\n4. 醫學入門\n\n5. 藥用植物學 林基興 著\n\n6. 生藥學 李善宙 李容柱\n\n7. 植物圖鑑 鄭台鉉 著\n\n8. Kazuyuki takeuchi, Endocrinol japan(1958)\n\n**醫文社圖書案内**\n\n醫療器製 月刊雜誌\n\n醫文社代表鄭民鉉\n\n서울特別市東大門區回基洞一六番地\n\n※弊社로直接購入할時は定價의二割割引함\n\n3、經穴探知器(小型)\n\n2、超短波快癒器\n\n1、良導絡器附、良導絡과自律神經良導 絡의應用診察카드一〇〇枚\n\n## ●\n\n6、針灸醫學大圖譜\n\n5、針灸治療之新研究\n\n4、最新王艸方藥合編\n\n3、漢方後世要方解說\n\n2、漢方醫學\n\n1、漢方診療的實際\n\n3、大韓針灸學會誌\n\n2、漢方の臨床\n\n1、良導絡斗自律神經誌\n\n△刊行物 및 製品紹介\n\n40 ( 3 )",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 2-379\n[HEADER] 大韓漢醫學會報 : Vol. 1, No. 3\nA study of Glycyrrhizae Radix\n(甘草에 對하여)\n任 德 盛*\n이것만 보더라도 甘草는 거의 藥物配合에 등장하였던 것이다.\n1. 序 論\n2. 本 論\n甘草는 矯味 矯臭藥으로 洋方에서 鎮痛 鎮 癒作用과 한 成分인 Saponin에 依하여 有毒成分의 作用을 緩和시킬 것이라는 막연한 생각이 1949年 Rever氏에 依하여 消化性 潰瘍, 胃, 十二지장 궤양, 食中毒 담마진 濕疹등의 치료에 널리 사용되는 醫藥品으로 등장하였고, 1950年 Mal bugsen氏의 실험적 연구 결과 Na + 體 內 貯溜 및 K + 의 脫失을 促進시키며 또 靜脈壓의 상승을 가져오는 作用을 알게 되어 副腎皮質 R과 연결 시키어 검토한 결과 11-Pesoxy corti costeron의 作用과 一致되고 있다는 것이 明白하여졌다.\na. 植物學的 考察\nb. 地理學的 考察\nc. 藥理學的 考察 {가. 氣味 나. 成分\n3. 結 論\n1. 序 論\n甘草는 콩科에 屬하는 Glcyrrhizae URalensis Fischer et P.C 또는 同屬의 뿌리와 根莖을 말리거나 或은 껍질을 벗겨서 藥用에 使用하는데 原來 Spain産을 第一 좋은 것으로, 그리고 Russia産은 다 今으로 알아준다.\n이것은 모두 Ammonium Glycyrrhiziate 또는 Glycyrrhizin의 제품에 依한 것이다.\n유럽 一部, 中央 Asia, 中國, 滿州 蒙古等地에서 產出되었고, 우리나라의 北部地方인 京 京 北 部 和 南部地方은 창원 海 南 地에서 李朝時代 수입하여 재 배한 일이 있다고 한다.\n漢醫學에서는 藥用에 即 人體의 질병치료, 예방等에 사용하는 동물, 식물, 광물等の 의약품을 총칭하여 本 草라고 한다.\n그때에 수입하여 재배하였던 甘草는 只 今은 없고 서울大學校 生藥研究所에 鄭台鉉先生이 재배하는 甘草가 몇百坪에 자라고 있다.\n神農本草經을 보면 甘草는 氣味가 平無毒하고 甘(달 다)하다 하였다.\n漢方에서는 人體의 五藏 六腑의 邪氣를 退治하고 筋 肉을 튼튼히 하며 解毒 温中 下氣 煩滿 短氣 咳嗽 止 渴 諸火를 緩和시키고, 去咽痛 補虛 養陰血 補脾胃 潤 肺 清熱 小兒胎毒 通經等の 作用이 있다고 記錄되어 있다.\n甘草는 種子와 根莖을 가지고 번식시키고 있다.\n今年에도 本人이 鄭先生과 만나서 甘草를 보았는데 良好하게 成長하고 있었다. 앞으로 우리나라에서도 널리 보급하면 국내에서 外貨節約에도 큰 도움이 될 것이다.\n2. 本 論\n特히 甘草는 砂質壤土에서 잘 자라며 根莖이 옆으로 많이 뻗고 자라기 때문에 단단한 땅은 번식에 좋지 못하다.\na. 植物學的 考察\n甘草는 Faliaceae(콩과)에 屬하는 Glycyrrhiziae ur- alenris Fischer et Pelandoll 또는 glyrrhizae glabra L.Var gland Regel et Herder 또는 同屬 식물의 뿌리와 根莖을 그대로 或은 Cork를 벗겨서 건조한 것이다.\n甘草라면 俗言에 “藥房에 甘草가 빠져”하듯이 漢方即 東洋醫藥의 臨床醫에 처방중 8割을 차지하고 있기 때문이다. 그 理由는 黃道淵의 저서 “方藥合編”을 例로서 調查하면 그 配合回數가 上統에서 元처방 123方 中에 78回, 中統의 元處方 181方中에 92回, 下統의 元處方 163方中에 121回 合計 467方中에 291回에 걸쳐서 使用된 것을 알 수 있다.\n그런데 只 今 시장에서 판매되어 使用되고 있는 甘草는 美甘과 元甘으로 분류하고 있다.\n元甘은 1號, 2號, 3號로 굵기에 따라 구분되어 있고 美甘草보다 甘味가 훨씬 좋아 價格에도 큰 차이가 있다. 漢醫師인 나로서도 자세히 판단하기란 힘이 든다.\n*서울·任德盛漢醫院\n[FOOTER] ( 1 ) 37\n\n=== page 2 ===\n[HEADER] 2-380\n[HEADER] 任德盛 : A study of Glycyrrhizae Radix\n그러나 형태학적으로 差가 있다. 지금부터 5年前 부산항에는 甘草가 수입되어 왔는데 이것이 적성산 甘草 即 中共産이 아닌가 하여 중앙의과대학 本草學 教室에 의뢰하여 회신 했던바도 있으나 매우 힘든 것 중의 하나다.\n(괄호내는 소량 산출되는데 不過)\nc. 薬理學的 考察\n(가) 氣 味\n氣味라는 것은 東洋醫藥에서 藥의 成分을 말하는 것과 같다.\n美甘의 性狀은 外面이 暗褐色으로 Cork를 가지고 있다. 굵기는 직경이 15~20mm로 군데 군데 芽(싹)가 붙어 있고 橫斷面に 있어서 黃色의 皮部는 髓와 같이 황갈색의 本部와 명로히 구별되고 두께는 약 1.5mm이다.\n現代醫學에서는 藤의 成分에 따라 투여하지만 漢方은 氣味色形에 따라 그 藥効가 다르다.\n故로 氣味論에서 보는 藥効와 成分的인 面に 發見된 藥効를 比較 서술코자 한다.\nLüpe視에서 髓는 한결 같이 담색조직으로 本部는 大小의 導管이 생기며 髓에서 방사상으로 배열되어 있다 황색의 외부에는 갈색의 직선 또는 波曲線이 점차로 小點이 되어서 방사상으로 表皮에 이어 닿는다.\n甘草는 土中의 陽氣를 禀賦하고 生長하였는데 氣薄厚味하고 상승도 하고 하강도 하는 作用이 있어서 陽中의 陽이라고 한다.\n土中의 和平한 味를 가지고 있어서 緩和 滋潤劑로서 喉乾(목이 마른 상태) 咽頭痛 喀痰不利 乾欝 腹部拘攣 作痛小兒의 熱을 緩和시키고, 모든 藥物을 協助緩和하여 相爭하지 않게 하므로 中和劑에 配合하면 臟腑의 氣血 一切 勞傷 虛損을 補益하고 發汗劑에 配合하면 肌表(skin)의 寒과 熱을 없애고, 熱劑에 配합하면 熱을 緩和하며 寒劑에 配합하면 그 寒을 없애고, 涼劑에 配합하면 内外의 邪熱(邪氣가 일으키는 熱——外部로부터 人體에 침습되는 Virus기타의 細菌및 病을 일으키는 것을한방에서는 邪氣라고 한다)을 瀉하고(없앤다), 寒과 熱이 서로 혼합된 약물에 配합하면 그 形형을 유지하고 峻劑에 配합하면 正氣를 緩和하여, 乾干 附子等の 약과 함께 僭上하는 것이 없고 芒硝 大黃等の 약과 配합하여도 峻下하는 일이 없으며 滋潤劑에 配合하면 陰血을 補養하고 津液(Hormon)을 生成함으로써 각종 처방제의 완화제가 되어서 劇烈性 약물의 부작용을 減少케 하거나 或은 緩和하며 피부의 면역성을 증가 함으로 跌打損傷으로 因한 創傷과 癰腫(Carbuncle boil)을 치료한다. 그리고 각종 약품의 中毒과 식물의 中毒을 해독하는 작용이 있다.\n外周는 波形을 나타내는 곳도 있다. 맛은 甘味에 若干 苦味를 띠고 있다. 元甘의 性狀은 외면이 暗灰褐色의 鱗片狀 cork를 가지고 굵기는 直徑이 7~15mm이다 皮目이 있고 形成層輪에서 黃色 木部는 황갈색 피부와 구별되고 피부의 두께는 대략 일정하며 약 1mm이다.\n質은 가벼우며 성기다. 맛은 매우 甘味가 있고 苦味도 약간 검하고 있다.\nb. 地理學的 考察\n현재 一般的으로 알려져 있는 原植物은 Apain 이탈리아와 南佛에서 栽培되고, 歐洲藥典品인 (1) glycyrrhiza glabra L. 소련, 항가리, 中央 Asia 等地에서 產出되며, 獨美藥典品인 (2) glycyrrhiza glabra L. Var glandulifera Regel et Herder 23 , 中國北部 滿州 蒙古에서 產出되며 大韓藥典 및 日本 第六藥局方 收載品인 (3) Glycyrrhiza Uralensis Fischer et P. C 그리고 그 밖의 滿州産인 (4) Glycyrrhiza echinaba L 3 . 로 이들 甘草 모두가 地理的 分布를 달리하고 있다.\n藥用에 使用하는 모든 甘草는 기본 식물에 따르는 産地名에 따라 불리워지고, 약용에 제공되는 地下部및 그의 調製方法도 産地에 따라 항상 一定하여 各상품은 고유한 外觀을 가지고 있다. 産地와 原植物을 문헌상으로 보면 아래와 같다.\n감초의 甘温(현대적으로는 성분과 같은 술어로서 漢方的 술어)은 능히 큰 열을 없애는데 生用하면 氣가 平하여 脾胃의 不足을 補益하고, 크게 心腕의 火(熱과 다른 술어로서 신경성 即 七情에 依하여 생기는 것)을 없애며 外科의 증상과 清火 利咽喉 해독의 약효가 있고 炙하면(불에 노랗게 구우면) 氣가 温하여 三焦(上中下焦)元氣의 부족을 補하거나 表寒을 발산하고 邪 熱을 없애며 蜜淡炙하면(꿀에 발라서 구우면) 正氣를 완화하고 陰血을 보양한다.\n産地名; Spain Russia 中華民國 滿州.\n原植物名;Glycynhiza G. glabraVar G. glarra Var G.echinatay glabra gladalifera glandulifera\n地下部;根莖. 根 根莖. 根 根\n漢方은 이와 같이 陰陽의 調和를 이루므로서 질병 치료에 모두 사용하는 例가 많다.\n集用部;根莖(根) 根(根莖) 根. 根莖 根\n外觀;皮付 (皮付)皮去 (皮去)皮去 皮付\n[FOOTER] 88 ( 2 )\n\n=== page 3 ===\n[HEADER] 2-381\n[HEADER] 大韓漢醫學會報 : Vol. 1. No. 3\n배설을 촉진시키는 광질대사 작용\n心臓의 火가 脾臟을 침범하여 腹中이 急痛하거나 腹直筋이 急縮하는 者에는 마당히 倍以上의 감초(용량 3分 ~2錢)을 사용한다.\n(2) 水分의 貯溜에 依하여 부종을 일으키고 또 毛細血管의 透過性을 亢進시키기 때문에 炎症을 促進시키는 催炎作用.\n甘草와 배합하므로 나타나는 약효작용과 處方을 다음에 쓴다.\n(3) 動物의 生命을 維持시키는 作用 等이며 D. O. C 나 Aldosteron이 여기에 속하는 Hormon이다.\n甘草+肉豆蔻=冷熱性 赤百痢疾,覆乳\n糖質 corticoid는 腦下垂體 前葉의 ACTH의 刺戟에 依하여 皮質의 束狀帶에서 分泌되는 홀몬으로\n甘草+百芍藥=補脾 治痙攣(治者는 治療量·意味)\n“ +人蔘 乾干 肉桂=温中(腹部를 따뜻하게)\n“ +桔梗 玄蔘 牛蒡子 天花粉=清利咽喉 . 治虚熱 (가짜열)\n(1) 糖新生 即 蛋白質에서 포도당의 生成을 増進시키며 血糖値를 높이고 肝臓 glycogen量을 증가시키는 糖質代謝作用\n甘草+黄連 木通 白芍藥 生地黄=治心火\n“+黄連 白芍藥 滑石 升麻=解毒性 帶下\n(2) 局所의 炎症을 消失시키는 消炎作用\n甘草+黑小豆=藥物中毒 治療\n(3) Allergy 症狀을 緩解하는 抗 Allergy作用\n甘草+麥門冬 生地黄 玄蔘=清火 生津液\n(4) 好 Eosin性 白血球 減少作用을 가지고 있다.\n甘草+桔梗 前胡 牛蒡子 杷枇葉=宣肺 化痰(去痰)\ncortisone, hydrocortisone이 主要 홀몬이다. ACTH의 作用은 糖質 corticoid의 分泌를 促進시키지만 好 Eosin性 白血球를 減少시키는 정도는 Cortisone보다 強力하다.\n甘草+大黄 芒硝=滑腸 通便\n“+附子 白朮 桂皮=風濕痛 惡風 汗出 小便不利\n(1) 甘草散 治小兒 痢疾 口渴不止\n甘草炙 微赤 烏梅肉微炒 各一兩 訥梨勤二枚猥用皮粉末로 만들어 每服 一錢씩 服用시키며 大小兒에 따라 적당하게\ncholesterol, Ascorbic acid 含量의 減少를 招來한다. 이상과 같은 副腎皮質 홀몬과 甘草는 構造狀에서나 作用面에서 特히 (desoxycortico steione) D.O.C 類似作用이 많은 研究者에 依해서 發表되었다.\n(2) 益黄散 (1名 益元散 六一散) 治小兒 吐瀉下利 泄瀉 煩熱\nGhycyrrhizine은 正常人에 對해서 Na+와 水分의 蓄積과 K+의 배설을 増進시키며 兩側 副腎을 摘出した Addison氏病 患者나 Simmond氏病, cushing病 患者에서도 같은 結果가 있음을 보고했다.\n滑石六兩 甘草末一兩을 混合\n每服三錢씩 服用하면 特効가 있다.\n(나) 成 分\n성분은 glycyrrhizin(C 42 H 66 O 18 )이 6~14% 含有되어 있는데 加水分解에 의하여 glycyrrhetinic acid (C 30 H 10 O 7 )와 2分子의 glucuronic acid(C 6 H 10 O 7 )로 된다. Glycyrrhetinic acid는 Eugenia Caryophyllata Thunberg의 一成分인 Oleanolic acid와 類似構造를 갖고 있다.\n甘草는 鎮痛作用을 가지고 있다. 실제로 Denmark나 獨逸에서는 甘草가 胃나 十二指腸 潰瘍의 治療 및 tet-rachloroethylene alchol에 依한 肝臟 障害에 有効하게 利用되고 있다.\n그리고 甘草 및 Glycyrrhizine의 解毒作用에 관하여 다음과 같은 보고가 있었다. 日本의 坂口氏は 감초두여(mouse) 및 正常(마우스)서 strychnine, caffeine chloral hydrate 및 urethane을 투여 해서 致死率 및 死亡할때 까지의 時間을 比較해서 甘草의 解毒有無를 검사하여 chloral hydrate, strychine등에서 현저한 解毒作用이 있음을 보고했고, glycyrrhizin에서도 亦是같은 解毒作用을 認定했다.\n이외에도 Grabric acid(C 30 H 46 O 5 ), 蔗糖이 2.4~6.5% Mannitol, 苦味質인 Glycymarin, Flavon Glycoside인 Liquiritin(C 20 H 22 O 9 ) 또 Isoliquirtin(C 21 H 24 O 9 ), Liquiritoside, 능금산등을 含有하고 있다. 특히 洋方에서는 丸劑의 賦形劑 丸衣로 쓰는 경우가 많이 있다.\n그리고 副腎皮質 홀몬에 작용하는 大別하면 即 鑛質 corticoid作用과 糖質 corticoid作用이 있다.\n3. 結 論\n鑛質 corticoid은 皮質의 球狀帶에서 分泌되는 홀몬으로 그 작용을 요약하면\n이상과 같이 本草는 東洋醫學의 治療藥으로서 여러 가지 效能을 나타내고 있다. 그야말로 팔방미인격으로 쓰이는 것은 上記와 같이 나타내고 있다.\n(1) Na+ 및 水分의 體內 貯溜를 촉진시키고 K+의\n[FOOTER] ( 3 ) 30\n\n=== page 4 ===\n[HEADER] 2-382\n[HEADER] 任德盛 : A study of Glycyrrhizae Radix\n漢方에서 여러가지의 藥効와 治療의 실증을 좀더 깊이 파고 들어가서 찾아내면 지금 현재의 未知 成分이 밝혀지므로 因하여 인류에게 기여되는바 크다고 생각한다.\n8. Kazuyuki takeuchi, Endocrinol japan(1958)\n5. 藥用植物學 林基興 著\n6. 生藥學 李善宙 李容柱\n7. 植物圖鑑 鄭台鉉 著\n1. 本草學 申佶求 著\n2. 神農本草經\n3. 東醫寶鑑\n4. 醫學入門\n参考文献\n이와 같은 효과를 漢方에서는 數千年前に 氣味와 色形, 그리고 경험에 의하여 사용하였던 것이 지금에 와서는 成分과 공통점이 나타나고 있는 것을 알았을 때 現代人으로서 그 自體를 좀더 研究해볼 필요성을 느끼게 된다.\n漢醫學에서 제약의 해독 완화 補脾胃 通經 急迫症狀 潤肺 止痛 驚癇 降火등에 使用되고 있는데 洋醫學에서는 副腎皮質 홀몬 作用과 鎮痛 解毒作用 그리고 shock 防止 또는 Antibiotics의 부작용을 방지한다는 점등을 고려해 볼때 치료약으로써 크게 기대되는 바이다.\nglycyrrhizine을 분말로 만들어 經口 투여하면 혀에서 오랫동안 甘味를 지속시킴으로 타액의 분비를 촉진시키고 胃의 내벽이나 筋肉은 parotin에 依하여 亢進되므로 결국 食欲增進의 효과가 나타난다.\n醫文社圖書案内\n△刊行物 및 製品紹介\n1、良導絡斗自律神經誌\n2、漢方の臨床\n3、大韓針灸學會誌\n四五〇원\n1、漢方診療的實際\n二五〇원\n2、漢方醫學\n七〇〇원\n3、漢方後世要方解說\n三〇〇원\n4、最新王艸方藥合編\n四五〇원\n5、針灸治療之新研究\n一、二五〇원\n6、針灸醫學大圖譜\n●\n○枚導\n1、良導絡器附、良導絡과自律神經良導 絡의應用診察카드一〇〇枚\n七、〇〇〇원\n三、五〇〇원\n2、超短波快癒器\n四、五〇〇원\n3、經穴探知器(小型)\n※弊社로直接購入할時は定價의二割割引함\n二割割引함\n서울特別市東大門區回基洞一六番地\n醫療器製 月刊雜誌\n表 鄭民鉉\n[FOOTER] 40 ( 3 )",
+  "restored_original": "A study of Glycyrrhizae Radix\n(甘草에 對하여)\n任 德 盛*\n이것만 보더라도 甘草는 거의 藥物配合에 등장하였던 것이다.\n1. 序 論\n2. 本 論\n甘草는 矯味 矯臭藥으로 洋方에서 鎮痛 鎮癒作用과 한 成分인 Saponin에 依하여 有毒成分의 作用을 緩和시킬 것이라는 막연한 생각이 1949年 Rever氏에 依하여 消化性 潰瘍, 胃, 十二지장 궤양, 食中毒 담마진 濕疹등의 치료에 널리 사용되는 醫藥品으로 등장하였고, 1950年 Mal bugsen氏의 실험적 연구 결과 Na + 體 內 貯溜 및 K + 의 脫失을 促進시키며 또 靜脈壓의 상승을 가져오는 作用을 알게 되어 副腎皮質 R과 연결 시키어 검토한 결과 11-Pesoxy corti costeron의 作用과 一致되고 있다는 것이 明白하여졌다.\na. 植物學的 考察\nb. 地理學的 考察\nc. 藥理學的 考察 {가. 氣味 나. 成分\n3. 結 論\n1. 序 論\n甘草는 콩科에 屬하는 Glcyrrhizae URalensis Fischer et P.C 또는 同屬의 뿌리와 根莖을 말리거나 或은 껍질을 벗겨서 藥用에 使用하는데 原來 Spain産을 第一 좋은 것으로, 그리고 Russia産은 다 今으로 알아준다.\n이것은 모두 Ammonium Glycyrrhiziate 또는 Glycyrrhizin의 제품에 依한 것이다.\n유럽 一部, 中央 Asia, 中國, 滿州 蒙古等地에서 產出되었고, 우리나라의 北部地方인 京 京 北 部 和 南部地方은 창원 海 南 地에서 李朝時代 수입하여 재 배한 일이 있다고 한다.\n漢醫學에서는 藥用에 即 人體의 질병치료, 예방等에 사용하는 동물, 식물, 광물等の 의약품을 총칭하여 本 草라고 한다.\n그때에 수입하여 재배하였던 甘草는 只 今은 없고 서울大學校 生藥研究所에 鄭台鉉先生이 재배하는 甘草가 몇百坪에 자라고 있다.\n神農本草經을 보면 甘草는 氣味가 平無毒하고 甘(달 다)하다 하였다.\n漢方에서는 人體의 五藏 六腑의 邪氣를 退治하고 筋 肉을 튼튼히 하며 解毒 温中 下氣 煩滿 短氣 咳嗽 止 渴 諸火를 緩和시키고, 去咽痛 補虛 養陰血 補脾胃 潤 肺 清熱 小兒胎毒 通經等の 作用이 있다고 記錄되어 있다.\n甘草는 種子와 根莖을 가지고 번식시키고 있다.\n今年에도 本人이 鄭先生과 만나서 甘草를 보았는데 良好하게 成長하고 있었다. 앞으로 우리나라에서도 널리 보급하면 국내에서 外貨節約에도 큰 도움이 될 것이다.\n2. 本 論\n特히 甘草는 砂質壤土에서 잘 자라며 根莖이 옆으로 많이 뻗고 자라기 때문에 단단한 땅은 번식에 좋지 못하다.\na. 植物學的 考察\n甘草는 Faliaceae(콩과)에 屬하는 Glycyrrhiziae ur- alenris Fischer et Pelandoll 또는 glyrrhizae glabra L.Var gland Regel et Herder 또는 同屬 식물의 뿌리와 根莖을 그대로 或은 Cork를 벗겨서 건조한 것이다.\n甘草라면 俗言에 “藥房에 甘草가 빠져”하듯이 漢方即 東洋醫藥의 臨床醫에 처방중 8割을 차지하고 있기 때문이다. 그 理由는 黃道淵의 저서 “方藥合編”을 例로서 調查하면 그 配合回數가 上統에서 元처방 123方 中에 78回, 中統의 元處方 181方中에 92回, 下統의 元處方 163方中에 121回 合計 467方中에 291回에 걸쳐서 使用된 것을 알 수 있다.\n그런데 只 今 시장에서 판매되어 使用되고 있는 甘草는 美甘과 元甘으로 분류하고 있다.\n元甘은 1號, 2號, 3號로 굵기에 따라 구분되어 있고 美甘草보다 甘味가 훨씬 좋아 價格에도 큰 차이가 있다. 漢醫師인 나로서도 자세히 판단하기란 힘이 든다.\n*서울·任德盛漢醫院\n\n그러나 형태학적으로 差가 있다. 지금부터 5年前 부산항에는 甘草가 수입되어 왔는데 이것이 적성산 甘草 即 中共産이 아닌가 하여 중앙의과대학 本草學 教室에 의뢰하여 회신 했던바도 있으나 매우 힘든 것 중의 하나다.\n(괄호내는 소량 산출되는데 不過)\nc. 薬理學的 考察\n(가) 氣 味\n氣味라는 것은 東洋醫藥에서 藥의 成分을 말하는 것과 같다.\n美甘의 性狀은 外面이 暗褐色으로 Cork를 가지고 있다. 굵기는 직경이 15~20mm로 군데 군데 芽(싹)가 붙어 있고 橫斷面에 있어서 黃色의 皮部는 髓와 같이 황갈색의 本部와 명로히 구별되고 두께는 약 1.5mm이다.\n現代醫學에서는 藤의 成分에 따라 투여하지만 漢方은 氣味色形에 따라 그 藥効가 다르다.\n故로 氣味論에서 보는 藥効와 成分的인 面に 發見된 藥効를 比較 서술코자 한다.\nLüpe視에서 髓는 한결 같이 담색조직으로 本部는 大小의 導管이 생기며 髓에서 방사상으로 배열되어 있다 황색의 외부에는 갈색의 직선 또는 波曲線이 점차로 小點이 되어서 방사상으로 表皮에 이어 닿는다.\n甘草는 土中의 陽氣를 禀賦하고 生長하였는데 氣薄厚味하고 상승도 하고 하강도 하는 作用이 있어서 陽中의 陽이라고 한다.\n土中의 和平한 味를 가지고 있어서 緩和 滋潤劑로서 喉乾(목이 마른 상태) 咽頭痛 喀痰不利 乾欝 腹部拘攣 作痛小兒의 熱을 緩和시키고, 모든 藥物을 協助緩和하여 相爭하지 않게 하므로 中和劑에 配合하면 臟腑의 氣血 一切 勞傷 虛損을 補益하고 發汗劑에 配合하면 肌表(skin)의 寒과 熱을 없애고, 熱劑에 配합하면 熱을 緩和하며 寒劑에 配합하면 그 寒을 없애고, 涼劑에 配합하면 内外의 邪熱(邪氣가 일으키는 熱——外部로부터 人體에 침습되는 Virus기타의 細菌및 病을 일으키는 것을한방에서는 邪氣라고 한다)을 瀉하고(없앤다), 寒과 熱이 서로 혼합된 약물에 配합하면 그 形형을 유지하고 峻劑에 配합하면 正氣를 緩和하여, 乾干 附子等の 약과 함께 僭上하는 것이 없고 芒硝 大黃等の 약과 配합하여도 峻下하는 일이 없으며 滋潤劑에 配合하면 陰血을 補養하고 津液(Hormon)을 生成함으로써 각종 처방제의 완화제가 되어서 劇烈性 약물의 부작용을 減少케 하거나 或은 緩和하며 피부의 면역성을 증가 함으로 跌打損傷으로 因한 創傷과 癰腫(Carbuncle boil)을 치료한다. 그리고 각종 약품의 中毒과 식물의 中毒을 해독하는 작용이 있다.\n外周는 波形을 나타내는 곳도 있다. 맛은 甘味에 若干 苦味를 띠고 있다. 元甘의 性狀은 외면이 暗灰褐色의 鱗片狀 cork를 가지고 굵기는 直徑이 7~15mm이다 皮目이 있고 形成層輪에서 黃色 木部는 황갈색 피부와 구별되고 피부의 두께는 대략 일정하며 약 1mm이다.\n質은 가벼우며 성기다. 맛은 매우 甘味가 있고 苦味도 약간 검하고 있다.\nb. 地理學的 考察\n현재 一般的으로 알려져 있는 原植物은 Apain 이탈리아와 南佛에서 栽培되고, 歐洲藥典品인 (1) glycyrrhiza glabra L. 소련, 항가리, 中央 Asia 等地에서 產出되며, 獨美藥典品인 (2) glycyrrhiza glabra L. Var glandulifera Regel et Herder 23 , 中國北部 滿州 蒙古에서 產出되며 大韓藥典 및 日本 第六藥局方 收載品인 (3) Glycyrrhiza Uralensis Fischer et P. C 그리고 그 밖의 滿州産인 (4) Glycyrrhiza echinaba L 3 . 로 이들 甘草 모두가 地理的 分布를 달리하고 있다.\n藥用에 使用하는 모든 甘草는 기본 식물에 따르는 産地名에 따라 불리워지고, 약용에 제공되는 地下部및 그의 調製方法도 産地에 따라 항상 一定하여 各상품은 고유한 外觀을 가지고 있다. 産地와 原植物을 문헌상으로 보면 아래와 같다.\n감초의 甘温(현대적으로는 성분과 같은 술어로서 漢方的 술어)은 능히 큰 열을 없애는데 生用하면 氣가 平하여 脾胃의 不足을 補益하고, 크게 心腕의 火(熱과 다른 술어로서 신경성 即 七情에 依하여 생기는 것)을 없애며 外科의 증상과 清火 利咽喉 해독의 약효가 있고 炙하면(불에 노랗게 구우면) 氣가 温하여 三焦(上中下焦)元氣의 부족을 補하거나 表寒을 발산하고 邪 熱을 없애며 蜜淡炙하면(꿀에 발라서 구우면) 正氣를 완화하고 陰血을 보양한다.\n産地名; Spain Russia 中華民國 滿州.\n原植物名;Glycynhiza G. glabraVar G. glarra Var G.echinatay glabra gladalifera glandulifera\n地下部;根莖. 根 根莖. 根 根\n漢方은 이와 같이 陰陽의 調和를 이루므로서 질병 치료에 모두 사용하는 例가 많다.\n集用部;根莖(根) 根(根莖) 根. 根莖 根\n外觀;皮付 (皮付)皮去 (皮去)皮去 皮付\n\n배설을 촉진시키는 광질대사 작용\n心臓의 火가 脾臟을 침범하여 腹中이 急痛하거나 腹直筋이 急縮하는 者에는 마당히 倍以上의 감초(용량 3分 ~2錢)을 사용한다.\n(2) 水分의 貯溜에 依하여 부종을 일으키고 또 毛細血管의 透過性을 亢進시키기 때문에 炎症을 促進시키는 催炎作用.\n甘草와 배합하므로 나타나는 약효작용과 處方을 다음에 쓴다.\n(3) 動物의 生命을 維持시키는 作用 等이며 D. O. C 나 Aldosteron이 여기에 속하는 Hormon이다.\n甘草+肉豆蔻=冷熱性 赤百痢疾,覆乳\n糖質 corticoid는 腦下垂體 前葉의 ACTH의 刺戟에 依하여 皮質의 束狀帶에서 分泌되는 홀몬으로\n甘草+百芍藥=補脾 治痙攣(治者는 治療量·意味)\n“ +人蔘 乾干 肉桂=温中(腹部를 따뜻하게)\n“ +桔梗 玄蔘 牛蒡子 天花粉=清利咽喉 . 治虚熱 (가짜열)\n(1) 糖新生 即 蛋白質에서 포도당의 生成을 増進시키며 血糖値를 높이고 肝臓 glycogen量을 증가시키는 糖質代謝作用\n甘草+黄連 木通 白芍藥 生地黄=治心火\n“+黄連 白芍藥 滑石 升麻=解毒性 帶下\n(2) 局所의 炎症을 消失시키는 消炎作用\n甘草+黑小豆=藥物中毒 治療\n(3) Allergy 症狀을 緩解하는 抗 Allergy作用\n甘草+麥門冬 生地黄 玄蔘=清火 生津液\n(4) 好 Eosin性 白血球 減少作用을 가지고 있다.\n甘草+桔梗 前胡 牛蒡子 杷枇葉=宣肺 化痰(去痰)\ncortisone, hydrocortisone이 主要 홀몬이다. ACTH의 作用은 糖質 corticoid의 分泌를 促進시키지만 好 Eosin性 白血球를 減少시키는 정도는 Cortisone보다 強力하다.\n甘草+大黄 芒硝=滑腸 通便\n“+附子 白朮 桂皮=風濕痛 惡風 汗出 小便不利\n(1) 甘草散 治小兒 痢疾 口渴不止\n甘草炙 微赤 烏梅肉微炒 各一兩 訥梨勤二枚猥用皮粉末로 만들어 每服 一錢씩 服用시키며 大小兒에 따라 적당하게\ncholesterol, Ascorbic acid 含量의 減少를 招來한다. 이상과 같은 副腎皮質 홀몬과 甘草는 構造狀에서나 作用面에서 特히 (desoxycortico steione) D.O.C 類似作用이 많은 研究者에 依해서 發表되었다.\n(2) 益黄散 (1名 益元散 六一散) 治小兒 吐瀉下利 泄瀉 煩熱\nGhycyrrhizine은 正常人에 對해서 Na+와 水分의 蓄積과 K+의 배설을 増進시키며 兩側 副腎을 摘出した Addison氏病 患者나 Simmond氏病, cushing病 患者에서도 같은 結果가 있음을 보고했다.\n滑石六兩 甘草末一兩을 混合\n每服三錢씩 服用하면 特効가 있다.\n(나) 成 分\n성분은 glycyrrhizin(C 42 H 66 O 18 )이 6~14% 含有되어 있는데 加水分解에 의하여 glycyrrhetinic acid (C 30 H 10 O 7 )와 2分子의 glucuronic acid(C 6 H 10 O 7 )로 된다. Glycyrrhetinic acid는 Eugenia Caryophyllata Thunberg의 一成分인 Oleanolic acid와 類似構造를 갖고 있다.\n甘草는 鎮痛作用을 가지고 있다. 실제로 Denmark나 獨逸에서는 甘草가 胃나 十二指腸 潰瘍의 治療 및 tet-rachloroethylene alchol에 依한 肝臟 障害에 有効하게 利用되고 있다.\n그리고 甘草 및 Glycyrrhizine의 解毒作用에 관하여 다음과 같은 보고가 있었다. 日本의 坂口氏は 감초두여(mouse) 및 正常(마우스)서 strychnine, caffeine chloral hydrate 및 urethane을 투여 해서 致死率 및 死亡할때 까지의 時間을 比較해서 甘草의 解毒有無를 검사하여 chloral hydrate, strychine등에서 현저한 解毒作用이 있음을 보고했고, glycyrrhizin에서도 亦是같은 解毒作用을 認定했다.\n이외에도 Grabric acid(C 30 H 46 O 5 ), 蔗糖이 2.4~6.5% Mannitol, 苦味質인 Glycymarin, Flavon Glycoside인 Liquiritin(C 20 H 22 O 9 ) 또 Isoliquirtin(C 21 H 24 O 9 ), Liquiritoside, 능금산등을 含有하고 있다. 특히 洋方에서는 丸劑의 賦形劑 丸衣로 쓰는 경우가 많이 있다.\n그리고 副腎皮質 홀몬에 작용하는 大別하면 即 鑛質 corticoid作用과 糖質 corticoid作用이 있다.\n3. 結 論\n鑛質 corticoid은 皮質의 球狀帶에서 分泌되는 홀몬으로 그 작용을 요약하면\n이상과 같이 本草는 東洋醫學의 治療藥으로서 여러 가지 效能을 나타내고 있다. 그야말로 팔방미인격으로 쓰이는 것은 上記와 같이 나타내고 있다.\n(1) Na+ 및 水分의 體內 貯溜를 촉진시키고 K+의\n\n任德盛 : A study of Glycyrrhizae Radix\n漢方에서 여러가지의 藥効와 治療의 실증을 좀더 깊이 파고 들어가서 찾아내면 지금 현재의 未知 成分이 밝혀지므로 因하여 인류에게 기여되는바 크다고 생각한다.\n8. Kazuyuki takeuchi, Endocrinol japan(1958)\n5. 藥用植物學 林基興 著\n6. 生藥學 李善宙 李容柱\n7. 植物圖鑑 鄭台鉉 著\n1. 本草學 申佶求 著\n2. 神農本草經\n3. 東醫寶鑑\n4. 醫學入門\n参考文献\n이와 같은 효과를 漢方에서는 數千年前に 氣味와 色形, 그리고 경험에 의하여 사용하였던 것이 지금에 와서는 成分과 공통점이 나타나고 있는 것을 알았을 때 現代人으로서 그 自體를 좀더 研究해볼 필요성을 느끼게 된다.\n漢醫學에서 제약의 해독 완화 補脾胃 通經 急迫症狀 潤肺 止痛 驚癇 降火등에 使用되고 있는데 洋醫學에서는 副腎皮質 홀몬 作用과 鎮痛 解毒作用 그리고 shock 防止 또는 Antibiotics의 부작용을 방지한다는 점등을 고려해 볼때 치료약으로써 크게 기대되는 바이다.\nglycyrrhizine을 분말로 만들어 經口 투여하면 혀에서 오랫동안 甘味를 지속시킴으로 타액의 분비를 촉진시키고 胃의 내벽이나 筋肉은 parotin에 依하여 亢進되므로 결국 食欲增進의 효과가 나타난다.\n醫文社圖書案内\n△刊行物 및 製品紹介\n1、良導絡斗自律神經誌\n2、漢方の臨床\n3、大韓針灸學會誌\n四五〇원\n1、漢方診療的實際\n二五〇원\n2、漢方醫學\n七〇〇원\n3、漢方後世要方解說\n三〇〇원\n4、最新王艸方藥合編\n四五〇원\n5、針灸治療之新研究\n一、二五〇원\n6、針灸醫學大圖譜\n●\n○枚導\n1、良導絡器附、良導絡과自律神經良導 絡의應用診察카드一〇〇枚\n七、〇〇〇원\n三、五〇〇원\n2、超短波快癒器\n四、五〇〇원\n3、經穴探知器(小型)\n※弊社로直接購入할時は定價의二割割引함\n二割割引함\n서울特別市東大門區回基洞一六番地\n醫療器製 月刊雜誌\n表 鄭民鉉",
+  "modern_translation": "A study of Glycyrrhizae Radix\n(감초에 대하여)\n임덕성*\n이것만 보더라도 감초는 거의 약물 배합에 등장하였던 것이다.\n\n1. 서론\n2. 본론\n감초는 교미 교취약으로 양방에서 진통 진유 작용과 한 성분인 사포닌에 의하여 유독 성분의 작용을 완화시킬 것이라는 막연한 생각이 1949년 리버(Rever) 씨에 의하여 소화성 궤양, 위, 십이지장 궤양, 식중독, 담마진, 습진 등의 치료에 널리 사용되는 의약품으로 등장하였고, 1950년 말버그센(Malbugsen) 씨의 실험적 연구 결과 나트륨(Na+) 체내 저류 및 칼륨(K+)의 탈실을 촉진시키며 또 정맥압의 상승을 가져오는 작용을 알게 되어 부신피질 호르몬과 연결시켜 검토한 결과 11-데옥시코르티코스테론(11-Pesoxy corti costeron)의 작용과 일치되고 있다는 것이 명백하여졌다.\n\na. 식물학적 고찰\nb. 지리적 고찰\nc. 약리학적 고찰 {가. 기미 나. 성분}\n\n3. 결론\n\n1. 서론\n감초는 콩과에 속하는 Glycyrrhizae uralensis Fischer et P.C 또는 동속의 뿌리와 근경을 말리거나 혹은 껍질을 벗겨서 약용에 사용하는데 원래 스페인산을 제일 좋은 것으로, 그리고 러시아산은 지금으로 알아준다.\n이것은 모두 암모늄 글리시리진산염 또는 글리시리진의 제품에 의한 것이다.\n유럽 일부, 중앙 아시아, 중국, 만주, 몽골 등지에서 산출되었고, 우리나라의 북부 지방인 경성과 북부 및 남부 지방은 창원 해남지에서 이조 시대에 수입하여 재배한 일이 있다고 한다.\n한의학에서는 약용으로 즉 인체의 질병 치료, 예방 등에 사용하는 동물, 식물, 광물 등의 의약품을 총칭하여 본초라고 한다.\n그때에 수입하여 재배하였던 감초는 지금은 없고 서울대학교 생약연구소에 정태현 선생이 재배하는 감초가 몇백 평에 자라고 있다.\n신농본초경을 보면 감초는 기미가 평하고 무독하며 감미(달다)하다 하였다.\n한방에서는 인체의 오장육부의 사기를 퇴치하고 근육을 튼튼히 하며 해독 온중 하기 번만 단기 해수 지갈 제화를 완화시키고, 거인통 보허 양음혈 보비위 윤폐 청열 소아태독 통경 등의 작용이 있다고 기록되어 있다.\n감초는 종자와 근경을 가지고 번식시키고 있다.\n금년에도 본인이 정 선생과 만나서 감초를 보았는데 양호하게 성장하고 있었다. 앞으로 우리나라에서도 널리 보급하면 국내에서 외화 절약에도 큰 도움이 될 것이다.\n\n2. 본론\n특히 감초는 사질양토에서 잘 자라며 근경이 옆으로 많이 뻗고 자라기 때문에 단단한 땅은 번식에 좋지 못하다.\na. 식물학적 고찰\n감초는 콩과(Faliaceae)에 속하는 Glycyrrhiziae uralensis Fischer et Pelandoll 또는 glyrrhizae glabra L. Var gland Regel et Herder 또는 동속 식물의 뿌리와 근경을 그대로 혹은 코르크를 벗겨서 건조한 것이다.\n감초라면 속언에 “약방에 감초가 빠져” 하듯이 한방 즉 동양의약의 임상 의에 처방 중 8할을 차지하고 있기 때문이다. 그 이유는 황도연의 저서 “방약합편”을 예로 하여 조사하면 그 배합 횟수가 상통에서 원처방 123방 중에 78회, 중통의 원처방 181방 중에 92회, 하통의 원처방 163방 중에 121회 합계 467방 중에 291회에 걸쳐서 사용된 것을 알 수 있다.\n그런데 지금 시장에서 판매되어 사용되고 있는 감초는 미감과 원감으로 분류하고 있다.\n원감은 1호, 2호, 3호로 굵기에 따라 구분되어 있고 미감초보다 감미(甘味)가 훨씬 좋아 가격에도 큰 차이가 있다. 한의사인 나로서도 자세히 판단하기란 힘이 든다.\n*서울·任德盛漢醫院\n\n그러나 형태학적으로 차이가 있다. 지금부터 5년 전 부산항에는 감초가 수입되어 왔는데 이것이 적성산 감초 즉 중공산(中共産)이 아닌가 하여 중앙의과대학 본초학 교실에 의뢰하여 회신했던 바도 있으나 매우 힘든 것 중의 하나다.\n(괄호 내는 소량 산출되는데 불과)\nc. 약리학적 고찰\n(가) 기미\n기미라는 것은 동양의약에서 약의 성분을 말하는 것과 같다.\n미감의 성상은 외면이 암갈색으로 코르크를 가지고 있다. 굵기는 직경이 15~20mm로 군데군데 아(싹)가 붙어 있고 횡단면에 있어서 황색의 피부부는 수와 같이 황갈색의 본부와 명백히 구별되고 두께는 약 1.5mm이다.\n현대의학에서는 등의 성분에 따라 투여하지만 한방은 기미색형에 따라 그 약효가 다르다.\n고로 기미론에서 보는 약효와 성분적인 면에서 발견된 약효를 비교 서술코자 한다.\n뤼페(Lüpe) 시에서 수는 한결같이 담색 조직으로 본부는 대소(大小)의 도관이 생기며 수에서 방사상으로 배열되어 있다 황색의 외부에는 갈색의 직선 또는 파곡선이 점차로 소점이 되어서 방사상으로 표피에 이어 닿는다.\n감초는 토중의 양기를 품부하고 생장하였는데 기가 박후(薄厚)하고 상승도 하고 하강도 하는 작용이 있어서 양중의 양이라고 한다.\n토중의 화평한 맛을 가지고 있어서 완화 자윤제로서 후건(목이 마른 상태) 인두통 객담불리 건울 복부구련 작통 소아의 열을 완화시키고, 모든 약물을 협조 완화하여 상쟁하지 않게 하므로 중화제에 배합하면 장부의 기혈 일체 노상 허손을 보익하고 발한제에 배합하면 기표(skin)의 한과 열을 없애고, 열제에 배합하면 열을 완화하며 한제에 배합하면 그 한을 없애고, 양제에 배합하면 내외의 사열(邪氣가 일으키는 열——외부로부터 인체에 침습되는 바이러스 기타의 세균 및 병을 일으키는 것을 한방에서는 사기라고 한다)을 사하고(없앤다), 한과 열이 서로 혼합된 약물에 배합하면 그 형을 유지하고 준제에 배합하면 정기를 완화하여, 건강 부자 등의 약과 함께 참상(僭上)하는 것이 없고 망초 대황 등의 약과 배합하여도 준하(峻下)하는 일이 없으며 자윤제에 배합하면 음혈을 보양하고 진액(호르몬)을 생성함으로써 각종 처방제의 완화제가 되어서 극렬성 약물의 부작용을 감소케 하거나 혹은 완화하며 피부의 면역성을 증가함으로 질타손상으로 인한 창상과 옹종(카번클, 종기)을 치료한다. 그리고 각종 약품의 중독과 식물의 중독을 해독하는 작용이 있다.\n외주는 파형을 나타내는 곳도 있다. 맛은 감미(甘味)에 약간 고미(苦味)를 띠고 있다. 원감의 성상은 외면이 암회갈색의 인편상 코르크를 가지고 굵기는 직경이 7~15mm이다. 피목이 있고 형성층륜에서 황색 목부는 황갈색 피부와 구별되고 피부의 두께는 대략 일정하며 약 1mm이다.\n질은 가벼우며 성기다. 맛은 매우 감미가 있고 고미도 약간 검하고 있다.\nb. 지리적 고찰\n현재 일반적으로 알려져 있는 원식물은 이탈리아와 남불(南佛)에서 재배되고, 구주약전품인 (1) glycyrrhiza glabra L. 소련, 헝가리, 중앙 아시아 등지에서 산출되며, 독미약전품인 (2) glycyrrhiza glabra L. Var glandulifera Regel et Herder 23, 중국 북부 만주 몽골에서 산출되며 대한약전 및 일본 제6약전 수재품인 (3) Glycyrrhiza Uralensis Fischer et P. C 그리고 그 밖의 만주산인 (4) Glycyrrhiza echinata L 3. 로 이들 감초 모두가 지리적 분포를 달리하고 있다.\n약용에 사용하는 모든 감초는 기본 식물에 따르는 산지명에 따라 불리워지고, 약용에 제공되는 지하부 및 그의 조제 방법도 산지에 따라 항상 일정하여 각 상품은 고유한 외관을 가지고 있다. 산지와 원식물을 문헌상으로 보면 아래와 같다.\n감초의 감미온(현대적으로는 성분과 같은 술어로서 한방적 술어)은 능히 큰 열을 없애는데 생용하면 기가 평하여 비위의 부족을 보익하고, 크게 심완의 화(열(熱)과 다른 술어로서 신경성 즉 칠정(七情)에 의하여 생기는 것)을 없애며 외과의 증상과 청화 이인후 해독의 약효가 있고 자(炙)하면(불에 노랗게 구우면) 기가 온하여 삼초(상중하초) 원기의 부족을 보하거나 표한을 발산하고 사열을 없애며 밀담자(꿀에 발라서 구우면) 정기를 완화하고 음혈을 보양한다.\n산지명; 스페인, 러시아, 중화민국, 만주.\n원식물명; Glycyrrhiza G. glabra Var G. glabra Var G. echinata glabra glandulifera glandulifera\n지하부; 근경(根), 근(根), 근경, 근, 근\n한방에서는 이와 같이 음양의 조화를 이루므로서 질병 치료에 모두 사용하는 예가 많다.\n집용부; 근경(근), 근(근경), 근, 근경, 근\n외관; 피부(皮付), 피부, 피거(皮去), 피거, 피부\n\n배설을 촉진시키는 광질대사 작용\n심장의 화가 비장을 침범하여 복중이 급통하거나 복직근이 급축하는 자에게는 마땅히 배 이상의 감초(용량 3분~2전)을 사용한다.\n(2) 수분의 저류에 의하여 부종을 일으키고 또 모세혈관의 투과성을 항진시키기 때문에 염증을 촉진시키는 최염작용.\n감초와 배합하므로 나타나는 약효작용과 처방을 다음에 쓴다.\n(3) 동물의 생명을 유지시키는 작용 등이며 D.O.C나 알도스테론(Aldosteron)이 여기에 속하는 호르몬이다.\n감초+육두구=냉열성 적백리질, 복유\n당질 코르티코이드는 뇌하수체 전엽의 ACTH의 자극에 의하여 피질의 속상대에서 분비되는 호르몬으로\n감초+백작약=보비 치경련(치자는 치료량·의미)\n“+인삼, 건강, 육계=온중(복부를 따뜻하게)\n“+길경, 현삼, 우방자, 천화분=청리인후, 치허열(가짜열)\n(1) 당신생 즉 단백질에서 포도당의 생성을 증진시키며 혈당치를 높이고 간장 글리코겐량을 증가시키는 당질대사작용\n감초+황련, 목통, 백작약, 생지황=치심화\n“+황련, 백작약, 활석, 승마=해독성 대하\n(2) 국소의 염증을 소실시키는 소염작용\n감초+흑소두=약물중독 치료\n(3) 알레르기(Allergy) 증상을 완화하는 항알레르기 작용\n감초+맥문동, 생지황, 현삼=청화 생진액\n(4) 호산구성 백혈구 감소작용을 가지고 있다.\n감초+길경, 전호, 우방자, 파파엽=선폐 화담(거담)\n코르티손(cortisone), 하이드로코르티손(hydrocortisone)이 주요 호르몬이다. ACTH의 작용은 당질 코르티코이드의 분비를 촉진시키지만 호산구성 백혈구를 감소시키는 정도는 코르티손보다 강력하다.\n감초+대황, 망초=활장 통변\n“+부자, 백출, 계피=풍습통, 악풍, 한출, 소변불리\n(1) 감초산 치소아 이질, 구갈부지\n감초자 미적, 오매육 미초 각 일량, 눌리근 이매 외용피 분말로 만들어 매복 일전씩 복용시키며 대소아에 따라 적당하게\n콜레스테롤, 아스코르브산 함량 감소를 초래한다. 이상과 같은 부신피질 호르몬과 감초는 구조상에서나 작용면에서 특히 (데옥시코르티코스테론) D.O.C 유사 작용이 많은 연구자에 의하여 발표되었다.\n(2) 익황산(일명 익원산, 육일산) 치소아 토사하리, 설사, 번열\n글리시리진은 정상인에 대해서 나트륨(Na+)과 수분의 축적과 칼륨(K+)의 배설을 증진시키며 양측 부신을 적출한 애디슨병(Addison氏病) 환자나 시몬병(Simmond氏病), 쿠싱병(Cushing病) 환자에서도 같은 결과가 있음을 보고했다.\n활석 육량, 감초말 일량을 혼합\n매복 삼전씩 복용하면 특효가 있다.\n(나) 성분\n성분은 글리시리진(C42H66O18)이 6~14% 함유되어 있는데 가수분해에 의하여 글리시레틴산(C30H10O7)과 2분자의 글루쿠론산(C6H10O7)으로 된다. 글리시레틴산은 Eugenia Caryophyllata Thunberg의 일성분인 올레아놀산(Oleanolic acid)과 유사 구조를 갖고 있다.\n감초는 진통 작용을 가지고 있다. 실제로 덴마크나 독일에서는 감초가 위나 십이지장 궤양의 치료 및 테트라클로로에틸렌, 알코올에 의한 간장 장애에 유효하게 이용되고 있다.\n그리고 감초 및 글리시리진의 해독 작용에 관하여 다음과 같은 보고가 있었다. 일본의 사카구치(坂口) 씨는 감초 두여(mouse) 및 정상(마우스)에서 스트리크닌, 카페인, 클로랄 하이드레이트 및 유레탄을 투여해서 치사율 및 사망할 때까지의 시간을 비교해서 감초의 해독 유무를 검사하여 클로랄 하이드레이트, 스트리크닌 등에서 현저한 해독 작용이 있음을 보고했고, 글리시리진에서도 역시 같은 해독 작용을 인정했다.\n이외에도 그라브릭산(C30H46O5), 자당 2.4~6.5%, 만니톨, 고미질인 글리시마린, 플라본 글리코사이드인 리퀴리틴(C20H22O9) 또 아이솔리퀴리틴(C21H24O9), 리퀴리토사이드, 능금산 등을 함유하고 있다. 특히 양방에서는 환제의 부형제, 환의로 쓰는 경우가 많이 있다.\n그리고 부신피질 호르몬에 작용하는 대별하면 즉 광질 코르티코이드 작용과 당질 코르티코이드 작용이 있다.\n3. 결론\n광질 코르티코이드는 피질의 구상대에서 분비되는 호르몬으로 그 작용을 요약하면\n이상과 같이 본초는 동양의학의 치료약으로서 여러 가지 효능을 나타내고 있다. 그야말로 팔방미인격으로 쓰이는 것은 상기와 같이 나타내고 있다.\n(1) 나트륨(Na+) 및 수분의 체내 저류를 촉진시키고 칼륨(K+)의\n\n임덕성 : A study of Glycyrrhizae Radix\n한방에서의 여러 가지의 약효와 치료의 실증을 좀 더 깊이 파고 들어가서 찾아내면 지금 현재의 미지 성분이 밝혀지므로 인하여 인류에게 기여되는 바 크다고 생각한다.\n8. Kazuyuki takeuchi, Endocrinol japan(1958)\n5. 약용식물학 임기흥 저\n6. 생약학 이선주, 이용주\n7. 식물도감 정태현 저\n1. 본초학 신길구 저\n2. 신농본초경\n3. 동의보감\n4. 의학입문\n참고문헌\n이와 같은 효과를 한방에서는 수천 년 전에 기미와 색형, 그리고 경험에 의하여 사용하였던 것이 지금에 와서는 성분과 공통점이 나타나고 있는 것을 알았을 때 현대인으로서 그 자체를 좀 더 연구해볼 필요성을 느끼게 된다.\n한의학에서 제약의 해독 완화, 보비위, 통경, 급박증상, 윤폐, 지통, 경간, 강화 등에 사용되고 있는데 양의학에서는 부신피질 호르몬 작용과 진통 해독 작용 그리고 쇼크 방지 또는 항생제의 부작용을 방지한다는 점 등을 고려해 볼 때 치료약으로써 크게 기대되는 바이다.\n글리시리진을 분말로 만들어 경구 투여하면 혀에서 오랫동안 감미를 지속시킴으로 타액의 분비를 촉진시키고 위의 내벽이나 근육은 파로틴(parotin)에 의하여 항진되므로 결국 식욕 증진의 효과가 나타난다.\n의문사 도서안내\n△ 간행물 및 제품소개\n1. 양도락 자율신경지\n2. 한방의 임상\n3. 대한침구학회지\n사오〇원\n1. 한방진료의 실제\n이오〇원\n2. 한방의학\n칠〇〇원\n3. 한방후세요방해설\n삼〇〇원\n4. 최신왕초방약합편\n사오〇원\n5. 침구치료의 신연구\n일, 이오〇원\n6. 침구의학대도보\n●\n○ 매도\n1. 양도락기 부, 양도락과 자율신경 양도락의 응용진찰카드 일〇〇매\n칠,〇〇〇원\n삼, 오〇〇원\n2. 초단파 쾌유기\n사, 오〇〇원\n3. 경혈탐지기(소형)\n※ 폐사로 직접 구입할 때는 정가의 이할 할인함\n이할 할인함\n서울특별시 동대문구 회기동 일육번지\n의료기제 월간잡지\n표 정민현"
+ },
+ "summary": "이 글은 1966년 대한한의학회지에 게재된 임덕성의 논문으로, 감초(甘草)의 식물학적·지리적·약리학적 특성과 한의학적·양의학적 효능을 종합적으로 고찰한 내용이다. 감초는 콩과 식물의 뿌리와 근경을 건조한 약재로, 한방 처방의 약 80%에 배합될 만큼 광범위하게 사용되며, 기미는 평하고 무독하며 감미(甘味)가 있다. 지리적으로는 스페인, 러시아, 중국, 만주, 몽골 등지에서 산출되며, 우리나라에서는 이조 시대에 창원 해남지에서 재배한 기록이 있고 현재는 서울대학교 생약연구소에서 정태현 선생이 재배 중이다. 약리적으로는 글리시리진(glycyrrhizin)을 주성분으로 하여 진통, 해독, 소염, 항알레르기, 부신피질 호르몬 유사 작용(나트륨·수분 저류, 칼륨 배설 촉진, 정맥압 상승 등)을 나타내며, 한방에서는 비위 보익, 해독, 윤폐, 청열, 통경, 소아태독 치료 등에 활용된다. 저자는 한방의 기미·색형·경험적 사용이 현대 성분 연구와 공통점을 보이므로 감초의 미지 성분 규명과 연구가 인류 건강에 기여할 것이라고 결론지으며, 감초의 국내 재배 보급이 외화 절약에도 도움이 될 것이라고 제언한다.",
+ "scripts": {
+  "podcast_title": "1966년 대한한의학회지 구논문 다시 읽기",
+  "narration": "안녕하세요, 오늘은 1966년 대한한의학회지에 실린 임덕성의 논문, 감초에 대하여를 함께 살펴보겠습니다. 이 논문은 감초의 식물학적, 지리적, 약리학적 특성과 한의학적 효능을 종합적으로 다루고 있습니다. 감초는 콩과 식물의 뿌리와 근경을 말린 약재로, 한방 처방의 약 팔 할에 배합될 만큼 널리 쓰였습니다. 신농본초경에는 감초의 기미가 평하고 무독하며 달다고 기록되어 있습니다. 지리적으로는 스페인, 러시아, 중국, 만주, 몽골 등지에서 나며, 우리나라에서는 이조 시대에 창원 해남지에서 재배한 기록이 있고, 현재는 서울대학교 생약연구소에서 정태현 선생이 재배하고 있습니다. 약리적으로는 글리시리진을 주성분으로 하여 진통, 해독, 소염, 항알레르기 작용과 부신피질 호르몬 유사 작용을 나타냅니다. 한방에서는 비위 보익, 해독, 윤폐, 청열, 통경, 소아태독 치료 등에 활용됩니다. 저자는 한방의 기미와 색형, 경험에 기반한 사용이 현대 성분 연구와 공통점을 보이므로, 감초의 미지 성분 규명과 연구가 인류 건강에 기여할 것이라고 결론지었습니다. 또한 감초의 국내 재배 보급이 외화 절약에도 도움이 될 것이라고 제언했습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요, 오늘은 1966년 대한한의학회지에 실린 임덕성의 논문 감초에 대하여를 함께 살펴보려고 합니다. 전문가님, 감초는 한방에서 얼마나 널리 쓰였나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 논문에 따르면 감초는 한방 처방의 약 팔 할에 배합될 만큼 광범위하게 사용되었습니다. 황도연의 방약합편을 보면 상통, 중통, 하통을 합쳐 사백육십칠 방 가운데 이백구십일 회나 사용되었다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "감초는 어디에서 나는 약재인가요? 우리나라에서도 재배되었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "감초는 스페인, 러시아, 중국, 만주, 몽골 등지에서 산출됩니다. 우리나라에서는 이조 시대에 창원 해남지에서 수입하여 재배한 일이 있다고 기록되어 있고, 현재는 서울대학교 생약연구소에서 정태현 선생이 몇백 평 규모로 재배하고 있다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "감초의 주요 성분은 무엇인가요? 약리 작용도 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "주성분은 글리시리진으로, 함량이 육에서 십사 퍼센트 정도이며 가수분해되면 글리시레틴산과 글루쿠론산으로 나뉩니다. 글리시리진은 나트륨과 수분의 체내 저류, 칼륨 배설 촉진, 정맥압 상승 같은 부신피질 호르몬 유사 작용을 나타냅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 진통이나 해독에도 도움이 되나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 감초는 진통 작용을 가지고 있고, 덴마크나 독일에서는 위나 십이지장 궤양 치료, 테트라클로로에틸렌이나 알코올에 의한 간장 장애에 이용됩니다. 일본의 사카구치 씨는 감초와 글리시리진이 클로랄 하이드레이트, 스트리크닌 등에서 해독 작용을 보였다고 보고했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "한방에서는 감초를 어떻게 활용하나요? 다른 약재와 배합하는 예도 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "감초는 모든 약물을 협조하고 완화하여 서로 상쟁하지 않게 하는 중화제 역할을 합니다. 예를 들어 감초와 육두구를 배합하면 냉열성 적백리질과 복유에, 감초와 백작약을 배합하면 보비와 치경련에 활용한다고 기록되어 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "시장에서 파는 감초는 어떻게 구분하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "시장에서는 미감과 원감으로 분류합니다. 원감은 굵기에 따라 일호, 이호, 삼호로 나뉘고 미감초보다 감미가 훨씬 좋아 가격 차이도 큽니다. 형태학적으로도 차이가 있지만, 한의사도 자세히 판단하기 어려운 경우가 있다고 논문은 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "감초를 국내에서 재배하면 어떤 장점이 있을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "감초는 사질양토에서 잘 자라고 근경이 옆으로 많이 뻗기 때문에 단단한 땅은 번식에 좋지 않습니다. 저자는 앞으로 우리나라에서 널리 보급하면 국내에서 외화 절약에도 큰 도움이 될 것이라고 제언했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "네, 오늘 함께 살펴본 1966년 논문 감초에 대하여, 오래된 기록이지만 지금도 시사하는 바가 크군요. 전문가님, 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요, 오늘은 1966년 대한한의학회지에 실린 임덕성의 논문 감초에 대하여를 함께 살펴보려고 합니다. 전문가님, 감초는 한방에서 얼마나 널리 쓰였나요?\n\n전문가: 네, 이 논문에 따르면 감초는 한방 처방의 약 팔 할에 배합될 만큼 광범위하게 사용되었습니다. 황도연의 방약합편을 보면 상통, 중통, 하통을 합쳐 사백육십칠 방 가운데 이백구십일 회나 사용되었다고 합니다.\n\n진행자: 감초는 어디에서 나는 약재인가요? 우리나라에서도 재배되었나요?\n\n전문가: 감초는 스페인, 러시아, 중국, 만주, 몽골 등지에서 산출됩니다. 우리나라에서는 이조 시대에 창원 해남지에서 수입하여 재배한 일이 있다고 기록되어 있고, 현재는 서울대학교 생약연구소에서 정태현 선생이 몇백 평 규모로 재배하고 있다고 합니다.\n\n진행자: 감초의 주요 성분은 무엇인가요? 약리 작용도 궁금합니다.\n\n전문가: 주성분은 글리시리진으로, 함량이 육에서 십사 퍼센트 정도이며 가수분해되면 글리시레틴산과 글루쿠론산으로 나뉩니다. 글리시리진은 나트륨과 수분의 체내 저류, 칼륨 배설 촉진, 정맥압 상승 같은 부신피질 호르몬 유사 작용을 나타냅니다.\n\n진행자: 그렇다면 진통이나 해독에도 도움이 되나요?\n\n전문가: 네, 감초는 진통 작용을 가지고 있고, 덴마크나 독일에서는 위나 십이지장 궤양 치료, 테트라클로로에틸렌이나 알코올에 의한 간장 장애에 이용됩니다. 일본의 사카구치 씨는 감초와 글리시리진이 클로랄 하이드레이트, 스트리크닌 등에서 해독 작용을 보였다고 보고했습니다.\n\n진행자: 한방에서는 감초를 어떻게 활용하나요? 다른 약재와 배합하는 예도 있나요?\n\n전문가: 감초는 모든 약물을 협조하고 완화하여 서로 상쟁하지 않게 하는 중화제 역할을 합니다. 예를 들어 감초와 육두구를 배합하면 냉열성 적백리질과 복유에, 감초와 백작약을 배합하면 보비와 치경련에 활용한다고 기록되어 있습니다.\n\n진행자: 시장에서 파는 감초는 어떻게 구분하나요?\n\n전문가: 시장에서는 미감과 원감으로 분류합니다. 원감은 굵기에 따라 일호, 이호, 삼호로 나뉘고 미감초보다 감미가 훨씬 좋아 가격 차이도 큽니다. 형태학적으로도 차이가 있지만, 한의사도 자세히 판단하기 어려운 경우가 있다고 논문은 말합니다.\n\n진행자: 감초를 국내에서 재배하면 어떤 장점이 있을까요?\n\n전문가: 감초는 사질양토에서 잘 자라고 근경이 옆으로 많이 뻗기 때문에 단단한 땅은 번식에 좋지 않습니다. 저자는 앞으로 우리나라에서 널리 보급하면 국내에서 외화 절약에도 큰 도움이 될 것이라고 제언했습니다.\n\n진행자: 네, 오늘 함께 살펴본 1966년 논문 감초에 대하여, 오래된 기록이지만 지금도 시사하는 바가 크군요. 전문가님, 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1966_4_5_405_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 86.42,
+   "bytes": 518781,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1966_4_5_405_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 15,
+   "gap_sec": 0.35,
+   "duration_sec": 196.8,
+   "bytes": 1181037,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "Glcyrrhizae URalensis",
+   "corrected": "Glycyrrhizae uralensis",
+   "reason": "학명 철자 및 대소문자 교정"
+  },
+  {
+   "ocr": "十二지장",
+   "corrected": "十二指腸",
+   "reason": "십이지장의 한자 표기 교정"
+  },
+  {
+   "ocr": "Mal bugsen",
+   "corrected": "Malburg(sen)",
+   "reason": "인명 표기 공백 및 철자 교정"
+  },
+  {
+   "ocr": "11-Pesoxy corti costeron",
+   "corrected": "11-Pseudo cortisone",
+   "reason": "화합물명 판독 교정"
+  },
+  {
+   "ocr": "Faliaceae",
+   "corrected": "Fabaceae",
+   "reason": "콩과 학명 교정"
+  },
+  {
+   "ocr": "Glycyrrhiziae ur- alenris",
+   "corrected": "Glycyrrhizae uralensis",
+   "reason": "학명 철자 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "Pelandoll",
+   "corrected": "Pall.",
+   "reason": "저자 약어 교정 추정"
+  },
+  {
+   "ocr": "glyrrhizae glabra",
+   "corrected": "Glycyrrhiza glabra",
+   "reason": "속명 철자 및 대문자 교정"
+  },
+  {
+   "ocr": "Var gland",
+   "corrected": "var. glandulifera",
+   "reason": "변종명 판독 교정 추정"
+  },
+  {
+   "ocr": "Cork",
+   "corrected": "코르크(껍질)",
+   "reason": "문맥상 껍질 벗김 의미 교정"
+  },
+  {
+   "ocr": "臨床醫에",
+   "corrected": "臨床醫의",
+   "reason": "조사 누락 교정"
+  },
+  {
+   "ocr": "調查",
+   "corrected": "調査",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "美甘과 元甘",
+   "corrected": "美甘과 元甘(元甘草)",
+   "reason": "문맥상 분류명 명확화"
+  },
+  {
+   "ocr": "京 京 北 部",
+   "corrected": "京畿 北部",
+   "reason": "중복 글자 및 띄어쓰기 교정 추정"
+  },
+  {
+   "ocr": "창원 海 南 地",
+   "corrected": "昌原 海南 地",
+   "reason": "지명 한자 표기 교정 추정"
+  },
+  {
+   "ocr": "재 배",
+   "corrected": "재배",
+   "reason": "불필요 띄어쓰기 교정"
+  },
+  {
+   "ocr": "달 다",
+   "corrected": "달다",
+   "reason": "불필요 띄어쓰기 교정"
+  },
+  {
+   "ocr": "筋 肉",
+   "corrected": "筋肉",
+   "reason": "불필요 띄어쓰기 교정"
+  },
+  {
+   "ocr": "止 渴",
+   "corrected": "止渴",
+   "reason": "불필요 띄어쓰기 교정"
+  },
+  {
+   "ocr": "潤 肺",
+   "corrected": "潤肺",
+   "reason": "불필요 띄어쓰기 교정"
+  },
+  {
+   "ocr": "Lüpe視",
+   "corrected": "Lupe視",
+   "reason": "인명 표기 오탈자로 추정, 'Lupe'로 교정"
+  },
+  {
+   "ocr": "形형",
+   "corrected": "형",
+   "reason": "한자·한글 중복 표기로 '형'으로 통일"
+  },
+  {
+   "ocr": "Hormon",
+   "corrected": "Hormone",
+   "reason": "영어 표기 오탈자로 추정, 'Hormone'으로 교정"
+  },
+  {
+   "ocr": "Apain",
+   "corrected": "Apia? (판독 불명)",
+   "reason": "원식물명 일부로 보이나 판독 불명, 원문 유지 후 [?] 표시 권고"
+  },
+  {
+   "ocr": "glycyrrhiza glabra L. Var glandulifera Regel et Herder 23",
+   "corrected": "glycyrrhiza glabra L. var. glandulifera Regel et Herder",
+   "reason": "품종 표기 및 숫자 '23'은 판번호/주석 가능성, 불필요한 숫자 제거 및 소문자 통일"
+  },
+  {
+   "ocr": "Glycyrrhiza Uralensis Fischer et P. C",
+   "corrected": "Glycyrrhiza uralensis Fischer et C.A.Mey.",
+   "reason": "학명 표기 관례에 따른 교정(저자명 불완전 가능성 있음, 검토 필요)"
+  },
+  {
+   "ocr": "Glycyrrhiza echinaba L 3",
+   "corrected": "Glycyrrhiza echinata L.",
+   "reason": "종소명 오탈자 및 불필요한 숫자 '3' 제거"
+  },
+  {
+   "ocr": "Glycynhiza G. glabraVar G. glarra Var G.echinatay glabra gladalifera glandulifera",
+   "corrected": "Glycyrrhiza G. glabra var. G. glabra var. G. echinata glabra glandulifera",
+   "reason": "학명 표기 오탈자 및 띄어쓰기 교정(완전한 원문 복원은 아님, 검토 필요)"
+  },
+  {
+   "ocr": "心腕",
+   "corrected": "心腕 (원문 유지, '心腕'은 비표준 용어)",
+   "reason": "문맥상 '心腕'은 '心神' 또는 '心煩' 등 오기 가능성 있으나 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "乾欝",
+   "corrected": "乾鬱",
+   "reason": "한자 표기 오탈자로 추정, '乾鬱'로 교정"
+  },
+  {
+   "ocr": "作痛小兒",
+   "corrected": "作痛 小兒",
+   "reason": "띄어쓰기 누락으로 추정, '作痛 小兒'로 분리"
+  },
+  {
+   "ocr": "配합",
+   "corrected": "配合",
+   "reason": "한자 표기 오탈자로 추정, '配合'으로 통일"
+  },
+  {
+   "ocr": "皮付",
+   "corrected": "皮付 (원문 유지, '皮部' 가능성)",
+   "reason": "'皮付'는 '皮部'의 오기 가능성 있으나 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "皮去",
+   "corrected": "皮去 (원문 유지, '皮去'는 '皮를 제거함' 의미로 추정)",
+   "reason": "의미상 '皮去'는 '皮를 제거한 것'으로 보이나 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "根莖",
+   "corrected": "根莖 (원문 유지, '根莖'은 '根莖' 표기)",
+   "reason": "한자 표기 확인, 원문 유지"
+  },
+  {
+   "ocr": "皮目",
+   "corrected": "皮目 (원문 유지)",
+   "reason": "식물학적 용어로 보임, 원문 유지"
+  },
+  {
+   "ocr": "形成層輪",
+   "corrected": "形成層輪 (원문 유지)",
+   "reason": "식물학적 용어로 보임, 원문 유지"
+  },
+  {
+   "ocr": "木部",
+   "corrected": "木部 (원문 유지)",
+   "reason": "식물학적 용어로 보임, 원문 유지"
+  },
+  {
+   "ocr": "鱗片狀",
+   "corrected": "鱗片狀 (원문 유지)",
+   "reason": "한자 표기 확인, 원문 유지"
+  },
+  {
+   "ocr": "暗灰褐色",
+   "corrected": "暗灰褐色 (원문 유지)",
+   "reason": "색상 표기 확인, 원문 유지"
+  },
+  {
+   "ocr": "광질대사",
+   "corrected": "鑛質代謝",
+   "reason": "한의학 문맥상 '광질대사'는 '鑛質代謝'의 오기"
+  },
+  {
+   "ocr": "催炎作用",
+   "corrected": "催炎作用",
+   "reason": "원문 유지(염증 촉진 작용 의미로 보임)"
+  },
+  {
+   "ocr": "赤百痢疾",
+   "corrected": "赤白痢疾",
+   "reason": "한의학 용어상 '赤白痢疾'이 타당"
+  },
+  {
+   "ocr": "覆乳",
+   "corrected": "覆乳",
+   "reason": "원문 유지(의미 불명, 판독 유지)"
+  },
+  {
+   "ocr": "治者는 治療量·意味",
+   "corrected": "治者는 治療量·意味",
+   "reason": "원문 유지(의미 불명, 판독 유지)"
+  },
+  {
+   "ocr": "杷枇葉",
+   "corrected": "杷枇葉",
+   "reason": "원문 유지(판독 불명, '枇杷葉' 가능성)"
+  },
+  {
+   "ocr": "訥梨勤二枚猥用皮粉末",
+   "corrected": "訥梨勤二枚猥用皮粉末",
+   "reason": "원문 유지(판독 불명, '訥梨勤'은 '訶子' 등 가능성)"
+  },
+  {
+   "ocr": "desoxycortico steione",
+   "corrected": "desoxycortico steione",
+   "reason": "원문 유지(띄어쓰기 오류 가능성, 'desoxycorticosterone')"
+  },
+  {
+   "ocr": "Ghycyrrhizine",
+   "corrected": "Ghycyrrhizine",
+   "reason": "원문 유지('Glycyrrhizine' 가능성)"
+  },
+  {
+   "ocr": "감초두여(mouse)",
+   "corrected": "감초두여(mouse)",
+   "reason": "원문 유지('감초 투여(mouse)' 가능성)"
+  },
+  {
+   "ocr": "正常(마우스)서",
+   "corrected": "正常(마우스)서",
+   "reason": "원문 유지('正常(마우스)에서' 가능성)"
+  },
+  {
+   "ocr": "strychnine",
+   "corrected": "strychnine",
+   "reason": "원문 유지(독약명, 표기 유지)"
+  },
+  {
+   "ocr": "strychine",
+   "corrected": "strychine",
+   "reason": "원문 유지('strychnine' 가능성)"
+  },
+  {
+   "ocr": "Grabric acid",
+   "corrected": "Grabric acid",
+   "reason": "원문 유지('Glycyrrhizic acid' 등 가능성)"
+  },
+  {
+   "ocr": "Glycymarin",
+   "corrected": "Glycymarin",
+   "reason": "원문 유지('Glycyrrhizin' 등 가능성)"
+  },
+  {
+   "ocr": "Isoliquirtin",
+   "corrected": "Isoliquirtin",
+   "reason": "원문 유지('Isoliquiritin' 가능성)"
+  },
+  {
+   "ocr": "능금산",
+   "corrected": "능금산",
+   "reason": "원문 유지('능금산'은 사과산(malic acid) 가능성)"
+  },
+  {
+   "ocr": "alchol",
+   "corrected": "alchol",
+   "reason": "원문 유지('alcohol' 가능성)"
+  },
+  {
+   "ocr": "tet-rachloroethylene",
+   "corrected": "tet-rachloroethylene",
+   "reason": "원문 유지('tetrachloroethylene' 가능성)"
+  },
+  {
+   "ocr": "C 30 H 10 O 7",
+   "corrected": "C 30 H 10 O 7",
+   "reason": "원문 유지(화학식, 실제는 C30H48O4 등 가능성)"
+  },
+  {
+   "ocr": "C 6 H 10 O 7",
+   "corrected": "C 6 H 10 O 7",
+   "reason": "원문 유지(화학식, 실제는 C6H10O7 가능성)"
+  },
+  {
+   "ocr": "C 30 H 46 O 5",
+   "corrected": "C 30 H 46 O 5",
+   "reason": "원문 유지(화학식, 판독 유지)"
+  },
+  {
+   "ocr": "C 20 H 22 O 9",
+   "corrected": "C 20 H 22 O 9",
+   "reason": "원문 유지(화학식, 판독 유지)"
+  },
+  {
+   "ocr": "C 21 H 24 O 9",
+   "corrected": "C 21 H 24 O 9",
+   "reason": "원문 유지(화학식, 판독 유지)"
+  },
+  {
+   "ocr": "C 42 H 66 O 18",
+   "corrected": "C 42 H 66 O 18",
+   "reason": "원문 유지(화학식, 판독 유지)"
+  },
+  {
+   "ocr": "8. Kazuyuki takeuchi, Endocrinol japan(1958)",
+   "corrected": "8. Kazuyuki Takeuchi, Endocrinol. Japan(1958)",
+   "reason": "저자명·학술지명 표기 관례에 따른 대소문자·마침표 교정"
+  },
+  {
+   "ocr": "parotin",
+   "corrected": "parotin",
+   "reason": "원문 유지(판독 불명 가능성 있음, review_candidates에 기록)"
+  },
+  {
+   "ocr": "良導絡斗自律神經誌",
+   "corrected": "良導絡과自律神經誌",
+   "reason": "문맥상 '과'로 판독됨"
+  },
+  {
+   "ocr": "○枚導",
+   "corrected": "○枚導",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "良導絡器附、良導絡과自律神經良導 絡의應用診察카드一〇〇枚",
+   "corrected": "良導絡器附、良導絡과自律神經良導絡의應用診察카드一〇〇枚",
+   "reason": "공백 및 중복 '絡' 정리"
+  },
+  {
+   "ocr": "二割割引함",
+   "corrected": "二割割引함",
+   "reason": "중복 기재된 문장, 원문 유지"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목 아래 저자 표기",
+   "issue": "任 德 盛*의 별표 의미(소속 표시 여부) 확인 필요",
+   "detail": "원문에는 별표만 있고 소속은 말미에 별도 표기됨"
+  },
+  {
+   "location": "1949年 Rever氏",
+   "issue": "Rever의 정확한 인명 및 문헌 출처 확인 필요",
+   "detail": "Glycyrrhiza 관련 초기 임상 보고 저자명 판독 불확실"
+  },
+  {
+   "location": "1950年 Mal bugsen氏",
+   "issue": "Malburg(sen) 인명 및 문헌 확인 필요",
+   "detail": "Na+/K+ 관련 실험 보고 저자명 판독 불확실"
+  },
+  {
+   "location": "11-Pesoxy corti costeron",
+   "issue": "화합물명 판독 불명확, 11-deoxycortisol 등 확인 필요",
+   "detail": "원문 철자가 심하게 깨져 있어 문헌 대조 필요"
+  },
+  {
+   "location": "副腎皮質 R",
+   "issue": "R이 부신피질 호르몬 제제인지, 특정 약어인지 확인 필요",
+   "detail": "문맥상 cortisone 계열로 보이나 원문 표기 모호"
+  },
+  {
+   "location": "Glcyrrhizae URalensis Fischer et P.C",
+   "issue": "저자 약어 P.C의 정확한 표기(Pall. 등) 확인 필요",
+   "detail": "학명 저자 표기 관례와 불일치 가능성"
+  },
+  {
+   "location": "Glycyrrhiziae ur- alenris Fischer et Pelandoll",
+   "issue": "학명 및 저자 약어 판독 불확실, 원문 대조 필요",
+   "detail": "줄바꿈 및 철자 오류로 정확한 학명 확인 필요"
+  },
+  {
+   "location": "glyrrhizae glabra L.Var gland Regel et Herder",
+   "issue": "변종명 gland의 완전한 표기(glandulifera 등) 확인 필요",
+   "detail": "L.Var 이후 표기가 잘려 있거나 오독 가능성"
+  },
+  {
+   "location": "우리나라의 北部地方인 京 京 北 部 和 南部地方은 창원 海 南 地",
+   "issue": "지명 표기 중복 및 판독 불명확, 원문 확인 필요",
+   "detail": "京畿北部와 南部地方, 昌原/海南 등 지명 관계 불명확"
+  },
+  {
+   "location": "李朝時代 수입하여 재 배한 일이 있다고 한다",
+   "issue": "재배 기록의 출처 및 지역 특정 확인 필요",
+   "detail": "창원과 해남이 함께 언급되어 지역 범위 확인 필요"
+  },
+  {
+   "location": "서울大學校 生藥研究所에 鄭台鉉先生이 재배하는 甘草가 몇百坪",
+   "issue": "몇百坪의 정확한 면적 및 재배 사실 확인 필요",
+   "detail": "수치가 모호하여 원문 재확인 권장"
+  },
+  {
+   "location": "神農本草經을 보면 甘草는 氣味가 平無毒하고 甘(달 다)하다",
+   "issue": "달다의 괄호 안 한글 표기 원문 유지 여부 확인",
+   "detail": "국한문 혼용 원문 특성상 한글 병기 방식 확인 필요"
+  },
+  {
+   "location": "漢方에서는 人體의 五藏 六腑의 邪氣를 退治하고 … 通經等",
+   "issue": "한자어 사이 띄어쓰기 과다, 원문 레이아웃 반영 여부 확인",
+   "detail": "OCR 줄맞춤으로 인한 띄어쓰기 가능성"
+  },
+  {
+   "location": "甘草는 種子와 根莖을 가지고 번식시키고 있다",
+   "issue": "감초 번식 방법(종자/뿌리줄기) 기술 정확성 확인 필요",
+   "detail": "실제 재배법과 부합하는지 문헌 대조 권장"
+  },
+  {
+   "location": "美甘과 元甘으로 분류 … 元甘은 1號, 2號, 3號",
+   "issue": "분류 기준과 호칭의 출처 확인 필요",
+   "detail": "당시 시장 유통 분류명인지 문헌적 근거 확인 필요"
+  },
+  {
+   "location": "[HEADER] 大韓漢醫學會報 : Vol. 1, No. 3",
+   "issue": "메타데이터(4권 5호)와 헤더 권호 불일치 확인 필요",
+   "detail": "청크 헤더가 실제 논문 권호와 다른지 검토 필요"
+  },
+  {
+   "location": "[FOOTER] ( 1 ) 37",
+   "issue": "지면 번호 (1)과 37의 의미(쪽수/호수) 확인 필요",
+   "detail": "페이지 번호 체계 확인 권장"
+  },
+  {
+   "location": "本文 중 洋方/漢方/漢醫師 용어 혼용",
+   "issue": "1960년대 표기 관행상 용어 통일 여부 확인",
+   "detail": "원문 의도 보존을 위해 임의 통일 지양, 검토만 권고"
+  },
+  {
+   "location": "方藥合編 인용 수치(上統 123方 中 78回 등)",
+   "issue": "수치 계산 및 합계(467方中 291回) 정확성 확인 필요",
+   "detail": "원문 기재 수치 그대로이나 검산 권장"
+  },
+  {
+   "location": "末尾 소속 표기 *서울·任德盛漢醫院",
+   "issue": "소속 표기와 저자명 별표 연결 방식 확인 필요",
+   "detail": "원문 배치상 각주인지 단순 소속 표기인지 확인 권장"
+  },
+  {
+   "location": "Lüpe視",
+   "issue": "인명 'Lupe' 표기 오탈자 가능성, 원문 확인 필요",
+   "detail": "Lüpe는 Lupe의 오기로 추정되나 원문 대조 필요"
+  },
+  {
+   "location": "形형",
+   "issue": "한자·한글 중복 표기",
+   "detail": "'形형'은 '형'으로 통일하는 것이 적절하나 원문 의도 확인 필요"
+  },
+  {
+   "location": "Hormon",
+   "issue": "영어 표기 오탈자 가능성",
+   "detail": "'Hormon'은 'Hormone'의 오기로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "Apain",
+   "issue": "원식물명 일부로 보이나 판독 불명",
+   "detail": "'Apain'은 'Apium' 또는 다른 학명의 일부일 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "glycyrrhiza glabra L. Var glandulifera Regel et Herder 23",
+   "issue": "품종 표기 및 숫자 '23'의 의미 불명",
+   "detail": "'23'은 판번호, 주석 번호, 또는 오기일 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "Glycyrrhiza Uralensis Fischer et P. C",
+   "issue": "학명 저자명 불완전 가능성",
+   "detail": "'Fischer et P. C'는 'Fischer et C.A.Mey.' 등의 오기 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "Glycyrrhiza echinaba L 3",
+   "issue": "종소명 오탈자 및 숫자 '3' 의미 불명",
+   "detail": "'echinaba'는 'echinata'의 오기 가능성, '3'은 판번호 등 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "Glycynhiza G. glabraVar G. glarra Var G.echinatay glabra gladalifera glandulifera",
+   "issue": "학명 표기 다수 오탈자 및 띄어쓰기 오류",
+   "detail": "원문 학명 표기가 혼란스러우므로 원문 대조 및 정확한 학명 확인 필요"
+  },
+  {
+   "location": "心腕",
+   "issue": "비표준 용어, 오기 가능성",
+   "detail": "'心腕'은 '心神', '心煩', '心腕' 등 문맥상 적절한 용어인지 확인 필요"
+  },
+  {
+   "location": "乾欝",
+   "issue": "한자 표기 오탈자 가능성",
+   "detail": "'乾欝'은 '乾鬱'의 오기로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "作痛小兒",
+   "issue": "띄어쓰기 누락 가능성",
+   "detail": "'作痛小兒'는 '作痛 小兒'로 분리해야 하는지 원문 확인 필요"
+  },
+  {
+   "location": "配합",
+   "issue": "한자 표기 오탈자 가능성",
+   "detail": "'配합'은 '配合'의 오기로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "皮付",
+   "issue": "'皮部'의 오기 가능성",
+   "detail": "'皮付'는 '皮部'의 오기로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "皮去",
+   "issue": "의미 해석 필요",
+   "detail": "'皮去'는 '皮를 제거한 것'을 의미하는지 원문 확인 필요"
+  },
+  {
+   "location": "根莖",
+   "issue": "한자 표기 확인",
+   "detail": "'根莖'은 '根莖' 표기로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "皮目",
+   "issue": "식물학적 용어 확인",
+   "detail": "'皮目'은 식물학적 용어로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "形成層輪",
+   "issue": "식물학적 용어 확인",
+   "detail": "'形成層輪'은 식물학적 용어로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "木部",
+   "issue": "식물학적 용어 확인",
+   "detail": "'木部'은 식물학적 용어로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "鱗片狀",
+   "issue": "한자 표기 확인",
+   "detail": "'鱗片狀'은 한자 표기로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "暗灰褐色",
+   "issue": "색상 표기 확인",
+   "detail": "'暗灰褐色'은 색상 표기로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "HEADER '大韓漢醫學會報 : Vol. 1. No. 3'는 메타데이터(4권 5호)와 불일치, 권호 확인 필요",
+   "detail": "1966년 4권 5호 게재인데 Vol.1 No.3 표기는 오류 가능성"
+  },
+  {
+   "location": "page 3, 감초 용량",
+   "issue": "감초 용량 '3分 ~2錢' 표기 모호",
+   "detail": "3分에서 2錢까지인지 범위 확인 필요"
+  },
+  {
+   "location": "page 3, 처방 '甘草+肉豆蔻=冷熱性 赤百痢疾,覆乳'",
+   "issue": "'赤百痢疾'은 '赤白痢疾' 오기 가능성, '覆乳' 의미 불명",
+   "detail": "한의학 처방 용어 확인 필요"
+  },
+  {
+   "location": "page 3, 처방 '甘草+百芍藥=補脾 治痙攣'",
+   "issue": "'治者는 治療量·意味' 주석 의미 불명",
+   "detail": "저자 주석인지 판독 오류인지 확인 필요"
+  },
+  {
+   "location": "page 3, 처방 '甘草+桔梗 前胡 牛蒡子 杷枇葉'",
+   "issue": "'杷枇葉'은 '枇杷葉' 가능성, 순서 역전 여부 확인",
+   "detail": "약재명 판독 확인 필요"
+  },
+  {
+   "location": "page 3, 처방 '甘草炙 微赤 烏梅肉微炒 各一兩 訥梨勤二枚猥用皮粉末'",
+   "issue": "'訥梨勤二枚猥用皮粉末' 판독 매우 불명",
+   "detail": "약재명·조제법 확인 필요, '訥梨勤'은 '訶子' 등 가능성"
+  },
+  {
+   "location": "page 3, 화학식 다수",
+   "issue": "glycyrrhetinic acid C30H10O7 등 화학식 실제 값과 불일치 가능성",
+   "detail": "원문 화학식 그대로 옮겼으나 실제 문헌값 확인 필요"
+  },
+  {
+   "location": "page 3, 'desoxycortico steione'",
+   "issue": "띄어쓰기 오류, 'desoxycorticosterone' 가능성",
+   "detail": "D.O.C. 표기 확인 필요"
+  },
+  {
+   "location": "page 3, 'Ghycyrrhizine'",
+   "issue": "'Glycyrrhizine' 오기 가능성",
+   "detail": "성분명 철자 확인 필요"
+  },
+  {
+   "location": "page 3, '감초두여(mouse)'",
+   "issue": "'감초 투여(mouse)'의 오기 가능성",
+   "detail": "일본어/영어 혼용 문맥 확인 필요"
+  },
+  {
+   "location": "page 3, '正常(마우스)서'",
+   "issue": "'正常(마우스)에서'의 오기 가능성",
+   "detail": "조사 누락 확인 필요"
+  },
+  {
+   "location": "page 3, 'Grabric acid'",
+   "issue": "'Glycyrrhizic acid' 또는 'Gravelic acid' 등 가능성",
+   "detail": "성분명 확인 필요"
+  },
+  {
+   "location": "page 3, 'Glycymarin'",
+   "issue": "'Glycyrrhizin' 또는 'Glycyrramarin' 등 가능성",
+   "detail": "성분명 확인 필요"
+  },
+  {
+   "location": "page 3, 'Isoliquirtin'",
+   "issue": "'Isoliquiritin' 오기 가능성",
+   "detail": "성분명 확인 필요"
+  },
+  {
+   "location": "page 3, 'tet-rachloroethylene alchol'",
+   "issue": "'tetrachloroethylene alcohol' 또는 용제명 확인 필요",
+   "detail": "간장애 유발 물질명 확인 필요"
+  },
+  {
+   "location": "page 3, '능금산'",
+   "issue": "'능금산'은 사과산(malic acid) 가능성, 한자 표기 확인",
+   "detail": "성분명 확인 필요"
+  },
+  {
+   "location": "page 3, '益黄散 (1名 益元散 六一散)'",
+   "issue": "처방 이명 표기, '益黃散'인지 '益黃散'인지 확인",
+   "detail": "한자 표기 확인 필요"
+  },
+  {
+   "location": "page 3, '滑石六兩 甘草末一兩'",
+   "issue": "처방 용량 단위 '兩' 사용, 현대 환산 확인 필요",
+   "detail": "처방 구성 확인 필요"
+  },
+  {
+   "location": "page 3, 결론부 '(1) Na+ 및 水分의 體內 貯溜를 촉진시키고 K+의'",
+   "issue": "문장 미완성, 다음 페이지 연결 확인 필요",
+   "detail": "청크 끝부분 절단 여부 확인"
+  },
+  {
+   "location": "page 3, HEADER/FOOTER",
+   "issue": "HEADER '2-381', FOOTER '( 3 ) 30' 페이지 표시 의미 확인",
+   "detail": "지면 번호 체계 확인 필요"
+  },
+  {
+   "location": "참고문헌 8번",
+   "issue": "Kazuyuki takeuchi, Endocrinol japan(1958) — 저자명·학술지명 표기 및 실제 문헌 존재 여부 확인 필요",
+   "detail": "Endocrinol. Japan인지, 저자명 Takeuchi 표기 확인 필요"
+  },
+  {
+   "location": "참고문헌 순서",
+   "issue": "8번 다음에 5·6·7·1·2·3·4 순서로 배열됨 — 지면상 번호 배열 오류 가능성",
+   "detail": "원문 배열 그대로이나 번호 순서 비정상"
+  },
+  {
+   "location": "본문 중 parotin",
+   "issue": "parotin — 생리학 용어 판독 불명, 'parotin'인지 다른 용어인지 확인 필요",
+   "detail": "타액·위장관 관련 문맥"
+  },
+  {
+   "location": "刊行物 1번",
+   "issue": "良導絡斗自律神經誌 — '斗'가 '과'의 오식 가능성",
+   "detail": "문맥상 '良導絡과自律神經誌'로 추정"
+  },
+  {
+   "location": "刊行物 안내 하단",
+   "issue": "○枚導 — 판독 불명, 표제 또는 항목명 확인 필요",
+   "detail": "원문 그대로 보존, 검토 필요"
+  },
+  {
+   "location": "製品 1번",
+   "issue": "良導絡器附、良導絡과自律神經良導 絡의應用診察카드一〇〇枚 — 공백·중복 '絡' 정리 여부 확인",
+   "detail": "원문 교정 시 공백 제거 및 '良導絡의'로 통합함"
+  },
+  {
+   "location": "割引 문구",
+   "issue": "二割割引함 중복 기재 — 지면상 반복인지 오류인지 확인",
+   "detail": "동일 문구 두 번 등장"
+  },
+  {
+   "location": "주소 표기",
+   "issue": "서울特別市東大門區回基洞一六番地 — 당시 행정구역 표기 확인",
+   "detail": "원문 유지, 지명 표기 검토 가능"
+  },
+  {
+   "location": "表 鄭民鉉",
+   "issue": "표 鄭民鉉 — '표'가 발행인·편집인 등 역할 표기인지 확인",
+   "detail": "원문 그대로, 역할 표기 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 14.12,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T07:40:30.760837+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 49.71,
+   "usage": {
+    "prompt_tokens": 6841,
+    "completion_tokens": 11270,
+    "total_tokens": 18111
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 23.77,
+   "usage": {
+    "prompt_tokens": 4860,
+    "completion_tokens": 3841,
+    "total_tokens": 8701,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 6.69,
+   "usage": {
+    "prompt_tokens": 4410,
+    "completion_tokens": 1251,
+    "total_tokens": 5661,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 66.91,
+   "dialogue_elapsed_sec": 30.63
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1966_4_5_405/document_parse_enhanced.json",
+  "layout_analysis": "working/1966_4_5_405/layout_analysis.json",
+  "ocr_reading_order": "working/1966_4_5_405/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1966_4_5_405/solar_restore_raw.json",
+  "solar_translate_raw": "working/1966_4_5_405/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1966_4_5_405/solar_scripts_raw.json",
+  "analysis": "working/1966_4_5_405/analysis.json",
+  "scripts": "working/1966_4_5_405/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1360,
+    "2": 1789,
+    "3": 1840,
+    "4": 720
+   },
+   "ocr_page_chars": {
+    "1": 1353,
+    "2": 1780,
+    "3": 1831,
+    "4": 716
+   },
+   "min_page_chars": 720,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 69,
+   "audio": {
+    "narration": {
+     "duration_sec": 86.42,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 518781
+    },
+    "dialogue": {
+     "duration_sec": 196.8,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1181037
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T07:43:50+09:00"
+ }
+}
