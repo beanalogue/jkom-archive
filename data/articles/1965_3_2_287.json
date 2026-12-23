@@ -1,0 +1,3266 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T22:31:20+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_2_287",
+  "number": "287",
+  "year": 1965,
+  "volume": 3,
+  "issue": 2,
+  "issue_month": "Mar 1965",
+  "title": "體 質 鍼",
+  "authors": "權 度 沅",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_3_2_9.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_3_2_9.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=287",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/3_3_2_9.pdf",
+  "bytes": 482444,
+  "sha256": "bd429f575807012b466ec7f0c45bb66e0f6c13741037a7ebac40d3fbb7e7a68d",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.08,
+      "y1": 0.638,
+      "n_columns": 34
+     },
+     {
+      "band": 1,
+      "y0": 0.663,
+      "y1": 0.932,
+      "n_columns": 33
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 14.49,
+     "row_neighbors_avg": 12.56,
+     "element_tall_ratio": 0.746
+    }
+   },
+   "element_count": 69,
+   "word_count": 539
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.084,
+      "y1": 0.645,
+      "n_columns": 47
+     },
+     {
+      "band": 1,
+      "y0": 0.668,
+      "y1": 0.938,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 28.61,
+     "row_neighbors_avg": 17.89,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 78,
+   "word_count": 844
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.094,
+      "y1": 0.364,
+      "n_columns": 0
+     },
+     {
+      "band": 1,
+      "y0": 0.468,
+      "y1": 0.887,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 9.56,
+     "row_neighbors_avg": 10.98,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 3,
+   "word_count": 309
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.09,
+      "y1": 0.353,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.377,
+      "y1": 0.655,
+      "n_columns": 2
+     },
+     {
+      "band": 2,
+      "y0": 0.669,
+      "y1": 0.935,
+      "n_columns": 2
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 20.54,
+     "row_neighbors_avg": 4.84,
+     "element_tall_ratio": 0.2
+    }
+   },
+   "element_count": 7,
+   "word_count": 274
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.096,
+    0.054,
+    0.162,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "1-625"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.836,
+    0.15,
+    0.87,
+    0.485
+   ],
+   "word_count": 16,
+   "text": "第二回 亞細亞針灸學會發表 豫定論文"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.762,
+    0.192,
+    0.81,
+    0.314
+   ],
+   "word_count": 3,
+   "text": "體 質 針"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.703,
+    0.314,
+    0.734,
+    0.511
+   ],
+   "word_count": 2,
+   "text": "Constitution 'Acupuncture'"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.085,
+    0.576,
+    0.352
+   ],
+   "word_count": 16,
+   "text": "歡힌바 있어一九五二年以來그것을研究하여왔다깨다름이더한에따라藥物뿐만아니"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.086,
+    0.521,
+    0.351
+   ],
+   "word_count": 13,
+   "text": "고鐵으로도體質的인治療가可能할것이라는"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.084,
+    0.495,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "성각이 날로 더하드트 이것을爲하여 經絡의"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.084,
+    0.464,
+    0.35
+   ],
+   "word_count": 8,
+   "text": "연구를始作하게되었으며 마침내 經絡에서도"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.084,
+    0.436,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "體質論的理論이究明되어이體質鍼을考察"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.084,
+    0.408,
+    0.174
+   ],
+   "word_count": 2,
+   "text": "하게 된것이다。"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.096,
+    0.38,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "筆者는 여기 그概要를說明하려고하며複"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.083,
+    0.353,
+    0.348
+   ],
+   "word_count": 14,
+   "text": "雜을避하기爲하여少陰人한例만을 드러可"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.083,
+    0.323,
+    0.292
+   ],
+   "word_count": 10,
+   "text": "及的説明を簡明하게 하려고 한다。"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.096,
+    0.296,
+    0.348
+   ],
+   "word_count": 15,
+   "text": "東醫壽世保元의 體質論은 形態論 (Morpholo"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.081,
+    0.268,
+    0.346
+   ],
+   "word_count": 6,
+   "text": "cy)의 이라기보다는 臟腑論(Splanchnology)의"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.218,
+    0.081,
+    0.241,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "이며 그것은 바로 內臟相關論(Splan ch nic"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.081,
+    0.214,
+    0.346
+   ],
+   "word_count": 5,
+   "text": "inter-relation theory)인 것이다 다시말하면 臟"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.081,
+    0.188,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "器間에는 마치天秤의 兩端과 같은 相互關係가"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.081,
+    0.16,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "있어 한 强臓器때문에 한 弱臓器가 더욱 弱해"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.081,
+    0.131,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "지며 反對로 한 弱臓器때문에 한 強臓器가 더"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.08,
+    0.102,
+    0.25
+   ],
+   "word_count": 8,
+   "text": "옥强化되는原理를 말한다。"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "figure",
+   "bbox": [
+    0.067,
+    0.399,
+    0.242,
+    0.496
+   ],
+   "word_count": 2,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 수평선 위에 Ⅰ~Ⅴ로 표시된 다섯 세로 막대가 왼쪽에서 오른쪽으로 줄어드는 선 그래프.\n- Ⅰ\nⅡ\nⅢ\nⅣ\nⅤ\n"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.157,
+    0.751,
+    0.287,
+    0.765
+   ],
+   "word_count": 5,
+   "text": "基本的 不均衡状态"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.776,
+    0.337,
+    0.791
+   ],
+   "word_count": 8,
+   "text": "病理化通生不均衡状态"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.804,
+    0.088,
+    0.92
+   ],
+   "word_count": 7,
+   "text": "圖二와 같은過한不"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.804,
+    0.115,
+    0.921
+   ],
+   "word_count": 3,
+   "text": "로變하여 마침내는"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.12,
+    0.804,
+    0.142,
+    0.921
+   ],
+   "word_count": 8,
+   "text": "옥甚한 不均衡狀態"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.147,
+    0.804,
+    0.17,
+    0.921
+   ],
+   "word_count": 7,
+   "text": "狀態(適當)漸次 더"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.804,
+    0.198,
+    0.921
+   ],
+   "word_count": 7,
+   "text": "狀態(適當)不均衡"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.804,
+    0.226,
+    0.921
+   ],
+   "word_count": 6,
+   "text": "위에 말한生來的인"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.804,
+    0.254,
+    0.921
+   ],
+   "word_count": 4,
+   "text": "件下에 苦여 질매"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.26,
+    0.804,
+    0.283,
+    0.921
+   ],
+   "word_count": 4,
+   "text": "으로 어디한 恐條"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.804,
+    0.311,
+    0.921
+   ],
+   "word_count": 4,
+   "text": "肉體的으로또精神"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.317,
+    0.823,
+    0.34,
+    0.923
+   ],
+   "word_count": 2,
+   "text": "그러나 그짓들이"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.809,
+    0.395,
+    0.925
+   ],
+   "word_count": 7,
+   "text": "包합분健康な状態"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.4,
+    0.809,
+    0.422,
+    0.925
+   ],
+   "word_count": 7,
+   "text": "的인天禀素因을内"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.428,
+    0.809,
+    0.451,
+    0.925
+   ],
+   "word_count": 7,
+   "text": "關關係は 서로特徴"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.809,
+    0.478,
+    0.925
+   ],
+   "word_count": 8,
+   "text": "의生來的인內臟相"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.809,
+    0.504,
+    0.925
+   ],
+   "word_count": 5,
+   "text": "이러한 臟質과 腑質"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.809,
+    0.532,
+    0.926
+   ],
+   "word_count": 2,
+   "text": "ment)의 둘로나나다"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.809,
+    0.56,
+    0.921
+   ],
+   "word_count": 3,
+   "text": "質(Bhu-tem para"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.662,
+    0.588,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "大腸、膽、膀胱의 附系の差等이 特徵的인 附"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.662,
+    0.616,
+    0.928
+   ],
+   "word_count": 8,
+   "text": "나는 臟質(Chang-temperature)과 胃、小腸、"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.664,
+    0.644,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "肺、心、脾의 臟系的差等이 特徵的으로 나타"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.649,
+    0.678,
+    0.672,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "이圖表에서 보는대로各體質들은腎、肝、"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.677,
+    0.666,
+    0.699,
+    0.756
+   ],
+   "word_count": 2,
+   "text": "언게 된것이다。"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.703,
+    0.666,
+    0.725,
+    0.931
+   ],
+   "word_count": 17,
+   "text": "의圖一과 같은 少陰人의 臟腑機能比較圖를"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.666,
+    0.754,
+    0.931
+   ],
+   "word_count": 16,
+   "text": "計에 依하여 具體的으 로 研究調查社結果上"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.666,
+    0.782,
+    0.931
+   ],
+   "word_count": 20,
+   "text": "性研究、病症對照、體型的考察等多方面の統"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.787,
+    0.679,
+    0.811,
+    0.931
+   ],
+   "word_count": 16,
+   "text": "筆者는 長期間에 걸쳐 藥物的 臨床實驗·個"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.666,
+    0.838,
+    0.795
+   ],
+   "word_count": 5,
+   "text": "關係만을論하고있다。"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.844,
+    0.666,
+    0.868,
+    0.932
+   ],
+   "word_count": 16,
+   "text": "關係를 다만 腎(大)과 脾(小)의 二臟器間의"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.427,
+    0.938,
+    0.51,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 25 -"
+  },
+  {
+   "id": 146,
+   "page": 1,
+   "category": "figure",
+   "bbox": [
+    0.068,
+    0.462,
+    0.238,
+    0.4959
+   ],
+   "word_count": 2,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram showing five vertical bars labeled with Roman numerals I through V, representing different categories or levels.\n- Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ\n"
+  },
+  {
+   "id": 147,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.077,
+    0.5081,
+    0.105,
+    0.5262
+   ],
+   "word_count": 0,
+   "text": "图"
+  },
+  {
+   "id": 148,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.5067,
+    0.175,
+    0.5221
+   ],
+   "word_count": 0,
+   "text": "最強"
+  },
+  {
+   "id": 149,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.5063,
+    0.255,
+    0.5802
+   ],
+   "word_count": 12,
+   "text": "X 腎肺心肝 四四四四 四四四四 四四四四"
+  },
+  {
+   "id": 150,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.225,
+    0.6078,
+    0.248,
+    0.6222
+   ],
+   "word_count": 2,
+   "text": "図 2"
+  },
+  {
+   "id": 151,
+   "page": 1,
+   "category": "figure",
+   "bbox": [
+    0.064,
+    0.6286,
+    0.244,
+    0.6878
+   ],
+   "word_count": 0,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- A black-and-white line drawing depicting a structural framework with vertical posts and horizontal beams. A dashed line connects the top of the structure to a lower point, illustrating a geometric relationship or path.\n"
+  },
+  {
+   "id": 152,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.285,
+    0.5045,
+    0.341,
+    0.5773
+   ],
+   "word_count": 12,
+   "text": "凡 肺脏 VIT 大腸 ▽ 胃 Ⅲ 山陽 I 胆"
+  },
+  {
+   "id": 153,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.5081,
+    0.491,
+    0.5221
+   ],
+   "word_count": 4,
+   "text": "100 最強線"
+  },
+  {
+   "id": 154,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.5262,
+    0.491,
+    0.5402
+   ],
+   "word_count": 4,
+   "text": "50 最弱線"
+  },
+  {
+   "id": 155,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.5508,
+    0.534,
+    0.5678
+   ],
+   "word_count": 6,
+   "text": "一 臟系，臟質"
+  },
+  {
+   "id": 156,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.39,
+    0.578,
+    0.534,
+    0.5956
+   ],
+   "word_count": 6,
+   "text": "十 肺系，肺質"
+  },
+  {
+   "id": 157,
+   "page": 1,
+   "category": "figure",
+   "bbox": [
+    0.334,
+    0.622,
+    0.534,
+    0.6878
+   ],
+   "word_count": 4,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram showing vertical lines and a diagonal line connecting two points. Numerical values such as 110, 100, 50, and 40 are marked on the right side.\n- 110\n100\n50\n40\n"
+  },
+  {
+   "id": 158,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.462,
+    0.601,
+    0.6392
+   ],
+   "word_count": 10,
+   "text": "은 少陰人の 이러한\n内臓相關"
+  },
+  {
+   "id": 159,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.4715,
+    0.865,
+    0.4946
+   ],
+   "word_count": 3,
+   "text": "度 ncture 文"
+  },
+  {
+   "id": 160,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.5596,
+    0.677,
+    0.5811
+   ],
+   "word_count": 1,
+   "text": "沅"
+  },
+  {
+   "id": 161,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.565,
+    0.6631,
+    0.868,
+    0.6878
+   ],
+   "word_count": 16,
+   "text": "大腸 나는 肺、이 인계 의 計에 性研 等 關係 關係"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.78,
+    0.062,
+    0.845,
+    0.077
+   ],
+   "word_count": 1,
+   "text": "1-626"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.835,
+    0.089,
+    0.859,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "均衡狀態로 된다 이것이 바로 病態인 것이다。"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.807,
+    0.101,
+    0.83,
+    0.356
+   ],
+   "word_count": 14,
+   "text": "筆者는 圖二와 같은 少陰人의 臟質의 病理化"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.779,
+    0.089,
+    0.802,
+    0.356
+   ],
+   "word_count": 8,
+   "text": "를 一病證(The first syndrome)이라 하고 腑質"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.089,
+    0.775,
+    0.356
+   ],
+   "word_count": 8,
+   "text": "의 病理化를 二病證(The second syndrome)이"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.724,
+    0.089,
+    0.747,
+    0.356
+   ],
+   "word_count": 13,
+   "text": "라 부른다 一病證의 病原은 그 最強臟器의 各"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.089,
+    0.719,
+    0.356
+   ],
+   "word_count": 15,
+   "text": "強化(少陰人의 境遇에는 腎臟)이며 二病證의"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.089,
+    0.692,
+    0.356
+   ],
+   "word_count": 18,
+   "text": "病原은 最弱臟器의 過弱化(少陰人의 境遇에는"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.643,
+    0.089,
+    0.666,
+    0.356
+   ],
+   "word_count": 13,
+   "text": "胃의 過弱化)이다。 이러한 모든 疾病은 八病"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.088,
+    0.639,
+    0.356
+   ],
+   "word_count": 11,
+   "text": "證으로 나뉘며 한病證안에는 많은 疾病들이"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.088,
+    0.611,
+    0.146
+   ],
+   "word_count": 3,
+   "text": "包含된다。"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.099,
+    0.583,
+    0.353
+   ],
+   "word_count": 14,
+   "text": "이와 같은 體質病理는 各病證의 病原이 原"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.086,
+    0.555,
+    0.353
+   ],
+   "word_count": 10,
+   "text": "億로 復歸되여 지기를 要請한다。다시 말하면"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.086,
+    0.528,
+    0.352
+   ],
+   "word_count": 9,
+   "text": "各 過弱病原은 瀉(repress)되어지기를 그리고"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.086,
+    0.501,
+    0.352
+   ],
+   "word_count": 8,
+   "text": "各過弱病原은補(animate)되어지기를順한다。"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.086,
+    0.474,
+    0.352
+   ],
+   "word_count": 18,
+   "text": "東醫壽世保元의 藥理는 이 體質病理의 要請에"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.086,
+    0.447,
+    0.244
+   ],
+   "word_count": 5,
+   "text": "應한것이라고 말할 수 있다。"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.098,
+    0.42,
+    0.32
+   ],
+   "word_count": 12,
+   "text": "筆者는 鍼理에서도 이 答을 얻기 爲하"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.084,
+    0.38,
+    0.294
+   ],
+   "word_count": 8,
+   "text": "여 經絡을 研究하였으며 이 研究에서"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "figure",
+   "bbox": [
+    0.231,
+    0.124,
+    0.413,
+    0.401
+   ],
+   "word_count": 3,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 손그림 선화로, 발과 발목의 윤곽을 그린 도식이다. 발끝과 발목 부위에 점과 곡선으로 표시된 지점을 잇는 수직선 Y가 있고, 점 5와 3이 붙어 있다. 문서에서 발의 經絡을 설명하는 그림이다.\n- Y\n5\n3\n"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.835,
+    0.378,
+    0.858,
+    0.571
+   ],
+   "word_count": 3,
+   "text": "다음 일규가지의 究明을 얻었다。"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.781,
+    0.378,
+    0.804,
+    0.57
+   ],
+   "word_count": 5,
+   "text": "經絡을 通하여 이루워지고 있다。"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.753,
+    0.393,
+    0.776,
+    0.645
+   ],
+   "word_count": 8,
+   "text": "二、그리고 經絡의 이러한 臟器間의 連絡의"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.378,
+    0.748,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "役割은 많은 經穴中 井、榮、俞、經、合의 五"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.378,
+    0.72,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "穴이 擔當하고있다。筆者는 이 五穴들을 많은"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.67,
+    0.378,
+    0.693,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "經穴中에서 特別히 區別하여 臟腑穴 (Viscera"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.378,
+    0.665,
+    0.645
+   ],
+   "word_count": 7,
+   "text": "Points)이라고 이름하였다。圖三은 腎經과 胃"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.378,
+    0.637,
+    0.524
+   ],
+   "word_count": 8,
+   "text": "經의 臟腑穴을 說明한다。"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.585,
+    0.391,
+    0.608,
+    0.644
+   ],
+   "word_count": 14,
+   "text": "三、臟腑穴中所屬經絡과 同數의 穴 即自穴"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.378,
+    0.578,
+    0.645
+   ],
+   "word_count": 10,
+   "text": "은 所屬臟器의 影響力(in-fluen tial power)을"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.378,
+    0.551,
+    0.644
+   ],
+   "word_count": 12,
+   "text": "다른 四臟器에 보내는 役割만을 하고 나머지 四"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.5,
+    0.378,
+    0.522,
+    0.644
+   ],
+   "word_count": 14,
+   "text": "穴들은 各各同數의 다른 臟器로부터 오는影響"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.378,
+    0.494,
+    0.644
+   ],
+   "word_count": 12,
+   "text": "力を 白臟器에 받아 드리는 役割만을 하는것을"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.378,
+    0.466,
+    0.644
+   ],
+   "word_count": 10,
+   "text": "알었다。筆者는 前者이를 送穴(transmissive"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.414,
+    0.437,
+    0.644
+   ],
+   "word_count": 6,
+   "text": "point),後者受(re-cieving points)이"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.414,
+    0.413,
+    0.644
+   ],
+   "word_count": 10,
+   "text": "라 이름한다。圖四是 穴지를 說明한다。"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.364,
+    0.426,
+    0.386,
+    0.644
+   ],
+   "word_count": 11,
+   "text": "四、經絡은 圖一에서 臟腑가 그리하"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.335,
+    0.414,
+    0.357,
+    0.644
+   ],
+   "word_count": 6,
+   "text": "여듯이 臟經(Chang-meridian)과 腑經"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.416,
+    0.329,
+    0.644
+   ],
+   "word_count": 4,
+   "text": "(Bhu-meridian)으로 나눈다 그리고 모"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.28,
+    0.414,
+    0.302,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "든 臟器들은 이 兩系를 通하여 自經의"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.414,
+    0.274,
+    0.644
+   ],
+   "word_count": 12,
+   "text": "送穴로는 自體의 影響力을 보내어 他"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.225,
+    0.412,
+    0.248,
+    0.644
+   ],
+   "word_count": 9,
+   "text": "臟器을 促進(accelerate) 또는 抑制"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.412,
+    0.221,
+    0.644
+   ],
+   "word_count": 10,
+   "text": "(restrain)하고 自經의 受穴로는 他臟器"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.412,
+    0.193,
+    0.644
+   ],
+   "word_count": 12,
+   "text": "의 影響力을 받아드려 自體가 促進 또"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.412,
+    0.166,
+    0.644
+   ],
+   "word_count": 11,
+   "text": "는 抑制되어 짐을 받는다 (圖五是 經絡"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.412,
+    0.138,
+    0.644
+   ],
+   "word_count": 11,
+   "text": "의 兩系를 圖化한것이나 複雜하므로 省"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.412,
+    0.109,
+    0.459
+   ],
+   "word_count": 2,
+   "text": "略한다)"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.059,
+    0.425,
+    0.082,
+    0.643
+   ],
+   "word_count": 12,
+   "text": "五、 이러한 相互關係에 依하여 促進"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.83,
+    0.668,
+    0.855,
+    0.938
+   ],
+   "word_count": 10,
+   "text": "되어지고 抑制되어진 臟腑을 그들이다 分診者"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.805,
+    0.668,
+    0.828,
+    0.938
+   ],
+   "word_count": 16,
+   "text": "影響力을 다시 兩系別로 各各綜合한다 다시 할"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.778,
+    0.668,
+    0.801,
+    0.938
+   ],
+   "word_count": 17,
+   "text": "하면 腓經은 膽의影響力(一),小腸의 影響力"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.749,
+    0.668,
+    0.772,
+    0.938
+   ],
+   "word_count": 14,
+   "text": "(目),胃의 影響力(V),大腸의 影響力"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.722,
+    0.668,
+    0.745,
+    0.938
+   ],
+   "word_count": 16,
+   "text": "(目),膀胱의 影響力(又)의 五影響力群의"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.668,
+    0.717,
+    0.938
+   ],
+   "word_count": 10,
+   "text": "흐름으로, 그리고 臟經은 肝(口),心(NV)"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.666,
+    0.668,
+    0.69,
+    0.938
+   ],
+   "word_count": 12,
+   "text": "脾(IV),肺(M),腎(X)의 五影響力群의"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.639,
+    0.668,
+    0.662,
+    0.938
+   ],
+   "word_count": 13,
+   "text": "흐름으로 綜合되어 全身을도라 大部分의 經穴"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.611,
+    0.668,
+    0.634,
+    0.938
+   ],
+   "word_count": 17,
+   "text": "(臟腑穴을除外한)에 依하여 全生體에 流注影"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.668,
+    0.605,
+    0.938
+   ],
+   "word_count": 14,
+   "text": "響한다。그리고 各影響力들의 相互强弱比較는"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.554,
+    0.668,
+    0.577,
+    0.866
+   ],
+   "word_count": 13,
+   "text": "同人的 臟器機能比較와 一致한다。"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.683,
+    0.549,
+    0.936
+   ],
+   "word_count": 12,
+   "text": "그러므로 그것이 生來的인 狀態이境遇 그"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.668,
+    0.521,
+    0.936
+   ],
+   "word_count": 15,
+   "text": "影響을 받는 全生體는 健康하고 後天的으로"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.469,
+    0.668,
+    0.492,
+    0.936
+   ],
+   "word_count": 15,
+   "text": "過不均衡化한 狀態이면 그것을 받는 全生體는"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.668,
+    0.464,
+    0.739
+   ],
+   "word_count": 4,
+   "text": "病理化한다。"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.681,
+    0.441,
+    0.936
+   ],
+   "word_count": 11,
+   "text": "六、이러한 다섯가지 經絡의 法則들은 各送"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.668,
+    0.413,
+    0.936
+   ],
+   "word_count": 17,
+   "text": "穴과 受穴을 調節하여 影響力의 出入을 强化"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.668,
+    0.385,
+    0.936
+   ],
+   "word_count": 12,
+   "text": "또는 弱化 식힐수만 있다면 (影響力들이 兩系"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.668,
+    0.355,
+    0.936
+   ],
+   "word_count": 16,
+   "text": "別로 綜合되기前に) 體質病理가要請하는 各"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.668,
+    0.328,
+    0.936
+   ],
+   "word_count": 15,
+   "text": "病原의 補 또는 瀉가 經絡을 通해서도 可能하"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.668,
+    0.305,
+    0.802
+   ],
+   "word_count": 5,
+   "text": "다는것을 解明케 한다。"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.681,
+    0.277,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "七、이 送穴와 受穴의 調節까지도 經絡의"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.225,
+    0.668,
+    0.248,
+    0.934
+   ],
+   "word_count": 8,
+   "text": "흐름의 方向을 따라 隨鍼(pro-punctur)하므로"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.197,
+    0.668,
+    0.22,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "影響力의 出入이 強化되고 그것에 거슬러 迎鍼"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.668,
+    0.192,
+    0.934
+   ],
+   "word_count": 9,
+   "text": "(Con-puncture)하므로 影響力의 出入이 弱化"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.668,
+    0.162,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "되는 鍼의 刺法에 依하여 解決될수 있다는 것"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.668,
+    0.134,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "이다(이 鍼의 迎隨刺法은 勿論 새 發見은 아"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.668,
+    0.107,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "니지만 그것의 真價는 臟腑穴에서만 發揮된다)"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.057,
+    0.678,
+    0.079,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "以上 일규가지가 바로 體質病理의 要請에應"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.426,
+    0.948,
+    0.51,
+    0.961
+   ],
+   "word_count": 3,
+   "text": "- 26 -"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.113,
+    0.064,
+    0.179,
+    0.079
+   ],
+   "word_count": 1,
+   "text": "1-627"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "figure",
+   "bbox": [
+    0.083,
+    0.09,
+    0.891,
+    0.891
+   ],
+   "word_count": 305,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 세로로 세 부분으로 나뉜 흑백 도면이다. 상단은 한자 본문으로, 體質論的相應性(suitability)에 대한 설명과 臟器間的 相關關係와 經絡의 法則에 依하는 四方法을 應用 配合하기에  따르는 十餘種의 處方들이 構想된다고 기술한다. 중간은 좌측에 Ⅷ'8C, X'8C 등 8개 행의 體質學符號과 Ⅲ'3P, V'3P 등 3행의 體質學符號을 나열하고, 우측에 Ⅶ'7P, V'7P 등 7개 행을 배치하며 화살표로 연결한다. 하단은 '凡例-' 제목 아래 Ⅲ'3P—小腸經 3穴(陽谷) 隨鍼成, I'1C—胆經 1穴(臨泣) 迎鍼成, Ⅶ'7P, V'7P 등 7개 행의 體質學符號과 隨針하여 促進, 迎針하여 散路 逸達, 採者 列述시킴 등의 手寫注釈를 담는다.\n- 할수있는 鍼灸의 體質論的 相應性(suitability)\n이다。\n筆者는 이 經絡의 體質論的 相應性을 體質病\n理에 結連시켜 各病證의 病原을 治療할수있는\n處方을 研究하였다。\n各臟器間的 相關關係와 經絡의 法則에 依하\n여 한 病原을 補 또는 濾하는네 各各 四方法\n이 있다。圖六은 少陰人의 一病證의 病原인\n腎의 過強化를 濾하고 二病證의 病原인 腎의\n過弱化를 補하는 四方法들이다。\n이와 같은 四方法들을 應用 配合하기에 따\n라서 한 病證을 治療하는 十餘種의 處方들이\n構想된다。 그리고 그것들은 다 어느 程度の\n目的이 達成된다。 그러나 大개는 效果와 함께\n副作用이 隨伴된다。 理由는 體質에 따라서는\n한 臟器를 補 또는 濾하기 為하여 動員되어야\n할 臟器도있고 또한 動員되어서는 않될 臟器\n도 八又기 때문이다. 다음 國七은 少陰人의 二\n病證治療處方의 아홉 가지 例이다。\n筆者는 以上과 같은 各體質의 各病證에 對\n한 八十餘種의 處方들을 四年間에 걸쳐 七〇\n○餘名의 臨床實驗에 依하여 그巾 가장 效果\nVIII'8C, X'8C\nVI'6P, X'6P\nIV'4P, X'4P\nII'2C, X'2C\nIII'3P, V'3P\nI'1C, V'1C\nIX'9C, V'9C\nVII'7P, V'7P\n-凡例-\nIII'3P—小腸經 3穴(陽谷) 隨鍼成\nI'1C—胆經 1穴(臨泣) 迎鍼成\n→…送經引 送六穴 受經의 受穴의 영향力의\n鍼成前狀態\n→→…→→에 隨針하여 促進\n→→1…→→에 迎針하여 散路 逸達\n→→<…→→에 迎針하여 採者 列述시킴\n-圖大\n"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.443,
+    0.955,
+    0.526,
+    0.968
+   ],
+   "word_count": 3,
+   "text": "- 27 -"
+  },
+  {
+   "id": 139,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.782,
+    0.074,
+    0.85,
+    0.093
+   ],
+   "word_count": 1,
+   "text": "1-628"
+  },
+  {
+   "id": 140,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.062,
+    0.086,
+    0.252,
+    0.356
+   ],
+   "word_count": 96,
+   "text": "者の長掌筋(m. palmaris eongus)에 거의 닿을程度로하여 腕腕屈筋(m. flexor carpi-tialis)線上에 안치게 하고 指下の 橈骨動脈(a. radialis)을測定한다。 그리고 이脈診은 一般脈診이必要로하는 모든것 代身에 八個의正確한左右脈의 比較圖의 發見율目的으로 한다。다음圖九는 少陰人의 一病證과 二病證의 脈像이다 正確한 脈의 映像이 把握되면 그該當"
+  },
+  {
+   "id": 141,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.056,
+    0.375,
+    0.246,
+    0.644
+   ],
+   "word_count": 71,
+   "text": "處方으로 治療한다 이러케 體質鍼의 極히 概略을 記錄하였다。 理論이 홀륭하나 實地가 없는것이나 實地가 놀헬만하지만 理論이 따로지못하면 그것들아 다學이 될수없다。이 體質鍼은 理論抽가 마나 付台되는가 하는 것이 問題이다。八處方 으로 모든 疾病이 治療될만한 理論이 成立이 된다고 할지라도 처음 듯는 사람에게"
+  },
+  {
+   "id": 142,
+   "page": 4,
+   "category": "figure",
+   "bbox": [
+    0.257,
+    0.116,
+    0.86,
+    0.658
+   ],
+   "word_count": 25,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 세 개의 열로 나뉜 흑백 선화 도표로, 각 열은 세 개의 패널로 이루어져 있다. 각 패널은 I, II, III, IV, V, VI, VII, VIII, IX라는 알파벳과 숫자 기호(예: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100)를 가진 원형과 사각형으로 이루어진 순환 구조를 보여준다. 화살표가 원형에서 사각형으로 이어지는 방향을 나타내며, 일부 화살표는 이중 화살표로 연결된다. 하단에는 'VT'6p', 'X'6p', 'II'2c', 'X'2c', 'II'2c', 'X'2c', 'III'3p', 'V'3p', 'V'1c', 'III'3p', 'V'3p' 등의 텍스트가 나열되어 있고, 중앙에는 '※ ……少陰人의 記述'(약간 가려짐)라는 참고 문구가 있다.\n- IX\nI\nV\nIII\nVIII\nIX\nVII\nIX\nVI\nIX\nIV\nIX\nI\nV\nIII\nVIII\nIX\nI\nV\nIII\nVIII\nIX\nI\nV\nIII\nVIII\nIX\nI\nV\nIII\nIV\nIX\nI\nV\nIII\nVT'6p\nX'6p\nII'2c\nX'2c\nII'2c\nX'2c\nIII'3p\nV'3p\nV'1c\nIII'3p\nV'3p\n※ ……少陰人의 記述\n"
+  },
+  {
+   "id": 143,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.046,
+    0.728,
+    0.095,
+    0.882
+   ],
+   "word_count": 13,
+   "text": "考案者 一九六五年五月十八日"
+  },
+  {
+   "id": 144,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.667,
+    0.281,
+    0.936
+   ],
+   "word_count": 65,
+   "text": "는 잠꼬대와 같이 돌리기 쉽다 그리므로筆者는恒常이體質鍼은臨床經驗을하고그實地效果가이따하다는것을본後に理論을드리야된다고主張한다。이體質鍼은그臨床經驗에서恒常理論的으로期待되는以上の實地結果를주고있다고한마디로말할수있다다유機會에그臨床實地に對하여記錄하리고한다。"
+  },
+  {
+   "id": 145,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.406,
+    0.95,
+    0.49,
+    0.963
+   ],
+   "word_count": 3,
+   "text": "- 28 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "**1-625**\n\n# 第二回 亞細亞針灸學會發表 豫定論文\n\n## 體 質 針\n\n## *Constitution 'Acupuncture'*\n\n## 權 度 沅\n\n東醫壽世保元은 少陰人의 이러한 內臟相關\n\n歡힌바 있어一九五二年以來그것을研究하여왔다깨다름이더한에따라藥物뿐만아니\n\n고鐵으로도體質的인治療가可能할것이라는\n\n성각이 날로 더하드트 이것을爲하여 經絡의\n\n연구를始作하게되었으며 마침내 經絡에서도\n\n體質論的理論이究明되어이體質鍼을考察\n\n하게 된것이다。\n\n筆者는 여기 그概要를說明하려고하며複\n\n雜을避하기爲하여少陰人한例만을 드러可\n\n及的説明を簡明하게 하려고 한다。\n\n東醫壽世保元의 體質論은 形態論 (Morpholo\n\ncy)의 이라기보다는 臟腑論(Splanchnology)의\n\n이며 그것은 바로 內臟相關論(Splan ch nic\n\ninter-relation theory)인 것이다 다시말하면 臟\n\n器間에는 마치天秤의 兩端과 같은 相互關係가\n\n있어 한 强臓器때문에 한 弱臓器가 더욱 弱해\n\n지며 反對로 한 弱臓器때문에 한 強臓器가 더\n\n옥强化되는原理를 말한다。\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 수평선 위에 Ⅰ~Ⅴ로 표시된 다섯 세로 막대가 왼쪽에서 오른쪽으로 줄어드는 선 그래프.\n- Ⅰ\nⅡ\nⅢ\nⅣ\nⅤ\n\n\n![image](/image/placeholder)\n- Figure Type: illustration\n- 세로로 나열된 다섯 개의 기호: 사각형, 사각형, 사각형, 원, 동심원.\n\n\n图\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 수직 막대 5개(Ⅰ~Ⅴ)와 상단 점선, 하단 수평선으로 된 도식. Ⅰ·Ⅱ는 사각형, 나머지는 원.\n- Ⅰ\nⅡ\nⅢ\nⅣ\nⅤ\n\n\n基本的 不均衡状态\n\n病理化通生不均衡状态\n\n圖二와 같은過한不\n\n로變하여 마침내는\n\n옥甚한 不均衡狀態\n\n狀態(適當)漸次 더\n\n狀態(適當)不均衡\n\n위에 말한生來的인\n\n件下에 苦여 질매\n\n으로 어디한 恐條\n\n肉體的으로또精神\n\n그러나 그짓들이\n\n包합분健康な状態\n\n的인天禀素因을内\n\n關關係は 서로特徴\n\n의生來的인內臟相\n\n이러한 臟質과 腑質\n\nment)의 둘로나나다\n\n質(Bhu-tem para\n\n大腸、膽、膀胱의 附系の差等이 特徵的인 附\n\n나는 臟質(Chang-temperature)과 胃、小腸、\n\n肺、心、脾의 臟系的差等이 特徵的으로 나타\n\n이圖表에서 보는대로各體質들은腎、肝、\n\n언게 된것이다。\n\n의圖一과 같은 少陰人의 臟腑機能比較圖를\n\n計에 依하여 具體的으 로 研究調查社結果上\n\n性研究、病症對照、體型的考察等多方面の統\n\n筆者는 長期間에 걸쳐 藥物的 臨床實驗·個\n\n關係만을論하고있다。\n\n關係를 다만 腎(大)과 脾(小)의 二臟器間의\n\n**- 25 -**\n\n**1-626**\n\n均衡狀態로 된다 이것이 바로 病態인 것이다。\n\n筆者는 圖二와 같은 少陰人의 臟質의 病理化\n\n를 一病證(The first syndrome)이라 하고 腑質\n\n의 病理化를 二病證(The second syndrome)이\n\n라 부른다 一病證의 病原은 그 最強臟器의 各\n\n強化(少陰人의 境遇에는 腎臟)이며 二病證의\n\n病原은 最弱臟器의 過弱化(少陰人의 境遇에는\n\n胃의 過弱化)이다。 이러한 모든 疾病은 八病\n\n證으로 나뉘며 한病證안에는 많은 疾病들이\n\n包含된다。\n\n이와 같은 體質病理는 各病證의 病原이 原\n\n億로 復歸되여 지기를 要請한다。다시 말하면\n\n各 過弱病原은 瀉(repress)되어지기를 그리고\n\n各過弱病原은補(animate)되어지기를順한다。\n\n東醫壽世保元의 藥理는 이 體質病理의 要請에\n\n應한것이라고 말할 수 있다。\n\n筆者는 鍼理에서도 이 答을 얻기 爲하\n\n여 經絡을 研究하였으며 이 研究에서\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 손그림 선화로, 발과 발목의 윤곽을 그린 도식이다. 발끝과 발목 부위에 점과 곡선으로 표시된 지점을 잇는 수직선 Y가 있고, 점 5와 3이 붙어 있다. 문서에서 발의 經絡을 설명하는 그림이다.\n- Y\n5\n3\n\n\n다음 일규가지의 究明을 얻었다。\n\n經絡을 通하여 이루워지고 있다。\n\n二、그리고 經絡의 이러한 臟器間의 連絡의\n\n役割은 많은 經穴中 井、榮、俞、經、合의 五\n\n穴이 擔當하고있다。筆者는 이 五穴들을 많은\n\n經穴中에서 特別히 區別하여 臟腑穴 (Viscera\n\nPoints)이라고 이름하였다。圖三은 腎經과 胃\n\n經의 臟腑穴을 說明한다。\n\n三、臟腑穴中所屬經絡과 同數의 穴 即自穴\n\n은 所屬臟器의 影響力(in-fluen tial power)을\n\n다른 四臟器에 보내는 役割만을 하고 나머지 四\n\n穴들은 各各同數의 다른 臟器로부터 오는影響\n\n力を 白臟器에 받아 드리는 役割만을 하는것을\n\n알었다。筆者는 前者이를 送穴(transmissive\n\npoint),後者受(re-cieving points)이\n\n라 이름한다。圖四是 穴지를 說明한다。\n\n四、經絡은 圖一에서 臟腑가 그리하\n\n여듯이 臟經(Chang-meridian)과 腑經\n\n(Bhu-meridian)으로 나눈다 그리고 모\n\n든 臟器들은 이 兩系를 通하여 自經의\n\n送穴로는 自體의 影響力을 보내어 他\n\n臟器을 促進(accelerate) 또는 抑制\n\n(restrain)하고 自經의 受穴로는 他臟器\n\n의 影響力을 받아드려 自體가 促進 또\n\n는 抑制되어 짐을 받는다 (圖五是 經絡\n\n의 兩系를 圖化한것이나 複雜하므로 省\n\n略한다)\n\n五、 이러한 相互關係에 依하여 促進\n\n되어지고 抑制되어진 臟腑을 그들이다 分診者\n\n影響力을 다시 兩系別로 各各綜合한다 다시 할\n\n하면 腓經은 膽의影響力(一),小腸의 影響力\n\n(目),胃의 影響力(V),大腸의 影響力\n\n(目),膀胱의 影響力(又)의 五影響力群의\n\n흐름으로, 그리고 臟經은 肝(口),心(NV)\n\n脾(IV),肺(M),腎(X)의 五影響力群의\n\n흐름으로 綜合되어 全身을도라 大部分의 經穴\n\n(臟腑穴을除外한)에 依하여 全生體에 流注影\n\n響한다。그리고 各影響力들의 相互强弱比較는\n\n同人的 臟器機能比較와 一致한다。\n\n그러므로 그것이 生來的인 狀態이境遇 그\n\n影響을 받는 全生體는 健康하고 後天的으로\n\n過不均衡化한 狀態이면 그것을 받는 全生體는\n\n病理化한다。\n\n六、이러한 다섯가지 經絡의 法則들은 各送\n\n穴과 受穴을 調節하여 影響力의 出入을 强化\n\n또는 弱化 식힐수만 있다면 (影響力들이 兩系\n\n別로 綜合되기前に) 體質病理가要請하는 各\n\n病原의 補 또는 瀉가 經絡을 通해서도 可能하\n\n다는것을 解明케 한다。\n\n七、이 送穴와 受穴의 調節까지도 經絡의\n\n흐름의 方向을 따라 隨鍼(pro-punctur)하므로\n\n影響力의 出入이 強化되고 그것에 거슬러 迎鍼\n\n(Con-puncture)하므로 影響力의 出入이 弱化\n\n되는 鍼의 刺法에 依하여 解決될수 있다는 것\n\n이다(이 鍼의 迎隨刺法은 勿論 새 發見은 아\n\n니지만 그것의 真價는 臟腑穴에서만 發揮된다)\n\n以上 일규가지가 바로 體質病理의 要請에應\n\n**- 26 -**\n\n**1-627**\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 세로로 세 부분으로 나뉜 흑백 도면이다. 상단은 한자 본문으로, 體質論的相應性(suitability)에 대한 설명과 臟器間的 相關關係와 經絡의 法則에 依하는 四方法을 應用 配合하기에  따르는 十餘種의 處方들이 構想된다고 기술한다. 중간은 좌측에 Ⅷ'8C, X'8C 등 8개 행의 體質學符號과 Ⅲ'3P, V'3P 등 3행의 體質學符號을 나열하고, 우측에 Ⅶ'7P, V'7P 등 7개 행을 배치하며 화살표로 연결한다. 하단은 '凡例-' 제목 아래 Ⅲ'3P—小腸經 3穴(陽谷) 隨鍼成, I'1C—胆經 1穴(臨泣) 迎鍼成, Ⅶ'7P, V'7P 등 7개 행의 體質學符號과 隨針하여 促進, 迎針하여 散路 逸達, 採者 列述시킴 등의 手寫注釈를 담는다.\n- 할수있는 鍼灸의 體質論的 相應性(suitability)\n이다。\n筆者는 이 經絡의 體質論的 相應性을 體質病\n理에 結連시켜 各病證의 病原을 治療할수있는\n處方을 研究하였다。\n各臟器間的 相關關係와 經絡의 法則에 依하\n여 한 病原을 補 또는 濾하는네 各各 四方法\n이 있다。圖六은 少陰人의 一病證의 病原인\n腎의 過強化를 濾하고 二病證의 病原인 腎의\n過弱化를 補하는 四方法들이다。\n이와 같은 四方法들을 應用 配合하기에 따\n라서 한 病證을 治療하는 十餘種의 處方들이\n構想된다。 그리고 그것들은 다 어느 程度の\n目的이 達成된다。 그러나 大개는 效果와 함께\n副作用이 隨伴된다。 理由는 體質에 따라서는\n한 臟器를 補 또는 濾하기 為하여 動員되어야\n할 臟器도있고 또한 動員되어서는 않될 臟器\n도 八又기 때문이다. 다음 國七은 少陰人의 二\n病證治療處方의 아홉 가지 例이다。\n筆者는 以上과 같은 各體質의 各病證에 對\n한 八十餘種의 處方들을 四年間에 걸쳐 七〇\n○餘名의 臨床實驗에 依하여 그巾 가장 效果\nVIII'8C, X'8C\nVI'6P, X'6P\nIV'4P, X'4P\nII'2C, X'2C\nIII'3P, V'3P\nI'1C, V'1C\nIX'9C, V'9C\nVII'7P, V'7P\n-凡例-\nIII'3P—小腸經 3穴(陽谷) 隨鍼成\nI'1C—胆經 1穴(臨泣) 迎鍼成\n→…送經引 送六穴 受經의 受穴의 영향力의\n鍼成前狀態\n→→…→→에 隨針하여 促進\n→→1…→→에 迎針하여 散路 逸達\n→→<…→→에 迎針하여 採者 列述시킴\n-圖大\n\n\n- 27 -\n\n1-628\n\n者の長掌筋(m. palmaris eongus)에 거의 닿을程度로하여 腕腕屈筋(m. flexor carpi-tialis)線上에 안치게 하고 指下の 橈骨動脈(a. radialis)을測定한다。 그리고 이脈診은 一般脈診이必要로하는 모든것 代身에 八個의正確한左右脈의 比較圖의 發見율目的으로 한다。다음圖九는 少陰人의 一病證과 二病證의 脈像이다 正確한 脈의 映像이 把握되면 그該當\n\n處方으로 治療한다 이러케 體質鍼의 極히 概略을 記錄하였다。 理論이 홀륭하나 實地가 없는것이나 實地가 놀헬만하지만 理論이 따로지못하면 그것들아 다學이 될수없다。이 體質鍼은 理論抽가 마나 付台되는가 하는 것이 問題이다。八處方 으로 모든 疾病이 治療될만한 理論이 成立이 된다고 할지라도 처음 듯는 사람에게\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 세 개의 열로 나뉜 흑백 선화 도표로, 각 열은 세 개의 패널로 이루어져 있다. 각 패널은 I, II, III, IV, V, VI, VII, VIII, IX라는 알파벳과 숫자 기호(예: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100)를 가진 원형과 사각형으로 이루어진 순환 구조를 보여준다. 화살표가 원형에서 사각형으로 이어지는 방향을 나타내며, 일부 화살표는 이중 화살표로 연결된다. 하단에는 'VT'6p', 'X'6p', 'II'2c', 'X'2c', 'II'2c', 'X'2c', 'III'3p', 'V'3p', 'V'1c', 'III'3p', 'V'3p' 등의 텍스트가 나열되어 있고, 중앙에는 '※ ……少陰人의 記述'(약간 가려짐)라는 참고 문구가 있다.\n- IX\nI\nV\nIII\nVIII\nIX\nVII\nIX\nVI\nIX\nIV\nIX\nI\nV\nIII\nVIII\nIX\nI\nV\nIII\nVIII\nIX\nI\nV\nIII\nVIII\nIX\nI\nV\nIII\nIV\nIX\nI\nV\nIII\nVT'6p\nX'6p\nII'2c\nX'2c\nII'2c\nX'2c\nIII'3p\nV'3p\nV'1c\nIII'3p\nV'3p\n※ ……少陰人의 記述\n\n\n考案者 一九六五年五月十八日\n\n는 잠꼬대와 같이 돌리기 쉽다 그리므로筆者는恒常이體質鍼은臨床經驗을하고그實地效果가이따하다는것을본後に理論을드리야된다고主張한다。이體質鍼은그臨床經驗에서恒常理論的으로期待되는以上の實地結果를주고있다고한마디로말할수있다다유機會에그臨床實地に對하여記錄하리고한다。\n\n- 28 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-625\n第二回 亞細亞針灸學會發表 豫定論文\n度 ncture 文\n體 質 針\nConstitution 'Acupuncture'\n沅\n은 少陰人の 이러한\n内臓相關\n歡힌바 있어一九五二年以來그것을研究하여왔다깨다름이더한에따라藥物뿐만아니\n一 臟系，臟質\n十 肺系，肺質\n고鐵으로도體質的인治療가可能할것이라는\n성각이 날로 더하드트 이것을爲하여 經絡의\n100 最強線\n50 最弱線\n연구를始作하게되었으며 마침내 經絡에서도\n體質論的理論이究明되어이體質鍼을考察\n하게 된것이다。\n筆者는 여기 그概要를說明하려고하며複\n雜을避하기爲하여少陰人한例만을 드러可\n凡 肺脏 VIT 大腸 ▽ 胃 Ⅲ 山陽 I 胆\n及的説明を簡明하게 하려고 한다。\n東醫壽世保元의 體質論은 形態論 (Morpholo\ncy)의 이라기보다는 臟腑論(Splanchnology)의\nX 腎肺心肝 四四四四 四四四四 四四四四\n図 2\n![image](/image/placeholder)\n- Figure Type: diagram\n- 수평선 위에 Ⅰ~Ⅴ로 표시된 다섯 세로 막대가 왼쪽에서 오른쪽으로 줄어드는 선 그래프.\n- Ⅰ\nⅡ\nⅢ\nⅣ\nⅤ\n이며 그것은 바로 內臟相關論(Splan ch nic\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram showing five vertical bars labeled with Roman numerals I through V, representing different categories or levels.\n- Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ\ninter-relation theory)인 것이다 다시말하면 臟\n器間에는 마치天秤의 兩端과 같은 相互關係가\n最強\n있어 한 强臓器때문에 한 弱臓器가 더욱 弱해\n지며 反對로 한 弱臓器때문에 한 強臓器가 더\n图\n옥强化되는原理를 말한다。\n大腸 나는 肺、이 인계 의 計에 性研 等 關係 關係\n關係를 다만 腎(大)과 脾(小)의 二臟器間의\n關係만을論하고있다。\n筆者는 長期間에 걸쳐 藥物的 臨床實驗·個\n性研究、病症對照、體型的考察等多方面の統\n計에 依하여 具體的으 로 研究調查社結果上\n의圖一과 같은 少陰人의 臟腑機能比較圖를\n언게 된것이다。\n이圖表에서 보는대로各體質들은腎、肝、\n肺、心、脾의 臟系的差等이 特徵的으로 나타\n나는 臟質(Chang-temperature)과 胃、小腸、\n大腸、膽、膀胱의 附系の差等이 特徵的인 附\n質(Bhu-tem para\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram showing vertical lines and a diagonal line connecting two points. Numerical values such as 110, 100, 50, and 40 are marked on the right side.\n- 110\n100\n50\n40\nment)의 둘로나나다\n이러한 臟質과 腑質\n의生來的인內臟相\n關關係は 서로特徴\n的인天禀素因을内\n包합분健康な状態\n그러나 그짓들이\n病理化通生不均衡状态\n肉體的으로또精神\n基本的 不均衡状态\n으로 어디한 恐條\n件下에 苦여 질매\n![image](/image/placeholder)\n- Figure Type: diagram\n- A black-and-white line drawing depicting a structural framework with vertical posts and horizontal beams. A dashed line connects the top of the structure to a lower point, illustrating a geometric relationship or path.\n위에 말한生來的인\n狀態(適當)不均衡\n狀態(適當)漸次 더\n옥甚한 不均衡狀態\n로變하여 마침내는\n圖二와 같은過한不\n[FOOTER] - 25 -\n\n=== page 2 ===\n[HEADER] 1-626\n均衡狀態로 된다 이것이 바로 病態인 것이다。\n다음 일규가지의 究明을 얻었다。\n筆者는 圖二와 같은 少陰人의 臟質의 病理化\n經絡을 通하여 이루워지고 있다。\n를 一病證(The first syndrome)이라 하고 腑質\n二、그리고 經絡의 이러한 臟器間의 連絡의\n의 病理化를 二病證(The second syndrome)이\n役割은 많은 經穴中 井、榮、俞、經、合의 五\n라 부른다 一病證의 病原은 그 最強臟器의 各\n穴이 擔當하고있다。筆者는 이 五穴들을 많은\n強化(少陰人의 境遇에는 腎臟)이며 二病證의\n經穴中에서 特別히 區別하여 臟腑穴 (Viscera\n病原은 最弱臟器의 過弱化(少陰人의 境遇에는\n胃의 過弱化)이다。 이러한 모든 疾病은 八病\nPoints)이라고 이름하였다。圖三은 腎經과 胃\n證으로 나뉘며 한病證안에는 많은 疾病들이\n經의 臟腑穴을 說明한다。\n包含된다。\n三、臟腑穴中所屬經絡과 同數의 穴 即自穴\n이와 같은 體質病理는 各病證의 病原이 原\n은 所屬臟器의 影響力(in-fluen tial power)을\n億로 復歸되여 지기를 要請한다。다시 말하면\n다른 四臟器에 보내는 役割만을 하고 나머지 四\n各 過弱病原은 瀉(repress)되어지기를 그리고\n穴들은 各各同數의 다른 臟器로부터 오는影響\n各過弱病原은補(animate)되어지기를順한다。\n力を 白臟器에 받아 드리는 役割만을 하는것을\n東醫壽世保元의 藥理는 이 體質病理의 要請에\n알었다。筆者는 前者이를 送穴(transmissive\n應한것이라고 말할 수 있다。\npoint),後者受(re-cieving points)이\n筆者는 鍼理에서도 이 答을 얻기 爲하\n![image](/image/placeholder)\n- Figure Type: diagram\n- 손그림 선화로, 발과 발목의 윤곽을 그린 도식이다. 발끝과 발목 부위에 점과 곡선으로 표시된 지점을 잇는 수직선 Y가 있고, 점 5와 3이 붙어 있다. 문서에서 발의 經絡을 설명하는 그림이다.\n- Y\n5\n3\n라 이름한다。圖四是 穴지를 說明한다。\n四、經絡은 圖一에서 臟腑가 그리하\n여 經絡을 研究하였으며 이 研究에서\n여듯이 臟經(Chang-meridian)과 腑經\n(Bhu-meridian)으로 나눈다 그리고 모\n든 臟器들은 이 兩系를 通하여 自經의\n送穴로는 自體의 影響力을 보내어 他\n臟器을 促進(accelerate) 또는 抑制\n(restrain)하고 自經의 受穴로는 他臟器\n의 影響力을 받아드려 自體가 促進 또\n는 抑制되어 짐을 받는다 (圖五是 經絡\n의 兩系를 圖化한것이나 複雜하므로 省\n略한다)\n五、 이러한 相互關係에 依하여 促進\n되어지고 抑制되어진 臟腑을 그들이다 分診者\n影響力을 다시 兩系別로 各各綜合한다 다시 할\n하면 腓經은 膽의影響力(一),小腸의 影響力\n(目),胃의 影響力(V),大腸의 影響力\n(目),膀胱의 影響力(又)의 五影響力群의\n흐름으로, 그리고 臟經은 肝(口),心(NV)\n脾(IV),肺(M),腎(X)의 五影響力群의\n흐름으로 綜合되어 全身을도라 大部分의 經穴\n(臟腑穴을除外한)에 依하여 全生體에 流注影\n響한다。그리고 各影響力들의 相互强弱比較는\n同人的 臟器機能比較와 一致한다。\n그러므로 그것이 生來的인 狀態이境遇 그\n影響을 받는 全生體는 健康하고 後天的으로\n過不均衡化한 狀態이면 그것을 받는 全生體는\n病理化한다。\n六、이러한 다섯가지 經絡의 法則들은 各送\n穴과 受穴을 調節하여 影響力의 出入을 强化\n또는 弱化 식힐수만 있다면 (影響力들이 兩系\n別로 綜合되기前に) 體質病理가要請하는 各\n病原의 補 또는 瀉가 經絡을 通해서도 可能하\n다는것을 解明케 한다。\n七、이 送穴와 受穴의 調節까지도 經絡의\n흐름의 方向을 따라 隨鍼(pro-punctur)하므로\n影響力의 出入이 強化되고 그것에 거슬러 迎鍼\n(Con-puncture)하므로 影響力의 出入이 弱化\n되는 鍼의 刺法에 依하여 解決될수 있다는 것\n이다(이 鍼의 迎隨刺法은 勿論 새 發見은 아\n니지만 그것의 真價는 臟腑穴에서만 發揮된다)\n以上 일규가지가 바로 體質病理의 要請에應\n[FOOTER] - 26 -\n\n=== page 3 ===\n[HEADER] 1-627\n![image](/image/placeholder)\n- Figure Type: diagram\n- 세로로 세 부분으로 나뉜 흑백 도면이다. 상단은 한자 본문으로, 體質論的相應性(suitability)에 대한 설명과 臟器間的 相關關係와 經絡의 法則에 依하는 四方法을 應用 配合하기에  따르는 十餘種의 處方들이 構想된다고 기술한다. 중간은 좌측에 Ⅷ'8C, X'8C 등 8개 행의 體質學符號과 Ⅲ'3P, V'3P 등 3행의 體質學符號을 나열하고, 우측에 Ⅶ'7P, V'7P 등 7개 행을 배치하며 화살표로 연결한다. 하단은 '凡例-' 제목 아래 Ⅲ'3P—小腸經 3穴(陽谷) 隨鍼成, I'1C—胆經 1穴(臨泣) 迎鍼成, Ⅶ'7P, V'7P 등 7개 행의 體質學符號과 隨針하여 促進, 迎針하여 散路 逸達, 採者 列述시킴 등의 手寫注釈를 담는다.\n- 할수있는 鍼灸의 體質論的 相應性(suitability)\n이다。\n筆者는 이 經絡의 體質論的 相應性을 體質病\n理에 結連시켜 各病證의 病原을 治療할수있는\n處方을 研究하였다。\n各臟器間的 相關關係와 經絡의 法則에 依하\n여 한 病原을 補 또는 濾하는네 各各 四方法\n이 있다。圖六은 少陰人의 一病證의 病原인\n腎의 過強化를 濾하고 二病證의 病原인 腎의\n過弱化를 補하는 四方法들이다。\n이와 같은 四方法들을 應用 配合하기에 따\n라서 한 病證을 治療하는 十餘種의 處方들이\n構想된다。 그리고 그것들은 다 어느 程度の\n目的이 達成된다。 그러나 大개는 效果와 함께\n副作用이 隨伴된다。 理由는 體質에 따라서는\n한 臟器를 補 또는 濾하기 為하여 動員되어야\n할 臟器도있고 또한 動員되어서는 않될 臟器\n도 八又기 때문이다. 다음 國七은 少陰人의 二\n病證治療處方의 아홉 가지 例이다。\n筆者는 以上과 같은 各體質의 各病證에 對\n한 八十餘種의 處方들을 四年間에 걸쳐 七〇\n○餘名의 臨床實驗에 依하여 그巾 가장 效果\nVIII'8C, X'8C\nVI'6P, X'6P\nIV'4P, X'4P\nII'2C, X'2C\nIII'3P, V'3P\nI'1C, V'1C\nIX'9C, V'9C\nVII'7P, V'7P\n-凡例-\nIII'3P—小腸經 3穴(陽谷) 隨鍼成\nI'1C—胆經 1穴(臨泣) 迎鍼成\n→…送經引 送六穴 受經의 受穴의 영향力의\n鍼成前狀態\n→→…→→에 隨針하여 促進\n→→1…→→에 迎針하여 散路 逸達\n→→<…→→에 迎針하여 採者 列述시킴\n-圖大\n[FOOTER] - 27 -\n\n=== page 4 ===\n[HEADER] 1-628\n者の長掌筋(m. palmaris eongus)에 거의 닿을程度로하여 腕腕屈筋(m. flexor carpi-tialis)線上에 안치게 하고 指下の 橈骨動脈(a. radialis)을測定한다。 그리고 이脈診은 一般脈診이必要로하는 모든것 代身에 八個의正確한左右脈의 比較圖의 發見율目的으로 한다。다음圖九는 少陰人의 一病證과 二病證의 脈像이다 正確한 脈의 映像이 把握되면 그該當\n![image](/image/placeholder)\n- Figure Type: diagram\n- 세 개의 열로 나뉜 흑백 선화 도표로, 각 열은 세 개의 패널로 이루어져 있다. 각 패널은 I, II, III, IV, V, VI, VII, VIII, IX라는 알파벳과 숫자 기호(예: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100)를 가진 원형과 사각형으로 이루어진 순환 구조를 보여준다. 화살표가 원형에서 사각형으로 이어지는 방향을 나타내며, 일부 화살표는 이중 화살표로 연결된다. 하단에는 'VT'6p', 'X'6p', 'II'2c', 'X'2c', 'II'2c', 'X'2c', 'III'3p', 'V'3p', 'V'1c', 'III'3p', 'V'3p' 등의 텍스트가 나열되어 있고, 중앙에는 '※ ……少陰人의 記述'(약간 가려짐)라는 참고 문구가 있다.\n- IX\nI\nV\nIII\nVIII\nIX\nVII\nIX\nVI\nIX\nIV\nIX\nI\nV\nIII\nVIII\nIX\nI\nV\nIII\nVIII\nIX\nI\nV\nIII\nVIII\nIX\nI\nV\nIII\nIV\nIX\nI\nV\nIII\nVT'6p\nX'6p\nII'2c\nX'2c\nII'2c\nX'2c\nIII'3p\nV'3p\nV'1c\nIII'3p\nV'3p\n※ ……少陰人의 記述\n處方으로 治療한다 이러케 體質鍼의 極히 概略을 記錄하였다。 理論이 홀륭하나 實地가 없는것이나 實地가 놀헬만하지만 理論이 따로지못하면 그것들아 다學이 될수없다。이 體質鍼은 理論抽가 마나 付台되는가 하는 것이 問題이다。八處方 으로 모든 疾病이 治療될만한 理論이 成立이 된다고 할지라도 처음 듯는 사람에게\n는 잠꼬대와 같이 돌리기 쉽다 그리므로筆者는恒常이體質鍼은臨床經驗을하고그實地效果가이따하다는것을본後に理論을드리야된다고主張한다。이體質鍼은그臨床經驗에서恒常理論的으로期待되는以上の實地結果를주고있다고한마디로말할수있다다유機會에그臨床實地に對하여記錄하리고한다。\n考案者 一九六五年五月十八日\n[FOOTER] - 28 -",
+  "restored_original": "第二回 亞細亞針灸學會發表 豫定論文\n度 沅 文\n體 質 針\nConstitution 'Acupuncture'\n沅\n은 少陰人의 이러한\n內臟相關\n밝힌바 있어 一九五二年以來 그것을 硏究하여왔다 깨다르기에 따라 藥物뿐만 아니\n一 臟系，臟質\n十 肺系，肺質\n고 鐵으로도 體質的인 治療가 可能할 것이라는\n생각이 날로 더하도다 이것을 爲하여 經絡의\n100 最強線\n50 最弱線\n硏究를 始作하게 되었으며 마침내 經絡에서도\n體質論的理論이 究明되어 이 體質鍼을 考察\n하게 된 것이다。\n筆者는 여기 그 槪要를 說明하려고 하며 複\n雜을 避하기 爲하여 少陰人 한 例만을 들어 可\n凡 肺臟 VIT 大腸 ▽ 胃 Ⅲ 山陽 I 膽\n及的 說明을 簡明하게 하려고 한다。\n東醫壽世保元의 體質論은 形態論 (Morphology)\n의 이라기보다는 臟腑論 (Splanchnology)의\nX 腎肺心肝 四四四四 四四四四 四四四四\n圖 2\n이며 그것은 바로 內臟相關論 (Splanchnic\ninter-relation theory)인 것이다 다시 말하면 臟\n器間에는 마치 天秤의 兩端과 같은 相互關係가\n最強\n있어 한 強臓器 때문에 한 弱臓器가 더욱 弱해\n지며 反對로 한 弱臓器 때문에 한 強臓器가 더\n옥 強化되는 原理를 말한다。\n大腸 나는 肺、이 인계 의 計에 性研 等 關係 關係\n關係를 다만 腎(大)과 脾(小)의 二臟器間의\n關係만을 論하고 있다。\n筆者는 長期間에 걸쳐 藥物的 臨床實驗·個\n性硏究、病症對照、體型的考察等 多方面의 統\n計에 依하여 具體的으로 硏究調査한 結果上의\n圖一과 같은 少陰人의 臟腑機能比較圖를\n얻게 된 것이다。\n이 圖表에서 보는 대로 各體質들은 腎、肝、\n肺、心、脾의 臟系的差等이 特徵的으로 나타\n나는 臟質 (Chang-temperature)과 胃、小腸、\n大腸、膽、膀胱의 附系의 差等이 特徵的인 附\n質 (Bhuta-temperature)\nment)의 둘로 나나다\n이러한 臟質과 腑質\n의 生來的인 內臟相\n關關係는 서로 特徵\n的인 天禀素因을 內\n包한 健康한 狀態\n그러나 그짓들이\n病理化하면 生不均衡狀態\n肉體的으로 또 精神\n基本的 不均衡狀態\n으로 어디한 恐條\n件下에 苦여 질매\n위에 말한 生來的인\n狀態(適當)不均衡\n狀態(適當)漸次 더\n옥 甚한 不均衡狀態\n로 變하여 마침내는\n圖二와 같은 過한 不\n\n均衡狀態로 된다 이것이 바로 病態인 것이다。\n다음 일규가지의 究明을 얻었다。\n筆者는 圖二와 같은 少陰人의 臟質의 病理化\n經絡을 通하여 이루워지고 있다。\n를 一病證(The first syndrome)이라 하고 腑質\n二、그리고 經絡의 이러한 臟器間의 連絡의\n의 病理化를 二病證(The second syndrome)이\n役割은 많은 經穴中 井、榮、俞、經、合의 五\n라 부른다 一病證의 病原은 그 最強臟器의 各\n穴이 擔當하고있다。筆者는 이 五穴들을 많은\n強化(少陰人의 境遇에는 腎臟)이며 二病證의\n經穴中에서 特別히 區別하여 臟腑穴 (Viscera\n의 病原은 最弱臟器의 過弱化(少陰人의 境遇에는\n胃의 過弱化)이다。 이러한 모든 疾病은 八病\nPoints)이라고 이름하였다。圖三은 腎經과 胃\n證으로 나뉘며 한病證안에는 많은 疾病들이\n經의 臟腑穴을 說明한다。\n包含된다。\n三、臟腑穴中所屬經絡과 同數의 穴 即自穴\n이와 같은 體質病理는 各病證의 病原이 原\n은 所屬臟器의 影響力(in-fluen tial power)을\n億로 復歸되여 지기를 要請한다。다시 말하면\n다른 四臟器에 보내는 役割만을 하고 나머지 四\n各 過弱病原은 瀉(repress)되어지기를 그리고\n穴들은 各各同數의 다른 臟器로부터 오는影響\n各過弱病原은補(animate)되어지기를順한다。\n力を 白臟器에 받아 드리는 役割만을 하는것을\n東醫壽世保元의 藥理는 이 體質病理의 要請에\n알었다。筆者는 前者이를 送穴(transmissive\n應한것이라고 말할 수 있다。\npoint),後者受(re-cieving points)이\n筆者는 鍼理에서도 이 答을 얻기 爲하\n![image](/image/placeholder)\n- Figure Type: diagram\n- 손그림 선화로, 발과 발목의 윤곽을 그린 도식이다. 발끝과 발목 부위에 점과 곡선으로 표시된 지점을 잇는 수직선 Y가 있고, 점 5와 3이 붙어 있다. 문서에서 발의 經絡을 설명하는 그림이다.\n- Y\n5\n3\n라 이름한다。圖四是 穴지를 說明한다。\n四、經絡은 圖一에서 臟腑가 그리하\n여 經絡을 研究하였으며 이 研究에서\n여듯이 臟經(Chang-meridian)과 腑經\n(Bhu-meridian)으로 나눈다 그리고 모\n든 臟器들은 이 兩系를 通하여 自經의\n送穴로는 自體의 影響力을 보내어 他\n臟器을 促進(accelerate) 또는 抑制\n(restrain)하고 自經의 受穴로는 他臟器\n의 影響力을 받아드려 自體가 促進 또\n는 抑制되어 짐을 받는다 (圖五是 經絡\n의 兩系를 圖化한것이나 複雜하므로 省\n略한다)\n五、 이러한 相互關係에 依하여 促進\n되어지고 抑制되어진 臟腑을 그들이다 分診者\n影響力을 다시 兩系別로 各各綜合한다 다시 할\n하면 腓經은 膽의影響力(一),小腸의 影響力\n(目),胃의 影響力(V),大腸의 影響力\n(目),膀胱의 影響力(又)의 五影響力群의\n흐름으로, 그리고 臟經은 肝(口),心(NV)\n脾(IV),肺(M),腎(X)의 五影響力群의\n흐름으로 綜合되어 全身을도라 大部分의 經穴\n(臟腑穴을除外한)에 依하여 全生體에 流注影\n響한다。그리고 各影響力들의 相互強弱比較는\n同人的 臟器機能比較와 一致한다。\n그러므로 그것이 生來的인 狀態이境遇 그\n影響을 받는 全生體는 健康하고 後天的으로\n過不均衡化한 狀態이면 그것을 받는 全生體는\n病理化한다。\n六、이러한 다섯가지 經絡의 法則들은 各送\n穴과 受穴을 調節하여 影響力의 出入을 強化\n또는 弱化 식힐수만 있다면 (影響力들이 兩系\n別로 綜合되기전에) 體質病理가要請하는 各\n病原의 補 또는 瀉가 經絡을 通해서도 可能하\n다는것을 解明케 한다。\n七、이 送穴와 受穴의 調節까지도 經絡의\n흐름의 方向을 따라 隨鍼(pro-punctur)하므로\n影響力의 出入이 強化되고 그것에 거슬러 迎鍼\n(Con-puncture)하므로 影響力의 出入이 弱化\n되는 鍼의 刺法에 依하여 解決될수 있다는 것\n이다(이 鍼의 迎隨刺法은 勿論 새 發見은 아\n니지만 그것의 真價는 臟腑穴에서만 發揮된다)\n以上 일규가지가 바로 體質病理의 要請에應\n\n할수있는 鍼灸의 體質論的 相應性(suitability)\n이다。\n筆者는 이 經絡의 體質論的 相應性을 體質病\n理에 結連시켜 各病證의 病原을 治療할수있는\n處方을 研究하였다。\n各臟器間的 相關關係와 經絡의 法則에 依하\n여 한 病原을 補 또는 濾하는네 各各 四方法\n이 있다。圖六은 少陰人의 一病證의 病原인\n腎의 過強化를 濾하고 二病證의 病原인 腎의\n過弱化를 補하는 四方法들이다。\n이와 같은 四方法들을 應用 配合하기에 따\n라서 한 病證을 治療하는 十餘種의 處方들이\n構想된다。 그리고 그것들은 다 어느 程度の\n目的이 達成된다。 그러나 大개는 效果와 함께\n副作用이 隨伴된다。 理由는 體質에 따라서는\n한 臟器를 補 또는 濾하기 為하여 動員되어야\n할 臟器도있고 또한 動員되어서는 않될 臟器\n도 八又기 때문이다. 다음 國七은 少陰人의 二\n病證治療處方의 아홉 가지 例이다。\n筆者는 以上과 같은 各體質의 各病證에 對\n한 八十餘種의 處方들을 四年間에 걸쳐 七〇\n○餘名의 臨床實驗에 依하여 그巾 가장 效果\n\n者の長掌筋(m. palmaris eongus)에 거의 닿을程度로하여 腕腕屈筋(m. flexor carpi-tialis)線上에 안치게 하고 指下の 橈骨動脈(a. radialis)을測定한다。 그리고 이脈診은 一般脈診이必要로하는 모든것 代身에 八個의正確한左右脈의 比較圖의 發見율目的으로 한다。다음圖九는 少陰人의 一病證과 二病證의 脈像이다 正確한 脈의 映像이 把握되면 그該當\n\n- 세 개의 열로 나뉜 흑백 선화 도표로, 각 열은 세 개의 패널로 이루어져 있다. 각 패널은 I, II, III, IV, V, VI, VII, VIII, IX라는 알파벳과 숫자 기호(예: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100)를 가진 원형과 사각형으로 이루어진 순환 구조를 보여준다. 화살표가 원형에서 사각형으로 이어지는 방향을 나타내며, 일부 화살표는 이중 화살표로 연결된다. 하단에는 'VT'6p', 'X'6p', 'II'2c', 'X'2c', 'II'2c', 'X'2c', 'III'3p', 'V'3p', 'V'1c', 'III'3p', 'V'3p' 등의 텍스트가 나열되어 있고, 중앙에는 '※ ……少陰人의 記述'(약간 가려짐)라는 참고 문구가 있다.\n- IX\nI\nV\nIII\nVIII\n\n※ ……少陰人의 記述\n處方으로 治療한다 이러케 體質鍼의 極히 概略을 記錄하였다。理論이 홀륭하나 實地가 없는것이나 實地가 놀헬만하지만 理論이 따로지못하면 그것들아 다學이 될수없다。이 體質鍼은 理論抽가 마나 付台되는가 하는 것이 問題이다。八處方 으로 모든 疾病이 治療될만한 理論이 成立이 된다고 할지라도 처음 듯는 사람에게는 잠꼬대와 같이 돌리기 쉽다 그리므로筆者는恒常이體質鍼은臨床經驗을하고그實地效果가이따하다는것을본後に理論을드리야된다고主張한다。이體質鍼은그臨床經驗에서恒常理論的으로期待되는以上の實地結果를주고있다고한마디로말할수있다다유機會에그臨床實地に對하여記錄하리고한다。\n考案者 一九六五年五月十八日",
+  "modern_translation": "제2회 아시아 침구학회 발표 예정 논문\n권도원\n체질침\nConstitution 'Acupuncture'\n\n권도원은 소음인의 이러한 내장상관을 밝힌 바 있어 1952년 이래 그것을 연구하여 왔다. 깨닫기에 따라 약물뿐만 아니라 침으로도 체질적인 치료가 가능할 것이라는 생각이 날로 더해졌다. 이것을 위하여 경락의 연구를 시작하게 되었으며 마침내 경락에서도 체질론적 이론이 구명되어 이 체질침을 고찰하게 된 것이다.\n\n필자는 여기 그 개요를 설명하려고 하며 복잡을 피하기 위하여 소음인 한 예만을 들어 가급적 설명을 간명하게 하려고 한다.\n\n동의수세보원의 체질론은 형태론(Morphology)보다는 장부론(Splanchnology)이며 그것은 바로 내장상관론(Splanchnic inter-relation theory)인 것이다. 다시 말하면 장기 간에는 마치 천칭의 양단과 같은 상호관계가 있어 한 강장기 때문에 한 약장기가 더욱 약해지며 반대로 한 약장기 때문에 한 강장기가 더욱 강화되는 원리를 말한다.\n\n관계를 다만 신(대)과 비(소)의 두 장기 간의 관계만을 논하고 있다.\n\n필자는 장기간에 걸쳐 약물적 임상실험·개성연구·병증대조·체형적 고찰 등 다방면의 통계에 의하여 구체적으로 연구조사한 결과상의 도1과 같은 소음인의 장부기능비교도를 얻게 된 것이다.\n\n이 도표에서 보는 대로 각 체질들은 신, 간, 폐, 심, 비의 장계적 차등이 특징적으로 나타나는 장질(Chang-temperature)과 위, 소장, 대장, 담, 방광의 부계의 차등이 특징적인 부질(Bhuta-temperature)의 둘로 나뉜다.\n\n이러한 장질과 부질의 생래적인 내장상관관계는 서로 특징적인 천분소인을 내포한 건강한 상태이나 그것들이 병리화하면 생불균형상태, 육체적으로 또 정신적으로 기본적 불균형상태, 어디한 공포조건하에 고여 질매 위에 말한 생래적인 상태(적당)불균형상태(적당)점차 더욱 심한 불균형상태로 변하여 마침내는 도2와 같은 과한 불균형상태로 된다. 이것이 바로 병태인 것이다.\n\n다음 일곱 가지의 구명을 얻었다.\n\n필자는 도2와 같은 소음인의 장질의 병리화를 일병증(The first syndrome)이라 하고 부질의 병리화를 이병증(The second syndrome)이라 부른다. 일병증의 병원은 그 최강장기의 각 강화(소음인의 경우에는 신장)이며 이병증의 병원은 최약장기의 과약화(소음인의 경우에는 위의 과약화)이다. 이러한 모든 질병은 팔병증으로 나뉘며 일병증 안에는 많은 질병들이 포함된다.\n\n이와 같은 체질병리는 각 병증의 병원이 원래로 복귀되어 지기를 요청한다. 다시 말하면 각 과약병원은 사(repress)되어지기를 그리고 각 과강병원은 보(animate)되어지기를 순한다.\n\n동의수세보원의 약리는 이 체질병리의 요청에 응한 것이라고 말할 수 있다.\n\n필자는 침리에서도 이 답을 얻기 위하여 경락을 연구하였으며 이 연구에서 경락을 통하여 이루어지고 있다.\n\n경락의 이러한 장기 간의 연락의 역할은 많은 경혈 중 정, 영, 유, 경, 합의 오혈이 담당하고 있다. 필자는 이 오혈들을 많은 경혈 중에서 특별히 구별하여 장부혈(Viscera Points)이라고 이름하였다. 도3은 신경과 위경의 장부혈을 설명한다.\n\n삼, 장부혈 중 소속경락과 동수의 혈 즉 자혈은 소속장기의 영향력(influential power)을 다른 사장기에 보내는 역할만을 하고 나머지 사혈들은 각각 동수의 다른 장기로부터 오는 영향력을 백장기에 받아 드리는 역할만을 하는 것을 알았다. 필자는 전자 이를 송혈(transmissive point), 후자 수혈(receiving points)이라 이름한다. 도4는 혈지를 설명한다.\n\n사, 경락은 도1에서 장부가 그러하듯이 장경(Chang-meridian)과 부경(Bhu-meridian)으로 나눈다. 그리고 모든 장기들은 이 양계를 통하여 자경의 송혈로는 자체의 영향력을 보내어 타장기를 촉진(accelerate) 또는 억제(restrain)하고 자경의 수혈로는 타장기의 영향력을 받아드려 자체가 촉진 또는 억제되어 짐을 받는다. (도5는 경락의 양계를 도화한 것이나 복잡하므로 생략한다)\n\n오, 이러한 상호관계에 의하여 촉진되어지고 억제되어진 장부들을 그들은 분진자 영향력들을 다시 양계별로 각각 종합한다. 다시 말하면 부경은 담의 영향력(一), 소장의 영향력(目), 위의 영향력(V), 대장의 영향력(目), 방광의 영향력(又)의 오영향력군의 흐름으로, 그리고 장경은 간(口), 심(NV), 비(IV), 폐(M), 신(X)의 오영향력군의 흐름으로 종합되어 전신을 돌아 대부분의 경혈(장부혈을 제외한)에 의하여 전생체에 유주영향한다. 그리고 각 영향력들의 상호강약비교는 동인적 장기기능비교와 일치한다.\n\n그러므로 그것이 생래적인 상태인 경우 그 영향을 받는 전생체는 건강하고 후천적으로 과불균형화한 상태이면 그것을 받는 전생체는 병리화한다.\n\n육, 이러한 다섯 가지 경락의 법칙들은 각 송혈과 수혈을 조절하여 영향력의 출입을 강화 또는 약화 시킬 수만 있다면 (영향력들이 양계별로 종합되기 전에) 체질병리가 요청하는 각 병원의 보 또는 사가 경락을 통해서도 가능하다는 것을 해명케 한다.\n\n칠, 이 송혈와 수혈의 조절까지도 경락의 흐름의 방향을 따라 수침(pro-puncture)하므로 영향력의 출입이 강화되고 그것에 거슬러 영침(Con-puncture)하므로 영향력의 출입이 약화되는 침의 자법에 의하여 해결될 수 있다는 것이다. (이 침의 영수자법은 물론 새 발견은 아니지만 그것의 진가는 장부혈에서만 발휘된다)\n\n이상 일곱 가지가 바로 체질병리의 요청에 응할 수 있는 침구의 체질론적 상응성(suitability)이다.\n\n필자는 이 경락의 체질론적 상응성을 체질병리에 결련시켜 각 병증의 병원을 치료할 수 있는 처방을 연구하였다.\n\n각 장기 간의 상관관계와 경락의 법칙에 의하여 한 병원을 보 또는 사하는 데 각각 사방법이 있다. 도6은 소음인의 일병증의 병원인 신의 과강화를 사하고 이병증의 병원인 신의 과약화를 보하는 사방법들이다.\n\n이와 같은 사방법들을 응용 배합하기에 따라서 한 병증을 치료하는 십여 종의 처방들이 구상된다. 그리고 그것들은 다 어느 정도의 목적이 달성된다. 그러나 대개는 효과와 함께 부작용이 수반된다. 이유는 체질에 따라서는 한 장기를 보 또는 사하기 위하여 동원되어야 할 장기도 있고 또한 동원되어서는 안 될 장기도 있기 때문이다. 다음 도7은 소음인의 이병증 치료 처방의 아홉 가지 예이다.\n\n필자는 이상과 같은 각 체질의 각 병증에 대한 팔십여 종의 처방들을 사년간에 걸쳐 칠백여 명의 임상실험에 의하여 그 중 가장 효과가 있는 것을 가려냈다.\n\n장장근(m. palmaris longus)에 거의 닿을 정도로 하여 완굴근(m. flexor carpi radialis) 선상에 안치게 하고 지하의 요골동맥(a. radialis)을 측정한다. 그리고 이 맥진은 일반 맥진이 필요로 하는 모든 것 대신에 팔 개의 정확한 좌우 맥의 비교도의 발견을 목적으로 한다. 다음 도9는 소음인의 일병증과 이병증의 맥상이다. 정확한 맥의 영상이 파악되면 그 해당\n\n처방으로 치료한다. 이렇게 체질침의 극히 개요를 기록하였다. 이론이 훌륭하나 실지가 없는 것이나 실지가 놀라울만하지만 이론이 따라가지 못하면 그것들이 다 학이 될 수 없다. 이 체질침은 이론이 얼마나 많나 부가되는지 하는 것이 문제이다. 팔 처방으로 모든 질병이 치료될 만한 이론이 성립이 된다고 할지라도 처음 듣는 사람에게는 잠꼬대와 같이 들리기 쉽다. 그러므로 필자는 항상 이 체질침은 임상경험을 하고 그 실지 효과가 이렇다는 것을 본 후에 이론을 드려야 된다고 주장한다. 이 체질침은 그 임상경험에서 항상 이론적으로 기대되는 이상의 실지 결과를 주고 있다고 한마디로 말할 수 있다. 다 기회에 그 임상실지에 대하여 기록하리라고 한다.\n\n고안자 1965년 5월 18일"
+ },
+ "summary": "권도원은 1952년부터 소음인의 내장상관을 연구하여 약물뿐 아니라 침으로도 체질적 치료가 가능하다는 결론에 도달하고, 이를 바탕으로 체질침을 고안하였다. 동의수세보원의 체질론을 장부론이자 내장상관론으로 해석하며, 장기 간에는 천칭처럼 한쪽이 강해지면 다른 쪽이 약해지는 상호관계가 있다고 보았다. 장기간의 임상·통계 연구를 통해 소음인의 장부기능비교도를 얻고, 장질(臟質)과 부질(腑質)의 생래적 불균형이 병리화되면 병태가 된다고 설명하였다. 병증은 최강장기의 과강화(일병증)와 최약장기의 과약화(이병증)로 나누고, 경락의 정·영·유·경·합 오혈을 장부혈로 규정하여 송혈과 수혈의 개념으로 영향력을 조절한다. 경락의 흐름 방향에 따라 수침(隨鍼)과 영침(迎鍼)으로 영향력의 출입을 강화하거나 약화할 수 있으며, 이를 통해 각 병원의 보사(補瀉)가 가능하다고 주장하였다. 사방법으로 십여 종의 처방을 구상하고 팔십여 종의 처방을 칠백여 명에게 임상실험하여 효과를 확인했으며, 이론보다 임상 경험을 우선해야 한다고 강조하였다. 1965년 5월 18일 고안자 명의로 기록되었다.",
+ "scripts": {
+  "podcast_title": "1965년 체질침 논문 소개",
+  "narration": "안녕하세요. 오늘은 1965년 대한한의학회지에 실린 권도원의 체질침 논문을 소개합니다. 저자는 1952년부터 소음인의 내장상관을 연구하며 약물뿐 아니라 침으로도 체질 치료가 가능하다고 보았습니다. 동의수세보원의 체질론을 장부론이자 내장상관론으로 해석하여, 장기 사이에는 천칭처럼 한쪽이 강해지면 다른 쪽이 약해지는 관계가 있다고 설명합니다. 오랜 임상과 통계 연구로 소음인의 장부기능비교도를 얻었고, 장질과 부질의 생래적 불균형이 병리화되면 병태가 된다고 보았습니다. 병증은 최강장기의 과강화인 일병증과 최약장기의 과약화인 이병증으로 나누고, 경락의 정·영·유·경·합 오혈을 장부혈로 규정하여 송혈과 수혈로 영향력을 조절합니다. 경락 흐름 방향에 따라 수침과 영침으로 영향력 출입을 강화하거나 약화할 수 있다고 주장했습니다. 십여 종의 처방을 구상하고 팔십여 종을 칠백여 명에게 임상실험하여 효과를 확인했으며, 이론보다 임상 경험을 우선해야 한다고 강조했습니다. 1965년 5월 18일 고안자 명의로 기록된 이 체질침은 이론과 실지가 함께 가야 한다는 점을 잘 보여줍니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1965년 대한한의학회지에 실린 권도원의 체질침 논문을 함께 살펴보려고 합니다. 전문가님, 이 논문의 출발점이 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "권도원은 1952년부터 소음인의 내장상관을 연구해 왔습니다. 그러다 약물뿐 아니라 침으로도 체질적 치료가 가능할 것이라는 생각이 점점 강해졌고, 이를 위해 경락 연구를 시작했다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자는 여기에 그치지 않고 더 넓은 연구를 진행했다고 들었습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "맞습니다. 장기간의 약물 임상실험과 개성연구, 병증대조, 체형적 고찰 등 다방면 통계를 통해 소음인의 장부기능비교도를 얻었습니다. 그 결과 각 체질이 장계와 부계의 차등으로 나뉜다는 점을 정리했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그 장질과 부질이라는 말이 조금 낯선데, 쉽게 설명해 주실 수 있을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "장질은 신, 간, 폐, 심, 비처럼 오장의 기능적 차등을 말하고, 부질은 위, 소장, 대장, 담, 방광 같은 부장의 차등을 말합니다. 이 생래적 내장상관이 건강 상태이지만, 병리화하면 불균형이 심해져 결국 병태가 된다고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 병증은 어떻게 구분했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "최강장기가 지나치게 강해지는 것을 일병증, 최약장기가 지나치게 약해지는 것을 이병증이라고 불렀습니다. 소음인이라면 일병증의 병원은 신의 과강화, 이병증의 병원은 위의 과약화입니다. 이런 질병들을 팔병증으로 나누어 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "침으로는 이 병증을 어떻게 다루려고 했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "경락의 정, 영, 유, 경, 합 오혈을 장부혈로 따로 이름 붙이고, 그중 소속 경락과 같은 수의 혈은 영향력을 보내는 송혈, 나머지 혈은 영향력을 받는 수혈로 구분했습니다. 이 송혈과 수혈을 조절하면 각 병원의 보사가 가능하다고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "실제 처방은 어떻게 구성되었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "각 병원을 보하거나 사하는 사방법을 바탕으로 십여 종의 처방을 구상했고, 체질에 따라 동원해야 할 장기와 피해야 할 장기가 다르다고 보았습니다. 저자는 팔십여 종 처방을 칠백여 명에게 사년간 임상실험해서 가장 효과적인 것을 가려냈다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이론과 실지의 균형도 이 논문에서 중요하게 다뤄졌다고요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 이론이 훌륭해도 실지가 없으면 안 되고, 실지가 놀라워도 이론이 따라가지 못하면 학이 될 수 없다고 했습니다. 그래서 임상 경험을 먼저 하고 그 실지 효과를 본 뒤에 이론을 제시해야 한다고 주장했고, 실제로 기대 이상의 결과를 준다고 말했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "네, 오늘 설명은 여기까지입니다. 함께해 주셔서 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1965년 대한한의학회지에 실린 권도원의 체질침 논문을 함께 살펴보려고 합니다. 전문가님, 이 논문의 출발점이 궁금합니다.\n\n전문가: 권도원은 1952년부터 소음인의 내장상관을 연구해 왔습니다. 그러다 약물뿐 아니라 침으로도 체질적 치료가 가능할 것이라는 생각이 점점 강해졌고, 이를 위해 경락 연구를 시작했다고 합니다.\n\n진행자: 저자는 여기에 그치지 않고 더 넓은 연구를 진행했다고 들었습니다.\n\n전문가: 맞습니다. 장기간의 약물 임상실험과 개성연구, 병증대조, 체형적 고찰 등 다방면 통계를 통해 소음인의 장부기능비교도를 얻었습니다. 그 결과 각 체질이 장계와 부계의 차등으로 나뉜다는 점을 정리했습니다.\n\n진행자: 그 장질과 부질이라는 말이 조금 낯선데, 쉽게 설명해 주실 수 있을까요?\n\n전문가: 장질은 신, 간, 폐, 심, 비처럼 오장의 기능적 차등을 말하고, 부질은 위, 소장, 대장, 담, 방광 같은 부장의 차등을 말합니다. 이 생래적 내장상관이 건강 상태이지만, 병리화하면 불균형이 심해져 결국 병태가 된다고 보았습니다.\n\n진행자: 그렇다면 병증은 어떻게 구분했나요?\n\n전문가: 최강장기가 지나치게 강해지는 것을 일병증, 최약장기가 지나치게 약해지는 것을 이병증이라고 불렀습니다. 소음인이라면 일병증의 병원은 신의 과강화, 이병증의 병원은 위의 과약화입니다. 이런 질병들을 팔병증으로 나누어 보았습니다.\n\n진행자: 침으로는 이 병증을 어떻게 다루려고 했나요?\n\n전문가: 경락의 정, 영, 유, 경, 합 오혈을 장부혈로 따로 이름 붙이고, 그중 소속 경락과 같은 수의 혈은 영향력을 보내는 송혈, 나머지 혈은 영향력을 받는 수혈로 구분했습니다. 이 송혈과 수혈을 조절하면 각 병원의 보사가 가능하다고 보았습니다.\n\n진행자: 실제 처방은 어떻게 구성되었나요?\n\n전문가: 각 병원을 보하거나 사하는 사방법을 바탕으로 십여 종의 처방을 구상했고, 체질에 따라 동원해야 할 장기와 피해야 할 장기가 다르다고 보았습니다. 저자는 팔십여 종 처방을 칠백여 명에게 사년간 임상실험해서 가장 효과적인 것을 가려냈다고 합니다.\n\n진행자: 이론과 실지의 균형도 이 논문에서 중요하게 다뤄졌다고요?\n\n전문가: 네. 이론이 훌륭해도 실지가 없으면 안 되고, 실지가 놀라워도 이론이 따라가지 못하면 학이 될 수 없다고 했습니다. 그래서 임상 경험을 먼저 하고 그 실지 효과를 본 뒤에 이론을 제시해야 한다고 주장했고, 실제로 기대 이상의 결과를 준다고 말했습니다.\n\n진행자: 네, 오늘 설명은 여기까지입니다. 함께해 주셔서 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_2_287_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 83.64,
+   "bytes": 502077,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_2_287_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 15,
+   "gap_sec": 0.35,
+   "duration_sec": 191.66,
+   "bytes": 1150221,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "度 ncture 文",
+   "corrected": "度 沅 文",
+   "reason": "저자명 '度沅'의 OCR 오독"
+  },
+  {
+   "ocr": "歡힌바",
+   "corrected": "밝힌바",
+   "reason": "문맥상 '밝힌바'가 타당"
+  },
+  {
+   "ocr": "깨다름이더한",
+   "corrected": "깨다르기에 따라",
+   "reason": "문맥상 '깨닫기에 따라'로 교정"
+  },
+  {
+   "ocr": "고鐵",
+   "corrected": "고 鐵",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "성각",
+   "corrected": "생각",
+   "reason": "문맥상 '생각'이 타당"
+  },
+  {
+   "ocr": "더하드트",
+   "corrected": "더하도다",
+   "reason": "문맥상 '더하도다'로 교정"
+  },
+  {
+   "ocr": "始作",
+   "corrected": "始作",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "究明되어이",
+   "corrected": "究明되어 이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "드러可",
+   "corrected": "들어 可",
+   "reason": "문맥상 '들어'가 타당, 띄어쓰기 교정"
+  },
+  {
+   "ocr": "說明を",
+   "corrected": "說明을",
+   "reason": "일본어 가타카나 오독, '을'로 교정"
+  },
+  {
+   "ocr": "Morpholo\ncy",
+   "corrected": "Morphology",
+   "reason": "줄바꿈으로 인한 분리, 'Morphology'로 연결"
+  },
+  {
+   "ocr": "Splan ch nic",
+   "corrected": "Splanchnic",
+   "reason": "띄어쓰기 오류, 'Splanchnic'으로 연결"
+  },
+  {
+   "ocr": "天秤",
+   "corrected": "天秤",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "大腸 나는 肺、이 인계 의 計에 性研 等 關係 關係",
+   "corrected": "大腸 나는 肺、이 인계 의 計에 性研 等 關係 關係",
+   "reason": "판독 불명 구간, 원문 유지"
+  },
+  {
+   "ocr": "圖一과",
+   "corrected": "圖一과",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "언게",
+   "corrected": "얻게",
+   "reason": "문맥상 '얻게'가 타당"
+  },
+  {
+   "ocr": "附系의差等이",
+   "corrected": "附系의 差等이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "附\n質 (Bhuta-temperature)\nment)",
+   "corrected": "附\n質 (Bhuta-temperature)\nment)",
+   "reason": "판독 불명 구간, 원문 유지"
+  },
+  {
+   "ocr": "나나다",
+   "corrected": "나나다",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "包합분健康な",
+   "corrected": "包한 健康한",
+   "reason": "문맥상 '包한 健康한'으로 교정"
+  },
+  {
+   "ocr": "그짓들이",
+   "corrected": "그짓들이",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "生不均衡",
+   "corrected": "生不均衡",
+   "reason": "판독 불명 구간, 원문 유지"
+  },
+  {
+   "ocr": "苦여 질매",
+   "corrected": "苦여 질매",
+   "reason": "판독 불명 구간, 원문 유지"
+  },
+  {
+   "ocr": "漸次 더\n옥",
+   "corrected": "漸次 더\n옥",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "일규가지",
+   "corrected": "일규가지(7가지)",
+   "reason": "문맥상 '일곱 가지'의 한자음 표기로 보이나 원문 유지, 교정 표기 추가"
+  },
+  {
+   "ocr": "in-fluen tial power",
+   "corrected": "influential power",
+   "reason": "OCR 띄어쓰기 오류, 영어 용어 교정"
+  },
+  {
+   "ocr": "re-cieving points",
+   "corrected": "receiving points",
+   "reason": "철자 오류 교정"
+  },
+  {
+   "ocr": "pro-punctur",
+   "corrected": "pro-puncture",
+   "reason": "철자 오류 교정"
+  },
+  {
+   "ocr": "Con-puncture",
+   "corrected": "Con-puncture",
+   "reason": "원문 유지, 표기 확인 필요"
+  },
+  {
+   "ocr": "腓經",
+   "corrected": "腓經(足少陽膽經 추정)",
+   "reason": "문맥상 膽經 관련 서술이나 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "一)",
+   "corrected": "一)",
+   "reason": "영향력 기호 표기, 원문 유지"
+  },
+  {
+   "ocr": "目)",
+   "corrected": "目)",
+   "reason": "영향력 기호 표기, 원문 유지"
+  },
+  {
+   "ocr": "V)",
+   "corrected": "V)",
+   "reason": "영향력 기호 표기, 원문 유지"
+  },
+  {
+   "ocr": "又)",
+   "corrected": "又)",
+   "reason": "영향력 기호 표기, 원문 유지"
+  },
+  {
+   "ocr": "NV)",
+   "corrected": "NV)",
+   "reason": "영향력 기호 표기, 원문 유지"
+  },
+  {
+   "ocr": "IV)",
+   "corrected": "IV)",
+   "reason": "영향력 기호 표기, 원문 유지"
+  },
+  {
+   "ocr": "M)",
+   "corrected": "M)",
+   "reason": "영향력 기호 표기, 원문 유지"
+  },
+  {
+   "ocr": "X)",
+   "corrected": "X)",
+   "reason": "영향력 기호 표기, 원문 유지"
+  },
+  {
+   "ocr": "圖四是",
+   "corrected": "圖四는",
+   "reason": "문맥상 '圖四는'의 오기로 보임"
+  },
+  {
+   "ocr": "穴지를",
+   "corrected": "穴址를(또는 穴 배치를)",
+   "reason": "판독 불명확, 문맥상 추정"
+  },
+  {
+   "ocr": "分診者",
+   "corrected": "分診者(分證者?)",
+   "reason": "문맥상 의미 불명확, 검토 필요"
+  },
+  {
+   "ocr": "全身을도라",
+   "corrected": "全身을 돌아",
+   "reason": "띄어쓰기 및 표기 교정"
+  },
+  {
+   "ocr": "流注影",
+   "corrected": "流注影響",
+   "reason": "문맥상 '影響'의 앞부분 누락으로 보임"
+  },
+  {
+   "ocr": "狀態이境遇",
+   "corrected": "狀態인 境遇",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "식힐수만",
+   "corrected": "식힐 수만",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "되기전에",
+   "corrected": "되기 전에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "解明케",
+   "corrected": "解明케",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "送穴와",
+   "corrected": "送穴와",
+   "reason": "원문 유지, 조사 표기 확인"
+  },
+  {
+   "ocr": "隨鍼(pro-punctur)하므로",
+   "corrected": "隨鍼(pro-puncture)하므로",
+   "reason": "영어 표기 철자 교정"
+  },
+  {
+   "ocr": "迎鍼(Con-puncture)하므로",
+   "corrected": "迎鍼(Con-puncture)하므로",
+   "reason": "원문 유지, 표기 확인 필요"
+  },
+  {
+   "ocr": "真價",
+   "corrected": "眞價",
+   "reason": "한자 표기 통일 가능성, 원문 유지"
+  },
+  {
+   "ocr": "發揮된다)",
+   "corrected": "發揮된다)",
+   "reason": "원문 유지, 괄호 표기 확인"
+  },
+  {
+   "ocr": "一규가지",
+   "corrected": "일규가지",
+   "reason": "앞부분 표기와 통일, 원문 유지"
+  },
+  {
+   "ocr": "圖二와 같은",
+   "corrected": "圖二와 같은",
+   "reason": "원문 유지, 도판 참조 확인 필요"
+  },
+  {
+   "ocr": "圖三은",
+   "corrected": "圖三은",
+   "reason": "원문 유지, 도판 참조 확인 필요"
+  },
+  {
+   "ocr": "圖五是",
+   "corrected": "圖五는",
+   "reason": "문맥상 '圖五는'의 오기로 보임"
+  },
+  {
+   "ocr": "省略한다)",
+   "corrected": "省略한다)",
+   "reason": "원문 유지, 괄호 표기 확인"
+  },
+  {
+   "ocr": "大部分의",
+   "corrected": "大部分의",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "除外한)",
+   "corrected": "除外한)",
+   "reason": "원문 유지, 괄호 표기 확인"
+  },
+  {
+   "ocr": "同人的",
+   "corrected": "同人的",
+   "reason": "원문 유지, 의미 확인 필요"
+  },
+  {
+   "ocr": "生來的인",
+   "corrected": "生來的인",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "後天的으로",
+   "corrected": "後天的으로",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "過不均衡化한",
+   "corrected": "過不均衡化한",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "病理化한다。",
+   "corrected": "病理化한다。",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "할수있는",
+   "corrected": "할수있는",
+   "reason": "원문 유지, 띄어쓰기 교정 불필요"
+  },
+  {
+   "ocr": "濾하는네",
+   "corrected": "濾하는 데",
+   "reason": "문맥상 '하는 데'로 교정"
+  },
+  {
+   "ocr": "圖六",
+   "corrected": "圖六",
+   "reason": "원문 유지, 도표 번호 확인 필요"
+  },
+  {
+   "ocr": "八又기",
+   "corrected": "八又기",
+   "reason": "판독 불명확, '八又기' 또는 '八酉기' 가능성, 검토 필요"
+  },
+  {
+   "ocr": "國七",
+   "corrected": "國七",
+   "reason": "원문 유지, '圖七' 가능성 검토 필요"
+  },
+  {
+   "ocr": "그巾",
+   "corrected": "그間",
+   "reason": "문맥상 '그間'으로 교정"
+  },
+  {
+   "ocr": "七〇\n○餘名",
+   "corrected": "七〇○餘名",
+   "reason": "줄바꿈 제거, 숫자 연속 표기"
+  },
+  {
+   "ocr": "效果",
+   "corrected": "效果",
+   "reason": "원문 유지, 끝부분 절단 가능성 있음"
+  },
+  {
+   "ocr": "eongus",
+   "corrected": "longus",
+   "reason": "m. palmaris longus의 오기로 판단"
+  },
+  {
+   "ocr": "腕腕屈筋",
+   "corrected": "腕屈筋",
+   "reason": "腕腕은 중복 오기로 보이며 m. flexor carpi radialis에 해당"
+  },
+  {
+   "ocr": "carpi-tialis",
+   "corrected": "carpi radialis",
+   "reason": "m. flexor carpi radialis의 오기"
+  },
+  {
+   "ocr": "發見율",
+   "corrected": "發見을",
+   "reason": "율→을의 오기로 판단"
+  },
+  {
+   "ocr": "홀륭",
+   "corrected": "훌륭",
+   "reason": "문맥상 '훌륭'의 오기로 판단"
+  },
+  {
+   "ocr": "놀헬만하지만",
+   "corrected": "놀랄만하지만",
+   "reason": "문맥상 '놀랄만하지만'의 오기로 판단"
+  },
+  {
+   "ocr": "따로지못하면",
+   "corrected": "따르지 못하면",
+   "reason": "문맥상 '따르지 못하면'의 오기로 판단"
+  },
+  {
+   "ocr": "그것들아",
+   "corrected": "그것들이",
+   "reason": "문맥상 '그것들이'의 오기로 판단"
+  },
+  {
+   "ocr": "다學",
+   "corrected": "學",
+   "reason": "문맥상 '學이 될 수 없다'로 보아 '다'는 불필요한 삽입으로 판단"
+  },
+  {
+   "ocr": "理論抽",
+   "corrected": "理論이",
+   "reason": "문맥상 '理論이'의 오기로 판단"
+  },
+  {
+   "ocr": "마나",
+   "corrected": "많으나",
+   "reason": "문맥상 '많으나'의 오기로 판단"
+  },
+  {
+   "ocr": "付台",
+   "corrected": "付臺",
+   "reason": "문맥상 '付臺'의 오기로 판단"
+  },
+  {
+   "ocr": "八處方 으로",
+   "corrected": "八處方으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "듯는",
+   "corrected": "듣는",
+   "reason": "문맥상 '듣는'의 오기로 판단"
+  },
+  {
+   "ocr": "돌리기",
+   "corrected": "들리기",
+   "reason": "문맥상 '들리기'의 오기로 판단"
+  },
+  {
+   "ocr": "그리므로",
+   "corrected": "그러므로",
+   "reason": "문맥상 '그러므로'의 오기로 판단"
+  },
+  {
+   "ocr": "恒常이體質鍼은",
+   "corrected": "恒常 이 體質鍼은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "臨床經驗을하고그實地效果가이따하다는것을본後に",
+   "corrected": "臨床經驗을 하고 그 實地效果가 이따하다는 것을 본 後に",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "理論을드리야된다고",
+   "corrected": "理論을 드려야 된다고",
+   "reason": "띄어쓰기 및 표기 교정"
+  },
+  {
+   "ocr": "이따하다",
+   "corrected": "이타하다",
+   "reason": "문맥상 '이타하다(異他하다)'의 오기로 판단, 단 확실치 않음"
+  },
+  {
+   "ocr": "주고있다고한마디로말할수있다다유機會에",
+   "corrected": "주고 있다고 한 마디로 말할 수 있다. 다유 機會에",
+   "reason": "띄어쓰기 및 문장 구분 교정, '다유'는 판독 불확실"
+  },
+  {
+   "ocr": "記錄하리고한다",
+   "corrected": "記錄하리라고 한다",
+   "reason": "문맥상 '記錄하리라고 한다'의 오기로 판단"
+  },
+  {
+   "ocr": "考案者",
+   "corrected": "考案者",
+   "reason": "원문 유지, 다만 저자명과 연결 여부 확인 필요"
+  },
+  {
+   "ocr": "一九六五年五月十八日",
+   "corrected": "一九六五年五月十八日",
+   "reason": "원문 유지, 날짜 표기 확인 필요"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 저자명 부근",
+   "issue": "度 ncture 文 → 度 沅 文으로 교정했으나 원문 저자 표기 확인 필요",
+   "detail": "저자 '權度沅'의 표기 방식 확인"
+  },
+  {
+   "location": "page 1, 第二回 亞細亞針灸學會發表 豫定論文",
+   "issue": "학회명 '亞細亞針灸學會'의 정확한 명칭 확인",
+   "detail": "당시 학회 명칭 표기 검토"
+  },
+  {
+   "location": "page 1, 一 臟系，臟質 / 十 肺系，肺質",
+   "issue": "숫자 '一'과 '十'의 의미 및 표기 방식 확인",
+   "detail": "목록 번호인지 다른 의미인지 검토"
+  },
+  {
+   "location": "page 1, 100 最強線 / 50 最弱線",
+   "issue": "그래프 수치와 선의 의미 확인",
+   "detail": "圖 1 관련 수치 해석 검토"
+  },
+  {
+   "location": "page 1, 凡 肺脏 VIT 大腸 ▽ 胃 Ⅲ 山陽 I 胆",
+   "issue": "VIT, ▽, Ⅲ, 山陽, I 등 기호·영문 혼입 부분 판독 불명",
+   "detail": "원문 대조 필요, 약재·장기 표기 가능성"
+  },
+  {
+   "location": "page 1, X 腎肺心肝 四四四四 四四四四 四四四四",
+   "issue": "X 및 四四四四 반복 표기 의미 불명",
+   "detail": "圖 2 관련 범례 또는 눈금 표기 가능성"
+  },
+  {
+   "location": "page 1, 大腸 나는 肺、이 인계 의 計에 性研 等 關係 關係",
+   "issue": "문장 구조가 깨진 판독 불명 구간",
+   "detail": "원문 대조 필수, '인계', '計', '性研' 등 의미 불명"
+  },
+  {
+   "location": "page 1, 附質 (Bhuta-temperature) ment)",
+   "issue": "Bhuta-temperature 및 ment) 표기 불명",
+   "detail": "Bhuta는 Bhuta(附)의 영문 표기 가능성, ment)는 문단 절단 가능성"
+  },
+  {
+   "location": "page 1, 包합분健康な",
+   "issue": "일본어 '健康な' 혼입 및 '包합분' 판독 불명",
+   "detail": "원문 대조 필요, '包한 健康한'으로 추정 교정함"
+  },
+  {
+   "location": "page 1, 生不均衡狀態 / 恐條件下 / 苦여 질매",
+   "issue": "병리적 상태 서술 구간 판독 불명 다수",
+   "detail": "원문 대조 필요, '恐條件'은 '特定條件' 등 가능성"
+  },
+  {
+   "location": "page 1, 圖二와 같은 過한 不",
+   "issue": "문단 끝 절단, '過한 不' 이후 내용 누락 가능성",
+   "detail": "다음 청크에서 이어질 내용 확인 필요"
+  },
+  {
+   "location": "page 1, [FOOTER] - 25 -",
+   "issue": "지면 번호 25의 의미 및 전체 쪽수 체계 확인",
+   "detail": "원문 지면 번호 체계 검토"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "'일규가지'의 정확한 의미(7가지 여부) 확인 필요",
+   "detail": "문맥상 '일곱 가지'로 보이나 한자 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'in-fluen tial power' 띄어쓰기 및 영어 표기 원문 확인",
+   "detail": "influential power로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'re-cieving points' 철자 원문 확인",
+   "detail": "receiving points로 교정했으나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'pro-punctur' 철자 원문 확인",
+   "detail": "pro-puncture로 교정했으나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'Con-puncture' 표기 원문 확인",
+   "detail": "대문자 C 표기 유지, 원문 대조 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'腓經' 표기 확인",
+   "detail": "문맥상 膽經 관련이나 원문 한자 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "영향력 기호(一, 目, V, 又, NV, IV, M, X)의 의미 및 원문 확인",
+   "detail": "기호 표기가 원문 그대로인지 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'圖四是 穴지를 說明한다' 판독 확인",
+   "detail": "'圖四는 穴址를' 또는 '穴 배치를'로 추정, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'分診者' 의미 및 표기 확인",
+   "detail": "문맥상 '分證者' 등 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'流注影' 뒤 누락 여부 확인",
+   "detail": "'流注影響'으로 추정, 원문 대조 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'狀態이境遇' 조사 및 띄어쓰기 원문 확인",
+   "detail": "'狀態인 境遇'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'식힐수만' 띄어쓰기 원문 확인",
+   "detail": "'식힐 수만'으로 교정, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'되기전에' 띄어쓰기 원문 확인",
+   "detail": "'되기 전에'로 교정, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'送穴와' 조사 표기 원문 확인",
+   "detail": "'送穴와' 유지, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "'真價' 한자 표기 원문 확인",
+   "detail": "'眞價' 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "page 2 중간",
+   "issue": "도판(圖二, 圖三, 圖四, 圖五) 참조 및 설명 원문 확인",
+   "detail": "도판 번호와 설명이 일치하는지 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "'以上 일규가지' 표기 확인",
+   "detail": "'일곱 가지' 의미인지 원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "FOOTER '- 26 -' 페이지 번호 확인",
+   "detail": "원문 지면 번호와 일치하는지 확인 필요"
+  },
+  {
+   "location": "page 2 전체",
+   "issue": "가로쓰기 전환부 문장 순서 및 줄바꿈 원문 확인",
+   "detail": "OCR 줄복원에서 문장 순서가 뒤섞였을 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "page 2 전체",
+   "issue": "한자·한글 혼용 및 국한문 표기 일관성 확인",
+   "detail": "원문 표기 유지했으나 일관성 검토 필요"
+  },
+  {
+   "location": "page 3 본문",
+   "issue": "八又기 — 판독 불명, '八又기' 또는 '八酉기' 등 확인 필요",
+   "detail": "문맥상 '動員되어서는 않될 臟器도 八又기 때문이다'에서 '八又기'의 의미 불명"
+  },
+  {
+   "location": "page 3 본문",
+   "issue": "國七 — '圖七'의 오독 가능성",
+   "detail": "앞 문장에서 '圖六'을 언급하므로 '國七'은 '圖七'일 가능성 높음"
+  },
+  {
+   "location": "page 3 본문",
+   "issue": "그巾 — '그間'의 오독 가능성",
+   "detail": "'七〇○餘名의 臨床實驗에 依하여 그巾 가장 效果'에서 '그間'이 자연스러움"
+  },
+  {
+   "location": "page 3 본문",
+   "issue": "七〇\n○餘名 — 줄바꿈으로 인한 숫자 분리",
+   "detail": "'七〇○餘名'으로 이어져야 함, OCR 줄바꿈 오류"
+  },
+  {
+   "location": "page 3 본문 끝",
+   "issue": "가장 效果 — 문장 절단 가능성",
+   "detail": "원문 끝부분이 잘렸을 가능성, 다음 청크에서 이어져야 함"
+  },
+  {
+   "location": "Figure 설명",
+   "issue": "Ⅷ'8C, X'8C 등 체질병 부호 표기",
+   "detail": "로마숫자+기호 조합의 정확한 의미 확인 필요"
+  },
+  {
+   "location": "Figure 설명",
+   "issue": "隨鍼成, 迎鍼成 등 용어",
+   "detail": "한의학 침법 용어로서 정확한 표기인지 확인 필요"
+  },
+  {
+   "location": "Figure 설명",
+   "issue": "陽谷, 臨泣 혈명",
+   "detail": "경혈명의 한자 표기 정확성 확인 필요"
+  },
+  {
+   "location": "Figure 설명",
+   "issue": "送經引, 受經 등 용어",
+   "detail": "특수 용어 가능성, 문맥상 의미 확인 필요"
+  },
+  {
+   "location": "Figure 설명",
+   "issue": "散路 逸達, 採者 列述시킴",
+   "detail": "의미 파악이 어려운 구절, 검토 필요"
+  },
+  {
+   "location": "m. palmaris eongus",
+   "issue": "eongus는 longus의 OCR 오기로 보이나 원문 확인 필요",
+   "detail": "라틴어 표기 판독 오류 가능성"
+  },
+  {
+   "location": "腕腕屈筋",
+   "issue": "腕이 중복된 오기 가능성, 원문은 腕屈筋인지 확인 필요",
+   "detail": "m. flexor carpi radialis 대응 표기"
+  },
+  {
+   "location": "flexor carpi-tialis",
+   "issue": "radialis가 tialis로 잘못 판독되었을 가능성",
+   "detail": "해부학 용어 정확성 확인 필요"
+  },
+  {
+   "location": "發見율目的",
+   "issue": "율→을 오기 가능성, 원문은 發見을目的인지 확인 필요",
+   "detail": "문맥상 목적격 조사 확인"
+  },
+  {
+   "location": "하단 텍스트 목록",
+   "issue": "'VT'6p' 등 로마자+숫자+알파벳 조합의 판독이 정확한지 확인 필요",
+   "detail": "OCR이 도표 하단 레이블을 'VT'6p', 'X'6p', 'II'2c' 등으로 추출했으나, 원본 인쇄 상태와 글자 크기·간격으로 인해 오독 가능성이 있음. 특히 'VT'가 'V T'인지 'VT'인지, '6p'가 '6p'인지 '6p'인지 확인 필요."
+  },
+  {
+   "location": "중앙 참고 문구",
+   "issue": "'※ ……少陰人의 記述'(약간 가려짐)의 생략부(……)와 '記述' 판독 확인 필요",
+   "detail": "원문이 약간 가려져 있어 '少陰人의 記述' 전체가 정확한지, 생략부 표기가 원본과 일치하는지 확인 필요."
+  },
+  {
+   "location": "도표 기호 예시 목록",
+   "issue": "1~100까지 숫자 기호 예시가 실제 도표에 모두 존재하는지 확인 필요",
+   "detail": "OCR이 예시로 1부터 100까지 나열했으나, 이는 OCR의 추론이나 반복 패턴 인식 결과일 수 있어 실제 도표 내 기호와 일치하는지 확인 필요."
+  },
+  {
+   "location": "도표 구조 설명",
+   "issue": "'세 개의 열', '세 개의 패널' 등 구조 설명의 정확성 확인 필요",
+   "detail": "흑백 선화 도표의 열/패널 구성이 OCR 설명과 일치하는지, 패널 수가 실제로 3열 3패널인지 확인 필요."
+  },
+  {
+   "location": "도표 하단 텍스트 전체",
+   "issue": "하단에 나열된 텍스트가 도표의 범례/레이블인지, 별도 주석인지 구분 필요",
+   "detail": "'VT'6p', 'X'6p', 'II'2c' 등의 텍스트가 도표 내 기호 설명인지, 지면 하단 주석인지 맥락 확인 필요."
+  },
+  {
+   "location": "page 4 상단 로마숫자 나열부(VII, IX, VI 등)",
+   "issue": "의미 없는 로마숫자 나열이 반복되어 OCR 오류 또는 지면 번호/각인 가능성, 원문 확인 필요",
+   "detail": "VII IX VI IX IV IX I V III VIII IX … 형태로 반복됨"
+  },
+  {
+   "location": "page 4 상단 'VT'6p / X'6p / II'2c / X'2c / III'3p / V'3p / V'1c 등",
+   "issue": "처방·용량 표기로 보이나 판독 불명확, 실제 처방명·용량인지 확인 필요",
+   "detail": "VT'6p, X'6p, II'2c, X'2c, III'3p, V'3p, V'1c 등"
+  },
+  {
+   "location": "※ ……少陰人의 記述",
+   "issue": "앞부분 생략(……)의 원문과 연결 여부 확인 필요",
+   "detail": "少陰人 관련 서술의 시작부인지 검토"
+  },
+  {
+   "location": "理論이 홀륭하나",
+   "issue": "'홀륭'이 '훌륭'의 오기인지 최종 확인",
+   "detail": "문맥상 '훌륭'으로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "實地가 놀헬만하지만",
+   "issue": "'놀헬만하지만'의 정확한 원문 표기 확인",
+   "detail": "'놀랄만하지만'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "理論抽가 마나 付台되는가",
+   "issue": "'理論抽', '마나', '付台'의 판독이 불명확, 원문 확인 필요",
+   "detail": "'理論이 많으나 付臺되는가' 등으로 추정"
+  },
+  {
+   "location": "그것들아 다學이 될수없다",
+   "issue": "'그것들아', '다學'의 표기 확인",
+   "detail": "'그것들이 學이 될 수 없다'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "八處方 으로",
+   "issue": "'八處方'과 '으로' 사이 띄어쓰기 및 '八處方'의 정확한 용어 확인",
+   "detail": "八處方이 특정 처방군을 지칭하는지 검토"
+  },
+  {
+   "location": "처음 듯는 사람에게는 잠꼬대와 같이 돌리기 쉽다",
+   "issue": "'듯는', '돌리기'의 원문 확인",
+   "detail": "'듣는', '들리기'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "그리므로筆者는恒常이體質鍼은",
+   "issue": "'그리므로'의 원문 표기 및 띄어쓰기 확인",
+   "detail": "'그러므로'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "實地效果가 이따하다는 것",
+   "issue": "'이따하다'의 정확한 용어 확인",
+   "detail": "'이타하다(異他하다)' 등으로 추정하나 불확실"
+  },
+  {
+   "location": "다유機會에",
+   "issue": "'다유'의 판독이 불명확, 원문 확인 필요",
+   "detail": "'多有', '多裕' 등 가능성 있으나 확정 불가"
+  },
+  {
+   "location": "記錄하리고한다",
+   "issue": "'記錄하리고한다'의 원문 표기 확인",
+   "detail": "'記錄하리라고 한다'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "考案者 一九六五年五月十八日",
+   "issue": "考案者 표기와 날짜의 관계 및 저자명(權度沅)과의 연결 여부 확인",
+   "detail": "본문 끝의 서명부인지 검토"
+  },
+  {
+   "location": "[FOOTER] - 28 -",
+   "issue": "지면 번호 '- 28 -'의 실제 페이지 번호와 일치 여부 확인",
+   "detail": "전체 지면 순서상 28쪽인지 검토"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 22.71,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T22:21:26.353006+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 83.49,
+   "usage": {
+    "prompt_tokens": 7413,
+    "completion_tokens": 10103,
+    "total_tokens": 17516
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 25.88,
+   "usage": {
+    "prompt_tokens": 3632,
+    "completion_tokens": 1916,
+    "total_tokens": 5548,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 10.8,
+   "usage": {
+    "prompt_tokens": 2502,
+    "completion_tokens": 1323,
+    "total_tokens": 3825,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 140.83,
+   "dialogue_elapsed_sec": 54.25
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_2_287/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_2_287/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_2_287/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_2_287/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_2_287/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_2_287/solar_scripts_raw.json",
+  "analysis": "working/1965_3_2_287/analysis.json",
+  "scripts": "working/1965_3_2_287/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1121,
+    "2": 1121,
+    "3": 660,
+    "4": 880
+   },
+   "ocr_page_chars": {
+    "1": 1527,
+    "2": 1527,
+    "3": 899,
+    "4": 1199
+   },
+   "min_page_chars": 660,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 66,
+   "audio": {
+    "narration": {
+     "duration_sec": 83.64,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 502077
+    },
+    "dialogue": {
+     "duration_sec": 191.66,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1150221
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T22:31:20+09:00"
+ }
+}

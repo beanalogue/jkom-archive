@@ -1,0 +1,3715 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T22:55:25+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_2_290",
+  "number": "290",
+  "year": 1965,
+  "volume": 3,
+  "issue": 2,
+  "issue_month": "Mar 1965",
+  "title": "프로카인 注射의 補的役割",
+  "authors": "宋 台 錫",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_3_2_6.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_3_2_6.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=290",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/3_3_2_6.pdf",
+  "bytes": 345074,
+  "sha256": "fad573d1ccd715c3965780b2378410ed92191fdf996c94daae1a33dedd60f69d",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 8,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.12,
+      "y1": 0.14,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.161,
+      "y1": 0.19,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.205,
+      "y1": 0.232,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.25,
+      "y1": 0.272,
+      "n_columns": 1
+     },
+     {
+      "band": 4,
+      "y0": 0.297,
+      "y1": 0.316,
+      "n_columns": 1
+     },
+     {
+      "band": 5,
+      "y0": 0.338,
+      "y1": 0.36,
+      "n_columns": 1
+     },
+     {
+      "band": 6,
+      "y0": 0.386,
+      "y1": 0.655,
+      "n_columns": 31
+     },
+     {
+      "band": 7,
+      "y0": 0.672,
+      "y1": 0.945,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 17.92,
+     "row_neighbors_avg": 15.6,
+     "element_tall_ratio": 0.857
+    }
+   },
+   "element_count": 65,
+   "word_count": 600
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.092,
+      "y1": 0.359,
+      "n_columns": 22
+     },
+     {
+      "band": 1,
+      "y0": 0.38,
+      "y1": 0.646,
+      "n_columns": 22
+     },
+     {
+      "band": 2,
+      "y0": 0.668,
+      "y1": 0.937,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.53,
+     "row_neighbors_avg": 16.85,
+     "element_tall_ratio": 0.986
+    }
+   },
+   "element_count": 72,
+   "word_count": 855
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.101,
+      "y1": 0.356,
+      "n_columns": 23
+     },
+     {
+      "band": 1,
+      "y0": 0.386,
+      "y1": 0.627,
+      "n_columns": 14
+     },
+     {
+      "band": 2,
+      "y0": 0.677,
+      "y1": 0.929,
+      "n_columns": 12
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 12.38,
+     "row_neighbors_avg": 11.18,
+     "element_tall_ratio": 0.551
+    }
+   },
+   "element_count": 52,
+   "word_count": 395
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.755,
+    0.065,
+    0.822,
+    0.081
+   ],
+   "word_count": 1,
+   "text": "1-606"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.182,
+    0.117,
+    0.703,
+    0.142
+   ],
+   "word_count": 16,
+   "text": "第十三回 뷔엔나 國際針術學大會發表 論文"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.185,
+    0.156,
+    0.697,
+    0.191
+   ],
+   "word_count": 8,
+   "text": "『프로카인』注射의 補的役割"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.199,
+    0.202,
+    0.681,
+    0.234
+   ],
+   "word_count": 5,
+   "text": "EFFECT of BO (Addision) by"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.238,
+    0.246,
+    0.643,
+    0.274
+   ],
+   "word_count": 2,
+   "text": "PROCAINE INJECTION"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.167,
+    0.294,
+    0.711,
+    0.317
+   ],
+   "word_count": 5,
+   "text": "XIII Internasionaler Kongrass fur Akupunctur"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.298,
+    0.336,
+    0.59,
+    0.361
+   ],
+   "word_count": 3,
+   "text": "宋 台 錫"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.812,
+    0.402,
+    0.845,
+    0.598
+   ],
+   "word_count": 4,
+   "text": "1、緒言 (Introduction)"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.383,
+    0.798,
+    0.651
+   ],
+   "word_count": 17,
+   "text": "針術學上(Ascutkulture)이와虛(Empsin ess)는補하고(Tonisinger)實化(Fullness) 瀉하는것을原則으로한다。"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.385,
+    0.713,
+    0.652
+   ],
+   "word_count": 23,
+   "text": "補와 瀉에 있어서는 相互間에 正反對되는手技(手法)와 作用을 말하는 것이다。演者は一"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.606,
+    0.385,
+    0.658,
+    0.652
+   ],
+   "word_count": 22,
+   "text": "九五九년 제十一回國際針術學會(The XI International Ascupuncture Congress)와 獨逸針術"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.385,
+    0.603,
+    0.652
+   ],
+   "word_count": 6,
+   "text": "學會(German ascupuncture association)에發"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.385,
+    0.576,
+    0.652
+   ],
+   "word_count": 13,
+   "text": "表한論文에明示된바와같이同一한人體內"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.385,
+    0.548,
+    0.652
+   ],
+   "word_count": 17,
+   "text": "에 金針과 銀針을 使用하면 金針은 補的役割"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.385,
+    0.521,
+    0.652
+   ],
+   "word_count": 14,
+   "text": "을 하고 銀針은 瀉的役割을 하는것을 證明했"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.439,
+    0.398,
+    0.464,
+    0.652
+   ],
+   "word_count": 15,
+   "text": "即 金針과 銀針은 正反對의 作用을 한것이"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.386,
+    0.437,
+    0.653
+   ],
+   "word_count": 10,
+   "text": "다。그러나 單獨으로 銀針만을 使用할때에는"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.384,
+    0.386,
+    0.41,
+    0.653
+   ],
+   "word_count": 14,
+   "text": "平技에 따라 補瀉의 作用을 이르킬 수 있는 것"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.398,
+    0.355,
+    0.653
+   ],
+   "word_count": 15,
+   "text": "演者は 藥物注射로 補的役割을 할수있는作"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.3,
+    0.386,
+    0.326,
+    0.653
+   ],
+   "word_count": 12,
+   "text": "用에 開하여 實驗하였다。 藥物中에서는 1%"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.386,
+    0.299,
+    0.653
+   ],
+   "word_count": 13,
+   "text": "Procaine注射가 針術學上으로 人體에 미치는"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.386,
+    0.269,
+    0.56
+   ],
+   "word_count": 9,
+   "text": "影響을 實驗報告하는 바이다。"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.181,
+    0.407,
+    0.214,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "A .. 補的役割 (全身的作用)"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.138,
+    0.417,
+    0.166,
+    0.48
+   ],
+   "word_count": 4,
+   "text": "實驗成績"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.405,
+    0.126,
+    0.624
+   ],
+   "word_count": 15,
+   "text": "一、對象者……青年男女老少의患者"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.404,
+    0.096,
+    0.612
+   ],
+   "word_count": 10,
+   "text": "二、注射種類……1% Procaine注射"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.042,
+    0.402,
+    0.066,
+    0.568
+   ],
+   "word_count": 6,
+   "text": "三、注射量……0.5cc~2.0cc"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.819,
+    0.686,
+    0.845,
+    0.904
+   ],
+   "word_count": 15,
+   "text": "四、注射方法……皮下注射及皮内注射"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.687,
+    0.816,
+    0.942
+   ],
+   "word_count": 16,
+   "text": "五、注射部位……手足及背部之俞穴(XE)"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.765,
+    0.699,
+    0.788,
+    0.739
+   ],
+   "word_count": 1,
+   "text": "Point)"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.688,
+    0.76,
+    0.941
+   ],
+   "word_count": 9,
+   "text": "六、測定器械…Dr Akabansche Sensibilisur"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.699,
+    0.731,
+    0.861
+   ],
+   "word_count": 2,
+   "text": "Sprüeg (지열감도측정기)"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.687,
+    0.703,
+    0.941
+   ],
+   "word_count": 16,
+   "text": "書表一の方法에依해서書表二를作成했다"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.674,
+    0.676,
+    0.941
+   ],
+   "word_count": 8,
+   "text": "書表 二에 나타나 있는 바와 같이 - %의"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.626,
+    0.674,
+    0.65,
+    0.941
+   ],
+   "word_count": 13,
+   "text": "Procaine注射는係數가 많은 虛側의 俞穴에"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.601,
+    0.674,
+    0.624,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "皮内又は皮内皮下、皮下에各各注射했다。"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.689,
+    0.596,
+    0.941
+   ],
+   "word_count": 11,
+   "text": "그結果로 各 inbalance되었던 係數는 完全이"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.675,
+    0.569,
+    0.941
+   ],
+   "word_count": 10,
+   "text": "Balance의 係數로 나타났다。 即好轉을 말"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.675,
+    0.54,
+    0.941
+   ],
+   "word_count": 10,
+   "text": "하는 것이다。 이書表에서 보는 바와 같이 係"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.675,
+    0.51,
+    0.941
+   ],
+   "word_count": 16,
+   "text": "數가 적은實例에는瀉的作用を加할必要가"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.46,
+    0.675,
+    0.482,
+    0.746
+   ],
+   "word_count": 3,
+   "text": "全然없었다。"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.688,
+    0.454,
+    0.942
+   ],
+   "word_count": 12,
+   "text": "注射한때와再測定하는때와의時間は特別"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.675,
+    0.425,
+    0.942
+   ],
+   "word_count": 13,
+   "text": "이定하지 않고 Procaine注射後에即時測定"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.675,
+    0.398,
+    0.709
+   ],
+   "word_count": 1,
+   "text": "했다。"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.688,
+    0.371,
+    0.942
+   ],
+   "word_count": 16,
+   "text": "上記の實驗結果로 보와서 赤羽氏의測定器"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.319,
+    0.675,
+    0.343,
+    0.942
+   ],
+   "word_count": 14,
+   "text": "의表示대로確實이 Procaine 注射는 金針과"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.675,
+    0.316,
+    0.905
+   ],
+   "word_count": 9,
+   "text": "같은補的役割을하는것이確定되었다。"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.206,
+    0.695,
+    0.239,
+    0.918
+   ],
+   "word_count": 13,
+   "text": "B .. 補的役割 (局所的作用)"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.157,
+    0.688,
+    0.181,
+    0.943
+   ],
+   "word_count": 9,
+   "text": "前記實驗에 依해서 Procaine이라는 것은 局"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.676,
+    0.152,
+    0.943
+   ],
+   "word_count": 14,
+   "text": "所麻醉劑라는 點을 떠나서 全身으로 補的役"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.676,
+    0.125,
+    0.868
+   ],
+   "word_count": 7,
+   "text": "割을 하고 있는것이 確實해졌다。"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.688,
+    0.096,
+    0.943
+   ],
+   "word_count": 13,
+   "text": "다음으로 局所的作用에 있어서 補的作用 如"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.044,
+    0.676,
+    0.07,
+    0.868
+   ],
+   "word_count": 9,
+   "text": "何률臨床的으로考察해보았다。"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.432,
+    0.956,
+    0.515,
+    0.968
+   ],
+   "word_count": 3,
+   "text": "- 6 -"
+  },
+  {
+   "id": 175,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.82,
+    0.4045,
+    0.845,
+    0.4326
+   ],
+   "word_count": 0,
+   "text": "1."
+  },
+  {
+   "id": 177,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.743,
+    0.3851,
+    0.766,
+    0.4379
+   ],
+   "word_count": 2,
+   "text": "SS)는補"
+  },
+  {
+   "id": 179,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.3989,
+    0.71,
+    0.4379
+   ],
+   "word_count": 3,
+   "text": "補와 濟"
+  },
+  {
+   "id": 181,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.3882,
+    0.655,
+    0.4379
+   ],
+   "word_count": 4,
+   "text": "九五九年"
+  },
+  {
+   "id": 184,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.3882,
+    0.571,
+    0.4379
+   ],
+   "word_count": 4,
+   "text": "渋한論文"
+  },
+  {
+   "id": 185,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.3882,
+    0.544,
+    0.4379
+   ],
+   "word_count": 4,
+   "text": "에 金針記"
+  },
+  {
+   "id": 187,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.3882,
+    0.49,
+    0.4064
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 188,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.4011,
+    0.463,
+    0.4379
+   ],
+   "word_count": 3,
+   "text": "郎 金針"
+  },
+  {
+   "id": 191,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.3882,
+    0.38,
+    0.4194
+   ],
+   "word_count": 1,
+   "text": "이다。"
+  },
+  {
+   "id": 193,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.3882,
+    0.323,
+    0.4379
+   ],
+   "word_count": 4,
+   "text": "用에關되"
+  },
+  {
+   "id": 195,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.3882,
+    0.266,
+    0.4379
+   ],
+   "word_count": 3,
+   "text": "影響を"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.106,
+    0.065,
+    0.171,
+    0.079
+   ],
+   "word_count": 1,
+   "text": "1-607"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.862,
+    0.121,
+    0.886,
+    0.168
+   ],
+   "word_count": 3,
+   "text": "臨床例"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.104,
+    0.846,
+    0.308
+   ],
+   "word_count": 7,
+   "text": "金○順 四五〇 Lti. Wrist JointPain"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.104,
+    0.817,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "體格은中等度이며全身榮養은良好하다。"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.093,
+    0.786,
+    0.356
+   ],
+   "word_count": 14,
+   "text": "三個月前부터左手,麻關節에痛症을느끼며"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.092,
+    0.758,
+    0.357
+   ],
+   "word_count": 13,
+   "text": "關節을運動時에는痛症이 더욱甚하다。局所"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.092,
+    0.729,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "에는浮腫이甚하고莢狀突起(Proc. Styloid-"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.092,
+    0.7,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "cise)에壓痛이激甚하고血液檢具와X線所見"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.092,
+    0.672,
+    0.256
+   ],
+   "word_count": 7,
+   "text": "에特記할만한事項이없다。"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.106,
+    0.604,
+    0.359
+   ],
+   "word_count": 8,
+   "text": "1% Procaine을壓痛이甚한Proc. Styloideus"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.555,
+    0.093,
+    0.577,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "上側皮內注射를했다。翌日痛症이激減하여"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.093,
+    0.548,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "著効했다。이治療를返復하여壹週日後에는"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.093,
+    0.521,
+    0.351
+   ],
+   "word_count": 10,
+   "text": "浮腫(Edema)도完全히 없어지고快治되었다。"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.471,
+    0.106,
+    0.493,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "上記治療에있어서過去에는壓痛症이甚한"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.443,
+    0.093,
+    0.465,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "部分에는補하기爲하여皮内針又는補하기爲"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.093,
+    0.437,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "한補針을하여痛症을減少시켰다 이作用을"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.093,
+    0.411,
+    0.358
+   ],
+   "word_count": 10,
+   "text": "對照하여 생각할때에 Procaine의 局所注射는"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.093,
+    0.383,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "麻醉劑로써痛症을減少시키는同時에痛症이"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.333,
+    0.093,
+    0.355,
+    0.289
+   ],
+   "word_count": 6,
+   "text": "있는곳에補的役割을한것이다。"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.106,
+    0.326,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "以上과같은證例의臨床經驗數는許多하다。"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.261,
+    0.124,
+    0.285,
+    0.323
+   ],
+   "word_count": 10,
+   "text": "A 壓痛點・過敏點・反應點"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.093,
+    0.255,
+    0.359
+   ],
+   "word_count": 29,
+   "text": "針術学에서는皮膚에나타나는壓痛點을重視한다。이러한反應點에는通例로써는補針을하면即時治療된다。"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.094,
+    0.17,
+    0.359
+   ],
+   "word_count": 45,
+   "text": "演者は 이러한反應點、壓痛點、過敏點等の患者에게 Procaine의 皮下、皮内注射를施行하여治療を目的とする(補的役割)"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.868,
+    0.409,
+    0.892,
+    0.557
+   ],
+   "word_count": 7,
+   "text": "B 募穴・都穴・俞穴"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.38,
+    0.854,
+    0.646
+   ],
+   "word_count": 22,
+   "text": "이역시一定한法則下에壓痛點으로나타난 나。募穴에나타난痛症은俞穴俞穴에나타난"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.769,
+    0.38,
+    0.793,
+    0.646
+   ],
+   "word_count": 13,
+   "text": "痛症은募穴에各各Procaine을注射해서効"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.38,
+    0.764,
+    0.443
+   ],
+   "word_count": 2,
+   "text": "果를본다。"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.393,
+    0.7,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "开心肺等に疾患에는背部の俞穴에Pro"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.38,
+    0.671,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "caine 注射하여 효과를 본다。激甚한腰痛"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.38,
+    0.644,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "에는子骨頸部周圍에 Procaine 注射로輕快해"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.38,
+    0.616,
+    0.411
+   ],
+   "word_count": 1,
+   "text": "진다。"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.392,
+    0.589,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "「후케네」博士治療法에 있는 것과 같이口腔"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.38,
+    0.561,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "內扁桃腺周圍에 Procaine 注射해서 急慢性"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.38,
+    0.531,
+    0.499
+   ],
+   "word_count": 5,
+   "text": "疾患에 효과를 본다。"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.393,
+    0.504,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "Bachmann 博士治療法の外耳殿의反應點"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.453,
+    0.38,
+    0.476,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "에 亦是少量의 Procaine을 注射해서 좋은効"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.423,
+    0.38,
+    0.446,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "果를 본다。其他口腔、鼻腔男女의。外陰部的"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.38,
+    0.419,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "一定한場所에 Procaine을注射해서所期の効"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.38,
+    0.391,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "果를본다。도한筋肉内 깊이腹腔内、肋腔内"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.38,
+    0.362,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "脊髄腔内に Procaine을 注射함에 있어서豫期"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.38,
+    0.334,
+    0.543
+   ],
+   "word_count": 9,
+   "text": "以上の疾病의軽快를본다。"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.393,
+    0.308,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "上記の効果の主原因は麻酔剤로써의人體"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.38,
+    0.277,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "内の全身的局所的補的役割에基因하는것"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.185,
+    0.409,
+    0.207,
+    0.47
+   ],
+   "word_count": 2,
+   "text": "考察"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.38,
+    0.17,
+    0.645
+   ],
+   "word_count": 27,
+   "text": "Procaine使用의 最初的 發見者 는 Gaslas Schbees 教授(German) Prof. Anna Asran (Rumania) Bafuropfel 弟子 Dr. A. D. S e"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.868,
+    0.668,
+    0.898,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "efransky(蘇)들이다。其後臨床的으로有名한"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.668,
+    0.87,
+    0.937
+   ],
+   "word_count": 10,
+   "text": "醫師 即 짓세류 도두푸(西獨)의 Dr ferrlinando"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.817,
+    0.668,
+    0.84,
+    0.937
+   ],
+   "word_count": 13,
+   "text": "fukene의 Procaine 療法을 急慢性疾患에 應用"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.789,
+    0.668,
+    0.812,
+    0.937
+   ],
+   "word_count": 6,
+   "text": "하여 많은 효과를 거두웠다. 이것을 Asau"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.761,
+    0.668,
+    0.784,
+    0.937
+   ],
+   "word_count": 10,
+   "text": "治療法(W3)又は fukene 療法(Implesa)=H3+"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.668,
+    0.756,
+    0.937
+   ],
+   "word_count": 4,
+   "text": "Caffein)이라고 부른다。Dr Fukene는 특히"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.704,
+    0.668,
+    0.728,
+    0.937
+   ],
+   "word_count": 14,
+   "text": "苦痛과 疾病의 原因인 刺戟의 focus를 찾"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.675,
+    0.668,
+    0.7,
+    0.937
+   ],
+   "word_count": 15,
+   "text": "기에 專心 全力을 하여(三〇餘年經驗) 찾은"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.668,
+    0.671,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "Focus에 Procaine을 注射한다。此効果의 作用"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.668,
+    0.644,
+    0.937
+   ],
+   "word_count": 9,
+   "text": "은 抗 Stress 또는 Hormone을分泌하는 腺"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.668,
+    0.617,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "을 刺戟하여 全身的效果를 노리는 것이라고한"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.668,
+    0.589,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "다。Dr fukene刺戟의 focus를 扁桃腺又는虫"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.668,
+    0.561,
+    0.937
+   ],
+   "word_count": 13,
+   "text": "齒 또는 全身의 手術創에서 찾기에 主力했다。"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.68,
+    0.534,
+    0.934
+   ],
+   "word_count": 8,
+   "text": "Dr fukene의 focus를 찾는것은 針術學에서"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.668,
+    0.504,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "反應點、過敏點壓痛點에一致하다。Focus에"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.668,
+    0.475,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "Procaine 注射는 針術에서 補針을 하는것과"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.681,
+    0.419,
+    0.935
+   ],
+   "word_count": 14,
+   "text": "Procaine療法の著効한効果は麻酔剤로써"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.668,
+    0.391,
+    0.935
+   ],
+   "word_count": 15,
+   "text": "全身的局所으로上記한實驗과 같이補的"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.339,
+    0.668,
+    0.362,
+    0.861
+   ],
+   "word_count": 7,
+   "text": "役割에起因하는것이라 하겠다。"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.271,
+    0.707,
+    0.3,
+    0.786
+   ],
+   "word_count": 2,
+   "text": "結論"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.682,
+    0.255,
+    0.936
+   ],
+   "word_count": 14,
+   "text": "Procaine 療法이 人體内에서 全身的 局所的"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.668,
+    0.226,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "미치는 影響에 關해서 實驗報告하는 바이다。"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.174,
+    0.686,
+    0.197,
+    0.936
+   ],
+   "word_count": 12,
+   "text": "1、Procaine의 注射(皮内 皮下)는 全身療"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.695,
+    0.169,
+    0.874
+   ],
+   "word_count": 9,
+   "text": "法에 있어 補的役割을 하였다。"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.684,
+    0.14,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "11、Procaine의 注射(皮内 皮下 筋肉)는 扇"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.694,
+    0.112,
+    0.905
+   ],
+   "word_count": 11,
+   "text": "所療法에 있어 補的役割을 하였다。"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.452,
+    0.952,
+    0.537,
+    0.964
+   ],
+   "word_count": 3,
+   "text": "- 7 -"
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.752,
+    0.068,
+    0.816,
+    0.083
+   ],
+   "word_count": 1,
+   "text": "1-608"
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.808,
+    0.101,
+    0.839,
+    0.352
+   ],
+   "word_count": 16,
+   "text": "三、壓痛點 過敏點、反應點等에 對해서 Pr"
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.113,
+    0.808,
+    0.352
+   ],
+   "word_count": 17,
+   "text": "oacine 注射는 補的役割을 하여 治療的効 果를 나타내었다。"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.724,
+    0.101,
+    0.75,
+    0.352
+   ],
+   "word_count": 14,
+   "text": "四、寡穴、郄穴、俞穴其他에 Procalcine 注射"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.113,
+    0.721,
+    0.32
+   ],
+   "word_count": 10,
+   "text": "물使用하여確實な効果률보았다。"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.101,
+    0.694,
+    0.352
+   ],
+   "word_count": 10,
+   "text": "五、疾病的刺戟의 Focus를 찾아 Procalcine"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.643,
+    0.113,
+    0.667,
+    0.333
+   ],
+   "word_count": 11,
+   "text": "注射를 하여 確實한 效果를 거두웠다。"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.101,
+    0.64,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "六、補는 무엇인가 하는概念을 달리 할必"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.113,
+    0.61,
+    0.177
+   ],
+   "word_count": 3,
+   "text": "要가 있다。"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.552,
+    0.101,
+    0.574,
+    0.136
+   ],
+   "word_count": 2,
+   "text": "書表"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.101,
+    0.547,
+    0.353
+   ],
+   "word_count": 4,
+   "text": "Group. Med. Method Pains"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.101,
+    0.519,
+    0.353
+   ],
+   "word_count": 5,
+   "text": "A. + Procalcine Inter-dermal You-Point"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.101,
+    0.491,
+    0.351
+   ],
+   "word_count": 4,
+   "text": "B. \"InteJ-dermel & Igpo \""
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.101,
+    0.464,
+    0.351
+   ],
+   "word_count": 2,
+   "text": "C. \"Hypo-dermal.\""
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.101,
+    0.425,
+    0.154
+   ],
+   "word_count": 4,
+   "text": "書表一二"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.101,
+    0.385,
+    0.355
+   ],
+   "word_count": 15,
+   "text": "1). 黃氏 67 → 診斷 Acute Coli sis(急性大腸炎)"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.111,
+    0.359,
+    0.356
+   ],
+   "word_count": 6,
+   "text": "Der.-Dick-darm incridian = R25 + Procalcin-L12(#3 Sann-"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.118,
+    0.309,
+    0.228
+   ],
+   "word_count": 2,
+   "text": "inatra-Dermal R15"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.101,
+    0.247,
+    0.343
+   ],
+   "word_count": 8,
+   "text": "2). 吳氏 62+ 診斷 Gastrisis Chromica"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.18,
+    0.113,
+    0.221,
+    0.355
+   ],
+   "word_count": 7,
+   "text": "D3r-Dick-darm-M = R56. (#3) Sann-L120 + Procalcine"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.121,
+    0.171,
+    0.215
+   ],
+   "word_count": 3,
+   "text": "Tsienn) → R50"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.119,
+    0.149,
+    0.214
+   ],
+   "word_count": 2,
+   "text": "intra-drmal L50"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.102,
+    0.111,
+    0.304
+   ],
+   "word_count": 7,
+   "text": "3). 出氏 41♀ 診断Neuralgy(neck)"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.041,
+    0.116,
+    0.082,
+    0.341
+   ],
+   "word_count": 9,
+   "text": "Dr Lungen-M = R100 + Procalcine Inter L40 (#9Trae-luann)"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.803,
+    0.398,
+    0.845,
+    0.526
+   ],
+   "word_count": 3,
+   "text": "& Hypo→R45 L45 好轉"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.386,
+    0.79,
+    0.615
+   ],
+   "word_count": 8,
+   "text": "4). 楊氏 60δ 診斷 Nuralgy (insevearl)"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.399,
+    0.761,
+    0.627
+   ],
+   "word_count": 9,
+   "text": "Der Herz-M = R105 + Procalcine Hypo→ L50 (#7Chann-mann)"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.666,
+    0.404,
+    0.704,
+    0.459
+   ],
+   "word_count": 4,
+   "text": "R50 L50 好轉"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.639,
+    0.426,
+    0.665,
+    0.584
+   ],
+   "word_count": 11,
+   "text": "筆者 釜山 三世外科病院長"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.197,
+    0.407,
+    0.477,
+    0.432
+   ],
+   "word_count": 4,
+   "text": "韓東錫著"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.102,
+    0.452,
+    0.58,
+    0.474
+   ],
+   "word_count": 7,
+   "text": "東洋哲學原理로서더듬어본"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.165,
+    0.492,
+    0.525,
+    0.525
+   ],
+   "word_count": 7,
+   "text": "人間存在와本質"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.122,
+    0.677,
+    0.696,
+    0.701
+   ],
+   "word_count": 9,
+   "text": "醫書出版壽文社發行"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.704,
+    0.352,
+    0.722
+   ],
+   "word_count": 3,
+   "text": "어린이는 새나라의 새싹"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.727,
+    0.51,
+    0.746
+   ],
+   "word_count": 14,
+   "text": "어린이養育의 室典·看護員의 必備書"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.131,
+    0.765,
+    0.586,
+    0.799
+   ],
+   "word_count": 6,
+   "text": "小兒科看護學"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.623,
+    0.75,
+    0.709,
+    0.765
+   ],
+   "word_count": 4,
+   "text": "菊版洋裝"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.766,
+    0.729,
+    0.78
+   ],
+   "word_count": 4,
+   "text": "高級模造"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.666,
+    0.781,
+    0.75,
+    0.794
+   ],
+   "word_count": 3,
+   "text": "4 40 面"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.795,
+    0.81,
+    0.81
+   ],
+   "word_count": 3,
+   "text": "값 600 원"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.816,
+    0.748,
+    0.836
+   ],
+   "word_count": 11,
+   "text": "서울看護學校·教務課長 朴 喜 楨 著"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.839,
+    0.8,
+    0.902
+   ],
+   "word_count": 73,
+   "text": "本書는 總鄲에서 小兒期의 基礎的인 부분을 論叡고 各論에서는 新生兒의疾患 早產兒 乳兒營養澤害 乳兒의 실사증 비타민 缺乏症 消化器疾患 傳染病 循環器疾患 血液의異常·神經系疾患 小兒寄生虫病 等等 小兒의 諸疾患"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.905,
+    0.349,
+    0.922
+   ],
+   "word_count": 9,
+   "text": "全般에 걸쳐 詳細히 論했다"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.906,
+    0.779,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "壽文社 電③ 1612 ④ 4118 振替 서울 3539"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.411,
+    0.953,
+    0.495,
+    0.965
+   ],
+   "word_count": 3,
+   "text": "- 8 -"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.859,
+    0.561,
+    1,
+    0.624
+   ],
+   "word_count": 0,
+   "text": "This is the first page of the document. It contains the main content of the text."
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.722,
+    0.561,
+    0.79,
+    0.6239
+   ],
+   "word_count": 4,
+   "text": "nseveal) ine Hypo→ nn-mann)"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.647,
+    0.561,
+    0.664,
+    0.583
+   ],
+   "word_count": 2,
+   "text": "道 曲"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.26,
+    0.567,
+    0.43,
+    0.5821
+   ],
+   "word_count": 5,
+   "text": "東別発報本"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.6041,
+    0.382,
+    0.6168
+   ],
+   "word_count": 3,
+   "text": "第100号"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.253,
+    0.5668,
+    0.3,
+    0.5826
+   ],
+   "word_count": 1,
+   "text": "[Unreadable]"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.054,
+    0.561,
+    0.058,
+    0.6239
+   ],
+   "word_count": 0,
+   "text": "The Ground Truth image displays a single, continuous horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth."
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-606\n\n# 第十三回 뷔엔나 國際針術學大會發表 論文\n\n## 『프로카인』注射의 補的役割\n\n### EFFECT of BO (Addision) by\n\n### PROCAINE INJECTION\n\nXIII Internasionaler Kongrass fur Akupunctur\n\n**宋 台 錫**\n\n## **1、緒言 (Introduction)**\n\n針術學上(Ascutkulture)이와虛(Empsin ess)는補하고(Tonisinger)實化(Fullness) 瀉하는것을原則으로한다。\n\n補와 瀉에 있어서는 相互間에 正反對되는手技(手法)와 作用을 말하는 것이다。演者は一\n\n九五九년 제十一回國際針術學會(The XI International Ascupuncture Congress)와 獨逸針術\n\n學會(German ascupuncture association)에發\n\n表한論文에明示된바와같이同一한人體內\n\n에 金針과 銀針을 使用하면 金針은 補的役割\n\n을 하고 銀針은 瀉的役割을 하는것을 證明했\n\n다。\n\n即 金針과 銀針은 正反對의 作用을 한것이\n\n다。그러나 單獨으로 銀針만을 使用할때에는\n\n平技에 따라 補瀉의 作用을 이르킬 수 있는 것\n\n이다。\n\n演者は 藥物注射로 補的役割을 할수있는作\n\n用에 開하여 實驗하였다。 藥物中에서는 1%\n\nProcaine注射가 針術學上으로 人體에 미치는\n\n影響을 實驗報告하는 바이다。\n\n## **A .. 補的役割 (全身的作用)**\n\n## 實驗成績\n\n一、對象者……青年男女老少의患者\n\n二、注射種類……1% Procaine注射\n\n三、注射量……0.5cc~2.0cc\n\n四、注射方法……皮下注射及皮内注射\n\n五、注射部位……手足及背部之俞穴(XE)\n\nPoint)\n\n六、測定器械…Dr Akabansche Sensibilisur\n\nSprüeg (지열감도측정기)\n\n書表一の方法에依해서書表二를作成했다\n\n書表 二에 나타나 있는 바와 같이 - %의\n\nProcaine注射는係數가 많은 虛側의 俞穴에\n\n皮内又は皮内皮下、皮下에各各注射했다。\n\n그結果로 各 inbalance되었던 係數는 完全이\n\nBalance의 係數로 나타났다。 即好轉을 말\n\n하는 것이다。 이書表에서 보는 바와 같이 係\n\n數가 적은實例에는瀉的作用を加할必要가\n\n全然없었다。\n\n注射한때와再測定하는때와의時間は特別\n\n이定하지 않고 Procaine注射後에即時測定\n\n했다。\n\n上記の實驗結果로 보와서 赤羽氏의測定器\n\n의表示대로確實이 Procaine 注射는 金針과\n\n같은補的役割을하는것이確定되었다。\n\n## **B .. 補的役割 (局所的作用)**\n\n前記實驗에 依해서 Procaine이라는 것은 局\n\n所麻醉劑라는 點을 떠나서 全身으로 補的役\n\n割을 하고 있는것이 確實해졌다。\n\n다음으로 局所的作用에 있어서 補的作用 如\n\n何률臨床的으로考察해보았다。\n\n- 6 -\n\n1-607\n\n# 臨床例\n\n金○順 四五〇 Lti. Wrist JointPain\n\n體格은中等度이며全身榮養은良好하다。\n\n三個月前부터左手,麻關節에痛症을느끼며\n\n關節을運動時에는痛症이 더욱甚하다。局所\n\n에는浮腫이甚하고莢狀突起(Proc. Styloid-\n\ncise)에壓痛이激甚하고血液檢具와X線所見\n\n에特記할만한事項이없다。\n\n1% Procaine을壓痛이甚한Proc. Styloideus\n\n上側皮內注射를했다。翌日痛症이激減하여\n\n著効했다。이治療를返復하여壹週日後에는\n\n浮腫(Edema)도完全히 없어지고快治되었다。\n\n上記治療에있어서過去에는壓痛症이甚한\n\n部分에는補하기爲하여皮内針又는補하기爲\n\n한補針을하여痛症을減少시켰다 이作用을\n\n對照하여 생각할때에 Procaine의 局所注射는\n\n麻醉劑로써痛症을減少시키는同時에痛症이\n\n있는곳에補的役割을한것이다。\n\n以上과같은證例의臨床經驗數는許多하다。\n\n## A 壓痛點・過敏點・反應點\n\n針術学에서는皮膚에나타나는壓痛點을重視한다。이러한反應點에는通例로써는補針을하면即時治療된다。\n\n演者は 이러한反應點、壓痛點、過敏點等の患者에게 Procaine의 皮下、皮内注射를施行하여治療を目的とする(補的役割)\n\n## B 募穴・都穴・俞穴\n\n이역시一定한法則下에壓痛點으로나타난 나。募穴에나타난痛症은俞穴俞穴에나타난\n\n痛症은募穴에各各Procaine을注射해서効\n\n果를본다。\n\n开心肺等に疾患에는背部の俞穴에Pro\n\ncaine 注射하여 효과를 본다。激甚한腰痛\n\n에는子骨頸部周圍에 Procaine 注射로輕快해\n\n진다。\n\n「후케네」博士治療法에 있는 것과 같이口腔\n\n內扁桃腺周圍에 Procaine 注射해서 急慢性\n\n疾患에 효과를 본다。\n\nBachmann 博士治療法の外耳殿의反應點\n\n에 亦是少量의 Procaine을 注射해서 좋은効\n\n果를 본다。其他口腔、鼻腔男女의。外陰部的\n\n一定한場所에 Procaine을注射해서所期の効\n\n果를본다。도한筋肉内 깊이腹腔内、肋腔内\n\n脊髄腔内に Procaine을 注射함에 있어서豫期\n\n以上の疾病의軽快를본다。\n\n上記の効果の主原因は麻酔剤로써의人體\n\n内の全身的局所的補的役割에基因하는것\n\n## 考察\n\nProcaine使用의 最初的 發見者 는 Gaslas Schbees 教授(German) Prof. Anna Asran (Rumania) Bafuropfel 弟子 Dr. A. D. S e\n\nefransky(蘇)들이다。其後臨床的으로有名한\n\n醫師 即 짓세류 도두푸(西獨)의 Dr ferrlinando\n\nfukene의 Procaine 療法을 急慢性疾患에 應用\n\n하여 많은 효과를 거두웠다. 이것을 Asau\n\n治療法(W3)又は fukene 療法(Implesa)=H3+\n\nCaffein)이라고 부른다。Dr Fukene는 특히\n\n苦痛과 疾病의 原因인 刺戟의 focus를 찾\n\n기에 專心 全力을 하여(三〇餘年經驗) 찾은\n\nFocus에 Procaine을 注射한다。此効果의 作用\n\n은 抗 Stress 또는 Hormone을分泌하는 腺\n\n을 刺戟하여 全身的效果를 노리는 것이라고한\n\n다。Dr fukene刺戟의 focus를 扁桃腺又는虫\n\n齒 또는 全身의 手術創에서 찾기에 主力했다。\n\nDr fukene의 focus를 찾는것은 針術學에서\n\n反應點、過敏點壓痛點에一致하다。Focus에\n\nProcaine 注射는 針術에서 補針을 하는것과\n\nProcaine療法の著効한効果は麻酔剤로써\n\n全身的局所으로上記한實驗과 같이補的\n\n役割에起因하는것이라 하겠다。\n\n## 結論\n\nProcaine 療法이 人體内에서 全身的 局所的\n\n미치는 影響에 關해서 實驗報告하는 바이다。\n\n1、Procaine의 注射(皮内 皮下)는 全身療\n\n法에 있어 補的役割을 하였다。\n\n11、Procaine의 注射(皮内 皮下 筋肉)는 扇\n\n所療法에 있어 補的役割을 하였다。\n\n- 7 -\n\n1-608\n\n三、壓痛點 過敏點、反應點等에 對해서 Pr\n\noacine 注射는 補的役割을 하여 治療的効 果를 나타내었다。\n\n四、寡穴、郄穴、俞穴其他에 Procalcine 注射\n\n물使用하여確實な効果률보았다。\n\n五、疾病的刺戟의 Focus를 찾아 Procalcine\n\n注射를 하여 確實한 效果를 거두웠다。\n\n六、補는 무엇인가 하는概念을 달리 할必\n\n要가 있다。\n\n## 書表\n\nGroup. Med. Method Pains\n\nA. + Procalcine Inter-dermal You-Point\n\nB. \"InteJ-dermel & Igpo \"\n\nC. \"Hypo-dermal.\"\n\n書表一二\n\n1). 黃氏 67 → 診斷 Acute Coli sis(急性大腸炎)\n\nDer.-Dick-darm incridian = R25 + Procalcin-L12(#3 Sann-\n\ninatra-Dermal R15\n\n2). 吳氏 62+ 診斷 Gastrisis Chromica\n\nD3r-Dick-darm-M = R56. (#3) Sann-L120 + Procalcine\n\nTsienn) → R50\n\nintra-drmal L50\n\n3). 出氏 41♀ 診断Neuralgy(neck)\n\nDr Lungen-M = R100 + Procalcine Inter L40 (#9Trae-luann)\n\n& Hypo→R45 L45 好轉\n\n4). 楊氏 60δ 診斷 Nuralgy (insevearl)\n\nDer Herz-M = R105 + Procalcine Hypo→ L50 (#7Chann-mann)\n\nR50 L50 好轉\n\n筆者 釜山 三世外科病院長\n\n## 韓東錫著\n\n## 東洋哲學原理로서더듬어본\n\n## 人間存在와本質\n\n## 本報發行別冊\n\n값 100 원\n\n## 醫書出版壽文社發行\n\n어린이는 새나라의 새싹\n\n어린이養育의 室典·看護員의 必備書\n\n## 小兒科看護學\n\n菊版洋裝\n\n高級模造\n\n4 40 面\n\n값 600 원\n\n서울看護學校·教務課長 朴 喜 楨 著\n\n本書는 總鄲에서 小兒期의 基礎的인 부분을 論叡고 各論에서는 新生兒의疾患 早產兒 乳兒營養澤害 乳兒의 실사증 비타민 缺乏症 消化器疾患 傳染病 循環器疾患 血液의異常·神經系疾患 小兒寄生虫病 等等 小兒의 諸疾患\n\n全般에 걸쳐 詳細히 論했다\n\n壽文社 電③ 1612 ④ 4118 振替 서울 3539\n\n- 8 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-606\n第十三回 뷔엔나 國際針術學大會發表 論文\n『프로카인』注射의 補的役割\nEFFECT of BO (Addision) by\nPROCAINE INJECTION\nXIII Internasionaler Kongrass fur Akupunctur\n宋 台 錫\n1、緒言 (Introduction)\n1.\n針術學上(Ascutkulture)이와虛(Empsin ess)는補하고(Tonisinger)實化(Fullness) 瀉하는것을原則으로한다。\nSS)는補\n補와 瀉에 있어서는 相互間에 正反對되는手技(手法)와 作用을 말하는 것이다。演者は一\n補와 濟\n九五九년 제十一回國際針術學會(The XI International Ascupuncture Congress)와 獨逸針術\n九五九年\n學會(German ascupuncture association)에發\n表한論文에明示된바와같이同一한人體內\n渋한論文\n에 金針과 銀針을 使用하면 金針은 補的役割\n에 金針記\n을 하고 銀針은 瀉的役割을 하는것을 證明했\n다。\n即 金針과 銀針은 正反對의 作用을 한것이\n郎 金針\n다。그러나 單獨으로 銀針만을 使用할때에는\n平技에 따라 補瀉의 作用을 이르킬 수 있는 것\n이다。\n演者は 藥物注射로 補的役割을 할수있는作\n用에 開하여 實驗하였다。 藥物中에서는 1%\n用에關되\nProcaine注射가 針術學上으로 人體에 미치는\n影響을 實驗報告하는 바이다。\n影響を\nA .. 補的役割 (全身的作用)\n實驗成績\n一、對象者……青年男女老少의患者\n二、注射種類……1% Procaine注射\n三、注射量……0.5cc~2.0cc\n四、注射方法……皮下注射及皮内注射\n五、注射部位……手足及背部之俞穴(XE)\nPoint)\n六、測定器械…Dr Akabansche Sensibilisur\nSprüeg (지열감도측정기)\n書表一の方法에依해서書表二를作成했다\n書表 二에 나타나 있는 바와 같이 - %의\nProcaine注射는係數가 많은 虛側의 俞穴에\n皮内又は皮内皮下、皮下에各各注射했다。\n그結果로 各 inbalance되었던 係數는 完全이\nBalance의 係數로 나타났다。 即好轉을 말\n하는 것이다。 이書表에서 보는 바와 같이 係\n數가 적은實例에는瀉的作用を加할必要가\n全然없었다。\n注射한때와再測定하는때와의時間は特別\n이定하지 않고 Procaine注射後에即時測定\n했다。\n上記の實驗結果로 보와서 赤羽氏의測定器\n의表示대로確實이 Procaine 注射는 金針과\n같은補的役割을하는것이確定되었다。\nB .. 補的役割 (局所的作用)\n前記實驗에 依해서 Procaine이라는 것은 局\n所麻醉劑라는 點을 떠나서 全身으로 補的役\n割을 하고 있는것이 確實해졌다。\n다음으로 局所的作用에 있어서 補的作用 如\n何률臨床的으로考察해보았다。\n[FOOTER] - 6 -\n\n=== page 2 ===\n[HEADER] 1-607\n臨床例\n金○順 四五〇 Lti. Wrist JointPain\n體格은中等度이며全身榮養은良好하다。\n三個月前부터左手,麻關節에痛症을느끼며\n關節을運動時에는痛症이 더욱甚하다。局所\n에는浮腫이甚하고莢狀突起(Proc. Styloid-\ncise)에壓痛이激甚하고血液檢具와X線所見\n에特記할만한事項이없다。\n1% Procaine을壓痛이甚한Proc. Styloideus\n上側皮內注射를했다。翌日痛症이激減하여\n著効했다。이治療를返復하여壹週日後에는\n浮腫(Edema)도完全히 없어지고快治되었다。\n上記治療에있어서過去에는壓痛症이甚한\n部分에는補하기爲하여皮内針又는補하기爲\n한補針을하여痛症을減少시켰다 이作用을\n對照하여 생각할때에 Procaine의 局所注射는\n麻醉劑로써痛症을減少시키는同時에痛症이\n있는곳에補的役割을한것이다。\n以上과같은證例의臨床經驗數는許多하다。\nA 壓痛點・過敏點・反應點\n針術学에서는皮膚에나타나는壓痛點을重視한다。이러한反應點에는通例로써는補針을하면即時治療된다。\n演者は 이러한反應點、壓痛點、過敏點等の患者에게 Procaine의 皮下、皮内注射를施行하여治療を目的とする(補的役割)\nB 募穴・都穴・俞穴\n이역시一定한法則下에壓痛點으로나타난 나。募穴에나타난痛症은俞穴俞穴에나타난\n痛症은募穴에各各Procaine을注射해서効\n果를본다。\n开心肺等に疾患에는背部の俞穴에Pro\ncaine 注射하여 효과를 본다。激甚한腰痛\n에는子骨頸部周圍에 Procaine 注射로輕快해\n진다。\n「후케네」博士治療法에 있는 것과 같이口腔\n內扁桃腺周圍에 Procaine 注射해서 急慢性\n疾患에 효과를 본다。\nBachmann 博士治療法の外耳殿의反應點\n에 亦是少量의 Procaine을 注射해서 좋은効\n果를 본다。其他口腔、鼻腔男女의。外陰部的\n一定한場所에 Procaine을注射해서所期の効\n果를본다。도한筋肉内 깊이腹腔内、肋腔内\n脊髄腔内に Procaine을 注射함에 있어서豫期\n以上の疾病의軽快를본다。\n上記の効果の主原因は麻酔剤로써의人體\n内の全身的局所的補的役割에基因하는것\n考察\nProcaine使用의 最初的 發見者 는 Gaslas Schbees 教授(German) Prof. Anna Asran (Rumania) Bafuropfel 弟子 Dr. A. D. S e\nefransky(蘇)들이다。其後臨床的으로有名한\n醫師 即 짓세류 도두푸(西獨)의 Dr ferrlinando\nfukene의 Procaine 療法을 急慢性疾患에 應用\n하여 많은 효과를 거두웠다. 이것을 Asau\n治療法(W3)又は fukene 療法(Implesa)=H3+\nCaffein)이라고 부른다。Dr Fukene는 특히\n苦痛과 疾病의 原因인 刺戟의 focus를 찾\n기에 專心 全力을 하여(三〇餘年經驗) 찾은\nFocus에 Procaine을 注射한다。此効果의 作用\n은 抗 Stress 또는 Hormone을分泌하는 腺\n을 刺戟하여 全身的效果를 노리는 것이라고한\n다。Dr fukene刺戟의 focus를 扁桃腺又는虫\n齒 또는 全身의 手術創에서 찾기에 主力했다。\nDr fukene의 focus를 찾는것은 針術學에서\n反應點、過敏點壓痛點에一致하다。Focus에\nProcaine 注射는 針術에서 補針을 하는것과\nProcaine療法の著効한効果は麻酔剤로써\n全身的局所으로上記한實驗과 같이補的\n役割에起因하는것이라 하겠다。\n結論\nProcaine 療法이 人體内에서 全身的 局所的\n미치는 影響에 關해서 實驗報告하는 바이다。\n1、Procaine의 注射(皮内 皮下)는 全身療\n法에 있어 補的役割을 하였다。\n11、Procaine의 注射(皮内 皮下 筋肉)는 扇\n所療法에 있어 補的役割을 하였다。\n[FOOTER] - 7 -\n\n=== page 3 ===\n[HEADER] 1-608\n三、壓痛點 過敏點、反應點等에 對해서 Pr\noacine 注射는 補的役割을 하여 治療的効 果를 나타내었다。\n四、寡穴、郄穴、俞穴其他에 Procalcine 注射\n물使用하여確實な効果률보았다。\n五、疾病的刺戟의 Focus를 찾아 Procalcine\n注射를 하여 確實한 效果를 거두웠다。\n六、補는 무엇인가 하는概念을 달리 할必\n要가 있다。\n書表\nGroup. Med. Method Pains\nA. + Procalcine Inter-dermal You-Point\nB. \"InteJ-dermel & Igpo \"\nC. \"Hypo-dermal.\"\n書表一二\n1). 黃氏 67 → 診斷 Acute Coli sis(急性大腸炎)\nDer.-Dick-darm incridian = R25 + Procalcin-L12(#3 Sann-\ninatra-Dermal R15\n2). 吳氏 62+ 診斷 Gastrisis Chromica\nD3r-Dick-darm-M = R56. (#3) Sann-L120 + Procalcine\nTsienn) → R50\nintra-drmal L50\n3). 出氏 41♀ 診断Neuralgy(neck)\nDr Lungen-M = R100 + Procalcine Inter L40 (#9Trae-luann)\nThis is the first page of the document. It contains the main content of the text.\n& Hypo→R45 L45 好轉\n4). 楊氏 60δ 診斷 Nuralgy (insevearl)\nnseveal) ine Hypo→ nn-mann)\nDer Herz-M = R105 + Procalcine Hypo→ L50 (#7Chann-mann)\nR50 L50 好轉\n筆者 釜山 三世外科病院長\n道 曲\n東洋哲學原理로서더듬어본\n人間存在와本質\n韓東錫著\n東別発報本\n第100号\n[Unreadable]\n값 600 원\n本書는 總鄲에서 小兒期의 基礎的인 부분을 論叡고 各論에서는 新生兒의疾患 早產兒 乳兒營養澤害 乳兒의 실사증 비타민 缺乏症 消化器疾患 傳染病 循環器疾患 血液의異常·神經系疾患 小兒寄生虫病 等等 小兒의 諸疾患\n壽文社 電③ 1612 ④ 4118 振替 서울 3539\n4 40 面\n서울看護學校·教務課長 朴 喜 楨 著\n高級模造\n菊版洋裝\n醫書出版壽文社發行\n小兒科看護學\n어린이養育의 室典·看護員의 必備書\n어린이는 새나라의 새싹\n全般에 걸쳐 詳細히 論했다\n[FOOTER] - 8 -\n[FOOTER] The Ground Truth image displays a single, continuous horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+  "restored_original": "第十三回 뷔엔나 國際針術學大會發表 論文\n『프로카인』注射의 補的役割\nEFFECT of BO (Addision) by\nPROCAINE INJECTION\nXIII Internasionaler Kongrass fur Akupunctur\n宋 台 錫\n1、緒言 (Introduction)\n1.\n針術學上(Ascutkulture)이와 虛(Empsin ess)는 補하고(Tonisinger) 實化(Fullness) 瀉하는것을 原則으로 한다。\nSS)는 補\n補와 瀉에 있어서는 相互間에 正反對되는 手技(手法)와 作用을 말하는 것이다。 演者는 一\n補와 濟\n九五九년 第十一回 國際針術學會(The XI International Ascupuncture Congress)와 獨逸針術\n九五九年\n學會(German ascupuncture association)에 發\n表한 論文에 明示된 바와 같이 同一한 人體內\n渋한 論文\n에 金針과 銀針을 使用하면 金針은 補的役割\n에 金針記\n을 하고 銀針은 瀉的役割을 하는 것을 證明했다\n다。\n即 金針과 銀針은 正反對의 作用을 한 것이\n郎 金針\n다。 그러나 單獨으로 銀針만을 使用할 때에는\n平技에 따라 補瀉의 作用을 이르킬 수 있는 것\n이다。\n演者는 藥物注射로 補的役割을 할 수 있는 作用에 開하여 實驗하였다。 藥物中에서는 1%\n用에 關되\nProcaine 注射가 針術學上으로 人體에 미치는\n影響을 實驗報告하는 바이다。\n影響を\nA .. 補的役割 (全身的作用)\n實驗成績\n一、對象者……青年男女老少의 患者\n二、注射種類……1% Procaine 注射\n三、注射量……0.5cc~2.0cc\n四、注射方法……皮下注射及皮内注射\n五、注射部位……手足及背部之俞穴(XE)\nPoint)\n六、測定器械…Dr Akabansche Sensibilisur\nSprüeg (지열감도측정기)\n書表一의 方法에 依해서 書表二를 作成했다\n書表 二에 나타나 있는 바와 같이 - %의\nProcaine 注射는 係數가 많은 虛側의 俞穴에\n皮内 또는 皮内皮下, 皮下에 各各 注射했다。\n그 結果로 各 inbalance되었던 係數는 完全이\nBalance의 係數로 나타났다。 即 好轉을 말\n하는 것이다。 이 書表에서 보는 바와 같이 係\n數가 적은 實例에는 瀉的作用을 加할 必要가\n全然 없었다。\n注射한 때와 再測定하는 때와의 時間은 特別\n이 定하지 않고 Procaine 注射後에 卽時 測定\n했다。\n上記의 實驗結果로 보와서 赤羽氏의 測定器\n의 表示대로 確實이 Procaine 注射는 金針과\n같은 補的役割을 하는 것이 確定되었다。\nB .. 補的役割 (局所的作用)\n前記 實驗에 依해서 Procaine이라는 것은 局\n所麻醉劑라는 點을 떠나서 全身으로 補的役\n割을 하고 있는 것이 確實해졌다。\n다음으로 局所的作用에 있어서 補的作用 如何를 臨床的으로 考察해 보았다。\n\n臨床例\n金○順 四五〇 男。Wrist Joint Pain\n體格은 中等度이며 全身榮養은 良好하다。\n三個月前부터 左手 拇關節에 痛症을 느끼며\n關節을 運動時에는 痛症이 더욱 甚하다。局所\n에는 浮腫이 甚하고 莢狀突起(Proc. Styloid-\nprocess)에 壓痛이 激甚하고 血液檢査와 X線所見\n에 特記할만한 事項이 없다。\n1% Procaine을 壓痛이 甚한 Proc. Styloideus\n上側 皮內注射를 했다。翌日 痛症이 激減하여\n著効했다。此治療를 反覆하여 壹週日後에는\n浮腫(Edema)도 完全히 없어지고 快治되었다。\n上記治療에 있어서 過去에는 壓痛症이 甚한\n部分에는 補하기 爲하여 皮內針 或은 補하기 爲\n한 補針을 하여 痛症을 減少시켰다 此作用을\n對照하여 생각할때에 Procaine의 局所注射는\n麻醉劑로써 痛症을 減少시키는 同時에 痛症이\n있는 곳에 補的役割을 한 것이다。\n以上과 같은 證例의 臨床經驗 數는 許多하다。\nA 壓痛點・過敏點・反應點\n針術學에서는 皮膚에 나타나는 壓痛點을 重視한다。이러한 反應點에는 通例로써는 補針을 하면 卽時 治療된다。\n演者는 이러한 反應點、壓痛點、過敏點 等의 患者에게 Procaine의 皮下、皮內注射를 施行하여 治療를 目的으로 한다(補的役割)\nB 募穴・都穴・兪穴\n이 亦是 一定한 法則下에 壓痛點으로 나타난다。募穴에 나타난 痛症은 兪穴에, 兪穴에 나타난\n痛症은 募穴에 各各 Procaine을 注射해서 效果를 본다。\n心肺 等에 疾患에는 背部의 兪穴에 Procaine 注射하여 效果를 본다。激甚한 腰痛\n에는 子骨 頸部 周圍에 Procaine 注射로 輕快해진다。\n「후케네」博士治療法에 있는 것과 같이 口腔\n內 扁桃腺 周圍에 Procaine 注射해서 急慢性\n疾患에 效果를 본다。\nBachmann 博士治療法의 外耳殿의 反應點\n에 亦是 少量의 Procaine을 注射해서 좋은 效果를 본다。其他 口腔、鼻腔、男女의 外陰部 等 一定한 場所에 Procaine을 注射해서 所期의 效果를 본다。또한 筋肉內 깊이, 腹腔內, 肋腔內, 脊髓腔內에 Procaine을 注射함에 있어서 豫期 以上의 疾病의 輕快를 본다。\n上記의 效果의 主原因은 麻醉劑로써의 人體\n內의 全身的 局所的 補的役割에 基因하는 것\n考察\nProcaine 使用의 最初的 發見者는 Gaslas Schbees 教授(German), Prof. Anna Asran (Rumania), Bafuropfel 弟子 Dr. A. D. Seeefransky(蘇)들이다。其後 臨床的으로 有名한\n醫師 即 짓세류 도두푸(西獨)의 Dr Ferrlinando\nFukene의 Procaine 療法을 急慢性疾患에 應用\n하여 많은 效果를 거두웠다。이것을 Asau\n治療法(W3) 또는 Fukene 療法(Implesa)=H3+\nCaffein)이라고 부른다。Dr Fukene는 특히\n苦痛과 疾病의 原因인 刺戟의 focus를 찾\n기에 專心 全力을 하여(三〇餘年經驗) 찾은\nFocus에 Procaine을 注射한다。此 效果의 作用\n은 抗 Stress 또는 Hormone을 分泌하는 腺\n을 刺戟하여 全身的效果를 노리는 것이라고 한\n다。Dr Fukene 刺戟의 focus를 扁桃腺 或은 蟲\n齒 또는 全身의 手術創에서 찾기에 主力했다。\nDr Fukene의 focus를 찾는 것은 針術學에서\n反應點、過敏點, 壓痛點에 一致하다。Focus에\nProcaine 注射는 針術에서 補針을 하는 것과\n같다。Procaine 療法의 著効한 效果는 麻醉劑로써\n全身的 局所的으로 上記한 實驗과 같이 補的\n役割에 起因하는 것이라 하겠다。\n結論\nProcaine 療法이 人體內에서 全身的 局所的\n미치는 影響에 關해서 實驗報告하는 바이다。\n1、Procaine의 注射(皮內 皮下)는 全身療法에 있어 補的役割을 하였다。\n2、Procaine의 注射(皮內 皮下 筋肉)는 扇所療法에 있어 補的役割을 하였다。\n\n三、壓痛點 過敏點、反應點等에 對해서 Proacine 注射는 補的役割을 하여 治療的効果를 나타내었다。\n四、寡穴、郄穴、俞穴其他에 Procalcine 注射를 使用하여 確實한 效果를 보았다。\n五、疾病的刺戟의 Focus를 찾아 Procalcine 注射를 하여 確實한 效果를 거두웠다。\n六、補는 무엇인가 하는 概念을 달리 할 必要가 있다。\n書表\nGroup. Med. Method Pains\nA. + Procalcine Inter-dermal You-Point\nB. \"InteJ-dermel & Igpo \"\nC. \"Hypo-dermal.\"\n書表一二\n1). 黃氏 67 → 診斷 Acute Colitis(急性大腸炎)\nDer.-Dick-darm incridian = R25 + Procalcin-L12(#3 Sann-\ninatra-Dermal R15\n2). 吳氏 62+ 診斷 Gastrisis Chromica\nD3r-Dick-darm-M = R56. (#3) Sann-L120 + Procalcine\nTsienn) → R50\nintra-drmal L50\n3). 出氏 41♀ 診断 Neuralgy(neck)\nDr Lungen-M = R100 + Procalcine Inter L40 (#9Trae-luann)\nThis is the first page of the document. It contains the main content of the text.\n& Hypo→R45 L45 好轉\n4). 楊氏 60δ 診斷 Nuralgy (insevearl)\nnseveal) ine Hypo→ nn-mann)\nDer Herz-M = R105 + Procalcine Hypo→ L50 (#7Chann-mann)\nR50 L50 好轉\n筆者 釜山 三世外科病院長\n道 曲\n東洋哲學原理로서 더듬어본\n人間存在와 本質\n韓東錫著\n東別発報本\n第100号\n[Unreadable]\n값 600 원\n本書는 總鄲에서 小兒期의 基礎的인 부분을 論叡고 各論에서는 新生兒의 疾患 早產兒 乳兒營養澤害 乳兒의 실사증 비타민 缺乏症 消化器疾患 傳染病 循環器疾患 血液의 異常·神經系疾患 小兒寄生虫病 等等 小兒의 諸疾患\n壽文社 電③ 1612 ④ 4118 振替 서울 3539\n4 40 面\n서울看護學校·教務課長 朴 喜 楨 著\n高級模造\n菊版洋裝\n醫書出版壽文社發行\n小兒科看護學\n어린이 養育의 室典·看護員의 必備書\n어린이는 새나라의 새싹\n全般에 걸쳐 詳細히 論했다",
+  "modern_translation": "제13회 비엔나 국제침술학회 발표 논문\n『프로카인』 주사의 보적 역할\nEFFECT of BO (Addison) by PROCAINE INJECTION\n제13회 국제 침술 대회\n송태석\n\n1. 서론 (Introduction)\n\n1. 침술학(Acupuncture culture)에서 허(Emptiness)는 보(Tonising)하고 실(Fullness)은 사하는 것을 원칙으로 한다.\n\n보와 사에 있어서는 상호간에 정반대되는 수기(手法)와 작용을 말하는 것이다. 연자는 1959년 제11회 국제침술학회(The XI International Acupuncture Congress)와 독일 침술학회(German Acupuncture Association)에 발표한 논문에 명시된 바와 같이 동일한 인체 내에 금침과 은침을 사용하면 금침은 보적 역할을 하고 은침은 사적 역할을 하는 것을 증명했다.\n\n즉 금침과 은침은 정반대의 작용을 한 것이다. 그러나 단독으로 은침만을 사용할 때에는 수기에 따라 보사의 작용을 일으킬 수 있는 것이다.\n\n연자는 약물 주사로 보적 역할을 할 수 있는 작용에 대하여 실험하였다. 약물 중에서는 1% Procaine 주사가 침술학적으로 인체에 미치는 영향을 실험 보고하는 바이다.\n\nA. 보적 역할 (전신적 작용)\n실험 성적\n\n1. 대상자…… 청년 남녀 노소의 환자\n2. 주사 종류…… 1% Procaine 주사\n3. 주사량…… 0.5cc~2.0cc\n4. 주사 방법…… 피하주사 및 피내주사\n5. 주사 부위…… 수족 및 배부의 유혈(Xue Point)\n6. 측정 기계… Dr. Akabansche Sensibilisur Sprüeg (지열감도측정기)\n\n표1의 방법에 의해서 표2를 작성했다.\n표2에 나타나 있는 바와 같이 1%의 Procaine 주사는 계수가 많은 허측의 유혈에 피내 또는 피내피하, 피하에 각각 주사했다.\n그 결과로 각 불균형되었던 계수는 완전히 Balance의 계수로 나타났다. 즉 호전을 말하는 것이다. 이 표에서 보는 바와 같이 계수가 적은 실례에는 사적 작용을 가할 필요가 전혀 없었다.\n\n주사한 때와 재측정하는 때와의 시간은 특별히 정하지 않고 Procaine 주사 후에 즉시 측정했다.\n\n상기의 실험 결과로 보아서 적우씨의 측정기의 표시대로 확실히 Procaine 주사는 금침과 같은 보적 역할을 하는 것이 확정되었다.\n\nB. 보적 역할 (국소적 작용)\n\n전기의 실험에 의해서 Procaine이라는 것은 국소마취제라는 점을 떠나서 전신으로 보적 역할을 하고 있는 것이 확실해졌다.\n\n다음으로 국소적 작용에 있어서 보적 작용 여하를 임상적으로 고찰해 보았다.\n\n임상례\n\n김○순 45세, 남성. 손목 관절 통증.\n체격은 중등도이며 전신 영양은 양호하다.\n3개월 전부터 왼손 엄지 관절에 통증을 느끼며 관절을 운동할 때에는 통증이 더욱 심하다. 국소에는 부종이 심하고 경상돌기(Proc. Styloid-process)에 압통이 격심하고 혈액검사와 X선 소견에 특기할 만한 사항이 없다.\n\n1% Procaine을 압통이 심한 경상돌기 상측 피내주사를 했다. 다음날 통증이 격감하여 현저한 효과를 보았다. 이 치료를 반복하여 1주일 후에는 부종(Edema)도 완전히 없어지고 쾌유되었다.\n\n상기 치료에 있어서 과거에는 압통증이 심한 부분에는 보하기 위하여 피내침 또는 보하기 위한 보침을 하여 통증을 감소시켰다. 이 작용을 대조하여 생각할 때에 Procaine의 국소주사는 마취제로서 통증을 감소시키는 동시에 통증이 있는 곳에 보적 역할을 한 것이다.\n\n이상과 같은 증례의 임상 경험 수는 많다.\n\nA. 압통점·과민점·반응점\n침술학에서는 피부에 나타나는 압통점을 중시한다. 이러한 반응점에는 통례로써는 보침을 하면 즉시 치료된다.\n연자는 이러한 반응점, 압통점, 과민점 등의 환자에게 Procaine의 피하, 피내주사를 시행하여 치료를 목적으로 한다(보적 역할).\n\nB. 모혈·도혈·유혈\n이 역시 일정한 법칙 하에 압통점으로 나타난다. 모혈에 나타난 통증은 유혈에, 유혈에 나타난 통증은 모혈에 각각 Procaine을 주사해서 효과를 본다.\n심폐 등에 질환에는 배부의 유혈에 Procaine 주사하여 효과를 본다. 격심한 요통에는 자골 경부 주위에 Procaine 주사로 경쾌해진다.\n\n후케네 박사 치료법에 있는 것과 같이 구강 내 편도선 주위에 Procaine 주사해서 급만성 질환에 효과를 본다.\nBachmann 박사 치료법의 외이륜의 반응점에 역시 소량의 Procaine을 주사해서 좋은 효과를 본다. 기타 구강, 비강, 남녀의 외음부 등 일정한 장소에 Procaine을 주사해서 소기의 효과를 본다. 또한 근육 내 깊이, 복강 내, 늑강 내, 척수 강 내에 Procaine을 주사함에 있어서 예기 이상의 질병의 경쾌를 본다.\n\n상기의 효과의 주원인은 마취제로서의 인체 내의 전신적 국소적 보적 역할에 기인하는 것이라 하겠다.\n\n고찰\n\nProcaine 사용의 최초의 발견자는 Gaslas Schbees 교수(German), Prof. Anna Asran (Rumania), Bafuropfel 제자 Dr. A. D. Seeefransky(소련)들이다. 그 후 임상적으로 유명한 의사 즉 짓세류 도두푸(서독)의 Dr Ferrinando Fukene의 Procaine 요법을 급만성 질환에 응용하여 많은 효과를 거두었다. 이것을 Asau 치료법(W3) 또는 Fukene 요법(Implesa)=H3+Caffein)이라고 부른다. Dr Fukene는 특히 고통과 질병의 원인인 자극의 focus를 찾기에 전념 전력을 하여(30여 년 경험) 찾은 Focus에 Procaine을 주사한다. 이 효과의 작용은 항 Stress 또는 Hormone을 분비하는 선을 자극하여 전신적 효과를 노리는 것이라고 한다. Dr Fukene는 자극의 focus를 편도선 혹은 충치 또는 전신의 수술창에서 찾기에 주력했다.\n\nDr Fukene의 focus를 찾는 것은 침술학에서 반응점, 과민점, 압통점에 일치하다. Focus에 Procaine 주사는 침술에서 보침을 하는 것과 같다. Procaine 요법의 현저한 효과는 마취제로서 전신적 국소적으로 상기의 실험과 같이 보적 역할에 기인하는 것이라 하겠다.\n\n결론\n\nProcaine 요법이 인체 내에서 전신적 국소적 미치는 영향에 관해서 실험 보고하는 바이다.\n\n1. Procaine의 주사(피내 피하)는 전신요법에 있어 보적 역할을 하였다.\n2. Procaine의 주사(피내 피하 근육)는 국소요법에 있어 보적 역할을 하였다.\n3. 압통점, 과민점, 반응점 등에 대해서 Procaine 주사는 보적 역할을 하여 치료적 효과를 나타내었다.\n4. 모혈, 극혈, 유혈 기타에 Procaine 주사를 사용하여 확실한 효과를 보았다.\n5. 질병의 자극의 Focus를 찾아 Procaine 주사를 하여 확실한 효과를 거두었다.\n6. 보란 무엇인가 하는 개념을 달리 할 필요가 있다.\n\n표\n\nGroup. Med. Method Pains\nA. + Procaine Inter-dermal You-Point\nB. \"Inte-dermal & Hypo \"\nC. \"Hypo-dermal.\"\n\n표2\n\n1). 황씨 67세 → 진단 Acute Colitis(급성 대장염)\nDer.-Dick-darm incridian = R25 + Procaine-L12(#3 Sann-inatra-Dermal R15\n2). 오씨 62세+ 진단 Gastritis Chronica\nDer.-Dick-darm-M = R56. (#3) Sann-L120 + Procaine\nTsienn) → R50\nintra-dermal L50\n3). 출씨 41세 여성 진단 Neuralgia(neck)\nDr Lungen-M = R100 + Procaine Inter L40 (#9Trae-luann)\n& Hypo→R45 L45 호전\n4). 양씨 60세 여성 진단 Neuralgia (insevearl)\nnseveal) ine Hypo→ nn-mann)\nDer Herz-M = R105 + Procaine Hypo→ L50 (#7Chann-mann)\nR50 L50 호전\n\n필자 부산 삼세외과병원장\n\n도곡\n동양철학 원리로서 더듬어본\n인간 존재와 본질\n한동석 저\n동발달보본\n제100호\n[판독 불가]\n값 600원\n\n본서는 총편에서 소아기의 기초적인 부분을 논하고 각론에서는 신생아의 질환, 조산아, 유아 영양 장애, 유아의 실사증, 비타민 결핍증, 소화기 질환, 전염병, 순환기 질환, 혈액의 이상, 신경계 질환, 소아 기생충병 등 소아 제반 질환을\n\n수문사 전화 ③ 1612 ④ 4118振替 서울 3539\n4 40면\n서울간호학교·교무과장 박희정 저\n고급 모조\n국판 양장\n의서 출판 수문사 발행\n소아과 간호학\n어린이 양육의 실록·간호원의 필비서\n어린이는 새나라의 새싹\n전반에 걸쳐 상세히 논했다"
+ },
+ "summary": "이 논문은 1965년 비엔나 국제침술학회에서 발표된 것으로, 1% 프로카인 주사가 침술학에서 보(補) 작용을 하는지 실험적으로 검증한 연구이다. 저자는 금침이 보, 은침이 사(瀉) 역할을 한다는 기존 연구를 바탕으로, 프로카인 주사가 금침과 유사한 보적 역할을 전신적·국소적으로 수행함을 확인했다. 실험은 청년 남녀 노소의 환자를 대상으로 1% 프로카인을 피하·피내 주사하고, 적우씨의 지열감도측정기로 유혈의 계수를 측정하여 불균형이 균형으로 호전됨을 관찰했다. 국소적 작용으로는 손목 관절 통증, 압통점, 과민점, 모혈·유혈 등에 프로카인을 주사하여 통증 감소, 부종 소실, 쾌유 등의 임상 효과를 보고했다. 또한 후케네 박사의 프로카인 요법(자극의 focus에 주사)과 침술의 보침 작용이 일치함을 고찰하며, 프로카인이 마취제로서 전신적·국소적 보 역할을 한다고 결론지었다. 마지막으로 보의 개념을 재정립할 필요성을 제언했다.",
+ "scripts": {
+  "podcast_title": "1960년대 한의학회지 구논문 오디오",
+  "narration": "1965년 비엔나 국제침술학회에서 발표된 논문을 소개합니다. 제목은 프로카인 주사의 보적 역할입니다. 이 연구는 침술에서 허한 곳을 보하고 실한 곳을 사하는 원리를 약물 주사로도 구현할 수 있는지 실험한 내용입니다. 저자는 앞서 금침은 보 역할을 하고 은침은 사 역할을 한다는 점을 밝힌 바 있습니다. 이번에는 1퍼센트 프로카인 주사가 금침과 같은 보적 역할을 하는지 살폈습니다. 실험은 청년과 남녀, 노소를 가리지 않은 환자에게 1퍼센트 프로카인을 피하나 피내, 또는 피하로 주사하고, 적우씨의 지열감도측정기로 유혈의 계수를 쟀습니다. 그 결과 불균형했던 계수가 균형으로 호전되었습니다. 계수가 적은 실례에는 따로 사할 필요가 없었습니다. 국소 작용도 살폈습니다. 손목 관절 통증 환자에게 압통이 심한 부위에 프로카인을 피내주사했더니 다음 날 통증이 크게 줄고, 반복 치료로 부종이 사라져 쾌유되었습니다. 압통점이나 과민점, 반응점에 주사해도 치료 효과가 나타났습니다. 모혈과 유혈, 배부의 유혈, 격심한 요통 부위에도 주사해 효과를 보았습니다. 저자는 프로카인이 단순한 국소마취제를 넘어 전신과 국소에서 보적 역할을 한다고 결론지었습니다. 또 후케네 박사의 프로카인 요법, 즉 자극의 초점에 주사하는 방식이 침술의 보침과 맞닿아 있다고 보았습니다. 마지막으로 보란 무엇인지 개념을 다시 생각할 필요가 있다고 제언했습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘 만나볼 논문은 1965년 비엔나 국제침술학회에서 발표된 프로카인 주사의 보적 역할입니다. 어떤 내용인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "침술에서는 허한 곳은 보하고 실한 곳은 사하는 것이 원칙입니다. 저자는 이 보와 사의 작용을 약물 주사, 특히 1퍼센트 프로카인 주사로도 낼 수 있는지 실험했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자는 앞서 금침과 은침의 작용도 밝혔지요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 같은 인체에 금침과 은침을 쓰면 금침은 보적 역할, 은침은 사적 역할을 한다는 점을 증명했습니다. 다만 은침만 쓸 때는 수기에 따라 보사 작용을 일으킬 수 있다고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 프로카인 주사는 어떤 방식으로 실험했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "청년 남녀와 노소의 환자를 대상으로 1퍼센트 프로카인을 0.5cc에서 2.0cc까지, 피하와 피내, 피내피하로 수족과 배부의 유혈에 주사했습니다. 측정은 적우씨의 지열감도측정기를 썼습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "측정 결과는 어땠습니까?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "표에서 보듯 계수가 많은 허측 유혈에 주사했더니 불균형했던 계수가 완전히 균형으로 나타났습니다. 즉 호전된 것입니다. 계수가 적은 실례에는 사할 필요가 전혀 없었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "주사 직후 바로 쟀다는 점도 인상적이네요. 국소 작용은 어떻게 보았나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "손목 관절 통증 환자를 예로 들었습니다. 압통이 심한 경상돌기 상측에 1퍼센트 프로카인을 피내주사했더니 다음 날 통증이 크게 줄었고, 반복 치료로 부종이 사라져 쾌유되었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "과거에는 그런 부위에 보침을 썼다고요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "맞습니다. 압통이 심한 곳에는 보침을 해서 통증을 줄였는데, 프로카인의 국소주사도 마취제로 통증을 줄이면서 동시에 그 부위에 보적 역할을 했다고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "압통점이나 모혈, 유혈에도 응용했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 침술에서는 피부의 압통점을 중시하는데, 이런 반응점에 프로카인을 피하나 피내주사해 치료했습니다. 모혈의 통증은 유혈에, 유혈의 통증은 모혈에 주사해 효과를 보았고, 배부의 유혈이나 격심한 요통 부위에도 주사했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "구강이나 외이륜 같은 부위도 언급되던데요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "후케네 박사 치료법처럼 구강 내 편도선 주위에 주사해 급만성 질환에 효과를 보았고, 바흐만 박사 치료법처럼 외이륜의 반응점에도 소량 주사해 좋은 효과를 보았습니다. 근육 속, 복강, 늑강, 척수 강 내 주사에서도 기대 이상의 경쾌를 보았다고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자는 이런 효과를 어떻게 해석했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "프로카인의 효과 주원인은 마취제로서 전신적, 국소적 보적 역할에 있다고 보았습니다. 또 후케네 박사가 자극의 초점을 찾아 프로카인을 주사하는 방식이 침술의 반응점, 과민점, 압통점에 보침하는 것과 같다고 고찰했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 남긴 말이 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "프로카인이 전신과 국소에서 보적 역할을 한다는 실험 보고를 정리하면서, 보란 무엇인지 개념을 달리 생각할 필요가 있다고 제언했습니다. 1960년대 침구학과 약물 주사를 함께 바라본 흥미로운 시도였습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘 만나볼 논문은 1965년 비엔나 국제침술학회에서 발표된 프로카인 주사의 보적 역할입니다. 어떤 내용인가요?\n\n전문가: 침술에서는 허한 곳은 보하고 실한 곳은 사하는 것이 원칙입니다. 저자는 이 보와 사의 작용을 약물 주사, 특히 1퍼센트 프로카인 주사로도 낼 수 있는지 실험했습니다.\n\n진행자: 저자는 앞서 금침과 은침의 작용도 밝혔지요?\n\n전문가: 네. 같은 인체에 금침과 은침을 쓰면 금침은 보적 역할, 은침은 사적 역할을 한다는 점을 증명했습니다. 다만 은침만 쓸 때는 수기에 따라 보사 작용을 일으킬 수 있다고 했습니다.\n\n진행자: 그렇다면 프로카인 주사는 어떤 방식으로 실험했나요?\n\n전문가: 청년 남녀와 노소의 환자를 대상으로 1퍼센트 프로카인을 0.5cc에서 2.0cc까지, 피하와 피내, 피내피하로 수족과 배부의 유혈에 주사했습니다. 측정은 적우씨의 지열감도측정기를 썼습니다.\n\n진행자: 측정 결과는 어땠습니까?\n\n전문가: 표에서 보듯 계수가 많은 허측 유혈에 주사했더니 불균형했던 계수가 완전히 균형으로 나타났습니다. 즉 호전된 것입니다. 계수가 적은 실례에는 사할 필요가 전혀 없었습니다.\n\n진행자: 주사 직후 바로 쟀다는 점도 인상적이네요. 국소 작용은 어떻게 보았나요?\n\n전문가: 손목 관절 통증 환자를 예로 들었습니다. 압통이 심한 경상돌기 상측에 1퍼센트 프로카인을 피내주사했더니 다음 날 통증이 크게 줄었고, 반복 치료로 부종이 사라져 쾌유되었습니다.\n\n진행자: 과거에는 그런 부위에 보침을 썼다고요?\n\n전문가: 맞습니다. 압통이 심한 곳에는 보침을 해서 통증을 줄였는데, 프로카인의 국소주사도 마취제로 통증을 줄이면서 동시에 그 부위에 보적 역할을 했다고 보았습니다.\n\n진행자: 압통점이나 모혈, 유혈에도 응용했나요?\n\n전문가: 네. 침술에서는 피부의 압통점을 중시하는데, 이런 반응점에 프로카인을 피하나 피내주사해 치료했습니다. 모혈의 통증은 유혈에, 유혈의 통증은 모혈에 주사해 효과를 보았고, 배부의 유혈이나 격심한 요통 부위에도 주사했습니다.\n\n진행자: 구강이나 외이륜 같은 부위도 언급되던데요?\n\n전문가: 후케네 박사 치료법처럼 구강 내 편도선 주위에 주사해 급만성 질환에 효과를 보았고, 바흐만 박사 치료법처럼 외이륜의 반응점에도 소량 주사해 좋은 효과를 보았습니다. 근육 속, 복강, 늑강, 척수 강 내 주사에서도 기대 이상의 경쾌를 보았다고 했습니다.\n\n진행자: 저자는 이런 효과를 어떻게 해석했나요?\n\n전문가: 프로카인의 효과 주원인은 마취제로서 전신적, 국소적 보적 역할에 있다고 보았습니다. 또 후케네 박사가 자극의 초점을 찾아 프로카인을 주사하는 방식이 침술의 반응점, 과민점, 압통점에 보침하는 것과 같다고 고찰했습니다.\n\n진행자: 마지막으로 남긴 말이 있나요?\n\n전문가: 프로카인이 전신과 국소에서 보적 역할을 한다는 실험 보고를 정리하면서, 보란 무엇인지 개념을 달리 생각할 필요가 있다고 제언했습니다. 1960년대 침구학과 약물 주사를 함께 바라본 흥미로운 시도였습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_2_290_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 104.71,
+   "bytes": 628509,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_2_290_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 20,
+   "gap_sec": 0.35,
+   "duration_sec": 220.13,
+   "bytes": 1321005,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "EFFECT of BO (Addision) by",
+   "corrected": "EFFECT of BO (Addison) by",
+   "reason": "Addison의 오기로 판단"
+  },
+  {
+   "ocr": "Internasionaler",
+   "corrected": "Internationaler",
+   "reason": "철자 오류 교정"
+  },
+  {
+   "ocr": "Akupunctur",
+   "corrected": "Akupunktur",
+   "reason": "독일어 철자 교정"
+  },
+  {
+   "ocr": "Ascutkulture",
+   "corrected": "Akupunktur",
+   "reason": "문맥상 독일어 Akupunktur의 오기로 판단"
+  },
+  {
+   "ocr": "이와",
+   "corrected": "虛와",
+   "reason": "문맥상 虛와 實 대비 구조이므로 虛와로 교정"
+  },
+  {
+   "ocr": "Empsin ess",
+   "corrected": "Emptiness",
+   "reason": "영어 Emptiness의 오기로 판단"
+  },
+  {
+   "ocr": "Tonisinger",
+   "corrected": "Tonising",
+   "reason": "Tonising의 오기로 판단"
+  },
+  {
+   "ocr": "Fullness",
+   "corrected": "Fullness",
+   "reason": "원문 유지(의미상 Fullness로 판단되나 교정 근거 약함) → 검토 후보"
+  },
+  {
+   "ocr": "SS)는 補",
+   "corrected": "補와 瀉에 있어서는",
+   "reason": "앞 문장과 중복된 파편이므로 정리"
+  },
+  {
+   "ocr": "演者는 一",
+   "corrected": "演者는",
+   "reason": "불필요한 ‘一’ 삭제"
+  },
+  {
+   "ocr": "補와 濟",
+   "corrected": "補와 瀉",
+   "reason": "문맥상 瀉의 오기로 판단"
+  },
+  {
+   "ocr": "九五九년",
+   "corrected": "一九五九년",
+   "reason": "연도 표기 정리"
+  },
+  {
+   "ocr": "第十一回",
+   "corrected": "第十一回",
+   "reason": "원문 유지(교정 근거 약함) → 검토 후보"
+  },
+  {
+   "ocr": "Acupuncture",
+   "corrected": "Acupuncture",
+   "reason": "원문 유지(철자 오류 가능성 있으나 교정 근거 약함) → 검토 후보"
+  },
+  {
+   "ocr": "發",
+   "corrected": "發",
+   "reason": "줄바꿈으로 분리된 한자 정리"
+  },
+  {
+   "ocr": "渋한 論文",
+   "corrected": "論文",
+   "reason": "문맥상 불필요한 파편으로 판단"
+  },
+  {
+   "ocr": "에 金針記",
+   "corrected": "에",
+   "reason": "불필요한 파편 삭제"
+  },
+  {
+   "ocr": "證明했다\n다。",
+   "corrected": "證明했다。",
+   "reason": "줄바꿈 파편 정리"
+  },
+  {
+   "ocr": "郎 金針",
+   "corrected": "",
+   "reason": "불필요한 파편 삭제"
+  },
+  {
+   "ocr": "平技",
+   "corrected": "手法",
+   "reason": "문맥상 手技/手法의 오기로 판단"
+  },
+  {
+   "ocr": "이르킬",
+   "corrected": "일으킬",
+   "reason": "표준어 교정"
+  },
+  {
+   "ocr": "開하여",
+   "corrected": "關하여",
+   "reason": "문맥상 ‘關하여’의 오기로 판단"
+  },
+  {
+   "ocr": "1%\n用에 關되",
+   "corrected": "1% Procaine 注射가",
+   "reason": "줄바꿈·파편 정리 및 문맥 보완"
+  },
+  {
+   "ocr": "影響を",
+   "corrected": "影響",
+   "reason": "일본어 가나 불필요 파편 삭제"
+  },
+  {
+   "ocr": "書表一の方法에 依해서書表二를作成했다",
+   "corrected": "書表一의 方法에 依해서 書表二를 作成했다",
+   "reason": "띄어쓰기 및 한자 표기 정리"
+  },
+  {
+   "ocr": "皮内又は皮内皮下、皮下",
+   "corrected": "皮内 또는 皮内皮下, 皮下",
+   "reason": "일본어 ‘又は’를 한글로 정리하고 쉼표 정리"
+  },
+  {
+   "ocr": "各 inbalance되었던",
+   "corrected": "各 inbalance되었던",
+   "reason": "원문 유지(영어 imbalance의 오기 가능성 있으나 교정 근거 약함) → 검토 후보"
+  },
+  {
+   "ocr": "完全이",
+   "corrected": "完全히",
+   "reason": "부사형 교정"
+  },
+  {
+   "ocr": "보와서",
+   "corrected": "보아서",
+   "reason": "표준어 교정"
+  },
+  {
+   "ocr": "赤羽氏",
+   "corrected": "赤羽氏",
+   "reason": "원문 유지(인명 표기, 교정 근거 약함) → 검토 후보"
+  },
+  {
+   "ocr": "確實이",
+   "corrected": "確實히",
+   "reason": "부사형 교정"
+  },
+  {
+   "ocr": "如何률",
+   "corrected": "如何를",
+   "reason": "‘率/을’ 혼동으로 판단, 문맥상 ‘如何를’로 교정"
+  },
+  {
+   "ocr": "考察해보았다",
+   "corrected": "考察해 보았다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "Lti.",
+   "corrected": "男。",
+   "reason": "문맥상 성별 표기 '男'의 OCR 오독"
+  },
+  {
+   "ocr": "Wrist JointPain",
+   "corrected": "Wrist Joint Pain",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "全身榮養",
+   "corrected": "全身榮養",
+   "reason": "원문 유지(榮養은 栄養의 이체자 표기 가능), 교정 불필요 판단"
+  },
+  {
+   "ocr": "左手,麻關節",
+   "corrected": "左手 拇關節",
+   "reason": "쉼표 오독 및 '麻'는 '拇'의 오독으로 판단(문맥상 엄지 관절)"
+  },
+  {
+   "ocr": "莢狀突起(Proc. Styloid-\ncise)",
+   "corrected": "莢狀突起(Proc. Styloid-\nprocess)",
+   "reason": "'cise'는 'process'의 OCR 누락/오독"
+  },
+  {
+   "ocr": "血液檢具",
+   "corrected": "血液檢査",
+   "reason": "'具'는 '査'의 오독"
+  },
+  {
+   "ocr": "上側皮內注射",
+   "corrected": "上側 皮內注射",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "返復",
+   "corrected": "反覆",
+   "reason": "문맥상 '반복'의 한자 표기 교정"
+  },
+  {
+   "ocr": "壹週日",
+   "corrected": "壹週日",
+   "reason": "원문 유지(일주일의 한자 표기), 교정 불필요 판단"
+  },
+  {
+   "ocr": "補針을하여",
+   "corrected": "補針을 하여",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "痛症이減少",
+   "corrected": "痛症을 減少",
+   "reason": "조사 '을' 누락 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "減少시켰다 이作用",
+   "corrected": "減少시켰다 此作用",
+   "reason": "'이'는 '此'의 오독 가능성"
+  },
+  {
+   "ocr": "同時에",
+   "corrected": "同時에",
+   "reason": "원문 유지, 교정 불필요 판단"
+  },
+  {
+   "ocr": "反應點、壓痛點、過敏點等の患者",
+   "corrected": "反應點、壓痛點、過敏點 等의 患者",
+   "reason": "일본어 '等'의 혼용 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "治療を目的とする(補的役割)",
+   "corrected": "治療를 目的으로 한다(補的役割)",
+   "reason": "일본어 조사/동사 혼용 교정"
+  },
+  {
+   "ocr": "이역시一定한法則下에壓痛點으로나타난 나。",
+   "corrected": "이 亦是 一定한 法則下에 壓痛點으로 나타난다。",
+   "reason": "띄어쓰기 및 '나。'는 '나타난다。'의 OCR 단절/오독으로 판단"
+  },
+  {
+   "ocr": "痛症은俞穴俞穴에나타난",
+   "corrected": "痛症은 兪穴에, 兪穴에 나타난",
+   "reason": "중복 및 조사 누락 교정"
+  },
+  {
+   "ocr": "開心肺等",
+   "corrected": "心肺 等",
+   "reason": "'開'는 문맥상 불필요한 오기로 판단"
+  },
+  {
+   "ocr": "背部の俞穴",
+   "corrected": "背部의 兪穴",
+   "reason": "일본어 조사 'の' 교정"
+  },
+  {
+   "ocr": "Pro\ncaine",
+   "corrected": "Procaine",
+   "reason": "줄바꿈으로 인한 단어 분리 교정"
+  },
+  {
+   "ocr": "子骨頸部",
+   "corrected": "子骨 頸部",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "輕快해",
+   "corrected": "輕快해진다",
+   "reason": "문맥상 서술어 보완(OCR 단절 가능성)"
+  },
+  {
+   "ocr": "口腔\n內扁桃腺周圍",
+   "corrected": "口腔 內 扁桃腺 周圍",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "外耳殿",
+   "corrected": "外耳殿",
+   "reason": "원문 유지(판독 불명 가능성 있으나 교정 근거 약함), review_candidates에 기록"
+  },
+  {
+   "ocr": "其他口腔、鼻腔男女의。外陰部的",
+   "corrected": "其他 口腔、鼻腔、男女의 外陰部 等",
+   "reason": "문맥상 구두점/조사 오독 및 '的'은 '等'의 오독 가능성"
+  },
+  {
+   "ocr": "도한筋肉内 깊이腹腔内、肋腔内\n脊髓腔内",
+   "corrected": "또한 筋肉內 깊이, 腹腔內, 肋腔內, 脊髓腔內",
+   "reason": "'도한'은 '또한'의 오독, 띄어쓰기 및 쉼표 추가"
+  },
+  {
+   "ocr": "豫期\n以上의疾病의軽快",
+   "corrected": "豫期 以上의 疾病의 輕快",
+   "reason": "띄어쓰기 추가 및 일본어 'の' 교정"
+  },
+  {
+   "ocr": "上記の効果の主原因",
+   "corrected": "上記의 效果의 主原因",
+   "reason": "일본어 조사/한자 혼용 교정"
+  },
+  {
+   "ocr": "Gaslas Schbees",
+   "corrected": "Gaslas Schbees",
+   "reason": "원문 유지(인명 판독 불명), review_candidates에 기록"
+  },
+  {
+   "ocr": "Prof. Anna Asran (Rumania) Bafuropfel 弟子",
+   "corrected": "Prof. Anna Asran (Rumania), Bafuropfel 弟子",
+   "reason": "쉼표 누락 교정"
+  },
+  {
+   "ocr": "Dr. A. D. S e\nefransky(蘇)",
+   "corrected": "Dr. A. D. Seeefransky(蘇)",
+   "reason": "줄바꿈 및 띄어쓰기 오독 교정"
+  },
+  {
+   "ocr": "짓세류 도두푸(西獨)",
+   "corrected": "짓세류 도두푸(西獨)",
+   "reason": "원문 유지(인명 판독 불명), review_candidates에 기록"
+  },
+  {
+   "ocr": "Dr ferrlinando\nfukene",
+   "corrected": "Dr Ferrlinando\nFukene",
+   "reason": "대문자 표기 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "Asau\n治療法(W3)又は fukene 療法(Implesa)=H3+\nCaffein)",
+   "corrected": "Asau 治療法(W3) 또는 Fukene 療法(Implesa)=H3+\nCaffein)",
+   "reason": "일본어 '又は' 교정 및 대문자 표기"
+  },
+  {
+   "ocr": "Dr Fukene는",
+   "corrected": "Dr Fukene는",
+   "reason": "원문 유지, 교정 불필요 판단"
+  },
+  {
+   "ocr": "苦痛과 疾病의 原因인 刺戟의 focus를 찾\n기에",
+   "corrected": "苦痛과 疾病의 原因인 刺戟의 focus를 찾\n기에",
+   "reason": "원문 유지, 교정 불필요 판단"
+  },
+  {
+   "ocr": "三〇餘年經驗",
+   "corrected": "三〇餘年經驗",
+   "reason": "원문 유지, 교정 불필요 판단"
+  },
+  {
+   "ocr": "腺\n을 刺戟하여",
+   "corrected": "腺을 刺戟하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "扁桃腺又是虫\n齒",
+   "corrected": "扁桃腺 或은 蟲齒",
+   "reason": "'又是'는 '或은'의 오독, '虫'은 '蟲'의 이체자/오독 가능성"
+  },
+  {
+   "ocr": "針術學에서\n反應點、過敏點壓痛點에一致하다。",
+   "corrected": "針術學에서 反應點、過敏點, 壓痛點에 一致하다。",
+   "reason": "띄어쓰기 및 쉼표 추가"
+  },
+  {
+   "ocr": "Procaine療法の著効한効果は麻醉剤로써\n全身的局所으로上記한實驗과 같이補的\n役割에起因하는것이라 하겠다。",
+   "corrected": "Procaine 療法의 著効한 效果는 麻醉劑로써\n全身的 局所的으로 上記한 實驗과 같이 補的\n役割에 起因하는 것이라 하겠다。",
+   "reason": "일본어 조사/한자 혼용 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "11、",
+   "corrected": "2、",
+   "reason": "결론 항목 번호 오독 가능성('11'은 '2'의 오독으로 판단)"
+  },
+  {
+   "ocr": "扇所療法",
+   "corrected": "扇所療法",
+   "reason": "원문 유지(판독 불명), review_candidates에 기록"
+  },
+  {
+   "ocr": "Proacine",
+   "corrected": "Proacine",
+   "reason": "원문 유지, 판독 불확실"
+  },
+  {
+   "ocr": "治療的効 果",
+   "corrected": "治療的効果",
+   "reason": "공백 제거"
+  },
+  {
+   "ocr": "Procalcine 注射\n물使用하여",
+   "corrected": "Procalcine 注射를 使用하여",
+   "reason": "문맥상 조사 보충 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "確實な効果률보았다",
+   "corrected": "確實한 效果를 보았다",
+   "reason": "한자·한글 혼용 및 조사 교정"
+  },
+  {
+   "ocr": "疾病的刺戟",
+   "corrected": "疾病的刺戟",
+   "reason": "원문 유지, 刺戟은 刺激의 이체 가능성 있으나 원문 존중"
+  },
+  {
+   "ocr": "Inter-dermel",
+   "corrected": "Inter-dermal",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "Igpo",
+   "corrected": "Igpo",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "incridian",
+   "corrected": "incridian",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "Procalcin-L12",
+   "corrected": "Procalcin-L12",
+   "reason": "원문 유지, Procalcine과 표기 불일치하나 교정 보류"
+  },
+  {
+   "ocr": "Sann-\ninatra",
+   "corrected": "Sann-inatra",
+   "reason": "줄바꿈 병합"
+  },
+  {
+   "ocr": "Gastrisis",
+   "corrected": "Gastrisis",
+   "reason": "원문 유지, Gastritis 가능성 있으나 교정 보류"
+  },
+  {
+   "ocr": "D3r",
+   "corrected": "D3r",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "Tsienn)",
+   "corrected": "Tsienn)",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "intra-drmal",
+   "corrected": "intra-drmal",
+   "reason": "원문 유지, intra-dermal 가능성 있으나 교정 보류"
+  },
+  {
+   "ocr": "Neuralgy",
+   "corrected": "Neuralgy",
+   "reason": "원문 유지, Neuralgia 가능성 있으나 교정 보류"
+  },
+  {
+   "ocr": "Trae-luann",
+   "corrected": "Trae-luann",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "This is the first page of the document. It contains the main content of the text.",
+   "corrected": "This is the first page of the document. It contains the main content of the text.",
+   "reason": "OCR 메타데이터/주석으로 추정, 원문 위치 유지"
+  },
+  {
+   "ocr": "nseveal)",
+   "corrected": "nseveal)",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "ine Hypo→ nn-mann)",
+   "corrected": "ine Hypo→ nn-mann)",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "Nuralgy",
+   "corrected": "Nuralgy",
+   "reason": "원문 유지, Neuralgia 가능성 있으나 교정 보류"
+  },
+  {
+   "ocr": "insevearl",
+   "corrected": "insevearl",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "Chann-mann",
+   "corrected": "Chann-mann",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "道 曲",
+   "corrected": "道 曲",
+   "reason": "원문 유지, 서명/저자명 가능성 있으나 판독 불확실"
+  },
+  {
+   "ocr": "東別発報本",
+   "corrected": "東別発報本",
+   "reason": "원문 유지, 서명 가능성 있으나 판독 불확실"
+  },
+  {
+   "ocr": "論叡고",
+   "corrected": "論叡고",
+   "reason": "원문 유지, 論하고 가능성 있으나 교정 보류"
+  },
+  {
+   "ocr": "澤害",
+   "corrected": "澤害",
+   "reason": "원문 유지, 障害 등 가능성 있으나 교정 보류"
+  },
+  {
+   "ocr": "실사증",
+   "corrected": "실사증",
+   "reason": "원문 유지, 실사증 의미 불명"
+  },
+  {
+   "ocr": "電③",
+   "corrected": "電③",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "室典",
+   "corrected": "室典",
+   "reason": "원문 유지, 必典 등 가능성 있으나 교정 보류"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목부 EFFECT of BO (Addision) by",
+   "issue": "Addison인지 Addison 계열 인명/용어인지 확인 필요, ‘BO’의 의미도 확인 필요",
+   "detail": "원문에 ‘Addision’으로 표기되어 있어 Addison의 오기 가능성 있음"
+  },
+  {
+   "location": "제목부 XIII Internasionaler Kongrass fur Akupunctur",
+   "issue": "독일어 표기 및 Congress 철자 확인 필요",
+   "detail": "Internasionaler→Internationaler, Akupunctur→Akupunktur 가능성"
+  },
+  {
+   "location": "1. 針術學上(Ascutkulture)이와 虛(Empsin ess)",
+   "issue": "Ascutkulture와 Empsin ess의 원문 판독 불명",
+   "detail": "Akupunktur/Acupuncture 및 Emptiness 계열로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "Tonisinger / Fullness",
+   "issue": "Tonisinger가 Tonising인지, Fullness 표기가 원문 그대로인지 확인 필요",
+   "detail": "補瀉 관련 영어 표기 일관성 확인 필요"
+  },
+  {
+   "location": "SS)는 補 / 演者는 一 / 補와 濟 / 九五九년 / 第九回 등 파편",
+   "issue": "줄바꿈·열맞춤 과정에서 생긴 파편인지 원문 레이아웃 확인 필요",
+   "detail": "교정 시 삭제·정리했으나 원문상 의도적 표기일 가능성 배제 불가"
+  },
+  {
+   "location": "渋한 論文 / 에 金針記 / 郎 金針",
+   "issue": "문맥상 불필요한 파편으로 보았으나 원문 확인 필요",
+   "detail": "판독 오류인지, 원문상 특정 인용·주석인지 확인 필요"
+  },
+  {
+   "location": "平技에 따라",
+   "issue": "‘平技’가 手技/手法의 오기인지, 특정 용어인지 확인 필요",
+   "detail": "문맥상 手技 계열로 보았으나 원문 확인 필요"
+  },
+  {
+   "location": "開하여 / 1% 用에 關되",
+   "issue": "‘開하여’가 ‘關하여’의 오기인지, 1% 관련 구절이 잘린 것인지 확인 필요",
+   "detail": "줄바꿈으로 인한 누락 가능성 있음"
+  },
+  {
+   "location": "影響을 / 影響を",
+   "issue": "일본어 가나 ‘を’가 혼입된 원인 확인 필요",
+   "detail": "OCR 혼입 가능성 있으나 원문 인쇄 상태 확인 필요"
+  },
+  {
+   "location": "書表一/書表二, - %의 Procaine 注射",
+   "issue": "‘- %’가 1%의 오기인지, 특정 농도 표기인지 확인 필요",
+   "detail": "앞에서는 1%로 표기되어 있어 농도 표기 일관성 확인 필요"
+  },
+  {
+   "location": "皮内又は皮内皮下、皮下",
+   "issue": "‘又は’ 등 일본어 표기가 원문에 있는지 확인 필요",
+   "detail": "한글 논문 내 일본어 잔재 여부 확인 필요"
+  },
+  {
+   "location": "各 inbalance되었던",
+   "issue": "inbalance가 imbalance의 오기인지 원문 확인 필요",
+   "detail": "영어 표기 오류 가능성"
+  },
+  {
+   "location": "Dr Akabansche Sensibilisur Sprüeg (지열감도측정기)",
+   "issue": "기기명·인명 표기 정확성 확인 필요",
+   "detail": "Akabansche, Sensibilisur 등 철자 확인 필요"
+  },
+  {
+   "location": "赤羽氏의 測定器",
+   "issue": "‘赤羽’가 특정 인물/기기명인지 확인 필요",
+   "detail": "인명이라면 한자 표기 확인 필요"
+  },
+  {
+   "location": "如何를(如何률)",
+   "issue": "‘率/을’ 혼동 여부 및 원문 표기 확인 필요",
+   "detail": "문맥상 ‘如何를’로 보았으나 원문 확인 필요"
+  },
+  {
+   "location": "補와 濟 / 補와 瀉 반복 구간",
+   "issue": "‘濟’가 ‘瀉’의 오기인지, 다른 의미인지 확인 필요",
+   "detail": "補瀉 문맥상 瀉로 보았으나 원문 확인 필요"
+  },
+  {
+   "location": "脚注/헤더 ‘1-606’, 푸터 ‘- 6 -’",
+   "issue": "페이지·식별번호와 본문 관계 확인 필요",
+   "detail": "메타데이터와 지면 번호 정합성 확인 필요"
+  },
+  {
+   "location": "전체 한자·영문·독일어 혼용 표기",
+   "issue": "원문의 국한문 혼용 및 외래어 표기 일관성 확인 필요",
+   "detail": "특히 독일어 Congress 명칭과 영어 병기 부분 확인 필요"
+  },
+  {
+   "location": "page 2 상단, 환자 정보",
+   "issue": "'四五〇 Lti.'의 정확한 의미(연령/성별 표기) 불명확, 'Lti.'는 '男.'의 오독 가능성 있으나 확인 필요",
+   "detail": "원문 '四五〇 Lti.'가 연령인지 기타 정보인지 불분명"
+  },
+  {
+   "location": "page 2, 左手,麻關節",
+   "issue": "'麻關節'이 '拇關節(엄지관절)'의 오독인지, 또는 다른 관절 명칭인지 확인 필요",
+   "detail": "한의학/정형외과 문맥상 엄지 관절 가능성이 있으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, 莢狀突起(Proc. Styloid-cise)",
+   "issue": "'cise'는 'process'의 OCR 오류로 보이나 원문 인쇄 상태 확인 필요",
+   "detail": "해부학 용어상 'Styloid process'가 타당"
+  },
+  {
+   "location": "page 2, 血液檢具",
+   "issue": "'檢具'가 '檢査'의 오독인지 확인 필요",
+   "detail": "문맥상 혈액검사로 보는 것이 타당"
+  },
+  {
+   "location": "page 2, 過去에는 壓痛症이 甚한 部分에는 補하기 爲하여 皮内針 又는 補하기 爲한 補針",
+   "issue": "'又는'과 '補하기 爲한 補針' 표현이 중복/모호하여 원문 확인 필요",
+   "detail": "의미상 '또는' 계열의 표현일 가능성"
+  },
+  {
+   "location": "page 2, 演者는 이러한 反應點、壓痛點、過敏點等の患者에게",
+   "issue": "일본어 '等'이 혼용된 부분, 원문이 국한문 혼용인지 일본어 잔재인지 확인 필요",
+   "detail": "1960년대 국한문 혼용 논문에서 간혹 나타날 수 있으나 확인 필요"
+  },
+  {
+   "location": "page 2, 治療を目的とする(補的役割)",
+   "issue": "일본어 조사/동사 혼용('を目的とする')의 원문 여부 확인 필요",
+   "detail": "OCR 오류인지 원문 표기인지 검토 필요"
+  },
+  {
+   "location": "page 2, 壓痛點으로 나타난 나。",
+   "issue": "'나。'가 '나타난다。'의 단절/오독인지 확인 필요",
+   "detail": "문맥상 '나타난다'로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, 開心肺等에 疾患",
+   "issue": "'開'가 불필요한 오기인지, 특정 표현인지 확인 필요",
+   "detail": "문맥상 '心肺 等에 疾患'으로 보는 것이 자연스러움"
+  },
+  {
+   "location": "page 2, 外耳殿의 反應點",
+   "issue": "'外耳殿'이 '外耳道' 또는 다른 해부학 용어의 오독인지 확인 필요",
+   "detail": "Bachmann 박사 치료법과 관련된 반응점 위치 확인 필요"
+  },
+  {
+   "location": "page 2, 其他口腔、鼻腔男女의。外陰部的 一定한場所",
+   "issue": "구두점과 '的'의 오독 가능성, 원문 확인 필요",
+   "detail": "'男女의 外陰部 等 一定한 場所'로 추정"
+  },
+  {
+   "location": "page 2, 도한筋肉内 깊이腹腔内、肋腔内 脊髓腔内",
+   "issue": "'도한'이 '또한'의 오독인지, '근육내 깊이' 이후 쉼표 누락 등 원문 확인 필요",
+   "detail": "복강내, 늑강내, 척수강내 주사 부위 나열 부분"
+  },
+  {
+   "location": "page 2, 上記の効果の主原因은 麻醉剤로써의 人體内の全身的局所的補的役割에 基因하는것",
+   "issue": "일본어 조사/한자 혼용 및 문장 종결이 불완전해 보임, 원문 확인 필요",
+   "detail": "'基因하는 것'으로 끝나며 뒷문장 연결 확인 필요"
+  },
+  {
+   "location": "page 2, Gaslas Schbees 教授(German)",
+   "issue": "인명 'Gaslas Schbees'의 정확한 표기 및 실존 여부 확인 필요",
+   "detail": "Procaine 관련 초기 발견자 문헌 대조 필요"
+  },
+  {
+   "location": "page 2, Prof. Anna Asran (Rumania) Bafuropfel 弟子",
+   "issue": "'Bafuropfel'이 인명/기관명인지 불명확, 쉼표 누락 등 확인 필요",
+   "detail": "루마니아 교수 및 제자 관계 서술 부분"
+  },
+  {
+   "location": "page 2, Dr. A. D. Seeefransky(蘇)",
+   "issue": "'Seeefransky' 철자 및 '蘇' 표기의 정확성 확인 필요",
+   "detail": "소련 연구자 표기 가능성"
+  },
+  {
+   "location": "page 2, 짓세류 도두푸(西獨)의 Dr ferrlinando fukene",
+   "issue": "'짓세류 도두푸' 및 'Ferrlinando fukene' 인명 표기의 정확성 확인 필요",
+   "detail": "서독 의사명으로 추정되나 원문 대조 필요"
+  },
+  {
+   "location": "page 2, Asau 治療法(W3) 또는 fukene 療法(Implesa)=H3+ Caffein)",
+   "issue": "'Asau', 'Implesa', 'H3+Caffein' 등 약어/요법명 정확성 확인 필요",
+   "detail": "Fukene 요법 관련 문헌 대조 필요"
+  },
+  {
+   "location": "page 2, 扁桃腺又是虫齒 또는 全身의 手術創",
+   "issue": "'又是虫齒'가 '或은 蟲齒'의 오독인지 확인 필요",
+   "detail": "초점(focus) 탐색 부위 서술 부분"
+  },
+  {
+   "location": "page 2, 결론 2항 '扇所療法'",
+   "issue": "'扇所療法'이 '局所療法'의 오독인지, 특정 요법명인지 확인 필요",
+   "detail": "결론 항목 번호도 '11,'로 되어 있어 '2,'의 오독 가능성 있음"
+  },
+  {
+   "location": "三、壓痛點 過敏點、反應點等",
+   "issue": "壓痛點/過敏點/反應點 용어 및 쉼표 혼용 확인 필요",
+   "detail": "원문 부호와 한자 표기 일관성 검토"
+  },
+  {
+   "location": "Proacine / Procalcine / Procalcin",
+   "issue": "약물명 표기 불일치",
+   "detail": "Proacine, Procalcine, Procalcin 혼용, 정확한 약명 확인 필요"
+  },
+  {
+   "location": "書表 / 書表一二",
+   "issue": "표 제목 및 번호 판독",
+   "detail": "書表一二 의미 및 표 구성 확인 필요"
+  },
+  {
+   "location": "Group. Med. Method Pains",
+   "issue": "표 헤더 영문 판독",
+   "detail": "Med, Method, Pains 등 의미 및 원문 대응 확인"
+  },
+  {
+   "location": "B. \"InteJ-dermel & Igpo \"",
+   "issue": "오탈자 및 판독 불명",
+   "detail": "InteJ-dermel, Igpo 판독 재확인 필요"
+  },
+  {
+   "location": "1). 黃氏 67 → 診斷 Acute Coli sis",
+   "issue": "Acute Coli sis 띄어쓰기 및 진단명",
+   "detail": "Acute Colitis 여부 및 Der.-Dick-darm incridian 의미 확인"
+  },
+  {
+   "location": "2). 吳氏 62+ 診斷 Gastrisis Chromica",
+   "issue": "진단명 및 기호 판독",
+   "detail": "Gastrisis Chromica, D3r, Tsienn) 등 재확인 필요"
+  },
+  {
+   "location": "3). 出氏 41♀ 診断 Neuralgy(neck)",
+   "issue": "진단명 및 처방 표기",
+   "detail": "Neuralgy, Dr Lungen-M, #9Trae-luann 등 재확인 필요"
+  },
+  {
+   "location": "4). 楊氏 60δ 診斷 Nuralgy (insevearl)",
+   "issue": "진단명 및 기호 판독",
+   "detail": "Nuralgy, insevearl, nn-mann), #7Chann-mann 등 재확인 필요"
+  },
+  {
+   "location": "筆者 釜山 三世外科病院長",
+   "issue": "저자/병원 정보 표기",
+   "detail": "筆者 표기 위치와 본문 연관성 확인"
+  },
+  {
+   "location": "道 曲 / 東洋哲學原理로서 더듬어본 / 人間存在와 本質 / 韓東錫著",
+   "issue": "별도 서평/광고 문단 가능성",
+   "detail": "본문과의 구분 및 서명 정확성 확인 필요"
+  },
+  {
+   "location": "東別発報本 第100号",
+   "issue": "서명 및 호수 판독",
+   "detail": "東別発報本 의미 및 제100호 확인 필요"
+  },
+  {
+   "location": "[Unreadable] 값 600 원",
+   "issue": "가격 및 판독 불명 구간",
+   "detail": "도서 가격 표기 및 주변 정보 확인 필요"
+  },
+  {
+   "location": "本書는 總鄲에서 小兒期의 基礎的인 부분을 論叡고",
+   "issue": "서평 문장 판독",
+   "detail": "總鄲, 論叡고 등 한자 표기 재확인 필요"
+  },
+  {
+   "location": "乳兒의 실사증 비타민 缺乏症",
+   "issue": "실사증 의미 불명",
+   "detail": "실사증 용어 확인 필요"
+  },
+  {
+   "location": "壽文社 電③ 1612 ④ 4118 振替 서울 3539",
+   "issue": "출판사 연락처/振替 표기",
+   "detail": "電③, ④ 등 기호 및 번호 판독 재확인 필요"
+  },
+  {
+   "location": "4 40 面",
+   "issue": "면수 표기",
+   "detail": "4 40 面 의미 확인 필요"
+  },
+  {
+   "location": "서울看護學校·教務課長 朴 喜 楨 著",
+   "issue": "저자 및 소속 표기",
+   "detail": "서울看護學校 교무과장 표기 확인 필요"
+  },
+  {
+   "location": "高級模造 / 菊版洋裝",
+   "issue": "도서 형태 표기",
+   "detail": "高級模造, 菊版洋裝 의미 확인 필요"
+  },
+  {
+   "location": "[FOOTER] ____ 관련 주석",
+   "issue": "하단 라인 주석 처리",
+   "detail": "스타일 라인 주석을 본문에서 제외할지 여부 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 15.82,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T22:49:16.854937+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 95.39,
+   "usage": {
+    "prompt_tokens": 4369,
+    "completion_tokens": 10219,
+    "total_tokens": 14588
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 32.41,
+   "usage": {
+    "prompt_tokens": 3030,
+    "completion_tokens": 2152,
+    "total_tokens": 5182,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 12.4,
+   "usage": {
+    "prompt_tokens": 2721,
+    "completion_tokens": 1276,
+    "total_tokens": 3997,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 142.46,
+   "dialogue_elapsed_sec": 59.5
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_2_290/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_2_290/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_2_290/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_2_290/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_2_290/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_2_290/solar_scripts_raw.json",
+  "analysis": "working/1965_3_2_290/analysis.json",
+  "scripts": "working/1965_3_2_290/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1079,
+    "2": 1479,
+    "3": 956
+   },
+   "ocr_page_chars": {
+    "1": 1075,
+    "2": 1474,
+    "3": 953
+   },
+   "min_page_chars": 956,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 58,
+   "audio": {
+    "narration": {
+     "duration_sec": 104.71,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 628509
+    },
+    "dialogue": {
+     "duration_sec": 220.13,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1321005
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T22:55:25+09:00"
+ }
+}
