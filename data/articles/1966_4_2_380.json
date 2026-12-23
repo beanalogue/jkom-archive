@@ -1,0 +1,3961 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T06:05:35+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1966_4_2_380",
+  "number": "380",
+  "year": 1966,
+  "volume": 4,
+  "issue": 2,
+  "issue_month": "Feb 1966",
+  "title": "중풍론(완)",
+  "authors": "이병행",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba66022.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba66022.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=380",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 250739,
+  "sha256": "d7767620f915c98a02af90cd783e9bcdbe2c81a7dcb9666ecd16ae48258399fd",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.094,
+      "y1": 0.178,
+      "n_columns": 6
+     },
+     {
+      "band": 1,
+      "y0": 0.204,
+      "y1": 0.927,
+      "n_columns": 40
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.41,
+     "row_neighbors_avg": 23.67,
+     "element_tall_ratio": 0.022
+    }
+   },
+   "element_count": 48,
+   "word_count": 971
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.086,
+      "y1": 0.929,
+      "n_columns": 82
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 33.11,
+     "row_neighbors_avg": 27.24,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 84,
+   "word_count": 1253
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.08,
+      "y1": 0.924,
+      "n_columns": 51
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 32.05,
+     "row_neighbors_avg": 22.36,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 53,
+   "word_count": 1215
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.093,
+    0.041,
+    0.162,
+    0.057
+   ],
+   "word_count": 1,
+   "text": "2-198"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.114,
+    0.094,
+    0.141,
+    0.153
+   ],
+   "word_count": 4,
+   "text": "^臨床V"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "figure",
+   "bbox": [
+    0.188,
+    0.099,
+    0.255,
+    0.146
+   ],
+   "word_count": 1,
+   "text": "![image](/image/placeholder)\n- Figure Type: other\n- 점선 사각형 테두리 안에 큰 한자 '중'이 있는 작은 도형.\n- 中\n"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "figure",
+   "bbox": [
+    0.336,
+    0.099,
+    0.402,
+    0.146
+   ],
+   "word_count": 1,
+   "text": "![image](/image/placeholder)\n- Figure Type: other\n- 점선 사각형 테두리 안에 큰 한자 '風'이 들어간 작은 도형.\n- 風\n"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "figure",
+   "bbox": [
+    0.481,
+    0.099,
+    0.547,
+    0.146
+   ],
+   "word_count": 1,
+   "text": "![image](/image/placeholder)\n- Figure Type: other\n- 점선 사각형 테두리 안에 큰 한자 '論'이 들어간 작은 도형.\n- 論\n"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.11,
+    0.64,
+    0.133
+   ],
+   "word_count": 1,
+   "text": "(完)"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.156,
+    0.828,
+    0.178
+   ],
+   "word_count": 3,
+   "text": "李 炳 幸"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.07,
+    0.204,
+    0.212,
+    0.221
+   ],
+   "word_count": 5,
+   "text": "2. 風中心經不語"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.222,
+    0.477,
+    0.306
+   ],
+   "word_count": 63,
+   "text": "風中心經則 其證은 盖舌不語于 然이나 正傅(李常和著)에曰 若痰涎心竅하면 必神昏全不知人하고 或兼直視搖頭等證이나 盖心不受邪하나 受邪則殆하야 多不救요若胞絡(心胞絡)이 受邪則時昏時醒하고 或時自喜笑하며 多熱證也니라."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.309,
+    0.369,
+    0.326
+   ],
+   "word_count": 14,
+   "text": "가. 小續命湯去桂付加菖蒲(入門)"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.329,
+    0.317,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "나. 牛黃清心丸(方見東寶)"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.347,
+    0.228,
+    0.362
+   ],
+   "word_count": 6,
+   "text": "나. 神仙解語丹"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.365,
+    0.479,
+    0.414
+   ],
+   "word_count": 17,
+   "text": "白付子炮石菖蒲遠志天麻全虫羌活胆南星各一兩木香五錢右為末糊丸龍眼大每服一丸薄荷湯下食遠日再服(正傅李常和著)"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.087,
+    0.417,
+    0.22,
+    0.433
+   ],
+   "word_count": 6,
+   "text": ". 痰涎脾經不語"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.078,
+    0.435,
+    0.479,
+    0.469
+   ],
+   "word_count": 34,
+   "text": "若風痰이 聚于脾經則人事는 明白이나 唇緩而口角流涎하고 言語塞澁爲異(方藥正傳)"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.472,
+    0.281,
+    0.488
+   ],
+   "word_count": 10,
+   "text": "가. 加味導痰湯(入門)"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.492,
+    0.353,
+    0.508
+   ],
+   "word_count": 13,
+   "text": "導痰湯加菖蒲人蔘竹茹或芩連"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.073,
+    0.511,
+    0.238,
+    0.527
+   ],
+   "word_count": 8,
+   "text": "4. 風中心舌强不語"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.53,
+    0.36,
+    0.546
+   ],
+   "word_count": 15,
+   "text": "此證은 必亦舌強不語爲異(入門)"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.549,
+    0.475,
+    0.566
+   ],
+   "word_count": 19,
+   "text": "가. 資壽解語湯(治風中心脾舌強不語方見入門)"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.075,
+    0.57,
+    0.217,
+    0.587
+   ],
+   "word_count": 7,
+   "text": "5. 痰涎心回不語"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.589,
+    0.473,
+    0.621
+   ],
+   "word_count": 21,
+   "text": "方兼正傳에曰 痰涎心竅則時昏時醒하고 或時自笑喜니라."
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.625,
+    0.474,
+    0.66
+   ],
+   "word_count": 24,
+   "text": "가. 清神解語湯(治中風痰涎心竅言語塞澁或不省人事方見東寶)"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.665,
+    0.475,
+    0.73
+   ],
+   "word_count": 49,
+   "text": "나. 滌痰湯(醫方集解)治中風痰涎心竅舌強不語喾嘉言曰此證最急此藥最後有兩不相當之勢審其屬實用此湯調下牛黃丸審其屬虛用此湯調下二丹丸方皆見醫方集解."
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.076,
+    0.734,
+    0.307,
+    0.751
+   ],
+   "word_count": 13,
+   "text": "6. 中風舌强言語不正(入門)"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.755,
+    0.475,
+    0.791
+   ],
+   "word_count": 21,
+   "text": "가. 蝎稍二錢 赤伏苓一兩 薄荷二兩爲末酒調服二錢."
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.079,
+    0.795,
+    0.343,
+    0.811
+   ],
+   "word_count": 14,
+   "text": "7. 血虚氣虚腎虚及老人忽言不出"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.814,
+    0.281,
+    0.83
+   ],
+   "word_count": 10,
+   "text": "가. 加味六補湯(入門)"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.834,
+    0.336,
+    0.85
+   ],
+   "word_count": 12,
+   "text": "十全大補湯去桂加菖灌遠志"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.078,
+    0.854,
+    0.312,
+    0.871
+   ],
+   "word_count": 13,
+   "text": "8. 四肢無惡口喑語者(入門)"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.873,
+    0.48,
+    0.907
+   ],
+   "word_count": 24,
+   "text": "가. 古访風湯(治卒中口限喝斜言語塞涎四肢如故別無他苦。"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.909,
+    0.482,
+    0.926
+   ],
+   "word_count": 18,
+   "text": "防風 羌活各三錢 甘草一分 水煎入射香一釐"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.204,
+    0.593,
+    0.22
+   ],
+   "word_count": 2,
+   "text": "調服."
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.635,
+    0.224,
+    0.783,
+    0.24
+   ],
+   "word_count": 6,
+   "text": "第七項 手足탄환"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.244,
+    0.908,
+    0.281
+   ],
+   "word_count": 37,
+   "text": "左不遂曰澁이요 右不遂曰狭이니 有二因이라, 一曰因外邪而爲病在요 二曰因氣血虛而爲病着也."
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.512,
+    0.284,
+    0.651,
+    0.3
+   ],
+   "word_count": 6,
+   "text": "1. 因外邪爲탄환"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.304,
+    0.707,
+    0.32
+   ],
+   "word_count": 8,
+   "text": "(1) 同上初得未久在"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.324,
+    0.911,
+    0.398
+   ],
+   "word_count": 55,
+   "text": "入門에曰 凡風中府則肢澀가 廢요 又云中府者は多着四肢하여 面見五色하고 惡風하니宜用小續命湯疎風湯하야 風從微汗이라하니通因通用이是也라."
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.401,
+    0.77,
+    0.417
+   ],
+   "word_count": 12,
+   "text": "가. 加減續命湯(方見東寶)"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.421,
+    0.911,
+    0.456
+   ],
+   "word_count": 38,
+   "text": "나. 疎風湯(回春)治風中在府惡風寒拘急不仁先用此解表後用愈風湯調理而全方見東寶."
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.459,
+    0.728,
+    0.476
+   ],
+   "word_count": 9,
+   "text": "(2) 因外邪而為病久者"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.479,
+    0.913,
+    0.589
+   ],
+   "word_count": 84,
+   "text": "戴復爲이云하네 治風之法은 初得之하면即當 順氣나 及其久也하야는 即當活血이라야 久 患이悉去니 若先不順氣하고 即用烏付하며 又不活血하고 徒用防風天麻羌活輩屯 吾未見 其能治니 久在는 四物湯加活絡丹하면 正是 美哉저."
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.591,
+    0.77,
+    0.607
+   ],
+   "word_count": 12,
+   "text": "가. 四物湯合活絡丹(準繩)"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.611,
+    0.914,
+    0.684
+   ],
+   "word_count": 49,
+   "text": "卞活絡丹(治一切痛風筋脉拘蠻沉痛或時上沖川鳥炮草烏炮南星炮地龍培各一兩乳香沒藥各二錢二分 爲末酒糊丸 梧子大空心吞下二三十丸。"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.511,
+    0.69,
+    0.688,
+    0.706
+   ],
+   "word_count": 8,
+   "text": "2. 因內傷而爲탄환者"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.71,
+    0.708,
+    0.727
+   ],
+   "word_count": 8,
+   "text": "(1) 氣血虛而為痰痰"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.73,
+    0.915,
+    0.927
+   ],
+   "word_count": 175,
+   "text": "左不遂曰탄이요 右不遂曰疾이나 皆因氣血虛而痰火가流注也니 血虛則痰火가流注於左而爲難하고 氣虛則痰火가 流注於右而爲疾하니 急治則愈니 久則痰火가 鬱結而難治也요 間或痛在는 爲實하니 先以二陳省風之類로 治痰後에 防風通聖散瀉青丸으로瀉火하고 不痛者は爲虛하니 血虛者は 四物湯을 俱干汁炒過하야 加竹瀝干汁하고 濕痰에는少加付子하야行經하며 瘦人火動에는 加黃相하며 氣虛者は四君子湯이요 虛甚遺尿聲鼾睡者は 濃煮蓍耆하야 加付子干汁하며 勞傷者は 補中益氣湯에 加竹瀝하면 兼治右暁하고 痰盛者は 二"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.459,
+    0.938,
+    0.543,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 28 -"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.835,
+    0.053,
+    0.903,
+    0.068
+   ],
+   "word_count": 1,
+   "text": "2-199"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.086,
+    0.471,
+    0.102
+   ],
+   "word_count": 16,
+   "text": "陳湯에 加汁竹瀝하며 能食者七 換舟瀝하니"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.107,
+    0.326,
+    0.121
+   ],
+   "word_count": 11,
+   "text": "此는 丹溪雜病通治法也라."
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.096,
+    0.126,
+    0.342,
+    0.143
+   ],
+   "word_count": 12,
+   "text": "(2) 左半身不遂宜補血散痰火"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.147,
+    0.296,
+    0.163
+   ],
+   "word_count": 10,
+   "text": "가. 加味四物湯(丹心)"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.167,
+    0.474,
+    0.203
+   ],
+   "word_count": 20,
+   "text": "四物湯加竹瀝干汁桃仁紅花白芥子或少加防風羌活"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.207,
+    0.474,
+    0.223
+   ],
+   "word_count": 19,
+   "text": "나. 加減潤燥湯(回春) 治中風左半身不遂及"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.227,
+    0.474,
+    0.243
+   ],
+   "word_count": 18,
+   "text": "言語無力呵欠噴嚏面目口眼瞼斜目頭目眩"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.248,
+    0.474,
+    0.264
+   ],
+   "word_count": 19,
+   "text": "暈痰火戢盛筋骨時痛心悸手足不遂倍黃芩薄"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.268,
+    0.371,
+    0.283
+   ],
+   "word_count": 14,
+   "text": "桂足不遂倍黃栌牛膝方見回春."
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.287,
+    0.474,
+    0.303
+   ],
+   "word_count": 18,
+   "text": "다. 生血起發湯(百病錄) 治身未顫左半身"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.308,
+    0.319,
+    0.323
+   ],
+   "word_count": 11,
+   "text": "不遂言語塞澁口目流涎."
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.327,
+    0.474,
+    0.343
+   ],
+   "word_count": 18,
+   "text": "葭薮二兩 熟地一兩 山茱萸四錢 當歸一兩 白"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.348,
+    0.474,
+    0.364
+   ],
+   "word_count": 17,
+   "text": "茯苓五錢 白芥子五錢 水煎服一貼 言語外"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.368,
+    0.433,
+    0.383
+   ],
+   "word_count": 17,
+   "text": "清十貼而涎沫止 三十貼而不仁在愈矣."
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.096,
+    0.386,
+    0.385,
+    0.403
+   ],
+   "word_count": 15,
+   "text": "(5) 右半身不遂(宜補氣兼散痰火)"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.405,
+    0.314,
+    0.421
+   ],
+   "word_count": 11,
+   "text": "가. 加味四君子湯(丹心)"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.424,
+    0.43,
+    0.44
+   ],
+   "word_count": 16,
+   "text": "四君子湯 合二陳湯加竹瀝干汁白芥子"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.443,
+    0.474,
+    0.459
+   ],
+   "word_count": 19,
+   "text": "나. 祛風除濕湯(回春) 治中風右半身不遂及"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.463,
+    0.474,
+    0.479
+   ],
+   "word_count": 17,
+   "text": "手足癰疾筋骨疼痛身痛加干黃腳痛加牛膝防"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.483,
+    0.292,
+    0.498
+   ],
+   "word_count": 9,
+   "text": "己威靈仙方見 東寶."
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.502,
+    0.474,
+    0.518
+   ],
+   "word_count": 19,
+   "text": "다. 至仁丹(百病錄) 治人未猝倒而右身不仁"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.522,
+    0.277,
+    0.537
+   ],
+   "word_count": 8,
+   "text": "言語塞澁口中流涎"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.541,
+    0.474,
+    0.557
+   ],
+   "word_count": 15,
+   "text": "人蔘 白朮 黃耆各一兩 白茯苓 半夏 薏苡"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.561,
+    0.474,
+    0.577
+   ],
+   "word_count": 17,
+   "text": "仁各三錢 肉桂二錢 甘草一錢 一服而 言語"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.581,
+    0.474,
+    0.597
+   ],
+   "word_count": 18,
+   "text": "清 再服而涎沫止 十服而不仁愈(汝無熱在"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.599,
+    0.181,
+    0.614
+   ],
+   "word_count": 3,
+   "text": "可用)"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.098,
+    0.618,
+    0.236,
+    0.635
+   ],
+   "word_count": 6,
+   "text": "(4) 右痰有熱者"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.637,
+    0.474,
+    0.653
+   ],
+   "word_count": 19,
+   "text": "左癰者七 或有熱者七도 加減潤燥及生血起發"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.657,
+    0.474,
+    0.673
+   ],
+   "word_count": 19,
+   "text": "湯等이俱清補之劑故至 不必別他方也七 右痰"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.677,
+    0.474,
+    0.693
+   ],
+   "word_count": 17,
+   "text": "者七 諸書에 謂氣虛 舉皆熱劑故至 右痰有"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.697,
+    0.425,
+    0.712
+   ],
+   "word_count": 17,
+   "text": "熱者七 不敢劑故至 引回春書方而用七."
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.715,
+    0.474,
+    0.731
+   ],
+   "word_count": 19,
+   "text": "가. 奪命還其丹(回春) 治中風半身不遂手足"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.735,
+    0.474,
+    0.751
+   ],
+   "word_count": 13,
+   "text": "干痰口疼瞼斜言語塞澁一切中風痰火氣鬱濕"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.755,
+    0.474,
+    0.771
+   ],
+   "word_count": 18,
+   "text": "熱眼痛驚癥之疾이나中風手足癰痰口眼瞼斜"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.775,
+    0.474,
+    0.791
+   ],
+   "word_count": 18,
+   "text": "語澁等症에 属氣血虛而火盛者의 宜清補之"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.795,
+    0.197,
+    0.81
+   ],
+   "word_count": 4,
+   "text": "削也七."
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.813,
+    0.474,
+    0.829
+   ],
+   "word_count": 16,
+   "text": "當歸 酒洗一兩 川芎五錢 白芍 酒洗一兩"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.833,
+    0.474,
+    0.849
+   ],
+   "word_count": 17,
+   "text": "熟地五錢 生地五錢 人蔘七錢 白朮七錢半"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.853,
+    0.474,
+    0.869
+   ],
+   "word_count": 17,
+   "text": "陳皮 去白五錢 白茯苓一兩 干蠶炒五錢 菴"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.873,
+    0.474,
+    0.889
+   ],
+   "word_count": 17,
+   "text": "活一兩半 吉更一兩 木香五錢 官桂五錢 全"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.893,
+    0.474,
+    0.909
+   ],
+   "word_count": 17,
+   "text": "虫五錢 天麻七錢 半防風一兩 半夏只角 各"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.913,
+    0.474,
+    0.929
+   ],
+   "word_count": 17,
+   "text": "一兩 獨活 古本各七錢半細辛三錢 薄荷一"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.086,
+    0.905,
+    0.102
+   ],
+   "word_count": 16,
+   "text": "兩 甘菊五錢 知母 石吉 柴胡各一兩 黃芩"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.107,
+    0.905,
+    0.123
+   ],
+   "word_count": 16,
+   "text": "黃連 地骨 皮藁 荊子各五錢 兎糸子 酒製"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.127,
+    0.905,
+    0.143
+   ],
+   "word_count": 16,
+   "text": "七錢半 小茴 酒灸一兩 杜沖 酒炒一兩 麻"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.147,
+    0.905,
+    0.163
+   ],
+   "word_count": 17,
+   "text": "黃一兩 蛤개 稻灸一對 甘草一兩 右三十七"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.167,
+    0.905,
+    0.183
+   ],
+   "word_count": 19,
+   "text": "味為末煉蜜丸彈子大金箔為衣每服一丸紐噎"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.187,
+    0.646,
+    0.202
+   ],
+   "word_count": 5,
+   "text": "茶酒吞下."
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.529,
+    0.204,
+    0.825,
+    0.221
+   ],
+   "word_count": 14,
+   "text": "(5) 左右難痰(此七 氣血俱虛故也)"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.224,
+    0.907,
+    0.257
+   ],
+   "word_count": 25,
+   "text": "가. 加味大補湯(東寶) 治左右癰痰氣血太虛 方見(東寶)"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.529,
+    0.261,
+    0.907,
+    0.278
+   ],
+   "word_count": 20,
+   "text": "(6) 中風只手足顫曳者(口舌無恙手足顫洩者)"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.28,
+    0.907,
+    0.316
+   ],
+   "word_count": 22,
+   "text": "가. 大省風湯(入門) 中風痰涎壅盛口眼瞼斜半身不遂."
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.32,
+    0.905,
+    0.336
+   ],
+   "word_count": 16,
+   "text": "防風 生半夏各一兩 甘草 生川烏 生南星"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.34,
+    0.905,
+    0.356
+   ],
+   "word_count": 17,
+   "text": "白付子 木香各五錢 全虫二兩 每五錢 干十"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.36,
+    0.905,
+    0.376
+   ],
+   "word_count": 20,
+   "text": "片熱服(大省風湯加入蔘沒藥等分水煎熱服)"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.547,
+    0.38,
+    0.853,
+    0.396
+   ],
+   "word_count": 16,
+   "text": "나. 星付散(東寶) 治中風只手足顫曳"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.399,
+    0.905,
+    0.415
+   ],
+   "word_count": 15,
+   "text": "南星 半夏 並干製 人蔘 付子 白朮 川烏"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.419,
+    0.905,
+    0.435
+   ],
+   "word_count": 17,
+   "text": "白茯苓 白干蠶各一錢 沒藥五分 酒水 各半"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.439,
+    0.706,
+    0.455
+   ],
+   "word_count": 8,
+   "text": "盃 煎服得汗為度."
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.547,
+    0.458,
+    0.907,
+    0.494
+   ],
+   "word_count": 19,
+   "text": "다. 鳥龍丹(東寶) 治中風 口眼 喝斜手足顫曳言語塞澁神眼昏驍."
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.497,
+    0.905,
+    0.513
+   ],
+   "word_count": 18,
+   "text": "川烏生去皮臍五靈脂各二兩 右為未入龍腦"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.517,
+    0.905,
+    0.533
+   ],
+   "word_count": 19,
+   "text": "射香和勻滴水丸如彈子大每一丸先以干汁研"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.537,
+    0.905,
+    0.553
+   ],
+   "word_count": 18,
+   "text": "化次日煖酒調服 一日兩服 五七丸便覺平移"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.557,
+    0.733,
+    0.573
+   ],
+   "word_count": 10,
+   "text": "足步十丸可以自梳頭."
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.547,
+    0.575,
+    0.693,
+    0.592
+   ],
+   "word_count": 8,
+   "text": "라. 俗方先(病者)"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.595,
+    0.824,
+    0.611
+   ],
+   "word_count": 15,
+   "text": "鶏一首去毛足內臟地龍三兩熱服."
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.615,
+    0.868,
+    0.631
+   ],
+   "word_count": 16,
+   "text": "不久者七 一服 即止久在七 多服為好."
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.51,
+    0.637,
+    0.668,
+    0.653
+   ],
+   "word_count": 7,
+   "text": "3. 中風탄환疼痛者"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.656,
+    0.905,
+    0.672
+   ],
+   "word_count": 20,
+   "text": "中風疼痛. 天台散(東寶治中風癰寒疼痛者 鳥"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.676,
+    0.905,
+    0.692
+   ],
+   "word_count": 17,
+   "text": "藥 陳皮 麻黃 川芎 只角 白干吉更 白芷乾干"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.696,
+    0.905,
+    0.712
+   ],
+   "word_count": 17,
+   "text": "防風 羌活 天龍 當歸 續斷 成靈 仙甘草各六"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.716,
+    0.905,
+    0.732
+   ],
+   "word_count": 18,
+   "text": "分 乳沒 射香各三分 右挫作一貼 水煎入乳沒"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.736,
+    0.68,
+    0.752
+   ],
+   "word_count": 8,
+   "text": "射三味細末調服."
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.509,
+    0.754,
+    0.65,
+    0.77
+   ],
+   "word_count": 7,
+   "text": "4. 惟身體不遂者"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.773,
+    0.905,
+    0.789
+   ],
+   "word_count": 20,
+   "text": "가. 地仙丹(入門) 治腎氣虛忽風濕流注膝脚末"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.793,
+    0.905,
+    0.809
+   ],
+   "word_count": 20,
+   "text": "痛步履無力精神耗散兼治五勞七傷 方見入門."
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.509,
+    0.813,
+    0.738,
+    0.829
+   ],
+   "word_count": 12,
+   "text": "5. 中風屬風寒而風誤作中風"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.832,
+    0.905,
+    0.848
+   ],
+   "word_count": 17,
+   "text": "此病은 痺風及麻木에屬하나 一般이 中風으로"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.852,
+    0.905,
+    0.868
+   ],
+   "word_count": 14,
+   "text": "誤認하기쉬운故로 並記하나. 詳細點은 痺風"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.872,
+    0.68,
+    0.888
+   ],
+   "word_count": 4,
+   "text": "에서說明하기로함."
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.529,
+    0.892,
+    0.766,
+    0.909
+   ],
+   "word_count": 12,
+   "text": "(1) 兩手及面麻木(百病錄)"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.547,
+    0.913,
+    0.819,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "가. 助陽通氣湯(氣虛而不能運化)"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.452,
+    0.941,
+    0.535,
+    0.954
+   ],
+   "word_count": 4,
+   "text": "- 2 9 -"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.125,
+    0.046,
+    0.194,
+    0.06
+   ],
+   "word_count": 1,
+   "text": "2-200"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.083,
+    0.493,
+    0.171
+   ],
+   "word_count": 59,
+   "text": "白朮 黃耆 葳艷各五錢 人蓼 當歸 茯苓 各三錢 烏藥 麥門冬 天花粉各二錢 防風五分 木香二分 付子二分 二貼則 解平之麻 再服二貼而 面之麻木亦解 又服二貼則 不再發氣旺而血行 又何麻木之有行."
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.113,
+    0.176,
+    0.235,
+    0.191
+   ],
+   "word_count": 5,
+   "text": "(2) 手足麻木"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.13,
+    0.194,
+    0.495,
+    0.226
+   ],
+   "word_count": 19,
+   "text": "가. 釋麻湯(百病錄)平居無恙只覺手足麻木尙無口眼唄斜等證."
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.228,
+    0.493,
+    0.292
+   ],
+   "word_count": 45,
+   "text": "此病은 因氣虛나 然이나 蓋氣一虛 即不能化痰하야 痰聚合胸中而氣亦不能通於手足故也라 治法은 補氣之中而值以消痰之味則得之矣라."
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.296,
+    0.492,
+    0.343
+   ],
+   "word_count": 32,
+   "text": "當歸 黃耆 茯苓 白朮各三錢 人蔘 半夏 白芥子 陳皮各一錢 甘草五分 付子一分 四貼而手足不麻."
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.113,
+    0.348,
+    0.234,
+    0.363
+   ],
+   "word_count": 5,
+   "text": "(3) 遍身麻木"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.13,
+    0.367,
+    0.493,
+    0.415
+   ],
+   "word_count": 36,
+   "text": "가. 解導湯(百病錄)治邁身麻木而身又不顫 茯苓似中風然補氣血之中而化之祛風祛痰之 藥則氣血不傷而風又易散也。"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.419,
+    0.492,
+    0.466
+   ],
+   "word_count": 43,
+   "text": "黃耆 葳艷各一兩 當歸 人蓼 白芍 白朮 熟地各五錢 天花粉 茶凡各三錢 付子 羌活各一錢 四貼身知痛 二十貼全愈."
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.113,
+    0.469,
+    0.252,
+    0.485
+   ],
+   "word_count": 6,
+   "text": "(4) 兩腳腿麻木"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.13,
+    0.488,
+    0.47,
+    0.504
+   ],
+   "word_count": 18,
+   "text": "가. 導氣湯(入門)治兩腿麻木 方見入門."
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.219,
+    0.511,
+    0.369,
+    0.527
+   ],
+   "word_count": 7,
+   "text": "第八項 痰延冬盛"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.094,
+    0.531,
+    0.252,
+    0.547
+   ],
+   "word_count": 8,
+   "text": "1. 中風者生痰之理"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.551,
+    0.492,
+    0.631
+   ],
+   "word_count": 78,
+   "text": "得效에日 凡人的 骨節엔 皆有涎하야 所以로轉動滑利하나 中風則涎이上 潮하야 咽痰中이 套響音하니 以藥壓下하야 涎이 再歸骨節이可也요 不可大吐니 出時는 間有快意니 非久에枯了手足하니 不可不戒니라."
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.092,
+    0.635,
+    0.215,
+    0.65
+   ],
+   "word_count": 6,
+   "text": "2. 中風治痰法"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.113,
+    0.656,
+    0.251,
+    0.671
+   ],
+   "word_count": 6,
+   "text": "(1) 治痰之大法"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.675,
+    0.49,
+    0.741
+   ],
+   "word_count": 63,
+   "text": "風病은 皆痰爲患故로 治以開闢化痰爲先이나 急則祛風하고 緩則順氣하며 久則活血하야 如眞氣가漸復하면 痰飲이 漸消나 尚有風邪가未退하면 羌活愈風湯으로 調之니라.(入門)"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.113,
+    0.744,
+    0.234,
+    0.759
+   ],
+   "word_count": 5,
+   "text": "(2) 初中痰飲"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.765,
+    0.488,
+    0.797
+   ],
+   "word_count": 25,
+   "text": "邪中痰飲이 壅盛은 當先吐之하고 吐後에用他藥이니라.(吐法見上)"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.111,
+    0.803,
+    0.214,
+    0.819
+   ],
+   "word_count": 3,
+   "text": "(3) 通 治"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.821,
+    0.453,
+    0.837
+   ],
+   "word_count": 17,
+   "text": "가. 導痰湯(東寶)治中風痰盛語澁眩暈"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.145,
+    0.842,
+    0.488,
+    0.874
+   ],
+   "word_count": 19,
+   "text": "半夏二錢 南星炮 陳皮 只角 赤荻 甘草 各一錢."
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.876,
+    0.488,
+    0.924
+   ],
+   "word_count": 48,
+   "text": "나. 順氣導痰湯 (導痰湯 加香付 鳥藥 沉香 木香 入門에曰 古法에 順氣爲先하고 分導 次之나 然이나 氣升屬火하니 因氣動者는"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.08,
+    0.796,
+    0.095
+   ],
+   "word_count": 11,
+   "text": "曰痰氣라 痰氣者에宜之요."
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.097,
+    0.826,
+    0.112
+   ],
+   "word_count": 14,
+   "text": "다. 清熱導痰湯(導痰湯加芩連)"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.113,
+    0.885,
+    0.128
+   ],
+   "word_count": 16,
+   "text": "痰因火動者曰痰火以痰火者에 宜之요."
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.132,
+    0.863,
+    0.147
+   ],
+   "word_count": 15,
+   "text": "라'祛風導痰湯(本方加 羌活 白朮)"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.149,
+    0.925,
+    0.18
+   ],
+   "word_count": 31,
+   "text": "此方은 風痰者에 宜之나 風痰은 外感賊邪 커나 或腎水木動하여 內風鬱熱故也니라."
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.565,
+    0.181,
+    0.925,
+    0.245
+   ],
+   "word_count": 57,
+   "text": "다. 寧神導湯 (本方加 遠志 菖蒲 芩連 朱砂 七笛이 痰歸咽喉하면 多胸脇이 瘖滿하니 名曰氣痰이라 迷於心하면 多征仲顛狂夢寐奇生하니 此方이宜之니라."
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.547,
+    0.247,
+    0.845,
+    0.263
+   ],
+   "word_count": 15,
+   "text": "(4) 卒中風痰盛舌失不省脉沉無熱者"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.563,
+    0.267,
+    0.925,
+    0.299
+   ],
+   "word_count": 27,
+   "text": "가. 三生飲(東寶)治卒中風痰塞昏失不省脉沉無熱者(方見東寶)"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.565,
+    0.302,
+    0.925,
+    0.333
+   ],
+   "word_count": 20,
+   "text": "나. 括生飲(東寶)治卒中不省無熱者(方見東寶)"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.547,
+    0.336,
+    0.796,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "(5) 中風痰盛不能言語有熱者."
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.563,
+    0.354,
+    0.923,
+    0.385
+   ],
+   "word_count": 28,
+   "text": "가. 加減導痰湯(東寶)治中風痰盛不能言語有熱者(方見東寶)"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.565,
+    0.389,
+    0.922,
+    0.42
+   ],
+   "word_count": 22,
+   "text": "나. 中風湯(東寶)治卒中風不省有熱者(方見東寶)"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.565,
+    0.424,
+    0.825,
+    0.44
+   ],
+   "word_count": 14,
+   "text": "다. 加味白虎湯(吳錫黃中風論)"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.445,
+    0.733,
+    0.461
+   ],
+   "word_count": 9,
+   "text": "白虎湯加甘菜生地."
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.547,
+    0.465,
+    0.724,
+    0.479
+   ],
+   "word_count": 8,
+   "text": "(6) 中風痰盛厥冶者."
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.563,
+    0.481,
+    0.924,
+    0.512
+   ],
+   "word_count": 30,
+   "text": "가. 三生飲 )吳錫黃)治中風卒然舌慣不省人 日痰涎壅盛言語寒澁等證."
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.58,
+    0.513,
+    0.924,
+    0.549
+   ],
+   "word_count": 27,
+   "text": "生南星一兩 生川鳥 生付子 各五錢 木香一 錢 每服一兩 加人蔘一兩"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.633,
+    0.554,
+    0.816,
+    0.569
+   ],
+   "word_count": 10,
+   "text": "第九項 高血壓(愚按)"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.574,
+    0.922,
+    0.621
+   ],
+   "word_count": 38,
+   "text": "此病은 上述한 바와 如히 五志之火가 亢極한 매 腎水가 難制하야 上升而入腦故也니 治法은如 下함."
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.625,
+    0.923,
+    0.658
+   ],
+   "word_count": 34,
+   "text": "1. 血熱故豆 宜用匹物湯이나 川芎이 助上升故豆 四順清凉飲으로伐之하고 加生地為君하고"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.66,
+    0.923,
+    0.692
+   ],
+   "word_count": 19,
+   "text": "2. 濾火之策으로 石古 桅子 黃連 黃芩 知母로 爲使."
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.696,
+    0.922,
+    0.727
+   ],
+   "word_count": 29,
+   "text": "3. 所飲血者는 血爲氣配故豆 氣行則行하고 氣滯則血凝의原理以烏藥木香으로爲佐."
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.729,
+    0.921,
+    0.744
+   ],
+   "word_count": 19,
+   "text": "4. 上升之氣을 便下行故豆 以牛膝防己豆爲臣."
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.746,
+    0.769,
+    0.759
+   ],
+   "word_count": 10,
+   "text": "5. 古本으로使引하니 爲使."
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.761,
+    0.837,
+    0.775
+   ],
+   "word_count": 16,
+   "text": "6. 通經絡為主豆 以竹瀝干汁各一匙."
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.777,
+    0.878,
+    0.792
+   ],
+   "word_count": 18,
+   "text": "7. 處方名 凉血引下湯(愚按但重在用之)"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.793,
+    0.922,
+    0.859
+   ],
+   "word_count": 58,
+   "text": "生地三錢 當赤芍 大黃 甘草 牛蒡 遠志 黃柏 各一錢 破古紙 石古 黃芩 黃連龍腦 桅子各五分 鳥藥 木香 古本 防己各七分 水煎 加竹瀝汁各一匙調服."
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.863,
+    0.922,
+    0.896
+   ],
+   "word_count": 32,
+   "text": "(註) 木香은 得黃芩하야 下氣故豆加之하고 征仲故豆加遠志나 又加麥冬無妨."
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.898,
+    0.816,
+    0.922
+   ],
+   "word_count": 18,
+   "text": "(筆者=宣和堂 漢醫院長\n서울鍾路區明倫洞3가2~19)"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.467,
+    0.935,
+    0.55,
+    0.949
+   ],
+   "word_count": 4,
+   "text": "- 3 0 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "2-198\n\n## ^臨床V\n\n![image](/image/placeholder)\n- Figure Type: other\n- 점선 사각형 테두리 안에 큰 한자 '중'이 있는 작은 도형.\n- 中\n\n\n![image](/image/placeholder)\n- Figure Type: other\n- 점선 사각형 테두리 안에 큰 한자 '風'이 들어간 작은 도형.\n- 風\n\n\n![image](/image/placeholder)\n- Figure Type: other\n- 점선 사각형 테두리 안에 큰 한자 '論'이 들어간 작은 도형.\n- 論\n\n\n(完)\n\n李 炳 幸\n\n## 2. 風中心經不語\n\n風中心經則 其證은 盖舌不語于 然이나 正傅(李常和著)에曰 若痰涎心竅하면 必神昏全不知人하고 或兼直視搖頭等證이나 盖心不受邪하나 受邪則殆하야 多不救요若胞絡(心胞絡)이 受邪則時昏時醒하고 或時自喜笑하며 多熱證也니라.\n\n가. 小續命湯去桂付加菖蒲(入門)\n\n나. 牛黃清心丸(方見東寶)\n\n나. 神仙解語丹\n\n白付子炮石菖蒲遠志天麻全虫羌活胆南星各一兩木香五錢右為末糊丸龍眼大每服一丸薄荷湯下食遠日再服(正傅李常和著)\n\n## . 痰涎脾經不語\n\n若風痰이 聚于脾經則人事는 明白이나 唇緩而口角流涎하고 言語塞澁爲異(方藥正傳)\n\n가. 加味導痰湯(入門)\n\n導痰湯加菖蒲人蔘竹茹或芩連\n\n## 4. 風中心舌强不語\n\n此證은 必亦舌強不語爲異(入門)\n\n가. 資壽解語湯(治風中心脾舌強不語方見入門)\n\n## 5. 痰涎心回不語\n\n方兼正傳에曰 痰涎心竅則時昏時醒하고 或時自笑喜니라.\n\n가. 清神解語湯(治中風痰涎心竅言語塞澁或不省人事方見東寶)\n\n나. 滌痰湯(醫方集解)治中風痰涎心竅舌強不語喾嘉言曰此證最急此藥最後有兩不相當之勢審其屬實用此湯調下牛黃丸審其屬虛用此湯調下二丹丸方皆見醫方集解.\n\n## 6. 中風舌强言語不正(入門)\n\n가. 蝎稍二錢 赤伏苓一兩 薄荷二兩爲末酒調服二錢.\n\n## 7. 血虚氣虚腎虚及老人忽言不出\n\n가. 加味六補湯(入門)\n\n十全大補湯去桂加菖灌遠志\n\n## 8. 四肢無惡口喑語者(入門)\n\n가. 古访風湯(治卒中口限喝斜言語塞涎四肢如故別無他苦。\n\n防風 羌活各三錢 甘草一分 水煎入射香一釐\n\n調服.\n\n## 第七項 手足탄환\n\n左不遂曰澁이요 右不遂曰狭이니 有二因이라, 一曰因外邪而爲病在요 二曰因氣血虛而爲病着也.\n\n## 1. 因外邪爲탄환\n\n(1) 同上初得未久在\n\n入門에曰 凡風中府則肢澀가 廢요 又云中府者は多着四肢하여 面見五色하고 惡風하니宜用小續命湯疎風湯하야 風從微汗이라하니通因通用이是也라.\n\n가. 加減續命湯(方見東寶)\n\n나. 疎風湯(回春)治風中在府惡風寒拘急不仁先用此解表後用愈風湯調理而全方見東寶.\n\n(2) 因外邪而為病久者\n\n戴復爲이云하네 治風之法은 初得之하면即當 順氣나 及其久也하야는 即當活血이라야 久 患이悉去니 若先不順氣하고 即用烏付하며 又不活血하고 徒用防風天麻羌活輩屯 吾未見 其能治니 久在는 四物湯加活絡丹하면 正是 美哉저.\n\n가. 四物湯合活絡丹(準繩)\n\n卞活絡丹(治一切痛風筋脉拘蠻沉痛或時上沖川鳥炮草烏炮南星炮地龍培各一兩乳香沒藥各二錢二分 爲末酒糊丸 梧子大空心吞下二三十丸。\n\n## 2. 因內傷而爲탄환者\n\n(1) 氣血虛而為痰痰\n\n左不遂曰탄이요 右不遂曰疾이나 皆因氣血虛而痰火가流注也니 血虛則痰火가流注於左而爲難하고 氣虛則痰火가 流注於右而爲疾하니 急治則愈니 久則痰火가 鬱結而難治也요 間或痛在는 爲實하니 先以二陳省風之類로 治痰後에 防風通聖散瀉青丸으로瀉火하고 不痛者は爲虛하니 血虛者は 四物湯을 俱干汁炒過하야 加竹瀝干汁하고 濕痰에는少加付子하야行經하며 瘦人火動에는 加黃相하며 氣虛者は四君子湯이요 虛甚遺尿聲鼾睡者は 濃煮蓍耆하야 加付子干汁하며 勞傷者は 補中益氣湯에 加竹瀝하면 兼治右暁하고 痰盛者は 二\n\n**- 28 -**\n\n2-199\n\n陳湯에 加汁竹瀝하며 能食者七 換舟瀝하니\n\n此는 丹溪雜病通治法也라.\n\n### (2) 左半身不遂宜補血散痰火\n\n가. 加味四物湯(丹心)\n\n四物湯加竹瀝干汁桃仁紅花白芥子或少加防風羌活\n\n나. 加減潤燥湯(回春) 治中風左半身不遂及\n\n言語無力呵欠噴嚏面目口眼瞼斜目頭目眩\n\n暈痰火戢盛筋骨時痛心悸手足不遂倍黃芩薄\n\n桂足不遂倍黃栌牛膝方見回春.\n\n다. 生血起發湯(百病錄) 治身未顫左半身\n\n不遂言語塞澁口目流涎.\n\n葭薮二兩 熟地一兩 山茱萸四錢 當歸一兩 白\n\n茯苓五錢 白芥子五錢 水煎服一貼 言語外\n\n清十貼而涎沫止 三十貼而不仁在愈矣.\n\n### (5) 右半身不遂(宜補氣兼散痰火)\n\n가. 加味四君子湯(丹心)\n\n四君子湯 合二陳湯加竹瀝干汁白芥子\n\n나. 祛風除濕湯(回春) 治中風右半身不遂及\n\n手足癰疾筋骨疼痛身痛加干黃腳痛加牛膝防\n\n己威靈仙方見 東寶.\n\n다. 至仁丹(百病錄) 治人未猝倒而右身不仁\n\n言語塞澁口中流涎\n\n人蔘 白朮 黃耆各一兩 白茯苓 半夏 薏苡\n\n仁各三錢 肉桂二錢 甘草一錢 一服而 言語\n\n清 再服而涎沫止 十服而不仁愈(汝無熱在\n\n可用)\n\n### (4) 右痰有熱者\n\n左癰者七 或有熱者七도 加減潤燥及生血起發\n\n湯等이俱清補之劑故至 不必別他方也七 右痰\n\n者七 諸書에 謂氣虛 舉皆熱劑故至 右痰有\n\n熱者七 不敢劑故至 引回春書方而用七.\n\n가. 奪命還其丹(回春) 治中風半身不遂手足\n\n干痰口疼瞼斜言語塞澁一切中風痰火氣鬱濕\n\n熱眼痛驚癥之疾이나中風手足癰痰口眼瞼斜\n\n語澁等症에 属氣血虛而火盛者의 宜清補之\n\n削也七.\n\n當歸 酒洗一兩 川芎五錢 白芍 酒洗一兩\n\n熟地五錢 生地五錢 人蔘七錢 白朮七錢半\n\n陳皮 去白五錢 白茯苓一兩 干蠶炒五錢 菴\n\n活一兩半 吉更一兩 木香五錢 官桂五錢 全\n\n虫五錢 天麻七錢 半防風一兩 半夏只角 各\n\n一兩 獨活 古本各七錢半細辛三錢 薄荷一\n\n兩 甘菊五錢 知母 石吉 柴胡各一兩 黃芩\n\n黃連 地骨 皮藁 荊子各五錢 兎糸子 酒製\n\n七錢半 小茴 酒灸一兩 杜沖 酒炒一兩 麻\n\n黃一兩 蛤개 稻灸一對 甘草一兩 右三十七\n\n味為末煉蜜丸彈子大金箔為衣每服一丸紐噎\n\n茶酒吞下.\n\n### (5) 左右難痰(此七 氣血俱虛故也)\n\n가. 加味大補湯(東寶) 治左右癰痰氣血太虛 方見(東寶)\n\n### (6) 中風只手足顫曳者(口舌無恙手足顫洩者)\n\n가. 大省風湯(入門) 中風痰涎壅盛口眼瞼斜半身不遂.\n\n防風 生半夏各一兩 甘草 生川烏 生南星\n\n白付子 木香各五錢 全虫二兩 每五錢 干十\n\n片熱服(大省風湯加入蔘沒藥等分水煎熱服)\n\n나. 星付散(東寶) 治中風只手足顫曳\n\n南星 半夏 並干製 人蔘 付子 白朮 川烏\n\n白茯苓 白干蠶各一錢 沒藥五分 酒水 各半\n\n盃 煎服得汗為度.\n\n다. 鳥龍丹(東寶) 治中風 口眼 喝斜手足顫曳言語塞澁神眼昏驍.\n\n川烏生去皮臍五靈脂各二兩 右為未入龍腦\n\n射香和勻滴水丸如彈子大每一丸先以干汁研\n\n化次日煖酒調服 一日兩服 五七丸便覺平移\n\n足步十丸可以自梳頭.\n\n라. 俗方先(病者)\n\n鶏一首去毛足內臟地龍三兩熱服.\n\n不久者七 一服 即止久在七 多服為好.\n\n### 3. 中風탄환疼痛者\n\n中風疼痛. 天台散(東寶治中風癰寒疼痛者 鳥\n\n藥 陳皮 麻黃 川芎 只角 白干吉更 白芷乾干\n\n防風 羌活 天龍 當歸 續斷 成靈 仙甘草各六\n\n分 乳沒 射香各三分 右挫作一貼 水煎入乳沒\n\n射三味細末調服.\n\n### 4. 惟身體不遂者\n\n가. 地仙丹(入門) 治腎氣虛忽風濕流注膝脚末\n\n痛步履無力精神耗散兼治五勞七傷 方見入門.\n\n### 5. 中風屬風寒而風誤作中風\n\n此病은 痺風及麻木에屬하나 一般이 中風으로\n\n誤認하기쉬운故로 並記하나. 詳細點은 痺風\n\n에서說明하기로함.\n\n### (1) 兩手及面麻木(百病錄)\n\n가. 助陽通氣湯(氣虛而不能運化)\n\n**- 2 9 -**\n\n**2-200**\n\n白朮 黃耆 葳艷各五錢 人蓼 當歸 茯苓 各三錢 烏藥 麥門冬 天花粉各二錢 防風五分 木香二分 付子二分 二貼則 解平之麻 再服二貼而 面之麻木亦解 又服二貼則 不再發氣旺而血行 又何麻木之有行.\n\n### (2) 手足麻木\n\n가. 釋麻湯(百病錄)平居無恙只覺手足麻木尙無口眼唄斜等證.\n\n此病은 因氣虛나 然이나 蓋氣一虛 即不能化痰하야 痰聚合胸中而氣亦不能通於手足故也라 治法은 補氣之中而值以消痰之味則得之矣라.\n\n當歸 黃耆 茯苓 白朮各三錢 人蔘 半夏 白芥子 陳皮各一錢 甘草五分 付子一分 四貼而手足不麻.\n\n### (3) 遍身麻木\n\n가. 解導湯(百病錄)治邁身麻木而身又不顫 茯苓似中風然補氣血之中而化之祛風祛痰之 藥則氣血不傷而風又易散也。\n\n黃耆 葳艷各一兩 當歸 人蓼 白芍 白朮 熟地各五錢 天花粉 茶凡各三錢 付子 羌活各一錢 四貼身知痛 二十貼全愈.\n\n### (4) 兩腳腿麻木\n\n가. 導氣湯(入門)治兩腿麻木 方見入門.\n\n## 第八項 痰延冬盛\n\n### 1. 中風者生痰之理\n\n得效에日 凡人的 骨節엔 皆有涎하야 所以로轉動滑利하나 中風則涎이上 潮하야 咽痰中이 套響音하니 以藥壓下하야 涎이 再歸骨節이可也요 不可大吐니 出時는 間有快意니 非久에枯了手足하니 不可不戒니라.\n\n### 2. 中風治痰法\n\n#### (1) 治痰之大法\n\n風病은 皆痰爲患故로 治以開闢化痰爲先이나 急則祛風하고 緩則順氣하며 久則活血하야 如眞氣가漸復하면 痰飲이 漸消나 尚有風邪가未退하면 羌活愈風湯으로 調之니라.(入門)\n\n#### (2) 初中痰飲\n\n邪中痰飲이 壅盛은 當先吐之하고 吐後에用他藥이니라.(吐法見上)\n\n#### (3) 通 治\n\n가. 導痰湯(東寶)治中風痰盛語澁眩暈\n\n半夏二錢 南星炮 陳皮 只角 赤荻 甘草 各一錢.\n\n나. 順氣導痰湯 (導痰湯 加香付 鳥藥 沉香 木香 入門에曰 古法에 順氣爲先하고 分導 次之나 然이나 氣升屬火하니 因氣動者는\n\n曰痰氣라 痰氣者에宜之요.\n\n다. 清熱導痰湯(導痰湯加芩連)\n\n痰因火動者曰痰火以痰火者에 宜之요.\n\n라'祛風導痰湯(本方加 羌活 白朮)\n\n此方은 風痰者에 宜之나 風痰은 外感賊邪 커나 或腎水木動하여 內風鬱熱故也니라.\n\n다. 寧神導湯 (本方加 遠志 菖蒲 芩連 朱砂 七笛이 痰歸咽喉하면 多胸脇이 瘖滿하니 名曰氣痰이라 迷於心하면 多征仲顛狂夢寐奇生하니 此方이宜之니라.\n\n### (4) 卒中風痰盛舌失不省脉沉無熱者\n\n가. 三生飲(東寶)治卒中風痰塞昏失不省脉沉無熱者(方見東寶)\n\n나. 括生飲(東寶)治卒中不省無熱者(方見東寶)\n\n### (5) 中風痰盛不能言語有熱者.\n\n가. 加減導痰湯(東寶)治中風痰盛不能言語有熱者(方見東寶)\n\n나. 中風湯(東寶)治卒中風不省有熱者(方見東寶)\n\n다. 加味白虎湯(吳錫黃中風論)\n\n白虎湯加甘菜生地.\n\n### (6) 中風痰盛厥冶者.\n\n가. 三生飲 )吳錫黃)治中風卒然舌慣不省人 日痰涎壅盛言語寒澁等證.\n\n生南星一兩 生川鳥 生付子 各五錢 木香一 錢 每服一兩 加人蔘一兩\n\n## 第九項 高血壓(愚按)\n\n此病은 上述한 바와 如히 五志之火가 亢極한 매 腎水가 難制하야 上升而入腦故也니 治法은如 下함.\n\n1. 血熱故豆 宜用匹物湯이나 川芎이 助上升故豆 四順清凉飲으로伐之하고 加生地為君하고\n\n2. 濾火之策으로 石古 桅子 黃連 黃芩 知母로 爲使.\n\n3. 所飲血者는 血爲氣配故豆 氣行則行하고 氣滯則血凝의原理以烏藥木香으로爲佐.\n\n4. 上升之氣을 便下行故豆 以牛膝防己豆爲臣.\n\n5. 古本으로使引하니 爲使.\n\n6. 通經絡為主豆 以竹瀝干汁各一匙.\n\n7. 處方名 凉血引下湯(愚按但重在用之)\n\n生地三錢 當赤芍 大黃 甘草 牛蒡 遠志 黃柏 各一錢 破古紙 石古 黃芩 黃連龍腦 桅子各五分 鳥藥 木香 古本 防己各七分 水煎 加竹瀝汁各一匙調服.\n\n(註) 木香은 得黃芩하야 下氣故豆加之하고 征仲故豆加遠志나 又加麥冬無妨.\n\n(筆者=宣和堂 漢醫院長\n서울鍾路區明倫洞3가2~19)\n\n**- 3 0 -**",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 2-198\n^臨床V\n![image](/image/placeholder)\n- Figure Type: other\n- 점선 사각형 테두리 안에 큰 한자 '중'이 있는 작은 도형.\n- 中\n![image](/image/placeholder)\n- Figure Type: other\n- 점선 사각형 테두리 안에 큰 한자 '風'이 들어간 작은 도형.\n- 風\n![image](/image/placeholder)\n- Figure Type: other\n- 점선 사각형 테두리 안에 큰 한자 '論'이 들어간 작은 도형.\n- 論\n(完)\n李 炳 幸\n2. 風中心經不語\n調服.\n風中心經則 其證은 盖舌不語于 然이나 正傅(李常和著)에曰 若痰涎心竅하면 必神昏全不知人하고 或兼直視搖頭等證이나 盖心不受邪하나 受邪則殆하야 多不救요若胞絡(心胞絡)이 受邪則時昏時醒하고 或時自喜笑하며 多熱證也니라.\n第七項 手足탄환\n左不遂曰澁이요 右不遂曰狭이니 有二因이라, 一曰因外邪而爲病在요 二曰因氣血虛而爲病着也.\n1. 因外邪爲탄환\n(1) 同上初得未久在\n가. 小續命湯去桂付加菖蒲(入門)\n入門에曰 凡風中府則肢澀가 廢요 又云中府者は多着四肢하여 面見五色하고 惡風하니宜用小續命湯疎風湯하야 風從微汗이라하니通因通用이是也라.\n나. 牛黃清心丸(方見東寶)\n나. 神仙解語丹\n白付子炮石菖蒲遠志天麻全虫羌活胆南星各一兩木香五錢右為末糊丸龍眼大每服一丸薄荷湯下食遠日再服(正傅李常和著)\n가. 加減續命湯(方見東寶)\n. 痰涎脾經不語\n나. 疎風湯(回春)治風中在府惡風寒拘急不仁先用此解表後用愈風湯調理而全方見東寶.\n若風痰이 聚于脾經則人事는 明白이나 唇緩而口角流涎하고 言語塞澁爲異(方藥正傳)\n(2) 因外邪而為病久者\n가. 加味導痰湯(入門)\n戴復爲이云하네 治風之法은 初得之하면即當 順氣나 及其久也하야는 即當活血이라야 久 患이悉去니 若先不順氣하고 即用烏付하며 又不活血하고 徒用防風天麻羌活輩屯 吾未見 其能治니 久在는 四物湯加活絡丹하면 正是 美哉저.\n導痰湯加菖蒲人蔘竹茹或芩連\n4. 風中心舌强不語\n此證은 必亦舌強不語爲異(入門)\n가. 資壽解語湯(治風中心脾舌強不語方見入門)\n5. 痰涎心回不語\n方兼正傳에曰 痰涎心竅則時昏時醒하고 或時自笑喜니라.\n가. 四物湯合活絡丹(準繩)\n卞活絡丹(治一切痛風筋脉拘蠻沉痛或時上沖川鳥炮草烏炮南星炮地龍培各一兩乳香沒藥各二錢二分 爲末酒糊丸 梧子大空心吞下二三十丸。\n가. 清神解語湯(治中風痰涎心竅言語塞澁或不省人事方見東寶)\n나. 滌痰湯(醫方集解)治中風痰涎心竅舌強不語喾嘉言曰此證最急此藥最後有兩不相當之勢審其屬實用此湯調下牛黃丸審其屬虛用此湯調下二丹丸方皆見醫方集解.\n2. 因內傷而爲탄환者\n(1) 氣血虛而為痰痰\n左不遂曰탄이요 右不遂曰疾이나 皆因氣血虛而痰火가流注也니 血虛則痰火가流注於左而爲難하고 氣虛則痰火가 流注於右而爲疾하니 急治則愈니 久則痰火가 鬱結而難治也요 間或痛在는 爲實하니 先以二陳省風之類로 治痰後에 防風通聖散瀉青丸으로瀉火하고 不痛者は爲虛하니 血虛者は 四物湯을 俱干汁炒過하야 加竹瀝干汁하고 濕痰에는少加付子하야行經하며 瘦人火動에는 加黃相하며 氣虛者は四君子湯이요 虛甚遺尿聲鼾睡者は 濃煮蓍耆하야 加付子干汁하며 勞傷者は 補中益氣湯에 加竹瀝하면 兼治右暁하고 痰盛者は 二\n6. 中風舌强言語不正(入門)\n가. 蝎稍二錢 赤伏苓一兩 薄荷二兩爲末酒調服二錢.\n7. 血虚氣虚腎虚及老人忽言不出\n가. 加味六補湯(入門)\n十全大補湯去桂加菖灌遠志\n8. 四肢無惡口喑語者(入門)\n가. 古访風湯(治卒中口限喝斜言語塞涎四肢如故別無他苦。\n防風 羌活各三錢 甘草一分 水煎入射香一釐\n[FOOTER] - 28 -\n\n=== page 2 ===\n[HEADER] 2-199\n陳湯에 加汁竹瀝하며 能食者七 換舟瀝하니\n兩 甘菊五錢 知母 石吉 柴胡各一兩 黃芩\n此는 丹溪雜病通治法也라.\n黃連 地骨 皮藁 荊子各五錢 兎糸子 酒製\n(2) 左半身不遂宜補血散痰火\n七錢半 小茴 酒灸一兩 杜沖 酒炒一兩 麻\n가. 加味四物湯(丹心)\n黃一兩 蛤개 稻灸一對 甘草一兩 右三十七\n四物湯加竹瀝干汁桃仁紅花白芥子或少加防風羌活\n味為末煉蜜丸彈子大金箔為衣每服一丸紐噎\n茶酒吞下.\n(5) 左右難痰(此七 氣血俱虛故也)\n나. 加減潤燥湯(回春) 治中風左半身不遂及\n가. 加味大補湯(東寶) 治左右癰痰氣血太虛 方見(東寶)\n言語無力呵欠噴嚏面目口眼瞼斜目頭目眩\n暈痰火戢盛筋骨時痛心悸手足不遂倍黃芩薄\n(6) 中風只手足顫曳者(口舌無恙手足顫洩者)\n桂足不遂倍黃栌牛膝方見回春.\n가. 大省風湯(入門) 中風痰涎壅盛口眼瞼斜半身不遂.\n다. 生血起發湯(百病錄) 治身未顫左半身\n不遂言語塞澁口目流涎.\n防風 生半夏各一兩 甘草 生川烏 生南星\n葭薮二兩 熟地一兩 山茱萸四錢 當歸一兩 白\n白付子 木香各五錢 全虫二兩 每五錢 干十\n茯苓五錢 白芥子五錢 水煎服一貼 言語外\n片熱服(大省風湯加入蔘沒藥等分水煎熱服)\n清十貼而涎沫止 三十貼而不仁在愈矣.\n나. 星付散(東寶) 治中風只手足顫曳\n(5) 右半身不遂(宜補氣兼散痰火)\n南星 半夏 並干製 人蔘 付子 白朮 川烏\n가. 加味四君子湯(丹心)\n白茯苓 白干蠶各一錢 沒藥五分 酒水 各半\n四君子湯 合二陳湯加竹瀝干汁白芥子\n盃 煎服得汗為度.\n나. 祛風除濕湯(回春) 治中風右半身不遂及\n다. 鳥龍丹(東寶) 治中風 口眼 喝斜手足顫曳言語塞澁神眼昏驍.\n手足癰疾筋骨疼痛身痛加干黃腳痛加牛膝防\n己威靈仙方見 東寶.\n川烏生去皮臍五靈脂各二兩 右為未入龍腦\n다. 至仁丹(百病錄) 治人未猝倒而右身不仁\n射香和勻滴水丸如彈子大每一丸先以干汁研\n言語塞澁口中流涎\n化次日煖酒調服 一日兩服 五七丸便覺平移\n人蔘 白朮 黃耆各一兩 白茯苓 半夏 薏苡\n足步十丸可以自梳頭.\n仁各三錢 肉桂二錢 甘草一錢 一服而 言語\n라. 俗方先(病者)\n清 再服而涎沫止 十服而不仁愈(汝無熱在\n鶏一首去毛足內臟地龍三兩熱服.\n可用)\n不久者七 一服 即止久在七 多服為好.\n(4) 右痰有熱者\n左癰者七 或有熱者七도 加減潤燥及生血起發\n3. 中風탄환疼痛者\n中風疼痛. 天台散(東寶治中風癰寒疼痛者 鳥\n湯等이俱清補之劑故至 不必別他方也七 右痰\n藥 陳皮 麻黃 川芎 只角 白干吉更 白芷乾干\n者七 諸書에 謂氣虛 舉皆熱劑故至 右痰有\n防風 羌活 天龍 當歸 續斷 成靈 仙甘草各六\n熱者七 不敢劑故至 引回春書方而用七.\n가. 奪命還其丹(回春) 治中風半身不遂手足\n分 乳沒 射香各三分 右挫作一貼 水煎入乳沒\n干痰口疼瞼斜言語塞澁一切中風痰火氣鬱濕\n射三味細末調服.\n4. 惟身體不遂者\n熱眼痛驚癥之疾이나中風手足癰痰口眼瞼斜\n가. 地仙丹(入門) 治腎氣虛忽風濕流注膝脚末\n語澁等症에 属氣血虛而火盛者의 宜清補之\n痛步履無力精神耗散兼治五勞七傷 方見入門.\n削也七.\n當歸 酒洗一兩 川芎五錢 白芍 酒洗一兩\n5. 中風屬風寒而風誤作中風\n此病은 痺風及麻木에屬하나 一般이 中風으로\n熟地五錢 生地五錢 人蔘七錢 白朮七錢半\n誤認하기쉬운故로 並記하나. 詳細點은 痺風\n陳皮 去白五錢 白茯苓一兩 干蠶炒五錢 菴\n에서說明하기로함.\n活一兩半 吉更一兩 木香五錢 官桂五錢 全\n(1) 兩手及面麻木(百病錄)\n虫五錢 天麻七錢 半防風一兩 半夏只角 各\n一兩 獨活 古本各七錢半細辛三錢 薄荷一\n가. 助陽通氣湯(氣虛而不能運化)\n[FOOTER] - 2 9 -\n\n=== page 3 ===\n[HEADER] 2-200\n曰痰氣라 痰氣者에宜之요.\n白朮 黃耆 葳艷各五錢 人蓼 當歸 茯苓 各三錢 烏藥 麥門冬 天花粉各二錢 防風五分 木香二分 付子二分 二貼則 解平之麻 再服二貼而 面之麻木亦解 又服二貼則 不再發氣旺而血行 又何麻木之有行.\n다. 清熱導痰湯(導痰湯加芩連)\n痰因火動者曰痰火以痰火者에 宜之요.\n라'祛風導痰湯(本方加 羌活 白朮)\n此方은 風痰者에 宜之나 風痰은 外感賊邪 커나 或腎水木動하여 內風鬱熱故也니라.\n(2) 手足麻木\n다. 寧神導湯 (本方加 遠志 菖蒲 芩連 朱砂 七笛이 痰歸咽喉하면 多胸脇이 瘖滿하니 名曰氣痰이라 迷於心하면 多征仲顛狂夢寐奇生하니 此方이宜之니라.\n가. 釋麻湯(百病錄)平居無恙只覺手足麻木尙無口眼唄斜等證.\n此病은 因氣虛나 然이나 蓋氣一虛 即不能化痰하야 痰聚合胸中而氣亦不能通於手足故也라 治法은 補氣之中而值以消痰之味則得之矣라.\n(4) 卒中風痰盛舌失不省脉沉無熱者\n가. 三生飲(東寶)治卒中風痰塞昏失不省脉沉無熱者(方見東寶)\n當歸 黃耆 茯苓 白朮各三錢 人蔘 半夏 白芥子 陳皮各一錢 甘草五分 付子一分 四貼而手足不麻.\n나. 括生飲(東寶)治卒中不省無熱者(方見東寶)\n(5) 中風痰盛不能言語有熱者.\n(3) 遍身麻木\n가. 加減導痰湯(東寶)治中風痰盛不能言語有熱者(方見東寶)\n가. 解導湯(百病錄)治邁身麻木而身又不顫 茯苓似中風然補氣血之中而化之祛風祛痰之 藥則氣血不傷而風又易散也。\n나. 中風湯(東寶)治卒中風不省有熱者(方見東寶)\n黃耆 葳艷各一兩 當歸 人蓼 白芍 白朮 熟地各五錢 天花粉 茶凡各三錢 付子 羌活各一錢 四貼身知痛 二十貼全愈.\n다. 加味白虎湯(吳錫黃中風論)\n白虎湯加甘菜生地.\n(6) 中風痰盛厥冶者.\n(4) 兩腳腿麻木\n가. 三生飲 )吳錫黃)治中風卒然舌慣不省人 日痰涎壅盛言語寒澁等證.\n가. 導氣湯(入門)治兩腿麻木 方見入門.\n第八項 痰延冬盛\n生南星一兩 生川鳥 生付子 各五錢 木香一 錢 每服一兩 加人蔘一兩\n1. 中風者生痰之理\n得效에日 凡人的 骨節엔 皆有涎하야 所以로轉動滑利하나 中風則涎이上 潮하야 咽痰中이 套響音하니 以藥壓下하야 涎이 再歸骨節이可也요 不可大吐니 出時는 間有快意니 非久에枯了手足하니 不可不戒니라.\n第九項 高血壓(愚按)\n此病은 上述한 바와 如히 五志之火가 亢極한 매 腎水가 難制하야 上升而入腦故也니 治法은如 下함.\n1. 血熱故豆 宜用匹物湯이나 川芎이 助上升故豆 四順清凉飲으로伐之하고 加生地為君하고\n2. 中風治痰法\n(1) 治痰之大法\n2. 濾火之策으로 石古 桅子 黃連 黃芩 知母로 爲使.\n風病은 皆痰爲患故로 治以開闢化痰爲先이나 急則祛風하고 緩則順氣하며 久則活血하야 如眞氣가漸復하면 痰飲이 漸消나 尚有風邪가未退하면 羌活愈風湯으로 調之니라.(入門)\n3. 所飲血者는 血爲氣配故豆 氣行則行하고 氣滯則血凝의原理以烏藥木香으로爲佐.\n4. 上升之氣을 便下行故豆 以牛膝防己豆爲臣.\n(2) 初中痰飲\n5. 古本으로使引하니 爲使.\n6. 通經絡為主豆 以竹瀝干汁各一匙.\n邪中痰飲이 壅盛은 當先吐之하고 吐後에用他藥이니라.(吐法見上)\n7. 處方名 凉血引下湯(愚按但重在用之)\n生地三錢 當赤芍 大黃 甘草 牛蒡 遠志 黃柏 各一錢 破古紙 石古 黃芩 黃連龍腦 桅子各五分 鳥藥 木香 古本 防己各七分 水煎 加竹瀝汁各一匙調服.\n(3) 通 治\n가. 導痰湯(東寶)治中風痰盛語澁眩暈\n半夏二錢 南星炮 陳皮 只角 赤荻 甘草 各一錢.\n(註) 木香은 得黃芩하야 下氣故豆加之하고 征仲故豆加遠志나 又加麥冬無妨.\n나. 順氣導痰湯 (導痰湯 加香付 鳥藥 沉香 木香 入門에曰 古法에 順氣爲先하고 分導 次之나 然이나 氣升屬火하니 因氣動者는\n(筆者=宣和堂 漢醫院長\n서울鍾路區明倫洞3가2~19)\n[FOOTER] - 3 0 -",
+  "restored_original": "2-198\n臨床\n中\n風\n論\n(完)\n李炳幸\n2. 風中心經不語\n調服.\n風中心經則 其證은 盖舌不語于 然이나 正傅(李常和著)에曰 若痰涎心竅하면 必神昏全不知人하고 或兼直視搖頭等證이나 盖心不受邪하나 受邪則殆하야 多不救요 若胞絡(心胞絡)이 受邪則時昏時醒하고 或時自喜笑하며 多熱證也니라.\n第七項 手足탄환\n左不遂曰澁이요 右不遂曰狭이니 有二因이라, 一曰因外邪而爲病在요 二曰因氣血虛而爲病着也.\n1. 因外邪爲탄환\n(1) 同上初得未久在\n가. 小續命湯去桂付加菖蒲(入門)\n入門에曰 凡風中府則肢澀가 廢요 又云中府者は多着四肢하여 面見五色하고 惡風하니 宜用小續命湯疎風湯하야 風從微汗이라하니 通因通用이 是也라.\n나. 牛黃清心丸(方見東寶)\n나. 神仙解語丹\n白付子炮石菖蒲遠志天麻全虫羌活胆南星各一兩 木香五錢 右為末 糊丸 龍眼大 每服一丸 薄荷湯下 食遠日再服(正傅 李常和著)\n가. 加減續命湯(方見東寶)\n. 痰涎脾經不語\n나. 疎風湯(回春) 治風中在府 惡風寒 拘急不仁 先用此解表 後用愈風湯調理而全 方見東寶.\n若風痰이 聚于脾經則 人事는 明白이나 唇緩而口角流涎하고 言語塞澁爲異(方藥正傳)\n(2) 因外邪而為病久者\n가. 加味導痰湯(入門)\n戴復爲이 云하네 治風之法은 初得之하면 即當順氣나 及其久也하야는 即當活血이라야 久患이 悉去니 若先不順氣하고 即用烏付하며 又不活血하고 徒用防風天麻羌活輩屯 吾未見其能治니 久在는 四物湯加活絡丹하면 正是美哉저.\n導痰湯加菖蒲人蔘竹茹或芩連\n4. 風中心舌強不語\n此證은 必亦舌強不語爲異(入門)\n가. 資壽解語湯(治風中心脾舌強不語 方見入門)\n5. 痰涎心回不語\n方兼正傳에曰 痰涎心竅則時昏時醒하고 或時自笑喜니라.\n가. 四物湯合活絡丹(準繩)\n卞活絡丹(治一切痛風筋脉拘蠻沉痛或時上沖 川鳥炮 草烏炮 南星炮 地龍培 各一兩 乳香 沒藥 各二錢二分 爲末 酒糊丸 梧子大 空心吞下 二三十丸)\n가. 清神解語湯(治中風痰涎心竅言語塞澁或不省人事 方見東寶)\n나. 滌痰湯(醫方集解) 治中風痰涎心竅舌強不語 喾嘉言曰 此證最急 此藥最後 有兩不相當之勢 審其屬實用此湯調下牛黃丸 審其屬虛用此湯調下二丹丸 方皆見醫方集解.\n2. 因內傷而爲탄환者\n(1) 氣血虛而為痰痰\n左不遂曰탄이요 右不遂曰疾이나 皆因氣血虛而痰火가 流注也니 血虛則痰火가 流注於左而爲難하고 氣虛則痰火가 流注於右而爲疾하니 急治則愈니 久則痰火가 鬱結而難治也요 間或痛在는 爲實하니 先以二陳省風之類로 治痰後에 防風通聖散 瀉青丸으로 瀉火하고 不痛者는 爲虛하니 血虛者는 四物湯을 俱干汁炒過하야 加竹瀝干汁하고 濕痰에는 少加付子하야 行經하며 瘦人火動에는 加黃相하며 氣虛者는 四君子湯이요 虛甚遺尿聲鼾睡者는 濃煮蓍耆하야 加付子干汁하며 勞傷者는 補中益氣湯에 加竹瀝하면 兼治右暁하고 痰盛者는 二\n6. 中風舌強言語不正(入門)\n가. 蝎稍二錢 赤伏苓一兩 薄荷二兩 爲末 酒調服二錢.\n7. 血虚氣虚腎虚及老人忽言不出\n가. 加味六補湯(入門)\n十全大補湯去桂加菖灌遠志\n8. 四肢無惡口喑語者(入門)\n가. 古访風湯(治卒中口限喝斜言語塞涎四肢如故別無他苦)\n防風 羌活 各三錢 甘草一分 水煎入射香一釐\n- 28 -\n\n陳湯에 加汁竹瀝하며 能食者七 換舟瀝하니\n兩 甘菊五錢 知母 石吉 柴胡各一兩 黃芩\n此는 丹溪雜病通治法也라.\n黃連 地骨 皮藁 荊子各五錢 兎糸子 酒製\n(2) 左半身不遂宜補血散痰火\n七錢半 小茴 酒灸一兩 杜沖 酒炒一兩 麻\n가. 加味四物湯(丹心)\n四物湯加竹瀝干汁桃仁紅花白芥子或少加防風羌活\n味為末煉蜜丸彈子大金箔為衣每服一丸紐噎\n茶酒吞下.\n(5) 左右難痰(此七 氣血俱虛故也)\n가. 加味大補湯(東寶) 治左右癰痰氣血太虛 方見(東寶)\n言語無力呵欠噴嚏面目口眼瞼斜目頭目眩\n暈痰火戢盛筋骨時痛心悸手足不遂倍黃芩薄\n桂足不遂倍黃栌牛膝方見回春.\n다. 生血起發湯(百病錄) 治身未顫左半身\n不遂言語塞澁口目流涎.\n防風 生半夏各一兩 甘草 生川烏 生南星\n葭薮二兩 熟地一兩 山茱萸四錢 當歸一兩 白\n茯苓五錢 白芥子五錢 水煎服一貼 言語外\n清十貼而涎沫止 三十貼而不仁在愈矣.\n나. 星付散(東寶) 治中風只手足顫曳\n(5) 右半身不遂(宜補氣兼散痰火)\n南星 半夏 並干製 人蔘 付子 白朮 川烏\n가. 加味四君子湯(丹心)\n四君子湯 合二陳湯加竹瀝干汁白芥子\n白茯苓 白干蠶各一錢 沒藥五分 酒水 各半\n盃 煎服得汗為度.\n나. 祛風除濕湯(回春) 治中風右半身不遂及\n手足癰疾筋骨疼痛身痛加干黃腳痛加牛膝防\n己威靈仙方見 東寶.\n川烏生去皮臍五靈脂各二兩 右為未入龍腦\n射香和勻滴水丸如彈子大每一丸先以干汁研\n化次日煖酒調服 一日兩服 五七丸便覺平移\n足步十丸可以自梳頭.\n다. 至仁丹(百病錄) 治人未猝倒而右身不仁\n言語塞澁口中流涎\n人蔘 白朮 黃耆各一兩 白茯苓 半夏 薏苡\n仁各三錢 肉桂二錢 甘草一錢 一服而 言語\n清 再服而涎沫止 十服而不仁愈(汝無熱在\n可用)\n라. 俗方先(病者)\n鶏一首去毛足內臟地龍三兩熱服.\n不久者七 一服 即止久在七 多服為好.\n(4) 右痰有熱者\n左癰者七 或有熱者七도 加減潤燥及生血起發\n中風疼痛. 天台散(東寶治中風癰寒疼痛者 鳥\n藥 陳皮 麻黃 川芎 只角 白干吉更 白芷乾干\n防風 羌活 天龍 當歸 續斷 成靈 仙甘草各六\n分 乳沒 射香各三分 右挫作一貼 水煎入乳沒\n射三味細末調服.\n4. 惟身體不遂者\n가. 地仙丹(入門) 治腎氣虛忽風濕流注膝脚末\n痛步履無力精神耗散兼治五勞七傷 方見入門.\n當歸 酒洗一兩 川芎五錢 白芍 酒洗一兩\n熟地五錢 生地五錢 人蔘七錢 白朮七錢半\n陳皮 去白五錢 白茯苓一兩 干蠶炒五錢 菴\n活一兩半 吉更一兩 木香五錢 官桂五錢 全\n虫五錢 天麻七錢 半防風一兩 半夏只角 各\n一兩 獨活 古本各七錢半細辛三錢 薄荷一\n(1) 兩手及面麻木(百病錄)\n가. 助陽通氣湯(氣虛而不能運化)\n\n曰痰氣라 痰氣者에宜之요.\n白朮 黃耆 葳艷各五錢 人蓼 當歸 茯苓 各三錢 烏藥 麥門冬 天花粉各二錢 防風五分 木香二分 付子二分 二貼則 解平之麻 再服二貼而 面之麻木亦解 又服二貼則 不再發氣旺而血行 又何麻木之有行.\n다. 清熱導痰湯(導痰湯加芩連)\n痰因火動者曰痰火以痰火者에 宜之요.\n라'祛風導痰湯(本方加 羌活 白朮)\n此方은 風痰者에 宜之나 風痰은 外感賊邪 커나 或腎水木動하여 內風鬱熱故也니라.\n(2) 手足麻木\n다. 寧神導湯 (本方加 遠志 菖蒲 芩連 朱砂 七笛이 痰歸咽喉하면 多胸脇이 瘖滿하니 名曰氣痰이라 迷於心하면 多征仲顛狂夢寐奇生하니 此方이宜之니라.\n가. 釋麻湯(百病錄)平居無恙只覺手足麻木尙無口眼唄斜等證.\n此病은 因氣虛나 然이나 蓋氣一虛 即不能化痰하야 痰聚合胸中而氣亦不能通於手足故也라 治法은 補氣之中而值以消痰之味則得之矣라.\n(4) 卒中風痰盛舌失不省脉沉無熱者\n가. 三生飲(東寶)治卒中風痰塞昏失不省脉沉無熱者(方見東寶)\n當歸 黃耆 茯苓 白朮各三錢 人蔘 半夏 白芥子 陳皮各一錢 甘草五分 付子一分 四貼而手足不麻.\n나. 括生飲(東寶)治卒中不省無熱者(方見東寶)\n(5) 中風痰盛不能言語有熱者.\n(3) 遍身麻木\n가. 加減導痰湯(東寶)治中風痰盛不能言語有熱者(方見東寶)\n가. 解導湯(百病錄)治邁身麻木而身又不顫 茯苓似中風然補氣血之中而化之祛風祛痰之 藥則氣血不傷而風又易散也。\n나. 中風湯(東寶)治卒中風不省有熱者(方見東寶)\n黃耆 葳艷各一兩 當歸 人蓼 白芍 白朮 熟地各五錢 天花粉 茶凡各三錢 付子 羌活各一錢 四貼身知痛 二十貼全愈.\n다. 加味白虎湯(吳錫黃中風論)\n白虎湯加甘菜生地.\n(6) 中風痰盛厥冶者.\n(4) 兩腳腿麻木\n가. 三生飲 )吳錫黃)治中風卒然舌慣不省人 日痰涎壅盛言語寒澁等證.\n가. 導氣湯(入門)治兩腿麻木 方見入門.\n第八項 痰延冬盛\n生南星一兩 生川鳥 生付子 各五錢 木香一 錢 每服一兩 加人蔘一兩\n1. 中風者生痰之理\n得效에日 凡人的 骨節엔 皆有涎하야 所以로轉動滑利하나 中風則涎이上 潮하야 咽痰中이 套響音하니 以藥壓下하야 涎이 再歸骨節이可也요 不可大吐니 出時는 間有快意니 非久에枯了手足하니 不可不戒니라.\n第九項 高血壓(愚按)\n此病은 上述한 바와 如히 五志之火가 亢極한 매 腎水가 難制하야 上升而入腦故也니 治法은如 下함.\n1. 血熱故豆 宜用匹物湯이나 川芎이 助上升故豆 四順清凉飲으로伐之하고 加生地為君하고\n2. 中風治痰法\n(1) 治痰之大法\n2. 濾火之策으로 石古 桅子 黃連 黃芩 知母로 爲使.\n風病은 皆痰爲患故로 治以開闢化痰爲先이나 急則祛風하고 緩則順氣하며 久則活血하야 如眞氣가漸復하면 痰飲이 漸消나 尚有風邪가未退하면 羌活愈風湯으로 調之니라.(入門)\n3. 所飲血者는 血爲氣配故豆 氣行則行하고 氣滯則血凝의原理以烏藥木香으로爲佐.\n4. 上升之氣을 便下行故豆 以牛膝防己豆爲臣.\n5. 古本으로使引하니 爲使.\n6. 通經絡為主豆 以竹瀝干汁各一匙.\n7. 處方名 凉血引下湯(愚按但重在用之)\n生地三錢 當赤芍 大黃 甘草 牛蒡 遠志 黃柏 各一錢 破古紙 石古 黃芩 黃連龍腦 桅子各五分 鳥藥 木香 古本 防己各七分 水煎 加竹瀝汁各一匙調服.\n(2) 初中痰飲\n邪中痰飲이 壅盛은 當先吐之하고 吐後에用他藥이니라.(吐法見上)\n(3) 通 治\n가. 導痰湯(東寶)治中風痰盛語澁眩暈\n半夏二錢 南星炮 陳皮 只角 赤荻 甘草 各一錢.\n(註) 木香은 得黃芩하야 下氣故豆加之하고 征仲故豆加遠志나 又加麥冬無妨.\n나. 順氣導痰湯 (導痰湯 加香付 鳥藥 沉香 木香 入門에曰 古法에 順氣爲先하고 分導 次之나 然이나 氣升屬火하니 因氣動者는\n(筆者=宣和堂 漢醫院長\n서울鍾路區明倫洞3가2~19)",
+  "modern_translation": "2-198\n임상\n중풍론\n(완)\n이병행\n\n2. 풍중심경불어\n조복.\n풍중심경이면 그 증상은 대개 혀가 말을 하지 못하는 것이다. 그러나 정투(이상화 저술)에 이르기를, 만약 담연이 심규를 막으면 반드시 신이 혼미하여 전혀 사람을 알지 못하고, 혹은 곁눈질하거나 머리를 흔드는 등의 증상이 나타난다. 대개 심은 사기를 받지 않으나, 사기를 받으면 위태로워져 대부분 구제되지 못한다. 만약 심포락이 사기를 받으면 때로 혼미하고 때로 깨어나며, 혹은 때로 스스로 기뻐 웃으니, 대부분 열증이다.\n\n제7항 수족탄환\n왼쪽이 잘 따르지 않는 것을 삽이라 하고, 오른쪽이 잘 따르지 않는 것을 협이라 한다. 두 가지 원인이 있다. 첫째는 외사로 인해 병이 된 것이고, 둘째는 기혈이 허하여 병이 붙은 것이다.\n\n1. 외사로 인해 탄환이 된 경우\n(1) 위와 같이 처음 얻은 지 오래되지 않은 경우\n가. 소속명탕에서 계피를 제거하고 창포를 더한다(입문)\n입문에 이르기를, 무릇 풍이 부에 맞으면 사지가 뻣뻣해져 폐절된다. 또 풍에 맞은 자는 대부분 사지에 붙어 있어 얼굴이 오색을 나타내고 바람을 싫어하니, 소속명탕이나 소풍탕을 써서 바람을 소통시키고 땀을 내는 것이 마땅하다 하니, 통하는 원인으로 통하는 약을 쓰는 것이 옳다.\n나. 우황청심환(방은 동보에 보인다)\n나. 신선해어단\n백부자, 포석, 창포, 원지, 천마, 전충, 강활, 담남성 각 1냥, 목향 5전. 이상을 가루 내어 풀에 반죽하여 환을 만든다. 용안 크기로 한 번에 1환씩 박하탕으로 복용하며, 식사와 먼 시간에 하루 두 번 복용한다(정투, 이상화 저술).\n가. 가감속명탕(방은 동보에 보인다)\n나. 담연비경불어\n나. 소풍탕(회춘) 풍이 부에 맞아 바람을 싫어하고 한기를 싫어하며, 당기고 저려 감각이 없는 것을 치료한다. 먼저 이 약으로 해표한 후 유풍탕으로 조리하여 완전히 낫게 한다. 방은 동보에 보인다.\n만약 풍담이 비경에 모이면 인사는 명백하나 입술이 느슨해지고 입꼬리에서 침이 흐르며, 말이 막히고 더듬는 것이 특징이다(방약정전)\n\n(2) 외사로 인해 병이 오래 된 경우\n가. 가미도담탕(입문)\n대복위가 이르기를, 풍을 치료하는 법은 처음 얻었을 때는 곧 기를 순하게 해야 하지만, 오래되면 곧 혈을 활성화해야 오래 앓던 것이 모두 사라진다. 만약 먼저 기를 순하게 하지 않고 바로 부자·오두를 쓰며, 또 혈을 활성화하지 않고 한갓 방풍·천마·강활 무리를 쓰면, 나는 그것이 병을 치료할 수 있음을 보지 못했다. 오래 앓는 데는 사물탕에 활락단을 더하면 참으로 아름답다.\n도담탕에 창포·인삼·죽여 또는 황금·황련을 더한다.\n\n4. 풍중심설강불어\n이 증상은 반드시 혀가 굳어 말을 하지 못하는 것이 특징이다(입문)\n가. 자수해어탕(풍으로 심과 비에 혀가 굳어 말을 하지 못하는 것을 치료, 방은 입문에 보인다)\n\n5. 담연심회불어\n방약정전에 이르기를, 담연이 심규를 막으면 때로 혼미하고 때로 깨어나며, 혹은 때로 스스로 웃고 기뻐한다.\n가. 사물탕합활락단(준승)\n변활락단(모든 통풍, 근맥이 당기고 저리며 침통하거나 때로 위로 치미는 것을 치료. 천오포, 초오포, 남성포, 지룡포 각 1냥, 유향, 몰약 각 2전 2푼. 가루 내어 술풀에 반죽하여 오자 크기로 환을 만든다. 공복에 20~30환을 삼켜 복용한다)\n가. 청신해어탕(중풍으로 담연이 심규를 막아 말이 막히고 더듬거나 사람을 살피지 못하는 것을 치료, 방은 동보에 보인다)\n나. 척담탕(의원집해) 중풍으로 담연이 심규를 막아 혀가 굳어 말을 하지 못하는 것을 치료한다. 과가언에 이르기를, 이 증상은 가장 급하며 이 약은 마지막에 쓴다. 두 가지가 서로 맞지 않는 형세가 있으니, 그 실증을 살피면 이 탕으로 우황환을 조복하고, 그 허증을 살피면 이 탕으로 이단환을 조복한다. 방은 모두 의원집해에 보인다.\n\n2. 내상으로 인해 탄환이 된 경우\n(1) 기혈이 허하여 담연이 된 경우\n왼쪽이 잘 따르지 않는 것을 탄이라 하고, 오른쪽이 잘 따르지 않는 것을 질이라 한다. 모두 기혈이 허하여 담화가 흘러든 것이다. 혈이 허하면 담화가 왼쪽으로 흘러들어 난(탄)이 되고, 기가 허하면 담화가 오른쪽으로 흘러들어 질(질)이 된다. 급히 치료하면 낫지만, 오래되면 담화가 울결되어 치료하기 어렵다. 간혹 아픈 것은 실증이므로 먼저 이진탕이나 성풍하는 종류로 담을 치료한 후, 방풍통성산이나 사청환으로 화를 내린다. 아프지 않은 것은 허증이다. 혈허한 자는 사물탕을 모두 간즙에 볶아 지나게 하고, 죽력간즙을 더하며, 습담에는 부자를 조금 더하여 경락을 운행하게 한다. 마른 사람의 화동에는 황금을 더하며, 기허한 자는 사군자탕을 쓴다. 허증이 심하여 유뇨, 코골이, 수면이 있는 자는 시호를 진하게 달여 부자와 간즙을 더하며, 노상한 자는 보중익기탕에 죽력을 더하여 오른쪽을 겸해 치료한다. 담이 성한 자는 이진탕에 죽력간즙을 더하며, 능히 먹는 자는 칠, 주력을 바꾼다.\n\n6. 중풍설강언어부정(입문)\n가. 갈초 2전, 적복령 1냥, 박하 2냥을 가루 내어 술로 2전씩 타서 복용한다.\n\n7. 혈허기허신허 및 노인이 갑자기 말을 하지 못하는 경우\n가. 가미육보탕(입문)\n십전대보탕에서 계피를 제거하고 창포, 원지를 더한다.\n\n8. 사지에 악구(惡口)나 음어(喑語)가 없는 경우(입문)\n가. 고방풍탕(졸중으로 입이 비뚤어지고 말이 막히며 침이 흐르고 사지는 예전과 같으나 별다른 다른 괴로움이 없는 것을 치료)\n방풍, 강활 각 3전, 감초 1푼을 물로 달여 사향 1리를 넣는다.\n\n- 28 -\n\n이진탕에 죽력간즙을 더하며, 능히 먹는 자는 칠, 주력을 바꾼다.\n두 냥, 감국 5전, 지모, 석고, 시호 각 1냥, 황금\n이것은 단계잡병통치법이다.\n황련, 지골피, 고본, 형개 각 5전, 토사자(주제)\n\n(2) 왼쪽 반신불수에 혈을 보하고 담화를 흩어야 한다\n칠전반, 소회향(주구) 1냥, 두충(주초) 1냥, 마\n가. 가미사물탕(단심)\n사물탕에 죽력간즙, 도인, 홍화, 백개자 또는 방풍·강활을 조금 더한다.\n미(가루 내어 꿀에 반죽하여 탄자 크기로 만들고 금박으로 싸서 한 번에 1환씩 차나 술로 삼켜 복용한다)\n\n(5) 좌우난담(이것은 기혈이 모두 허하기 때문이다)\n가. 가미대보탕(동보) 좌우난담으로 기혈이 너무 허한 것을 치료(방은 동보에 보인다)\n언어무력, 하품, 재채기, 면목, 구안검사, 목현, 두훈, 담화가 성하여 근골이 때로 아프고, 심계, 수족불수. 황금을 배로, 박하·계지를 배로, 황주를 배로, 우슬을 배로 한다(방은 회춘에 보인다).\n다. 생혈기발탕(백병록) 몸이 아직 떨리지 않고 왼쪽 반신이 불수이며 말이 막히고 더듬으며 입과 눈에서 침이 흐르는 것을 치료.\n방풍, 생반하 각 1냥, 감초, 생천오, 생남성\n가사 2냥, 숙지 1냥, 산수유 4전, 당귀 1냥, 백\n복령 5전, 백개자 5전. 물로 달여 한 첩씩 복용한다. 언어 외\n열흘이면 침거품이 멈추고, 서른 첩이면 저린 것이 낫는다.\n나. 성부산(동보) 중풍으로 단지 수족만 떨리고 끌리는 것을 치료\n\n(5) 오른쪽 반신불수(기운을 보하고 겸하여 담화를 흩어야 한다)\n남성, 반하, 모두 간제로 한다. 인삼, 부자, 백출, 천오\n가. 가미사군자탕(단심)\n사군자탕에 이진탕을 합하고 죽력간즙, 백개자를 더한다.\n백복령, 백강잠 각 1전, 몰약 5푼. 술과 물 각 반\n잔을 달여 땀이 날 정도로 복용한다.\n나. 거풍제습탕(회춘) 중풍으로 오른쪽 반신이 불수되고\n수족에 장애가 있으며 근골이 아프고 몸이 아픈 데, 다리에 통증이 있으면 황기를 더하고, 발 통증에는 우슬·방기를 더한다(방은 동보에 보인다).\n천오(생것으로 피와 배꼽을 제거), 오령지 각 2냥. 이상을 가루 내어 용뇌와 사향을 고루 섞어 물방울로 환을 만들어 탄자 크기로 한다. 한 번에 한 환씩 먼저 간즙으로 갈아 녹이고, 다음 날 따뜻한 술로 조복한다. 하루에 두 번 복용하며, 5~7환이면 평이하게 옮겨 발을 디딜 수 있고, 10환이면 스스로 머리를 빗을 수 있다.\n다. 지인당(백병록) 사람이 갑자기 쓰러지지 않고 오른쪽 몸이 감각이 없으며 말이 막히고 더듬으며 입에서 침이 흐르는 것을 치료.\n인삼, 백출, 황기 각 1냥, 백복령, 반하, 의이인 각 3전, 육계 2전, 감초 1전. 한 번 복용하면 말이 맑아지고, 두 번 복용하면 침거품이 멈추며, 열 번 복용하면 감각이 없는 것이 낫는다(열이 없으면 사용 가능).\n라. 속방선(병자)\n닭 한 마리(털과 발을 제거하고 내장을 뺀 것)에 지룡 3냥을 넣고 뜨겁게 복용한다.\n오래되지 않은 자는 한 번 복용하면 곧 멈추고, 오래된 자는 많이 복용하는 것이 좋다.\n\n(4) 오른쪽 담에 열이 있는 경우\n왼쪽 난(탄)자나 열이 있는 자도 가감윤조 및 생혈기발\n중풍동통. 천태산(동보, 중풍으로 난·한·동통이 있는 자를 치료. 조\n약, 진피, 마황, 천궁, 지각, 백간길경, 백지, 건간, 방풍, 강활, 천룡, 당귀, 속단, 성령, 선감초 각 6분, 유향·몰약·사향 각 3분. 이상을 한 첩으로 만들어 물로 달여 유향·몰약·사향 세 가지를 가는 가루로 섞어 복용한다.\n\n4. 오직 신체만 불수한 경우\n가. 지선단(입문) 신기가 허하여 풍습이 흘러 무릎과 다리 끝이\n아프고 걸음걸이에 힘이 없으며 정신이 소모되고 흩어지는 것을 치료하며, 오로칠상을 겸해 치료한다(방은 입문에 보인다).\n당귀(주세) 1냥, 천궁 5전, 백작(주세) 1냥, 숙지 5전, 생지 5전, 인삼 7전, 백출 7전 반, 진피(백을 제거) 5전, 백복령 1냥, 강잠(초) 5전, 방풍 1냥 반, 길경 1냥, 목향 5전, 관계 5전, 전\n충 5전, 천마 7전, 반방풍 1냥, 반하, 지각 각\n1냥, 독활, 고본 각 7전 반, 세신 3전, 박하 1\n냥.\n\n(1) 양손 및 얼굴의 마목(백병록)\n가. 조양통기탕(기허하여 운화하지 못하는 경우)\n백출, 황기, 위령각 각 5전, 인삼, 당귀, 복령 각 3전, 오약, 맥문동, 천화분 각 2전, 방풍 5푼, 목향 2푼, 부자 2푼. 두 첩이면 마목이 풀리고, 다시 두 첩을 복용하면 얼굴의 마목도 풀리며, 또 두 첩을 복용하면 다시 발병하지 않고 기가 왕성하며 혈이 행하니, 어찌 마목이 있겠는가.\n다. 청열도담탕(도담탕에 황금·황련을 더함)\n담으로 인해 화가 동한 것을 담화라 하며, 담화가 있는 경우에 마땅하다.\n라. 거풍도담탕(본방에 강활, 백출을 더함)\n이 방은 풍담이 있는 경우에 마땅하다. 풍담은 외감적사나 혹은 신수목이 동하여 내풍이 울열하기 때문이다.\n\n(2) 수족마목\n다. 영신도탕(본방에 원지, 창포, 황금·황련, 주사, 칠적을 더함. 담이 인후로 돌아가면 대부분 흉협이 그득하고 답답하니, 이를 기담이라 한다. 심을 미혹하면 대부분 정신이 혼미하고 미친 듯하며 꿈자리가 이상하니, 이 방이 마땅하다.)\n가. 석마탕(백병록) 평소에는 병이 없으나 단지 수족만 마목하고 아직 구안와사 등의 증상은 없다.\n이 병은 기허로 인한 것이나, 대개 기가 한 번 허하면 곧 담을 화하지 못하여 담이 가슴 속에 모이고 기도 또한 수족으로 통하지 못하기 때문이다. 치료법은 기를 보하는 가운데 담消하는 맛을 더하면 된다.\n\n(4) 졸중풍담성설실불성맥침무열자\n가. 삼생음(동보) 졸중풍으로 담이 막혀 혼미하고 사람을 살피지 못하며 맥이 침하고 열이 없는 것을 치료(방은 동보에 보인다)\n당귀, 황기, 복령, 백출 각 3전, 인삼, 반하, 백개자, 진피 각 1전, 감초 5푼, 부자 1푼. 네 첩이면 수족이 마목하지 않는다.\n나. 괄생음(동보) 졸중풍으로 사람을 살피지 못하고 열이 없는 것을 치료(방은 동보에 보인다)\n\n(5) 중풍담성불능언어유열자\n가. 가감도담탕(동보) 중풍으로 담이 성하여 말을 하지 못하고 열이 있는 것을 치료(방은 동보에 보인다)\n나. 중풍탕(동보) 졸중풍으로 사람을 살피지 못하고 열이 있는 것을 치료(방은 동보에 보인다)\n황기, 위령각 각 1냥, 당귀, 인삼, 백작, 백출, 숙지 각 5전, 천화분, 차전자 각 3전, 부자, 강활 각 1전. 네 첩이면 몸이 아픈 것을 알고, 스무 첩이면 완전히 낫는다.\n다. 가백호탕(오석황중풍론)\n백호탕에 감초, 생지를 더한다.\n\n(6) 중풍담성궐냉자\n가. 삼생음(오석황) 중풍으로 갑자기 혀가 굳어 사람을 살피지 못하고, 날마다 담연이 성하여 말이 차갑고 더듬는 등의 증상을 치료.\n\n(4) 양각퇴마목\n가. 도기탕(입문) 양퇴가 마목한 것을 치료(방은 입문에 보인다).\n생남성 1냥, 생천오, 생부자 각 5전, 목향 1전. 한 번에 1냥씩 복용하며 인삼 1냥을 더한다.\n\n제8항 담연동성\n\n1. 중풍자가 생담하는 이치\n득효에 이르기를, 무릇 사람의 골절에는 모두 연이 있어 그래서 전동을 매끄럽게 하나, 중풍이면 연이 위로 올라 인후가 막히고 소리가 나니, 약으로 눌러 내려서 연이 다시 골절로 돌아가게 해야 한다. 크게 토해서는 안 되니, 토할 때는 간혹 쾌감이 있으나 오래지 않아 손발이 마르게 되니, 경계하지 않을 수 없다.\n\n제9항 고혈압(우안)\n이 병은 위에 서술한 바와 같이 오지의 화가 항극하여 신수가 제어하기 어려워 상승하여 뇌에 들어가기 때문이다. 치료법은 아래와 같다.\n\n1. 혈열로 인한 경우, 필물탕을 쓰나 천궁이 상승을 도우므로 사순청량음으로 치고 생지를 군으로 삼는다.\n\n2. 중풍치담법\n(1) 치담의 대법\n풍병은 모두 담이 근심이므로 열어 펴고 담을 화하는 것을 우선으로 한다. 급하면 풍을 제거하고, 완하면 기를 순하게 하며, 오래되면 혈을 활성화하여 진기가 점차 회복되면 담음이 점차 사라진다. 그러나 풍사가 아직 물러나지 않으면 강활유풍탕으로 조섭한다(입문).\n\n3. 마시는 혈은 혈이 기의 배필이므로 기가 행하면 혈도 행하고 기가 막히면 혈이 응결하는 원리로, 오약·목향으로 좌를 삼는다.\n\n4. 상승하는 기를 곧 하행하게 하므로 우슬·방기로 신을 삼는다.\n\n5. 고본으로 사를 인도하니, 사가 된다.\n\n6. 경락을 통하게 하는 것을 주로 하므로 죽력·간즙 각 한 숟가락을 쓴다.\n\n7. 처방명 양혈인하탕(우안, 다만 사용에 중점을 둔다)\n생지 3전, 당귀, 적작, 대황, 감초, 우방자, 원지, 황백 각 1전, 파고지, 석고, 황금, 황련, 용뇌, 치자 각 5푼, 오약, 목향, 고본, 방기 각 7푼. 물로 달여 죽력·간즙 각 한 숟가락을 넣어 조복한다.\n\n(2) 초중담음\n사기가 담음을 막아 성하면 먼저 토하게 하고, 토한 후에 다른 약을 쓴다(토법은 위에 보인다).\n\n(3) 통치\n가. 도담탕(동보) 중풍으로 담이 성하여 말이 막히고 더듬으며 현훈하는 것을 치료.\n반하 2전, 남성(포), 진피, 지각, 적작, 감초 각 1전.\n\n(주석) 목향은 황금을 얻어야 기를 내리므로 더하고, 정신이 혼미하므로 원지를 더하나, 또 맥문동을 더해도 무방하다.\n나. 순기도담탕(도담탕에 향부자, 오약, 침향, 목향을 더함. 입문에 이르기를, 고법에 기를 순하게 하는 것을 우선으로 하고 분도를 다음으로 한다. 그러나 기가 상승하는 것은 화에 속하니, 기로 인해 동한 자는)\n\n(필자=선화당 한의원장\n서울 종로구 명륜동 3가 2~19)"
+ },
+ "summary": "이 글은 1966년 대한한의학회지에 게재된 이병행의 중풍론 완결편으로, 중풍의 다양한 증상과 치료법을 체계적으로 정리한 임상 논고이다. 저자는 풍이 심경·심포·비경 등에 침범했을 때의 언어 장애, 수족 마비(탄환), 반신불수, 마목, 담연 증상 등을 세분하여 외사와 내상(기혈허)을 원인으로 구분하고, 각각에 맞는 처방을 제시했다. 주요 처방으로는 소속명탕, 우황청심환, 신선해어단, 가감속명탕, 도담탕, 사물탕합활락단, 청신해어탕, 자수해어탕, 가미사물탕, 가미사군자탕, 생혈기발탕, 지인당, 천태산, 삼생음, 중풍탕, 양혈인하탕 등이 수록되었다. 특히 담연을 중풍의 핵심 병리로 보고, 급할 때는 풍을 제거하고 완만할 때는 기를 순하게 하며 오래되면 혈을 활성화해야 한다고 강조했으며, 고혈압을 오지화 항극과 신수 부족으로 인한 상승 현상으로 해석하여 양혈인하탕 등의 치법을 제안했다. 말미에는 필자가 선화당 한의원장임을 밝히고 있다.",
+ "scripts": {
+  "podcast_title": "1966년 대한한의학회지 구논문 소개",
+  "narration": "1966년 대한한의학회지에 실린 이병행의 중풍론 완결편을 소개합니다. 이 글은 중풍의 여러 증상을 원인과 부위에 따라 나누어 치료법을 정리한 임상 기록입니다. 풍이 심경이나 심포, 비경에 침범하면 혀가 굳어 말을 하지 못하거나, 정신이 혼미하고 때로 스스로 웃고 기뻐하는 증상이 나타난다고 보았습니다. 사지가 마음대로 움직이지 않는 수족탄환은 외사 때문인지, 기혈이 허한 내상 때문인지에 따라 치료 방향이 달라집니다. 외사로 생긴 지 오래되지 않았을 때는 소속명탕이나 소풍탕으로 바람을 소통시키고 땀을 내는 방법을 썼습니다. 오래되면 혈을 활성화해야 한다고 보아 사물탕에 활락단을 더하는 처방을 권했습니다. 담연이 심규를 막으면 말이 막히고 더듬거나 사람을 살피지 못하므로, 급할 때는 풍을 제거하고 완만할 때는 기를 순하게 하며 오래되면 혈을 활성화해야 한다고 강조했습니다. 반신불수는 왼쪽과 오른쪽을 나누어, 혈이 허하면 담화가 왼쪽으로, 기가 허하면 담화가 오른쪽으로 흘러든다고 설명했습니다. 이때는 가미사물탕이나 가미사군자탕처럼 혈과 기를 보하면서 담화를 흩는 처방을 제시했습니다. 마목이나 언어 장애에는 자수해어탕, 청신해어탕, 척담탕 같은 처방이 쓰였고, 고혈압은 화의 상승으로 보아 양혈인하탕으로 다스리려 했습니다. 저자는 담연을 중풍의 핵심 병리로 보고, 병의 시기에 따라 풍을 제거하거나 기를 순하게 하거나 혈을 활성화해야 한다고 정리했습니다. 이 논고는 중풍의 다양한 모습을 증상과 원인, 처방으로 엮어 당시 임상 관점을 보여 줍니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1966년 대한한의학회지에 실린 이병행의 중풍론 완결편을 함께 살펴보려고 합니다. 이 글은 중풍의 여러 증상을 어떻게 나누어 설명했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 글은 풍이 어느 경락에 침범했는지, 또 외사 때문인지 내상 때문인지에 따라 증상을 세밀하게 구분했습니다. 특히 언어 장애와 수족 마비, 반신불수, 담연 증상을 중심으로 정리했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "수족탄환은 어떻게 설명했나요? 왼쪽과 오른쪽이 다르다고 하던데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 왼쪽이 잘 따르지 않는 것을 탄이라 하고 오른쪽을 질이라 불렀습니다. 외사로 생긴 경우와 기혈이 허해서 생긴 경우를 나누었고, 혈이 허하면 담화가 왼쪽으로, 기가 허하면 담화가 오른쪽으로 흘러든다고 설명했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "병이 오래되었을 때는 접근법을 달리했다고요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 대복위의 말을 인용해 처음에는 기를 순하게 하고 오래되면 혈을 활성화해야 한다고 했습니다. 오래 앓는 데는 사물탕에 활락단을 더하는 것이 좋다고 보았고, 도담탕에 창포나 인삼, 죽여를 더하기도 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "반신불수에서 왼쪽과 오른쪽은 치료 방향이 어떻게 다른가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "왼쪽 반신불수는 혈을 보하고 담화를 흩어야 한다고 보아 가미사물탕을 제시했고, 오른쪽은 기운을 보하면서 담화를 흩어야 한다고 하여 가미사군자탕이나 거풍제습탕 같은 처방을 권했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마목이나 언어 장애에는 어떤 처방이 쓰였나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "혀가 굳어 말을 못 하는 증상에는 자수해어탕이, 담으로 말이 막히고 더듬는 데는 청신해어탕이나 척담탕이 쓰였습니다. 수족 마목에는 조양통기탕이나 석마탕처럼 기를 보하면서 담을 다루는 처방을 제시했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "고혈압에 대한 해석도 이 글에 들어 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 고혈압을 오지화가 극성하여 신수가 제어하기 어려워 상승하고 뇌에 들어가는 현상으로 보았습니다. 그래서 양혈인하탕처럼 혈을 식히고 아래로 내리는 치법을 제안했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "중풍에서 담연을 어떻게 보았는지도 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 담연을 중풍의 핵심 병리로 보았습니다. 급할 때는 풍을 제거하고, 완만할 때는 기를 순하게 하며, 오래되면 혈을 활성화해야 담음이 점차 사라진다고 강조했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 설명을 들으니 1966년 당시 중풍을 바라보는 관점이 꽤 체계적이었네요. 마지막으로 한 말씀 해 주신다면요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 논고는 증상과 원인, 처방을 함께 엮어 중풍의 임상 양상을 정리했다는 점에서 의미가 있습니다. 다만 실제 치료는 반드시 전문가의 진단을 따라야 한다는 점도 함께 기억하시면 좋겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1966년 대한한의학회지에 실린 이병행의 중풍론 완결편을 함께 살펴보려고 합니다. 이 글은 중풍의 여러 증상을 어떻게 나누어 설명했나요?\n\n전문가: 네, 이 글은 풍이 어느 경락에 침범했는지, 또 외사 때문인지 내상 때문인지에 따라 증상을 세밀하게 구분했습니다. 특히 언어 장애와 수족 마비, 반신불수, 담연 증상을 중심으로 정리했습니다.\n\n진행자: 수족탄환은 어떻게 설명했나요? 왼쪽과 오른쪽이 다르다고 하던데요.\n\n전문가: 네, 왼쪽이 잘 따르지 않는 것을 탄이라 하고 오른쪽을 질이라 불렀습니다. 외사로 생긴 경우와 기혈이 허해서 생긴 경우를 나누었고, 혈이 허하면 담화가 왼쪽으로, 기가 허하면 담화가 오른쪽으로 흘러든다고 설명했습니다.\n\n진행자: 병이 오래되었을 때는 접근법을 달리했다고요?\n\n전문가: 네, 대복위의 말을 인용해 처음에는 기를 순하게 하고 오래되면 혈을 활성화해야 한다고 했습니다. 오래 앓는 데는 사물탕에 활락단을 더하는 것이 좋다고 보았고, 도담탕에 창포나 인삼, 죽여를 더하기도 했습니다.\n\n진행자: 반신불수에서 왼쪽과 오른쪽은 치료 방향이 어떻게 다른가요?\n\n전문가: 왼쪽 반신불수는 혈을 보하고 담화를 흩어야 한다고 보아 가미사물탕을 제시했고, 오른쪽은 기운을 보하면서 담화를 흩어야 한다고 하여 가미사군자탕이나 거풍제습탕 같은 처방을 권했습니다.\n\n진행자: 마목이나 언어 장애에는 어떤 처방이 쓰였나요?\n\n전문가: 혀가 굳어 말을 못 하는 증상에는 자수해어탕이, 담으로 말이 막히고 더듬는 데는 청신해어탕이나 척담탕이 쓰였습니다. 수족 마목에는 조양통기탕이나 석마탕처럼 기를 보하면서 담을 다루는 처방을 제시했습니다.\n\n진행자: 고혈압에 대한 해석도 이 글에 들어 있나요?\n\n전문가: 네, 고혈압을 오지화가 극성하여 신수가 제어하기 어려워 상승하고 뇌에 들어가는 현상으로 보았습니다. 그래서 양혈인하탕처럼 혈을 식히고 아래로 내리는 치법을 제안했습니다.\n\n진행자: 중풍에서 담연을 어떻게 보았는지도 궁금합니다.\n\n전문가: 저자는 담연을 중풍의 핵심 병리로 보았습니다. 급할 때는 풍을 제거하고, 완만할 때는 기를 순하게 하며, 오래되면 혈을 활성화해야 담음이 점차 사라진다고 강조했습니다.\n\n진행자: 오늘 설명을 들으니 1966년 당시 중풍을 바라보는 관점이 꽤 체계적이었네요. 마지막으로 한 말씀 해 주신다면요?\n\n전문가: 이 논고는 증상과 원인, 처방을 함께 엮어 중풍의 임상 양상을 정리했다는 점에서 의미가 있습니다. 다만 실제 치료는 반드시 전문가의 진단을 따라야 한다는 점도 함께 기억하시면 좋겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1966_4_2_380_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 110.47,
+   "bytes": 663069,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1966_4_2_380_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 16,
+   "gap_sec": 0.35,
+   "duration_sec": 185.23,
+   "bytes": 1111629,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "李 炳 幸",
+   "corrected": "李炳幸",
+   "reason": "저자명 띄어쓰기 제거"
+  },
+  {
+   "ocr": "風中心經則 其證은 盖舌不語于 然이나",
+   "corrected": "風中心經則 其證은 盖舌不語于 然이나",
+   "reason": "원문 유지, 판독 불명 구간 보존"
+  },
+  {
+   "ocr": "正傅(李常和著)",
+   "corrected": "正傅(李常和著)",
+   "reason": "인용 출처 표기 유지"
+  },
+  {
+   "ocr": "手足탄환",
+   "corrected": "手足탄환",
+   "reason": "탄환(痲痹) 표기 유지, 한자 판독 불명"
+  },
+  {
+   "ocr": "左不遂曰澁이요 右不遂曰狭이니",
+   "corrected": "左不遂曰澁이요 右不遂曰狭이니",
+   "reason": "澁·狭 표기 유지"
+  },
+  {
+   "ocr": "因外邪而爲病在요",
+   "corrected": "因外邪而爲病在요",
+   "reason": "在/着 구분 불명확, 원문 유지"
+  },
+  {
+   "ocr": "小續命湯去桂付加菖蒲",
+   "corrected": "小續命湯去桂付加菖蒲",
+   "reason": "付/附 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "肢澀가 廢요",
+   "corrected": "肢澀가 廢요",
+   "reason": "澀/澁 혼용 가능성, 원문 유지"
+  },
+  {
+   "ocr": "中府者は多着四肢하여",
+   "corrected": "中府者は多着四肢하여",
+   "reason": "着/著 혼용 가능성, 원문 유지"
+  },
+  {
+   "ocr": "疎風湯하야",
+   "corrected": "疎風湯하야",
+   "reason": "疎/消 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "風從微汗이라하니通因通用이是也라",
+   "corrected": "風從微汗이라하니 通因通用이 是也라",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "白付子炮石菖蒲遠志天麻全虫羌活胆南星各一兩木香五錢右為末糊丸龍眼大每服一丸薄荷湯下食遠日再服",
+   "corrected": "白付子炮 石菖蒲 遠志 天麻 全虫 羌活 胆南星 各一兩 木香五錢 右為末 糊丸 龍眼大 每服一丸 薄荷湯下 食遠日再服",
+   "reason": "약재명·용량 구분 보정"
+  },
+  {
+   "ocr": "食遠日再服",
+   "corrected": "食遠日再服",
+   "reason": "의미 불명, 원문 유지"
+  },
+  {
+   "ocr": "加減續命湯(方見東寶)",
+   "corrected": "加減續命湯(方見東寶)",
+   "reason": "처방명 유지"
+  },
+  {
+   "ocr": ". 痰涎脾經不語",
+   "corrected": ". 痰涎脾經不語",
+   "reason": "항목 기호 유지"
+  },
+  {
+   "ocr": "疎風湯(回春)治風中在府惡風寒拘急不仁先用此解表後用愈風湯調理而全方見東寶",
+   "corrected": "疎風湯(回春) 治風中在府 惡風寒 拘急不仁 先用此解表 後用愈風湯調理而全 方見東寶",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "言語塞澁爲異",
+   "corrected": "言語塞澁爲異",
+   "reason": "塞澁 표기 유지"
+  },
+  {
+   "ocr": "戴復爲이 云하네",
+   "corrected": "戴復爲이 云하네",
+   "reason": "인명·어미 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "即用烏付하며",
+   "corrected": "即用烏付하며",
+   "reason": "烏付/烏附 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "徒用防風天麻羌活輩屯",
+   "corrected": "徒用防風天麻羌活輩屯",
+   "reason": "屯/鈍 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "久在는 四物湯加活絡丹하면",
+   "corrected": "久在는 四物湯加活絡丹하면",
+   "reason": "문맥상 유지"
+  },
+  {
+   "ocr": "正是 美哉저",
+   "corrected": "正是 美哉저",
+   "reason": "어미 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "導痰湯加菖蒲人蔘竹茹或芩連",
+   "corrected": "導痰湯加菖蒲人蔘竹茹或芩連",
+   "reason": "약재명 유지"
+  },
+  {
+   "ocr": "風中心舌強不語",
+   "corrected": "風中心舌強不語",
+   "reason": "強/强 혼용, 원문 유지"
+  },
+  {
+   "ocr": "資壽解語湯",
+   "corrected": "資壽解語湯",
+   "reason": "처방명 유지, 壽/壽 판독 불명"
+  },
+  {
+   "ocr": "痰涎心回不語",
+   "corrected": "痰涎心回不語",
+   "reason": "回/竅 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "方兼正傳에曰",
+   "corrected": "方兼正傳에曰",
+   "reason": "인용 출처 표기 유지"
+  },
+  {
+   "ocr": "四物湯合活絡丹",
+   "corrected": "四物湯合活絡丹",
+   "reason": "처방명 유지"
+  },
+  {
+   "ocr": "卞活絡丹",
+   "corrected": "卞活絡丹",
+   "reason": "卞/변 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "川鳥炮 草烏炮 南星炮 地龍培",
+   "corrected": "川鳥炮 草烏炮 南星炮 地龍培",
+   "reason": "炮/炮, 培/倍 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "乳香沒藥各二錢二分",
+   "corrected": "乳香 沒藥 各二錢二分",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "酒糊丸 梧子大 空心吞下 二三十丸",
+   "corrected": "酒糊丸 梧子大 空心吞下 二三十丸",
+   "reason": "용량·복용법 구분 보정"
+  },
+  {
+   "ocr": "清神解語湯",
+   "corrected": "清神解語湯",
+   "reason": "처방명 유지"
+  },
+  {
+   "ocr": "滌痰湯(醫方集解)治中風痰涎心竅舌強不語喾嘉言曰此證最急此藥最後有兩不相當之勢審其屬實用此湯調下牛黃丸審其屬虛用此湯調下二丹丸方皆見醫方集解",
+   "corrected": "滌痰湯(醫方集解) 治中風痰涎心竅舌強不語 喾嘉言曰 此證最急 此藥最後 有兩不相當之勢 審其屬實用此湯調下牛黃丸 審其屬虛用此湯調下二丹丸 方皆見醫方集解",
+   "reason": "띄어쓰기·문장 구분 보정"
+  },
+  {
+   "ocr": "喾嘉言曰",
+   "corrected": "喾嘉言曰",
+   "reason": "인용자 이름 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "氣血虛而為痰痰",
+   "corrected": "氣血虛而為痰痰",
+   "reason": "痰痰/痰火 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "左不遂曰탄이요 右不遂曰疾이나",
+   "corrected": "左不遂曰탄이요 右不遂曰疾이나",
+   "reason": "탄/麻 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "痰火가 流注也니",
+   "corrected": "痰火가 流注也니",
+   "reason": "한글 조사 혼용 유지"
+  },
+  {
+   "ocr": "血虛則痰火가 流注於左而爲難하고",
+   "corrected": "血虛則痰火가 流注於左而爲難하고",
+   "reason": "爲難/爲痲 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "防風通聖散瀉青丸으로",
+   "corrected": "防風通聖散 瀉青丸으로",
+   "reason": "처방명 구분 보정"
+  },
+  {
+   "ocr": "四物湯을 俱干汁炒過하야",
+   "corrected": "四物湯을 俱干汁炒過하야",
+   "reason": "俱/九 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "加竹瀝干汁하고",
+   "corrected": "加竹瀝干汁하고",
+   "reason": "竹瀝/干汁 표기 유지"
+  },
+  {
+   "ocr": "濕痰에는 少加付子하야",
+   "corrected": "濕痰에는 少加付子하야",
+   "reason": "付子/附子 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "瘦人火動에는 加黃相하며",
+   "corrected": "瘦人火動에는 加黃相하며",
+   "reason": "黃相/黃芩 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "虛甚遺尿聲鼾睡者는 濃煮蓍耆하야",
+   "corrected": "虛甚遺尿聲鼾睡者는 濃煮蓍耆하야",
+   "reason": "蓍耆/黃耆 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "勞傷者는 補中益氣湯에 加竹瀝하면",
+   "corrected": "勞傷者는 補中益氣湯에 加竹瀝하면",
+   "reason": "문맥 유지"
+  },
+  {
+   "ocr": "兼治右暁하고",
+   "corrected": "兼治右暁하고",
+   "reason": "暁/痲 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "痰盛者는 二",
+   "corrected": "痰盛者는 二",
+   "reason": "문장 절단, 원문 유지"
+  },
+  {
+   "ocr": "中風舌強言語不正",
+   "corrected": "中風舌強言語不正",
+   "reason": "強/强 혼용, 원문 유지"
+  },
+  {
+   "ocr": "蝎稍二錢 赤伏苓一兩 薄荷二兩",
+   "corrected": "蝎稍二錢 赤伏苓一兩 薄荷二兩",
+   "reason": "蝎稍/蝎梢, 赤伏苓/赤茯苓 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "酒調服二錢",
+   "corrected": "酒調服二錢",
+   "reason": "용량 표기 유지"
+  },
+  {
+   "ocr": "加味六補湯",
+   "corrected": "加味六補湯",
+   "reason": "처방명 유지"
+  },
+  {
+   "ocr": "十全大補湯去桂加菖灌遠志",
+   "corrected": "十全大補湯去桂加菖灌遠志",
+   "reason": "菖灌/菖蒲 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "古访風湯",
+   "corrected": "古访風湯",
+   "reason": "访/防 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "治卒中口限喝斜言語塞涎四肢如故別無他苦",
+   "corrected": "治卒中口限喝斜言語塞涎四肢如故別無他苦",
+   "reason": "문장 연속, 원문 유지"
+  },
+  {
+   "ocr": "防風 羌活 各三錢 甘草一分 水煎入射香一釐",
+   "corrected": "防風 羌活 各三錢 甘草一分 水煎入射香一釐",
+   "reason": "射香/砂仁 등 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "陳湯에 加汁竹瀝하며 能食者七 換舟瀝하니",
+   "corrected": "陳湯에 加汁竹瀝하며 能食者七 換竹瀝하니",
+   "reason": "문맥상 '換舟瀝'은 '換竹瀝'의 오기로 판단됨"
+  },
+  {
+   "ocr": "兩 甘菊五錢 知母 石吉 柴胡各一兩 黃芩",
+   "corrected": "甘菊五錢 知母 石膏 柴胡各一兩 黃芩",
+   "reason": "'石吉'은 '石膏'의 오기로 보이며, '兩'은 앞 줄의 잔영으로 추정"
+  },
+  {
+   "ocr": "黃連 地骨 皮藁 荊子各五錢 兎糸子 酒製",
+   "corrected": "黃連 地骨皮 藁本 荊芥各五錢 兎絲子 酒製",
+   "reason": "한의학 약재명으로 보아 '地骨 皮藁'는 '地骨皮 藁本', '荊子'는 '荊芥', '兎糸子'는 '兎絲子'의 오기로 판단됨"
+  },
+  {
+   "ocr": "七錢半 小茴 酒灸一兩 杜沖 酒炒一兩 麻",
+   "corrected": "七錢半 小茴香 酒灸一兩 杜沖 酒炒一兩 麻",
+   "reason": "'小茴'은 '小茴香'의 누락으로 보임"
+  },
+  {
+   "ocr": "四物湯加竹瀝干汁桃仁紅花白芥子或少加防風羌活",
+   "corrected": "四物湯加竹瀝干汁桃仁紅花白芥子或少加防風羌活",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "味為末煉蜜丸彈子大金箔為衣每服一丸紐噎",
+   "corrected": "味為末煉蜜丸彈子大金箔為衣每服一丸紐噎",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "茶酒吞下.",
+   "corrected": "茶酒吞下.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "(5) 左右難痰(此七 氣血俱虛故也)",
+   "corrected": "(5) 左右癰痰(此七 氣血俱虛故也)",
+   "reason": "문맥상 '難痰'은 '癰痰'의 오기로 판단됨"
+  },
+  {
+   "ocr": "暈痰火戢盛筋骨時痛心悸手足不遂倍黃芩薄",
+   "corrected": "暈痰火戢盛筋骨時痛心悸手足不遂倍黃芩薄",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "桂足不遂倍黃栌牛膝方見回春.",
+   "corrected": "桂足不遂倍黃栌牛膝方見回春.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "다. 生血起發湯(百病錄) 治身未顫左半身",
+   "corrected": "다. 生血起發湯(百病錄) 治身未顫左半身",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "不遂言語塞澁口目流涎.",
+   "corrected": "不遂言語塞澁口目流涎.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "防風 生半夏各一兩 甘草 生川烏 生南星",
+   "corrected": "防風 生半夏各一兩 甘草 生川烏 生南星",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "葭薮二兩 熟地一兩 山茱萸四錢 當歸一兩 白",
+   "corrected": "葭薮二兩 熟地一兩 山茱萸四錢 當歸一兩 白",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "茯苓五錢 白芥子五錢 水煎服一貼 言語外",
+   "corrected": "茯苓五錢 白芥子五錢 水煎服一貼 言語外",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "清十貼而涎沫止 三十貼而不仁在愈矣.",
+   "corrected": "清十貼而涎沫止 三十貼而不仁在愈矣.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "나. 星付散(東寶) 治中風只手足顫曳",
+   "corrected": "나. 星附散(東寶) 治中風只手足顫曳",
+   "reason": "'星付散'은 '星附散'의 오기로 판단됨"
+  },
+  {
+   "ocr": "(5) 右半身不遂(宜補氣兼散痰火)",
+   "corrected": "(5) 右半身不遂(宜補氣兼散痰火)",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "南星 半夏 並干製 人蔘 付子 白朮 川烏",
+   "corrected": "南星 半夏 並干製 人蔘 附子 白朮 川烏",
+   "reason": "'付子'는 '附子'의 오기로 판단됨"
+  },
+  {
+   "ocr": "가. 加味四君子湯(丹心)",
+   "corrected": "가. 加味四君子湯(丹心)",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "四君子湯 合二陳湯加竹瀝干汁白芥子",
+   "corrected": "四君子湯 合二陳湯加竹瀝干汁白芥子",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "白茯苓 白干蠶各一錢 沒藥五分 酒水 各半",
+   "corrected": "白茯苓 白干蠶各一錢 沒藥五分 酒水 各半",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "盃 煎服得汗為度.",
+   "corrected": "盃 煎服得汗為度.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "나. 祛風除濕湯(回春) 治中風右半身不遂及",
+   "corrected": "나. 祛風除濕湯(回春) 治中風右半身不遂及",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "手足癰疾筋骨疼痛身痛加干黃腳痛加牛膝防",
+   "corrected": "手足癰疾筋骨疼痛身痛加干黃腳痛加牛膝防",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "己威靈仙方見 東寶.",
+   "corrected": "己威靈仙方見 東寶.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "川烏生去皮臍五靈脂各二兩 右為未入龍腦",
+   "corrected": "川烏生去皮臍五靈脂各二兩 右為未入龍腦",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "射香和勻滴水丸如彈子大每一丸先以干汁研",
+   "corrected": "射香和勻滴水丸如彈子大每一丸先以干汁研",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "化次日煖酒調服 一日兩服 五七丸便覺平移",
+   "corrected": "化次日煖酒調服 一日兩服 五七丸便覺平移",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "足步十丸可以自梳頭.",
+   "corrected": "足步十丸可以自梳頭.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "다. 至仁丹(百病錄) 治人未猝倒而右身不仁",
+   "corrected": "다. 至仁丹(百病錄) 治人未猝倒而右身不仁",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "言語塞澁口中流涎",
+   "corrected": "言語塞澁口中流涎",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "人蔘 白朮 黃耆各一兩 白茯苓 半夏 薏苡",
+   "corrected": "人蔘 白朮 黃耆各一兩 白茯苓 半夏 薏苡",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "仁各三錢 肉桂二錢 甘草一錢 一服而 言語",
+   "corrected": "仁各三錢 肉桂二錢 甘草一錢 一服而 言語",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "清 再服而涎沫止 十服而不仁愈(汝無熱在",
+   "corrected": "清 再服而涎沫止 十服而不仁愈(汝無熱在",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "可用)",
+   "corrected": "可用)",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "라. 俗方先(病者)",
+   "corrected": "라. 俗方(病者)",
+   "reason": "'俗方先'은 '俗方'의 오기로 판단됨"
+  },
+  {
+   "ocr": "鶏一首去毛足內臟地龍三兩熱服.",
+   "corrected": "鶏一首去毛足內臟地龍三兩熱服.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "不久者七 一服 即止久在七 多服為好.",
+   "corrected": "不久者七 一服 即止久在七 多服為好.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "(4) 右痰有熱者",
+   "corrected": "(4) 右痰有熱者",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "左癰者七 或有熱者七도 加減潤燥及生血起發",
+   "corrected": "左癰者七 或有熱者七도 加減潤燥及生血起發",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "中風疼痛. 天台散(東寶治中風癰寒疼痛者 鳥",
+   "corrected": "中風疼痛. 天台散(東寶治中風癰寒疼痛者 鳥",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "藥 陳皮 麻黃 川芎 只角 白干吉更 白芷乾干",
+   "corrected": "藥 陳皮 麻黃 川芎 只角 白干吉更 白芷乾干",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "防風 羌活 天龍 當歸 續斷 成靈 仙甘草各六",
+   "corrected": "防風 羌活 天龍 當歸 續斷 成靈 仙甘草各六",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "分 乳沒 射香各三分 右挫作一貼 水煎入乳沒",
+   "corrected": "分 乳沒 射香各三分 右挫作一貼 水煎入乳沒",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "射三味細末調服.",
+   "corrected": "射三味細末調服.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "4. 惟身體不遂者",
+   "corrected": "4. 惟身體不遂者",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "가. 地仙丹(入門) 治腎氣虛忽風濕流注膝脚末",
+   "corrected": "가. 地仙丹(入門) 治腎氣虛忽風濕流注膝脚末",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "痛步履無力精神耗散兼治五勞七傷 方見入門.",
+   "corrected": "痛步履無力精神耗散兼治五勞七傷 方見入門.",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "當歸 酒洗一兩 川芎五錢 白芍 酒洗一兩",
+   "corrected": "當歸 酒洗一兩 川芎五錢 白芍 酒洗一兩",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "熟地五錢 生地五錢 人蔘七錢 白朮七錢半",
+   "corrected": "熟地五錢 生地五錢 人蔘七錢 白朮七錢半",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "陳皮 去白五錢 白茯苓一兩 干蠶炒五錢 菴",
+   "corrected": "陳皮 去白五錢 白茯苓一兩 干蠶炒五錢 菴",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "活一兩半 吉更一兩 木香五錢 官桂五錢 全",
+   "corrected": "活一兩半 吉更一兩 木香五錢 官桂五錢 全",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "虫五錢 天麻七錢 半防風一兩 半夏只角 各",
+   "corrected": "虫五錢 天麻七錢 半防風一兩 半夏只角 各",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "一兩 獨活 古本各七錢半細辛三錢 薄荷一",
+   "corrected": "一兩 獨活 古本各七錢半細辛三錢 薄荷一",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "(1) 兩手及面麻木(百病錄)",
+   "corrected": "(1) 兩手及面麻木(百病錄)",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "가. 助陽通氣湯(氣虛而不能運化)",
+   "corrected": "가. 助陽通氣湯(氣虛而不能運化)",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "曰痰氣라 痰氣者에宜之요.",
+   "corrected": "曰痰氣라 痰氣者에宜之요.",
+   "reason": "원문 유지, 띄어쓰기 교정 가능성 있으나 원문 존중"
+  },
+  {
+   "ocr": "白朮 黃耆 葳艷各五錢",
+   "corrected": "白朮 黃耆 葳艷各五錢",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "人蓼 當歸 茯苓 各三錢",
+   "corrected": "人蓼 當歸 茯苓 各三錢",
+   "reason": "원문 유지, 人蓼 판독 불명"
+  },
+  {
+   "ocr": "烏藥 麥門冬 天花粉各二錢",
+   "corrected": "烏藥 麥門冬 天花粉各二錢",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "防風五分 木香二分 付子二分",
+   "corrected": "防風五分 木香二分 付子二分",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二貼則 解平之麻",
+   "corrected": "二貼則 解平之麻",
+   "reason": "원문 유지, '解平' 판독 불명"
+  },
+  {
+   "ocr": "再服二貼而 面之麻木亦解",
+   "corrected": "再服二貼而 面之麻木亦解",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "又服二貼則 不再發氣旺而血行",
+   "corrected": "又服二貼則 不再發氣旺而血行",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "又何麻木之有行.",
+   "corrected": "又何麻木之有行.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다. 清熱導痰湯(導痰湯加芩連)",
+   "corrected": "다. 清熱導痰湯(導痰湯加芩連)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "痰因火動者曰痰火以痰火者에 宜之요.",
+   "corrected": "痰因火動者曰痰火以痰火者에 宜之요.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "라'祛風導痰湯(本方加 羌活 白朮)",
+   "corrected": "라. 祛風導痰湯(本方加 羌活 白朮)",
+   "reason": "'라''→'라.' 교정, 구두점"
+  },
+  {
+   "ocr": "此方은 風痰者에 宜之나 風痰은 外感賊邪 커나 或腎水木動하여 內風鬱熱故也니라.",
+   "corrected": "此方은 風痰者에 宜之나 風痰은 外感賊邪 커나 或腎水木動하여 內風鬱熱故也니라.",
+   "reason": "원문 유지, '커나' 판독 불명"
+  },
+  {
+   "ocr": "(2) 手足麻木",
+   "corrected": "(2) 手足麻木",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다. 寧神導湯 (本方加 遠志 菖蒲 芩連 朱砂 七笛이 痰歸咽喉하면 多胸脇이 瘖滿하니 名曰氣痰이라 迷於心하면 多征仲顛狂夢寐奇生하니 此方이宜之니라.",
+   "corrected": "다. 寧神導湯 (本方加 遠志 菖蒲 芩連 朱砂 七笛이 痰歸咽喉하면 多胸脇이 瘖滿하니 名曰氣痰이라 迷於心하면 多征仲顛狂夢寐奇生하니 此方이宜之니라.",
+   "reason": "원문 유지, '七笛' 판독 불명, 문맥상 '七味' 가능성"
+  },
+  {
+   "ocr": "가. 釋麻湯(百病錄)平居無恙只覺手足麻木尙無口眼唄斜等證.",
+   "corrected": "가. 釋麻湯(百病錄)平居無恙只覺手足麻木尙無口眼唄斜等證.",
+   "reason": "원문 유지, '唄' 판독 불명"
+  },
+  {
+   "ocr": "此病은 因氣虛나 然이나 蓋氣一虛 即不能化痰하야 痰聚合胸中而氣亦不能通於手足故也라 治法은 補氣之中而值以消痰之味則得之矣라.",
+   "corrected": "此病은 因氣虛나 然이나 蓋氣一虛 即不能化痰하야 痰聚合胸中而氣亦不能通於手足故也라 治法은 補氣之中而值以消痰之味則得之矣라.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(4) 卒中風痰盛舌失不省脉沉無熱者",
+   "corrected": "(4) 卒中風痰盛舌失不省脉沉無熱者",
+   "reason": "원문 유지, 번호 순서 이상 가능성"
+  },
+  {
+   "ocr": "가. 三生飲(東寶)治卒中風痰塞昏失不省脉沉無熱者(方見東寶)",
+   "corrected": "가. 三生飲(東寶)治卒中風痰塞昏失不省脉沉無熱者(方見東寶)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "當歸 黃耆 茯苓 白朮各三錢 人蔘 半夏 白芥子 陳皮各一錢 甘草五分 付子一分 四貼而手足不麻.",
+   "corrected": "當歸 黃耆 茯苓 白朮各三錢 人蔘 半夏 白芥子 陳皮各一錢 甘草五分 付子一分 四貼而手足不麻.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "나. 括生飲(東寶)治卒中不省無熱者(方見東寶)",
+   "corrected": "나. 括生飲(東寶)治卒中不省無熱者(方見東寶)",
+   "reason": "원문 유지, '括' 판독 불명"
+  },
+  {
+   "ocr": "(5) 中風痰盛不能言語有熱者.",
+   "corrected": "(5) 中風痰盛不能言語有熱者.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(3) 遍身麻木",
+   "corrected": "(3) 遍身麻木",
+   "reason": "원문 유지, 번호 순서 이상 가능성"
+  },
+  {
+   "ocr": "가. 加減導痰湯(東寶)治中風痰盛不能言語有熱者(方見東寶)",
+   "corrected": "가. 加減導痰湯(東寶)治中風痰盛不能言語有熱者(方見東寶)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "가. 解導湯(百病錄)治邁身麻木而身又不顫 茯苓似中風然補氣血之中而化之祛風祛痰之 藥則氣血不傷而風又易散也。",
+   "corrected": "가. 解導湯(百病錄)治邁身麻木而身又不顫 茯苓似中風然補氣血之中而化之祛風祛痰之 藥則氣血不傷而風又易散也。",
+   "reason": "원문 유지, '邁身' 판독 불명"
+  },
+  {
+   "ocr": "나. 中風湯(東寶)治卒中風不省有熱者(方見東寶)",
+   "corrected": "나. 中風湯(東寶)治卒中風不省有熱者(方見東寶)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "黃耆 葳艷各一兩 當歸 人蓼 白芍 白朮 熟地各五錢 天花粉 茶凡各三錢 付子 羌活各一錢 四貼身知痛 二十貼全愈.",
+   "corrected": "黃耆 葳艷各一兩 當歸 人蓼 白芍 白朮 熟地各五錢 天花粉 茶凡各三錢 付子 羌活各一錢 四貼身知痛 二十貼全愈.",
+   "reason": "원문 유지, '茶凡' 판독 불명"
+  },
+  {
+   "ocr": "다. 加味白虎湯(吳錫黃中風論)",
+   "corrected": "다. 加味白虎湯(吳錫黃中風論)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "白虎湯加甘菜生地.",
+   "corrected": "白虎湯加甘菜生地.",
+   "reason": "원문 유지, '甘菜' 판독 불명"
+  },
+  {
+   "ocr": "(6) 中風痰盛厥冶者.",
+   "corrected": "(6) 中風痰盛厥冶者.",
+   "reason": "원문 유지, '冶' 판독 불명"
+  },
+  {
+   "ocr": "(4) 兩腳腿麻木",
+   "corrected": "(4) 兩腳腿麻木",
+   "reason": "원문 유지, 번호 순서 이상 가능성"
+  },
+  {
+   "ocr": "가. 三生飲 )吳錫黃)治中風卒然舌慣不省人 日痰涎壅盛言語寒澁等證.",
+   "corrected": "가. 三生飲(吳錫黃)治中風卒然舌慣不省人 日痰涎壅盛言語寒澁等證.",
+   "reason": "')'→'(' 교정, 구두점"
+  },
+  {
+   "ocr": "가. 導氣湯(入門)治兩腿麻木 方見入門.",
+   "corrected": "가. 導氣湯(入門)治兩腿麻木 方見入門.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "第八項 痰延冬盛",
+   "corrected": "第八項 痰延冬盛",
+   "reason": "원문 유지, '冬' 판독 불명"
+  },
+  {
+   "ocr": "生南星一兩 生川鳥 生付子 各五錢 木香一 錢 每服一兩 加人蔘一兩",
+   "corrected": "生南星一兩 生川鳥 生付子 各五錢 木香一 錢 每服一兩 加人蔘一兩",
+   "reason": "원문 유지, '生川鳥' 판독 불명"
+  },
+  {
+   "ocr": "1. 中風者生痰之理",
+   "corrected": "1. 中風者生痰之理",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "得效에日 凡人的 骨節엔 皆有涎하야 所以로轉動滑利하나 中風則涎이上 潮하야 咽痰中이 套響音하니 以藥壓下하야 涎이 再歸骨節이可也요 不可大吐니 出時는 間有快意니 非久에枯了手足하니 不可不戒니라.",
+   "corrected": "得效에日 凡人的 骨節엔 皆有涎하야 所以로轉動滑利하나 中風則涎이上 潮하야 咽痰中이 套響音하니 以藥壓下하야 涎이 再歸骨節이可也요 不可大吐니 出時는 間有快意니 非久에枯了手足하니 不可不戒니라.",
+   "reason": "원문 유지, '人的'·'骨節엔'·'套響音' 판독 불명"
+  },
+  {
+   "ocr": "第九項 高血壓(愚按)",
+   "corrected": "第九項 高血壓(愚按)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "此病은 上述한 바와 如히 五志之火가 亢極한 매 腎水가 難制하야 上升而入腦故也니 治法은如 下함.",
+   "corrected": "此病은 上述한 바와 如히 五志之火가 亢極한 매 腎水가 難制하야 上升而入腦故也니 治法은如 下함.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "1. 血熱故豆 宜用匹物湯이나 川芎이 助上升故豆 四順清凉飲으로伐之하고 加生地為君하고",
+   "corrected": "1. 血熱故豆 宜用匹物湯이나 川芎이 助上升故豆 四順清凉飲으로伐之하고 加生地為君하고",
+   "reason": "원문 유지, '故豆'·'匹物湯' 판독 불명"
+  },
+  {
+   "ocr": "2. 濾火之策으로 石古 桅子 黃連 黃芩 知母로 爲使.",
+   "corrected": "2. 濾火之策으로 石古 桅子 黃連 黃芩 知母로 爲使.",
+   "reason": "원문 유지, '濾'·'桅' 판독 불명"
+  },
+  {
+   "ocr": "風病은 皆痰爲患故로 治以開闢化痰爲先이나 急則祛風하고 緩則順氣하며 久則活血하야 如眞氣가漸復하면 痰飲이 漸消나 尚有風邪가未退하면 羌活愈風湯으로 調之니라.(入門)",
+   "corrected": "風病은 皆痰爲患故로 治以開闢化痰爲先이나 急則祛風하고 緩則順氣하며 久則活血하야 如眞氣가漸復하면 痰飲이 漸消나 尚有風邪가未退하면 羌活愈風湯으로 調之니라.(入門)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "3. 所飲血者는 血爲氣配故豆 氣行則行하고 氣滯則血凝의原理以烏藥木香으로爲佐.",
+   "corrected": "3. 所飲血者는 血爲氣配故豆 氣行則行하고 氣滯則血凝의原理以烏藥木香으로爲佐.",
+   "reason": "원문 유지, '故豆' 판독 불명"
+  },
+  {
+   "ocr": "4. 上升之氣을 便下行故豆 以牛膝防己豆爲臣.",
+   "corrected": "4. 上升之氣을 便下行故豆 以牛膝防己豆爲臣.",
+   "reason": "원문 유지, '故豆'·'防己豆' 판독 불명"
+  },
+  {
+   "ocr": "5. 古本으로使引하니 爲使.",
+   "corrected": "5. 古本으로使引하니 爲使.",
+   "reason": "원문 유지, '古本' 판독 불명"
+  },
+  {
+   "ocr": "6. 通經絡為主豆 以竹瀝干汁各一匙.",
+   "corrected": "6. 通經絡為主豆 以竹瀝干汁各一匙.",
+   "reason": "원문 유지, '主豆'·'干汁' 판독 불명"
+  },
+  {
+   "ocr": "7. 處方名 凉血引下湯(愚按但重在用之)",
+   "corrected": "7. 處方名 凉血引下湯(愚按但重在用之)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "生地三錢 當赤芍 大黃 甘草 牛蒡 遠志 黃柏 各一錢 破古紙 石古 黃芩 黃連龍腦 桅子各五分 鳥藥 木香 古本 防己各七分 水煎 加竹瀝汁各一匙調服.",
+   "corrected": "生地三錢 當赤芍 大黃 甘草 牛蒡 遠志 黃柏 各一錢 破古紙 石古 黃芩 黃連龍腦 桅子各五分 鳥藥 木香 古本 防己各七分 水煎 加竹瀝汁各一匙調服.",
+   "reason": "원문 유지, '黃連龍腦'·'桅子'·'古本' 판독 불명"
+  },
+  {
+   "ocr": "(2) 初中痰飲",
+   "corrected": "(2) 初中痰飲",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "邪中痰飲이 壅盛은 當先吐之하고 吐後에用他藥이니라.(吐法見上)",
+   "corrected": "邪中痰飲이 壅盛은 當先吐之하고 吐後에用他藥이니라.(吐法見上)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(3) 通 治",
+   "corrected": "(3) 通治",
+   "reason": "'通 治'→'通治' 교정, 띄어쓰기"
+  },
+  {
+   "ocr": "가. 導痰湯(東寶)治中風痰盛語澁眩暈",
+   "corrected": "가. 導痰湯(東寶)治中風痰盛語澁眩暈",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "半夏二錢 南星炮 陳皮 只角 赤荻 甘草 各一錢.",
+   "corrected": "半夏二錢 南星炮 陳皮 只角 赤荻 甘草 各一錢.",
+   "reason": "원문 유지, '只角'·'赤荻' 판독 불명"
+  },
+  {
+   "ocr": "(註) 木香은 得黃芩하야 下氣故豆加之하고 征仲故豆加遠志나 又加麥冬無妨.",
+   "corrected": "(註) 木香은 得黃芩하야 下氣故豆加之하고 征仲故豆加遠志나 又加麥冬無妨.",
+   "reason": "원문 유지, '故豆'·'征仲' 판독 불명"
+  },
+  {
+   "ocr": "나. 順氣導痰湯 (導痰湯 加香付 鳥藥 沉香 木香 入門에曰 古法에 順氣爲先하고 分導 次之나 然이나 氣升屬火하니 因氣動者는",
+   "corrected": "나. 順氣導痰湯 (導痰湯 加香付 鳥藥 沉香 木香 入門에曰 古法에 順氣爲先하고 分導 次之나 然이나 氣升屬火하니 因氣動者는",
+   "reason": "원문 유지, '香付'·'鳥藥' 판독 불명"
+  },
+  {
+   "ocr": "(筆者=宣和堂 漢醫院長\n서울鍾路區明倫洞3가2~19)",
+   "corrected": "(筆者=宣和堂 漢醫院長\n서울鍾路區明倫洞3가2~19)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "[FOOTER] - 3 0 -",
+   "corrected": "[FOOTER] - 3 0 -",
+   "reason": "원문 유지"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "저자명",
+   "issue": "李 炳 幸 → 李炳幸 여부 및 한자 표기 확인 필요",
+   "detail": "원문 띄어쓰기 존재, 성명 표기 확정 필요"
+  },
+  {
+   "location": "제목 도형",
+   "issue": "中·風·論 별도 도형으로 분리 추출, 제목 연결 표기 확인",
+   "detail": "OCR 도형 분리로 인한 제목 분절 가능성"
+  },
+  {
+   "location": "2. 風中心經不語 다음 '調服.'",
+   "issue": "의미 불명, 판본 대조 필요",
+   "detail": "문장 단절, 오기 또는 독립 표제 가능성"
+  },
+  {
+   "location": "第七項 手足탄환",
+   "issue": "탄환(痲痹) 한자 표기 및 第七項 번호 체계 확인",
+   "detail": "한자 판독 불명, 번호 매김 방식 확인 필요"
+  },
+  {
+   "location": "左不遂曰澁 右不遂曰狭",
+   "issue": "澁·狭의 의미 및 대칭 표기 확인",
+   "detail": "좌우 불수 용어 정의 확인 필요"
+  },
+  {
+   "location": "因外邪而爲病在요",
+   "issue": "在/着 판독 불명",
+   "detail": "문맥상 着 가능성, 판본 대조 필요"
+  },
+  {
+   "location": "小續命湯去桂付加菖蒲",
+   "issue": "付/附 및 처방 구성 확인",
+   "detail": "去桂附加 또는 去桂加 등 확인 필요"
+  },
+  {
+   "location": "入門 凡風中府則肢澀가 廢요",
+   "issue": "澀/澁 및 廢/廢 용법 확인",
+   "detail": "字形 유사로 인한 혼용 가능성"
+  },
+  {
+   "location": "中府者は多着四肢하여",
+   "issue": "着/著 혼용 확인",
+   "detail": "맥락상 着 가능성, 판본 대조 필요"
+  },
+  {
+   "location": "神仙解語丹 약재 구성",
+   "issue": "白付子炮·胆南星 등 약재명 및 용량 구분 확인",
+   "detail": "炮/附, 胆南星/南星 등 확인 필요"
+  },
+  {
+   "location": "食遠日再服",
+   "issue": "의미 불명, 원문 오기 가능성",
+   "detail": "食/夕, 日/再 등 판독 재검토 필요"
+  },
+  {
+   "location": "痰涎脾經不語 항목 기호",
+   "issue": "'. 痰涎脾經不語' 항목 번호 누락 가능성",
+   "detail": "가/나 항목 체계 확인 필요"
+  },
+  {
+   "location": "戴復爲이 云하네",
+   "issue": "인명 및 어미 판독 불명",
+   "detail": "戴復元 등 인명 가능성, 판본 대조 필요"
+  },
+  {
+   "location": "即用烏付하며",
+   "issue": "烏付/烏附 판독 불명",
+   "detail": "附子 관련 약재명 확인 필요"
+  },
+  {
+   "location": "徒用防風天麻羌活輩屯",
+   "issue": "屯/鈍 등 어미 판독 불명",
+   "detail": "문맥상 鈍 가능성, 판본 대조 필요"
+  },
+  {
+   "location": "痰涎心回不語",
+   "issue": "回/竅 판독 불명",
+   "detail": "前文 心竅와 동일 의미 가능성, 확인 필요"
+  },
+  {
+   "location": "卞活絡丹",
+   "issue": "卞/변 등 처방명 판독 불명",
+   "detail": "活絡丹 관련 처방명 확인 필요"
+  },
+  {
+   "location": "川鳥炮 草烏炮 南星炮 地龍培",
+   "issue": "鳥/烏, 培/倍 등 약재명 판독 불명",
+   "detail": "川烏炮·草烏炮·地龍倍 등 확인 필요"
+  },
+  {
+   "location": "喾嘉言曰",
+   "issue": "인용자 이름 판독 불명",
+   "detail": "喾/郭 등 인명 가능성, 판본 대조 필요"
+  },
+  {
+   "location": "氣血虛而為痰痰 / 左不遂曰탄 / 右不遂曰疾",
+   "issue": "탄/痲, 疾/疾 등 용어 및 한자 판독 불명",
+   "detail": "좌우 불수 용어 정의 및 한자 확인 필요"
+  },
+  {
+   "location": "四物湯을 俱干汁炒過하야",
+   "issue": "俱/九 등 판독 불명",
+   "detail": "九蒸九晒 등 공법 가능성, 확인 필요"
+  },
+  {
+   "location": "加黃相하며",
+   "issue": "黃相/黃芩 등 약재명 판독 불명",
+   "detail": "火動 관련 약재 확인 필요"
+  },
+  {
+   "location": "濃煮蓍耆하야",
+   "issue": "蓍耆/黃耆 등 약재명 판독 불명",
+   "detail": "睡者 관련 약재 확인 필요"
+  },
+  {
+   "location": "兼治右暁하고",
+   "issue": "暁/痲 등 판독 불명",
+   "detail": "右不遂 관련 용어 확인 필요"
+  },
+  {
+   "location": "痰盛者는 二",
+   "issue": "문장 절단, 뒷내용 누락 가능성",
+   "detail": "다음 행 또는 페이지 연결 확인 필요"
+  },
+  {
+   "location": "蝎稍二錢 赤伏苓一兩 薄荷二兩",
+   "issue": "蝎稍/蝎梢, 赤伏苓/赤茯苓 등 약재명 판독 불명",
+   "detail": "처방 구성 확인 필요"
+  },
+  {
+   "location": "十全大補湯去桂加菖灌遠志",
+   "issue": "菖灌/菖蒲 등 약재명 판독 불명",
+   "detail": "加菖蒲遠志 가능성, 확인 필요"
+  },
+  {
+   "location": "古访風湯",
+   "issue": "访/防 등 처방명 판독 불명",
+   "detail": "古防風湯 가능성, 판본 대조 필요"
+  },
+  {
+   "location": "水煎入射香一釐",
+   "issue": "射香/砂仁 등 약재명 판독 불명",
+   "detail": "入香料 용법 확인 필요"
+  },
+  {
+   "location": "페이지 하단 '- 28 -'",
+   "issue": "지면 번호와 기사 메타데이터 권호·쪽수 정합성 확인",
+   "detail": "4권 2호 3쪽과 페이지 번호 관계 확인 필요"
+  },
+  {
+   "location": "page 2 상단 陳湯 조",
+   "issue": "'換舟瀝'은 '換竹瀝'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 竹瀝으로 추정되나 판독성 낮음"
+  },
+  {
+   "location": "page 2 상단 약재 나열부",
+   "issue": "'石吉'은 '石膏'로 교정했으나 원문 확인 필요",
+   "detail": "OCR 판독 오류 가능성"
+  },
+  {
+   "location": "page 2 상단 약재 나열부",
+   "issue": "'地骨 皮藁 荊子'는 '地骨皮 藁本 荊芥'로 교정했으나 확인 필요",
+   "detail": "약재명 판독 불명"
+  },
+  {
+   "location": "page 2 상단 약재 나열부",
+   "issue": "'兎糸子'는 '兎絲子'로 교정했으나 확인 필요",
+   "detail": "실 사(絲) 자 판독성 낮음"
+  },
+  {
+   "location": "page 2 中 '小茴'",
+   "issue": "'小茴'은 '小茴香'의 누락으로 보이나 원문 확인 필요",
+   "detail": "약재명 완전성 확인 필요"
+  },
+  {
+   "location": "page 2 中 '(5) 左右難痰'",
+   "issue": "'難痰'은 '癰痰'의 오기로 교정했으나 확인 필요",
+   "detail": "문맥상 癰痰이 타당하나 원문 대조 필요"
+  },
+  {
+   "location": "page 2 中 '星付散'",
+   "issue": "'星付散'은 '星附散'의 오기로 보이나 확인 필요",
+   "detail": "약재명 附子 관련 표기 확인 필요"
+  },
+  {
+   "location": "page 2 中 '付子'",
+   "issue": "'付子'는 '附子'의 오기로 보이나 확인 필요",
+   "detail": "약재명 판독성 낮음"
+  },
+  {
+   "location": "page 2 中 '俗方先'",
+   "issue": "'俗方先'은 '俗方'의 오기로 교정했으나 확인 필요",
+   "detail": "원문 구조 확인 필요"
+  },
+  {
+   "location": "page 2 中 '右挫作一貼'",
+   "issue": "'挫'는 '炒' 또는 다른 글자의 오기일 가능성",
+   "detail": "처방 조제법 용어 확인 필요"
+  },
+  {
+   "location": "page 2 中 '天台散' 조",
+   "issue": "'只角 白干吉更 白芷乾干' 등 약재명 판독 불명",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 2 中 '成靈 仙甘草'",
+   "issue": "'成靈 仙甘草'는 '成熟仙甘草' 또는 '成靈仙 甘草' 등 판독 불명",
+   "detail": "약재명 분리 확인 필요"
+  },
+  {
+   "location": "page 2 中 '五靈脂'",
+   "issue": "'五靈脂'는 '五靈脂'일 가능성 높으나 확인 필요",
+   "detail": "약재명 확인 필요"
+  },
+  {
+   "location": "page 2 中 '干汁'",
+   "issue": "'干汁'은 '薑汁'의 오기 가능성",
+   "detail": "생강즙 표기 확인 필요"
+  },
+  {
+   "location": "page 2 中 '干製'",
+   "issue": "'干製'는 '薑製'의 오기 가능성",
+   "detail": "생강 법제 표기 확인 필요"
+  },
+  {
+   "location": "page 2 中 '干蠶'",
+   "issue": "'干蠶'은 '乾蠶'의 오기 가능성",
+   "detail": "약재명 확인 필요"
+  },
+  {
+   "location": "page 2 中 '菴活'",
+   "issue": "'菴活'은 '菖活' 또는 '菴'의 오기 가능성",
+   "detail": "약재명 판독 불명"
+  },
+  {
+   "location": "page 2 中 '半防風'",
+   "issue": "'半防風'은 '半夏 防風'의 분리 오류 가능성",
+   "detail": "약재명 구분 확인 필요"
+  },
+  {
+   "location": "page 2 中 '古本'",
+   "issue": "'古本'은 '獨活 古本' 등 약재명 판독 불명",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 2 하단 [FOOTER]",
+   "issue": "'2 9 -' 표기의 의미 확인 필요",
+   "detail": "지면 번호 또는 페이지 표시 확인 필요"
+  },
+  {
+   "location": "page 3 상단 처방란",
+   "issue": "人蓼 판독 불명, 약재명 확인 필요",
+   "detail": "人蓼가 정확한 약재명인지 검토"
+  },
+  {
+   "location": "page 3 상단 처방란",
+   "issue": "解平之麻 의미 불명",
+   "detail": "'解平'이 '解痺' 등인지 확인"
+  },
+  {
+   "location": "page 3 中段",
+   "issue": "'라'' 구두점 오류 가능성",
+   "detail": "'라''→'라.' 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 中段",
+   "issue": "'커나' 판독 불명",
+   "detail": "문맥상 '或' 등인지 확인"
+  },
+  {
+   "location": "page 3 中段 寧神導湯",
+   "issue": "'七笛' 판독 불명",
+   "detail": "'七味' 등인지 확인"
+  },
+  {
+   "location": "page 3 中段 釋麻湯",
+   "issue": "'唄斜' 판독 불명",
+   "detail": "'嘴斜' 등인지 확인"
+  },
+  {
+   "location": "page 3 中段",
+   "issue": "항목 번호 순서 이상 (4)→(2)→(4)→(5)→(3)→(4)→(6)→(4)",
+   "detail": "원문 번호 체계 확인 필요"
+  },
+  {
+   "location": "page 3 中段 中風湯 처방",
+   "issue": "'茶凡' 판독 불명",
+   "detail": "약재명 확인 필요"
+  },
+  {
+   "location": "page 3 中段 加味白虎湯",
+   "issue": "'甘菜' 판독 불명",
+   "detail": "약재명 확인 필요"
+  },
+  {
+   "location": "page 3 中段 (6) 항목",
+   "issue": "'厥冶者' 판독 불명",
+   "detail": "'厥逆' 등인지 확인"
+  },
+  {
+   "location": "page 3 中段 三生飲",
+   "issue": "')吳錫黃)' 괄호 오류",
+   "detail": "괄호 형태 원문 확인"
+  },
+  {
+   "location": "page 3 中段 三生飲",
+   "issue": "'舌慣' 판독 불명",
+   "detail": "'舌卷' 등인지 확인"
+  },
+  {
+   "location": "page 3 中段 第八項",
+   "issue": "'痰延冬盛' 판독 불명",
+   "detail": "'痰延壯盛' 등인지 확인"
+  },
+  {
+   "location": "page 3 中段 生川鳥",
+   "issue": "'生川鳥' 판독 불명",
+   "detail": "약재명 확인 필요"
+  },
+  {
+   "location": "page 3 下段 得效 인용",
+   "issue": "'人的'·'骨節엔'·'套響音' 판독 불명",
+   "detail": "원문 및 인용 출처 확인"
+  },
+  {
+   "location": "page 3 下段 高血壓 항목",
+   "issue": "'故豆' 반복 출현, 판독 불명",
+   "detail": "'故로' 등인지 확인"
+  },
+  {
+   "location": "page 3 下段 血熱故豆",
+   "issue": "'匹物湯' 판독 불명",
+   "detail": "처방명 확인 필요"
+  },
+  {
+   "location": "page 3 下段 濾火之策",
+   "issue": "'濾'·'桅子' 판독 불명",
+   "detail": "한자 확인 필요"
+  },
+  {
+   "location": "page 3 下段 通治 처방",
+   "issue": "'只角'·'赤荻' 판독 불명",
+   "detail": "약재명 확인 필요"
+  },
+  {
+   "location": "page 3 下段 順氣導痰湯",
+   "issue": "'香付'·'鳥藥' 판독 불명",
+   "detail": "약재명 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 17.19,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T06:00:28.953025+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 105.36,
+   "usage": {
+    "prompt_tokens": 6379,
+    "completion_tokens": 18569,
+    "total_tokens": 24948
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 38.08,
+   "usage": {
+    "prompt_tokens": 4557,
+    "completion_tokens": 4430,
+    "total_tokens": 8987,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 9.12,
+   "usage": {
+    "prompt_tokens": 4928,
+    "completion_tokens": 1344,
+    "total_tokens": 6272,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 95.57,
+   "dialogue_elapsed_sec": 36.38
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1229,
+    "2": 1139,
+    "3": 1211
+   },
+   "ocr_page_chars": {
+    "1": 1421,
+    "2": 1317,
+    "3": 1400
+   },
+   "min_page_chars": 1139,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 70,
+   "audio": {
+    "narration": {
+     "duration_sec": 110.47,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 663069
+    },
+    "dialogue": {
+     "duration_sec": 185.23,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1111629
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T06:05:36+09:00"
+ }
+}
