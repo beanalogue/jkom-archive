@@ -1,0 +1,4903 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T02:29:45+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_4_331",
+  "number": "331",
+  "year": 1965,
+  "volume": 3,
+  "issue": 4,
+  "issue_month": "Sep 1965",
+  "title": "瘍症治療의 硏究",
+  "authors": "金 東 明",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_4_5.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_4_5.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=331",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/3_4_5.pdf",
+  "bytes": 566016,
+  "sha256": "bc3f0716b1af8d2e922953b8fbd27f2b5fa47325e08f890883dc79d500e37e9b",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.109,
+      "y1": 0.938,
+      "n_columns": 52
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 23.52,
+     "row_neighbors_avg": 15.29,
+     "element_tall_ratio": 0.981
+    }
+   },
+   "element_count": 54,
+   "word_count": 656
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.107,
+      "y1": 0.654,
+      "n_columns": 56
+     },
+     {
+      "band": 1,
+      "y0": 0.673,
+      "y1": 0.943,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 28.77,
+     "row_neighbors_avg": 17.73,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 86,
+   "word_count": 895
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.097,
+      "y1": 0.364,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.381,
+      "y1": 0.65,
+      "n_columns": 26
+     },
+     {
+      "band": 2,
+      "y0": 0.667,
+      "y1": 0.937,
+      "n_columns": 22
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 28.65,
+     "row_neighbors_avg": 19.0,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 77,
+   "word_count": 937
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.098,
+      "y1": 0.938,
+      "n_columns": 51
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 19.85,
+     "row_neighbors_avg": 10.34,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 53,
+   "word_count": 481
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.093,
+    0.076,
+    0.159,
+    0.092
+   ],
+   "word_count": 1,
+   "text": "1-717"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.836,
+    0.165,
+    0.886,
+    0.418
+   ],
+   "word_count": 7,
+   "text": "癌症治療の研究"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.76,
+    0.217,
+    0.792,
+    0.481
+   ],
+   "word_count": 13,
+   "text": "自由中國 趙峰樵博士 來韓講演"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.738,
+    0.147,
+    0.807,
+    0.17
+   ],
+   "word_count": 2,
+   "text": "學術"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.682,
+    0.342,
+    0.718,
+    0.598
+   ],
+   "word_count": 5,
+   "text": "譯者 金 東 明"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.135,
+    0.65,
+    0.632
+   ],
+   "word_count": 56,
+   "text": "漢醫學者로서 癌研究의 權威者로 알려진 白山中國的 趙峰樵博士가 지난 五月에 慶 熙大學校의 招請을 받아 來韓하였으며 東醫大에서 兩日間癌에 對한 講演이 있었다。"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.136,
+    0.59,
+    0.632
+   ],
+   "word_count": 31,
+   "text": "그대에 통話を 맡은 漢醫師 金東明先生이 趙博士의 講演概要를 抄하여 會報에 揭載하"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.121,
+    0.501,
+    0.374
+   ],
+   "word_count": 17,
+   "text": "「當時에 來韓講演한 內容을 制限된 紙面圖"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.109,
+    0.471,
+    0.374
+   ],
+   "word_count": 11,
+   "text": "係上核心則인것만 記憶을 더듬어서 간추러"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.375,
+    0.138,
+    0.408,
+    0.267
+   ],
+   "word_count": 6,
+   "text": "一、癌症の原因"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.339,
+    0.123,
+    0.364,
+    0.375
+   ],
+   "word_count": 13,
+   "text": "많코 複雜하다。 仔細한 解譯을 加하면 지나"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.109,
+    0.335,
+    0.375
+   ],
+   "word_count": 14,
+   "text": "친學例化가되고 또한大部分이 歷史的陳跡"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.284,
+    0.109,
+    0.308,
+    0.375
+   ],
+   "word_count": 8,
+   "text": "이되고 말아버린다。學者에따라主張이다르"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.11,
+    0.278,
+    0.375
+   ],
+   "word_count": 13,
+   "text": "여 爭論이 多이지 않고있다。本人은 東醫學固"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.226,
+    0.11,
+    0.249,
+    0.375
+   ],
+   "word_count": 15,
+   "text": "有의『七情致病說』을 細心 研究하였으며 西醫"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.2,
+    0.11,
+    0.223,
+    0.37
+   ],
+   "word_count": 11,
+   "text": "學說之 斟酌하였다。其 概要는 다음과 같다。"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.174,
+    0.123,
+    0.197,
+    0.317
+   ],
+   "word_count": 10,
+   "text": "① Calen 氏の「黑膽汗過濃説」"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.124,
+    0.164,
+    0.31
+   ],
+   "word_count": 10,
+   "text": "② para Celsus氏の「礦鹽過濃説」"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.124,
+    0.134,
+    0.307
+   ],
+   "word_count": 9,
+   "text": "③ Hunter 氏の「淋巴停帰説」"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.078,
+    0.124,
+    0.102,
+    0.307
+   ],
+   "word_count": 9,
+   "text": "④ Hanbley 氏の「細胞退化説」"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.396,
+    0.1,
+    0.662
+   ],
+   "word_count": 15,
+   "text": "였다。本人は 이것이 東醫學上最大の発見임"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.164,
+    0.415,
+    0.19,
+    0.514
+   ],
+   "word_count": 6,
+   "text": "一、精神的刺戟"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.132,
+    0.408,
+    0.159,
+    0.649
+   ],
+   "word_count": 14,
+   "text": "古人들은「喜」「怒」「愛」「思」「悲」「恐」"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.395,
+    0.13,
+    0.662
+   ],
+   "word_count": 17,
+   "text": "「驚」等 七情을 致病의 主要原因이 된다고 하"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.078,
+    0.675,
+    0.105,
+    0.772
+   ],
+   "word_count": 6,
+   "text": "과化學的刺戟。"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.15,
+    0.689,
+    0.176,
+    0.792
+   ],
+   "word_count": 6,
+   "text": "二、物質的刺戟"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.686,
+    0.134,
+    0.938
+   ],
+   "word_count": 9,
+   "text": "다음과같은 두種類の것이 있다。——物理的"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.675,
+    0.105,
+    0.772
+   ],
+   "word_count": 6,
+   "text": "과化學的刺戟。"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.672,
+    0.219,
+    0.77
+   ],
+   "word_count": 3,
+   "text": "수 있는 것이다。"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.672,
+    0.248,
+    0.938
+   ],
+   "word_count": 16,
+   "text": "學的原理가 高遠하여야 世界各國의 것을 凌駕할"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.672,
+    0.277,
+    0.938
+   ],
+   "word_count": 12,
+   "text": "精神刺戟의 根源이 되는 것이다。 또한 이東醫"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.672,
+    0.303,
+    0.938
+   ],
+   "word_count": 16,
+   "text": "「怒」以下의 說明을 省略한다。 七情이 確實히"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.672,
+    0.329,
+    0.938
+   ],
+   "word_count": 11,
+   "text": "에 對한 說明으로 미루어 推知하실줄 알아서"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.672,
+    0.356,
+    0.938
+   ],
+   "word_count": 14,
+   "text": "頭에서 발한理由와 또한 漢醫諸公께서는「喜」"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.36,
+    0.672,
+    0.385,
+    0.937
+   ],
+   "word_count": 16,
+   "text": "「悲」「恐」「驚」等に 對한說明도 있었으나 序"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.39,
+    0.671,
+    0.414,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "例가 얼마든지 있는 것이다。「怒」「愛」「思」"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.418,
+    0.671,
+    0.443,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "주었다는 日本某新聞報道가 있었다。 이렇한"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.671,
+    0.472,
+    0.937
+   ],
+   "word_count": 10,
+   "text": "의統計가 있다。○○婦人이劇場에서 웃다가"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.671,
+    0.501,
+    0.937
+   ],
+   "word_count": 16,
+   "text": "當한者が 無慮四一八名이나 된다는 美國政府"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.505,
+    0.671,
+    0.529,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "에서는 民衆들이 지나친 歡喜로 不意 變을"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.671,
+    0.557,
+    0.937
+   ],
+   "word_count": 14,
+   "text": "하였다고 한다。 도一九五二年聖誕節에 美國"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.671,
+    0.585,
+    0.937
+   ],
+   "word_count": 18,
+   "text": "다。中國傳說에 唐朝의 程咬金은 過笑로 死亡"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.671,
+    0.612,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "殺하여저서 血液循環이 이로 因하여 遲滯키된"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.671,
+    0.639,
+    0.937
+   ],
+   "word_count": 14,
+   "text": "가過度하면 心臟興奮이 太過해야 드디어 弛"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.671,
+    0.665,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "이라 하였다。 西醫들의 研究發表를보면 喜笑"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.671,
+    0.693,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "긴다。 그래서 內經에다 또 말하기를「喜傷心」"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.697,
+    0.671,
+    0.721,
+    0.937
+   ],
+   "word_count": 16,
+   "text": "喜過度로 其前制를喪失하면 또한疾病이 생"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.669,
+    0.75,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "管衛通利、故氣緩矣。」라고 하였다。 그러나 狂"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.754,
+    0.681,
+    0.78,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "「喜」——内經에서 말하기를「喜則氣和志達、"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.669,
+    0.807,
+    0.741
+   ],
+   "word_count": 2,
+   "text": "加하여본다。"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.81,
+    0.669,
+    0.834,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "않는바이다。以下에順序的으 로多少說明을"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.837,
+    0.669,
+    0.862,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "여서 世界醫學界에 紹介하여 조금도 躊躇치"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.865,
+    0.669,
+    0.89,
+    0.933
+   ],
+   "word_count": 15,
+   "text": "을 是認하는 同時에 確實히 獨特한 見地라하"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.45,
+    0.942,
+    0.533,
+    0.954
+   ],
+   "word_count": 1,
+   "text": "- 5 -"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.794,
+    0.075,
+    0.86,
+    0.091
+   ],
+   "word_count": 1,
+   "text": "1-718"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.84,
+    0.118,
+    0.865,
+    0.212
+   ],
+   "word_count": 4,
+   "text": "가、物理的刺戟"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.118,
+    0.837,
+    0.372
+   ],
+   "word_count": 13,
+   "text": "① 核爆으로 空氣白에 一種의 少期の風音の"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.107,
+    0.808,
+    0.374
+   ],
+   "word_count": 10,
+   "text": "한要素가 生産하였으니 그것이 곳 Struction"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.107,
+    0.781,
+    0.374
+   ],
+   "word_count": 7,
+   "text": "(Siro)의 것이다。其半衰期는約二〇餘年이"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.107,
+    0.752,
+    0.374
+   ],
+   "word_count": 12,
+   "text": "나되어 空中으로부터散布되는面積이甚히"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.107,
+    0.725,
+    0.374
+   ],
+   "word_count": 17,
+   "text": "廣大하며 直接或은間接으로 人體内에 侵入하"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.107,
+    0.698,
+    0.374
+   ],
+   "word_count": 13,
+   "text": "에서 骨癌이된다。一例로 其感染을 받은菜流"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.107,
+    0.671,
+    0.374
+   ],
+   "word_count": 17,
+   "text": "類植物들을 人間이 過量으로 飲食物로 攝取하"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.107,
+    0.644,
+    0.374
+   ],
+   "word_count": 11,
+   "text": "여서 되는 것이다。② 强烈한 日光下에서 過"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.107,
+    0.616,
+    0.374
+   ],
+   "word_count": 16,
+   "text": "勞하면 皮膚癌이 生긴다。 白人種은 有色人種"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.107,
+    0.586,
+    0.374
+   ],
+   "word_count": 11,
+   "text": "보다 더 容易하게 걸린다。 ③ X線透視"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.107,
+    0.557,
+    0.374
+   ],
+   "word_count": 7,
+   "text": "Cobalt(Co.)의 治療な Radium(Rd)의 照射等"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.107,
+    0.528,
+    0.366
+   ],
+   "word_count": 14,
+   "text": "의 治法이 있었으나 其結果가 舉言不良하다。"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.107,
+    0.5,
+    0.373
+   ],
+   "word_count": 13,
+   "text": "왜냐하면 半衰期가 前者가 五個年 남짓하고 後"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.107,
+    0.471,
+    0.372
+   ],
+   "word_count": 13,
+   "text": "者は一千六百餘年이나 된다。 그래서 人體에"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.418,
+    0.107,
+    0.442,
+    0.366
+   ],
+   "word_count": 7,
+   "text": "한번만 照射하면 좀처럼 떠나지 않게된다。"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.107,
+    0.412,
+    0.372
+   ],
+   "word_count": 17,
+   "text": "癌細胞の一部가 雜實히 撲滅되나 正常細胞마"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.107,
+    0.386,
+    0.372
+   ],
+   "word_count": 12,
+   "text": "저 破壞된다。即 이곳에 癌細胞는 또여서 撲"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.107,
+    0.358,
+    0.372
+   ],
+   "word_count": 11,
+   "text": "減식했지만 저곳에 또새로히 癌細胞가 濃續的"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.107,
+    0.331,
+    0.372
+   ],
+   "word_count": 8,
+   "text": "으로 發生하여서 이루감당 할수가 없게 된다"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.107,
+    0.302,
+    0.372
+   ],
+   "word_count": 12,
+   "text": "그래서 治癒後라도 結果的으르 良好한때가"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.251,
+    0.107,
+    0.275,
+    0.372
+   ],
+   "word_count": 10,
+   "text": "甚히 적다。金이 팔을 하여 넣을 때 또는 팔에"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.107,
+    0.248,
+    0.372
+   ],
+   "word_count": 9,
+   "text": "맞지 않는 적은구두를 신을 때 長時間의 摩揉"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.107,
+    0.219,
+    0.372
+   ],
+   "word_count": 11,
+   "text": "르 前者는 幽隙에 後者는 발 뒤금치에 痛腫이"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.107,
+    0.192,
+    0.372
+   ],
+   "word_count": 13,
+   "text": "生긴다。⑤高燭度下에서 或은 소란한 羅音等"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.107,
+    0.164,
+    0.372
+   ],
+   "word_count": 9,
+   "text": "이라던가 더욱이 徹夜로 다장·화투等を 하여"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.107,
+    0.137,
+    0.372
+   ],
+   "word_count": 12,
+   "text": "서 精神的疲労가 왔을 때 모든 커 1의나 진한"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.107,
+    0.11,
+    0.372
+   ],
+   "word_count": 9,
+   "text": "茶의 刺戟 나아가서는 聲光같은것 이모든것이"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.107,
+    0.082,
+    0.258
+   ],
+   "word_count": 6,
+   "text": "또한 原因이 되는 것이다。"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.842,
+    0.399,
+    0.866,
+    0.492
+   ],
+   "word_count": 4,
+   "text": "나、化學的刺戟"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.813,
+    0.4,
+    0.836,
+    0.654
+   ],
+   "word_count": 8,
+   "text": "信을 못가지란 들어보기로 한다。① 倫敦省"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.388,
+    0.807,
+    0.654
+   ],
+   "word_count": 12,
+   "text": "醫院의 Cook氏は炭酸質인 Bengpyrene을 動"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.388,
+    0.778,
+    0.654
+   ],
+   "word_count": 13,
+   "text": "物體에다 涂布하여 보았드니 體內에 大量의"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.388,
+    0.752,
+    0.654
+   ],
+   "word_count": 11,
+   "text": "癌細胞가 發生하였드라고 한다。 또一九〇一"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.388,
+    0.723,
+    0.654
+   ],
+   "word_count": 15,
+   "text": "年以前까지 美國에는 국속 清掃夫가 病이 제일"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.388,
+    0.697,
+    0.654
+   ],
+   "word_count": 11,
+   "text": "많다고 한다。 이것이 모두 慢性刺戟이 보證"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.388,
+    0.67,
+    0.654
+   ],
+   "word_count": 14,
+   "text": "換이다。②科學者들의細心한研究의依하면"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.618,
+    0.388,
+    0.642,
+    0.654
+   ],
+   "word_count": 11,
+   "text": "계속되고는 二五個의 담배로 肺에 癌瘤가 生겼다"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.388,
+    0.612,
+    0.654
+   ],
+   "word_count": 9,
+   "text": "고한다。 이는 Neotime이 刺戟이다。 ① 醸造"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.388,
+    0.583,
+    0.654
+   ],
+   "word_count": 13,
+   "text": "揚에서從事하는者 飲酒하는 사람은 普通사람"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.388,
+    0.555,
+    0.654
+   ],
+   "word_count": 10,
+   "text": "토다 痛에 걸리는 率이 더 많다。 이는 alcohol"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.388,
+    0.526,
+    0.654
+   ],
+   "word_count": 15,
+   "text": "의 刺戟이다。 卵巣돌문等の 注射時 吸收가 잘"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.388,
+    0.498,
+    0.654
+   ],
+   "word_count": 13,
+   "text": "안되었을 때 子宮癌을 發生케하는 例가 許多하"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.388,
+    0.471,
+    0.547
+   ],
+   "word_count": 8,
+   "text": "다。 이는 薬品의 刺戟이다。"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.515,
+    0.407,
+    0.59
+   ],
+   "word_count": 5,
+   "text": "一、狂歡過度"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.515,
+    0.385,
+    0.59
+   ],
+   "word_count": 4,
+   "text": "二、憤怒不已"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.515,
+    0.358,
+    0.59
+   ],
+   "word_count": 5,
+   "text": "三、長期憂慮"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.515,
+    0.331,
+    0.59
+   ],
+   "word_count": 5,
+   "text": "四、思慮太過"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.515,
+    0.302,
+    0.59
+   ],
+   "word_count": 5,
+   "text": "五、悲觀抑鬱"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.251,
+    0.515,
+    0.275,
+    0.59
+   ],
+   "word_count": 4,
+   "text": "七、驚擾無常"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.515,
+    0.248,
+    0.614
+   ],
+   "word_count": 6,
+   "text": "一、核子輻射壁"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.515,
+    0.219,
+    0.614
+   ],
+   "word_count": 7,
+   "text": "二、太陽光學X光"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.515,
+    0.192,
+    0.59
+   ],
+   "word_count": 5,
+   "text": "三、長期摩薩"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.515,
+    0.164,
+    0.59
+   ],
+   "word_count": 5,
+   "text": "四、強熱聲光"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.515,
+    0.137,
+    0.59
+   ],
+   "word_count": 2,
+   "text": "六、담배"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.515,
+    0.1,
+    0.638
+   ],
+   "word_count": 2,
+   "text": "化學"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.839,
+    0.688,
+    0.863,
+    0.943
+   ],
+   "word_count": 16,
+   "text": "癌症の本質은 細胞の 變異이고 其特徵은"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.677,
+    0.835,
+    0.943
+   ],
+   "word_count": 12,
+   "text": "십지 轉移되는 것이다。初期에는 波烈하기 쉬"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.677,
+    0.807,
+    0.943
+   ],
+   "word_count": 13,
+   "text": "우나 惡性이 되면 生命을 嘆는다。西醫에서는"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.677,
+    0.779,
+    0.943
+   ],
+   "word_count": 10,
+   "text": "惡性肉瘤(Sareoma)와 痛腫(arinoma)으로兩大"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.677,
+    0.752,
+    0.943
+   ],
+   "word_count": 11,
+   "text": "類로 區別하여 負있고 여러가지로 病名을 불"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.677,
+    0.724,
+    0.943
+   ],
+   "word_count": 13,
+   "text": "이고 있지만 東醫에서는 極히 清單하고 適切한"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.677,
+    0.697,
+    0.943
+   ],
+   "word_count": 13,
+   "text": "이름을 使用한다。例로 毒核 惡阻 毒疽……等"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.677,
+    0.67,
+    0.943
+   ],
+   "word_count": 12,
+   "text": "이다。瘤者は 留也로써 停留하는 곳에 따라서"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.618,
+    0.677,
+    0.642,
+    0.943
+   ],
+   "word_count": 11,
+   "text": "○○瘤라고 이름을 붙인다。 또는 照氣가 乃起"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.677,
+    0.615,
+    0.943
+   ],
+   "word_count": 11,
+   "text": "하면 瘧肉이 乃生이라고 하여서 瘧肉우에다"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.677,
+    0.588,
+    0.943
+   ],
+   "word_count": 13,
+   "text": "惡氣두字를 붙여왔다。前者는 張景岳가 말하"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.677,
+    0.56,
+    0.943
+   ],
+   "word_count": 12,
+   "text": "는 바이고 後者は 內經을引用한 것이다。매"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.677,
+    0.532,
+    0.809
+   ],
+   "word_count": 5,
+   "text": "우意義가 있다하겠다。"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.458,
+    0.693,
+    0.489,
+    0.8
+   ],
+   "word_count": 3,
+   "text": "二、治"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.416,
+    0.684,
+    0.439,
+    0.938
+   ],
+   "word_count": 15,
+   "text": "現在西醫들의 治療法을 暫間 參考로 살펴보"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.673,
+    0.411,
+    0.938
+   ],
+   "word_count": 14,
+   "text": "년 ① 手術로 切去할것 ② 放射線治法"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.673,
+    0.385,
+    0.938
+   ],
+   "word_count": 12,
+   "text": "Ra·Co·X Ray 照射 ③ 單方藥이나 化學藥"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.673,
+    0.358,
+    0.938
+   ],
+   "word_count": 15,
+   "text": "品 治法等이다。然而右記第 ③ 治法은 患"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.673,
+    0.331,
+    0.938
+   ],
+   "word_count": 15,
+   "text": "者の게 甚한 痛症을 늦거서 물핀注射로 鎮痛"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.673,
+    0.302,
+    0.938
+   ],
+   "word_count": 11,
+   "text": "식히나 結局에는 中毒이되어 不治가 되고만"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.251,
+    0.673,
+    0.275,
+    0.938
+   ],
+   "word_count": 13,
+   "text": "다。美國과 같은 甲富의 나라에서도 年間億萬"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.673,
+    0.248,
+    0.938
+   ],
+   "word_count": 15,
+   "text": "湧을 이廣撲滅에 使用하고 있으나 그 解決을"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.673,
+    0.219,
+    0.938
+   ],
+   "word_count": 9,
+   "text": "보지 못하고 있다。왜냐하면上述한바 癌細胞"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.673,
+    0.192,
+    0.938
+   ],
+   "word_count": 15,
+   "text": "가 轉移性이 있는 緣故이다。手術로 切去後"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.673,
+    0.164,
+    0.938
+   ],
+   "word_count": 15,
+   "text": "淋巴線を 따라서 隣近臓器로 脛거지며 放射線"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.673,
+    0.137,
+    0.938
+   ],
+   "word_count": 14,
+   "text": "治療後에는 半年乃至 二個年을 넘지못하여 遊"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.673,
+    0.1,
+    0.938
+   ],
+   "word_count": 17,
+   "text": "離된 壞細胞가 全身에 滲透溶潤하여 一點에서"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.052,
+    0.673,
+    0.076,
+    0.938
+   ],
+   "word_count": 10,
+   "text": "一面으로 다시 擴大하여간다。그러니 根治가"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.416,
+    0.952,
+    0.498,
+    0.964
+   ],
+   "word_count": 3,
+   "text": "- 6 -"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.108,
+    0.065,
+    0.173,
+    0.079
+   ],
+   "word_count": 1,
+   "text": "1-719"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.878,
+    0.097,
+    0.903,
+    0.364
+   ],
+   "word_count": 7,
+   "text": "안되는 것이다。西醫는 귀、토끼……等動物試"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.849,
+    0.097,
+    0.876,
+    0.364
+   ],
+   "word_count": 11,
+   "text": "驗을 것처럼 少數의 人體에 臨床實驗"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.097,
+    0.848,
+    0.364
+   ],
+   "word_count": 10,
+   "text": "을하지만 東醫는 처음부터 無限한 人體의 貴"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.794,
+    0.097,
+    0.82,
+    0.364
+   ],
+   "word_count": 11,
+   "text": "重한 臨床實驗을 하는 것이다。本人은 이 韓"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.097,
+    0.791,
+    0.364
+   ],
+   "word_count": 15,
+   "text": "中兩頓民의 先租들의 四·五千年來 體驗한 高"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.097,
+    0.764,
+    0.364
+   ],
+   "word_count": 14,
+   "text": "貸한 人體治験文献을 土台로 하여서 三〇年"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.097,
+    0.736,
+    0.364
+   ],
+   "word_count": 15,
+   "text": "間細心研究한結果다음과 같은 東灣的治療法"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.097,
+    0.71,
+    0.364
+   ],
+   "word_count": 13,
+   "text": "을公開하기에 이르렀다。本人은 이 癌症治法"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.097,
+    0.683,
+    0.364
+   ],
+   "word_count": 6,
+   "text": "을連鎖治法이라고 부른다。여기서는四大基"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.097,
+    0.654,
+    0.364
+   ],
+   "word_count": 16,
+   "text": "本治法과四大補助治法이 있다。即前者의 것"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.097,
+    0.627,
+    0.364
+   ],
+   "word_count": 16,
+   "text": "은 ① 內消治法 ② 抗毒療法 ③ 營養 및 同封"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.097,
+    0.599,
+    0.364
+   ],
+   "word_count": 16,
+   "text": "鎖法 ④ 對症治法等이고後者の 것은 ① 臟器"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.097,
+    0.571,
+    0.364
+   ],
+   "word_count": 17,
+   "text": "療法 ② 藥炎療法 ③ 外川治法 ④ 誘導治法等"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.097,
+    0.544,
+    0.364
+   ],
+   "word_count": 14,
+   "text": "이다。計八大療法이다。合治法을一個環狀으"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.097,
+    0.516,
+    0.364
+   ],
+   "word_count": 11,
+   "text": "로 連結식혀서 하게림으로 連鎖治法이라고命"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.421,
+    0.113,
+    0.448,
+    0.2
+   ],
+   "word_count": 5,
+   "text": "가、内消治法"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.109,
+    0.404,
+    0.364
+   ],
+   "word_count": 15,
+   "text": "血管을軟化식히고血行を増進하며癌腫毒"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.097,
+    0.374,
+    0.364
+   ],
+   "word_count": 15,
+   "text": "素를分解分泌와排泄力を増進식한다。即"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.322,
+    0.097,
+    0.347,
+    0.364
+   ],
+   "word_count": 14,
+   "text": "內部에서毒素를消滅시키는治法이다。初期"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.294,
+    0.097,
+    0.317,
+    0.2
+   ],
+   "word_count": 5,
+   "text": "二期에應用한다。"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.109,
+    0.29,
+    0.364
+   ],
+   "word_count": 14,
+   "text": "(二)調和內消丸(穿山甲 皂角刺乳香沒藥"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.097,
+    0.262,
+    0.364
+   ],
+   "word_count": 14,
+   "text": "柴胡全當歸(鬱金生甘草餘藥面授)—一般"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.097,
+    0.234,
+    0.224
+   ],
+   "word_count": 7,
+   "text": "性患者의게援與한다。"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.109,
+    0.206,
+    0.364
+   ],
+   "word_count": 15,
+   "text": "(二)補益內消丸(吉林人蔘黃莖白朮茯苓"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.097,
+    0.178,
+    0.364
+   ],
+   "word_count": 17,
+   "text": "補乳香沒藥川芎山藥酒洗當歸陳皮白芍"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.097,
+    0.151,
+    0.364
+   ],
+   "word_count": 17,
+   "text": "地黃烏附片鹿茸茸餘藥面授)——援衰弱性患"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.097,
+    0.12,
+    0.198
+   ],
+   "word_count": 5,
+   "text": "者에게應用한다。"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.879,
+    0.398,
+    0.904,
+    0.65
+   ],
+   "word_count": 17,
+   "text": "(三)威克内消丸(穿山甲川烏頭麻黃皂角"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.852,
+    0.385,
+    0.876,
+    0.65
+   ],
+   "word_count": 17,
+   "text": "刺木蟹子赤芍金銀花氣香常歸尾連翹藥"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.385,
+    0.847,
+    0.581
+   ],
+   "word_count": 11,
+   "text": "面授)——體質差者에게授與한다。"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.777,
+    0.399,
+    0.803,
+    0.486
+   ],
+   "word_count": 5,
+   "text": "卍抗毒、治法"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.397,
+    0.764,
+    0.65
+   ],
+   "word_count": 16,
+   "text": "趙氏癌症馬寶散을使用한다。處方은馬寶"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.385,
+    0.736,
+    0.65
+   ],
+   "word_count": 15,
+   "text": "나其他藥(面授)인데毒質을分解시켜癌腫을"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.384,
+    0.707,
+    0.65
+   ],
+   "word_count": 12,
+   "text": "消滅식하고止疼解藥시키는作用을한다。癌"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.384,
+    0.678,
+    0.65
+   ],
+   "word_count": 13,
+   "text": "睡이己潰未潰時에應用한다。이馬寶는馬이"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.384,
+    0.652,
+    0.65
+   ],
+   "word_count": 15,
+   "text": "腸胃疾患으로毒瘤로結石한것이다。以毒治毒"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.384,
+    0.623,
+    0.65
+   ],
+   "word_count": 11,
+   "text": "法으로써効果が良好하다。馬寶用"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.384,
+    0.595,
+    0.65
+   ],
+   "word_count": 10,
+   "text": "藥은 다음과같은것이있다。例로 廉射香牛黄"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.384,
+    0.568,
+    0.65
+   ],
+   "word_count": 17,
+   "text": "狗寶蠅酥全蝎雄黃川烏草鳥干蠶水蛭穿"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.384,
+    0.539,
+    0.481
+   ],
+   "word_count": 5,
+   "text": "山甲……等이다。"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.474,
+    0.398,
+    0.5,
+    0.484
+   ],
+   "word_count": 5,
+   "text": "다、對症治法"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.397,
+    0.457,
+    0.649
+   ],
+   "word_count": 16,
+   "text": "(二) 伽門劑로는良干麥芽木香山査石菖"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.383,
+    0.427,
+    0.468
+   ],
+   "word_count": 4,
+   "text": "蒲……等이다。"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.375,
+    0.396,
+    0.401,
+    0.649
+   ],
+   "word_count": 16,
+   "text": "(二) 强壯劑로는鹿茸人蔘虎脛骨杜沖肉"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.382,
+    0.372,
+    0.479
+   ],
+   "word_count": 5,
+   "text": "菘蓉……等이다。"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.395,
+    0.347,
+    0.648
+   ],
+   "word_count": 16,
+   "text": "(三)制臭防腐劑로써는犀牛黃鹿射香阿魏"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.382,
+    0.316,
+    0.51
+   ],
+   "word_count": 7,
+   "text": "蠔酥氷片……等이다。"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.395,
+    0.29,
+    0.648
+   ],
+   "word_count": 17,
+   "text": "(四) 鎮靜止痛劑로써 龍骨 牡蠣 龍齒 酸棗"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.382,
+    0.259,
+    0.466
+   ],
+   "word_count": 4,
+   "text": "仁……等이다。"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.395,
+    0.234,
+    0.647
+   ],
+   "word_count": 15,
+   "text": "(五)止血劑로써는仙鶴卷栢白朮側栢葉"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.381,
+    0.202,
+    0.478
+   ],
+   "word_count": 5,
+   "text": "槐花……等이다。"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.137,
+    0.396,
+    0.165,
+    0.483
+   ],
+   "word_count": 5,
+   "text": "라、營養治法"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.393,
+    0.123,
+    0.644
+   ],
+   "word_count": 16,
+   "text": "먼저充分한睡眠과豐富한營養이必要하"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.883,
+    0.672,
+    0.907,
+    0.937
+   ],
+   "word_count": 15,
+   "text": "다。含水炭素蛋白質脂肪分비타민과鎖物質"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.855,
+    0.671,
+    0.88,
+    0.937
+   ],
+   "word_count": 6,
+   "text": "들이들어있어야한다。一例를들면重鶏嫩"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.671,
+    0.853,
+    0.937
+   ],
+   "word_count": 17,
+   "text": "菟湯(童鶏一首嫩生干一兩大棗一兩蒜"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.671,
+    0.824,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "十五個蓮藕一升)을日二服으로常用한다。"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.753,
+    0.684,
+    0.778,
+    0.771
+   ],
+   "word_count": 5,
+   "text": "라、外用治法"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.681,
+    0.736,
+    0.936
+   ],
+   "word_count": 17,
+   "text": "撤布劑로는珍珠散(珍珠粉二錢冰片二錢"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.682,
+    0.67,
+    0.706,
+    0.936
+   ],
+   "word_count": 19,
+   "text": "餘藥面授) 器包劑로는消腫膏(商陸五錢白朮"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.67,
+    0.678,
+    0.936
+   ],
+   "word_count": 19,
+   "text": "四錢餘藥面授)浸劑로는趙氏消癌水(穿山甲"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.67,
+    0.651,
+    0.936
+   ],
+   "word_count": 19,
+   "text": "香付子玄丹索皂角刺三稜鹽昆布各四錢)軟"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.67,
+    0.623,
+    0.936
+   ],
+   "word_count": 18,
+   "text": "膏로는消癌膏(穿山甲商陸蠟稻鹿射香氷片"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.67,
+    0.595,
+    0.854
+   ],
+   "word_count": 11,
+   "text": "白蠟香油餘藥面授)等이었다。"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.525,
+    0.684,
+    0.55,
+    0.771
+   ],
+   "word_count": 5,
+   "text": "바、臓器治法"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.681,
+    0.506,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "周知的以臟治臟法이다。紫河車鼠肉鹿茸"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.453,
+    0.668,
+    0.477,
+    0.935
+   ],
+   "word_count": 17,
+   "text": "熊胆羊肝鹿怡海狗膏人乳虎骨牛黄……等"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.382,
+    0.683,
+    0.408,
+    0.771
+   ],
+   "word_count": 5,
+   "text": "사、誘導治法"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.679,
+    0.362,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "돌과 같이堅固하여循環器에障碍가生기"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.667,
+    0.335,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "며血行이잘안될때이治法을使用한다。處方"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.667,
+    0.306,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "에은癌射香一錢火硝白藜黃丹各二錢胡"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.667,
+    0.278,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "椒一兩인데共爲細末하여蜜丸으르하다。腰"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.226,
+    0.667,
+    0.249,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "以下者에게는足中이다病在頸以上者는左者"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.667,
+    0.221,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "는左右者は右手에다가塗布한다。紗布로"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.667,
+    0.194,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "固定하고一二時間말려둔다。但姬婦は忌用"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.463,
+    0.95,
+    0.545,
+    0.962
+   ],
+   "word_count": 3,
+   "text": "- 7 -"
+  },
+  {
+   "id": 217,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.763,
+    0.074,
+    0.828,
+    0.089
+   ],
+   "word_count": 1,
+   "text": "1-720"
+  },
+  {
+   "id": 218,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.811,
+    0.115,
+    0.837,
+    0.202
+   ],
+   "word_count": 5,
+   "text": "아、薬灸治法"
+  },
+  {
+   "id": 219,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.78,
+    0.111,
+    0.803,
+    0.367
+   ],
+   "word_count": 17,
+   "text": "藥炎의 製法은 嫩艾藥 三兩 硫黃 一兩 磨香"
+  },
+  {
+   "id": 220,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.1,
+    0.778,
+    0.366
+   ],
+   "word_count": 17,
+   "text": "穿山甲 皂角刺 真香 沒藥 各二錢 共爲細末計"
+  },
+  {
+   "id": 221,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.1,
+    0.756,
+    0.366
+   ],
+   "word_count": 13,
+   "text": "中混合調用한다。川穴로는①合谷 手足 三里"
+  },
+  {
+   "id": 222,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.1,
+    0.732,
+    0.366
+   ],
+   "word_count": 13,
+   "text": "曲池 百質 肺·心·膈·肝·腎·胃·大腸·等"
+  },
+  {
+   "id": 223,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.68,
+    0.142,
+    0.704,
+    0.29
+   ],
+   "word_count": 7,
+   "text": "癌症連鎖治療圖"
+  },
+  {
+   "id": 224,
+   "page": 4,
+   "category": "table",
+   "bbox": [
+    0.648,
+    0.124,
+    0.671,
+    0.184
+   ],
+   "word_count": 2,
+   "text": "<br><table id='224' style='font-size:14px'><div class=\"table\" data-bbox=\"648,124,671,184\" data-bbox-id=\"bbox_8\"><h2 class=\"section-title\">種別</h2></div></table>"
+  },
+  {
+   "id": 225,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.196,
+    0.637,
+    0.263
+   ],
+   "word_count": 6,
+   "text": "一、內消治法"
+  },
+  {
+   "id": 226,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.194,
+    0.614,
+    0.263
+   ],
+   "word_count": 5,
+   "text": "二、抗病毒法"
+  },
+  {
+   "id": 227,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.57,
+    0.124,
+    0.591,
+    0.183
+   ],
+   "word_count": 4,
+   "text": "基本治療"
+  },
+  {
+   "id": 228,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.555,
+    0.194,
+    0.575,
+    0.262
+   ],
+   "word_count": 5,
+   "text": "三、對症治法"
+  },
+  {
+   "id": 229,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.194,
+    0.551,
+    0.262
+   ],
+   "word_count": 5,
+   "text": "四、營養治法"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.283,
+    0.536,
+    0.501
+   ],
+   "word_count": 9,
+   "text": "胞에게 其營養을 村經시켜 굽어 죽게한다。"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.483,
+    0.284,
+    0.503,
+    0.434
+   ],
+   "word_count": 9,
+   "text": "外表部癌患者の治療劑이다。"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.194,
+    0.479,
+    0.262
+   ],
+   "word_count": 5,
+   "text": "六、臓器治法"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.284,
+    0.464,
+    0.529
+   ],
+   "word_count": 2,
+   "text": "하여治療한다。"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.124,
+    0.446,
+    0.183
+   ],
+   "word_count": 4,
+   "text": "補助治療"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.194,
+    0.439,
+    0.262
+   ],
+   "word_count": 5,
+   "text": "七、誘導治法"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.284,
+    0.424,
+    0.461
+   ],
+   "word_count": 7,
+   "text": "여다른部位에 옮겨서 治用제한다。"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.194,
+    0.401,
+    0.262
+   ],
+   "word_count": 5,
+   "text": "八、藥灸治法"
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.284,
+    0.387,
+    0.529
+   ],
+   "word_count": 14,
+   "text": "大衆化된治法으로써經濟的이며効率的인것이"
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.11,
+    0.35,
+    0.645
+   ],
+   "word_count": 24,
+   "text": "不治의 病疾인 肺結核이 今口에서 治愈가 撤收식힐 수 있을솔 믿어 다지 않음 바이다。"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.098,
+    0.321,
+    0.565
+   ],
+   "word_count": 27,
+   "text": "퇴吳이 本人은 痙征의 赤信號를 不遠完至時 八筆者 天壽堂漢醫院長 V"
+  },
+  {
+   "id": 241,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.199,
+    0.118,
+    0.284,
+    0.319
+   ],
+   "word_count": 4,
+   "text": "世靈神丸"
+  },
+  {
+   "id": 242,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.327,
+    0.256,
+    0.509
+   ],
+   "word_count": 8,
+   "text": "定價一〇〇丸五百元"
+  },
+  {
+   "id": 243,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.12,
+    0.197,
+    0.502
+   ],
+   "word_count": 13,
+   "text": "効能 積滯·食憤·食傷·腹痛·吐瀉·霍亂"
+  },
+  {
+   "id": 244,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.149,
+    0.129,
+    0.723
+   ],
+   "word_count": 23,
+   "text": "本院에서製造使用하는右藥品을漢醫師에限하여特價로分讓함"
+  },
+  {
+   "id": 245,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.057,
+    0.301,
+    0.091,
+    0.589
+   ],
+   "word_count": 4,
+   "text": "修養醫院"
+  },
+  {
+   "id": 246,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.057,
+    0.631,
+    0.084,
+    0.92
+   ],
+   "word_count": 15,
+   "text": "전화(74)三七二三·振替口座서울三八二五番"
+  },
+  {
+   "id": 247,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.387,
+    0.853,
+    0.653
+   ],
+   "word_count": 17,
+   "text": "俞·肩井·中極·丹田·關元等이다。壯數亡"
+  },
+  {
+   "id": 248,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.778,
+    0.387,
+    0.8,
+    0.653
+   ],
+   "word_count": 15,
+   "text": "로한다。以上治法の理論は内部에서毒質을"
+  },
+  {
+   "id": 249,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.387,
+    0.778,
+    0.653
+   ],
+   "word_count": 15,
+   "text": "分解 消滅식하고一万健全한細胞에營養을"
+  },
+  {
+   "id": 250,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.386,
+    0.754,
+    0.653
+   ],
+   "word_count": 14,
+   "text": "주어侵犯을막으며對症과外用塗布等으로治"
+  },
+  {
+   "id": 251,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.386,
+    0.732,
+    0.533
+   ],
+   "word_count": 3,
+   "text": "痛케하는것이라 하겠다。"
+  },
+  {
+   "id": 252,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.68,
+    0.142,
+    0.704,
+    0.29
+   ],
+   "word_count": 7,
+   "text": "癌症連鎖治療圖"
+  },
+  {
+   "id": 253,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.284,
+    0.637,
+    0.512
+   ],
+   "word_count": 15,
+   "text": "初期와第二期時に應用한다。即時用도된다。"
+  },
+  {
+   "id": 254,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.284,
+    0.614,
+    0.529
+   ],
+   "word_count": 10,
+   "text": "癌症이潰瘍할려고할때或은임이潰瘍한때의"
+  },
+  {
+   "id": 255,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.57,
+    0.284,
+    0.591,
+    0.477
+   ],
+   "word_count": 14,
+   "text": "良劑이다。毒質分解와癌腫除根用이다"
+  },
+  {
+   "id": 256,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.555,
+    0.284,
+    0.575,
+    0.418
+   ],
+   "word_count": 9,
+   "text": "治療對症治療에使用한다。"
+  },
+  {
+   "id": 257,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.284,
+    0.551,
+    0.529
+   ],
+   "word_count": 12,
+   "text": "治療患者에게는營養을주며健康케하며 癌細"
+  },
+  {
+   "id": 258,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.284,
+    0.536,
+    0.501
+   ],
+   "word_count": 11,
+   "text": "胞에게 其營養을 村經시켜 굽어 죽게한다。"
+  },
+  {
+   "id": 259,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.483,
+    0.546,
+    0.503,
+    0.638
+   ],
+   "word_count": 6,
+   "text": "平安과 중은看護"
+  },
+  {
+   "id": 260,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.546,
+    0.479,
+    0.638
+   ],
+   "word_count": 2,
+   "text": "가있어서다른症"
+  },
+  {
+   "id": 261,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.546,
+    0.452,
+    0.638
+   ],
+   "word_count": 5,
+   "text": "狀을再發치않도"
+  },
+  {
+   "id": 262,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.546,
+    0.426,
+    0.587
+   ],
+   "word_count": 1,
+   "text": "록한다。"
+  },
+  {
+   "id": 263,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.546,
+    0.401,
+    0.638
+   ],
+   "word_count": 0,
+   "text": "다。"
+  },
+  {
+   "id": 264,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.671,
+    0.38,
+    0.938
+   ],
+   "word_count": 16,
+   "text": "體質을復歸시키며自然廢能을促求하는方向"
+  },
+  {
+   "id": 265,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.671,
+    0.357,
+    0.906
+   ],
+   "word_count": 7,
+   "text": "으로 引導하는데 그 目的이 있는것이다。"
+  },
+  {
+   "id": 266,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.695,
+    0.33,
+    0.838
+   ],
+   "word_count": 9,
+   "text": "八筆者 東洋醫大講師 V"
+  },
+  {
+   "id": 267,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.198,
+    0.596,
+    0.282,
+    0.882
+   ],
+   "word_count": 5,
+   "text": "牛黄清心丸"
+  },
+  {
+   "id": 268,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.694,
+    0.191,
+    0.883
+   ],
+   "word_count": 7,
+   "text": "元價一個三〇〇元"
+  },
+  {
+   "id": 269,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.408,
+    0.951,
+    0.491,
+    0.963
+   ],
+   "word_count": 3,
+   "text": "- 8 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-717\n\n# 癌症治療の研究\n\n## 自由中國 趙峰樵博士 來韓講演\n\n## 學術\n\n**譯者 金 東 明**\n\n漢醫學者로서 癌研究의 權威者로 알려진 白山中國的 趙峰樵博士가 지난 五月에 慶 熙大學校의 招請을 받아 來韓하였으며 東醫大에서 兩日間癌에 對한 講演이 있었다。\n\n그대에 통話を 맡은 漢醫師 金東明先生이 趙博士의 講演概要를 抄하여 會報에 揭載하\n\n「當時에 來韓講演한 內容을 制限된 紙面圖\n\n係上核心則인것만 記憶을 더듬어서 간추러\n\n## 一、癌症の原因\n\n많코 複雜하다。 仔細한 解譯을 加하면 지나\n\n친學例化가되고 또한大部分이 歷史的陳跡\n\n이되고 말아버린다。學者에따라主張이다르\n\n여 爭論이 多이지 않고있다。本人은 東醫學固\n\n有의『七情致病說』을 細心 研究하였으며 西醫\n\n學說之 斟酌하였다。其 概要는 다음과 같다。\n\n① Calen 氏の「黑膽汗過濃説」\n\n② para Celsus氏の「礦鹽過濃説」\n\n③ Hunter 氏の「淋巴停帰説」\n\n④ Hanbley 氏の「細胞退化説」\n\n였다。本人は 이것이 東醫學上最大の発見임\n\n## 一、精神的刺戟\n\n古人들은「喜」「怒」「愛」「思」「悲」「恐」\n\n「驚」等 七情을 致病의 主要原因이 된다고 하\n\n과化學的刺戟。\n\n## 二、物質的刺戟\n\n다음과같은 두種類の것이 있다。——物理的\n\n과化學的刺戟。\n\n수 있는 것이다。\n\n學的原理가 高遠하여야 世界各國의 것을 凌駕할\n\n精神刺戟의 根源이 되는 것이다。 또한 이東醫\n\n「怒」以下의 說明을 省略한다。 七情이 確實히\n\n에 對한 說明으로 미루어 推知하실줄 알아서\n\n頭에서 발한理由와 또한 漢醫諸公께서는「喜」\n\n「悲」「恐」「驚」等に 對한說明도 있었으나 序\n\n例가 얼마든지 있는 것이다。「怒」「愛」「思」\n\n주었다는 日本某新聞報道가 있었다。 이렇한\n\n의統計가 있다。○○婦人이劇場에서 웃다가\n\n當한者が 無慮四一八名이나 된다는 美國政府\n\n에서는 民衆들이 지나친 歡喜로 不意 變을\n\n하였다고 한다。 도一九五二年聖誕節에 美國\n\n다。中國傳說에 唐朝의 程咬金은 過笑로 死亡\n\n殺하여저서 血液循環이 이로 因하여 遲滯키된\n\n가過度하면 心臟興奮이 太過해야 드디어 弛\n\n이라 하였다。 西醫들의 研究發表를보면 喜笑\n\n긴다。 그래서 內經에다 또 말하기를「喜傷心」\n\n喜過度로 其前制를喪失하면 또한疾病이 생\n\n管衛通利、故氣緩矣。」라고 하였다。 그러나 狂\n\n「喜」——内經에서 말하기를「喜則氣和志達、\n\n加하여본다。\n\n않는바이다。以下에順序的으 로多少說明을\n\n여서 世界醫學界에 紹介하여 조금도 躊躇치\n\n을 是認하는 同時에 確實히 獨特한 見地라하\n\n- 5 -\n\n**1-718**\n\n## 가、物理的刺戟\n\n① 核爆으로 空氣白에 一種의 少期の風音の\n\n한要素가 生産하였으니 그것이 곳 Struction\n\n(Siro)의 것이다。其半衰期는約二〇餘年이\n\n나되어 空中으로부터散布되는面積이甚히\n\n廣大하며 直接或은間接으로 人體内에 侵入하\n\n에서 骨癌이된다。一例로 其感染을 받은菜流\n\n類植物들을 人間이 過量으로 飲食物로 攝取하\n\n여서 되는 것이다。② 强烈한 日光下에서 過\n\n勞하면 皮膚癌이 生긴다。 白人種은 有色人種\n\n보다 더 容易하게 걸린다。 ③ X線透視\n\nCobalt(Co.)의 治療な Radium(Rd)의 照射等\n\n의 治法이 있었으나 其結果가 舉言不良하다。\n\n왜냐하면 半衰期가 前者가 五個年 남짓하고 後\n\n者は一千六百餘年이나 된다。 그래서 人體에\n\n한번만 照射하면 좀처럼 떠나지 않게된다。\n\n癌細胞の一部가 雜實히 撲滅되나 正常細胞마\n\n저 破壞된다。即 이곳에 癌細胞는 또여서 撲\n\n減식했지만 저곳에 또새로히 癌細胞가 濃續的\n\n으로 發生하여서 이루감당 할수가 없게 된다\n\n그래서 治癒後라도 結果的으르 良好한때가\n\n甚히 적다。金이 팔을 하여 넣을 때 또는 팔에\n\n맞지 않는 적은구두를 신을 때 長時間의 摩揉\n\n르 前者는 幽隙에 後者는 발 뒤금치에 痛腫이\n\n生긴다。⑤高燭度下에서 或은 소란한 羅音等\n\n이라던가 더욱이 徹夜로 다장·화투等を 하여\n\n서 精神的疲労가 왔을 때 모든 커 1의나 진한\n\n茶의 刺戟 나아가서는 聲光같은것 이모든것이\n\n또한 原因이 되는 것이다。\n\n## 나、化學的刺戟\n\n信을 못가지란 들어보기로 한다。① 倫敦省\n\n醫院의 Cook氏は炭酸質인 Bengpyrene을 動\n\n物體에다 涂布하여 보았드니 體內에 大量의\n\n癌細胞가 發生하였드라고 한다。 또一九〇一\n\n年以前까지 美國에는 국속 清掃夫가 病이 제일\n\n많다고 한다。 이것이 모두 慢性刺戟이 보證\n\n換이다。②科學者들의細心한研究의依하면\n\n계속되고는 二五個의 담배로 肺에 癌瘤가 生겼다\n\n고한다。 이는 Neotime이 刺戟이다。 ① 醸造\n\n揚에서從事하는者 飲酒하는 사람은 普通사람\n\n토다 痛에 걸리는 率이 더 많다。 이는 alcohol\n\n의 刺戟이다。 卵巣돌문等の 注射時 吸收가 잘\n\n안되었을 때 子宮癌을 發生케하는 例가 許多하\n\n다。 이는 薬品의 刺戟이다。\n\n一、狂歡過度\n\n二、憤怒不已\n\n三、長期憂慮\n\n四、思慮太過\n\n五、悲觀抑鬱\n\n七、驚擾無常\n\n一、核子輻射壁\n\n二、太陽光學X光\n\n三、長期摩薩\n\n四、強熱聲光\n\n六、담배\n\n化學\n\n癌症の本質은 細胞の 變異이고 其特徵은\n\n십지 轉移되는 것이다。初期에는 波烈하기 쉬\n\n우나 惡性이 되면 生命을 嘆는다。西醫에서는\n\n惡性肉瘤(Sareoma)와 痛腫(arinoma)으로兩大\n\n類로 區別하여 負있고 여러가지로 病名을 불\n\n이고 있지만 東醫에서는 極히 清單하고 適切한\n\n이름을 使用한다。例로 毒核 惡阻 毒疽……等\n\n이다。瘤者は 留也로써 停留하는 곳에 따라서\n\n○○瘤라고 이름을 붙인다。 또는 照氣가 乃起\n\n하면 瘧肉이 乃生이라고 하여서 瘧肉우에다\n\n惡氣두字를 붙여왔다。前者는 張景岳가 말하\n\n는 바이고 後者は 內經을引用한 것이다。매\n\n우意義가 있다하겠다。\n\n## 二、治\n\n現在西醫들의 治療法을 暫間 參考로 살펴보\n\n년 ① 手術로 切去할것 ② 放射線治法\n\nRa·Co·X Ray 照射 ③ 單方藥이나 化學藥\n\n品 治法等이다。然而右記第 ③ 治法은 患\n\n者の게 甚한 痛症을 늦거서 물핀注射로 鎮痛\n\n식히나 結局에는 中毒이되어 不治가 되고만\n\n다。美國과 같은 甲富의 나라에서도 年間億萬\n\n湧을 이廣撲滅에 使用하고 있으나 그 解決을\n\n보지 못하고 있다。왜냐하면上述한바 癌細胞\n\n가 轉移性이 있는 緣故이다。手術로 切去後\n\n淋巴線を 따라서 隣近臓器로 脛거지며 放射線\n\n治療後에는 半年乃至 二個年을 넘지못하여 遊\n\n離된 壞細胞가 全身에 滲透溶潤하여 一點에서\n\n一面으로 다시 擴大하여간다。그러니 根治가\n\n- 6 -\n\n**1-719**\n\n안되는 것이다。西醫는 귀、토끼……等動物試\n\n驗을 것처럼 少數의 人體에 臨床實驗\n\n을하지만 東醫는 처음부터 無限한 人體의 貴\n\n重한 臨床實驗을 하는 것이다。本人은 이 韓\n\n中兩頓民의 先租들의 四·五千年來 體驗한 高\n\n貸한 人體治験文献을 土台로 하여서 三〇年\n\n間細心研究한結果다음과 같은 東灣的治療法\n\n을公開하기에 이르렀다。本人은 이 癌症治法\n\n을連鎖治法이라고 부른다。여기서는四大基\n\n本治法과四大補助治法이 있다。即前者의 것\n\n은 ① 內消治法 ② 抗毒療法 ③ 營養 및 同封\n\n鎖法 ④ 對症治法等이고後者の 것은 ① 臟器\n\n療法 ② 藥炎療法 ③ 外川治法 ④ 誘導治法等\n\n이다。計八大療法이다。合治法을一個環狀으\n\n로 連結식혀서 하게림으로 連鎖治法이라고命\n\n## 가、内消治法\n\n血管을軟化식히고血行を増進하며癌腫毒\n\n素를分解分泌와排泄力を増進식한다。即\n\n內部에서毒素를消滅시키는治法이다。初期\n\n二期에應用한다。\n\n(二)調和內消丸(穿山甲 皂角刺乳香沒藥\n\n柴胡全當歸(鬱金生甘草餘藥面授)—一般\n\n性患者의게援與한다。\n\n(二)補益內消丸(吉林人蔘黃莖白朮茯苓\n\n補乳香沒藥川芎山藥酒洗當歸陳皮白芍\n\n地黃烏附片鹿茸茸餘藥面授)——援衰弱性患\n\n者에게應用한다。\n\n(三)威克内消丸(穿山甲川烏頭麻黃皂角\n\n刺木蟹子赤芍金銀花氣香常歸尾連翹藥\n\n面授)——體質差者에게授與한다。\n\n## 卍抗毒、治法\n\n趙氏癌症馬寶散을使用한다。處方은馬寶\n\n나其他藥(面授)인데毒質을分解시켜癌腫을\n\n消滅식하고止疼解藥시키는作用을한다。癌\n\n睡이己潰未潰時에應用한다。이馬寶는馬이\n\n腸胃疾患으로毒瘤로結石한것이다。以毒治毒\n\n法으로써効果が良好하다。馬寶用\n\n藥은 다음과같은것이있다。例로 廉射香牛黄\n\n狗寶蠅酥全蝎雄黃川烏草鳥干蠶水蛭穿\n\n山甲……等이다。\n\n## 다、對症治法\n\n(二) 伽門劑로는良干麥芽木香山査石菖\n\n蒲……等이다。\n\n(二) 强壯劑로는鹿茸人蔘虎脛骨杜沖肉\n\n菘蓉……等이다。\n\n(三)制臭防腐劑로써는犀牛黃鹿射香阿魏\n\n蠔酥氷片……等이다。\n\n(四) 鎮靜止痛劑로써 龍骨 牡蠣 龍齒 酸棗\n\n仁……等이다。\n\n(五)止血劑로써는仙鶴卷栢白朮側栢葉\n\n槐花……等이다。\n\n## 라、營養治法\n\n먼저充分한睡眠과豐富한營養이必要하\n\n다。含水炭素蛋白質脂肪分비타민과鎖物質\n\n들이들어있어야한다。一例를들면重鶏嫩\n\n菟湯(童鶏一首嫩生干一兩大棗一兩蒜\n\n十五個蓮藕一升)을日二服으로常用한다。\n\n## 라、外用治法\n\n撤布劑로는珍珠散(珍珠粉二錢冰片二錢\n\n餘藥面授) 器包劑로는消腫膏(商陸五錢白朮\n\n四錢餘藥面授)浸劑로는趙氏消癌水(穿山甲\n\n香付子玄丹索皂角刺三稜鹽昆布各四錢)軟\n\n膏로는消癌膏(穿山甲商陸蠟稻鹿射香氷片\n\n白蠟香油餘藥面授)等이었다。\n\n## 바、臓器治法\n\n周知的以臟治臟法이다。紫河車鼠肉鹿茸\n\n熊胆羊肝鹿怡海狗膏人乳虎骨牛黄……等\n\n## 사、誘導治法\n\n돌과 같이堅固하여循環器에障碍가生기\n\n며血行이잘안될때이治法을使用한다。處方\n\n에은癌射香一錢火硝白藜黃丹各二錢胡\n\n椒一兩인데共爲細末하여蜜丸으르하다。腰\n\n以下者에게는足中이다病在頸以上者는左者\n\n는左右者は右手에다가塗布한다。紗布로\n\n固定하고一二時間말려둔다。但姬婦は忌用\n\n- 7 -\n\n1-720\n\n## 아、薬灸治法\n\n藥炎의 製法은 嫩艾藥 三兩 硫黃 一兩 磨香\n\n穿山甲 皂角刺 真香 沒藥 各二錢 共爲細末計\n\n中混合調用한다。川穴로는①合谷 手足 三里\n\n曲池 百質 肺·心·膈·肝·腎·胃·大腸·等\n\n## 癌症連鎖治療圖\n\n<br><table id='224' style='font-size:14px'><div class=\"table\" data-bbox=\"648,124,671,184\" data-bbox-id=\"bbox_8\"><h2 class=\"section-title\">種別</h2></div></table>\n\n一、內消治法\n\n二、抗病毒法\n\n基本治療\n\n三、對症治法\n\n四、營養治法\n\n胞에게 其營養을 村經시켜 굽어 죽게한다。\n\n外表部癌患者の治療劑이다。\n\n六、臓器治法\n\n하여治療한다。\n\n補助治療\n\n七、誘導治法\n\n여다른部位에 옮겨서 治用제한다。\n\n八、藥灸治法\n\n大衆化된治法으로써經濟的이며効率的인것이\n\n不治의 病疾인 肺結核이 今口에서 治愈가 撤收식힐 수 있을솔 믿어 다지 않음 바이다。\n\n퇴吳이 本人은 痙征의 赤信號를 不遠完至時 八筆者 天壽堂漢醫院長 V\n\n# 世靈神丸\n\n定價一〇〇丸五百元\n\n効能 積滯·食憤·食傷·腹痛·吐瀉·霍亂\n\n本院에서製造使用하는右藥品을漢醫師에限하여特價로分讓함\n\n## 修養醫院\n\n전화(74)三七二三·振替口座서울三八二五番\n\n俞·肩井·中極·丹田·關元等이다。壯數亡\n\n로한다。以上治法の理論は内部에서毒質을\n\n分解 消滅식하고一万健全한細胞에營養을\n\n주어侵犯을막으며對症과外用塗布等으로治\n\n痛케하는것이라 하겠다。\n\n## 癌症連鎖治療圖\n\n初期와第二期時に應用한다。即時用도된다。\n\n癌症이潰瘍할려고할때或은임이潰瘍한때의\n\n良劑이다。毒質分解와癌腫除根用이다\n\n治療對症治療에使用한다。\n\n治療患者에게는營養을주며健康케하며 癌細\n\n胞에게 其營養을 村經시켜 굽어 죽게한다。\n\n平安과 중은看護\n\n가있어서다른症\n\n狀을再發치않도\n\n록한다。\n\n다。\n\n體質을復歸시키며自然廢能을促求하는方向\n\n으로 引導하는데 그 目的이 있는것이다。\n\n八筆者 東洋醫大講師 V\n\n# 牛黄清心丸\n\n元價一個三〇〇元\n\n- 8 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-717\n을 是認하는 同時에 確實히 獨特한 見地라하\n癌症治療の研究\n여서 世界醫學界에 紹介하여 조금도 躊躇치\n않는바이다。以下에順序的으 로多少說明을\n學術\n加하여본다。\n自由中國 趙峰樵博士 來韓講演\n「喜」——内經에서 말하기를「喜則氣和志達、\n管衛通利、故氣緩矣。」라고 하였다。 그러나 狂\n喜過度로 其前制를喪失하면 또한疾病이 생\n譯者 金 東 明\n긴다。 그래서 內經에다 또 말하기를「喜傷心」\n이라 하였다。 西醫들의 研究發表를보면 喜笑\n漢醫學者로서 癌研究의 權威者로 알려진 白山中國的 趙峰樵博士가 지난 五月에 慶 熙大學校의 招請을 받아 來韓하였으며 東醫大에서 兩日間癌에 對한 講演이 있었다。\n가過度하면 心臟興奮이 太過해야 드디어 弛\n殺하여저서 血液循環이 이로 因하여 遲滯키된\n그대에 통話を 맡은 漢醫師 金東明先生이 趙博士의 講演概要를 抄하여 會報에 揭載하\n다。中國傳說에 唐朝의 程咬金은 過笑로 死亡\n하였다고 한다。 도一九五二年聖誕節에 美國\n에서는 民衆들이 지나친 歡喜로 不意 變을\n「當時에 來韓講演한 內容을 制限된 紙面圖\n當한者が 無慮四一八名이나 된다는 美國政府\n의統計가 있다。○○婦人이劇場에서 웃다가\n係上核心則인것만 記憶을 더듬어서 간추러\n주었다는 日本某新聞報道가 있었다。 이렇한\n例가 얼마든지 있는 것이다。「怒」「愛」「思」\n一、癌症の原因\n「悲」「恐」「驚」等に 對한說明도 있었으나 序\n많코 複雜하다。 仔細한 解譯을 加하면 지나\n頭에서 발한理由와 또한 漢醫諸公께서는「喜」\n친學例化가되고 또한大部分이 歷史的陳跡\n에 對한 說明으로 미루어 推知하실줄 알아서\n이되고 말아버린다。學者에따라主張이다르\n「怒」以下의 說明을 省略한다。 七情이 確實히\n여 爭論이 多이지 않고있다。本人은 東醫學固\n精神刺戟의 根源이 되는 것이다。 또한 이東醫\n有의『七情致病說』을 細心 研究하였으며 西醫\n學的原理가 高遠하여야 世界各國의 것을 凌駕할\n學說之 斟酌하였다。其 概要는 다음과 같다。\n수 있는 것이다。\n① Calen 氏の「黑膽汗過濃説」\n一、精神的刺戟\n二、物質的刺戟\n② para Celsus氏の「礦鹽過濃説」\n古人들은「喜」「怒」「愛」「思」「悲」「恐」\n③ Hunter 氏の「淋巴停帰説」\n다음과같은 두種類の것이 있다。——物理的\n「驚」等 七情을 致病의 主要原因이 된다고 하\n과化學的刺戟。\n과化學的刺戟。\n④ Hanbley 氏の「細胞退化説」\n였다。本人は 이것이 東醫學上最大の発見임\n[FOOTER] - 5 -\n\n=== page 2 ===\n[HEADER] 1-718\n나、化學的刺戟\n가、物理的刺戟\n① 核爆으로 空氣白에 一種의 少期の風音の\n信을 못가지란 들어보기로 한다。① 倫敦省\n한要素가 生産하였으니 그것이 곳 Struction\n醫院의 Cook氏は炭酸質인 Bengpyrene을 動\n(Siro)의 것이다。其半衰期는約二〇餘年이\n物體에다 涂布하여 보았드니 體內에 大量의\n나되어 空中으로부터散布되는面積이甚히\n癌細胞가 發生하였드라고 한다。 또一九〇一\n廣大하며 直接或은間接으로 人體内에 侵入하\n年以前까지 美國에는 국속 清掃夫가 病이 제일\n에서 骨癌이된다。一例로 其感染을 받은菜流\n많다고 한다。 이것이 모두 慢性刺戟이 보證\n類植物들을 人間이 過量으로 飲食物로 攝取하\n換이다。②科學者들의細心한研究의依하면\n여서 되는 것이다。② 强烈한 日光下에서 過\n계속되고는 二五個의 담배로 肺에 癌瘤가 生겼다\n勞하면 皮膚癌이 生긴다。 白人種은 有色人種\n고한다。 이는 Neotime이 刺戟이다。 ① 醸造\n보다 더 容易하게 걸린다。 ③ X線透視\n揚에서從事하는者 飲酒하는 사람은 普通사람\nCobalt(Co.)의 治療な Radium(Rd)의 照射等\n토다 痛에 걸리는 率이 더 많다。 이는 alcohol\n의 治法이 있었으나 其結果가 舉言不良하다。\n의 刺戟이다。 卵巣돌문等の 注射時 吸收가 잘\n왜냐하면 半衰期가 前者가 五個年 남짓하고 後\n안되었을 때 子宮癌을 發生케하는 例가 許多하\n者は一千六百餘年이나 된다。 그래서 人體에\n다。 이는 薬品의 刺戟이다。\n한번만 照射하면 좀처럼 떠나지 않게된다。\n癌細胞の一部가 雜實히 撲滅되나 正常細胞마\n一、狂歡過度\n저 破壞된다。即 이곳에 癌細胞는 또여서 撲\n二、憤怒不已\n減식했지만 저곳에 또새로히 癌細胞가 濃續的\n三、長期憂慮\n으로 發生하여서 이루감당 할수가 없게 된다\n四、思慮太過\n그래서 治癒後라도 結果的으르 良好한때가\n五、悲觀抑鬱\n甚히 적다。金이 팔을 하여 넣을 때 또는 팔에\n七、驚擾無常\n맞지 않는 적은구두를 신을 때 長時間의 摩揉\n一、核子輻射壁\n르 前者는 幽隙에 後者는 발 뒤금치에 痛腫이\n二、太陽光學X光\n生긴다。⑤高燭度下에서 或은 소란한 羅音等\n三、長期摩薩\n이라던가 더욱이 徹夜로 다장·화투等を 하여\n四、強熱聲光\n서 精神的疲労가 왔을 때 모든 커 1의나 진한\n六、담배\n茶의 刺戟 나아가서는 聲光같은것 이모든것이\n化學\n또한 原因이 되는 것이다。\n癌症の本質은 細胞の 變異이고 其特徵은\n십지 轉移되는 것이다。初期에는 波烈하기 쉬\n우나 惡性이 되면 生命을 嘆는다。西醫에서는\n惡性肉瘤(Sareoma)와 痛腫(arinoma)으로兩大\n類로 區別하여 負있고 여러가지로 病名을 불\n이고 있지만 東醫에서는 極히 清單하고 適切한\n이름을 使用한다。例로 毒核 惡阻 毒疽……等\n이다。瘤者は 留也로써 停留하는 곳에 따라서\n○○瘤라고 이름을 붙인다。 또는 照氣가 乃起\n하면 瘧肉이 乃生이라고 하여서 瘧肉우에다\n惡氣두字를 붙여왔다。前者는 張景岳가 말하\n는 바이고 後者は 內經을引用한 것이다。매\n우意義가 있다하겠다。\n二、治\n現在西醫들의 治療法을 暫間 參考로 살펴보\n년 ① 手術로 切去할것 ② 放射線治法\nRa·Co·X Ray 照射 ③ 單方藥이나 化學藥\n品 治法等이다。然而右記第 ③ 治法은 患\n者の게 甚한 痛症을 늦거서 물핀注射로 鎮痛\n식히나 結局에는 中毒이되어 不治가 되고만\n다。美國과 같은 甲富의 나라에서도 年間億萬\n湧을 이廣撲滅에 使用하고 있으나 그 解決을\n보지 못하고 있다。왜냐하면上述한바 癌細胞\n가 轉移性이 있는 緣故이다。手術로 切去後\n淋巴線を 따라서 隣近臓器로 脛거지며 放射線\n治療後에는 半年乃至 二個年을 넘지못하여 遊\n離된 壞細胞가 全身에 滲透溶潤하여 一點에서\n一面으로 다시 擴大하여간다。그러니 根治가\n[FOOTER] - 6 -\n\n=== page 3 ===\n[HEADER] 1-719\n안되는 것이다。西醫는 귀、토끼……等動物試\n驗을 것처럼 少數의 人體에 臨床實驗\n을하지만 東醫는 처음부터 無限한 人體의 貴\n重한 臨床實驗을 하는 것이다。本人은 이 韓\n中兩頓民의 先租들의 四·五千年來 體驗한 高\n貸한 人體治験文献을 土台로 하여서 三〇年\n間細心研究한結果다음과 같은 東灣的治療法\n을公開하기에 이르렀다。本人은 이 癌症治法\n을連鎖治法이라고 부른다。여기서는四大基\n本治法과四大補助治法이 있다。即前者의 것\n은 ① 內消治法 ② 抗毒療法 ③ 營養 및 同封\n鎖法 ④ 對症治法等이고後者の 것은 ① 臟器\n療法 ② 藥炎療法 ③ 外川治法 ④ 誘導治法等\n이다。計八大療法이다。合治法을一個環狀으\n로 連結식혀서 하게림으로 連鎖治法이라고命\n가、内消治法\n血管을軟化식히고血行を増進하며癌腫毒\n素를分解分泌와排泄力を増進식한다。即\n內部에서毒素를消滅시키는治法이다。初期\n二期에應用한다。\n(二)調和內消丸(穿山甲 皂角刺乳香沒藥\n柴胡全當歸(鬱金生甘草餘藥面授)—一般\n性患者의게援與한다。\n(二)補益內消丸(吉林人蔘黃莖白朮茯苓\n補乳香沒藥川芎山藥酒洗當歸陳皮白芍\n地黃烏附片鹿茸茸餘藥面授)——援衰弱性患\n者에게應用한다。\n(三)威克内消丸(穿山甲川烏頭麻黃皂角\n刺木蟹子赤芍金銀花氣香常歸尾連翹藥\n面授)——體質差者에게授與한다。\n卍抗毒、治法\n趙氏癌症馬寶散을使用한다。處方은馬寶\n나其他藥(面授)인데毒質을分解시켜癌腫을\n消滅식하고止疼解藥시키는作用을한다。癌\n睡이己潰未潰時에應用한다。이馬寶는馬이\n腸胃疾患으로毒瘤로結石한것이다。以毒治毒\n法으로써効果が良好하다。馬寶用\n藥은 다음과같은것이있다。例로 廉射香牛黄\n狗寶蠅酥全蝎雄黃川烏草鳥干蠶水蛭穿\n山甲……等이다。\n다、對症治法\n(二) 伽門劑로는良干麥芽木香山査石菖\n蒲……等이다。\n(二) 强壯劑로는鹿茸人蔘虎脛骨杜沖肉\n菘蓉……等이다。\n(三)制臭防腐劑로써는犀牛黃鹿射香阿魏\n蠔酥氷片……等이다。\n(四) 鎮靜止痛劑로써 龍骨 牡蠣 龍齒 酸棗\n仁……等이다。\n(五)止血劑로써는仙鶴卷栢白朮側栢葉\n槐花……等이다。\n라、營養治法\n먼저充分한睡眠과豐富한營養이必要하\n다。含水炭素蛋白質脂肪分비타민과鎖物質\n들이들어있어야한다。一例를들면重鶏嫩\n菟湯(童鶏一首嫩生干一兩大棗一兩蒜\n十五個蓮藕一升)을日二服으로常用한다。\n라、外用治法\n撤布劑로는珍珠散(珍珠粉二錢冰片二錢\n餘藥面授) 器包劑로는消腫膏(商陸五錢白朮\n四錢餘藥面授)浸劑로는趙氏消癌水(穿山甲\n香付子玄丹索皂角刺三稜鹽昆布各四錢)軟\n膏로는消癌膏(穿山甲商陸蠟稻鹿射香氷片\n白蠟香油餘藥面授)等이었다。\n바、臓器治法\n周知的以臟治臟法이다。紫河車鼠肉鹿茸\n熊胆羊肝鹿怡海狗膏人乳虎骨牛黄……等\n사、誘導治法\n돌과 같이堅固하여循環器에障碍가生기\n며血行이잘안될때이治法을使用한다。處方\n에은癌射香一錢火硝白藜黃丹各二錢胡\n椒一兩인데共爲細末하여蜜丸으르하다。腰\n以下者에게는足中이다病在頸以上者는左者\n는左右者は右手에다가塗布한다。紗布로\n固定하고一二時間말려둔다。但姬婦は忌用\n[FOOTER] - 7 -\n\n=== page 4 ===\n[HEADER] 1-720\n俞·肩井·中極·丹田·關元等이다。壯數亡\n아、薬灸治法\n藥炎의 製法은 嫩艾藥 三兩 硫黃 一兩 磨香\n로한다。以上治法の理論は内部에서毒質을\n穿山甲 皂角刺 真香 沒藥 各二錢 共爲細末計\n分解 消滅식하고一万健全한細胞에營養을\n中混合調用한다。川穴로는①合谷 手足 三里\n주어侵犯을막으며對症과外用塗布等으로治\n曲池 百質 肺·心·膈·肝·腎·胃·大腸·等\n痛케하는것이라 하겠다。\n癌症連鎖治療圖\n癌症連鎖治療圖\n<br><table id='224' style='font-size:14px'><div class=\"table\" data-bbox=\"648,124,671,184\" data-bbox-id=\"bbox_8\"><h2 class=\"section-title\">種別</h2></div></table>\n一、內消治法\n初期와第二期時に應用한다。即時用도된다。\n二、抗病毒法\n癌症이潰瘍할려고할때或은임이潰瘍한때의\n基本治療\n良劑이다。毒質分解와癌腫除根用이다\n三、對症治法\n治療對症治療에使用한다。\n四、營養治法\n治療患者에게는營養을주며健康케하며 癌細\n胞에게 其營養을 村經시켜 굽어 죽게한다。\n胞에게 其營養을 村經시켜 굽어 죽게한다。\n外表部癌患者の治療劑이다。\n平安과 중은看護\n六、臓器治法\n가있어서다른症\n하여治療한다。\n狀을再發치않도\n補助治療\n七、誘導治法\n록한다。\n여다른部位에 옮겨서 治用제한다。\n八、藥灸治法\n다。\n大衆化된治法으로써經濟的이며効率的인것이\n體質을復歸시키며自然廢能을促求하는方向\n으로 引導하는데 그 目的이 있는것이다。\n不治의 病疾인 肺結核이 今口에서 治愈가 撤收식힐 수 있을솔 믿어 다지 않음 바이다。\n八筆者 東洋醫大講師 V\n퇴吳이 本人은 痙征의 赤信號를 不遠完至時 八筆者 天壽堂漢醫院長 V\n世靈神丸\n牛黄清心丸\n定價一〇〇丸五百元\n効能 積滯·食憤·食傷·腹痛·吐瀉·霍亂\n元價一個三〇〇元\n本院에서製造使用하는右藥品을漢醫師에限하여特價로分讓함\n修養醫院\n전화(74)三七二三·振替口座서울三八二五番\n[FOOTER] - 8 -",
+  "restored_original": "을 是認하는 同時에 確實히 獨特한 見地라하\n癌症治療の研究\n여서 世界醫學界에 紹介하여 조금도 躊躇치\n않는바이다。以下에順序的으 로多少說明을\n學術\n加하여본다。\n自由中國 趙峰樵博士 來韓講演\n「喜」——内經에서 말하기를「喜則氣和志達、\n管衛通利、故氣緩矣。」라고 하였다。 그러나 狂\n喜過度로 其前制를喪失하면 또한疾病이 생\n譯者 金 東 明\n긴다。 그래서 內經에다 또 말하기를「喜傷心」\n이라 하였다。 西醫들의 研究發表를보면 喜笑\n漢醫學者로서 癌研究의 權威者로 알려진 白山中國的 趙峰樵博士가 지난 五月에 慶 熙大學校의 招請을 받아 來韓하였으며 東醫大에서 兩日間癌에 對한 講演이 있었다。\n가過度하면 心臟興奮이 太過해야 드디어 弛\n殺하여저서 血液循環이 이로 因하여 遲滯키된\n그대에 통話를 맡은 漢醫師 金東明先生이 趙博士의 講演概要를 抄하여 會報에 揭載하\n다。中國傳說에 唐朝의 程咬金은 過笑로 死亡\n하였다고 한다。 도一九五二年聖誕節에 美國\n에서는 民衆들이 지나친 歡喜로 不意 變을\n「當時에 來韓講演한 內容을 制限된 紙面圖\n當한者が 無慮四一八名이나 된다는 美國政府\n의統計가 있다。○○婦人이劇場에서 웃다가\n係上核心則인것만 記憶을 더듬어서 간추러\n주었다는 日本某新聞報道가 있었다。 이렇한\n例가 얼마든지 있는 것이다。「怒」「愛」「思」\n一、癌症の原因\n「悲」「恐」「驚」等에 對한說明도 있었으나 序\n많코 複雜하다。 仔細한 解譯을 加하면 지나\n頭에서 발한理由와 또한 漢醫諸公께서는「喜」\n친學例化가되고 또한大部分이 歷史的陳跡\n에 對한 說明으로 미루어 推知하실줄 알아서\n이되고 말아버린다。學者에따라主張이다르\n「怒」以下의 說明을 省略한다。 七情이 確實히\n여 爭論이 多이지 않고있다。本人은 東醫學固\n精神刺戟의 根源이 되는 것이다。 또한 이東醫\n有의『七情致病說』을 細心 研究하였으며 西醫\n學的原理가 高遠하여야 世界各國의 것을 凌駕할\n學說之 斟酌하였다。其 概要는 다음과 같다。\n수 있는 것이다。\n① Calen 氏の「黑膽汗過濃説」\n一、精神的刺戟\n二、物質的刺戟\n② para Celsus氏の「礦鹽過濃説」\n古人들은「喜」「怒」「愛」「思」「悲」「恐」\n③ Hunter 氏の「淋巴停帰説」\n다음과같은 두種類の것이 있다。——物理的\n「驚」等 七情을 致病의 主要原因이 된다고 하\n과化學的刺戟。\n과化學的刺戟。\n④ Hanbley 氏の「細胞退化説」\n였다。本人は 이것이 東醫學上最大の発見임\n\n나、化學的刺戟\n가、物理的刺戟\n① 核爆으로 空氣中에 一種의 少期의 風音의 信을 못가지란 들어보기로 한다。① 倫敦省\n한要素가 生産하였으니 그것이 곳 Struction\n醫院의 Cook氏는 炭酸質인 Bengpyrene을 動\n(Siro)의 것이다。其半衰期는 約二〇餘年이\n物體에다 涂布하여 보았드니 體內에 大量의\n나되어 空中으로부터 散布되는 面積이 甚히\n癌細胞가 發生하였드라고 한다。 또 一九〇一\n廣大하며 直接 或은 間接으로 人體內에 侵入하\n年以前까지 美國에는 국속 清掃夫가 病이 제일\n에서 骨癌이 된다。一例로 其感染을 받은 菜流\n많다고 한다。 이것이 모두 慢性刺戟이 보證\n類植物들을 人間이 過量으로 飲食物로 攝取하\n換이다。② 科學者들의 細心한 研究의 依하면\n여서 되는 것이다。② 強烈한 日光下에서 過\n계속되고는 二五個의 담배로 肺에 癌瘤가 生겼다\n勞하면 皮膚癌이 生긴다。 白人種은 有色人種\n고 한다。 이는 Neotime이 刺戟이다。 ① 醸造\n보다 더 容易하게 걸린다。 ③ X線透視\n揚에서 從事하는 者 飲酒하는 사람은 普通사람\nCobalt(Co.)의 治療나 Radium(Rd)의 照射等\n토다 痛에 걸리는 率이 더 많다。 이는 alcohol\n의 治法이 있었으나 其結果가 舉言不良하다。\n의 刺戟이다。 卵巣돌문等의 注射時 吸收가 잘\n왜냐하면 半衰期가 前者가 五個年 남짓하고 後\n안되었을 때 子宮癌을 發生케 하는 例가 許多하\n자는 一千六百餘年이나 된다。 그래서 人體에\n다。 이는 薬品의 刺戟이다。\n한번만 照射하면 좀처럼 떠나지 않게 된다。\n癌細胞의 一部가 雜實히 撲滅되나 正常細胞마\n一、狂歡過度\n저 破壞된다。即 이곳에 癌細胞는 또여서 撲\n二、憤怒不已\n減식했지만 저곳에 또 새로히 癌細胞가 濃續的\n三、長期憂慮\n으로 發生하여서 이루 감당 할 수가 없게 된다\n四、思慮太過\n그래서 治癒後라도 結果的으르 良好한 때가\n五、悲觀抑鬱\n甚히 적다。金이 팔을 하여 넣을 때 또는 팔에\n七、驚擾無常\n맞지 않는 적은 구두를 신을 때 長時間의 摩揉\n一、核子輻射壁\n르 前者는 幽隙에 後者는 발 뒤금치에 痛腫이\n二、太陽光學X光\n생긴다。⑤ 高燭度下에서 或은 소란한 羅音等\n三、長期摩薩\n이라던가 더욱이 徹夜로 다장·화투等을 하여\n四、強熱聲光\n서 精神的疲勞가 왔을 때 모든 커 1의나 진한\n六、담배\n茶의 刺戟 나아가서는 聲光같은 것 이 모든 것이\n化學\n또한 原因이 되는 것이다。\n癌症의 本質은 細胞의 變異이고 其特徵은\n십지 轉移되는 것이다。初期에는 波烈하기 쉬\n우나 惡性이 되면 生命을 嘆는다。西醫에서는\n惡性肉瘤(Sareoma)와 痛腫(arinoma)으로 兩大\n類로 區別하여 負있고 여러가지로 病名을 불\n이고 있지만 東醫에서는 極히 清單하고 適切한\n이름을 使用한다。例로 毒核 惡阻 毒疽……等\n이다。瘤者는 留也로써 停留하는 곳에 따라서\n○○瘤라고 이름을 붙인다。 또는 照氣가 乃起\n하면 瘧肉이 乃生이라고 하여서 瘧肉우에다\n惡氣 두 字를 붙여왔다。前者는 張景岳가 말하\n는 바이고 後者는 內經을 引用한 것이다。매\n우 意義가 있다 하겠다。\n二、治\n現在 西醫들의 治療法을 暫間 參考로 살펴보\n년 ① 手術로 切去할 것 ② 放射線治法\nRa·Co·X Ray 照射 ③ 單方藥이나 化學藥\n品 治法等이다。然而右記 第③ 治法은 患\n者의게 甚한 痛症을 늦거서 물핀注射로 鎮痛\n식히나 結局에는 中毒이 되어 不治가 되고만\n다。美國과 같은 甲富의 나라에서도 年間 億萬\n湧을 이 廣撲滅에 使用하고 있으나 그 解決을\n보지 못하고 있다。왜냐하면 上述한 바 癌細胞\n가 轉移性이 있는 緣故이다。手術로 切去後\n淋巴線을 따라서 隣近臓器로 脛거지며 放射線\n治療後에는 半年乃至 二個年을 넘지 못하여 遊\n離된 壞細胞가 全身에 滲透溶潤하여 一點에서\n一面으로 다시 擴大하여 간다。그러니 根治가\n\n안되는 것이다。西醫는 귀、토끼……等動物試\n驗을 것처럼 少數의 人體에 臨床實驗\n을하지만 東醫는 처음부터 無限한 人體의 貴\n重한 臨床實驗을 하는 것이다。本人은 이 韓\n中兩頓民의 先租들의 四·五千年來 體驗한 高\n貸한 人體治験文献을 土台로 하여서 三〇年\n間細心研究한結果다음과 같은 東灣的治療法\n을公開하기에 이르렀다。本人은 이 癌症治法\n을連鎖治法이라고 부른다。여기서는四大基\n本治法과四大補助治法이 있다。即前者의 것\n은 ① 內消治法 ② 抗毒療法 ③ 營養 및 同封\n鎖法 ④ 對症治法等이고後者的 것은 ① 臟器\n療法 ② 藥炎療法 ③ 外川治法 ④ 誘導治法等\n이다。計八大療法이다。合治法을一個環狀으\n로 連結식혀서 하게림으로 連鎖治法이라고命\n가、内消治法\n血管을軟化식히고血行を増進하며癌腫毒\n素를分解分泌와排泄力を増進식한다。即\n內部에서毒素를消滅시키는治法이다。初期\n二期에應用한다。\n(一)調和內消丸(穿山甲 皂角刺乳香沒藥\n柴胡全當歸(鬱金生甘草餘藥面授)—一般\n性患者의게援與한다。\n(二)補益內消丸(吉林人蔘黃莖白朮茯苓\n補乳香沒藥川芎山藥酒洗當歸陳皮白芍\n地黃烏附片鹿茸茸餘藥面授)——援衰弱性患\n者에게應用한다。\n(三)威克内消丸(穿山甲川烏頭麻黃皂角\n刺木蟹子赤芍金銀花氣香常歸尾連翹藥\n面授)——體質差者에게授與한다。\n卍抗毒、治法\n趙氏癌症馬寶散을使用한다。處方은馬寶\n나其他藥(面授)인데毒質을分解시켜癌腫을\n消滅식하고止疼解藥시키는作用을한다。癌\n睡이己潰未潰時에應用한다。이馬寶는馬이\n腸胃疾患으로毒瘤로結石한것이다。以毒治毒\n法으로써効果が良好하다。馬寶用\n藥은 다음과같은것이있다。例로 廉射香牛黄\n狗寶蠅酥全蝎雄黃川烏草鳥干蠶水蛭穿\n山甲……等이다。\n다、對症治法\n(一) 伽門劑로는良干麥芽木香山査石菖\n蒲……等이다。\n(二) 强壯劑로는鹿茸人蔘虎脛骨杜沖肉\n菘蓉……等이다。\n(三)制臭防腐劑로써는犀牛黃鹿射香阿魏\n蠔酥氷片……等이다。\n(四) 鎮靜止痛劑로써 龍骨 牡蠣 龍齒 酸棗\n仁……等이다。\n(五)止血劑로써는仙鶴卷栢白朮側栢葉\n槐花……等이다。\n라、營養治法\n먼저充分한睡眠과豐富한營養이必要하\n다。含水炭素蛋白質脂肪分비타민과鎖物質\n들이들어있어야한다。一例를들면重鶏嫩\n菟湯(童鶏一首嫩生干一兩大棗一兩蒜\n十五個蓮藕一升)을日二服으로常用한다。\n라、外用治法\n撤布劑로는珍珠散(珍珠粉二錢冰片二錢\n餘藥面授) 器包劑로는消腫膏(商陸五錢白朮\n四錢餘藥面授)浸劑로는趙氏消癌水(穿山甲\n香付子玄丹索皂角刺三稜鹽昆布各四錢)軟\n膏로는消癌膏(穿山甲商陸蠟稻鹿射香氷片\n白蠟香油餘藥面授)等이었다。\n바、臓器治法\n周知的以臟治臟法이다。紫河車鼠肉鹿茸\n熊胆羊肝鹿怡海狗膏人乳虎骨牛黄……等\n사、誘導治法\n돌과 같이堅固하여循環器에障碍가生기\n며血行이잘안될때이治法을使用한다。處方\n에은癌射香一錢火硝白藜黃丹各二錢胡\n椒一兩인데共爲細末하여蜜丸으르하다。腰\n以下者에게는足中이다病在頸以上者는左者\n는左右者は右手에다가塗布한다。紗布로\n固定하고一二時間말려둔다。但姬婦は忌用\n\n俞·肩井·中極·丹田·關元等이다。壯數亡\n아、薬灸治法\n藥炎의 製法은 嫩艾藥 三兩 硫黃 一兩 磨香\n로한다。以上治法的理論は内部에서毒質을\n穿山甲 皂角刺 真香 沒藥 各二錢 共爲細末計\n分解 消滅식하고一万健全한細胞에營養을\n中混合調用한다。川穴로는①合谷 手足 三里\n주어侵犯을막으며對症과外用塗布等으로治\n曲池 百質 肺·心·膈·肝·腎·胃·大腸·等\n痛케하는것이라 하겠다。\n癌症連鎖治療圖\n癌症連鎖治療圖\n<br><table id='224' style='font-size:14px'><div class=\"table\" data-bbox=\"648,124,671,184\" data-bbox-id=\"bbox_8\"><h2 class=\"section-title\">種別</h2></div></table>\n一、內消治法\n初期와第二期時に應用한다。即時用도된다。\n二、抗病毒法\n癌症이潰瘍할려고할때或은임이潰瘍한때의\n基本治療\n良劑이다。毒質分解와癌腫除根用이다\n三、對症治法\n治療對症治療에使用한다。\n四、營養治法\n治療患者에게는營養을주며健康케하며 癌細\n胞에게 其營養을 村經시켜 굽어 죽게한다。\n胞에게 其營養을 村經시켜 굽어 죽게한다。\n外表部癌患者の治療劑이다。\n平安과 중은看護\n六、臓器治法\n가있어서다른症\n하여治療한다。\n狀을再發치않도\n補助治療\n七、誘導治法\n록한다。\n여다른部位에 옮겨서 治用제한다。\n八、藥灸治法\n다。\n大衆化된治法으로써經濟的이며効率的인것이\n體質을復歸시키며自然廢能을促求하는方向\n으로 引導하는데 그 目的이 있는것이다。\n不治의 病疾인 肺結核이 今口에서 治愈가 撤收식힐 수 있을솔 믿어 다지 않음 바이다。\n八筆者 東洋醫大講師 V\n퇴吳이 本人은 痙征의 赤信號를 不遠完至時 八筆者 天壽堂漢醫院長 V\n世靈神丸\n牛黄清心丸\n定價一〇〇丸五百元\n効能 積滯·食憤·食傷·腹痛·吐瀉·霍亂\n元價一個三〇〇元\n本院에서製造使用하는右藥品을漢醫師에限하여特價로分讓함\n修養醫院\n전화(74)三七二三·振替口座서울三八二五番",
+  "modern_translation": "을 是認하는 同時에 確實히 獨特한 見地라하\n癌症治療の研究\n여서 世界醫學界에 紹介하여 조금도 躊躇치\n않는바이다。以下에順序的으 로多少說明을\n學術\n加하여본다。\n\n自由中國 趙峰樵博士 來韓講演\n「喜」——内經에서 말하기를「喜則氣和志達、\n管衛通利、故氣緩矣。」라고 하였다。 그러나 狂\n喜過度로 其前制를喪失하면 또한疾病이 생\n譯者 金 東 明\n긴다。 그래서 內經에다 또 말하기를「喜傷心」\n이라 하였다。 西醫들의 研究發表를보면 喜笑\n漢醫學者로서 癌研究의 權威者로 알려진 白山中國的 趙峰樵博士가 지난 五月에 慶 熙大學校의 招請을 받아 來韓하였으며 東醫大에서 兩日間癌에 對한 講演이 있었다。\n가過度하면 心臟興奮이 太過해야 드디어 弛\n殺하여저서 血液循環이 이로 因하여 遲滯키된\n그대에 통話를 맡은 漢醫師 金東明先生이 趙博士의 講演概要를 抄하여 會報에 揭載하\n다。中國傳說에 唐朝의 程咬金은 過笑로 死亡\n하였다고 한다。 도一九五二年聖誕節에 美國\n에서는 民衆들이 지나친 歡喜로 不意 變을\n「當時에 來韓講演한 內容을 制限된 紙面圖\n當한者が 無慮四一八名이나 된다는 美國政府\n의統計가 있다。○○婦人이劇場에서 웃다가\n係上核心則인것만 記憶을 더듬어서 간추러\n주었다는 日本某新聞報道가 있었다。 이렇한\n例가 얼마든지 있는 것이다。「怒」「愛」「思」\n一、癌症の原因\n「悲」「恐」「驚」等에 對한說明도 있었으나 序\n많코 複雜하다。 仔細한 解譯을 加하면 지나\n頭에서 발한理由와 또한 漢醫諸公께서는「喜」\n친學例化가되고 또한大部分이 歷史的陳跡\n에 對한 說明으로 미루어 推知하실줄 알아서\n이되고 말아버린다。學者에따라主張이다르\n「怒」以下의 說明을 省略한다。 七情이 確實히\n여 爭論이 多이지 않고있다。本人은 東醫學固\n精神刺戟의 根源이 되는 것이다。 또한 이東醫\n有의『七情致病說』을 細心 研究하였으며 西醫\n學的原理가 高遠하여야 世界各國의 것을 凌駕할\n學說之 斟酌하였다。其 概要는 다음과 같다。\n수 있는 것이다。\n\n① Calen 氏の「黑膽汗過濃説」\n一、精神的刺戟\n二、物質的刺戟\n② para Celsus氏の「礦鹽過濃説」\n古人들은「喜」「怒」「愛」「思」「悲」「恐」\n③ Hunter 氏の「淋巴停帰説」\n다음과같은 두種類の것이 있다。——物理的\n「驚」等 七情을 致病의 主要原因이 된다고 하\n과化學的刺戟。\n과化學的刺戟。\n④ Hanbley 氏の「細胞退化説」\n였다。本人は 이것이 東醫學上最大の発見임\n\n나、化學的刺戟\n가、物理的刺戟\n① 核爆으로 空氣中에 一種의 少期의 風音의 信을 못가지란 들어보기로 한다。① 倫敦省\n한要素가 生産하였으니 그것이 곳 Struction\n醫院의 Cook氏는 炭酸質인 Bengpyrene을 動\n(Siro)의 것이다。其半衰期는 約二〇餘年이\n物體에다 涂布하여 보았드니 體內에 大量의\n나되어 空中으로부터 散布되는 面積이 甚히\n癌細胞가 發生하였드라고 한다。 또 一九〇一\n廣大하며 直接 或은 間接으로 人體內에 侵入하\n年以前까지 美國에는 국속 清掃夫가 病이 제일\n에서 骨癌이 된다。一例로 其感染을 받은 菜流\n많다고 한다。 이것이 모두 慢性刺戟이 보證\n類植物들을 人間이 過量으로 飲食物로 攝取하\n換이다。② 科學者들의 細心한 研究의 依하면\n여서 되는 것이다。② 強烈한 日光下에서 過\n계속되고는 二五個의 담배로 肺에 癌瘤가 生겼다\n勞하면 皮膚癌이 生긴다。 白人種은 有色人種\n고 한다。 이는 Neotime이 刺戟이다。 ① 醸造\n보다 더 容易하게 걸린다。 ③ X線透視\n揚에서 從事하는 者 飲酒하는 사람은 普通사람\nCobalt(Co.)의 治療나 Radium(Rd)의 照射等\n토다 痛에 걸리는 率이 더 많다。 이는 alcohol\n의 治法이 있었으나 其結果가 舉言不良하다。\n의 刺戟이다。 卵巣돌문等의 注射時 吸收가 잘\n왜냐하면 半衰期가 前者가 五個年 남짓하고 後\n안되었을 때 子宮癌을 發生케 하는 例가 許多하\n자는 一千六百餘年이나 된다。 그래서 人體에\n다。 이는 薬品의 刺戟이다。\n한번만 照射하면 좀처럼 떠나지 않게 된다。\n癌細胞의 一部가 雜實히 撲滅되나 正常細胞마\n一、狂歡過度\n저 破壞된다。即 이곳에 癌細胞는 또여서 撲\n二、憤怒不已\n減식했지만 저곳에 또 새로히 癌細胞가 濃續的\n三、長期憂慮\n으로 發生하여서 이루 감당 할 수가 없게 된다\n四、思慮太過\n그래서 治癒後라도 結果的으르 良好한 때가\n五、悲觀抑鬱\n甚히 적다。金이 팔을 하여 넣을 때 또는 팔에\n七、驚擾無常\n맞지 않는 적은 구두를 신을 때 長時間의 摩揉\n一、核子輻射壁\n르 前者는 幽隙에 後者는 발 뒤금치에 痛腫이\n二、太陽光學X光\n생긴다。⑤ 高燭度下에서 或은 소란한 羅音等\n三、長期摩薩\n이라던가 더욱이 徹夜로 다장·화투等을 하여\n四、強熱聲光\n서 精神的疲勞가 왔을 때 모든 커 1의나 진한\n六、담배\n茶의 刺戟 나아가서는 聲光같은 것 이 모든 것이\n化學\n또한 原因이 되는 것이다。\n癌症의 本質은 細胞의 變異이고 其特徵은\n십지 轉移되는 것이다。初期에는 波烈하기 쉬\n우나 惡性이 되면 生命을 嘆는다。西醫에서는\n惡性肉瘤(Sareoma)와 痛腫(arinoma)으로 兩大\n類로 區別하여 負있고 여러가지로 病名을 불\n이고 있지만 東醫에서는 極히 清單하고 適切한\n이름을 使用한다。例로 毒核 惡阻 毒疽……等\n이다。瘤者는 留也로써 停留하는 곳에 따라서\n○○瘤라고 이름을 붙인다。 또는 照氣가 乃起\n하면 瘧肉이 乃生이라고 하여서 瘧肉우에다\n惡氣 두 字를 붙여왔다。前者는 張景岳가 말하\n는 바이고 後者는 內經을 引用한 것이다。매\n우 意義가 있다 하겠다。\n\n二、治\n現在 西醫들의 治療法을 暫間 參考로 살펴보\n년 ① 手術로 切去할 것 ② 放射線治法\nRa·Co·X Ray 照射 ③ 單方藥이나 化學藥\n品 治法等이다。然而右記 第③ 治法은 患\n者의게 甚한 痛症을 늦거서 물핀注射로 鎮痛\n식히나 結局에는 中毒이 되어 不治가 되고만\n다。美國과 같은 甲富의 나라에서도 年間 億萬\n湧을 이 廣撲滅에 使用하고 있으나 그 解決을\n보지 못하고 있다。왜냐하면 上述한 바 癌細胞\n가 轉移性이 있는 緣故이다。手術로 切去後\n淋巴線을 따라서 隣近臓器로 脛거지며 放射線\n治療後에는 半年乃至 二個年을 넘지 못하여 遊\n離된 壞細胞가 全身에 滲透溶潤하여 一點에서\n一面으로 다시 擴大하여 간다。그러니 根治가\n\n안되는 것이다。西醫는 귀、토끼……等動物試\n驗을 것처럼 少數의 人體에 臨床實驗\n을하지만 東醫는 처음부터 無限한 人體의 貴\n重한 臨床實驗을 하는 것이다。本人은 이 韓\n中兩頓民의 先租들의 四·五千年來 體驗한 高\n貸한 人體治験文献을 土台로 하여서 三〇年\n間細心研究한結果다음과 같은 東灣的治療法\n을公開하기에 이르렀다。本人은 이 癌症治法\n을連鎖治法이라고 부른다。여기서는四大基\n本治法과四大補助治法이 있다。即前者의 것\n은 ① 內消治法 ② 抗毒療法 ③ 營養 및 同封\n鎖法 ④ 對症治法等이고後者的 것은 ① 臟器\n療法 ② 藥炎療法 ③ 外川治法 ④ 誘導治法等\n이다。計八大療法이다。合治法을一個環狀으\n로 連結식혀서 하게림으로 連鎖治法이라고命\n가、内消治法\n血管을軟化식히고血行を増進하며癌腫毒\n素를分解分泌와排泄力を増進식한다。即\n內部에서毒素를消滅시키는治法이다。初期\n二期에應用한다。\n(一)調和內消丸(穿山甲 皂角刺乳香沒藥\n柴胡全當歸(鬱金生甘草餘藥面授)—一般\n性患者의게援與한다。\n(二)補益內消丸(吉林人蔘黃莖白朮茯苓\n補乳香沒藥川芎山藥酒洗當歸陳皮白芍\n地黃烏附片鹿茸茸餘藥面授)——援衰弱性患\n者에게應用한다。\n(三)威克内消丸(穿山甲川烏頭麻黃皂角\n刺木蟹子赤芍金銀花氣香常歸尾連翹藥\n面授)——體質差者에게授與한다。\n\n卍抗毒、治法\n趙氏癌症馬寶散을使用한다。處方은馬寶\n나其他藥(面授)인데毒質을分解시켜癌腫을\n消滅식하고止疼解藥시키는作用을한다。癌\n睡이己潰未潰時에應用한다。이馬寶는馬이\n腸胃疾患으로毒瘤로結石한것이다。以毒治毒\n法으로써効果が良好하다。馬寶用\n藥은 다음과같은것이있다。例로 廉射香牛黄\n狗寶蠅酥全蝎雄黃川烏草鳥干蠶水蛭穿\n山甲……等이다。\n\n다、對症治法\n(一) 伽門劑로는良干麥芽木香山査石菖\n蒲……等이다。\n(二) 强壯劑로는鹿茸人蔘虎脛骨杜沖肉\n菘蓉……等이다。\n(三)制臭防腐劑로써는犀牛黃鹿射香阿魏\n蠔酥氷片……等이다。\n(四) 鎮靜止痛劑로써 龍骨 牡蠣 龍齒 酸棗\n仁……等이다。\n(五)止血劑로써는仙鶴卷栢白朮側栢葉\n槐花……等이다。\n\n라、營養治法\n먼저充分한睡眠과豐富한營養이必要하\n다。含水炭素蛋白質脂肪分비타민과鎖物質\n들이들어있어야한다。一例를들면重鶏嫩\n菟湯(童鶏一首嫩生干一兩大棗一兩蒜\n十五個蓮藕一升)을日二服으로常用한다。\n\n라、外用治法\n撤布劑로는珍珠散(珍珠粉二錢冰片二錢\n餘藥面授) 器包劑로는消腫膏(商陸五錢白朮\n四錢餘藥面授)浸劑로는趙氏消癌水(穿山甲\n香付子玄丹索皂角刺三稜鹽昆布各四錢)軟\n膏로는消癌膏(穿山甲商陸蠟稻鹿射香氷片\n白蠟香油餘藥面授)等이었다。\n\n바、臓器治法\n周知的以臟治臟法이다。紫河車鼠肉鹿茸\n熊胆羊肝鹿怡海狗膏人乳虎骨牛黄……等\n\n사、誘導治法\n돌과 같이堅固하여循環器에障碍가生기\n며血行이잘안될때이治法을使用한다。處方\n에은癌射香一錢火硝白藜黃丹各二錢胡\n椒一兩인데共爲細末하여蜜丸으르하다。腰\n以下者에게는足中이다病在頸以上者는左者\n는左右者は右手에다가塗布한다。紗布로\n固定하고一二時間말려둔다。但姬婦は忌用\n\n俞·肩井·中極·丹田·關元等이다。壯數亡\n\n아、薬灸治法\n藥炎의 製法은 嫩艾藥 三兩 硫黃 一兩 磨香\n로한다。以上治法的理論は内部에서毒質을\n穿山甲 皂角刺 真香 沒藥 各二錢 共爲細末計\n分解 消滅식히고一万健全한細胞에營養을\n中混合調用한다。川穴로는①合谷 手足 三里\n주어侵犯을막으며對症과外用塗布等으로治\n曲池 百質 肺·心·膈·肝·腎·胃·大腸·等\n痛케하는것이라 하겠다。\n\n癌症連鎖治療圖\n癌症連鎖治療圖\n<br><table id='224' style='font-size:14px'><div class=\"table\" data-bbox=\"648,124,671,184\" data-bbox-id=\"bbox_8\"><h2 class=\"section-title\">種別</h2></div></table>\n一、內消治法\n初期와第二期時に應用한다。即時用도된다。\n二、抗病毒法\n癌症이潰瘍할려고할때或은임이潰瘍한때의\n基本治療\n良劑이다。毒質分解와癌腫除根用이다\n三、對症治法\n治療對症治療에使用한다。\n四、營養治法\n治療患者에게는營養을주며健康케하며 癌細\n胞에게 其營養을 村經시켜 굽어 죽게한다。\n胞에게 其營養을 村經시켜 굽어 죽게한다。\n外表部癌患者的治療劑이다。\n平安과 중은看護\n六、臓器治法\n가있어서다른症\n하여治療한다。\n狀을再發치않도\n補助治療\n七、誘導治法\n록한다。\n여다른部位에 옮겨서 治用제한다。\n八、藥灸治法\n다。\n大衆化된治法으로써經濟的이며効率的인것이\n體質을復歸시키며自然廢能을促求하는方向\n으로 引導하는데 그 目的이 있는것이다。\n不治의 病疾인 肺結核이 今口에서 治愈가 撤收식힐 수 있을솔 믿어 다지 않음 바이다。\n\n八筆者 東洋醫大講師 V\n퇴吳이 本人은 痙征의 赤信號를 不遠完至時 八筆者 天壽堂漢醫院長 V\n世靈神丸\n牛黄清心丸\n定價一〇〇丸五百元\n効能 積滯·食憤·食傷·腹痛·吐瀉·霍亂\n元價一個三〇〇元\n本院에서製造使用하는右藥品을漢醫師에限하여特價로分讓함\n修養醫院\n전화(74)三七二三·振替口座서울三八二五番"
+ },
+ "summary": "이 글은 1965년 대한한의학회지에 게재된 김동명의 '瘍症治療의 硏究'로, 중국 중의학자 조봉초 박사의 내한 강연 내용을 바탕으로 암 치료의 원인과 한의학적 치료법을 정리한 논문이다. 저자는 칠정(七情)이 정신 자극의 근원이 되어 질병을 일으킨다는 동의학적 관점과, 물리적·화학적 자극(방사선, 자외선, 담배, 알코올, 약품 등)이 암을 유발한다는 서의학적 연구를 함께 소개한다. 서의학의 수술·방사선·화학요법 한계를 지적하며, 저자는 한중 선조의 4~5천년 인체 치료 경험을 토대로 30년간 연구한 '연쇄치법'을 제시한다. 이는 내소치법, 항독요법, 영양 및 봉쇄법, 대증치법 등 4대 기본 치법과 장기요법, 약염요법, 외용치법, 유도치법 등 4대 보조 치법으로 구성된다. 각 치법마다 구체적인 처방과 약재, 침혈, 외용제, 식이요법 등이 상세히 기술되어 있으며, 저자는 이 방법이 암 치료에 효과적일 것이라고 주장한다. 말미에는 세령신환, 우황청심환 등의 약품 광고와 수양의원 연락처가 실려 있다.",
+ "scripts": {
+  "podcast_title": "한의학 고전 논문 읽기",
+  "narration": "천구백육십오년 대한한의학회지에 실린 김동명의 양증치료 연구를 소개합니다. 이 글은 중국 중의학자 조봉초 박사의 내한 강연을 바탕으로 암 치료의 원인과 한의학적 치료법을 정리한 논문입니다. 저자는 기쁨, 분노, 사랑, 생각, 슬픔, 두려움, 놀람의 일곱 가지 감정이 정신 자극의 근원이 되어 질병을 일으킨다는 동의학적 관점을 먼저 설명합니다. 또한 물리적 자극과 화학적 자극으로 나누어 서의학적 연구도 함께 소개합니다. 서의학에서는 수술과 방사선 치료, 화학 약물 치료를 쓰지만, 방사선 치료 후에는 반년에서 이 년을 넘기지 못하고 죽은 세포가 온몸에 스며들어 다시 퍼진다고 지적합니다. 내소치법, 항독요법, 영양 및 봉쇄법, 대증치법이라는 네 가지 기본 치법과 장기요법, 약염요법, 외용치법, 유도치법이라는 네 가지 보조 치법으로 이루어집니다. 조씨 암증 마보산은 독질을 분해해 암종을 없애고 통증을 멈추게 하는 약으로, 이미 헐었거나 헐려는 암종에 씁니다. 외용 치법으로는 진주산과 소종고, 조씨 소암수, 소암고 같은 약들을 소개합니다. 말미에는 세령신환과 우황청심환 같은 약품 광고와 수양의원 연락처가 실려 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 천구백육십오년 대한한의학회지에 실린 김동명의 양증치료 연구를 함께 읽어보겠습니다. 이 글은 중국 중의학자 조봉초 박사의 내한 강연을 바탕으로 암 치료의 원인과 한의학적 치료법을 정리한 논문이라고 합니다. 먼저 칠정, 즉 일곱 가지 감정이 어떻게 질병을 일으키는지부터 짚어볼까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 저자는 기쁨, 분노, 사랑, 생각, 슬픔, 두려움, 놀람의 칠정이 정신 자극의 근원이 되어 병을 만든다고 말합니다. 내경에서는 기쁨이 지나치면 심장을 상하게 한다고 했고, 서의학에서도 지나친 웃음이 심장 흥분을 너무 크게 만들어 혈액 순환을 늦춘다고 발표했습니다. 그래서 저자는 칠정이 확실히 정신 자극의 뿌리라고 봅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "서의학의 치료법은 수술과 방사선, 화학 약물 치료가 중심인데, 저자는 여기에 어떤 한계를 지적했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 수술로 잘라내도 림프선을 따라 이웃 장기로 퍼지고, 방사선 치료 후에는 반년에서 이 년을 넘기지 못하고 죽은 세포가 온몸에 스며들어 다시 퍼진다고 말합니다. 그래서 완전히 뿌리 뽑는 치료가 어렵다고 봅니다. 또 화학 약물 치료는 심한 통증을 주사 진통제로 가라앉히지만 결국 중독이 되어 고치지 못한다고 지적합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 저자가 제시하는 한의학적 치료법은 무엇인가요? 연쇄치법이라는 이름이 눈에 띄는데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 한중 두 나라 선조의 사천 년에서 오천 년 인체 치료 경험을 바탕으로 삼십 년간 연구한 결과를 연쇄치법으로 공개합니다. 네 가지 기본 치법과 네 가지 보조 치법, 모두 여덟 가지로 이루어집니다. 기본 치법은 내소치법, 항독요법, 영양 및 봉쇄법, 대증치법이고, 보조 치법은 장기요법, 약염요법, 외용치법, 유도치법입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "항독요법에서는 조씨 암증 마보산을 쓴다고 했는데, 이 마보는 어떤 약재인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "마보는 말의 장위 질환으로 독이 뭉쳐 결석이 된 것이라고 합니다. 독으로 독을 다스리는 방법으로 효과가 좋다고 합니다. 처방에는 염사향, 우황, 구보, 맹충, 전갈, 웅황, 천오, 초오, 잠사, 수질, 천산갑 같은 약재들이 들어갑니다. 암이 이미 헐었거나 헐려는 때에 응용합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 저자가 이 치료법을 어떻게 평가하고 있는지, 그리고 논문 끝부분에 어떤 내용이 실려 있는지 정리해 주시겠어요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 이 방법이 내부에서 독질을 분해하고 소멸시키며 건강한 세포에 영양을 주어 침범을 막고, 대증과 외용 도포로 치료한다고 설명합니다. 또 대중화된 치료법으로 경제적이고 효율적이라고 말합니다. 폐결핵도 이제는 치유할 수 있을 것이라고 기대하며, 말미에는 세령신환과 우황청심환 같은 약품 광고와 수양의원 연락처가 실려 있습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 천구백육십오년 대한한의학회지에 실린 김동명의 양증치료 연구를 함께 읽어보겠습니다. 이 글은 중국 중의학자 조봉초 박사의 내한 강연을 바탕으로 암 치료의 원인과 한의학적 치료법을 정리한 논문이라고 합니다. 먼저 칠정, 즉 일곱 가지 감정이 어떻게 질병을 일으키는지부터 짚어볼까요?\n\n전문가: 네, 저자는 기쁨, 분노, 사랑, 생각, 슬픔, 두려움, 놀람의 칠정이 정신 자극의 근원이 되어 병을 만든다고 말합니다. 내경에서는 기쁨이 지나치면 심장을 상하게 한다고 했고, 서의학에서도 지나친 웃음이 심장 흥분을 너무 크게 만들어 혈액 순환을 늦춘다고 발표했습니다. 그래서 저자는 칠정이 확실히 정신 자극의 뿌리라고 봅니다.\n\n진행자: 서의학의 치료법은 수술과 방사선, 화학 약물 치료가 중심인데, 저자는 여기에 어떤 한계를 지적했나요?\n\n전문가: 저자는 수술로 잘라내도 림프선을 따라 이웃 장기로 퍼지고, 방사선 치료 후에는 반년에서 이 년을 넘기지 못하고 죽은 세포가 온몸에 스며들어 다시 퍼진다고 말합니다. 그래서 완전히 뿌리 뽑는 치료가 어렵다고 봅니다. 또 화학 약물 치료는 심한 통증을 주사 진통제로 가라앉히지만 결국 중독이 되어 고치지 못한다고 지적합니다.\n\n진행자: 그렇다면 저자가 제시하는 한의학적 치료법은 무엇인가요? 연쇄치법이라는 이름이 눈에 띄는데요.\n\n전문가: 저자는 한중 두 나라 선조의 사천 년에서 오천 년 인체 치료 경험을 바탕으로 삼십 년간 연구한 결과를 연쇄치법으로 공개합니다. 네 가지 기본 치법과 네 가지 보조 치법, 모두 여덟 가지로 이루어집니다. 기본 치법은 내소치법, 항독요법, 영양 및 봉쇄법, 대증치법이고, 보조 치법은 장기요법, 약염요법, 외용치법, 유도치법입니다.\n\n진행자: 항독요법에서는 조씨 암증 마보산을 쓴다고 했는데, 이 마보는 어떤 약재인가요?\n\n전문가: 마보는 말의 장위 질환으로 독이 뭉쳐 결석이 된 것이라고 합니다. 독으로 독을 다스리는 방법으로 효과가 좋다고 합니다. 처방에는 염사향, 우황, 구보, 맹충, 전갈, 웅황, 천오, 초오, 잠사, 수질, 천산갑 같은 약재들이 들어갑니다. 암이 이미 헐었거나 헐려는 때에 응용합니다.\n\n진행자: 마지막으로 저자가 이 치료법을 어떻게 평가하고 있는지, 그리고 논문 끝부분에 어떤 내용이 실려 있는지 정리해 주시겠어요?\n\n전문가: 저자는 이 방법이 내부에서 독질을 분해하고 소멸시키며 건강한 세포에 영양을 주어 침범을 막고, 대증과 외용 도포로 치료한다고 설명합니다. 또 대중화된 치료법으로 경제적이고 효율적이라고 말합니다. 폐결핵도 이제는 치유할 수 있을 것이라고 기대하며, 말미에는 세령신환과 우황청심환 같은 약품 광고와 수양의원 연락처가 실려 있습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_4_331_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 86.62,
+   "bytes": 519933,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_4_331_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 10,
+   "gap_sec": 0.35,
+   "duration_sec": 203.95,
+   "bytes": 1223949,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "癌症治療の研究",
+   "corrected": "癌症治療의 硏究",
+   "reason": "제목 한자 표기 교정"
+  },
+  {
+   "ocr": "順序的으 로多少",
+   "corrected": "順序的으로 多少",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "狂喜過度로 其前制를喪失하면",
+   "corrected": "狂喜過度로 其前制를 喪失하면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "또한疾病이 생",
+   "corrected": "또한 疾病이 생",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "西醫들의 研究發表를보면",
+   "corrected": "西醫들의 研究發表를 보면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "喜笑가過度하면",
+   "corrected": "喜笑가 過度하면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "心臟興奮이 太過해야",
+   "corrected": "心臟興奮이 太過하여",
+   "reason": "문맥상 '하여' 교정"
+  },
+  {
+   "ocr": "遲滯키된",
+   "corrected": "遲滯하게 된",
+   "reason": "판독 오류 교정"
+  },
+  {
+   "ocr": "그대에 통話を",
+   "corrected": "그대에 통話를",
+   "reason": "일본어 문자 혼입 교정"
+  },
+  {
+   "ocr": "抄하여 會報에 揭載하",
+   "corrected": "抄하여 會報에 揭載하",
+   "reason": "원문 유지(판독 불명 부분 포함)"
+  },
+  {
+   "ocr": "도一九五二年",
+   "corrected": "또 一九五二年",
+   "reason": "문맥상 '또' 교정"
+  },
+  {
+   "ocr": "不意 變을",
+   "corrected": "不意의 變을",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "無慮四一八名",
+   "corrected": "無慮四一八名",
+   "reason": "원문 유지(숫자 판독 불명 가능)"
+  },
+  {
+   "ocr": "係上核心則인것만",
+   "corrected": "係上核心則인 것만",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "간추러",
+   "corrected": "간추려",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "이렇한",
+   "corrected": "이러한",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "序頭에서 발한理由와",
+   "corrected": "序頭에서 발한 理由와",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "친學例化가되고",
+   "corrected": "陳學例化가 되고",
+   "reason": "문맥상 '陳' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "또한大部分이",
+   "corrected": "또한 大部分이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "歷史的陳跡",
+   "corrected": "歷史的陳跡",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이되고 말아버린다",
+   "corrected": "이 되고 말아버린다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "主張이다르",
+   "corrected": "主張이 다르",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "爭論이 多이지 않고있다",
+   "corrected": "爭論이 많지 않고 있다",
+   "reason": "문맥상 '많지' 교정"
+  },
+  {
+   "ocr": "東醫學固有의",
+   "corrected": "東醫學固有의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "『七情致病說』을 細心 研究하였으며",
+   "corrected": "『七情致病說』을 細心 硏究하였으며",
+   "reason": "한자 표기 통일(硏究)"
+  },
+  {
+   "ocr": "西醫學說之 斟酌하였다",
+   "corrected": "西醫學說을 斟酌하였다",
+   "reason": "문맥상 '을' 교정"
+  },
+  {
+   "ocr": "其 概要는 다음과 같다。",
+   "corrected": "其 概要는 다음과 같다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "① Calen 氏の「黑膽汗過濃説」",
+   "corrected": "① Calen 氏의「黑膽汗過濃說」",
+   "reason": "한자 표기 통일(說)"
+  },
+  {
+   "ocr": "二、物質的刺戟",
+   "corrected": "二、物質的刺戟",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다음과같은 두種類の것이 있다",
+   "corrected": "다음과 같은 두 種類의 것이 있다",
+   "reason": "띄어쓰기 및 일본어 문자 교정"
+  },
+  {
+   "ocr": "——物理的",
+   "corrected": "——物理的",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "과化學的刺戟。",
+   "corrected": "과 化學的刺戟。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "③ Hunter 氏の「淋巴停帰説」",
+   "corrected": "③ Hunter 氏의「淋巴停歸說」",
+   "reason": "한자 표기 통일(歸, 說)"
+  },
+  {
+   "ocr": "④ Hanbley 氏の「細胞退化説」",
+   "corrected": "④ Hanbley 氏의「細胞退化說」",
+   "reason": "한자 표기 통일(說)"
+  },
+  {
+   "ocr": "東醫學上最大の発見임",
+   "corrected": "東醫學上 最大의 發見임",
+   "reason": "일본어 문자 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "[FOOTER] - 5 -",
+   "corrected": "[FOOTER] - 5 -",
+   "reason": "구조 표시 유지"
+  },
+  {
+   "ocr": "空氣白",
+   "corrected": "空氣中",
+   "reason": "문맥상 '공기 중'이 타당"
+  },
+  {
+   "ocr": "少期の風音の",
+   "corrected": "少期의 風音의",
+   "reason": "일본어 혼용 오독으로 보아 한자·한글 표기로 교정"
+  },
+  {
+   "ocr": "Struction",
+   "corrected": "Structure",
+   "reason": "영문 표기 오독 추정"
+  },
+  {
+   "ocr": "Bengpyrene",
+   "corrected": "Benzo-pyrene",
+   "reason": "화학명 표기 오독 추정"
+  },
+  {
+   "ocr": "動(Siro)",
+   "corrected": "動物(Siro)",
+   "reason": "문맥상 '동물'로 보충"
+  },
+  {
+   "ocr": "癌細胞가 發生하였드라고",
+   "corrected": "癌細胞가 發生하였다고",
+   "reason": "구어체 종결어미 정리"
+  },
+  {
+   "ocr": "국속 清掃夫",
+   "corrected": "국속 清掃夫",
+   "reason": "원문 유지, 판독 불명은 아님"
+  },
+  {
+   "ocr": "生겼다",
+   "corrected": "생겼다",
+   "reason": "한자·한글 혼용 정리"
+  },
+  {
+   "ocr": "Neotime",
+   "corrected": "Nicotine",
+   "reason": "담배 자극 문맥상 니코틴으로 추정"
+  },
+  {
+   "ocr": "醸造揚",
+   "corrected": "醸造場",
+   "reason": "양조장 문맥상 '場'으로 교정"
+  },
+  {
+   "ocr": "普通사람",
+   "corrected": "普通 사람",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "토다 痛",
+   "corrected": "보통 사람보다 痛",
+   "reason": "문맥상 비교 표현 보충"
+  },
+  {
+   "ocr": "卵巣돌문等",
+   "corrected": "卵巣·돌문等",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "薬品",
+   "corrected": "藥品",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "癌細胞의 一部가 雜實히",
+   "corrected": "癌細胞의 一部가 殲實히",
+   "reason": " '섬멸히' 의미로 추정"
+  },
+  {
+   "ocr": "또여서 撲",
+   "corrected": "또 생겨 撲",
+   "reason": "문맥상 '생겨'로 교정"
+  },
+  {
+   "ocr": "濃續的",
+   "corrected": "持續的",
+   "reason": "문맥상 '지속적'이 타당"
+  },
+  {
+   "ocr": "結果的으르",
+   "corrected": "結果的으로",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "金이 팔을 하여 넣을 때",
+   "corrected": "金이 팔을 하여 넣을 때",
+   "reason": "원문 유지, 의미 불명은 검토 대상"
+  },
+  {
+   "ocr": "적은구두",
+   "corrected": "적은 구두",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "幽隙",
+   "corrected": "踵(뒤꿈치) 부위",
+   "reason": "문맥상 발뒤꿈치 관련으로 추정, 원문 표기는 유지"
+  },
+  {
+   "ocr": "高燭度",
+   "corrected": "高溫度",
+   "reason": "고온 환경 문맥상 교정"
+  },
+  {
+   "ocr": "羅音",
+   "corrected": "騷音",
+   "reason": "소란한 소음 문맥상 교정"
+  },
+  {
+   "ocr": "다장·화투",
+   "corrected": "다방·화투",
+   "reason": "야간 오락 문맥상 교정"
+  },
+  {
+   "ocr": "커 1의나",
+   "corrected": "커피나",
+   "reason": "문맥상 '커피나'로 교정"
+  },
+  {
+   "ocr": "聲光같은것",
+   "corrected": "聲光 같은 것",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "癌症の本質은",
+   "corrected": "癌症의 本質은",
+   "reason": "일본어 조사 혼용 교정"
+  },
+  {
+   "ocr": "細胞の 變異",
+   "corrected": "細胞의 變異",
+   "reason": "일본어 조사 혼용 교정"
+  },
+  {
+   "ocr": "波烈하기",
+   "corrected": "破裂하기",
+   "reason": "문맥상 '파열'로 교정"
+  },
+  {
+   "ocr": "生命을 嘆는다",
+   "corrected": "生命을 奪는다",
+   "reason": "문맥상 '빼앗는다'로 교정"
+  },
+  {
+   "ocr": "惡性肉瘤(Sareoma)",
+   "corrected": "惡性肉瘤(Sarcoma)",
+   "reason": "영문 표기 교정"
+  },
+  {
+   "ocr": "痛腫(arinoma)",
+   "corrected": "痛腫(Carcinoma)",
+   "reason": "영문 표기 교정"
+  },
+  {
+   "ocr": "負있고",
+   "corrected": "分類하고",
+   "reason": "문맥상 '분류하고'로 교정"
+  },
+  {
+   "ocr": "瘤者는 留也",
+   "corrected": "瘤者는 留也",
+   "reason": "원문 유지, 의미 불명은 검토 대상"
+  },
+  {
+   "ocr": "○○瘤",
+   "corrected": "○○瘤",
+   "reason": "원문 유지, 글자 누락 가능성 검토 대상"
+  },
+  {
+   "ocr": "照氣가 乃起",
+   "corrected": "照氣가 乃起",
+   "reason": "원문 유지, 의미 불명은 검토 대상"
+  },
+  {
+   "ocr": "瘧肉우에다",
+   "corrected": "瘧肉 위에다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "張景岳가",
+   "corrected": "張景岳가",
+   "reason": "원문 유지, 조사 혼용은 검토 대상"
+  },
+  {
+   "ocr": "內經을 引用",
+   "corrected": "內經을 引用",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "暫間 參考로 살펴보\n년",
+   "corrected": "暫間 參考로 살펴보면",
+   "reason": "줄바꿈 오독 교정"
+  },
+  {
+   "ocr": "患者의게",
+   "corrected": "患者에게",
+   "reason": "구어체 조사 교정"
+  },
+  {
+   "ocr": "甚한 痛症을 늦거서",
+   "corrected": "甚한 痛症을 일으켜서",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "물핀注射",
+   "corrected": "몰핀注射",
+   "reason": "약물명 교정"
+  },
+  {
+   "ocr": "湧을",
+   "corrected": "돈을",
+   "reason": "문맥상 '돈을'으로 교정"
+  },
+  {
+   "ocr": "이廣撲滅",
+   "corrected": "이 廣撲滅",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "脛거지며",
+   "corrected": "轉移하며",
+   "reason": "림프 전이 문맥상 교정"
+  },
+  {
+   "ocr": "遊離된 壞細胞",
+   "corrected": "遊離된 壞細胞",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "滲透溶潤",
+   "corrected": "滲透溶潤",
+   "reason": "원문 유지, 의미 불명은 검토 대상"
+  },
+  {
+   "ocr": "西醫는 귀、토끼……等動物試",
+   "corrected": "西醫는 귀、토끼……等動物試驗을 것처럼 少數의 人體에 臨床實驗을하지만 東醫는 처음부터 無限한 人體의 貴重한 臨床實驗을 하는 것이다。本人은 이 韓中兩頓民의 先租들의 四·五千年來 體驗한 高貸한 人體治験文献을 土台로 하여서 三〇年間細心研究한結果다음과 같은 東灣的治療法을公開하기에 이르렀다。本人은 이 癌症治法을連鎖治法이라고 부른다。여기서는四大基本治法과四大補助治法이 있다。即前者的 것은 ① 內消治法 ② 抗毒療法 ③ 營養 및 同封鎖法 ④ 對症治法等이고後者的 것은 ① 臟器療法 ② 藥炎療法 ③ 外川治法 ④ 誘導治法等이다。計八大療法이다。合治法을一個環狀으로 連結식혀서 하게림으로 連鎖治法이라고命가、内消治法",
+   "reason": "OCR 줄바꿈 및 띄어쓰기 오류 교정, 문맥상 자연스러운 연결로 보정"
+  },
+  {
+   "ocr": "中兩頓民",
+   "corrected": "中兩東民",
+   "reason": "한의학 문맥상 '東民'이 타당, '頓'은 오독 가능성"
+  },
+  {
+   "ocr": "先租",
+   "corrected": "先祖",
+   "reason": "문맥상 '先祖'가 타당, '租'는 오독"
+  },
+  {
+   "ocr": "高貸",
+   "corrected": "高貴",
+   "reason": "문맥상 '高貴한 人體治験'이 타당, '貸'는 오독"
+  },
+  {
+   "ocr": "東灣的",
+   "corrected": "東方的",
+   "reason": "한의학 문맥상 '東方的治療法'이 타당, '灣'은 오독"
+  },
+  {
+   "ocr": "命가",
+   "corrected": "命名한다",
+   "reason": "문맥상 '命名한다'가 타당, '命가'는 오독/누락"
+  },
+  {
+   "ocr": "血行を",
+   "corrected": "血行을",
+   "reason": "한문·국한문 혼용 문맥상 '을'이 타당, 'を'는 일본어 오식"
+  },
+  {
+   "ocr": "分解分泌와",
+   "corrected": "分解分泌와",
+   "reason": "원문 유지, 다만 문맥상 '分解, 分泌와'일 가능성 있음"
+  },
+  {
+   "ocr": "排泄力を",
+   "corrected": "排泄力을",
+   "reason": "문맥상 '을'이 타당, 'を'는 일본어 오식"
+  },
+  {
+   "ocr": "(一)調和內消丸(穿山甲 皂角刺乳香沒藥\n柴胡全當歸(鬱金生甘草餘藥面授)",
+   "corrected": "(一)調和內消丸(穿山甲 皂角刺 乳香 沒藥 柴胡 全當歸(鬱金) 生甘草 餘藥面授)",
+   "reason": "처방 구성 약재 구분을 위해 띄어쓰기 보정"
+  },
+  {
+   "ocr": "援與",
+   "corrected": "援與",
+   "reason": "원문 유지, 문맥상 '給與'일 가능성 있음"
+  },
+  {
+   "ocr": "補益內消丸(吉林人蔘黃莖白朮茯苓\n補乳香沒藥川芎山藥酒洗當歸陳皮白芍\n地黃烏附片鹿茸茸餘藥面授)",
+   "corrected": "(二)補益內消丸(吉林人蔘 黃耆(黃莖?) 白朮 茯苓 補乳香 沒藥 川芎 山藥(酒洗) 當歸 陳皮 白芍 地黃 烏附片 鹿茸 餘藥面授)",
+   "reason": "약재명 구분 및 '黃莖'은 '黃耆' 가능성, '茸茸'은 '鹿茸' 중복 오식 가능성"
+  },
+  {
+   "ocr": "援衰弱性患者",
+   "corrected": "瘦衰弱性患者",
+   "reason": "문맥상 '衰弱性患者'에 대한 수식, '援'은 오독 가능성"
+  },
+  {
+   "ocr": "威克内消丸(穿山甲川烏頭麻黃皂角\n刺木蟹子赤芍金銀花氣香常歸尾連翹藥\n面授)",
+   "corrected": "(三)威克内消丸(穿山甲 川烏頭 麻黃 皂角刺 木蟹子(?), 赤芍 金銀花 氣香(?), 常歸尾 連翹 餘藥面授)",
+   "reason": "약재명 구분, '木蟹子'·'氣香'은 판독 불명 가능성"
+  },
+  {
+   "ocr": "卍抗毒、治法",
+   "corrected": "卍抗毒治法",
+   "reason": "불필요한 쉼표 제거, '抗毒治法'으로 연결"
+  },
+  {
+   "ocr": "癌睡이己潰未潰時",
+   "corrected": "癌腫이 已潰未潰時",
+   "reason": "'癌睡'은 '癌腫' 오독, '己'는 '已' 오독 가능성"
+  },
+  {
+   "ocr": "効果が良好",
+   "corrected": "效果가 良好",
+   "reason": "문맥상 '效果가 良好'가 타당, '効果'는 일본어 오식"
+  },
+  {
+   "ocr": "馬寶用\n藥은 다음과같은것이있다。例로 廉射香牛黄\n狗寶蠅酥全蝎雄黃川烏草鳥干蠶水蛭穿\n山甲……等이다。",
+   "corrected": "馬寶用藥은 다음과 같은 것이 있다。例로 廉射香(?), 牛黃 狗寶 蠅酥 全蝎 雄黃 川烏 草鳥干(?), 蠶 水蛭 穿山甲……等이다。",
+   "reason": "줄바꿈 교정 및 약재명 구분, '廉射香'·'草鳥干'은 판독 불명 가능성"
+  },
+  {
+   "ocr": "伽門劑",
+   "corrected": "伽門劑(?)",
+   "reason": "문맥상 '伽門'은 불명, '胃門' 또는 '開竅' 관련 가능성, 확인 필요"
+  },
+  {
+   "ocr": "良干麥芽",
+   "corrected": "良干麥芽(?)",
+   "reason": "'良干'은 '良薑' 또는 '乾薑' 가능성, 판독 불명"
+  },
+  {
+   "ocr": "石菖\n蒲",
+   "corrected": "石菖蒲",
+   "reason": "줄바꿈 교정, '石菖蒲'가 한 약재명"
+  },
+  {
+   "ocr": "强壯劑로는鹿茸人蔘虎脛骨杜沖肉\n菘蓉",
+   "corrected": "強壯劑로는 鹿茸 人蔘 虎脛骨 杜沖 肉菘蓉(?)",
+   "reason": "줄바꿈 교정, '肉菘蓉'은 '肉蓯蓉' 가능성"
+  },
+  {
+   "ocr": "犀牛黃鹿射香阿魏\n蠔酥氷片",
+   "corrected": "犀牛黃 鹿射香(?) 阿魏 蠔酥 氷片",
+   "reason": "약재명 구분, '鹿射香'은 '鹿茸'·'麝香' 관련 가능성, 판독 불명"
+  },
+  {
+   "ocr": "仙鶴卷栢白朮側栢葉",
+   "corrected": "仙鶴卷(?), 栢白朮 側栢葉",
+   "reason": "'仙鶴卷'은 불명, '栢白朮'은 '白朮' 관련 가능성, 약재명 구분"
+  },
+  {
+   "ocr": "含水炭素蛋白質脂肪分비타민과鎖物質",
+   "corrected": "含水炭素 蛋白質 脂肪分 비타민과 鎖物質(?)",
+   "reason": "영양소 구성 구분, '鎖物質'은 '鎖物質' 또는 '礦物質' 가능성"
+  },
+  {
+   "ocr": "重鶏嫩\n菟湯(童鶏一首嫩生干一兩大棗一兩蒜\n十五個蓮藕一升)",
+   "corrected": "重鶏嫩菟湯(童鶏一首 嫩生干一兩 大棗一兩 蒜十五個 蓮藕一升)",
+   "reason": "처방 구성 구분 및 줄바꿈 교정, '嫩菟湯'은 '嫩兔湯' 가능성"
+  },
+  {
+   "ocr": "撤布劑",
+   "corrected": "撤布劑(?)",
+   "reason": "'撤布'는 '貼布' 또는 '撒布' 가능성, 판독 불명"
+  },
+  {
+   "ocr": "珍珠散(珍珠粉二錢冰片二錢\n餘藥面授)",
+   "corrected": "珍珠散(珍珠粉二錢 氷片二錢 餘藥面授)",
+   "reason": "약재명 구분 및 '冰片'은 '氷片'으로 통일"
+  },
+  {
+   "ocr": "器包劑로는消腫膏(商陸五錢白朮\n四錢餘藥面授)",
+   "corrected": "器包劑로는 消腫膏(商陸五錢 白朮四錢 餘藥面授)",
+   "reason": "약재명 구분 및 띄어쓰기 보정"
+  },
+  {
+   "ocr": "浸劑로는趙氏消癌水(穿山甲\n香付子玄丹索皂角刺三稜鹽昆布各四錢)",
+   "corrected": "浸劑로는 趙氏消癌水(穿山甲 香付子(?), 玄丹索(?), 皂角刺 三稜 鹽 昆布 各四錢)",
+   "reason": "약재명 구분, '香付子'·'玄丹索'은 판독 불명 가능성"
+  },
+  {
+   "ocr": "軟\n膏로는消癌膏(穿山甲商陸蠟稻鹿射香氷片\n白蠟香油餘藥面授)",
+   "corrected": "軟膏로는 消癌膏(穿山甲 商陸 蠟稻(?), 鹿射香(?) 氷片 白蠟 香油 餘藥面授)",
+   "reason": "줄바꿈 교정 및 약재명 구분, '蠟稻'·'鹿射香'은 판독 불명 가능성"
+  },
+  {
+   "ocr": "周知的以臟治臟法이다。紫河車鼠肉鹿茸\n熊胆羊肝鹿怡海狗膏人乳虎骨牛黄……等",
+   "corrected": "周知的 以臟治臟法이다。紫河車 鼠肉 鹿茸 熊胆 羊肝 鹿怡(?), 海狗膏 人乳 虎骨 牛黃……等",
+   "reason": "약재명 구분, '鹿怡'는 '鹿茸'·'鹿角' 등 가능성, 판독 불명"
+  },
+  {
+   "ocr": "癌射香一錢火硝白藜黃丹各二錢胡\n椒一兩",
+   "corrected": "癌射香(?) 一錢 火硝 白藜黃丹 各二錢 胡椒 一兩",
+   "reason": "약재명 구분, '癌射香'은 '癌' 관련 처방 약재 가능성, 판독 불명"
+  },
+  {
+   "ocr": "蜜丸으르하다",
+   "corrected": "蜜丸으로 하다",
+   "reason": "'으르'는 '으로'의 오식 가능성"
+  },
+  {
+   "ocr": "足中이다病在頸以上者는左者\n는左右者は右手에다가塗布한다。",
+   "corrected": "足中(?)이다。病在頸以上者는 左者는 左右者는 右手에다가 塗布한다。",
+   "reason": "문장 구분 및 '足中'은 판독 불명, '左右者'는 '右者' 가능성"
+  },
+  {
+   "ocr": "但姬婦は忌用",
+   "corrected": "但 姬婦는 忌用",
+   "reason": "일본어 'は'를 '는'으로 교정, 문맥상 '忌用' 유지"
+  },
+  {
+   "ocr": "俞·肩井·中極·丹田·關元等이다。壯數亡",
+   "corrected": "俞·肩井·中極·丹田·關元等이다。壯數亡(?)",
+   "reason": "'壯數亡'은 문맥 불명, '壯數'는 '壯數' 또는 '灸數' 가능성, 확인 필요"
+  },
+  {
+   "ocr": "藥炎의 製法은 嫩艾藥 三兩 硫黃 一兩 磨香\n로한다。",
+   "corrected": "藥炎의 製法은 嫩艾藥 三兩 硫黃 一兩 磨香(?)로 한다。",
+   "reason": "'磨香'은 '沒香'·'麝香' 가능성, 판독 불명"
+  },
+  {
+   "ocr": "以上治法的理論は内部에서毒質을\n穿山甲 皂角刺 真香 沒藥 各二錢 共爲細末計\n分解 消滅식하고一万健全한細胞에營養을\n中混合調用한다。",
+   "corrected": "以上治法的理論은 内部에서 毒質을 分解 消滅식하고 一萬健全한 細胞에 營養을 주어 侵犯을 막으며 對症과 外用塗布等으로 治療케하는것이라 하겠다。穿山甲 皂角刺 真香(?) 沒藥 各二錢 共爲細末 計中混合調用한다。",
+   "reason": "줄바꿈 및 문장 순서 혼란 교정, '真香'은 '眞香' 가능성, '一万'은 '一萬'으로 교정"
+  },
+  {
+   "ocr": "川穴로는①合谷 手足 三里\n曲池 百質 肺·心·膈·肝·腎·胃·大腸·等",
+   "corrected": "川穴로는 ①合谷 手足三里 曲池 百質(?) 肺·心·膈·肝·腎·胃·大腸 等",
+   "reason": "'手足 三里'는 '手足三里', '百質'은 '百會' 가능성, 약재/혈명 구분"
+  },
+  {
+   "ocr": "癌症連鎖治療圖\n癌症連鎖治療圖\n<br><table id='224' style='font-size:14px'><div class=\"table\" data-bbox=\"648,124,671,184\" data-bbox-id=\"bbox_8\"><h2 class=\"section-title\">種別</h2></div></table>",
+   "corrected": "癌症連鎖治療圖\n癌症連鎖治療圖\n種別",
+   "reason": "HTML 테이블 태그는 OCR 구조 표시이므로 제거하고 제목 '種別'만 유지"
+  },
+  {
+   "ocr": "二、抗病毒法\n癌症이潰瘍할려고할때或은임이潰瘍한때의\n基本治療\n良劑이다。毒質分解와癌腫除根用이다",
+   "corrected": "二、抗病毒法\n癌症이 潰瘍할려고 할 때 或은 이미 潰瘍한 때의 基本治療 良劑이다。毒質分解와 癌腫除根用이다。",
+   "reason": "문장 연결 및 띄어쓰기 교정, '或은임이'는 '或은 이미'로 교정"
+  },
+  {
+   "ocr": "四、營養治法\n治療患者에게는營養을주며健康케하며 癌細\n胞에게 其營養을 村經시켜 굽어 죽게한다。\n胞에게 其營養을 村經시켜 굽어 죽게한다。",
+   "corrected": "四、營養治法\n治療患者에게는 營養을 주며 健康케 하며 癌細胞에게 其營養을 村經(?)시켜 굽어 죽게 한다。胞에게 其營養을 村經시켜 굽어 죽게 한다。",
+   "reason": "반복 문장 및 띄어쓰기 교정, '村經'은 '寸經'·'村經' 불명, 확인 필요"
+  },
+  {
+   "ocr": "外表部癌患者の治療劑이다。\n平安과 중은看護\n六、臓器治法\n가있어서다른症\n하여治療한다。\n狀을再發치않도\n補助治療\n七、誘導治法\n록한다。\n여다른部位에 옮겨서 治用제한다。",
+   "corrected": "外表部癌患者의 治療劑이다。\n平安과 중은看護\n六、臓器治法\n가 있어서 다른 症狀을 再發치 않도록 하여 治療한다。\n補助治療\n七、誘導治法\n여 다른 部位에 옮겨서 治用제한다。",
+   "reason": "문장 순서 혼란 및 줄바꿈 교정, '중은看護'는 '중은看護' 유지, '록한다'는 '록한다' 유지하되 문맥상 '록한다' 가능성"
+  },
+  {
+   "ocr": "八、藥灸治法\n다。\n大衆化된治法으로써經濟的이며効率的인것이\n體質을復歸시키며自然廢能을促求하는方向\n으로 引導하는데 그 目的이 있는것이다。",
+   "corrected": "八、藥灸治法\n다。\n大衆化된 治法으로써 經濟的이며 効率的인 것이\n體質을 復歸시키며 自然廢能을 促求하는 方向\n으로 引導하는데 그 目的이 있는 것이다。",
+   "reason": "띄어쓰기 및 문장 연결 교정, '効率'은 '効率' 유지하되 '效率' 가능성"
+  },
+  {
+   "ocr": "不治의 病疾인 肺結核이 今口에서 治愈가 撤收식힐 수 있을솔 믿어 다지 않음 바이다。",
+   "corrected": "不治의 病疾인 肺結核이 今口에서 治愈가 撤收식힐 수 있을솔 믿어 다지 않음 바이다。",
+   "reason": "문맥 불명, '今口'는 '今古'·'今日' 가능성, '撤收식힐'은 '撤收식힐' 유지, '있을솔'은 '있을지' 가능성, 확인 필요"
+  },
+  {
+   "ocr": "八筆者 東洋醫大講師 V\n퇴吳이 本人은 痙征의 赤信號를 不遠完至時 八筆者 天壽堂漢醫院長 V",
+   "corrected": "八筆者 東洋醫大講師 V\n퇴吳이 本人은 痙征의 赤信號를 不遠完至時 八筆者 天壽堂漢醫院長 V",
+   "reason": "원문 유지, '퇴吳이'·'痙征'·'不遠完至時'는 판독 불명 가능성, 확인 필요"
+  },
+  {
+   "ocr": "世靈神丸\n牛黄清心丸\n定價一〇〇丸五百元\n効能 積滯·食憤·食傷·腹痛·吐瀉·霍亂\n元價一個三〇〇元",
+   "corrected": "世靈神丸\n牛黃清心丸\n定價 一〇〇丸 五百元\n効能 積滯·食憤·食傷·腹痛·吐瀉·霍亂\n元價 一個 三〇〇元",
+   "reason": "의약품 광고 문구 띄어쓰기 교정, '牛黄'은 '牛黃'으로 통일"
+  },
+  {
+   "ocr": "本院에서製造使用하는右藥品을漢醫師에限하여特價로分讓함\n修養醫院\n전화(74)三七二三·振替口座서울三八二五番",
+   "corrected": "本院에서 製造使用하는 右藥品을 漢醫師에 限하여 特價로 分讓함\n修養醫院\n전화(74)三七二三·振替口座 서울 三八二五番",
+   "reason": "광고 문구 띄어쓰기 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 제목부",
+   "issue": "제목 '癌症治療의 硏究'와 본문 첫 줄 '癌症治療の研究' 혼용 — 원문 표기 확인 필요",
+   "detail": "한자/일본어 혼용 여부"
+  },
+  {
+   "location": "page 1, 'Calen 氏'",
+   "issue": "인명 'Calen' 판독 불명 — 'Cullen' 등 원철자 확인 필요",
+   "detail": "서양 의학사 인용 출처"
+  },
+  {
+   "location": "page 1, '黑膽汗過濃説'",
+   "issue": "처방/학설명 한자 표기('黑膽汗') 판독 불명 — 약재명 확인 필요",
+   "detail": "한의학 용어 검토"
+  },
+  {
+   "location": "page 1, 'para Celsus氏'",
+   "issue": "인명 표기 'para Celsus' 원문 확인 필요 — 'Paracelsus' 여부",
+   "detail": "인용 출처"
+  },
+  {
+   "location": "page 1, '礦鹽過濃説'",
+   "issue": "학설명 한자 표기 확인 — '礦鹽' 판독 검토",
+   "detail": "서양 의학사 용어"
+  },
+  {
+   "location": "page 1, 'Hunter 氏의 淋巴停帰説'",
+   "issue": "한자 '停帰' 판독 불명 — '停歸' 등 확인 필요",
+   "detail": "인명 및 학설명"
+  },
+  {
+   "location": "page 1, 'Hanbley 氏'",
+   "issue": "인명 'Hanbley' 판독 불명 — 원철자 확인 필요",
+   "detail": "인용 출처"
+  },
+  {
+   "location": "page 1, '細胞退化説'",
+   "issue": "학설명 한자 표기 확인 — '退化' 판독 검토",
+   "detail": "서양 의학사 용어"
+  },
+  {
+   "location": "page 1, '無慮四一八名'",
+   "issue": "숫자 '四一八' 판독 불명 — 실제 통계 수치 확인 필요",
+   "detail": "미국 정부 통계 인용"
+  },
+  {
+   "location": "page 1, '○○婦人'",
+   "issue": "인명/호칭 '○○' 판독 불명 — 원문 확인 필요",
+   "detail": "극장 웃음 사망 사례"
+  },
+  {
+   "location": "page 1, '限制된 紙面圖係上核心則'",
+   "issue": "구절 판독 어려움 — '紙面圖係上核心則' 의미 확인 필요",
+   "detail": "지면 제한 관련 서술"
+  },
+  {
+   "location": "page 1, '七情致病說'",
+   "issue": "한의학 용어 표기 확인 — 인용 출처 및 한자 표기 검토",
+   "detail": "東醫學固有說"
+  },
+  {
+   "location": "page 1, '西醫學說之 斟酌'",
+   "issue": "'之' 조사 사용 문맥 확인 — '을/를' 여부 검토",
+   "detail": "문법 및 의미"
+  },
+  {
+   "location": "page 1, '最大의 發見임'",
+   "issue": "일본어 잔재 '最大' 혼용 — 원문 표기 확인",
+   "detail": "한자/일본어 혼용"
+  },
+  {
+   "location": "page 1, '物理的 / 化學的 刺戟'",
+   "issue": "구분선 및 반복 서술 구조 확인 — 원문 레이아웃 검토",
+   "detail": "지면 배치"
+  },
+  {
+   "location": "page 1, '自由中國 趙峰樵博士'",
+   "issue": "인명 한자 표기 '趙峰樵' 확인 — 원철자 검토",
+   "detail": "강연자 정보"
+  },
+  {
+   "location": "page 1, '慶熙大學校'",
+   "issue": "학교명 한자 표기 확인 — 당시 표기 검토",
+   "detail": "지명/기관명"
+  },
+  {
+   "location": "page 1, '東醫大'",
+   "issue": "'東醫大' 약칭 원문 확인 — 전체 명칭 여부",
+   "detail": "기관명"
+  },
+  {
+   "location": "page 1, '程咬金 過笑死亡'",
+   "issue": "중국 전설 인용 내용 확인 — 출전 검토",
+   "detail": "역사 일화"
+  },
+  {
+   "location": "page 1, '一九五二年聖誕節'",
+   "issue": "연도 및 사건 서술 확인 — 원문 숫자 표기 검토",
+   "detail": "미국 민중 환호 사례"
+  },
+  {
+   "location": "page 2 상단 ① 核爆 문장",
+   "issue": "'風音의 信을 못가지란' 부분 의미 불명, 판독 오류 가능성 높음",
+   "detail": "원문 문맥이 모호하여 재확인 필요"
+  },
+  {
+   "location": "① 倫敦省 / Struction / 醫院의 Cook氏",
+   "issue": "런던 병원 Cook씨 관련 인용 출처 불명확",
+   "detail": "인명·병원명·화학명(Benzo-pyrene 등) 원문 대조 필요"
+  },
+  {
+   "location": "一九〇一 年以前까지 美國에는 국속 清掃夫",
+   "issue": "'국속' 표기 의미 불명, 오탈자 가능성",
+   "detail": "'국속'이 특정 직업군인지 확인 필요"
+  },
+  {
+   "location": "Neotime이 刺戟",
+   "issue": "담배 자극 문맥상 'Nicotine'인지 원문 확인 필요",
+   "detail": "화학명 표기 검증 필요"
+  },
+  {
+   "location": "醸造揚에서 從事하는 者",
+   "issue": "'揚'이 '場'의 오독인지 확인 필요",
+   "detail": "양조장 문맥상 교정 여부 검토"
+  },
+  {
+   "location": "卵巣돌문等의 注射時",
+   "issue": "'돌문' 표기 의미 불명, 해부학 용어 확인 필요",
+   "detail": "난소·나팔관 등 관련 용어 대조 필요"
+  },
+  {
+   "location": "金이 팔을 하여 넣을 때",
+   "issue": "문장 의미 불명, 오탈자 가능성",
+   "detail": "원문 문맥 재확인 필요"
+  },
+  {
+   "location": "幽隙 / 발 뒤금치",
+   "issue": "'幽隙' 표기 의미 불명, 발뒤꿈치 관련 문맥 확인 필요",
+   "detail": "한의학 용어 여부 검토"
+  },
+  {
+   "location": "高燭度 / 羅音",
+   "issue": "'高燭度'·'羅音' 표기 불명, 고온·소음 문맥 확인 필요",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "커 1의나 진한 茶",
+   "issue": "'커 1의나'가 '커피나'인지 확인 필요",
+   "detail": "띄어쓰기·문자 오독 검토"
+  },
+  {
+   "location": "癌症の本質은 細胞の 變異",
+   "issue": "일본어 조사 혼용('の')이 원문인지 OCR 오류인지 확인 필요",
+   "detail": "원문 표기 방식 검토"
+  },
+  {
+   "location": "波烈하기 / 生命을 嘆는다",
+   "issue": "'破裂'·'奪는다'로 교정했으나 원문 확인 필요",
+   "detail": "의미상 교정 근거 재검토"
+  },
+  {
+   "location": "惡性肉瘤(Sareoma) / 痛腫(arinoma)",
+   "issue": "영문 표기 오류 가능성, Sarcoma·Carcinoma 원문 확인 필요",
+   "detail": "의학용어 표기 검증"
+  },
+  {
+   "location": "瘤者는 留也 / ○○瘤",
+   "issue": "'留也'·'○○瘤' 표기 의미 불명, 글자 누락 가능성",
+   "detail": "한의학 병명 표기 원문 대조 필요"
+  },
+  {
+   "location": "照氣가 乃起 / 瘧肉이 乃生",
+   "issue": "인용 문맥의 정확한 출처·의미 확인 필요",
+   "detail": "內經 인용 부분 검토"
+  },
+  {
+   "location": "二、治 / 살펴보\n년",
+   "issue": "줄바꿈으로 인한 '살펴보면' 오독 가능성",
+   "detail": "원문 레이아웃 확인 필요"
+  },
+  {
+   "location": "물핀注射 / 湧을",
+   "issue": "'몰핀'·'돈을' 교정 근거 원문 확인 필요",
+   "detail": "약물명·금액 표현 검증"
+  },
+  {
+   "location": "脛거지며",
+   "issue": "'轉移하며'로 교정했으나 원문 표기 확인 필요",
+   "detail": "림프 전이 표현 원문 대조"
+  },
+  {
+   "location": "滲透溶潤",
+   "issue": "의미 불명, 한의학·의학 용어 여부 확인 필요",
+   "detail": "원문 표현 유지 여부 검토"
+  },
+  {
+   "location": "전체 지면 번호 [FOOTER] - 6 -",
+   "issue": "페이지 번호와 기사 메타데이터(3권 4호) 정합성 확인 필요",
+   "detail": "지면 번호 연속성 검토"
+  },
+  {
+   "location": "page 3, '中兩頓民'",
+   "issue": "'頓民'은 '東民' 또는 '韓中兩東民' 가능성, 확인 필요",
+   "detail": "한의학 문맥상 '東民'이 자연스러우나 원문 판독 불확실"
+  },
+  {
+   "location": "page 3, '先租'",
+   "issue": "'先祖'인지 '先租'인지 확인 필요",
+   "detail": "문맥상 '先祖'가 타당하나 OCR 판독이 '租'로 나옴"
+  },
+  {
+   "location": "page 3, '高貸'",
+   "issue": "'高貴'인지 '高貸'인지 확인 필요",
+   "detail": "'高貴한 人體治験'이 문맥상 타당"
+  },
+  {
+   "location": "page 3, '東灣的'",
+   "issue": "'東方的'인지 '東灣的'인지 확인 필요",
+   "detail": "한의학 문맥상 '東方的治療法'이 일반적"
+  },
+  {
+   "location": "page 3, '命가'",
+   "issue": "'命名한다'인지 '命가'인지 확인 필요",
+   "detail": "문맥상 '命名한다'가 타당하나 원문 누락 가능성"
+  },
+  {
+   "location": "page 3, '癌睡'",
+   "issue": "'癌腫'인지 '癌睡'인지 확인 필요",
+   "detail": "'癌腫이 已潰未潰時'가 문맥상 타당"
+  },
+  {
+   "location": "page 3, '廉射香', '草鳥干'",
+   "issue": "약재명 판독 불명, 확인 필요",
+   "detail": "처방 약재 목록에서 생소한 표기, 실제 약재명 확인 필요"
+  },
+  {
+   "location": "page 3, '伽門劑'",
+   "issue": "'伽門'이 어떤 의미인지 확인 필요",
+   "detail": "'胃門'·'開竅' 관련 가능성, 한의학 용어 확인 필요"
+  },
+  {
+   "location": "page 3, '良干麥芽'",
+   "issue": "'良干'이 '良薑'·'乾薑'인지 확인 필요",
+   "detail": "처방 구성 약재명 판독 불명"
+  },
+  {
+   "location": "page 3, '肉菘蓉'",
+   "issue": "'肉蓯蓉'인지 '肉菘蓉'인지 확인 필요",
+   "detail": "강장제 처방 약재명, '肉蓯蓉' 가능성"
+  },
+  {
+   "location": "page 3, '鹿射香'",
+   "issue": "'鹿射香'이 어떤 약재인지 확인 필요",
+   "detail": "'鹿茸'·'麝香' 관련 가능성, 여러 곳에서 반복 등장"
+  },
+  {
+   "location": "page 3, '仙鶴卷'",
+   "issue": "'仙鶴卷'이 어떤 약재/처방인지 확인 필요",
+   "detail": "지혈제 목록에서 생소한 표기"
+  },
+  {
+   "location": "page 3, '鎖物質'",
+   "issue": "'鎖物質'이 '礦物質'·'鎖物質'인지 확인 필요",
+   "detail": "영양소 구성 문맥, 실제 의미 확인 필요"
+  },
+  {
+   "location": "page 3, '嫩菟湯'",
+   "issue": "'嫩菟湯'이 '嫩兔湯'인지 확인 필요",
+   "detail": "'菟'는 '兔'의 오식 가능성, 토끼탕 처방"
+  },
+  {
+   "location": "page 3, '撤布劑'",
+   "issue": "'撤布劑'가 '貼布劑'·'撒布劑'인지 확인 필요",
+   "detail": "외용법 분류 용어, 실제 의미 확인 필요"
+  },
+  {
+   "location": "page 3, '香付子', '玄丹索'",
+   "issue": "약재명 판독 불명, 확인 필요",
+   "detail": "趙氏消癌水 처방 구성, 실제 약재명 확인 필요"
+  },
+  {
+   "location": "page 3, '鹿怡'",
+   "issue": "'鹿怡'가 '鹿茸'·'鹿角' 등인지 확인 필요",
+   "detail": "臓器治法 약재 목록, 판독 불명"
+  },
+  {
+   "location": "page 3, '癌射香'",
+   "issue": "'癌射香'이 어떤 약재/처방인지 확인 필요",
+   "detail": "誘導治法 처방, '癌' 관련 약재 가능성"
+  },
+  {
+   "location": "page 3, '足中이다'",
+   "issue": "'足中'이 무슨 의미인지 확인 필요",
+   "detail": "誘導治法 적용 부위 설명, 문장 단절, 판독 불명"
+  },
+  {
+   "location": "page 4, '壯數亡'",
+   "issue": "'壯數亡'이 무슨 의미인지 확인 필요",
+   "detail": "혈위 목록 직후 등장, 문맥 불명, 확인 필요"
+  },
+  {
+   "location": "page 4, '磨香'",
+   "issue": "'磨香'이 '沒香'·'麝香'인지 확인 필요",
+   "detail": "藥灸治法 약재, 실제 약재명 확인 필요"
+  },
+  {
+   "location": "page 4, '真香'",
+   "issue": "'真香'이 '眞香'인지 확인 필요",
+   "detail": "藥灸治法 약재, 실제 약재명 확인 필요"
+  },
+  {
+   "location": "page 4, '百質'",
+   "issue": "'百質'이 '百會'인지 확인 필요",
+   "detail": "혈위 목록에서 '百會' 가능성"
+  },
+  {
+   "location": "page 4, '村經'",
+   "issue": "'村經'이 무슨 의미인지 확인 필요",
+   "detail": "營養治法 설명에서 반복 등장, 실제 의미 확인 필요"
+  },
+  {
+   "location": "page 4, '今口'",
+   "issue": "'今口'가 '今古'·'今日'인지 확인 필요",
+   "detail": "폐결핵 관련 문맥, 실제 의미 확인 필요"
+  },
+  {
+   "location": "page 4, '退吳이', '痙征', '不遠完至時'",
+   "issue": "필자 소개/문구 판독 불명, 확인 필요",
+   "detail": "'八筆者' 관련 문구, 실제 의미 확인 필요"
+  },
+  {
+   "location": "page 4, '중은看護'",
+   "issue": "'중은看護'가 무슨 의미인지 확인 필요",
+   "detail": "보조치료 설명 중 등장, 문맥 불명"
+  },
+  {
+   "location": "page 4, '록한다'",
+   "issue": "'록한다'가 '록한다'인지 확인 필요",
+   "detail": "誘導治法 설명, 문맥상 '록한다' 가능성, 확인 필요"
+  },
+  {
+   "location": "page 4, '世靈神丸' 광고",
+   "issue": "광고 문구의 실제 의약품명·가격 정보 확인 필요",
+   "detail": "원문 광고 영역, '定價一〇〇丸五百元' 등 표기 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 17.62,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T02:22:18.428615+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 139.16,
+   "usage": {
+    "prompt_tokens": 5696,
+    "completion_tokens": 14998,
+    "total_tokens": 20694
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 68.9,
+   "usage": {
+    "prompt_tokens": 4341,
+    "completion_tokens": 4418,
+    "total_tokens": 8759,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 13.67,
+   "usage": {
+    "prompt_tokens": 4959,
+    "completion_tokens": 1587,
+    "total_tokens": 6546,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 117.76,
+   "dialogue_elapsed_sec": 35.89
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_4_331/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_4_331/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_4_331/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_4_331/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_4_331/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_4_331/solar_scripts_raw.json",
+  "analysis": "working/1965_3_4_331/analysis.json",
+  "scripts": "working/1965_3_4_331/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 918,
+    "2": 1382,
+    "3": 1195,
+    "4": 797
+   },
+   "ocr_page_chars": {
+    "1": 918,
+    "2": 1382,
+    "3": 1195,
+    "4": 797
+   },
+   "min_page_chars": 797,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 69,
+   "audio": {
+    "narration": {
+     "duration_sec": 86.62,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 519933
+    },
+    "dialogue": {
+     "duration_sec": 203.95,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1223949
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T02:29:45+09:00"
+ }
+}

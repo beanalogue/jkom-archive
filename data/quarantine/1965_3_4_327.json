@@ -1,0 +1,72 @@
+{
+ "schema": "jkom-quarantine/v1",
+ "article_id": "1965_3_4_327",
+ "verdict": "needs_check",
+ "reasons": [
+  "page_chars_below_min: p5=84 < 250"
+ ],
+ "warnings": [
+  "review_candidates_high: 87 > 80"
+ ],
+ "metrics": {
+  "page_count": 6,
+  "page_chars": {
+   "1": 960,
+   "2": 1126,
+   "3": 1200,
+   "4": 931,
+   "5": 84,
+   "6": 1167
+  },
+  "ocr_page_chars": {
+   "1": 966,
+   "2": 1133,
+   "3": 1207,
+   "4": 936,
+   "5": 84,
+   "6": 1174
+  },
+  "min_page_chars": 84,
+  "page_chars_threshold": 250,
+  "exception_applied": null,
+  "empty_pages": [],
+  "empty_page_ratio": 0.0,
+  "replacement_chars": 0,
+  "replacement_ratio": 0.0,
+  "review_candidates": 87,
+  "audio": {
+   "narration": {
+    "duration_sec": 89.54,
+    "decode_errors": 0,
+    "checks_passed": true,
+    "bytes": 537501
+   },
+   "dialogue": {
+    "duration_sec": 161.54,
+    "decode_errors": 0,
+    "checks_passed": true,
+    "bytes": 969501
+   }
+  },
+  "audio_exempt_text_only": false
+ },
+ "title": "蟾?에 對한 考察",
+ "authors": "安 貞 ?",
+ "year": 1965,
+ "volume": 3,
+ "issue": 4,
+ "number": "327",
+ "layout_signature": "v3_rtl",
+ "archive_json": "data/articles/1965_3_4_327.json",
+ "audio_files": [
+  "data/audio/1965_3_4_327_narration.mp3",
+  "data/audio/1965_3_4_327_dialogue.mp3"
+ ],
+ "quarantined_at_kst": "2026-12-24T02:00:44+09:00",
+ "review_steps": [
+  "1) data/quarantine/1965_3_4_327.json 의 reasons·metrics 확인",
+  "2) 원본 대조: working/1965_3_4_327/layout_analysis.json · solar_restore.json · OCR 원문",
+  "3) 수정·재처리: python3 scripts/process_one.py --year Y --vol V --no N --article A --force",
+  "4) 승격(공개): data/quarantine/{id}.json 삭제 + progress.json status 를 done 으로 되돌린 뒤 python3 scripts/build_site.py && bash scripts/publish_site.sh"
+ ]
+}

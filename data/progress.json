@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T01:31:56+09:00",
+ "updated_at_kst": "2026-12-24T02:44:04+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -171,7 +171,7 @@
    "issue": 4,
    "month": "Sep 1965",
    "status": "in_progress",
-   "articles_done": 1,
+   "articles_done": 11,
    "articles_total": 17
   },
   {
@@ -7763,6 +7763,357 @@
    },
    "review_candidates_count": 68,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_323",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "323",
+   "title": "漢醫學發展策에 부친다.",
+   "authors": "安 秉 國",
+   "kind": "article",
+   "pdf_filename": "3_4_13.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_13.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T01:37:53+09:00",
+   "archive_json": "data/articles/1965_3_4_323.json",
+   "audio": {
+    "narration_sec": 81.6,
+    "dialogue_sec": 179.76
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_324",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "324",
+   "title": "漢醫學의 本質에 對하여",
+   "authors": "菜 炳 允",
+   "kind": "article",
+   "pdf_filename": "3_4_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_12.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T01:42:47+09:00",
+   "archive_json": "data/articles/1965_3_4_324.json",
+   "audio": {
+    "narration_sec": 88.06,
+    "dialogue_sec": 157.49
+   },
+   "review_candidates_count": 37,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_325",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "325",
+   "title": "高血壓治驗例",
+   "authors": "權 延 壽",
+   "kind": "article",
+   "pdf_filename": "3_4_11.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_11.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T01:49:05+09:00",
+   "archive_json": "data/articles/1965_3_4_325.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T01:49:05+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1965_3_4_326",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "326",
+   "title": "메사돈中毒者의 漢方的治驗例",
+   "authors": "康 舜 洙",
+   "kind": "article",
+   "pdf_filename": "3_4_10.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_10.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T01:54:27+09:00",
+   "archive_json": "data/articles/1965_3_4_326.json",
+   "audio": {
+    "narration_sec": 111.55,
+    "dialogue_sec": 183.0
+   },
+   "review_candidates_count": 36,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_327",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "327",
+   "title": "蟾?에 對한 考察",
+   "authors": "安 貞 ?",
+   "kind": "article",
+   "pdf_filename": "3_4_9.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_9.pdf",
+   "status": "needs_check",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:00:44+09:00",
+   "archive_json": "data/articles/1965_3_4_327.json",
+   "audio": {
+    "narration_sec": 89.54,
+    "dialogue_sec": 161.54
+   },
+   "review_candidates_count": 87,
+   "quarantined_at_kst": "2026-12-24T02:00:44+09:00",
+   "quarantine_reasons": [
+    "page_chars_below_min: p5=84 < 250"
+   ],
+   "quarantine_warnings": [
+    "review_candidates_high: 87 > 80"
+   ],
+   "quality_verdict": "needs_check"
+  },
+  {
+   "id": "1965_3_4_328",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "328",
+   "title": "胃腸疾患에 對한 臨床的考察",
+   "authors": "孟 華 燮",
+   "kind": "article",
+   "pdf_filename": "3_4_8.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_8.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:09:32+09:00",
+   "archive_json": "data/articles/1965_3_4_328.json",
+   "audio": {
+    "narration_sec": 90.02,
+    "dialogue_sec": 211.61
+   },
+   "review_candidates_count": 155,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_329",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "329",
+   "title": "中風에 對한 小考",
+   "authors": "具 本 泓",
+   "kind": "article",
+   "pdf_filename": "3_4_7.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_7.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:15:12+09:00",
+   "archive_json": "data/articles/1965_3_4_329.json",
+   "audio": {
+    "narration_sec": 83.66,
+    "dialogue_sec": 215.02
+   },
+   "review_candidates_count": 55,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_330",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "330",
+   "title": "東醫壽世保院註解(1)",
+   "authors": "許     鐸",
+   "kind": "article",
+   "pdf_filename": "3_4_6.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_6.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:22:11+09:00",
+   "archive_json": "data/articles/1965_3_4_330.json",
+   "audio": {
+    "narration_sec": 132.84,
+    "dialogue_sec": 185.04
+   },
+   "review_candidates_count": 87,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_331",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "331",
+   "title": "瘍症治療의 硏究",
+   "authors": "金 東 明",
+   "kind": "article",
+   "pdf_filename": "3_4_5.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_5.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:29:45+09:00",
+   "archive_json": "data/articles/1965_3_4_331.json",
+   "audio": {
+    "narration_sec": 86.62,
+    "dialogue_sec": 203.95
+   },
+   "review_candidates_count": 69,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_332",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "332",
+   "title": "流行性腦炎",
+   "authors": "韓 昇 璉",
+   "kind": "article",
+   "pdf_filename": "3_4_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_4.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:35:35+09:00",
+   "archive_json": "data/articles/1965_3_4_332.json",
+   "audio": {
+    "narration_sec": 92.28,
+    "dialogue_sec": 184.58
+   },
+   "review_candidates_count": 65,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_333",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "333",
+   "title": "프론티어의 辨",
+   "authors": "金 一 雲",
+   "kind": "article",
+   "pdf_filename": "3_4_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:40:17+09:00",
+   "archive_json": "data/articles/1965_3_4_333.json",
+   "audio": {
+    "narration_sec": 136.01,
+    "dialogue_sec": 210.67
+   },
+   "review_candidates_count": 38,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_4_335",
+   "year": 1965,
+   "volume": 3,
+   "issue": 4,
+   "number": "335",
+   "title": "各設各論",
+   "authors": "宋 炳 基",
+   "kind": "article",
+   "pdf_filename": "3_4_1.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_4_1.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:44:04+09:00",
+   "archive_json": "data/articles/1965_3_4_335.json",
+   "audio": {
+    "narration_sec": 114.53,
+    "dialogue_sec": 190.03
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
@@ -7770,10 +8121,10 @@
   "issues_done": 5,
   "issues_in_progress": 12,
   "issues_todo": 184,
-  "articles_done": 190,
+  "articles_done": 200,
   "articles_text_only": 2,
-  "articles_in_progress": 7,
-  "articles_needs_check": 0,
-  "articles_total": 199
+  "articles_in_progress": 8,
+  "articles_needs_check": 1,
+  "articles_total": 210
  }
 }

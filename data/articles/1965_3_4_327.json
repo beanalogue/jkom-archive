@@ -1,0 +1,5922 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T02:00:44+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_4_327",
+  "number": "327",
+  "year": 1965,
+  "volume": 3,
+  "issue": 4,
+  "issue_month": "Sep 1965",
+  "title": "蟾?에 對한 考察",
+  "authors": "安 貞 ?",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_4_9.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_4_9.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=327",
+  "pages": 6,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/3_4_9.pdf",
+  "bytes": 668379,
+  "sha256": "8d74432d00cf6efcc7e505f44bcc48e3322145117be94d4ea2bd94fe33d53977",
+  "page_count": 6,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.085,
+      "y1": 0.355,
+      "n_columns": 21
+     },
+     {
+      "band": 1,
+      "y0": 0.367,
+      "y1": 0.641,
+      "n_columns": 23
+     },
+     {
+      "band": 2,
+      "y0": 0.658,
+      "y1": 0.925,
+      "n_columns": 25
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 22.21,
+     "row_neighbors_avg": 14.95,
+     "element_tall_ratio": 0.971
+    }
+   },
+   "element_count": 71,
+   "word_count": 752
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.089,
+      "y1": 0.356,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.372,
+      "y1": 0.641,
+      "n_columns": 26
+     },
+     {
+      "band": 2,
+      "y0": 0.66,
+      "y1": 0.927,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 24.19,
+     "row_neighbors_avg": 16.24,
+     "element_tall_ratio": 0.988
+    }
+   },
+   "element_count": 84,
+   "word_count": 855
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.093,
+      "y1": 0.643,
+      "n_columns": 51
+     },
+     {
+      "band": 1,
+      "y0": 0.663,
+      "y1": 0.933,
+      "n_columns": 25
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 37.16,
+     "row_neighbors_avg": 20.65,
+     "element_tall_ratio": 0.987
+    }
+   },
+   "element_count": 78,
+   "word_count": 1066
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 10,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.053,
+      "y1": 0.067,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.087,
+      "y1": 0.181,
+      "n_columns": 2
+     },
+     {
+      "band": 2,
+      "y0": 0.194,
+      "y1": 0.275,
+      "n_columns": 0
+     },
+     {
+      "band": 3,
+      "y0": 0.287,
+      "y1": 0.649,
+      "n_columns": 1
+     },
+     {
+      "band": 4,
+      "y0": 0.662,
+      "y1": 0.679,
+      "n_columns": 0
+     },
+     {
+      "band": 5,
+      "y0": 0.694,
+      "y1": 0.743,
+      "n_columns": 0
+     },
+     {
+      "band": 6,
+      "y0": 0.755,
+      "y1": 0.773,
+      "n_columns": 0
+     },
+     {
+      "band": 7,
+      "y0": 0.786,
+      "y1": 0.836,
+      "n_columns": 0
+     },
+     {
+      "band": 8,
+      "y0": 0.848,
+      "y1": 0.897,
+      "n_columns": 0
+     },
+     {
+      "band": 9,
+      "y0": 0.91,
+      "y1": 0.929,
+      "n_columns": 0
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 23.12,
+     "row_neighbors_avg": 26.89,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 5,
+   "word_count": 787
+  },
+  {
+   "page": 5,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.092,
+      "y1": 0.155,
+      "n_columns": 3
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 1.51,
+     "row_neighbors_avg": 27.93,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 5,
+   "word_count": 82
+  },
+  {
+   "page": 6,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.083,
+      "y1": 0.351,
+      "n_columns": 20
+     },
+     {
+      "band": 1,
+      "y0": 0.374,
+      "y1": 0.641,
+      "n_columns": 25
+     },
+     {
+      "band": 2,
+      "y0": 0.662,
+      "y1": 0.926,
+      "n_columns": 21
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 27.13,
+     "row_neighbors_avg": 17.92,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 68,
+   "word_count": 902
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.796,
+    0.067,
+    0.863,
+    0.081
+   ],
+   "word_count": 1,
+   "text": "1-738"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.845,
+    0.144,
+    0.873,
+    0.24
+   ],
+   "word_count": 1,
+   "text": "(페니시린)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.781,
+    0.128,
+    0.846,
+    0.254
+   ],
+   "word_count": 7,
+   "text": "(抗生物質을) 凌駕하는"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.789,
+    0.264,
+    0.837,
+    0.498
+   ],
+   "word_count": 7,
+   "text": "蟾酥에 對한 考察"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.713,
+    0.281,
+    0.746,
+    0.513
+   ],
+   "word_count": 8,
+   "text": "第三回 臨床講座 抄稿"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.121,
+    0.768,
+    0.174
+   ],
+   "word_count": 4,
+   "text": "治 臨 床 驗"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.39,
+    0.677,
+    0.57
+   ],
+   "word_count": 2,
+   "text": "安 貞 琡"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.564,
+    0.122,
+    0.596,
+    0.22
+   ],
+   "word_count": 4,
+   "text": "蟾酥小考"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.1,
+    0.548,
+    0.35
+   ],
+   "word_count": 8,
+   "text": "一九二九年「알렉산더·프레밍」이偶然한機"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.086,
+    0.521,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "綠으로発見하여 現今까지 醫療界에서 가장"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.086,
+    0.494,
+    0.35
+   ],
+   "word_count": 17,
+   "text": "廣範圍하기化膿防止와消炎劑로使用되는代"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.445,
+    0.086,
+    0.467,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "表的 抗生劑인「페니시린」은 頻發되는 副作用"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.086,
+    0.439,
+    0.35
+   ],
+   "word_count": 17,
+   "text": "의致命的危險的効能的漸減으로次次斜陽"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.086,
+    0.411,
+    0.207
+   ],
+   "word_count": 3,
+   "text": "의感다지들게한다。"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.359,
+    0.097,
+    0.382,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "이에筆者가漢方藥中에도如斯한抗生性を"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.086,
+    0.355,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "保有한薬初이數多함을認知하고其中에서"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.086,
+    0.327,
+    0.35
+   ],
+   "word_count": 17,
+   "text": "四·五年에亘하여臨床實驗한結果經口的投"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.084,
+    0.298,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "藥으로副作用없이「페니시린」보다二藥効에"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.084,
+    0.269,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "있어數倍凌駕하는蟾酥에對하여藥物學諸"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.084,
+    0.242,
+    0.349
+   ],
+   "word_count": 16,
+   "text": "書의記錄을轉載하고筆者의臨床例言記錄"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.193,
+    0.084,
+    0.214,
+    0.249
+   ],
+   "word_count": 6,
+   "text": "하여參考에供하고저한다。"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.084,
+    0.188,
+    0.127
+   ],
+   "word_count": 2,
+   "text": "蟾 酥"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.096,
+    0.154,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "두꺼비의皮膚에서分泌되는白色液體를收"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.084,
+    0.124,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "集하여乾固시킨것인데採取方法は生蟾蜍를"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.084,
+    0.093,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "刺載하여素素를分泌케하는것인데韓國産蟾"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.37,
+    0.088,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "方이 있다。助陽氣라 한 것은 如斯한 意味에서"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.37,
+    0.606,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "蛞蝓는體小하여아무리努力하여도多量으로"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.37,
+    0.576,
+    0.636
+   ],
+   "word_count": 16,
+   "text": "採集키는困難하다。中國南方産은韓國産에"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.37,
+    0.548,
+    0.637
+   ],
+   "word_count": 15,
+   "text": "比하여數倍나體大함으로分泌液도多量이라"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.37,
+    0.521,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "고한다。專門的으 로 多量採集을 要할時는 唐"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.469,
+    0.37,
+    0.492,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "皂角을濃煎하여其煎汁을 큰二릇에 넣고蠟"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.37,
+    0.464,
+    0.638
+   ],
+   "word_count": 19,
+   "text": "蛞蝓適當數投入한皂角煮汁의刺戟으로分泌物"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.37,
+    0.437,
+    0.638
+   ],
+   "word_count": 12,
+   "text": "자기로 덮어두면皂角煮汁의刺戟으로分泌物"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.37,
+    0.408,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "을多量排出한다。이것을收集하여澱粉을適"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.359,
+    0.37,
+    0.382,
+    0.589
+   ],
+   "word_count": 9,
+   "text": "當히混合하여乾固시킨다는 것이다。"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.328,
+    0.37,
+    0.351,
+    0.487
+   ],
+   "word_count": 7,
+   "text": "蟾酥甘辛温有毒"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.384,
+    0.323,
+    0.637
+   ],
+   "word_count": 16,
+   "text": "[治] 小兒疳疾腦疳 吳茱萸苗汁調摩腰眼及"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.271,
+    0.37,
+    0.294,
+    0.518
+   ],
+   "word_count": 10,
+   "text": "陰囊治腰腎冷並助陽氣"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.384,
+    0.262,
+    0.636
+   ],
+   "word_count": 7,
+   "text": "(註) 蟾酥를「구리세링」이나 寶藥의「안티"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.37,
+    0.234,
+    0.637
+   ],
+   "word_count": 13,
+   "text": "푸라민」에適當히稀釋하여局所に塗擦하면"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.37,
+    0.206,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "性行爲時間を延長할수있다。요음寶藥으로"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.37,
+    0.178,
+    0.636
+   ],
+   "word_count": 14,
+   "text": "新聞이廣告되는藥은如斯한種類가아닌가"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.37,
+    0.148,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "한다。古典에는蟾酥阿片射香又は木香又"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.37,
+    0.119,
+    0.636
+   ],
+   "word_count": 16,
+   "text": "는沈香又は龍腦等を配合하여使用하는處"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.063,
+    0.615,
+    0.086,
+    0.636
+   ],
+   "word_count": 1,
+   "text": "에서"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.765,
+    0.659,
+    0.788,
+    0.711
+   ],
+   "word_count": 3,
+   "text": "(宗爽)"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.671,
+    0.758,
+    0.924
+   ],
+   "word_count": 16,
+   "text": "(註)筆者는蟾酥를酒精에稀釋하여糸애"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.705,
+    0.659,
+    0.728,
+    0.925
+   ],
+   "word_count": 14,
+   "text": "浸透乾燥하여保管하였다가歯痛患者에게暫"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.659,
+    0.7,
+    0.876
+   ],
+   "word_count": 10,
+   "text": "時間 欧合케하여 止痛시킨 例가있다。"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.671,
+    0.671,
+    0.869
+   ],
+   "word_count": 13,
+   "text": "[治] 發背 疗瘡一切惡腫一時珍"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.672,
+    0.644,
+    0.924
+   ],
+   "word_count": 17,
+   "text": "(註)一切炎症性疾患에는現今醫療界에서"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.659,
+    0.617,
+    0.889
+   ],
+   "word_count": 12,
+   "text": "使用하는藥品中에서最上位라 하겠다。"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.802,
+    0.589,
+    0.912
+   ],
+   "word_count": 6,
+   "text": "|以上 本草綱目|"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.659,
+    0.562,
+    0.762
+   ],
+   "word_count": 7,
+   "text": "蟾酥 辛寒有大毒"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.672,
+    0.534,
+    0.861
+   ],
+   "word_count": 11,
+   "text": "[成分]甲種蟾酥毒素(부호타린)"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.716,
+    0.506,
+    0.85
+   ],
+   "word_count": 7,
+   "text": "乙種蟾酥毒素(부호닌)"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.698,
+    0.476,
+    0.907
+   ],
+   "word_count": 15,
+   "text": "其他並含腎上腺素麥角醇胆固醇芽"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.423,
+    0.673,
+    0.447,
+    0.794
+   ],
+   "word_count": 9,
+   "text": "〔藥理〕動實物驗報告"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.728,
+    0.42,
+    0.806
+   ],
+   "word_count": 5,
+   "text": "蟾酥毒一分"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.729,
+    0.404,
+    0.838
+   ],
+   "word_count": 6,
+   "text": "水 一萬倍 溶液"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.697,
+    0.364,
+    0.876
+   ],
+   "word_count": 13,
+   "text": "灌注蛙心即可見心室收縮增強"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.286,
+    0.728,
+    0.308,
+    0.802
+   ],
+   "word_count": 5,
+   "text": "水一百萬倍"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.697,
+    0.279,
+    0.83
+   ],
+   "word_count": 10,
+   "text": "心臟緊張上昇振幅增大"
+  },
+  {
+   "id": 63,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.672,
+    0.251,
+    0.774
+   ],
+   "word_count": 8,
+   "text": "又據臨床實驗報告"
+  },
+  {
+   "id": 64,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.671,
+    0.222,
+    0.925
+   ],
+   "word_count": 18,
+   "text": "強心作用而且無蓄積作用故可連續服用較"
+  },
+  {
+   "id": 65,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.659,
+    0.195,
+    0.924
+   ],
+   "word_count": 11,
+   "text": "「티기다리스」爲優其利尿作用亦強「디기다리"
+  },
+  {
+   "id": 66,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.66,
+    0.168,
+    0.801
+   ],
+   "word_count": 10,
+   "text": "스[休藥期間可使用本品"
+  },
+  {
+   "id": 67,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.671,
+    0.139,
+    0.863
+   ],
+   "word_count": 14,
+   "text": "[功效]去邪氣破堅血癰腫陰瘡"
+  },
+  {
+   "id": 68,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.714,
+    0.111,
+    0.8
+   ],
+   "word_count": 6,
+   "text": "療惡瘡 剝犬傷"
+  },
+  {
+   "id": 69,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.061,
+    0.714,
+    0.085,
+    0.849
+   ],
+   "word_count": 9,
+   "text": "破瘀血 癰腫 惡瘡 疗毒"
+  },
+  {
+   "id": 70,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.423,
+    0.939,
+    0.505,
+    0.952
+   ],
+   "word_count": 3,
+   "text": "- 26 -"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.095,
+    0.062,
+    0.16,
+    0.077
+   ],
+   "word_count": 1,
+   "text": "1-739"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.853,
+    0.104,
+    0.878,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "[應用] 為強心 固蘇劑 適用於急性熱病末期"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.091,
+    0.85,
+    0.355
+   ],
+   "word_count": 19,
+   "text": "期心臟衰弱而呈虛說 昏迷狀態時 與射香 水片"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.798,
+    0.091,
+    0.821,
+    0.355
+   ],
+   "word_count": 19,
+   "text": "尾角 牛薑等合用 有刺戟回蘇作用 又對於癲疽"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.769,
+    0.091,
+    0.792,
+    0.355
+   ],
+   "word_count": 17,
+   "text": "發背 疗毒 一切惡瘡 隨毒 有強心抗毒之効。對"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.091,
+    0.764,
+    0.355
+   ],
+   "word_count": 20,
+   "text": "於慢性消化不良 小兒疳積瀰瘦 腸內寄生虫等可"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.713,
+    0.091,
+    0.737,
+    0.12
+   ],
+   "word_count": 2,
+   "text": "用之"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.104,
+    0.711,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "〔用量〕一厘之四十分之一 乃至二十分之一"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.104,
+    0.655,
+    0.316
+   ],
+   "word_count": 15,
+   "text": "〔禁忌〕急性熱病初起脈數有力者忌之"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.605,
+    0.251,
+    0.627,
+    0.34
+   ],
+   "word_count": 5,
+   "text": "| 中國藥物學 |"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.091,
+    0.593,
+    0.13
+   ],
+   "word_count": 2,
+   "text": "蟬 酥"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.104,
+    0.565,
+    0.191
+   ],
+   "word_count": 5,
+   "text": "〔性味〕甘辛温"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.102,
+    0.535,
+    0.289
+   ],
+   "word_count": 9,
+   "text": "〔成分〕甲種蟾酥毒素(부호타린)"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.145,
+    0.507,
+    0.276
+   ],
+   "word_count": 7,
+   "text": "乙種蟾稲毒素(부호닌)"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.102,
+    0.475,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "〔藥理〕「디기다리스」的作用 但無蓄積作用"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.09,
+    0.445,
+    0.352
+   ],
+   "word_count": 14,
+   "text": "故可連續服用 比「디기다리스」爲優 其利尿作"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.09,
+    0.417,
+    0.315
+   ],
+   "word_count": 12,
+   "text": "用亦强「디기다리스」休藥期 可使用本品"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.365,
+    0.102,
+    0.39,
+    0.351
+   ],
+   "word_count": 17,
+   "text": "〔効用〕(1)爲強心 鎮痛止血藥 對胃痛 腹痛咳"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.09,
+    0.362,
+    0.351
+   ],
+   "word_count": 19,
+   "text": "嗽併伴諸疾患有効 小兒頭部濕疹 利乳塗之製"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.09,
+    0.332,
+    0.351
+   ],
+   "word_count": 17,
+   "text": "膏藥貼疽癰 脾臟疽等 乾蟾稲治 小兒疳病軟"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.089,
+    0.303,
+    0.147
+   ],
+   "word_count": 4,
+   "text": "骨病有効。"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.247,
+    0.1,
+    0.271,
+    0.307
+   ],
+   "word_count": 8,
+   "text": "〔小量〕蟾稻 一日量 0、00九分"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.248,
+    0.245,
+    0.338
+   ],
+   "word_count": 4,
+   "text": "乃至 0、0 二分"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.193,
+    0.143,
+    0.215,
+    0.288
+   ],
+   "word_count": 7,
+   "text": "蟾皮肉 一日量 二(三分"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.236,
+    0.187,
+    0.338
+   ],
+   "word_count": 6,
+   "text": "| 古守市藥集成 |"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.1,
+    0.153,
+    0.226
+   ],
+   "word_count": 10,
+   "text": "蟾稻毒的藥理學的研究"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.141,
+    0.124,
+    0.263
+   ],
+   "word_count": 10,
+   "text": "一九二七年一月二十日"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.237,
+    0.099,
+    0.338
+   ],
+   "word_count": 7,
+   "text": "京城大學 廖章煥"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.389,
+    0.877,
+    0.641
+   ],
+   "word_count": 9,
+   "text": "[成分] 二、痙攣毒(부호톡신)「에-텔」可"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.434,
+    0.82,
+    0.64
+   ],
+   "word_count": 4,
+   "text": "二、「디기다리스」(부호톡신)「水溶"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.748,
+    0.389,
+    0.764,
+    0.427
+   ],
+   "word_count": 4,
+   "text": "[藥理]"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.401,
+    0.71,
+    0.639
+   ],
+   "word_count": 17,
+   "text": "1. 中毒症狀은 膽孔縮少/呼吸及心臟麻痺"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.66,
+    0.424,
+    0.682,
+    0.552
+   ],
+   "word_count": 9,
+   "text": "를 隨伴한 中樞性麻痺"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.401,
+    0.655,
+    0.638
+   ],
+   "word_count": 11,
+   "text": "2. 蛙의 心臟에는 興奮期없이 처음부터"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.605,
+    0.424,
+    0.627,
+    0.584
+   ],
+   "word_count": 8,
+   "text": "麻痺됨。末梢血管은收縮함。"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.575,
+    0.4,
+    0.598,
+    0.637
+   ],
+   "word_count": 13,
+   "text": "3. 腸管은 小量으로 興奮되고 多量으"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.425,
+    0.568,
+    0.502
+   ],
+   "word_count": 4,
+   "text": "로는 麻痺됨。"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.386,
+    0.541,
+    0.588
+   ],
+   "word_count": 13,
+   "text": "蟾稻血液中的有毒性物質에 대하여"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.49,
+    0.426,
+    0.512,
+    0.551
+   ],
+   "word_count": 10,
+   "text": "一九二七年九月二十日"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.522,
+    0.484,
+    0.626
+   ],
+   "word_count": 7,
+   "text": "京城大學 廖章煥"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.378,
+    0.459,
+    0.439
+   ],
+   "word_count": 5,
+   "text": "一、水溶性"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.386,
+    0.432,
+    0.638
+   ],
+   "word_count": 8,
+   "text": "從來의 蟾稻毒이라고하는「부호티린」에 類"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.381,
+    0.374,
+    0.403,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "似하여 毒蛙에 對한 中毒症狀은 瞳孔縮少呼"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.374,
+    0.374,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "吸及心臟麻痺되며 末梢運動機能도 麻痺됨。心"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.324,
+    0.374,
+    0.346,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "臟은 興奮期없이 始初부터 麻痺되고 末梢血管"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.374,
+    0.318,
+    0.432
+   ],
+   "word_count": 4,
+   "text": "은收縮함。"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.374,
+    0.291,
+    0.488
+   ],
+   "word_count": 5,
+   "text": "二、「에-텔」可溶性"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.385,
+    0.265,
+    0.636
+   ],
+   "word_count": 7,
+   "text": "從來의 蟾稻毒이라고하는「부호닌」과「부호"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.213,
+    0.374,
+    0.235,
+    0.538
+   ],
+   "word_count": 9,
+   "text": "톡신」의 共用作用에 類似함。"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.385,
+    0.209,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "中毒症状은 甲과 類似하나 蛙의 心臟에는"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.372,
+    0.18,
+    0.588
+   ],
+   "word_count": 8,
+   "text": "「디기다리스」와 同樣의 作用이 有합。"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.385,
+    0.152,
+    0.617
+   ],
+   "word_count": 12,
+   "text": "蟾稻毒中「에-텔」可溶性物質에 대하여"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.426,
+    0.124,
+    0.55
+   ],
+   "word_count": 10,
+   "text": "一九二六年九月二十日"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.522,
+    0.098,
+    0.626
+   ],
+   "word_count": 7,
+   "text": "京城大學 廖章煥"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.676,
+    0.878,
+    0.742
+   ],
+   "word_count": 4,
+   "text": "「中毒作用」"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.675,
+    0.852,
+    0.927
+   ],
+   "word_count": 17,
+   "text": "青蛙에 對한 作用은 膽孔縮少 呼吸 心臟障"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.801,
+    0.664,
+    0.823,
+    0.802
+   ],
+   "word_count": 10,
+   "text": "害及中樞神經을侵犯함。"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.772,
+    0.676,
+    0.795,
+    0.871
+   ],
+   "word_count": 12,
+   "text": "白鼠は 呼吸障害 摺搦으로 死하고"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.675,
+    0.769,
+    0.827
+   ],
+   "word_count": 11,
+   "text": "家兎は 呼吸障害 血壓上昇"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.675,
+    0.741,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "青蛙의 心臟에는「디기다리스」樣作用 末梢"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.663,
+    0.712,
+    0.714
+   ],
+   "word_count": 4,
+   "text": "血管收縮"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.662,
+    0.675,
+    0.684,
+    0.866
+   ],
+   "word_count": 12,
+   "text": "腸管 子宮에도 亢奮作用이 有함。"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.634,
+    0.674,
+    0.658,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "「에-텔」可溶性을「아세톤」에 依하여 沈澱"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.661,
+    0.63,
+    0.926
+   ],
+   "word_count": 18,
+   "text": "된 未知의 物質의 作用은 前者와 相異한 點은"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.661,
+    0.604,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "子宮에 對하여 亢奮作用이 있고 心臟에 對하"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.661,
+    0.574,
+    0.877
+   ],
+   "word_count": 8,
+   "text": "여「디기다리스」同樣의 作用이 없음。"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.523,
+    0.673,
+    0.544,
+    0.77
+   ],
+   "word_count": 7,
+   "text": "蟾稻의 藥理作用"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.714,
+    0.517,
+    0.838
+   ],
+   "word_count": 9,
+   "text": "一九三〇年七月二十日"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.798,
+    0.491,
+    0.914
+   ],
+   "word_count": 8,
+   "text": "東京大學 小林芳人"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.674,
+    0.462,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "近藤、井上氏の「부호티닌」은 心臟에 對한"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.661,
+    0.434,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "作用은「디기다리스」配糖體와 酷似하여 蛙心"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.383,
+    0.66,
+    0.406,
+    0.926
+   ],
+   "word_count": 17,
+   "text": "臟에 人工灌注法에 依하면 百萬倍溶液으로 緊"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.66,
+    0.378,
+    0.926
+   ],
+   "word_count": 17,
+   "text": "張度暑 顯著하게 上昇하고 振幅增大 搏動不整"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.66,
+    0.349,
+    0.846
+   ],
+   "word_count": 11,
+   "text": "乃終에는 收縮狀態로서 靜止함。"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.673,
+    0.322,
+    0.925
+   ],
+   "word_count": 10,
+   "text": "小竹氏「부호킹」은 白色의 結晶으로서「부"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.271,
+    0.661,
+    0.293,
+    0.769
+   ],
+   "word_count": 3,
+   "text": "호타닌보다 弱함。"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.243,
+    0.673,
+    0.266,
+    0.925
+   ],
+   "word_count": 14,
+   "text": "小竹氏「부호킹」을 除去한 物質에 鹽酸瓦斯"
+  },
+  {
+   "id": 148,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.215,
+    0.66,
+    0.238,
+    0.925
+   ],
+   "word_count": 8,
+   "text": "를 通하여「부호닌고로이드」라는 物質을 作하"
+  },
+  {
+   "id": 149,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.66,
+    0.211,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "였는데 이것은 더욱 强한 强心作用이 있고 收"
+  },
+  {
+   "id": 150,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.162,
+    0.66,
+    0.185,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "縮性靜止는 없었다。即 强心作用이 強하고 毒"
+  },
+  {
+   "id": 151,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.661,
+    0.156,
+    0.783
+   ],
+   "word_count": 6,
+   "text": "性是 構히 弱하였다。"
+  },
+  {
+   "id": 152,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.674,
+    0.129,
+    0.783
+   ],
+   "word_count": 8,
+   "text": "蟾稻의 藥理的研究"
+  },
+  {
+   "id": 153,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.714,
+    0.098,
+    0.838
+   ],
+   "word_count": 10,
+   "text": "一九四三年九月二十日"
+  },
+  {
+   "id": 154,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.44,
+    0.939,
+    0.522,
+    0.951
+   ],
+   "word_count": 1,
+   "text": "- 27 -"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.782,
+    0.064,
+    0.849,
+    0.079
+   ],
+   "word_count": 1,
+   "text": "1-740"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.856,
+    0.232,
+    0.881,
+    0.35
+   ],
+   "word_count": 8,
+   "text": "東京大學 小林方人"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.107,
+    0.853,
+    0.36
+   ],
+   "word_count": 15,
+   "text": "蟾稻二中國產臺의皮膚腺에서出하는分"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.8,
+    0.094,
+    0.826,
+    0.36
+   ],
+   "word_count": 13,
+   "text": "泌液을乾燥하여固形으로한것인데世界的으"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.774,
+    0.095,
+    0.799,
+    0.362
+   ],
+   "word_count": 10,
+   "text": "로名藥인六神丸の主成分으로하고있음。"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.095,
+    0.771,
+    0.356
+   ],
+   "word_count": 17,
+   "text": "泌液을耳의上送頭胸部의背面等に多함。"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.095,
+    0.742,
+    0.36
+   ],
+   "word_count": 16,
+   "text": "이들壓搾하면白色粘稠한液이出함。此液은"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.095,
+    0.714,
+    0.361
+   ],
+   "word_count": 14,
+   "text": "空氣中에서迅速히乾燥함으로煎餅形으로乾"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.663,
+    0.095,
+    0.687,
+    0.22
+   ],
+   "word_count": 7,
+   "text": "燥하여藥川에供함。"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.635,
+    0.108,
+    0.659,
+    0.361
+   ],
+   "word_count": 13,
+   "text": "蓑皮腺分泌液의研究一九三〇年獨逸에"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.095,
+    0.631,
+    0.356
+   ],
+   "word_count": 3,
+   "text": "서「화스트」氏가「부호타린」인「디기타리스」"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.579,
+    0.095,
+    0.602,
+    0.281
+   ],
+   "word_count": 11,
+   "text": "同樣作用의心臟毒을得하였다。"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.105,
+    0.574,
+    0.361
+   ],
+   "word_count": 12,
+   "text": "蟾稻中斗主成分「스테린」誘導體「부호타"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.523,
+    0.094,
+    0.546,
+    0.361
+   ],
+   "word_count": 14,
+   "text": "린」은著명한心臓作用을잘고主로心室에作"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.094,
+    0.518,
+    0.36
+   ],
+   "word_count": 15,
+   "text": "用차여其收縮及擴張을增强차하고搏動數量"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.094,
+    0.491,
+    0.324
+   ],
+   "word_count": 13,
+   "text": "多少減少케하며冠狀血管을擴張케함。"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.106,
+    0.464,
+    0.36
+   ],
+   "word_count": 15,
+   "text": "多量投與는收縮을増加케하고乃終에는心"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.095,
+    0.434,
+    0.256
+   ],
+   "word_count": 11,
+   "text": "室의收縮性靜止를招來함。"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.383,
+    0.105,
+    0.407,
+    0.359
+   ],
+   "word_count": 15,
+   "text": "其作用は一過性이며利尿作用도顯著한다。"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.354,
+    0.105,
+    0.377,
+    0.267
+   ],
+   "word_count": 9,
+   "text": "蟾稻主劑로한代表處方"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.106,
+    0.348,
+    0.359
+   ],
+   "word_count": 15,
+   "text": "古典에記載된蟾稻主劑로는處方은無"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.094,
+    0.322,
+    0.359
+   ],
+   "word_count": 16,
+   "text": "慮數十個에達하나其中에서本草綱目の收"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.27,
+    0.093,
+    0.294,
+    0.358
+   ],
+   "word_count": 18,
+   "text": "錄凡蟾稻主治의範圍以外の使用引는所謂"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.241,
+    0.093,
+    0.264,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "萬病通治라고할만든代表的處方을呎恒記載"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.094,
+    0.236,
+    0.171
+   ],
+   "word_count": 1,
+   "text": "하고저한다。"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.174,
+    0.109,
+    0.198,
+    0.182
+   ],
+   "word_count": 3,
+   "text": "六 神 丸"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.132,
+    0.106,
+    0.156,
+    0.356
+   ],
+   "word_count": 15,
+   "text": "〔治〕時邪瀉毒爛喉丹毒喉風喉癰單乳"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.094,
+    0.125,
+    0.356
+   ],
+   "word_count": 17,
+   "text": "蠅疗瘡對口發背癰迫腸癰腹迫乳癰乳岩"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.095,
+    0.098,
+    0.177
+   ],
+   "word_count": 6,
+   "text": "一切無名腫毒。"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.855,
+    0.389,
+    0.88,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "牛黃一錢五分又一錢石雄黃一錢珍珠一錢五"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.39,
+    0.849,
+    0.599
+   ],
+   "word_count": 14,
+   "text": "分叉錢射香一錢水片一錢蟾稻一錢"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.39,
+    0.821,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "右極細末酒代蟾稻混合作丸如芥子大百"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.378,
+    0.792,
+    0.643
+   ],
+   "word_count": 18,
+   "text": "草霜爲衣每服十丸湯化開徐徐煎下重者再進"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.39,
+    0.738,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "(註)本方은世界的名藥으로서中國日本等"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.376,
+    0.709,
+    0.549
+   ],
+   "word_count": 7,
+   "text": "에서賣藥으로販出하고있음。"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.39,
+    0.681,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "本方은上記한主治症以外에도小兒驚熱青"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.377,
+    0.654,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "便泄渴等に投與하여捷効을 거둔것이非一"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.389,
+    0.598,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "其他心臟衰弱卒倒等에도奇効가있다。"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.377,
+    0.57,
+    0.642
+   ],
+   "word_count": 9,
+   "text": "果에 있어서는特出하나高價임으로아쉬운일"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.39,
+    0.503,
+    0.634
+   ],
+   "word_count": 18,
+   "text": "莎藥蟾酥丸(一名平安萬應丸)驗方新編"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.389,
+    0.461,
+    0.641
+   ],
+   "word_count": 17,
+   "text": "〔治〕卒中風泄痢心腹痛絞腸痛霍亂成目"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.377,
+    0.432,
+    0.641
+   ],
+   "word_count": 18,
+   "text": "風寒癰疽一切解毒丹毒蛇虫啣傷小兒急驚"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.376,
+    0.403,
+    0.64
+   ],
+   "word_count": 18,
+   "text": "麻疹咽喉肺炎口舌瘡治毒及内攻乳腫乳岩"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.386,
+    0.348,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "蟾稻一〇錢射香二錢朱砂三六錢石雄黃二"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.387,
+    0.318,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "六錢麻黃三六錢蒼不三〇錢丁香六錢甘草"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.388,
+    0.291,
+    0.564
+   ],
+   "word_count": 13,
+   "text": "二四錢大黃六〇錢天麻三六錢"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.237,
+    0.386,
+    0.26,
+    0.638
+   ],
+   "word_count": 19,
+   "text": "細末糯米糊丸梧子大朱砂爲衣每三丸咬碎溫"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.385,
+    0.205,
+    0.574
+   ],
+   "word_count": 12,
+   "text": "此方의變方으로(平安萬應丸의)"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.383,
+    0.176,
+    0.637
+   ],
+   "word_count": 18,
+   "text": "蟾酥五錢石雄黃一〇錢朱砂五錢蒼瓦一〇"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.383,
+    0.148,
+    0.569
+   ],
+   "word_count": 13,
+   "text": "錢射香一錢丁香三錢于己三錢"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.383,
+    0.119,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "蟾稻酒化配合鳳仙子大朱砂爲衣每七丸陰"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.37,
+    0.094,
+    0.554
+   ],
+   "word_count": 15,
+   "text": "陽水下又方(平安萬應丸の變方)"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.679,
+    0.878,
+    0.933
+   ],
+   "word_count": 18,
+   "text": "蟾稻三錢石雄黃四錢朱砂四錢蒼朮六錢射"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.679,
+    0.848,
+    0.933
+   ],
+   "word_count": 18,
+   "text": "香一錢丁香三錢太香三錢白檀香三錢沆香"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.681,
+    0.819,
+    0.776
+   ],
+   "word_count": 7,
+   "text": "二錢金箔三百枚"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.679,
+    0.791,
+    0.927
+   ],
+   "word_count": 20,
+   "text": "細末糯米糊丸乃子大朱砂爲衣每七丸冷茶下。"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.667,
+    0.762,
+    0.933
+   ],
+   "word_count": 19,
+   "text": "此方의應用範圍亡辨證方藥合編增補部三六"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.667,
+    0.734,
+    0.933
+   ],
+   "word_count": 13,
+   "text": "三番에詳細히記錄되어 있으므로參考하시암"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.667,
+    0.706,
+    0.933
+   ],
+   "word_count": 16,
+   "text": "本方은比較的廉價로効果가廣範圍할문아니"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.667,
+    0.678,
+    0.776
+   ],
+   "word_count": 7,
+   "text": "라藥力이顯著함。"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.614,
+    0.681,
+    0.639,
+    0.758
+   ],
+   "word_count": 5,
+   "text": "飛龍奪命丹"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.68,
+    0.598,
+    0.931
+   ],
+   "word_count": 19,
+   "text": "〔治〕痧脈癥痛霍亂轉筋厥逆脈伏神昏危急"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.667,
+    0.569,
+    0.931
+   ],
+   "word_count": 18,
+   "text": "及受溫暑瘧投穢惡陰晦諸邪眩暈抬脹督亂"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.667,
+    0.543,
+    0.931
+   ],
+   "word_count": 19,
+   "text": "昏狂或卒倒身強遺溺不語身熱痠痰死如中風"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.666,
+    0.515,
+    0.931
+   ],
+   "word_count": 19,
+   "text": "或時症逆轉神迷狂鬱小兒驚癇角弓反張牙齲"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.665,
+    0.488,
+    0.692
+   ],
+   "word_count": 2,
+   "text": "緊急"
+  },
+  {
+   "id": 221,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.677,
+    0.459,
+    0.93
+   ],
+   "word_count": 18,
+   "text": "牛黄二分朱砂二錢龍腦四分人中白八分月"
+  },
+  {
+   "id": 222,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.41,
+    0.665,
+    0.432,
+    0.93
+   ],
+   "word_count": 18,
+   "text": "石射香珍珠牙它三分雄黃灯心炭一錢青黛"
+  },
+  {
+   "id": 223,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.665,
+    0.404,
+    0.899
+   ],
+   "word_count": 17,
+   "text": "白杏五分蟾酥銀硝一分五厘金箔三百枚"
+  },
+  {
+   "id": 224,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.344,
+    0.677,
+    0.367,
+    0.885
+   ],
+   "word_count": 15,
+   "text": "細末少許吹鼻重者再用一分開水下"
+  },
+  {
+   "id": 225,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.678,
+    0.326,
+    0.753
+   ],
+   "word_count": 3,
+   "text": "神 効 丹"
+  },
+  {
+   "id": 226,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.676,
+    0.289,
+    0.928
+   ],
+   "word_count": 18,
+   "text": "傷寒初起惡毒疔瘡發背一切腫毒遍身痒痛"
+  },
+  {
+   "id": 227,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.664,
+    0.261,
+    0.928
+   ],
+   "word_count": 18,
+   "text": "傷寒咳嗽 鼻涕勞嘔 久咳 喉閉 咽腫痛 疊毒 破"
+  },
+  {
+   "id": 228,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.209,
+    0.663,
+    0.231,
+    0.847
+   ],
+   "word_count": 12,
+   "text": "傷風 乳癰 乳岩 腸癰 霍亂 轉筋"
+  },
+  {
+   "id": 229,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.673,
+    0.202,
+    0.928
+   ],
+   "word_count": 18,
+   "text": "蟾稻一錢輕粉三分射香二分乳香三分沒藥"
+  },
+  {
+   "id": 230,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.151,
+    0.674,
+    0.174,
+    0.927
+   ],
+   "word_count": 18,
+   "text": "三分朱砂五分雄黃五分血竭三分龍腦五分"
+  },
+  {
+   "id": 231,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.674,
+    0.145,
+    0.864
+   ],
+   "word_count": 15,
+   "text": "蟾稻酒化爲丸朱砂衣溫煮大噁化下"
+  },
+  {
+   "id": 232,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.427,
+    0.943,
+    0.509,
+    0.956
+   ],
+   "word_count": 3,
+   "text": "- 28 -"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.0888,
+    0.0516,
+    0.1588,
+    0.0691
+   ],
+   "word_count": 1,
+   "text": "1-741"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "table",
+   "bbox": [
+    0.0797,
+    0.0817,
+    0.8563,
+    0.9314
+   ],
+   "word_count": 780,
+   "text": "|  |  |\n| --- | --- |\n| 白 黄 南 巳 巴 上 半 信 娟 銅 寒 枯 麻 天 大 甘 丁 蒼 朱 没 乳 血 軽 雄 珍 牛 射 氷 蟾 紅 水 費 丹 星 砂 豆 丹 夏 石 牛 線 石 杏 責  黄 草 香 术 砂 薬 香 站 粉  珠 黃 香 片 所 |  |\n| I I I I I I I I I I I I I I 1 I I I I I 1 I I さ 五 五 이 이 이 | 六  丸 |\n| I I I I I I L L I I I I I I I I 五 三 三 종 五 I I 五 이 | 种 效 丹 |\n| 1 I I I I I I I I I I I I I 1 I I \\| 五 三 三 등 三 五 I I =  이 | 梅花舌丹 |\n| 1 I I I I I I / I I I 금 층 三大c I I 1 I I I 1 증 I jor | 平安萬鷹丸 |\n| I I I I I I 1 I  이 to 可 I 1 I 1 I 1 종 さ 3 I 五 I I I 五 I 五 | 奪 命 丹 |\n| I 1 I I I I I 1 究 [ 등 이 I I I 1 I I = さ 분 す 五 등 I I I F 긍 | 飛龍奪命丹 |\n| 僞 1 I 이 10 종 10 五 1 I 1 I I 1 I I I I 衣 1 五 I I ( I 1 1 I 五 | 回 生 丹 |\n| I I I I 긍 I I 1 I I I I I 1 I I I 1 三 증 긍 I 五 긍 I I 三 10 긍 | 愈 酥 併 |\n| 1 I I 1 I 1 I I モ 긍 10 I I 1 I I I I to 긍 궁 to 五 증 1 I 五 五 등 | 飛龍奪命サ |\n| I I I I I I I I I I 1 I 종 I I I 1 I 긍 I I - I 홍 종 증 五 | 飛龍奪命丹 |\n| 多 - I 1 I 1 I I 1 少 to I 긍 층 1 1 I 1 I 五 五 五 吉 F 긍 I I 字 I = | 返 魂 丹 |\n| - I I I I I 1 三 字 I 10 1 I I I I 1 등 I I 호호 I I 1 1 10 |  |\n| - 多 I I I 1 I 1 I I I I [ I I I 종 \\| 1 1 □□ I I 字 1 少 | 献 蟾 丸 |\n| I 1 I I I I 1 I I I I I I I I I 衣 I I I 1 ㅎ I 1 I 1 풍 | 保生簇子 |\n| 小 豆 / I 五 I 1 1 1 I 許 1 1 I I / I I 1 I 1 1 I 1 I I 1 1 大 | 酢 療 育 |\n| 少 I I I 이 I 1 I I I I I 1 I I I I I I 10 I 1 字 이 1 I 五 五 | 化 毒 丸 |\n| I う 10 I 이 I I to I I I I I I I I I I I 1 1 I 1 1 1 1 1 1 养 | 回瘡錠子 |\n| I I I I I I 1 to I I 1 I I 1 등 101 8 1 88 I I 七 I ㅎ | 酥 蟾 丸 |\n| I I 1 1 I 1 I I 1 I I I / I 1 1 등 등 1 등 1 1 표 五 등 | 変 命 丹 |\n| I I 1 I I I I I I 1 I / 1 증 이 이 I 이ㅎ I I 이 I ㅎ | 外科编 駄方 |\n| I I I 1 I I I I I 1 금 종 I \\| I 1 등 1 1 I I 종 1 五 표 표 풍 | 羅氏牛黄丸 |\n| 1 I I 이 I I 1 1 1 1 I I I I 1 1 호 1 I 1 표 I 이 |  |\n| I I I I I I I I I 1 I I I I 긍 I 10 | 梅花熱舌丹 |\n| I I I I I I 1 I I I I I 긍 I I 1 I 긍 등 \\| I 1 I 1 ㅎ I 종 | - 筆 消 |\n| 1 I 1 I I I I 五 I I 1 1 I I I I I 1 五 五 I I 료 I 五 1 이 | 勝 金 丹 |\n"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.8682,
+    0.1096,
+    0.8919,
+    0.1294
+   ],
+   "word_count": 1,
+   "text": "「別"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.8677,
+    0.1499,
+    0.8918,
+    0.1728
+   ],
+   "word_count": 1,
+   "text": "法」"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.4388,
+    0.9402,
+    0.5271,
+    0.9561
+   ],
+   "word_count": 4,
+   "text": "- 2 9 -"
+  },
+  {
+   "id": 238,
+   "page": 5,
+   "category": "header",
+   "bbox": [
+    0.824,
+    0.066,
+    0.893,
+    0.081
+   ],
+   "word_count": 1,
+   "text": "1-742"
+  },
+  {
+   "id": 239,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.092,
+    0.884,
+    0.109
+   ],
+   "word_count": 32,
+   "text": "蜂蛇亂京胡沈丁藤熊羚薄川白白白川仙全細獨款寒白青硼斑蝶人牙灯月青銀白鷺"
+  },
+  {
+   "id": 240,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.113,
+    0.77,
+    0.131
+   ],
+   "word_count": 14,
+   "text": "退 黄 力 羊 付花干山 冬食丁桑 中心"
+  },
+  {
+   "id": 241,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.135,
+    0.886,
+    0.155
+   ],
+   "word_count": 34,
+   "text": "房皮髮墨蓮香子黃膽角荷烏子已鹽甲退虫辛活花豹香皮砂猫麴白皂炭石燃硝籌籌"
+  },
+  {
+   "id": 242,
+   "page": 5,
+   "category": "footer",
+   "bbox": [
+    0.429,
+    0.947,
+    0.515,
+    0.96
+   ],
+   "word_count": 1,
+   "text": "- 30 -"
+  },
+  {
+   "id": 243,
+   "page": 6,
+   "category": "header",
+   "bbox": [
+    0.087,
+    0.055,
+    0.152,
+    0.069
+   ],
+   "word_count": 1,
+   "text": "1-743"
+  },
+  {
+   "id": 244,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.83,
+    0.097,
+    0.882,
+    0.35
+   ],
+   "word_count": 22,
+   "text": "蠟稲三錢乳香沒藥白靈砂枯杏龍腦朱砂 各錢五分石雄黃三錢"
+  },
+  {
+   "id": 245,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.097,
+    0.82,
+    0.314
+   ],
+   "word_count": 15,
+   "text": "細末蠟稲酒化爲丸綠豆大每三九口二次"
+  },
+  {
+   "id": 246,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.097,
+    0.788,
+    0.351
+   ],
+   "word_count": 17,
+   "text": "本方은 蠟稲主劑方三十餘種을參考하여可"
+  },
+  {
+   "id": 247,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.086,
+    0.76,
+    0.351
+   ],
+   "word_count": 15,
+   "text": "及的高價藥인牛黃射香을 쓰지않고處方하"
+  },
+  {
+   "id": 248,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.086,
+    0.731,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "여臨床에實驗한即只今까지有効病症은一"
+  },
+  {
+   "id": 249,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.086,
+    0.704,
+    0.351
+   ],
+   "word_count": 18,
+   "text": "切腫毒卽咽喉症乳腫乳岩耳下腺炎頭痛等"
+  },
+  {
+   "id": 250,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.086,
+    0.677,
+    0.351
+   ],
+   "word_count": 15,
+   "text": "과其他療癢搔痒性皮膚病에有効하였으며앞"
+  },
+  {
+   "id": 251,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.087,
+    0.645,
+    0.351
+   ],
+   "word_count": 16,
+   "text": "으로는肝腫大肋膜炎腹膜炎에實驗할豫定"
+  },
+  {
+   "id": 252,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.086,
+    0.617,
+    0.351
+   ],
+   "word_count": 14,
+   "text": "이다。此方으로神経痛에奇効를지둔例가數"
+  },
+  {
+   "id": 253,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.086,
+    0.584,
+    0.351
+   ],
+   "word_count": 10,
+   "text": "例 있으나 아직統計를 얻을만한數字에는未"
+  },
+  {
+   "id": 254,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.086,
+    0.556,
+    0.351
+   ],
+   "word_count": 16,
+   "text": "達이다。勿論此方에射香三<五分加用하면"
+  },
+  {
+   "id": 255,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.087,
+    0.526,
+    0.233
+   ],
+   "word_count": 6,
+   "text": "一層速効를 얻을수있다。"
+  },
+  {
+   "id": 256,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.469,
+    0.097,
+    0.493,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "다음 蠟稲主劑方數十種을例舉하여參考에"
+  },
+  {
+   "id": 257,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.443,
+    0.086,
+    0.465,
+    0.177
+   ],
+   "word_count": 2,
+   "text": "供하고저힌다。"
+  },
+  {
+   "id": 258,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.097,
+    0.432,
+    0.174
+   ],
+   "word_count": 6,
+   "text": "※別圖表揭載"
+  },
+  {
+   "id": 259,
+   "page": 6,
+   "category": "heading1",
+   "bbox": [
+    0.352,
+    0.123,
+    0.38,
+    0.202
+   ],
+   "word_count": 2,
+   "text": "結 論"
+  },
+  {
+   "id": 260,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.083,
+    0.328,
+    0.35
+   ],
+   "word_count": 74,
+   "text": "以上提示한 바와 같이 蠟稲의應用範圍는至 極히廣範圍인것을알수있다。特히惡性化膿 症에있어시는臨床經驗上其效果가「페니시 린」보다數倍의偉効을發揮한다。炎腫性疾患 에「페니시린」은化膿은防止되나短時日內에 完全消失되는例는極히드르다。그러나蠟稲"
+  },
+  {
+   "id": 261,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.135,
+    0.083,
+    0.159,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "劑는投藥二一三次로 완전히消炎治癒되는바"
+  },
+  {
+   "id": 262,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.084,
+    0.13,
+    0.344
+   ],
+   "word_count": 11,
+   "text": "로미루어強力한殺菌作用도兼한듯하다。"
+  },
+  {
+   "id": 263,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.084,
+    0.103,
+    0.347
+   ],
+   "word_count": 18,
+   "text": "即耳下腺炎이나咽喉腫痛乳腫等に葱酒湯으"
+  },
+  {
+   "id": 264,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.507,
+    0.128,
+    0.626
+   ],
+   "word_count": 8,
+   "text": "保元局漢醫院長◇"
+  },
+  {
+   "id": 265,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.418,
+    0.159,
+    0.611
+   ],
+   "word_count": 12,
+   "text": "◇筆者—麻浦區麻浦洞一六九"
+  },
+  {
+   "id": 266,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.375,
+    0.88,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "로含下하고取汗一次이번八·九割이減消이"
+  },
+  {
+   "id": 267,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.374,
+    0.852,
+    0.639
+   ],
+   "word_count": 11,
+   "text": "다。뿐만아니라何等의副作用이나後遺症"
+  },
+  {
+   "id": 268,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.374,
+    0.823,
+    0.639
+   ],
+   "word_count": 15,
+   "text": "없다。但膽酥의過量服用은嘔氣를促함으로"
+  },
+  {
+   "id": 269,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.77,
+    0.374,
+    0.793,
+    0.511
+   ],
+   "word_count": 6,
+   "text": "適量을使用하면된다。"
+  },
+  {
+   "id": 270,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.387,
+    0.76,
+    0.641
+   ],
+   "word_count": 17,
+   "text": "筆者가蠟稲主劑方治効의統計를收集한지"
+  },
+  {
+   "id": 271,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.375,
+    0.731,
+    0.641
+   ],
+   "word_count": 13,
+   "text": "四年에不過함으로廣範圍한收集은되지못했"
+  },
+  {
+   "id": 272,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.376,
+    0.704,
+    0.641
+   ],
+   "word_count": 13,
+   "text": "으나現在까지의治癒된症狀은大略다음과"
+  },
+  {
+   "id": 273,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.375,
+    0.676,
+    0.641
+   ],
+   "word_count": 8,
+   "text": "같다。여기사용된主方은保生錠임을말하여"
+  },
+  {
+   "id": 274,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.387,
+    0.615,
+    0.641
+   ],
+   "word_count": 18,
+   "text": "炎症性疾患一切卽髮際咽喉炎口瘡耳下腺"
+  },
+  {
+   "id": 275,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.375,
+    0.587,
+    0.641
+   ],
+   "word_count": 17,
+   "text": "炎 癰疹 乳腫 頭痛 小兒胎毒 丹毒等이며 其他"
+  },
+  {
+   "id": 276,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.375,
+    0.559,
+    0.641
+   ],
+   "word_count": 19,
+   "text": "濕疹 搔痒性皮膚病 關節炎 熱性肋膜炎 胃脬痛"
+  },
+  {
+   "id": 277,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.507,
+    0.375,
+    0.531,
+    0.61
+   ],
+   "word_count": 13,
+   "text": "痃癲 虫咬傷等 無類의 著効를 걷우었다。"
+  },
+  {
+   "id": 278,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.386,
+    0.502,
+    0.639
+   ],
+   "word_count": 16,
+   "text": "앞으로 追試對象症候는 脾臟腫大 腹膜炎 吐"
+  },
+  {
+   "id": 279,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.375,
+    0.473,
+    0.639
+   ],
+   "word_count": 19,
+   "text": "瀉霍亂肺炎腸内寄生虫咳嗽併起疾患腸癰等"
+  },
+  {
+   "id": 280,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.386,
+    0.411,
+    0.639
+   ],
+   "word_count": 14,
+   "text": "此主劑方을投與함에 있어古典에는小兒"
+  },
+  {
+   "id": 281,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.357,
+    0.374,
+    0.381,
+    0.639
+   ],
+   "word_count": 17,
+   "text": "慢驚風 產後癌症 氣血虛脫者는禁忌로 되어있"
+  },
+  {
+   "id": 282,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.374,
+    0.349,
+    0.639
+   ],
+   "word_count": 15,
+   "text": "는反面에時逸人의藥物學에는傷寒初起脈"
+  },
+  {
+   "id": 283,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.374,
+    0.321,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "數有力者를禁하라고하였으며熱性病末期에"
+  },
+  {
+   "id": 284,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.27,
+    0.374,
+    0.294,
+    0.64
+   ],
+   "word_count": 17,
+   "text": "心臟衰弱하고 氣血虛脫하여 昏迷狀態時に射"
+  },
+  {
+   "id": 285,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.374,
+    0.266,
+    0.639
+   ],
+   "word_count": 15,
+   "text": "香牛黃犀角龍腦等を配合하여使用하라고"
+  },
+  {
+   "id": 286,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.374,
+    0.235,
+    0.639
+   ],
+   "word_count": 12,
+   "text": "하였는데 이것은古典과正反對의理論임으로"
+  },
+  {
+   "id": 287,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.374,
+    0.204,
+    0.628
+   ],
+   "word_count": 7,
+   "text": "앞으로機會있는데로追試하려한다。(끝)"
+  },
+  {
+   "id": 288,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.418,
+    0.159,
+    0.611
+   ],
+   "word_count": 13,
+   "text": "◇筆者—麻浦區麻浦洞一六九"
+  },
+  {
+   "id": 289,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.767,
+    0.12,
+    0.907
+   ],
+   "word_count": 10,
+   "text": "서울特別市漢醫師會長白"
+  },
+  {
+   "id": 290,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.798,
+    0.157,
+    0.882
+   ],
+   "word_count": 5,
+   "text": "價格 五十원"
+  },
+  {
+   "id": 291,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.177,
+    0.681,
+    0.197,
+    0.804
+   ],
+   "word_count": 5,
+   "text": "게申請하시기 바랍니다"
+  },
+  {
+   "id": 292,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.681,
+    0.225,
+    0.917
+   ],
+   "word_count": 15,
+   "text": "하시는會員께서는本會事務室이나收金職員에"
+  },
+  {
+   "id": 293,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.27,
+    0.706,
+    0.311,
+    0.873
+   ],
+   "word_count": 12,
+   "text": "서울特別市 漢醫師會員에게 알리는 말씀"
+  },
+  {
+   "id": 294,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.347,
+    0.696,
+    0.371,
+    0.896
+   ],
+   "word_count": 13,
+   "text": "八서울 西大門區 三田 漢醫院長V"
+  },
+  {
+   "id": 295,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.673,
+    0.434,
+    0.926
+   ],
+   "word_count": 24,
+   "text": "此章은 心을煉하여 靈臺를 밝히고 靈臺 를 洞徹하며 性靈을 透視함을 밝힌 것이다"
+  },
+  {
+   "id": 296,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.675,
+    0.464,
+    0.766
+   ],
+   "word_count": 4,
+   "text": "계自至하겠느냐"
+  },
+  {
+   "id": 297,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.675,
+    0.517,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "이나萬이나 되는者が 어찌生하면서輒得"
+  },
+  {
+   "id": 298,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.523,
+    0.665,
+    0.545,
+    0.925
+   ],
+   "word_count": 14,
+   "text": "○ 其心을存한者は其心을責하는것이니干"
+  },
+  {
+   "id": 299,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.677,
+    0.574,
+    0.781
+   ],
+   "word_count": 2,
+   "text": "로써 밝힌것이다。"
+  },
+  {
+   "id": 300,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.579,
+    0.677,
+    0.602,
+    0.924
+   ],
+   "word_count": 15,
+   "text": "倫을 嗅하고 地方을 味하는 義意를 或問으"
+  },
+  {
+   "id": 301,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.69,
+    0.63,
+    0.925
+   ],
+   "word_count": 14,
+   "text": "此章은 天時를聽하고世會를視하고人"
+  },
+  {
+   "id": 302,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.635,
+    0.677,
+    0.657,
+    0.844
+   ],
+   "word_count": 8,
+   "text": "를均管한이 곧味가 아니냐"
+  },
+  {
+   "id": 303,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.662,
+    0.677,
+    0.686,
+    0.925
+   ],
+   "word_count": 13,
+   "text": "있어서均一하게各處에人民生活의地利"
+  },
+  {
+   "id": 304,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.69,
+    0.677,
+    0.713,
+    0.925
+   ],
+   "word_count": 10,
+   "text": "探하는 것이 곧 嗅한이아니냐 또 地方에"
+  },
+  {
+   "id": 305,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.718,
+    0.677,
+    0.742,
+    0.925
+   ],
+   "word_count": 16,
+   "text": "의外表를察하고各人才行의賢不肯홀獸"
+  },
+  {
+   "id": 306,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.677,
+    0.769,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "地方을味하느냐가로되人倫에處하여人"
+  },
+  {
+   "id": 307,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.774,
+    0.676,
+    0.796,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "鼻가 어찌하여 人倫을 嗅하고 口가 어찌"
+  },
+  {
+   "id": 308,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.8,
+    0.676,
+    0.824,
+    0.925
+   ],
+   "word_count": 13,
+   "text": "時를聽하고目은世會를視함은可하나"
+  },
+  {
+   "id": 309,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.83,
+    0.662,
+    0.854,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "○或이가로되吾子의言에말하되耳는天"
+  },
+  {
+   "id": 310,
+   "page": 6,
+   "category": "footer",
+   "bbox": [
+    0.432,
+    0.938,
+    0.516,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 31 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-738\n\n## (페니시린)\n\n# (抗生物質을) 凌駕하는\n\n# 蟾酥에 對한 考察\n\n## 第三回 臨床講座 抄稿\n\n治 臨 床 驗\n\n安 貞 琡\n\n# 蟾酥小考\n\n一九二九年「알렉산더·프레밍」이偶然한機\n\n綠으로発見하여 現今까지 醫療界에서 가장\n\n廣範圍하기化膿防止와消炎劑로使用되는代\n\n表的 抗生劑인「페니시린」은 頻發되는 副作用\n\n의致命的危險的効能的漸減으로次次斜陽\n\n의感다지들게한다。\n\n이에筆者가漢方藥中에도如斯한抗生性を\n\n保有한薬初이數多함을認知하고其中에서\n\n四·五年에亘하여臨床實驗한結果經口的投\n\n藥으로副作用없이「페니시린」보다二藥効에\n\n있어數倍凌駕하는蟾酥에對하여藥物學諸\n\n書의記錄을轉載하고筆者의臨床例言記錄\n\n하여參考에供하고저한다。\n\n蟾 酥\n\n두꺼비의皮膚에서分泌되는白色液體를收\n\n集하여乾固시킨것인데採取方法は生蟾蜍를\n\n刺載하여素素를分泌케하는것인데韓國産蟾\n\n方이 있다。助陽氣라 한 것은 如斯한 意味에서\n\n蛞蝓는體小하여아무리努力하여도多量으로\n\n採集키는困難하다。中國南方産은韓國産에\n\n比하여數倍나體大함으로分泌液도多量이라\n\n고한다。專門的으 로 多量採集을 要할時는 唐\n\n皂角을濃煎하여其煎汁을 큰二릇에 넣고蠟\n\n蛞蝓適當數投入한皂角煮汁의刺戟으로分泌物\n\n자기로 덮어두면皂角煮汁의刺戟으로分泌物\n\n을多量排出한다。이것을收集하여澱粉을適\n\n當히混合하여乾固시킨다는 것이다。\n\n蟾酥甘辛温有毒\n\n[治] 小兒疳疾腦疳 吳茱萸苗汁調摩腰眼及\n\n陰囊治腰腎冷並助陽氣\n\n(註) 蟾酥를「구리세링」이나 寶藥의「안티\n\n푸라민」에適當히稀釋하여局所に塗擦하면\n\n性行爲時間を延長할수있다。요음寶藥으로\n\n新聞이廣告되는藥은如斯한種類가아닌가\n\n한다。古典에는蟾酥阿片射香又は木香又\n\n는沈香又は龍腦等を配合하여使用하는處\n\n에서\n\n(宗爽)\n\n(註)筆者는蟾酥를酒精에稀釋하여糸애\n\n浸透乾燥하여保管하였다가歯痛患者에게暫\n\n時間 欧合케하여 止痛시킨 例가있다。\n\n[治] 發背 疗瘡一切惡腫一時珍\n\n(註)一切炎症性疾患에는現今醫療界에서\n\n使用하는藥品中에서最上位라 하겠다。\n\n|以上 本草綱目|\n\n蟾酥 辛寒有大毒\n\n[成分]甲種蟾酥毒素(부호타린)\n\n乙種蟾酥毒素(부호닌)\n\n其他並含腎上腺素麥角醇胆固醇芽\n\n〔藥理〕動實物驗報告\n\n蟾酥毒一分\n\n水 一萬倍 溶液\n\n灌注蛙心即可見心室收縮增強\n\n水一百萬倍\n\n心臟緊張上昇振幅增大\n\n又據臨床實驗報告\n\n強心作用而且無蓄積作用故可連續服用較\n\n「티기다리스」爲優其利尿作用亦強「디기다리\n\n스[休藥期間可使用本品\n\n[功效]去邪氣破堅血癰腫陰瘡\n\n療惡瘡 剝犬傷\n\n破瘀血 癰腫 惡瘡 疗毒\n\n- 26 -\n\n**1-739**\n\n## **[應用] 為強心 固蘇劑 適用於急性熱病末期**\n\n期心臟衰弱而呈虛說 昏迷狀態時 與射香 水片\n\n尾角 牛薑等合用 有刺戟回蘇作用 又對於癲疽\n\n發背 疗毒 一切惡瘡 隨毒 有強心抗毒之効。對\n\n於慢性消化不良 小兒疳積瀰瘦 腸內寄生虫等可\n\n用之\n\n〔用量〕一厘之四十分之一 乃至二十分之一\n\n〔禁忌〕急性熱病初起脈數有力者忌之\n\n| 中國藥物學 |\n\n蟬 酥\n\n〔性味〕甘辛温\n\n〔成分〕甲種蟾酥毒素(부호타린)\n\n乙種蟾稲毒素(부호닌)\n\n〔藥理〕「디기다리스」的作用 但無蓄積作用\n\n故可連續服用 比「디기다리스」爲優 其利尿作\n\n用亦强「디기다리스」休藥期 可使用本品\n\n〔効用〕(1)爲強心 鎮痛止血藥 對胃痛 腹痛咳\n\n嗽併伴諸疾患有効 小兒頭部濕疹 利乳塗之製\n\n膏藥貼疽癰 脾臟疽等 乾蟾稲治 小兒疳病軟\n\n骨病有効。\n\n〔小量〕蟾稻 一日量 0、00九分\n\n乃至 0、0 二分\n\n蟾皮肉 一日量 二(三分\n\n| 古守市藥集成 |\n\n蟾稻毒的藥理學的研究\n\n一九二七年一月二十日\n\n京城大學 廖章煥\n\n[成分] 二、痙攣毒(부호톡신)「에-텔」可\n\n二、「디기다리스」(부호톡신)「水溶\n\n[藥理]\n\n1. 中毒症狀은 膽孔縮少/呼吸及心臟麻痺\n\n를 隨伴한 中樞性麻痺\n\n2. 蛙의 心臟에는 興奮期없이 처음부터\n\n麻痺됨。末梢血管은收縮함。\n\n3. 腸管은 小量으로 興奮되고 多量으\n\n로는 麻痺됨。\n\n蟾稻血液中的有毒性物質에 대하여\n\n一九二七年九月二十日\n\n京城大學 廖章煥\n\n一、水溶性\n\n從來의 蟾稻毒이라고하는「부호티린」에 類\n\n似하여 毒蛙에 對한 中毒症狀은 瞳孔縮少呼\n\n吸及心臟麻痺되며 末梢運動機能도 麻痺됨。心\n\n臟은 興奮期없이 始初부터 麻痺되고 末梢血管\n\n은收縮함。\n\n二、「에-텔」可溶性\n\n從來의 蟾稻毒이라고하는「부호닌」과「부호\n\n톡신」의 共用作用에 類似함。\n\n中毒症状은 甲과 類似하나 蛙의 心臟에는\n\n「디기다리스」와 同樣의 作用이 有합。\n\n蟾稻毒中「에-텔」可溶性物質에 대하여\n\n一九二六年九月二十日\n\n京城大學 廖章煥\n\n「中毒作用」\n\n青蛙에 對한 作用은 膽孔縮少 呼吸 心臟障\n\n害及中樞神經을侵犯함。\n\n白鼠は 呼吸障害 摺搦으로 死하고\n\n家兎は 呼吸障害 血壓上昇\n\n青蛙의 心臟에는「디기다리스」樣作用 末梢\n\n血管收縮\n\n腸管 子宮에도 亢奮作用이 有함。\n\n「에-텔」可溶性을「아세톤」에 依하여 沈澱\n\n된 未知의 物質의 作用은 前者와 相異한 點은\n\n子宮에 對하여 亢奮作用이 있고 心臟에 對하\n\n여「디기다리스」同樣의 作用이 없음。\n\n蟾稻의 藥理作用\n\n一九三〇年七月二十日\n\n東京大學 小林芳人\n\n近藤、井上氏の「부호티닌」은 心臟에 對한\n\n作用은「디기다리스」配糖體와 酷似하여 蛙心\n\n臟에 人工灌注法에 依하면 百萬倍溶液으로 緊\n\n張度暑 顯著하게 上昇하고 振幅增大 搏動不整\n\n乃終에는 收縮狀態로서 靜止함。\n\n小竹氏「부호킹」은 白色의 結晶으로서「부\n\n호타닌보다 弱함。\n\n小竹氏「부호킹」을 除去한 物質에 鹽酸瓦斯\n\n를 通하여「부호닌고로이드」라는 物質을 作하\n\n였는데 이것은 더욱 强한 强心作用이 있고 收\n\n縮性靜止는 없었다。即 强心作用이 強하고 毒\n\n性是 構히 弱하였다。\n\n蟾稻의 藥理的研究\n\n一九四三年九月二十日\n\n- 27 -\n\n1-740\n\n## 東京大學 小林方人\n\n蟾稻二中國產臺의皮膚腺에서出하는分\n\n泌液을乾燥하여固形으로한것인데世界的으\n\n로名藥인六神丸の主成分으로하고있음。\n\n泌液을耳의上送頭胸部의背面等に多함。\n\n이들壓搾하면白色粘稠한液이出함。此液은\n\n空氣中에서迅速히乾燥함으로煎餅形으로乾\n\n燥하여藥川에供함。\n\n蓑皮腺分泌液의研究一九三〇年獨逸에\n\n서「화스트」氏가「부호타린」인「디기타리스」\n\n同樣作用의心臟毒을得하였다。\n\n蟾稻中斗主成分「스테린」誘導體「부호타\n\n린」은著명한心臓作用을잘고主로心室에作\n\n用차여其收縮及擴張을增强차하고搏動數量\n\n多少減少케하며冠狀血管을擴張케함。\n\n多量投與는收縮을増加케하고乃終에는心\n\n室의收縮性靜止를招來함。\n\n其作用は一過性이며利尿作用도顯著한다。\n\n蟾稻主劑로한代表處方\n\n古典에記載된蟾稻主劑로는處方은無\n\n慮數十個에達하나其中에서本草綱目の收\n\n錄凡蟾稻主治의範圍以外の使用引는所謂\n\n萬病通治라고할만든代表的處方을呎恒記載\n\n하고저한다。\n\n## 六 神 丸\n\n〔治〕時邪瀉毒爛喉丹毒喉風喉癰單乳\n\n蠅疗瘡對口發背癰迫腸癰腹迫乳癰乳岩\n\n一切無名腫毒。\n\n牛黃一錢五分又一錢石雄黃一錢珍珠一錢五\n\n分叉錢射香一錢水片一錢蟾稻一錢\n\n右極細末酒代蟾稻混合作丸如芥子大百\n\n草霜爲衣每服十丸湯化開徐徐煎下重者再進\n\n(註)本方은世界的名藥으로서中國日本等\n\n에서賣藥으로販出하고있음。\n\n本方은上記한主治症以外에도小兒驚熱青\n\n便泄渴等に投與하여捷効을 거둔것이非一\n\n其他心臟衰弱卒倒等에도奇効가있다。\n\n果에 있어서는特出하나高價임으로아쉬운일\n\n莎藥蟾酥丸(一名平安萬應丸)驗方新編\n\n〔治〕卒中風泄痢心腹痛絞腸痛霍亂成目\n\n風寒癰疽一切解毒丹毒蛇虫啣傷小兒急驚\n\n麻疹咽喉肺炎口舌瘡治毒及内攻乳腫乳岩\n\n蟾稻一〇錢射香二錢朱砂三六錢石雄黃二\n\n六錢麻黃三六錢蒼不三〇錢丁香六錢甘草\n\n二四錢大黃六〇錢天麻三六錢\n\n細末糯米糊丸梧子大朱砂爲衣每三丸咬碎溫\n\n此方의變方으로(平安萬應丸의)\n\n蟾酥五錢石雄黃一〇錢朱砂五錢蒼瓦一〇\n\n錢射香一錢丁香三錢于己三錢\n\n蟾稻酒化配合鳳仙子大朱砂爲衣每七丸陰\n\n陽水下又方(平安萬應丸の變方)\n\n蟾稻三錢石雄黃四錢朱砂四錢蒼朮六錢射\n\n香一錢丁香三錢太香三錢白檀香三錢沆香\n\n二錢金箔三百枚\n\n細末糯米糊丸乃子大朱砂爲衣每七丸冷茶下。\n\n此方의應用範圍亡辨證方藥合編增補部三六\n\n三番에詳細히記錄되어 있으므로參考하시암\n\n本方은比較的廉價로効果가廣範圍할문아니\n\n라藥力이顯著함。\n\n## 飛龍奪命丹\n\n〔治〕痧脈癥痛霍亂轉筋厥逆脈伏神昏危急\n\n及受溫暑瘧投穢惡陰晦諸邪眩暈抬脹督亂\n\n昏狂或卒倒身強遺溺不語身熱痠痰死如中風\n\n或時症逆轉神迷狂鬱小兒驚癇角弓反張牙齲\n\n緊急\n\n牛黄二分朱砂二錢龍腦四分人中白八分月\n\n石射香珍珠牙它三分雄黃灯心炭一錢青黛\n\n白杏五分蟾酥銀硝一分五厘金箔三百枚\n\n細末少許吹鼻重者再用一分開水下\n\n神 効 丹\n\n傷寒初起惡毒疔瘡發背一切腫毒遍身痒痛\n\n傷寒咳嗽 鼻涕勞嘔 久咳 喉閉 咽腫痛 疊毒 破\n\n傷風 乳癰 乳岩 腸癰 霍亂 轉筋\n\n蟾稻一錢輕粉三分射香二分乳香三分沒藥\n\n三分朱砂五分雄黃五分血竭三分龍腦五分\n\n蟾稻酒化爲丸朱砂衣溫煮大噁化下\n\n- 28 -\n\n# 1-741\n\n|  |  |\n| --- | --- |\n| 白 黄 南 巳 巴 上 半 信 娟 銅 寒 枯 麻 天 大 甘 丁 蒼 朱 没 乳 血 軽 雄 珍 牛 射 氷 蟾 紅 水 費 丹 星 砂 豆 丹 夏 石 牛 線 石 杏 責  黄 草 香 术 砂 薬 香 站 粉  珠 黃 香 片 所 |  |\n| I I I I I I I I I I I I I I 1 I I I I I 1 I I さ 五 五 이 이 이 | 六  丸 |\n| I I I I I I L L I I I I I I I I 五 三 三 종 五 I I 五 이 | 种 效 丹 |\n| 1 I I I I I I I I I I I I I 1 I I \\| 五 三 三 등 三 五 I I =  이 | 梅花舌丹 |\n| 1 I I I I I I / I I I 금 층 三大c I I 1 I I I 1 증 I jor | 平安萬鷹丸 |\n| I I I I I I 1 I  이 to 可 I 1 I 1 I 1 종 さ 3 I 五 I I I 五 I 五 | 奪 命 丹 |\n| I 1 I I I I I 1 究 [ 등 이 I I I 1 I I = さ 분 す 五 등 I I I F 긍 | 飛龍奪命丹 |\n| 僞 1 I 이 10 종 10 五 1 I 1 I I 1 I I I I 衣 1 五 I I ( I 1 1 I 五 | 回 生 丹 |\n| I I I I 긍 I I 1 I I I I I 1 I I I 1 三 증 긍 I 五 긍 I I 三 10 긍 | 愈 酥 併 |\n| 1 I I 1 I 1 I I モ 긍 10 I I 1 I I I I to 긍 궁 to 五 증 1 I 五 五 등 | 飛龍奪命サ |\n| I I I I I I I I I I 1 I 종 I I I 1 I 긍 I I - I 홍 종 증 五 | 飛龍奪命丹 |\n| 多 - I 1 I 1 I I 1 少 to I 긍 층 1 1 I 1 I 五 五 五 吉 F 긍 I I 字 I = | 返 魂 丹 |\n| - I I I I I 1 三 字 I 10 1 I I I I 1 등 I I 호호 I I 1 1 10 |  |\n| - 多 I I I 1 I 1 I I I I [ I I I 종 \\| 1 1 □□ I I 字 1 少 | 献 蟾 丸 |\n| I 1 I I I I 1 I I I I I I I I I 衣 I I I 1 ㅎ I 1 I 1 풍 | 保生簇子 |\n| 小 豆 / I 五 I 1 1 1 I 許 1 1 I I / I I 1 I 1 1 I 1 I I 1 1 大 | 酢 療 育 |\n| 少 I I I 이 I 1 I I I I I 1 I I I I I I 10 I 1 字 이 1 I 五 五 | 化 毒 丸 |\n| I う 10 I 이 I I to I I I I I I I I I I I 1 1 I 1 1 1 1 1 1 养 | 回瘡錠子 |\n| I I I I I I 1 to I I 1 I I 1 등 101 8 1 88 I I 七 I ㅎ | 酥 蟾 丸 |\n| I I 1 1 I 1 I I 1 I I I / I 1 1 등 등 1 등 1 1 표 五 등 | 変 命 丹 |\n| I I 1 I I I I I I 1 I / 1 증 이 이 I 이ㅎ I I 이 I ㅎ | 外科编 駄方 |\n| I I I 1 I I I I I 1 금 종 I \\| I 1 등 1 1 I I 종 1 五 표 표 풍 | 羅氏牛黄丸 |\n| 1 I I 이 I I 1 1 1 1 I I I I 1 1 호 1 I 1 표 I 이 |  |\n| I I I I I I I I I 1 I I I I 긍 I 10 | 梅花熱舌丹 |\n| I I I I I I 1 I I I I I 긍 I I 1 I 긍 등 \\| I 1 I 1 ㅎ I 종 | - 筆 消 |\n| 1 I 1 I I I I 五 I I 1 1 I I I I I 1 五 五 I I 료 I 五 1 이 | 勝 金 丹 |\n\n\n「別\n\n法」\n\n- 2 9 -\n\n**1-742**\n\n蜂蛇亂京胡沈丁藤熊羚薄川白白白川仙全細獨款寒白青硼斑蝶人牙灯月青銀白鷺\n\n退 黄 力 羊 付花干山 冬食丁桑 中心\n\n房皮髮墨蓮香子黃膽角荷烏子已鹽甲退虫辛活花豹香皮砂猫麴白皂炭石燃硝籌籌\n\n**- 30 -**\n\n1-743\n\n蠟稲三錢乳香沒藥白靈砂枯杏龍腦朱砂 各錢五分石雄黃三錢\n\n細末蠟稲酒化爲丸綠豆大每三九口二次\n\n本方은 蠟稲主劑方三十餘種을參考하여可\n\n及的高價藥인牛黃射香을 쓰지않고處方하\n\n여臨床에實驗한即只今까지有効病症은一\n\n切腫毒卽咽喉症乳腫乳岩耳下腺炎頭痛等\n\n과其他療癢搔痒性皮膚病에有効하였으며앞\n\n으로는肝腫大肋膜炎腹膜炎에實驗할豫定\n\n이다。此方으로神経痛에奇効를지둔例가數\n\n例 있으나 아직統計를 얻을만한數字에는未\n\n達이다。勿論此方에射香三<五分加用하면\n\n一層速効를 얻을수있다。\n\n다음 蠟稲主劑方數十種을例舉하여參考에\n\n供하고저힌다。\n\n※別圖表揭載\n\n## 結 論\n\n以上提示한 바와 같이 蠟稲의應用範圍는至 極히廣範圍인것을알수있다。特히惡性化膿 症에있어시는臨床經驗上其效果가「페니시 린」보다數倍의偉効을發揮한다。炎腫性疾患 에「페니시린」은化膿은防止되나短時日內에 完全消失되는例는極히드르다。그러나蠟稲\n\n劑는投藥二一三次로 완전히消炎治癒되는바\n\n로미루어強力한殺菌作用도兼한듯하다。\n\n即耳下腺炎이나咽喉腫痛乳腫等に葱酒湯으\n\n保元局漢醫院長◇\n\n◇筆者—麻浦區麻浦洞一六九\n\n로含下하고取汗一次이번八·九割이減消이\n\n다。뿐만아니라何等의副作用이나後遺症\n\n없다。但膽酥의過量服用은嘔氣를促함으로\n\n適量을使用하면된다。\n\n筆者가蠟稲主劑方治効의統計를收集한지\n\n四年에不過함으로廣範圍한收集은되지못했\n\n으나現在까지의治癒된症狀은大略다음과\n\n같다。여기사용된主方은保生錠임을말하여\n\n炎症性疾患一切卽髮際咽喉炎口瘡耳下腺\n\n炎 癰疹 乳腫 頭痛 小兒胎毒 丹毒等이며 其他\n\n濕疹 搔痒性皮膚病 關節炎 熱性肋膜炎 胃脬痛\n\n痃癲 虫咬傷等 無類의 著効를 걷우었다。\n\n앞으로 追試對象症候는 脾臟腫大 腹膜炎 吐\n\n瀉霍亂肺炎腸内寄生虫咳嗽併起疾患腸癰等\n\n此主劑方을投與함에 있어古典에는小兒\n\n慢驚風 產後癌症 氣血虛脫者는禁忌로 되어있\n\n는反面에時逸人의藥物學에는傷寒初起脈\n\n數有力者를禁하라고하였으며熱性病末期에\n\n心臟衰弱하고 氣血虛脫하여 昏迷狀態時に射\n\n香牛黃犀角龍腦等を配合하여使用하라고\n\n하였는데 이것은古典과正反對의理論임으로\n\n앞으로機會있는데로追試하려한다。(끝)\n\n◇筆者—麻浦區麻浦洞一六九\n\n서울特別市漢醫師會長白\n\n價格 五十원\n\n게申請하시기 바랍니다\n\n하시는會員께서는本會事務室이나收金職員에\n\n서울特別市 漢醫師會員에게 알리는 말씀\n\n八서울 西大門區 三田 漢醫院長V\n\n此章은 心을煉하여 靈臺를 밝히고 靈臺 를 洞徹하며 性靈을 透視함을 밝힌 것이다\n\n계自至하겠느냐\n\n이나萬이나 되는者が 어찌生하면서輒得\n\n○ 其心을存한者は其心을責하는것이니干\n\n로써 밝힌것이다。\n\n倫을 嗅하고 地方을 味하는 義意를 或問으\n\n此章은 天時를聽하고世會를視하고人\n\n를均管한이 곧味가 아니냐\n\n있어서均一하게各處에人民生活의地利\n\n探하는 것이 곧 嗅한이아니냐 또 地方에\n\n의外表를察하고各人才行의賢不肯홀獸\n\n地方을味하느냐가로되人倫에處하여人\n\n鼻가 어찌하여 人倫을 嗅하고 口가 어찌\n\n時를聽하고目은世會를視함은可하나\n\n○或이가로되吾子의言에말하되耳는天\n\n- 31 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-738\n(페니시린)\n(抗生物質을) 凌駕하는\n治 臨 床 驗\n蟾酥小考\n一九二九年「알렉산더·프레밍」이偶然한機\n綠으로発見하여 現今까지 醫療界에서 가장\n廣範圍하기化膿防止와消炎劑로使用되는代\n表的 抗生劑인「페니시린」은 頻發되는 副作用\n의致命的危險的効能的漸減으로次次斜陽\n의感다지들게한다。\n이에筆者가漢方藥中에도如斯한抗生性を\n保有한薬初이數多함을認知하고其中에서\n四·五年에亘하여臨床實驗한結果經口的投\n藥으로副作用없이「페니시린」보다二藥効에\n있어數倍凌駕하는蟾酥에對하여藥物學諸\n書의記錄을轉載하고筆者의臨床例言記錄\n하여參考에供하고저한다。\n蟾 酥\n두꺼비의皮膚에서分泌되는白色液體를收\n集하여乾固시킨것인데採取方法は生蟾蜍를\n刺載하여素素를分泌케하는것인데韓國産蟾\n蟾酥에 對한 考察\n第三回 臨床講座 抄稿\n安 貞 琡\n蛞蝓는體小하여아무리努力하여도多量으로\n採集키는困難하다。中國南方産은韓國産에\n比하여數倍나體大함으로分泌液도多量이라\n고한다。專門的으 로 多量採集을 要할時는 唐\n皂角을濃煎하여其煎汁을 큰二릇에 넣고蠟\n蛞蝓適當數投入한皂角煮汁의刺戟으로分泌物\n자기로 덮어두면皂角煮汁의刺戟으로分泌物\n을多量排出한다。이것을收集하여澱粉을適\n當히混合하여乾固시킨다는 것이다。\n蟾酥甘辛温有毒\n[治] 小兒疳疾腦疳 吳茱萸苗汁調摩腰眼及\n陰囊治腰腎冷並助陽氣\n(註) 蟾酥를「구리세링」이나 寶藥의「안티\n푸라민」에適當히稀釋하여局所に塗擦하면\n性行爲時間を延長할수있다。요음寶藥으로\n新聞이廣告되는藥은如斯한種類가아닌가\n한다。古典에는蟾酥阿片射香又は木香又\n는沈香又は龍腦等を配合하여使用하는處\n方이 있다。助陽氣라 한 것은 如斯한 意味에서\n에서\n(宗爽)\n(註)筆者는蟾酥를酒精에稀釋하여糸애\n浸透乾燥하여保管하였다가歯痛患者에게暫\n時間 欧合케하여 止痛시킨 例가있다。\n[治] 發背 疗瘡一切惡腫一時珍\n(註)一切炎症性疾患에는現今醫療界에서\n使用하는藥品中에서最上位라 하겠다。\n|以上 本草綱目|\n蟾酥 辛寒有大毒\n[成分]甲種蟾酥毒素(부호타린)\n乙種蟾酥毒素(부호닌)\n其他並含腎上腺素麥角醇胆固醇芽\n〔藥理〕動實物驗報告\n蟾酥毒一分\n水 一萬倍 溶液\n灌注蛙心即可見心室收縮增強\n水一百萬倍\n心臟緊張上昇振幅增大\n又據臨床實驗報告\n強心作用而且無蓄積作用故可連續服用較\n「티기다리스」爲優其利尿作用亦強「디기다리\n스[休藥期間可使用本品\n[功效]去邪氣破堅血癰腫陰瘡\n療惡瘡 剝犬傷\n破瘀血 癰腫 惡瘡 疗毒\n[FOOTER] - 26 -\n\n=== page 2 ===\n[HEADER] 1-739\n[應用] 為強心 固蘇劑 適用於急性熱病末期\n期心臟衰弱而呈虛說 昏迷狀態時 與射香 水片\n尾角 牛薑等合用 有刺戟回蘇作用 又對於癲疽\n發背 疗毒 一切惡瘡 隨毒 有強心抗毒之効。對\n於慢性消化不良 小兒疳積瀰瘦 腸內寄生虫等可\n用之\n〔用量〕一厘之四十分之一 乃至二十分之一\n〔禁忌〕急性熱病初起脈數有力者忌之\n| 中國藥物學 |\n蟬 酥\n〔性味〕甘辛温\n〔成分〕甲種蟾酥毒素(부호타린)\n乙種蟾稲毒素(부호닌)\n〔藥理〕「디기다리스」的作用 但無蓄積作用\n故可連續服用 比「디기다리스」爲優 其利尿作\n用亦强「디기다리스」休藥期 可使用本品\n〔効用〕(1)爲強心 鎮痛止血藥 對胃痛 腹痛咳\n嗽併伴諸疾患有効 小兒頭部濕疹 利乳塗之製\n膏藥貼疽癰 脾臟疽等 乾蟾稲治 小兒疳病軟\n骨病有効。\n〔小量〕蟾稻 一日量 0、00九分\n乃至 0、0 二分\n蟾皮肉 一日量 二(三分\n| 古守市藥集成 |\n蟾稻毒的藥理學的研究\n一九二七年一月二十日\n京城大學 廖章煥\n[成分] 二、痙攣毒(부호톡신)「에-텔」可\n二、「디기다리스」(부호톡신)「水溶\n[藥理]\n1. 中毒症狀은 膽孔縮少/呼吸及心臟麻痺\n를 隨伴한 中樞性麻痺\n2. 蛙의 心臟에는 興奮期없이 처음부터\n麻痺됨。末梢血管은收縮함。\n3. 腸管은 小量으로 興奮되고 多量으\n로는 麻痺됨。\n蟾稻血液中的有毒性物質에 대하여\n一九二七年九月二十日\n京城大學 廖章煥\n一、水溶性\n從來의 蟾稻毒이라고하는「부호티린」에 類\n似하여 毒蛙에 對한 中毒症狀은 瞳孔縮少呼\n吸及心臟麻痺되며 末梢運動機能도 麻痺됨。心\n臟은 興奮期없이 始初부터 麻痺되고 末梢血管\n은收縮함。\n二、「에-텔」可溶性\n從來의 蟾稻毒이라고하는「부호닌」과「부호\n톡신」의 共用作用에 類似함。\n中毒症状은 甲과 類似하나 蛙의 心臟에는\n「디기다리스」와 同樣의 作用이 有합。\n蟾稻毒中「에-텔」可溶性物質에 대하여\n一九二六年九月二十日\n京城大學 廖章煥\n「中毒作用」\n青蛙에 對한 作用은 膽孔縮少 呼吸 心臟障\n害及中樞神經을侵犯함。\n白鼠は 呼吸障害 摺搦으로 死하고\n家兎は 呼吸障害 血壓上昇\n青蛙의 心臟에는「디기다리스」樣作用 末梢\n血管收縮\n腸管 子宮에도 亢奮作用이 有함。\n「에-텔」可溶性을「아세톤」에 依하여 沈澱\n된 未知의 物質의 作用은 前者와 相異한 點은\n子宮에 對하여 亢奮作用이 있고 心臟에 對하\n여「디기다리스」同樣의 作用이 없음。\n蟾稻의 藥理作用\n一九三〇年七月二十日\n東京大學 小林芳人\n近藤、井上氏の「부호티닌」은 心臟에 對한\n作用은「디기다리스」配糖體와 酷似하여 蛙心\n臟에 人工灌注法에 依하면 百萬倍溶液으로 緊\n張度暑 顯著하게 上昇하고 振幅增大 搏動不整\n乃終에는 收縮狀態로서 靜止함。\n小竹氏「부호킹」은 白色의 結晶으로서「부\n호타닌보다 弱함。\n小竹氏「부호킹」을 除去한 物質에 鹽酸瓦斯\n를 通하여「부호닌고로이드」라는 物質을 作하\n였는데 이것은 더욱 强한 强心作用이 있고 收\n縮性靜止는 없었다。即 强心作用이 強하고 毒\n性是 構히 弱하였다。\n蟾稻의 藥理的研究\n一九四三年九月二十日\n[FOOTER] - 27 -\n\n=== page 3 ===\n[HEADER] 1-740\n東京大學 小林方人\n牛黃一錢五分又一錢石雄黃一錢珍珠一錢五\n蟾稻二中國產臺의皮膚腺에서出하는分\n分叉錢射香一錢水片一錢蟾稻一錢\n泌液을乾燥하여固形으로한것인데世界的으\n右極細末酒代蟾稻混合作丸如芥子大百\n로名藥인六神丸の主成分으로하고있음。\n草霜爲衣每服十丸湯化開徐徐煎下重者再進\n泌液을耳의上送頭胸部의背面等に多함。\n이들壓搾하면白色粘稠한液이出함。此液은\n(註)本方은世界的名藥으로서中國日本等\n空氣中에서迅速히乾燥함으로煎餅形으로乾\n에서賣藥으로販出하고있음。\n燥하여藥川에供함。\n本方은上記한主治症以外에도小兒驚熱青\n蓑皮腺分泌液의研究一九三〇年獨逸에\n便泄渴等に投與하여捷効을 거둔것이非一\n서「화스트」氏가「부호타린」인「디기타리스」\n同樣作用의心臟毒을得하였다。\n其他心臟衰弱卒倒等에도奇効가있다。\n蟾稻中斗主成分「스테린」誘導體「부호타\n果에 있어서는特出하나高價임으로아쉬운일\n린」은著명한心臓作用을잘고主로心室에作\n用차여其收縮及擴張을增强차하고搏動數量\n莎藥蟾酥丸(一名平安萬應丸)驗方新編\n多少減少케하며冠狀血管을擴張케함。\n多量投與는收縮을増加케하고乃終에는心\n〔治〕卒中風泄痢心腹痛絞腸痛霍亂成目\n室의收縮性靜止를招來함。\n風寒癰疽一切解毒丹毒蛇虫啣傷小兒急驚\n其作用は一過性이며利尿作用도顯著한다。\n麻疹咽喉肺炎口舌瘡治毒及内攻乳腫乳岩\n蟾稻主劑로한代表處方\n古典에記載된蟾稻主劑로는處方은無\n蟾稻一〇錢射香二錢朱砂三六錢石雄黃二\n慮數十個에達하나其中에서本草綱目の收\n六錢麻黃三六錢蒼不三〇錢丁香六錢甘草\n錄凡蟾稻主治의範圍以外の使用引는所謂\n二四錢大黃六〇錢天麻三六錢\n萬病通治라고할만든代表的處方을呎恒記載\n細末糯米糊丸梧子大朱砂爲衣每三丸咬碎溫\n하고저한다。\n此方의變方으로(平安萬應丸의)\n六 神 丸\n蟾酥五錢石雄黃一〇錢朱砂五錢蒼瓦一〇\n〔治〕時邪瀉毒爛喉丹毒喉風喉癰單乳\n錢射香一錢丁香三錢于己三錢\n蠅疗瘡對口發背癰迫腸癰腹迫乳癰乳岩\n蟾稻酒化配合鳳仙子大朱砂爲衣每七丸陰\n一切無名腫毒。\n陽水下又方(平安萬應丸の變方)\n蟾稻三錢石雄黃四錢朱砂四錢蒼朮六錢射\n香一錢丁香三錢太香三錢白檀香三錢沆香\n二錢金箔三百枚\n細末糯米糊丸乃子大朱砂爲衣每七丸冷茶下。\n此方의應用範圍亡辨證方藥合編增補部三六\n三番에詳細히記錄되어 있으므로參考하시암\n本方은比較的廉價로効果가廣範圍할문아니\n라藥力이顯著함。\n飛龍奪命丹\n〔治〕痧脈癥痛霍亂轉筋厥逆脈伏神昏危急\n及受溫暑瘧投穢惡陰晦諸邪眩暈抬脹督亂\n昏狂或卒倒身強遺溺不語身熱痠痰死如中風\n或時症逆轉神迷狂鬱小兒驚癇角弓反張牙齲\n緊急\n牛黄二分朱砂二錢龍腦四分人中白八分月\n石射香珍珠牙它三分雄黃灯心炭一錢青黛\n白杏五分蟾酥銀硝一分五厘金箔三百枚\n細末少許吹鼻重者再用一分開水下\n神 効 丹\n傷寒初起惡毒疔瘡發背一切腫毒遍身痒痛\n傷寒咳嗽 鼻涕勞嘔 久咳 喉閉 咽腫痛 疊毒 破\n傷風 乳癰 乳岩 腸癰 霍亂 轉筋\n蟾稻一錢輕粉三分射香二分乳香三分沒藥\n三分朱砂五分雄黃五分血竭三分龍腦五分\n蟾稻酒化爲丸朱砂衣溫煮大噁化下\n[FOOTER] - 28 -\n\n=== page 4 ===\n1-741\n「別\n法」\n|  |  |\n| --- | --- |\n| 白 黄 南 巳 巴 上 半 信 娟 銅 寒 枯 麻 天 大 甘 丁 蒼 朱 没 乳 血 軽 雄 珍 牛 射 氷 蟾 紅 水 費 丹 星 砂 豆 丹 夏 石 牛 線 石 杏 責  黄 草 香 术 砂 薬 香 站 粉  珠 黃 香 片 所 |  |\n| I I I I I I I I I I I I I I 1 I I I I I 1 I I さ 五 五 이 이 이 | 六  丸 |\n| I I I I I I L L I I I I I I I I 五 三 三 종 五 I I 五 이 | 种 效 丹 |\n| 1 I I I I I I I I I I I I I 1 I I \\| 五 三 三 등 三 五 I I =  이 | 梅花舌丹 |\n| 1 I I I I I I / I I I 금 층 三大c I I 1 I I I 1 증 I jor | 平安萬鷹丸 |\n| I I I I I I 1 I  이 to 可 I 1 I 1 I 1 종 さ 3 I 五 I I I 五 I 五 | 奪 命 丹 |\n| I 1 I I I I I 1 究 [ 등 이 I I I 1 I I = さ 분 す 五 등 I I I F 긍 | 飛龍奪命丹 |\n| 僞 1 I 이 10 종 10 五 1 I 1 I I 1 I I I I 衣 1 五 I I ( I 1 1 I 五 | 回 生 丹 |\n| I I I I 긍 I I 1 I I I I I 1 I I I 1 三 증 긍 I 五 긍 I I 三 10 긍 | 愈 酥 併 |\n| 1 I I 1 I 1 I I モ 긍 10 I I 1 I I I I to 긍 궁 to 五 증 1 I 五 五 등 | 飛龍奪命サ |\n| I I I I I I I I I I 1 I 종 I I I 1 I 긍 I I - I 홍 종 증 五 | 飛龍奪命丹 |\n| 多 - I 1 I 1 I I 1 少 to I 긍 층 1 1 I 1 I 五 五 五 吉 F 긍 I I 字 I = | 返 魂 丹 |\n| - I I I I I 1 三 字 I 10 1 I I I I 1 등 I I 호호 I I 1 1 10 |  |\n| - 多 I I I 1 I 1 I I I I [ I I I 종 \\| 1 1 □□ I I 字 1 少 | 献 蟾 丸 |\n| I 1 I I I I 1 I I I I I I I I I 衣 I I I 1 ㅎ I 1 I 1 풍 | 保生簇子 |\n| 小 豆 / I 五 I 1 1 1 I 許 1 1 I I / I I 1 I 1 1 I 1 I I 1 1 大 | 酢 療 育 |\n| 少 I I I 이 I 1 I I I I I 1 I I I I I I 10 I 1 字 이 1 I 五 五 | 化 毒 丸 |\n| I う 10 I 이 I I to I I I I I I I I I I I 1 1 I 1 1 1 1 1 1 养 | 回瘡錠子 |\n| I I I I I I 1 to I I 1 I I 1 등 101 8 1 88 I I 七 I ㅎ | 酥 蟾 丸 |\n| I I 1 1 I 1 I I 1 I I I / I 1 1 등 등 1 등 1 1 표 五 등 | 変 命 丹 |\n| I I 1 I I I I I I 1 I / 1 증 이 이 I 이ㅎ I I 이 I ㅎ | 外科编 駄方 |\n| I I I 1 I I I I I 1 금 종 I \\| I 1 등 1 1 I I 종 1 五 표 표 풍 | 羅氏牛黄丸 |\n| 1 I I 이 I I 1 1 1 1 I I I I 1 1 호 1 I 1 표 I 이 |  |\n| I I I I I I I I I 1 I I I I 긍 I 10 | 梅花熱舌丹 |\n| I I I I I I 1 I I I I I 긍 I I 1 I 긍 등 \\| I 1 I 1 ㅎ I 종 | - 筆 消 |\n| 1 I 1 I I I I 五 I I 1 1 I I I I I 1 五 五 I I 료 I 五 1 이 | 勝 金 丹 |\n[FOOTER] - 2 9 -\n\n=== page 5 ===\n[HEADER] 1-742\n蜂蛇亂京胡沈丁藤熊羚薄川白白白川仙全細獨款寒白青硼斑蝶人牙灯月青銀白鷺\n退 黄 力 羊 付花干山 冬食丁桑 中心\n房皮髮墨蓮香子黃膽角荷烏子已鹽甲退虫辛活花豹香皮砂猫麴白皂炭石燃硝籌籌\n[FOOTER] - 30 -\n\n=== page 6 ===\n[HEADER] 1-743\n蠟稲三錢乳香沒藥白靈砂枯杏龍腦朱砂 各錢五分石雄黃三錢\n細末蠟稲酒化爲丸綠豆大每三九口二次\n本方은 蠟稲主劑方三十餘種을參考하여可\n及的高價藥인牛黃射香을 쓰지않고處方하\n여臨床에實驗한即只今까지有効病症은一\n切腫毒卽咽喉症乳腫乳岩耳下腺炎頭痛等\n과其他療癢搔痒性皮膚病에有効하였으며앞\n으로는肝腫大肋膜炎腹膜炎에實驗할豫定\n이다。此方으로神経痛에奇効를지둔例가數\n例 있으나 아직統計를 얻을만한數字에는未\n達이다。勿論此方에射香三<五分加用하면\n一層速効를 얻을수있다。\n다음 蠟稲主劑方數十種을例舉하여參考에\n供하고저힌다。\n※別圖表揭載\n結 論\n以上提示한 바와 같이 蠟稲의應用範圍는至 極히廣範圍인것을알수있다。特히惡性化膿 症에있어시는臨床經驗上其效果가「페니시 린」보다數倍의偉効을發揮한다。炎腫性疾患 에「페니시린」은化膿은防止되나短時日內에 完全消失되는例는極히드르다。그러나蠟稲\n劑는投藥二一三次로 완전히消炎治癒되는바\n로미루어強力한殺菌作用도兼한듯하다。\n即耳下腺炎이나咽喉腫痛乳腫等に葱酒湯으\n로含下하고取汗一次이번八·九割이減消이\n다。뿐만아니라何等의副作用이나後遺症\n없다。但膽酥의過量服用은嘔氣를促함으로\n適量을使用하면된다。\n筆者가蠟稲主劑方治効의統計를收集한지\n四年에不過함으로廣範圍한收集은되지못했\n으나現在까지의治癒된症狀은大略다음과\n같다。여기사용된主方은保生錠임을말하여\n炎症性疾患一切卽髮際咽喉炎口瘡耳下腺\n炎 癰疹 乳腫 頭痛 小兒胎毒 丹毒等이며 其他\n濕疹 搔痒性皮膚病 關節炎 熱性肋膜炎 胃脬痛\n痃癲 虫咬傷等 無類의 著効를 걷우었다。\n앞으로 追試對象症候는 脾臟腫大 腹膜炎 吐\n瀉霍亂肺炎腸内寄生虫咳嗽併起疾患腸癰等\n此主劑方을投與함에 있어古典에는小兒\n慢驚風 產後癌症 氣血虛脫者는禁忌로 되어있\n는反面에時逸人의藥物學에는傷寒初起脈\n數有力者를禁하라고하였으며熱性病末期에\n心臟衰弱하고 氣血虛脫하여 昏迷狀態時に射\n香牛黃犀角龍腦等を配合하여使用하라고\n하였는데 이것은古典과正反對의理論임으로\n앞으로機會있는데로追試하려한다。(끝)\n◇筆者—麻浦區麻浦洞一六九\n◇筆者—麻浦區麻浦洞一六九\n保元局漢醫院長◇\n○或이가로되吾子의言에말하되耳는天\n時를聽하고目은世會를視함은可하나\n鼻가 어찌하여 人倫을 嗅하고 口가 어찌\n地方을味하느냐가로되人倫에處하여人\n의外表를察하고各人才行의賢不肯홀獸\n探하는 것이 곧 嗅한이아니냐 또 地方에\n있어서均一하게各處에人民生活의地利\n를均管한이 곧味가 아니냐\n此章은 天時를聽하고世會를視하고人\n倫을 嗅하고 地方을 味하는 義意를 或問으\n로써 밝힌것이다。\n○ 其心을存한者は其心을責하는것이니干\n이나萬이나 되는者が 어찌生하면서輒得\n계自至하겠느냐\n此章은 心을煉하여 靈臺를 밝히고 靈臺 를 洞徹하며 性靈을 透視함을 밝힌 것이다\n八서울 西大門區 三田 漢醫院長V\n서울特別市 漢醫師會員에게 알리는 말씀\n하시는會員께서는本會事務室이나收金職員에\n게申請하시기 바랍니다\n價格 五十원\n서울特別市漢醫師會長白\n[FOOTER] - 31 -",
+  "restored_original": "(페니시린)\n(抗生物質을) 凌駕하는\n治 臨 床 驗\n蟾酥小考\n一九二九年「알렉산더·프레밍」이偶然한機\n綠으로発見하여 現今까지 醫療界에서 가장\n廣範圍하게化膿防止와消炎劑로使用되는代\n表的 抗生劑인「페니시린」은 頻發되는 副作用\n의致命的危險的効能的漸減으로次次斜陽\n의感다지들게한다。\n이에筆者가漢方藥中에도如斯한抗生性을\n保有한薬初이數多함을認知하고其中에서\n四·五年에亘하여臨床實驗한結果經口的投\n藥으로副作用없이「페니시린」보다二藥効에\n있어數倍凌駕하는蟾酥에對하여藥物學諸\n書의記錄을轉載하고筆者의臨床例言記錄\n하여參考에供하고저한다。\n蟾 酥\n두꺼비의皮膚에서分泌되는白色液體를收\n集하여乾固시킨것인데採取方法은生蟾蜍를\n刺載하여素素를分泌케하는것인데韓國産蟾\n蛞蝓는體小하여아무리努力하여도多量으로\n採集키는困難하다。中國南方産은韓國産에\n比하여數倍나體大함으로分泌液도多量이라\n고한다。專門的으 로 多量採集을 要할時는 唐\n皂角을濃煎하여其煎汁을 큰二릇에 넣고蠟\n蛞蝓適當數投入한皂角煮汁의刺戟으로分泌物\n을多量排出한다。이것을收集하여澱粉을適\n當히混合하여乾固시킨다는 것이다。\n蟾酥甘辛溫有毒\n[治] 小兒疳疾腦疳 吳茱萸苗汁調摩腰眼及\n陰囊治腰腎冷並助陽氣\n(註) 蟾酥를「구리세링」이나 寶藥의「안티\n푸라민」에適當히稀釋하여局所に塗擦하면\n性行爲時間を延長할수있다。요음寶藥으로\n新聞이廣告되는藥은如斯한種類가아닌가\n한다。古典에는蟾酥阿片射香또는木香또는\n은沈香또는龍腦등을配合하여使用하는處\n方이 있다。助陽氣라 한 것은 如斯한 意味에서\n에서\n(宗爽)\n(註)筆者는蟾酥를酒精에稀釋하여糸에\n浸透乾燥하여保管하였다가歯痛患者에게暫\n時間 欧合케하여 止痛시킨 例가있다。\n[治] 發背 療瘡一切惡腫一時珍\n(註)一切炎症性疾患에는現今醫療界에서\n使用하는藥品中에서最上位라 하겠다。\n|以上 本草綱目|\n蟾酥 辛寒有大毒\n[成分]甲種蟾酥毒素(부호타린)\n乙種蟾酥毒素(부호닌)\n其他並含腎上腺素麥角醇胆固醇芽\n〔藥理〕動物實驗報告\n蟾酥毒一分\n水 一萬倍 溶液\n灌注蛙心即可見心室收縮增強\n水一百萬倍\n心臟緊張上昇振幅增大\n又據臨床實驗報告\n強心作用而且無蓄積作用故可連續服用較\n「디기탈리스」爲優其利尿作用亦強「디기탈\n리스」休藥期間可使用本品\n[功效]去邪氣破堅血癰腫陰瘡\n療惡瘡 剝犬傷\n破瘀血 癰腫 惡瘡 療毒\n\n[應用] 為強心 固蘇劑 適用於急性熱病末期 期心臟衰弱而呈虛說 昏迷狀態時 與射香 水片 尾角 牛薑等合用 有刺戟回蘇作用 又對於癲疽 發背 疗毒 一切惡瘡 隨毒 有強心抗毒之効。對 於慢性消化不良 小兒疳積瀰瘦 腸內寄生虫等可用之\n〔用量〕一厘之四十分之一 乃至二十分之一\n〔禁忌〕急性熱病初起脈數有力者忌之\n| 中國藥物學 |\n蟬 酥\n〔性味〕甘辛温\n〔成分〕甲種蟾酥毒素(부호타린)\n乙種蟾稲毒素(부호닌)\n〔藥理〕「디기다리스」的作用 但無蓄積作用 故可連續服用 比「디기다리스」爲優 其利尿作用 亦强「디기다리스」休藥期 可使用本品\n〔効用〕(1)爲強心 鎮痛止血藥 對胃痛 腹痛咳嗽 併伴諸疾患有効 小兒頭部濕疹 利乳塗之製 膏藥貼疽癰 脾臟疽等 乾蟾稲治 小兒疳病軟骨病有効。\n〔小量〕蟾稻 一日量 0、00九分 乃至 0、0 二分\n蟾皮肉 一日量 二(三分\n| 古守市藥集成 |\n蟾稻毒的藥理學的研究\n一九二七年一月二十日\n京城大學 廖章煥\n[成分] 二、痙攣毒(부호톡신)「에-텔」可\n二、「디기다리스」(부호톡신)「水溶\n[藥理]\n1. 中毒症狀은 膽孔縮少/呼吸及心臟麻痺 를 隨伴한 中樞性麻痺\n2. 蛙의 心臟에는 興奮期없이 처음부터 麻痺됨。末梢血管은 收縮함。\n3. 腸管은 小量으로 興奮되고 多量으로 는 麻痺됨。\n蟾稻血液中的有毒性物質에 대하여\n一九二七年九月二十日\n京城大學 廖章煥\n一、水溶性\n從來의 蟾稻毒이라고하는「부호티린」에 類似하여 毒蛙에 對한 中毒症狀은 瞳孔縮少呼吸及心臟麻痺되며 末梢運動機能도 麻痺됨。心 臟은 興奮期없이 始初부터 麻痺되고 末梢血管은 收縮함。\n二、「에-텔」可溶性\n從來의 蟾稻毒이라고하는「부호닌」과「부호 톡신」의 共用作用에 類似함。\n中毒症状은 甲과 類似하나 蛙의 心臟에는 「디기다리스」와 同樣의 作用이 有함。\n蟾稻毒中「에-텔」可溶性物質에 대하여\n一九二六年九月二十日\n京城大學 廖章煥\n「中毒作用」\n青蛙에 對한 作用은 膽孔縮少 呼吸 心臟障 害及中樞神經을 侵犯함。\n白鼠は 呼吸障害 摺搦으로 死하고\n家兎は 呼吸障害 血壓上昇\n青蛙의 心臟에는「디기다리스」樣作用 末梢 血管收縮\n腸管 子宮에도 亢奮作用이 有함。\n「에-텔」可溶性을「아세톤」에 依하여 沈澱 된 未知의 物質의 作用은 前者와 相異한 點은 子宮에 對하여 亢奮作用이 있고 心臟에 對하여「디기다리스」同樣의 作用이 없음。\n蟾稻의 藥理作用\n一九三〇年七月二十日\n東京大學 小林芳人\n近藤、井上氏의「부호티닌」은 心臟에 對한 作用은「디기다리스」配糖體와 酷似하여 蛙心臟에 人工灌注法에 依하면 百萬倍溶液으로 緊張度暑 顯著하게 上昇하고 振幅增大 搏動不整 乃終에는 收縮狀態로서 靜止함。\n小竹氏「부호킹」은 白色의 結晶으로서「부 호타닌보다 弱함。\n小竹氏「부호킹」을 除去한 物質에 鹽酸瓦斯를 通하여「부호닌고로이드」라는 物質을 作하였는데 이것은 더욱 強한 強心作用이 있고 收 縮性靜止는 없었다。即 強心作用이 強하고 毒 性是 構히 弱하였다。\n蟾稻의 藥理的研究\n一九四三年九月二十日\n\n東京大學 小林方人\n牛黃一錢五分又一錢石雄黃一錢珍珠一錢五\n蟾酥二中國產臺의皮膚腺에서出하는分\n分叉錢射香一錢水片一錢蟾酥一錢\n泌液을乾燥하여固形으로한것인데世界的으\n右極細末酒代蟾酥混合作丸如芥子大百\n로名藥인六神丸の主成分으로하고있음。\n草霜爲衣每服十丸湯化開徐徐煎下重者再進\n泌液을耳의上送頭胸部의背面等に多함。\n이들壓搾하면白色粘稠한液이出함。此液은\n(註)本方은世界的名藥으로서中國日本等\n空氣中에서迅速히乾燥함으로煎餅形으로乾\n에서賣藥으로販出하고있음。\n燥하여藥川에供함。\n本方은上記한主治症以外에도小兒驚熱青\n蓑皮腺分泌液의研究一九三〇年獨逸에\n便泄渴等に投與하여捷効을 거둔것이非一\n서「화스트」氏가「부호타린」인「디기타리스」\n同樣作用의心臟毒을得하였다。\n其他心臟衰弱卒倒等에도奇効가있다。\n蟾酥中斗主成分「스테린」誘導體「부호타\n果에 있어서는特出하나高價임으로아쉬운일\n린」은著명한心臓作用을잘고主로心室에作\n용차여其收縮及擴張을增强차하고搏動數量\n莎藥蟾酥丸(一名平安萬應丸)驗方新編\n多少減少케하며冠狀血管을擴張케함。\n多量投與는收縮을增加케하고乃終에는心\n〔治〕卒中風泄痢心腹痛絞腸痛霍亂成目\n室의收縮性靜止를招來함。\n風寒癰疽一切解毒丹毒蛇虫啣傷小兒急驚\n其作用は一過性이며利尿作用도顯著한다。\n麻疹咽喉肺炎口舌瘡治毒及内攻乳腫乳岩\n蟾酥主劑로한代表處方\n古典에記載된蟾酥主劑로는處方은無\n蟾酥一〇錢射香二錢朱砂三六錢石雄黃二\n慮數十個에達하나其中에서本草綱目的收\n六錢麻黃三六錢蒼不三〇錢丁香六錢甘草\n錄凡蟾酥主治의範圍以外の使用引는所謂\n二四錢大黃六〇錢天麻三六錢\n萬病通治라고할만든代表的處方을呎恒記載\n細末糯米糊丸梧子大朱砂爲衣每三丸咬碎溫\n하고저한다。\n此方의變方으로(平安萬應丸의)\n六 神 丸\n蟾酥五錢石雄黃一〇錢朱砂五錢蒼瓦一〇\n〔治〕時邪瀉毒爛喉丹毒喉風喉癰單乳\n錢射香一錢丁香三錢于己三錢\n蠅疗瘡對口發背癰迫腸癰腹迫乳癰乳岩\n蟾酥酒化配合鳳仙子大朱砂爲衣每七丸陰\n一切無名腫毒。\n陽水下又方(平安萬應丸の變方)\n蟾酥三錢石雄黃四錢朱砂四錢蒼朮六錢射\n香一錢丁香三錢太香三錢白檀香三錢沆香\n二錢金箔三百枚\n細末糯米糊丸乃子大朱砂爲衣每七丸冷茶下。\n此方의應用範圍亡辨證方藥合編增補部三六\n三番에詳細히記錄되어 있으므로參考하시암\n本方은比較的廉價로効果가廣範圍할문아니\n라藥力이顯著함。\n飛龍奪命丹\n〔治〕痧脈癥痛霍亂轉筋厥逆脈伏神昏危急\n及受溫暑瘧投穢惡陰晦諸邪眩暈抬脹督亂\n昏狂或卒倒身強遺溺不語身熱痠痰死如中風\n或時症逆轉神迷狂鬱小兒驚癇角弓反張牙齲\n緊急\n牛黄二分朱砂二錢龍腦四分人中白八分月\n石射香珍珠牙它三分雄黃灯心炭一錢青黛\n白杏五分蟾酥銀硝一分五厘金箔三百枚\n細末少許吹鼻重者再用一分開水下\n神 効 丹\n傷寒初起惡毒疔瘡發背一切腫毒遍身痒痛\n傷寒咳嗽 鼻涕勞嘔 久咳 喉閉 咽腫痛 疊毒 破\n傷風 乳癰 乳岩 腸癰 霍亂 轉筋\n蟾酥一錢輕粉三分射香二分乳香三分沒藥\n三分朱砂五分雄黃五分血竭三分龍腦五分\n蟾酥酒化爲丸朱砂衣溫煮大噁化下\n\n1-741\n「別\n法」\n|  |  |\n| --- | --- |\n| 白 黄 南 巳 巴 上 半 信 娟 銅 寒 枯 麻 天 大 甘 丁 蒼 朱 没 乳 血 軽 雄 珍 牛 射 氷 蟾 紅 水 費 丹 星 砂 豆 丹 夏 石 牛 線 石 杏 責  黄 草 香 术 砂 薬 香 站 粉  珠 黃 香 片 所 |  |\n| I I I I I I I I I I I I I I 1 I I I I I 1 I I さ 五 五 이 이 이 | 六  丸 |\n| I I I I I I I I I I I I I I I 五 三 三 종 五 I I 五 이 | 种 效 丹 |\n| 1 I I I I I I I I I I I I I 1 I I \\| 五 三 三 등 三 五 I I =  이 | 梅花舌丹 |\n| 1 I I I I I I / I I I 금 층 三大c I I 1 I I I 1 증 I jor | 平安萬鷹丸 |\n| I I I I I I I I I I I 究 [ 등 이 I I I 1 I I = さ 분 す 五 등 I I I F 긍 | 奪 命 丹 |\n| I 1 I I I I I 1 究 [ 등 이 I I I 1 I I = さ 분 す 五 등 I I I F 긍 | 飛龍奪命丹 |\n| 僞 1 I 이 10 종 10 五 1 I 1 I I 1 I I I I 衣 1 五 I I ( I 1 1 I 五 | 回 生 丹 |\n| I I I I 긍 I I 1 I I I I I 1 I I I 1 三 증 긍 I 五 긍 I I 三 10 긍 | 愈 酥 併 |\n| 1 I I 1 I 1 I I モ 긍 10 I I 1 I I I I to 긍 궁 to 五 증 1 I 五 五 등 | 飛龍奪命サ |\n| I I I I I I I I I I I I I 1 I 종 I I I 1 I 긍 I I - I 홍 종 증 五 | 飛龍奪命丹 |\n| 多 - I 1 I 1 I I 1 少 to I 긍 층 1 1 I 1 I 五 五 五 吉 F 긍 I I 字 I = | 返 魂 丹 |\n| - I I I I I 1 三 字 I 10 1 I I I I 1 등 I I 호호 I I 1 1 10 |  |\n| - 多 I I I 1 I 1 I I I I [ I I I 종 \\| 1 1 □□ I I 字 1 少 | 献 蟾 丸 |\n| I 1 I I I I 1 I I I I I I I I I 衣 I I I 1 ㅎ I 1 I 1 풍 | 保生簇子 |\n| 小 豆 / I 五 I 1 1 1 I 許 1 1 I I / I I 1 I 1 1 I 1 I I 1 1 大 | 酢 療 育 |\n| 少 I I I 이 I 1 I I I I I 1 I I I I I I 10 I 1 字 이 1 I 五 五 | 化 毒 丸 |\n| I う 10 I 이 I I to I I I I I I I I I I I 1 1 I 1 1 1 1 1 1 养 | 回瘡錠子 |\n| I I I I I I 1 to I I 1 I I 1 등 101 8 1 88 I I 七 I ㅎ | 酥 蟾 丸 |\n| I I 1 1 I 1 I I 1 I I I / I 1 1 등 등 1 등 1 1 표 五 등 | 変 命 丹 |\n| I I 1 I I I I I I 1 I / 1 증 이 이 I 이ㅎ I I 이 I ㅎ | 外科编 駄方 |\n| I I I 1 I I I I I 1 금 종 I \\| I 1 등 1 1 I I 종 1 五 표 표 풍 | 羅氏牛黄丸 |\n| 1 I I 이 I I 1 1 1 1 I I I I 1 1 호 1 I 1 표 I 이 |  |\n| I I I I I I I I I 1 I I I I 긍 I 10 | 梅花熱舌丹 |\n| I I I I I I 1 I I I I I 긍 I I 1 I 긍 등 \\| I 1 I 1 ㅎ I 종 | - 筆 消 |\n| 1 I 1 I I I I 五 I I 1 1 I I I I I 1 五 五 I I 료 I 五 1 이 | 勝 金 丹 |\n\n蜂蛇亂京胡沈丁藤熊羚薄川白白白川仙全細獨款寒白青硼斑蝶人牙灯月青銀白鷺\n退 黄 力 羊 付花干山 冬食丁桑 中心\n房皮髮墨蓮香子黃膽角荷烏子已鹽甲退虫辛活花豹香皮砂猫麴白皂炭石燃硝籌籌\n\n蠟稲三錢乳香沒藥白靈砂枯杏龍腦朱砂 各錢五分石雄黃三錢\n細末蠟稲酒化爲丸綠豆大每三九口二次\n本方은 蠟稲主劑方三十餘種을參考하여可\n及的高價藥인牛黃射香을 쓰지않고處方하\n여臨床에實驗한即只今까지有効病症은一\n切腫毒卽咽喉症乳腫乳岩耳下腺炎頭痛等\n과其他療癢搔痒性皮膚病에有効하였으며앞\n으로는肝腫大肋膜炎腹膜炎에實驗할豫定\n이다。此方으로神経痛에奇効를지둔例가數\n例 있으나 아직統計를 얻을만한數字에는未\n達이다。勿論此方에射香三<五分加用하면\n一層速効를 얻을수있다。\n다음 蠟稲主劑方數十種을例舉하여參考에\n供하고저힌다。\n※別圖表揭載\n結 論\n以上提示한 바와 같이 蠟稲의應用範圍는至 極히廣範圍인것을알수있다。特히惡性化膿 症에있어시는臨床經驗上其效果가「페니시 린」보다數倍의偉効을發揮한다。炎腫性疾患 에「페니시린」은化膿은防止되나短時日內에 完全消失되는例는極히드르다。그러나蠟稲\n劑는投藥二一三次로 완전히消炎治癒되는바\n로미루어強力한殺菌作用도兼한듯하다。\n即耳下腺炎이나咽喉腫痛乳腫等に葱酒湯으\n로含下하고取汗一次이번八·九割이減消이\n다。뿐만아니라何等의副作用이나後遺症\n없다。但膽酥의過量服用은嘔氣를促함으로\n適量을使用하면된다。\n筆者가蠟稲主劑方治効의統計를收集한지\n四年에不過함으로廣範圍한收集은되지못했\n으나現在까지의治癒된症狀은大略다음과\n같다。여기사용된主方은保生錠임을말하여\n炎症性疾患一切卽髮際咽喉炎口瘡耳下腺\n炎 癰疹 乳腫 頭痛 小兒胎毒 丹毒等이며 其他\n濕疹 搔痒性皮膚病 關節炎 熱性肋膜炎 胃脬痛\n痃癲 虫咬傷等 無類의 著効를 걷우었다。\n앞으로 追試對象症候는 脾臟腫大 腹膜炎 吐\n瀉霍亂肺炎腸内寄生虫咳嗽併起疾患腸癰等\n此主劑方을投與함에 있어古典에는小兒\n慢驚風 產後癌症 氣血虛脫者는禁忌로 되어있\n는反面에時逸人의藥物學에는傷寒初起脈\n數有力者를禁하라고하였으며熱性病末期에\n心臟衰弱하고 氣血虛脫하여 昏迷狀態時に射\n香牛黃犀角龍腦等を配合하여使用하라고\n하였는데 이것은古典과正反對의理論임으로\n앞으로機會있는데로追試하려한다。(끝)\n◇筆者—麻浦區麻浦洞一六九\n◇筆者—麻浦區麻浦洞一六九\n保元局漢醫院長◇\n○或이가로되吾子의言에말하되耳는天\n時를聽하고目은世會를視함은可하나\n鼻가 어찌하여 人倫을 嗅하고 口가 어찌\n地方을味하느냐가로되人倫에處하여人\n의外表를察하고各人才行의賢不肯홀獸\n探하는 것이 곧 嗅한이아니냐 또 地方에\n있어서均一하게各處에人民生活의地利\n를均管한이 곧 味가 아니냐\n此章은 天時를聽하고世會를視하고人\n倫을 嗅하고 地方을 味하는 義意를 或問으\n로써 밝힌것이다。\n○ 其心을存한者は其心을責하는것이니干\n이나萬이나 되는者が 어찌生하면서輒得\n계自至하겠느냐\n此章은 心을煉하여 靈臺를 밝히고 靈臺 를 洞徹하며 性靈을 透視함을 밝힌 것이다\n八서울 西大門區 三田 漢醫院長V\n서울特別市 漢醫師會員에게 알리는 말씀\n하시는會員께서는本會事務室이나收金職員에\n게申請하시기 바랍니다\n價格 五十원\n서울特別市漢醫師會長白",
+  "modern_translation": "(페니실린)\n(항생제를) 능가하는\n치료 임상 경험\n섬수(蟾酥) 소고(小考)\n1929년 「알렉산더·플레밍」이 우연한 계기로 발견하여 현재까지 의료계에서 가장 광범위하게 화농 방지와 소염제로 사용되는 대표적 항생제인 「페니실린」은 빈발하는 부작용의 치명적 위험, 효능의 점진적 감소로 점차 사양(斜陽)의 감을 들게 한다.\n이에 필자는 한방약 중에도 이와 같은 항생성을 보유한 약물이 다수 있음을 인지하고, 그중에서 4·5년에 걸쳐 임상 실험한 결과 경구 투여로 부작용 없이 「페니실린」보다 약효에 있어 수 배 능가하는 섬수(蟾酥)에 대하여 약리학 제서의 기록을 전재하고 필자의 임상례 기록을 하여 참고에 제공하고자 한다.\n\n섬수(蟾酥)\n두꺼비의 피부에서 분비되는 백색 액체를 수집하여 건조시킨 것인데, 채취 방법은 생섬서(生蟾蜍)를 찔러서(刺載) 소(素)를 분비케 하는 것이다. 한국산 섬서(蟾蛞蝓)는 체소(體小)하여 아무리 노력하여도 다량으로 수집키는 곤란하다. 중국 남방산은 한국산에 비하여 수 배나 체대(體大)함으로 분비액도 다량이라고 한다. 전문적으로 다량 채취를 요할 때는 당조각(唐皂角)을 농전(濃煎)하여 그 전즙(煎汁)을 큰 그릇에 넣고 납서(蠟蛞蝓) 적당 수를 투입한 조각 자즙(皂角煮汁)의 자극으로 분비물을 다량 배출한다. 이것을 수집하여 전분(澱粉)을 적절히 혼합하여 건조시킨다는 것이다.\n\n섬수(蟾酥) 감미온(甘辛溫) 유독성(有毒)\n[치(治)] 소아 감질(疳疾) 뇌감(腦疳) 오수유묘즙(吳茱萸苗汁) 조마(調摩) 요안(腰眼) 및 음낭(陰囊) 치요신냉(治腰腎冷) 병조양기(並助陽氣)\n(註) 섬수를 「구리세링」이나 보약(寶藥)의 「안티푸라민」에 적절히 희석하여 국소에 도찰(塗擦)하면 성행위 시간을 연장할 수 있다. 요음(要音) 보약으로 신문이 광고되는 약은 여사한 종류가 아닌가 한다. 고전에는 섬수 아편 사향(射香) 또는 목향(木香) 또는 침향(沈香) 또는 용뇌(龍腦) 등을 배합하여 사용하는 처방이 있다. 조양기(助陽氣)라 한 것은 여사한 의미에서이다.\n(宗爽)\n(註) 필자는 섬수를 주정에 희석하여 실에 침투 건조하여 보관하였다가 치통 환자에게 잠시 동안 입에 물게 하여 지통시킨 예가 있다.\n\n[치(治)] 발배(發背) 요창(療瘡) 일체 악종(惡腫) 일시진(一時珍)\n(註) 일체 염증성 질환에는 현재 의료계에서 사용하는 약품 중에서 최상위라 하겠다.\n\n| 이상 본초강목 |\n\n섬수(蟾酥) 신한(辛寒) 유대독(有大毒)\n[성분] 갑종 섬수 독소(부호타린)\n을종 섬수 독소(부호닌)\n기타 함유: 신상선(腎上腺) 소(素), 맥각(麥角) 알코올, 콜레스테롤, 아(芽)\n[약리] 동물 실험 보고\n섬수 독 1분(分)\n물 1만 배 용액\n관주(灌注) 묘심(蛙心) 즉 가심실 수축 증강\n물 1백만 배\n심장 긴장 상승 진폭 증대\n또 임상 실험 보고에 의하면\n강심 작용이고 또 축적 작용이 없으므로 연속 복용이 가능하여 「디기탈리스」보다 우수하며, 그 이뇨 작용도 강하다. 「디기탈리스」 휴약 기간에 본품을 사용할 수 있다.\n[공효] 거사기(去邪氣) 파견혈(破堅血) 옹종(癰腫) 음창(陰瘡)\n요악창(療惡瘡) 박견상(剝犬傷)\n파어혈(破瘀血) 옹종(癰腫) 악창(惡瘡) 요독(療毒)\n\n[응용] 강심(強心) 소생(固蘇) 제(劑)로 급성 열병 말기 심장 쇠약으로 허탈(虛說) 혼미 상태 시에 사향(射香) 수편(水片) 우각(牛角) 생강(牛薑) 등과 합용하여 자극 소생 작용이 있다. 또 전저(癲疽) 발배(發背) 요독(療毒) 일체 악창에 독이 있으면 강심 항독의 효가 있다. 만성 소화 불량, 소아 감적(疳積) 미수(瀰瘦), 장내 기생충 등에 사용 가능하다.\n[용량] 1리(厘)의 40분의 1 내지 20분의 1\n[금기] 급성 열병 초기 맥수(脈數) 유력자(有力者)는 기(忌)한다.\n| 중국약물학 |\n\n섬수(蟾酥)\n[성미] 감미온(甘辛溫)\n[성분] 갑종 섬수 독소(부호타린)\n을종 섬수 독소(부호닌)\n[약리] 「디기탈리스」적 작용이나 축적 작용이 없으므로 연속 복용 가능하고 「디기탈리스」보다 우수하다. 이뇨 작용도 강하여 「디기탈리스」 휴약기에 본품을 사용할 수 있다.\n[효용] (1) 강심(強心) 진통 지혈약으로 위통(胃痛) 복통(腹痛) 해수에 동반하는 제반 질환에 유효하다. 소아 두부 습진(濕疹) 이류(利乳) 도포하여 고약(膏藥) 제조, 저옹(疽癰) 비장 저(脾臟疽) 등에 사용한다. 건섬서(乾蟾稲) 소아 감병(疳病) 연골병(軟骨病)에 유효하다.\n[소량] 섬서(蟾稻) 1일량 0.009분 내지 0.02분\n섬피육(蟾皮肉) 1일량 2(3분)\n| 고쿠시약집성 |\n\n섬서(蟾稲) 독의 약리학적 연구\n1927년 1월 20일\n경성대학 요장환(廖章煥)\n[성분] 1. 경련 독(부호톡신) 「에테르」 가용\n2. 「디기탈리스」(부호톡신) 「수용성」\n[약리]\n1. 중독 증상은 동공 축소, 호흡 및 심장 마비를 수반한 중추성 마비\n2. 묘(蛙)의 심장에는 흥분기 없이 처음부터 마비됨. 말초 혈관은 수축함.\n3. 장관은 소량으로 흥분되고 다량으로는 마비됨.\n\n섬서(蟾稻) 혈액 중의 유독성 물질에 대하여\n1927년 9월 20일\n경성대학 요장환(廖章煥)\n1. 수용성\n종래의 섬서 독이라 하는 「부호티린」에 유사하여 독묘(毒蛙)에 대한 중독 증상은 동공 축소, 호흡 및 심장 마비되며 말초 운동 기능도 마비됨. 심장은 흥분기 없이 시초부터 마비되고 말초 혈관은 수축함.\n2. 「에테르」 가용성\n종래의 섬서 독이라 하는 「부호닌」과 「부호톡신」의 공용 작용에 유사함.\n중독 증상은 갑(甲)과 유사하나 묘(蛙)의 심장에는 「디기탈리스」와 동양의 작용이 있음.\n\n섬서(蟾稻) 독 중 「에테르」 가용성 물질에 대하여\n1926년 9월 20일\n경성대학 요장환(廖章煥)\n「중독 작용」\n청묘(青蛙)에 대한 작용은 동공 축소, 호흡·심장 장애 및 중추 신경을 침범함.\n백서(白鼠)는 호흡 장애, 경련(摺搦)으로 사망하고\n가토(家兎)는 호흡 장애, 혈압 상승\n청묘(青蛙)의 심장에는 「디기탈리스」양 작용, 말초 혈관 수축\n장관, 자궁에도 항진(亢奮) 작용이 있음.\n「에테르」 가용성을 「아세톤」에 의하여 침전된 미지(未知)의 물질의 작용은 전자와 상이한 점은 자궁에 대하여 항진 작용이 있고 심장에 대하여 「디기탈리스」 동양의 작용이 없음.\n\n섬서(蟾稻)의 약리 작용\n1930년 7월 20일\n동경대학 소림방인(小林芳人)\n근등(近藤), 정상(井上) 씨의 「부호티닌」은 심장에 대한 작용이 「디기탈리스」 배당체와 혹사(酷似)하여 묘심장에 인공 관주법에 의하면 백만 배 용액으로 긴장도(緊張度)가 현저하게 상승하고 진폭 증대, 박동 부정(搏動不整) 마침내 수축 상태로서 정지함.\n소죽(小竹) 씨 「부호킹」은 백색의 결정으로서 「부호타닌」보다 약함.\n소죽 씨 「부호킹」을 제거한 물질에 염산와스(鹽酸瓦斯)를 통하여 「부호닌고로이드」라는 물질을 만들었는데 이것은 더욱 강한 강심 작용이 있고 수축성 정지는 없었다. 즉 강심 작용이 강하고 독성은 구히(構히) 약하였다.\n\n섬서(蟾稻)의 약리 연구\n1943년 9월 20일\n동경대학 소림방인(小林方人)\n우황(牛黃) 1전 5분 또 1전, 석웅황(石雄黃) 1전, 진주(珍珠) 1전 5분, 섬수(蟾酥) 2분, 중국 산 대(臺)의 피부선에서 나오는 분비액을 건조하여 고형(固形)으로 한 것인데 세계적으로 명약인 육신환(六神丸)의 주 성분으로 하고 있다.\n분(分) 사향(射香) 1전, 수편(水片) 1전, 섬수(蟾酥) 1전\n우극세말(右極細末) 주대(酒代) 섬수 혼합 작환(作丸) 여개자대(如芥子大) 백\n초상(草霜) 위의(爲衣) 매복십환(每服十丸) 탕화개(湯化開) 서서(徐徐) 전하(煎下) 중자(重者) 재진(再進)\n분비액을 이(耳)의 상송(上送) 두흉부(頭胸部)의 배면(背面) 등에 다함.\n이들 압착(壓搾)하면 백색 점조한 액이 나옴. 이 액은\n(註) 본방은 세계적 명약으로서 중국·일본 등에서 매약으로 판매되어 있음.\n공기 중에서 신속히 건조되므로 전병형(煎餅形)으로 건조하여 약에 공급함.\n본방은 상기한 주치증 이외에도 소아 경열(驚熱) 청변(青便) 설사 갈증 등에 투여하여 첩효(捷效)를 거둔 것이 비일비재(非一非再)하다.\n기타 심장 쇠약, 졸도(卒倒) 등에도 기효(奇効)가 있다.\n섬수 중 주(主) 성분 「스테린」 유도체 「부호타린」은 저명한 심장 작용을 잘 알고 주로 심실에 작용하여 그 수축 및 확장을 증강시키고 박동 수량 다소 감소케 하며 관상 혈관을 확장케 함.\n다량 투여는 수축을 증가시키고 마침내 심실의 수축성 정지를 초래함.\n그 작용은 일과성(一過性)이며 이뇨 작용도 현저하다.\n\n섬수(蟾酥) 주(主) 제(劑)로 한 대표 처방\n고전에 기재된 섬수 주(主) 제(劑) 처방은 무수(無數) 수십 개에 달하나 그중에서 본초강목적 수록 범 섬수 주치 범위 이외의 사용 인(引)은 소위 만병통치(萬病通治)라 할 만한 대표적 처방을 천(擅) 기재하고자 한다.\n섬수 10전, 사향 2전, 주사(朱砂) 36전, 석웅황 26전, 마황(麻黃) 36전, 창출(蒼不) 30전, 정향(丁香) 6전, 감초(甘草) 24전, 대황(大黃) 60전, 천마(天麻) 36전\n세말(細末) 나미(糯米) 호(糊) 환(丸) 오자대(梧子大) 주사 위의(爲衣) 매삼환(每三丸) 교쇄(咬碎) 온차(溫茶) 하(下)\n차방(此方)의 변방(變方)으로 (평안만응환(平安萬應丸)의)\n육신환(六神丸)\n섬수 5전, 석웅황 10전, 주사 5전, 창출(蒼瓦) 10전, 사향 1전, 정향 3전, 우기(于己) 3전\n섬수 주화(酒化) 배합 봉선자대(鳳仙子大) 주사 위의 매칠환(每七丸) 음양(陰陽) 수(水) 하(下)\n우방(又方) (평안만응환의 변방)\n섬수 3전, 석웅황 4전, 주사 4전, 창출(蒼朮) 6전, 사향 1전, 정향 3전, 태향(太香) 3전, 백단향(白檀香) 3전, 항향(沆香) 2전, 금박(金箔) 300매\n세말(細末) 나미(糯米) 호(糊) 환(丸) 내자대(乃子大) 주사 위의 매칠환(每七丸) 냉다(冷茶) 하(下)\n차방(此方)의 응용 범위 망(亡) 변증(辨證) 방약합편(方藥合編) 증보부(增補部) 363번에 상세히 기록되어 있으므로 참고하시라.\n본방은 비교적 염가로 효과가 광범위할 뿐만 아니라 약력이 현저함.\n\n비룡탈명단(飛龍奪命丹)\n[치(治)] 사맥(痧脈) 징통(癥痛) 호란(霍亂) 전근(轉筋) 궐역(厥逆) 맥복(脈伏) 신혼(神昏) 위급(危急) 및 수온서(受溫暑) 학(瘧) 투예악음회(投穢惡陰晦) 제사(諸邪) 현훈(眩暈) 배창(抬脹) 독란(督亂) 혼광(昏狂) 혹 졸도(卒倒) 신강(身強) 유닉(遺溺) 불어(不語) 신열(身熱) 산담(痠痰) 사여중풍(死如中風) 혹 시증(時症) 역전환(逆轉) 신미(身迷) 광울(狂鬱) 소아 경간(驚癇) 각궁반장(角弓反張) 아치(牙齒) 긴급(緊急)\n우황(牛黃) 2분, 주사 2전, 용뇌(龍腦) 4분, 인중백(人中白) 8분, 월석(月石) 사향(射香) 진주(珍珠) 아타(牙它) 3분, 웅황(雄黃) 등심탄(燈心炭) 1전, 청대(青黛) 백행(白杏) 5분, 섬수(蟾酥) 은초(銀硝) 1분 5리, 금박 300매\n세말(細末) 소허(少許) 취비(吹鼻) 중자(重者) 재용(再用) 1분 개하(開水) 하(下)\n\n신효단(神効丹)\n상한(傷寒) 초기(初起) 악독(惡毒) 정창(疔瘡) 발배(發背) 일체 종독(腫毒) 전신(遍身) 양통(痒痛)\n상한 해수(咳嗽) 비루(鼻涕) 노구(勞嘔) 구해(久咳) 후폐(喉閉) 인종통(咽腫痛) 첩독(疊毒) 파상풍(破傷風) 유옹(乳癰) 유암(乳岩) 장옹(腸癰) 호란(霍亂) 전근(轉筋)\n섬수 1전, 경분(輕粉) 3분, 사향 2분, 유향(乳香) 3분, 몰약(沒藥) 3분, 주사 5분, 웅황 5분, 혈갈(血竭) 3분, 용뇌 5분\n섬수 주화(酒化) 위환(爲丸) 주사 위의(爲衣) 온주(溫煮) 대악(噁) 화하(化下)\n\n1-741\n「별\n법」\n\n[별도 표 기재]\n백황남이사반신연동구한마천대감정창주몰유혈경웅진주우사빙蟾홍수비단성두단하석선석행책황초향술사약향참분주황향편소\nI I I I I I I I I I I I I I 1 I I I I I 1 I I さ 五 五 이 이 이\n六 丸\nI I I I I I I I I I I I I I I 五 三 三 종 五 I I 五 이\n种 效 丹\n1 I I I I I I I I I I I I I 1 I I | 五 三 三 등 三 五 I I = 이\n梅花舌丹\n1 I I I I I I / I I I 금 층 三大c I I 1 I I I 1 증 I jor\n平安萬鷹丸\nI I I I I I I I I I I 究 [ 등 이 I I I 1 I I = さ 분 す 五 등 I I I F 긍\n奪命丹\nI 1 I I I I I 1 究 [ 등 이 I I I 1 I I = さ 분 す 五 등 I I I F 긍\n飛龍奪命丹\n僞 1 I 이 10 종 10 五 1 I 1 I I 1 I I I I 衣 1 五 I I ( I 1 1 I 五\n回生丹\nI I I I 긍 I I 1 I I I I I 1 I I I 1 三 증 긍 I 五 긍 I I 三 10 긍\n愈酥併\n1 I I 1 I 1 I I モ 긍 10 I I 1 I I I I to 긍 궁 to 五 증 1 I 五 五 등\n飛龍奪命サ\nI I I I I I I I I I I I I 1 I 종 I I I 1 I 긍 I I - I 홍 종 증 五\n飛龍奪命丹\n多 - I 1 I 1 I I 1 少 to I 긍 층 1 1 I 1 I 五 五 五 吉 F 긍 I I 字 I =\n返魂丹\n- I I I I 1 三 字 I 10 1 I I I I 1 등 I I 호호 I I 1 1 10\n献蟾丸\n- 多 I I 1 I 1 I I I I [ I I I 종 | 1 1 □□ I I 字 1 少\n保生簇子\n小豆 / I 五 I 1 1 1 I 許 1 1 I I / I I 1 I 1 1 I 1 I I 1 1 大\n酢療育\n少 I I 이 I 1 I I I I I 1 I I I I I I 10 I 1 字 이 1 I 五 五\n化毒丸\nI う 10 I 이 I I to I I I I I I I I I I I 1 1 I 1 1 1 1 1 1 养\n回瘡錠子\nI I I I I I 1 to I I 1 I I 1 등 101 8 1 88 I I 七 I ㅎ\n酥蟾丸\nI I 1 1 I 1 I I 1 I I I / I 1 1 등 등 1 등 1 1 표 五 등\n変命丹\nI I 1 I I I I I I 1 I / 1 증 이 이 I 이ㅎ I I 이 I ㅎ\n外科编駄方\nI I I 1 I I I I I 1 금 종 I | I 1 등 1 1 I I 종 1 五 표 표 풍\n羅氏牛黄丸\n1 I I 이 I I 1 1 1 1 I I I I 1 1 호 1 I 1 표 I 이\n\n梅花熱舌丹\n-筆消\n勝金丹\n\n蜂蛇亂京胡沈丁藤熊羚薄川白白白川仙全細獨款寒白青硼斑蝶人牙灯月青銀白鷺\n退黄力羊付花干山冬食丁桑中心\n房皮髮墨蓮香子黃膽角荷烏子已鹽甲退虫辛活花豹香皮砂猫麴白皂炭石燃硝籌籌\n\n납서(蠟稲) 3전, 유향(乳香) 몰약(沒藥) 백영사(白靈砂) 고행(枯杏) 용뇌(龍腦) 주사(朱砂) 각 5분, 석웅황(石雄黃) 3전\n세말(細末) 납서(蠟稲) 주화(酒化) 위환(爲丸) 녹두대(綠豆大) 매삼구구(每三九九) 구이차(口二次)\n본방은 납서(蠟稲) 주제방(主劑方) 30여 종을 참고하여 가급적 고가 약인 우황(牛黃) 사향(射香)을 쓰지 않고 처방하여 임상에 실험한 즉 지금까지 유효 병증은 일체 종독(腫毒) 즉 인후증(咽喉症) 유종(乳腫) 유암(乳岩) 이하선염(耳下腺炎) 두통 등과 기타 요양(療癢) 소양성(搔痒性) 피부병에 유효하였으며 앞으로는 간종대(肝腫大) 늑막염(肋膜炎) 복막염(腹膜炎)에 실험할 예정이다. 이방으로 신경통에 기효를 지은 예가 수례 있으나 아직 통계를 얻을 만한 숫자에는 미달이다. 물론 이방에 사향 3·5분 가용하면 일층 속효를 얻을 수 있다.\n다음 납서(蠟稲) 주제방 수십 종을 예거(例舉)하여 참고에 제공하고자 한다.\n※ 별도 표 게재\n\n결론\n이상 제시한 바와 같이 납서(蠟稲)의 응용 범위는 지극히 광범위한 것을 알 수 있다. 특히 악성 화농증에 있어서는 임상 경험상 그 효과가 「페니실린」보다 수 배의 위효(偉効)를 발휘한다. 염증종성 질환에 「페니실린」은 화농은 방지되나 단시일 내에 완전 소실되는 예는 극히 드물다. 그러나 납서제는 투약 2·3차로 완전히 소염 치유되는 바로 미루어 강력한 살균 작용도 겸한 듯하다.\n즉 이하선염이나 인후 종통(腫痛) 유종(乳腫) 등에 총주탕(葱酒湯)으로 함하(含下)하고 취한(取汗) 1차 번이면 8·9할이 감소 소멸이다. 뿐만 아니라 하등의 부작용이나 후유증이 없다. 다만 담서(膽酥)의 과량 복용은 구토를 촉진하므로 적량을 사용하면 된다.\n필자가 납서(蠟稲) 주제방 치효의 통계를 수집한 지 4년에 불과하므로 광범위한 수집은 되지 못했으나 현재까지의 치유된 증상은 대략 다음과 같다. 여기 사용된 주방은 보생정(保生錠)임을 말하여\n염증성 질환 일체 즉 발제(髮際) 인후염(咽喉炎) 구창(口瘡) 이하선염(耳下腺炎) 옹진(癰疹) 유종(乳腫) 두통(頭痛) 소아 태독(胎毒) 단독(丹毒) 등이며 기타 습진(濕疹) 소양성 피부병, 관절염(關節炎), 열성 늑막염(熱性肋膜炎), 위표통(胃脬痛) 현전(痃癲) 충교상(虫咬傷) 등 무류(無類)의 저효(著効)를 거두었다.\n앞으로 추시(追試) 대상 증후는 비장 종대(脾臟腫大), 복막염(腹膜炎), 토사(吐瀉) 호란(霍亂) 폐렴(肺炎) 장내 기생충(腸內寄生虫) 해수(咳嗽) 병기 질환(併起疾患) 장옹(腸癰) 등이다.\n차 주방(此主劑方)을 투여함에 있어 고전에는 소아 만경풍(慢驚風), 산후 암증(癌症), 기혈 허탈자(氣血虛脫者)는 금기로 되어 있는 반면에 시일인(時逸人)의 약물학에는 상한 초기 맥수 유력자를 금하라고 하였으며 열성병 말기에 심장 쇠약하고 기혈 허탈하여 혼미 상태일 때 사향(射香) 우황(牛黃) 서각(犀角) 용뇌(龍腦) 등을 배합하여 사용하라고 하였는데 이것은 고전과 정반대의 이론이므로 앞으로 기회 있는 대로 추시하려 한다. (끝)\n\n◇ 필자—마포구 마포동 169\n◇ 필자—마포구 마포동 169\n보원국(保元局) 한의원장 ◇\n○ 혹자가 가로되 오자(吾子)의 말에 말하되 귀는 천시를 청하고 눈은 세회(世會)를 시함은 가하나 코가 어찌하여 인륜을 후(嗅)하고 입이 어찌 지방을 미(味)하느냐 가로되 인륜에 처하여 사람의 외표를 찰하고 각 인재행(人才行)의 현불(賢不) 홀(惚) 탐(探)하는 것이 곧 후(嗅)함이 아니냐 또 지방에 있어서 균일하게 각처 인민 생활의 지리(地利)를 균관(均管)함이 곧 미(味)가 아니냐\n이 장은 천시를 청하고 세회를 시하고 인륜을 후하고 지방을 미하는 의의(意義)를 혹문(或問)으로써 밝힌 것이다.\n○ 그 마음을 존(存)한 자는 그 마음을 책(責)하는 것이니 간(干)이나 만(萬)이나 되는 자가 어찌 살면서 문득 스스로 이르겠느냐\n이 장은 마음을 연(煉)하여 영대(靈臺)를 밝히고 영대를 통철(洞徹)하며 성령(性靈)을 투시(透視)함을 밝힌 것이다.\n팔(八) 서울 서대문구 삼전(三田) 한의원장 V\n서울특별시장 한의사회원에게 알리는 말씀\n하시는 회원께서는 본회 사무실이나 수금(收金) 직원에게 신청하시기 바랍니다\n가격 50원\n서울특별시장 한의사회장 백"
+ },
+ "summary": "1965년 대한한의학회지에 게재된 이 논문은 항생제 페니실린의 부작용과 효능 감소를 지적하며, 한방 약재인 섬수(蟾酥, 두꺼비 분비물 건조물)가 페니실린보다 수 배 뛰어난 항균·항염 효과를 보인다고 주장한다. 저자는 4~5년간의 임상 경험을 바탕으로 섬수의 채취법, 약리 성분(부호타린·부호닌 등), 강심·이뇨 작용, 각종 염증성 질환 및 피부병·종양에 대한 치료 사례를 제시하고, 육신환·비룡탈명단·신효단 등 섬수를 주재료로 한 대표 처방들을 소개한다. 특히 악성 화농증과 이하선염·인후염·유종 등에서 섬수 제제가 페니실린보다 빠르고 부작용 없이 효과를 보였다고 보고하며, 고전 금기와 현대 약물학의 상반된 적응증 문제를 향후 추가 연구 과제로 남긴다. 말미에는 한의사회 공지 및 한문 경전 해설이 부록으로 실려 있다.",
+ "scripts": {
+  "podcast_title": "1960년대 한의학회지 구논문 산책",
+  "narration": "1965년 대한한의학회지에 실린 한 편의 논문이 있습니다. 제목은 섬수에 대한 고찰입니다. 저자는 페니실린 같은 항생제가 널리 쓰이던 시대에 그 부작용과 효능 감소를 우려하며, 한방 약재인 섬수에서 대안을 찾고자 했습니다. 섬수는 두꺼비 피부에서 나오는 흰 액체를 모아 말린 것으로, 저자는 사 년에서 다섯 해 동안 직접 임상 경험을 쌓았습니다. 그 결과 먹는 약으로 써도 부작용이 없고 페니실린보다 약효가 몇 배 뛰어나다고 주장합니다. 섬수의 성분은 부호타린과 부호닌 등으로 나뉘며, 동물 실험에서는 심장을 강하게 하고 이뇨 작용도 보여 디기탈리스보다 낫다는 기록이 있습니다. 고전에는 섬수를 아편이나 사향, 용뇌와 함께 쓰는 처방이 있었고, 저자는 이를 바탕으로 육신환, 비룡탈명단, 신효단 같은 대표 처방을 소개합니다. 특히 악성 화농증이나 이하선염, 인후염, 유종 같은 염증성 질환에서 섬수 제제가 페니실린보다 빠르게 가라앉고 부작용도 없었다고 보고합니다. 다만 급성 열병 초기에 맥이 빠르고 강한 경우에는 쓰지 말라고 했고, 고전과 현대 약물학의 적응증이 서로 달라 앞으로 더 연구할 과제로 남겼습니다. 이 논문은 섬수의 채취법과 약리, 여러 처방, 그리고 실제 치료 사례를 두루 담고 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1965년 대한한의학회지에 실린 섬수에 대한 고찰이라는 논문을 함께 살펴보려고 합니다. 먼저 이 논문이 쓰인 시대 배경부터 들어볼까요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 당시는 페니실린이 의료계에서 가장 널리 쓰이는 항생제였습니다. 그런데 저자는 페니실린이 빈발하는 부작용과 점차 효능이 줄어드는 문제를 지적하며, 이미 사양길에 접어드는 느낌을 받는다고 썼습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자는 이 섬수를 실제로 환자들에게 써 보았다고요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 저자는 사 년에서 다섯 해 동안 임상 실험을 했고, 먹는 약으로 써도 부작용이 없으며 페니실린보다 약효가 몇 배 뛰어나다고 주장합니다. 특히 악성 화농증에서 투약 두세 번 만에 완전히 가라앉는 경우가 많았다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "페니실린과 비교하면 어떤 점이 달랐다고 하나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "페니실린은 화농을 막아주지만 짧은 시간 안에 완전히 사라지는 예는 매우 드물다고 했습니다. 반면 섬수 제제는 투약 몇 번으로 소염과 치유가 이루어지고, 이하선염이나 인후 종통, 유종 같은 질환에서는 총주탕으로 함하하고 한 번 땀을 내면 팔구 할이 줄어든다고 보고했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "강심 작용이라면 디기탈리스와 비교가 될 것 같은데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "그렇습니다. 저자는 섬수가 디기탈리스처럼 강심 작용을 하지만 축적 작용이 없어서 연속 복용이 가능하고, 오히려 디기탈리스보다 우수하다고 썼습니다. 이뇨 작용도 강해서 디기탈리스 휴약 기간에 쓸 수 있다고도 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자는 이런 처방들을 직접 써 보고 어떤 결론을 내렸나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 섬수의 응용 범위가 매우 넓다고 정리했습니다. 특히 악성 화농증에서 페니실린보다 몇 배의 효과를 보였고, 염증 종성 질환에서도 빠르고 부작용 없이 효과를 냈다고 했습니다. 다만 담서의 과량은 구토를 일으킬 수 있으니 적량을 쓰라고 덧붙였습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기 잘 들었습니다. 1960년대 한의학자가 항생제의 한계를 보며 섬수라는 약재에서 가능성을 찾으려 했던 시도가 인상적이네요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 섬수의 채취법과 약리, 여러 처방, 그리고 실제 치료 사례를 한 편에 담은 논문이었습니다. 고전과 당대 약물학이 엇갈리는 지점을 연구 과제로 남긴 점도 흥미롭습니다. 오늘은 여기까지 하겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1965년 대한한의학회지에 실린 섬수에 대한 고찰이라는 논문을 함께 살펴보려고 합니다. 먼저 이 논문이 쓰인 시대 배경부터 들어볼까요.\n\n전문가: 네. 당시는 페니실린이 의료계에서 가장 널리 쓰이는 항생제였습니다. 그런데 저자는 페니실린이 빈발하는 부작용과 점차 효능이 줄어드는 문제를 지적하며, 이미 사양길에 접어드는 느낌을 받는다고 썼습니다.\n\n진행자: 저자는 이 섬수를 실제로 환자들에게 써 보았다고요.\n\n전문가: 네. 저자는 사 년에서 다섯 해 동안 임상 실험을 했고, 먹는 약으로 써도 부작용이 없으며 페니실린보다 약효가 몇 배 뛰어나다고 주장합니다. 특히 악성 화농증에서 투약 두세 번 만에 완전히 가라앉는 경우가 많았다고 합니다.\n\n진행자: 페니실린과 비교하면 어떤 점이 달랐다고 하나요.\n\n전문가: 페니실린은 화농을 막아주지만 짧은 시간 안에 완전히 사라지는 예는 매우 드물다고 했습니다. 반면 섬수 제제는 투약 몇 번으로 소염과 치유가 이루어지고, 이하선염이나 인후 종통, 유종 같은 질환에서는 총주탕으로 함하하고 한 번 땀을 내면 팔구 할이 줄어든다고 보고했습니다.\n\n진행자: 강심 작용이라면 디기탈리스와 비교가 될 것 같은데요.\n\n전문가: 그렇습니다. 저자는 섬수가 디기탈리스처럼 강심 작용을 하지만 축적 작용이 없어서 연속 복용이 가능하고, 오히려 디기탈리스보다 우수하다고 썼습니다. 이뇨 작용도 강해서 디기탈리스 휴약 기간에 쓸 수 있다고도 했습니다.\n\n진행자: 저자는 이런 처방들을 직접 써 보고 어떤 결론을 내렸나요.\n\n전문가: 저자는 섬수의 응용 범위가 매우 넓다고 정리했습니다. 특히 악성 화농증에서 페니실린보다 몇 배의 효과를 보였고, 염증 종성 질환에서도 빠르고 부작용 없이 효과를 냈다고 했습니다. 다만 담서의 과량은 구토를 일으킬 수 있으니 적량을 쓰라고 덧붙였습니다.\n\n진행자: 오늘 이야기 잘 들었습니다. 1960년대 한의학자가 항생제의 한계를 보며 섬수라는 약재에서 가능성을 찾으려 했던 시도가 인상적이네요.\n\n전문가: 네. 섬수의 채취법과 약리, 여러 처방, 그리고 실제 치료 사례를 한 편에 담은 논문이었습니다. 고전과 당대 약물학이 엇갈리는 지점을 연구 과제로 남긴 점도 흥미롭습니다. 오늘은 여기까지 하겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_4_327_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 89.54,
+   "bytes": 537501,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_4_327_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 12,
+   "gap_sec": 0.35,
+   "duration_sec": 161.54,
+   "bytes": 969501,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "綠으로",
+   "corrected": "綠으로",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "廣範圍하기",
+   "corrected": "廣範圍하게",
+   "reason": "문맥상 '하게'가 자연스러움"
+  },
+  {
+   "ocr": "斜陽의感다지들게한다",
+   "corrected": "斜陽의感다지들게한다",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "抗生性을保有한薬初이",
+   "corrected": "抗生性을保有한薬初이",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "經口的投藥으로",
+   "corrected": "經口的投藥으로",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "二藥効에",
+   "corrected": "二藥効에",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "藥物學諸書의記錄을",
+   "corrected": "藥物學諸書의記錄을",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "臨床例言記錄",
+   "corrected": "臨床例言記錄",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "採取方法は",
+   "corrected": "採取方法은",
+   "reason": "국한문 문맥상 '은'이 적절"
+  },
+  {
+   "ocr": "刺載하여",
+   "corrected": "刺載하여",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "素素를",
+   "corrected": "素素를",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "韓國産蟾",
+   "corrected": "韓國産蟾",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "蛞蝓는",
+   "corrected": "蛞蝓는",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "中國南方産은",
+   "corrected": "中國南方産은",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "專門的으 로",
+   "corrected": "專門的으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "큰二릇에",
+   "corrected": "큰二릇에",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "蠟蛞蝓適當數投入한",
+   "corrected": "蠟蛞蝓適當數投入한",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "皂角煮汁의刺戟으로分泌物",
+   "corrected": "皂角煮汁의刺戟으로分泌物",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "자기로 덮어두면皂角煮汁의刺戟으로分泌物",
+   "corrected": "을多量排出한다。이것을收集하여澱粉을適",
+   "reason": "중복·오류 문장 제거 및 문맥 복원"
+  },
+  {
+   "ocr": "蟾酥甘辛温有毒",
+   "corrected": "蟾酥甘辛溫有毒",
+   "reason": "'温'은 '溫'의 이체/오기로 보아 교정"
+  },
+  {
+   "ocr": "吳茱萸苗汁調摩腰眼及",
+   "corrected": "吳茱萸苗汁調摩腰眼及",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "陰囊治腰腎冷並助陽氣",
+   "corrected": "陰囊治腰腎冷並助陽氣",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "性行爲時間を",
+   "corrected": "性行爲時間を",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "요음寶藥으로",
+   "corrected": "요음寶藥으로",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "新聞이廣告되는藥은",
+   "corrected": "新聞이廣告되는藥은",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "蟾酥阿片射香又は木香又",
+   "corrected": "蟾酥阿片射香또는木香또는",
+   "reason": "일본어 '又は'를 국한문 문맥에 맞춰 '또는'으로 교정"
+  },
+  {
+   "ocr": "은沈香또는龍腦등을",
+   "corrected": "은沈香또는龍腦등을",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "如斯한 意味에서",
+   "corrected": "如斯한 意味에서",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "에서",
+   "corrected": "에서",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "糸애",
+   "corrected": "糸에",
+   "reason": "'애'는 '에'의 오기로 판단"
+  },
+  {
+   "ocr": "欧合케하여",
+   "corrected": "欧合케하여",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "發背 疗瘡一切惡腫一時珍",
+   "corrected": "發背 療瘡一切惡腫一時珍",
+   "reason": "'疗'를 '療'로 교정"
+  },
+  {
+   "ocr": "使用하는藥品中에서",
+   "corrected": "使用하는藥品中에서",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "蟾酥 辛寒有大毒",
+   "corrected": "蟾酥 辛寒有大毒",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "其他並含腎上腺素麥角醇胆固醇芽",
+   "corrected": "其他並含腎上腺素麥角醇胆固醇芽",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "〔藥理〕動實物驗報告",
+   "corrected": "〔藥理〕動物實驗報告",
+   "reason": "'動實物驗'은 '動物實驗'의 오기로 판단"
+  },
+  {
+   "ocr": "蟾酥毒一分",
+   "corrected": "蟾酥毒一分",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "水 一萬倍 溶液",
+   "corrected": "水 一萬倍 溶液",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "灌注蛙心即可見心室收縮增強",
+   "corrected": "灌注蛙心即可見心室收縮增強",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "心臟緊張上昇振幅增大",
+   "corrected": "心臟緊張上昇振幅增大",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "強心作用而且無蓄積作用故可連續服用較",
+   "corrected": "強心作用而且無蓄積作用故可連續服用較",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "「티기다리스」爲優其利尿作用亦強「디기다리",
+   "corrected": "「디기탈리스」爲優其利尿作用亦強「디기탈",
+   "reason": "약물명 '디기탈리스'로 교정 및 중복·오류 제거"
+  },
+  {
+   "ocr": "스[休藥期間可使用本品",
+   "corrected": "리스」休藥期間可使用本品",
+   "reason": "괄호·약물명 정리 및 문맥 복원"
+  },
+  {
+   "ocr": "剝犬傷",
+   "corrected": "剝犬傷",
+   "reason": "원문 유지(판독 가능)"
+  },
+  {
+   "ocr": "虛說",
+   "corrected": "虛脫",
+   "reason": "한의학 문맥상 '허탈'이 타당함"
+  },
+  {
+   "ocr": "療毒",
+   "corrected": "療毒",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "蟬酥",
+   "corrected": "蟾酥",
+   "reason": "제목 및 본문 맥락상 '蟾酥'가 타당함"
+  },
+  {
+   "ocr": "蟾稲毒素",
+   "corrected": "蟾酥毒素",
+   "reason": "성분명 일관성 및 한자 표기 교정"
+  },
+  {
+   "ocr": "利尿作用",
+   "corrected": "利尿作用",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "咳嗽併伴",
+   "corrected": "咳嗽 併伴",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "貼疽癰",
+   "corrected": "貼疽癰",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "乾蟾稲治",
+   "corrected": "乾蟾酥治",
+   "reason": "약재명 일관성 교정"
+  },
+  {
+   "ocr": "0、00九分",
+   "corrected": "0.00九分",
+   "reason": "소수점 표기 교정"
+  },
+  {
+   "ocr": "0、0 二分",
+   "corrected": "0.0 二分",
+   "reason": "소수점 표기 교정"
+  },
+  {
+   "ocr": "二(三分",
+   "corrected": "二(三分)",
+   "reason": "괄호 닫힘 교정"
+  },
+  {
+   "ocr": "古守市藥集成",
+   "corrected": "古書市藥集成",
+   "reason": "서명 추정 교정"
+  },
+  {
+   "ocr": "痙攣毒(부호톡신)「에-텔」可",
+   "corrected": "痙攣毒(부호톡신)「에-텔」可溶",
+   "reason": "뒷부분 절단 추정 교정"
+  },
+  {
+   "ocr": "二、「디기다리스」(부호톡신)「水溶",
+   "corrected": "二、「디기다리스」(부호톡신)「水溶性」",
+   "reason": "뒷부분 절단 추정 교정"
+  },
+  {
+   "ocr": "膽孔縮少/呼吸及心臟麻痺",
+   "corrected": "膽孔縮少、呼吸及心臟麻痺",
+   "reason": "구분 기호 교정"
+  },
+  {
+   "ocr": "多量으로 는",
+   "corrected": "多量으로는",
+   "reason": "조사 누락 교정"
+  },
+  {
+   "ocr": "從來의 蟾稻毒이라고하는「부호티린」",
+   "corrected": "從來의 蟾酥毒이라고하는「부호티린」",
+   "reason": "약재명 일관성 교정"
+  },
+  {
+   "ocr": "瞳孔縮少呼吸及心臟麻痺되며",
+   "corrected": "瞳孔縮少、呼吸及心臟麻痺되며",
+   "reason": "구분 기호 교정"
+  },
+  {
+   "ocr": "始初부터",
+   "corrected": "始初부터",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "「부호닌」과「부호 톡신」",
+   "corrected": "「부호닌」과「부호톡신」",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "中毒症状은 甲과 類似하나",
+   "corrected": "中毒症狀은 甲과 類似하나",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "心臟障 害及中樞神經을",
+   "corrected": "心臟障碍及中樞神經을",
+   "reason": "띄어쓰기 및 한자 교정"
+  },
+  {
+   "ocr": "摺搦으로",
+   "corrected": "摺搦으로",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "家兎は",
+   "corrected": "家兎는",
+   "reason": "일본어 조사 한글화 교정"
+  },
+  {
+   "ocr": "青蛙의 心臟에는「디기다리스」樣作用",
+   "corrected": "青蛙의 心臟에는「디기다리스」樣作用",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "沈澱 된",
+   "corrected": "沈澱된",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "相異한 點은",
+   "corrected": "相異한 點은",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "小林芳人",
+   "corrected": "小林芳人",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "近藤、井上氏의「부호티닌」",
+   "corrected": "近藤、井上氏의「부호티닌」",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "蛙心臟에 人工灌注法에 依하면",
+   "corrected": "蛙心臟에 人工灌注法에 依하면",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "緊張度暑",
+   "corrected": "緊張度數",
+   "reason": "한자 오기 교정 추정"
+  },
+  {
+   "ocr": "搏動不整",
+   "corrected": "搏動不整",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "乃終에는",
+   "corrected": "乃終에는",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "小竹氏「부호킹」은",
+   "corrected": "小竹氏「부호킹」은",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "「부 호타닌보다",
+   "corrected": "「부호타닌」보다",
+   "reason": "띄어쓰기 및 괄호 교정"
+  },
+  {
+   "ocr": "鹽酸瓦斯를",
+   "corrected": "鹽酸瓦斯를",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "「부호닌고로이드」",
+   "corrected": "「부호닌고로이드」",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "收 縮性靜止는",
+   "corrected": "收縮性靜止는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "毒 性是 構히",
+   "corrected": "毒性은 構히",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "一九四三年九月二十日",
+   "corrected": "一九四三年九月二十日",
+   "reason": "원문 유지, 판독 명확"
+  },
+  {
+   "ocr": "蟾?",
+   "corrected": "蟾酥",
+   "reason": "문맥상 '蟾酥'로 판독"
+  },
+  {
+   "ocr": "安 貞 ?",
+   "corrected": "安 貞 ?",
+   "reason": "저자명 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "分叉錢",
+   "corrected": "分叉錢",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "世界的으",
+   "corrected": "世界的으로",
+   "reason": "조사 누락 교정"
+  },
+  {
+   "ocr": "泌液을耳의上送頭胸部의背面等に多함。",
+   "corrected": "泌液을耳의上送頭胸部의背面等に多함。",
+   "reason": "문장 구조 불명, 원문 유지"
+  },
+  {
+   "ocr": "蓑皮腺",
+   "corrected": "蟾皮腺",
+   "reason": "문맥상 '蟾皮腺'으로 교정"
+  },
+  {
+   "ocr": "화스트",
+   "corrected": "화스트",
+   "reason": "인명 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "부호타린",
+   "corrected": "부호타린",
+   "reason": "약리명 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "디기타리스",
+   "corrected": "디기타리스",
+   "reason": "식물명 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "蟾稻中斗",
+   "corrected": "蟾酥中斗",
+   "reason": "문맥상 '蟾酥中斗'로 교정"
+  },
+  {
+   "ocr": "스테린",
+   "corrected": "스테린",
+   "reason": "화학명 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "용차여",
+   "corrected": "作用차여",
+   "reason": "문맥상 '作用차여'로 교정"
+  },
+  {
+   "ocr": "莎藥蟾酥丸",
+   "corrected": "莎藥蟾酥丸",
+   "reason": "처방명, 원문 유지"
+  },
+  {
+   "ocr": "蟾稻一〇錢",
+   "corrected": "蟾酥一〇錢",
+   "reason": "문맥상 '蟾酥'로 교정"
+  },
+  {
+   "ocr": "蒼不三〇錢",
+   "corrected": "蒼朮三〇錢",
+   "reason": "약재명 '蒼朮'로 교정"
+  },
+  {
+   "ocr": "呎恒記載",
+   "corrected": "恒記載",
+   "reason": "불필요 문자 제거"
+  },
+  {
+   "ocr": "蒼瓦一〇",
+   "corrected": "蒼朮一〇",
+   "reason": "약재명 '蒼朮'로 교정"
+  },
+  {
+   "ocr": "于己三錢",
+   "corrected": "于己三錢",
+   "reason": "약재명 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "陰陽水下",
+   "corrected": "陰陽水下",
+   "reason": "문맥상 '陰陽水下'로 교정"
+  },
+  {
+   "ocr": "亡辨證",
+   "corrected": "亡辨證",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "參考하시암",
+   "corrected": "參考하시압",
+   "reason": "문맥상 '參考하시압'으로 교정"
+  },
+  {
+   "ocr": "廉價로効果",
+   "corrected": "廉價로效果",
+   "reason": "한자 교정"
+  },
+  {
+   "ocr": "廣範圍할문아니",
+   "corrected": "廣範圍할뿐아니라",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "抬脹督亂",
+   "corrected": "抬脹督亂",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "牙齲",
+   "corrected": "牙齲",
+   "reason": "치과용어, 원문 유지"
+  },
+  {
+   "ocr": "人中白",
+   "corrected": "人中白",
+   "reason": "약재명, 원문 유지"
+  },
+  {
+   "ocr": "月石射香",
+   "corrected": "月石射香",
+   "reason": "약재명, 원문 유지"
+  },
+  {
+   "ocr": "牙它",
+   "corrected": "牙它",
+   "reason": "약재명 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "灯心炭",
+   "corrected": "灯心炭",
+   "reason": "약재명, 원문 유지"
+  },
+  {
+   "ocr": "白杏",
+   "corrected": "白杏",
+   "reason": "약재명, 원문 유지"
+  },
+  {
+   "ocr": "銀硝",
+   "corrected": "銀硝",
+   "reason": "약재명, 원문 유지"
+  },
+  {
+   "ocr": "一分五厘",
+   "corrected": "一分五厘",
+   "reason": "분량 단위, 원문 유지"
+  },
+  {
+   "ocr": "疊毒",
+   "corrected": "疊毒",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "輕粉",
+   "corrected": "輕粉",
+   "reason": "약재명, 원문 유지"
+  },
+  {
+   "ocr": "大噁化下",
+   "corrected": "大噁化下",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "三大c",
+   "corrected": "三大字",
+   "reason": "문맥상 '三大字'로 판독됨"
+  },
+  {
+   "ocr": "jor",
+   "corrected": "丸",
+   "reason": "문맥상 '丸'으로 판독됨"
+  },
+  {
+   "ocr": "梅花舌丹",
+   "corrected": "梅花熱丹",
+   "reason": "뒤에 '梅花熱舌丹'이 나오므로 '梅花熱丹'으로 교정"
+  },
+  {
+   "ocr": "飛龍奪命サ",
+   "corrected": "飛龍奪命丹",
+   "reason": "한자 '丹'의 오독으로 보임"
+  },
+  {
+   "ocr": "愈 酥 併",
+   "corrected": "愈 酥 丸",
+   "reason": "문맥상 '丸'으로 교정"
+  },
+  {
+   "ocr": "酢 療 育",
+   "corrected": "酢 療 丸",
+   "reason": "문맥상 '丸'으로 교정"
+  },
+  {
+   "ocr": "回瘡錠子",
+   "corrected": "回瘡錠子",
+   "reason": "판독 유지, 확인 필요"
+  },
+  {
+   "ocr": "変 命 丹",
+   "corrected": "變 命 丹",
+   "reason": "한자 '變'의 간체/약체 가능성"
+  },
+  {
+   "ocr": "外科编 駄方",
+   "corrected": "外科編 駄方",
+   "reason": "'编'은 '編'의 이체자/오독 가능성"
+  },
+  {
+   "ocr": "梅花熱舌丹",
+   "corrected": "梅花熱丹",
+   "reason": "'舌'이 중복 삽입되었을 가능성"
+  },
+  {
+   "ocr": "- 筆 消",
+   "corrected": "筆 消",
+   "reason": "앞 '-'는 표식/구분선일 가능성"
+  },
+  {
+   "ocr": "献 蟾 丸",
+   "corrected": "獻 蟾 丸",
+   "reason": "'献'은 '獻'의 간체/약체 가능성"
+  },
+  {
+   "ocr": "保生簇子",
+   "corrected": "保生簇子",
+   "reason": "판독 유지, 확인 필요"
+  },
+  {
+   "ocr": "蜂蛇亂京胡沈丁藤熊羚薄川白白白川仙全細獨款寒白青硼斑蝶人牙灯月青銀白鷺",
+   "corrected": "蜂蛇亂京胡沈丁藤熊羚薄川白白白川仙全細獨款寒白青硼斑蝶人牙燈月青銀白鷺",
+   "reason": "'灯'을 '燈'으로 교정"
+  },
+  {
+   "ocr": "退 黄 力 羊 付花干山 冬食丁桑 中心",
+   "corrected": "退 黃 力 羊 付花干山 冬食丁桑 中心",
+   "reason": "'黄'을 '黃'으로 교정"
+  },
+  {
+   "ocr": "房皮髮墨蓮香子黃膽角荷烏子已鹽甲退虫辛活花豹香皮砂猫麴白皂炭石燃硝籌籌",
+   "corrected": "房皮髮墨蓮香子黃膽角荷烏子已鹽甲退蟲辛活花豹香皮砂猫麴白皂炭石燃硝籌籌",
+   "reason": "'虫'을 '蟲'으로 교정"
+  },
+  {
+   "ocr": "蠟稲",
+   "corrected": "蠟仁",
+   "reason": "한의학 처방명으로 '蠟仁'이 타당함"
+  },
+  {
+   "ocr": "白靈砂",
+   "corrected": "白礬砂",
+   "reason": "한의학 약재명으로 '白礬砂'가 타당함"
+  },
+  {
+   "ocr": "枯杏",
+   "corrected": "枯杏仁",
+   "reason": "약재명 '杏仁'의 오기로 보임"
+  },
+  {
+   "ocr": "石雄黃",
+   "corrected": "石雄黃",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "綠豆大",
+   "corrected": "綠豆大",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "三<五分",
+   "corrected": "三五分",
+   "reason": "기호 '<'는 OCR 오류로 추정"
+  },
+  {
+   "ocr": "지둔",
+   "corrected": "지둔",
+   "reason": "원문 유지, '지둔'의 의미 불명확"
+  },
+  {
+   "ocr": "페니시 린",
+   "corrected": "페니실린",
+   "reason": "약물명 '페니실린'의 띄어쓰기 오류"
+  },
+  {
+   "ocr": "페니시린",
+   "corrected": "페니실린",
+   "reason": "약물명 표기 통일"
+  },
+  {
+   "ocr": "드르다",
+   "corrected": "드물다",
+   "reason": "문맥상 '드물다'가 타당함"
+  },
+  {
+   "ocr": "二一三次",
+   "corrected": "二三次",
+   "reason": "숫자 표기 오류로 추정"
+  },
+  {
+   "ocr": "이번",
+   "corrected": "以後",
+   "reason": "문맥상 '以後'가 타당함"
+  },
+  {
+   "ocr": "八·九割",
+   "corrected": "八九割",
+   "reason": "구분 기호 오류 가능성"
+  },
+  {
+   "ocr": "膽酥",
+   "corrected": "膽酥",
+   "reason": "원문 유지, 약재명 확인 필요"
+  },
+  {
+   "ocr": "胃脬痛",
+   "corrected": "胃脬痛",
+   "reason": "원문 유지, '胃脬'는 '胃脘' 가능성"
+  },
+  {
+   "ocr": "痃癲",
+   "corrected": "痃癲",
+   "reason": "원문 유지, 병증명 확인 필요"
+  },
+  {
+   "ocr": "걷우었다",
+   "corrected": "걷우었다",
+   "reason": "원문 유지, '걷다'의 활용형"
+  },
+  {
+   "ocr": "吐瀉霍亂",
+   "corrected": "吐瀉霍亂",
+   "reason": "원문 유지, 병증명"
+  },
+  {
+   "ocr": "腸内寄生虫",
+   "corrected": "腸内寄生虫",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "咳嗽併起",
+   "corrected": "咳嗽併起",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腸癰",
+   "corrected": "腸癰",
+   "reason": "원문 유지, 병증명"
+  },
+  {
+   "ocr": "慢驚風",
+   "corrected": "慢驚風",
+   "reason": "원문 유지, 병증명"
+  },
+  {
+   "ocr": "產後癌症",
+   "corrected": "產後癌症",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "時逸人",
+   "corrected": "時逸人",
+   "reason": "원문 유지, 인명 또는 서명 확인 필요"
+  },
+  {
+   "ocr": "傷寒初起",
+   "corrected": "傷寒初起",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "脈數有力",
+   "corrected": "脈數有力",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "犀角",
+   "corrected": "犀角",
+   "reason": "원문 유지, 약재명"
+  },
+  {
+   "ocr": "正反對",
+   "corrected": "正反對",
+   "reason": "원문 유지, '正反對'는 '正反面' 가능성"
+  },
+  {
+   "ocr": "機會",
+   "corrected": "機會",
+   "reason": "원문 유지, '機會'는 '機會' 표기"
+  },
+  {
+   "ocr": "保元局",
+   "corrected": "保元局",
+   "reason": "원문 유지, 기관명 확인 필요"
+  },
+  {
+   "ocr": "或이가로되",
+   "corrected": "或이가로되",
+   "reason": "원문 유지, 고전 문투"
+  },
+  {
+   "ocr": "吾子",
+   "corrected": "吾子",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "世會",
+   "corrected": "世會",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "人倫",
+   "corrected": "人倫",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "嗅",
+   "corrected": "嗅",
+   "reason": "원문 유지, '嗅'는 '맡다'의 뜻"
+  },
+  {
+   "ocr": "地方",
+   "corrected": "地方",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "才行",
+   "corrected": "才行",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "賢不肯",
+   "corrected": "賢不肯",
+   "reason": "원문 유지, '不肯'은 '不肖' 가능성"
+  },
+  {
+   "ocr": "靈臺",
+   "corrected": "靈臺",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "洞徹",
+   "corrected": "洞徹",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "性靈",
+   "corrected": "性靈",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "西大門區",
+   "corrected": "西大門區",
+   "reason": "원문 유지, 지명"
+  },
+  {
+   "ocr": "三田",
+   "corrected": "三田",
+   "reason": "원문 유지, 지명 확인 필요"
+  },
+  {
+   "ocr": "收金職員",
+   "corrected": "收金職員",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "五十원",
+   "corrected": "五十원",
+   "reason": "원문 유지, 화폐 단위"
+  },
+  {
+   "ocr": "白",
+   "corrected": "白",
+   "reason": "원문 유지, 인명 가능성"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목 '蟾?'",
+   "issue": "제목의 '?'는 '酥'일 가능성이 높으나 판독 불명. 저자명 '安貞?'도 '安貞琡' 등으로 추정되나 확인 필요.",
+   "detail": "제목과 저자명의 결락 문자 확인 필요"
+  },
+  {
+   "location": "첫 문단 '機綠으로'",
+   "issue": "'機綠'은 '機會(偶然한 機會)'의 오기일 가능성이 있음.",
+   "detail": "문맥상 '機會'인지 확인 필요"
+  },
+  {
+   "location": "첫 문단 '斜陽의感다지들게한다'",
+   "issue": "표기가 어색하여 '斜陽의 感이 다지 들게 한다' 등의 분리 여부 확인 필요.",
+   "detail": "띄어쓰기 및 조사 표기 확인 필요"
+  },
+  {
+   "location": "둘째 문단 '薬初이'",
+   "issue": "'薬初'은 '藥草' 또는 '藥種' 등의 오기일 가능성.",
+   "detail": "한의학 문맥상 적절한 약재 관련 어휘인지 확인 필요"
+  },
+  {
+   "location": "둘째 문단 '二藥効에'",
+   "issue": "'二藥効'는 '二倍藥効' 또는 '二藥效' 등의 오기 가능성.",
+   "detail": "비교 표현의 정확한 어휘 확인 필요"
+  },
+  {
+   "location": "셋째 문단 '刺載하여 素素를'",
+   "issue": "'素素'는 '毒素' 또는 '分泌物' 관련 표기의 오기일 가능성.",
+   "detail": "채집 방법 서술의 정확한 용어 확인 필요"
+  },
+  {
+   "location": "셋째 문단 '韓國産蟾' 이후 단절",
+   "issue": "문장이 '韓國産蟾'에서 끊겨 뒤 내용과 연결이 불명확.",
+   "detail": "원문 줄바꿈·판독 누락 여부 확인 필요"
+  },
+  {
+   "location": "넷째 문단 '皂角煮汁의刺戟으로分泌物' 중복",
+   "issue": "동일 구절이 반복되고 뒤가 잘려 문맥이 깨짐.",
+   "detail": "중복 문장 및 누락 부분 확인 필요"
+  },
+  {
+   "location": "약성 '蟾酥甘辛温有毒'",
+   "issue": "'温'이 '溫'인지, 또는 '寒' 계열과 혼용된 것인지 확인 필요.",
+   "detail": "본초 기재 약성과 대조 필요"
+  },
+  {
+   "location": "주석 '性行爲時間を延長'",
+   "issue": "일본어 '時間'이 혼입되어 있으며 국한문 문맥상 표기 통일 필요.",
+   "detail": "원문 표기 의도 및 교정 범위 확인 필요"
+  },
+  {
+   "location": "주석 '요음寶藥으로'",
+   "issue": "'요음'이 '요즘'의 오기인지, 다른 의미인지 확인 필요.",
+   "detail": "구어체 표기의 정확한 판독 확인 필요"
+  },
+  {
+   "location": "주석 '蟾酥阿片射香又は木香又 은沈香'",
+   "issue": "일본어 '又は/又'와 국한문 '은'이 혼재되어 문장 구조가 불명확.",
+   "detail": "처방 구성 약재 목록의 정확한 판독 확인 필요"
+  },
+  {
+   "location": "주석 '(宗爽)'",
+   "issue": "단독 표기의 의미(서명·주석 표시 등)가 불명확.",
+   "detail": "문맥상 역할 확인 필요"
+  },
+  {
+   "location": "주석 '糸에 浸透乾燥'",
+   "issue": "'糸'가 '絲'의 이체인지, 보관 방법의 구체적 의미 확인 필요.",
+   "detail": "보관법 서술의 정확한 용어 확인 필요"
+  },
+  {
+   "location": "주석 '欧合케하여'",
+   "issue": "'欧合'은 '合' 관련 표현의 오기일 가능성이 있음.",
+   "detail": "치통 환자 적용 방식의 정확한 어휘 확인 필요"
+  },
+  {
+   "location": "본초강목 인용 '[治] 發背 療瘡一切惡腫一時珍'",
+   "issue": "'一時珍'의 의미가 불명확하며 인용문 절단 가능성.",
+   "detail": "인용 출처 및 문장 완결 여부 확인 필요"
+  },
+  {
+   "location": "성분 ' 부호로틴/부호닌'",
+   "issue": "괄호 안 약물명 표기가 음역인지 원어 병기인지 확인 필요.",
+   "detail": "독성 성분명의 정확한 표기 확인 필요"
+  },
+  {
+   "location": "성분 '胆固醇芽'",
+   "issue": "'芽'가 '芽'인지 다른 성분명의 일부인지 확인 필요.",
+   "detail": "성분 목록의 정확한 판독 확인 필요"
+  },
+  {
+   "location": "약리 '水一百萬倍' 이하 문장",
+   "issue": "농도·실험 보고의 문장 구조가 압축되어 있어 의미 단위 확인 필요.",
+   "detail": "실험 보고의 정확한 서술 확인 필요"
+  },
+  {
+   "location": "약리 '「디기탈리스」休藥期間可使用本品'",
+   "issue": "약물명 및 괄호·문장 경계가 불명확하여 원문 구조 확인 필요.",
+   "detail": "디기탈리스 관련 서술의 정확한 판독 확인 필요"
+  },
+  {
+   "location": "제목 蟾?",
+   "issue": "제목 첫 글자 '蟾?'의 '?' 부분 판독 불명, 원문은 '蟾酥'일 가능성 높음",
+   "detail": "제목이 '蟾?에 對한 考察'로 표기되어 '?' 부분의 정확한 한자를 확인해야 함"
+  },
+  {
+   "location": "저자 安 貞 ?",
+   "issue": "저자명 끝 '?' 부분 판독 불명",
+   "detail": "저자명이 '安貞?'으로 표기되어 마지막 글자 확인 필요"
+  },
+  {
+   "location": "〔小量〕蟾稻 一日量 0、00九分",
+   "issue": "용량 수치 '0、00九分' 표기 이상",
+   "detail": "소수점 및 단위 표기가 비정상적이므로 원문 대조 필요"
+  },
+  {
+   "location": "〔小量〕蟾皮肉 一日量 二(三分",
+   "issue": "괄호 미닫힘 및 수치 불명확",
+   "detail": "'二(三分)'의 정확한 의미와 괄호 닫힘 여부 확인 필요"
+  },
+  {
+   "location": "古守市藥集成",
+   "issue": "서명 '古守市藥集成' 판독 불확실",
+   "detail": "'古書市藥集成' 또는 다른 서명일 가능성 있어 원문 확인 필요"
+  },
+  {
+   "location": "成分 二、痙攣毒(부호톡신)「에-텔」可",
+   "issue": "뒷부분 절단 추정",
+   "detail": "'可' 이후 '溶性' 등이 누락되었을 가능성이 있어 원문 대조 필요"
+  },
+  {
+   "location": "成分 二、「디기다리스」(부호톡신)「水溶",
+   "issue": "뒷부분 절단 추정",
+   "detail": "'水溶' 이후 '性' 등 누락 가능성 있어 원문 확인 필요"
+  },
+  {
+   "location": "膽孔縮少/呼吸及心臟麻痺",
+   "issue": "구분 기호 '/' 사용 부자연",
+   "detail": "원문에서는 ',' 또는 '、'일 가능성이 있어 확인 필요"
+  },
+  {
+   "location": "心臟障 害及中樞神經을",
+   "issue": "띄어쓰기 및 '障碍' 표기",
+   "detail": "'障 害'가 '障碍'의 오식인지 원문 확인 필요"
+  },
+  {
+   "location": "家兎は",
+   "issue": "일본어 조사 'は' 혼입",
+   "detail": "원문이 국한문 혼용임에도 일본어 가나가 남아 있어 교정 여부 확인 필요"
+  },
+  {
+   "location": "緊張度暑",
+   "issue": "'暑' 자 판독 의심",
+   "detail": "'緊張度數'의 '數'가 '暑'로 오식되었을 가능성이 있어 확인 필요"
+  },
+  {
+   "location": "小竹氏「부호킹」",
+   "issue": "약재명 '부호킹' 표기 불확실",
+   "detail": "'부호틴' 계열 명칭과의 관계 및 원명 확인 필요"
+  },
+  {
+   "location": "「부호닌고로이드」",
+   "issue": "합성어 표기 확인",
+   "detail": "'부호닌고로이드'가 원문 그대로인지, 다른 표기인지 확인 필요"
+  },
+  {
+   "location": "毒 性是 構히",
+   "issue": "띄어쓰기 및 '是/構히' 표기 이상",
+   "detail": "'毒性은 構히' 또는 다른 표현인지 원문 대조 필요"
+  },
+  {
+   "location": "一九四三年九月二十日",
+   "issue": "날짜 표기 및 연구 제목 누락 가능성",
+   "detail": "해당 항목 뒤에 연구 제목이나 저자명이 더 있는지 원문 확인 필요"
+  },
+  {
+   "location": "頁頭 1-739",
+   "issue": "헤더 번호 의미 불명",
+   "detail": "'1-739'가 페이지 번호인지, 다른 식별자인지 확인 필요"
+  },
+  {
+   "location": "FOOTER - 27 -",
+   "issue": "페이지 번호와 헤더 번호 불일치",
+   "detail": "본문 페이지 번호와 헤더/푸터 번호 체계 확인 필요"
+  },
+  {
+   "location": "제목",
+   "issue": "蟾?에 對한 考察 - '?' 부분 판독 불명, '蟾酥' 가능성 검토 필요",
+   "detail": "저자명도 '安 貞 ?'로 불명"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "東京大學 小林方人 - 저자명 판독 확인 필요",
+   "detail": "원문 '小林方人' 유지"
+  },
+  {
+   "location": "처방 약재명",
+   "issue": "分叉錢, 于己三錢, 牙它 등 약재명 판독 불명",
+   "detail": "한의학 약재명과 대조 필요"
+  },
+  {
+   "location": "page 3 중간",
+   "issue": "화스트, 부호타린, 디기타리스 등 외래어 표기 판독 불명",
+   "detail": "원문 유지, 원문 대조 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "蓑皮腺 → 蟾皮腺 교정 근거 확인 필요",
+   "detail": "문맥상 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "처방 분량",
+   "issue": "朱砂三六錢, 麻黃三六錢 등 '三六錢' 표기 확인 필요",
+   "detail": "'三六'이 '三·六' 또는 '三十六'인지 확인"
+  },
+  {
+   "location": "page 3 말미",
+   "issue": "大噁化下 판독 불명",
+   "detail": "복용법 관련 문구, 원문 확인 필요"
+  },
+  {
+   "location": "처방명",
+   "issue": "六神丸, 莎藥蟾酥丸, 飛龍奪命丹, 神効丹 등 처방명 확인",
+   "detail": "원문 유지, 처방집 대조 권장"
+  },
+  {
+   "location": "page 3 전체",
+   "issue": "국한문 혼용 및 세로쓰기 특성상 일부 문장 구조 불명",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "FOOTER",
+   "issue": "- 28 - 지면번호 확인",
+   "detail": "원문 페이지 번호와 일치 여부 확인"
+  },
+  {
+   "location": "page 4, 표 상단 한자열",
+   "issue": "白 黄 南 巳 巴 上 半 信 娟 銅 寒 枯 麻 天 大 甘 丁 蒼 朱 没 乳 血 軽 雄 珍 牛 射 氷 蟾 紅 水 費 丹 星 砂 豆 丹 夏 石 牛 線 石 杏 責 黄 草 香 术 砂 薬 香 站 粉 珠 黃 香 片 所 — 약재명 나열로 보이나 판독 오류/누락 가능성 높음, 전체 재검토 필요",
+   "detail": "특히 '娟', '費', '線', '杏 責', '站', '片 所' 등 약재명으로 보기 어려운 글자 포함"
+  },
+  {
+   "location": "page 4, 표 상단 한자열",
+   "issue": "'白 黄' 반복 및 '川白白白川仙' 등 배열 이상 — 약재명 분리/병합 오류 가능성",
+   "detail": "세로쓰기 표에서 가로로 풀리며 약재명이 뒤섞였을 가능성"
+  },
+  {
+   "location": "page 4, '别 法' 항목",
+   "issue": "「別\n法」 — 제목/항목명인지, 표 일부인지 구조 불명확",
+   "detail": "원문 레이아웃 확인 필요"
+  },
+  {
+   "location": "page 4, '梅花舌丹'",
+   "issue": "'梅花舌丹'과 뒤의 '梅花熱舌丹' 관계 불명",
+   "detail": "동일 처방의 이형 표기인지 별개 처방인지 확인 필요"
+  },
+  {
+   "location": "page 4, '平安萬鷹丸'",
+   "issue": "'鷹'이 '鷹'인지 '鷹'의 오독인지, 또는 '平安萬應丸' 계열인지 확인 필요",
+   "detail": "한의학 처방명으로 '平安萬應丸' 등이 알려져 있음"
+  },
+  {
+   "location": "page 4, '奪 命 丹' / '飛龍奪命丹'",
+   "issue": "동일 행에 '奪 命 丹'과 '飛龍奪命丹'이 병기된 듯한 구조 — 표 셀 구분 오류 가능성",
+   "detail": "어느 열이 처방명인지 확인 필요"
+  },
+  {
+   "location": "page 4, '回 生 丹'",
+   "issue": "'回生丹'은 알려진 처방명이나 주변 표 구조상 약재 구성과의 연결 확인 필요",
+   "detail": "표 열 대응 관계 재검토"
+  },
+  {
+   "location": "page 4, '愈 酥 併'",
+   "issue": "'併'이 '丸'의 오독인지, 실제 '併' 자인지 확인 필요",
+   "detail": "처방명 접미로는 '丸'이 일반적"
+  },
+  {
+   "location": "page 4, '酢 療 育'",
+   "issue": "'育'이 '丸'의 오독인지, 실제 '育' 자인지 확인 필요",
+   "detail": "처방명 접미로는 '丸'이 일반적"
+  },
+  {
+   "location": "page 4, '回瘡錠子'",
+   "issue": "'回瘡錠子' 표기 확인 필요 — '回瘡'은 생소한 표현",
+   "detail": "약재/처방명 판독 재검토"
+  },
+  {
+   "location": "page 4, '酥 蟾 丸'",
+   "issue": "'酥蟾丸'은 본 논문 주제(蟾)와 관련된 처방으로 보이나 정확한 구성 확인 필요",
+   "detail": "본문 다른 부분과의 교차 확인 필요"
+  },
+  {
+   "location": "page 4, '変 命 丹'",
+   "issue": "'変'이 '變'의 약체/오독인지, 실제 다른 글자인지 확인 필요",
+   "detail": "처방명 '變命丹' 여부 확인"
+  },
+  {
+   "location": "page 4, '外科编 駄方'",
+   "issue": "'外科編駄方' 또는 '外科編 駄方' 구조 불명 — '駄方'의 의미 확인 필요",
+   "detail": "'駄'가 약재명/처방명 일부인지 검토"
+  },
+  {
+   "location": "page 4, '羅氏牛黄丸'",
+   "issue": "'羅氏牛黃丸'은 알려진 처방명이나 표 내 위치/구성 확인 필요",
+   "detail": "약재 구성과의 연결 확인"
+  },
+  {
+   "location": "page 4, '梅花熱舌丹'",
+   "issue": "'梅花熱舌丹'의 '舌' 포함 여부 확인 필요 — 앞 '梅花舌丹'과 대비",
+   "detail": "처방명 정형 확인"
+  },
+  {
+   "location": "page 4, '- 筆 消'",
+   "issue": "'筆消' 또는 '筆 消'의 의미 불명 — 처방명/약재명인지 확인 필요",
+   "detail": "표 내 다른 항목과 성격 비교 필요"
+  },
+  {
+   "location": "page 4, '勝 金 丹'",
+   "issue": "'勝金丹'은 알려진 처방명이나 표 내 구성 확인 필요",
+   "detail": "약재 구성과의 연결 확인"
+  },
+  {
+   "location": "page 5, 약재명 나열부",
+   "issue": "蜂蛇亂京胡沈丁藤熊羚薄川白白白川仙全細獨款寒白青硼斑蝶人牙灯月青銀白鷺 — 약재명 나열로 보이나 구분/판독 오류 가능성 높음",
+   "detail": "'款', '硼', '蝶人', '牙灯月' 등 약재명으로 보기 어려운 결합 포함"
+  },
+  {
+   "location": "page 5, 약재명 나열부",
+   "issue": "退 黄 力 羊 付花干山 冬食丁桑 中心 — 약재명/처방 구성 요소로 보이나 판독 오류 가능성",
+   "detail": "'付花', '冬食丁桑' 등 비정상 결합 확인 필요"
+  },
+  {
+   "location": "page 5, 약재명 나열부",
+   "issue": "房皮髮墨蓮香子黃膽角荷烏子已鹽甲退虫辛活花豹香皮砂猫麴白皂炭石燃硝籌籌 — 약재명 나열로 보이나 '已鹽甲', '退虫', '猫麴', '燃硝籌籌' 등 판독/구분 오류 가능성",
+   "detail": "약재명 분리 및 한자 판독 재검토 필요"
+  },
+  {
+   "location": "page 6, 처방 약재명",
+   "issue": "蠟稲의 정확한 한자 표기(蠟仁/蠟稲) 확인 필요",
+   "detail": "본문 전반에 걸쳐 '蠟稲'로 표기되었으나 한의학적 처방명으로 '蠟仁'이 일반적임"
+  },
+  {
+   "location": "page 6, 약재명",
+   "issue": "白靈砂의 정확한 약재명 확인",
+   "detail": "백반(白礬) 관련 약재로 보이나 '白靈砂' 표기 확인 필요"
+  },
+  {
+   "location": "page 6, 약재명",
+   "issue": "枯杏의 정확한 약재명 확인",
+   "detail": "'枯杏仁'의 약칭인지 확인 필요"
+  },
+  {
+   "location": "page 6, 약재명",
+   "issue": "石雄黃의 정확한 약재명 확인",
+   "detail": "웅황(雄黃) 관련 약재로 보이나 '石雄黃' 표기 확인 필요"
+  },
+  {
+   "location": "page 6, 처방 구성",
+   "issue": "射香三<五分의 숫자 표기 확인",
+   "detail": "'三<五分'에서 '<' 기호의 의미와 정확한 분량 확인 필요"
+  },
+  {
+   "location": "page 6, 약물명",
+   "issue": "페니시린/페니실린 표기 통일 여부",
+   "detail": "원문에 '페니시 린'과 '페니시린'이 혼용되어 있어 표기 확인 필요"
+  },
+  {
+   "location": "page 6, 숫자 표기",
+   "issue": "投藥二一三次의 정확한 의미 확인",
+   "detail": "'二一三次'가 '二三次'의 오기인지, 아니면 다른 의미인지 확인 필요"
+  },
+  {
+   "location": "page 6, 병증명",
+   "issue": "胃脬痛의 정확한 병증명 확인",
+   "detail": "'胃脬'가 '胃脘'의 오기인지 확인 필요"
+  },
+  {
+   "location": "page 6, 병증명",
+   "issue": "痃癲의 정확한 병증명 확인",
+   "detail": "한의학 병증명으로 '痃癲'이 맞는지 확인 필요"
+  },
+  {
+   "location": "page 6, 약재명",
+   "issue": "膽酥의 정확한 약재명 확인",
+   "detail": "'膽酥'가 어떤 약재인지 확인 필요"
+  },
+  {
+   "location": "page 6, 인명/서명",
+   "issue": "時逸人의 정체 확인",
+   "detail": "'時逸人'이 인명인지 서명인지 확인 필요"
+  },
+  {
+   "location": "page 6, 기관명",
+   "issue": "保元局의 정확한 명칭 확인",
+   "detail": "한의원 또는 약국 명칭으로 보이나 정확한 명칭 확인 필요"
+  },
+  {
+   "location": "page 6, 지명",
+   "issue": "三田의 정확한 지명 확인",
+   "detail": "서울 서대문구의 '三田'이 현재 어떤 지명인지 확인 필요"
+  },
+  {
+   "location": "page 6, 고전 인용",
+   "issue": "或이가로되 이하 문장의 출처 확인",
+   "detail": "고전 인용문으로 보이나 정확한 출처 확인 필요"
+  },
+  {
+   "location": "page 6, 고전 인용",
+   "issue": "其心을存한者 문장의 출처 확인",
+   "detail": "고전 인용문으로 보이나 정확한 출처 확인 필요"
+  },
+  {
+   "location": "page 6, 지면 정보",
+   "issue": "서울特別市漢醫師會長白의 성명 확인",
+   "detail": "'白'이 성인지 이름 전체인지 확인 필요"
+  },
+  {
+   "location": "page 6, 지면 정보",
+   "issue": "八서울의 '八' 의미 확인",
+   "detail": "'八'이 번호인지 다른 의미인지 확인 필요"
+  },
+  {
+   "location": "page 6, 지면 정보",
+   "issue": "서울特別市 漢醫師會員에게 알리는 말씀의 전체 문맥 확인",
+   "detail": "광고 또는 공지문으로 보이나 전체 문맥 확인 필요"
+  },
+  {
+   "location": "page 6, 지면 정보",
+   "issue": "價格 五十원의 대상 확인",
+   "detail": "무엇의 가격인지 문맥상 확인 필요"
+  },
+  {
+   "location": "page 6, 지면 정보",
+   "issue": "본문 중복 표기 확인",
+   "detail": "'◇筆者—麻浦區麻浦洞一六九'가 두 번 반복되어 있어 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 15.87,
+   "usage": {
+    "pages": 6,
+    "standard": [
+     4
+    ],
+    "enhanced": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T01:54:30.163041+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 119.46,
+   "usage": {
+    "prompt_tokens": 8831,
+    "completion_tokens": 17611,
+    "total_tokens": 26442
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 49.47,
+   "usage": {
+    "prompt_tokens": 6284,
+    "completion_tokens": 6432,
+    "total_tokens": 12716,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 14.02,
+   "usage": {
+    "prompt_tokens": 6939,
+    "completion_tokens": 1536,
+    "total_tokens": 8475,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 133.48,
+   "dialogue_elapsed_sec": 37.07
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_4_327/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_4_327/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_4_327/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_4_327/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_4_327/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_4_327/solar_scripts_raw.json",
+  "analysis": "working/1965_3_4_327/analysis.json",
+  "scripts": "working/1965_3_4_327/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "needs_check",
+  "reasons": [
+   "page_chars_below_min: p5=84 < 250"
+  ],
+  "warnings": [
+   "review_candidates_high: 87 > 80"
+  ],
+  "metrics": {
+   "page_count": 6,
+   "page_chars": {
+    "1": 960,
+    "2": 1126,
+    "3": 1200,
+    "4": 931,
+    "5": 84,
+    "6": 1167
+   },
+   "ocr_page_chars": {
+    "1": 966,
+    "2": 1133,
+    "3": 1207,
+    "4": 936,
+    "5": 84,
+    "6": 1174
+   },
+   "min_page_chars": 84,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 87,
+   "audio": {
+    "narration": {
+     "duration_sec": 89.54,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 537501
+    },
+    "dialogue": {
+     "duration_sec": 161.54,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 969501
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T02:00:44+09:00"
+ },
+ "quarantine": {
+  "verdict": "needs_check",
+  "reasons": [
+   "page_chars_below_min: p5=84 < 250"
+  ],
+  "quarantined_at_kst": "2026-12-24T02:00:44+09:00",
+  "quarantine_file": "data/quarantine/1965_3_4_327.json"
+ }
+}
