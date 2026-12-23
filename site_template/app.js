@@ -5,11 +5,14 @@
   "use strict";
 
   var app = document.getElementById("app");
+  var PAGE_SIZE = 30;
   var state = {
     index: null,
-    filter: { year: "", issue: "", q: "" },
-    quick: "all",
+    filter: { year: "", issue: "", q: "", decade: "" },
+    mode: "all",
+    sort: "year_asc",
     view: "cards",
+    visibleLimit: PAGE_SIZE,
     articleId: null,
     activeTab: "original",
     compare: false
@@ -67,6 +70,63 @@
   function decadeOf(year) { return Math.floor(Number(year) / 10) * 10; }
   function decadeKey(year) { return decadeOf(year) + "s"; }
   function decadeKo(d) { return d + "년대"; }
+
+  /* ------------------------------ search helpers ------------------------------ */
+  // 다중 토큰 AND 검색 · 가중치(제목 5 · 지은이 3 · 서지 2 · 요약 2 · id 1) · 한자/전각 정규화
+  function normText(s) {
+    return String(s == null ? "" : s).normalize("NFKC").toLowerCase()
+      .replace(/[\s\u00b7,.;:!?'"`~()\[\]{}<>\/\\_\-\u2013\u2014+]+/g, " ").trim();
+  }
+
+  function searchTokens() {
+    var q = normText(state.filter.q);
+    return q ? q.split(" ").filter(Boolean) : [];
+  }
+
+  function buildSearchFields(a) {
+    a._s = {
+      title: normText([a.title, a.title_hanja, a.podcast_title, a.blog_title].join(" ")),
+      authors: normText(a.authors),
+      summary: normText(a.summary),
+      meta: normText([a.year + "년", a.volume + "권", a.issue + "호", "게재번호 " + a.number, a.number, a.issue_month].join(" ")),
+      id: normText(a.id)
+    };
+  }
+
+  function scoreArticle(a, tokens) {
+    if (!tokens.length) return 0;
+    var s = a._s, total = 0;
+    for (var i = 0; i < tokens.length; i++) {
+      var t = tokens[i], sc = 0;
+      if (s.title.indexOf(t) !== -1) sc += 5;
+      if (s.authors.indexOf(t) !== -1) sc += 3;
+      if (s.meta.indexOf(t) !== -1) sc += 2;
+      if (s.summary.indexOf(t) !== -1) sc += 2;
+      if (!sc && s.id.indexOf(t) !== -1) sc += 1;
+      if (!sc) return -1;
+      total += sc;
+    }
+    return total;
+  }
+
+  function verdictOf(a) {
+    return String(a.verdict || a.quality_gate_verdict || a.qa_verdict || "").trim().toUpperCase();
+  }
+  function isPass(a) { return verdictOf(a) === "PASS"; }
+  function hasVerdictData() {
+    return (state.index && state.index.articles || []).some(function (a) { return !!verdictOf(a); });
+  }
+
+  function escapeRegex(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+
+  function highlight(text, tokens) {
+    var s = String(text == null ? "" : text);
+    if (!tokens || !tokens.length) return esc(s);
+    var re = new RegExp("(" + tokens.map(escapeRegex).join("|") + ")", "gi");
+    return s.split(re).map(function (part, i) {
+      return i % 2 ? '<mark class="hl">' + esc(part) + "</mark>" : esc(part);
+    }).join("");
+  }
 
   // OCR/번역문은 줄바꿈이 많은데(한 줄=열/행 단위) 그대로 <p>로 나누면 페이지가 지나치게 길어진다.
   // 빈 줄이 있으면 그것을 문단 경계로, 없으면 줄을 이어 붙여 문장 단위로 ~320자씩 문단을 묶는다.
@@ -175,8 +235,12 @@
     return location.href.split("#")[0];
   }
 
+  function basePath() {
+    return location.origin + location.pathname;
+  }
+
   function articleShareUrl(id) {
-    return pageBaseUrl() + "#/article/" + encodeURIComponent(id);
+    return basePath() + "#/article/" + encodeURIComponent(id);
   }
 
   function copyAndToast(text, okMsg) {
@@ -283,6 +347,62 @@
 
   function hideHeatTip() {
     if (heatTipEl) heatTipEl.hidden = true;
+  }
+
+  /* ------------------------------ URL state sync ------------------------------ */
+  // ?q=&decade=&year=&issue=&mode=&sort=&view= — 공유하면 같은 검색·필터 화면이 열린다.
+  function readUrlState() {
+    var p = new URLSearchParams(location.search || "");
+    var f = state.filter;
+    f.q = p.get("q") || "";
+    var dec = p.get("decade") || "";
+    f.decade = /^\d{4}s$/.test(dec) ? dec : "";
+    var year = p.get("year") || "";
+    f.year = /^\d{4}$/.test(year) ? year : "";
+    var issue = p.get("issue") || "";
+    f.issue = /^\d{4}_\d+_\d+$/.test(issue) ? issue : "";
+    if (f.issue && !f.year) {
+      var m = f.issue.match(/^(\d{4})_/);
+      if (m) f.year = m[1];
+    }
+    if (f.decade) { f.year = ""; f.issue = ""; }
+    var mode = p.get("mode") || "";
+    state.mode = ["audio", "text", "review", "pass"].indexOf(mode) !== -1 ? mode : "all";
+    if (state.mode === "pass" && !hasVerdictData()) state.mode = "all";
+    var sort = p.get("sort") || "";
+    if (sort === "year_desc" || sort === "relevance" || sort === "year_asc") state.sort = sort;
+    else state.sort = f.q ? "relevance" : "year_asc";
+    state.view = p.get("view") === "toc" ? "toc" : "cards";
+  }
+
+  function syncUrlState() {
+    var f = state.filter;
+    var p = new URLSearchParams();
+    if (f.q) p.set("q", f.q);
+    if (f.decade) p.set("decade", f.decade);
+    if (f.year) p.set("year", f.year);
+    if (f.issue) p.set("issue", f.issue);
+    if (state.mode && state.mode !== "all") p.set("mode", state.mode);
+    if (state.sort && state.sort !== "year_asc") p.set("sort", state.sort);
+    if (state.view === "toc") p.set("view", "toc");
+    var qs = p.toString();
+    var url = (qs ? location.pathname + "?" + qs : location.pathname) + (location.hash || "");
+    try { history.replaceState(null, "", url); } catch (e) { /* file:// 등에서는 무시 */ }
+  }
+
+  function hasActiveFilter() {
+    var f = state.filter;
+    return !!(f.q || f.decade || f.year || f.issue || state.mode !== "all");
+  }
+
+  function resetAllFilters() {
+    state.filter.q = "";
+    state.filter.decade = "";
+    state.filter.year = "";
+    state.filter.issue = "";
+    state.mode = "all";
+    state.sort = "year_asc";
+    state.visibleLimit = PAGE_SIZE;
   }
 
   /* ------------------------------ router ------------------------------ */
@@ -443,17 +563,20 @@
   }
 
   function quickFilters(idx) {
+    var arts = idx.articles || [];
     var defs = [
-      { key: "all", label: "전체" },
-      { key: "audio", label: "▶ 오디오 완비" },
-      { key: "text", label: "텍스트 전용" },
-      { key: "review", label: "검수 메모 있음" }
+      { key: "all", kind: "mode", label: "전체", count: arts.length },
+      { key: "audio", kind: "mode", label: "▶ 오디오 완비", count: arts.filter(function (a) { return a.has_audio; }).length },
+      { key: "text", kind: "mode", label: "텍스트 전용", count: arts.filter(function (a) { return !a.has_audio; }).length },
+      { key: "review", kind: "mode", label: "검수 메모 있음", count: arts.filter(function (a) { return (a.review_candidates_count || 0) > 0; }).length }
     ];
-    var seen = {};
-    (idx.years || []).forEach(function (y) {
-      var d = decadeOf(y);
-      if (seen[d]) return; seen[d] = true;
-      defs.push({ key: d + "s", label: d + "s" });
+    if (hasVerdictData()) {
+      defs.push({ key: "pass", kind: "mode", label: "검수 통과(PASS)만", count: arts.filter(isPass).length });
+    }
+    var decCount = {};
+    arts.forEach(function (a) { var k = decadeKey(a.year); decCount[k] = (decCount[k] || 0) + 1; });
+    Object.keys(decCount).sort(function (a, b) { return parseInt(a, 10) - parseInt(b, 10); }).forEach(function (k) {
+      defs.push({ key: k, kind: "decade", label: k, count: decCount[k] });
     });
     return defs;
   }
@@ -499,8 +622,11 @@
         '</div>' +
       '</div>';
 
+    var yearCounts = {};
+    articles.forEach(function (a) { yearCounts[String(a.year)] = (yearCounts[String(a.year)] || 0) + 1; });
     var yearOptions = '<option value="">전체 연도</option>' + years.map(function (y) {
-      return '<option value="' + y + '">' + y + "년</option>";
+      var c = yearCounts[String(y)] || 0;
+      return '<option value="' + y + '"' + (c ? '' : ' disabled') + '>' + y + '년' + (c ? ' (' + c + '편)' : ' · 준비 중') + "</option>";
     }).join("");
 
     var listenCta = latestAudio
@@ -508,7 +634,9 @@
       : '<button type="button" class="btn btn-primary" data-scroll-to="articles">공개 논문 보기</button>';
 
     var quickHtml = quickFilters(idx).map(function (q) {
-      return '<button type="button" class="qchip" data-quick="' + esc(q.key) + '" aria-pressed="false">' + q.label + "</button>";
+      var attr = q.kind === "decade" ? 'data-decade="' + esc(q.key) + '"' : 'data-mode="' + esc(q.key) + '"';
+      return '<button type="button" class="qchip" ' + attr + ' aria-pressed="false">' + q.label +
+        '<span class="qcount">' + q.count + "</span></button>";
     }).join("");
 
     app.innerHTML =
@@ -574,7 +702,7 @@
       '<section class="section" id="articles">' +
         '<div class="section-head">' +
           '<div class="section-title-group"><span class="section-no">02</span><h2>공개 논문</h2></div>' +
-          '<div class="section-desc">연대별 · 권호별로 묶어 보여 드립니다. 순차 처리되면 이 목록에 추가됩니다.</div>' +
+          '<div class="section-desc">연대·권호·오디오로 좁히고, 제목·지은이·요약으로 찾아봅니다. 순차 처리되면 이 목록에 추가됩니다.</div>' +
         '</div>' +
         '<div class="list-toolbar">' +
           '<div class="quick-chips" id="quick-chips" role="group" aria-label="빠른 필터">' + quickHtml + '</div>' +
@@ -586,10 +714,18 @@
         '<div class="filters">' +
           '<label class="field">연도 <select id="filter-year" aria-label="연도 필터">' + yearOptions + '</select></label>' +
           '<label class="field">권·호 <select id="filter-issue" aria-label="권호 필터" disabled><option value="">연도 선택 후</option></select></label>' +
-          '<label class="field search"><input id="filter-q" type="search" placeholder="제목·저자·게재번호 검색" aria-label="제목·저자·게재번호 검색" autocomplete="off"></label>' +
-          '<span class="result-count" id="result-count"></span>' +
+          '<label class="field search"><input id="filter-q" type="search" placeholder="제목·지은이·요약·게재번호 검색 (예: 甘草, 1963)" aria-label="제목·지은이·요약·게재번호 검색" autocomplete="off" enterkeyhint="search"></label>' +
+          '<label class="field">정렬 <select id="filter-sort" aria-label="정렬 기준">' +
+            '<option value="relevance">관련도순</option>' +
+            '<option value="year_asc">연도 오래된순</option>' +
+            '<option value="year_desc">연도 최신순</option>' +
+          '</select></label>' +
+          '<button type="button" class="filter-reset" id="filter-reset" hidden>필터 초기화</button>' +
+          '<span class="result-count" id="result-count" aria-live="polite"></span>' +
         '</div>' +
+        '<p class="filter-hint">제목·한자 제목·지은이·현대어 요약·게재번호·연도를 함께 검색합니다 · <kbd>/</kbd> 키로 검색창에 바로 입력</p>' +
         '<div class="paper-list" id="paper-list"></div>' +
+        '<div class="load-more-wrap" id="load-more-wrap"></div>' +
       '</section>';
 
     bindHomeEvents();
@@ -602,27 +738,62 @@
   function bindHomeEvents() {
     var yearSel = document.getElementById("filter-year");
     var issueSel = document.getElementById("filter-issue");
+    var sortSel = document.getElementById("filter-sort");
     var qInput = document.getElementById("filter-q");
+    var resetBtn = document.getElementById("filter-reset");
     var chips = document.getElementById("issue-chips");
     var listEl = document.getElementById("paper-list");
     var quickEl = document.getElementById("quick-chips");
     var viewEl = document.getElementById("view-toggle");
+    var moreWrap = document.getElementById("load-more-wrap");
+    var qTimer = null;
 
     yearSel.addEventListener("change", function () {
       state.filter.year = yearSel.value;
       state.filter.issue = "";
-      state.quick = "all";
+      state.filter.decade = "";
+      state.visibleLimit = PAGE_SIZE;
       syncQuickChips();
       populateIssueSelect();
       applyFilters();
     });
     issueSel.addEventListener("change", function () {
       state.filter.issue = issueSel.value;
+      state.visibleLimit = PAGE_SIZE;
+      applyFilters();
+    });
+    sortSel.addEventListener("change", function () {
+      state.sort = sortSel.value;
+      state.visibleLimit = PAGE_SIZE;
       applyFilters();
     });
     qInput.addEventListener("input", function () {
-      state.filter.q = qInput.value.trim();
+      if (qTimer) clearTimeout(qTimer);
+      qTimer = setTimeout(function () {
+        var next = qInput.value.trim();
+        if (next === state.filter.q) return;
+        state.filter.q = next;
+        state.visibleLimit = PAGE_SIZE;
+        // 검색어가 들어오면 관련도순으로, 지우면 연도순으로 되돌린다.
+        if (next && state.sort === "year_asc") state.sort = "relevance";
+        if (!next && state.sort === "relevance") state.sort = "year_asc";
+        syncSortSelect();
+        applyFilters();
+      }, 150);
+    });
+    qInput.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && qInput.value) {
+        ev.preventDefault();
+        qInput.value = "";
+        qInput.dispatchEvent(new Event("input"));
+      }
+    });
+    resetBtn.addEventListener("click", function () {
+      resetAllFilters();
+      syncQuickChips();
+      syncFilterControls();
       applyFilters();
+      toast("검색·필터를 초기화했습니다.");
     });
 
     chips.addEventListener("click", function (ev) {
@@ -631,10 +802,12 @@
       var issueId = chip.getAttribute("data-issue");
       var issue = (state.index.issues || []).filter(function (i) { return i.id === issueId; })[0];
       if (!issue) return;
-      state.quick = "all";
+      state.mode = "all";
       state.filter.year = String(issue.year);
       state.filter.issue = issueId;
+      state.filter.decade = "";
       state.filter.q = "";
+      state.visibleLimit = PAGE_SIZE;
       syncQuickChips();
       syncFilterControls();
       applyFilters();
@@ -658,18 +831,19 @@
     });
     chips.addEventListener("focusout", function () { hideHeatTip(); });
 
-    // 빠른 필터 칩
+    // 빠른 필터 칩 — 모드 칩(전체·오디오·텍스트·검수)과 연대 칩
     quickEl.addEventListener("click", function (ev) {
       var btn = ev.target.closest(".qchip");
       if (!btn) return;
-      var key = btn.getAttribute("data-quick");
-      state.quick = key;
-      if (/^\d{4}s$/.test(key)) {
-        state.filter.year = "";
-        state.filter.issue = "";
-        state.filter.q = "";
+      if (btn.hasAttribute("data-decade")) {
+        var dec = btn.getAttribute("data-decade");
+        state.filter.decade = state.filter.decade === dec ? "" : dec;
+        if (state.filter.decade) { state.filter.year = ""; state.filter.issue = ""; }
         syncFilterControls();
+      } else {
+        state.mode = btn.getAttribute("data-mode") || "all";
       }
+      state.visibleLimit = PAGE_SIZE;
       syncQuickChips();
       applyFilters();
     });
@@ -680,7 +854,17 @@
       if (!btn) return;
       state.view = btn.getAttribute("data-view") === "toc" ? "toc" : "cards";
       syncViewToggle();
+      syncUrlState();
     });
+
+    // 더 보기 (증분 렌더링)
+    if (moreWrap) {
+      moreWrap.addEventListener("click", function (ev) {
+        if (!ev.target.closest("#load-more-btn")) return;
+        state.visibleLimit += PAGE_SIZE;
+        applyFilters();
+      });
+    }
 
     // 카드별 링크 복사 (위임)
     listEl.addEventListener("click", function (ev) {
@@ -695,7 +879,9 @@
 
   function syncQuickChips() {
     Array.prototype.forEach.call(document.querySelectorAll("#quick-chips .qchip"), function (b) {
-      var on = b.getAttribute("data-quick") === state.quick;
+      var on = b.hasAttribute("data-decade")
+        ? state.filter.decade === b.getAttribute("data-decade")
+        : state.mode === b.getAttribute("data-mode");
       b.classList.toggle("is-active", on);
       b.setAttribute("aria-pressed", on ? "true" : "false");
     });
@@ -735,11 +921,17 @@
     yearSel.value = state.filter.year;
     populateIssueSelect();
     qInput.value = state.filter.q;
+    syncSortSelect();
+  }
+
+  function syncSortSelect() {
+    var sortSel = document.getElementById("filter-sort");
+    if (sortSel) sortSel.value = state.sort;
   }
 
   var SHARE_ICON = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.4 4.53"/><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07l1.43-1.43"/></svg>';
 
-  function paperCardHtml(a) {
+  function paperCardHtml(a, tokens) {
     var badges = [];
     if (a.has_audio && a.audio) {
       badges.push('<span class="pill pill-audio"><span class="glyph" aria-hidden="true">▶</span>1인 해설 ' + esc(fmtDuration(a.audio.narration_sec)) + '</span>');
@@ -751,8 +943,8 @@
     if (a.review_candidates_count) badges.push('<span class="pill pill-warn">검수 유의점 ' + esc(a.review_candidates_count) + "</span>");
 
     var meta = "대한한의학회지 · " + esc(monthKo(a.issue_month, a.year));
-    var modern = a.blog_title ? '<p class="paper-subtitle">' + esc(a.blog_title) + "</p>" : "";
-    var hanja = (a.title_hanja && a.title_hanja !== a.title) ? '<p class="paper-subtitle">' + esc(a.title_hanja) + "</p>" : "";
+    var modern = a.blog_title ? '<p class="paper-subtitle">' + highlight(a.blog_title, tokens) + "</p>" : "";
+    var hanja = (a.title_hanja && a.title_hanja !== a.title) ? '<p class="paper-subtitle">' + highlight(a.title_hanja, tokens) + "</p>" : "";
 
     return '<div class="paper-item">' +
       '<a class="paper-card" href="#/article/' + encodeURIComponent(a.id) + '" data-id="' + esc(a.id) + '">' +
@@ -763,10 +955,10 @@
         '</div>' +
         '<div class="paper-body">' +
           '<div class="paper-meta">' + meta + '</div>' +
-          '<h3 class="paper-title">' + esc(a.title) + '</h3>' +
+          '<h3 class="paper-title">' + highlight(a.title, tokens) + '</h3>' +
           (modern || hanja) +
-          '<div class="paper-authors"><span class="by">지은이</span>' + esc(a.authors) + '</div>' +
-          (a.summary ? '<p class="paper-summary">' + esc(a.summary.replace(/\s+/g, " ")) + '</p>' : '') +
+          '<div class="paper-authors"><span class="by">지은이</span>' + highlight(a.authors, tokens) + '</div>' +
+          (a.summary ? '<p class="paper-summary">' + highlight(a.summary.replace(/\s+/g, " "), tokens) + '</p>' : '') +
           '<div class="paper-badges">' + badges.join("") + '</div>' +
           '<span class="paper-more">논문 읽고 듣기 <span aria-hidden="true">→</span></span>' +
         '</div>' +
@@ -778,29 +970,45 @@
   function filterArticles() {
     var idx = state.index;
     var f = state.filter;
-    var q = f.q.toLowerCase();
-    var quick = state.quick;
-    return (idx.articles || []).filter(function (a) {
-      if (f.year && String(a.year) !== f.year) return false;
-      if (f.issue && issueIdOf(a) !== f.issue) return false;
-      if (q) {
-        var hay = [a.title, a.authors, a.number, a.podcast_title, a.issue_month, a.blog_title].join(" ").toLowerCase();
-        if (hay.indexOf(q) === -1) return false;
-      }
-      if (quick === "audio" && !a.has_audio) return false;
-      if (quick === "text" && a.has_audio) return false;
-      if (quick === "review" && !(a.review_candidates_count > 0)) return false;
-      if (/^\d{4}s$/.test(quick) && decadeKey(a.year) !== quick) return false;
-      return true;
+    var tokens = searchTokens();
+    var mode = state.mode;
+    var out = [];
+    (idx.articles || []).forEach(function (a, i) {
+      if (f.decade && decadeKey(a.year) !== f.decade) return;
+      if (f.year && String(a.year) !== f.year) return;
+      if (f.issue && issueIdOf(a) !== f.issue) return;
+      if (mode === "audio" && !a.has_audio) return;
+      if (mode === "text" && a.has_audio) return;
+      if (mode === "review" && !(a.review_candidates_count > 0)) return;
+      if (mode === "pass" && !isPass(a)) return;
+      var sc = scoreArticle(a, tokens);
+      if (sc < 0) return;
+      out.push({ a: a, sc: sc, i: i });
     });
+    if (state.sort === "relevance" && tokens.length) {
+      out.sort(function (x, y) { return y.sc - x.sc || x.i - y.i; });
+    } else if (state.sort === "year_desc") {
+      out.sort(function (x, y) {
+        return (y.a.year - x.a.year) || (Number(y.a.volume) - Number(x.a.volume)) ||
+          (Number(y.a.issue) - Number(x.a.issue)) || (Number(y.a.number) - Number(x.a.number));
+      });
+    }
+    return out.map(function (o) { return o.a; });
   }
 
-  function groupedListHtml(list) {
+  function groupedListHtml(shown, full, tokens) {
     var idx = state.index;
     var issueMeta = {};
     (idx.issues || []).forEach(function (i) { issueMeta[i.id] = i; });
+    var fullByDecade = {}, fullByIssue = {}, decIssues = {};
+    (full || shown).forEach(function (a) {
+      var d = decadeOf(a.year), iid = issueIdOf(a);
+      fullByDecade[d] = (fullByDecade[d] || 0) + 1;
+      fullByIssue[iid] = (fullByIssue[iid] || 0) + 1;
+      (decIssues[d] = decIssues[d] || {})[iid] = true;
+    });
     var decMap = {}, decOrder = [];
-    list.forEach(function (a) {
+    shown.forEach(function (a) {
       var d = decadeOf(a.year);
       if (!decMap[d]) { decMap[d] = { decade: d, groups: {}, order: [] }; decOrder.push(d); }
       var iid = issueIdOf(a);
@@ -812,6 +1020,7 @@
       var block = decMap[d];
       var years = block.order.map(function (iid) { var g = block.groups[iid]; return g[0].year; });
       var y0 = Math.min.apply(null, years), y1 = Math.max.apply(null, years);
+      var issueCount = Object.keys(decIssues[d] || {}).length;
       var issuesHtml = block.order.map(function (iid) {
         var group = block.groups[iid];
         var first = group[0];
@@ -822,26 +1031,33 @@
           '<header class="issue-group-head">' +
             '<div class="issue-group-title"><span class="ig-year">' + esc(first.year) + '</span>' +
               '<span class="ig-vol">' + esc(first.volume) + '권 ' + esc(first.issue) + '호</span></div>' +
-            '<div class="issue-group-meta">' + esc(monthText) + ' · 공개 ' + group.length + '편' + esc(totalTxt) + '</div>' +
+            '<div class="issue-group-meta">' + esc(monthText) + ' · 공개 ' + (fullByIssue[iid] || group.length) + '편' + esc(totalTxt) + '</div>' +
           '</header>' +
-          '<div class="paper-grid">' + group.map(paperCardHtml).join("") + '</div>' +
+          '<div class="paper-grid">' + group.map(function (a) { return paperCardHtml(a, tokens); }).join("") + '</div>' +
         '</section>';
       }).join("");
 
       return '<div class="decade-block" data-decade="' + d + '">' +
         '<header class="decade-head">' +
           '<div class="decade-title"><span class="decade-en">' + d + 's</span><h3>' + decadeKo(d) + '</h3></div>' +
-          '<span class="decade-meta">' + y0 + (y1 !== y0 ? "–" + y1 : "") + ' · ' + block.order.length + '개 호 · ' + list.filter(function (a) { return decadeOf(a.year) === d; }).length + '편 공개</span>' +
+          '<span class="decade-meta">' + y0 + (y1 !== y0 ? "–" + y1 : "") + ' · ' + issueCount + '개 호 · ' + (fullByDecade[d] || shown.length) + '편 공개</span>' +
         '</header>' +
         '<div class="issue-groups">' + issuesHtml + '</div>' +
       '</div>';
     }).join("");
   }
 
+  function flatListHtml(shown, tokens) {
+    return '<div class="search-flat">' +
+      '<p class="search-flat-head"><strong>‘' + esc(state.filter.q) + '’</strong> 검색 결과 · 관련도순</p>' +
+      '<div class="paper-grid">' + shown.map(function (a) { return paperCardHtml(a, tokens); }).join("") + '</div>' +
+    '</div>';
+  }
+
   function emptyMessage() {
     var f = state.filter;
     var q = f.q;
-    var quick = state.quick;
+    var mode = state.mode;
     if (f.issue) {
       var iss = (state.index.issues || []).filter(function (i) { return i.id === f.issue; })[0];
       if (iss) {
@@ -851,28 +1067,46 @@
       }
       return "<strong>선택한 호에는 아직 전산화 논문이 없습니다.</strong>";
     }
-    if (quick === "audio") return "<strong>아직 오디오가 완비된 논문이 없습니다.</strong>1인 해설과 2인 대담 음성이 생성되면 이곳에 모입니다.";
-    if (quick === "text") return "<strong>텍스트 전용 논문이 없습니다.</strong>다른 필터를 선택해 보세요.";
-    if (quick === "review") return "<strong>검수 메모가 등록된 논문이 없습니다.</strong>";
-    if (/^\d{4}s$/.test(quick)) return "<strong>" + esc(quick) + "에는 아직 공개된 논문이 없습니다.</strong>제1권 1호부터 순차적으로 전산화하고 있습니다.";
-    if (q) return "<strong>검색 결과가 없습니다.</strong>다른 검색어나 필터를 시도해 보세요.";
+    if (q) return "<strong>‘" + esc(q) + "’에 맞는 논문이 없습니다.</strong>검색어를 줄이거나 필터를 초기화해 보세요.";
+    if (mode === "audio") return "<strong>아직 오디오가 완비된 논문이 없습니다.</strong>1인 해설과 2인 대담 음성이 생성되면 이곳에 모입니다.";
+    if (mode === "text") return "<strong>텍스트 전용 논문이 없습니다.</strong>다른 필터를 선택해 보세요.";
+    if (mode === "review") return "<strong>검수 메모가 등록된 논문이 없습니다.</strong>";
+    if (mode === "pass") return "<strong>검수 통과(PASS) 논문이 없습니다.</strong>";
+    if (f.decade) return "<strong>" + esc(f.decade) + "에는 아직 공개된 논문이 없습니다.</strong>제1권 1호부터 순차적으로 전산화하고 있습니다.";
     return "<strong>조건에 맞는 전산화 논문이 없습니다.</strong>";
   }
 
   function applyFilters() {
     var idx = state.index;
     var list = filterArticles();
+    var tokens = searchTokens();
+    var total = (idx.articles || []).length;
+    var limit = Math.min(state.visibleLimit, list.length);
+    var shown = list.slice(0, limit);
+    var flat = state.sort === "relevance" && tokens.length > 0;
 
     var countEl = document.getElementById("result-count");
     var listEl = document.getElementById("paper-list");
-    if (countEl) countEl.textContent = list.length + "편 표시 / 전체 " + (idx.articles || []).length + "편";
+    var resetBtn = document.getElementById("filter-reset");
+    if (countEl) countEl.textContent = list.length + "편 표시 / 전체 " + total + "편";
+    if (resetBtn) resetBtn.hidden = !hasActiveFilter();
 
     if (!list.length) {
       listEl.innerHTML = '<div class="empty-state">' + emptyMessage() + "</div>";
+    } else if (flat) {
+      listEl.innerHTML = flatListHtml(shown, tokens);
     } else {
-      listEl.innerHTML = groupedListHtml(list);
+      listEl.innerHTML = groupedListHtml(shown, list, tokens);
     }
     if (listEl) listEl.classList.toggle("view-toc", state.view === "toc");
+
+    var moreWrap = document.getElementById("load-more-wrap");
+    if (moreWrap) {
+      var remain = list.length - limit;
+      moreWrap.innerHTML = remain > 0
+        ? '<button type="button" class="load-more-btn" id="load-more-btn">더 보기 · 남은 ' + remain + '편</button>'
+        : "";
+    }
 
     // 활성 타일 표시
     var chips = document.querySelectorAll("#issue-chips .chip");
@@ -880,6 +1114,8 @@
       if (state.filter.issue && c.getAttribute("data-issue") === state.filter.issue) c.classList.add("active");
       else c.classList.remove("active");
     });
+
+    syncUrlState();
   }
 
   /* ------------------------------ detail ------------------------------ */
@@ -1352,8 +1588,24 @@
     });
     window.addEventListener("scroll", hideHeatTip, true);
 
+    // "/" 키로 검색창에 바로 입력 (입력 중일 때는 무시)
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key !== "/" || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+      var t = ev.target;
+      var tag = t && t.tagName ? t.tagName : "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (t && t.isContentEditable)) return;
+      var input = document.getElementById("filter-q");
+      if (!input) return;
+      ev.preventDefault();
+      input.scrollIntoView({ block: "center" });
+      input.focus();
+      input.select();
+    });
+
     loadIndex().then(function (idx) {
       state.index = idx;
+      (idx.articles || []).forEach(buildSearchFields);
+      readUrlState();
       render();
     }).catch(function (err) {
       app.innerHTML = '<div class="empty-state" style="margin-top:32px"><strong>데이터를 불러오지 못했습니다.</strong>' + esc(err.message) + "</div>";

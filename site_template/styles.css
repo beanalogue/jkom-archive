@@ -1939,6 +1939,67 @@ table.corrections-table td.fixed { color: var(--teal-dark); font-weight: 600; }
 }
 .view-btn.is-active { background: var(--surface); color: var(--teal-dark); box-shadow: var(--shadow-sm); }
 
+/* 검색·필터 UX v2 — 칩 건수 배지 · 초기화 · 힌트 · 검색 강조 · 더 보기 */
+.qcount {
+  margin-left: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.qchip.is-active .qcount { color: rgba(251, 249, 244, 0.72); }
+.filter-reset {
+  appearance: none;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  height: 42px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.12s ease, color 0.12s ease, background 0.12s ease;
+}
+.filter-reset:hover { border-color: var(--cinnabar); color: var(--cinnabar-dark); background: var(--cinnabar-soft); }
+.filter-reset[hidden] { display: none; }
+.filter-reset:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.filter-hint { margin: -6px 0 16px; font-size: 12px; color: var(--muted); line-height: 1.55; }
+.filter-hint kbd {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-2);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  padding: 0 5px;
+}
+mark.hl { background: rgba(164, 130, 62, 0.24); color: inherit; padding: 0 1px; border-radius: 3px; }
+.search-flat { margin-top: 4px; }
+.search-flat-head { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); }
+.search-flat-head strong { color: var(--ink-2); }
+.load-more-wrap { display: flex; justify-content: center; margin: 22px 0 4px; }
+.load-more-wrap:empty { display: none; }
+.load-more-btn {
+  appearance: none;
+  width: min(100%, 340px);
+  min-height: 44px;
+  border: 1px solid var(--teal);
+  background: var(--surface);
+  color: var(--teal-dark);
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 10px 18px;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  transition: background 0.12s ease;
+}
+.load-more-btn:hover { background: var(--teal-soft); }
+.load-more-btn:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+
 /* ============================== 연대별 섹션 + 권/호 묶음 ============================== */
 .paper-list { display: block; }
 .decade-block { margin-top: 24px; }
@@ -2146,7 +2207,12 @@ table.corrections-table td.fixed { color: var(--teal-dark); font-weight: 600; }
   .list-toolbar { align-items: flex-start; }
   .quick-chips { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; scrollbar-width: none; }
   .quick-chips::-webkit-scrollbar { display: none; }
+  .quick-chips .qchip { flex: 0 0 auto; min-height: 38px; padding: 8px 13px; }
   .view-toggle { margin-left: auto; }
+  .field input, .field select { font-size: 16px; }
+  .filter-reset { width: 100%; height: 44px; }
+  .filter-hint { display: none; }
+  .load-more-btn { width: 100%; }
   .decade-title h3 { font-size: 20px; }
   .paper-grid { grid-template-columns: 1fr; gap: 10px; }
   .paper-list.view-toc .paper-card { grid-template-columns: 1fr; gap: 4px; padding: 10px 12px; }
