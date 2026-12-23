@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T10:48:36+09:00",
+ "updated_at_kst": "2026-12-23T12:33:20+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -20,8 +20,8 @@
    "volume": 1,
    "issue": 2,
    "month": "Jun 1963",
-   "status": "in_progress",
-   "articles_done": 3,
+   "status": "done",
+   "articles_done": 7,
    "articles_total": 7
   },
   {
@@ -41,7 +41,7 @@
    "issue": 4,
    "month": "Aug 1963",
    "status": "in_progress",
-   "articles_done": 11,
+   "articles_done": 12,
    "articles_total": 17
   },
   {
@@ -50,8 +50,8 @@
    "volume": 1,
    "issue": 5,
    "month": "Sep 1963",
-   "status": "in_progress",
-   "articles_done": 6,
+   "status": "done",
+   "articles_done": 8,
    "articles_total": 8
   },
   {
@@ -60,8 +60,8 @@
    "volume": 1,
    "issue": 6,
    "month": "Oct 1963",
-   "status": "in_progress",
-   "articles_done": 9,
+   "status": "done",
+   "articles_done": 11,
    "articles_total": 11
   },
   {
@@ -71,7 +71,7 @@
    "issue": 7,
    "month": "Nov 1963",
    "status": "in_progress",
-   "articles_done": 8,
+   "articles_done": 9,
    "articles_total": 11
   },
   {
@@ -2262,81 +2262,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1963_1_2_104",
-   "year": 1963,
-   "volume": 1,
-   "issue": 2,
-   "number": "104",
-   "title": "상한보천석(傷寒補天石)(제1회) .",
-   "authors": "맹화섭",
-   "kind": "article",
-   "pdf_filename": "ba63005.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63005.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T00:45:53+09:00",
-   "archive_json": "data/articles/1963_1_2_104.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T00:45:53+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
-   "id": "1963_1_2_105",
-   "year": 1963,
-   "volume": 1,
-   "issue": 2,
-   "number": "105",
-   "title": "고전연구와 주석에 대한 나의 관견",
-   "authors": "이문봉",
-   "kind": "article",
-   "pdf_filename": "ba63006.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63006.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T00:56:40+09:00",
-   "archive_json": "data/articles/1963_1_2_105.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T00:56:40+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
-   "id": "1963_1_2_106",
-   "year": 1963,
-   "volume": 1,
-   "issue": 2,
-   "number": "106",
-   "title": "장부의 음양오행설에 대한 추리론",
-   "authors": "권영식",
-   "kind": "article",
-   "pdf_filename": "ba63007.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63007.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T01:07:06+09:00",
-   "archive_json": "data/articles/1963_1_2_106.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T01:07:06+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1963_1_2_107",
    "year": 1963,
    "volume": 1,
@@ -2364,31 +2289,6 @@
    },
    "review_candidates_count": 20,
    "quality_verdict": "PASS"
-  },
-  {
-   "id": "1963_1_2_108",
-   "year": 1963,
-   "volume": 1,
-   "issue": 2,
-   "number": "108",
-   "title": "충수염에 대하여 한방의의 취할 태도",
-   "authors": "장재남",
-   "kind": "article",
-   "pdf_filename": "ba63009.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63009.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T01:26:17+09:00",
-   "archive_json": "data/articles/1963_1_2_108.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T01:26:17+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
   },
   {
    "id": "1963_1_2_109",
@@ -2710,31 +2610,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1963_1_4_124",
-   "year": 1963,
-   "volume": 1,
-   "issue": 4,
-   "number": "124",
-   "title": "東洋醫藥大學의 將來展望",
-   "authors": "李 鍾 奎",
-   "kind": "article",
-   "pdf_filename": "1_4_11.pdf",
-   "pdf_url": "https://www.jkom.org/upload/1_4_11.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T03:14:38+09:00",
-   "archive_json": "data/articles/1963_1_4_124.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T03:14:38+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1963_1_4_125",
    "year": 1963,
    "volume": 1,
@@ -2996,31 +2871,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1963_1_5_136",
-   "year": 1963,
-   "volume": 1,
-   "issue": 5,
-   "number": "136",
-   "title": "한의학의 재인식(상)",
-   "authors": "이상흡",
-   "kind": "article",
-   "pdf_filename": "ba63026.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63026.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T04:28:10+09:00",
-   "archive_json": "data/articles/1963_1_5_136.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T04:28:10+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1963_1_5_137",
    "year": 1963,
    "volume": 1,
@@ -3106,31 +2956,6 @@
    },
    "review_candidates_count": 25,
    "quality_verdict": "PASS"
-  },
-  {
-   "id": "1963_1_5_142",
-   "year": 1963,
-   "volume": 1,
-   "issue": 5,
-   "number": "142",
-   "title": "서의학상 자궁병의 한방적 치험례",
-   "authors": "박용모",
-   "kind": "article",
-   "pdf_filename": "ba63032.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63032.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T05:01:30+09:00",
-   "archive_json": "data/articles/1963_1_5_142.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T05:01:30+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
   },
   {
    "id": "1963_1_5_143",
@@ -3249,31 +3074,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1963_1_6_148",
-   "year": 1963,
-   "volume": 1,
-   "issue": 6,
-   "number": "148",
-   "title": "한의학의 재인식(하)",
-   "authors": "이상흡",
-   "kind": "article",
-   "pdf_filename": "ba63037.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63037.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T05:39:19+09:00",
-   "archive_json": "data/articles/1963_1_6_148.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T05:39:19+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1963_1_6_149",
    "year": 1963,
    "volume": 1,
@@ -3361,31 +3161,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1963_1_6_152",
-   "year": 1963,
-   "volume": 1,
-   "issue": 6,
-   "number": "152",
-   "title": "월경불통에 대한 나의 치안",
-   "authors": "권영준",
-   "kind": "article",
-   "pdf_filename": "ba63041.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63041.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T06:04:53+09:00",
-   "archive_json": "data/articles/1963_1_6_152.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T06:04:53+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1963_1_6_153",
    "year": 1963,
    "volume": 1,
@@ -3471,31 +3246,6 @@
    },
    "review_candidates_count": 23,
    "quality_verdict": "PASS"
-  },
-  {
-   "id": "1963_1_7_156",
-   "year": 1963,
-   "volume": 1,
-   "issue": 7,
-   "number": "156",
-   "title": "산부인과의 임상적 고찰(4)",
-   "authors": "장재남",
-   "kind": "article",
-   "pdf_filename": "ba63046.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63046.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T06:36:48+09:00",
-   "archive_json": "data/articles/1963_1_7_156.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T06:36:48+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
   },
   {
    "id": "1963_1_7_157",
@@ -3614,31 +3364,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1963_1_7_161",
-   "year": 1963,
-   "volume": 1,
-   "issue": 7,
-   "number": "161",
-   "title": "황금탕(黃芩湯) 급 황금가반하생강탕(黃芩加半夏生薑湯)의 치험례",
-   "authors": "맹화섭",
-   "kind": "article",
-   "pdf_filename": "ba63051.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63051.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T07:11:57+09:00",
-   "archive_json": "data/articles/1963_1_7_161.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T07:11:57+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1963_1_7_162",
    "year": 1963,
    "volume": 1,
@@ -3695,31 +3420,6 @@
    },
    "review_candidates_count": 20,
    "quality_verdict": "PASS"
-  },
-  {
-   "id": "1963_1_7_164",
-   "year": 1963,
-   "volume": 1,
-   "issue": 7,
-   "number": "164",
-   "title": "맥학의 학술적 체계(하)",
-   "authors": "임연규",
-   "kind": "article",
-   "pdf_filename": "ba63054.pdf",
-   "pdf_url": "https://www.jkom.org/upload/ba63054.pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T07:26:00+09:00",
-   "archive_json": "data/articles/1963_1_7_164.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T07:26:00+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
   },
   {
    "id": "1963_1_7_165",
@@ -3954,31 +3654,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1964_2_1_176",
-   "year": 1964,
-   "volume": 2,
-   "issue": 1,
-   "number": "176",
-   "title": "胃臟疾患 治驗小考(木曜講座)",
-   "authors": "孟 華 燮",
-   "kind": "article",
-   "pdf_filename": "2_1_11[1].pdf",
-   "pdf_url": "https://www.jkom.org/upload/2_1_11[1].pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T08:04:09+09:00",
-   "archive_json": "data/articles/1964_2_1_176.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T08:04:09+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1964_2_1_177",
    "year": 1964,
    "volume": 2,
@@ -4006,31 +3681,6 @@
    },
    "review_candidates_count": 27,
    "quality_verdict": "PASS"
-  },
-  {
-   "id": "1964_2_1_179",
-   "year": 1964,
-   "volume": 2,
-   "issue": 1,
-   "number": "179",
-   "title": "轉?症의 治驗例",
-   "authors": "朴 永 德",
-   "kind": "article",
-   "pdf_filename": "2_1_8[1].pdf",
-   "pdf_url": "https://www.jkom.org/upload/2_1_8[1].pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T08:23:10+09:00",
-   "archive_json": "data/articles/1964_2_1_179.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T08:23:10+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
   },
   {
    "id": "1964_2_1_180",
@@ -4265,31 +3915,6 @@
    "quality_verdict": "PASS"
   },
   {
-   "id": "1964_2_2_192",
-   "year": 1964,
-   "volume": 2,
-   "issue": 2,
-   "number": "192",
-   "title": "有毒植沕 解設",
-   "authors": "權 五 增",
-   "kind": "article",
-   "pdf_filename": "2_2_15[1].pdf",
-   "pdf_url": "https://www.jkom.org/upload/2_2_15[1].pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T09:13:58+09:00",
-   "archive_json": "data/articles/1964_2_2_192.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T09:13:58+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
-  },
-  {
    "id": "1964_2_2_194",
    "year": 1964,
    "volume": 2,
@@ -4346,31 +3971,6 @@
    },
    "review_candidates_count": 20,
    "quality_verdict": "PASS"
-  },
-  {
-   "id": "1964_2_2_196",
-   "year": 1964,
-   "volume": 2,
-   "issue": 2,
-   "number": "196",
-   "title": "流産後에 미치는 全身的 影響",
-   "authors": "姜 孝 信",
-   "kind": "article",
-   "pdf_filename": "2_2_11[1].pdf",
-   "pdf_url": "https://www.jkom.org/upload/2_2_11[1].pdf",
-   "status": "in_progress",
-   "steps": {
-    "parse": "done"
-   },
-   "updated_at_kst": "2026-12-23T09:39:27+09:00",
-   "archive_json": "data/articles/1964_2_2_196.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T09:39:27+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
   },
   {
    "id": "1963_1_1_95",
@@ -4487,17 +4087,307 @@
    },
    "review_candidates_count": 79,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_2_104",
+   "year": 1963,
+   "volume": 1,
+   "issue": 2,
+   "number": "104",
+   "title": "상한보천석(傷寒補天石)(제1회) .",
+   "authors": "맹화섭",
+   "kind": "article",
+   "pdf_filename": "ba63005.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63005.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T11:10:18+09:00",
+   "archive_json": "data/articles/1963_1_2_104.json",
+   "audio": {
+    "narration_sec": 116.57,
+    "dialogue_sec": 205.51
+   },
+   "review_candidates_count": 75,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_2_105",
+   "year": 1963,
+   "volume": 1,
+   "issue": 2,
+   "number": "105",
+   "title": "고전연구와 주석에 대한 나의 관견",
+   "authors": "이문봉",
+   "kind": "article",
+   "pdf_filename": "ba63006.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63006.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T11:22:57+09:00",
+   "archive_json": "data/articles/1963_1_2_105.json",
+   "audio": {
+    "narration_sec": 119.71,
+    "dialogue_sec": 195.77
+   },
+   "review_candidates_count": 93,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_2_106",
+   "year": 1963,
+   "volume": 1,
+   "issue": 2,
+   "number": "106",
+   "title": "장부의 음양오행설에 대한 추리론",
+   "authors": "권영식",
+   "kind": "article",
+   "pdf_filename": "ba63007.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63007.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T11:30:10+09:00",
+   "archive_json": "data/articles/1963_1_2_106.json",
+   "audio": {
+    "narration_sec": 79.75,
+    "dialogue_sec": 170.52
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_2_108",
+   "year": 1963,
+   "volume": 1,
+   "issue": 2,
+   "number": "108",
+   "title": "충수염에 대하여 한방의의 취할 태도",
+   "authors": "장재남",
+   "kind": "article",
+   "pdf_filename": "ba63009.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63009.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T11:35:52+09:00",
+   "archive_json": "data/articles/1963_1_2_108.json",
+   "audio": {
+    "narration_sec": 96.67,
+    "dialogue_sec": 154.49
+   },
+   "review_candidates_count": 49,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_4_124",
+   "year": 1963,
+   "volume": 1,
+   "issue": 4,
+   "number": "124",
+   "title": "東洋醫藥大學의 將來展望",
+   "authors": "李 鍾 奎",
+   "kind": "article",
+   "pdf_filename": "1_4_11.pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_4_11.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T11:42:28+09:00",
+   "archive_json": "data/articles/1963_1_4_124.json",
+   "audio": {
+    "narration_sec": 80.28,
+    "dialogue_sec": 218.04
+   },
+   "review_candidates_count": 62,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_5_136",
+   "year": 1963,
+   "volume": 1,
+   "issue": 5,
+   "number": "136",
+   "title": "한의학의 재인식(상)",
+   "authors": "이상흡",
+   "kind": "article",
+   "pdf_filename": "ba63026.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63026.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T11:54:21+09:00",
+   "archive_json": "data/articles/1963_1_5_136.json",
+   "audio": {
+    "narration_sec": 74.69,
+    "dialogue_sec": 207.86
+   },
+   "review_candidates_count": 54,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_5_142",
+   "year": 1963,
+   "volume": 1,
+   "issue": 5,
+   "number": "142",
+   "title": "서의학상 자궁병의 한방적 치험례",
+   "authors": "박용모",
+   "kind": "article",
+   "pdf_filename": "ba63032.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63032.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T12:02:35+09:00",
+   "archive_json": "data/articles/1963_1_5_142.json",
+   "audio": {
+    "narration_sec": 75.17,
+    "dialogue_sec": 202.1
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_6_148",
+   "year": 1963,
+   "volume": 1,
+   "issue": 6,
+   "number": "148",
+   "title": "한의학의 재인식(하)",
+   "authors": "이상흡",
+   "kind": "article",
+   "pdf_filename": "ba63037.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63037.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T12:16:02+09:00",
+   "archive_json": "data/articles/1963_1_6_148.json",
+   "audio": {
+    "narration_sec": 85.08,
+    "dialogue_sec": 161.54
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_6_152",
+   "year": 1963,
+   "volume": 1,
+   "issue": 6,
+   "number": "152",
+   "title": "월경불통에 대한 나의 치안",
+   "authors": "권영준",
+   "kind": "article",
+   "pdf_filename": "ba63041.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63041.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T12:26:44+09:00",
+   "archive_json": "data/articles/1963_1_6_152.json",
+   "audio": {
+    "narration_sec": 108.12,
+    "dialogue_sec": 173.95
+   },
+   "review_candidates_count": 81,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1963_1_7_156",
+   "year": 1963,
+   "volume": 1,
+   "issue": 7,
+   "number": "156",
+   "title": "산부인과의 임상적 고찰(4)",
+   "authors": "장재남",
+   "kind": "article",
+   "pdf_filename": "ba63046.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba63046.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T12:33:20+09:00",
+   "archive_json": "data/articles/1963_1_7_156.json",
+   "audio": {
+    "narration_sec": 115.22,
+    "dialogue_sec": 190.03
+   },
+   "review_candidates_count": 69,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
-  "issues_done": 1,
-  "issues_in_progress": 9,
+  "issues_done": 4,
+  "issues_in_progress": 6,
   "issues_todo": 191,
-  "articles_done": 70,
+  "articles_done": 80,
   "articles_text_only": 2,
-  "articles_in_progress": 16,
+  "articles_in_progress": 0,
   "articles_needs_check": 0,
-  "articles_total": 88
+  "articles_total": 82
  }
 }
