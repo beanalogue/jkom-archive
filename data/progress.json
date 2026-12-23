@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T20:36:59+09:00",
+ "updated_at_kst": "2026-12-23T21:55:01+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -150,8 +150,8 @@
    "volume": 3,
    "issue": 2,
    "month": "Mar 1965",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 10,
    "articles_total": 26
   },
   {
@@ -6547,17 +6547,335 @@
    },
    "review_candidates_count": 37,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_270",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "270",
+   "title": "중풍에 대한 나의 소견",
+   "authors": "왕희필",
+   "kind": "article",
+   "pdf_filename": "ba65009.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65009.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done"
+   },
+   "updated_at_kst": "2026-12-23T20:45:51+09:00",
+   "archive_json": "data/articles/1965_3_2_270.json",
+   "batch_failure": {
+    "phase": "tts",
+    "returncode": 1,
+    "ts": "2026-12-23T20:45:51+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1965_3_2_271",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "271",
+   "title": "피내침의 이론과 실제",
+   "authors": "홍순용",
+   "kind": "article",
+   "pdf_filename": "ba65010.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65010.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T20:50:51+09:00",
+   "archive_json": "data/articles/1965_3_2_271.json",
+   "audio": {
+    "narration_sec": 115.46,
+    "dialogue_sec": 172.7
+   },
+   "review_candidates_count": 35,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_272",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "272",
+   "title": "인체구조성분의 상대배치와 이에 대한 순금주입시료법",
+   "authors": "국명웅",
+   "kind": "article",
+   "pdf_filename": "ba65011.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65011.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T20:56:48+09:00",
+   "archive_json": "data/articles/1965_3_2_272.json",
+   "audio": {
+    "narration_sec": 60.46,
+    "dialogue_sec": 218.47
+   },
+   "review_candidates_count": 80,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_273",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "273",
+   "title": "황제내경(黃帝內經)강의(3)",
+   "authors": "한동석",
+   "kind": "article",
+   "pdf_filename": "ba65012.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65012.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T21:04:35+09:00",
+   "archive_json": "data/articles/1965_3_2_273.json",
+   "audio": {
+    "narration_sec": 96.55,
+    "dialogue_sec": 188.86
+   },
+   "review_candidates_count": 163,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_274",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "274",
+   "title": "사상의학설비판(하)",
+   "authors": "이을호",
+   "kind": "article",
+   "pdf_filename": "ba65013.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65013.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T21:13:29+09:00",
+   "archive_json": "data/articles/1965_3_2_274.json",
+   "audio": {
+    "narration_sec": 110.06,
+    "dialogue_sec": 205.42
+   },
+   "review_candidates_count": 86,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_275",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "275",
+   "title": "통풍계통질환의 임상의고(하)",
+   "authors": "이주연",
+   "kind": "article",
+   "pdf_filename": "ba65014.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65014.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T21:22:11+09:00",
+   "archive_json": "data/articles/1965_3_2_275.json",
+   "audio": {
+    "narration_sec": 99.1,
+    "dialogue_sec": 212.14
+   },
+   "review_candidates_count": 112,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_276",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "276",
+   "title": "임상을 위한 맥학(1)",
+   "authors": "윤길영",
+   "kind": "article",
+   "pdf_filename": "ba65015.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65015.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T21:30:40+09:00",
+   "archive_json": "data/articles/1965_3_2_276.json",
+   "audio": {
+    "narration_sec": 109.56,
+    "dialogue_sec": 212.81
+   },
+   "review_candidates_count": 82,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_277",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "277",
+   "title": "오적(五積).육취(六聚).징( ).가( ).현( ).벽(癖)에 대한 나의 소고",
+   "authors": "이근하",
+   "kind": "article",
+   "pdf_filename": "ba65016.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65016.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T21:37:00+09:00",
+   "archive_json": "data/articles/1965_3_2_277.json",
+   "audio": {
+    "narration_sec": 120.82,
+    "dialogue_sec": 192.82
+   },
+   "review_candidates_count": 50,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_280",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "280",
+   "title": "東洋醫學硏究所와 敎育委員會의 發足을 보고",
+   "authors": "金 腎 濟",
+   "kind": "article",
+   "pdf_filename": "3_3_2_16.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_2_16.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T21:42:58+09:00",
+   "archive_json": "data/articles/1965_3_2_280.json",
+   "audio": {
+    "narration_sec": 95.18,
+    "dialogue_sec": 197.95
+   },
+   "review_candidates_count": 75,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_281",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "281",
+   "title": "漢方醫學은 漢方으로 體系를 樹立하자",
+   "authors": "權 英 植",
+   "kind": "article",
+   "pdf_filename": "3_3_2_15.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_2_15.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T21:49:23+09:00",
+   "archive_json": "data/articles/1965_3_2_281.json",
+   "audio": {
+    "narration_sec": 121.9,
+    "dialogue_sec": 174.82
+   },
+   "review_candidates_count": 45,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_282",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "282",
+   "title": "漢醫學의 本質에 對하여",
+   "authors": "東醫大卒業生",
+   "kind": "article",
+   "pdf_filename": "3_3_2_14.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_2_14.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T21:55:01+09:00",
+   "archive_json": "data/articles/1965_3_2_282.json",
+   "audio": {
+    "narration_sec": 93.19,
+    "dialogue_sec": 190.25
+   },
+   "review_candidates_count": 41,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 5,
-  "issues_in_progress": 9,
-  "issues_todo": 187,
-  "articles_done": 150,
+  "issues_in_progress": 10,
+  "issues_todo": 186,
+  "articles_done": 160,
   "articles_text_only": 2,
-  "articles_in_progress": 5,
+  "articles_in_progress": 6,
   "articles_needs_check": 0,
-  "articles_total": 157
+  "articles_total": 168
  }
 }

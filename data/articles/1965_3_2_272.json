@@ -1,0 +1,6742 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T20:56:48+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_2_272",
+  "number": "272",
+  "year": 1965,
+  "volume": 3,
+  "issue": 2,
+  "issue_month": "Mar 1965",
+  "title": "인체구조성분의 상대배치와 이에 대한 순금주입시료법",
+  "authors": "국명웅",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba65011.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba65011.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=272",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba65011.pdf",
+  "bytes": 348368,
+  "sha256": "ff7144a9f66e81e3f143561039138f608ad2f8a0900d86df3a1883f9d7b669b8",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.072,
+      "y1": 0.342,
+      "n_columns": 21
+     },
+     {
+      "band": 1,
+      "y0": 0.364,
+      "y1": 0.632,
+      "n_columns": 21
+     },
+     {
+      "band": 2,
+      "y0": 0.648,
+      "y1": 0.921,
+      "n_columns": 20
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 29.4,
+     "row_neighbors_avg": 15.45,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 63,
+   "word_count": 802
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.077,
+      "y1": 0.349,
+      "n_columns": 26
+     },
+     {
+      "band": 1,
+      "y0": 0.364,
+      "y1": 0.633,
+      "n_columns": 26
+     },
+     {
+      "band": 2,
+      "y0": 0.65,
+      "y1": 0.92,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 31.3,
+     "row_neighbors_avg": 21.92,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 82,
+   "word_count": 1133
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.081,
+      "y1": 0.35,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.372,
+      "y1": 0.638,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.658,
+      "y1": 0.922,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 40.26,
+     "row_neighbors_avg": 24.16,
+     "element_tall_ratio": 0.988
+    }
+   },
+   "element_count": 85,
+   "word_count": 1230
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.081,
+      "y1": 0.349,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.368,
+      "y1": 0.632,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.655,
+      "y1": 0.921,
+      "n_columns": 7
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.93,
+     "row_neighbors_avg": 21.38,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 65,
+   "word_count": 849
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.846,
+    0.185,
+    0.915,
+    0.342
+   ],
+   "word_count": 12,
+   "text": "人體構造成分的相對配置와"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.382,
+    0.768,
+    0.759
+   ],
+   "word_count": 13,
+   "text": "鞠 明 雄\n※ 五運六氣的인 人體生理와 그成分組 織"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.662,
+    0.07,
+    0.687,
+    0.164
+   ],
+   "word_count": 3,
+   "text": "※ 緒論"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.084,
+    0.648,
+    0.338
+   ],
+   "word_count": 16,
+   "text": "人體는 四象的인 相對構成과 그 四象活動이"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.072,
+    0.62,
+    0.338
+   ],
+   "word_count": 16,
+   "text": "五行土的인綜合으로個性神明氣가完成"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.072,
+    0.592,
+    0.338
+   ],
+   "word_count": 12,
+   "text": "한다는것은醫者된學徒로서는誰何를莫論하"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.074,
+    0.564,
+    0.338
+   ],
+   "word_count": 14,
+   "text": "고周知하는事實이다 그러나 이偉大한學說"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.074,
+    0.537,
+    0.338
+   ],
+   "word_count": 8,
+   "text": "을뒷받침할수있는科學的인學說과그實踐"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.074,
+    0.509,
+    0.339
+   ],
+   "word_count": 7,
+   "text": "에있어서는아직도遙遠한將來로미루고있"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.074,
+    0.482,
+    0.339
+   ],
+   "word_count": 16,
+   "text": "는現實이다 우리韓國의 醫聖 李濟馬先生의"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.074,
+    0.455,
+    0.339
+   ],
+   "word_count": 15,
+   "text": "遺續은實로姑息的인舊叢을飛皮한 것이라"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.075,
+    0.427,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "고할수있는것이다 그 四象的으로綜合된學"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.075,
+    0.4,
+    0.34
+   ],
+   "word_count": 14,
+   "text": "説은後學들의師表가되어現代科學을超越"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.075,
+    0.372,
+    0.34
+   ],
+   "word_count": 9,
+   "text": "한감이없지않으것이다筆者는近來純金注"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.075,
+    0.345,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "入에依하는治療法을探求하는過程에내스"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.075,
+    0.317,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "스로過去부터心に直覺한바를果敢히實"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.075,
+    0.29,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "踐에 옮기였든바 이構造相對의 治療方法は實"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.075,
+    0.263,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "로驚嘆할만큼適切な効力を가지았고 내스"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.209,
+    0.075,
+    0.234,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "스로이새로운施療論理와實踐방법을大略이"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.075,
+    0.204,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "나마寄流하는바이라 여러醫學同志諸位께서"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.075,
+    0.177,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "治療에 조금이라도參考가 되신다면多幸일가"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.075,
+    0.148,
+    0.109
+   ],
+   "word_count": 1,
+   "text": "한다。"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.377,
+    0.15,
+    0.631
+   ],
+   "word_count": 15,
+   "text": "膀胱 生殖器部位의 火라는符號는 陰任"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.671,
+    0.362,
+    0.694,
+    0.627
+   ],
+   "word_count": 16,
+   "text": "※ 五運六氣的인 人體生理와 그成分組"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.375,
+    0.625,
+    0.627
+   ],
+   "word_count": 17,
+   "text": "人體的生命性을 五運六氣라는 物理化學的"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.362,
+    0.596,
+    0.627
+   ],
+   "word_count": 12,
+   "text": "見地에서 불때 다음과 같을 出實熊와 그實象"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.362,
+    0.568,
+    0.483
+   ],
+   "word_count": 1,
+   "text": "을불수있는것이다。"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.375,
+    0.541,
+    0.627
+   ],
+   "word_count": 14,
+   "text": "大別的으로頭部는水北이요膀胱生殖器"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.487,
+    0.362,
+    0.512,
+    0.627
+   ],
+   "word_count": 17,
+   "text": "部位는火南이요左手足은東木이요友手足은"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.46,
+    0.362,
+    0.485,
+    0.627
+   ],
+   "word_count": 12,
+   "text": "金西라 中央은 心部를 갈하는 것이니 이것을"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.433,
+    0.362,
+    0.457,
+    0.491
+   ],
+   "word_count": 4,
+   "text": "土中이라하는 것이다。"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.379,
+    0.431,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "一、頭部位的 水라는 符號는 陽腎의 腦髓라"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.364,
+    0.404,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "는 體中의 最重한 生命水인 液液體를 이루고"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.364,
+    0.375,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "있는 中性 核酸物質을 말하는 것이니 이核酸"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.364,
+    0.346,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "體들을 大氣中에서 太陽放射電流를 誘引하여"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.364,
+    0.318,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "人體內 全生命 營爲에 根源力이 되고있는것이"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.364,
+    0.29,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "다 例를들어 地上 北空中의 成雲層은 地體電"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.364,
+    0.263,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "源을誘引하는 中性液體인 것이다 同一한 原"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.364,
+    0.236,
+    0.63
+   ],
+   "word_count": 14,
+   "text": "理라는 것이다 中性核酸精은 電荷神를 간직"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.364,
+    0.21,
+    0.63
+   ],
+   "word_count": 16,
+   "text": "하기爲하여始終大氣放射의電離電流를誘"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.364,
+    0.18,
+    0.575
+   ],
+   "word_count": 6,
+   "text": "引하고 있다는 것은 다 아는바이다。"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.377,
+    0.152,
+    0.631
+   ],
+   "word_count": 15,
+   "text": "膀胱 生殖器部位의 火라는符號는 陰任"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.674,
+    0.648,
+    0.706,
+    0.916
+   ],
+   "word_count": 17,
+   "text": "初始의 陰精이라는 人體內最終의 完結과 生命"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.648,
+    0.678,
+    0.916
+   ],
+   "word_count": 17,
+   "text": "最初的 地氣인 生殖과 新陣代謝를 總割하는"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.648,
+    0.644,
+    0.789
+   ],
+   "word_count": 5,
+   "text": "闕門腺을 말하는것이다。"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.662,
+    0.619,
+    0.916
+   ],
+   "word_count": 16,
+   "text": "이 陰腺集結處는 地精으로 引爲되는 大電壓"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.649,
+    0.589,
+    0.916
+   ],
+   "word_count": 16,
+   "text": "磁電의 上蒸으로부터 陰精成分的 電流를 引經"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.649,
+    0.556,
+    0.916
+   ],
+   "word_count": 14,
+   "text": "받고 上部에서오는 太陽神經電流를 吸收하여"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.651,
+    0.531,
+    0.917
+   ],
+   "word_count": 17,
+   "text": "大蒸薰을 이루워 液體成分의 新陣代謝와 核精"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.651,
+    0.497,
+    0.917
+   ],
+   "word_count": 11,
+   "text": "因子들의 結實을 營爲하는 곳이니 그러므로"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.651,
+    0.47,
+    0.917
+   ],
+   "word_count": 12,
+   "text": "이곳에서 選擇된 液體 中性分子들 이라는것은"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.416,
+    0.651,
+    0.442,
+    0.917
+   ],
+   "word_count": 17,
+   "text": "自體속에 太陽音經電流로 부터 吸收한 電荷를"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.651,
+    0.413,
+    0.917
+   ],
+   "word_count": 13,
+   "text": "곰고 있기때문에 電化神經電流에 依하여 上蒸"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.651,
+    0.384,
+    0.917
+   ],
+   "word_count": 9,
+   "text": "하는것이다 그리므로 人體의 南方 火라는뜻은"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.651,
+    0.356,
+    0.917
+   ],
+   "word_count": 18,
+   "text": "上部의 電離神經電流를 總吸收하여 全體生命"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.651,
+    0.326,
+    0.917
+   ],
+   "word_count": 14,
+   "text": "因子인 中性子를 만드는데 電荷를 注入하는"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.271,
+    0.651,
+    0.296,
+    0.917
+   ],
+   "word_count": 13,
+   "text": "電源이라는 뜻이다 例를들어 空中大氣가 北方"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.651,
+    0.269,
+    0.917
+   ],
+   "word_count": 15,
+   "text": "水라면 地體는 南方火라 太陽電流는 실사이"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.651,
+    0.242,
+    0.917
+   ],
+   "word_count": 15,
+   "text": "없이 成雲層에 遊泳하는 水氣의 誘引으로 地"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.651,
+    0.214,
+    0.917
+   ],
+   "word_count": 13,
+   "text": "體에로 電流가 吸收되고있는 것이다 地體中으"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.651,
+    0.185,
+    0.917
+   ],
+   "word_count": 16,
+   "text": "로 吸收된 電力은 地體中의 電磁源이되어 地"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.651,
+    0.158,
+    0.917
+   ],
+   "word_count": 17,
+   "text": "體中萬物質들의分解와生成의電源이太陽"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.495,
+    0.929,
+    0.58,
+    0.941
+   ],
+   "word_count": 3,
+   "text": "- 9 -"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.799,
+    0.049,
+    0.865,
+    0.066
+   ],
+   "word_count": 1,
+   "text": "1-554"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.08,
+    0.877,
+    0.349
+   ],
+   "word_count": 25,
+   "text": "에로 칠사이없이 蒸化가氣化의 上蒸上升을 이 루게하고 있는 것이다 故로南方火라는 뜻은 太陽에서 放射能電流가發生하는 그根源力은"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.081,
+    0.792,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "地層에서發蒸上升하는中性核子들의氣化上"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.081,
+    0.766,
+    0.346
+   ],
+   "word_count": 8,
+   "text": "升에依하는것이기때문에太陽熱은항상地"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.715,
+    0.08,
+    0.738,
+    0.346
+   ],
+   "word_count": 9,
+   "text": "體的中心을向하여放射하고있는것이고地"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.08,
+    0.71,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "體들의中心軸帶인赤道線이温暖한것은어띠"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.66,
+    0.08,
+    0.683,
+    0.27
+   ],
+   "word_count": 9,
+   "text": "한原理法則에基因하는것이다。"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.094,
+    0.655,
+    0.345
+   ],
+   "word_count": 16,
+   "text": "死手足上下部位가東方木이라는符號의意는"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.08,
+    0.627,
+    0.345
+   ],
+   "word_count": 18,
+   "text": "大氣中手之十電流와足之地蒸인一電流를"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.08,
+    0.599,
+    0.345
+   ],
+   "word_count": 10,
+   "text": "발어相互化合케하여大氣와더불어電化活"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.08,
+    0.571,
+    0.345
+   ],
+   "word_count": 9,
+   "text": "동을 이룬다는뜻인데人體内에서는腎膀部の"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.08,
+    0.542,
+    0.345
+   ],
+   "word_count": 18,
+   "text": "地氣와頭部位의天氣를手外經絡神經과足"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.079,
+    0.514,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "內經絡神經으로循環化시키는作用性을말"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.079,
+    0.487,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "타는것이다故로水電磁力이涵하면神經未"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.079,
+    0.459,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "柏에 燃燒分裂 火이 發生하는 것이니 이것이"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.079,
+    0.431,
+    0.224
+   ],
+   "word_count": 5,
+   "text": "新陳分裂이라는것이다。"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.091,
+    0.402,
+    0.343
+   ],
+   "word_count": 15,
+   "text": "友手足上下部位가西方金이라는符號의"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.079,
+    0.373,
+    0.343
+   ],
+   "word_count": 17,
+   "text": "뜻은 大深中의 精氣인 十酸과 地精蒸氣인 一"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.079,
+    0.346,
+    0.343
+   ],
+   "word_count": 11,
+   "text": "酸을부더相互化合을 이루게하여體中예들"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.078,
+    0.318,
+    0.343
+   ],
+   "word_count": 11,
+   "text": "어오는物質들을酸性化로造成을이룬다는"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.078,
+    0.29,
+    0.343
+   ],
+   "word_count": 15,
+   "text": "말인데人體内에서는腎勝的地酸精과頭部位"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.078,
+    0.262,
+    0.343
+   ],
+   "word_count": 17,
+   "text": "의 天의 酸精을 手外經絡의 液體腺과 足內經"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.078,
+    0.234,
+    0.343
+   ],
+   "word_count": 15,
+   "text": "絡의 液體腺 를로 하여금 體內 血液과 核酸造"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.185,
+    0.078,
+    0.208,
+    0.343
+   ],
+   "word_count": 14,
+   "text": "成으로하는作用을뜻故로金酸性化가極하"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.078,
+    0.18,
+    0.343
+   ],
+   "word_count": 17,
+   "text": "면 毛細分泌未에서 水電子를 만나 形成作用이"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.076,
+    0.151,
+    0.343
+   ],
+   "word_count": 12,
+   "text": "發生하는것이니 이것이代謝形成의營爲라는"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.087,
+    0.093,
+    0.34
+   ],
+   "word_count": 15,
+   "text": "中央 心部位의 土라는 符號의 뜻은 太陽의"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.368,
+    0.874,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "電磁力이 地體에 集中 放射되면 主로南方赤"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.369,
+    0.845,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "道線으로 하여금 地軸으로 吸收되어 地體中"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.369,
+    0.818,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "電磁力으로 化하고 分地體에 分佈 蒸化를 이"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.369,
+    0.789,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "루워 地申 萬物의 生命力이 되는 것과같이 北"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.369,
+    0.761,
+    0.634
+   ],
+   "word_count": 18,
+   "text": "水の 電源과 南火의 精化로 生命의 主軸을 이"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.369,
+    0.734,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "루고 東木의 電木의 電離電化와 西金的 陵精"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.684,
+    0.369,
+    0.706,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "結合의 作用으로 生命循環의 紀綱源을 이루니"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.369,
+    0.68,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "生命의 主軸은 生命循環으로 하여금 金木水火"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.369,
+    0.653,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "의 四象中化로 이루워지는 交叉過程 에서는"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.603,
+    0.369,
+    0.625,
+    0.634
+   ],
+   "word_count": 18,
+   "text": "全體生命의 廉動電源이 γ 電磁力(神明)이發"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.369,
+    0.598,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "生하는것이다 γ電力이 各細胞生化程에서"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.369,
+    0.571,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "發生하면 그全體가다 心軸라는 最貴核酸의"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.369,
+    0.541,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "中性精結體로綜合集中되어지는 것이며心"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.369,
+    0.513,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "射核酸成分 太陽에서 放射하는 γ電線이 吸"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.369,
+    0.486,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "收하는 것과 더부러 處中에서 發生하는 γ電"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.436,
+    0.369,
+    0.458,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "磁力으로하여금原動力의爆發作用이 이러"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.369,
+    0.429,
+    0.634
+   ],
+   "word_count": 11,
+   "text": "나는것이다 이것이 心部位의 中央土라는 人"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.369,
+    0.401,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "體中의 火太陽代躍을 하고있다는 證據인 것이"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.369,
+    0.372,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "다 故로 心の 原動分佈가 還한제 새로운 核酸"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.322,
+    0.369,
+    0.344,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "體가 發生하고 人體內로부터 分離되는 個別"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.294,
+    0.369,
+    0.316,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "的인 生命體가(時兒)形成되는 것이다 이러"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.369,
+    0.286,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "한 生命電力인 γ 電流의 往來를 現이라는 것"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.191,
+    0.364,
+    0.216,
+    0.628
+   ],
+   "word_count": 14,
+   "text": "※ 五臟의 構造成分과 그 作用性인 五"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.163,
+    0.393,
+    0.186,
+    0.439
+   ],
+   "word_count": 3,
+   "text": "運化性"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.364,
+    0.117,
+    0.628
+   ],
+   "word_count": 12,
+   "text": "中性成分으로 이루워지고 그 作用性은 火라"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.363,
+    0.088,
+    0.628
+   ],
+   "word_count": 18,
+   "text": "中性液體成分이된 核子가 火인 太陽放射電子"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.846,
+    0.657,
+    0.87,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "를吸引하여 生命力인 原動力을 이루는 것이"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.657,
+    0.839,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "니 이것이 곳君火가 發電하여 神明이 出焉한"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.669,
+    0.784,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "肝體는 金鑛物質 成分들의 中性化로 動物性"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.734,
+    0.657,
+    0.757,
+    0.922
+   ],
+   "word_count": 13,
+   "text": "이된 核子 成分 들이라 그 作用性은 木이된다"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.657,
+    0.729,
+    0.922
+   ],
+   "word_count": 17,
+   "text": "鎭物質 成分의로 中性化된 因子들은 恒常體內"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.657,
+    0.701,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "에서나 大氣中에서 電流를 吸收하여 體內 營"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.649,
+    0.657,
+    0.672,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "養物質들을 分解除毒함으로 그 作用性理로 生"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.623,
+    0.657,
+    0.645,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "하는 電子形態는 電流를 誘導하는 原則下에서"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.657,
+    0.618,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "그 誘導形態대로 電流가 흐르는 流線性理로"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.657,
+    0.589,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "引經集中 함으로 그軌道도 實質한 쓸기로自"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.657,
+    0.561,
+    0.922
+   ],
+   "word_count": 13,
+   "text": "然히 形成되는 것이다 이것이 郎 筋腱實質이"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.657,
+    0.531,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "肝生理로 形成된다는 證據이다 腎體는 土土質"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.657,
+    0.504,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "性分들이 動物性으로 中性화된 因子群의 組"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.454,
+    0.657,
+    0.476,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "職體이고 그 作用性은 水가된다 그 體質인 土"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.426,
+    0.657,
+    0.448,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "質性理의 中性物質는 항상 體內에서나 大氣中"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.657,
+    0.421,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "에서나 恒常液體를 吸收하여 中性液體로 清"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.657,
+    0.393,
+    0.922
+   ],
+   "word_count": 12,
+   "text": "濾하여서 心部로 蒸化시키는 것이라 腎臟作"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.657,
+    0.364,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "用이 水主作用 으로 모든 靜液을 吸收하고 地"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.657,
+    0.336,
+    0.922
+   ],
+   "word_count": 17,
+   "text": "曆에서 上蒸하는 電壓性理의 電荷熱을 因子속"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.286,
+    0.657,
+    0.308,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "에 苦게하여 糸球體와 더불어 蒸上과 濾過를"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.657,
+    0.279,
+    0.922
+   ],
+   "word_count": 13,
+   "text": "作用하는 것이라 이것이 곳 腎臟挖能인 靜液"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.229,
+    0.657,
+    0.251,
+    0.81
+   ],
+   "word_count": 9,
+   "text": "吸收가 靜脈上蒸인 것이다。"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.662,
+    0.221,
+    0.916
+   ],
+   "word_count": 16,
+   "text": "肺體는 火炭素性成分들이 動物性分的 中性"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.657,
+    0.193,
+    0.916
+   ],
+   "word_count": 16,
+   "text": "因子로 化한 因子群의 組體인 것이다 그 作用"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.657,
+    0.165,
+    0.916
+   ],
+   "word_count": 17,
+   "text": "性是 金氣體性인 酸素를 吸收하여 臟體成分"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.657,
+    0.137,
+    0.916
+   ],
+   "word_count": 15,
+   "text": "의炭素成分과 더불어 炭酸炭酸交換을 이루"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.657,
+    0.111,
+    0.916
+   ],
+   "word_count": 15,
+   "text": "위 燃燒生化 함으로 靜血를 動血로 新生하여"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.061,
+    0.657,
+    0.084,
+    0.916
+   ],
+   "word_count": 14,
+   "text": "生血作用을 營爲하는 것이다 이것이 肺作用인"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.421,
+    0.93,
+    0.506,
+    0.944
+   ],
+   "word_count": 3,
+   "text": "- 10 -"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.143,
+    0.046,
+    0.209,
+    0.062
+   ],
+   "word_count": 1,
+   "text": "1-555"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.883,
+    0.084,
+    0.935,
+    0.35
+   ],
+   "word_count": 21,
+   "text": "金性理의 作用이요 全體血管中에 있어서 炭酸交換의 循環作用인 것이다。"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.856,
+    0.097,
+    0.878,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "脾體는 木植物性 物質成分 둘이 動物분의"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.084,
+    0.85,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "中性因子로 化한 因子群의 組織體인 것이다"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.084,
+    0.824,
+    0.35
+   ],
+   "word_count": 17,
+   "text": "그 作用은 항상 土質性理의 中性化된 中性物"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.773,
+    0.084,
+    0.795,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "質 成分들을 吸收하여 新生된 흡문物質을 造"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.084,
+    0.768,
+    0.35
+   ],
+   "word_count": 17,
+   "text": "成하며 體內 新生淋巴液을 吸收하여 髓質等を"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.084,
+    0.739,
+    0.35
+   ],
+   "word_count": 18,
+   "text": "造臓하고 白血球의 生産과 赤血球의 新陳代謝"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.084,
+    0.711,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "를 이루위 體內營養成分인 土 核酸液體들을"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.661,
+    0.084,
+    0.683,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "造成하는 것이니 이것이 體內腺體 分泌物質의"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.084,
+    0.655,
+    0.223
+   ],
+   "word_count": 5,
+   "text": "造成根原이 되는것이다。"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.605,
+    0.097,
+    0.627,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "五臓들의 이리한 機能들을 五運化라 하는"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.084,
+    0.598,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "것이니 主로 五個性能의 物理的인 作用을 말"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.084,
+    0.569,
+    0.16
+   ],
+   "word_count": 2,
+   "text": "는 것이다。"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.502,
+    0.082,
+    0.527,
+    0.304
+   ],
+   "word_count": 13,
+   "text": "※ 六腑體成分과 六氣性의 作用"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.097,
+    0.488,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "六腑라는 것은 六臓과 더불어 十一로 卽臓"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.435,
+    0.083,
+    0.458,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "體性是 十이고 腑體性是 一다 臓이 十陽性인"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.407,
+    0.083,
+    0.43,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "燥滋成分으로 이루워 짓기 때문에 液體物質"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.084,
+    0.402,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "또는 中性物質性分 들을 吸引 保藏 하는 것이"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.084,
+    0.375,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "고 臟體成分이 炭素成分에 가까운 燥한 成分"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.083,
+    0.348,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "因子 여서 性理는 一陰中陽十이라 燥性の"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.083,
+    0.32,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "中性動物物質로 精結構造된 것이다 大氣中에서"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.083,
+    0.292,
+    0.349
+   ],
+   "word_count": 16,
+   "text": "나 體中 循環에서 十陽中陰一을 卽 氣體 가의"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.083,
+    0.265,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "에 液體因子 를 吸收誘引 함으로 必然의 으로"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.083,
+    0.237,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "津液保藏斗 精液인 中性因子核 들을 養成하는"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.083,
+    0.209,
+    0.349
+   ],
+   "word_count": 11,
+   "text": "技能이 發生되는 것이다 그러기 때문에 臟體"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.083,
+    0.181,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "性은 地體의 精과 氣를 主로 吸引하여 自體의"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.081,
+    0.151,
+    0.347
+   ],
+   "word_count": 12,
+   "text": "生理基本을 確立하는 것이다 그러므로 臟生"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.907,
+    0.372,
+    0.932,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "主導 에는 電化電流라는 地體上蒸을 뒷받침"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.881,
+    0.372,
+    0.904,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "하는 體中經 電流의 힘이 있어 誘導하는 것이"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.385,
+    0.85,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "腑體는 二體組織成分이 本臓의 成分과 同"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.373,
+    0.822,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "性이면서 一陰中 十一 陰陽 核性인 氣體物質"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.769,
+    0.373,
+    0.792,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "에 가까운 因子成分 이라 大氣中 에서나 體內"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.373,
+    0.763,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "循環의 臟器生理 其他의 生理過程에서 發生하"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.373,
+    0.735,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "는 神經電流인 卽 (氣體分子) 十陽中 十一 陰"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.684,
+    0.373,
+    0.707,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "陽因子와 相化함으로 自體內에서 生化燃燒가"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.373,
+    0.679,
+    0.638
+   ],
+   "word_count": 11,
+   "text": "動化되는 것이다 그러으로 腑는 항상 分解作"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.373,
+    0.652,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "用과 代謝排泄를 主로 擔任하여 太陽神經電流"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.601,
+    0.373,
+    0.624,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "인 電流인 電離電子 活動을 引經하는 것이고"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.373,
+    0.595,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "그의 體內循環力은 專히 太陽電流를 引綴 받"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.373,
+    0.566,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "은 電離下降神經 電流에 誘導되고 있는 것이"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.372,
+    0.539,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "다 그러므로 體門臓腑의 兩極變化하는 氣運을"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.372,
+    0.511,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "불때 六臓運化가 極환즉 六臓運化 生하는 것이다。"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.459,
+    0.372,
+    0.482,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "六腑運化가 極환즉 六臓運化 生하는 것이다。"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.372,
+    0.455,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "心之運化인 精血液의 集結이 極환즉、小腸之"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.372,
+    0.429,
+    0.638
+   ],
+   "word_count": 19,
+   "text": "氣化인 精血分佈와 小腸體內의 津液과 中性酸"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.372,
+    0.401,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "精들이 生産된다 〇腎之運化인 液體의 吸收와"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.351,
+    0.372,
+    0.374,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "薰上升이 極환즉 膀胱之氣化인 老癥물이된 液"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.324,
+    0.372,
+    0.347,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "體의 排泄라 太陽電離 主動인 巨陽의 神經下"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.372,
+    0.319,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "發 및 放散이 發生한다 〇肝之運化인 電化電"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.372,
+    0.291,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "磁引經과 筋縮收에 依하는 解毒 및 胆汁精藏이"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.372,
+    0.263,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "極환즉 胆之氣化인 心爆으로 發生환 (γ) 감마"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.372,
+    0.235,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "性神經電流가 胆汁成分에 誘導되어 모든 纖維"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.372,
+    0.207,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "實質의 細胞中心 을 누비고 循環하면서 分裂"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.372,
+    0.179,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "生成의 新陳代謝生化를 中媒引火 시키는 것이"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.372,
+    0.15,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "며 各腸膜에 胆汁을 分泌하여 消化津液과 酸"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.907,
+    0.658,
+    0.931,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "精核因 物質을 造成하는 것이고 γ 線電子로"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.88,
+    0.658,
+    0.902,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "하여금 人體生命核인 核酸物質에 電荷과는 神"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.851,
+    0.658,
+    0.874,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "明氣運을 부서서 完全환 人間的 動物性を 養"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.658,
+    0.848,
+    0.747
+   ],
+   "word_count": 3,
+   "text": "成하는 것이다。"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.669,
+    0.816,
+    0.922
+   ],
+   "word_count": 18,
+   "text": "〇肺之運化인 酸素吸收와 腎升의 靜血吸入"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.658,
+    0.789,
+    0.922
+   ],
+   "word_count": 18,
+   "text": "이 極환즉 大腸之氣化인 炭酸交換斗 生血歸心"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.658,
+    0.761,
+    0.922
+   ],
+   "word_count": 17,
+   "text": "밀 瓦斯排泄라 粗糞放出이 腸結燥性더부터 發"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.658,
+    0.734,
+    0.872
+   ],
+   "word_count": 11,
+   "text": "生되고 皮膚汗孔이 開放되는 것이다。"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.669,
+    0.706,
+    0.922
+   ],
+   "word_count": 18,
+   "text": "〇脾之運化인 酸精 中性子와 肌肉精結밀 血"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.658,
+    0.678,
+    0.922
+   ],
+   "word_count": 17,
+   "text": "球들의 結精이 極환즉 胃之氣化인 酵素生成斗"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.628,
+    0.658,
+    0.651,
+    0.922
+   ],
+   "word_count": 18,
+   "text": "酸糖分泌이 發生하고 四肢未補의 分泌氣化와"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.658,
+    0.622,
+    0.922
+   ],
+   "word_count": 17,
+   "text": "腸腺分泌밀 消化腺 分泌가 旺盛이 發生되는"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.658,
+    0.595,
+    0.702
+   ],
+   "word_count": 1,
+   "text": "것이다。"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.669,
+    0.566,
+    0.922
+   ],
+   "word_count": 18,
+   "text": "〇命門之運化인 髓質 腺質들 腺體結精斗 排"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.658,
+    0.539,
+    0.922
+   ],
+   "word_count": 17,
+   "text": "巴液吸收 밀 精液의 中性因子들의 貯藏이 極"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.658,
+    0.511,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "환즉 〇三焦之氣化인 모든 生化腺들의 電"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.658,
+    0.484,
+    0.922
+   ],
+   "word_count": 18,
+   "text": "離分泌斗 胆神経인 ㄱ 電流를 誘導하는 實質腺"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.658,
+    0.457,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "中間分泌가 内外로 發生하는 것이다 以上이"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.658,
+    0.429,
+    0.922
+   ],
+   "word_count": 18,
+   "text": "六臓六腑가 相化하며 物理化學的인 五運六氣"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.658,
+    0.401,
+    0.833
+   ],
+   "word_count": 8,
+   "text": "의 運氣化合음 말하는 것이다。"
+  },
+  {
+   "id": 221,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.334,
+    0.658,
+    0.358,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "※ 人體成分의 構造는 相對性 組織이"
+  },
+  {
+   "id": 222,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.687,
+    0.326,
+    0.703
+   ],
+   "word_count": 1,
+   "text": "다"
+  },
+  {
+   "id": 223,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.669,
+    0.287,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "以上과 같이 人體는 四象的 相對性 成分으로"
+  },
+  {
+   "id": 224,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.658,
+    0.259,
+    0.922
+   ],
+   "word_count": 12,
+   "text": "로 構造되었고 四象의으로 運氣化하는 것이다"
+  },
+  {
+   "id": 225,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.658,
+    0.231,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "上體는 下體의 結精이되고 下體는 上體의 根"
+  },
+  {
+   "id": 226,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.658,
+    0.204,
+    0.922
+   ],
+   "word_count": 16,
+   "text": "源이 된다 在側은 右側の 濃源이 되고 右側은"
+  },
+  {
+   "id": 227,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.658,
+    0.176,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "在側の 寒源이 된다 熱이라 함은 神經電流 作"
+  },
+  {
+   "id": 228,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.658,
+    0.148,
+    0.922
+   ],
+   "word_count": 11,
+   "text": "用을 말하는 것이고 寒이라 함은 液體들을 말"
+  },
+  {
+   "id": 229,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.483,
+    0.935,
+    0.566,
+    0.947
+   ],
+   "word_count": 3,
+   "text": "- 11 -"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.805,
+    0.05,
+    0.872,
+    0.066
+   ],
+   "word_count": 1,
+   "text": "1-556"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.834,
+    0.081,
+    0.883,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "하는 것이다 神經系力은 液體을 渴望하고 液 體는 神經熱力을 懂像환다 人體를 循環하는"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.8,
+    0.081,
+    0.826,
+    0.347
+   ],
+   "word_count": 8,
+   "text": "神經電流의 熱力은 리레式으로 末梢마다 液體"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.772,
+    0.081,
+    0.797,
+    0.347
+   ],
+   "word_count": 13,
+   "text": "와 만나서 分裂과 生成이 新陳代謝되는 過程"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.081,
+    0.767,
+    0.347
+   ],
+   "word_count": 9,
+   "text": "에 다시 세로운 成分 달리하는 神經電波의 熱"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.081,
+    0.742,
+    0.347
+   ],
+   "word_count": 12,
+   "text": "波가 生하여 그다음 末梢의 分泌되는 液體成"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.081,
+    0.714,
+    0.347
+   ],
+   "word_count": 8,
+   "text": "분을 憧憬하고 좋아가서 또부디침으로 또 세"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.661,
+    0.081,
+    0.685,
+    0.347
+   ],
+   "word_count": 10,
+   "text": "로운 神經 電流性 이 生하는 것이니 이것이 體"
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.081,
+    0.657,
+    0.347
+   ],
+   "word_count": 12,
+   "text": "內循環에 있어서 連鎖的 으로 일어나는 電子形"
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.081,
+    0.631,
+    0.347
+   ],
+   "word_count": 13,
+   "text": "態가 變化 하여가며 生理循環은 事사이 없이"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.081,
+    0.602,
+    0.347
+   ],
+   "word_count": 11,
+   "text": "繼續되는原理가 되는 것이다 그리하여 神經"
+  },
+  {
+   "id": 241,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.081,
+    0.573,
+    0.347
+   ],
+   "word_count": 13,
+   "text": "電流性에도 大別하여 十陽的 神經電流와 十"
+  },
+  {
+   "id": 242,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.081,
+    0.545,
+    0.347
+   ],
+   "word_count": 18,
+   "text": "陰的 神經電流가 있다 十陽性電流는 氣體成分"
+  },
+  {
+   "id": 243,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.081,
+    0.516,
+    0.347
+   ],
+   "word_count": 17,
+   "text": "의 電子形態라 自體가 奇數的 으로 中性 液體"
+  },
+  {
+   "id": 244,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.081,
+    0.489,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "因子가 不足數라 항상 液體를 對아 上部電離"
+  },
+  {
+   "id": 245,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.081,
+    0.462,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "屬에서 下部 電壓水宮을 向하여 下降하는 것"
+  },
+  {
+   "id": 246,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.081,
+    0.433,
+    0.347
+   ],
+   "word_count": 17,
+   "text": "이고 一陰性電流는 液體成分의 電子形態라 自"
+  },
+  {
+   "id": 247,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.381,
+    0.081,
+    0.405,
+    0.347
+   ],
+   "word_count": 18,
+   "text": "體가 足數的 으로 氣體分離因子가 不足數로 液"
+  },
+  {
+   "id": 248,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.081,
+    0.376,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "體氣化가 不能함으로 항상 自體속에 氣體因子"
+  },
+  {
+   "id": 249,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.081,
+    0.349,
+    0.347
+   ],
+   "word_count": 16,
+   "text": "의 電子를 吸入하여 電荷神라는 核因子가 되"
+  },
+  {
+   "id": 250,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.081,
+    0.321,
+    0.347
+   ],
+   "word_count": 13,
+   "text": "여 더옥더 氣體中性子가 되기 爲하여서 太陽"
+  },
+  {
+   "id": 251,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.27,
+    0.081,
+    0.294,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "電壓流的 熱極을向하여 上蒸上升을 하는것이"
+  },
+  {
+   "id": 252,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.081,
+    0.266,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "다 그리하여 十陽神經은 電離下降神經이요 一"
+  },
+  {
+   "id": 253,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.081,
+    0.238,
+    0.347
+   ],
+   "word_count": 13,
+   "text": "陰神은 電化 上升神經인 것이다 우리 몸 가운"
+  },
+  {
+   "id": 254,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.081,
+    0.209,
+    0.347
+   ],
+   "word_count": 12,
+   "text": "네이 循環神經은(二)陰神經이 十二經이 요(十陽"
+  },
+  {
+   "id": 255,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.081,
+    0.182,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "神經이 十二經이다(十)陽性神經의 흐름과 一陰性"
+  },
+  {
+   "id": 256,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.081,
+    0.153,
+    0.347
+   ],
+   "word_count": 12,
+   "text": "神經의 후름이 末梢節度마다 相交할적에는 十"
+  },
+  {
+   "id": 257,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.081,
+    0.125,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "陽神經即 氣體中의 十는 一陰神經 即液體中의"
+  },
+  {
+   "id": 258,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.081,
+    0.095,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "一를 向하여 對아 오고 一陰神經 即 液體中의"
+  },
+  {
+   "id": 259,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.658,
+    0.872,
+    0.88
+   ],
+   "word_count": 12,
+   "text": "※ 純金注入에 依하는 施療方法"
+  },
+  {
+   "id": 260,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.8,
+    0.368,
+    0.826,
+    0.632
+   ],
+   "word_count": 13,
+   "text": "對로 陽陰神經 電流들이 相交되는 것이라"
+  },
+  {
+   "id": 261,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.772,
+    0.368,
+    0.797,
+    0.632
+   ],
+   "word_count": 14,
+   "text": "이러한 神經電子들의 交換이 對 新陳代謝를"
+  },
+  {
+   "id": 262,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.368,
+    0.767,
+    0.632
+   ],
+   "word_count": 12,
+   "text": "갖어오는 現生理인 것이다 四象的인 相交時에"
+  },
+  {
+   "id": 263,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.368,
+    0.742,
+    0.632
+   ],
+   "word_count": 16,
+   "text": "는 반다시 前記란 γ線電流가 三焦分泌와 더"
+  },
+  {
+   "id": 264,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.368,
+    0.714,
+    0.632
+   ],
+   "word_count": 14,
+   "text": "불어 山媒役割을 하는 것이고 四象相交가 일"
+  },
+  {
+   "id": 265,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.661,
+    0.368,
+    0.685,
+    0.632
+   ],
+   "word_count": 12,
+   "text": "어나는 刹那에는 또 새로운 γ線電流가 發"
+  },
+  {
+   "id": 266,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.368,
+    0.657,
+    0.632
+   ],
+   "word_count": 17,
+   "text": "生하여 求心性으로 一陰神經의 電化上升에包"
+  },
+  {
+   "id": 267,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.368,
+    0.631,
+    0.632
+   ],
+   "word_count": 11,
+   "text": "中되어 歸心하는 것이다 그림으로 人體는 大"
+  },
+  {
+   "id": 268,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.368,
+    0.605,
+    0.632
+   ],
+   "word_count": 15,
+   "text": "別的으로 上部의左右 陰陽神經과 下部로"
+  },
+  {
+   "id": 269,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.553,
+    0.368,
+    0.577,
+    0.632
+   ],
+   "word_count": 10,
+   "text": "左右(二)陰(十)陽 神經이 配置되고 있는 것이다"
+  },
+  {
+   "id": 270,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.368,
+    0.55,
+    0.632
+   ],
+   "word_count": 18,
+   "text": "上下 中心에는(二)陰性神經 電流發電을 統制하"
+  },
+  {
+   "id": 271,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.368,
+    0.523,
+    0.632
+   ],
+   "word_count": 13,
+   "text": "任脈腺이 前部位에 있고 陽性神經의 電"
+  },
+  {
+   "id": 272,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.471,
+    0.368,
+    0.494,
+    0.632
+   ],
+   "word_count": 18,
+   "text": "流發電을 統制하는 督脈腺이 微部位에 配定되"
+  },
+  {
+   "id": 273,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.368,
+    0.466,
+    0.632
+   ],
+   "word_count": 12,
+   "text": "고있다 그리하여 大別的 從經絡腺에서의 發電"
+  },
+  {
+   "id": 274,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.368,
+    0.439,
+    0.632
+   ],
+   "word_count": 18,
+   "text": "은手足經絡腺인 單一經絡腺을 四分하면左手"
+  },
+  {
+   "id": 275,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.368,
+    0.411,
+    0.632
+   ],
+   "word_count": 15,
+   "text": "足은(十)陽이고 右手足은 陰(二)이라 例를 들서"
+  },
+  {
+   "id": 276,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.359,
+    0.368,
+    0.383,
+    0.632
+   ],
+   "word_count": 16,
+   "text": "足厥陰肝經絡의 左足은 陰精液腺系の(二)陰巾"
+  },
+  {
+   "id": 277,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.329,
+    0.368,
+    0.353,
+    0.632
+   ],
+   "word_count": 14,
+   "text": "(十)陽이고 左足은(二)陰巾(二)陰이다 手厥陰心胞"
+  },
+  {
+   "id": 278,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.368,
+    0.326,
+    0.632
+   ],
+   "word_count": 17,
+   "text": "經絡의 左手는(二)陰精系(十)陽巾(二)陰이다 手厥陰心胞"
+  },
+  {
+   "id": 279,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.368,
+    0.298,
+    0.632
+   ],
+   "word_count": 10,
+   "text": "右手는(二)陰系(十)陽中(二)陰이다、그리하여 疾"
+  },
+  {
+   "id": 280,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.245,
+    0.368,
+    0.269,
+    0.632
+   ],
+   "word_count": 11,
+   "text": "病的障害가 어느쪽에 發生한다는 것은 항상"
+  },
+  {
+   "id": 281,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.368,
+    0.24,
+    0.632
+   ],
+   "word_count": 16,
+   "text": "그 相對되는 相對 經絡郎 右手권 左足이고 右"
+  },
+  {
+   "id": 282,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.368,
+    0.219,
+    0.632
+   ],
+   "word_count": 15,
+   "text": "足이면左手로 結塞腺이된 原因이라 相對電流"
+  },
+  {
+   "id": 283,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.17,
+    0.368,
+    0.194,
+    0.632
+   ],
+   "word_count": 12,
+   "text": "가 反應을 가지다 주지 못할 境遇에는 手足"
+  },
+  {
+   "id": 284,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.368,
+    0.172,
+    0.632
+   ],
+   "word_count": 13,
+   "text": "右左四象이 相交를 못하고 따라서 任督兩脈의"
+  },
+  {
+   "id": 285,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.368,
+    0.145,
+    0.632
+   ],
+   "word_count": 12,
+   "text": "双合統一을 心爆原으로 이끌어주지 못하는 것"
+  },
+  {
+   "id": 286,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.368,
+    0.119,
+    0.632
+   ],
+   "word_count": 14,
+   "text": "이기 때문에 一個庭의 疾患이라도 全體의 傷環"
+  },
+  {
+   "id": 287,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.368,
+    0.095,
+    0.559
+   ],
+   "word_count": 5,
+   "text": "예 和 應하지 못하게되는 것이다。"
+  },
+  {
+   "id": 288,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.756,
+    0.095,
+    0.898
+   ],
+   "word_count": 11,
+   "text": "八筆者 || 午子漢醫院長V"
+  },
+  {
+   "id": 289,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.2,
+    0.655,
+    0.226,
+    0.746
+   ],
+   "word_count": 3,
+   "text": "※ 結 論"
+  },
+  {
+   "id": 290,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.162,
+    0.668,
+    0.185,
+    0.921
+   ],
+   "word_count": 17,
+   "text": "以上과 같이 人體組織成分的 相對性 構造에"
+  },
+  {
+   "id": 291,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.656,
+    0.162,
+    0.921
+   ],
+   "word_count": 17,
+   "text": "原理를 土口로 四象的經絡 相對로 施療를"
+  },
+  {
+   "id": 292,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.656,
+    0.139,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "純金治療方法으로實行한바 90%의 適効率을"
+  },
+  {
+   "id": 293,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.656,
+    0.118,
+    0.847
+   ],
+   "word_count": 8,
+   "text": "得함으로 正確한 實験을 하였다。"
+  },
+  {
+   "id": 294,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.436,
+    0.933,
+    0.52,
+    0.946
+   ],
+   "word_count": 3,
+   "text": "- 12 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "# 人體構造成分的相對配置와\n\n**鞠 明 雄**\n**※ 五運六氣的인 人體生理와 그成分組 織**\n\n## ※ 緒論\n\n人體는 四象的인 相對構成과 그 四象活動이\n\n五行土的인綜合으로個性神明氣가完成\n\n한다는것은醫者된學徒로서는誰何를莫論하\n\n고周知하는事實이다 그러나 이偉大한學說\n\n을뒷받침할수있는科學的인學說과그實踐\n\n에있어서는아직도遙遠한將來로미루고있\n\n는現實이다 우리韓國의 醫聖 李濟馬先生의\n\n遺續은實로姑息的인舊叢을飛皮한 것이라\n\n고할수있는것이다 그 四象的으로綜合된學\n\n説은後學들의師表가되어現代科學을超越\n\n한감이없지않으것이다筆者는近來純金注\n\n入에依하는治療法을探求하는過程에내스\n\n스로過去부터心に直覺한바를果敢히實\n\n踐에 옮기였든바 이構造相對의 治療方法は實\n\n로驚嘆할만큼適切な効力を가지았고 내스\n\n스로이새로운施療論理와實踐방법을大略이\n\n나마寄流하는바이라 여러醫學同志諸位께서\n\n治療에 조금이라도參考가 되신다면多幸일가\n\n한다。\n\n膀胱 生殖器部位의 火라는符號는 陰任\n\n## ※ 五運六氣的인 人體生理와 그成分組\n\n人體的生命性을 五運六氣라는 物理化學的\n\n見地에서 불때 다음과 같을 出實熊와 그實象\n\n을불수있는것이다。\n\n大別的으로頭部는水北이요膀胱生殖器\n\n部位는火南이요左手足은東木이요友手足은\n\n金西라 中央은 心部를 갈하는 것이니 이것을\n\n土中이라하는 것이다。\n\n一、頭部位的 水라는 符號는 陽腎의 腦髓라\n\n는 體中의 最重한 生命水인 液液體를 이루고\n\n있는 中性 核酸物質을 말하는 것이니 이核酸\n\n體들을 大氣中에서 太陽放射電流를 誘引하여\n\n人體內 全生命 營爲에 根源力이 되고있는것이\n\n다 例를들어 地上 北空中의 成雲層은 地體電\n\n源을誘引하는 中性液體인 것이다 同一한 原\n\n理라는 것이다 中性核酸精은 電荷神를 간직\n\n하기爲하여始終大氣放射의電離電流를誘\n\n引하고 있다는 것은 다 아는바이다。\n\n膀胱 生殖器部位의 火라는符號는 陰任\n\n初始의 陰精이라는 人體內最終의 完結과 生命\n\n最初的 地氣인 生殖과 新陣代謝를 總割하는\n\n闕門腺을 말하는것이다。\n\n이 陰腺集結處는 地精으로 引爲되는 大電壓\n\n磁電의 上蒸으로부터 陰精成分的 電流를 引經\n\n받고 上部에서오는 太陽神經電流를 吸收하여\n\n大蒸薰을 이루워 液體成分의 新陣代謝와 核精\n\n因子들의 結實을 營爲하는 곳이니 그러므로\n\n이곳에서 選擇된 液體 中性分子들 이라는것은\n\n自體속에 太陽音經電流로 부터 吸收한 電荷를\n\n곰고 있기때문에 電化神經電流에 依하여 上蒸\n\n하는것이다 그리므로 人體의 南方 火라는뜻은\n\n上部의 電離神經電流를 總吸收하여 全體生命\n\n因子인 中性子를 만드는데 電荷를 注入하는\n\n電源이라는 뜻이다 例를들어 空中大氣가 北方\n\n水라면 地體는 南方火라 太陽電流는 실사이\n\n없이 成雲層에 遊泳하는 水氣의 誘引으로 地\n\n體에로 電流가 吸收되고있는 것이다 地體中으\n\n로 吸收된 電力은 地體中의 電磁源이되어 地\n\n體中萬物質들의分解와生成의電源이太陽\n\n- 9 -\n\n1-554\n\n에로 칠사이없이 蒸化가氣化의 上蒸上升을 이 루게하고 있는 것이다 故로南方火라는 뜻은 太陽에서 放射能電流가發生하는 그根源力은\n\n地層에서發蒸上升하는中性核子들의氣化上\n\n升에依하는것이기때문에太陽熱은항상地\n\n體的中心을向하여放射하고있는것이고地\n\n體들의中心軸帶인赤道線이温暖한것은어띠\n\n한原理法則에基因하는것이다。\n\n死手足上下部位가東方木이라는符號의意는\n\n大氣中手之十電流와足之地蒸인一電流를\n\n발어相互化合케하여大氣와더불어電化活\n\n동을 이룬다는뜻인데人體内에서는腎膀部の\n\n地氣와頭部位의天氣를手外經絡神經과足\n\n內經絡神經으로循環化시키는作用性을말\n\n타는것이다故로水電磁力이涵하면神經未\n\n柏에 燃燒分裂 火이 發生하는 것이니 이것이\n\n新陳分裂이라는것이다。\n\n友手足上下部位가西方金이라는符號의\n\n뜻은 大深中의 精氣인 十酸과 地精蒸氣인 一\n\n酸을부더相互化合을 이루게하여體中예들\n\n어오는物質들을酸性化로造成을이룬다는\n\n말인데人體内에서는腎勝的地酸精과頭部位\n\n의 天의 酸精을 手外經絡의 液體腺과 足內經\n\n絡의 液體腺 를로 하여금 體內 血液과 核酸造\n\n成으로하는作用을뜻故로金酸性化가極하\n\n면 毛細分泌未에서 水電子를 만나 形成作用이\n\n發生하는것이니 이것이代謝形成의營爲라는\n\n中央 心部位의 土라는 符號의 뜻은 太陽의\n\n電磁力이 地體에 集中 放射되면 主로南方赤\n\n道線으로 하여금 地軸으로 吸收되어 地體中\n\n電磁力으로 化하고 分地體에 分佈 蒸化를 이\n\n루워 地申 萬物의 生命力이 되는 것과같이 北\n\n水の 電源과 南火의 精化로 生命의 主軸을 이\n\n루고 東木의 電木의 電離電化와 西金的 陵精\n\n結合의 作用으로 生命循環의 紀綱源을 이루니\n\n生命의 主軸은 生命循環으로 하여금 金木水火\n\n의 四象中化로 이루워지는 交叉過程 에서는\n\n全體生命의 廉動電源이 γ 電磁力(神明)이發\n\n生하는것이다 γ電力이 各細胞生化程에서\n\n發生하면 그全體가다 心軸라는 最貴核酸의\n\n中性精結體로綜合集中되어지는 것이며心\n\n射核酸成分 太陽에서 放射하는 γ電線이 吸\n\n收하는 것과 더부러 處中에서 發生하는 γ電\n\n磁力으로하여금原動力의爆發作用이 이러\n\n나는것이다 이것이 心部位의 中央土라는 人\n\n體中의 火太陽代躍을 하고있다는 證據인 것이\n\n다 故로 心の 原動分佈가 還한제 새로운 核酸\n\n體가 發生하고 人體內로부터 分離되는 個別\n\n的인 生命體가(時兒)形成되는 것이다 이러\n\n한 生命電力인 γ 電流의 往來를 現이라는 것\n\n## ※ 五臟의 構造成分과 그 作用性인 五\n\n## 運化性\n\n中性成分으로 이루워지고 그 作用性은 火라\n\n中性液體成分이된 核子가 火인 太陽放射電子\n\n를吸引하여 生命力인 原動力을 이루는 것이\n\n니 이것이 곳君火가 發電하여 神明이 出焉한\n\n肝體는 金鑛物質 成分들의 中性化로 動物性\n\n이된 核子 成分 들이라 그 作用性은 木이된다\n\n鎭物質 成分의로 中性化된 因子들은 恒常體內\n\n에서나 大氣中에서 電流를 吸收하여 體內 營\n\n養物質들을 分解除毒함으로 그 作用性理로 生\n\n하는 電子形態는 電流를 誘導하는 原則下에서\n\n그 誘導形態대로 電流가 흐르는 流線性理로\n\n引經集中 함으로 그軌道도 實質한 쓸기로自\n\n然히 形成되는 것이다 이것이 郎 筋腱實質이\n\n肝生理로 形成된다는 證據이다 腎體는 土土質\n\n性分들이 動物性으로 中性화된 因子群의 組\n\n職體이고 그 作用性은 水가된다 그 體質인 土\n\n質性理의 中性物質는 항상 體內에서나 大氣中\n\n에서나 恒常液體를 吸收하여 中性液體로 清\n\n濾하여서 心部로 蒸化시키는 것이라 腎臟作\n\n用이 水主作用 으로 모든 靜液을 吸收하고 地\n\n曆에서 上蒸하는 電壓性理의 電荷熱을 因子속\n\n에 苦게하여 糸球體와 더불어 蒸上과 濾過를\n\n作用하는 것이라 이것이 곳 腎臟挖能인 靜液\n\n吸收가 靜脈上蒸인 것이다。\n\n肺體는 火炭素性成分들이 動物性分的 中性\n\n因子로 化한 因子群의 組體인 것이다 그 作用\n\n性是 金氣體性인 酸素를 吸收하여 臟體成分\n\n의炭素成分과 더불어 炭酸炭酸交換을 이루\n\n위 燃燒生化 함으로 靜血를 動血로 新生하여\n\n生血作用을 營爲하는 것이다 이것이 肺作用인\n\n**- 10 -**\n\n**1-555**\n\n金性理의 作用이요 全體血管中에 있어서 炭酸交換의 循環作用인 것이다。\n\n脾體는 木植物性 物質成分 둘이 動物분의\n\n中性因子로 化한 因子群의 組織體인 것이다\n\n그 作用은 항상 土質性理의 中性化된 中性物\n\n質 成分들을 吸收하여 新生된 흡문物質을 造\n\n成하며 體內 新生淋巴液을 吸收하여 髓質等を\n\n造臓하고 白血球의 生産과 赤血球의 新陳代謝\n\n를 이루위 體內營養成分인 土 核酸液體들을\n\n造成하는 것이니 이것이 體內腺體 分泌物質의\n\n造成根原이 되는것이다。\n\n五臓들의 이리한 機能들을 五運化라 하는\n\n것이니 主로 五個性能의 物理的인 作用을 말\n\n는 것이다。\n\n## ※ 六腑體成分과 六氣性의 作用\n\n六腑라는 것은 六臓과 더불어 十一로 卽臓\n\n體性是 十이고 腑體性是 一다 臓이 十陽性인\n\n燥滋成分으로 이루워 짓기 때문에 液體物質\n\n또는 中性物質性分 들을 吸引 保藏 하는 것이\n\n고 臟體成分이 炭素成分에 가까운 燥한 成分\n\n因子 여서 性理는 一陰中陽十이라 燥性の\n\n中性動物物質로 精結構造된 것이다 大氣中에서\n\n나 體中 循環에서 十陽中陰一을 卽 氣體 가의\n\n에 液體因子 를 吸收誘引 함으로 必然의 으로\n\n津液保藏斗 精液인 中性因子核 들을 養成하는\n\n技能이 發生되는 것이다 그러기 때문에 臟體\n\n性은 地體의 精과 氣를 主로 吸引하여 自體의\n\n生理基本을 確立하는 것이다 그러므로 臟生\n\n主導 에는 電化電流라는 地體上蒸을 뒷받침\n\n하는 體中經 電流의 힘이 있어 誘導하는 것이\n\n腑體는 二體組織成分이 本臓의 成分과 同\n\n性이면서 一陰中 十一 陰陽 核性인 氣體物質\n\n에 가까운 因子成分 이라 大氣中 에서나 體內\n\n循環의 臟器生理 其他의 生理過程에서 發生하\n\n는 神經電流인 卽 (氣體分子) 十陽中 十一 陰\n\n陽因子와 相化함으로 自體內에서 生化燃燒가\n\n動化되는 것이다 그러으로 腑는 항상 分解作\n\n用과 代謝排泄를 主로 擔任하여 太陽神經電流\n\n인 電流인 電離電子 活動을 引經하는 것이고\n\n그의 體內循環力은 專히 太陽電流를 引綴 받\n\n은 電離下降神經 電流에 誘導되고 있는 것이\n\n다 그러므로 體門臓腑의 兩極變化하는 氣運을\n\n불때 六臓運化가 極환즉 六臓運化 生하는 것이다。\n\n六腑運化가 極환즉 六臓運化 生하는 것이다。\n\n心之運化인 精血液의 集結이 極환즉、小腸之\n\n氣化인 精血分佈와 小腸體內의 津液과 中性酸\n\n精들이 生産된다 〇腎之運化인 液體의 吸收와\n\n薰上升이 極환즉 膀胱之氣化인 老癥물이된 液\n\n體의 排泄라 太陽電離 主動인 巨陽의 神經下\n\n發 및 放散이 發生한다 〇肝之運化인 電化電\n\n磁引經과 筋縮收에 依하는 解毒 및 胆汁精藏이\n\n極환즉 胆之氣化인 心爆으로 發生환 (γ) 감마\n\n性神經電流가 胆汁成分에 誘導되어 모든 纖維\n\n實質의 細胞中心 을 누비고 循環하면서 分裂\n\n生成의 新陳代謝生化를 中媒引火 시키는 것이\n\n며 各腸膜에 胆汁을 分泌하여 消化津液과 酸\n\n精核因 物質을 造成하는 것이고 γ 線電子로\n\n하여금 人體生命核인 核酸物質에 電荷과는 神\n\n明氣運을 부서서 完全환 人間的 動物性を 養\n\n成하는 것이다。\n\n〇肺之運化인 酸素吸收와 腎升의 靜血吸入\n\n이 極환즉 大腸之氣化인 炭酸交換斗 生血歸心\n\n밀 瓦斯排泄라 粗糞放出이 腸結燥性더부터 發\n\n生되고 皮膚汗孔이 開放되는 것이다。\n\n〇脾之運化인 酸精 中性子와 肌肉精結밀 血\n\n球들의 結精이 極환즉 胃之氣化인 酵素生成斗\n\n酸糖分泌이 發生하고 四肢未補의 分泌氣化와\n\n腸腺分泌밀 消化腺 分泌가 旺盛이 發生되는\n\n것이다。\n\n〇命門之運化인 髓質 腺質들 腺體結精斗 排\n\n巴液吸收 밀 精液의 中性因子들의 貯藏이 極\n\n환즉 〇三焦之氣化인 모든 生化腺들의 電\n\n離分泌斗 胆神経인 ㄱ 電流를 誘導하는 實質腺\n\n中間分泌가 内外로 發生하는 것이다 以上이\n\n六臓六腑가 相化하며 物理化學的인 五運六氣\n\n의 運氣化合음 말하는 것이다。\n\n## ※ 人體成分의 構造는 相對性 組織이\n\n다\n\n以上과 같이 人體는 四象的 相對性 成分으로\n\n로 構造되었고 四象의으로 運氣化하는 것이다\n\n上體는 下體의 結精이되고 下體는 上體의 根\n\n源이 된다 在側은 右側の 濃源이 되고 右側은\n\n在側の 寒源이 된다 熱이라 함은 神經電流 作\n\n用을 말하는 것이고 寒이라 함은 液體들을 말\n\n- 11 -\n\n1-556\n\n하는 것이다 神經系力은 液體을 渴望하고 液 體는 神經熱力을 懂像환다 人體를 循環하는\n\n神經電流의 熱力은 리레式으로 末梢마다 液體\n\n와 만나서 分裂과 生成이 新陳代謝되는 過程\n\n에 다시 세로운 成分 달리하는 神經電波의 熱\n\n波가 生하여 그다음 末梢의 分泌되는 液體成\n\n분을 憧憬하고 좋아가서 또부디침으로 또 세\n\n로운 神經 電流性 이 生하는 것이니 이것이 體\n\n內循環에 있어서 連鎖的 으로 일어나는 電子形\n\n態가 變化 하여가며 生理循環은 事사이 없이\n\n繼續되는原理가 되는 것이다 그리하여 神經\n\n電流性에도 大別하여 十陽的 神經電流와 十\n\n陰的 神經電流가 있다 十陽性電流는 氣體成分\n\n의 電子形態라 自體가 奇數的 으로 中性 液體\n\n因子가 不足數라 항상 液體를 對아 上部電離\n\n屬에서 下部 電壓水宮을 向하여 下降하는 것\n\n이고 一陰性電流는 液體成分의 電子形態라 自\n\n體가 足數的 으로 氣體分離因子가 不足數로 液\n\n體氣化가 不能함으로 항상 自體속에 氣體因子\n\n의 電子를 吸入하여 電荷神라는 核因子가 되\n\n여 더옥더 氣體中性子가 되기 爲하여서 太陽\n\n電壓流的 熱極을向하여 上蒸上升을 하는것이\n\n다 그리하여 十陽神經은 電離下降神經이요 一\n\n陰神은 電化 上升神經인 것이다 우리 몸 가운\n\n네이 循環神經은(二)陰神經이 十二經이 요(十陽\n\n神經이 十二經이다(十)陽性神經의 흐름과 一陰性\n\n神經의 후름이 末梢節度마다 相交할적에는 十\n\n陽神經即 氣體中의 十는 一陰神經 即液體中의\n\n一를 向하여 對아 오고 一陰神經 即 液體中의\n\n※ 純金注入에 依하는 施療方法\n\n對로 陽陰神經 電流들이 相交되는 것이라\n\n이러한 神經電子들의 交換이 對 新陳代謝를\n\n갖어오는 現生理인 것이다 四象的인 相交時에\n\n는 반다시 前記란 γ線電流가 三焦分泌와 더\n\n불어 山媒役割을 하는 것이고 四象相交가 일\n\n어나는 刹那에는 또 새로운 γ線電流가 發\n\n生하여 求心性으로 一陰神經의 電化上升에包\n\n中되어 歸心하는 것이다 그림으로 人體는 大\n\n別的으로 上部의左右 陰陽神經과 下部로\n\n左右(二)陰(十)陽 神經이 配置되고 있는 것이다\n\n上下 中心에는(二)陰性神經 電流發電을 統制하\n\n任脈腺이 前部位에 있고 陽性神經의 電\n\n流發電을 統制하는 督脈腺이 微部位에 配定되\n\n고있다 그리하여 大別的 從經絡腺에서의 發電\n\n은手足經絡腺인 單一經絡腺을 四分하면左手\n\n足은(十)陽이고 右手足은 陰(二)이라 例를 들서\n\n足厥陰肝經絡의 左足은 陰精液腺系の(二)陰巾\n\n(十)陽이고 左足은(二)陰巾(二)陰이다 手厥陰心胞\n\n經絡의 左手는(二)陰精系(十)陽巾(二)陰이다 手厥陰心胞\n\n右手는(二)陰系(十)陽中(二)陰이다、그리하여 疾\n\n病的障害가 어느쪽에 發生한다는 것은 항상\n\n그 相對되는 相對 經絡郎 右手권 左足이고 右\n\n足이면左手로 結塞腺이된 原因이라 相對電流\n\n가 反應을 가지다 주지 못할 境遇에는 手足\n\n右左四象이 相交를 못하고 따라서 任督兩脈의\n\n双合統一을 心爆原으로 이끌어주지 못하는 것\n\n이기 때문에 一個庭의 疾患이라도 全體의 傷環\n\n예 和 應하지 못하게되는 것이다。\n\n八筆者 || 午子漢醫院長V\n\n## ※ 結 論\n\n以上과 같이 人體組織成分的 相對性 構造에\n\n原理를 土口로 四象的經絡 相對로 施療를\n\n純金治療方法으로實行한바 90%의 適効率을\n\n得함으로 正確한 實験을 하였다。\n\n- 12 -",
+  "ocr_reading_order": "=== page 1 ===\n人體構造成分的相對配置와\n※ 緒論\n人體는 四象的인 相對構成과 그 四象活動이\n五行土的인綜合으로個性神明氣가完成\n한다는것은醫者된學徒로서는誰何를莫論하\n고周知하는事實이다 그러나 이偉大한學說\n을뒷받침할수있는科學的인學說과그實踐\n에있어서는아직도遙遠한將來로미루고있\n는現實이다 우리韓國의 醫聖 李濟馬先生의\n遺續은實로姑息的인舊叢을飛皮한 것이라\n고할수있는것이다 그 四象的으로綜合된學\n説은後學들의師表가되어現代科學을超越\n한감이없지않으것이다筆者는近來純金注\n入에依하는治療法을探求하는過程에내스\n스로過去부터心に直覺한바를果敢히實\n踐에 옮기였든바 이構造相對의 治療方法は實\n로驚嘆할만큼適切な効力を가지았고 내스\n스로이새로운施療論理와實踐방법을大略이\n나마寄流하는바이라 여러醫學同志諸位께서\n治療에 조금이라도參考가 되신다면多幸일가\n한다。\n鞠 明 雄\n※ 五運六氣的인 人體生理와 그成分組 織\n※ 五運六氣的인 人體生理와 그成分組\n人體的生命性을 五運六氣라는 物理化學的\n見地에서 불때 다음과 같을 出實熊와 그實象\n을불수있는것이다。\n大別的으로頭部는水北이요膀胱生殖器\n部位는火南이요左手足은東木이요友手足은\n金西라 中央은 心部를 갈하는 것이니 이것을\n土中이라하는 것이다。\n一、頭部位的 水라는 符號는 陽腎의 腦髓라\n는 體中의 最重한 生命水인 液液體를 이루고\n있는 中性 核酸物質을 말하는 것이니 이核酸\n體들을 大氣中에서 太陽放射電流를 誘引하여\n人體內 全生命 營爲에 根源力이 되고있는것이\n다 例를들어 地上 北空中의 成雲層은 地體電\n源을誘引하는 中性液體인 것이다 同一한 原\n理라는 것이다 中性核酸精은 電荷神를 간직\n하기爲하여始終大氣放射의電離電流를誘\n引하고 있다는 것은 다 아는바이다。\n膀胱 生殖器部位의 火라는符號는 陰任\n膀胱 生殖器部位의 火라는符號는 陰任\n初始의 陰精이라는 人體內最終의 完結과 生命\n最初的 地氣인 生殖과 新陣代謝를 總割하는\n闕門腺을 말하는것이다。\n이 陰腺集結處는 地精으로 引爲되는 大電壓\n磁電의 上蒸으로부터 陰精成分的 電流를 引經\n받고 上部에서오는 太陽神經電流를 吸收하여\n大蒸薰을 이루워 液體成分의 新陣代謝와 核精\n因子들의 結實을 營爲하는 곳이니 그러므로\n이곳에서 選擇된 液體 中性分子들 이라는것은\n自體속에 太陽音經電流로 부터 吸收한 電荷를\n곰고 있기때문에 電化神經電流에 依하여 上蒸\n하는것이다 그리므로 人體의 南方 火라는뜻은\n上部의 電離神經電流를 總吸收하여 全體生命\n因子인 中性子를 만드는데 電荷를 注入하는\n電源이라는 뜻이다 例를들어 空中大氣가 北方\n水라면 地體는 南方火라 太陽電流는 실사이\n없이 成雲層에 遊泳하는 水氣의 誘引으로 地\n體에로 電流가 吸收되고있는 것이다 地體中으\n로 吸收된 電力은 地體中의 電磁源이되어 地\n體中萬物質들의分解와生成의電源이太陽\n[FOOTER] - 9 -\n\n=== page 2 ===\n[HEADER] 1-554\n에로 칠사이없이 蒸化가氣化의 上蒸上升을 이 루게하고 있는 것이다 故로南方火라는 뜻은 太陽에서 放射能電流가發生하는 그根源力은\n地層에서發蒸上升하는中性核子들의氣化上\n升에依하는것이기때문에太陽熱은항상地\n體的中心을向하여放射하고있는것이고地\n體들의中心軸帶인赤道線이温暖한것은어띠\n한原理法則에基因하는것이다。\n死手足上下部位가東方木이라는符號의意는\n大氣中手之十電流와足之地蒸인一電流를\n발어相互化合케하여大氣와더불어電化活\n동을 이룬다는뜻인데人體内에서는腎膀部の\n地氣와頭部位의天氣를手外經絡神經과足\n內經絡神經으로循環化시키는作用性을말\n타는것이다故로水電磁力이涵하면神經未\n柏에 燃燒分裂 火이 發生하는 것이니 이것이\n新陳分裂이라는것이다。\n友手足上下部位가西方金이라는符號의\n뜻은 大深中의 精氣인 十酸과 地精蒸氣인 一\n酸을부더相互化合을 이루게하여體中예들\n어오는物質들을酸性化로造成을이룬다는\n말인데人體内에서는腎勝的地酸精과頭部位\n의 天의 酸精을 手外經絡의 液體腺과 足內經\n絡의 液體腺 를로 하여금 體內 血液과 核酸造\n成으로하는作用을뜻故로金酸性化가極하\n면 毛細分泌未에서 水電子를 만나 形成作用이\n發生하는것이니 이것이代謝形成의營爲라는\n中央 心部位의 土라는 符號의 뜻은 太陽의\n電磁力이 地體에 集中 放射되면 主로南方赤\n道線으로 하여금 地軸으로 吸收되어 地體中\n電磁力으로 化하고 分地體에 分佈 蒸化를 이\n루워 地申 萬物의 生命力이 되는 것과같이 北\n水の 電源과 南火의 精化로 生命의 主軸을 이\n루고 東木의 電木의 電離電化와 西金的 陵精\n結合의 作用으로 生命循環의 紀綱源을 이루니\n生命의 主軸은 生命循環으로 하여금 金木水火\n의 四象中化로 이루워지는 交叉過程 에서는\n全體生命의 廉動電源이 γ 電磁力(神明)이發\n生하는것이다 γ電力이 各細胞生化程에서\n發生하면 그全體가다 心軸라는 最貴核酸의\n中性精結體로綜合集中되어지는 것이며心\n射核酸成分 太陽에서 放射하는 γ電線이 吸\n收하는 것과 더부러 處中에서 發生하는 γ電\n磁力으로하여금原動力의爆發作用이 이러\n나는것이다 이것이 心部位의 中央土라는 人\n體中의 火太陽代躍을 하고있다는 證據인 것이\n다 故로 心の 原動分佈가 還한제 새로운 核酸\n體가 發生하고 人體內로부터 分離되는 個別\n的인 生命體가(時兒)形成되는 것이다 이러\n한 生命電力인 γ 電流의 往來를 現이라는 것\n※ 五臟의 構造成分과 그 作用性인 五\n運化性\n中性成分으로 이루워지고 그 作用性은 火라\n中性液體成分이된 核子가 火인 太陽放射電子\n를吸引하여 生命力인 原動力을 이루는 것이\n니 이것이 곳君火가 發電하여 神明이 出焉한\n肝體는 金鑛物質 成分들의 中性化로 動物性\n이된 核子 成分 들이라 그 作用性은 木이된다\n鎭物質 成分의로 中性化된 因子들은 恒常體內\n에서나 大氣中에서 電流를 吸收하여 體內 營\n養物質들을 分解除毒함으로 그 作用性理로 生\n하는 電子形態는 電流를 誘導하는 原則下에서\n그 誘導形態대로 電流가 흐르는 流線性理로\n引經集中 함으로 그軌道도 實質한 쓸기로自\n然히 形成되는 것이다 이것이 郎 筋腱實質이\n肝生理로 形成된다는 證據이다 腎體는 土土質\n性分들이 動物性으로 中性화된 因子群의 組\n職體이고 그 作用性은 水가된다 그 體質인 土\n質性理의 中性物質는 항상 體內에서나 大氣中\n에서나 恒常液體를 吸收하여 中性液體로 清\n濾하여서 心部로 蒸化시키는 것이라 腎臟作\n用이 水主作用 으로 모든 靜液을 吸收하고 地\n曆에서 上蒸하는 電壓性理의 電荷熱을 因子속\n에 苦게하여 糸球體와 더불어 蒸上과 濾過를\n作用하는 것이라 이것이 곳 腎臟挖能인 靜液\n吸收가 靜脈上蒸인 것이다。\n肺體는 火炭素性成分들이 動物性分的 中性\n因子로 化한 因子群의 組體인 것이다 그 作用\n性是 金氣體性인 酸素를 吸收하여 臟體成分\n의炭素成分과 더불어 炭酸炭酸交換을 이루\n위 燃燒生化 함으로 靜血를 動血로 新生하여\n生血作用을 營爲하는 것이다 이것이 肺作用인\n[FOOTER] - 10 -\n\n=== page 3 ===\n[HEADER] 1-555\n金性理의 作用이요 全體血管中에 있어서 炭酸交換의 循環作用인 것이다。\n脾體는 木植物性 物質成分 둘이 動物분의\n中性因子로 化한 因子群의 組織體인 것이다\n그 作用은 항상 土質性理의 中性化된 中性物\n質 成分들을 吸收하여 新生된 흡문物質을 造\n成하며 體內 新生淋巴液을 吸收하여 髓質等を\n造臓하고 白血球의 生産과 赤血球의 新陳代謝\n를 이루위 體內營養成分인 土 核酸液體들을\n造成하는 것이니 이것이 體內腺體 分泌物質의\n造成根原이 되는것이다。\n五臓들의 이리한 機能들을 五運化라 하는\n것이니 主로 五個性能의 物理的인 作用을 말\n는 것이다。\n※ 六腑體成分과 六氣性의 作用\n六腑라는 것은 六臓과 더불어 十一로 卽臓\n體性是 十이고 腑體性是 一다 臓이 十陽性인\n燥滋成分으로 이루워 짓기 때문에 液體物質\n또는 中性物質性分 들을 吸引 保藏 하는 것이\n고 臟體成分이 炭素成分에 가까운 燥한 成分\n因子 여서 性理는 一陰中陽十이라 燥性の\n中性動物物質로 精結構造된 것이다 大氣中에서\n나 體中 循環에서 十陽中陰一을 卽 氣體 가의\n에 液體因子 를 吸收誘引 함으로 必然의 으로\n津液保藏斗 精液인 中性因子核 들을 養成하는\n技能이 發生되는 것이다 그러기 때문에 臟體\n性은 地體의 精과 氣를 主로 吸引하여 自體의\n生理基本을 確立하는 것이다 그러므로 臟生\n主導 에는 電化電流라는 地體上蒸을 뒷받침\n하는 體中經 電流의 힘이 있어 誘導하는 것이\n腑體는 二體組織成分이 本臓의 成分과 同\n性이면서 一陰中 十一 陰陽 核性인 氣體物質\n에 가까운 因子成分 이라 大氣中 에서나 體內\n循環의 臟器生理 其他의 生理過程에서 發生하\n는 神經電流인 卽 (氣體分子) 十陽中 十一 陰\n陽因子와 相化함으로 自體內에서 生化燃燒가\n動化되는 것이다 그러으로 腑는 항상 分解作\n用과 代謝排泄를 主로 擔任하여 太陽神經電流\n인 電流인 電離電子 活動을 引經하는 것이고\n그의 體內循環力은 專히 太陽電流를 引綴 받\n은 電離下降神經 電流에 誘導되고 있는 것이\n다 그러므로 體門臓腑의 兩極變化하는 氣運을\n불때 六臓運化가 極환즉 六臓運化 生하는 것이다。\n六腑運化가 極환즉 六臓運化 生하는 것이다。\n心之運化인 精血液의 集結이 極환즉、小腸之\n氣化인 精血分佈와 小腸體內의 津液과 中性酸\n精들이 生産된다 〇腎之運化인 液體의 吸收와\n薰上升이 極환즉 膀胱之氣化인 老癥물이된 液\n體의 排泄라 太陽電離 主動인 巨陽의 神經下\n發 및 放散이 發生한다 〇肝之運化인 電化電\n磁引經과 筋縮收에 依하는 解毒 및 胆汁精藏이\n極환즉 胆之氣化인 心爆으로 發生환 (γ) 감마\n性神經電流가 胆汁成分에 誘導되어 모든 纖維\n實質의 細胞中心 을 누비고 循環하면서 分裂\n生成의 新陳代謝生化를 中媒引火 시키는 것이\n며 各腸膜에 胆汁을 分泌하여 消化津液과 酸\n精核因 物質을 造成하는 것이고 γ 線電子로\n하여금 人體生命核인 核酸物質에 電荷과는 神\n明氣運을 부서서 完全환 人間的 動物性を 養\n成하는 것이다。\n〇肺之運化인 酸素吸收와 腎升의 靜血吸入\n이 極환즉 大腸之氣化인 炭酸交換斗 生血歸心\n밀 瓦斯排泄라 粗糞放出이 腸結燥性더부터 發\n生되고 皮膚汗孔이 開放되는 것이다。\n〇脾之運化인 酸精 中性子와 肌肉精結밀 血\n球들의 結精이 極환즉 胃之氣化인 酵素生成斗\n酸糖分泌이 發生하고 四肢未補의 分泌氣化와\n腸腺分泌밀 消化腺 分泌가 旺盛이 發生되는\n것이다。\n〇命門之運化인 髓質 腺質들 腺體結精斗 排\n巴液吸收 밀 精液의 中性因子들의 貯藏이 極\n환즉 〇三焦之氣化인 모든 生化腺들의 電\n離分泌斗 胆神経인 ㄱ 電流를 誘導하는 實質腺\n中間分泌가 内外로 發生하는 것이다 以上이\n六臓六腑가 相化하며 物理化學的인 五運六氣\n의 運氣化合음 말하는 것이다。\n※ 人體成分의 構造는 相對性 組織이\n다\n以上과 같이 人體는 四象的 相對性 成分으로\n로 構造되었고 四象의으로 運氣化하는 것이다\n上體는 下體의 結精이되고 下體는 上體의 根\n源이 된다 在側은 右側の 濃源이 되고 右側은\n在側の 寒源이 된다 熱이라 함은 神經電流 作\n用을 말하는 것이고 寒이라 함은 液體들을 말\n[FOOTER] - 11 -\n\n=== page 4 ===\n[HEADER] 1-556\n하는 것이다 神經系力은 液體을 渴望하고 液 體는 神經熱力을 懂像환다 人體를 循環하는\n神經電流의 熱力은 리레式으로 末梢마다 液體\n와 만나서 分裂과 生成이 新陳代謝되는 過程\n에 다시 세로운 成分 달리하는 神經電波의 熱\n波가 生하여 그다음 末梢의 分泌되는 液體成\n분을 憧憬하고 좋아가서 또부디침으로 또 세\n로운 神經 電流性 이 生하는 것이니 이것이 體\n內循環에 있어서 連鎖的 으로 일어나는 電子形\n態가 變化 하여가며 生理循環은 事사이 없이\n繼續되는原理가 되는 것이다 그리하여 神經\n電流性에도 大別하여 十陽的 神經電流와 十\n陰的 神經電流가 있다 十陽性電流는 氣體成分\n의 電子形態라 自體가 奇數的 으로 中性 液體\n因子가 不足數라 항상 液體를 對아 上部電離\n屬에서 下部 電壓水宮을 向하여 下降하는 것\n이고 一陰性電流는 液體成分의 電子形態라 自\n體가 足數的 으로 氣體分離因子가 不足數로 液\n體氣化가 不能함으로 항상 自體속에 氣體因子\n의 電子를 吸入하여 電荷神라는 核因子가 되\n여 더옥더 氣體中性子가 되기 爲하여서 太陽\n電壓流的 熱極을向하여 上蒸上升을 하는것이\n다 그리하여 十陽神經은 電離下降神經이요 一\n陰神은 電化 上升神經인 것이다 우리 몸 가운\n네이 循環神經은(二)陰神經이 十二經이 요(十陽\n神經이 十二經이다(十)陽性神經의 흐름과 一陰性\n神經의 후름이 末梢節度마다 相交할적에는 十\n陽神經即 氣體中의 十는 一陰神經 即液體中의\n一를 向하여 對아 오고 一陰神經 即 液體中의\n對로 陽陰神經 電流들이 相交되는 것이라\n이러한 神經電子들의 交換이 對 新陳代謝를\n갖어오는 現生理인 것이다 四象的인 相交時에\n는 반다시 前記란 γ線電流가 三焦分泌와 더\n불어 山媒役割을 하는 것이고 四象相交가 일\n어나는 刹那에는 또 새로운 γ線電流가 發\n生하여 求心性으로 一陰神經의 電化上升에包\n中되어 歸心하는 것이다 그림으로 人體는 大\n別的으로 上部의左右 陰陽神經과 下部로\n左右(二)陰(十)陽 神經이 配置되고 있는 것이다\n上下 中心에는(二)陰性神經 電流發電을 統制하\n任脈腺이 前部位에 있고 陽性神經의 電\n流發電을 統制하는 督脈腺이 微部位에 配定되\n고있다 그리하여 大別的 從經絡腺에서의 發電\n은手足經絡腺인 單一經絡腺을 四分하면左手\n足은(十)陽이고 右手足은 陰(二)이라 例를 들서\n足厥陰肝經絡의 左足은 陰精液腺系の(二)陰巾\n(十)陽이고 左足은(二)陰巾(二)陰이다 手厥陰心胞\n經絡의 左手는(二)陰精系(十)陽巾(二)陰이다 手厥陰心胞\n右手는(二)陰系(十)陽中(二)陰이다、그리하여 疾\n病的障害가 어느쪽에 發生한다는 것은 항상\n그 相對되는 相對 經絡郎 右手권 左足이고 右\n足이면左手로 結塞腺이된 原因이라 相對電流\n가 反應을 가지다 주지 못할 境遇에는 手足\n右左四象이 相交를 못하고 따라서 任督兩脈의\n双合統一을 心爆原으로 이끌어주지 못하는 것\n이기 때문에 一個庭의 疾患이라도 全體의 傷環\n예 和 應하지 못하게되는 것이다。\n※ 純金注入에 依하는 施療方法\n※ 結 論\n以上과 같이 人體組織成分的 相對性 構造에\n原理를 土口로 四象的經絡 相對로 施療를\n純金治療方法으로實行한바 90%의 適効率을\n得함으로 正確한 實験을 하였다。\n八筆者 || 午子漢醫院長V\n[FOOTER] - 12 -",
+  "restored_original": "人體構造成分的相對配置와\n※ 緒論\n人體는 四象的인 相對構成과 그 四象活動이\n五行土的인 綜合으로 個性神明氣가 完成\n한다는 것은 醫者된 學徒로서는 誰何를 莫論하\n고 周知하는 事實이다 그러나 이 偉大한 學說\n을 뒷받침 할 수 있는 科學的인 學說과 그 實踐\n에 있어서는 아직도 遙遠한 将來로 미루고 있\n는 現實이다 우리 韓國의 醫聖 李濟馬先生의\n遺續은 실로 姑息的인 舊叢을 飛皮한 것이라고\n할 수 있는 것이다 그 四象的으로 綜合된 學\n說은 後學들의 師表가 되어 現代科學을 超越\n한 감이 없지않으 것이다 筆者는 近來 純金注\n入에 依하는 治療法을 探求하는 過程에 내 스스로\n過去부터 心에 直覺한 바를 果敢히 實\n踐에 옮기었든 바 이 構造相對의 治療方法은 실로\n驚嘆할 만큼 適切한 效力을 가지았고 내 스스로\n이 새로운 施療論理와 實踐 방법을 大略이나마\n寄流하는 바이라 여러 醫學同志 諸位께서\n治療에 조금이라도 參考가 되신다면 多幸일까\n한다。\n鞠 明 雄\n※ 五運六氣的인 人體生理와 그 成分組 織\n※ 五運六氣的인 人體生理와 그 成分組\n人體의 生命性을 五運六氣라는 物理化學的\n見地에서 볼 때 다음과 같은 出實熊와 그 實象\n을 볼 수 있는 것이다。\n大別的으로 頭部는 水北이요 膀胱生殖器\n部位는 火南이요 左手足은 東木이요 右手足은\n金西라 中央은 心部를 갈하는 것이니 이것을\n土中이라 하는 것이다。\n一、頭部位의 水라는 符號는 陽腎의 腦髓라\n는 體中의 最重한 生命水인 液液體를 이루고\n있는 中性 核酸物質을 말하는 것이니 이 核酸\n體들을 大氣中에서 太陽放射電流를 誘引하여\n人體內 全生命 營爲에 根源力이 되고 있는 것이\n다 例를 들어 地上 北空中의 成雲層은 地體電\n源을 誘引하는 中性液體인 것이다 同一한 原\n理라는 것이다 中性核酸精은 電荷神를 간직\n하기 爲하여 始終 大氣放射의 電離電流를 誘\n引하고 있다는 것은 다 아는 바이다。\n膀胱 生殖器部位의 火라는 符號는 陰任\n膀胱 生殖器部位의 火라는 符號는 陰任\n初始의 陰精이라는 人體內 最終의 完結과 生命\n最初的 地氣인 生殖과 新陳代謝를 總割하는\n闕門腺을 말하는 것이다。\n이 陰腺集結處는 地精으로 引爲되는 大電壓\n磁電의 上蒸으로부터 陰精成分的 電流를 引經\n받고 上部에서 오는 太陽神經電流를 吸收하여\n大蒸薰을 이루워 液體成分의 新陳代謝와 核精\n因子들의 結實을 營爲하는 곳이니 그러므로\n이곳에서 選擇된 液體 中性分子들 이라는 것은\n自體 속에 太陽音經電流로 부터 吸收한 電荷를\n품고 있기 때문에 電化神經電流에 依하여 上蒸\n하는 것이다 그러므로 人體의 南方 火라는 뜻은\n上部의 電離神經電流를 總吸收하여 全體生命\n因子인 中性子를 만드는데 電荷를 注入하는\n電源이라는 뜻이다 例를 들어 空中大氣가 北方\n水라면 地體는 南方火라 太陽電流는 실사이\n없이 成雲層에 遊泳하는 水氣의 誘引으로 地\n體에로 電流가 吸收되고 있는 것이다 地體中으\n로 吸收된 電力은 地體中의 電磁源이 되어 地\n體中 萬物質들의 分解와 生成의 電源이 太陽\n\n에로 칠사이없이 蒸化가 氣化의 上蒸上升을 이루게 하고 있는 것이다. 故로 南方火라는 뜻은 太陽에서 放射能電流가 發生하는 그 根源力은 地層에서 發蒸上升하는 中性核子들의 氣化上升에 依하는 것이기 때문에 太陽熱은 항상 地體的 中心을 向하여 放射하고 있는 것이고 地體들의 中心軸帶인 赤道線이 溫暖한 것은 어떠한 原理法則에 基因하는 것이다.\n死手足上下部位가 東方木이라는 符號의 意는 大氣中 手之 十電流와 足之 地蒸인 一電流를 받아 相互化合케 하여 大氣와 더불어 電化活動을 이룬다는 뜻인데 人體内에서는 腎膀部의 地氣와 頭部位의 天氣를 手外經絡神經과 足內經絡神經으로 循環化시키는 作用性을 말하는 것이다. 故로 水電磁力이 涵하면 神經未端에 燃燒分裂 火가 發生하는 것이니 이것이 新陳分裂이라는 것이다.\n友手足上下部位가 西方金이라는 符號의 뜻은 大氣中의 精氣인 十酸과 地精蒸氣인 一酸을 받아 相互化合을 이루게 하여 體中에 들어오는 物質들을 酸性化로 造成을 이룬다는 말인데 人體内에서는 腎性的 地酸精과 頭部位의 天의 酸精을 手外經絡의 液體腺과 足內經絡의 液體腺으로 하여금 體內 血液과 核酸造成으로 하는 作用을 뜻한다. 故로 金酸性化가 極하면 毛細分泌未에서 水電子를 만나 形成作用이 發生하는 것이니 이것이 代謝形成의 營爲라는 것이다.\n中央 心部位의 土라는 符號의 뜻은 太陽의 電磁力이 地體에 集中 放射되면 主로 南方赤道線으로 하여금 地軸으로 吸收되어 地體中 電磁力으로 化하고 分地體에 分佈 蒸化를 이루어 地上 萬物의 生命力이 되는 것과 같이 北水의 電源과 南火의 精化로 生命의 主軸을 이루고 東木의 電木의 電離電化와 西金의 陵精結合의 作用으로 生命循環의 紀綱源을 이루니 生命의 主軸은 生命循環으로 하여금 金木水火의 四象中化로 이루어지는 交叉過程에서는 全体生命의 廉動電源이 γ電磁力(神明)이 發生하는 것이다. γ電力이 各細胞生化程에서 發生하면 그 全体가 다 心軸라는 最貴核酸의 中性精結體로 綜合集中되어지는 것이며 心射核酸成分 太陽에서 放射하는 γ電線이 吸收하는 것과 더불어 處中에서 發生하는 γ電磁力으로 하여금 原動力의 爆發作用이 일어나는 것이다. 이것이 心部位의 中央土라는 人體中의 火太陽代躍을 하고 있다는 證據인 것이다. 故로 心의 原動分佈가 還한제 새로운 核酸體가 發生하고 人體内로부터 分離되는 個別的인 生命體가(時兒)形成되는 것이다. 이러한 生命電力인 γ電流의 往來를 現이라는 것\n※ 五臟의 構造成分과 그 作用性인 五運化性\n中性成分으로 이루어지고 그 作用性은 火라\n中性液體成分이 된 核子가 火인 太陽放射電子를 吸引하여 生命力인 原動力을 이루는 것이니 이것이 곧 君火가 發電하여 神明이 出焉한 것이다.\n肝體는 金鑛物質 成分들의 中性化로 動物性이 된 核子 成分들이라 그 作用性은 木이 된다.\n鎭物質 成分의로 中性化된 因子들은 恒常 體内에서나 大氣中에서 電流를 吸收하여 體內 營養物質들을 分解解毒함으로 그 作用性으로 生하는 電子形態는 電流를 誘導하는 原則下에서 그 誘導形態대로 電流가 흐르는 流線性理로 引經集中함으로 그 軌道도 實質한 쓸기로 自然히 形成되는 것이다. 이것이 곧 筋腱實質이 肝生理로 形成된다는 證據이다.\n腎體는 土土質性分들이 動物性으로 中性화된 因子群의 組織體이고 그 作用性은 水가 된다. 그 體質인 土質性理의 中性物質는 항상 體内에서나 大氣中에서나 恒常液體를 吸收하여 中性液體로 清濾하여서 心部로 蒸化시키는 것이라 腎臟作用이 水主作用으로 모든 靜液을 吸收하고 地歷에서 上蒸하는 電壓性理의 電荷熱을 因子속에 苦게 하여 糸球體와 더불어 蒸上과 濾過를 作用하는 것이라 이것이 곧 腎臟挖能인 靜液吸收가 靜脈上蒸인 것이다.\n肺體는 火炭素性成分들이 動物性分的 中性因子로 化한 因子群의 組體인 것이다. 그 作用性은 金氣體性인 酸素를 吸收하여 臟體成分의 炭素成分과 더불어 炭酸交換을 이루어 燃燒生化함으로 靜血를 動血로 新生하여 生血作用을 營爲하는 것이다. 이것이 肺作用인\n\n金性理의 作用이요 全體血管中에 있어서 炭酸交換의 循環作用인 것이다。\n脾體는 木植物性 物質成分 둘이 動物분의\n中性因子로 化한 因子群의 組織體인 것이다\n그 作用은 항상 土質性理의 中性化된 中性物\n質 成分들을 吸收하여 新生된 흡문物質을 造\n成하며 體內 新生淋巴液을 吸收하여 髓質等を\n造臓하고 白血球의 生産과 赤血球의 新陳代謝\n를 이루위 體內營養成分인 土 核酸液體들을\n造成하는 것이니 이것이 體內腺體 分泌物質의\n造成根原이 되는것이다。\n五臓들의 이리한 機能들을 五運化라 하는\n것이니 主로 五個性能의 物理的인 作用을 말\n는 것이다。\n※ 六腑體成分과 六氣性의 作用\n六腑라는 것은 六臓과 더불어 十一로 卽臓\n體性是 十이고 腑體性是 一다 臓이 十陽性인\n燥滋成分으로 이루워 짓기 때문에 液體物質\n또는 中性物質性分 들을 吸引 保藏 하는 것이\n고 臟體成分이 炭素成分에 가까운 燥한 成分\n因子 여서 性理는 一陰中陽十이라 燥性的\n中性動物物質로 精結構造된 것이다 大氣中에서\n나 體中 循環에서 十陽中陰一을 卽 氣體 가의\n에 液體因子 를 吸收誘引 함으로 必然의 으로\n津液保藏斗 精液인 中性因子核 들을 養成하는\n技能이 發生되는 것이다 그러기 때문에 臟體\n性은 地體의 精과 氣를 主로 吸引하여 自體의\n生理基本을 確立하는 것이다 그러므로 臟生\n主導 에는 電化電流라는 地體上蒸을 뒷받침\n하는 體中經 電流의 힘이 있어 誘導하는 것이\n腑體는 二體組織成分이 本臓의 成分과 同\n性이면서 一陰中 十一 陰陽 核性인 氣體物質\n에 가까운 因子成分 이라 大氣中 에서나 體內\n循環의 臟器生理 其他의 生理過程에서 發生하\n는 神經電流인 卽 (氣體分子) 十陽中 十一 陰\n陽因子와 相化함으로 自體內에서 生化燃燒가\n動化되는 것이다 그러으로 腑는 항상 分解作\n用과 代謝排泄를 主로 擔任하여 太陽神經電流\n인 電流인 電離電子 活動을 引經하는 것이고\n그의 體內循環力은 專히 太陽電流를 引綴 받\n은 電離下降神經 電流에 誘導되고 있는 것이\n다 그러므로 體門臓腑의 兩極變化하는 氣運을\n불때 六臓運化가 極환즉 六臓運化 生하는 것이다。\n六腑運化가 極환즉 六臓運化 生하는 것이다。\n心之運化인 精血液의 集結이 極환즉、小腸之\n氣化인 精血分佈와 小腸體內의 津液과 中性酸\n精들이 生産된다 〇腎之運化인 液體의 吸收와\n薰上升이 極환즉 膀胱之氣化인 老癥물이된 液\n體의 排泄라 太陽電離 主動인 巨陽의 神經下\n發 및 放散이 發生한다 〇肝之運化인 電化電\n磁引經과 筋縮收에 依하는 解毒 및 胆汁精藏이\n極환즉 胆之氣化인 心爆으로 發生환 (γ) 감마\n性神經電流가 胆汁成分에 誘導되어 모든 纖維\n實質의 細胞中心 을 누비고 循環하면서 分裂\n生成의 新陳代謝生化를 中媒引火 시키는 것이\n며 各腸膜에 胆汁을 分泌하여 消化津液과 酸\n精核因 物質을 造成하는 것이고 γ 線電子로\n하여금 人體生命核인 核酸物質에 電荷과는 神\n明氣運을 부서서 完全환 人間的 動物性を 養\n成하는 것이다。\n〇肺之運化인 酸素吸收와 腎升의 靜血吸入\n이 極환즉 大腸之氣化인 炭酸交換斗 生血歸心\n밀 瓦斯排泄라 粗糞放出이 腸結燥性더부터 發\n生되고 皮膚汗孔이 開放되는 것이다。\n〇脾之運化인 酸精 中性子와 肌肉精結밀 血\n球들의 結精이 極환즉 胃之氣化인 酵素生成斗\n酸糖分泌이 發生하고 四肢未補의 分泌氣化와\n腸腺分泌밀 消化腺 分泌가 旺盛이 發生되는\n것이다。\n〇命門之運化인 髓質 腺質들 腺體結精斗 排\n巴液吸收 밀 精液의 中性因子들의 貯藏이 極\n환즉 〇三焦之氣化인 모든 生化腺들의 電\n離分泌斗 胆神経인 ㄱ 電流를 誘導하는 實質腺\n中間分泌가 内外로 發生하는 것이다 以上이\n六臓六腑가 相化하며 物理化學的인 五運六氣\n의 運氣化合음 말하는 것이다。\n※ 人體成分의 構造는 相對性 組織이\n다\n以上과 같이 人體는 四象的 相對性 成分으로\n로 構造되었고 四象의으로 運氣化하는 것이다\n上體는 下體의 結精이되고 下體는 上體의 根\n源이 된다 在側은 右側の 濃源이 되고 右側은\n在側の 寒源이 된다 熱이라 함은 神經電流 作\n用을 말하는 것이고 寒이라 함은 液體들을 말\n\n하는 것이다 神經系力은 液體을 渴望하고 液體는 神經熱力을 懂像환다 人體를 循環하는\n神經電流의 熱力은 리레式으로 末梢마다 液體\n와 만나서 分裂과 生成이 新陳代謝되는 過程\n에 다시 세로운 成分 달리하는 神經電波의 熱\n波가 生하여 그다음 末梢의 分泌되는 液體成\n분을 憧憬하고 좋아가서 또부디침으로 또 세\n로운 神經 電流性 이 生하는 것이니 이것이 體\n內循環에 있어서 連鎖的 으로 일어나는 電子形\n態가 變化 하여가며 生理循環은 事사이 없이\n繼續되는原理가 되는 것이다 그리하여 神經\n電流性에도 大別하여 十陽的 神經電流와 十\n陰的 神經電流가 있다 十陽性電流는 氣體成分\n의 電子形態라 自體가 奇數的 으로 中性 液體\n因子가 不足數라 항상 液體를 對아 上部電離\n屬에서 下部 電壓水宮을 向하여 下降하는 것\n이고 一陰性電流는 液體成分의 電子形態라 自\n體가 足數的 으로 氣體分離因子가 不足數로 液\n體氣化가 不能함으로 항상 自體속에 氣體因子\n의 電子를 吸入하여 電荷神라는 核因子가 되\n여 더옥더 氣體中性子가 되기 爲하여서 太陽\n電壓流的 熱極을向하여 上蒸上升을 하는것이\n다 그리하여 十陽神經은 電離下降神經이요 一\n陰神은 電化 上升神經인 것이다 우리 몸 가운\n네이 循環神經은(二)陰神經이 十二經이 요(十陽\n神經이 十二經이다(十)陽性神經의 흐름과 一陰性\n神經의 후름이 末梢節度마다 相交할적에는 十\n陽神經即 氣體中의 十는 一陰神經 即液體中의\n一를 向하여 對아 오고 一陰神經 即 液體中의\n對로 陽陰神經 電流들이 相交되는 것이라\n이러한 神經電子들의 交換이 對 新陳代謝를\n갖어오는 現生理인 것이다 四象的인 相交時에\n는 반다시 前記란 γ線電流가 三焦分泌와 더\n불어 山媒役割을 하는 것이고 四象相交가 일\n어나는 刹那에는 또 새로운 γ線電流가 發\n生하여 求心性으로 一陰神經의 電化上升에包\n中되어 歸心하는 것이다 그림으로 人體는 大\n別的으로 上部의左右 陰陽神經과 下部로\n左右(二)陰(十)陽 神經이 配置되고 있는 것이다\n上下 中心에는(二)陰性神經 電流發電을 統制하\n任脈腺이 前部位에 있고 陽性神經의 電\n流發電을 統制하는 督脈腺이 微部位에 配定되\n고있다 그리하여 大別的 從經絡腺에서의 發電\n은手足經絡腺인 單一經絡腺을 四分하면左手\n足은(十)陽이고 右手足은 陰(二)이라 例를 들서\n足厥陰肝經絡의 左足은 陰精液腺系の(二)陰巾\n(十)陽이고 左足은(二)陰巾(二)陰이다 手厥陰心胞\n經絡의 左手는(二)陰精系(十)陽巾(二)陰이다 手厥陰心胞\n右手는(二)陰系(十)陽中(二)陰이다、그리하여 疾\n病的障害가 어느쪽에 發生한다는 것은 항상\n그 相對되는 相對 經絡郎 右手권 左足이고 右\n足이면左手로 結塞腺이된 原因이라 相對電流\n가 反應을 가지다 주지 못할 境遇에는 手足\n右左四象이 相交를 못하고 따라서 任督兩脈의\n双合統一을 心爆原으로 이끌어주지 못하는 것\n이기 때문에 一個庭의 疾患이라도 全體의 傷環\n예 和 應하지 못하게되는 것이다。\n※ 純金注入에 依하는 施療方法\n※ 結 論\n以上과 같이 人體組織成分的 相對性 構造에\n原理를 土口로 四象的經絡 相對로 施療를\n純金治療方法으로實行한바 90%의 適効率을\n得함으로 正確한 實験을 하였다。\n八筆者 || 午子漢醫院長V",
+  "modern_translation": "인체 구조 성분의 상대 배치와 이에 대한 순금 주입 시료법\n※ 서론\n인체는 사상적(四象的)인 상대 구성과 그 사상 활동이 오행 토적(五行土的)인 종합으로 개성(個性)·신명(神明)·기(氣)가 완성된다는 것은 의자가 된 학도로서는 누구를 막론하고 주지하는 사실이다. 그러나 이 위대한 학설을 뒷받침할 수 있는 과학적인 학설과 그 실천에 있어서는 아직도 아득한 장래로 미루고 있는 현실이다. 우리 한국의 의성(醫聖) 이제마(李濟馬) 선생의 유속(遺續)은 실로 고식적(姑息的)인 구총(舊叢)을 비피(飛皮)한 것이라고 할 수 있는 것이다. 그 사상적으로 종합된 학설은 후학들의 사표(師表)가 되어 현대 과학을 초월한 감이 없지 않을 것이다. 필자는 근래 순금 주입에 의한 치료법을 탐구하는 과정에 내 스스로 과거부터 마음에 직각한 바를 과감히 실천에 옮기었든 바, 이 구조 상대의 치료 방법은 실로 경탄할 만큼 적절한 효력을 가졌고, 내 스스로 이 새로운 시료 논리와 실천 방법을 대략이나마 기류(寄流)하는 바이라, 여러 의학 동지 제위께서 치료에 조금이라도 참고가 되신다면 다행일까 한다.\n국명웅\n\n※ 오운육기적인 인체 생리와 그 성분 조직\n※ 오운육기적인 인체 생리와 그 성분 조직\n인체의 생명성을 오운육기라는 물리 화학적 견지에서 볼 때 다음과 같은 출실웅(出實熊)과 그 실상(實象)을 볼 수 있는 것이다.\n대략적으로 두부는 수북(水北)이요, 방광 생식기 부위는 화남(火南)이요, 왼손 발은 동목(東木)이요, 오른손 발은 금서(金西)라, 중앙은 심부를 갈하는 것이니 이것을 토중(土中)이라 하는 것이다.\n\n1. 두부위의 수(水)라는 부호는 양신(陽腎)의 뇌수(腦髓)라는 체중(體中)의 최중한 생명수인 액액체(液液體)를 이루고 있는 중성 핵산 물질을 말하는 것이니, 이 핵산체들을 대기 중에서 태양 방사 전류를 유인하여 인체 내 전 생명 영위에 근원력이 되고 있는 것이다. 예를 들어 지상 북공중의 성운층(成雲層)은 지체 전원을 유인하는 중성 액체인 것이다. 동일한 원리라는 것이다. 중성 핵산 정은 전하 신(電荷神)을 간직하기 위하여 시종 대기 방사의 전리 전류를 유인하고 있다는 것은 다 아는 바이다.\n\n방광 생식기 부위의 화(火)라는 부호는 음임(陰任) 초기(初始)의 음정(陰精)이라는 인체 내 최종의 완결(完結)과 생명 최초적 지기(地氣)인 생식과 신진대사를 총할(總割)하는 궐문선(闕門腺)을 말하는 것이다.\n\n이 음선 집결처는 지정(地精)으로 인위(引爲)되는 대전압 자전(磁電)의 상증(上蒸)으로부터 음정 성분적 전류를 인경(引經) 받고, 상부에서 오는 태양 신경 전류를 흡수하여 대증훈(大蒸薰)을 이루어 액체 성분의 신진대사와 핵정(核精) 인자들의 결실(結實)을 영위(營爲)하는 곳이니, 그러므로 이곳에서 선택된 액체 중성 분자들이라는 것은 자체 속에 태양 음경(音經) 전류로 부터 흡수한 전하(電荷)를 품고 있기 때문에 전화(電化) 신경 전류에 의하여 상증(上蒸)하는 것이다. 그러므로 인체의 남방 화라는 뜻은 상부의 전리 신경 전류를 총흡수하여 전체 생명 인자인 중성자(中性子)를 만드는데 전하를 주입하는 전원(電源)이라는 뜻이다. 예를 들어 공중 대기가 북방 수(水)라면 지체는 남방 화(火)라, 태양 전류는 실사이 없이 성운층에 유영(遊泳)하는 수기(水氣)의 유인으로 지체에로 전류가 흡수되고 있는 것이다. 지체 중으로 흡수된 전력은 지체 중의 전자원(電磁源)이 되어 지체 중 만물질(萬物質)들의 분해와 생성의 전원이 태양에로 칠사이 없이 증화(蒸化)가 기화(氣化)의 상증 상승(上蒸上升)을 이루게 하고 있는 것이다. 고로 남방 화라는 뜻은 태양에서 방사능 전류가 발생하는 그 근원력은 지층에서 발증 상승(發蒸上升)하는 중성 핵자들의 기화 상승(氣化上升)에 의하는 것이기 때문에 태양열은 항상 지체적 중심을 향하여 방사하고 있는 것이고, 지체들의 중심 축대(軸帶)인 적도선(赤道線)이 온난한 것은 어떠한 원리 법칙에 기유(基因)하는 것이다.\n\n좌(左) 수족 상하 부위가 동방 목(木)이라는 부호의 의(意)는 대기 중 수지(手之) 십전류(十電流)와 족지(足之) 지증(地蒸)인 일전류(一電流)를 받아 상호 화합케 하여 대기와 더불어 전화(電化) 활동을 이룬다는 뜻인데, 인체 내에서는 신방부(腎膀部)의 지기(地氣)와 두부위의 천기(天氣)를 수외 경락 신경과 족내 경락 신경으로 순환화시키는 작용성을 말하는 것이다. 고로 수 전자력(水電磁力)이 함(涵)하면 신경 미단(末端)에 연소 분열 화(火)가 발생하는 것이니 이것이 신진 분열이라는 것이다.\n\n우(友) 수족 상하 부위가 서방 금(金)이라는 부호의 뜻은 대기 중의 정기(精氣)인 십산(十酸)과 지정 증기(地精蒸氣)인 일산(一酸)을 받아 상호 화합을 이루게 하여 체중에 들어오는 물질들을 산성화(酸性化)로 조성을 이룬다는 말인데, 인체 내에서는 신성적(腎性的) 지산 정(地酸精)과 두부위의 천(天)의 산정(酸精)을 수외 경락의 액체선과 족내 경락의 액체선으로 하여금 체내 혈액과 핵산 조성으로 하는 작용을 뜻한다. 고로 금 산성화(金酸性化)가 극(極)하면 모세 분비 미(毛細分泌未)에서 수 전자(水電子)를 만나 형성 작용이 발생하는 것이니 이것이 대사 형성(代謝形成)의 영위라는 것이다.\n\n중앙 심부위의 토(土)라는 부호의 뜻은 태양의 전자력(電磁力)이 지체에 집중 방사되면 주로 남방 적도선으로 하여금 지축(地軸)으로 흡수되어 지체 중 전자력으로 화하고 분지체(分地體)에 분포 증화(蒸化)를 이루어 지상 만물의 생명력이 되는 것과 같이, 북수(北水)의 전원과 남화(南火)의 정화(精化)로 생명의 주축(主軸)을 이루고, 동목(東木)의 전목(電木)의 전리 전화(電離電化)와 서금(西金)의 능정 결합(陵精結合)의 작용으로 생명 순환의 기강원(紀綱源)을 이루니, 생명의 주축은 생명 순환으로 하여금 금목수화(金木水火)의 사상 중화(四象中化)로 이루어지는 교차 과정에서는 전체 생명의 염동 전원(廉動電源)이 γ 전자력(神明)이 발생하는 것이다. γ 전력이 각 세포 생화정(生化程)에서 발생하면 그 전체가 다 심축(心軸)라는 최귀 핵산(最貴核酸)의 중성 정결체(中性精結體)로 종합 집중되어지는 것이며, 심사 핵산 성분 태양에서 방사하는 γ 전선이 흡수하는 것과 더불어 처중(處中)에서 발생하는 γ 전자력으로 하여금 원동력(原動力)의 폭발 작용이 일어나는 것이다. 이것이 심부위의 중앙 토라는 인체 중의 화 태양 대약(代躍)을 하고 있다는 증거인 것이다. 고로 심(心)의 원동력 분포가 환한제(還한제) 새로운 핵산체가 발생하고 인체 내로부터 분리되는 개별적인 생명체(時兒)가 형성되는 것이다. 이러한 생명 전력인 γ 전류의 왕래를 현(現)이라는 것\n\n※ 오장의 구조 성분과 그 작용성인 오운화성\n중성 성분으로 이루어지고 그 작용성은 화(火)라\n중성 액체 성분이 된 핵자(核子)가 화인 태양 방사 전자를 흡인(吸引)하여 생명력인 원동력을 이루는 것이니 이것이 곧 군화(君火)가 발전(發電)하여 신명(神明)이 출언(出焉)한 것이다.\n\n간체(肝體)는 금광(金鑛) 물질 성분들의 중성화로 동물성(動物性)이 된 핵자 성분들이라 그 작용성은 목(木)이 된다.\n\n진물질(鎭物質) 성분으로 중성화된 인자들은 항상 체내에서나 대기 중에서 전류를 흡수하여 체내 영양 물질들을 분해 해독함으로 그 작용성으로 생(生)하는 전자 형태는 전류를 유도하는 원칙하에서 그 유도 형태대로 전류가 흐르는 유선성리(流線性理)로 인경 집중(引經集中)함으로 그 궤도도 실질한 쓸기로 자연히 형성되는 것이다. 이것이 곧 근건(筋腱) 실질이 간 생리로 형성된다는 증거이다.\n\n신체(腎體)는 토토(土土) 질성(質性) 성분들이 동물성(動物性)으로 중성화된 인자군(因子群)의 조직체이고 그 작용성은 수(水)가 된다. 그 체질인 토질성리(土質性理)의 중성 물질은 항상 체내에서나 대기 중에서나 항상 액체를 흡수하여 중성 액체로 청려(清濾)하여서 심부로 증화(蒸化)시키는 것이라, 신장 작용이 수 주작용(水主作用)으로 모든 정액(靜液)을 흡수하고 지력(地歷)에서 상증(上蒸)하는 전압성리(電壓性理)의 전하 열(電荷熱)을 인자 속에 고게 하여 사구체(糸球體)와 더불어 증상(蒸上)과 여과(濾過)를 작용하는 것이라, 이것이 곧 신장 아능(挖能)인 정액 흡수가 정맥 상증(靜脈上蒸)인 것이다.\n\n폐체(肺體)는 화탄소성(火炭素性) 성분들이 동물성분적 중성 인자로 화한 인자군의 조체(組體)인 것이다. 그 작용성은 금 기체성(金氣體性)인 산소를 흡수하여 장체 성분의 탄소 성분과 더불어 탄산 교환(炭酸交換)을 이루어 연소 생화(燃燒生化)함으로 정혈(靜血)를 동혈(動血로) 신생(新生)하여 생혈 작용(生血作用)을 영위(營爲)하는 것이다. 이것이 폐 작용인\n\n금성리(金性理)의 작용이요 전체 혈관 중에 있어서 탄산 교환의 순환 작용인 것이다.\n\n비체(脾體)는 목 식물성적(木植物性) 물질 성분 둘이 동물성분의 중성 인자로 화한 인자군의 조직체이다. 그 작용은 항상 토질성리의 중성화된 중성 물질 성분들을 흡수하여 신생된 흡문(吸門) 물질을 조성하며, 체내 신생 임파액(淋巴液)을 흡수하여 수질(髓質) 등을 조장(造臓)하고 백혈구의 생산과 적혈구의 신진대사를 이루위(營爲) 체내 영양 성분인 토 핵산 액체들을 조성하는 것이니 이것이 체내 선체(腺體) 분비 물질의 조성 근원이 되는 것이다.\n\n오장들의 이러한 기능들을 오운화(五運化)라 하는 것이니 주로 오개 성능의 물리적인 작용을 말하는 것이다.\n\n※ 육부(六腑) 체 성분과 육기성(六氣性)의 작용\n육부라는 것은 육장과 더불어 십일로 즉 장체성(臓體性)은 십(十)이고 부체성(腑體性)은 일(一)이다. 장이 십 양성(十陽性)인 조자(燥滋) 성분으로 이루어졌기 때문에 액체 물질 또는 중성 물질 성분들을 흡인(吸引) 보장(保藏)하는 것이고, 장체 성분이 탄소 성분에 가까운 조(燥)한 성분 인자여서 성리(性理)는 일음 중양 십(一陰中陽十)이라 조성적(燥性的) 중성 동물 물질로 정결(精結) 구조된 것이다. 대기 중에서나 체중 순환에서 십양중음일(十陽中陰一)을 즉 기체(氣體) 가의(可義)에 액체 인자를 흡수 유인함으로 필연적(必然的)으로 진액 보장(津液保藏)과 정액(精液)인 중성 인자 핵들을 양성(養成)하는 기능이 발생되는 것이다. 그러기 때문에 장체성은 지체의 정(精)과 기(氣)를 주로 흡인하여 자체의 생리 기본을 확립하는 것이다. 그러므로 장생(臓生) 주도(主導)에는 전화 전류(電化電流)라는 지체 상증(地體上蒸)을 뒷받침하는 체중 경(經) 전류의 힘이 있어 유도하는 것이\n\n부체(腑體)는 이체(二體) 조직 성분이 본장(本臓)의 성분과 동성(同性)이면서 일음중십일(一陰中十一) 음양(陰陽) 핵성(核性)인 기체 물질(氣體物質)에 가까운 인자 성분이라, 대기 중에서나 체내 순환의 장기 생리 기타의 생리 과정에서 발생하는 신경 전류인 즉 (기체 분자) 십양중십일(十陽中十一) 음양 인자와 상화(相化)함으로 자체 내에서 생화 연소(生化燃燒)가 동화(動化)되는 것이다. 그러므로 부(腑)는 항상 분해 작용과 대사 배설(代謝排泄)을 주로 담임(擔任)하여 태양 신경 전류인 전류인 전리 전자(電離電子) 활동을 인경(引經)하는 것이고, 그의 체내 순환력은 전히(專히) 태양 전류를 인철(引綴) 받은 전리 하강 신경 전류에 유도되고 있는 것이다. 그러므로 체문(體門) 장부의 양극(兩極) 변화하는 기운(氣運)을 볼 때 육장 운화(六臓運化)가 극환즉(極환즉) 육장 운화 생(生)하는 것이다.\n\n육부 운화가 극환즉 육장 운화 생하는 것이다.\n\n심(心)의 운화인 정 혈액(精血液)의 집결(集結)이 극환즉, 소장(小腸)의 기화(氣化)인 정혈 분포(精血分佈)와 소장 체내(體內)의 진액(津液)과 중성 산정(中性酸精)들이 생산된다. 신(腎)의 운화인 액체(液體)의 흡수와 훈 상승(薰上升)이 극환즉, 방광(膀胱)의 기화인 노증물(老癥物)이 된 액체의 배설(排泄)과 태양 전리(電離) 주동(主動)인 거양(巨陽)의 신경 하발(下發) 및 방산(放散)이 발생한다. 간(肝)의 운화인 전화 전자 인경(電化電磁引經)과 근축수(筋縮收)에 의하는 해독(解毒) 및 담즙 정장(胆汁精藏)이 극환즉, 담(胆)의 기화인 심폭(心爆)으로 발생환(γ) 감마(伽馬) 성 신경 전류가 담즙 성분에 유도되어 모든 섬유 실질(纖維實質)의 세포 중심을 누비고 순환하면서 분열 생성(分裂生成)의 신진 대사 생화(生化)를 중매 인화(中媒引火)시키는 것이며, 각 장막(腸膜)에 담즙을 분비하여 소화 진액(消化津液)과 산 정핵 인(酸精核因) 물질을 조성하는 것이고, γ 선 전자로 하여금 인체 생명 핵인 핵산 물질에 전하(電荷)는 신명 기운(神明氣運)을 부서서(賦舒) 완전환(完全환) 인간적 동물성을 양성(養成)하는 것이다.\n\n폐(肺)의 운화인 산소 흡수(酸素吸收)와 신승(腎升)의 정혈 흡입(靜血吸入)이 극환즉, 대장(大腸)의 기화인 탄산 교환(炭酸交換)과 생혈 귀심(生血歸心) 및 가스 배설(瓦斯排泄)이라, 조분(粗糞) 방출(放出)이 장결조성(腸結燥性)으로부터 발생하고 피부 한공(汗孔)이 개방되는 것이다.\n\n비(脾)의 운화인 산 정중성자(酸精中性子)와 근육 정결(肌肉精結) 및 혈구(血球)들의 결정(結精)이 극환즉, 위(胃)의 기화인 효소 생성(酵素生成)과 산당 분비(酸糖分泌)가 발생하고 사지 미보(四肢未補)의 분비 기화(分泌氣化)와 장선 분비(腸腺分泌) 및 소화선 분비가 왕성(旺盛)이 발생하는 것이다.\n\n명문(命門)의 운화인 수질(髓質) 선질(腺質)들 선체 결정(腺體結精)과 배액(排液) 흡수 및 정액(精液)의 중성 인자들의 저장(貯藏)이 극환즉, 삼초(三焦)의 기화인 모든 생화선(生化腺)들의 전리 분비(電離分泌)와 담 신경(胆神經)인 ㄱ 전류를 유도하는 실질선 중간 분비(實質腺中間分泌)가 내외(內外)로 발생하는 것이다. 이상이 육장 육부가 상화(相化)하며 물리 화학적(物理化學的)인 오운육기의 운기 화합(運氣化合)을 말하는 것이다.\n\n※ 인체 성분의 구조는 상대성 조직이다\n이상과 같이 인체는 사상적(四象的) 상대성 성분으로 구조되었고 사상의(四象의)로 운기화(運氣化)하는 것이다. 상체(上體)는 하체(下體)의 결정(結精)이 되고 하체는 상체의 근원이 된다. 좌측은 우측의 농원(濃源)이 되고 우측은 좌측의 한원(寒源)이 된다. 열(熱)이라 함은 신경 전류 작용을 말하는 것이고, 한(寒)이라 함은 액체들을 말하는 것이다. 신경 계열(系力)은 액체를 갈망(渴望)하고 액체는 신경 열력(熱力)을 담상(懂像)한다. 인체를 순환하는 신경 전류의 열력은 리레식(릴레이식)으로 말초마다 액체와 만나서 분열과 생성이 신진 대사되는 과정에 다시 새로운 성분 달리하는 신경 전파(電波)의 열파(熱波)가 생하여 그다음 말초의 분비되는 액체 성분을 동경(憧憬)하고 좋아가서 또 부딪침으로 또 새로운 신경 전류성(電流性)이 생하는 것이니, 이것이 체내 순환에 있어서 연쇄적(連鎖的)으로 일어나는 전자 형태(電子形態)가 변화하여가며 생리 순환은 사사이 없이(끊임없이) 계속되는 원리가 되는 것이다. 그리하여 신경 전류성에도 대략(大別)하여 십양적(十陽的) 신경 전류와 십음적(十陰的) 신경 전류가 있다. 십양성 전류(十陽性電流)는 기체 성분(氣體成分)의 전자 형태라 자체가 기수적(奇數的)으로 중성 액체 인자가 부족수(不足數)라 항상 액체를 대하여 상부 전리속(電離屬)에서 하부 전압 수궁(水宮)을 향하여 하강(下降)하는 것이고, 일음성 전류(一陰性電流)는 액체 성분의 전자 형태라 자체가 족수적(足數的)으로 기체 분리 인자가 부족수로 액체 기화(氣化)가 불능함으로 항상 자체 속에 기체 인자의 전자를 흡입(吸入)하여 전하 신(電荷神)이라는 핵 인자가 되어 더욱더욱 기체 중성자(中性子)가 되기 위하여서 태양 전압류적(電壓流的) 열극(熱極)을 향하여 상증 상승(上蒸上升)을 하는 것이다. 그리하여 십양 신경은 전리 하강 신경(電離下降神經)이요, 일음 신은 전화 상승 신경(電化上升神經)인 것이다. 우리 몸 가운데에 순환 신경은 (二) 음 신경이 십이 경(十二經)이요, (十) 양 신경이 십이 경이다. (十) 양성 신경의 흐름과 일음성 신경의 흐름이 말초 절도(末梢節度)마다 상교(相交)할 적에는 십양 신경 즉 기체 중의 십(十)은 일음 신경 즉 액체 중의 일(一)을 대하여 오고, 일음 신경 즉 액체 중의 일(一)은 십양 신경 즉 기체 중의 십(十)을 대하여 오고, 음양 신경 전류들이 상교(相交)되는 것이라, 이러한 신경 전자들의 교환(交換)이 대(對) 신진 대사를 가져오는 현 생리(現生理)인 것이다. 사상적(四象的)인 상교(相交) 시에는 반드시 전기(前記)란 γ 선 전류가 삼초 분비(三焦分泌)와 더불어 산매(山媒) 역할을 하는 것이고, 사상 상교가 일어나는 찰나(刹那)에는 또 새로운 γ 선 전류가 발생하여 구심성(求心性)으로 일음 신경의 전화 상승에 포중(包中)되어 귀심(歸心)하는 것이다. 그림으로 인체는 대략적으로 상부의 좌우 음양 신경과 하부로 좌우 (二) 음 (十) 양 신경이 배치되고 있는 것이다. 상하 중심에는 (二) 음성 신경 전류 발전(發電)을 통치(統治)하는 임맥선(任脈腺)이 전부위(前部位)에 있고, 양성 신경의 전류 발전을 통치하는 독맥선(督脈腺)이 미부위(微部位)에 배정(配定)되어 있다. 그리하여 대략적 종경락선(從經絡腺)에서의 발전은 수족 경락선인 단일 경락선을 사분(四分)하면 좌 수족은 (十) 양이고 우 수족은 음 (二)이라, 예를 들어 족궐음 간경락(足厥陰肝經絡)의 좌족은 음정 액선계(陰精液腺系)의 (二) 음권 (十) 양이고, 좌족은 (二) 음권 (二) 음이다. 수궐음 심포 경락(手厥陰心胞經絡)의 좌수는 (二) 음정계 (十) 양권 (二) 음이다. 수궐음 심포 경락의 우수는 (二) 음계 (十) 양중 (二) 음이다. 그리하여 질병적(疾病的) 장애가 어느 쪽에 발생한다는 것은 항상 그 상대되는 상대 경락 즉 우수권(右手圈) 좌족(左足)이고, 우족이면 좌수로 결새선(結塞腺)이 된 원인이라, 상대 전류가 반응을 가지다 주지 못할 경우에는 수족 좌우 사상이 상교(相交)를 못하고 따라서 임독 양맥(任督兩脈)의 쌍합 통일(雙合統一)을 심폭 원(心爆原)으로 이끌어주지 못하는 것이기 때문에, 일개 정(庭)의 질환이라도 전체의 상환(傷環)에 화응(和應)하지 못하게 되는 것이다.\n\n※ 순금 주입에 의한 시료 방법\n※ 결론\n이상과 같이 인체 조직 성분적 상대성 구조(相對性構造)의 원리를 토구(土口)로 사상적 경락 상대로 시료(施療)를 순금 치료 방법으로 실행한 바 90%의 적응률(適効率)을 얻음으로 정확한 실험을 하였다.\n필자 || 오자 한의원장(午子漢醫院長)"
+ },
+ "summary": "이 글은 1965년 국명웅이 발표한 한의학 논문으로, 인체를 사상의학(四象醫學)과 오운육기(五運六氣)의 관점에서 물리·화학적으로 해석한 독특한 이론서이다. 저자는 인체를 두부(수북), 방광·생식기(화남), 좌수족(동목), 우수족(금서), 심장(토중)의 상대 배치로 설명하고, 각 부위가 오행과 오운육기의 물리·화학적 작용으로 생명 활동을 유지한다고 주장한다. 특히 핵산, 전하, 전자, 전류, γ선 등의 현대 과학 용어를 차용하여 경락, 신경, 장기의 기능을 설명하며, 십양(十陽)과 일음(一陰) 신경 전류의 순환과 상교(相交)를 신진대사의 원리로 제시한다. 저자는 이러한 구조 상대의 원리를 바탕으로 순금 주입 치료법을 탐구·실천하여 90%의 적응률을 얻었다고 보고하며, 이 새로운 시료 논리와 실천 방법을 의학 동지들에게 참고 자료로 제공하려는 목적으로 집필하였다. 전체적으로 전통 한의학의 개념을 현대 과학적 어휘로 재구성하려는 실험적 시도가 두드러진다.",
+ "scripts": {
+  "podcast_title": "1965년 한의학 논문, 인체 상대 배치와 순금 주입 시료법",
+  "narration": "1965년 국명웅 선생이 발표한 논문은 인체를 사상적 상대 구성으로 바라봅니다. 두부, 방광과 생식기 부위, 좌우 수족, 그리고 심장을 각각 수, 화, 목, 금, 토의 오행과 오운육기의 물리 화학적 작용으로 설명합니다. 저자는 핵산과 전하, 전자, 전류, 감마선 같은 현대 과학 용어를 빌려 경락과 신경, 장기의 기능을 풀어냅니다. 특히 십양 신경과 일음 신경 전류가 말초에서 서로 만나 상교하는 과정을 신진대사의 원리로 제시합니다. 이러한 상대성 구조를 바탕으로 순금 주입 치료법을 직접 실천한 결과, 90퍼센트의 적응률을 얻었다고 보고합니다. 이 글은 전통 한의학의 개념을 현대 과학적 어휘로 재구성하려는 실험적 시도이며, 새로운 시료 논리와 실천 방법을 동료 의학자들에게 참고 자료로 전하려는 목적을 담고 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘 소개해 주실 논문은 1965년에 나온 국명웅 선생의 글입니다. 제목이 인체 구조 성분의 상대 배치와 순금 주입 시료법인데, 어떤 내용인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 글은 인체를 사상적 상대 구성으로 보고, 오운육기의 물리 화학적 작용으로 생명 활동을 설명한 독특한 이론서입니다. 두부, 방광과 생식기 부위, 좌우 수족, 심장을 각각 수, 화, 목, 금, 토의 배치로 풀어냅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오행 배치를 현대 과학 용어와 연결했다는 점이 눈에 띄는데요. 구체적으로 어떻게 설명하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "핵산과 전하, 전자, 전류, 감마선 같은 용어를 써서 경락과 신경, 장기의 기능을 설명합니다. 예를 들어 두부의 수 부호는 뇌수와 중성 핵산 물질을 말하고, 방광과 생식기 부위의 화 부호는 음정과 생식, 신진대사를 맡는 궐문선을 가리킵니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "좌우 수족이 각각 목과 금으로 나뉜다는 설명도 흥미롭습니다. 어떤 작용을 뜻하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "왼쪽 수족은 동방의 목으로, 대기 중의 전류와 지증을 받아 천기와 지기를 순환시키는 작용을 말합니다. 오른쪽 수족은 서방의 금으로, 정기와 지정 증기를 받아 체내 물질을 산성화 조성하고 혈액과 핵산 조성에 관여한다고 봅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "심장 부위의 토는 어떤 의미로 나오나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "중앙 심부는 토로, 북수의 전원과 남화의 정화로 생명의 주축을 이루고, 동목의 전리 전화와 서금의 결합 작용으로 생명 순환의 기강원을 이룬다고 설명합니다. 여기서 감마 전자력이 발생해 심축의 핵산 성분으로 종합된다는 논리입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오장과 육부의 관계도 오운화나 육기성으로 풀어내는데, 이 부분은 어떻게 이해하면 좋을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "오장은 주로 물리적 작용인 오운화로, 육부는 기체 물질에 가까운 부체성으로 분해와 대사 배설을 맡는다고 봅니다. 육장 운화가 극에 달하면 육부 운화가 생기고, 다시 육부 운화가 극에 달하면 육장 운화가 생기는 상화 관계를 제시합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "신경 전류의 십양과 일음 개념도 중요하다고 들었습니다. 어떤 원리인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "십양 신경은 기체 성분의 전자 형태로, 상부 전리속에서 하부 전압 수궁을 향해 하강합니다. 일음 신경은 액체 성분의 전자 형태로, 자체 속 기체 인자의 전자를 흡입해 전하 신이 되고, 태양 전압류적 열극을 향해 상증 상승합니다. 이 둘이 말초에서 상교하며 신진대사를 일으킨다는 것입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이런 상대 배치 이론을 실제 치료에 적용한 것이 순금 주입 시료법인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 저자는 구조 상대의 원리를 바탕으로 사상적 경락 상대로 순금 치료 방법을 실행했고, 90퍼센트의 적응률을 얻어 정확한 실험을 했다고 밝힙니다. 이 새로운 시료 논리와 실천 방법을 의학 동지들의 치료 참고 자료로 삼고자 이 글을 썼습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "전통 한의학의 개념을 현대 과학적 어휘로 재구성하려는 실험적 시도가 인상적이네요. 오늘 설명 감사합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 1960년대 한의학이 과학과 만나려 했던 하나의 시도로 보시면 좋겠습니다. 경청해 주셔서 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘 소개해 주실 논문은 1965년에 나온 국명웅 선생의 글입니다. 제목이 인체 구조 성분의 상대 배치와 순금 주입 시료법인데, 어떤 내용인가요?\n\n전문가: 이 글은 인체를 사상적 상대 구성으로 보고, 오운육기의 물리 화학적 작용으로 생명 활동을 설명한 독특한 이론서입니다. 두부, 방광과 생식기 부위, 좌우 수족, 심장을 각각 수, 화, 목, 금, 토의 배치로 풀어냅니다.\n\n진행자: 오행 배치를 현대 과학 용어와 연결했다는 점이 눈에 띄는데요. 구체적으로 어떻게 설명하나요?\n\n전문가: 핵산과 전하, 전자, 전류, 감마선 같은 용어를 써서 경락과 신경, 장기의 기능을 설명합니다. 예를 들어 두부의 수 부호는 뇌수와 중성 핵산 물질을 말하고, 방광과 생식기 부위의 화 부호는 음정과 생식, 신진대사를 맡는 궐문선을 가리킵니다.\n\n진행자: 좌우 수족이 각각 목과 금으로 나뉜다는 설명도 흥미롭습니다. 어떤 작용을 뜻하나요?\n\n전문가: 왼쪽 수족은 동방의 목으로, 대기 중의 전류와 지증을 받아 천기와 지기를 순환시키는 작용을 말합니다. 오른쪽 수족은 서방의 금으로, 정기와 지정 증기를 받아 체내 물질을 산성화 조성하고 혈액과 핵산 조성에 관여한다고 봅니다.\n\n진행자: 심장 부위의 토는 어떤 의미로 나오나요?\n\n전문가: 중앙 심부는 토로, 북수의 전원과 남화의 정화로 생명의 주축을 이루고, 동목의 전리 전화와 서금의 결합 작용으로 생명 순환의 기강원을 이룬다고 설명합니다. 여기서 감마 전자력이 발생해 심축의 핵산 성분으로 종합된다는 논리입니다.\n\n진행자: 오장과 육부의 관계도 오운화나 육기성으로 풀어내는데, 이 부분은 어떻게 이해하면 좋을까요?\n\n전문가: 오장은 주로 물리적 작용인 오운화로, 육부는 기체 물질에 가까운 부체성으로 분해와 대사 배설을 맡는다고 봅니다. 육장 운화가 극에 달하면 육부 운화가 생기고, 다시 육부 운화가 극에 달하면 육장 운화가 생기는 상화 관계를 제시합니다.\n\n진행자: 신경 전류의 십양과 일음 개념도 중요하다고 들었습니다. 어떤 원리인가요?\n\n전문가: 십양 신경은 기체 성분의 전자 형태로, 상부 전리속에서 하부 전압 수궁을 향해 하강합니다. 일음 신경은 액체 성분의 전자 형태로, 자체 속 기체 인자의 전자를 흡입해 전하 신이 되고, 태양 전압류적 열극을 향해 상증 상승합니다. 이 둘이 말초에서 상교하며 신진대사를 일으킨다는 것입니다.\n\n진행자: 이런 상대 배치 이론을 실제 치료에 적용한 것이 순금 주입 시료법인가요?\n\n전문가: 네, 저자는 구조 상대의 원리를 바탕으로 사상적 경락 상대로 순금 치료 방법을 실행했고, 90퍼센트의 적응률을 얻어 정확한 실험을 했다고 밝힙니다. 이 새로운 시료 논리와 실천 방법을 의학 동지들의 치료 참고 자료로 삼고자 이 글을 썼습니다.\n\n진행자: 전통 한의학의 개념을 현대 과학적 어휘로 재구성하려는 실험적 시도가 인상적이네요. 오늘 설명 감사합니다.\n\n전문가: 네, 1960년대 한의학이 과학과 만나려 했던 하나의 시도로 보시면 좋겠습니다. 경청해 주셔서 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_2_272_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 60.46,
+   "bytes": 362973,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_2_272_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 16,
+   "gap_sec": 0.35,
+   "duration_sec": 218.47,
+   "bytes": 1311069,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "人體構造成分的相對配置와",
+   "corrected": "人體構造成分的相對配置와",
+   "reason": "원문 유지, 한자·한글 혼용 표기 확인"
+  },
+  {
+   "ocr": "五行土的인綜合으로個性神明氣가完成",
+   "corrected": "五行土的인 綜合으로 個性神明氣가 完成",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "誰何를莫論하",
+   "corrected": "誰何를 莫論하",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "周知하는事實이다",
+   "corrected": "周知하는 事實이다",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "이偉大한學說",
+   "corrected": "이 偉大한 學說",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "뒷받침할수있는科學的인學說과그實踐",
+   "corrected": "뒷받침 할 수 있는 科學的인 學說과 그 實踐",
+   "reason": "띄어쓰기 및 조사 보완"
+  },
+  {
+   "ocr": "遙遠한將來로미루고있",
+   "corrected": "遙遠한 将來로 미루고 있",
+   "reason": "한자 将來로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "現實이다",
+   "corrected": "現實이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "우리韓國의",
+   "corrected": "우리 韓國의",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "遺續은實로姑息的인舊叢을飛皮한 것이라고",
+   "corrected": "遺續은 실로 姑息的인 舊叢을 飛皮한 것이라고",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "할수있는것이다",
+   "corrected": "할 수 있는 것이다",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "그四象的으로綜合된學",
+   "corrected": "그 四象的으로 綜合된 學",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "説은後學들의師表가되어現代科學을超越",
+   "corrected": "說은 後學들의 師表가 되어 現代科學을 超越",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "한감이없지않으것이다",
+   "corrected": "한 감이 없지않으 것이다",
+   "reason": "띄어쓰기 복원, '없지않으'의 원문 유지"
+  },
+  {
+   "ocr": "筆者는近來純金注",
+   "corrected": "筆者는 近來 純金注",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "入에依하는治療法을探求하는過程에내스",
+   "corrected": "入에 依하는 治療法을 探求하는 過程에 내 스",
+   "reason": "띄어쓰기 복원, '내스' 분리"
+  },
+  {
+   "ocr": "스로過去부터心に直覺한바를果敢히實",
+   "corrected": "스로 過去부터 心에 直覺한 바를 果敢히 實",
+   "reason": "일본어 '心に'를 '心에'로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "踐에 옮기였든바 이構造相對의 治療方法は實",
+   "corrected": "踐에 옮기었든 바 이 構造相對의 治療方法은 실로",
+   "reason": "'は'를 '은'으로, '實'을 '실로'로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "로驚嘆할만큼適切な効力を가지았고 내스",
+   "corrected": "로 驚嘆할 만큼 適切한 效力을 가지았고 내 스",
+   "reason": "일본어 '適切な効力を'를 한자·한글 표기로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "스로이새로운施療論理와實踐방법을大略이",
+   "corrected": "스로 이 새로운 施療論理와 實踐 방법을 大略이",
+   "reason": "띄어쓰기 복원, '이새로운' 분리"
+  },
+  {
+   "ocr": "나마寄流하는바이라 여러醫學同志諸位께서",
+   "corrected": "나마 寄流하는 바이라 여러 醫學同志 諸位께서",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "治療에 조금이라도參考가 되신다면多幸일가",
+   "corrected": "治療에 조금이라도 參考가 되신다면 多幸일까",
+   "reason": "'多幸일가'를 '多幸일까'로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "한다。",
+   "corrected": "한다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鞠 明 雄",
+   "corrected": "鞠 明 雄",
+   "reason": "저자명 원문 유지"
+  },
+  {
+   "ocr": "※ 五運六氣的인 人體生理와 그成分組 織",
+   "corrected": "※ 五運六氣的인 人體生理와 그 成分組 織",
+   "reason": "띄어쓰기 복원, 제목 반복 표기 확인"
+  },
+  {
+   "ocr": "※ 五運六氣的인 人體生理와 그成分組",
+   "corrected": "※ 五運六氣的인 人體生理와 그 成分組",
+   "reason": "제목 반복 표기 확인, 원문 유지"
+  },
+  {
+   "ocr": "人體的生命性을",
+   "corrected": "人體의 生命性을",
+   "reason": "'的'을 '의'로 교정"
+  },
+  {
+   "ocr": "五運六氣라는 物理化學的",
+   "corrected": "五運六氣라는 物理化學的",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "見地에서 불때 다음과 같을 出實熊와 그實象",
+   "corrected": "見地에서 볼 때 다음과 같은 出實熊와 그 實象",
+   "reason": "'불때'를 '볼 때'로, '같을'을 '같은'으로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "을불수있는것이다。",
+   "corrected": "을 볼 수 있는 것이다。",
+   "reason": "띄어쓰기 복원, '불수'를 '볼 수'로 교정"
+  },
+  {
+   "ocr": "大別的으로頭部는水北이요膀胱生殖器",
+   "corrected": "大別的으로 頭部는 水北이요 膀胱生殖器",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "部位는火南이요左手足은東木이요友手足은",
+   "corrected": "部位는 火南이요 左手足은 東木이요 右手足은",
+   "reason": "'友'를 '右'로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "金西라 中央은 心部를 갈하는 것이니",
+   "corrected": "金西라 中央은 心部를 갈하는 것이니",
+   "reason": "원문 유지, '갈하는' 표현 확인"
+  },
+  {
+   "ocr": "것을을土中이라하는 것이다。",
+   "corrected": "것을 土中이라 하는 것이다。",
+   "reason": "'것을을' 중복을 '것을'로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "一、頭部位的 水라는 符號는 陽腎의 腦髓라",
+   "corrected": "一、頭部位의 水라는 符號는 陽腎의 腦髓라",
+   "reason": "'的'을 '의'로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "는 體中의 最重한 生命水인 液液體를 이루고",
+   "corrected": "는 體中의 最重한 生命水인 液液體를 이루고",
+   "reason": "원문 유지, '液液體' 표현 확인"
+  },
+  {
+   "ocr": "있는 中性 核酸物質을 말하는 것이니 이核酸",
+   "corrected": "있는 中性 核酸物質을 말하는 것이니 이 核酸",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "體들을 大氣中에서 太陽放射電流를 誘引하여",
+   "corrected": "體들을 大氣中에서 太陽放射電流를 誘引하여",
+   "reason": "원문 유지, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "人體內 全生命 營爲에 根源力이 되고있는것이",
+   "corrected": "人體內 全生命 營爲에 根源力이 되고 있는 것이",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "다 例를들어 地上 北空中의 成雲層은 地體電",
+   "corrected": "다 例를 들어 地上 北空中의 成雲層은 地體電",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "源을誘引하는 中性液體인 것이다 同一한 原",
+   "corrected": "源을 誘引하는 中性液體인 것이다 同一한 原",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "理라는 것이다 中性核酸精은 電荷神를 간직",
+   "corrected": "理라는 것이다 中性核酸精은 電荷神를 간직",
+   "reason": "원문 유지, '電荷神' 표현 확인"
+  },
+  {
+   "ocr": "하기爲하여始終大氣放射의電離電流를誘",
+   "corrected": "하기 爲하여 始終 大氣放射의 電離電流를 誘",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "引하고 있다는 것은 다 아는바이다。",
+   "corrected": "引하고 있다는 것은 다 아는 바이다。",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "膀胱 生殖器部位의 火라는符號는 陰任",
+   "corrected": "膀胱 生殖器部位의 火라는 符號는 陰任",
+   "reason": "띄어쓰기 복원, '陰任' 표현 확인"
+  },
+  {
+   "ocr": "膀胱 生殖器部位의 火라는符號는 陰任",
+   "corrected": "膀胱 生殖器部位의 火라는 符號는 陰任",
+   "reason": "반복 문장 원문 유지, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "初始의 陰精이라는 人體內最終의 完結과 生命",
+   "corrected": "初始의 陰精이라는 人體內 最終의 完結과 生命",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "最初的 地氣인 生殖과 新陣代謝를 總割하는",
+   "corrected": "最初的 地氣인 生殖과 新陳代謝를 總割하는",
+   "reason": "'新陣'을 '新陳'으로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "闕門腺을 말하는것이다。",
+   "corrected": "闕門腺을 말하는 것이다。",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "이 陰腺集結處는 地精으로 引爲되는 大電壓",
+   "corrected": "이 陰腺集結處는 地精으로 引爲되는 大電壓",
+   "reason": "원문 유지, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "磁電의 上蒸으로부터 陰精成分的 電流를 引經",
+   "corrected": "磁電의 上蒸으로부터 陰精成分的 電流를 引經",
+   "reason": "원문 유지, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "받고 上部에서오는 太陽神經電流를 吸收하여",
+   "corrected": "받고 上部에서 오는 太陽神經電流를 吸收하여",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "大蒸薰을 이루워 液體成分의 新陣代謝와 核精",
+   "corrected": "大蒸薰을 이루워 液體成分의 新陳代謝와 核精",
+   "reason": "'新陣'을 '新陳'으로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "因子들의 結實을 營爲하는 곳이니 그러므로",
+   "corrected": "因子들의 結實을 營爲하는 곳이니 그러므로",
+   "reason": "원문 유지, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "이곳에서 選擇된 液體 中性分子들 이라는것은",
+   "corrected": "이곳에서 選擇된 液體 中性分子들 이라는 것은",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "自體속에 太陽音經電流로 부터 吸收한 電荷를",
+   "corrected": "自體 속에 太陽音經電流로 부터 吸收한 電荷를",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "곰고 있기때문에 電化神經電流에 依하여 上蒸",
+   "corrected": "품고 있기 때문에 電化神經電流에 依하여 上蒸",
+   "reason": "'곰고'를 '품고'로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "하는것이다 그리므로 人體의 南方 火라는뜻은",
+   "corrected": "하는 것이다 그러므로 人體의 南方 火라는 뜻은",
+   "reason": "띄어쓰기 복원, '그리므로' 원문 유지"
+  },
+  {
+   "ocr": "上部의 電離神經電流를 總吸收하여 全體生命",
+   "corrected": "上部의 電離神經電流를 總吸收하여 全體生命",
+   "reason": "원문 유지, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "因子인 中性子를 만드는데 電荷를 注入하는",
+   "corrected": "因子인 中性子를 만드는데 電荷를 注入하는",
+   "reason": "원문 유지, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "電源이라는 뜻이다 例를들어 空中大氣가 北方",
+   "corrected": "電源이라는 뜻이다 例를 들어 空中大氣가 北方",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "水라면 地體는 南方火라 太陽電流는 실사이",
+   "corrected": "水라면 地體는 南方火라 太陽電流는 실사이",
+   "reason": "원문 유지, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "없이 成雲層에 遊泳하는 水氣의 誘引으로 地",
+   "corrected": "없이 成雲層에 遊泳하는 水氣의 誘引으로 地",
+   "reason": "원문 유지, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "體에로 電流가 吸收되고있는 것이다 地體中으",
+   "corrected": "體에로 電流가 吸收되고 있는 것이다 地體中으",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "로 吸收된 電力은 地體中의 電磁源이되어 地",
+   "corrected": "로 吸收된 電力은 地體中의 電磁源이 되어 地",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "體中萬物質들의分解와生成의電源이太陽",
+   "corrected": "體中 萬物質들의 分解와 生成의 電源이 太陽",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "칠사이없이",
+   "corrected": "칠 사이 없이",
+   "reason": "띄어쓰기 및 문맥상 '칠 사이 없이'로 분리"
+  },
+  {
+   "ocr": "蒸化가氣化의",
+   "corrected": "蒸化가 氣化의",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "上升을 이 루게하고",
+   "corrected": "上升을 이루게 하고",
+   "reason": "띄어쓰기 및 '이루게' 분리 교정"
+  },
+  {
+   "ocr": "故로南方火라는",
+   "corrected": "故로 南方火라는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "放射能電流가發生하는",
+   "corrected": "放射能電流가 發生하는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "그根源力은",
+   "corrected": "그 根源力은",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "地層에서發蒸上升하는",
+   "corrected": "地層에서 發蒸上升하는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "中性核子들의氣化上",
+   "corrected": "中性核子들의 氣化上",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "升에依하는것이기때문에",
+   "corrected": "升에 依하는 것이기 때문에",
+   "reason": "띄어쓰기 및 '依' 분리 교정"
+  },
+  {
+   "ocr": "太陽熱은항상",
+   "corrected": "太陽熱은 항상",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "地體的中心을向하여",
+   "corrected": "地體的 中心을 向하여",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "放射하고있는것이고",
+   "corrected": "放射하고 있는 것이고",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "地體들의中心軸帶인",
+   "corrected": "地體들의 中心軸帶인",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "赤道線이温暖한것은",
+   "corrected": "赤道線이 溫暖한 것은",
+   "reason": "띄어쓰기 및 '溫' 한자 교정"
+  },
+  {
+   "ocr": "어띠한原理法則에基因하는것이다",
+   "corrected": "어떠한 原理法則에 基因하는 것이다",
+   "reason": "'어띠한'은 '어떠한'의 오독으로 판단"
+  },
+  {
+   "ocr": "死手足上下部位가東方木이라는",
+   "corrected": "死手足上下部位가 東方木이라는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "符號의意는",
+   "corrected": "符號의 意는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "大氣中手之十電流와",
+   "corrected": "大氣中 手之 十電流와",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "足之地蒸인一電流를",
+   "corrected": "足之 地蒸인 一電流를",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "발어相互化合케하여",
+   "corrected": "받아 相互化合케 하여",
+   "reason": "'발어'는 '받아'의 오독으로 판단"
+  },
+  {
+   "ocr": "大氣와더불어電化活",
+   "corrected": "大氣와 더불어 電化活",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "動을 이룬다는뜻인데",
+   "corrected": "動을 이룬다는 뜻인데",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "人體内에서는腎膀部の",
+   "corrected": "人體内에서는 腎膀部의",
+   "reason": "띄어쓰기 복원 및 'の'를 '의'로 교정"
+  },
+  {
+   "ocr": "地氣와頭部位의天氣를",
+   "corrected": "地氣와 頭部位의 天氣를",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "手外經絡神經과足內經絡神經으로循環化시키는",
+   "corrected": "手外經絡神經과 足內經絡神經으로 循環化시키는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "作用性을말타는것이다",
+   "corrected": "作用性을 말하는 것이다",
+   "reason": "'말타는'은 '말하는'의 오독으로 판단"
+  },
+  {
+   "ocr": "故로水電磁力이涵하면",
+   "corrected": "故로 水電磁力이 涵하면",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "神經未柏에",
+   "corrected": "神經未端에",
+   "reason": "'未柏'은 '未端'의 오독으로 판단"
+  },
+  {
+   "ocr": "燃燒分裂 火이 發生하는",
+   "corrected": "燃燒分裂 火가 發生하는",
+   "reason": "'火이'는 '火가'로 교정"
+  },
+  {
+   "ocr": "新陳分裂이라는것이다",
+   "corrected": "新陳分裂이라는 것이다",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "友手足上下部位가西方金이라는",
+   "corrected": "友手足上下部位가 西方金이라는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "符號의뜻은",
+   "corrected": "符號의 뜻은",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "大深中의 精氣인 十酸과",
+   "corrected": "大氣中의 精氣인 十酸과",
+   "reason": "'大深'은 '大氣'의 오독으로 판단"
+  },
+  {
+   "ocr": "地精蒸氣인 一酸을부더",
+   "corrected": "地精蒸氣인 一酸을 받아",
+   "reason": "'부더'는 '받아'의 오독으로 판단"
+  },
+  {
+   "ocr": "相互化合을 이루게하여",
+   "corrected": "相互化合을 이루게 하여",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "體中예들어오는",
+   "corrected": "體中에 들어오는",
+   "reason": "'예들'은 '에 들'의 오독으로 판단"
+  },
+  {
+   "ocr": "酸性化로造成을이룬다는",
+   "corrected": "酸性化로 造成을 이룬다는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "人體内에서는腎勝的地酸精과",
+   "corrected": "人體内에서는 腎性的 地酸精과",
+   "reason": "띄어쓰기 복원 및 '勝的'을 '性的'으로 교정"
+  },
+  {
+   "ocr": "頭部位의 天의 酸精을",
+   "corrected": "頭部位의 天의 酸精을",
+   "reason": "원문 유지, 문맥상 '天의' 확인 필요"
+  },
+  {
+   "ocr": "手外經絡의 液體腺과 足內經絡의 液體腺 를로",
+   "corrected": "手外經絡의 液體腺과 足內經絡의 液體腺으로",
+   "reason": "'를로'는 '으로'의 오독으로 판단"
+  },
+  {
+   "ocr": "體內 血液과 核酸造成으로하는",
+   "corrected": "體內 血液과 核酸造成으로 하는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "作用을뜻故로",
+   "corrected": "作用을 뜻한다. 故로",
+   "reason": "띄어쓰기 및 문장 구분 복원"
+  },
+  {
+   "ocr": "金酸性化가極하면",
+   "corrected": "金酸性化가 極하면",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "毛細分泌未에서",
+   "corrected": "毛細分泌未에서",
+   "reason": "원문 유지, '未'는 확인 필요"
+  },
+  {
+   "ocr": "水電子를 만나 形成作用이",
+   "corrected": "水電子를 만나 形成作用이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "發生하는것이니 이것이代謝形成의營爲라는",
+   "corrected": "發生하는 것이니 이것이 代謝形成의 營爲라는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "中央 心部位의 土라는 符號의 뜻은 太陽의",
+   "corrected": "中央 心部位의 土라는 符號의 뜻은 太陽의",
+   "reason": "원문 유지, 띄어쓰기 확인"
+  },
+  {
+   "ocr": "電磁力이 地體에 集中 放射되면 主로南方赤",
+   "corrected": "電磁力이 地體에 集中 放射되면 主로 南方赤",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "道線으로 하여금 地軸으로 吸收되어",
+   "corrected": "道線으로 하여금 地軸으로 吸收되어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "地體中電磁力으로 化하고 分地體에 分佈 蒸化를",
+   "corrected": "地體中 電磁力으로 化하고 分地體에 分佈 蒸化를",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "이루워 地申 萬物의 生命力이 되는 것과같이",
+   "corrected": "이루어 地上 萬物의 生命力이 되는 것과 같이",
+   "reason": "'이루워'는 '이루어'로, '地申'은 '地上'의 오독으로 판단"
+  },
+  {
+   "ocr": "北水の 電源과 南火의 精化로",
+   "corrected": "北水의 電源과 南火의 精化로",
+   "reason": "'の'를 '의'로 교정"
+  },
+  {
+   "ocr": "生命의 主軸을 이루 고 東木의 電木의 電離電化와",
+   "corrected": "生命의 主軸을 이루고 東木의 電木의 電離電化와",
+   "reason": "'이루 고'는 '이루고'로 교정"
+  },
+  {
+   "ocr": "西金的 陵精結合의 作用으로",
+   "corrected": "西金의 陵精結合의 作用으로",
+   "reason": "'西金的'은 '西金의'로 교정"
+  },
+  {
+   "ocr": "生命循環의 紀綱源을 이루니",
+   "corrected": "生命循環의 紀綱源을 이루니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "生命의 主軸은 生命循環으로 하여금 金木水火의 四象中化로 이루워지는",
+   "corrected": "生命의 主軸은 生命循環으로 하여금 金木水火의 四象中化로 이루어지는",
+   "reason": "'이루워지는'은 '이루어지는'으로 교정"
+  },
+  {
+   "ocr": "交叉過程 에서는",
+   "corrected": "交叉過程에서는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "全體生命의 廉動電源이 γ 電磁力(神明)이發",
+   "corrected": "全体生命의 廉動電源이 γ電磁力(神明)이 發",
+   "reason": "띄어쓰기 복원 및 '全體'는 '全体'로 통일"
+  },
+  {
+   "ocr": "生하는것이다 γ電力이 各細胞生化程에서",
+   "corrected": "生하는 것이다. γ電力이 各細胞生化程에서",
+   "reason": "문장 구분 복원"
+  },
+  {
+   "ocr": "發生하면 그全體가다 心軸라는",
+   "corrected": "發生하면 그 全体가 다 心軸라는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "最貴核酸의 中性精結體로綜合集中되어지는",
+   "corrected": "最貴核酸의 中性精結體로 綜合集中되어지는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "것이며心射核酸成分 太陽에서",
+   "corrected": "것이며 心射核酸成分 太陽에서",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "放射하는 γ電線이 吸收하는 것과 더부러",
+   "corrected": "放射하는 γ電線이 吸收하는 것과 더불어",
+   "reason": "'더부러'는 '더불어'의 오독으로 판단"
+  },
+  {
+   "ocr": "處中에서 發生하는 γ電",
+   "corrected": "處中에서 發生하는 γ電",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "磁力으로하여금原動力의爆發作用이 이러",
+   "corrected": "磁力으로 하여금 原動力의 爆發作用이 이러",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "나는것이다 이것이 心部位의 中央土라는",
+   "corrected": "나는 것이다. 이것이 心部位의 中央土라는",
+   "reason": "문장 구분 복원"
+  },
+  {
+   "ocr": "人體中의 火太陽代躍을 하고있다는",
+   "corrected": "人體中의 火太陽代躍을 하고 있다는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "證據인 것이다 故로 心の 原動分佈가",
+   "corrected": "證據인 것이다. 故로 心의 原動分佈가",
+   "reason": "'の'를 '의'로 교정 및 문장 구분"
+  },
+  {
+   "ocr": "還한제 새로운 核酸體가",
+   "corrected": "還한제 새로운 核酸體가",
+   "reason": "'還한제'는 확인 필요, 원문 유지"
+  },
+  {
+   "ocr": "發生하고 人體內로부터 分離되는",
+   "corrected": "發生하고 人體内로부터 分離되는",
+   "reason": "'內'를 '内'로 통일"
+  },
+  {
+   "ocr": "個別的인 生命體가(時兒)形成되는",
+   "corrected": "個別的인 生命體가 (時兒)形成되는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "것이다 이러한 生命電力인 γ 電流의 往來를 現이라는 것",
+   "corrected": "것이다. 이러한 生命電力인 γ電流의 往來를 現이라는 것",
+   "reason": "문장 구분 및 띄어쓰기 복원"
+  },
+  {
+   "ocr": "※ 五臟의 構造成分과 그 作用性인 五",
+   "corrected": "※ 五臟의 構造成分과 그 作用性인 五",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "運化性中性成分으로 이루워지고",
+   "corrected": "運化性\n中性成分으로 이루어지고",
+   "reason": "문단 구분 및 '이루워지고'는 '이루어지고'로 교정"
+  },
+  {
+   "ocr": "그 作用性은 火라中性液體成分이된",
+   "corrected": "그 作用性은 火라. 中性液體成分이 된",
+   "reason": "문장 구분 및 띄어쓰기 복원"
+  },
+  {
+   "ocr": "核子가 火인 太陽放射電子를吸引하여",
+   "corrected": "核子가 火인 太陽放射電子를 吸引하여",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "生命力인 原動力을 이루는 것이니",
+   "corrected": "生命力인 原動力을 이루는 것이니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이것이 곳君火가 發電하여 神明이 出焉한",
+   "corrected": "이것이 곧 君火가 發電하여 神明이 出焉한",
+   "reason": "'곳'은 '곧'의 오독으로 판단"
+  },
+  {
+   "ocr": "肝體는 金鑛物質 成分들의 中性化로 動物性이된",
+   "corrected": "肝體는 金鑛物質 成分들의 中性化로 動物性이 된",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "核子 成分 들이라 그 作用性은 木이된다",
+   "corrected": "核子 成分들이라 그 作用性은 木이 된다",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "鎭物質 成分의로 中性化된 因子들은",
+   "corrected": "鎭物質 成分으로 中性化된 因子들은",
+   "reason": "'의로'는 '으로'의 오독으로 판단"
+  },
+  {
+   "ocr": "恒常體內에서나 大氣中에서 電流를 吸收하여",
+   "corrected": "恒常 體内에서나 大氣中에서 電流를 吸收하여",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "體內 營養物質들을 分解除毒함으로",
+   "corrected": "體內 營養物質들을 分解解毒함으로",
+   "reason": "'分解除毒'은 '分解解毒'으로 교정"
+  },
+  {
+   "ocr": "그 作用性理로 生하는 電子形態는",
+   "corrected": "그 作用性으로 生하는 電子形態는",
+   "reason": "'作用性理'는 '作用性으로'로 교정"
+  },
+  {
+   "ocr": "電流를 誘導하는 原則下에서 그 誘導形態대로",
+   "corrected": "電流를 誘導하는 原則下에서 그 誘導形態대로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "電流가 흐르는 流線性理로引經集中 함으로",
+   "corrected": "電流가 흐르는 流線性理로 引經集中함으로",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "그 軌道도 實質한 쓸기로自然히 形成되는",
+   "corrected": "그 軌道도 實質한 쓸기로 自然히 形成되는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "것이다 이것이 郎 筋腱實質이肝生理로",
+   "corrected": "것이다. 이것이 곧 筋腱實質이 肝生理로",
+   "reason": "문장 구분 및 '郎'은 '곧'으로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "形成된다는 證據이다 腎體는 土土質性分들이",
+   "corrected": "형성된다는 證據이다. 腎體는 土土質性分들이",
+   "reason": "문장 구분 복원"
+  },
+  {
+   "ocr": "動物性으로 中性화된 因子群의 組職體이고",
+   "corrected": "動物性으로 中性화된 因子群의 組織體이고",
+   "reason": "'組職'은 '組織'의 오독으로 판단"
+  },
+  {
+   "ocr": "그 作用性은 水가된다 그 體質인 土質性理의",
+   "corrected": "그 作用性은 水가 된다. 그 體質인 土質性理의",
+   "reason": "띄어쓰기 및 문장 구분 복원"
+  },
+  {
+   "ocr": "中性物質는 항상 體內에서나 大氣中에서나",
+   "corrected": "中性物質는 항상 體内에서나 大氣中에서나",
+   "reason": "'內'를 '内'로 통일"
+  },
+  {
+   "ocr": "恒常液體를 吸收하여 中性液體로 清濾하여서",
+   "corrected": "恒常液體를 吸收하여 中性液體로 清濾하여서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心部로 蒸化시키는 것이라 腎臟作",
+   "corrected": "心部로 蒸化시키는 것이라. 腎臟作",
+   "reason": "문장 구분 복원"
+  },
+  {
+   "ocr": "用이 水主作用 으로 모든 靜液을 吸收하고",
+   "corrected": "用이 水主作用으로 모든 靜液을 吸收하고",
+   "reason": "'作用 으로'는 '作用으로'로 교정"
+  },
+  {
+   "ocr": "地曆에서 上蒸하는 電壓性理의 電荷熱을",
+   "corrected": "地歷에서 上蒸하는 電壓性理의 電荷熱을",
+   "reason": "'地曆'은 '地歷'의 오독으로 판단"
+  },
+  {
+   "ocr": "因子속 에 苦게하여 糸球體와",
+   "corrected": "因子속에 苦게 하여 糸球體와",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "더불어 蒸上과 濾過를 作用하는 것이라",
+   "corrected": "더불어 蒸上과 濾過를 作用하는 것이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이것이 곳 腎臟挖能인 靜液吸收가",
+   "corrected": "이것이 곧 腎臟機能인 靜液吸收가",
+   "reason": "'곳'은 '곧'으로, '挖能'은 '機能'의 오독으로 판단"
+  },
+  {
+   "ocr": "靜脈上蒸인 것이다。肺體는 火炭素性成分들이",
+   "corrected": "靜脈上蒸인 것이다. 肺體는 火炭素性成分들이",
+   "reason": "문장 구분 복원"
+  },
+  {
+   "ocr": "動物性分的 中性因子로 化한 因子群의 組體인",
+   "corrected": "動物性分的 中性因子로 化한 因子群의 組體인",
+   "reason": "원문 유지, '組體'는 확인 필요"
+  },
+  {
+   "ocr": "것이다 그 作用性是 金氣體性인 酸素를",
+   "corrected": "것이다. 그 作用性은 金氣體性인 酸素를",
+   "reason": "'是'는 '은'의 오독으로 판단, 문장 구분"
+  },
+  {
+   "ocr": "吸收하여 臟體成分의炭素成分과 더불어",
+   "corrected": "吸收하여 臟體成分의 炭素成分과 더불어",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "炭酸炭酸交換을 이루위 燃燒生化 함으로",
+   "corrected": "炭酸交換을 이루어 燃燒生化함으로",
+   "reason": "'炭酸炭酸'은 '炭酸'으로, '이루위'는 '이루어'로 교정"
+  },
+  {
+   "ocr": "靜血를 動血로 新生하여 生血作用을 營爲하는",
+   "corrected": "靜血를 動血로 新生하여 生血作用을 營爲하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "것이다 이것이 肺作用인",
+   "corrected": "것이다. 이것이 肺作用인",
+   "reason": "문장 구분 복원"
+  },
+  {
+   "ocr": "動物분의",
+   "corrected": "動物分의",
+   "reason": "문맥상 '分'이 타당하며 '의'는 조사로 보이나 OCR상 '분'으로 판독됨"
+  },
+  {
+   "ocr": "흡문物質",
+   "corrected": "흡문物質",
+   "reason": "원문 유지, 판독 불명 가능성 있음"
+  },
+  {
+   "ocr": "髓質等を",
+   "corrected": "髓質等을",
+   "reason": "일본어 'を'가 혼입된 것으로 보아 '을'로 교정"
+  },
+  {
+   "ocr": "造臓하고",
+   "corrected": "造臓하고",
+   "reason": "원문 유지, '臓'은 '臟'의 이체 가능성 있음"
+  },
+  {
+   "ocr": "이루위",
+   "corrected": "이루위",
+   "reason": "원문 유지, '이뤄' 또는 '이루어'의 오기로 보이나 원문 존중"
+  },
+  {
+   "ocr": "土 核酸液體",
+   "corrected": "土核酸液體",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "이리한",
+   "corrected": "이러한",
+   "reason": "문맥상 '이러한'이 타당"
+  },
+  {
+   "ocr": "말는 것이다",
+   "corrected": "말하는 것이다",
+   "reason": "문맥상 '말하는'이 타당"
+  },
+  {
+   "ocr": "十一로",
+   "corrected": "十一로",
+   "reason": "원문 유지, '十一'의 오기 가능성 있음"
+  },
+  {
+   "ocr": "卽臓",
+   "corrected": "卽臟",
+   "reason": "문맥상 '臟'이 타당"
+  },
+  {
+   "ocr": "體性是 十이고",
+   "corrected": "體性是 十이고",
+   "reason": "원문 유지, '是'는 '이다'의 의미로 보임"
+  },
+  {
+   "ocr": "腑體性是 一다",
+   "corrected": "腑體性是一다",
+   "reason": "띄어쓰기 및 '一다'는 '一이다'의 의미로 교정"
+  },
+  {
+   "ocr": "燥滋成分",
+   "corrected": "燥滋成分",
+   "reason": "원문 유지, '燥性' 또는 '燥質'의 오기 가능성 있음"
+  },
+  {
+   "ocr": "吸引 保藏",
+   "corrected": "吸引保藏",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "性理는 一陰中陽十이라",
+   "corrected": "性理는 一陰中陽이라",
+   "reason": "'十'은 불필요한 숫자로 보여 삭제"
+  },
+  {
+   "ocr": "燥性的",
+   "corrected": "燥性的",
+   "reason": "원문 유지, '燥性'의 의미로 보임"
+  },
+  {
+   "ocr": "精結構造된",
+   "corrected": "精結構造된",
+   "reason": "원문 유지, '精結'은 문맥상 '精密' 또는 '凝結'의 가능성 있음"
+  },
+  {
+   "ocr": "大氣中에서",
+   "corrected": "大氣中에서",
+   "reason": "원문 유지, '大氣中'의 의미로 보임"
+  },
+  {
+   "ocr": "體中 循環에서",
+   "corrected": "體中循環에서",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "十陽中陰一을 卽 氣體",
+   "corrected": "十陽中陰一을 卽 氣體",
+   "reason": "원문 유지, '一'은 '一'의 의미로 보임"
+  },
+  {
+   "ocr": "가의에",
+   "corrected": "가의에",
+   "reason": "원문 유지, 판독 불명 가능성 있음"
+  },
+  {
+   "ocr": "吸收誘引 함으로",
+   "corrected": "吸收誘引함으로",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "必然의 으로",
+   "corrected": "必然의로",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "津液保藏斗",
+   "corrected": "津液保藏과",
+   "reason": "문맥상 '과'가 타당, '斗'는 '과'의 오기로 보임"
+  },
+  {
+   "ocr": "因子核 들을",
+   "corrected": "因子核들을",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "生理基本을 確立하는",
+   "corrected": "生理基本을 確立하는",
+   "reason": "원문 유지, '確立'은 '確立'의 의미로 보임"
+  },
+  {
+   "ocr": "臟生 主導",
+   "corrected": "臟生主導",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "地體上蒸을",
+   "corrected": "地體上蒸을",
+   "reason": "원문 유지, '蒸'은 '蒸'의 의미로 보임"
+  },
+  {
+   "ocr": "體中經 電流",
+   "corrected": "體中經電流",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "誘導하는 것이",
+   "corrected": "誘導하는 것이",
+   "reason": "원문 유지, 문장 연결상 '것이'로 보임"
+  },
+  {
+   "ocr": "二體組織成分이",
+   "corrected": "二體組織成分이",
+   "reason": "원문 유지, '二體'는 '二體'의 의미로 보임"
+  },
+  {
+   "ocr": "本臓의",
+   "corrected": "本臟의",
+   "reason": "문맥상 '臟'이 타당"
+  },
+  {
+   "ocr": "一陰中 十一 陰陽",
+   "corrected": "一陰中十一陰陽",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "核性인",
+   "corrected": "核性인",
+   "reason": "원문 유지, '核性'은 '核性'의 의미로 보임"
+  },
+  {
+   "ocr": "氣體物質",
+   "corrected": "氣體物質",
+   "reason": "원문 유지, '氣體'는 '氣體'의 의미로 보임"
+  },
+  {
+   "ocr": "大氣中 에서나",
+   "corrected": "大氣中에서나",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "體內 循環의",
+   "corrected": "體內循環의",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "臟器生理",
+   "corrected": "臟器生理",
+   "reason": "원문 유지, '臟器'는 '臟器'의 의미로 보임"
+  },
+  {
+   "ocr": "其他의",
+   "corrected": "其他의",
+   "reason": "원문 유지, '其他'는 '其他'의 의미로 보임"
+  },
+  {
+   "ocr": "發生하 는",
+   "corrected": "發生하는",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "神經電流인 卽",
+   "corrected": "神經電流인 卽",
+   "reason": "원문 유지, '卽'은 '즉'의 의미로 보임"
+  },
+  {
+   "ocr": "(氣體分子)",
+   "corrected": "(氣體分子)",
+   "reason": "원문 유지, '氣體'는 '氣體'의 의미로 보임"
+  },
+  {
+   "ocr": "十陽中 十一 陰陽因子",
+   "corrected": "十陽中十一陰陽因子",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "自體內에서",
+   "corrected": "自體內에서",
+   "reason": "원문 유지, '自體內'는 '自體內'의 의미로 보임"
+  },
+  {
+   "ocr": "生化燃燒가",
+   "corrected": "生化燃燒가",
+   "reason": "원문 유지, '燃燒'는 '燃燒'의 의미로 보임"
+  },
+  {
+   "ocr": "動化되는",
+   "corrected": "動化되는",
+   "reason": "원문 유지, '動化'는 '動化'의 의미로 보임"
+  },
+  {
+   "ocr": "그러으로",
+   "corrected": "그러므로",
+   "reason": "문맥상 '그러므로'가 타당"
+  },
+  {
+   "ocr": "分解作 用과",
+   "corrected": "分解作用과",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "代謝排泄를",
+   "corrected": "代謝排泄를",
+   "reason": "원문 유지, '排泄'는 '排泄'의 의미로 보임"
+  },
+  {
+   "ocr": "擔任하여",
+   "corrected": "擔任하여",
+   "reason": "원문 유지, '擔任'은 '擔任'의 의미로 보임"
+  },
+  {
+   "ocr": "太陽神經電流",
+   "corrected": "太陽神經電流",
+   "reason": "원문 유지, '太陽'은 '太陽'의 의미로 보임"
+  },
+  {
+   "ocr": "電流인 電流인",
+   "corrected": "電流인 電離電子",
+   "reason": "중복된 '電流인'을 '電離電子'로 교정, 문맥상 타당"
+  },
+  {
+   "ocr": "引經하는",
+   "corrected": "引經하는",
+   "reason": "원문 유지, '引經'은 '引經'의 의미로 보임"
+  },
+  {
+   "ocr": "專히",
+   "corrected": "專히",
+   "reason": "원문 유지, '專히'는 '專히'의 의미로 보임"
+  },
+  {
+   "ocr": "引綴 받",
+   "corrected": "引綴받",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "電離下降神經 電流",
+   "corrected": "電離下降神經電流",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "體門臓腑",
+   "corrected": "體門臟腑",
+   "reason": "문맥상 '臟'이 타당"
+  },
+  {
+   "ocr": "兩極變化하는",
+   "corrected": "兩極變化하는",
+   "reason": "원문 유지, '兩極'은 '兩極'의 의미로 보임"
+  },
+  {
+   "ocr": "氣運을",
+   "corrected": "氣運을",
+   "reason": "원문 유지, '氣運'은 '氣運'의 의미로 보임"
+  },
+  {
+   "ocr": "불때",
+   "corrected": "볼때",
+   "reason": "문맥상 '볼때'가 타당"
+  },
+  {
+   "ocr": "極환즉",
+   "corrected": "極환즉",
+   "reason": "원문 유지, '極'은 '極'의 의미로 보임"
+  },
+  {
+   "ocr": "六臓運化 生하는",
+   "corrected": "六臓運化生하는",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "心之運化인",
+   "corrected": "心之運化인",
+   "reason": "원문 유지, '心之'는 '心之'의 의미로 보임"
+  },
+  {
+   "ocr": "精血液의",
+   "corrected": "精血液의",
+   "reason": "원문 유지, '精血液'은 '精血液'의 의미로 보임"
+  },
+  {
+   "ocr": "集結이",
+   "corrected": "集結이",
+   "reason": "원문 유지, '集結'은 '集結'의 의미로 보임"
+  },
+  {
+   "ocr": "小腸之 氣化인",
+   "corrected": "小腸之氣化인",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "精血分佈와",
+   "corrected": "精血分佈와",
+   "reason": "원문 유지, '分佈'는 '分佈'의 의미로 보임"
+  },
+  {
+   "ocr": "小腸體內의",
+   "corrected": "小腸體內의",
+   "reason": "원문 유지, '體內'는 '體內'의 의미로 보임"
+  },
+  {
+   "ocr": "津液과 中性酸",
+   "corrected": "津液과中性酸",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "精들이",
+   "corrected": "精들이",
+   "reason": "원문 유지, '精'은 '精'의 의미로 보임"
+  },
+  {
+   "ocr": "生産된다",
+   "corrected": "生産된다",
+   "reason": "원문 유지, '生産'은 '生産'의 의미로 보임"
+  },
+  {
+   "ocr": "腎之運化인",
+   "corrected": "腎之運化인",
+   "reason": "원문 유지, '腎之'는 '腎之'의 의미로 보임"
+  },
+  {
+   "ocr": "液體의 吸收와",
+   "corrected": "液體의吸收와",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "薰上升이",
+   "corrected": "薰上升이",
+   "reason": "원문 유지, '薰'은 '薰'의 의미로 보임"
+  },
+  {
+   "ocr": "膀胱之氣化인",
+   "corrected": "膀胱之氣化인",
+   "reason": "원문 유지, '膀胱之'는 '膀胱之'의 의미로 보임"
+  },
+  {
+   "ocr": "老癥물이된",
+   "corrected": "老癥물이된",
+   "reason": "원문 유지, '老癥'은 '老癥'의 의미로 보임"
+  },
+  {
+   "ocr": "液 體의",
+   "corrected": "液體의",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "排泄라",
+   "corrected": "排泄라",
+   "reason": "원문 유지, '排泄'는 '排泄'의 의미로 보임"
+  },
+  {
+   "ocr": "太陽電離 主動인",
+   "corrected": "太陽電離主動인",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "巨陽의",
+   "corrected": "巨陽의",
+   "reason": "원문 유지, '巨陽'은 '巨陽'의 의미로 보임"
+  },
+  {
+   "ocr": "神經下 發",
+   "corrected": "神經下發",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "放散이",
+   "corrected": "放散이",
+   "reason": "원문 유지, '放散'은 '放散'의 의미로 보임"
+  },
+  {
+   "ocr": "肝之運化인",
+   "corrected": "肝之運化인",
+   "reason": "원문 유지, '肝之'는 '肝之'의 의미로 보임"
+  },
+  {
+   "ocr": "電化電 磁引經과",
+   "corrected": "電化電磁引經과",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "筋縮收에",
+   "corrected": "筋縮收에",
+   "reason": "원문 유지, '筋縮收'는 '筋縮收'의 의미로 보임"
+  },
+  {
+   "ocr": "解毒 및 胆汁精藏이",
+   "corrected": "解毒및胆汁精藏이",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "胆之氣化인",
+   "corrected": "膽之氣化인",
+   "reason": "문맥상 '膽'이 타당, '胆'는 '膽'의 이체 가능성 있음"
+  },
+  {
+   "ocr": "心爆으로",
+   "corrected": "心爆으로",
+   "reason": "원문 유지, '心爆'은 '心爆'의 의미로 보임"
+  },
+  {
+   "ocr": "發生환",
+   "corrected": "發生하는",
+   "reason": "문맥상 '發生하는'이 타당"
+  },
+  {
+   "ocr": "(γ) 감마",
+   "corrected": "(γ) 감마",
+   "reason": "원문 유지, 'γ'는 그리스 문자 감마를 의미함"
+  },
+  {
+   "ocr": "性神經電流가",
+   "corrected": "性神經電流가",
+   "reason": "원문 유지, '性神經'은 '性神經'의 의미로 보임"
+  },
+  {
+   "ocr": "胆汁成分에",
+   "corrected": "膽汁成分에",
+   "reason": "문맥상 '膽'이 타당, '胆'는 '膽'의 이체 가능성 있음"
+  },
+  {
+   "ocr": "纖維 實質의",
+   "corrected": "纖維實質의",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "細胞中心 을",
+   "corrected": "細胞中心을",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "누비고",
+   "corrected": "누비고",
+   "reason": "원문 유지, '누비다'의 의미로 보임"
+  },
+  {
+   "ocr": "分裂 生成의",
+   "corrected": "分裂生成의",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "新陳代謝生化를",
+   "corrected": "新陳代謝生化를",
+   "reason": "원문 유지, '新陳代謝'는 '新陳代謝'의 의미로 보임"
+  },
+  {
+   "ocr": "中媒引火 시키는",
+   "corrected": "中媒引火시키는",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "各腸膜에",
+   "corrected": "各腸膜에",
+   "reason": "원문 유지, '腸膜'은 '腸膜'의 의미로 보임"
+  },
+  {
+   "ocr": "胆汁을",
+   "corrected": "膽汁을",
+   "reason": "문맥상 '膽'이 타당, '胆'는 '膽'의 이체 가능성 있음"
+  },
+  {
+   "ocr": "消化津液과 酸",
+   "corrected": "消化津液과酸",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "精核因 物質",
+   "corrected": "精核因物質",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "γ 線電子로",
+   "corrected": "γ線電子로",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "人體生命核인",
+   "corrected": "人體生命核인",
+   "reason": "원문 유지, '生命核'은 '生命核'의 의미로 보임"
+  },
+  {
+   "ocr": "核酸物質에",
+   "corrected": "核酸物質에",
+   "reason": "원문 유지, '核酸'은 '核酸'의 의미로 보임"
+  },
+  {
+   "ocr": "電荷과는",
+   "corrected": "電荷를",
+   "reason": "문맥상 '電荷를'이 타당, '과는'는 오기로 보임"
+  },
+  {
+   "ocr": "神 明氣運을",
+   "corrected": "神明氣運을",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "부서서",
+   "corrected": "부어서",
+   "reason": "문맥상 '부어서'가 타당, '부서다'는 '붓다'의 오기로 보임"
+  },
+  {
+   "ocr": "完全환",
+   "corrected": "完全한",
+   "reason": "문맥상 '完全한'이 타당, '환'은 '한'의 오기로 보임"
+  },
+  {
+   "ocr": "人間的 動物性",
+   "corrected": "人間的動物性",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "肺之運化인",
+   "corrected": "肺之運化인",
+   "reason": "원문 유지, '肺之'는 '肺之'의 의미로 보임"
+  },
+  {
+   "ocr": "酸素吸收와",
+   "corrected": "酸素吸收와",
+   "reason": "원문 유지, '酸素'는 '酸素'의 의미로 보임"
+  },
+  {
+   "ocr": "腎升의",
+   "corrected": "腎升의",
+   "reason": "원문 유지, '腎升'은 '腎升'의 의미로 보임"
+  },
+  {
+   "ocr": "靜血吸入 이",
+   "corrected": "靜血吸入이",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "大腸之氣化인",
+   "corrected": "大腸之氣化인",
+   "reason": "원문 유지, '大腸之'는 '大腸之'의 의미로 보임"
+  },
+  {
+   "ocr": "炭酸交換斗",
+   "corrected": "炭酸交換과",
+   "reason": "문맥상 '과'가 타당, '斗'는 '과'의 오기로 보임"
+  },
+  {
+   "ocr": "生血歸心 밀",
+   "corrected": "生血歸心과",
+   "reason": "문맥상 '과'가 타당, '밀'은 '과'의 오기로 보임"
+  },
+  {
+   "ocr": "瓦斯排泄라",
+   "corrected": "瓦斯排泄라",
+   "reason": "원문 유지, '瓦斯'는 '瓦斯'의 의미로 보임"
+  },
+  {
+   "ocr": "粗糞放出이",
+   "corrected": "粗糞放出이",
+   "reason": "원문 유지, '粗糞'은 '粗糞'의 의미로 보임"
+  },
+  {
+   "ocr": "腸結燥性더부터",
+   "corrected": "腸結燥性으로부터",
+   "reason": "문맥상 '으로부터'가 타당, '더부터'는 오기로 보임"
+  },
+  {
+   "ocr": "發 生되고",
+   "corrected": "發生되고",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "皮膚汗孔이",
+   "corrected": "皮膚汗孔이",
+   "reason": "원문 유지, '汗孔'은 '汗孔'의 의미로 보임"
+  },
+  {
+   "ocr": "開放되는",
+   "corrected": "開放되는",
+   "reason": "원문 유지, '開放'은 '開放'의 의미로 보임"
+  },
+  {
+   "ocr": "脾之運化인",
+   "corrected": "脾之運化인",
+   "reason": "원문 유지, '脾之'는 '脾之'의 의미로 보임"
+  },
+  {
+   "ocr": "酸精 中性子와",
+   "corrected": "酸精中性子와",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "肌肉精結밀",
+   "corrected": "肌肉精結과",
+   "reason": "문맥상 '과'가 타당, '밀'은 '과'의 오기로 보임"
+  },
+  {
+   "ocr": "血 球들의",
+   "corrected": "血球들의",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "結精이",
+   "corrected": "結精이",
+   "reason": "원문 유지, '結精'은 '結精'의 의미로 보임"
+  },
+  {
+   "ocr": "胃之氣化인",
+   "corrected": "胃之氣化인",
+   "reason": "원문 유지, '胃之'는 '胃之'의 의미로 보임"
+  },
+  {
+   "ocr": "酵素生成斗",
+   "corrected": "酵素生成과",
+   "reason": "문맥상 '과'가 타당, '斗'는 '과'의 오기로 보임"
+  },
+  {
+   "ocr": "酸糖分泌이",
+   "corrected": "酸糖分泌이",
+   "reason": "원문 유지, '酸糖'은 '酸糖'의 의미로 보임"
+  },
+  {
+   "ocr": "四肢未補의",
+   "corrected": "四肢末稍의",
+   "reason": "문맥상 '末稍'가 타당, '未補'는 오기로 보임"
+  },
+  {
+   "ocr": "分泌氣化와",
+   "corrected": "分泌氣化와",
+   "reason": "원문 유지, '分泌'은 '分泌'의 의미로 보임"
+  },
+  {
+   "ocr": "腸腺分泌밀",
+   "corrected": "腸腺分泌과",
+   "reason": "문맥상 '과'가 타당, '밀'은 '과'의 오기로 보임"
+  },
+  {
+   "ocr": "消化腺 分泌가",
+   "corrected": "消化腺分泌가",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "旺盛이",
+   "corrected": "旺盛이",
+   "reason": "원문 유지, '旺盛'은 '旺盛'의 의미로 보임"
+  },
+  {
+   "ocr": "發生되는",
+   "corrected": "發生되는",
+   "reason": "원문 유지, '發生'은 '發生'의 의미로 보임"
+  },
+  {
+   "ocr": "命門之運化인",
+   "corrected": "命門之運化인",
+   "reason": "원문 유지, '命門之'는 '命門之'의 의미로 보임"
+  },
+  {
+   "ocr": "髓質 腺質들",
+   "corrected": "髓質腺質들",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "腺體結精斗",
+   "corrected": "腺體結精과",
+   "reason": "문맥상 '과'가 타당, '斗'는 '과'의 오기로 보임"
+  },
+  {
+   "ocr": "排 巴液吸收",
+   "corrected": "排泄液吸收",
+   "reason": "문맥상 '排泄液'이 타당, '巴'는 '泄'의 오기로 보임"
+  },
+  {
+   "ocr": "精液의 中性因子들의",
+   "corrected": "精液의中性因子들의",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "貯藏이",
+   "corrected": "貯藏이",
+   "reason": "원문 유지, '貯藏'은 '貯藏'의 의미로 보임"
+  },
+  {
+   "ocr": "三焦之氣化인",
+   "corrected": "三焦之氣化인",
+   "reason": "원문 유지, '三焦之'는 '三焦之'의 의미로 보임"
+  },
+  {
+   "ocr": "生化腺들의",
+   "corrected": "生化腺들의",
+   "reason": "원문 유지, '生化腺'은 '生化腺'의 의미로 보임"
+  },
+  {
+   "ocr": "電 離分泌斗",
+   "corrected": "電離分泌과",
+   "reason": "문맥상 '과'가 타당, '斗'는 '과'의 오기로 보임"
+  },
+  {
+   "ocr": "胆神経인",
+   "corrected": "膽神経인",
+   "reason": "문맥상 '膽'이 타당, '胆'는 '膽'의 이체 가능성 있음"
+  },
+  {
+   "ocr": "ㄱ 電流를",
+   "corrected": "γ電流를",
+   "reason": "문맥상 'γ'가 타당, 'ㄱ'은 'γ'의 오기로 보임"
+  },
+  {
+   "ocr": "實質腺 中間分泌가",
+   "corrected": "實質腺中間分泌가",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "內外로",
+   "corrected": "內外로",
+   "reason": "원문 유지, '內外'는 '內外'의 의미로 보임"
+  },
+  {
+   "ocr": "發生하는",
+   "corrected": "發生하는",
+   "reason": "원문 유지, '發生'은 '發生'의 의미로 보임"
+  },
+  {
+   "ocr": "六臓六腑가",
+   "corrected": "六臓六腑가",
+   "reason": "원문 유지, '六臓六腑'는 '六臓六腑'의 의미로 보임"
+  },
+  {
+   "ocr": "相化하며",
+   "corrected": "相化하며",
+   "reason": "원문 유지, '相化'는 '相化'의 의미로 보임"
+  },
+  {
+   "ocr": "物理化學的인",
+   "corrected": "物理化學的인",
+   "reason": "원문 유지, '物理化學'은 '物理化學'의 의미로 보임"
+  },
+  {
+   "ocr": "五運六氣",
+   "corrected": "五運六氣",
+   "reason": "원문 유지, '五運六氣'는 '五運六氣'의 의미로 보임"
+  },
+  {
+   "ocr": "運氣化合음",
+   "corrected": "運氣化合을",
+   "reason": "문맥상 '을'이 타당, '음'은 '을'의 오기로 보임"
+  },
+  {
+   "ocr": "人體成分의",
+   "corrected": "人體成分의",
+   "reason": "원문 유지, '人體'는 '人體'의 의미로 보임"
+  },
+  {
+   "ocr": "構造는",
+   "corrected": "構造는",
+   "reason": "원문 유지, '構造'는 '構造'의 의미로 보임"
+  },
+  {
+   "ocr": "相對性 組織이",
+   "corrected": "相對性組織이",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "四象的",
+   "corrected": "四象的",
+   "reason": "원문 유지, '四象'은 '四象'의 의미로 보임"
+  },
+  {
+   "ocr": "成分으로 로",
+   "corrected": "成分으로",
+   "reason": "중복된 '로'를 삭제"
+  },
+  {
+   "ocr": "四象의으로",
+   "corrected": "四象으로",
+   "reason": "문맥상 '四象으로'가 타당, '의'는 오기로 보임"
+  },
+  {
+   "ocr": "運氣化하는",
+   "corrected": "運氣化하는",
+   "reason": "원문 유지, '運氣'는 '運氣'의 의미로 보임"
+  },
+  {
+   "ocr": "上體는",
+   "corrected": "上體는",
+   "reason": "원문 유지, '上體'는 '上體'의 의미로 보임"
+  },
+  {
+   "ocr": "下體의",
+   "corrected": "下體의",
+   "reason": "원문 유지, '下體'는 '下體'의 의미로 보임"
+  },
+  {
+   "ocr": "結精이되고",
+   "corrected": "結精이되고",
+   "reason": "원문 유지, '結精'은 '結精'의 의미로 보임"
+  },
+  {
+   "ocr": "根 源이",
+   "corrected": "根源이",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "在側은",
+   "corrected": "左側은",
+   "reason": "문맥상 '左側'이 타당, '在'는 '左'의 오기로 보임"
+  },
+  {
+   "ocr": "右側の",
+   "corrected": "右側의",
+   "reason": "원문 유지, '右側'은 '右側'의 의미로 보임"
+  },
+  {
+   "ocr": "濃源이",
+   "corrected": "濃源이",
+   "reason": "원문 유지, '濃源'은 '濃源'의 의미로 보임"
+  },
+  {
+   "ocr": "寒源이",
+   "corrected": "寒源이",
+   "reason": "원문 유지, '寒源'은 '寒源'의 의미로 보임"
+  },
+  {
+   "ocr": "熱이라",
+   "corrected": "熱이라",
+   "reason": "원문 유지, '熱'은 '熱'의 의미로 보임"
+  },
+  {
+   "ocr": "神經電流 作 用을",
+   "corrected": "神經電流作用을",
+   "reason": "띄어쓰기 오류로 보아 붙임"
+  },
+  {
+   "ocr": "寒이라",
+   "corrected": "寒이라",
+   "reason": "원문 유지, '寒'은 '寒'의 의미로 보임"
+  },
+  {
+   "ocr": "液體들을",
+   "corrected": "液體들을",
+   "reason": "원문 유지, '液體'는 '液體'의 의미로 보임"
+  },
+  {
+   "ocr": "懂像환다",
+   "corrected": "懂像한다",
+   "reason": "어미 '환다'는 '한다'의 오기로 판단됨"
+  },
+  {
+   "ocr": "리레式",
+   "corrected": "리레式",
+   "reason": "원문 유지, 판독 불명 가능"
+  },
+  {
+   "ocr": "세로운",
+   "corrected": "새로운",
+   "reason": "문맥상 '새로운'이 타당함"
+  },
+  {
+   "ocr": "또부디침으로",
+   "corrected": "또 부딪침으로",
+   "reason": "띄어쓰기 및 표기 교정"
+  },
+  {
+   "ocr": "事사이",
+   "corrected": "事사이",
+   "reason": "원문 유지, '事'가 한자 삽입 형태"
+  },
+  {
+   "ocr": "十陽的",
+   "corrected": "十陽的",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "十陰的",
+   "corrected": "十陰的",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "對아",
+   "corrected": "對아",
+   "reason": "원문 유지, '對하여'의 축약/오기 가능성"
+  },
+  {
+   "ocr": "上部電離\n屬에서",
+   "corrected": "上部電離屬에서",
+   "reason": "줄바꿈 제거 및 표기 정리"
+  },
+  {
+   "ocr": "下部 電壓水宮",
+   "corrected": "下部電壓水宮",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一陰性電流는",
+   "corrected": "一陰性電流는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "足數的",
+   "corrected": "足數的",
+   "reason": "원문 유지, '足(충분)' 관련 표현"
+  },
+  {
+   "ocr": "氣體分離因子",
+   "corrected": "氣體分離因子",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "電荷神라는",
+   "corrected": "電荷神라는",
+   "reason": "원문 유지, '神' 관련 표기"
+  },
+  {
+   "ocr": "더옥더",
+   "corrected": "더욱더",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "上蒸上升",
+   "corrected": "上蒸上升",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "가운\n네이",
+   "corrected": "가운네이",
+   "reason": "줄바꿈 제거 및 표기 정리"
+  },
+  {
+   "ocr": "(二)陰神經이 十二經이 요(十陽",
+   "corrected": "(二)陰神經이 十二經이요 (十陽",
+   "reason": "띄어쓰기 및 '요' 연결 교정"
+  },
+  {
+   "ocr": "(十)陽性神經의",
+   "corrected": "(十)陽性神經의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "후름이",
+   "corrected": "흐름이",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "相交할적에는",
+   "corrected": "相交할 적에는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "十\n陽神經即",
+   "corrected": "十陽神經即",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "氣體中의 十는",
+   "corrected": "氣體中의 十는",
+   "reason": "원문 유지, '十' 표기"
+  },
+  {
+   "ocr": "一陰神經 即液體中의",
+   "corrected": "一陰神經即液體中의",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一를",
+   "corrected": "一를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "液體中의\n對로",
+   "corrected": "液體中의對로",
+   "reason": "줄바꿈 제거 및 표기 정리"
+  },
+  {
+   "ocr": "山媒役割",
+   "corrected": "山媒役割",
+   "reason": "원문 유지, '媒' 관련 표기"
+  },
+  {
+   "ocr": "求心性으로",
+   "corrected": "求心性으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "電化上升에包\n中되어",
+   "corrected": "電化上升에包中되어",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "그림으로",
+   "corrected": "그림으로",
+   "reason": "원문 유지, '그리하여'의 오기 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "上部의左右",
+   "corrected": "上部의 左右",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "下部로\n左右",
+   "corrected": "下部로 左右",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "統制하\n任脈腺",
+   "corrected": "統制하는任脈腺",
+   "reason": "줄바꿈 제거 및 '하는' 보충(판독 기반)"
+  },
+  {
+   "ocr": "微部位",
+   "corrected": "微部位",
+   "reason": "원문 유지, '尾部位' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "配定되\n고있다",
+   "corrected": "配定되어있다",
+   "reason": "줄바꿈 제거 및 표기 정리"
+  },
+  {
+   "ocr": "從經絡腺",
+   "corrected": "從經絡腺",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "은手足經絡腺인",
+   "corrected": "은 手足經絡腺인",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "四分하면左手",
+   "corrected": "四分하면 左手",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "足은(十)陽이고",
+   "corrected": "足은 (十)陽이고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "右手足은 陰(二)이라",
+   "corrected": "右手足은 陰(二)이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "例를 들서",
+   "corrected": "例를 들어",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "陰精液腺系の",
+   "corrected": "陰精液腺系の",
+   "reason": "원문 유지, '系' 표기"
+  },
+  {
+   "ocr": "(二)陰巾\n(十)陽",
+   "corrected": "(二)陰巾(十)陽",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "左足은(二)陰巾(二)陰이다",
+   "corrected": "左足은 (二)陰巾(二)陰이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "手厥陰心胞\n經絡의",
+   "corrected": "手厥陰心胞經絡의",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "(二)陰精系(十)陽巾(二)陰이다",
+   "corrected": "(二)陰精系(十)陽巾(二)陰이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "手厥陰心胞\n右手는",
+   "corrected": "手厥陰心胞右手는",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "(二)陰系(十)陽中(二)陰이다",
+   "corrected": "(二)陰系(十)陽中(二)陰이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "疾\n病的障害",
+   "corrected": "疾病的障害",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "相對 經絡郎",
+   "corrected": "相對經絡郎",
+   "reason": "띄어쓰기 정리 및 '郎' 표기 유지"
+  },
+  {
+   "ocr": "右手권 左足",
+   "corrected": "右手권 左足",
+   "reason": "원문 유지, '권' 표기"
+  },
+  {
+   "ocr": "結塞腺이된",
+   "corrected": "結塞腺이 된",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "가지다 주지",
+   "corrected": "가지다 주지",
+   "reason": "원문 유지, '가지어 주지' 등 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "手足\n右左四象",
+   "corrected": "手足右左四象",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "双合統一",
+   "corrected": "双合統一",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心爆原",
+   "corrected": "心爆原",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一個庭",
+   "corrected": "一個庭",
+   "reason": "원문 유지, '個體' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "傷環\n예",
+   "corrected": "傷環예",
+   "reason": "줄바꿈 제거 및 표기 정리"
+  },
+  {
+   "ocr": "和 應하지",
+   "corrected": "和應하지",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "※ 純金注入에 依하는 施療方法",
+   "corrected": "※ 純金注入에 依하는 施療方法",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "※ 結 論",
+   "corrected": "※ 結論",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "人體組織成分的",
+   "corrected": "人體組織成分的",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "土口로",
+   "corrected": "土口로",
+   "reason": "원문 유지, '土臺로' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "純金治療方法으로實行한바",
+   "corrected": "純金治療方法으로 實行한 바",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "適効率",
+   "corrected": "適効率",
+   "reason": "원문 유지, '適效率' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "實験",
+   "corrected": "實験",
+   "reason": "원문 유지, '實驗' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "八筆者 || 午子漢醫院長V",
+   "corrected": "八筆者 || 午子漢醫院長V",
+   "reason": "원문 유지, 서명/직함 표기"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 緒論 말미",
+   "issue": "'寄流하는 바이라'의 '寄流'가 문맥상 적절한지 확인 필요 (원문 유지)",
+   "detail": "의미가 불분명하며, '寄留' 또는 다른 한자어 가능성 있음"
+  },
+  {
+   "location": "page 1, 緒論 말미",
+   "issue": "'多幸일가'를 '多幸일까'로 교정했으나 원문 표기 확인 필요",
+   "detail": "원문이 '일가'인지 '일까'인지 재검토"
+  },
+  {
+   "location": "page 1, 五運六氣的인 人體生理 제목",
+   "issue": "동일 제목이 두 번 반복된 이유 확인 필요",
+   "detail": "OCR 중복 또는 지면상 반복 표기 가능성"
+  },
+  {
+   "location": "page 1, 大別的으로 이후",
+   "issue": "'友手足은'의 '友'가 '右'의 오식인지 확인 필요",
+   "detail": "문맥상 '右手足'이 타당하나 원문 재확인"
+  },
+  {
+   "location": "page 1, 頭部位的 水라는 符號는",
+   "issue": "'的'을 '의'로 교정했으나 원문 표기 확인 필요",
+   "detail": "한자 '的'이 맞는지 또는 '의'의 오식인지"
+  },
+  {
+   "location": "page 1, 液液體",
+   "issue": "'液液體' 표기가 적절한지 확인 필요",
+   "detail": "중복 표기가 의도된 것인지, '液體'의 오식인지"
+  },
+  {
+   "location": "page 1, 中性核酸精은 電荷神를",
+   "issue": "'電荷神를'의 '神'가 적절한지 확인 필요",
+   "detail": "'神'이 명사인지 접미사인지, 조사 결합 검토"
+  },
+  {
+   "location": "page 1, 膀胱 生殖器部位의 火라는 符號는 陰任",
+   "issue": "'陰任' 표기가 적절한지 확인 필요",
+   "detail": "'陰任'이 '陰茎' 또는 다른 한자의 오식 가능성"
+  },
+  {
+   "location": "page 1, 新陣代謝",
+   "issue": "'新陣代謝'를 '新陳代謝'로 교정했으나 원문 재확인 필요",
+   "detail": "한의학 문맥상 '新陳代謝'가 타당하나 원문 표기 확인"
+  },
+  {
+   "location": "page 1, 闕門腺",
+   "issue": "'闕門腺' 표기의 적절성 확인 필요",
+   "detail": "해부학·한의학 용어로서 정확한 표기인지 검토"
+  },
+  {
+   "location": "page 1, 大蒸薰",
+   "issue": "'大蒸薰' 표기의 적절성 확인 필요",
+   "detail": "'蒸薰'이 의도된 합성어인지 확인"
+  },
+  {
+   "location": "page 1, 太陽音經電流",
+   "issue": "'音經'이 '神經'의 오식인지 확인 필요",
+   "detail": "앞부분 '太陽神經電流'와 대비되어 표기 차이 확인"
+  },
+  {
+   "location": "page 1, 電荷神를 간직",
+   "issue": "'電荷神'가 명사인지, '電荷를'의 오식인지 확인 필요",
+   "detail": "문맥상 '電荷를'일 가능성 검토"
+  },
+  {
+   "location": "page 1, 引經 받고",
+   "issue": "'引經'이 한의학 용어인지, '引經'의 표기 확인 필요",
+   "detail": "경락 관련 용어인지 문맥 검토"
+  },
+  {
+   "location": "page 1, 地體電源 / 地體中의 電磁源",
+   "issue": "'地體'가 '地體'인지 '地體(地體)'의 특수 표기인지 확인 필요",
+   "detail": "지구 또는 지체를 뜻하는 특수 용어 가능성"
+  },
+  {
+   "location": "page 1, 出實熊",
+   "issue": "'出實熊'가 '出實證' 또는 '出實象'의 오식인지 확인 필요",
+   "detail": "문맥상 '實象'과 병렬되므로 판독 재확인"
+  },
+  {
+   "location": "page 1, 心部를 갈하는",
+   "issue": "'갈하는'의 의미 및 표기 확인 필요",
+   "detail": "'갈(渴/竭 등)하는'인지 문맥상 의미 불분명"
+  },
+  {
+   "location": "page 1, 陽腎의 腦髓",
+   "issue": "'陽腎' 표기가 한의학적으로 적절한지 확인 필요",
+   "detail": "신장 관련 용어로서 '陽腎'의 용례 검토"
+  },
+  {
+   "location": "page 1, 陰腺集結處",
+   "issue": "'陰腺集結處' 표기의 적절성 확인 필요",
+   "detail": "해부학적 지칭인지, 한의학 특수 용어인지 검토"
+  },
+  {
+   "location": "page 1, [FOOTER] - 9 -",
+   "issue": "지면 번호 '9'와 기사 메타데이터(3권 2호) 간 관계 확인 필요",
+   "detail": "전체 지면 번호인지 해당 호의 쪽수인지 확인"
+  },
+  {
+   "location": "page 2 상단, '어띠한'",
+   "issue": "'어떠한'의 오독 가능성, 문맥상 '어떠한'이 타당함",
+   "detail": "원문 '어띠한'은 '어떠한'으로 교정했으나 저자 고유 표기일 수 있어 확인 필요"
+  },
+  {
+   "location": "page 2, '死手足上下部位'",
+   "issue": "'死' 자가 '사'로 시작하는데 문맥상 '사手足'이 적절한지 확인 필요",
+   "detail": "앞 청크에서 이어진 표현일 수 있으므로 전체 문맥 확인 권장"
+  },
+  {
+   "location": "page 2, '腎膀部의' 원문은 '腎膀部の'",
+   "issue": "한자 'の'가 혼용되어 있음",
+   "detail": "원문 표기 유지 여부 또는 '의'로 통일할지 편집 방침 확인 필요"
+  },
+  {
+   "location": "page 2, '神經未柏'",
+   "issue": "'未柏'은 '未端'의 오독으로 판단했으나 원문이 '未柏'일 가능성",
+   "detail": "한의학 용어로서 '未端'이 타당한지 확인 필요"
+  },
+  {
+   "location": "page 2, '大深中의 精氣'",
+   "issue": "'大深'은 '大氣'의 오독으로 판단",
+   "detail": "문맥상 '大氣中'이 자연스러우나 원문이 '大深'인지 확인 필요"
+  },
+  {
+   "location": "page 2, '體中예들어오는'",
+   "issue": "'예들'은 '에 들'의 오독으로 판단",
+   "detail": "원문 판독이 '예들'인지 '에들'인지 확인 필요"
+  },
+  {
+   "location": "page 2, '腎勝的 地酸精'",
+   "issue": "'勝的'은 '性的'의 오독으로 판단",
+   "detail": "'腎勝的'이 특정 용어인지 확인 필요"
+  },
+  {
+   "location": "page 2, '頭部位의 天의 酸精'",
+   "issue": "'天의' 중복 표현이 부자연스러움",
+   "detail": "원문 그대로인지, '天酸精' 등 다른 표기인지 확인 필요"
+  },
+  {
+   "location": "page 2, '液體腺 를로'",
+   "issue": "'를로'는 '으로'의 오독으로 판단",
+   "detail": "원문 판독이 '를로'인지 확인 필요"
+  },
+  {
+   "location": "page 2, '地申 萬物'",
+   "issue": "'地申'은 '地上'의 오독으로 판단",
+   "detail": "원문이 '地申'인지 '地上'인지 확인 필요"
+  },
+  {
+   "location": "page 2, '北水の 電源'",
+   "issue": "한자 'の'가 혼용되어 있음",
+   "detail": "'의'로 교정했으나 원문 표기 유지 여부 확인 필요"
+  },
+  {
+   "location": "page 2, '心の 原動分佈'",
+   "issue": "한자 'の'가 혼용되어 있음",
+   "detail": "'의'로 교정했으나 원문 표기 유지 여부 확인 필요"
+  },
+  {
+   "location": "page 2, '還한제'",
+   "issue": "'還한제'의 의미가 불분명함",
+   "detail": "'還한 제'로 띄어 읽는지, 다른 단어의 오독인지 확인 필요"
+  },
+  {
+   "location": "page 2, '(時兒)'",
+   "issue": "괄호 안 '時兒'의 의미가 불분명함",
+   "detail": "특정 개념어인지, 오독인지 확인 필요"
+  },
+  {
+   "location": "page 2, '五運化性中性成分'",
+   "issue": "문단 구분 및 '五運化性'과 '中性成分'의 관계 확인 필요",
+   "detail": "원문 줄바꿈 위치를 확인하여 문단 구분 검토 필요"
+  },
+  {
+   "location": "page 2, '君火가 發電하여'",
+   "issue": "'君火'는 한의학 용어이나 문맥상 타당한지 확인 필요",
+   "detail": "원문 그대로 유지했으나 개념 확인 권장"
+  },
+  {
+   "location": "page 2, '鎭物質 成分의로'",
+   "issue": "'의로'는 '으로'의 오독으로 판단",
+   "detail": "원문이 '의로'인지 확인 필요"
+  },
+  {
+   "location": "page 2, '分解除毒'",
+   "issue": "'分解除毒'은 '分解解毒'으로 교정했으나 원문 확인 필요",
+   "detail": "한의학 용어로서 '分解解毒'이 타당한지 확인"
+  },
+  {
+   "location": "page 2, '腎臟挖能'",
+   "issue": "'挖能'은 '機能'의 오독으로 판단",
+   "detail": "원문이 '挖能'인지 '機能'인지 확인 필요"
+  },
+  {
+   "location": "page 2 하단, '炭酸炭酸交換'",
+   "issue": "'炭酸炭酸'은 '炭酸'의 중복으로 판단",
+   "detail": "원문이 '炭酸交換'인지 '炭酸炭酸交換'인지 확인 필요"
+  },
+  {
+   "location": "page 3, 상단",
+   "issue": "「金性理」는 인명으로 보이나 문맥상 '金性理의 作用'의 의미가 불분명함. 저자명 '국명웅'과의 관계 확인 필요.",
+   "detail": "원문: 金性理의 作用이요"
+  },
+  {
+   "location": "page 3, 2단락",
+   "issue": "「脾體는 木植物性 物質成分 둘이 動物분의」에서 '둘이'의 의미가 불분명함. '두 개의' 또는 '둘 다'의 의미인지 확인 필요.",
+   "detail": "원문: 脾體는 木植物性 物質成分 둘이 動物분의"
+  },
+  {
+   "location": "page 3, 2단락",
+   "issue": "「흡문物質」의 '흡문'이 무엇을 의미하는지 불분명함. '吸門' 또는 다른 용어의 오기 가능성 있음.",
+   "detail": "원문: 新生된 흡문物質을 造成하며"
+  },
+  {
+   "location": "page 3, 2단락",
+   "issue": "「髓質等を 造臓하고」에서 '等を'은 일본어 잔재로 보이며 '等을'로 교정했으나 원문의 정확한 의미 확인 필요.",
+   "detail": "원문: 髓質等を 造臓하고"
+  },
+  {
+   "location": "page 3, 3단락",
+   "issue": "「五臓들의 이리한 機能들」에서 '이리한'은 '이러한'의 오기로 교정했으나 원문의 정확한 표기 확인 필요.",
+   "detail": "원문: 五臓들의 이리한 機能들을"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「六腑라는 것은 六臓과 더불어 十一로」에서 '十一로'의 의미가 불분명함. '十一'의 오기 가능성 있음.",
+   "detail": "원문: 六腑라는 것은 六臓과 더불어 十一로"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「體性是 十이고 腑體性是 一다」에서 '是'의 용법이 불분명함. '體性是十'은 '體性이 十이다'의 의미로 보이나 확인 필요.",
+   "detail": "원문: 體性是 十이고 腑體性是 一다"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「性理는 一陰中陽十이라」에서 '十'의 의미가 불분명함. 불필요한 숫자로 보아 삭제했으나 원문의 정확한 의미 확인 필요.",
+   "detail": "원문: 性理는 一陰中陽十이라"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「十陽中陰一을 卽 氣體」에서 '一'의 의미가 불분명함. '一'은 '一'의 의미로 보이나 문맥상 확인 필요.",
+   "detail": "원문: 十陽中陰一을 卽 氣體"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「가의에 液體因子」에서 '가의에'의 의미가 불분명함. 판독 불명 가능성 있음.",
+   "detail": "원문: 氣體 가의에 液體因子 를"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「津液保藏斗」에서 '斗'는 '과'의 오기로 교정했으나 원문의 정확한 표기 확인 필요.",
+   "detail": "원문: 津液保藏斗 精液인"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「地體上蒸을」에서 '蒸'의 의미가 불분명함. '蒸'은 '蒸'의 의미로 보이나 문맥상 확인 필요.",
+   "detail": "원문: 地體上蒸을 뒷받침"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「誘導하는 것이」에서 문장이 불완전하게 끝남. 다음 문장과의 연결 관계 확인 필요.",
+   "detail": "원문: 誘導하는 것이 腑體는"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「一陰中 十一 陰陽」에서 '十一'의 의미가 불분명함. '十一'은 '十一'의 의미로 보이나 문맥상 확인 필요.",
+   "detail": "원문: 一陰中 十一 陰陽 核性인"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「生化燃燒가 動化되는」에서 '動化'의 의미가 불분명함. '動化'는 '動化'의 의미로 보이나 문맥상 확인 필요.",
+   "detail": "원문: 生化燃燒가 動化되는 것이다"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「電流인 電流인 電離電子」에서 '電流인'이 중복됨. 교정했으나 원문의 정확한 표기 확인 필요.",
+   "detail": "원문: 太陽神經電流인 電流인 電離電子"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「引綴 받 은」에서 '引綴'의 의미가 불분명함. '引綴'은 '引綴'의 의미로 보이나 문맥상 확인 필요.",
+   "detail": "원문: 太陽電流를 引綴 받 은"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「體門臓腑」에서 '體門'의 의미가 불분명함. '體門'은 '體門'의 의미로 보이나 문맥상 확인 필요.",
+   "detail": "원문: 體門臓腑의 兩極變化하는"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「老癥물이된」에서 '老癥'의 의미가 불분명함. '老癥'은 '老癥'의 의미로 보이나 문맥상 확인 필요.",
+   "detail": "원문: 膀胱之氣化인 老癥물이된 液體의"
+  },
+  {
+   "location": "page 3, 4단락",
+   "issue": "「心爆으로 發生환」에서 '心爆'의 의미가 불분명함. '心爆'은 '心爆'의 의미로 보이나 문맥상 확인 필요.",
+   "detail": "원문: 胆之氣化인 心爆으로 發生환"
+  },
+  {
+   "location": "page 4 상단",
+   "issue": "『懂像환다』의 '환다'가 '한다'인지 다른 표기인지 확인 필요",
+   "detail": "OCR 판독 오류 가능성"
+  },
+  {
+   "location": "page 4 상단",
+   "issue": "『리레式』의 정확한 용어 확인",
+   "detail": "물리/한의학 용어인지 판독 불명"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『十陽的/十陰的』의 '的' 표기와 숫자·한자 혼용 표기 일관성 확인",
+   "detail": "원문 표기 유지했으나 의미 확인 필요"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『對아』가 '對하여'의 축약/오기인지 확인",
+   "detail": "문맥상 동사 연결부"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『電荷神라는』의 '神' 관련 표기와 '核因子' 관계 확인",
+   "detail": "용어 판독 불명"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『(二)陰神經이 十二經이 요(十陽』의 괄호·숫자 표기 및 '요' 연결 확인",
+   "detail": "원문 구조상 괄호 표기 혼용"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『十陽神經即 氣體中의 十는』의 '十는' 의미 확인",
+   "detail": "숫자 '十'의 용법상 모호"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『山媒役割』의 '山媒'가 특정 용어인지 확인",
+   "detail": "한자 표기 불명"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『그림으로』가 '그리하여'의 오기인지 확인",
+   "detail": "문맥상 연결어 가능성"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『統制하\n任脈腺』의 '하' 뒤 줄바꿈과 '하는' 보충 여부 확인",
+   "detail": "OCR 줄바꿈으로 인한 절단 가능성"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『微部位』가 '尾部位'인지 확인",
+   "detail": "맥락상 '尾' 가능성"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『從經絡腺』의 '從' 표기 의미 확인",
+   "detail": "한자 용어 판독 불명"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『(二)陰巾(十)陽』 등 '巾' 표기의 의미 확인",
+   "detail": "약재/구조 명칭 가능성"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『右手권 左足』의 '권' 표기 확인",
+   "detail": "조사/단위 표기 불명"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『相對電流가 反應을 가지다 주지 못할』의 '가지다' 표현 확인",
+   "detail": "문법/판독 불명"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『一個庭』이 '一個體' 등인지 확인",
+   "detail": "한자 표기 불명"
+  },
+  {
+   "location": "page 4 중간",
+   "issue": "『傷環\n예 和 應하지』의 '傷環예' 구조 확인",
+   "detail": "줄바꿈 및 조사 결합 불명"
+  },
+  {
+   "location": "page 4 하단",
+   "issue": "『土口로』가 '土臺로' 등인지 확인",
+   "detail": "용어 판독 불명"
+  },
+  {
+   "location": "page 4 하단",
+   "issue": "『適効率』이 '適效率'인지 확인",
+   "detail": "한자 표기 불명"
+  },
+  {
+   "location": "page 4 하단",
+   "issue": "『八筆者 || 午子漢醫院長V』의 서명·직함 표기 및 'V' 의미 확인",
+   "detail": "저자 표기 불명"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 15.86,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T20:50:56.414880+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 132.91,
+   "usage": {
+    "prompt_tokens": 7195,
+    "completion_tokens": 26738,
+    "total_tokens": 33933
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 30.05,
+   "usage": {
+    "prompt_tokens": 5305,
+    "completion_tokens": 5094,
+    "total_tokens": 10399,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 6.79,
+   "usage": {
+    "prompt_tokens": 5672,
+    "completion_tokens": 1012,
+    "total_tokens": 6684,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 106.95,
+   "dialogue_elapsed_sec": 55.63
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_2_272/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_2_272/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_2_272/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_2_272/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_2_272/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_2_272/solar_scripts_raw.json",
+  "analysis": "working/1965_3_2_272/analysis.json",
+  "scripts": "working/1965_3_2_272/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1069,
+    "2": 1468,
+    "3": 1462,
+    "4": 1183
+   },
+   "ocr_page_chars": {
+    "1": 1065,
+    "2": 1462,
+    "3": 1456,
+    "4": 1178
+   },
+   "min_page_chars": 1069,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 80,
+   "audio": {
+    "narration": {
+     "duration_sec": 60.46,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 362973
+    },
+    "dialogue": {
+     "duration_sec": 218.47,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1311069
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T20:56:48+09:00"
+ }
+}

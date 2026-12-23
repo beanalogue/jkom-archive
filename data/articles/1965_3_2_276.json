@@ -1,0 +1,5650 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T21:30:40+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_2_276",
+  "number": "276",
+  "year": 1965,
+  "volume": 3,
+  "issue": 2,
+  "issue_month": "Mar 1965",
+  "title": "임상을 위한 맥학(1)",
+  "authors": "윤길영",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba65015.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba65015.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=276",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba65015.pdf",
+  "bytes": 306955,
+  "sha256": "29b097dc055e0923dfde6602c49f94973d5d8e8155c25a8e392d86db9d3ce7fb",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.072,
+      "y1": 0.629,
+      "n_columns": 42
+     },
+     {
+      "band": 1,
+      "y0": 0.653,
+      "y1": 0.92,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 29.91,
+     "row_neighbors_avg": 16.23,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 73,
+   "word_count": 823
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.077,
+      "y1": 0.345,
+      "n_columns": 26
+     },
+     {
+      "band": 1,
+      "y0": 0.371,
+      "y1": 0.638,
+      "n_columns": 26
+     },
+     {
+      "band": 2,
+      "y0": 0.663,
+      "y1": 0.93,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 37.2,
+     "row_neighbors_avg": 21.94,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 82,
+   "word_count": 1136
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.074,
+      "y1": 0.349,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.369,
+      "y1": 0.642,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.668,
+      "y1": 0.934,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 33.68,
+     "row_neighbors_avg": 18.29,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 87,
+   "word_count": 1038
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.076,
+      "y1": 0.345,
+      "n_columns": 16
+     },
+     {
+      "band": 1,
+      "y0": 0.369,
+      "y1": 0.635,
+      "n_columns": 15
+     },
+     {
+      "band": 2,
+      "y0": 0.665,
+      "y1": 0.929,
+      "n_columns": 13
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 28.58,
+     "row_neighbors_avg": 9.27,
+     "element_tall_ratio": 0.955
+    }
+   },
+   "element_count": 47,
+   "word_count": 469
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.816,
+    0.042,
+    0.88,
+    0.057
+   ],
+   "word_count": 1,
+   "text": "1-584"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.629,
+    0.107,
+    0.657,
+    0.193
+   ],
+   "word_count": 3,
+   "text": "一 緒 言"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.086,
+    0.616,
+    0.337
+   ],
+   "word_count": 11,
+   "text": "診脈은東西醫가 다 같이 橈骨動脈에서 行"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.072,
+    0.588,
+    0.337
+   ],
+   "word_count": 11,
+   "text": "하는데 그 診定하는 事項은 서로가 다른 面이"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.072,
+    0.561,
+    0.337
+   ],
+   "word_count": 10,
+   "text": "있다。그러나脈搏의分析에서 얻어진事項이"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.074,
+    0.532,
+    0.337
+   ],
+   "word_count": 10,
+   "text": "므로 다른 點을 다르다고만 하지 말고 잘 研究"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.072,
+    0.503,
+    0.337
+   ],
+   "word_count": 9,
+   "text": "해 보면相互通하게되고보라나는認識에"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.072,
+    0.474,
+    0.337
+   ],
+   "word_count": 9,
+   "text": "違할 수 있다。 이는 비단脈診에 있어서만이"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.072,
+    0.447,
+    0.268
+   ],
+   "word_count": 6,
+   "text": "아니라醫學 모든 면이 그러하다。"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.394,
+    0.086,
+    0.417,
+    0.338
+   ],
+   "word_count": 15,
+   "text": "心臟搏動으로 해서流出하는血液이彈力性"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.072,
+    0.388,
+    0.338
+   ],
+   "word_count": 15,
+   "text": "의動脈壁에波動을 일으키어表在性末梢動脈"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.339,
+    0.072,
+    0.361,
+    0.338
+   ],
+   "word_count": 12,
+   "text": "에傳達된 것을 觸診하는 것이 脈診이라고"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.072,
+    0.333,
+    0.338
+   ],
+   "word_count": 12,
+   "text": "하였다고 하여 漢醫書에 그런 記事가 없고 西"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.284,
+    0.072,
+    0.306,
+    0.338
+   ],
+   "word_count": 12,
+   "text": "醫書에 있는 記事니 漢醫學이 아니라고反對"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.072,
+    0.277,
+    0.338
+   ],
+   "word_count": 14,
+   "text": "할程度로頑固한漢醫도 없으려니와 橈骨動"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.072,
+    0.25,
+    0.338
+   ],
+   "word_count": 11,
+   "text": "脈에서三指로觸診하는데三指에應하는脈"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.072,
+    0.221,
+    0.338
+   ],
+   "word_count": 8,
+   "text": "搏의觸感이 다른수가있다。이는末梢動脈"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.072,
+    0.191,
+    0.338
+   ],
+   "word_count": 16,
+   "text": "所在位置的 深淺에 따르는 壓迫狀態와 血液이"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.141,
+    0.072,
+    0.163,
+    0.338
+   ],
+   "word_count": 9,
+   "text": "三指的壓力을 받으면通過하는계서 일어나는"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.072,
+    0.135,
+    0.338
+   ],
+   "word_count": 11,
+   "text": "力學的影響으로해서觸診上變化를 이르키는"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.072,
+    0.106,
+    0.338
+   ],
+   "word_count": 9,
+   "text": "것같다고하면事實을調査하지도 않고 이런"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.877,
+    0.654,
+    0.898,
+    0.824
+   ],
+   "word_count": 5,
+   "text": "을가 하는 생각도 들게 된다。"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.666,
+    0.868,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "漢醫學에서는脈診으로五臟六腑의 狀態를"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.817,
+    0.653,
+    0.839,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "알어내고陰陽、表裏、寒熱、虛實을診斷한다"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.654,
+    0.813,
+    0.92
+   ],
+   "word_count": 12,
+   "text": "고하며洋醫學에서는心臓機能의如何를診"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.653,
+    0.788,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "定하고脈形에 따라若干의病을分別하는데"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.653,
+    0.76,
+    0.92
+   ],
+   "word_count": 12,
+   "text": "參考로한다고 한다。 그러나 心脈機能의 如何"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.653,
+    0.731,
+    0.92
+   ],
+   "word_count": 12,
+   "text": "는聽診으로 알 수 있으므로 脈診의 意義는"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.682,
+    0.654,
+    0.704,
+    0.92
+   ],
+   "word_count": 9,
+   "text": "그렇지 대단한 것이 못된다。 그러나 漢醫學에"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.653,
+    0.653,
+    0.676,
+    0.92
+   ],
+   "word_count": 11,
+   "text": "서는脈診이 대단히重要하다。이는聽診器가"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.625,
+    0.653,
+    0.647,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "없어서 뿐만 아니라陰陽、表裏、寒熱、虛實"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.597,
+    0.653,
+    0.62,
+    0.851
+   ],
+   "word_count": 9,
+   "text": "의 診定에 꼭 必要하기 때문이다。"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.57,
+    0.666,
+    0.592,
+    0.92
+   ],
+   "word_count": 16,
+   "text": "西醫學의脈診의事項으로脈의調律과緊"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.653,
+    0.564,
+    0.92
+   ],
+   "word_count": 13,
+   "text": "張度가 가장重要한데調律이 어긋나면不整"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.653,
+    0.536,
+    0.92
+   ],
+   "word_count": 11,
+   "text": "脈이 되고緊張度가過하면硬脈이되고 더욱"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.653,
+    0.508,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "其하면剛脈即針金脈이되고不良하면軟脈"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.653,
+    0.48,
+    0.92
+   ],
+   "word_count": 11,
+   "text": "이 된다。이 외에도脈搏의大小에따라大脈"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.653,
+    0.452,
+    0.92
+   ],
+   "word_count": 13,
+   "text": "小脈 또는絲狀脈이되고脈의往來에 따라"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.653,
+    0.424,
+    0.92
+   ],
+   "word_count": 16,
+   "text": "速脈과遅脈이되고脈の往來에 따라頻(數)"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.372,
+    0.653,
+    0.394,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "脈과徐(緩)脈이되고脈의虛實에따라實脈"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.344,
+    0.653,
+    0.366,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "과虚脈이되고動脈壁의硬化에따라蛇行脈"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.653,
+    0.338,
+    0.731
+   ],
+   "word_count": 1,
+   "text": "이나타난다。"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.666,
+    0.309,
+    0.92
+   ],
+   "word_count": 16,
+   "text": "不整脈은脈搏의整然한間隔이不規則해진"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.653,
+    0.281,
+    0.92
+   ],
+   "word_count": 8,
+   "text": "것을 말하는것으로이때는脈의大小其他形"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.653,
+    0.253,
+    0.92
+   ],
+   "word_count": 12,
+   "text": "의變化도 따른다。 많은 心臟疾患에 나타나는"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.653,
+    0.224,
+    0.92
+   ],
+   "word_count": 15,
+   "text": "것으로輕度的 것은神經質、煙草、珈琲、酒"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.173,
+    0.653,
+    0.195,
+    0.888
+   ],
+   "word_count": 11,
+   "text": "術의濫用、百疾患、便秘로서도起한다。"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.666,
+    0.162,
+    0.92
+   ],
+   "word_count": 10,
+   "text": "脈搏이大小에 있어大脈이라고 하는 것은"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.653,
+    0.135,
+    0.92
+   ],
+   "word_count": 15,
+   "text": "動脈의搏動性同舉即動脈波의高度를말하"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.653,
+    0.106,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "는 것이니血管振動이振幅이大하면大脈이고"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.445,
+    0.934,
+    0.528,
+    0.946
+   ],
+   "word_count": 3,
+   "text": "- 40 -"
+  },
+  {
+   "id": 269,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.776,
+    0.3418,
+    0.832,
+    0.5083
+   ],
+   "word_count": 4,
+   "text": "爲한 脉學"
+  },
+  {
+   "id": 270,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.36,
+    0.735,
+    0.569
+   ],
+   "word_count": 3,
+   "text": "尹 吉 榮"
+  },
+  {
+   "id": 271,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.3636,
+    0.677,
+    0.6273
+   ],
+   "word_count": 13,
+   "text": "것은西醫書에 없으니迷信이라고反對한同"
+  },
+  {
+   "id": 272,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.3636,
+    0.65,
+    0.5146
+   ],
+   "word_count": 7,
+   "text": "陋한西醫도 없을 것이다。"
+  },
+  {
+   "id": 273,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.598,
+    0.3753,
+    0.621,
+    0.6282
+   ],
+   "word_count": 12,
+   "text": "서로가相수의知識を理解하고利用하므로"
+  },
+  {
+   "id": 274,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.3636,
+    0.59,
+    0.6273
+   ],
+   "word_count": 11,
+   "text": "서醫學發展에有益할것이나。 이런 생각에서"
+  },
+  {
+   "id": 275,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.3639,
+    0.564,
+    0.6273
+   ],
+   "word_count": 17,
+   "text": "洋方의脈診을紹介하고漢方의脈象과比較"
+  },
+  {
+   "id": 276,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.3639,
+    0.542,
+    0.6273
+   ],
+   "word_count": 14,
+   "text": "하여 그理解를돌구고漢方의脈學을論究하"
+  },
+  {
+   "id": 277,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.3639,
+    0.514,
+    0.4138
+   ],
+   "word_count": 1,
+   "text": "터한다。"
+  },
+  {
+   "id": 278,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.435,
+    0.395,
+    0.461,
+    0.5768
+   ],
+   "word_count": 11,
+   "text": "二 漢・西醫學脈象의 比較"
+  },
+  {
+   "id": 279,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.395,
+    0.3774,
+    0.417,
+    0.6279
+   ],
+   "word_count": 15,
+   "text": "必曦搏動은 心臟의 運動狀態와 閉鎖이 있음"
+  },
+  {
+   "id": 280,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.3651,
+    0.388,
+    0.6273
+   ],
+   "word_count": 16,
+   "text": "은勿論이나心臟搏動變化가 心臟具體의 變化"
+  },
+  {
+   "id": 281,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.366,
+    0.36,
+    0.6273
+   ],
+   "word_count": 10,
+   "text": "로만左右되는것은 아니다。例를들면 心臟白"
+  },
+  {
+   "id": 282,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.31,
+    0.3651,
+    0.332,
+    0.6273
+   ],
+   "word_count": 13,
+   "text": "體에는 아무異狀이없어도 姫康二、三個月"
+  },
+  {
+   "id": 283,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.3651,
+    0.305,
+    0.6273
+   ],
+   "word_count": 16,
+   "text": "이되면 子宮位置變化의 影響으로 不整脈의 다"
+  },
+  {
+   "id": 284,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.3651,
+    0.277,
+    0.6273
+   ],
+   "word_count": 13,
+   "text": "타나고飲食、過労、出血、精神衝擊에 따라서"
+  },
+  {
+   "id": 285,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.366,
+    0.249,
+    0.6273
+   ],
+   "word_count": 17,
+   "text": "도 心臟搏動이 變하고 體內 一部幾圖의 蹉跌"
+  },
+  {
+   "id": 286,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.366,
+    0.221,
+    0.6273
+   ],
+   "word_count": 8,
+   "text": "로도 變化가 오고 심지어는 발코락이 돌푸리"
+  },
+  {
+   "id": 287,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.3651,
+    0.194,
+    0.6273
+   ],
+   "word_count": 11,
+   "text": "에 채서 鬱血이 되어도 그 影響을 받는다。그"
+  },
+  {
+   "id": 288,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.366,
+    0.165,
+    0.6285
+   ],
+   "word_count": 17,
+   "text": "러므로 脈搏은 心臟目體의 變化外에全體的則"
+  },
+  {
+   "id": 289,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.366,
+    0.137,
+    0.6285
+   ],
+   "word_count": 14,
+   "text": "聯性이 있음을 알 수 있으니 心臟搏動의 變化"
+  },
+  {
+   "id": 290,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.366,
+    0.108,
+    0.6285
+   ],
+   "word_count": 13,
+   "text": "를 研究함으로서 全體의 關係를 알아낸 수 없"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.136,
+    0.046,
+    0.201,
+    0.061
+   ],
+   "word_count": 1,
+   "text": "1-585"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.079,
+    0.147,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "脈搏의數는脈의往來의頻徐를말하는것"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.077,
+    0.205,
+    0.345
+   ],
+   "word_count": 6,
+   "text": "어지름하게 된다。이脈은大動脈瓣狹窄에나타난다。"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.207,
+    0.077,
+    0.261,
+    0.345
+   ],
+   "word_count": 24,
+   "text": "不全에 나타난다。其他 輕度の 速脈은 脚氣 熱性病에 나타난다。遅脈의 脈波는 長하고 평"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.077,
+    0.29,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "尖한波形을 나타낸다。이脈은大動脈瓣閉鎖"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.077,
+    0.346,
+    0.345
+   ],
+   "word_count": 20,
+   "text": "緩을 말하는 것이다。速脈은脈壓下降이速하여指에驕하는時間이短하고脈波는高하여"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.077,
+    0.375,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "하고收縮하는速度로動脈波의下降脚의急"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.077,
+    0.404,
+    0.345
+   ],
+   "word_count": 17,
+   "text": "降脚即下脚是漸次下降한다。動脈壁之擴張"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.407,
+    0.077,
+    0.432,
+    0.345
+   ],
+   "word_count": 16,
+   "text": "로昇脚即上脚是急上昇하고恒常直線이며"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.077,
+    0.459,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "臟衰弱일 때 나타난다。脈의速度는生理的으"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.077,
+    0.486,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "張不良을 말하는 것인데發熱時貧血結核心"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.49,
+    0.077,
+    0.514,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "같은剛脈이된다。軟脈은軟弱한脈으로緊"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.077,
+    0.542,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "昇이甚하면動脈은針金(鉄線)을觸하는것"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.077,
+    0.569,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "大硬化腎炎萎縮腎에서불수있다。血壓上"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.077,
+    0.597,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "것으로甚한 것은剛脈이라고한다。左心室肥"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.6,
+    0.077,
+    0.625,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "는 것이다。硬脈은緊張性の強함을 말하는"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.628,
+    0.077,
+    0.653,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "으로中手指末指에搏動이感觸하지않나를보"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.077,
+    0.682,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "中中樞性의 것으로壓迫을加하여幾許의力"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.684,
+    0.077,
+    0.709,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "것이다。이를檢查함에는禱骨動脈上의三指"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.077,
+    0.737,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "로血壓과心臟의힘과動脈血管에關係하는"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.077,
+    0.766,
+    0.345
+   ],
+   "word_count": 9,
+   "text": "는抵抗의大小를 말하는것이다。 이것은主"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.077,
+    0.794,
+    0.345
+   ],
+   "word_count": 16,
+   "text": "으로血管緊張度の検査에 있어指下に應하"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.077,
+    0.822,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "脈의硬軟은緊張度或은張力を 말하는것"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.824,
+    0.077,
+    0.849,
+    0.168
+   ],
+   "word_count": 4,
+   "text": "狹窄症이온다。"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.852,
+    0.077,
+    0.878,
+    0.345
+   ],
+   "word_count": 18,
+   "text": "閉鎖不全이 오고小脈은心臟衰弱大動脈瓣孔"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.882,
+    0.077,
+    0.908,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "脈이라고한다。大脈은發熱時腎臓炎大動脈"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.91,
+    0.077,
+    0.936,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "小하면小脈이되고小脈이甚히細小하면絲"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.371,
+    0.149,
+    0.638
+   ],
+   "word_count": 9,
+   "text": "에 나타난다。虚脈은充實하지 않는것을말"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.371,
+    0.205,
+    0.638
+   ],
+   "word_count": 25,
+   "text": "脈은充實한것으로血管이擴張하여血液이 充滿한것을 말하는것으로熱性病身體運動後"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.371,
+    0.261,
+    0.638
+   ],
+   "word_count": 22,
+   "text": "脈의虛實은血管內에血液이充實한가안 한가를보는것이다。血壓과는無關하다。實"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.371,
+    0.29,
+    0.519
+   ],
+   "word_count": 5,
+   "text": "기다리스「中毒等에온다。"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.371,
+    0.346,
+    0.638
+   ],
+   "word_count": 25,
+   "text": "(體溫上昇에따르지않고比較的徐脈이다)「지 恢復期의初(病差狀態)肺炎分利後膈지부스"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.35,
+    0.371,
+    0.375,
+    0.638
+   ],
+   "word_count": 19,
+   "text": "出血腦膿瘍腦膜炎黃疸汁中毒作用傳染病的"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.371,
+    0.404,
+    0.638
+   ],
+   "word_count": 19,
+   "text": "用刺戟傳達障碍官能性心臟疾患臨壓亢進腦"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.407,
+    0.371,
+    0.432,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "神經興奮交感神經痠痺로起하고心臟神經作"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.371,
+    0.459,
+    0.638
+   ],
+   "word_count": 12,
+   "text": "는三〇一二〇까지그脈搏이減少한다。迷走"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.371,
+    0.486,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "난다。緩徐脈은一分間에五〇以下四〇매로"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.49,
+    0.371,
+    0.514,
+    0.638
+   ],
+   "word_count": 10,
+   "text": "특히「아도로운」中毒(迷走神經痲痺)에도나타"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.371,
+    0.542,
+    0.638
+   ],
+   "word_count": 7,
+   "text": "도한다。「바세도우」氏病에도 나타나고中毒"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.371,
+    0.569,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "亢進發作性心搏頻數病에는二五〇예達하기"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.371,
+    0.597,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "至虛脫時は脈搏し細小頻數한다神経性心悸"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.6,
+    0.371,
+    0.625,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "二〇増加但例外有함)心臟疾患心臟衰弱乃"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.628,
+    0.371,
+    0.653,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "後 또는 熱性病(一度C體溫上昇하군一〇一"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.371,
+    0.682,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "興奮으로起한다。身心過勞食餌攝取人浴直"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.684,
+    0.371,
+    0.709,
+    0.638
+   ],
+   "word_count": 20,
+   "text": "迷走神經の麻痺(心動抑止神經)、交感神經の"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.371,
+    0.737,
+    0.638
+   ],
+   "word_count": 12,
+   "text": "○○以上一五○乃至二○○예達하는것으로"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.371,
+    0.766,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "差가 있다。頻數脈은心搏動數가一分間에一"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.371,
+    0.794,
+    0.638
+   ],
+   "word_count": 21,
+   "text": "의時刻(夜小書多午前小午後多)身體的狀況에"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.371,
+    0.822,
+    0.638
+   ],
+   "word_count": 12,
+   "text": "요六歲에서는八〇이요또氣質또는一日中"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.824,
+    0.371,
+    0.849,
+    0.638
+   ],
+   "word_count": 11,
+   "text": "一三〇에서一四〇이요三歳에서는一〇〇이"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.852,
+    0.371,
+    0.878,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "干 많으며老人은七〇一九〇이다。初生見는"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.882,
+    0.371,
+    0.908,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "八〇으로平均七〇이요女子는男子보다若"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.91,
+    0.371,
+    0.936,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "이다。一分間的脈搏數는健康人是六〇에서"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.675,
+    0.15,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "漢醫學에서도上記事項을分析研究하는것"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.663,
+    0.206,
+    0.93
+   ],
+   "word_count": 11,
+   "text": "그러면漢醫學에서는이러한事項을떠나서 研究하고있는것인가?그렇지는않다。"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.209,
+    0.663,
+    0.234,
+    0.754
+   ],
+   "word_count": 3,
+   "text": "을 알 수 있다。"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.663,
+    0.263,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "臟의健康狀態와病的關係를研究한다는것"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.663,
+    0.291,
+    0.93
+   ],
+   "word_count": 16,
+   "text": "脈의虛實및動脈壁의硬化等은分析하여心"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.294,
+    0.663,
+    0.32,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "緊張度脈의大小脈의速度脈의往來頻徐"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.324,
+    0.663,
+    0.348,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "이다。이로써西醫學は大體로脈의調律脈의"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.663,
+    0.376,
+    0.93
+   ],
+   "word_count": 17,
+   "text": "以上の西醫學の脈에關한一般的인知識"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.663,
+    0.405,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "지 않으나硬化될때는多少蛇行을呈한다。"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.663,
+    0.433,
+    0.93
+   ],
+   "word_count": 17,
+   "text": "은壓迫部以下之血液이無한血管은觸知되"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.436,
+    0.663,
+    0.461,
+    0.93
+   ],
+   "word_count": 11,
+   "text": "血管이感觸하는가를檢查하는것이다。平常"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.663,
+    0.489,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "指로서強하게壓迫을加해도末梢性指下에"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.663,
+    0.516,
+    0.881
+   ],
+   "word_count": 13,
+   "text": "動脈壁의硬化를檢하려면中樞性の"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.663,
+    0.544,
+    0.93
+   ],
+   "word_count": 11,
+   "text": "脈壁의硬化를脈의硬度로알아서는안된다。"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.547,
+    0.663,
+    0.572,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "失血各種傳染病(肺炎)지프리리)에온다。動"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.575,
+    0.663,
+    0.599,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "鉛中毒에 나타나고低血壓은「아리송」氏病大"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.663,
+    0.627,
+    0.93
+   ],
+   "word_count": 18,
+   "text": "오고其他動脈硬化症慢性腎炎萎縮腎腦溢血"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.663,
+    0.656,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "急性腎炎惡寒戰慄の時「아도레나링」注射에"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.66,
+    0.663,
+    0.685,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "高하고精神的影響이있으며一過性抗進은"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.688,
+    0.663,
+    0.713,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "臥位에서는低하고午後에는高하고寒冷에는"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.663,
+    0.741,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "間이脈의振幅이다。血壓은立位에는高하고"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.663,
+    0.769,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "血管内로去할때온다。最大血壓과最少血壓"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.772,
+    0.663,
+    0.797,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "脈에流入될때 일어나고最少血壓은血液毛細"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.801,
+    0.663,
+    0.826,
+    0.93
+   ],
+   "word_count": 17,
+   "text": "의粘稠度に關係한다。最大血壓은血液이動"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.676,
+    0.855,
+    0.93
+   ],
+   "word_count": 18,
+   "text": "血壓은心臟搏動力動脈壁의抵抗血量血液"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.859,
+    0.663,
+    0.884,
+    0.811
+   ],
+   "word_count": 7,
+   "text": "衰弱惡液質에 나타난다。"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.888,
+    0.663,
+    0.913,
+    0.93
+   ],
+   "word_count": 8,
+   "text": "못한空虚한감이있는것이다。이脈은心臟"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.916,
+    0.663,
+    0.941,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "하는것이다。血管이收縮하고血液이充足치"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.495,
+    0.943,
+    0.579,
+    0.956
+   ],
+   "word_count": 3,
+   "text": "- 41 -"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.806,
+    0.054,
+    0.872,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "1-586"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.083,
+    0.879,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "이니 脈의 調律을 胃氣(和緩不感)라고 하여"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.083,
+    0.848,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "胃氣의 有無와 多少를 論하고 脈의 緊張度를"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.083,
+    0.818,
+    0.349
+   ],
+   "word_count": 11,
+   "text": "神(脈貴有神)이라고하여 有神과 無神를 論하"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.083,
+    0.792,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "며 調律이 깨진脈으로는 滴脈 促脈 結脈 代"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.083,
+    0.764,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "脈微脈散脈이있으며、또眞藏脈이니八怪"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.083,
+    0.736,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "脈(或十怪脈)이니하는것이 있고緊張度に"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.083,
+    0.709,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "마르는硬軟의脈으로弦脈牢脈弱脈濡脈이"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.659,
+    0.083,
+    0.681,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "있고脈의大小에마르는洪脈(大脈)細脈(小"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.083,
+    0.654,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "脈)이 있고脈의速度에마르는緊脈短脈綴"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.603,
+    0.083,
+    0.626,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "脈長脈이 있고往來頹徐에마르는疾脈數脈"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.083,
+    0.598,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "遲數動脈이 있고脈의虛實에마르는滑脈(質"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.083,
+    0.57,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "脈革脈虚脈芠脈이있다。이렇게보면分析"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.083,
+    0.542,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "事項이大同小異한것으로洋方의不整脈은"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.083,
+    0.513,
+    0.349
+   ],
+   "word_count": 15,
+   "text": "漢方의 結脈代脈促脈이고洋方의大脈은漢"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.083,
+    0.487,
+    0.349
+   ],
+   "word_count": 18,
+   "text": "方の洪脈(一名大脈)이고洋方의小脈은漢方"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.083,
+    0.459,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "의 細脈(一名小脈)이고洋方의顛脈은漢方의"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.083,
+    0.431,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "數脈이고洋方의徐脈은漢方의遅脈이고洋"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.083,
+    0.402,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "方の虚脈은漢方도虚脈이고洋方의實脈은"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.083,
+    0.375,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "漢方도實脈이고洋方의硬脈은漢方の弦勁한"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.324,
+    0.083,
+    0.346,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "弦脈이고洋方의軟脈은漢方의濡波弱脈이고"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.083,
+    0.318,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "洋方의速脈은漢方の弦脈緊脈이고洋方의"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.267,
+    0.083,
+    0.29,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "遅脈은漢方の緩脈이며洋方の蛇行脈은漢"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.083,
+    0.262,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "方에는 없다。그리고洋方의浮脈沈脈伏脈"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.083,
+    0.234,
+    0.349
+   ],
+   "word_count": 11,
+   "text": "은洋方에는없고漢方에만있는脈이다(以上"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.083,
+    0.206,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "말한 것은 대체로 말한 것으로 그比較的 正"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.074,
+    0.179,
+    0.315
+   ],
+   "word_count": 9,
+   "text": "確性は 앞으로 더研究해보아야 하겠다。"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.11,
+    0.104,
+    0.136,
+    0.23
+   ],
+   "word_count": 7,
+   "text": "三 二十八의 體家"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.086,
+    0.094,
+    0.339
+   ],
+   "word_count": 20,
+   "text": "叙上한의浮脈、沈脈、遲脈、數脈、滑脈、滴脈"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.851,
+    0.376,
+    0.876,
+    0.642
+   ],
+   "word_count": 17,
+   "text": "虚脈實脈長脈短脈洪脈微脈緊脈緩脈芟"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.376,
+    0.846,
+    0.642
+   ],
+   "word_count": 17,
+   "text": "脈弦脈革脈牢脈濡脈弱脈散脈細脈伏脈"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.376,
+    0.818,
+    0.642
+   ],
+   "word_count": 18,
+   "text": "動脈促脈結脈代脈疾脈의二十八脈은漢方"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.376,
+    0.79,
+    0.552
+   ],
+   "word_count": 8,
+   "text": "脈診의基準이되는脈들의다。"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.386,
+    0.761,
+    0.639
+   ],
+   "word_count": 15,
+   "text": "이二十八脈을部位的으로時間的으로大小"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.376,
+    0.734,
+    0.639
+   ],
+   "word_count": 15,
+   "text": "로形勢的으 로分類하면實際臨床의脈診에"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.376,
+    0.706,
+    0.639
+   ],
+   "word_count": 13,
+   "text": "大端히便利하다。 그分類는대체로部位的으"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.376,
+    0.68,
+    0.639
+   ],
+   "word_count": 16,
+   "text": "로表에浮革濡孔裏에沈牢弱伏時間的으"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.63,
+    0.376,
+    0.653,
+    0.639
+   ],
+   "word_count": 16,
+   "text": "頻에數促疾徐以遲結代形勢的으盛以"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.376,
+    0.626,
+    0.639
+   ],
+   "word_count": 16,
+   "text": "滑實弦緊動、衰에滴虛緩散微大小大"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.376,
+    0.597,
+    0.639
+   ],
+   "word_count": 19,
+   "text": "洪(大)長小以細(小)短으로二十八脈을 나눈"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.395,
+    0.544,
+    0.528
+   ],
+   "word_count": 10,
+   "text": "浮革濡孔衣 沈牢弱伏裹"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.494,
+    0.395,
+    0.516,
+    0.528
+   ],
+   "word_count": 10,
+   "text": "頻則數促疾徐則遲結代"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.466,
+    0.395,
+    0.488,
+    0.528
+   ],
+   "word_count": 10,
+   "text": "滑實弦緊動 濵虛緩散微"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.395,
+    0.461,
+    0.528
+   ],
+   "word_count": 10,
+   "text": "洪長細短形 二十八脈盡"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.382,
+    0.431,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "이 分類를 외워두면 診脈時 脈을 分別할 때"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.369,
+    0.404,
+    0.634
+   ],
+   "word_count": 7,
+   "text": "픽 쉽게 된다。 이것은 아무리 둔재라도 하루"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.354,
+    0.369,
+    0.376,
+    0.571
+   ],
+   "word_count": 8,
+   "text": "만 수고하면 充分히 외울 수 있다。"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.382,
+    0.347,
+    0.634
+   ],
+   "word_count": 10,
+   "text": "흔히들脈은浮沈遲數滑滴만알면된다는"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.369,
+    0.319,
+    0.634
+   ],
+   "word_count": 9,
+   "text": "것은二十八脈다所用없다는말은아닐것이"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.369,
+    0.29,
+    0.634
+   ],
+   "word_count": 10,
+   "text": "다。弦脈이나緊脈을모르고어떻게臨床할"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.369,
+    0.262,
+    0.634
+   ],
+   "word_count": 5,
+   "text": "수있을것인가그러니그말은部位的으로"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.369,
+    0.234,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "時間的으 로勢力的으로分析해따져보면모든"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.369,
+    0.206,
+    0.575
+   ],
+   "word_count": 8,
+   "text": "脈을 다 알 수 있다는 말일 것이다。"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.381,
+    0.178,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "(註Ⅱ以上分類에 있어 虛脈과散脈은浮部"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.369,
+    0.149,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "에 入할 수도 있으나나 形勢로 보아 虛에 入하"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.369,
+    0.12,
+    0.406
+   ],
+   "word_count": 1,
+   "text": "였다。"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.067,
+    0.369,
+    0.09,
+    0.631
+   ],
+   "word_count": 10,
+   "text": "이것을 외웠으면實地로脈을 많이 질어 보"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.851,
+    0.668,
+    0.875,
+    0.934
+   ],
+   "word_count": 9,
+   "text": "야한다。아침께서起動하기前の脈、食"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.668,
+    0.846,
+    0.934
+   ],
+   "word_count": 19,
+   "text": "後의脈、飲酒後의脈、運動後의脈、冷水浴"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.668,
+    0.818,
+    0.934
+   ],
+   "word_count": 19,
+   "text": "後의脈、温水浴後의脈、月經前의脈、月經"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.668,
+    0.79,
+    0.934
+   ],
+   "word_count": 18,
+   "text": "後의脈、發熱時의脈、身寒時의脈、疼痛者"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.668,
+    0.761,
+    0.934
+   ],
+   "word_count": 19,
+   "text": "의脈、濕腫者의脈、冬郎의脈、夏郎의脈、"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.668,
+    0.734,
+    0.934
+   ],
+   "word_count": 17,
+   "text": "春時의脈、秋節의脈、春時의脈、秋節의脈"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.668,
+    0.706,
+    0.934
+   ],
+   "word_count": 9,
+   "text": "이런脈들을보아그脈의變하는것을習得"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.668,
+    0.678,
+    0.78
+   ],
+   "word_count": 3,
+   "text": "해 두는 것이 좋다。"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.676,
+    0.649,
+    0.931
+   ],
+   "word_count": 16,
+   "text": "診脈에際하여 燒骨動脈部の 高骨에 關을"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.668,
+    0.621,
+    0.931
+   ],
+   "word_count": 11,
+   "text": "잡고適當히 三指를 布指하면 된다。그리고"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.668,
+    0.593,
+    0.931
+   ],
+   "word_count": 18,
+   "text": "患者의右手는醫師的左手로患者의左手는"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.668,
+    0.564,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "醫師의右手로診脈하는것이古法은아니로되"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.668,
+    0.536,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "左右를對照해보는 데 가장便利な方法이다。"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.677,
+    0.508,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "三指로 檉骨動脈上을按하는데 먼저部位的"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.668,
+    0.479,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "観察로始하는것이 좋다。舉按尋하여部位的"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.428,
+    0.668,
+    0.451,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "으로浮中沈三部에差가없이觸指되거나또는"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.401,
+    0.668,
+    0.423,
+    0.931
+   ],
+   "word_count": 10,
+   "text": "浮部에서만觸指되거나沈部에서만觸指되나"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.668,
+    0.396,
+    0.74
+   ],
+   "word_count": 4,
+   "text": "를 觀察한다。"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.676,
+    0.368,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "萬一橈骨動脈上을按함에 누르면 누를 수"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.317,
+    0.668,
+    0.339,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "록勢가弱해지고들면들수록勢가有力해지"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.668,
+    0.31,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "면浮脈이고反對로 누르면 누를수록 勢가有"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.668,
+    0.281,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "力해지고들면들수록勢가弱해지면沈脈이"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.668,
+    0.253,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "고浮部에서繆急하기가鼓革觸하는것같이觸"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.203,
+    0.668,
+    0.225,
+    0.929
+   ],
+   "word_count": 7,
+   "text": "指되다가按하면無力하여없어지는것같으면"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.668,
+    0.198,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "革脈이고反對로沈部에만크고弦實하게觸"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.668,
+    0.17,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "指되고舉하면全然觸指되지않는고은牢脈"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.668,
+    0.141,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "이고浮部에서만가늘고 柔弱하게 觸指되다"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.668,
+    0.114,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "가按하면無力해지는것은濡脈이고反對로"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.668,
+    0.086,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "沈部에서만가늘고 柔弱하게 觸指되나 舉하면"
+  },
+  {
+   "id": 221,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.42,
+    0.944,
+    0.504,
+    0.956
+   ],
+   "word_count": 3,
+   "text": "- 42 -"
+  },
+  {
+   "id": 222,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.143,
+    0.051,
+    0.209,
+    0.067
+   ],
+   "word_count": 1,
+   "text": "1-587"
+  },
+  {
+   "id": 223,
+   "page": 4,
+   "category": "figure",
+   "bbox": [
+    0.269,
+    0.103,
+    0.37,
+    0.175
+   ],
+   "word_count": 1,
+   "text": "![image](/image/placeholder)\n- Figure Type: illustration\n- 점선 테두리 안에 굵은 붓글씨 '祝' 한자가 들어간 장식적 글자.\n- 祝\n"
+  },
+  {
+   "id": 224,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.229,
+    0.189,
+    0.422,
+    0.256
+   ],
+   "word_count": 4,
+   "text": "入 學 卒 業"
+  },
+  {
+   "id": 225,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.296,
+    0.311,
+    0.344,
+    0.632
+   ],
+   "word_count": 5,
+   "text": "東洋醫科大學"
+  },
+  {
+   "id": 226,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.205,
+    0.867,
+    0.412,
+    0.886
+   ],
+   "word_count": 7,
+   "text": "大韓漢醫學會報"
+  },
+  {
+   "id": 227,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.073,
+    0.561,
+    0.252
+   ],
+   "word_count": 5,
+   "text": "이고 오래쉬는 것은代脈이다。"
+  },
+  {
+   "id": 228,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.074,
+    0.588,
+    0.341
+   ],
+   "word_count": 11,
+   "text": "변遅脈이고 더던 중에 잠간 쉬는 것은 結脈"
+  },
+  {
+   "id": 229,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.074,
+    0.616,
+    0.341
+   ],
+   "word_count": 13,
+   "text": "八至가 되면 疾脈이고 더디어서 一息에 三至"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.62,
+    0.074,
+    0.645,
+    0.341
+   ],
+   "word_count": 11,
+   "text": "若干쉬는 것은促脈이고 대단히 빨라서七至"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.075,
+    0.674,
+    0.341
+   ],
+   "word_count": 10,
+   "text": "六以上이 이르도록 빠르면數脈이고 빠른중에"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.089,
+    0.701,
+    0.341
+   ],
+   "word_count": 8,
+   "text": "그다음에는時間的으로따저보아서一息에"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.075,
+    0.729,
+    0.212
+   ],
+   "word_count": 5,
+   "text": "觀察에서 밝히어 본다。"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.077,
+    0.756,
+    0.343
+   ],
+   "word_count": 9,
+   "text": "것은 虛脈散脈 洪脈이 있으나 이들은 形勢的"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.077,
+    0.785,
+    0.343
+   ],
+   "word_count": 13,
+   "text": "것은伏脈이다。以外에도浮部에서觸指되는"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.077,
+    0.814,
+    0.343
+   ],
+   "word_count": 11,
+   "text": "같으나 着骨하도록 重按하면 비로서 觸指되는"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.818,
+    0.079,
+    0.841,
+    0.344
+   ],
+   "word_count": 13,
+   "text": "中部 沈部에서 觸指되지 없어 脈이 없는 것"
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.846,
+    0.079,
+    0.869,
+    0.344
+   ],
+   "word_count": 13,
+   "text": "沈部에서 다시 觸指되는 것은 孔脈이고 浮部"
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.875,
+    0.08,
+    0.898,
+    0.344
+   ],
+   "word_count": 11,
+   "text": "는 觸指되는데 中部에서는 觸指되지 않으며"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.901,
+    0.08,
+    0.926,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "全然 觸指되지 않는 것은 弱脈이고 浮部에서"
+  },
+  {
+   "id": 241,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.367,
+    0.556,
+    0.633
+   ],
+   "word_count": 12,
+   "text": "것은散脈이다 滑敷하되 無頭尾하여 궁구로는"
+  },
+  {
+   "id": 242,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.367,
+    0.585,
+    0.633
+   ],
+   "word_count": 9,
+   "text": "部에서 觸指되나 좀 누르면 흩어져 없어지는"
+  },
+  {
+   "id": 243,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.59,
+    0.367,
+    0.612,
+    0.633
+   ],
+   "word_count": 12,
+   "text": "轉索하는 것같이 觸指되는 것은 緊脈이고 浮"
+  },
+  {
+   "id": 244,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.617,
+    0.367,
+    0.639,
+    0.633
+   ],
+   "word_count": 8,
+   "text": "것은緩脈이고 링팽히 비벼고은 노끈을 놓아"
+  },
+  {
+   "id": 245,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.368,
+    0.668,
+    0.633
+   ],
+   "word_count": 9,
+   "text": "진활술을 뒤기는 것같이 寬緩하게 觸指되는"
+  },
+  {
+   "id": 246,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.675,
+    0.368,
+    0.698,
+    0.633
+   ],
+   "word_count": 12,
+   "text": "같이 觸指되는 것은 弦脈이고 反對로 느슨해"
+  },
+  {
+   "id": 247,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.704,
+    0.369,
+    0.726,
+    0.634
+   ],
+   "word_count": 9,
+   "text": "이고새로맨 활줄을 튀기어流動을觸하는 것"
+  },
+  {
+   "id": 248,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.731,
+    0.369,
+    0.754,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "指되나 누르면無力하게觸指되는 것은 虛動"
+  },
+  {
+   "id": 249,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.37,
+    0.782,
+    0.634
+   ],
+   "word_count": 11,
+   "text": "되는 것은實脈이고深部에서 굵고 느리게觸"
+  },
+  {
+   "id": 250,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.37,
+    0.811,
+    0.635
+   ],
+   "word_count": 16,
+   "text": "이 觸指되면 濤脈이고 有力實强充滿하게 觸指"
+  },
+  {
+   "id": 251,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.37,
+    0.839,
+    0.635
+   ],
+   "word_count": 11,
+   "text": "거칠거리고 調律이 三五不調로 드나드는 것같"
+  },
+  {
+   "id": 252,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.844,
+    0.37,
+    0.866,
+    0.635
+   ],
+   "word_count": 13,
+   "text": "滑利하게 觸指되면 滑脈이고 反對로 느리고"
+  },
+  {
+   "id": 253,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.37,
+    0.894,
+    0.635
+   ],
+   "word_count": 8,
+   "text": "觸할 때 마치 구슬이 연달아 굴러가는 것같이"
+  },
+  {
+   "id": 254,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.899,
+    0.385,
+    0.922,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "그 다음에 形勢로 觀察한다。脈이 三指에"
+  },
+  {
+   "id": 255,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.7,
+    0.585,
+    0.866
+   ],
+   "word_count": 12,
+   "text": "(筆者 || 東洋醫科大學副教授)"
+  },
+  {
+   "id": 256,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.662,
+    0.611,
+    0.86
+   ],
+   "word_count": 8,
+   "text": "観察에서 이미 말하였다。(繼續)"
+  },
+  {
+   "id": 257,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.617,
+    0.662,
+    0.639,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "指되는데도 虛脈과 實脈이 있다。이는 形勢的"
+  },
+  {
+   "id": 258,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.662,
+    0.667,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "로 觸指되는 것은 細脈이다。그런데 粗지 觸"
+  },
+  {
+   "id": 259,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.672,
+    0.662,
+    0.695,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "되는 것은 洪脈이고 가늘게 綿絲와 굵이 軟條"
+  },
+  {
+   "id": 260,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.662,
+    0.723,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "것은短脈이고脈이來盛去衰하며 粗계觸指"
+  },
+  {
+   "id": 261,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.727,
+    0.662,
+    0.749,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "하여中間이突起한 것같이短하게觸指되는"
+  },
+  {
+   "id": 262,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.754,
+    0.662,
+    0.776,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "觸指되는 것은長脈이고三指에首尾가俱俯"
+  },
+  {
+   "id": 263,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.781,
+    0.662,
+    0.804,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "首尾가端直하게直上直下하는 것같이 길게"
+  },
+  {
+   "id": 264,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.809,
+    0.678,
+    0.832,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "그 다음에 大小를 살펴본다。脈이 三指에"
+  },
+  {
+   "id": 265,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.838,
+    0.665,
+    0.861,
+    0.83
+   ],
+   "word_count": 6,
+   "text": "것같기도 한 것은 微脈이다。"
+  },
+  {
+   "id": 266,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.866,
+    0.665,
+    0.89,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "軟함으로 模糊하여 있는 것같기도 하고 없는"
+  },
+  {
+   "id": 267,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.896,
+    0.665,
+    0.92,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "것같이 觸指되는 것은 動脈이고 極히 細하고"
+  },
+  {
+   "id": 268,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.468,
+    0.943,
+    0.552,
+    0.956
+   ],
+   "word_count": 3,
+   "text": "- 43 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-584\n\n# 臨床을 爲한 脉學\n\n① 尹 吉 榮\n\n## 一 緒 言\n\n診脈은東西醫가 다 같이 橈骨動脈에서 行\n\n하는데 그 診定하는 事項은 서로가 다른 面이\n\n있다。그러나脈搏의分析에서 얻어진事項이\n\n므로 다른 點을 다르다고만 하지 말고 잘 研究\n\n해 보면相互通하게되고보라나는認識에\n\n違할 수 있다。 이는 비단脈診에 있어서만이\n\n아니라醫學 모든 면이 그러하다。\n\n心臟搏動으로 해서流出하는血液이彈力性\n\n의動脈壁에波動을 일으키어表在性末梢動脈\n\n에傳達된 것을 觸診하는 것이 脈診이라고\n\n하였다고 하여 漢醫書에 그런 記事가 없고 西\n\n醫書에 있는 記事니 漢醫學이 아니라고反對\n\n할程度로頑固한漢醫도 없으려니와 橈骨動\n\n脈에서三指로觸診하는데三指에應하는脈\n\n搏의觸感이 다른수가있다。이는末梢動脈\n\n所在位置的 深淺에 따르는 壓迫狀態와 血液이\n\n三指的壓力을 받으면通過하는계서 일어나는\n\n力學的影響으로해서觸診上變化를 이르키는\n\n것같다고하면事實을調査하지도 않고 이런\n\n을가 하는 생각도 들게 된다。\n\n漢醫學에서는脈診으로五臟六腑의 狀態를\n\n알어내고陰陽、表裏、寒熱、虛實을診斷한다\n\n고하며洋醫學에서는心臓機能의如何를診\n\n定하고脈形에 따라若干의病을分別하는데\n\n參考로한다고 한다。 그러나 心脈機能의 如何\n\n는聽診으로 알 수 있으므로 脈診의 意義는\n\n그렇지 대단한 것이 못된다。 그러나 漢醫學에\n\n서는脈診이 대단히重要하다。이는聽診器가\n\n없어서 뿐만 아니라陰陽、表裏、寒熱、虛實\n\n의 診定에 꼭 必要하기 때문이다。\n\n西醫學의脈診의事項으로脈의調律과緊\n\n張度가 가장重要한데調律이 어긋나면不整\n\n脈이 되고緊張度가過하면硬脈이되고 더욱\n\n其하면剛脈即針金脈이되고不良하면軟脈\n\n이 된다。이 외에도脈搏의大小에따라大脈\n\n小脈 또는絲狀脈이되고脈의往來에 따라\n\n速脈과遅脈이되고脈の往來에 따라頻(數)\n\n脈과徐(緩)脈이되고脈의虛實에따라實脈\n\n과虚脈이되고動脈壁의硬化에따라蛇行脈\n\n이나타난다。\n\n不整脈은脈搏의整然한間隔이不規則해진\n\n것을 말하는것으로이때는脈의大小其他形\n\n의變化도 따른다。 많은 心臟疾患에 나타나는\n\n것으로輕度的 것은神經質、煙草、珈琲、酒\n\n術의濫用、百疾患、便秘로서도起한다。\n\n脈搏이大小에 있어大脈이라고 하는 것은\n\n動脈의搏動性同舉即動脈波의高度를말하\n\n는 것이니血管振動이振幅이大하면大脈이고\n\n- 40 -\n\n**1-585**\n\n脈搏의數는脈의往來의頻徐를말하는것\n\n어지름하게 된다。이脈은大動脈瓣狹窄에나타난다。\n\n不全에 나타난다。其他 輕度の 速脈은 脚氣 熱性病에 나타난다。遅脈의 脈波는 長하고 평\n\n尖한波形을 나타낸다。이脈은大動脈瓣閉鎖\n\n緩을 말하는 것이다。速脈은脈壓下降이速하여指에驕하는時間이短하고脈波는高하여\n\n하고收縮하는速度로動脈波의下降脚의急\n\n降脚即下脚是漸次下降한다。動脈壁之擴張\n\n로昇脚即上脚是急上昇하고恒常直線이며\n\n臟衰弱일 때 나타난다。脈의速度는生理的으\n\n張不良을 말하는 것인데發熱時貧血結核心\n\n같은剛脈이된다。軟脈은軟弱한脈으로緊\n\n昇이甚하면動脈은針金(鉄線)을觸하는것\n\n大硬化腎炎萎縮腎에서불수있다。血壓上\n\n것으로甚한 것은剛脈이라고한다。左心室肥\n\n는 것이다。硬脈은緊張性の強함을 말하는\n\n으로中手指末指에搏動이感觸하지않나를보\n\n中中樞性의 것으로壓迫을加하여幾許의力\n\n것이다。이를檢查함에는禱骨動脈上의三指\n\n로血壓과心臟의힘과動脈血管에關係하는\n\n는抵抗의大小를 말하는것이다。 이것은主\n\n으로血管緊張度の検査에 있어指下に應하\n\n脈의硬軟은緊張度或은張力を 말하는것\n\n狹窄症이온다。\n\n閉鎖不全이 오고小脈은心臟衰弱大動脈瓣孔\n\n脈이라고한다。大脈은發熱時腎臓炎大動脈\n\n小하면小脈이되고小脈이甚히細小하면絲\n\n에 나타난다。虚脈은充實하지 않는것을말\n\n脈은充實한것으로血管이擴張하여血液이 充滿한것을 말하는것으로熱性病身體運動後\n\n脈의虛實은血管內에血液이充實한가안 한가를보는것이다。血壓과는無關하다。實\n\n기다리스「中毒等에온다。\n\n(體溫上昇에따르지않고比較的徐脈이다)「지 恢復期의初(病差狀態)肺炎分利後膈지부스\n\n出血腦膿瘍腦膜炎黃疸汁中毒作用傳染病的\n\n用刺戟傳達障碍官能性心臟疾患臨壓亢進腦\n\n神經興奮交感神經痠痺로起하고心臟神經作\n\n는三〇一二〇까지그脈搏이減少한다。迷走\n\n난다。緩徐脈은一分間에五〇以下四〇매로\n\n특히「아도로운」中毒(迷走神經痲痺)에도나타\n\n도한다。「바세도우」氏病에도 나타나고中毒\n\n亢進發作性心搏頻數病에는二五〇예達하기\n\n至虛脫時は脈搏し細小頻數한다神経性心悸\n\n二〇増加但例外有함)心臟疾患心臟衰弱乃\n\n後 또는 熱性病(一度C體溫上昇하군一〇一\n\n興奮으로起한다。身心過勞食餌攝取人浴直\n\n迷走神經の麻痺(心動抑止神經)、交感神經の\n\n○○以上一五○乃至二○○예達하는것으로\n\n差가 있다。頻數脈은心搏動數가一分間에一\n\n의時刻(夜小書多午前小午後多)身體的狀況에\n\n요六歲에서는八〇이요또氣質또는一日中\n\n一三〇에서一四〇이요三歳에서는一〇〇이\n\n干 많으며老人은七〇一九〇이다。初生見는\n\n八〇으로平均七〇이요女子는男子보다若\n\n이다。一分間的脈搏數는健康人是六〇에서\n\n漢醫學에서도上記事項을分析研究하는것\n\n그러면漢醫學에서는이러한事項을떠나서 研究하고있는것인가?그렇지는않다。\n\n을 알 수 있다。\n\n臟의健康狀態와病的關係를研究한다는것\n\n脈의虛實및動脈壁의硬化等은分析하여心\n\n緊張度脈의大小脈의速度脈의往來頻徐\n\n이다。이로써西醫學は大體로脈의調律脈의\n\n以上の西醫學の脈에關한一般的인知識\n\n지 않으나硬化될때는多少蛇行을呈한다。\n\n은壓迫部以下之血液이無한血管은觸知되\n\n血管이感觸하는가를檢查하는것이다。平常\n\n指로서強하게壓迫을加해도末梢性指下에\n\n動脈壁의硬化를檢하려면中樞性の\n\n脈壁의硬化를脈의硬度로알아서는안된다。\n\n失血各種傳染病(肺炎)지프리리)에온다。動\n\n鉛中毒에 나타나고低血壓은「아리송」氏病大\n\n오고其他動脈硬化症慢性腎炎萎縮腎腦溢血\n\n急性腎炎惡寒戰慄の時「아도레나링」注射에\n\n高하고精神的影響이있으며一過性抗進은\n\n臥位에서는低하고午後에는高하고寒冷에는\n\n間이脈의振幅이다。血壓은立位에는高하고\n\n血管内로去할때온다。最大血壓과最少血壓\n\n脈에流入될때 일어나고最少血壓은血液毛細\n\n의粘稠度に關係한다。最大血壓은血液이動\n\n血壓은心臟搏動力動脈壁의抵抗血量血液\n\n衰弱惡液質에 나타난다。\n\n못한空虚한감이있는것이다。이脈은心臟\n\n하는것이다。血管이收縮하고血液이充足치\n\n**- 41 -**\n\n1-586\n\n이니 脈의 調律을 胃氣(和緩不感)라고 하여\n\n胃氣의 有無와 多少를 論하고 脈의 緊張度를\n\n神(脈貴有神)이라고하여 有神과 無神를 論하\n\n며 調律이 깨진脈으로는 滴脈 促脈 結脈 代\n\n脈微脈散脈이있으며、또眞藏脈이니八怪\n\n脈(或十怪脈)이니하는것이 있고緊張度に\n\n마르는硬軟의脈으로弦脈牢脈弱脈濡脈이\n\n있고脈의大小에마르는洪脈(大脈)細脈(小\n\n脈)이 있고脈의速度에마르는緊脈短脈綴\n\n脈長脈이 있고往來頹徐에마르는疾脈數脈\n\n遲數動脈이 있고脈의虛實에마르는滑脈(質\n\n脈革脈虚脈芠脈이있다。이렇게보면分析\n\n事項이大同小異한것으로洋方의不整脈은\n\n漢方의 結脈代脈促脈이고洋方의大脈은漢\n\n方の洪脈(一名大脈)이고洋方의小脈은漢方\n\n의 細脈(一名小脈)이고洋方의顛脈은漢方의\n\n數脈이고洋方의徐脈은漢方의遅脈이고洋\n\n方の虚脈은漢方도虚脈이고洋方의實脈은\n\n漢方도實脈이고洋方의硬脈은漢方の弦勁한\n\n弦脈이고洋方의軟脈은漢方의濡波弱脈이고\n\n洋方의速脈은漢方の弦脈緊脈이고洋方의\n\n遅脈은漢方の緩脈이며洋方の蛇行脈은漢\n\n方에는 없다。그리고洋方의浮脈沈脈伏脈\n\n은洋方에는없고漢方에만있는脈이다(以上\n\n말한 것은 대체로 말한 것으로 그比較的 正\n\n確性は 앞으로 더研究해보아야 하겠다。\n\n## 三 二十八의 體家\n\n叙上한의浮脈、沈脈、遲脈、數脈、滑脈、滴脈\n\n虚脈實脈長脈短脈洪脈微脈緊脈緩脈芟\n\n脈弦脈革脈牢脈濡脈弱脈散脈細脈伏脈\n\n動脈促脈結脈代脈疾脈의二十八脈은漢方\n\n脈診의基準이되는脈들의다。\n\n이二十八脈을部位的으로時間的으로大小\n\n로形勢的으 로分類하면實際臨床의脈診에\n\n大端히便利하다。 그分類는대체로部位的으\n\n로表에浮革濡孔裏에沈牢弱伏時間的으\n\n頻에數促疾徐以遲結代形勢的으盛以\n\n滑實弦緊動、衰에滴虛緩散微大小大\n\n洪(大)長小以細(小)短으로二十八脈을 나눈\n\n浮革濡孔衣 沈牢弱伏裹\n\n頻則數促疾徐則遲結代\n\n滑實弦緊動 濵虛緩散微\n\n洪長細短形 二十八脈盡\n\n이 分類를 외워두면 診脈時 脈을 分別할 때\n\n픽 쉽게 된다。 이것은 아무리 둔재라도 하루\n\n만 수고하면 充分히 외울 수 있다。\n\n흔히들脈은浮沈遲數滑滴만알면된다는\n\n것은二十八脈다所用없다는말은아닐것이\n\n다。弦脈이나緊脈을모르고어떻게臨床할\n\n수있을것인가그러니그말은部位的으로\n\n時間的으 로勢力的으로分析해따져보면모든\n\n脈을 다 알 수 있다는 말일 것이다。\n\n(註Ⅱ以上分類에 있어 虛脈과散脈은浮部\n\n에 入할 수도 있으나나 形勢로 보아 虛에 入하\n\n였다。\n\n이것을 외웠으면實地로脈을 많이 질어 보\n\n야한다。아침께서起動하기前の脈、食\n\n後의脈、飲酒後의脈、運動後의脈、冷水浴\n\n後의脈、温水浴後의脈、月經前의脈、月經\n\n後의脈、發熱時의脈、身寒時의脈、疼痛者\n\n의脈、濕腫者의脈、冬郎의脈、夏郎의脈、\n\n春時의脈、秋節의脈、春時의脈、秋節의脈\n\n이런脈들을보아그脈의變하는것을習得\n\n해 두는 것이 좋다。\n\n診脈에際하여 燒骨動脈部の 高骨에 關을\n\n잡고適當히 三指를 布指하면 된다。그리고\n\n患者의右手는醫師的左手로患者의左手는\n\n醫師의右手로診脈하는것이古法은아니로되\n\n左右를對照해보는 데 가장便利な方法이다。\n\n三指로 檉骨動脈上을按하는데 먼저部位的\n\n観察로始하는것이 좋다。舉按尋하여部位的\n\n으로浮中沈三部에差가없이觸指되거나또는\n\n浮部에서만觸指되거나沈部에서만觸指되나\n\n를 觀察한다。\n\n萬一橈骨動脈上을按함에 누르면 누를 수\n\n록勢가弱해지고들면들수록勢가有力해지\n\n면浮脈이고反對로 누르면 누를수록 勢가有\n\n力해지고들면들수록勢가弱해지면沈脈이\n\n고浮部에서繆急하기가鼓革觸하는것같이觸\n\n指되다가按하면無力하여없어지는것같으면\n\n革脈이고反對로沈部에만크고弦實하게觸\n\n指되고舉하면全然觸指되지않는고은牢脈\n\n이고浮部에서만가늘고 柔弱하게 觸指되다\n\n가按하면無力해지는것은濡脈이고反對로\n\n沈部에서만가늘고 柔弱하게 觸指되나 舉하면\n\n**- 42 -**\n\n1-587\n\n![image](/image/placeholder)\n- Figure Type: illustration\n- 점선 테두리 안에 굵은 붓글씨 '祝' 한자가 들어간 장식적 글자.\n- 祝\n\n\n## 入 學 卒 業\n\n## **東洋醫科大學**\n\n**大韓漢醫學會報**\n\n이고 오래쉬는 것은代脈이다。\n\n변遅脈이고 더던 중에 잠간 쉬는 것은 結脈\n\n八至가 되면 疾脈이고 더디어서 一息에 三至\n\n若干쉬는 것은促脈이고 대단히 빨라서七至\n\n六以上이 이르도록 빠르면數脈이고 빠른중에\n\n그다음에는時間的으로따저보아서一息에\n\n觀察에서 밝히어 본다。\n\n것은 虛脈散脈 洪脈이 있으나 이들은 形勢的\n\n것은伏脈이다。以外에도浮部에서觸指되는\n\n같으나 着骨하도록 重按하면 비로서 觸指되는\n\n中部 沈部에서 觸指되지 없어 脈이 없는 것\n\n沈部에서 다시 觸指되는 것은 孔脈이고 浮部\n\n는 觸指되는데 中部에서는 觸指되지 않으며\n\n全然 觸指되지 않는 것은 弱脈이고 浮部에서\n\n것은散脈이다 滑敷하되 無頭尾하여 궁구로는\n\n部에서 觸指되나 좀 누르면 흩어져 없어지는\n\n轉索하는 것같이 觸指되는 것은 緊脈이고 浮\n\n것은緩脈이고 링팽히 비벼고은 노끈을 놓아\n\n진활술을 뒤기는 것같이 寬緩하게 觸指되는\n\n같이 觸指되는 것은 弦脈이고 反對로 느슨해\n\n이고새로맨 활줄을 튀기어流動을觸하는 것\n\n指되나 누르면無力하게觸指되는 것은 虛動\n\n되는 것은實脈이고深部에서 굵고 느리게觸\n\n이 觸指되면 濤脈이고 有力實强充滿하게 觸指\n\n거칠거리고 調律이 三五不調로 드나드는 것같\n\n滑利하게 觸指되면 滑脈이고 反對로 느리고\n\n觸할 때 마치 구슬이 연달아 굴러가는 것같이\n\n그 다음에 形勢로 觀察한다。脈이 三指에\n\n(筆者 || 東洋醫科大學副教授)\n\n観察에서 이미 말하였다。(繼續)\n\n指되는데도 虛脈과 實脈이 있다。이는 形勢的\n\n로 觸指되는 것은 細脈이다。그런데 粗지 觸\n\n되는 것은 洪脈이고 가늘게 綿絲와 굵이 軟條\n\n것은短脈이고脈이來盛去衰하며 粗계觸指\n\n하여中間이突起한 것같이短하게觸指되는\n\n觸指되는 것은長脈이고三指에首尾가俱俯\n\n首尾가端直하게直上直下하는 것같이 길게\n\n그 다음에 大小를 살펴본다。脈이 三指에\n\n것같기도 한 것은 微脈이다。\n\n軟함으로 模糊하여 있는 것같기도 하고 없는\n\n것같이 觸指되는 것은 動脈이고 極히 細하고\n\n- 43 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-584\n爲한 脉學\n尹 吉 榮\n것은西醫書에 없으니迷信이라고反對한同\n一 緒 言\n陋한西醫도 없을 것이다。\n서로가相수의知識を理解하고利用하므로\n診脈은東西醫가 다 같이 橈骨動脈에서 行\n서醫學發展에有益할것이나。 이런 생각에서\n하는데 그 診定하는 事項은 서로가 다른 面이\n洋方의脈診을紹介하고漢方의脈象과比較\n있다。그러나脈搏의分析에서 얻어진事項이\n하여 그理解를돌구고漢方의脈學을論究하\n므로 다른 點을 다르다고만 하지 말고 잘 研究\n터한다。\n해 보면相互通하게되고보라나는認識에\n違할 수 있다。 이는 비단脈診에 있어서만이\n二 漢・西醫學脈象의 比較\n아니라醫學 모든 면이 그러하다。\n心臟搏動으로 해서流出하는血液이彈力性\n必曦搏動은 心臟의 運動狀態와 閉鎖이 있음\n의動脈壁에波動을 일으키어表在性末梢動脈\n은勿論이나心臟搏動變化가 心臟具體의 變化\n에傳達된 것을 觸診하는 것이 脈診이라고\n로만左右되는것은 아니다。例를들면 心臟白\n하였다고 하여 漢醫書에 그런 記事가 없고 西\n體에는 아무異狀이없어도 姫康二、三個月\n醫書에 있는 記事니 漢醫學이 아니라고反對\n이되면 子宮位置變化의 影響으로 不整脈의 다\n할程度로頑固한漢醫도 없으려니와 橈骨動\n타나고飲食、過労、出血、精神衝擊에 따라서\n脈에서三指로觸診하는데三指에應하는脈\n도 心臟搏動이 變하고 體內 一部幾圖의 蹉跌\n搏의觸感이 다른수가있다。이는末梢動脈\n로도 變化가 오고 심지어는 발코락이 돌푸리\n에 채서 鬱血이 되어도 그 影響을 받는다。그\n所在位置的 深淺에 따르는 壓迫狀態와 血液이\n러므로 脈搏은 心臟目體의 變化外에全體的則\n三指的壓力을 받으면通過하는계서 일어나는\n聯性이 있음을 알 수 있으니 心臟搏動의 變化\n力學的影響으로해서觸診上變化를 이르키는\n를 研究함으로서 全體의 關係를 알아낸 수 없\n것같다고하면事實을調査하지도 않고 이런\n을가 하는 생각도 들게 된다。\n漢醫學에서는脈診으로五臟六腑의 狀態를\n알어내고陰陽、表裏、寒熱、虛實을診斷한다\n고하며洋醫學에서는心臓機能의如何를診\n定하고脈形에 따라若干의病을分別하는데\n參考로한다고 한다。 그러나 心脈機能의 如何\n는聽診으로 알 수 있으므로 脈診의 意義는\n그렇지 대단한 것이 못된다。 그러나 漢醫學에\n서는脈診이 대단히重要하다。이는聽診器가\n없어서 뿐만 아니라陰陽、表裏、寒熱、虛實\n의 診定에 꼭 必要하기 때문이다。\n西醫學의脈診의事項으로脈의調律과緊\n張度가 가장重要한데調律이 어긋나면不整\n脈이 되고緊張度가過하면硬脈이되고 더욱\n其하면剛脈即針金脈이되고不良하면軟脈\n이 된다。이 외에도脈搏의大小에따라大脈\n小脈 또는絲狀脈이되고脈의往來에 따라\n速脈과遅脈이되고脈の往來에 따라頻(數)\n脈과徐(緩)脈이되고脈의虛實에따라實脈\n과虚脈이되고動脈壁의硬化에따라蛇行脈\n이나타난다。\n不整脈은脈搏의整然한間隔이不規則해진\n것을 말하는것으로이때는脈의大小其他形\n의變化도 따른다。 많은 心臟疾患에 나타나는\n것으로輕度的 것은神經質、煙草、珈琲、酒\n術의濫用、百疾患、便秘로서도起한다。\n脈搏이大小에 있어大脈이라고 하는 것은\n動脈의搏動性同舉即動脈波의高度를말하\n는 것이니血管振動이振幅이大하면大脈이고\n[FOOTER] - 40 -\n\n=== page 2 ===\n[HEADER] 1-585\n小하면小脈이되고小脈이甚히細小하면絲\n脈이라고한다。大脈은發熱時腎臓炎大動脈\n閉鎖不全이 오고小脈은心臟衰弱大動脈瓣孔\n狹窄症이온다。\n脈의硬軟은緊張度或은張力を 말하는것\n으로血管緊張度の検査에 있어指下に應하\n는抵抗의大小를 말하는것이다。 이것은主\n로血壓과心臟의힘과動脈血管에關係하는\n것이다。이를檢查함에는禱骨動脈上의三指\n中中樞性의 것으로壓迫을加하여幾許의力\n으로中手指末指에搏動이感觸하지않나를보\n는 것이다。硬脈은緊張性の強함을 말하는\n것으로甚한 것은剛脈이라고한다。左心室肥\n大硬化腎炎萎縮腎에서불수있다。血壓上\n昇이甚하면動脈은針金(鉄線)을觸하는것\n같은剛脈이된다。軟脈은軟弱한脈으로緊\n張不良을 말하는 것인데發熱時貧血結核心\n臟衰弱일 때 나타난다。脈의速度는生理的으\n로昇脚即上脚是急上昇하고恒常直線이며\n降脚即下脚是漸次下降한다。動脈壁之擴張\n하고收縮하는速度로動脈波의下降脚의急\n緩을 말하는 것이다。速脈은脈壓下降이速하여指에驕하는時間이短하고脈波는高하여\n尖한波形을 나타낸다。이脈은大動脈瓣閉鎖\n不全에 나타난다。其他 輕度の 速脈은 脚氣 熱性病에 나타난다。遅脈의 脈波는 長하고 평\n어지름하게 된다。이脈은大動脈瓣狹窄에나타난다。\n脈搏의數는脈의往來의頻徐를말하는것\n이다。一分間的脈搏數는健康人是六〇에서\n八〇으로平均七〇이요女子는男子보다若\n干 많으며老人은七〇一九〇이다。初生見는\n一三〇에서一四〇이요三歳에서는一〇〇이\n요六歲에서는八〇이요또氣質또는一日中\n의時刻(夜小書多午前小午後多)身體的狀況에\n差가 있다。頻數脈은心搏動數가一分間에一\n○○以上一五○乃至二○○예達하는것으로\n迷走神經の麻痺(心動抑止神經)、交感神經の\n興奮으로起한다。身心過勞食餌攝取人浴直\n後 또는 熱性病(一度C體溫上昇하군一〇一\n二〇増加但例外有함)心臟疾患心臟衰弱乃\n至虛脫時は脈搏し細小頻數한다神経性心悸\n亢進發作性心搏頻數病에는二五〇예達하기\n도한다。「바세도우」氏病에도 나타나고中毒\n특히「아도로운」中毒(迷走神經痲痺)에도나타\n난다。緩徐脈은一分間에五〇以下四〇매로\n는三〇一二〇까지그脈搏이減少한다。迷走\n神經興奮交感神經痠痺로起하고心臟神經作\n用刺戟傳達障碍官能性心臟疾患臨壓亢進腦\n出血腦膿瘍腦膜炎黃疸汁中毒作用傳染病的\n(體溫上昇에따르지않고比較的徐脈이다)「지 恢復期의初(病差狀態)肺炎分利後膈지부스\n기다리스「中毒等에온다。\n脈의虛實은血管內에血液이充實한가안 한가를보는것이다。血壓과는無關하다。實\n脈은充實한것으로血管이擴張하여血液이 充滿한것을 말하는것으로熱性病身體運動後\n에 나타난다。虚脈은充實하지 않는것을말\n하는것이다。血管이收縮하고血液이充足치\n못한空虚한감이있는것이다。이脈은心臟\n衰弱惡液質에 나타난다。\n血壓은心臟搏動力動脈壁의抵抗血量血液\n의粘稠度に關係한다。最大血壓은血液이動\n脈에流入될때 일어나고最少血壓은血液毛細\n血管内로去할때온다。最大血壓과最少血壓\n間이脈의振幅이다。血壓은立位에는高하고\n臥位에서는低하고午後에는高하고寒冷에는\n高하고精神的影響이있으며一過性抗進은\n急性腎炎惡寒戰慄の時「아도레나링」注射에\n오고其他動脈硬化症慢性腎炎萎縮腎腦溢血\n鉛中毒에 나타나고低血壓은「아리송」氏病大\n失血各種傳染病(肺炎)지프리리)에온다。動\n脈壁의硬化를脈의硬度로알아서는안된다。\n動脈壁의硬化를檢하려면中樞性の\n指로서強하게壓迫을加해도末梢性指下에\n血管이感觸하는가를檢查하는것이다。平常\n은壓迫部以下之血液이無한血管은觸知되\n지 않으나硬化될때는多少蛇行을呈한다。\n以上の西醫學の脈에關한一般的인知識\n이다。이로써西醫學は大體로脈의調律脈의\n緊張度脈의大小脈의速度脈의往來頻徐\n脈의虛實및動脈壁의硬化等은分析하여心\n臟의健康狀態와病的關係를研究한다는것\n을 알 수 있다。\n그러면漢醫學에서는이러한事項을떠나서 研究하고있는것인가?그렇지는않다。\n漢醫學에서도上記事項을分析研究하는것\n[FOOTER] - 41 -\n\n=== page 3 ===\n[HEADER] 1-586\n이니 脈의 調律을 胃氣(和緩不感)라고 하여\n胃氣의 有無와 多少를 論하고 脈의 緊張度를\n神(脈貴有神)이라고하여 有神과 無神를 論하\n며 調律이 깨진脈으로는 滴脈 促脈 結脈 代\n脈微脈散脈이있으며、또眞藏脈이니八怪\n脈(或十怪脈)이니하는것이 있고緊張度に\n마르는硬軟의脈으로弦脈牢脈弱脈濡脈이\n있고脈의大小에마르는洪脈(大脈)細脈(小\n脈)이 있고脈의速度에마르는緊脈短脈綴\n脈長脈이 있고往來頹徐에마르는疾脈數脈\n遲數動脈이 있고脈의虛實에마르는滑脈(質\n脈革脈虚脈芠脈이있다。이렇게보면分析\n事項이大同小異한것으로洋方의不整脈은\n漢方의 結脈代脈促脈이고洋方의大脈은漢\n方の洪脈(一名大脈)이고洋方의小脈은漢方\n의 細脈(一名小脈)이고洋方의顛脈은漢方의\n數脈이고洋方의徐脈은漢方의遅脈이고洋\n方の虚脈은漢方도虚脈이고洋方의實脈은\n漢方도實脈이고洋方의硬脈은漢方の弦勁한\n弦脈이고洋方의軟脈은漢方의濡波弱脈이고\n洋方의速脈은漢方の弦脈緊脈이고洋方의\n遅脈은漢方の緩脈이며洋方の蛇行脈은漢\n方에는 없다。그리고洋方의浮脈沈脈伏脈\n은洋方에는없고漢方에만있는脈이다(以上\n말한 것은 대체로 말한 것으로 그比較的 正\n確性は 앞으로 더研究해보아야 하겠다。\n三 二十八의 體家\n叙上한의浮脈、沈脈、遲脈、數脈、滑脈、滴脈\n虚脈實脈長脈短脈洪脈微脈緊脈緩脈芟\n脈弦脈革脈牢脈濡脈弱脈散脈細脈伏脈\n動脈促脈結脈代脈疾脈의二十八脈은漢方\n脈診의基準이되는脈들의다。\n이二十八脈을部位的으로時間的으로大小\n로形勢的으 로分類하면實際臨床의脈診에\n大端히便利하다。 그分類는대체로部位的으\n로表에浮革濡孔裏에沈牢弱伏時間的으\n頻에數促疾徐以遲結代形勢的으盛以\n滑實弦緊動、衰에滴虛緩散微大小大\n洪(大)長小以細(小)短으로二十八脈을 나눈\n浮革濡孔衣 沈牢弱伏裹\n頻則數促疾徐則遲結代\n滑實弦緊動 濵虛緩散微\n洪長細短形 二十八脈盡\n이 分類를 외워두면 診脈時 脈을 分別할 때\n픽 쉽게 된다。 이것은 아무리 둔재라도 하루\n만 수고하면 充分히 외울 수 있다。\n흔히들脈은浮沈遲數滑滴만알면된다는\n것은二十八脈다所用없다는말은아닐것이\n다。弦脈이나緊脈을모르고어떻게臨床할\n수있을것인가그러니그말은部位的으로\n時間的으 로勢力的으로分析해따져보면모든\n脈을 다 알 수 있다는 말일 것이다。\n(註Ⅱ以上分類에 있어 虛脈과散脈은浮部\n에 入할 수도 있으나나 形勢로 보아 虛에 入하\n였다。\n이것을 외웠으면實地로脈을 많이 질어 보\n야한다。아침께서起動하기前の脈、食\n後의脈、飲酒後의脈、運動後의脈、冷水浴\n後의脈、温水浴後의脈、月經前의脈、月經\n後의脈、發熱時의脈、身寒時의脈、疼痛者\n의脈、濕腫者의脈、冬郎의脈、夏郎의脈、\n春時의脈、秋節의脈、春時의脈、秋節의脈\n이런脈들을보아그脈의變하는것을習得\n해 두는 것이 좋다。\n診脈에際하여 燒骨動脈部の 高骨에 關을\n잡고適當히 三指를 布指하면 된다。그리고\n患者의右手는醫師的左手로患者의左手는\n醫師의右手로診脈하는것이古法은아니로되\n左右를對照해보는 데 가장便利な方法이다。\n三指로 檉骨動脈上을按하는데 먼저部位的\n観察로始하는것이 좋다。舉按尋하여部位的\n으로浮中沈三部에差가없이觸指되거나또는\n浮部에서만觸指되거나沈部에서만觸指되나\n를 觀察한다。\n萬一橈骨動脈上을按함에 누르면 누를 수\n록勢가弱해지고들면들수록勢가有力해지\n면浮脈이고反對로 누르면 누를수록 勢가有\n力해지고들면들수록勢가弱해지면沈脈이\n고浮部에서繆急하기가鼓革觸하는것같이觸\n指되다가按하면無力하여없어지는것같으면\n革脈이고反對로沈部에만크고弦實하게觸\n指되고舉하면全然觸指되지않는고은牢脈\n이고浮部에서만가늘고 柔弱하게 觸指되다\n가按하면無力해지는것은濡脈이고反對로\n沈部에서만가늘고 柔弱하게 觸指되나 舉하면\n[FOOTER] - 42 -\n\n=== page 4 ===\n[HEADER] 1-587\n全然 觸指되지 않는 것은 弱脈이고 浮部에서\n는 觸指되는데 中部에서는 觸指되지 않으며\n沈部에서 다시 觸指되는 것은 孔脈이고 浮部\n中部 沈部에서 觸指되지 없어 脈이 없는 것\n같으나 着骨하도록 重按하면 비로서 觸指되는\n것은伏脈이다。以外에도浮部에서觸指되는\n것은 虛脈散脈 洪脈이 있으나 이들은 形勢的\n觀察에서 밝히어 본다。\n그다음에는時間的으로따저보아서一息에\n六以上이 이르도록 빠르면數脈이고 빠른중에\n若干쉬는 것은促脈이고 대단히 빨라서七至\n八至가 되면 疾脈이고 더디어서 一息에 三至\n변遅脈이고 더던 중에 잠간 쉬는 것은 結脈\n이고 오래쉬는 것은代脈이다。\n入 學 卒 業\n![image](/image/placeholder)\n- Figure Type: illustration\n- 점선 테두리 안에 굵은 붓글씨 '祝' 한자가 들어간 장식적 글자.\n- 祝\n그 다음에 形勢로 觀察한다。脈이 三指에\n觸할 때 마치 구슬이 연달아 굴러가는 것같이\n滑利하게 觸指되면 滑脈이고 反對로 느리고\n거칠거리고 調律이 三五不調로 드나드는 것같\n이 觸指되면 濤脈이고 有力實强充滿하게 觸指\n되는 것은實脈이고深部에서 굵고 느리게觸\n指되나 누르면無力하게觸指되는 것은 虛動\n이고새로맨 활줄을 튀기어流動을觸하는 것\n같이 觸指되는 것은 弦脈이고 反對로 느슨해\n진활술을 뒤기는 것같이 寬緩하게 觸指되는\n것은緩脈이고 링팽히 비벼고은 노끈을 놓아\n轉索하는 것같이 觸指되는 것은 緊脈이고 浮\n部에서 觸指되나 좀 누르면 흩어져 없어지는\n것은散脈이다 滑敷하되 無頭尾하여 궁구로는\n東洋醫科大學\n것같이 觸指되는 것은 動脈이고 極히 細하고\n軟함으로 模糊하여 있는 것같기도 하고 없는\n것같기도 한 것은 微脈이다。\n그 다음에 大小를 살펴본다。脈이 三指에\n首尾가端直하게直上直下하는 것같이 길게\n觸指되는 것은長脈이고三指에首尾가俱俯\n하여中間이突起한 것같이短하게觸指되는\n것은短脈이고脈이來盛去衰하며 粗계觸指\n되는 것은 洪脈이고 가늘게 綿絲와 굵이 軟條\n로 觸指되는 것은 細脈이다。그런데 粗지 觸\n指되는데도 虛脈과 實脈이 있다。이는 形勢的\n観察에서 이미 말하였다。(繼續)\n(筆者 || 東洋醫科大學副教授)\n[FOOTER] 大韓漢醫學會報\n[FOOTER] - 43 -",
+  "restored_original": "爲한 脉學\n尹 吉 榮\n것은 西醫書에 없으니 迷信이라고 反對한 同\n一 緒 言\n陋한 西醫도 없을 것이다。\n서로가 相數의 知識을 理解하고 利用하므로\n診脈은 東西醫가 다 같이 橈骨動脈에서 行\n서 醫學 發展에 有益할 것이나。 이런 생각에서\n하는데 그 診定하는 事項은 서로가 다른 面이\n洋方의 脈診을 紹介하고 漢方의 脈象과 比較\n있다。 그러나 脈搏의 分析에서 얻어진 事項이\n하여 그 理解를 돋구고 漢方의 脈學을 論究하\n므로 다른 點을 다르다고만 하지 말고 잘 硏究\n터 한다。\n해 보면 相互通하게 되고 보라나는 認識에\n違할 수 있다。 이는 비단 脈診에 있어서만이\n二 漢・西醫學 脈象의 比較\n아니라 醫學 모든 면이 그러하다。\n心臟搏動으로 해서 流出하는 血液이 彈力性\n必曦搏動은 心臟의 運動狀態와 閉鎖이 있음\n의 動脈壁에 波動을 일으키어 表在性 末梢動脈\n은 勿論이나 心臟搏動 變化가 心臟具體의 變化\n에 傳達된 것을 觸診하는 것이 脈診이라고\n로만 左右되는 것은 아니다。 例를 들면 心臟白\n하였다고 하여 漢醫書에 그런 記事가 없고 西\n體에는 아무 異狀이 없어도 姫康 二、三個月\n醫書에 있는 記事니 漢醫學이 아니라고 反對\n이 되면 子宮 位置 變化의 影響으로 不整脈의 다\n할 程度로 頑固한 漢醫도 없으려니와 橈骨動\n타나고 飲食、過労、出血、精神衝擊에 따라서\n脈에서 三指로 觸診하는데 三指에 應하는 脈\n도 心臟搏動이 變하고 體內 一部 幾圖의 蹉跌\n搏의 觸感이 다른 수가 있다。 이는 末梢動脈\n로도 變化가 오고 심지어는 발코락이 돌푸리\n에 채서 鬱血이 되어도 그 影響을 받는다。 그러\n所在位置的 深淺에 따르는 壓迫狀態와 血液이\n러므로 脈搏은 心臟目體의 變化 外에 全體的 則\n三指의 壓力을 받으면 通過하는 계서 일어나는\n聯性이 있음을 알 수 있으니 心臟搏動의 變化\n力學的 影響으로 해서 觸診上 變化를 일으키는\n를 硏究함으로서 全體의 關係를 알아낸 수 없을\n것 같다고 하면 事實을 調査하지도 않고 이런\n가 하는 생각도 들게 된다。\n漢醫學에서는 脈診으로 五臟六腑의 狀態를\n알어내고 陰陽、表裏、寒熱、虛實을 診斷한다\n고 하며 洋醫學에서는 心臓 機能의 如何를 診\n定하고 脈形에 따라 若干의 病을 分別하는데\n參考로 한다고 한다。 그러나 心脈 機能의 如何\n는 聽診으로 알 수 있으므로 脈診의 意義는\n그렇지 대단한 것이 못된다。 그러나 漢醫學에\n서는 脈診이 대단히 重要하다。 이는 聽診器가\n없어서 뿐만 아니라 陰陽、表裏、寒熱、虛實\n의 診定에 꼭 必要하기 때문이다。\n西醫學의 脈診의 事項으로 脈의 調律과 緊\n張度가 가장 重要한데 調律이 어긋나면 不整\n脈이 되고 緊張度가 過하면 硬脈이 되고 더욱\n其하면 剛脈 即 針金脈이 되고 不良하면 軟脈\n이 된다。 이 외에도 脈搏의 大小에 따라 大脈\n小脈 또는 絲狀脈이 되고 脈의 往來에 따라\n速脈과 遅脈이 되고 脈の 往來에 따라 頻(數)\n脈과 徐(緩)脈이 되고 脈의 虛實에 따라 實脈\n과 虚脈이 되고 動脈壁의 硬化에 따라 蛇行脈\n이 나타난다。\n不整脈은 脈搏의 整然한 間隔이 不規則해진\n것을 말하는 것으로 이때는 脈의 大小 其他 形\n의 變化도 따른다。 많은 心臟 疾患에 나타나는\n것으로 輕度的인 것은 神經質、煙草、珈琲、酒\n術의 濫用、百疾患、便秘로서도 起한다。\n脈搏이 大小에 있어 大脈이라고 하는 것은\n動脈의 搏動性 同舉 即 動脈波의 高度를 말하는\n 것이니 血管 振動이 振幅이 大하면 大脈이고\n\n小하면小脈이되고小脈이甚히細小하면絲脈이라고한다。大脈은發熱時腎臓炎大動脈閉鎖不全이 오고小脈은心臟衰弱大動脈瓣孔狹窄症이온다。\n脈의硬軟은緊張度或은張力を 말하는것으로血管緊張度の檢査에 있어指下에應하는抵抗의大小를 말하는것이다。 이것은主로血壓과心臟의힘과動脈血管에關係하는 것이다。이를檢查함에는禱骨動脈上의三指中中樞性的인 것으로壓迫을加하여幾許의力으로中手指末指에搏動이感觸하지않나를보는 것이다。硬脈은緊張性的인強함을 말하는것으로甚한 것은剛脈이라고한다。左心室肥大硬化腎炎萎縮腎에서볼수있다。血壓上昇이甚하면動脈은針金(鉄線)을觸하는것같은剛脈이된다。軟脈은軟弱한脈으로緊張不良을 말하는 것인데發熱時貧血結核心臟衰弱일 때 나타난다。脈의速度는生理的으로昇脚即上脚是急上昇하고恒常直線이며降脚即下脚是漸次下降한다。動脈壁之擴張하고收縮하는速度로動脈波의下降脚의急緩을 말하는 것이다。速脈은脈壓下降이速하여指에驕하는時間이短하고脈波는高하여尖한波形을 나타낸다。이脈은大動脈瓣閉鎖不全에 나타난다。其他 輕度の 速脈은 脚氣 熱性病에 나타난다。遅脈의 脈波는 長하고 평어지름하게 된다。이脈은大動脈瓣狹窄에나타난다。\n脈搏의數는脈의往來의頻徐를말하는것이다。一分間的脈搏數는健康人是六〇에서八〇으로平均七〇이요女子는男子보다若干 많으며老人은七〇一九〇이다。初生見는一三〇에서一四〇이요三歳에서는一〇〇이요六歲에서는八〇이요또氣質또는一日中의時刻(夜小書多午前小午後多)身體的狀況에差가 있다。頻數脈은心搏動數가一分間에一○○以上一五○乃至二○○에達하는것으로迷走神經の麻痺(心動抑止神經)、交感神經の興奮으로起한다。身心過勞食餌攝取人浴直後 또는 熱性病(一度C體溫上昇하군一〇一二〇增加但例外有함)心臟疾患心臟衰弱乃至虛脫時は脈搏し細小頻數한다神経性心悸亢進發作性心搏頻數病에는二五〇에達하기도한다。「바세도우」氏病에도 나타나고中毒특히「아도로운」中毒(迷走神經痲痺)에도나타난다。緩徐脈은一分間에五〇以下四〇매로는三〇一二〇까지그脈搏이減少한다。迷走神經興奮交感神經痠痺로起하고心臟神經作用刺戟傳達障碍官能性心臟疾患臨壓亢進腦出血腦膿瘍腦膜炎黃疸汁中毒作用傳染病的(體溫上昇에따르지않고比較的徐脈이다)「지 恢復期의初(病差狀態)肺炎分利後膈지부스기다리스「中毒等에온다。\n脈의虛實은血管內에血液이充實한가안한가를보는것이다。血壓과는無關하다。實脈은充實한것으로血管이擴張하여血液이充滿한것을 말하는것으로熱性病身體運動後에 나타난다。虚脈은充實하지 않는것을말하는것이다。血管이收縮하고血液이充足치못한空虚한감이있는것이다。이脈은心臟衰弱惡液質에 나타난다。\n血壓은心臟搏動力動脈壁의抵抗血量血液의粘稠度に關係한다。最大血壓은血液이動脈에流入될때 일어나고最少血壓은血液毛細血管内로去할때온다。最大血壓과最少血壓間이脈의振幅이다。血壓은立位에는高하고臥位에서는低하고午後에는高하고寒冷에는高하고精神的影響이있으며一過性抗進은急性腎炎惡寒戰慄の時「아도레나링」注射에 오고其他動脈硬化症慢性腎炎萎縮腎腦溢血鉛中毒에 나타나고低血壓은「아리송」氏病大失血各種傳染病(肺炎)지프리리)에온다。動脈壁의硬化를脈의硬度로알아서는안된다。動脈壁의硬化를檢하려면中樞性的의指로서強하게壓迫을加해도末梢性的指下에血管이感觸하는가를檢查하는것이다。平常은壓迫部以下之血液이無한血管은觸知되지 않으나硬化될때는多少蛇行을呈한다。\n以上の西醫學の脈에關한一般的인知識이다。이로써西醫學は大體로脈의調律脈의緊張度脈의大小脈의速度脈의往來頻徐脈의虛實및動脈壁의硬化等은分析하여心臟의健康狀態와病的關係를研究한다는것을 알 수 있다。\n그러면漢醫學에서는이러한事項을떠나서 研究하고있는것인가?그렇지는않다。\n漢醫學에서도上記事項을分析研究하는것\n\n이니 脈의 調律을 胃氣(和緩不感)라고 하여\n胃氣의 有無와 多少를 論하고 脈의 緊張度를\n神(脈貴有神)이라고하여 有神과 無神를 論하\n며 調律이 깨진脈으로는 滴脈 促脈 結脈 代\n脈微脈散脈이있으며、또眞藏脈이니八怪\n脈(或十怪脈)이니하는것이 있고緊張度에\n마르는硬軟의脈으로弦脈牢脈弱脈濡脈이\n있고脈의大小에마르는洪脈(大脈)細脈(小\n脈)이 있고脈의速度에마르는緊脈短脈綴\n脈長脈이 있고往來頹徐에마르는疾脈數脈\n遲數動脈이 있고脈의虛實에마르는滑脈(質\n脈革脈虚脈芠脈이있다。이렇게보면分析\n事項이大同小異한것으로洋方의不整脈은\n漢方의 結脈代脈促脈이고洋方의大脈은漢\n方の洪脈(一名大脈)이고洋方의小脈은漢方\n의 細脈(一名小脈)이고洋方의顛脈은漢方\n의 數脈이고洋方의徐脈은漢方의遅脈이고洋\n方の虚脈은漢方도虚脈이고洋方의實脈은\n漢方도實脈이고洋方의硬脈은漢方の弦勁한\n弦脈이고洋方의軟脈은漢方의濡波弱脈이고\n洋方의速脈은漢方の弦脈緊脈이고洋方의\n遅脈은漢方の緩脈이며洋方の蛇行脈은漢\n方에는 없다。그리고洋方의浮脈沈脈伏脈\n은洋方에는없고漢方에만있는脈이다(以上\n말한 것은 대체로 말한 것으로 그比較的 正\n確性は 앞으로 더研究해보아야 하겠다。\n三 二十八의 體家\n叙上한의浮脈、沈脈、遲脈、數脈、滑脈、滴脈\n虚脈實脈長脈短脈洪脈微脈緊脈緩脈芟\n脈弦脈革脈牢脈濡脈弱脈散脈細脈伏脈\n動脈促脈結脈代脈疾脈의二十八脈은漢方\n脈診의基準이되는脈들의다。\n이二十八脈을部位的으로時間的으로大小\n로形勢的으 로分類하면實際臨床의脈診에\n大端히便利하다。 그分類는대체로部位的으\n로表에浮革濡孔裏에沈牢弱伏時間的으\n頻에數促疾徐以遲結代形勢的으盛以\n滑實弦緊動、衰에滴虛緩散微大小大\n洪(大)長小以細(小)短으로二十八脈을 나눈\n浮革濡孔衣 沈牢弱伏裹\n頻則數促疾徐則遲結代\n滑實弦緊動 濵虛緩散微\n洪長細短形 二十八脈盡\n이 分類를 외워두면 診脈時 脈을 分別할 때\n픽 쉽게 된다。 이것은 아무리 둔재라도 하루\n만 수고하면 充分히 외울 수 있다。\n흔히들脈은浮沈遲數滑滴만알면된다는\n것은二十八脈다所用없다는말은아닐것이\n다。弦脈이나緊脈을모르고어떻게臨床할\n수있을것인가그러니그말은部位的으로\n時間的으 로勢力的으로分析해따져보면모든\n脈을 다 알 수 있다는 말일 것이다。\n(註Ⅱ以上分類에 있어 虛脈과散脈은浮部\n에 入할 수도 있으나나 形勢로 보아 虛에 入하\n였다。\n이것을 외웠으면實地로脈을 많이 질어 보\n야한다。아침께서起動하기前の脈、食\n後의脈、飲酒後의脈、運動後의脈、冷水浴\n後의脈、温水浴後의脈、月經前의脈、月經\n後의脈、發熱時의脈、身寒時의脈、疼痛者\n의脈、濕腫者의脈、冬郎의脈、夏郎의脈、\n春時의脈、秋節의脈、春時의脈、秋節의脈\n이런脈들을보아그脈의變하는것을習得\n해 두는 것이 좋다。\n診脈에際하여 燒骨動脈部의 高骨에 關을\n잡고適當히 三指를 布指하면 된다。그리고\n患者의右手는醫師的左手로患者의左手는\n醫師의右手로診脈하는것이古法은아니로되\n左右를對照해보는 데 가장便利한方法이다。\n三指로 檉骨動脈上을按하는데 먼저部位的\n觀察로始하는것이 좋다。舉按尋하여部位的\n으로浮中沈三部에差가없이觸指되거나또는\n浮部에서만觸指되거나沈部에서만觸指되나\n를 觀察한다。\n萬一橈骨動脈上을按함에 누르면 누를 수\n록勢가弱해지고들면들수록勢가有力해지\n면浮脈이고反對로 누르면 누를수록 勢가有\n力해지고들면들수록勢가弱해지면沈脈이\n고浮部에서繆急하기가鼓革觸하는것같이觸\n指되다가按하면無力하여없어지는것같으면\n革脈이고反對로沈部에만크고弦實하게觸\n指되고舉하면全然觸指되지않는고은牢脈\n이고浮部에서만가늘고 柔弱하게 觸指되다\n가按하면無力해지는것은濡脈이고反對로\n沈部에서만가늘고 柔弱하게 觸指되나 舉하면\n\n全然 觸指되지 않는 것은 弱脈이고 浮部에서는\n觸指되는데 中部에서는 觸指되지 않으며\n沈部에서 다시 觸指되는 것은 孔脈이고 浮部\n中部 沈部에서 觸指되지 않아 脈이 없는 것\n같으나 着骨하도록 重按하면 비로소 觸指되는\n것은 伏脈이다。以外에도 浮部에서 觸指되는\n것은 虛脈 散脈 洪脈이 있으나 이들은 形勢的\n觀察에서 밝히어 본다。\n그 다음에는 時間的으로 따져 보아서 一息에\n六以上이 이르도록 빠르면 數脈이고 빠른 중에\n若干 쉬는 것은 促脈이고 대단히 빨라서 七至\n八至가 되면 疾脈이고 더디어서 一息에 三至\n이면 遲脈이고 더던 중에 잠깐 쉬는 것은 結脈\n이고 오래 쉬는 것은 代脈이다。\n入 學 卒 業\n![image](/image/placeholder)\n- Figure Type: illustration\n- 점선 테두리 안에 굵은 붓글씨 '祝' 한자가 들어간 장식적 글자.\n- 祝\n그 다음에 形勢로 觀察한다。脈이 三指에\n觸할 때 마치 구슬이 연달아 굴러가는 것같이\n滑利하게 觸指되면 滑脈이고 反對로 느리고\n거칠거리고 調律이 三五不調로 드나드는 것같이\n觸指되면 澁脈이고 有力 實强 充滿하게 觸指\n되는 것은 實脈이고 深部에서 굵고 느리게 觸\n指되나 누르면 無力하게 觸指되는 것은 虛動\n이고 새로 맨 활줄을 튀기어 流動을 觸하는 것\n같이 觸指되는 것은 弦脈이고 反對로 느슨해진\n활줄을 뒤기는 것같이 寬緩하게 觸指되는 것은\n緩脈이고 팽팽히 비벼 고은 노끈을 놓아 轉索\n하는 것같이 觸指되는 것은 緊脈이고 浮部에서\n觸指되나 좀 누르면 흩어져 없어지는 것은 散脈\n이다 滑數하되 無頭尾하여 궁구로는\n東洋醫科大學\n것같이 觸指되는 것은 動脈이고 極히 細하고\n軟함으로 模糊하여 있는 것같기도 하고 없는\n것같기도 한 것은 微脈이다。\n그 다음에 大小를 살펴본다。脈이 三指에\n首尾가 端直하게 直上直下하는 것같이 길게\n觸指되는 것은 長脈이고 三指에 首尾가 俱俯\n하여 中間이 突起한 것같이 짧게 觸指되는 것은\n短脈이고 脈이 來盛去衰하며 粗하게 觸指\n되는 것은 洪脈이고 가늘게 綿絲와 같이 軟條\n로 觸指되는 것은 細脈이다。그런데 粗하게 觸\n指되는데도 虛脈과 實脈이 있다。이는 形勢的\n觀察에서 이미 말하였다。(繼續)\n(筆者 || 東洋醫科大學 副教授)",
+  "modern_translation": "한의 맥학을 위한 서문\n윤길영\n서양의학 서적에는 없으니 미신이라고 반대한 고집 센 한의는 없을 것이다. 서로가 상수의 지식을 이해하고 이용하므로 의학 발전에 유익할 것이나. 이런 생각에서 양방의 맥진을 소개하고 한방의 맥상과 비교하여 그 이해를 돕고 한방의 맥학을 논하고자 한다.\n맥박은 심장의 운동 상태와 관계가 있음은 물론이나 심장박동 변화가 심장 자체의 변화로만 좌우되는 것은 아니다. 예를 들면 심장 자체에는 아무 이상이 없어도 임신 2~3개월이 되면 자궁 위치 변화의 영향으로 부정맥이 나타나고, 음식, 과로, 출혈, 정신 충격에 따라서도 심장박동이 변하고 체내 일부 기관의 차질로도 변화가 오고 심지어는 발목이 돌부리에 걸려도 그 영향을 받는다. 그러므로 맥박은 심장 자체의 변화 외에 전체적인 연관성이 있음을 알 수 있으니 심장박동의 변화를 연구함으로써 전체의 관계를 알아낼 수 없을까 하는 생각도 들게 된다.\n한의학에서는 맥진으로 오장육부의 상태를 알아내고 음양, 표리, 한열, 허실을 진단한다고 하며, 양의학에서는 심장 기능의 여하를 정하고 맥형에 따라 약간의 병을 분별하는 데 참고로 한다고 한다. 그러나 심장 기능의 여하는 청진으로 알 수 있으므로 맥진의 의의는 그렇게 대단한 것이 못 된다. 그러나 한의학에서는 맥진이 대단히 중요하다. 이는 청진기가 없어서뿐만 아니라 음양, 표리, 한열, 허실의 정에 꼭 필요하기 때문이다.\n서양의학의 맥진 사항으로 맥의 조율과 긴장도가 가장 중요한데, 조율이 어긋나면 부정맥이 되고 긴장도가 과하면 경맥이 되고 더욱 심하면 강맥 즉 침맥이 되고 불량하면 연맥이 된다. 이 외에도 맥박의 대소에 따라 대맥, 소맥 또는 사맥이 되고, 맥의 왕래에 따라 속맥과 지맥이 되고, 맥의 왕래에 따라 빈(삭)맥과 서(완)맥이 되고, 맥의 허실에 따라 실맥과 허맥이 되고, 동맥벽의 경화에 따라 사행맥이 나타난다.\n부정맥은 맥박의 정연한 간격이 불규칙해진 것을 말하는 것으로 이때는 맥의 대소 기타 형의 변화도 따른다. 많은 심장 질환에 나타나는 것으로 경도적인 것은 신경질, 담배, 커피, 술의 남용, 백질환, 변비로서도 일어난다.\n맥박이 대소에 있어 대맥이라고 하는 것은 동맥의 박동성 동거 즉 동맥파의 고도를 말하는 것이니 혈관 진동의 진폭이 크면 대맥이고 작으면 소맥이 되고 소맥이 심히 세소하면 사맥이라고 한다. 대맥은 발열 시, 신장염, 대동맥 폐쇄 부전이 오고 소맥은 심장 쇠약, 대동맥 판공 협착증이 온다.\n맥의 경연은 긴장도 혹은 장력을 말하는 것으로 혈관 긴장도의 검사에 있어 지하에 응하는 저항의 대소를 말하는 것이다. 이것은 주로 혈압과 심장의 힘과 동맥혈관에 관계하는 것이다. 이를 검사함에는 요골동맥 상의 세 손가락 중 중추적인 것으로 압박을 가하여 얼마의 힘으로 중수지 말지에 박동이 촉지되지 않나 보는 것이다. 경맥은 긴장성적인 강함을 말하는 것으로 심한 것은 강맥이라고 한다. 좌심실 비대, 경화, 신장염, 위축신에서 볼 수 있다. 혈압 상승이 심하면 동맥은 침금(철선)을 촉하는 것 같은 강맥이 된다. 연맥은 연약한 맥으로 긴장 불량을 말하는 것인데 발열 시, 빈혈, 결핵, 심장 쇠약일 때 나타난다.\n맥의 속도는 생리적으로 승각 즉 상각은 급상승하고 항상 직선이며, 강각 즉 하각은 점차 하강한다. 동맥벽의 확장하고 수축하는 속도로 동맥파의 하강각의 급완을 말하는 것이다. 속맥은 맥압 하강이 속하여 손가락에 접하는 시간이 짧고 맥파는 높아 뾰족한 파형을 나타낸다. 이 맥은 대동맥판 폐쇄부전에 나타난다. 기타 경도의 속맥은 각기, 열성병에 나타난다. 지맥의 맥파는 길고 평평하게 된다. 이 맥은 대동맥판 협착에 나타난다.\n맥박의 수는 맥의 왕래의 빈서를 말하는 것이다. 1분간의 맥박 수는 건강인은 60에서 80으로 평균 70이요 여자는 남자보다 약간 많으며 노인은 70~90이다. 초생아는 130에서 140이요 3세에서는 100이요 6세에서는 80이요 또 기질 또는 1일 중의 시각(밤은 적고 낮에는 많으며 오전은 적고 오후는 많음), 신체적 상황에 차이가 있다. 빈삭맥은 심박동 수가 1분간 100 이상 150 내지 200에 달하는 것으로 미주신경의 마비(심동억지신경), 교감신경의 흥분으로 일어난다. 심신 과로, 식이 섭취, 인욕 직후 또는 열성병(1도C 체온 상승하면 10~120 증가, 단 예외 있음), 심장 질환, 심장 쇠약 내지 허탈 시는 맥박이 세소 빈삭한다. 신경성 심계항진, 발작성 심박 빈삭병에는 250에 달하기도 한다. 바세도우씨병에도 나타나고 중독 특히 아도로운 중독(미주신경 마비)에도 나타난다. 완서맥은 1분간 50 이하 40 이하로는 30~20까지 그 맥박이 감소한다. 미주신경 흥분, 교감신경 마비, 심장 신경 작용 자극 전달 장애, 관능성 심장 질환, 임압 항진, 뇌출혈, 뇌농양, 뇌막염, 황달, 중독 작용, 전염병의(체온 상승에 따르지 않고 비교적 서맥이다) 지 회복기의 초(병차 상태), 폐렴 분리 후, 격 지부스기다리스 중독 등에 온다.\n맥의 허실은 혈관 내에 혈액이 충실한가 안한가를 보는 것이다. 혈압과는 무관하다. 실맥은 충실한 것으로 혈관이 확장하여 혈액이 충만한 것을 말하는 것으로 열성병, 신체 운동 후에 나타난다. 허맥은 충실하지 않는 것을 말하는 것이다. 혈관이 수축하고 혈액이 충족되지 못한 공허한 감이 있는 것이다. 이 맥은 심장 쇠약, 악액질에 나타난다.\n혈압은 심장 박동력, 동맥벽의 저항, 혈량, 혈액의 점조도에 관계한다. 최대 혈압은 혈액이 동맥에 유입될 때 일어나고 최소 혈압은 혈액이 모세혈관 내로 갈 때 온다. 최대 혈압과 최소 혈압 간이 맥의 진폭이다. 혈압은 입위에는 높고 와위에서는 낮고 오후에는 높고 한랭에는 높고 정신적 영향이 있으며 일과성 항진은 급성 신장염, 오한 전율 시, 아도레나링 주사에 오고 기타 동맥 경화증, 만성 신장염, 위축신, 뇌일혈, 납 중독에 나타나고 저혈압은 아리송씨병, 대실혈, 각종 전염병(폐렴, 지프리리)에 온다. 동맥벽의 경화를 맥의 경도로 알아서는 안 된다. 동맥벽의 경화를 검사하려면 중추적인 손가락으로 강하게 압박을 가해도 말초적인 지하에 혈관이 촉지되는가를 검사하는 것이다. 평상은 압박부 이하의 혈액이 없는 혈관은 촉지되지 않으나 경화될 때는 다소 사행을 나타낸다.\n이상의 서의학에서 맥에 관한 일반적인 지식이다. 이로써 서의학은 대체로 맥의 조율, 맥의 긴장도, 맥의 대소, 맥의 속도, 맥의 왕래 빈서, 맥의 허실 및 동맥벽의 경화 등은 분석하여 심장의 건강 상태와 병적 관계를 연구한다는 것을 알 수 있다.\n그러면 한의학에서는 이러한 사항을 떠나서 연구하고 있는 것인가? 그렇지는 않다.\n한의학에서도 상기 사항을 분석 연구하는 것이니 맥의 조율을 위기(화해 완만하여 불감)라고 하여 위기의 유무와 다소를 논하고, 맥의 긴장도를 신(맥은 신이 있음이 귀하다)이라고 하여 유신과 무신을 논하며, 조율이 깨진 맥으로는 척맥, 촉맥, 결맥, 대맥, 미맥, 산맥이 있으며, 또 진장맥이니 팔괴맥(혹 십괴맥)이니 하는 것이 있고, 긴장도에 마르는 경연의 맥으로 현맥, 뇌맥, 약맥, 유맥이 있고, 맥의 대소에 마르는 홍맥(대맥), 세맥이 있고, 맥의 속도에 마르는 긴맥, 단맥, 철맥, 장맥이 있고, 왕래 퇴서에 마르는 질맥, 삭맥, 지삭동맥이 있고, 맥의 허실에 마르는 활맥(질맥), 혁맥, 허맥, 빈맥이 있다. 이렇게 보면 분석 사항이 대동소이한 것으로 양방의 부정맥은 한방의 결맥, 대맥, 촉맥이고, 양방의 대맥은 한방의 홍맥(일명 대맥)이고, 양방의 소맥은 한방의 세맥(일명 소맥)이고, 양방의 전맥은 한방의 삭맥이고, 양방의 서맥은 한방의 지맥이고, 양방의 허맥은 한방도 허맥이고, 양방의 실맥은 한방도 실맥이고, 양방의 경맥은 한방의 현경(弦)한 현맥이고, 양방의 연맥은 한방의 유맥, 약맥이고, 양방의 속맥은 한방의 현맥, 긴맥이고, 양방의 지맥은 한방의 완맥이며, 양방의 사행맥은 한방에는 없다. 그리고 양방의 부맥, 침맥, 복맥은 양방에는 없고 한방에만 있는 맥이다. (이상 말한 것은 대체로 말한 것으로 그 비교적 정확성은 앞으로 더 연구해 보아야 하겠다.)\n삼. 이십팔의 체가\n이상에서 말한 부맥, 침맥, 지맥, 삭맥, 활맥, 척맥, 허맥, 실맥, 장맥, 단맥, 홍맥, 미맥, 긴맥, 완맥, 빈맥, 현맥, 혁맥, 뇌맥, 유맥, 약맥, 산맥, 세맥, 복맥, 동맥, 촉맥, 결맥, 대맥, 질맥의 이십팔맥은 한방 맥진의 기준이 되는 맥들이다.\n이 이십팔맥을 부위적으로, 시간적으로, 대소, 형세적으로 분류하면 실제 임상 맥진에 대단히 편리하다. 그 분류는 대체로 부위적으로 표에 부, 혁, 유, 공, 리에 침, 뇌, 약, 복, 시간적으로 빈에 삭, 촉, 질, 서에 지, 결, 대, 형세적으로 성에 활, 실, 현, 긴, 동, 쇠에 척, 허, 완, 산, 미, 대소에 대, 홍(대), 장, 소에 세(소), 단으로 이십팔맥을 나눈 것이다.\n부 혁 유 공 리 침 뇌 약 복\n빈 즉 삭 촉 질 서 즉 지 결 대\n활 실 현 긴 동 쇠 척 허 완 산 미\n홍 장 세 단 형 이십팔맥 진\n이 분류를 외워 두면 진맥 시 맥을 분별할 때 훨씬 쉽게 된다. 이것은 아무리 둔재라도 하루만 수고하면 충분히 외울 수 있다.\n흔히들 맥은 부, 침, 지, 삭, 활, 척만 알면 된다는 것은 이십팔맥이 소용없다는 말은 아닐 것이다. 현맥이나 긴맥을 모르고 어떻게 임상할 수 있을 것인가. 그러니 그 말은 부위적으로, 시간적으로, 형세적으로 분석해 따져 보면 모든 맥을 다 알 수 있다는 말일 것이다.\n(주: 이상 분류에 있어 허맥과 산맥은 부부에 입할 수도 있으나 형세로 보아 허에 입하였다.)\n이것을 외웠으면 실지로 맥을 많이 짚어 보아야 한다. 아침에서 기상하기 전의 맥, 식후의 맥, 음주 후의 맥, 운동 후의 맥, 냉수욕 후의 맥, 온수욕 후의 맥, 월경 전의 맥, 월경 후의 맥, 발열 시의 맥, 신한 시의 맥, 동통자의 맥, 습종자의 맥, 동절의 맥, 하절의 맥, 춘시의 맥, 추절의 맥, 춘시의 맥, 추절의 맥 이런 맥들을 보아 그 맥의 변하는 것을 습득해 두는 것이 좋다.\n진맥에 즈음하여 요골동맥부의 고골에 관을 잡고 적당히 세 손가락을 포지하면 된다. 그리고 환자의 우수는 의사의 좌수로, 환자의 좌수는 의사의 우수로 진맥하는 것이 고법은 아니로되 좌우를 대조해 보는 데 가장 편리한 방법이다.\n세 손가락으로 요골동맥 상을 안하는데 먼저 부위적 관찰로 시작하는 것이 좋다. 거안심하여 부위적으로 부, 중, 침 삼부에 차가 없이 촉지되거나 또는 부부에서만 촉지되거나 침부에서만 촉지되나를 관찰한다.\n만일 요골동맥 상을 함에 누르면 누를수록 세가 약해지고 들면 들수록 세가 유력해지면 부맥이고, 반대로 누르면 누를수록 세가 유력해지고 들면 들수록 세가 약해지면 침맥이고, 부부에서 급하기가 고혁 촉하는 것 같이 촉지되다가 안하면 무력하여 없어지는 것 같으면 혁맥이고, 반대로 침부에만 크고 현실하게 촉지되고 거하면 전혀 촉지되지 않는 것은 뇌맥이고, 부부에서만 가늘고 유약하게 촉지되다가 안하면 무력해지는 것은 유맥이고, 반대로 침부에만 가늘고 유약하게 촉지되나 거하면 전혀 촉지되지 않는 것은 약맥이고, 부부에서는 촉지되는데 중부에서는 촉지되지 않으며 침부에서 다시 촉지되는 것은 공맥이고, 부부, 중부, 침부에서 촉지되지 않아 맥이 없는 것 같으나 착골하도록 중안하면 비로소 촉지되는 것은 복맥이다. 이외에도 부부에서 촉지되는 것은 허맥, 산맥, 홍맥이 있으나 이들은 형세적 관찰에서 밝히어 본다.\n그 다음에는 시간적으로 따져 보아서 일식에 육 이상이 이르도록 빠르면 삭맥이고, 빠른 중에 약간 쉬는 것은 촉맥이고, 대단히 빨라서 칠지, 팔지가 되면 질맥이고, 더디어서 일식에 삼지이면 지맥이고, 더던 중에 잠깐 쉬는 것은 결맥이고, 오래 쉬는 것은 대맥이다.\n그 다음에 형세로 관찰한다. 맥이 세 손가락에 촉할 때 마치 구슬이 연달아 굴러가는 것 같이 활리하게 촉지되면 활맥이고, 반대로 느리고 거칠거리고 조율이 삼오불조로 드나드는 것 같이 촉지되면 척맥이고, 유력, 실강, 충만하게 촉지되는 것은 실맥이고, 심부에서 굵고 느리게 촉지되나 누르면 무력하게 촉지되는 것은 허동이고, 새로 맨 활줄을 튀기어 유동을 촉하는 것 같이 촉지되는 것은 현맥이고, 반대로 느슨해진 활줄을 뒤기는 것 같이 관완하게 촉지되는 것은 완맥이고, 팽팽히 비벼 고은 노끈을 놓아 전색하는 것 같이 촉지되는 것은 긴맥이고, 부부에서 촉지되나 좀 누르면 흩어져 없어지는 것은 산맥이다. 활삭하되 무두미하여 궁구로는 것 같이 촉지되는 것은 동맥이고, 극히 세하고 연함으로 모호하여 있는 것 같기도 하고 없는 것 같기도 한 것은 미맥이다.\n그 다음에 대소를 살펴본다. 맥이 세 손가락에 수미가 단직하게 직상직하하는 것 같이 길게 촉지되는 것은 장맥이고, 세 손가락에 수미가 구부하여 중간이 돌기한 것 같이 짧게 촉지되는 것은 단맥이고, 맥이 내성거쇠하며 조하게 촉지되는 것은 홍맥이고, 가늘게 면사와 같이 연조로 촉지되는 것은 세맥이다. 그런데 조하게 촉지되는데도 허맥과 실맥이 있다. 이는 형세적 관찰에서 이미 말하였다. (계속)\n(필자: 동양의학과대학 부교수)"
+ },
+ "summary": "이 글은 1965년 윤길영이 발표한 '임상을 위한 맥학(1)'으로, 한의학과 서양의학의 맥진 개념을 비교하며 한방 맥학의 기초를 설명한다. 저자는 맥박이 심장 자체의 변화뿐 아니라 전신적 요인과 연관되어 있음을 강조하며, 서양의학의 맥진 항목(조율, 긴장도, 대소, 속도, 빈서, 허실, 동맥경화 등)을 한의학에서도 분석 연구한다고 밝힌다. 양방과 한방의 맥상을 대조하여 부정맥-결맥·대맥·촉맥, 대맥-홍맥, 소맥-세맥, 경맥-현맥, 연맥-유맥·약맥 등으로 대응시키고, 양방에는 없는 부·침·복맥이 한방에 있음을 지적한다. 이어 한방 맥진의 기준이 되는 28맥(부·침·지·삭·활·척·허·실·장·단·홍·미·긴·완·빈·현·혁·뇌·유·약·산·세·복·동·촉·결·대·질)을 부위·시간·형세별로 분류하여 외우기 쉽게 정리하고, 실제 임상에서 다양한 상황(기상 전, 식후, 운동 후, 월경 전후, 발열, 한증 등)의 맥을 많이 짚어 변화를 습득할 것을 권한다. 진맥 시 요골동맥 부위에서 세 손가락으로 부위적·시간적·형세적 관찰을 차례로 하는 방법과 좌우 대조 진맥의 편리함을 소개하며, 28맥의 세부 촉감 특징을 구체적으로 설명한다.",
+ "scripts": {
+  "podcast_title": "1965년 한의학회지 구논문 소개",
+  "narration": "1965년 윤길영 선생이 쓴 임상을 위한 맥학 첫 번째 시간입니다. 이 글은 한의학과 서양의학의 맥진 개념을 나란히 놓고, 한방 맥학의 기초를 차분히 풀어냅니다. 저자는 맥박이 심장 자체의 변화만으로 결정되는 것이 아니라고 말합니다. 서양의학에서는 맥의 조율과 긴장도를 가장 중요하게 봅니다. 한의학도 이런 분석을 떠나 있지 않습니다. 양방의 부정맥은 한방의 결맥, 대맥, 촉맥에 가깝고, 대맥은 홍맥, 소맥은 세맥, 경맥은 현맥, 연맥은 유맥과 약맥에 대응합니다. 이 맥들을 부위별, 시간별, 형세별로 나누어 외우면 진맥이 훨씬 쉬워집니다. 기상 전, 식후, 음주 후, 운동 후, 냉수욕과 온수욕 후, 월경 전후, 발열과 한증, 동통과 습종, 사계절의 맥까지 변화를 익히는 것이 좋습니다. 먼저 부위적 관찰로 부, 중, 침 삼부의 차이를 살피고, 그다음 시간적으로 빠르기와 쉼을 보며, 마지막으로 형세와 대소를 살핍니다. 유맥과 약맥은 가늘고 약하게 닿다가 손을 떼면 무력해집니다. 형세로는 구슬이 굴러가듯 매끄럽게 닿으면 활맥, 느리고 거칠며 조율이 들쭉날쭉하면 척맥, 힘 있고 실하게 차오르면 실맥, 깊은 곳에서 굵고 느리다가 누르면 무력하면 허맥입니다. 대소는 길게 곧게 오르면 장맥, 짧게 중간이 도드라지면 단맥, 거칠고 빠르게 오면 홍맥, 면실처럼 가늘고 연하면 세맥입니다. 결국 부위, 시간, 형세로 나누어 모든 맥을 이해하자는 것이 이 글의 중심입니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1965년 윤길영 선생이 쓴 임상을 위한 맥학 첫 번째 시간을 함께 들어보겠습니다. 이 글은 한의학과 서양의학의 맥진을 나란히 놓고 한방 맥학의 기초를 풀어냅니다. 전문가 선생님, 먼저 이 글의 출발점이 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 저자는 맥박이 심장 자체의 변화만으로 결정되는 것이 아니라고 말합니다. 심장에는 이상이 없어도 임신 초기 자궁 위치 변화처럼 몸 전체 영향으로 맥이 달라질 수 있고, 음식이나 과로, 출혈, 정신 충격, 심지어 발목이 돌부리에 걸리는 일까지 심장박동에 영향을 준다고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "한의학도 이런 분석을 떠나 있지 않다고 했는데, 구체적으로 어떻게 대응하는지 궁금합니다. 양방과 한방의 맥상이 비슷하게 맞닿는 부분이 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 글에서도 분석 사항이 대체로 비슷하다고 말합니다. 양방의 부정맥은 한방의 결맥, 대맥, 촉맥에 가깝고, 대맥은 한방의 홍맥, 소맥은 세맥, 경맥은 현맥, 연맥은 유맥과 약맥에 대응합니다. 반대로 부맥, 침맥, 복맥은 양방에는 없고 한방에만 있는 맥이라고 짚습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 한방에서 기준으로 삼는 이십팔맥은 어떻게 정리하면 좋을까요? 외우기 어렵다는 말도 있는데, 이 글은 어떤 길을 제시하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 글은 이십팔맥을 부위별, 시간별, 형세별로 나누어 외우면 진맥이 훨씬 쉬워진다고 말합니다. 부위로는 부, 혁, 유, 공, 리와 침, 뇌, 약, 복이 있고, 시간으로는 빈, 삭, 촉, 질과 서, 지, 결, 대가 있으며, 형세로는 활, 실, 현, 긴, 동, 쇠와 척, 허, 완, 산, 미로 나눕니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "부위적 관찰에서 부맥과 침맥은 어떻게 구별하나요? 손에 닿는 느낌의 차이가 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "부맥은 누를수록 세가 약해지고 들수록 세가 유력해집니다. 반대로 침맥은 누를수록 세가 유력해지고 들수록 약해집니다. 혁맥은 부부에서 강하게 닿다가 손을 떼면 무력해져 사라지고, 뇌맥은 침부에서만 굵고 실하게 느껴지다가 손을 떼면 전혀 닿지 않습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "시간적으로 보는 맥도 여러 가지가 있죠. 빠른 맥과 느린 맥, 그리고 중간에 쉬는 맥은 어떻게 구분하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "한 호흡에 여섯 번 이상이면 삭맥, 빠른 중에 잠깐 쉬면 촉맥, 매우 빨라 칠지, 팔지가 되면 질맥입니다. 느려서 한 호흡에 세 번이면 지맥, 느린 중에 잠깐 쉬면 결맥, 오래 쉬면 대맥입니다. 이렇게 쉼과 빠르기까지 함께 보아야 맥의 성격을 더 잘 알 수 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "부위, 시간, 형세로 나누어 모든 맥을 이해하자는 말이 참 인상적입니다. 오늘 함께 본 임상을 위한 맥학 첫 번째 시간, 여기서 마무리하겠습니다. 전문가 선생님 고맙습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1965년 윤길영 선생이 쓴 임상을 위한 맥학 첫 번째 시간을 함께 들어보겠습니다. 이 글은 한의학과 서양의학의 맥진을 나란히 놓고 한방 맥학의 기초를 풀어냅니다. 전문가 선생님, 먼저 이 글의 출발점이 궁금합니다.\n\n전문가: 네, 저자는 맥박이 심장 자체의 변화만으로 결정되는 것이 아니라고 말합니다. 심장에는 이상이 없어도 임신 초기 자궁 위치 변화처럼 몸 전체 영향으로 맥이 달라질 수 있고, 음식이나 과로, 출혈, 정신 충격, 심지어 발목이 돌부리에 걸리는 일까지 심장박동에 영향을 준다고 설명합니다.\n\n진행자: 한의학도 이런 분석을 떠나 있지 않다고 했는데, 구체적으로 어떻게 대응하는지 궁금합니다. 양방과 한방의 맥상이 비슷하게 맞닿는 부분이 있나요?\n\n전문가: 네, 글에서도 분석 사항이 대체로 비슷하다고 말합니다. 양방의 부정맥은 한방의 결맥, 대맥, 촉맥에 가깝고, 대맥은 한방의 홍맥, 소맥은 세맥, 경맥은 현맥, 연맥은 유맥과 약맥에 대응합니다. 반대로 부맥, 침맥, 복맥은 양방에는 없고 한방에만 있는 맥이라고 짚습니다.\n\n진행자: 그렇다면 한방에서 기준으로 삼는 이십팔맥은 어떻게 정리하면 좋을까요? 외우기 어렵다는 말도 있는데, 이 글은 어떤 길을 제시하나요?\n\n전문가: 이 글은 이십팔맥을 부위별, 시간별, 형세별로 나누어 외우면 진맥이 훨씬 쉬워진다고 말합니다. 부위로는 부, 혁, 유, 공, 리와 침, 뇌, 약, 복이 있고, 시간으로는 빈, 삭, 촉, 질과 서, 지, 결, 대가 있으며, 형세로는 활, 실, 현, 긴, 동, 쇠와 척, 허, 완, 산, 미로 나눕니다.\n\n진행자: 부위적 관찰에서 부맥과 침맥은 어떻게 구별하나요? 손에 닿는 느낌의 차이가 궁금합니다.\n\n전문가: 부맥은 누를수록 세가 약해지고 들수록 세가 유력해집니다. 반대로 침맥은 누를수록 세가 유력해지고 들수록 약해집니다. 혁맥은 부부에서 강하게 닿다가 손을 떼면 무력해져 사라지고, 뇌맥은 침부에서만 굵고 실하게 느껴지다가 손을 떼면 전혀 닿지 않습니다.\n\n진행자: 시간적으로 보는 맥도 여러 가지가 있죠. 빠른 맥과 느린 맥, 그리고 중간에 쉬는 맥은 어떻게 구분하나요?\n\n전문가: 한 호흡에 여섯 번 이상이면 삭맥, 빠른 중에 잠깐 쉬면 촉맥, 매우 빨라 칠지, 팔지가 되면 질맥입니다. 느려서 한 호흡에 세 번이면 지맥, 느린 중에 잠깐 쉬면 결맥, 오래 쉬면 대맥입니다. 이렇게 쉼과 빠르기까지 함께 보아야 맥의 성격을 더 잘 알 수 있습니다.\n\n진행자: 부위, 시간, 형세로 나누어 모든 맥을 이해하자는 말이 참 인상적입니다. 오늘 함께 본 임상을 위한 맥학 첫 번째 시간, 여기서 마무리하겠습니다. 전문가 선생님 고맙습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_2_276_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 109.56,
+   "bytes": 657597,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_2_276_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 11,
+   "gap_sec": 0.35,
+   "duration_sec": 212.81,
+   "bytes": 1277085,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "서로가相수의知識を理解하고利用하므로",
+   "corrected": "서로가 相數의 知識을 理解하고 利用하므로",
+   "reason": "일본식 한자 '數'의 가나 혼용 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "서醫學發展에有益할것이나。",
+   "corrected": "서 醫學 發展에 有益할 것이나。",
+   "reason": "띄어쓰기 및 '것'의 오타 교정"
+  },
+  {
+   "ocr": "洋方의脈診을紹介하고漢方의脈象과比較",
+   "corrected": "洋方의 脈診을 紹介하고 漢方의 脈象과 比較",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "하여 그理解를돌구고漢方의脈學을論究하",
+   "corrected": "하여 그 理解를 돋구고 漢方의 脈學을 論究하",
+   "reason": "띄어쓰기 및 '돌구고'→'돋구고' 교정"
+  },
+  {
+   "ocr": "해 보면相互通하게되고보라나는認識에",
+   "corrected": "해 보면 相互通하게 되고 보라나는 認識에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "心臟搏動으로 해서流出하는血液이彈力性",
+   "corrected": "心臟搏動으로 해서 流出하는 血液이 彈力性",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "의動脈壁에波動을 일으키어表在性末梢動脈",
+   "corrected": "의 動脈壁에 波動을 일으키어 表在性 末梢動脈",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "에傳達된 것을觸診하는 것이脈診이라고",
+   "corrected": "에 傳達된 것을 觸診하는 것이 脈診이라고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "하였다고 하여漢醫書에 그런記事가 없고西",
+   "corrected": "하였다고 하여 漢醫書에 그런 記事가 없고 西",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "醫書에 있는記事니漢醫學이 아니라고反對",
+   "corrected": "醫書에 있는 記事니 漢醫學이 아니라고 反對",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "할程度로頑固한漢醫도 없으려니와橈骨動",
+   "corrected": "할 程度로 頑固한 漢醫도 없으려니와 橈骨動",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "脈에서三指로觸診하는데三指에應하는脈",
+   "corrected": "脈에서 三指로 觸診하는데 三指에 應하는 脈",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "搏의觸感이 다른수가있다。이는末梢動脈",
+   "corrected": "搏의 觸感이 다른 수가 있다。 이는 末梢動脈",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "에 채서鬱血이 되어도 그影響을 받는다。그",
+   "corrected": "에 채서 鬱血이 되어도 그 影響을 받는다。 그러",
+   "reason": "띄어쓰기 및 '그'→'그러' 교정(문맥상 연결)"
+  },
+  {
+   "ocr": "러므로脈搏은心臟目體의變化外에全體的則",
+   "corrected": "러므로 脈搏은 心臟目體의 變化 外에 全體的 則",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "聯性이 있음을 알 수 있으니心臟搏動의變化",
+   "corrected": "聯性이 있음을 알 수 있으니 心臟搏動의 變化",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "를硏究함으로서全體의關係를 알아낸 수 없을",
+   "corrected": "를 硏究함으로서 全體의 關係를 알아낸 수 없을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "가 하는 생각도 들게 된다。",
+   "corrected": "가 하는 생각도 들게 된다。",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "漢醫學에서는脈診으로五臟六腑의狀態를",
+   "corrected": "漢醫學에서는 脈診으로 五臟六腑의 狀態를",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "알어내고陰陽、表裏、寒熱、虛實을診斷한다",
+   "corrected": "알어내고 陰陽、表裏、寒熱、虛實을 診斷한다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "고하며洋醫學에서는心臓機能의如何를診",
+   "corrected": "고 하며 洋醫學에서는 心臓 機能의 如何를 診",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "定하고脈形에 따라若干의病을分別하는데",
+   "corrected": "定하고 脈形에 따라 若干의 病을 分別하는데",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "參考로한다고 한다。그러나心脈機能의如何",
+   "corrected": "參考로 한다고 한다。 그러나 心脈 機能의 如何",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "는聽診으로 알 수 있으므로脈診의意義는",
+   "corrected": "는 聽診으로 알 수 있으므로 脈診의 意義는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그렇지 대단한 것이 못된다。그러나漢醫學에",
+   "corrected": "그렇지 대단한 것이 못된다。 그러나 漢醫學에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "서는脈診이 대단히重要하다。이는聽診器가",
+   "corrected": "서는 脈診이 대단히 重要하다。 이는 聽診器가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "없어서 뿐만 아니라陰陽、表裏、寒熱、虛實",
+   "corrected": "없어서 뿐만 아니라 陰陽、表裏、寒熱、虛實",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "의診定에 꼭必要하기 때문이다。",
+   "corrected": "의 診定에 꼭 必要하기 때문이다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "西醫學의脈診의事項으로脈의調律과緊",
+   "corrected": "西醫學의 脈診의 事項으로 脈의 調律과 緊",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "張度가 가장重要한데調律이 어긋나면不整",
+   "corrected": "張度가 가장 重要한데 調律이 어긋나면 不整",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "脈이 되고緊張度가過하면硬脈이되고더욱",
+   "corrected": "脈이 되고 緊張度가 過하면 硬脈이 되고 더욱",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "其하면剛脈即針金脈이되고不良하면軟脈",
+   "corrected": "其하면 剛脈 即 針金脈이 되고 不良하면 軟脈",
+   "reason": "띄어쓰기 및 '即' 표기 교정"
+  },
+  {
+   "ocr": "이 된다。이 외에도脈搏의大小에따라大脈",
+   "corrected": "이 된다。 이 외에도 脈搏의 大小에 따라 大脈",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "小脈 또는絲狀脈이되고脈의往來에 따라",
+   "corrected": "小脈 또는 絲狀脈이 되고 脈의 往來에 따라",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "速脈과遅脈이되고脈の往來에 따라頻(數)",
+   "corrected": "速脈과 遅脈이 되고 脈の 往來에 따라 頻(數)",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "脈과徐(緩)脈이되고脈의虛實에따라實脈",
+   "corrected": "脈과 徐(緩)脈이 되고 脈의 虛實에 따라 實脈",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "과虚脈이되고動脈壁의硬化에따라蛇行脈",
+   "corrected": "과 虚脈이 되고 動脈壁의 硬化에 따라 蛇行脈",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이나타난다。",
+   "corrected": "이 나타난다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不整脈은脈搏의整然한間隔이不規則해진",
+   "corrected": "不整脈은 脈搏의 整然한 間隔이 不規則해진",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "것을 말하는것으로이때는脈의大小其他形",
+   "corrected": "것을 말하는 것으로 이때는 脈의 大小 其他 形",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "의變化도 따른다。많은心臟疾患에 나타나는",
+   "corrected": "의 變化도 따른다。 많은 心臟 疾患에 나타나는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "것으로輕度的 것은神經質、煙草、珈琲、酒",
+   "corrected": "것으로 輕度的인 것은 神經質、煙草、珈琲、酒",
+   "reason": "'的'→'的인' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "術의濫用、百疾患、便秘로서도起한다。",
+   "corrected": "術의 濫用、百疾患、便秘로서도 起한다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "脈搏이大小에 있어大脈이라고 하는 것은",
+   "corrected": "脈搏이 大小에 있어 大脈이라고 하는 것은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "動脈의搏動性同舉即動脈波의高度를말하",
+   "corrected": "動脈의 搏動性 同舉 即 動脈波의 高度를 말하는",
+   "reason": "띄어쓰기 및 '말하'→'말하는' 교정"
+  },
+  {
+   "ocr": " 것이니血管振動이振幅이大하면大脈이고",
+   "corrected": " 것이니 血管 振動이 振幅이 大하면 大脈이고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "小하면小脈이되고小脈이甚히細小하면絲",
+   "corrected": "小하면小脈이되고小脈이甚히細小하면絲脈이라고한다。大脈은發熱時腎臓炎大動脈閉鎖不全이 오고小脈은心臟衰弱大動脈瓣孔狹窄症이온다。",
+   "reason": "줄바꿈으로 끊긴 문장을 이어 붙임"
+  },
+  {
+   "ocr": "血管緊張度の檢査에 있어指下에應하",
+   "corrected": "血管緊張度の檢査에 있어指下에應하는抵抗의大小를 말하는것이다。",
+   "reason": "뒤에 이어지는 '抵抗의大小를 말하는것이다'가 누락된 것으로 보아 이어 붙임"
+  },
+  {
+   "ocr": "이것은主로血壓과心臟의힘과動脈血管에關係하는",
+   "corrected": "이것은主로血壓과心臟의힘과動脈血管에關係하는 것이다。",
+   "reason": "띄어쓰기 및 종결어미 보완"
+  },
+  {
+   "ocr": "이를檢查함에는禱骨動脈上의三指中中樞性的인 것으로壓迫을加하여幾許의力으로中手指末指에搏動이感觸하지않나를보는 것이다。",
+   "corrected": "이를檢查함에는禱骨動脈上의三指中中樞性的인 것으로壓迫을加하여幾許의力으로中手指末指에搏動이感觸하지않나를보는 것이다。",
+   "reason": "문맥상 '禱骨動脈'은 '橈骨動脈'의 오기로 의심되나 원문 표기를 유지하고 review_candidates에 기록"
+  },
+  {
+   "ocr": "硬脈은緊張性的인強함을 말하는것으로甚한 것은剛脈이라고한다。左心室肥大硬化腎炎萎縮腎에서불수있다。",
+   "corrected": "硬脈은緊張性的인強함을 말하는것으로甚한 것은剛脈이라고한다。左心室肥大硬化腎炎萎縮腎에서볼수있다。",
+   "reason": "'불수있다'는 '볼수있다'의 오기로 교정"
+  },
+  {
+   "ocr": "血壓上昇이甚하면動脈은針金(鉄線)을觸하는것같은剛脈이된다。",
+   "corrected": "血壓上昇이甚하면動脈은針金(鉄線)을觸하는것같은剛脈이된다。",
+   "reason": "'血壓上升'을 '血壓上昇'으로 교정"
+  },
+  {
+   "ocr": "軟脈은軟弱한脈으로緊張不良을 말하는 것인데發熱時貧血結核心臟衰弱일 때 나타난다。",
+   "corrected": "軟脈은軟弱한脈으로緊張不良을 말하는 것인데發熱時貧血結核心臟衰弱일 때 나타난다。",
+   "reason": "'結核心臟'은 '結核臟' 또는 '結核臟'의 오기로 의심되나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "脈의速度는生理的으로昇脚即上脚是急上昇하고恒常直線이며降脚即下脚是漸次下降한다。",
+   "corrected": "脈의速度는生理的으로昇脚即上脚是急上昇하고恒常直線이며降脚即下脚是漸次下降한다。",
+   "reason": "'是'를 '是'로 통일(판독 유지), 문맥상 '昇脚/降脚' 표현 유지"
+  },
+  {
+   "ocr": "動脈壁之擴張하고收縮하는速度로動脈波의下降脚의急緩을 말하는 것이다。",
+   "corrected": "動脈壁之擴張하고收縮하는速度로動脈波의下降脚의急緩을 말하는 것이다。",
+   "reason": "'之'는 '의'의 의미로 쓰인 것으로 보이나 원문 유지"
+  },
+  {
+   "ocr": "速脈은脈壓下降이速하여指에驕하는時間이短하고脈波는高하여尖한波形을 나타낸다。",
+   "corrected": "速脈은脈壓下降이速하여指에驕하는時間이短하고脈波는高하여尖한波形을 나타낸다。",
+   "reason": "'驕'는 '觸' 또는 '到'의 오기로 의심되나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "其他 輕度の 速脈은 脚氣 熱性病에 나타난다。",
+   "corrected": "其他 輕度の 速脈은 脚氣 熱性病에 나타난다。",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "遅脈의 脈波는 長하고 평어지름하게 된다。",
+   "corrected": "遅脈의 脈波는 長하고 평어지름하게 된다。",
+   "reason": "'평어지름하게'는 '평평하게/납작하게'의 오기로 의심되나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "脈搏의數는脈의往來의頻徐를말하는것이다。",
+   "corrected": "脈搏의數는脈의往來의頻徐를말하는것이다。",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一分間的脈搏數는健康人是六〇에서八〇으로平均七〇이요女子는男子보다若干 많으며老人은七〇一九〇이다。",
+   "corrected": "一分間的脈搏數는健康人是六〇에서八〇으로平均七〇이요女子는男子보다若干 많으며老人은七〇一九〇이다。",
+   "reason": "'七〇一九〇'은 '七〇乃至九〇'의 오기로 의심되나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "初生見는一三〇에서一四〇이요三歳에서는一〇〇이요六歲에서는八〇이요또氣質또는一日中의時刻(夜小書多午前小午後多)身體的狀況에差가 있다。",
+   "corrected": "初生見는一三〇에서一四〇이요三歳에서는一〇〇이요六歲에서는八〇이요또氣質또는一日中의時刻(夜小書多午前小午後多)身體的狀況에差가 있다。",
+   "reason": "'初生見'는 '初生兒/嬰兒'의 오기로 의심되나 원문 유지, review_candidates에 기록. '夜小書多'는 '夜少晝多'의 오기로 의심"
+  },
+  {
+   "ocr": "頻數脈은心搏動數가一分間에一○○以上一五○乃至二○○예達하는것으로迷走神經の麻痺(心動抑止神經)、交感神經の興奮으로起한다。",
+   "corrected": "頻數脈은心搏動數가一分間에一○○以上一五○乃至二○○에達하는것으로迷走神經の麻痺(心動抑止神經)、交感神經の興奮으로起한다。",
+   "reason": "'二○○예'는 '二○○에'의 오기로 교정"
+  },
+  {
+   "ocr": "身心過勞食餌攝取人浴直後 또는 熱性病(一度C體溫上昇하군一〇一二〇增加但例外有함)心臟疾患心臟衰弱乃至虛脫時は脈搏し細小頻數한다神経性心悸亢進發作性心搏頻數病에는二五〇예達하기도한다。",
+   "corrected": "身心過勞食餌攝取人浴直後 또는 熱性病(一度C體溫上昇하군一〇一二〇增加但例外有함)心臟疾患心臟衰弱乃至虛脫時は脈搏し細小頻數한다神経性心悸亢進發作性心搏頻數病에는二五〇에達하기도한다。",
+   "reason": "'二五〇예'는 '二五〇에'의 오기로 교정. '一度C'는 '一度C(℃)'의 오기로 의심, review_candidates에 기록"
+  },
+  {
+   "ocr": "「바세도우」氏病에도 나타나고中毒특히「아도로운」中毒(迷走神經痲痺)에도나타난다。",
+   "corrected": "「바세도우」氏病에도 나타나고中毒특히「아도로운」中毒(迷走神經痲痺)에도나타난다。",
+   "reason": "'아도로운'은 '아드레날린'의 오기로 의심되나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "緩徐脈은一分間에五〇以下四〇매로는三〇一二〇까지그脈搏이減少한다。",
+   "corrected": "緩徐脈은一分間에五〇以下四〇매로는三〇一二〇까지그脈搏이減少한다。",
+   "reason": "'四〇매로는'은 '四〇以下로는'의 오기로 의심되나 원문 유지, review_candidates에 기록. '三〇一二〇'은 '三〇乃至二〇'의 오기로 의심"
+  },
+  {
+   "ocr": "迷走神經興奮交感神經痠痺로起하고心臟神經作用刺戟傳達障碍官能性心臟疾患臨壓亢進腦出血腦膿瘍腦膜炎黃疸汁中毒作用傳染病的(體溫上昇에따르지않고比較的徐脈이다)「지 恢復期의初(病差狀態)肺炎分利後膈지부스기다리스「中毒等에온다。",
+   "corrected": "迷走神經興奮交感神經痠痺로起하고心臟神經作用刺戟傳達障碍官能性心臟疾患臨壓亢進腦出血腦膿瘍腦膜炎黃疸汁中毒作用傳染病的(體溫上昇에따르지않고比較的徐脈이다)「지 恢復期의初(病差狀態)肺炎分利後膈지부스기다리스「中毒等에온다。",
+   "reason": "'臨壓亢進'은 '高壓亢進/高血壓'의 오기로 의심, '分利後'는 '分利後/回復後'의 오기로 의심, '지부스기다리스'는 '디기탈리스'의 오기로 의심되나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "脈의虛實은血管內에血液이充實한가안 한가를보는것이다。",
+   "corrected": "脈의虛實은血管內에血液이充實한가안한가를보는것이다。",
+   "reason": "'안 한가를'을 '안한가를'로 붙여 교정"
+  },
+  {
+   "ocr": "實脈은充實한것으로血管이擴張하여血液이 充滿한것을 말하는것으로熱性病身體運動後에 나타난다。",
+   "corrected": "實脈은充實한것으로血管이擴張하여血液이充滿한것을 말하는것으로熱性病身體運動後에 나타난다。",
+   "reason": "'血液이 充滿한'의 불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "血壓은心臟搏動力動脈壁의抵抗血量血液의粘稠度に關係한다。",
+   "corrected": "血壓은心臟搏動力動脈壁의抵抗血量血液의粘稠度に關係한다。",
+   "reason": "'搏動力動脈壁'은 '搏動力·動脈壁'의 의미로 보이나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "最大血壓은血液이動脈에流入될때 일어나고最少血壓은血液毛細血管内로去할때온다。",
+   "corrected": "最大血壓은血液이動脈에流入될때 일어나고最少血壓은血液毛細血管内로去할때온다。",
+   "reason": "문맥상 자연스러운 표기로 유지"
+  },
+  {
+   "ocr": "低血壓은「아리송」氏病大失血各種傳染病(肺炎)지프리리)에온다。",
+   "corrected": "低血壓은「아리송」氏病大失血各種傳染病(肺炎)지프리리)에온다。",
+   "reason": "'아리송'은 '아디슨(Addison)'의 오기로 의심, '지프리리'는 '지프테리/디프테리아'의 오기로 의심되나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "動脈壁의硬化를脈의硬度로알아서는안된다。",
+   "corrected": "動脈壁의硬化를脈의硬度로알아서는안된다。",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "動脈壁의硬化를檢하려면中樞性的의指로서強하게壓迫을加해도末梢性的指下에血管이感觸하는가를檢查하는것이다。",
+   "corrected": "動脈壁의硬化를檢하려면中樞性的의指로서強하게壓迫을加해도末梢性的指下에血管이感觸하는가를檢查하는것이다。",
+   "reason": "'中樞性的의指'는 '中樞性的指'의 오기로 의심되나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "平常은壓迫部以下之血液이無한血管은觸知되지 않으나硬化될때는多少蛇行을呈한다。",
+   "corrected": "平常은壓迫部以下之血液이無한血管은觸知되지 않으나硬化될때는多少蛇行을呈한다。",
+   "reason": "문맥상 자연스러운 표기로 유지"
+  },
+  {
+   "ocr": "以上の西醫學の脈에關한一般的인知識이다。",
+   "corrected": "以上の西醫學の脈에關한一般的인知識이다。",
+   "reason": "'西醫學の脈'은 '西醫學의 脈'의 혼용으로 보이나 원문 유지"
+  },
+  {
+   "ocr": "이로써西醫學は大體로脈의調律脈의緊張度脈의大小脈의速度脈의往來頻徐脈의虛實및動脈壁의硬化等은分析하여心臟의健康狀態와病的關係를研究한다는것을 알 수 있다。",
+   "corrected": "이로써西醫學は大體로脈의調律脈의緊張度脈의大小脈의速度脈의往來頻徐脈의虛實및動脈壁의硬化等은分析하여心臟의健康狀態와病的關係를研究한다는것을 알 수 있다。",
+   "reason": "'大體로'는 '大體로/大體로'의 혼용으로 보이나 원문 유지"
+  },
+  {
+   "ocr": "그러면漢醫學에서는이러한事項을떠나서 研究하고있는것인가?그렇지는않다。",
+   "corrected": "그러면漢醫學에서는이러한事項을떠나서 研究하고있는것인가?그렇지는않다。",
+   "reason": "문맥상 자연스러운 표기로 유지"
+  },
+  {
+   "ocr": "漢醫學에서도上記事項을分析研究하는것",
+   "corrected": "漢醫學에서도上記事項을分析研究하는것",
+   "reason": "청크 끝부분으로 문장이 미완성이나 원문 그대로 유지"
+  },
+  {
+   "ocr": "緊張度に",
+   "corrected": "緊張度에",
+   "reason": "일본어 잔재 교정"
+  },
+  {
+   "ocr": "硬軟의脈으로",
+   "corrected": "硬軟의脈으로",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "大小에마르는",
+   "corrected": "大小에마르는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "速度에마르는",
+   "corrected": "速度에마르는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "往來頹徐에마르는",
+   "corrected": "往來頹徐에마르는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "虛實에마르는",
+   "corrected": "虛實에마르는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "滑脈(質",
+   "corrected": "滑脈(質",
+   "reason": "괄호 앞 띄어쓰기 정리"
+  },
+  {
+   "ocr": "脈革脈虚脈芠脈이있다",
+   "corrected": "脈革脈虚脈芠脈이있다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "大同小異한것으로",
+   "corrected": "大同小異한것으로",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洋方의不整脈은",
+   "corrected": "洋方의不整脈은",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "漢方의 結脈代脈促脈이고",
+   "corrected": "漢方의 結脈代脈促脈이고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洋方의大脈은漢",
+   "corrected": "洋方의大脈은漢",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "方の洪脈(一名大脈)이고",
+   "corrected": "方の洪脈(一名大脈)이고",
+   "reason": "일본어 잔재 교정"
+  },
+  {
+   "ocr": "洋方의小脈은漢方",
+   "corrected": "洋方의小脈은漢方",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "의 細脈(一名小脈)이고",
+   "corrected": "의 細脈(一名小脈)이고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洋方의顛脈은漢方",
+   "corrected": "洋方의顛脈은漢方",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "의 數脈이고",
+   "corrected": "의 數脈이고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洋方의徐脈은漢方의遅脈이고洋",
+   "corrected": "洋方의徐脈은漢方의遅脈이고洋",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "方の虚脈은漢方도虚脈이고",
+   "corrected": "方の虚脈은漢方도虚脈이고",
+   "reason": "일본어 잔재 교정"
+  },
+  {
+   "ocr": "洋方의實脈은",
+   "corrected": "洋方의實脈은",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "漢方도實脈이고",
+   "corrected": "漢方도實脈이고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洋方의硬脈은漢方の弦勁한",
+   "corrected": "洋方의硬脈은漢方の弦勁한",
+   "reason": "일본어 잔재 교정"
+  },
+  {
+   "ocr": "弦脈이고",
+   "corrected": "弦脈이고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洋方의軟脈은漢方의濡波弱脈이고",
+   "corrected": "洋方의軟脈은漢方의濡波弱脈이고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洋方의速脈은漢方の弦脈緊脈이고",
+   "corrected": "洋方의速脈은漢方の弦脈緊脈이고",
+   "reason": "일본어 잔재 교정"
+  },
+  {
+   "ocr": "洋方의遅脈은漢方の緩脈이며",
+   "corrected": "洋方의遅脈은漢方の緩脈이며",
+   "reason": "일본어 잔재 교정"
+  },
+  {
+   "ocr": "洋方の蛇行脈은漢",
+   "corrected": "洋方の蛇行脈은漢",
+   "reason": "일본어 잔재 교정"
+  },
+  {
+   "ocr": "方에는 없다",
+   "corrected": "方에는 없다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洋方의浮脈沈脈伏脈",
+   "corrected": "洋方의浮脈沈脈伏脈",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "은洋方에는없고",
+   "corrected": "은洋方에는없고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "漢方에만있는脈이다",
+   "corrected": "漢方에만있는脈이다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "比較的 正",
+   "corrected": "比較的 正",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "確性は 앞으로 더研究해보아야 하겠다",
+   "corrected": "確性は 앞으로 더研究해보아야 하겠다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "叙上한의",
+   "corrected": "叙上한의",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "浮脈、沈脈、遲脈、數脈、滑脈、滴脈",
+   "corrected": "浮脈、沈脈、遲脈、數脈、滑脈、滴脈",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "虚脈實脈長脈短脈洪脈微脈緊脈緩脈芟",
+   "corrected": "虚脈實脈長脈短脈洪脈微脈緊脈緩脈芟",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "脈弦脈革脈牢脈濡脈弱脈散脈細脈伏脈",
+   "corrected": "脈弦脈革脈牢脈濡脈弱脈散脈細脈伏脈",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "動脈促脈結脈代脈疾脈의二十八脈은漢方",
+   "corrected": "動脈促脈結脈代脈疾脈의二十八脈은漢方",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "脈診의基準이되는脈들의다",
+   "corrected": "脈診의基準이되는脈들의다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "部位的으로時間的으로大小",
+   "corrected": "部位的으로時間的으로大小",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "로形勢的으 로分類하면",
+   "corrected": "로形勢的으 로分類하면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "實際臨床의脈診에",
+   "corrected": "實際臨床의脈診에",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "大端히便利하다",
+   "corrected": "大端히便利하다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "그分類는대체로部位的으",
+   "corrected": "그分類는대체로部位的으",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "로表에浮革濡孔裏에沈牢弱伏時間的으",
+   "corrected": "로表에浮革濡孔裏에沈牢弱伏時間的으",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "頻에數促疾徐以遲結代形勢的으盛以",
+   "corrected": "頻에數促疾徐以遲結代形勢的으盛以",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "滑實弦緊動、衰에滴虛緩散微大小大",
+   "corrected": "滑實弦緊動、衰에滴虛緩散微大小大",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洪(大)長小以細(小)短으로二十八脈을 나눈",
+   "corrected": "洪(大)長小以細(小)短으로二十八脈을 나눈",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "浮革濡孔衣 沈牢弱伏裹",
+   "corrected": "浮革濡孔衣 沈牢弱伏裹",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "頻則數促疾徐則遲結代",
+   "corrected": "頻則數促疾徐則遲結代",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "滑實弦緊動 濵虛緩散微",
+   "corrected": "滑實弦緊動 濵虛緩散微",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "洪長細短形 二十八脈盡",
+   "corrected": "洪長細短形 二十八脈盡",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "診脈時 脈을 分別할 때",
+   "corrected": "診脈時 脈을 分別할 때",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "픽 쉽게 된다",
+   "corrected": "픽 쉽게 된다",
+   "reason": "오타 의심, 원문 유지"
+  },
+  {
+   "ocr": "둔재라도 하루",
+   "corrected": "둔재라도 하루",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "充分히 외울 수 있다",
+   "corrected": "充分히 외울 수 있다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "흔히들脈은浮沈遲數滑滴만알면된다는",
+   "corrected": "흔히들脈은浮沈遲數滑滴만알면된다는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "것은二十八脤다所用없다는말은아닐것이",
+   "corrected": "것은二十八脤다所用없다는말은아닐것이",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "다。弦脈이나緊脈을모르고어떻게臨床할",
+   "corrected": "다。弦脈이나緊脈을모르고어떻게臨床할",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "수있을것인가그러니그말은部位的으로",
+   "corrected": "수있을것인가그러니그말은部位的으로",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "時間的으 로勢力的으로分析해따져보면모든",
+   "corrected": "時間的으 로勢力的으로分析해따져보면모든",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "脈을 다 알 수 있다는 말일 것이다",
+   "corrected": "脈을 다 알 수 있다는 말일 것이다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "註Ⅱ以上分類에 있어 虛脈과散脈은浮部",
+   "corrected": "註Ⅱ以上分類에 있어 虛脈과散脈은浮部",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "에 入할 수도 있으나나 形勢로 보아 虛에 入하",
+   "corrected": "에 入할 수도 있으나나 形勢로 보아 虛에 入하",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "였다",
+   "corrected": "였다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "이것을 외웠으면實地로脈을 많이 질어 보",
+   "corrected": "이것을 외웠으면實地로脈을 많이 질어 보",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "야한다",
+   "corrected": "야한다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "아침께서起動하기前の脈、食",
+   "corrected": "아침께서起動하기前の脈、食",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "後의脈、飲酒後의脈、運動後의脈、冷水浴",
+   "corrected": "後의脈、飲酒後의脈、運動後의脈、冷水浴",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "後의脈、温水浴後의脈、月經前의脈、月經",
+   "corrected": "後의脈、温水浴後의脈、月經前의脈、月經",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "後의脈、發熱時의脈、身寒時의脈、疼痛者",
+   "corrected": "後의脈、發熱時의脈、身寒時의脈、疼痛者",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "의脈、濕腫者의脈、冬郎의脈、夏郎의脈、",
+   "corrected": "의脈、濕腫者의脈、冬郎의脈、夏郎의脈、",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "春時의脈、秋節의脈、春時의脈、秋節의脈",
+   "corrected": "春時의脈、秋節의脈、春時의脈、秋節의脈",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "이런脈들을보아그脈의變하는것을習得",
+   "corrected": "이런脈들을보아그脈의變하는것을習得",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "해 두는 것이 좋다",
+   "corrected": "해 두는 것이 좋다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "診脈에際하여 燒骨動脈部의 高骨에 關을",
+   "corrected": "診脈에際하여 燒骨動脈部의 高骨에 關을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "잡고適當히 三指를 布指하면 된다",
+   "corrected": "잡고適當히 三指를 布指하면 된다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "患者의右手는醫師的左手로患者의左手는",
+   "corrected": "患者의右手는醫師的左手로患者의左手는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "醫師의右手로診脈하는것이古法은아니로되",
+   "corrected": "醫師의右手로診脈하는것이古法은아니로되",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "左右를對照해보는 데 가장便利な方法이다",
+   "corrected": "左右를對照해보는 데 가장便利한方法이다",
+   "reason": "일본어 잔재 교정"
+  },
+  {
+   "ocr": "三指로 檉骨動脈上을按하는데 먼저部位的",
+   "corrected": "三指로 檉骨動脈上을按하는데 먼저部位的",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "觀察로始하는것이 좋다",
+   "corrected": "觀察로始하는것이 좋다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "舉按尋하여部位的",
+   "corrected": "舉按尋하여部位的",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "으로浮中沈三部에差가없이觸指되거나또는",
+   "corrected": "으로浮中沈三部에差가없이觸指되거나또는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "浮部에서만觸指되거나沈部에서만觸指되나",
+   "corrected": "浮部에서만觸指되거나沈部에서만觸指되나",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "를 觀察한다",
+   "corrected": "를 觀察한다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "萬一橈骨動脈上을按함에 누르면 누를 수",
+   "corrected": "萬一橈骨動脈上을按함에 누르면 누를 수",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "록勢가弱해지고들면들수록勢가有力해지",
+   "corrected": "록勢가弱해지고들면들수록勢가有力해지",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "면浮脈이고反對로 누르면 누를수록 勢가有",
+   "corrected": "면浮脈이고反對로 누르면 누를수록 勢가有",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "力해지고들면들수록勢가弱해지면沈脈이",
+   "corrected": "力해지고들면들수록勢가弱해지면沈脈이",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "고浮部에서繆急하기가鼓革觸하는것같이觸",
+   "corrected": "고浮部에서繆急하기가鼓革觸하는것같이觸",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "指되다가按하면無力하여없어지는것같으면",
+   "corrected": "指되다가按하면無力하여없어지는것같으면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "革脈이고反對로沈部에만크고弦實하게觸",
+   "corrected": "革脈이고反對로沈部에만크고弦實하게觸",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "指되고舉하면全然觸指되지않는고은牢脈",
+   "corrected": "指되고舉하면全然觸指되지않는고은牢脈",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "이고浮部에서만가늘고 柔弱하게 觸指되다",
+   "corrected": "이고浮部에서만가늘고 柔弱하게 觸指되다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "가按하면無力해지는것은濡脈이고反對로",
+   "corrected": "가按하면無力해지는것은濡脈이고反對로",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "沈部에서만가늘고 柔弱하게 觸指되나 舉하면",
+   "corrected": "沈部에서만가늘고 柔弱하게 觸指되나 舉하면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "없으며",
+   "corrected": "않으며",
+   "reason": "문맥상 '觸指되지 않으며'가 자연스러움"
+  },
+  {
+   "ocr": "없어",
+   "corrected": "않아",
+   "reason": "맥이 없는 것 같으나'로 이어지므로 '않아'가 적절"
+  },
+  {
+   "ocr": "비로서",
+   "corrected": "비로소",
+   "reason": "표준어 표기"
+  },
+  {
+   "ocr": "따저보아서",
+   "corrected": "따져 보아서",
+   "reason": "표기 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "빠른중에",
+   "corrected": "빠른 중에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "七至八至가",
+   "corrected": "七至 八至가",
+   "reason": "의미 단위 띄어쓰기"
+  },
+  {
+   "ocr": "三至변",
+   "corrected": "三至 이면",
+   "reason": "판독 오류 추정, '변'은 '이면'의 오독 가능성"
+  },
+  {
+   "ocr": "더던",
+   "corrected": "더던",
+   "reason": "원문 유지, '더디던'의 줄임 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "잠간",
+   "corrected": "잠깐",
+   "reason": "표준어 표기"
+  },
+  {
+   "ocr": "오래쉬는",
+   "corrected": "오래 쉬는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "觸할",
+   "corrected": "觸할",
+   "reason": "원문 유지, 문맥상 '觸할'로 판독"
+  },
+  {
+   "ocr": "滑利하게",
+   "corrected": "滑利하게",
+   "reason": "한의학 용어 유지"
+  },
+  {
+   "ocr": "거칠거리고",
+   "corrected": "거칠거리고",
+   "reason": "원문 유지, '거칠고'의 반복 표현 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "三五不調로",
+   "corrected": "三五不調로",
+   "reason": "한의학 표현 유지"
+  },
+  {
+   "ocr": "濤脈이고",
+   "corrected": "澁脈이고",
+   "reason": "맥상 용어로 '澁脈'이 적절, '濤'는 오독 가능성"
+  },
+  {
+   "ocr": "實强充滿하게",
+   "corrected": "實强 充滿하게",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "새로맨",
+   "corrected": "새로 맨",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "활줄을",
+   "corrected": "활줄을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "流動을觸하는",
+   "corrected": "流動을 觸하는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "느슨해진활술을",
+   "corrected": "느슨해진 활줄을",
+   "reason": "문맥상 '활줄'의 오독 가능성"
+  },
+  {
+   "ocr": "뒤기는",
+   "corrected": "뒤기는",
+   "reason": "원문 유지, '뒤집는/당기는' 등 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "링팽히",
+   "corrected": "팽팽히",
+   "reason": "오탈자 추정, '링'은 불필요한 문자"
+  },
+  {
+   "ocr": "비벼고은",
+   "corrected": "비벼 고은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "轉索하는",
+   "corrected": "轉索하는",
+   "reason": "한의학 표현 유지"
+  },
+  {
+   "ocr": "散脈이다 滑敷하되",
+   "corrected": "散脈이다 滑數하되",
+   "reason": "맥상 용어로 '滑數'가 적절, '滑敷'는 오독 가능성"
+  },
+  {
+   "ocr": "無頭尾하여",
+   "corrected": "無頭尾하여",
+   "reason": "한의학 표현 유지"
+  },
+  {
+   "ocr": "궁구로는",
+   "corrected": "궁구로는",
+   "reason": "원문 유지, 문맥상 의미 불명, 판독 불명 가능성"
+  },
+  {
+   "ocr": "東洋醫科大學",
+   "corrected": "東洋醫科大學",
+   "reason": "원문 유지, 지면상 삽입된 기관명으로 추정"
+  },
+  {
+   "ocr": "模糊하여",
+   "corrected": "模糊하여",
+   "reason": "한의학 표현 유지"
+  },
+  {
+   "ocr": "端直하게",
+   "corrected": "端直하게",
+   "reason": "한의학 표현 유지"
+  },
+  {
+   "ocr": "直上直下하는",
+   "corrected": "直上直下하는",
+   "reason": "한의학 표현 유지"
+  },
+  {
+   "ocr": "俱俯",
+   "corrected": "俱俯",
+   "reason": "한의학 표현 유지, 판독 유지"
+  },
+  {
+   "ocr": "突起한",
+   "corrected": "突起한",
+   "reason": "한의학 표현 유지"
+  },
+  {
+   "ocr": "短하게",
+   "corrected": "짧게",
+   "reason": "문맥상 '짧게'가 자연스러움"
+  },
+  {
+   "ocr": "來盛去衰하며",
+   "corrected": "來盛去衰하며",
+   "reason": "한의학 표현 유지"
+  },
+  {
+   "ocr": "粗계",
+   "corrected": "粗하게",
+   "reason": "판독 오류 추정, '粗하게'의 오독 가능성"
+  },
+  {
+   "ocr": "綿絲와 굵이 軟條로",
+   "corrected": "綿絲와 같이 軟條로",
+   "reason": "문맥상 '굵이'는 '같이'의 오독 가능성"
+  },
+  {
+   "ocr": "細脈이다。그런데 粗지",
+   "corrected": "細脈이다。그런데 粗하게",
+   "reason": "판독 오류 추정, '粗지'는 '粗하게'의 오독 가능성"
+  },
+  {
+   "ocr": "筆者 || 東洋醫科大學副教授",
+   "corrected": "筆者 || 東洋醫科大學 副教授",
+   "reason": "띄어쓰기 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "청크1 첫 문단 '同一 緒 言'",
+   "issue": "문맥상 '同一 緒 言'이 저자명/서명인지 불분명. '同一 醫師 言' 등 판독 오류 가능성 검토 필요.",
+   "detail": "원문 그대로 두었으나 의미 해석이 어려움."
+  },
+  {
+   "location": "청크1 '必曦搏動은'",
+   "issue": "'必曦'는 '脈搏'의 OCR 오독 가능성. 문맥상 '脈搏動은'이 자연스러움.",
+   "detail": "판독 불명, 원문 유지하되 확인 필요."
+  },
+  {
+   "location": "청크1 '心臟白體에는'",
+   "issue": "'心臟白體'는 '心臟自體' 또는 '心臟本身'의 오독 가능성.",
+   "detail": "한의학 문맥상 '心臟自體'가 타당해 보임."
+  },
+  {
+   "location": "청크1 '姫康 二、三個月'",
+   "issue": "'姫康'은 인명/용어 판독 불명. '姬康' 또는 다른 표기 가능성.",
+   "detail": "임신 관련 문맥이나 정확한 명칭 확인 필요."
+  },
+  {
+   "location": "청크1 '발코락이 돌푸리'",
+   "issue": "'발코락'은 '발목', '돌푸리'는 '돌뿌리/돌부리' 등 구어체 오기 가능성.",
+   "detail": "원문 표기 유지하나 현대어 교정 여부 검토 필요."
+  },
+  {
+   "location": "청크1 '體內 一部 幾圖의 蹉跌'",
+   "issue": "'幾圖'는 '機關/器官' 등의 오독 가능성. '蹉跌'과 함께 의미 불명확.",
+   "detail": "판독 불명, 확인 필요."
+  },
+  {
+   "location": "청크1 '通過하는 계서 일어나는'",
+   "issue": "'계서'는 '곳에서' 또는 '혈관에서' 등의 오기 가능성.",
+   "detail": "문맥상 '通過하는 곳에서'로 추정되나 원문 확인 필요."
+  },
+  {
+   "location": "청크1 '心臟目體의 變化'",
+   "issue": "'目體'는 '本身/自體'의 오독 가능성.",
+   "detail": "앞부분 '心臟白體'와 유사한 패턴, 확인 필요."
+  },
+  {
+   "location": "청크1 '脈の往來'",
+   "issue": "한문·일본어 혼용 표기 'の'가 원문에 있는지, OCR 혼입인지 확인 필요.",
+   "detail": "국한문 혼용 원문의 특성상 일본어 조사 혼입 가능성."
+  },
+  {
+   "location": "청크1 '頻(數)脈과 徐(緩)脈'",
+   "issue": "괄호 안 한자 표기가 원문 그대로인지, OCR 보정인지 확인 필요.",
+   "detail": "원문 표기 유지, 출처·표기 일관성 검토."
+  },
+  {
+   "location": "청크1 '酒術의 濫用'",
+   "issue": "'酒術'은 '酒·煙草' 등과 병렬된 표현으로 '酒類/酒' 등 의미 불명확.",
+   "detail": "원문 유지, 문맥상 '酒' 관련 표현인지 확인."
+  },
+  {
+   "location": "청크1 '百疾患'",
+   "issue": "'百疾患'은 '百病' 또는 특정 질환명의 오기 가능성.",
+   "detail": "의미 불명, 확인 필요."
+  },
+  {
+   "location": "청크1 '動脈의 搏動性 同舉'",
+   "issue": "'同舉'는 '同期/同律' 등 용어의 오독 가능성.",
+   "detail": "의학 용어로서 적절한지 확인 필요."
+  },
+  {
+   "location": "청크1 하단 '血管 振動이 振幅이 大하면'",
+   "issue": "'血管振動이 振幅이'의 주어·조사 중복이 원문인지 OCR 오류인지 확인.",
+   "detail": "문장 구조상 어색하여 원문 확인 필요."
+  },
+  {
+   "location": "청크1 전체 띄어쓰기",
+   "issue": "세로쓰기 국한문 혼용 원문의 OCR 특성상 띄어쓰기가 불안정함.",
+   "detail": "교정본은 가독성을 위해 띄어쓰기를 보정했으나 원문 대조 필요."
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "'禱骨動脈'은 '橈骨動脈(요골동맥)'의 오기로 의심됨. 한의학/의학 문맥상 요골동맥이 타당.",
+   "detail": "원문 '禱骨動脈上의三指' 부분 확인 필요"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "'結核心臟'은 '結核臟' 또는 '結核臟'의 오기로 의심됨.",
+   "detail": "문맥상 '貧血結核心臟衰弱'은 빈혈·결핵성 심장쇠약 등으로 추정되나 정확한 약재/질환명 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'指에驕하는時間'은 '指에觸하는/到하는'의 오기로 의심됨.",
+   "detail": "맥박이 손가락에 닿는 시간을 뜻하는 것으로 보이나 정확한 한자 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'平어지름하게'는 '평평하게/납작하게'의 오기로 의심됨.",
+   "detail": "지맥(遅脈)의 파형이 길고 평평하다는 의미로 추정되나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'老人은七〇一九〇'은 '七〇乃至九〇'의 오기로 의심됨.",
+   "detail": "노인 맥박수가 70~90이라는 의미로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'初生見'는 '初生兒/嬰兒'의 오기로 의심됨.",
+   "detail": "맥박수 서술 맥락에서 신생아를 뜻하는 것으로 추정되나 정확한 표기 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'夜小書多'는 '夜少晝多'의 오기로 의심됨.",
+   "detail": "야간에는 적고 낮에는 많다는 의미로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'一度C體溫'은 '一度C(℃)體溫'의 오기로 의심됨.",
+   "detail": "체온 1도 상승 시 맥박 증가량을 뜻하는 것으로 보이나 정확한 표기 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'아도로운'은 '아드레날린(adrenalin)'의 오기로 의심됨.",
+   "detail": "맥박을 증가시키는 약물로 추정되나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'四〇매로는'은 '四〇以下로는'의 오기로 의심됨.",
+   "detail": "완서맥 기준 맥박수 서술로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'三〇一二〇'은 '三〇乃至二〇'의 오기로 의심됨.",
+   "detail": "맥박수 범위를 뜻하는 것으로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'臨壓亢進'은 '高壓亢進/高血壓'의 오기로 의심됨.",
+   "detail": "서맥 원인 질환 목록 중 하나로 추정되나 정확한 질환명 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'肺炎分利後膈'는 '肺炎回復後' 또는 '肺炎分利後'의 오기로 의심됨.",
+   "detail": "폐렴 회복기 맥박 서행을 뜻하는 것으로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'지부스기다리스'는 '디기탈리스(digitalis)'의 오기로 의심됨.",
+   "detail": "강심제 디기탈리스 중독 시 서맥을 뜻하는 것으로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "'搏動力動脈壁'은 '搏動力·動脈壁' 또는 '搏動力과 動脈壁'의 오기로 의심됨.",
+   "detail": "혈압 관련 인자 나열로 추정되나 정확한 표기 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "'아리송氏病'은 '아디슨氏病(Addison's disease)'의 오기로 의심됨.",
+   "detail": "저혈압 원인 질환으로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "'지프리리'는 '지프테리/디프테리아'의 오기로 의심됨.",
+   "detail": "전염병 목록 중 하나로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "'中樞性的의指'는 '中樞性的指'의 오기로 의심됨.",
+   "detail": "'의'가 불필요하게 들어간 것으로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "기사 메타데이터 게재번호 '276'과 페이지 하단 풋터 '- 41 -'의 관계 확인 필요.",
+   "detail": "권호·페이지·게재번호 간 정합성 검토 필요"
+  },
+  {
+   "location": "page 2 전체",
+   "issue": "한자·일본어 가나('の')·한글 혼용 및 세로쓰기 복원 과정에서 어순·띄어쓰기 오류가 다수 존재할 수 있음.",
+   "detail": "원문 PDF 대조 후 판독 확정 필요"
+  },
+  {
+   "location": "page 3, '滴脈'",
+   "issue": "맥학 용어 '滴脈'은 일반적으로 '澁脈'으로 표기됨. 원문 표기 확인 필요.",
+   "detail": "맥학 용어 '滴脈'은 일반적으로 '澁脈'으로 표기됨. 원문 표기 확인 필요."
+  },
+  {
+   "location": "page 3, '芠脈'",
+   "issue": "맥학 용어 '芠脈'은 '微脈'의 오식 가능성. 문맥상 '微脈'이 이미 등장하므로 중복 여부 확인 필요.",
+   "detail": "맥학 용어 '芠脈'은 '微脈'의 오식 가능성. 문맥상 '微脈'이 이미 등장하므로 중복 여부 확인 필요."
+  },
+  {
+   "location": "page 3, '質脈革脈虚脈芠脈'",
+   "issue": "괄호 안 맥 목록이 불완전하게 보임. '質脈' 등 용어의 적절성 확인 필요.",
+   "detail": "괄호 안 맥 목록이 불완전하게 보임. '質脈' 등 용어의 적절성 확인 필요."
+  },
+  {
+   "location": "page 3, '洋方의顛脈'",
+   "issue": "'顛脈'은 '跳脈'의 오식 가능성. 양방 맥상 용어 대응 관계 확인 필요.",
+   "detail": "'顛脈'은 '跳脈'의 오식 가능성. 양방 맥상 용어 대응 관계 확인 필요."
+  },
+  {
+   "location": "page 3, '濡波弱脈'",
+   "issue": "'濡波弱脈'에서 '波'는 '濡脈' 계열의 오식 가능성. '濡弱脈' 등 확인 필요.",
+   "detail": "'濡波弱脈'에서 '波'는 '濡脈' 계열의 오식 가능성. '濡弱脈' 등 확인 필요."
+  },
+  {
+   "location": "page 3, '蛇行脈'",
+   "issue": "'蛇行脈'은 양방 맥상 용어로 보이나 한방에 대응 항목이 없다는 서술의 정확성 확인 필요.",
+   "detail": "'蛇行脈'은 양방 맥상 용어로 보이나 한방에 대응 항목이 없다는 서술의 정확성 확인 필요."
+  },
+  {
+   "location": "page 3, '二十八의 體家'",
+   "issue": "'體家'는 '體系'의 오식 가능성. 제목/소제목 의미 확인 필요.",
+   "detail": "'體家'는 '體系'의 오식 가능성. 제목/소제목 의미 확인 필요."
+  },
+  {
+   "location": "page 3, '脈들의다'",
+   "issue": "'脈들의다'는 '脈들이다'의 오식 가능성. 문법 확인 필요.",
+   "detail": "'脈들의다'는 '脈들이다'의 오식 가능성. 문법 확인 필요."
+  },
+  {
+   "location": "page 3, '浮革濡孔裏에沈牢弱伏'",
+   "issue": "'孔裏'는 '裏'의 오식 가능성. '表裏' 대비 구조 확인 필요.",
+   "detail": "'孔裏'는 '裏'의 오식 가능성. '表裏' 대비 구조 확인 필요."
+  },
+  {
+   "location": "page 3, '頻에數促疾徐以遲結代'",
+   "issue": "'頻'은 '頻(數)'의 의미로 보이나 표기 일관성 확인 필요.",
+   "detail": "'頻'은 '頻(數)'의 의미로 보이나 표기 일관성 확인 필요."
+  },
+  {
+   "location": "page 3, '形勢的으盛以'",
+   "issue": "'盛以'는 '盛以(衰)'의 대비 구조에서 '衰' 누락 가능성. 확인 필요.",
+   "detail": "'盛以'는 '盛以(衰)'의 대비 구조에서 '衰' 누락 가능성. 확인 필요."
+  },
+  {
+   "location": "page 3, '衰에滴虛緩散微大小大'",
+   "issue": "'大小大'는 '大小' 중복 표기 가능성. 분류표 확인 필요.",
+   "detail": "'大小大'는 '大小' 중복 표기 가능성. 분류표 확인 필요."
+  },
+  {
+   "location": "page 3, '浮革濡孔衣 沈牢弱伏裹'",
+   "issue": "'孔衣', '裹'는 분류표 제목의 오식 가능성. 원문 대조 확인 필요.",
+   "detail": "'孔衣', '裹'는 분류표 제목의 오식 가능성. 원문 대조 확인 필요."
+  },
+  {
+   "location": "page 3, '頻則數促疾徐則遲結代'",
+   "issue": "분류표 내 '則' 반복 표기의 의도 확인 필요.",
+   "detail": "분류표 내 '則' 반복 표기의 의도 확인 필요."
+  },
+  {
+   "location": "page 3, '滑實弦緊動 濵虛緩散微'",
+   "issue": "'濵'은 '衰'의 오식 가능성. 분류표 대조 확인 필요.",
+   "detail": "'濵'은 '衰'의 오식 가능성. 분류표 대조 확인 필요."
+  },
+  {
+   "location": "page 3, '洪長細短形'",
+   "issue": "분류표 마지막 행 표기가 불완전해 보임. 원문 대조 확인 필요.",
+   "detail": "분류표 마지막 행 표기가 불완전해 보임. 원문 대조 확인 필요."
+  },
+  {
+   "location": "page 3, '픽 쉽게 된다'",
+   "issue": "'픽'은 '퍽' 또는 '아주' 등의 오식 가능성. 문맥상 부사 확인 필요.",
+   "detail": "'픽'은 '퍽' 또는 '아주' 등의 오식 가능성. 문맥상 부사 확인 필요."
+  },
+  {
+   "location": "page 3, '二十八脤다所用없다는말은아닐것이'",
+   "issue": "'다所用'은 '다 쓸데'의 한자 표기 혼용 가능성. 의미 확인 필요.",
+   "detail": "'다所用'은 '다 쓸데'의 한자 표기 혼용 가능성. 의미 확인 필요."
+  },
+  {
+   "location": "page 3, '註Ⅱ'",
+   "issue": "'Ⅱ'는 로마숫자 2인지, '二'의 오식인지 확인 필요. 주석 번호 체계 확인.",
+   "detail": "'Ⅱ'는 로마숫자 2인지, '二'의 오식인지 확인 필요. 주석 번호 체계 확인."
+  },
+  {
+   "location": "page 3, '質勢로 보아 虛에 入하'",
+   "issue": "'質勢'는 '形勢'의 오식 가능성. 앞 문맥과 대조 확인 필요.",
+   "detail": "'質勢'는 '形勢'의 오식 가능성. 앞 문맥과 대조 확인 필요."
+  },
+  {
+   "location": "page 3, '冬郎의脈、夏郎의脈'",
+   "issue": "'冬郎', '夏郎'은 '冬季', '夏季'의 오식 가능성. 계절 맥상 확인 필요.",
+   "detail": "'冬郎', '夏郎'은 '冬季', '夏季'의 오식 가능성. 계절 맥상 확인 필요."
+  },
+  {
+   "location": "page 3, '春時의脈、秋節의脈、春時의脈、秋節의脈'",
+   "issue": "계절 맥상 목록이 중복 기재된 것으로 보임. 원문 확인 필요.",
+   "detail": "계절 맥상 목록이 중복 기재된 것으로 보임. 원문 확인 필요."
+  },
+  {
+   "location": "page 3, '燒骨動脈部의 高骨'",
+   "issue": "'燒骨動脈部', '高骨'은 해부학 용어 표기가 특이함. '腕骨', '高骨' 등 확인 필요.",
+   "detail": "'燒骨動脈部', '高骨'은 해부학 용어 표기가 특이함. '腕骨', '高骨' 등 확인 필요."
+  },
+  {
+   "location": "page 3, '關을 잡고'",
+   "issue": "'關을 잡고'는 '關節을 잡고' 또는 '고골 부위를 잡고'의 의미인지 확인 필요.",
+   "detail": "'關을 잡고'는 '關節을 잡고' 또는 '고골 부위를 잡고'의 의미인지 확인 필요."
+  },
+  {
+   "location": "page 3, '布指하면 된다'",
+   "issue": "'布指'는 맥진 시 손가락 배치 용어로 보이나 표기 확인 필요.",
+   "detail": "'布指'는 맥진 시 손가락 배치 용어로 보이나 표기 확인 필요."
+  },
+  {
+   "location": "page 3, '古法은아니로되'",
+   "issue": "'아니로되'는 '아니로되(아니로되)'의 고어체 표현인지, 오식인지 확인 필요.",
+   "detail": "'아니로되'는 '아니로되(아니로되)'의 고어체 표현인지, 오식인지 확인 필요."
+  },
+  {
+   "location": "page 3, '便利な方法이다'",
+   "issue": "'便利な'는 일본어 잔재로 보임. '便利한'으로 교정했으나 원문 표기 의도 확인 필요.",
+   "detail": "'便利な'는 일본어 잔재로 보임. '便利한'으로 교정했으나 원문 표기 의도 확인 필요."
+  },
+  {
+   "location": "page 3, '檉骨動脈上'",
+   "issue": "'檉骨'은 '腕骨' 또는 '橈骨'의 오식 가능성. 해부학 용어 확인 필요.",
+   "detail": "'檉骨'은 '腕骨' 또는 '橈骨'의 오식 가능성. 해부학 용어 확인 필요."
+  },
+  {
+   "location": "page 3, '舉按尋하여'",
+   "issue": "'舉按尋'은 맥진 동작(舉·按·尋)을 나열한 것으로 보이나 표기 확인 필요.",
+   "detail": "'舉按尋'은 맥진 동작(舉·按·尋)을 나열한 것으로 보이나 표기 확인 필요."
+  },
+  {
+   "location": "page 3, '繆急하기가'",
+   "issue": "'繆急'은 '緊急' 또는 '急' 관련 표현의 오식 가능성. 맥상 용어 확인 필요.",
+   "detail": "'繆急'은 '緊急' 또는 '急' 관련 표현의 오식 가능성. 맥상 용어 확인 필요."
+  },
+  {
+   "location": "page 3, '鼓革觸하는것같이'",
+   "issue": "'鼓革觸'은 '鼓革' 관련 비유 표현으로 보이나 표기 확인 필요.",
+   "detail": "'鼓革觸'은 '鼓革' 관련 비유 표현으로 보이나 표기 확인 필요."
+  },
+  {
+   "location": "page 3, '全然觸指되지않는고은'",
+   "issue": "'되지않는고은'은 '않는 것은'의 오식 가능성. 문법 확인 필요.",
+   "detail": "'되지않는고은'은 '않는 것은'의 오식 가능성. 문법 확인 필요."
+  },
+  {
+   "location": "page 4, 浮部 中部 沈部에서 觸指되지 없어",
+   "issue": "'없어'는 '않아'의 오독 가능성, 문맥 확인 필요",
+   "detail": "맥이 없는 것 같으나'로 이어지므로 '않아'가 자연스러움"
+  },
+  {
+   "location": "page 4, 三至변",
+   "issue": "'변' 글자 판독 불명, '이면' 등 가능성",
+   "detail": "맥학 문맥상 '三至이면 遲脈'으로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 濤脈이고",
+   "issue": "맥상 용어 '澁脈'의 오독 가능성",
+   "detail": "맥학에서 '滑脈'의 반대는 '澁脈'이 일반적, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, 새로맨 활줄을 튀기어",
+   "issue": "'맨'의 띄어쓰기 및 '활줄' 표현 확인",
+   "detail": "활줄(활시위) 비유로 보이나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 4, 느슨해진 활술을 뒤기는",
+   "issue": "'활술'은 '활줄'의 오독 가능성",
+   "detail": "느슨해진 활줄 비유와 연결되므로 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 링팽히 비벼고은",
+   "issue": "'링팽히'는 '팽팽히'의 오탈자 가능성",
+   "detail": "노끈 비유 문맥상 '팽팽히'가 적절, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 滑敷하되",
+   "issue": "'滑敷'는 '滑數'의 오독 가능성",
+   "detail": "맥상에서 '滑數하되 無頭尾'는 動脈 설명과 연결, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 궁구로는 東洋醫科大學",
+   "issue": "문장 중간에 기관명이 삽입된 이유 불명",
+   "detail": "지면 레이아웃상 삽입된 표제일 가능성, 문맥 단절 확인 필요"
+  },
+  {
+   "location": "page 4, 粗계 觸指",
+   "issue": "'粗계'는 '粗하게'의 오독 가능성",
+   "detail": "맥의 굵기를 나타내는 표현으로 추정, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 綿絲와 굵이 軟條로",
+   "issue": "'굵이'는 '같이'의 오독 가능성",
+   "detail": "'綿絲와 같이 軟條로'가 자연스러움, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 粗지 觸指되는데도",
+   "issue": "'粗지'는 '粗하게'의 오독 가능성",
+   "detail": "앞 문장과 동일한 표현 반복으로 추정, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 入學卒業 이미지 캡션",
+   "issue": "이미지 하단 '祝' 글자의 용도 불명",
+   "detail": "졸업 관련 장식 이미지로 보이나 지면 맥락 확인 필요"
+  },
+  {
+   "location": "page 4, (筆者 || 東洋醫科大學副教授)",
+   "issue": "'||' 기호의 의미 불명",
+   "detail": "필자 표기 방식의 특수 기호인지 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 더던 중에",
+   "issue": "'더던'이 '더디던'의 줄임인지 확인",
+   "detail": "맥학 문맥상 '더디던'이 자연스러우나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 觸指되지 없어 / 觸指되지 않으며",
+   "issue": "동일 문단 내 '않으며'와 '없어' 혼용",
+   "detail": "원문 표기 일관성 확인 필요, 교정 근거 보강 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 18.37,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T21:22:16.792435+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 120.72,
+   "usage": {
+    "prompt_tokens": 6708,
+    "completion_tokens": 21019,
+    "total_tokens": 27727
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 25.81,
+   "usage": {
+    "prompt_tokens": 4856,
+    "completion_tokens": 3513,
+    "total_tokens": 8369,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 15.38,
+   "usage": {
+    "prompt_tokens": 4116,
+    "completion_tokens": 2497,
+    "total_tokens": 6613,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 254.28,
+   "dialogue_elapsed_sec": 58.36
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_2_276/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_2_276/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_2_276/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_2_276/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_2_276/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_2_276/solar_scripts_raw.json",
+  "analysis": "working/1965_3_2_276/analysis.json",
+  "scripts": "working/1965_3_2_276/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 82 > 80"
+  ],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1198,
+    "2": 1572,
+    "3": 1456,
+    "4": 809
+   },
+   "ocr_page_chars": {
+    "1": 1196,
+    "2": 1570,
+    "3": 1454,
+    "4": 808
+   },
+   "min_page_chars": 809,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 82,
+   "audio": {
+    "narration": {
+     "duration_sec": 109.56,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 657597
+    },
+    "dialogue": {
+     "duration_sec": 212.81,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1277085
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T21:30:40+09:00"
+ }
+}
