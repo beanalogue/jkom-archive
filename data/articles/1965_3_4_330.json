@@ -1,0 +1,5914 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T02:22:11+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_4_330",
+  "number": "330",
+  "year": 1965,
+  "volume": 3,
+  "issue": 4,
+  "issue_month": "Sep 1965",
+  "title": "東醫壽世保院註解(1)",
+  "authors": "許     鐸",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_4_6.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_4_6.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=330",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 565299,
+  "sha256": "5d6892b4ec653f1d5893a86e4c24dfa132baaa1d10d7cb1acba26b02d88a3d38",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.074,
+      "y1": 0.638,
+      "n_columns": 42
+     },
+     {
+      "band": 1,
+      "y0": 0.655,
+      "y1": 0.928,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 29.36,
+     "row_neighbors_avg": 17.67,
+     "element_tall_ratio": 0.972
+    }
+   },
+   "element_count": 73,
+   "word_count": 915
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.101,
+      "y1": 0.647,
+      "n_columns": 58
+     },
+     {
+      "band": 1,
+      "y0": 0.661,
+      "y1": 0.933,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 31.7,
+     "row_neighbors_avg": 18.75,
+     "element_tall_ratio": 0.989
+    }
+   },
+   "element_count": 89,
+   "word_count": 934
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.089,
+      "y1": 0.358,
+      "n_columns": 25
+     },
+     {
+      "band": 1,
+      "y0": 0.375,
+      "y1": 0.645,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.667,
+      "y1": 0.933,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 27.25,
+     "row_neighbors_avg": 19.21,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 81,
+   "word_count": 975
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.097,
+      "y1": 0.363,
+      "n_columns": 26
+     },
+     {
+      "band": 1,
+      "y0": 0.381,
+      "y1": 0.649,
+      "n_columns": 26
+     },
+     {
+      "band": 2,
+      "y0": 0.666,
+      "y1": 0.937,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 27.0,
+     "row_neighbors_avg": 18.44,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 81,
+   "word_count": 911
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.79,
+    0.054,
+    0.858,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "1-722"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.806,
+    0.127,
+    0.856,
+    0.42
+   ],
+   "word_count": 11,
+   "text": "東醫壽世保元註解(二)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.662,
+    0.397,
+    0.694,
+    0.42
+   ],
+   "word_count": 1,
+   "text": "許"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.591,
+    0.107,
+    0.617,
+    0.168
+   ],
+   "word_count": 2,
+   "text": "序文"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.547,
+    0.09,
+    0.571,
+    0.346
+   ],
+   "word_count": 6,
+   "text": "易예曰無極이 太極을 生하고 太極이 兩儀"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.077,
+    0.543,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "를 生하고 兩儀가 四象을 生하나 無極은 萬物"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.077,
+    0.514,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "의 原이라 渾元의 氣요 太極은 萬物의 本이니"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.077,
+    0.487,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "玄妙의 理라 兩儀는 陰陽이요 四象은 太陽太"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.435,
+    0.077,
+    0.458,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "陰少陽 少陰이라 그至微한 者는 體요 그至顯"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.077,
+    0.43,
+    0.346
+   ],
+   "word_count": 10,
+   "text": "한者は 象이니 그顯한 者로부터 言하면 萬物"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.077,
+    0.401,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "의 變易하는 始와終이 그象이요 그微한 者로"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.077,
+    0.372,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "부터 言하면 萬化를 先하여도 始가 無하고 萬"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.077,
+    0.344,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "化를 後하여도 終이 無하여 不息不已하니 그"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.075,
+    0.317,
+    0.344
+   ],
+   "word_count": 15,
+   "text": "體는 太極의 本이요 그始는 無極의 原이라 萬"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.075,
+    0.284,
+    0.344
+   ],
+   "word_count": 15,
+   "text": "物이 太極에 根하여 無極에 原하고 萬物이 各"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.075,
+    0.255,
+    0.344
+   ],
+   "word_count": 15,
+   "text": "各 一 太極을 具하여 兩儀에 形하고 四象에 或"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.075,
+    0.227,
+    0.344
+   ],
+   "word_count": 12,
+   "text": "하며 千萬으로 化하여 形하고 千萬으로 變하"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.075,
+    0.199,
+    0.344
+   ],
+   "word_count": 14,
+   "text": "여 象하나 그象인 즉 四분이라 天下를 先하여"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.147,
+    0.075,
+    0.17,
+    0.344
+   ],
+   "word_count": 14,
+   "text": "開物하고 成務하며 天下를 從하여 成儀하고"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.075,
+    0.142,
+    0.344
+   ],
+   "word_count": 13,
+   "text": "成象하니 理로써 觀하면 有形에 粘하고 氣로"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.075,
+    0.114,
+    0.344
+   ],
+   "word_count": 11,
+   "text": "씨觀하면 無形은 有形에서 著하거나 理氣는"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.061,
+    0.074,
+    0.085,
+    0.343
+   ],
+   "word_count": 16,
+   "text": "天의 始終이요 物의 本末니라 天理는 爲가 無"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.659,
+    0.553,
+    0.693,
+    0.577
+   ],
+   "word_count": 1,
+   "text": "鐸"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.37,
+    0.627,
+    0.638
+   ],
+   "word_count": 12,
+   "text": "하나 爲하는 者인故로 象을 垂하여 萬物を 遂"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.37,
+    0.599,
+    0.638
+   ],
+   "word_count": 11,
+   "text": "하고 聖人은 爲가 有하여 爲하는 者라 象을"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.37,
+    0.571,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "取하여 萬理를 釋하나니 故로 包義氏가 取하"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.37,
+    0.541,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "여서 河圖를 作하고 夏禹氏가 取하여서 洛書"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.37,
+    0.511,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "를 成하고 箕字가 取하여서 洪範를 作하고 周"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.37,
+    0.483,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "文王이 取하여서 易學을 成하고 我 東武公이"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.37,
+    0.452,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "取하여서 醫學을 作하니 易學은 人の 吉岡을"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.401,
+    0.369,
+    0.424,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "辨하는 것이요 醫學은 人의 疾病을 濟하는 것"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.369,
+    0.392,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "이니 그 功力으로써 比하면 東武公의 醫學이"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.369,
+    0.364,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "絕對로 周文王의 功卦에 下하지 아니하리라"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.369,
+    0.337,
+    0.638
+   ],
+   "word_count": 17,
+   "text": "此書는 易의 真義요 醫의 大宗이라 東武公이"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.286,
+    0.369,
+    0.309,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "生知의 資로서 曰性命의 奧를 明하여 曰耳는"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.369,
+    0.279,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "天時를 聽하고 日은 世會를 視하고 鼻는 人倫"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.369,
+    0.251,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "을 嗅하고 口는 地方을 味하거 領에는 籌策이"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.2,
+    0.369,
+    0.223,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "有하고 臆에는 經綸이 有하고 膺에는 行檢이"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.369,
+    0.195,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "有하고 腹에는 度量이 有하며 頭에는 識見이"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.369,
+    0.167,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "有하고 肩에는 成儀가 有하고 腰에는 材幹이"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.369,
+    0.139,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "有하고 臂에는 方略이 有하다 하고 또 臟腑論"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.369,
+    0.109,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "을 明하여曰 背와 臚의 上을 上焦라하고 督와"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.369,
+    0.081,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "陰의 間을 由 上 焦라하고 腰의 臚의 間을 中下"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.418,
+    0.939,
+    0.503,
+    0.952
+   ],
+   "word_count": 3,
+   "text": "- 10 -"
+  },
+  {
+   "id": 297,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.84,
+    0.6623,
+    0.865,
+    0.9278
+   ],
+   "word_count": 10,
+   "text": "焦라하고 脊과 臑의 下륜 下焦라하고 又曰 賦"
+  },
+  {
+   "id": 298,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.813,
+    0.6621,
+    0.837,
+    0.9267
+   ],
+   "word_count": 15,
+   "text": "海는 神을 藏하고 膜海는 靈을 藏하고 血海는"
+  },
+  {
+   "id": 299,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.79,
+    0.6623,
+    0.812,
+    0.9267
+   ],
+   "word_count": 15,
+   "text": "魂을 藏하고 津海는 意를 藏하고 脊海는 藏을"
+  },
+  {
+   "id": 300,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.76,
+    0.6621,
+    0.784,
+    0.9267
+   ],
+   "word_count": 16,
+   "text": "藏하고 油海는 操를 藏하고 液海는 志를 藏하"
+  },
+  {
+   "id": 301,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.6615,
+    0.755,
+    0.9261
+   ],
+   "word_count": 16,
+   "text": "나니賦海는肺의 本이요 精海는 胃의 本이며耳"
+  },
+  {
+   "id": 302,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.704,
+    0.6621,
+    0.726,
+    0.9261
+   ],
+   "word_count": 18,
+   "text": "目鼻口와 肺脾 肝腎과 頷臆 臍腹과 頭肩腰臀"
+  },
+  {
+   "id": 303,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.6612,
+    0.695,
+    0.9261
+   ],
+   "word_count": 14,
+   "text": "이 各其 自力으로써 自體를 启成하는 理가 有"
+  },
+  {
+   "id": 304,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.645,
+    0.6606,
+    0.666,
+    0.9258
+   ],
+   "word_count": 12,
+   "text": "하다하였고 又曰 醫陽이 熱에 因하여 狂과"
+  },
+  {
+   "id": 305,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.617,
+    0.6595,
+    0.639,
+    0.9247
+   ],
+   "word_count": 15,
+   "text": "如하고 大腸이 寒을 怕하여, 腹이 硬하며 脾約"
+  },
+  {
+   "id": 306,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.6595,
+    0.615,
+    0.9247
+   ],
+   "word_count": 16,
+   "text": "은 自脾의 約이요 胃家實은 胃自家의 實이라"
+  },
+  {
+   "id": 307,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.6601,
+    0.589,
+    0.9247
+   ],
+   "word_count": 13,
+   "text": "하니 그義가 曲暢하고 旁通하여도 不悖하고"
+  },
+  {
+   "id": 308,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.6601,
+    0.56,
+    0.9247
+   ],
+   "word_count": 14,
+   "text": "百代에聖人을以俊하여도不惑하니斯가"
+  },
+  {
+   "id": 309,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.6606,
+    0.532,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "그至矣합인져대저世는古今의異가有하고"
+  },
+  {
+   "id": 310,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.6595,
+    0.504,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "인은 老少의 別이 有하니 四象醫學은 今日の"
+  },
+  {
+   "id": 311,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.6586,
+    0.477,
+    0.9232
+   ],
+   "word_count": 16,
+   "text": "壯年이며 今日의 適理라 其理가 充然하고 其"
+  },
+  {
+   "id": 312,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.6583,
+    0.448,
+    0.9232
+   ],
+   "word_count": 15,
+   "text": "學이 果然하여 半分の 增益을 不要하니 但"
+  },
+  {
+   "id": 313,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.397,
+    0.6589,
+    0.42,
+    0.9232
+   ],
+   "word_count": 16,
+   "text": "히 此를 發展之하고 此를 開明之하면 그醫識"
+  },
+  {
+   "id": 314,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.6583,
+    0.391,
+    0.9232
+   ],
+   "word_count": 14,
+   "text": "이 반드시現代文化世의前軀를作할지라故"
+  },
+  {
+   "id": 315,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.6589,
+    0.362,
+    0.9232
+   ],
+   "word_count": 15,
+   "text": "로 東武公이 云하되 後世에는 家家가 可以藥"
+  },
+  {
+   "id": 316,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.6566,
+    0.335,
+    0.9221
+   ],
+   "word_count": 12,
+   "text": "이요 人人이 可以醫라 한것이 此이다。 鐸이"
+  },
+  {
+   "id": 317,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.6566,
+    0.306,
+    0.9221
+   ],
+   "word_count": 14,
+   "text": "固軀를敢忘하고 오직 其文을 因하여 其文을"
+  },
+  {
+   "id": 318,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.253,
+    0.6563,
+    0.275,
+    0.9198
+   ],
+   "word_count": 15,
+   "text": "註하고 其義를 舉하여 其義를 釋함을 爲主하고"
+  },
+  {
+   "id": 319,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.227,
+    0.6558,
+    0.248,
+    0.9141
+   ],
+   "word_count": 13,
+   "text": "敢히 己己意는 --毫라도 强附하지 못하였다。"
+  },
+  {
+   "id": 320,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.681,
+    0.227,
+    0.8205
+   ],
+   "word_count": 10,
+   "text": "西紀一九六五年 端陽:"
+  },
+  {
+   "id": 321,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.7812,
+    0.198,
+    0.894
+   ],
+   "word_count": 3,
+   "text": "許 鐸 序"
+  },
+  {
+   "id": 322,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.14,
+    0.6552,
+    0.171,
+    0.904
+   ],
+   "word_count": 12,
+   "text": "註解 東醫西 壽世保元 卷之一"
+  },
+  {
+   "id": 323,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.11,
+    0.6552,
+    0.132,
+    0.6979
+   ],
+   "word_count": 3,
+   "text": "性命論"
+  },
+  {
+   "id": 324,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.6681,
+    0.101,
+    0.9186
+   ],
+   "word_count": 16,
+   "text": "性은 先天에서 賦與된 性理요 命은 後天에"
+  },
+  {
+   "id": 325,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.057,
+    0.6675,
+    0.079,
+    0.774
+   ],
+   "word_count": 7,
+   "text": "서 保有된 命數라。"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.072,
+    0.067,
+    0.138,
+    0.082
+   ],
+   "word_count": 1,
+   "text": "1-723"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.095,
+    0.872,
+    0.363
+   ],
+   "word_count": 10,
+   "text": "○天機가四有하니一은地方이요二는人"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.818,
+    0.108,
+    0.842,
+    0.316
+   ],
+   "word_count": 8,
+   "text": "倫이요 三은世會요 四은天時니라。"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.12,
+    0.814,
+    0.286
+   ],
+   "word_count": 7,
+   "text": "天機는天理所在의機密이요"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.121,
+    0.788,
+    0.312
+   ],
+   "word_count": 7,
+   "text": "地方은大地山河의方方谷谷이요"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.121,
+    0.759,
+    0.323
+   ],
+   "word_count": 9,
+   "text": "人倫은處世人生의倫理道德이요"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.708,
+    0.121,
+    0.731,
+    0.273
+   ],
+   "word_count": 9,
+   "text": "世曾는組織된國家社會"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.121,
+    0.704,
+    0.299
+   ],
+   "word_count": 11,
+   "text": "天時は人事의適應한時宜라。"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.097,
+    0.675,
+    0.363
+   ],
+   "word_count": 12,
+   "text": "○人事가四有하니一은居處요二는黨與"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.11,
+    0.648,
+    0.293
+   ],
+   "word_count": 11,
+   "text": "요 三은 交遇요 四는 事務니라。"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.121,
+    0.619,
+    0.293
+   ],
+   "word_count": 10,
+   "text": "人事는 人の當行할事物이요"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.121,
+    0.591,
+    0.323
+   ],
+   "word_count": 10,
+   "text": "居處는 人の所處에適合할居住요"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.121,
+    0.562,
+    0.305
+   ],
+   "word_count": 12,
+   "text": "黨與는志氣에相與한明黨이요"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.121,
+    0.536,
+    0.317
+   ],
+   "word_count": 13,
+   "text": "交遇는出入交遇의待人按物이요"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.121,
+    0.508,
+    0.275
+   ],
+   "word_count": 11,
+   "text": "事務는日用行之的執務라"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.099,
+    0.481,
+    0.363
+   ],
+   "word_count": 15,
+   "text": "○耳는天時를聽하고日은世會를視하고鼻"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.11,
+    0.453,
+    0.363
+   ],
+   "word_count": 10,
+   "text": "는人倫을嗅하고口는地方을味하나니라"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.121,
+    0.427,
+    0.363
+   ],
+   "word_count": 12,
+   "text": "耳는能히達運함으로天時를鑑하고口"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.375,
+    0.121,
+    0.398,
+    0.363
+   ],
+   "word_count": 11,
+   "text": "은 能히 大視함으로 世會를 視하고 鼻"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.121,
+    0.37,
+    0.363
+   ],
+   "word_count": 11,
+   "text": "는 能히 廣嗅함으로 人倫을 嗅하고 口는"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.317,
+    0.121,
+    0.34,
+    0.313
+   ],
+   "word_count": 9,
+   "text": "能히 深味암으로 地方을 味한다。"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.099,
+    0.312,
+    0.364
+   ],
+   "word_count": 12,
+   "text": "○天時は極히 너르고 世會는 極히 크고 人倫"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.11,
+    0.284,
+    0.313
+   ],
+   "word_count": 9,
+   "text": "은 極히 深고 地方은 極히 머니라。"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.121,
+    0.256,
+    0.364
+   ],
+   "word_count": 10,
+   "text": "天時は無極함으로 極히 너르고 世會는"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.121,
+    0.228,
+    0.364
+   ],
+   "word_count": 11,
+   "text": "無限함으로 極히 크고 人倫는 無極함으로"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.183,
+    0.124,
+    0.205,
+    0.182
+   ],
+   "word_count": 2,
+   "text": "極히멀다。"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.1,
+    0.178,
+    0.366
+   ],
+   "word_count": 14,
+   "text": "○肺는 事務에 達하고 脾는 交遇에 合하고 肝"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.111,
+    0.148,
+    0.367
+   ],
+   "word_count": 13,
+   "text": "은 黨與에 立하고 腎은 居處에 定하나니라"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.125,
+    0.119,
+    0.336
+   ],
+   "word_count": 10,
+   "text": "肺는 直而伸 함으로 與務에 達하고"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.125,
+    0.093,
+    0.336
+   ],
+   "word_count": 12,
+   "text": "脾는 粟而包擁함으로 交遇에 合하고"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.398,
+    0.871,
+    0.609
+   ],
+   "word_count": 11,
+   "text": "肝은 寬而緩舒함으로 黨與에 立하고"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.819,
+    0.398,
+    0.842,
+    0.596
+   ],
+   "word_count": 11,
+   "text": "腎은 溫而畜합으로 居處에 定한다"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.792,
+    0.373,
+    0.815,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "○事務는 克修하여야 하고 交遇는 克成하여야"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.765,
+    0.386,
+    0.788,
+    0.643
+   ],
+   "word_count": 12,
+   "text": "하고 黨與는 克整하여야 하고 居處는 克治"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.386,
+    0.761,
+    0.49
+   ],
+   "word_count": 2,
+   "text": "하여야 하나니라。"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.708,
+    0.398,
+    0.731,
+    0.643
+   ],
+   "word_count": 12,
+   "text": "事務는 克히 修하여야 하나니 事務를 克"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.681,
+    0.398,
+    0.704,
+    0.643
+   ],
+   "word_count": 11,
+   "text": "修하지 못하면 錯亂이 易하고 交遇는 克"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.398,
+    0.675,
+    0.643
+   ],
+   "word_count": 11,
+   "text": "히 成하여야 하나니 交遇가 克成하지 못"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.398,
+    0.647,
+    0.641
+   ],
+   "word_count": 13,
+   "text": "하면 失敗를 拓하고 黨與는 克히 整하여"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.398,
+    0.619,
+    0.641
+   ],
+   "word_count": 11,
+   "text": "야 하나니 黨與가 克整하지 못하면 不信"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.398,
+    0.591,
+    0.641
+   ],
+   "word_count": 12,
+   "text": "을 拓하고 居處는 克히 治하여 야 하나니"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.398,
+    0.564,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "居處가 克治하지 못하면 荒涼을 致한다。"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.375,
+    0.536,
+    0.642
+   ],
+   "word_count": 12,
+   "text": "○頷에는 籌策이 있고 臆에는 經綸이 있고 臆"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.386,
+    0.51,
+    0.635
+   ],
+   "word_count": 10,
+   "text": "에는 行檢이있고 腹에는 度量이 있나니라。"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.398,
+    0.481,
+    0.642
+   ],
+   "word_count": 12,
+   "text": "頷에는 祺意가 多함으로 籌策이 있고 臆"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.398,
+    0.453,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "에는 矜慮가 多함으로 經綸이있고 臆에는"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.401,
+    0.398,
+    0.425,
+    0.642
+   ],
+   "word_count": 12,
+   "text": "伐操가 多함으로 行檢이 있고 腹에는 夸"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.373,
+    0.398,
+    0.397,
+    0.566
+   ],
+   "word_count": 8,
+   "text": "志가 多함으로 度量이 있다。"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.376,
+    0.37,
+    0.642
+   ],
+   "word_count": 13,
+   "text": "○籌策는 可히 驅하지 못할것이요、經綸은 可"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.387,
+    0.341,
+    0.642
+   ],
+   "word_count": 10,
+   "text": "히 矜하지못할것이요、行檢은 可히 夸하지"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.388,
+    0.315,
+    0.472
+   ],
+   "word_count": 1,
+   "text": "못할것이니라。"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.401,
+    0.288,
+    0.643
+   ],
+   "word_count": 16,
+   "text": "籌策과 經綸과 行檢과 度量은 可히 驅하지"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.237,
+    0.401,
+    0.26,
+    0.643
+   ],
+   "word_count": 10,
+   "text": "矜하거나 伐하거나 夸하면 博通하지 못한다"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.377,
+    0.231,
+    0.644
+   ],
+   "word_count": 14,
+   "text": "○頭에는 識見이 있고 眉에는 威儀가 있고 腰"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.388,
+    0.204,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "에는 材幹이 있고 臂에는 方略이 있나니라"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.402,
+    0.176,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "頭에는 撓心이 多함으로 識見이 있고 肩"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.402,
+    0.148,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "에는 自摩心이 多함으로 威儀가 있고 腰"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.402,
+    0.12,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "에는 自謙心이 多함으로 材幹이 있고 臂"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.402,
+    0.093,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "에는 竊取心이 多함으로 方略이 있다。"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.66,
+    0.875,
+    0.927
+   ],
+   "word_count": 12,
+   "text": "○識見은 必히 奎함이 없어야 하고 威儀는 必"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.672,
+    0.844,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "히 侈함이 없이야 하고 万略은 必히 竊함이"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.794,
+    0.672,
+    0.817,
+    0.776
+   ],
+   "word_count": 2,
+   "text": "없어야 하나니라。"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.686,
+    0.789,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "識見과 威儀와 材幹과 方略은 必히 奎하"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.686,
+    0.761,
+    0.927
+   ],
+   "word_count": 9,
+   "text": "고 侈하여 懶하고 竊함이 없을지니 만약"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.686,
+    0.732,
+    0.927
+   ],
+   "word_count": 10,
+   "text": "奎하거나 侈하거나 懶하거나 竊行하지 못"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.681,
+    0.686,
+    0.704,
+    0.718
+   ],
+   "word_count": 1,
+   "text": "한다。"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.653,
+    0.662,
+    0.676,
+    0.927
+   ],
+   "word_count": 17,
+   "text": "○耳目鼻口는一天에서觀하고肺脾肝臂은人애"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.626,
+    0.673,
+    0.649,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "계 立하고 領臆臆腹은 그知를 行하고 頭肩"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.673,
+    0.622,
+    0.833
+   ],
+   "word_count": 8,
+   "text": "臆臂은 其行을 行하나니라。"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.686,
+    0.595,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "耳目口鼻는 天에서 觀함으로 善을 好하고"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.686,
+    0.567,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "肺脾肝臂은 人에서 立함으로 惡을 惡하고"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.686,
+    0.54,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "領臆臆腹은 그知를 行함으로써 邪心이 有"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.49,
+    0.686,
+    0.513,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "하고 頭肩腰臂은 其行을 行함으로 急心이"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.463,
+    0.686,
+    0.485,
+    0.732
+   ],
+   "word_count": 2,
+   "text": "有하다。"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.663,
+    0.457,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "○天時は 大同한 것이나 事務는 各立하는 것"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.674,
+    0.429,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "이요 世會는 大同한 것이나 交遇는 各立하"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.674,
+    0.401,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "는 것이요 人倫은 大同한 것이나 居處는 各"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.675,
+    0.372,
+    0.778
+   ],
+   "word_count": 3,
+   "text": "立하는 것이니라。"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.687,
+    0.345,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "天時は 極蕩한으로 大同한 것이나 事務는"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.294,
+    0.687,
+    0.317,
+    0.93
+   ],
+   "word_count": 10,
+   "text": "克修하여야 함으로 各立하는 것이요 世會"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.267,
+    0.688,
+    0.29,
+    0.93
+   ],
+   "word_count": 11,
+   "text": "는 克大함으로 大同하는 것이나 交遇는"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.688,
+    0.262,
+    0.932
+   ],
+   "word_count": 10,
+   "text": "克成하여야 함으로 各立하는 것이요 人倫"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.688,
+    0.234,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "은 極廣함으로 大同한 것이나 黨與는 克"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.688,
+    0.205,
+    0.932
+   ],
+   "word_count": 9,
+   "text": "整하여야 함으로 各立하는 것이요 地方"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.688,
+    0.178,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "은 極邀함으로 大同한 것이나 居處는 克"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.691,
+    0.15,
+    0.896
+   ],
+   "word_count": 7,
+   "text": "治하여야 함으로 各立하는 것이다。"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.667,
+    0.121,
+    0.933
+   ],
+   "word_count": 15,
+   "text": "○籌策은 博通한 것이나 識見은 獨行하는 것"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.68,
+    0.093,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "요 經綸은 博通한 것이나 威儀는 獨行하는"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.428,
+    0.942,
+    0.511,
+    0.954
+   ],
+   "word_count": 4,
+   "text": "- 1 1 -"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.818,
+    0.063,
+    0.882,
+    0.078
+   ],
+   "word_count": 1,
+   "text": "1-724"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.097,
+    0.895,
+    0.355
+   ],
+   "word_count": 12,
+   "text": "것이요 行檢는 博通한 것이나 材幹은 獨行 하는 것이요 度量은 博通한 것이나 方略은 獨行하는 것이이니라。"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.111,
+    0.808,
+    0.356
+   ],
+   "word_count": 10,
+   "text": "籌策과 經論과 行檢과 度量은 性임로 博"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.112,
+    0.778,
+    0.356
+   ],
+   "word_count": 9,
+   "text": "通한 것이나 識見과 威儀과 材幹과 方略"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.112,
+    0.748,
+    0.292
+   ],
+   "word_count": 4,
+   "text": "은 命님으로 獨行하는 것이다。"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.089,
+    0.721,
+    0.356
+   ],
+   "word_count": 14,
+   "text": "○大同者亡天이나各立者亡人이고 博通者亡"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.1,
+    0.693,
+    0.261
+   ],
+   "word_count": 8,
+   "text": "性이나 獨行者는 命이니라。"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.113,
+    0.665,
+    0.356
+   ],
+   "word_count": 15,
+   "text": "天時와 世冒와 人倫과 地方亡 大同함으로"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.113,
+    0.639,
+    0.357
+   ],
+   "word_count": 14,
+   "text": "天이라하나 事務와 交遇와 當與와 居處는"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.113,
+    0.613,
+    0.357
+   ],
+   "word_count": 12,
+   "text": "各立함으로 人이라하고 籌策과 經論과 行"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.113,
+    0.586,
+    0.357
+   ],
+   "word_count": 12,
+   "text": "檢斗 度量은 博通함으로 性이라하나 識見"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.113,
+    0.558,
+    0.357
+   ],
+   "word_count": 14,
+   "text": "과 威儀와 材幹과 方略은 獨行함으로 命"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.113,
+    0.531,
+    0.173
+   ],
+   "word_count": 1,
+   "text": "이라한다。"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.091,
+    0.501,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "○耳는善聲을 好하고 目은善色을 好하고 鼻"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.45,
+    0.102,
+    0.472,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "는善嗅를 好아고 口는 善味을 好아나니라"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.091,
+    0.444,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "○善聲은 耳에順하고 善色은 目에順하고 善"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.102,
+    0.418,
+    0.358
+   ],
+   "word_count": 11,
+   "text": "嗅는 鼻에 順하고 善味는 口에 順하나니라"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.116,
+    0.39,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "耳目鼻口는 好善이 無雙함으로 善을 好한"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.312,
+    0.09,
+    0.334,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "○肺는 惡聲을 惡하고 脾는 惡色을 惡하고 肝"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.102,
+    0.305,
+    0.358
+   ],
+   "word_count": 11,
+   "text": "은 惡嗅을 惡하고 腎은 惡味을 惡하나니라"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.09,
+    0.278,
+    0.358
+   ],
+   "word_count": 16,
+   "text": "○惡聲은 肺에 逆하고 惡色은 脾에 逆하고 惡"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.102,
+    0.25,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "嗅는 肝에 逆하고 惡味는 腎에 逆하나니라"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.115,
+    0.222,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "肺脾肝腎은 惡을 惡함이 無雜함으로 惡惡"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.091,
+    0.166,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "○頷은 驕心이 有하고 膽은 矜心이 有하고 濟"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.102,
+    0.138,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "는伐心이 有하고腹은 夸心이 有하니라。"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.089,
+    0.106,
+    0.356
+   ],
+   "word_count": 15,
+   "text": "○驕心은 驕하는 意요 矜心은 矜하는 處요 伐"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.864,
+    0.387,
+    0.89,
+    0.633
+   ],
+   "word_count": 13,
+   "text": "心은伐計는操요 夸心은 夸하는 志니라。"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.837,
+    0.399,
+    0.86,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "領臆臑腹은 邪心이 無變함으로 臆心과 領"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.4,
+    0.834,
+    0.567
+   ],
+   "word_count": 10,
+   "text": "心과代心과 夸心이 有하다。"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.375,
+    0.806,
+    0.644
+   ],
+   "word_count": 15,
+   "text": "○頭는 檀心이 有하고 眉은 侈心이 有하고 腰"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.388,
+    0.778,
+    0.637
+   ],
+   "word_count": 12,
+   "text": "는 傾心이 有하고 臂은 慈心이 有하니라。"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.376,
+    0.748,
+    0.644
+   ],
+   "word_count": 16,
+   "text": "○擅心은 利에奪하는 心이요 侈心은 自奪하"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.388,
+    0.72,
+    0.644
+   ],
+   "word_count": 14,
+   "text": "는 心이요 傾心은 自半하는 心이요 慾心은"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.388,
+    0.693,
+    0.507
+   ],
+   "word_count": 5,
+   "text": "竊物하는 心이니라。"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.402,
+    0.665,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "頭肩腰臂은 急心이 無變함으로 擅心과 侈"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.402,
+    0.638,
+    0.57
+   ],
+   "word_count": 10,
+   "text": "心과 傾心과 慾心이 有하다。"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.378,
+    0.611,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "○人の 耳目鼻口는 好善이 無雙하고 人の肺"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.389,
+    0.584,
+    0.644
+   ],
+   "word_count": 17,
+   "text": "脾肝腎은 惡惡이 無雙하나 人の 領臆臑腹은"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.39,
+    0.556,
+    0.644
+   ],
+   "word_count": 16,
+   "text": "邪心이 無雙하고 人の 頭肩腰臂은 急心이"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.39,
+    0.531,
+    0.462
+   ],
+   "word_count": 3,
+   "text": "無變하니라。"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.404,
+    0.501,
+    0.644
+   ],
+   "word_count": 15,
+   "text": "人の 耳目鼻口와 肺脾肝腎은 大同함으로"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.45,
+    0.403,
+    0.472,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "好善心과 惡惡이 無雙하나 領臆 臍腹과"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.403,
+    0.444,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "頭肩腰臂은 各立함으로 邪心과 怠心이 無"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.378,
+    0.385,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "○堯舜의仁을好합이 五千年前に 있었으나"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.389,
+    0.356,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "今日에 이르기까지天下에서善을稱하는者"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.388,
+    0.329,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "가堯舜을稱하는 것은 人의善을 好합이 果"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.389,
+    0.301,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "然無雙한 것이요 禁紂의 暴虐함이 四千年"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.389,
+    0.274,
+    0.645
+   ],
+   "word_count": 10,
+   "text": "전에 있었으나 于今에 모두 禁紂를 말한즉"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.389,
+    0.246,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "人의 惡을 惡함도 果然 無雙한 것이요 孔子"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.389,
+    0.217,
+    0.645
+   ],
+   "word_count": 10,
+   "text": "의聖으로서도三千의弟子들이 가르침을받"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.389,
+    0.19,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "았으나 오직 顔字一人만이 三月까지는仁"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.141,
+    0.389,
+    0.163,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "을어기지 않고 其餘는 모두一日이나一月"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.389,
+    0.133,
+    0.645
+   ],
+   "word_count": 8,
+   "text": "밖에 못있었고 마음으로 진실로 悅服하는者"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.078,
+    0.389,
+    0.1,
+    0.644
+   ],
+   "word_count": 11,
+   "text": "는다만七十二人분이있은즉人の私心이"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.861,
+    0.674,
+    0.885,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "果然無變한 것이요 文王의 德로서도 百年"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.831,
+    0.675,
+    0.854,
+    0.931
+   ],
+   "word_count": 9,
+   "text": "을살다가崩하였으나天下가洽足하지못"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.804,
+    0.675,
+    0.827,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "하였더니 武王과 周公이繼承한 然後에야 德"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.773,
+    0.676,
+    0.796,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "이 大行하였으나 管叔 蔡叔이 오히려 至親"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.678,
+    0.766,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "으로써亂者作하였은즉 人の怠行도 果然"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.678,
+    0.738,
+    0.782
+   ],
+   "word_count": 4,
+   "text": "無變한 것이니라。"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.69,
+    0.71,
+    0.933
+   ],
+   "word_count": 13,
+   "text": "此章은 人의 善을 好하는 마음이 無變하"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.692,
+    0.68,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "고 人의 邪心도 無變함을 거듭 밝힌 것이"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.667,
+    0.627,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "○耳目鼻口는 人이 모두 堯舜이 될수 있으나"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.678,
+    0.599,
+    0.932
+   ],
+   "word_count": 13,
+   "text": "領臆臑腹은 人이 모두 堯舜이 될수 없고"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.678,
+    0.572,
+    0.932
+   ],
+   "word_count": 13,
+   "text": "肺脾肝腎은 人이 모두 堯舜이 될수 있으나"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.678,
+    0.544,
+    0.933
+   ],
+   "word_count": 13,
+   "text": "頭肩腰臂은 人이 모두 堯舜이 될수 없느니"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.469,
+    0.692,
+    0.492,
+    0.933
+   ],
+   "word_count": 13,
+   "text": "耳目鼻口는 善을 好함으로 人이 모두 堯"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.692,
+    0.464,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "舜이 될수 있으나 領臆臑腹은 驕矜伐夸의"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.692,
+    0.436,
+    0.933
+   ],
+   "word_count": 11,
+   "text": "心이 있으므로 人이 모두 堯舜이 될수 없"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.693,
+    0.409,
+    0.933
+   ],
+   "word_count": 13,
+   "text": "고 肺脾肝腎은 惡을 惡함으로 人이 모두"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.69,
+    0.38,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "堯舜이 될수 있으나 頭肩腰臂은 擅侈傾慾"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.329,
+    0.692,
+    0.351,
+    0.933
+   ],
+   "word_count": 11,
+   "text": "의 心이 있으므로 人이 모두 堯舜이 될수"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.667,
+    0.3,
+    0.933
+   ],
+   "word_count": 15,
+   "text": "○人の 耳目鼻口의 善을 好하는 마음은 衆人"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.248,
+    0.679,
+    0.27,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "들의 耳目鼻口로 論하여 堯舜이 一鞭을 加"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.22,
+    0.679,
+    0.242,
+    0.933
+   ],
+   "word_count": 10,
+   "text": "합이 아니니 人이 모두 堯舜이 될수있는 것"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.679,
+    0.214,
+    0.933
+   ],
+   "word_count": 13,
+   "text": "은 此로써이고 人의 領臆臑腹에는 誣世의"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.164,
+    0.679,
+    0.186,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "心이 每每히 隱伏되나니 그心을 存하고 그"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.679,
+    0.158,
+    0.933
+   ],
+   "word_count": 13,
+   "text": "性을 發하여야만 人이 모두 堯舜의 知를 얻"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.679,
+    0.128,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "을 수 있고 人의 頭肩腰臂에는 岡民의 心이"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.679,
+    0.098,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "種種 暗藏한 것이니 그身を 修하고 그命을"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.437,
+    0.947,
+    0.518,
+    0.959
+   ],
+   "word_count": 3,
+   "text": "- 12 -"
+  },
+  {
+   "id": 216,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.073,
+    0.066,
+    0.137,
+    0.08
+   ],
+   "word_count": 1,
+   "text": "1-725"
+  },
+  {
+   "id": 217,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.104,
+    0.87,
+    0.36
+   ],
+   "word_count": 3,
+   "text": "立하여야만 人 이 可 히 発舜의 行을 할 수 있"
+  },
+  {
+   "id": 218,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.104,
+    0.84,
+    0.36
+   ],
+   "word_count": 7,
+   "text": "나니 人 이 모두 発舜이 되지 못함은 이로써 니라。"
+  },
+  {
+   "id": 219,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.119,
+    0.788,
+    0.36
+   ],
+   "word_count": 3,
+   "text": "人の耳目鼻口の好善心은 모두 発舜과"
+  },
+  {
+   "id": 220,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.737,
+    0.119,
+    0.761,
+    0.36
+   ],
+   "word_count": 7,
+   "text": "같으나 領臆臍腹에 每每히 惡伏되는 誣世"
+  },
+  {
+   "id": 221,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.119,
+    0.734,
+    0.36
+   ],
+   "word_count": 8,
+   "text": "心은 其心을 存하고 其性을 從한 然後가"
+  },
+  {
+   "id": 222,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.119,
+    0.706,
+    0.36
+   ],
+   "word_count": 7,
+   "text": "아니면 発舜이 發수없고 人의 頭肩腰臂에"
+  },
+  {
+   "id": 223,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.12,
+    0.678,
+    0.36
+   ],
+   "word_count": 9,
+   "text": "種種 暗藏되는 同民의 心은 其身を 多하"
+  },
+  {
+   "id": 224,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.12,
+    0.651,
+    0.36
+   ],
+   "word_count": 9,
+   "text": "고 其命을 立한 然後가 아니면 発舜의 行"
+  },
+  {
+   "id": 225,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.108,
+    0.598,
+    0.36
+   ],
+   "word_count": 15,
+   "text": "耳目鼻口の 情은 行路人이라도 協議하는 데"
+  },
+  {
+   "id": 226,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.108,
+    0.569,
+    0.36
+   ],
+   "word_count": 15,
+   "text": "는 大同한 故도 好善하니니 於善은 限公한"
+  },
+  {
+   "id": 227,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.108,
+    0.512,
+    0.36
+   ],
+   "word_count": 15,
+   "text": "脾肝腎의 情은 同室의 人이라도 擅利하는 데"
+  },
+  {
+   "id": 228,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.459,
+    0.108,
+    0.482,
+    0.36
+   ],
+   "word_count": 15,
+   "text": "는 各立한 故도 惡悪하니니 惡悪은 限히 無"
+  },
+  {
+   "id": 229,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.108,
+    0.455,
+    0.36
+   ],
+   "word_count": 11,
+   "text": "私한 것이라 領臆臍腹의 申에서 스스로 不"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.108,
+    0.427,
+    0.36
+   ],
+   "word_count": 13,
+   "text": "息하는 知가 있어서 如切如磧하나 驅羚伐奈"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.108,
+    0.4,
+    0.36
+   ],
+   "word_count": 14,
+   "text": "의 私心に 卒然히 取한즉 스스로 그を知를 비"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.108,
+    0.371,
+    0.36
+   ],
+   "word_count": 12,
+   "text": "리고 能히 通博하지 못할 것이요 頭肩腰臂"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.108,
+    0.344,
+    0.36
+   ],
+   "word_count": 11,
+   "text": "의 下에 스스로 不息하는 行檢이 있어서 燧"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.108,
+    0.316,
+    0.36
+   ],
+   "word_count": 14,
+   "text": "分하고 喧分하니 奪修하고 懶竊하는 恣心에"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.108,
+    0.289,
+    0.36
+   ],
+   "word_count": 10,
+   "text": "卒然히 比진즉 스스로 行行을 버리고 能히"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.108,
+    0.261,
+    0.236
+   ],
+   "word_count": 4,
+   "text": "正行하지 못하나니라。"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.21,
+    0.12,
+    0.233,
+    0.36
+   ],
+   "word_count": 15,
+   "text": "耳目鼻口와 肺脾肝腎은 好善惡惡 할으로"
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.12,
+    0.205,
+    0.36
+   ],
+   "word_count": 12,
+   "text": "無邪無私할수 있으나 領臆臍腹과 頭肩腰"
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.154,
+    0.12,
+    0.177,
+    0.36
+   ],
+   "word_count": 14,
+   "text": "臂은 多私多慾 함으로 不斷한 知行이 아"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.12,
+    0.15,
+    0.324
+   ],
+   "word_count": 10,
+   "text": "니면 正知正行이 不能함을 말한다。"
+  },
+  {
+   "id": 241,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.097,
+    0.119,
+    0.362
+   ],
+   "word_count": 15,
+   "text": "○耳目鼻口는 人 이 모두 知하나 領臆臍腹은"
+  },
+  {
+   "id": 242,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.067,
+    0.108,
+    0.091,
+    0.363
+   ],
+   "word_count": 13,
+   "text": "人 이 모두 愚하고 肺脾肝腎은 人 이 모두 賢"
+  },
+  {
+   "id": 243,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.849,
+    0.391,
+    0.872,
+    0.625
+   ],
+   "word_count": 12,
+   "text": "하나 頭肩腰臂은 人 이 모두 不肯하니라。"
+  },
+  {
+   "id": 244,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.82,
+    0.404,
+    0.844,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "耳目鼻口는 大同함으로 人 이 모두 知하나"
+  },
+  {
+   "id": 245,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.404,
+    0.816,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "領臆臍腹은 各立함으로 人 이 모두 愚하고"
+  },
+  {
+   "id": 246,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.404,
+    0.788,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "肺脾肝腎은 博通함으로 人 이 모두 賢하나"
+  },
+  {
+   "id": 247,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.736,
+    0.404,
+    0.76,
+    0.644
+   ],
+   "word_count": 14,
+   "text": "頭肩腰臂은 獨行한으로 人 이 모두 不肖하"
+  },
+  {
+   "id": 248,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.381,
+    0.71,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "○人 이 耳目鼻口는 天이니 天은 知한것이요、"
+  },
+  {
+   "id": 249,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.392,
+    0.682,
+    0.646
+   ],
+   "word_count": 13,
+   "text": "我的 領臆臍腹은 我가 스스로 다음을 用할"
+  },
+  {
+   "id": 250,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.394,
+    0.655,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "으로 愚을 不免하니 我가 愚을 免함은 我"
+  },
+  {
+   "id": 251,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.392,
+    0.626,
+    0.646
+   ],
+   "word_count": 14,
+   "text": "에 在한 것이요 我의 頭肩腰臂은 我가 스스"
+  },
+  {
+   "id": 252,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.392,
+    0.598,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "로 身을 爲함으로 不肖를 免치 吳하나니 我"
+  },
+  {
+   "id": 253,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.392,
+    0.57,
+    0.59
+   ],
+   "word_count": 10,
+   "text": "가 不肖을 免악은 我에 在하니라。"
+  },
+  {
+   "id": 254,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.404,
+    0.54,
+    0.646
+   ],
+   "word_count": 14,
+   "text": "耳目鼻口는 好善합으로 知하고 肺脾肝腎"
+  },
+  {
+   "id": 255,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.406,
+    0.51,
+    0.646
+   ],
+   "word_count": 13,
+   "text": "은 惡惡합으로 賢하고 領臆臍腹은 邪합으"
+  },
+  {
+   "id": 256,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.406,
+    0.481,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "로 惡하고 頭肩腰臂은 懶합으로 不肖하다"
+  },
+  {
+   "id": 257,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.381,
+    0.453,
+    0.646
+   ],
+   "word_count": 14,
+   "text": "○天이 萬民을 生함에 性으로써 惡覺하니 萬"
+  },
+  {
+   "id": 258,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.401,
+    0.392,
+    0.425,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "민의 生함이 慧覺이 있은즉 生하고 慧覺이"
+  },
+  {
+   "id": 259,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.375,
+    0.392,
+    0.398,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "없은즉 死하니니 無覺은 德의 所有生이니"
+  },
+  {
+   "id": 260,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.406,
+    0.348,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "性은 理니 闡하면 萬理의 原이되고 開하"
+  },
+  {
+   "id": 261,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.406,
+    0.32,
+    0.646
+   ],
+   "word_count": 14,
+   "text": "면 萬物의 慧覺이 되니 人의 生함은 性의"
+  },
+  {
+   "id": 262,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.406,
+    0.292,
+    0.646
+   ],
+   "word_count": 11,
+   "text": "開한所以요 死함은 性의 闡한所以이다"
+  },
+  {
+   "id": 263,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.381,
+    0.263,
+    0.648
+   ],
+   "word_count": 14,
+   "text": "○天이 萬民을 生함에 資業으로써 命하니 萬"
+  },
+  {
+   "id": 264,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.394,
+    0.234,
+    0.648
+   ],
+   "word_count": 14,
+   "text": "민의 生이 資業이 有하면 生하고 資業이 無"
+  },
+  {
+   "id": 265,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.183,
+    0.394,
+    0.206,
+    0.648
+   ],
+   "word_count": 12,
+   "text": "하면 死하나니 資業은 道의 所由生이니"
+  },
+  {
+   "id": 266,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.407,
+    0.151,
+    0.649
+   ],
+   "word_count": 12,
+   "text": "人 이 幼하여 哺함은 母의 與요 長하여 食"
+  },
+  {
+   "id": 267,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.407,
+    0.12,
+    0.649
+   ],
+   "word_count": 12,
+   "text": "함은 天의 與한 祿이라 食은 天地父"
+  },
+  {
+   "id": 268,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.067,
+    0.407,
+    0.091,
+    0.649
+   ],
+   "word_count": 13,
+   "text": "母의 祿이니 人 이 이에 依하여 萬惠를 營"
+  },
+  {
+   "id": 269,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.849,
+    0.689,
+    0.872,
+    0.792
+   ],
+   "word_count": 5,
+   "text": "爲하고 成就한다。"
+  },
+  {
+   "id": 270,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.819,
+    0.666,
+    0.844,
+    0.932
+   ],
+   "word_count": 18,
+   "text": "○仁義禮智와 忠孝友悌의 鉄般百善은 모두 慧"
+  },
+  {
+   "id": 271,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.677,
+    0.817,
+    0.932
+   ],
+   "word_count": 16,
+   "text": "覺에서 出하고 十農工商과 田宅邦國의 諸般"
+  },
+  {
+   "id": 272,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.677,
+    0.788,
+    0.882
+   ],
+   "word_count": 9,
+   "text": "百用은 모두 資業에서 出하나니라。"
+  },
+  {
+   "id": 273,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.736,
+    0.689,
+    0.76,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "懇覺에서 百善을 足하고 資業에서 百用이"
+  },
+  {
+   "id": 274,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.666,
+    0.71,
+    0.932
+   ],
+   "word_count": 10,
+   "text": "○慧覺은 二人을 兼하고저하여 가르침이 있"
+  },
+  {
+   "id": 275,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.677,
+    0.682,
+    0.932
+   ],
+   "word_count": 11,
+   "text": "어야 하고 資業은 그己를 廉하고져 하여야"
+  },
+  {
+   "id": 276,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.677,
+    0.655,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "功이 있나니 慧覺이 私小한者가 비록 其傑"
+  },
+  {
+   "id": 277,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.666,
+    0.626,
+    0.932
+   ],
+   "word_count": 10,
+   "text": "이 있으나 극함이 营操와 같아서는 可히 가르"
+  },
+  {
+   "id": 278,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.677,
+    0.598,
+    0.932
+   ],
+   "word_count": 10,
+   "text": "치지 않아야 할것이요 資業을 横濫하는者"
+  },
+  {
+   "id": 279,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.677,
+    0.57,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "가 비록 고雄이 있었으나 猛함이 秦皇과 같아"
+  },
+  {
+   "id": 280,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.677,
+    0.544,
+    0.883
+   ],
+   "word_count": 7,
+   "text": "서는 可히 有功하지 못할것이라。"
+  },
+  {
+   "id": 281,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.69,
+    0.516,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "兼人有數는 사담을 醜酌하여 가르쳐야 된"
+  },
+  {
+   "id": 282,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.466,
+    0.69,
+    0.489,
+    0.934
+   ],
+   "word_count": 10,
+   "text": "다는 것이다。巧함이 專操와 같을 때는 가"
+  },
+  {
+   "id": 283,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.692,
+    0.461,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "르치지 못할지니 多巧多詐한 者에게 巧術"
+  },
+  {
+   "id": 284,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.692,
+    0.432,
+    0.934
+   ],
+   "word_count": 10,
+   "text": "을 가르치면 其인이 巧益巧가 되어서 天"
+  },
+  {
+   "id": 285,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.383,
+    0.692,
+    0.406,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "下를 混亂할 것이요 또 資業을 濫用하는"
+  },
+  {
+   "id": 286,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.356,
+    0.692,
+    0.38,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "者가 비록 그雄이 있으나 猛함이 秦皇과"
+  },
+  {
+   "id": 287,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.33,
+    0.692,
+    0.353,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "같늘 때는 더욱 濫用함으로 何等의 功이"
+  },
+  {
+   "id": 288,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.668,
+    0.303,
+    0.936
+   ],
+   "word_count": 11,
+   "text": "○인의善늘 好하고 我도 또한 善을 아는 者"
+  },
+  {
+   "id": 289,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.679,
+    0.275,
+    0.936
+   ],
+   "word_count": 15,
+   "text": "는 至性的 德이요 人의 惡을 惡하면 命數가"
+  },
+  {
+   "id": 290,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.679,
+    0.248,
+    0.936
+   ],
+   "word_count": 13,
+   "text": "自美한 것이요 惡行하면 命數가 自惡하니니"
+  },
+  {
+   "id": 291,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.68,
+    0.219,
+    0.936
+   ],
+   "word_count": 12,
+   "text": "卜筮를 不待하여도 可知할 것이니라。詩에"
+  },
+  {
+   "id": 292,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.681,
+    0.191,
+    0.936
+   ],
+   "word_count": 12,
+   "text": "云하되 길이 命을 配함이 스스로 多福을 求"
+  },
+  {
+   "id": 293,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.682,
+    0.169,
+    0.818
+   ],
+   "word_count": 5,
+   "text": "할이라 합이 此義니라。"
+  },
+  {
+   "id": 294,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.694,
+    0.141,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "인의 命數는 오직 善에 있고 惡行에는不"
+  },
+  {
+   "id": 295,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.694,
+    0.119,
+    0.811
+   ],
+   "word_count": 3,
+   "text": "在함을 밝힌것이다。"
+  },
+  {
+   "id": 296,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.428,
+    0.948,
+    0.51,
+    0.96
+   ],
+   "word_count": 3,
+   "text": "- 13 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-722\n\n# 東醫壽世保元註解(二)\n\n許\n\n## 序文\n\n易예曰無極이 太極을 生하고 太極이 兩儀\n\n를 生하고 兩儀가 四象을 生하나 無極은 萬物\n\n의 原이라 渾元의 氣요 太極은 萬物의 本이니\n\n玄妙의 理라 兩儀는 陰陽이요 四象은 太陽太\n\n陰少陽 少陰이라 그至微한 者는 體요 그至顯\n\n한者は 象이니 그顯한 者로부터 言하면 萬物\n\n의 變易하는 始와終이 그象이요 그微한 者로\n\n부터 言하면 萬化를 先하여도 始가 無하고 萬\n\n化를 後하여도 終이 無하여 不息不已하니 그\n\n體는 太極의 本이요 그始는 無極의 原이라 萬\n\n物이 太極에 根하여 無極에 原하고 萬物이 各\n\n各 一 太極을 具하여 兩儀에 形하고 四象에 或\n\n하며 千萬으로 化하여 形하고 千萬으로 變하\n\n여 象하나 그象인 즉 四분이라 天下를 先하여\n\n開物하고 成務하며 天下를 從하여 成儀하고\n\n成象하니 理로써 觀하면 有形에 粘하고 氣로\n\n씨觀하면 無形은 有形에서 著하거나 理氣는\n\n天의 始終이요 物의 本末니라 天理는 爲가 無\n\n鐸\n\n하나 爲하는 者인故로 象을 垂하여 萬物を 遂\n\n하고 聖人은 爲가 有하여 爲하는 者라 象을\n\n取하여 萬理를 釋하나니 故로 包義氏가 取하\n\n여서 河圖를 作하고 夏禹氏가 取하여서 洛書\n\n를 成하고 箕字가 取하여서 洪範를 作하고 周\n\n文王이 取하여서 易學을 成하고 我 東武公이\n\n取하여서 醫學을 作하니 易學은 人の 吉岡을\n\n辨하는 것이요 醫學은 人의 疾病을 濟하는 것\n\n이니 그 功力으로써 比하면 東武公의 醫學이\n\n絕對로 周文王의 功卦에 下하지 아니하리라\n\n此書는 易의 真義요 醫의 大宗이라 東武公이\n\n生知의 資로서 曰性命의 奧를 明하여 曰耳는\n\n天時를 聽하고 日은 世會를 視하고 鼻는 人倫\n\n을 嗅하고 口는 地方을 味하거 領에는 籌策이\n\n有하고 臆에는 經綸이 有하고 膺에는 行檢이\n\n有하고 腹에는 度量이 有하며 頭에는 識見이\n\n有하고 肩에는 成儀가 有하고 腰에는 材幹이\n\n有하고 臂에는 方略이 有하다 하고 또 臟腑論\n\n을 明하여曰 背와 臚의 上을 上焦라하고 督와\n\n陰의 間을 由 上 焦라하고 腰의 臚의 間을 中下\n\n## 註解 東醫西 壽世保元 卷之一\n\n性은 先天에서 賦與된 性理요 命은 後天에\n\n- 10 -\n\n**1-723**\n\n○天機가四有하니一은地方이요二는人\n\n倫이요 三은世會요 四은天時니라。\n\n天機는天理所在의機密이요\n\n地方은大地山河의方方谷谷이요\n\n人倫은處世人生의倫理道德이요\n\n世曾는組織된國家社會\n\n天時は人事의適應한時宜라。\n\n○人事가四有하니一은居處요二는黨與\n\n요 三은 交遇요 四는 事務니라。\n\n人事는 人の當行할事物이요\n\n居處는 人の所處에適合할居住요\n\n黨與는志氣에相與한明黨이요\n\n交遇는出入交遇의待人按物이요\n\n事務는日用行之的執務라\n\n○耳는天時를聽하고日은世會를視하고鼻\n\n는人倫을嗅하고口는地方을味하나니라\n\n耳는能히達運함으로天時를鑑하고口\n\n은 能히 大視함으로 世會를 視하고 鼻\n\n는 能히 廣嗅함으로 人倫을 嗅하고 口는\n\n能히 深味암으로 地方을 味한다。\n\n○天時は極히 너르고 世會는 極히 크고 人倫\n\n은 極히 深고 地方은 極히 머니라。\n\n天時は無極함으로 極히 너르고 世會는\n\n無限함으로 極히 크고 人倫는 無極함으로\n\n極히멀다。\n\n○肺는 事務에 達하고 脾는 交遇에 合하고 肝\n\n은 黨與에 立하고 腎은 居處에 定하나니라\n\n肺는 直而伸 함으로 與務에 達하고\n\n脾는 粟而包擁함으로 交遇에 合하고\n\n肝은 寬而緩舒함으로 黨與에 立하고\n\n腎은 溫而畜합으로 居處에 定한다\n\n○事務는 克修하여야 하고 交遇는 克成하여야\n\n하고 黨與는 克整하여야 하고 居處는 克治\n\n하여야 하나니라。\n\n事務는 克히 修하여야 하나니 事務를 克\n\n修하지 못하면 錯亂이 易하고 交遇는 克\n\n히 成하여야 하나니 交遇가 克成하지 못\n\n하면 失敗를 拓하고 黨與는 克히 整하여\n\n야 하나니 黨與가 克整하지 못하면 不信\n\n을 拓하고 居處는 克히 治하여 야 하나니\n\n居處가 克治하지 못하면 荒涼을 致한다。\n\n○頷에는 籌策이 있고 臆에는 經綸이 있고 臆\n\n에는 行檢이있고 腹에는 度量이 있나니라。\n\n頷에는 祺意가 多함으로 籌策이 있고 臆\n\n에는 矜慮가 多함으로 經綸이있고 臆에는\n\n伐操가 多함으로 行檢이 있고 腹에는 夸\n\n志가 多함으로 度量이 있다。\n\n○籌策는 可히 驅하지 못할것이요、經綸은 可\n\n히 矜하지못할것이요、行檢은 可히 夸하지\n\n못할것이니라。\n\n籌策과 經綸과 行檢과 度量은 可히 驅하지\n\n矜하거나 伐하거나 夸하면 博通하지 못한다\n\n○頭에는 識見이 있고 眉에는 威儀가 있고 腰\n\n에는 材幹이 있고 臂에는 方略이 있나니라\n\n頭에는 撓心이 多함으로 識見이 있고 肩\n\n에는 自摩心이 多함으로 威儀가 있고 腰\n\n에는 自謙心이 多함으로 材幹이 있고 臂\n\n에는 竊取心이 多함으로 方略이 있다。\n\n○識見은 必히 奎함이 없어야 하고 威儀는 必\n\n히 侈함이 없이야 하고 万略은 必히 竊함이\n\n없어야 하나니라。\n\n識見과 威儀와 材幹과 方略은 必히 奎하\n\n고 侈하여 懶하고 竊함이 없을지니 만약\n\n奎하거나 侈하거나 懶하거나 竊行하지 못\n\n한다。\n\n○耳目鼻口는一天에서觀하고肺脾肝臂은人애\n\n계 立하고 領臆臆腹은 그知를 行하고 頭肩\n\n臆臂은 其行을 行하나니라。\n\n耳目口鼻는 天에서 觀함으로 善을 好하고\n\n肺脾肝臂은 人에서 立함으로 惡을 惡하고\n\n領臆臆腹은 그知를 行함으로써 邪心이 有\n\n하고 頭肩腰臂은 其行을 行함으로 急心이\n\n有하다。\n\n○天時は 大同한 것이나 事務는 各立하는 것\n\n이요 世會는 大同한 것이나 交遇는 各立하\n\n는 것이요 人倫은 大同한 것이나 居處는 各\n\n立하는 것이니라。\n\n天時は 極蕩한으로 大同한 것이나 事務는\n\n克修하여야 함으로 各立하는 것이요 世會\n\n는 克大함으로 大同하는 것이나 交遇는\n\n克成하여야 함으로 各立하는 것이요 人倫\n\n은 極廣함으로 大同한 것이나 黨與는 克\n\n整하여야 함으로 各立하는 것이요 地方\n\n은 極邀함으로 大同한 것이나 居處는 克\n\n治하여야 함으로 各立하는 것이다。\n\n○籌策은 博通한 것이나 識見은 獨行하는 것\n\n요 經綸은 博通한 것이나 威儀는 獨行하는\n\n- 1 1 -\n\n**1-724**\n\n것이요 行檢는 博通한 것이나 材幹은 獨行 하는 것이요 度量은 博通한 것이나 方略은 獨行하는 것이이니라。\n\n籌策과 經論과 行檢과 度量은 性임로 博\n\n通한 것이나 識見과 威儀과 材幹과 方略\n\n은 命님으로 獨行하는 것이다。\n\n○大同者亡天이나各立者亡人이고 博通者亡\n\n性이나 獨行者는 命이니라。\n\n天時와 世冒와 人倫과 地方亡 大同함으로\n\n天이라하나 事務와 交遇와 當與와 居處는\n\n各立함으로 人이라하고 籌策과 經論과 行\n\n檢斗 度量은 博通함으로 性이라하나 識見\n\n과 威儀와 材幹과 方略은 獨行함으로 命\n\n이라한다。\n\n○耳는善聲을 好하고 目은善色을 好하고 鼻\n\n는善嗅를 好아고 口는 善味을 好아나니라\n\n○善聲은 耳에順하고 善色은 目에順하고 善\n\n嗅는 鼻에 順하고 善味는 口에 順하나니라\n\n耳目鼻口는 好善이 無雙함으로 善을 好한\n\n○肺는 惡聲을 惡하고 脾는 惡色을 惡하고 肝\n\n은 惡嗅을 惡하고 腎은 惡味을 惡하나니라\n\n○惡聲은 肺에 逆하고 惡色은 脾에 逆하고 惡\n\n嗅는 肝에 逆하고 惡味는 腎에 逆하나니라\n\n肺脾肝腎은 惡을 惡함이 無雜함으로 惡惡\n\n○頷은 驕心이 有하고 膽은 矜心이 有하고 濟\n\n는伐心이 有하고腹은 夸心이 有하니라。\n\n○驕心은 驕하는 意요 矜心은 矜하는 處요 伐\n\n心은伐計는操요 夸心은 夸하는 志니라。\n\n領臆臑腹은 邪心이 無變함으로 臆心과 領\n\n心과代心과 夸心이 有하다。\n\n○頭는 檀心이 有하고 眉은 侈心이 有하고 腰\n\n는 傾心이 有하고 臂은 慈心이 有하니라。\n\n○擅心은 利에奪하는 心이요 侈心은 自奪하\n\n는 心이요 傾心은 自半하는 心이요 慾心은\n\n竊物하는 心이니라。\n\n頭肩腰臂은 急心이 無變함으로 擅心과 侈\n\n心과 傾心과 慾心이 有하다。\n\n○人の 耳目鼻口는 好善이 無雙하고 人の肺\n\n脾肝腎은 惡惡이 無雙하나 人の 領臆臑腹은\n\n邪心이 無雙하고 人の 頭肩腰臂은 急心이\n\n無變하니라。\n\n人の 耳目鼻口와 肺脾肝腎은 大同함으로\n\n好善心과 惡惡이 無雙하나 領臆 臍腹과\n\n頭肩腰臂은 各立함으로 邪心과 怠心이 無\n\n○堯舜의仁을好합이 五千年前に 있었으나\n\n今日에 이르기까지天下에서善을稱하는者\n\n가堯舜을稱하는 것은 人의善을 好합이 果\n\n然無雙한 것이요 禁紂의 暴虐함이 四千年\n\n전에 있었으나 于今에 모두 禁紂를 말한즉\n\n人의 惡을 惡함도 果然 無雙한 것이요 孔子\n\n의聖으로서도三千의弟子들이 가르침을받\n\n았으나 오직 顔字一人만이 三月까지는仁\n\n을어기지 않고 其餘는 모두一日이나一月\n\n밖에 못있었고 마음으로 진실로 悅服하는者\n\n는다만七十二人분이있은즉人の私心이\n\n果然無變한 것이요 文王의 德로서도 百年\n\n을살다가崩하였으나天下가洽足하지못\n\n하였더니 武王과 周公이繼承한 然後에야 德\n\n이 大行하였으나 管叔 蔡叔이 오히려 至親\n\n으로써亂者作하였은즉 人の怠行도 果然\n\n無變한 것이니라。\n\n此章은 人의 善을 好하는 마음이 無變하\n\n고 人의 邪心도 無變함을 거듭 밝힌 것이\n\n○耳目鼻口는 人이 모두 堯舜이 될수 있으나\n\n領臆臑腹은 人이 모두 堯舜이 될수 없고\n\n肺脾肝腎은 人이 모두 堯舜이 될수 있으나\n\n頭肩腰臂은 人이 모두 堯舜이 될수 없느니\n\n耳目鼻口는 善을 好함으로 人이 모두 堯\n\n舜이 될수 있으나 領臆臑腹은 驕矜伐夸의\n\n心이 있으므로 人이 모두 堯舜이 될수 없\n\n고 肺脾肝腎은 惡을 惡함으로 人이 모두\n\n堯舜이 될수 있으나 頭肩腰臂은 擅侈傾慾\n\n의 心이 있으므로 人이 모두 堯舜이 될수\n\n○人の 耳目鼻口의 善을 好하는 마음은 衆人\n\n들의 耳目鼻口로 論하여 堯舜이 一鞭을 加\n\n합이 아니니 人이 모두 堯舜이 될수있는 것\n\n은 此로써이고 人의 領臆臑腹에는 誣世의\n\n心이 每每히 隱伏되나니 그心을 存하고 그\n\n性을 發하여야만 人이 모두 堯舜의 知를 얻\n\n을 수 있고 人의 頭肩腰臂에는 岡民의 心이\n\n種種 暗藏한 것이니 그身を 修하고 그命을\n\n- 12 -\n\n**1-725**\n\n立하여야만 人 이 可 히 発舜의 行을 할 수 있\n\n나니 人 이 모두 発舜이 되지 못함은 이로써 니라。\n\n人の耳目鼻口の好善心은 모두 発舜과\n\n같으나 領臆臍腹에 每每히 惡伏되는 誣世\n\n心은 其心을 存하고 其性을 從한 然後가\n\n아니면 発舜이 發수없고 人의 頭肩腰臂에\n\n種種 暗藏되는 同民의 心은 其身を 多하\n\n고 其命을 立한 然後가 아니면 発舜의 行\n\n耳目鼻口の 情은 行路人이라도 協議하는 데\n\n는 大同한 故도 好善하니니 於善은 限公한\n\n脾肝腎의 情은 同室의 人이라도 擅利하는 데\n\n는 各立한 故도 惡悪하니니 惡悪은 限히 無\n\n私한 것이라 領臆臍腹의 申에서 스스로 不\n\n息하는 知가 있어서 如切如磧하나 驅羚伐奈\n\n의 私心に 卒然히 取한즉 스스로 그を知를 비\n\n리고 能히 通博하지 못할 것이요 頭肩腰臂\n\n의 下에 스스로 不息하는 行檢이 있어서 燧\n\n分하고 喧分하니 奪修하고 懶竊하는 恣心에\n\n卒然히 比진즉 스스로 行行을 버리고 能히\n\n正行하지 못하나니라。\n\n耳目鼻口와 肺脾肝腎은 好善惡惡 할으로\n\n無邪無私할수 있으나 領臆臍腹과 頭肩腰\n\n臂은 多私多慾 함으로 不斷한 知行이 아\n\n니면 正知正行이 不能함을 말한다。\n\n○耳目鼻口는 人 이 모두 知하나 領臆臍腹은\n\n人 이 모두 愚하고 肺脾肝腎은 人 이 모두 賢\n\n하나 頭肩腰臂은 人 이 모두 不肯하니라。\n\n耳目鼻口는 大同함으로 人 이 모두 知하나\n\n領臆臍腹은 各立함으로 人 이 모두 愚하고\n\n肺脾肝腎은 博通함으로 人 이 모두 賢하나\n\n頭肩腰臂은 獨行한으로 人 이 모두 不肖하\n\n○人 이 耳目鼻口는 天이니 天은 知한것이요、\n\n我的 領臆臍腹은 我가 스스로 다음을 用할\n\n으로 愚을 不免하니 我가 愚을 免함은 我\n\n에 在한 것이요 我의 頭肩腰臂은 我가 스스\n\n로 身을 爲함으로 不肖를 免치 吳하나니 我\n\n가 不肖을 免악은 我에 在하니라。\n\n耳目鼻口는 好善합으로 知하고 肺脾肝腎\n\n은 惡惡합으로 賢하고 領臆臍腹은 邪합으\n\n로 惡하고 頭肩腰臂은 懶합으로 不肖하다\n\n○天이 萬民을 生함에 性으로써 惡覺하니 萬\n\n민의 生함이 慧覺이 있은즉 生하고 慧覺이\n\n없은즉 死하니니 無覺은 德의 所有生이니\n\n性은 理니 闡하면 萬理의 原이되고 開하\n\n면 萬物의 慧覺이 되니 人의 生함은 性의\n\n開한所以요 死함은 性의 闡한所以이다\n\n○天이 萬民을 生함에 資業으로써 命하니 萬\n\n민의 生이 資業이 有하면 生하고 資業이 無\n\n하면 死하나니 資業은 道의 所由生이니\n\n人 이 幼하여 哺함은 母의 與요 長하여 食\n\n함은 天의 與한 祿이라 食은 天地父\n\n母의 祿이니 人 이 이에 依하여 萬惠를 營\n\n爲하고 成就한다。\n\n○仁義禮智와 忠孝友悌의 鉄般百善은 모두 慧\n\n覺에서 出하고 十農工商과 田宅邦國의 諸般\n\n百用은 모두 資業에서 出하나니라。\n\n懇覺에서 百善을 足하고 資業에서 百用이\n\n○慧覺은 二人을 兼하고저하여 가르침이 있\n\n어야 하고 資業은 그己를 廉하고져 하여야\n\n功이 있나니 慧覺이 私小한者가 비록 其傑\n\n이 있으나 극함이 营操와 같아서는 可히 가르\n\n치지 않아야 할것이요 資業을 横濫하는者\n\n가 비록 고雄이 있었으나 猛함이 秦皇과 같아\n\n서는 可히 有功하지 못할것이라。\n\n兼人有數는 사담을 醜酌하여 가르쳐야 된\n\n다는 것이다。巧함이 專操와 같을 때는 가\n\n르치지 못할지니 多巧多詐한 者에게 巧術\n\n을 가르치면 其인이 巧益巧가 되어서 天\n\n下를 混亂할 것이요 또 資業을 濫用하는\n\n者가 비록 그雄이 있으나 猛함이 秦皇과\n\n같늘 때는 더욱 濫用함으로 何等의 功이\n\n○인의善늘 好하고 我도 또한 善을 아는 者\n\n는 至性的 德이요 人의 惡을 惡하면 命數가\n\n自美한 것이요 惡行하면 命數가 自惡하니니\n\n卜筮를 不待하여도 可知할 것이니라。詩에\n\n云하되 길이 命을 配함이 스스로 多福을 求\n\n할이라 합이 此義니라。\n\n인의 命數는 오직 善에 있고 惡行에는不\n\n在함을 밝힌것이다。\n\n- 13 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-722\n東醫壽世保元註解(二)\n許\n鐸\n하나 爲하는 者인故로 象을 垂하여 萬物を 遂\n序文\n하고 聖人은 爲가 有하여 爲하는 者라 象을\n易예曰無極이 太極을 生하고 太極이 兩儀\n取하여 萬理를 釋하나니 故로 包義氏가 取하\n를 生하고 兩儀가 四象을 生하나 無極은 萬物\n여서 河圖를 作하고 夏禹氏가 取하여서 洛書\n의 原이라 渾元의 氣요 太極은 萬物의 本이니\n를 成하고 箕字가 取하여서 洪範를 作하고 周\n玄妙의 理라 兩儀는 陰陽이요 四象은 太陽太\n文王이 取하여서 易學을 成하고 我 東武公이\n陰少陽 少陰이라 그至微한 者는 體요 그至顯\n取하여서 醫學을 作하니 易學은 人の 吉岡을\n한者は 象이니 그顯한 者로부터 言하면 萬物\n辨하는 것이요 醫學은 人의 疾病을 濟하는 것\n의 變易하는 始와終이 그象이요 그微한 者로\n이니 그 功力으로써 比하면 東武公의 醫學이\n부터 言하면 萬化를 先하여도 始가 無하고 萬\n絕對로 周文王의 功卦에 下하지 아니하리라\n化를 後하여도 終이 無하여 不息不已하니 그\n此書는 易의 真義요 醫의 大宗이라 東武公이\n體는 太極의 本이요 그始는 無極의 原이라 萬\n生知의 資로서 曰性命의 奧를 明하여 曰耳는\n物이 太極에 根하여 無極에 原하고 萬物이 各\n天時를 聽하고 日은 世會를 視하고 鼻는 人倫\n各 一 太極을 具하여 兩儀에 形하고 四象에 或\n을 嗅하고 口는 地方을 味하거 領에는 籌策이\n하며 千萬으로 化하여 形하고 千萬으로 變하\n有하고 臆에는 經綸이 有하고 膺에는 行檢이\n여 象하나 그象인 즉 四분이라 天下를 先하여\n有하고 腹에는 度量이 有하며 頭에는 識見이\n開物하고 成務하며 天下를 從하여 成儀하고\n有하고 肩에는 成儀가 有하고 腰에는 材幹이\n成象하니 理로써 觀하면 有形에 粘하고 氣로\n有하고 臂에는 方略이 有하다 하고 또 臟腑論\n씨觀하면 無形은 有形에서 著하거나 理氣는\n을 明하여曰 背와 臚의 上을 上焦라하고 督와\n天의 始終이요 物의 本末니라 天理는 爲가 無\n陰의 間을 由 上 焦라하고 腰의 臚의 間을 中下\n焦라하고 脊과 臑의 下륜 下焦라하고 又曰 賦\n海는 神을 藏하고 膜海는 靈을 藏하고 血海는\n魂을 藏하고 津海는 意를 藏하고 脊海는 藏을\n藏하고 油海는 操를 藏하고 液海는 志를 藏하\n나니賦海는肺의 本이요 精海는 胃의 本이며耳\n目鼻口와 肺脾 肝腎과 頷臆 臍腹과 頭肩腰臀\n이 各其 自力으로써 自體를 启成하는 理가 有\n하다하였고 又曰 醫陽이 熱에 因하여 狂과\n如하고 大腸이 寒을 怕하여, 腹이 硬하며 脾約\n은 自脾의 約이요 胃家實은 胃自家의 實이라\n하니 그義가 曲暢하고 旁通하여도 不悖하고\n百代에聖人을以俊하여도不惑하니斯가\n그至矣합인져대저世는古今의異가有하고\n인은 老少의 別이 有하니 四象醫學은 今日の\n壯年이며 今日의 適理라 其理가 充然하고 其\n學이 果然하여 半分の 增益을 不要하니 但\n히 此를 發展之하고 此를 開明之하면 그醫識\n이 반드시現代文化世의前軀를作할지라故\n로 東武公이 云하되 後世에는 家家가 可以藥\n이요 人人이 可以醫라 한것이 此이다。 鐸이\n固軀를敢忘하고 오직 其文을 因하여 其文을\n註하고 其義를 舉하여 其義를 釋함을 爲主하고\n敢히 己己意는 --毫라도 强附하지 못하였다。\n西紀一九六五年 端陽:\n許 鐸 序\n註解 東醫西 壽世保元 卷之一\n性命論\n性은 先天에서 賦與된 性理요 命은 後天에\n서 保有된 命數라。\n[FOOTER] - 10 -\n\n=== page 2 ===\n[HEADER] 1-723\n○天機가四有하니一은地方이요二는人\n肝은 寬而緩舒함으로 黨與에 立하고\n倫이요 三은世會요 四은天時니라。\n腎은 溫而畜합으로 居處에 定한다\n○事務는 克修하여야 하고 交遇는 克成하여야\n天機는天理所在의機密이요\n地方은大地山河의方方谷谷이요\n하고 黨與는 克整하여야 하고 居處는 克治\n하여야 하나니라。\n人倫은處世人生의倫理道德이요\n世曾는組織된國家社會\n事務는 克히 修하여야 하나니 事務를 克\n天時は人事의適應한時宜라。\n修하지 못하면 錯亂이 易하고 交遇는 克\n○人事가四有하니一은居處요二는黨與\n히 成하여야 하나니 交遇가 克成하지 못\n요 三은 交遇요 四는 事務니라。\n하면 失敗를 拓하고 黨與는 克히 整하여\n人事는 人の當行할事物이요\n야 하나니 黨與가 克整하지 못하면 不信\n居處는 人の所處에適合할居住요\n을 拓하고 居處는 克히 治하여 야 하나니\n居處가 克治하지 못하면 荒涼을 致한다。\n黨與는志氣에相與한明黨이요\n交遇는出入交遇의待人按物이요\n○頷에는 籌策이 있고 臆에는 經綸이 있고 臆\n에는 行檢이있고 腹에는 度量이 있나니라。\n事務는日用行之的執務라\n○耳는天時를聽하고日은世會를視하고鼻\n頷에는 祺意가 多함으로 籌策이 있고 臆\n는人倫을嗅하고口는地方을味하나니라\n에는 矜慮가 多함으로 經綸이있고 臆에는\n耳는能히達運함으로天時를鑑하고口\n伐操가 多함으로 行檢이 있고 腹에는 夸\n은 能히 大視함으로 世會를 視하고 鼻\n志가 多함으로 度量이 있다。\n는 能히 廣嗅함으로 人倫을 嗅하고 口는\n○籌策는 可히 驅하지 못할것이요、經綸은 可\n히 矜하지못할것이요、行檢은 可히 夸하지\n能히 深味암으로 地方을 味한다。\n못할것이니라。\n○天時は極히 너르고 世會는 極히 크고 人倫\n籌策과 經綸과 行檢과 度量은 可히 驅하지\n은 極히 深고 地方은 極히 머니라。\n矜하거나 伐하거나 夸하면 博通하지 못한다\n天時は無極함으로 極히 너르고 世會는\n○頭에는 識見이 있고 眉에는 威儀가 있고 腰\n無限함으로 極히 크고 人倫는 無極함으로\n極히멀다。\n에는 材幹이 있고 臂에는 方略이 있나니라\n○肺는 事務에 達하고 脾는 交遇에 合하고 肝\n頭에는 撓心이 多함으로 識見이 있고 肩\n은 黨與에 立하고 腎은 居處에 定하나니라\n에는 自摩心이 多함으로 威儀가 있고 腰\n에는 自謙心이 多함으로 材幹이 있고 臂\n肺는 直而伸 함으로 與務에 達하고\n脾는 粟而包擁함으로 交遇에 合하고\n에는 竊取心이 多함으로 方略이 있다。\n○識見은 必히 奎함이 없어야 하고 威儀는 必\n히 侈함이 없이야 하고 万略은 必히 竊함이\n없어야 하나니라。\n識見과 威儀와 材幹과 方略은 必히 奎하\n고 侈하여 懶하고 竊함이 없을지니 만약\n奎하거나 侈하거나 懶하거나 竊行하지 못\n한다。\n○耳目鼻口는一天에서觀하고肺脾肝臂은人애\n계 立하고 領臆臆腹은 그知를 行하고 頭肩\n臆臂은 其行을 行하나니라。\n耳目口鼻는 天에서 觀함으로 善을 好하고\n肺脾肝臂은 人에서 立함으로 惡을 惡하고\n領臆臆腹은 그知를 行함으로써 邪心이 有\n하고 頭肩腰臂은 其行을 行함으로 急心이\n有하다。\n○天時は 大同한 것이나 事務는 各立하는 것\n이요 世會는 大同한 것이나 交遇는 各立하\n는 것이요 人倫은 大同한 것이나 居處는 各\n立하는 것이니라。\n天時は 極蕩한으로 大同한 것이나 事務는\n克修하여야 함으로 各立하는 것이요 世會\n는 克大함으로 大同하는 것이나 交遇는\n克成하여야 함으로 各立하는 것이요 人倫\n은 極廣함으로 大同한 것이나 黨與는 克\n整하여야 함으로 各立하는 것이요 地方\n은 極邀함으로 大同한 것이나 居處는 克\n治하여야 함으로 各立하는 것이다。\n○籌策은 博通한 것이나 識見은 獨行하는 것\n요 經綸은 博通한 것이나 威儀는 獨行하는\n[FOOTER] - 1 1 -\n\n=== page 3 ===\n[HEADER] 1-724\n것이요 行檢는 博通한 것이나 材幹은 獨行 하는 것이요 度量은 博通한 것이나 方略은 獨行하는 것이이니라。\n籌策과 經論과 行檢과 度量은 性임로 博\n通한 것이나 識見과 威儀과 材幹과 方略\n은 命님으로 獨行하는 것이다。\n○大同者亡天이나各立者亡人이고 博通者亡\n性이나 獨行者는 命이니라。\n天時와 世冒와 人倫과 地方亡 大同함으로\n天이라하나 事務와 交遇와 當與와 居處는\n各立함으로 人이라하고 籌策과 經論과 行\n檢斗 度量은 博通함으로 性이라하나 識見\n과 威儀와 材幹과 方略은 獨行함으로 命\n이라한다。\n○耳는善聲을 好하고 目은善色을 好하고 鼻\n는善嗅를 好아고 口는 善味을 好아나니라\n○善聲은 耳에順하고 善色은 目에順하고 善\n嗅는 鼻에 順하고 善味는 口에 順하나니라\n耳目鼻口는 好善이 無雙함으로 善을 好한\n○肺는 惡聲을 惡하고 脾는 惡色을 惡하고 肝\n은 惡嗅을 惡하고 腎은 惡味을 惡하나니라\n○惡聲은 肺에 逆하고 惡色은 脾에 逆하고 惡\n嗅는 肝에 逆하고 惡味는 腎에 逆하나니라\n肺脾肝腎은 惡을 惡함이 無雜함으로 惡惡\n○頷은 驕心이 有하고 膽은 矜心이 有하고 濟\n는伐心이 有하고腹은 夸心이 有하니라。\n○驕心은 驕하는 意요 矜心은 矜하는 處요 伐\n心은伐計는操요 夸心은 夸하는 志니라。\n領臆臑腹은 邪心이 無變함으로 臆心과 領\n心과代心과 夸心이 有하다。\n○頭는 檀心이 有하고 眉은 侈心이 有하고 腰\n는 傾心이 有하고 臂은 慈心이 有하니라。\n○擅心은 利에奪하는 心이요 侈心은 自奪하\n는 心이요 傾心은 自半하는 心이요 慾心은\n竊物하는 心이니라。\n頭肩腰臂은 急心이 無變함으로 擅心과 侈\n心과 傾心과 慾心이 有하다。\n○人の 耳目鼻口는 好善이 無雙하고 人の肺\n脾肝腎은 惡惡이 無雙하나 人の 領臆臑腹은\n邪心이 無雙하고 人の 頭肩腰臂은 急心이\n無變하니라。\n人の 耳目鼻口와 肺脾肝腎은 大同함으로\n好善心과 惡惡이 無雙하나 領臆 臍腹과\n頭肩腰臂은 各立함으로 邪心과 怠心이 無\n○堯舜의仁을好합이 五千年前に 있었으나\n今日에 이르기까지天下에서善을稱하는者\n가堯舜을稱하는 것은 人의善을 好합이 果\n然無雙한 것이요 禁紂의 暴虐함이 四千年\n전에 있었으나 于今에 모두 禁紂를 말한즉\n人의 惡을 惡함도 果然 無雙한 것이요 孔子\n의聖으로서도三千의弟子들이 가르침을받\n았으나 오직 顔字一人만이 三月까지는仁\n을어기지 않고 其餘는 모두一日이나一月\n밖에 못있었고 마음으로 진실로 悅服하는者\n는다만七十二人분이있은즉人の私心이\n果然無變한 것이요 文王의 德로서도 百年\n을살다가崩하였으나天下가洽足하지못\n하였더니 武王과 周公이繼承한 然後에야 德\n이 大行하였으나 管叔 蔡叔이 오히려 至親\n으로써亂者作하였은즉 人の怠行도 果然\n無變한 것이니라。\n此章은 人의 善을 好하는 마음이 無變하\n고 人의 邪心도 無變함을 거듭 밝힌 것이\n○耳目鼻口는 人이 모두 堯舜이 될수 있으나\n領臆臑腹은 人이 모두 堯舜이 될수 없고\n肺脾肝腎은 人이 모두 堯舜이 될수 있으나\n頭肩腰臂은 人이 모두 堯舜이 될수 없느니\n耳目鼻口는 善을 好함으로 人이 모두 堯\n舜이 될수 있으나 領臆臑腹은 驕矜伐夸의\n心이 있으므로 人이 모두 堯舜이 될수 없\n고 肺脾肝腎은 惡을 惡함으로 人이 모두\n堯舜이 될수 있으나 頭肩腰臂은 擅侈傾慾\n의 心이 있으므로 人이 모두 堯舜이 될수\n○人の 耳目鼻口의 善을 好하는 마음은 衆人\n들의 耳目鼻口로 論하여 堯舜이 一鞭을 加\n합이 아니니 人이 모두 堯舜이 될수있는 것\n은 此로써이고 人의 領臆臑腹에는 誣世의\n心이 每每히 隱伏되나니 그心을 存하고 그\n性을 發하여야만 人이 모두 堯舜의 知를 얻\n을 수 있고 人의 頭肩腰臂에는 岡民의 心이\n種種 暗藏한 것이니 그身を 修하고 그命을\n[FOOTER] - 12 -\n\n=== page 4 ===\n[HEADER] 1-725\n立하여야만 人 이 可 히 発舜의 行을 할 수 있\n나니 人 이 모두 発舜이 되지 못함은 이로써 니라。\n人の耳目鼻口の好善心은 모두 発舜과\n같으나 領臆臍腹에 每每히 惡伏되는 誣世\n心은 其心을 存하고 其性을 從한 然後가\n아니면 発舜이 發수없고 人의 頭肩腰臂에\n種種 暗藏되는 同民의 心은 其身を 多하\n고 其命을 立한 然後가 아니면 発舜의 行\n耳目鼻口の 情은 行路人이라도 協議하는 데\n는 大同한 故도 好善하니니 於善은 限公한\n脾肝腎의 情은 同室의 人이라도 擅利하는 데\n는 各立한 故도 惡悪하니니 惡悪은 限히 無\n私한 것이라 領臆臍腹의 申에서 스스로 不\n息하는 知가 있어서 如切如磧하나 驅羚伐奈\n의 私心に 卒然히 取한즉 스스로 그を知를 비\n리고 能히 通博하지 못할 것이요 頭肩腰臂\n의 下에 스스로 不息하는 行檢이 있어서 燧\n分하고 喧分하니 奪修하고 懶竊하는 恣心에\n卒然히 比진즉 스스로 行行을 버리고 能히\n正行하지 못하나니라。\n耳目鼻口와 肺脾肝腎은 好善惡惡 할으로\n無邪無私할수 있으나 領臆臍腹과 頭肩腰\n臂은 多私多慾 함으로 不斷한 知行이 아\n니면 正知正行이 不能함을 말한다。\n○耳目鼻口는 人 이 모두 知하나 領臆臍腹은\n人 이 모두 愚하고 肺脾肝腎은 人 이 모두 賢\n하나 頭肩腰臂은 人 이 모두 不肯하니라。\n耳目鼻口는 大同함으로 人 이 모두 知하나\n領臆臍腹은 各立함으로 人 이 모두 愚하고\n肺脾肝腎은 博通함으로 人 이 모두 賢하나\n頭肩腰臂은 獨行한으로 人 이 모두 不肖하\n○人 이 耳目鼻口는 天이니 天은 知한것이요、\n我的 領臆臍腹은 我가 스스로 다음을 用할\n으로 愚을 不免하니 我가 愚을 免함은 我\n에 在한 것이요 我의 頭肩腰臂은 我가 스스\n로 身을 爲함으로 不肖를 免치 吳하나니 我\n가 不肖을 免악은 我에 在하니라。\n耳目鼻口는 好善합으로 知하고 肺脾肝腎\n은 惡惡합으로 賢하고 領臆臍腹은 邪합으\n로 惡하고 頭肩腰臂은 懶합으로 不肖하다\n○天이 萬民을 生함에 性으로써 惡覺하니 萬\n민의 生함이 慧覺이 있은즉 生하고 慧覺이\n없은즉 死하니니 無覺은 德의 所有生이니\n性은 理니 闡하면 萬理의 原이되고 開하\n면 萬物의 慧覺이 되니 人의 生함은 性의\n開한所以요 死함은 性의 闡한所以이다\n○天이 萬民을 生함에 資業으로써 命하니 萬\n민의 生이 資業이 有하면 生하고 資業이 無\n하면 死하나니 資業은 道의 所由生이니\n人 이 幼하여 哺함은 母의 與요 長하여 食\n함은 天의 與한 祿이라 食은 天地父\n母의 祿이니 人 이 이에 依하여 萬惠를 營\n爲하고 成就한다。\n○仁義禮智와 忠孝友悌의 鉄般百善은 모두 慧\n覺에서 出하고 十農工商과 田宅邦國의 諸般\n百用은 모두 資業에서 出하나니라。\n懇覺에서 百善을 足하고 資業에서 百用이\n○慧覺은 二人을 兼하고저하여 가르침이 있\n어야 하고 資業은 그己를 廉하고져 하여야\n功이 있나니 慧覺이 私小한者가 비록 其傑\n이 있으나 극함이 营操와 같아서는 可히 가르\n치지 않아야 할것이요 資業을 横濫하는者\n가 비록 고雄이 있었으나 猛함이 秦皇과 같아\n서는 可히 有功하지 못할것이라。\n兼人有數는 사담을 醜酌하여 가르쳐야 된\n다는 것이다。巧함이 專操와 같을 때는 가\n르치지 못할지니 多巧多詐한 者에게 巧術\n을 가르치면 其인이 巧益巧가 되어서 天\n下를 混亂할 것이요 또 資業을 濫用하는\n者가 비록 그雄이 있으나 猛함이 秦皇과\n같늘 때는 더욱 濫用함으로 何等의 功이\n○인의善늘 好하고 我도 또한 善을 아는 者\n는 至性的 德이요 人의 惡을 惡하면 命數가\n自美한 것이요 惡行하면 命數가 自惡하니니\n卜筮를 不待하여도 可知할 것이니라。詩에\n云하되 길이 命을 配함이 스스로 多福을 求\n할이라 합이 此義니라。\n인의 命數는 오직 善에 있고 惡行에는不\n在함을 밝힌것이다。\n[FOOTER] - 13 -",
+  "restored_original": "東醫壽世保元註解(二)\n許\n鐸\n하나 爲하는 者인故로 象을 垂하여 萬物を 遂\n序文\n하고 聖人은 爲가 有하여 爲하는 者라 象을\n易예曰無極이 太極을 生하고 太極이 兩儀\n取하여 萬理를 釋하나니 故로 包義氏가 取하\n를 生하고 兩儀가 四象을 生하나 無極은 萬物\n여서 河圖를 作하고 夏禹氏가 取하여서 洛書\n의 原이라 渾元의 氣요 太極은 萬物의 本이니\n를 成하고 箕字가 取하여서 洪範를 作하고 周\n玄妙의 理라 兩儀는 陰陽이요 四象은 太陽太\n文王이 取하여서 易學을 成하고 我 東武公이\n陰少陽 少陰이라 그至微한 者는 體요 그至顯\n取하여서 醫學을 作하니 易學은 人の 吉岡을\n한자는 象이니 그顯한 者로부터 言하면 萬物\n辨하는 것이요 醫學은 人의 疾病을 濟하는 것\n의 變易하는 始와終이 그象이요 그微한 者로\n이니 그 功力으로써 比하면 東武公의 醫學이\n부터 言하면 萬化를 先하여도 始가 無하고 萬\n絕對로 周文王의 功卦에 下하지 아니하리라\n化를 後하여도 終이 無하여 不息不已하니 그\n此書는 易의 真義요 醫의 大宗이라 東武公이\n體는 太極의 本이요 그始는 無極의 原이라 萬\n生知의 資로서 曰性命의 奧를 明하여 曰耳는\n物이 太極에 根하여 無極에 原하고 萬物이 各\n天時를 聽하고 日은 世會를 視하고 鼻는 人倫\n各 一 太極을 具하여 兩儀에 形하고 四象에 或\n을 嗅하고 口는 地方을 味하거 領에는 籌策이\n하며 千萬으로 化하여 形하고 千萬으로 變하\n有하고 臆에는 經綸이 有하고 膺에는 行檢이\n여 象하나 그象인 즉 四분이라 天下를 先하여\n有하고 腹에는 度量이 有하며 頭에는 識見이\n開物하고 成務하며 天下를 從하여 成儀하고\n有하고 肩에는 成儀가 有하고 腰에는 材幹이\n成象하니 理로써 觀하면 有形에 粘하고 氣로\n有하고 臂에는 方略이 有하다 하고 또 臟腑論\n씨觀하면 無形은 有形에서 著하거나 理氣는\n을 明하여曰 背와 臚의 上을 上焦라하고 督와\n天의 始終이요 物의 本末니라 天理는 爲가 無\n陰의 間을 由 上 焦라하고 腰의 臚의 間을 中下\n焦라하고 脊과 臑의 下륜 下焦라하고 又曰 賦\n海는 神을 藏하고 膜海는 靈을 藏하고 血海는\n魂을 藏하고 津海는 意를 藏하고 脊海는 藏을\n藏하고 油海는 操를 藏하고 液海는 志를 藏하\n나니賦海는肺의 本이요 精海는 胃의 本이며耳\n目鼻口와 肺脾 肝腎과 頷臆 臍腹과 頭肩腰臀\n이 各其 自力으로써 自體를 启成하는 理가 有\n하다하였고 又曰 醫陽이 熱에 因하여 狂과\n如하고 大腸이 寒을 怕하여, 腹이 硬하며 脾約\n은 自脾의 約이요 胃家實은 胃自家의 實이라\n하니 그義가 曲暢하고 旁通하여도 不悖하고\n百代에聖人을以俊하여도不惑하니斯가\n그至矣합인져대저世는古今의異가有하고\n인은 老少의 別이 有하니 四象醫學은 今日の\n壯年이며 今日의 適理라 其理가 充然하고 其\n學이 果然하여 半分の 增益을 不要하니 但\n히 此를 發展之하고 此를 開明之하면 그醫識\n이 반드시現代文化世의前軀를作할지라故\n로 東武公이 云하되 後世에는 家家가 可以藥\n이요 人人이 可以醫라 한것이 此이다。 鐸이\n固軀를敢忘하고 오직 其文을 因하여 其文을\n註하고 其義를 舉하여 其義를 釋함을 爲主하고\n敢히 己己意는 --毫라도 强附하지 못하였다。\n西紀一九六五年 端陽:\n許 鐸 序\n註解 東醫西 壽世保元 卷之一\n性命論\n性은 先天에서 賦與된 性理요 命은 後天에\n서 保有된 命數라。\n\n○天機가四有하니一은地方이요二는人倫이요三은世會요四은天時니라。\n○事務는克修하여야하고交遇는克成하여야하고黨與는克整하여야하고居處는克治하여야하나니라。\n天機는天理所在의機密이요\n地方은大地山河의方方谷谷이요\n人倫은處世人生의倫理道德이요\n世會는組織된國家社會\n天時는人事의適應한時宜라。\n○人事가四有하니一은居處요二는黨與요三은交遇요四는事務니라。\n人事는人의當行할事物이요\n居處는人의所處에適合할居住요\n黨與는志氣에相與한明黨이요\n交遇는出入交遇의待人按物이요\n事務는日用行之의執務라\n○頷에는籌策이있고臆에는經綸이있고臆에는行檢이있고腹에는度量이있나니라。\n頷에는祺意가多함으로籌策이있고臆에는矜慮가多함으로經綸이있고臆에는伐操가多함으로行檢이있고腹에는夸志가多함으로度量이있다。\n○耳는天時를聽하고日은世會를視하고鼻는人倫을嗅하고口는地方을味하나니라\n耳는能히達運함으로天時를鑑하고口은能히大視함으로世會를視하고鼻는能히廣嗅함으로人倫을嗅하고口는能히深味함으로地方을味한다。\n○籌策는可히驅하지못할것이요、經綸은可히矜하지못할것이요、行檢은可히夸하지못할것이니라。\n籌策과經綸과行檢과度量은可히驅하지矜하거나伐하거나夸하면博通하지못한다\n○天時는極히너르고世會는極히크고人倫은極히深고地方은極히머니라。\n天時는無極함으로極히너르고世會는無限함으로極히크고人倫은無極함으로極히멀다。\n○頭에는識見이있고眉에는威儀가있고腰에는材幹이있고臂에는方略이있나니라\n頭에는撓心이多함으로識見이있고肩에는自摩心이多함으로威儀가있고腰에는自謙心이多함으로材幹이있고臂에는竊取心이多함으로方略이있다。\n○識見은必히奎함이없어야하고威儀는必히侈함이없어야하고方略은必히竊함이없어야하나니라。\n識見과威儀와材幹과方略은必히奎하고侈하여懶하고竊함이없을지니만약奎하거나侈하거나懶하거나竊行하지못한다。\n○耳目鼻口는天에서觀하고肺脾肝脾는人에게立하고領臆臆腹은그知를行하고頭肩腰臂은其行을行하나니라。\n耳目口鼻는天에서觀함으로善을好하고\n肺脾肝脾는人에서立함으로惡을惡하고\n領臆臆腹은그知를行함으로써邪心이有하고\n頭肩腰臂은其行을行함으로急心이有하다。\n○天時는大同한것이나事務는各立하는것이요世會는大同한것이나交遇는各立하는 것이요人倫은大同한것이나居處는各立하는 것이니라。\n天時는極蕩함으로大同한것이나事務는克修하여야함으로各立하는 것이요世會는克大함으로大同하는 것이나交遇는克成하여야함으로各立하는 것이요人倫은極廣함으로大同한것이나黨與는克整하여야함으로各立하는 것이요地方은極邀함으로大同한것이나居處는克治하여야함으로各立하는것이다。\n○籌策은博通한것이나識見은獨行하는것요經綸은博通한것이나威儀는獨行하는것\n\n것이요 行檢는 博通한 것이나 材幹은 獨行 하는 것이요 度量은 博通한 것이나 方略은 獨行하는 것이이니라。\n籌策과 經論과 行檢과 度量은 性임로 博通한 것이나 識見과 威儀과 材幹과 方略은 命님으로 獨行하는 것이다。\n○大同者亡天이나 各立者亡人이고 博通者亡性이나 獨行者는 命이니라。\n天時와 世冒와 人倫과 地方亡 大同함으로 天이라하나 事務와 交遇와 當與와 居處는 各立함으로 人이라하고 籌策과 經論과 行檢과 度量은 博通함으로 性이라하나 識見과 威儀와 材幹과 方略은 獨行함으로 命이라한다。\n○耳는 善聲을 好하고 目은 善色을 好하고 鼻는 善嗅를 好하고 口는 善味을 好하나니라\n○善聲은 耳에 順하고 善色은 目에 順하고 善嗅는 鼻에 順하고 善味는 口에 順하나니라\n耳目鼻口는 好善이 無雙함으로 善을 好한\n○肺는 惡聲을 惡하고 脾는 惡色을 惡하고 肝은 惡嗅을 惡하고 腎은 惡味을 惡하나니라\n○惡聲은 肺에 逆하고 惡色은 脾에 逆하고 惡嗅는 肝에 逆하고 惡味는 腎에 逆하나니라\n肺脾肝腎은 惡을 惡함이 無雜함으로 惡惡\n○頷은 驕心이 有하고 膽은 矜心이 有하고 濟는 伐心이 有하고 腹은 夸心이 有하니라。\n○驕心은 驕하는 意요 矜心은 矜하는 處요 伐心은 伐計는 操요 夸心은 夸하는 志니라。\n領臆臑腹은 邪心이 無變함으로 臆心과 領心과 代心과 夸心이 有하다。\n○頭는 擅心이 有하고 眉은 侈心이 有하고 腰는 傾心이 有하고 臂은 慾心이 有하니라。\n○擅心은 利에 奪하는 心이요 侈心은 自奪하는 心이요 傾心은 自半하는 心이요 慾心은 竊物하는 心이니라。\n頭肩腰臂은 急心이 無變함으로 擅心과 侈心과 傾心과 慾心이 有하다。\n○사람의 耳目鼻口는 好善이 無雙하고 사람의 肺脾肝腎은 惡惡이 無雙하나 사람의 領臆臑腹은 邪心이 無雙하고 사람의 頭肩腰臂은 急心이 無變하니라。\n사람의 耳目鼻口와 肺脾肝腎은 大同함으로 好善心과 惡惡이 無雙하나 領臆臍腹과 頭肩腰臂은 各立함으로 邪心과 怠心이 無\n○堯舜의 仁을 好함이 五千年 前에 있었으나 今日에 이르기까지 天下에서 善을 稱하는 者가 堯舜을 稱하는 것은 人의 善을 好함이 果然 無雙한 것이요 紂의 暴虐함이 四千年 前에 있었으나 于今에 모두 紂를 말한즉 人의 惡을 惡함도 果然 無雙한 것이요 孔子의 聖으로서도 三千의 弟子들이 가르침을 받았으나 오직 顔回 一人만이 三月까지는 仁을 어기지 않고 其餘는 모두 一日이나 一月밖에 못있었고 마음으로 진실로 悅服하는 者는 다만 七十二人분이 있은즉 사람의 私心이 果然 無變한 것이요 文王의 德으로서도 百年을 살다가 崩하였으나 天下가 洽足하지 못하였더니 武王과 周公이 繼承한 然後에야 德이 大行하였으나 管叔 蔡叔이 오히려 至親으로써 亂者를 作하였은즉 사람의 怠行도 果然 無變한 것이니라。\n此章은 사람의 善을 好하는 마음이 無變하고 사람의 邪心도 無變함을 거듭 밝힌 것이\n○耳目鼻口는 사람이 모두 堯舜이 될 수 있으나 領臆臑腹은 사람이 모두 堯舜이 될 수 없고 肺脾肝腎은 사람이 모두 堯舜이 될 수 있으나 頭肩腰臂은 사람이 모두 堯舜이 될 수 없느니 耳目鼻口는 善을 好함으로 사람이 모두 堯舜이 될 수 있으나 領臆臑腹은 驕矜伐夸의 心이 있으므로 사람이 모두 堯舜이 될 수 없고 肺脾肝腎은 惡을 惡함으로 사람이 모두 堯舜이 될 수 있으나 頭肩腰臂은 擅侈傾慾의 心이 있으므로 사람이 모두 堯舜이 될 수 없\n○사람의 耳目鼻口의 善을 好하는 마음은 衆人들의 耳目鼻口로 論하여 堯舜이 一鞭을 加함이 아니니 사람이 모두 堯舜이 될 수 있는 것은 此로써이고 사람의 領臆臑腹에는 誣世의 心이 每每히 隱伏되나니 그 心을 存하고 그 性을 發하여야만 사람이 모두 堯舜의 知를 얻을 수 있고 사람의 頭肩腰臂에는 害民의 心이 種種 暗藏한 것이니 그 身을 修하고 그 命을\n\n立하여야만 人이 可히 発舜의 行을 할 수 있나니 人이 모두 発舜이 되지 못함은 이로써니라。\n人の耳目鼻口의 好善心은 모두 発舜과 같으나 領臆臍腹에 每每히 惡伏되는 誣世心은 其心을 存하고 其性을 從한 然後가 아니면 発舜이 發수없고 人의 頭肩腰臂에 種種 暗藏되는 同民의 心은 其身을 多하고 其命을 立한 然後가 아니면 発舜의 行\n耳目鼻口의 情은 行路人이라도 協議하는 데는 大同한 故로 好善하니니 於善은 限公한\n脾肝腎의 情은 同室의 人이라도 擅利하는 데는 各立한 故로 惡惡하니니 惡惡은 限히 無\n私한 것이라 領臆臍腹의 申에서 스스로 不息하는 知가 있어서 如切如磥하나 驅羚伐奈\n의 私心에 卒然히 取한즉 스스로 그 知를 버리고 能히 通博하지 못할 것이요 頭肩腰臂\n의 下에 스스로 不息하는 行檢이 있어서 燧分하고 喧分하니 奪修하고 懶竊하는 恣心에\n卒然히 比한즉 스스로 行行을 버리고 能히 正行하지 못하나니라。\n耳目鼻口와 肺脾肝腎은 好善惡惡함으로써 無邪無私할 수 있으나 領臆臍腹과 頭肩腰臂은 多私多慾함으로써 不斷한 知行이 아니면 正知正行이 不能함을 말한다。\n○耳目鼻口는 人이 모두 知하나 領臆臍腹은 人이 모두 愚하고 肺脾肝腎은 人이 모두 賢\n하나 頭肩腰臂은 人이 모두 不肯하니라。\n耳目鼻口는 大同함으로써 人이 모두 知하나 領臆臍腹은 各立함으로써 人이 모두 愚하고\n肺脾肝腎은 博通함으로써 人이 모두 賢하나 頭肩腰臂은 獨行함으로써 人이 모두 不肖\n○人이 耳目鼻口는 天이니 天은 知한 것이요、我的 領臆臍腹은 我가 스스로 다음을 用할\n로 愚을 不免하니 我가 愚을 免함은 我에 在한 것이요 我의 頭肩腰臂은 我가 스스로 身을 爲함으로 不肖를 免치 吳하나니 我가 不肖을 免악은 我에 在하니라。\n耳目鼻口는 好善함으로써 知하고 肺脾肝腎은 惡惡함으로써 賢하고 領臆臍腹은 邪함으로써 惡하고 頭肩腰臂은 懶함으로써 不肖하다\n○天이 萬民을 生함에 性으로써 惡覺하니 萬民의 生함이 慧覺이 있은즉 生하고 慧覺이\n없은즉 死하니니 無覺은 德의 所有生이니 性은 理니 闡하면 萬理의 原이되고 開하면 萬物의 慧覺이 되니 人의 生함은 性의 開한 所以요 死함은 性의 闡한 所以이다\n○天이 萬民을 生함에 資業으로써 命하니 萬民의 生이 資業이 有하면 生하고 資業이 無\n하면 死하나니 資業은 道의 所由生이니 人이 幼하여 哺함은 母의 與요 長하여 食함은 天의 與한 祿이라 食은 天地父母의 祿이니 人이 이에 依하여 萬惠를 營爲하고 成就한다。\n○仁義禮智와 忠孝友悌의 鉄般百善은 모두 慧覺에서 出하고 十農工商과 田宅邦國의 諸般\n百用은 모두 資業에서 出하나니라。\n懇覺에서 百善을 足하고 資業에서 百用이\n○慧覺은 二人을 兼하고저하여 가르침이 있어야 하고 資業은 그 己를 廉하고져 하여야\n功이 있나니 慧覺이 私小한 者가 비록 其傑이 있으나 極함이 营操와 같아서는 可히 가르\n치지 않아야 할 것이요 資業을 横濫하는 者가 비록 古雄이 있었으나 猛함이 秦皇과 같아\n서는 可히 有功하지 못할 것이라。\n兼人有數는 事談을 醜酌하여 가르쳐야 된다는 것이다。巧함이 專操와 같을 때는 가르치지 못할지니 多巧多詐한 者에게 巧術을 가르치면 其人이 巧益巧가 되어서 天下를 混亂할 것이요 또 資業을 濫用하는\n者가 비록 그 雄이 있으나 猛함이 秦皇과 같늘 때는 더욱 濫用함으로 何等의 功이\n○人의 善을 好하고 我도 또한 善을 아는 者는 至性的 德이요 人의 惡을 惡하면 命數가\n自美한 것이요 惡行하면 命數가 自惡하니니 卜筮를 不待하여도 可知할 것이니라。詩에\n云하되 길이 命을 配함이 스스로 多福을 求할 것이라 함이 此義니라。\n人의 命數는 오직 善에 있고 惡行에는 不在함을 밝힌 것이다。",
+  "modern_translation": "『동의수세보원』 주해(2)\n허락\n하나를 위하는 자이므로 상(象)을 드리워 만물을 이루고, 서문에서 성인은 위하는 바가 있어 상을 취하여 만리를 해석한다. 그러므로 포희씨가 이를 취하여 하도를 만들고, 하우씨가 취하여 낙서를 이루고, 기자(箕子)가 취하여 홍범을 짓고, 주 문왕이 취하여 역학(易學)을 이루고, 우리 동무공(東武公)이 취하여 의학을 지었다. 역학은 사람의 길흉을 분별하는 것이고, 의학은 사람의 질병을 구제하는 것이니, 그 공력으로 비교하면 동무공의 의학이 절대로 주 문왕의 공괘(功卦)에 뒤지지 않을 것이다.\n이 책은 역(易)의 참뜻이요 의(醫)의 큰 줄기이다. 동무공이 생지(生知)의 자질로 성명(性命)의 오묘함을 밝히고, 귀는 천시를 듣고, 눈은 세회(世會)를 보고, 코는 인륜을 맡고, 입은 지방을 맛보며, 영(領)에는 주책(籌策)이 있고, 흉(臆)에는 경륜(經綸)이 있고, 흉에는 행검(行檢)이 있고, 복(腹)에는 도량(度量)이 있으며, 머리에는 식견(識見)이 있고, 어깨에는 성의(成儀)가 있고, 허리에는 재간(材幹)이 있고, 팔에는 방략(方略)이 있다고 하였다. 또 장부론(臟腑論)을 밝혀 말하기를, 등과 가슴의 위를 상초(上焦)라 하고, 독맥(督脈)과 음(陰)의 사이를 유(由) 상초라 하고, 허리와 가슴의 사이를 중하초(中下焦)라 하고, 척추와 팔의 아래를 하초(下焦)라 하였다. 또 말하기를, 부해(賦海)는 신(神)을 간직하고, 막해(膜海)는 영(靈)을 간직하고, 혈해(血海)는 혼(魂)을 간직하고, 진해(津海)는 의(意)를 간직하고, 척해(脊海)는 장(藏)을 간직하고, 유해(油海)는 조(操)를 간직하고, 액해(液海)는 지(志)를 간직한다. 부해는 폐의 근본이요 정해(精海)는 위(胃)의 근본이며, 귀·눈·코·입과 폐·비·간·신, 턱·가슴·배꼽·배, 머리·어깨·허리·엉덩이가 각각 스스로 힘으로써 스스로 몸을 이루어 가는 이치가 있다고 하였다. 또 말하기를, 의양(醫陽)이 열에 인하여 광(狂)과 같고, 대장이 한(寒)을 두려워하여 배가 단단하며, 비(脾)는 스스로 비를 약(約)하게 하고, 위(胃)는 스스로 실(實)하게 한다 하니, 그 뜻이 곡창(曲暢)하고 방통(旁通)하여도 어그러지지 않고, 백대(百代)에 성인을 준(俊)으로 삼아도 의혹되지 않으니, 이것이 그 지극함이다. 대저 세상은 고금의 다름이 있고, 사람은 노소의 구별이 있으니, 사상의학(四象醫學)은 오늘날의 장년이며 오늘날의 적리(適理)라. 그 이치가 충연(充然)하고 그 학문이 과연하여 반분의 증익(增益)을 요하지 않으니, 다만 이를 발전시키고 이를 개명(開明)하면 그 의식(醫識)이 반드시 현대 문화 세상의 전구를 이룰 것이다. 그러므로 동무공이 말하기를, 후세에는 집집마다 약이 될 수 있고 사람마다 의사가 될 수 있다 한 것이 이것이다. 허락이 굳은 몸을 감히 잊지 못하고 오직 그 글을 인하여 그 글을 주(註)하고 그 뜻을 들어 그 뜻을 해석함을 주로 하고, 감히 자기 뜻을 한 털끝이라도 억지로 붙이지 못하였다.\n서기 1965년 단양(端陽): 허락 서\n\n주해 동의수세보원 권1\n성명론(性命論)\n성(性)은 선천에서 부여받은 성리(性理)요, 명(命)은 후천에서 보유한 명수(命數)라.\n\n○ 천기(天機)는 네 가지가 있으니, 첫째는 지방(地方)이요, 둘째는 인륜(人倫)이요, 셋째는 세회(世會)요, 넷째는 천시(天時)라.\n○ 사무(事務)는 극수(克修)하여야 하고, 교우(交遇)는 극성(克成)하여야 하고, 당여(黨與)는 극정(克整)하여야 하고, 거처(居處)는 극치(克治)하여야 하느니라.\n천기는 천리가 있는 곳의 기밀(機密)이요,\n지방은 대지의 산과 하천의 방방곡곡이요,\n인륜은 처세하는 인생의 윤리도덕이요,\n세회는 조직된 국가사회요,\n천시는 인사가 적응하는 시의(時宜)라.\n\n○ 인사(人事)는 네 가지가 있으니, 첫째는 거처요, 둘째는 당여요, 셋째는 교우요, 넷째는 사무라.\n인사는 사람이 마땅히 행할 사물이요,\n거처는 사람이 처하는 곳에 적합한 거주요,\n당여는 지기(志氣)가 서로 함께하는 명당(明黨)이요,\n교우는 출입하고 교우하는 대인(待人)과 안물(按物)이요,\n사무는 날마다 행하여 집무(執務)하는 것이라.\n\n○ 턱에는 주책이 있고, 가슴에는 경륜이 있고, 가슴에는 행검이 있고, 배에는 도량이 있느니라.\n턱에는 기의(祺意)가 많으므로 주책이 있고, 가슴에는 긍려(矜慮)가 많으므로 경륜이 있고, 가슴에는 벌조(伐操)가 많으므로 행검이 있고, 배에는 과지(夸志)가 많으므로 도량이 있다.\n\n○ 귀는 천시를 듣고, 눈은 세회를 보고, 코는 인륜을 맡고, 입은 지방을 맛하느니라.\n귀는 능히 달운(達運)하므로 천시를 감(鑑)하고, 눈은 능히 대시(大視)하므로 세회를 보고, 코는 능히 광후(廣嗅)하므로 인륜을 맡고, 입은 능히 심미(深味)하므로 지방을 맛한다.\n\n○ 주책은 가히 몰아내지 못할 것이요, 경륜은 가히 자랑하지 못할 것이요, 행검은 가히 과장하지 못할 것이니라.\n주책과 경륜과 행검과 도량은 가히 몰아내거나 자랑하거나 벌하거나 과장하면 박통(博通)하지 못한다.\n\n○ 천시는 극히 너르고, 세회는 극히 크고, 인륜은 극히 깊고, 지방은 극히 머니라.\n천시는 무극(無極)하므로 극히 너르고, 세회는 무한(無限)하므로 극히 크고, 인륜은 무극하므로 극히 멀다.\n\n○ 머리에는 식견이 있고, 눈썹에는 위의(威儀)가 있고, 허리에는 재간이 있고, 팔에는 방략이 있느니라.\n머리에는 요심(撓心)이 많으므로 식견이 있고, 어깨에는 자마심(自摩心)이 많으므로 위의가 있고, 허리에는 자겸심(自謙心)이 많으므로 재간이 있고, 팔에는 절취심(竊取心)이 많으므로 방략이 있다.\n\n○ 식견은 반드시 규(奎)함이 없어야 하고, 위의는 반드시 치(侈)함이 없어야 하고, 방략은 반드시 절(竊)함이 없어야 하느니라.\n식견과 위의와 재간과 방략은 반드시 규하고 치하여 나태(懶怠)하고 절행(竊行)함이 없을 것이니, 만약 규하거나 치하거나 나태하거나 절행하지 못한다.\n\n○ 귀·눈·코·입은 하늘에서 관(觀)하고, 폐·비·간·신은 사람에게서 서고, 영·가슴·배꼽·배는 그 지(知)를 행하고, 머리·어깨·허리·팔은 그 행(行)을 행하느니라.\n귀·눈·코·입은 하늘에서 관하므로 선을 좋아하고,\n폐·비·간·신은 사람에게서 서므로 악을 미워하고,\n영·가슴·배꼽·배는 그 지를 행하므로 사심(邪心)이 있고,\n머리·어깨·허리·팔은 그 행을 행하므로 급심(急心)이 있다.\n\n○ 천시는 대동(大同)하는 것이나 사무는 각립(各立)하는 것이요, 세회는 대동하는 것이나 교우는 각립하는 것이요, 인륜은 대동하는 것이나 거처는 각립하는 것이니라.\n천시는 극탕(極蕩)하므로 대동하는 것이나 사무는 극수하여야 하므로 각립하는 것이요, 세회는 극대(克大)하므로 대동하는 것이나 교우는 극성하여야 하므로 각립하는 것이요, 인륜은 극광(極廣)하므로 대동하는 것이나 당여는 극정하여야 하므로 각립하는 것이요, 지방은 극요(極邀)하므로 대동하는 것이나 거처는 극치하여야 하므로 각립하는 것이다.\n\n○ 주책은 박통하는 것이나 식견은 독행(獨行)하는 것이요, 경륜은 박통하는 것이나 위의는 독행하는 것이요, 행검은 박통하는 것이나 재간은 독행하는 것이요, 도량은 박통하는 것이나 방략은 독행하는 것이니라.\n주책과 경륜과 행검과 도량은 성(性)으로써 박통하는 것이나 식견과 위의와 재간과 방략은 명(命)으로써 독행하는 것이다.\n\n○ 대동하는 자는 하늘을 망(亡)하고, 각립하는 자는 사람을 망하고, 박통하는 자는 성을 망하고, 독행하는 자는 명을 망하느니라.\n천시와 세회와 인륜과 지방이 대동하므로 하늘이라 하나, 사무와 교우와 당여와 거처가 각립하므로 사람이라 하고, 주책과 경륜과 행검과 도량이 박통하므로 성이라 하나, 식견과 위의와 재간과 방략이 독행하므로 명이라 한다.\n\n○ 귀는 선성(善聲)을 좋아하고, 눈은 선색(善色)을 좋아하고, 코는 선후(善嗅)를 좋아하고, 입은 선미(善味)를 좋아하느니라.\n○ 선성은 귀에 순(順)하고, 선색은 눈에 순하고, 선후는 코에 순하고, 선미는 입에 순하느니라.\n귀·눈·코·입은 호선(好善)이 무쌍(無雙)하므로 선을 좋아한다.\n\n○ 폐는 악성(惡聲)을 미워하고, 비는 악색을 미워하고, 간은 악후(惡嗅)를 미워하고, 신은 악미를 미워하느니라.\n○ 악성은 폐에 역(逆)하고, 악색은 비에 역하고, 악후는 간에 역하고, 악미는 신에 역하느니라.\n폐·비·간·신은 악을 미워함이 무잡(無雜)하므로 악을 미워한다.\n\n○ 턱은 교심(驕心)이 있고, 가슴은 긍심(矜心)이 있고, 배꼽은 벌심(伐心)이 있고, 배는 과심(夸心)이 있느니라.\n○ 교심은 교하는 뜻이요, 긍심은 자랑하는 곳이요, 벌심은 벌계(伐計)는 조(操)요, 과심은 과하는 지(志)라.\n영·가슴·배꼽·배는 사심이 불변(不變)하므로 교심과 영심(領心)과 대심(代心)과 과심이 있다.\n\n○ 머리는 천심(擅心)이 있고, 눈썹은 치심(侈心)이 있고, 허리는 경심(傾心)이 있고, 팔은 욕심(慾心)이 있느니라.\n○ 천심은 이(利)를 빼앗는 마음이요, 치심은 스스로 빼앗는 마음이요, 경심은 스스로 반(半)하는 마음이요, 욕심은 물건을 훔치는 마음이라.\n머리·어깨·허리·팔은 급심이 불변하므로 천심과 치심과 경심과 욕심이 있다.\n\n○ 사람의 귀·눈·코·입은 호선이 무쌍하고, 사람의 폐·비·간·신은 악악(惡惡)이 무쌍하나, 사람의 영·가슴·배꼽·배는 사심이 무쌍하고, 사람의 머리·어깨·허리·팔은 급심이 불변하느니라.\n사람의 귀·눈·코·입과 폐·비·간·신은 대동하므로 호선심과 악악이 무쌍하나, 영·가슴·배꼽·배와 머리·어깨·허리·팔은 각립하므로 사심과 태심(怠心)이 무변(無變)하다.\n\n○ 요순(堯舜)의 인(仁)을 좋아함이 오천 년 전에 있었으나 오늘에 이르기까지 천하에서 선을 칭하는 자가 요순을 칭하는 것은 사람의 선을 좋아함이 과연 무쌍한 것이요, 주(紂)의 포학함이 사천 년 전에 있었으나 지금에 모두 주를 말하는즉 사람의 악을 미워함도 과연 무쌍한 것이요, 공자의 성(聖)으로서도 삼천 제자가 가르침을 받았으나 오직 안회(顔回) 한 사람만이 삼월까지는 인을 어기지 않고 그 나머지는 모두 하루나 한 달밖에 못 있었고, 마음으로 진실로 열복(悅服)하는 자는 다만 칠십이인분이 있은즉 사람의 사심(私心)이 과연 불변한 것이요, 문왕(文王)의 덕으로서도 백 년을 살다가 붕(崩)하였으나 천하가 흡족하지 못하였더니 무왕(武王)과 주공(周公)이 계승한 연후에야 덕이 대행(大行)하였으나 관숙(管叔)과 채숙(蔡叔)이 오히려 지친(至親)으로써 난자(亂者)를 지었은즉 사람의 태행(怠行)도 과연 불변한 것이니라.\n이 장은 사람의 선을 좋아하는 마음이 불변하고 사람의 사심도 불변함을 거듭 밝힌 것이다.\n\n○ 귀·눈·코·입은 사람이 모두 요순이 될 수 있으나, 영·가슴·배꼽·배는 사람이 모두 요순이 될 수 없고, 폐·비·간·신은 사람이 모두 요순이 될 수 있으나, 머리·어깨·허리·팔은 사람이 모두 요순이 될 수 없느니, 귀·눈·코·입은 선을 좋아하므로 사람이 모두 요순이 될 수 있으나, 영·가슴·배꼽·배는 교·긍·벌·과의 마음이 있으므로 사람이 모두 요순이 될 수 없고, 폐·비·간·신은 악을 미워하므로 사람이 모두 요순이 될 수 있으나, 머리·어깨·허리·팔은 천·치·경·욕의 마음이 있으므로 사람이 모두 요순이 될 수 없다.\n\n○ 사람의 귀·눈·코·입의 선을 좋아하는 마음은 중인들의 귀·눈·코·입으로 논하여 요순이 일편(一鞭)을 가함이 아니니, 사람이 모두 요순이 될 수 있는 것은 이로써이고, 사람의 영·가슴·배꼽·배에는 무세(誣世)의 마음이 매양 은복(隱伏)되나니, 그 마음을 보존하고 그 성을 발하여야만 사람이 모두 요순의 지를 얻을 수 있고, 사람의 머리·어깨·허리·팔에는 해민(害民)의 마음이 종종 암장(暗藏)한 것이니, 그 몸을 닦고 그 명을 세워야만 사람이 가히 요순의 행을 할 수 있나니, 사람이 모두 요순이 되지 못함은 이로써니라.\n사람의 귀·눈·코·입의 호선심은 모두 요순과 같으나, 영·가슴·배꼽배에 매양 악복(惡伏)되는 무세심은 그 마음을 보존하고 그 성을 따른 연후가 아니면 요순이 발할 수 없고, 사람의 머리·어깨·허리·팔에 종종 암장되는 해민의 마음은 그 몸을 닦고 그 명을 세운 연후가 아니면 요순의 행을 할 수 없다.\n\n귀·눈·코·입의 정(情)은 행로인(行路人)이라도 협의(協議)하는 데는 대동한 고로 호선하니니, 선에 대하여는 공(公)한 것이고,\n폐·비·간·신의 정은 동실(同室)의 사람이라도 이(利)를 빼앗는 데는 각립한 고로 악악하니니, 악악은 사(私)가 없는 것이라.\n영·가슴·배꼽배의 신(申)에서 스스로 불식(不息)하는 지가 있어서 여절여려(如切如磥)하나, 교·긍·벌·과의 사심에 졸연히 취한즉 스스로 그 지를 버리고 능히 통박(通博)하지 못할 것이요, 머리·어깨·허리·팔의 아래에서 스스로 불식하는 행검이 있어서 수분(燧分)하고 훤분(喧分)하니, 탐(貪)·수(修)하고 나·절(竊)하는 자심(恣心)에 졸연히 비한즉 스스로 행검을 버리고 능히 정행(正行)하지 못하느니라.\n귀·눈·코·입과 폐·비·간·신은 호선악악함으로써 무사(無邪)하고 무사한(無私)할 수 있으나, 영·가슴·배꼽배와 머리·어깨·허리·팔은 다사(多私)하고 다욕(多慾)함으로써 부단한 지행(知行)이 아니면 정지(正知)와 정행(正行)이 불능함을 말한다.\n\n○ 귀·눈·코·입은 사람이 모두 알나(知)하나, 영·가슴·배꼽배는 사람이 모두 우(愚)하고, 폐·비·간·신은 사람이 모두 현(賢)하나, 머리·어깨·허리·팔은 사람이 모두 불긍(不肯)하느니라.\n귀·눈·코·입은 대동함으로써 사람이 모두 알나하나, 영·가슴·배꼽배는 각립함으로써 사람이 모두 우하고, 폐·비·간·신은 박통함으로써 사람이 모두 현하나, 머리·어깨·허리·팔은 독행함으로써 사람이 모두 불초(不肖)하느니라.\n\n○ 사람의 귀·눈·코·입은 하늘이니 하늘은 아는 것이요, 나의 영·가슴·배꼽배는 내가 스스로 다음을 용(用)할 로 우를 면치 못하니, 내가 우를 면함은 나에게 있는 것이요, 나의 머리·어깨·허리·팔은 내가 스스로 몸을 위함이므로 불초를 면치 못하나니, 내가 불초를 면함은 나에게 있느니라.\n귀·눈·코·입은 호선함으로써 알고, 폐·비·간·신은 악악함으로써 현하고, 영·가슴·배꼽배는 사함으로써 악하고, 머리·어깨·허리·팔은 나태함으로써 불초하다.\n\n○ 하늘이 만민을 낳음에 성으로써 악각(惡覺)하니, 만민의 생함이 혜각(慧覺)이 있은즉 생하고, 혜각이 없은즉 죽으니니, 무각(無覺)은 덕의 소유생(所有生)이니, 성은 리(理)니 천(闡)하면 만리의 원이 되고, 개(開)하면 만물의 혜각이 되니, 사람의 생함은 성의 개한 소이요, 죽음은 성의 천한 소이라.\n○ 하늘이 만민을 낳음에 자업(資業)으로써 명하니, 만민의 생이 자업이 유하면 생하고, 자업이 무하면 죽하나니, 자업은 도의 소유생(所由生)이니, 사람이 유하여 포(哺)함은 어미의 여(與)요, 장하여 식(食)함은 하늘이 여한 녹(祿)이라. 식은 천지부모의 녹이니, 사람이 이에 의하여 만혜(萬惠)를 영위(營爲)하고 성취한다.\n\n○ 인의예지(仁義禮智)와 충효우제(忠孝友悌)의 철반백선(鐵般百善)은 모두 혜각에서 출하고, 십농공상(十農工商)과 전택방국(田宅邦國)의 제반백용(諸般百用)은 모두 자업에서 출하느니라.\n혜각에서 백선을 족(足)하고, 자업에서 백용이 족하다.\n\n○ 혜각은 두 사람을 겸하고저 하여 가르침이 있어야 하고, 자업은 그 자신을 염(廉)하고져 하여야 공이 있나니, 혜각이 사소(私小)한 자가 비록 그 걸(傑)이 있으나 극함이 영조(营操)와 같아서는 가히 가르치지 않아야 할 것이요, 자업을 횡람(橫濫)하는 자가 비록 고웅(古雄)이 있었으나 맹(猛)함이 진황(秦皇)과 같아서는 가히 유공(有功)하지 못할 것이라.\n겸인유수(兼人有數)는 사담(事談)을 추작(醜酌)하여 가르쳐야 된다는 것이다. 교(巧)함이 전조(專操)와 같을 때는 가르치지 못할지니, 다교다사(多巧多詐)한 자에게 교술을 가르치면 그 사람이 교익교(巧益巧)가 되어서 천하를 혼란할 것이요, 또 자업을 남용(濫用)하는 자가 비록 그 웅(雄)이 있으나 맹함이 진황과 같을 때는 더욱 남용함으로 하등(何等)의 공이 없다.\n\n○ 사람의 선을 좋아하고 나도 또한 선을 아는 자는 지성(至性)의 덕이요, 사람의 악을 미워하면 명수(命數)가 자미(自美)한 것이요, 악행하면 명수가 자아(自惡)하니니, 복서(卜筮)를 불대(不待)하여도 가히 알 것이니라. 시(詩)에 운하되 길이 명을 배(配)함이 스스로 다복(多福)을 구할 것이라 함이 이 의(義)라.\n사람의 명수는 오직 선에 있고 악행에는 부재(不在)함을 밝힌 것이다."
+ },
+ "summary": "이 글은 1965년 허락이 저술한 『동의수세보원』 주해(2)의 서문과 권1 「성명론」을 현대 한국어로 번역한 것이다. 서문에서는 동무공 이제마가 역학(易學)의 원리를 바탕으로 의학을 창시했으며, 그 공력이 주 문왕의 역학에 뒤지지 않는다고 평가한다. 또한 사상의학은 오늘날에도 유효하며, 집집마다 약이 되고 사람마다 의사가 될 수 있다는 동무공의 전망을 소개한다. 본문 「성명론」은 성(性)을 선천적 성리, 명(命)을 후천적 명수로 정의하고, 천기(지방·인륜·세회·천시)와 인사(거처·당여·교우·사무)의 네 가지 범주를 설명한다. 귀·눈·코·입과 폐·비·간·신은 선을 좋아하고 악을 미워하는 대동(大同)한 성향으로 하늘과 성에 속하며, 턱·가슴·배꼽·배와 머리·어깨·허리·팔은 교만·자랑·과시·사욕 등의 각립(各立)한 마음으로 사람과 명에 속한다고 구분한다. 요순·공자·문왕의 사례를 들어 인간의 호선심과 사심이 불변함을 논증하며, 귀·눈·코·입과 폐·비·간·신은 요순이 될 수 있으나 나머지 부위는 마음의 수양과 명수의 확립 없이는 요순이 될 수 없다고 강조한다. 마지막으로 성은 혜각으로, 명은 자업으로 발현되며, 인의예지와 같은 백선은 혜각에서, 농공상과 전택방국의 백용은 자업에서 나오며, 선을 좋아하고 악을 미워하는 것이 명수를 결정한다는 결론으로 마무리된다.",
+ "scripts": {
+  "podcast_title": "1965년 동의수세보원 주해 소개",
+  "narration": "1965년 허락이 쓴 동의수세보원 주해 두 번째 이야기입니다. 이 글은 동무공 이제마가 역학의 원리를 바탕으로 의학을 창시했다고 말합니다. 성인은 위하는 바가 있어 상을 취하여 만리를 해석하는데, 동무공은 이를 의학으로 이루었다고 합니다. 역학은 사람의 길흉을 분별하고 의학은 질병을 구제하니, 그 공력으로 보면 동무공의 의학이 주 문왕의 역학에 뒤지지 않는다고 평가합니다. 이 책은 역의 참뜻이자 의의 큰 줄기라고 합니다. 동무공은 생지의 자질로 성명의 오묘함을 밝히고, 귀는 천시를 듣고 눈은 세회를 보고 코는 인륜을 맡고 입은 지방을 맛본다고 했습니다. 또 영에는 주책이 있고 흉에는 경륜이 있으며, 등에는 행검이 있고 배에는 도량이 있다고 했습니다. 장부론도 밝혀 상초와 중하초, 하초를 나누고, 여러 해가 신과 영, 혼과 의, 장과 조, 지를 간직한다고 했습니다. 부해는 폐의 근본, 정해는 위의 근본이라 했습니다. 의양이 열에 인하여 광과 같고 대장이 한을 두려워해 배가 단단하며, 비는 스스로 비를 약하게 하고 위는 스스로 실하게 한다고 했습니다. 그 뜻이 곡창하고 방통하여도 어그러지지 않고, 백대에 성인을 준으로 삼아도 의혹되지 않으니 이것이 그 지극함이라고 했습니다. 세상은 고금에 다름이 있고 사람은 노소에 구별이 있으니, 사상의학은 오늘날의 장년이며 오늘날의 적리라고 했습니다. 그 이치가 충연하고 학문이 과연하여 반분의 증익을 요하지 않으니, 이를 발전시키고 개명하면 그 의식이 반드시 현대 문화 세상의 전구를 이룰 것이라고 했습니다. 동무공은 후세에는 집집마다 약이 될 수 있고 사람마다 의사가 될 수 있다고 했습니다. 허락은 굳은 몸을 잊지 못하고 그 글을 인하여 주해하고 그 뜻을 해석함을 주로 하며, 자기 뜻을 억지로 붙이지 못했다고 했습니다. 서기 1965년 단양에 허락이 썼습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1965년 허락이 쓴 동의수세보원 주해 두 번째 이야기를 함께 살펴보려고 합니다. 이 글은 동무공 이제마의 의학을 어떻게 평가하고 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "서문에서는 동무공이 역의 원리를 취하여 의학을 지었다고 말합니다. 포희씨가 하도를 만들고 하우씨가 낙서를 이루고, 기자가 홍범을 짓고 주 문왕이 역학을 이룬 것처럼, 동무공은 의학을 지었다는 것입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 동무공의 의학이 주 문왕의 역학보다 못하다는 뜻은 아닌가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "오히려 그 공력으로 비교하면 동무공의 의학이 주 문왕의 공괘에 뒤지지 않을 것이라고 평가합니다. 역학은 길흉을 분별하고 의학은 질병을 구제하니, 그 뜻이 역의 참뜻이자 의의 큰 줄기라고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "몸의 여러 부위가 각각 어떤 역할을 한다는 설명이 인상적이네요. 그렇다면 사상의학은 오늘날에도 쓸모가 있을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "세상은 고금에 다름이 있고 사람은 노소에 구별이 있으니, 사상의학은 오늘날의 장년이며 오늘날의 적리라고 했습니다. 그 이치가 충연하고 학문이 과연하여 반분의 증익을 요하지 않는다고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "동무공은 후세에 어떤 전망을 남겼다고 하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "동무공은 후세에는 집집마다 약이 될 수 있고 사람마다 의사가 될 수 있다고 말했습니다. 이를 발전시키고 개명하면 그 의식이 반드시 현대 문화 세상의 전구를 이룰 것이라고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이제 권1 성명론으로 들어가 보면, 성과 명을 어떻게 정의했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "성은 선천에서 부여받은 성리이고, 명은 후천에서 보유한 명수라고 했습니다. 천기는 지방, 인륜, 세회, 천시의 네 가지가 있고, 인사는 거처, 당여, 교우, 사무의 네 가지가 있다고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "귀와 눈, 코, 입 그리고 폐와 비, 간, 신은 어떤 성향으로 설명하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "귀와 눈, 코, 입은 선을 좋아하고 폐와 비, 간, 신은 악을 미워한다고 했습니다. 이들은 하늘에서 관하고 사람에게서 서므로, 대동한 성향으로 성과 성에 속한다고 구분했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 성과 명은 어떻게 발현된다고 했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "성은 혜각으로, 명은 자업으로 발현된다고 했습니다. 인의예지와 백선은 혜각에서 나오고, 농공상과 전택방국의 백용은 자업에서 나온다고 했습니다. 선을 좋아하고 악을 미워하는 것이 명수를 결정한다는 결론으로 마무리됩니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 잘 들었습니다. 1965년 허락의 주해가 전하는 동무공의 의학 사상, 참으로 깊이 새겨볼 내용이네요. 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1965년 허락이 쓴 동의수세보원 주해 두 번째 이야기를 함께 살펴보려고 합니다. 이 글은 동무공 이제마의 의학을 어떻게 평가하고 있나요?\n\n전문가: 서문에서는 동무공이 역의 원리를 취하여 의학을 지었다고 말합니다. 포희씨가 하도를 만들고 하우씨가 낙서를 이루고, 기자가 홍범을 짓고 주 문왕이 역학을 이룬 것처럼, 동무공은 의학을 지었다는 것입니다.\n\n진행자: 그렇다면 동무공의 의학이 주 문왕의 역학보다 못하다는 뜻은 아닌가요?\n\n전문가: 오히려 그 공력으로 비교하면 동무공의 의학이 주 문왕의 공괘에 뒤지지 않을 것이라고 평가합니다. 역학은 길흉을 분별하고 의학은 질병을 구제하니, 그 뜻이 역의 참뜻이자 의의 큰 줄기라고 합니다.\n\n진행자: 몸의 여러 부위가 각각 어떤 역할을 한다는 설명이 인상적이네요. 그렇다면 사상의학은 오늘날에도 쓸모가 있을까요?\n\n전문가: 세상은 고금에 다름이 있고 사람은 노소에 구별이 있으니, 사상의학은 오늘날의 장년이며 오늘날의 적리라고 했습니다. 그 이치가 충연하고 학문이 과연하여 반분의 증익을 요하지 않는다고 했습니다.\n\n진행자: 동무공은 후세에 어떤 전망을 남겼다고 하나요?\n\n전문가: 동무공은 후세에는 집집마다 약이 될 수 있고 사람마다 의사가 될 수 있다고 말했습니다. 이를 발전시키고 개명하면 그 의식이 반드시 현대 문화 세상의 전구를 이룰 것이라고 했습니다.\n\n진행자: 이제 권1 성명론으로 들어가 보면, 성과 명을 어떻게 정의했나요?\n\n전문가: 성은 선천에서 부여받은 성리이고, 명은 후천에서 보유한 명수라고 했습니다. 천기는 지방, 인륜, 세회, 천시의 네 가지가 있고, 인사는 거처, 당여, 교우, 사무의 네 가지가 있다고 했습니다.\n\n진행자: 귀와 눈, 코, 입 그리고 폐와 비, 간, 신은 어떤 성향으로 설명하나요?\n\n전문가: 귀와 눈, 코, 입은 선을 좋아하고 폐와 비, 간, 신은 악을 미워한다고 했습니다. 이들은 하늘에서 관하고 사람에게서 서므로, 대동한 성향으로 성과 성에 속한다고 구분했습니다.\n\n진행자: 마지막으로 성과 명은 어떻게 발현된다고 했나요?\n\n전문가: 성은 혜각으로, 명은 자업으로 발현된다고 했습니다. 인의예지와 백선은 혜각에서 나오고, 농공상과 전택방국의 백용은 자업에서 나온다고 했습니다. 선을 좋아하고 악을 미워하는 것이 명수를 결정한다는 결론으로 마무리됩니다.\n\n진행자: 오늘 말씀 잘 들었습니다. 1965년 허락의 주해가 전하는 동무공의 의학 사상, 참으로 깊이 새겨볼 내용이네요. 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_4_330_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 132.84,
+   "bytes": 797277,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_4_330_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 15,
+   "gap_sec": 0.35,
+   "duration_sec": 185.04,
+   "bytes": 1110477,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "東醫壽世保元註解(二)",
+   "corrected": "東醫壽世保元註解(二)",
+   "reason": "메타데이터 제목과 일치, 원문 표기 유지"
+  },
+  {
+   "ocr": "易예曰",
+   "corrected": "易예曰",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "包義氏",
+   "corrected": "包義氏",
+   "reason": "한의학 문맥상 복희(伏羲) 관련 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "夏禹氏",
+   "corrected": "夏禹氏",
+   "reason": "우(禹) 관련 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "箕字",
+   "corrected": "箕字",
+   "reason": "기자(箕子) 관련 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "周文王",
+   "corrected": "周文王",
+   "reason": "주 문왕 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "東武公",
+   "corrected": "東武公",
+   "reason": "이제마 관련 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "功卦",
+   "corrected": "功卦",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "生知",
+   "corrected": "生知",
+   "reason": "생지(生知) 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "曰耳",
+   "corrected": "曰耳",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "天時",
+   "corrected": "天時",
+   "reason": "천시 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "世會",
+   "corrected": "世會",
+   "reason": "세회 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "人倫",
+   "corrected": "人倫",
+   "reason": "인륜 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "地方",
+   "corrected": "地方",
+   "reason": "지방 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "味하거",
+   "corrected": "味하거",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "籌策",
+   "corrected": "籌策",
+   "reason": "주책 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "經綸",
+   "corrected": "經綸",
+   "reason": "경륜 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "行檢",
+   "corrected": "行檢",
+   "reason": "행검 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "度量",
+   "corrected": "度量",
+   "reason": "도량 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "識見",
+   "corrected": "識見",
+   "reason": "식견 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "成儀",
+   "corrected": "成儀",
+   "reason": "성의 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "材幹",
+   "corrected": "材幹",
+   "reason": "재간 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "方略",
+   "corrected": "方略",
+   "reason": "방략 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "臟腑論",
+   "corrected": "臟腑論",
+   "reason": "장부론 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "背와 臚",
+   "corrected": "背와 臚",
+   "reason": "배와 려 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "上焦",
+   "corrected": "上焦",
+   "reason": "상초 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "督와 陰",
+   "corrected": "督와 陰",
+   "reason": "독과 음 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "中下焦",
+   "corrected": "中下焦",
+   "reason": "중하초 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "脊과 臑",
+   "corrected": "脊과 臑",
+   "reason": "척과 노 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "下륜",
+   "corrected": "下륜",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "下焦",
+   "corrected": "下焦",
+   "reason": "하초 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "賦海",
+   "corrected": "賦海",
+   "reason": "부해 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "膜海",
+   "corrected": "膜海",
+   "reason": "막해 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "血海",
+   "corrected": "血海",
+   "reason": "혈해 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "津海",
+   "corrected": "津海",
+   "reason": "진해 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "脊海",
+   "corrected": "脊海",
+   "reason": "척해 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "油海",
+   "corrected": "油海",
+   "reason": "유해 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "液海",
+   "corrected": "液海",
+   "reason": "액해 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "精海",
+   "corrected": "精海",
+   "reason": "정해 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "醫陽",
+   "corrected": "醫陽",
+   "reason": "의양 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "二는人\n肝은 寬而緩舒함으로 黨與에 立하고\n倫이요",
+   "corrected": "二는人倫이요",
+   "reason": "OCR 줄바꿈·혼입 제거, 문맥상 '人倫'"
+  },
+  {
+   "ocr": "腎은 溫而畜합으로 居處에 定한다",
+   "corrected": "腎은 溫而畜함으로 居處에 定하나니라",
+   "reason": "문맥상 종결어미 및 '畜합→畜함' 교정"
+  },
+  {
+   "ocr": "世曾는組織된國家社會",
+   "corrected": "世會는組織된國家社會",
+   "reason": "'世曾'은 '世會'의 오독"
+  },
+  {
+   "ocr": "事務는 克히 修하여야 하나니",
+   "corrected": "事務는 克히 修하여야 하나니",
+   "reason": "원문 유지(반복 표기), 교정 불필요"
+  },
+  {
+   "ocr": "拓하고",
+   "corrected": "拓하고",
+   "reason": "원문 유지, 의미상 '致/招' 가능성 있으나 단정 어려워 보존"
+  },
+  {
+   "ocr": "日은世會를視하고",
+   "corrected": "目은世會를視하고",
+   "reason": "문맥상 '耳·目·鼻·口' 대응, '日'은 '目'의 오독 가능성"
+  },
+  {
+   "ocr": "口은 能히 大視함으로",
+   "corrected": "口는 能히 大視함으로",
+   "reason": "'口은→口는' 조사 교정"
+  },
+  {
+   "ocr": "深味암으로",
+   "corrected": "深味함으로",
+   "reason": "'암'은 '함'의 오독 가능성"
+  },
+  {
+   "ocr": "矜하거나 伐하거나 夸하면 博通하지 못한다",
+   "corrected": "矜하거나 伐하거나 夸하면 博通하지 못한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "極히深고",
+   "corrected": "極히深고",
+   "reason": "원문 유지, '深고'는 '깊고'의 한자음 표기 가능성"
+  },
+  {
+   "ocr": "極히머니라",
+   "corrected": "極히머니라",
+   "reason": "원문 유지, '멀다'의 옛 표기 가능성"
+  },
+  {
+   "ocr": "撓心",
+   "corrected": "撓心",
+   "reason": "원문 유지, '撓'는 '撓(흔들릴 요)' 가능성"
+  },
+  {
+   "ocr": "自摩心",
+   "corrected": "自摩心",
+   "reason": "원문 유지, 의미 불명이나 보존"
+  },
+  {
+   "ocr": "竊取心",
+   "corrected": "竊取心",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "侈함이 없이야",
+   "corrected": "侈함이 없어야",
+   "reason": "'없이야→없어야' 교정"
+  },
+  {
+   "ocr": "万略",
+   "corrected": "方略",
+   "reason": "앞문맥 '方略'과 대응, '万'은 '方'의 오독 가능성"
+  },
+  {
+   "ocr": "奎하고 侈하여 懶하고",
+   "corrected": "奎하고 侈하여 懶하고",
+   "reason": "원문 유지, '奎'는 문맥상 '規' 가능성 있으나 보존"
+  },
+  {
+   "ocr": "肺脾肝臂",
+   "corrected": "肺脾肝脾",
+   "reason": "'肝臂'는 '肝脾'의 오독 가능성(五臟 대응)"
+  },
+  {
+   "ocr": "領臆臆腇",
+   "corrected": "領臆臆腹",
+   "reason": "'腇'는 '腹'의 오독 가능성"
+  },
+  {
+   "ocr": "耳目口鼻",
+   "corrected": "耳目口鼻",
+   "reason": "원문 유지, 앞 '耳目鼻口'와 순서 차이 있으나 보존"
+  },
+  {
+   "ocr": "極邀함",
+   "corrected": "極邀함",
+   "reason": "원문 유지, '邀'는 '遙/廣' 가능성 있으나 보존"
+  },
+  {
+   "ocr": "獨行하는것요",
+   "corrected": "獨行하는것요",
+   "reason": "'것요'는 '것이오/것이요' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "行檢는",
+   "corrected": "行檢은",
+   "reason": "조사 '은' 누락 교정"
+  },
+  {
+   "ocr": "材幹은",
+   "corrected": "材幹은",
+   "reason": "한자 '幹'을 '幹은'으로 오독 교정"
+  },
+  {
+   "ocr": "博通한 것이나",
+   "corrected": "博通한 것이나",
+   "reason": "원문 유지, 띄어쓰기 정리"
+  },
+  {
+   "ocr": "性임로",
+   "corrected": "性으로",
+   "reason": "'임로'는 '으로'의 오독으로 판단"
+  },
+  {
+   "ocr": "命님으로",
+   "corrected": "命으로",
+   "reason": "'님으로'는 '으로'의 오독으로 판단"
+  },
+  {
+   "ocr": "亡天이나各立者",
+   "corrected": "亡天이나 各立者",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "世冒",
+   "corrected": "世貿",
+   "reason": "문맥상 '世貿' 가능성, 판독 불확실"
+  },
+  {
+   "ocr": "地方亡",
+   "corrected": "地方은",
+   "reason": "'亡'은 '은'의 오독 가능성"
+  },
+  {
+   "ocr": "交遇",
+   "corrected": "交遇",
+   "reason": "원문 유지, 의미 확인 필요"
+  },
+  {
+   "ocr": "當與",
+   "corrected": "當與",
+   "reason": "원문 유지, 의미 확인 필요"
+  },
+  {
+   "ocr": "行檢斗",
+   "corrected": "行檢과",
+   "reason": "'斗'는 '과'의 오독"
+  },
+  {
+   "ocr": "博通함으로",
+   "corrected": "博通함으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鼻는善嗅를 好아고",
+   "corrected": "鼻는 善嗅를 好하고",
+   "reason": "'好아고'는 '好하고'의 오독"
+  },
+  {
+   "ocr": "口는 善味을 好아나니라",
+   "corrected": "口는 善味을 好하나니라",
+   "reason": "'好아나니라'는 '好하나니라'의 오독"
+  },
+  {
+   "ocr": "善을 好한",
+   "corrected": "善을 好한",
+   "reason": "문장 미완료, 원문 유지"
+  },
+  {
+   "ocr": "惡嗅를",
+   "corrected": "惡嗅를",
+   "reason": "원문 유지, '嗅' 사용 확인"
+  },
+  {
+   "ocr": "惡味을",
+   "corrected": "惡味를",
+   "reason": "'味을'은 '味를'의 오독 가능성"
+  },
+  {
+   "ocr": "惡惡",
+   "corrected": "惡惡",
+   "reason": "문장 미완료, 원문 유지"
+  },
+  {
+   "ocr": "頷은",
+   "corrected": "頷은",
+   "reason": "원문 유지, '頷' 확인 필요"
+  },
+  {
+   "ocr": "膽은",
+   "corrected": "膽은",
+   "reason": "원문 유지, '膽' 확인 필요"
+  },
+  {
+   "ocr": "濟는伐心이",
+   "corrected": "濟는 伐心이",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "腹은",
+   "corrected": "腹은",
+   "reason": "원문 유지, '腂' 확인 필요"
+  },
+  {
+   "ocr": "伐心은伐計는操요",
+   "corrected": "伐心은 伐計는 操요",
+   "reason": "띄어쓰기 복원, 문장 구조 불명확"
+  },
+  {
+   "ocr": "領臆臑腹은",
+   "corrected": "領臆臑腹은",
+   "reason": "원문 유지, '臑腂' 확인 필요"
+  },
+  {
+   "ocr": "臆心과 領心과代心과",
+   "corrected": "臆心과 領心과 代心과",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "頭는 檀心이",
+   "corrected": "頭는 擅心이",
+   "reason": "'檀'은 '擅'의 오독"
+  },
+  {
+   "ocr": "眉은 侈心이",
+   "corrected": "眉은 侈心이",
+   "reason": "원문 유지, '眉' 확인 필요"
+  },
+  {
+   "ocr": "臂은 慈心이",
+   "corrected": "臂은 慾心이",
+   "reason": "'慈'는 '慾'의 오독"
+  },
+  {
+   "ocr": "慾心은",
+   "corrected": "慾心은",
+   "reason": "원문 유지, '慾' 확인 필요"
+  },
+  {
+   "ocr": "利에奪하는",
+   "corrected": "利에 奪하는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "自半하는",
+   "corrected": "自半하는",
+   "reason": "원문 유지, 의미 확인 필요"
+  },
+  {
+   "ocr": "急心이",
+   "corrected": "急心이",
+   "reason": "원문 유지, '急心' 확인 필요"
+  },
+  {
+   "ocr": "人の",
+   "corrected": "사람의",
+   "reason": "한자 '人'을 한글 '사람'으로 읽기 반영"
+  },
+  {
+   "ocr": "領臆 臍腹",
+   "corrected": "領臆臍腹",
+   "reason": "띄어쓰기 오류 교정, '臍腹' 확인 필요"
+  },
+  {
+   "ocr": "邪心과 怠心이 無",
+   "corrected": "邪心과 怠心이 無",
+   "reason": "문장 미완료, 원문 유지"
+  },
+  {
+   "ocr": "禁紂의",
+   "corrected": "紂의",
+   "reason": "'禁'은 불필요한 삽입으로 판단"
+  },
+  {
+   "ocr": "顔字一人",
+   "corrected": "顔回 一人",
+   "reason": "'顔字'는 '顔回'의 오독"
+  },
+  {
+   "ocr": "七十二人분",
+   "corrected": "七十二人",
+   "reason": "'분'은 불필요한 삽입 가능성"
+  },
+  {
+   "ocr": "洽足하지못하였더니",
+   "corrected": "洽足하지 못하였더니",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "亂者作하였은즉",
+   "corrected": "亂者를 作하였은즉",
+   "reason": "'을' 누락 교정"
+  },
+  {
+   "ocr": "無變하",
+   "corrected": "無變하",
+   "reason": "문장 미완료, 원문 유지"
+  },
+  {
+   "ocr": "그身を 修하고",
+   "corrected": "그 身을 修하고",
+   "reason": "일본어 조사 'を'를 '을'로 교정"
+  },
+  {
+   "ocr": "其餘는 모두一日이나一月",
+   "corrected": "其餘는 모두 一日이나 一月",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "人 이",
+   "corrected": "人이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "発舜의 行을 할 수 있\n나니",
+   "corrected": "発舜의 行을 할 수 있나니",
+   "reason": "줄바꿈으로 인한 띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "人の",
+   "corrected": "人의",
+   "reason": "일본어 가나 혼입 교정"
+  },
+  {
+   "ocr": "領臆臍腹에 每每히 惡伏되는 誣世\n心은",
+   "corrected": "領臆臍腹에 每每히 惡伏되는 誣世心은",
+   "reason": "줄바꿈으로 인한 띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "其身を",
+   "corrected": "其身을",
+   "reason": "일본어 조사 혼입 교정"
+  },
+  {
+   "ocr": "種種 暗藏되는 同民의 心은 其身を 多하고 其命을 立한 然後가 아니면 発舜의 行\n耳目鼻口의 情은",
+   "corrected": "種種 暗藏되는 同民의 心은 其身을 多하고 其命을 立한 然後가 아니면 発舜의 行耳目鼻口의 情은",
+   "reason": "줄바꿈으로 인한 문장 연결 오류 교정"
+  },
+  {
+   "ocr": "大同한 故도",
+   "corrected": "大同한 故로",
+   "reason": "오독 교정 (도→로)"
+  },
+  {
+   "ocr": "限公한",
+   "corrected": "限公한",
+   "reason": "의미상 유지하되 문맥상 '限公'은 원문 유지"
+  },
+  {
+   "ocr": "惡悪하니니",
+   "corrected": "惡惡하니니",
+   "reason": "중복 오자 교정"
+  },
+  {
+   "ocr": "限히 無\n私한",
+   "corrected": "限히 無私한",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "領臆臍腹의 申에서",
+   "corrected": "領臆臍腹의 心에서",
+   "reason": "오독 교정 (申→心)"
+  },
+  {
+   "ocr": "如切如磧하나",
+   "corrected": "如切如磥하나",
+   "reason": "한자 오독 교정 (磧→磥)"
+  },
+  {
+   "ocr": "驅羚伐奈\n의 私心に",
+   "corrected": "驅羚伐奈의 私心에",
+   "reason": "줄바꿈 및 일본어 조사 혼입 교정"
+  },
+  {
+   "ocr": "그を知를",
+   "corrected": "그 知를",
+   "reason": "일본어 조사 혼입 교정"
+  },
+  {
+   "ocr": "頭肩腰臂\n의 下에",
+   "corrected": "頭肩腰臂의 下에",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "燧分하고 喧分하니",
+   "corrected": "燧分하고 喧分하니",
+   "reason": "원문 유지 (의미 불명이나 교정 보류)"
+  },
+  {
+   "ocr": "奪修하고 懶竊하는",
+   "corrected": "奪修하고 懶竊하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "比진즉",
+   "corrected": "比한즉",
+   "reason": "오독 교정 (진→한)"
+  },
+  {
+   "ocr": "行行을",
+   "corrected": "行檢을",
+   "reason": "문맥상 오독 교정 (行行→行檢)"
+  },
+  {
+   "ocr": "無邪無私할수 있으나",
+   "corrected": "無邪無私할 수 있으나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不斷한 知行이 아\n니면",
+   "corrected": "不斷한 知行이 아니면",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "不肖\n○人",
+   "corrected": "不肖○人",
+   "reason": "줄바꿈으로 인한 문장 분리 교정"
+  },
+  {
+   "ocr": "天이니 天은 知한것이요、",
+   "corrected": "天이니 天은 知한 것이요、",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "我的",
+   "corrected": "我的",
+   "reason": "원문 유지 (국한문 혼용 표현)"
+  },
+  {
+   "ocr": "다음을 用할\n로",
+   "corrected": "다음을 用할로",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "愚을 不免하니",
+   "corrected": "愚를 不免하니",
+   "reason": "조사 오독 교정 (을→를)"
+  },
+  {
+   "ocr": "我가 愚을 免함은",
+   "corrected": "我가 愚를 免함은",
+   "reason": "조사 오독 교정 (을→를)"
+  },
+  {
+   "ocr": "不肖를 免치 吳하나니",
+   "corrected": "不肖를 免치 吳하나니",
+   "reason": "원문 유지 (吳는 의미 불명, 교정 보류)"
+  },
+  {
+   "ocr": "我가 不肖을 免악은",
+   "corrected": "我가 不肖를 免함은",
+   "reason": "오독 교정 (을→를, 악→하)"
+  },
+  {
+   "ocr": "惡하고 頭肩腰臂은 懶합으로",
+   "corrected": "惡하고 頭肩腰臂은 懶함으로써",
+   "reason": "문맥상 조사 교정"
+  },
+  {
+   "ocr": "性으로써 惡覺하니",
+   "corrected": "性으로써 覺하니",
+   "reason": "오독 교정 (惡覺→覺)"
+  },
+  {
+   "ocr": "無覺은 德의 所有生이니",
+   "corrected": "無覺은 德의 所有生이니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "闡하면 萬理의 原이되고",
+   "corrected": "闡하면 萬理의 原이 되고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "開하면 萬物의 慧覺이 되니",
+   "corrected": "開하면 萬物의 慧覺이 되니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "性의 開한所以요",
+   "corrected": "性의 開한 所以요",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "性의 闡한所以이다",
+   "corrected": "性의 闡한 所以이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "天의 與한 祿이라",
+   "corrected": "天이 與한 祿이라",
+   "reason": "조사 오독 교정 (의→이)"
+  },
+  {
+   "ocr": "天地父\n母의 祿이니",
+   "corrected": "天地父母의 祿이니",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "萬惠를 營\n爲하고",
+   "corrected": "萬惠를 營爲하고",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "鉄般百善은",
+   "corrected": "鐵般百善은",
+   "reason": "한자 오독 교정 (鉄→鐵)"
+  },
+  {
+   "ocr": "十農工商과 田宅邦國의 諸般\n百用은",
+   "corrected": "十農工商과 田宅邦國의 諸般百用은",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "懇覺에서",
+   "corrected": "慧覺에서",
+   "reason": "오독 교정 (懇→慧)"
+  },
+  {
+   "ocr": "二人을 兼하고저하여",
+   "corrected": "二人을 兼하고저 하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "其己를 廉하고져 하여야",
+   "corrected": "其己를 廉하고자 하여야",
+   "reason": "표기 교정 (하고져→하고자)"
+  },
+  {
+   "ocr": "其傑\n이 있으나",
+   "corrected": "其傑이 있으나",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "극함이 营操와 같아서는",
+   "corrected": "極함이 營操와 같아서는",
+   "reason": "오독 교정 (극→極, 营→營)"
+  },
+  {
+   "ocr": "可히 가르\n치지 않아야",
+   "corrected": "可히 가르치지 않아야",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "古雄이",
+   "corrected": "古雄이",
+   "reason": "원문 유지 (문맥상 '고雄'은 '古雄'으로 교정)"
+  },
+  {
+   "ocr": "秦皇과 같아\n서는",
+   "corrected": "秦皇과 같아서는",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "可히 有功하지 못할것이라。",
+   "corrected": "可히 有功하지 못할 것이라。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "兼人有數는 사담을 醜酌하여",
+   "corrected": "兼人有數는 事談을 醜酌하여",
+   "reason": "오독 교정 (사담→事談)"
+  },
+  {
+   "ocr": "가르치지 못할지니",
+   "corrected": "가르치지 못할지니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "其인이",
+   "corrected": "其人이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "混亂할 것이요",
+   "corrected": "混亂할 것이요",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그雄이",
+   "corrected": "그 雄이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "같늘 때는",
+   "corrected": "같을 때는",
+   "reason": "오독 교정 (늘→을)"
+  },
+  {
+   "ocr": "何等의 功이\n○인의",
+   "corrected": "何等의 功이 ○人의",
+   "reason": "줄바꿈 및 한자 혼용 교정 (인의→人의)"
+  },
+  {
+   "ocr": "인의善늘 好하고",
+   "corrected": "人의 善을 好하고",
+   "reason": "오독 교정 (인의善늘→人의 善을)"
+  },
+  {
+   "ocr": "我도 또한 善을 아는 者는",
+   "corrected": "我도 또한 善을 아는 者는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自美한 것이요",
+   "corrected": "自美한 것이요",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自惡하니니",
+   "corrected": "自惡하니니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "詩에\n云하되",
+   "corrected": "詩에 云하되",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "길이 命을 配함이",
+   "corrected": "길이 命을 配함이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "求\n할이라 합이",
+   "corrected": "求할 것이라 함이",
+   "reason": "줄바꿈 및 오독 교정 (할이라→할 것이라, 합이→함이)"
+  },
+  {
+   "ocr": "此義니라。",
+   "corrected": "此義니라。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "不\n在함을",
+   "corrected": "不在함을",
+   "reason": "줄바꿈 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 제목행",
+   "issue": "메타데이터 제목은 東醫壽世保元註解(1)인데 OCR 제목은 (二)로 표기됨, 권호/쪽 번호 확인 필요",
+   "detail": "3권 4호 게재번호 330의 실제 제목이 (1)인지 (二)인지 원문 대조 필요"
+  },
+  {
+   "location": "page 1, 序文 첫 행",
+   "issue": "하나 爲하는 者인故로 象을 垂하여 萬物を 遂",
+   "detail": "세로쓰기 배열상 행 분할이 어색할 수 있음, 원문 행 순서 재확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "易예曰無極이 太極을 生하고",
+   "detail": "易예曰의 ‘예’ 판독 불명, ‘易曰’ 또는 ‘易例曰’ 등 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "包義氏가 取하",
+   "detail": "包義氏가 복희(伏羲) 관련인지, 인칭 표기인지 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "夏禹氏가 取하여서 洛書",
+   "detail": "夏禹氏 표기가 우(禹) 관련인지, 원문 한자 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "箕字가 取하여서 洪範를 作하고",
+   "detail": "箕字가 기자(箕子) 관련인지, ‘洪範를’ 조사 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "周文王이 取하여서 易學을 成하고",
+   "detail": "周文王 표기 및 문맥상 ‘易學’ 관련 서술 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "我 東武公이 取하여서 醫學을 作하니",
+   "detail": "東武公이 이제마 관련 표기인지, ‘我’ 사용 맥락 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "功卦에 下하지 아니하리라",
+   "detail": "功卦 판독 불명, ‘功過’ 또는 ‘功卦’ 여부 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "曰耳는 天時를 聽하고",
+   "detail": "曰耳 판독 불명, ‘曰耳’가 ‘曰耳’인지 다른 글자 조합인지 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "口는 地方을 味하거",
+   "detail": "味하거 판독 불명, ‘味하고’ 또는 ‘味하거’ 여부 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "領에는 籌策이 有하고",
+   "detail": "領과 籌策의 문맥상 의미 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "背와 臚의 上을 上焦라하고",
+   "detail": "臚(려) 표기가 해부 용어상 적절한지 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "督와 陰의 間을 由 上 焦라하고",
+   "detail": "督와 陰 사이 공백 및 ‘由 上 焦’ 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "腰의 臚의 間을 中下焦라하고",
+   "detail": "中下焦 표기 및 ‘腰의 臚의 間’ 문장 구조 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "脊과 臑의 下륜 下焦라하고",
+   "detail": "下륜 판독 불명, ‘下輪’ 또는 ‘下倫’ 등 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "油海는 操를 藏하고",
+   "detail": "油海 표기가 ‘油’인지 다른 한자(예: 髓海 등)인지 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "賦海는肺의 本이요 精海는 胃의 本이며耳",
+   "detail": "賦海·精海 표기와 ‘耳’ 연결부 공백/구두점 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "醫陽이 熱에 因하여 狂과",
+   "detail": "醫陽 판독 불명, ‘醫陽’이 ‘陽’ 관련 서술인지 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "大腸이 寒을 怕하여, 腹이 硬하며",
+   "detail": "怕하여 뒤 쉼표 및 ‘怕’ 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "百代에聖人을以俊하여도不惑하니",
+   "detail": "以俊 판독 불명, ‘以俊’이 ‘以準’ 또는 다른 글자인지 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "斯가 그至矣합인져대저世는古今의異가有하고",
+   "detail": "至矣합인져대저 등 띄어쓰기/구두점 및 ‘합인져’ 판독 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "인은 老少의 別이 有하니",
+   "detail": "인은 판독 불명, ‘人은’ 또는 다른 표기인지 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "半分の 增益을 不要하니",
+   "detail": "半分의 일본어식 표기 ‘分’ 사용 여부 및 문맥 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "現代文化世의前軀를作할지라",
+   "detail": "前軀 판독 불명, ‘前驅’ 등 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "固軀를敢忘하고",
+   "detail": "固軀 판독 불명, ‘固軀’가 ‘固躬’ 또는 다른 표기인지 확인 필요"
+  },
+  {
+   "location": "page 1, 序文 중",
+   "issue": "敢히 己己意는 --毫라도 强附하지",
+   "detail": "己己意 및 ‘--毫’ 표기 확인 필요, ‘一毫’ 등 가능성"
+  },
+  {
+   "location": "page 1, 序文 끝",
+   "issue": "西紀一九六五年 端陽:",
+   "detail": "端陽 표기 및 날짜 표기 방식 확인 필요"
+  },
+  {
+   "location": "page 1, 末尾",
+   "issue": "註解 東醫西 壽世保元 卷之一",
+   "detail": "東醫西 표기가 ‘東醫壽世保元’ 관련 오기인지 확인 필요"
+  },
+  {
+   "location": "page 1, [FOOTER]",
+   "issue": "페이지 하단 - 10 -",
+   "detail": "청크 1/4의 페이지 번호가 1쪽인데 하단이 10으로 표기됨, 실제 지면 번호 확인 필요"
+  },
+  {
+   "location": "page 2 상단 '二는人\\n肝은…\\n倫이요'",
+   "issue": "줄바꿈·판독 혼입 심함, '人倫' 확정 필요",
+   "detail": "원문 대조로 '人倫' 여부 확인"
+  },
+  {
+   "location": "page 2 '腎은 溫而畜합으로'",
+   "issue": "'畜합' 판독 불명",
+   "detail": "'畜함/畜合' 등 원문 확인"
+  },
+  {
+   "location": "page 2 '世曾는'",
+   "issue": "'世曾' 오독 의심",
+   "detail": "'世會' 여부 확인"
+  },
+  {
+   "location": "page 2 '拓하고'(2회)",
+   "issue": "'拓' 의미 불명, '致/招' 가능성",
+   "detail": "문맥상 적절한 글자 확인"
+  },
+  {
+   "location": "page 2 '日은世會를視하고'",
+   "issue": "'日'이 '目'인지 확인",
+   "detail": "耳目鼻口 대응 관계 대조"
+  },
+  {
+   "location": "page 2 '深味암으로'",
+   "issue": "'암' 판독 불명",
+   "detail": "'함' 여부 확인"
+  },
+  {
+   "location": "page 2 '極히深고/極히머니라'",
+   "issue": "고어·한자음 표기 불명",
+   "detail": "원문 정서법 확인"
+  },
+  {
+   "location": "page 2 '撓心/自摩心/竊取心'",
+   "issue": "비표준 한자어 다수",
+   "detail": "의미 및 원문 글자 확인"
+  },
+  {
+   "location": "page 2 '万略'",
+   "issue": "'万略' 오독 의심",
+   "detail": "'方略' 여부 확인"
+  },
+  {
+   "location": "page 2 '奎하고'",
+   "issue": "'奎' 의미 불명, '規' 가능성",
+   "detail": "문맥상 적절한 글자 확인"
+  },
+  {
+   "location": "page 2 '肺脾肝臂/肺脾肝脾'",
+   "issue": "장부 표기 불일치",
+   "detail": "원문 '肝臂/肝脾' 확인"
+  },
+  {
+   "location": "page 2 '領臆臆腇/領臆臆腹'",
+   "issue": "'腇' 판독 불명",
+   "detail": "'腹' 여부 확인"
+  },
+  {
+   "location": "page 2 '耳目鼻口/耳目口鼻'",
+   "issue": "순서 불일치",
+   "detail": "원문 표기 확인"
+  },
+  {
+   "location": "page 2 '極邀함'",
+   "issue": "'邀' 의미 불명",
+   "detail": "'遙/廣' 등 확인"
+  },
+  {
+   "location": "page 2 '獨行하는것요'",
+   "issue": "'것요' 표기 불명",
+   "detail": "'것이요/것이오' 확인"
+  },
+  {
+   "location": "page 2 하단 '克大함으로'",
+   "issue": "'克大' 의미 불명",
+   "detail": "문맥상 적절한 표현 확인"
+  },
+  {
+   "location": "기사 메타데이터 저자 '許     鐸'",
+   "issue": "저자명 공백 다수",
+   "detail": "성명 표기 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'世冒' 판독 불확실, '世貿' 등 확인 필요",
+   "detail": "문맥상 '世貿'일 가능성"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'地方亡'의 '亡' 판독, '은'인지 확인 필요",
+   "detail": "앞뒤 문맥상 조사일 가능성"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'交遇', '當與' 어휘 의미 확인 필요",
+   "detail": "한의학/유교 문맥에서 용례 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'行檢斗'의 '斗'는 '과'의 오독으로 교정했으나 원문 확인 필요",
+   "detail": "OCR 혼동 가능성"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'好아고', '好아나니라' 등 '好하고/好하나니라' 오독 교정, 원문 대조 필요",
+   "detail": "반복적 오독 패턴"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'惡嗅', '惡味' 등 후각·미각 관련 표기 일관성 확인",
+   "detail": "'嗅' 사용 여부"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'頷', '膽', '濟', '腂' 등 신체 부위 한자 확인 필요",
+   "detail": "'頷'은 '頤', '腂'은 '腂' 등 대안"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'伐心은 伐計는 操요' 문장 구조 불명확, 원문 확인 필요",
+   "detail": "의미 파악 어려움"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'領臆臑腂' 등 신체 부위 한자 표기 일관성 확인",
+   "detail": "'臑腂' 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'頭는 檀心이' → '擅心'으로 교정, 원문 '檀' 확인 필요",
+   "detail": "오독 가능성 높음"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'眉은 侈心이'의 '眉' 확인, '眉'인지 확인 필요",
+   "detail": "한자 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'臂은 慈心이' → '慾心'으로 교정, 원문 '慈' 확인 필요",
+   "detail": "오독 가능성 높음"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'急心' 의미 확인 필요",
+   "detail": "문맥상 '急心'이 적절한지"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'人の' 등 한자 '人'을 '사람'으로 읽은 부분, 원문 표기 확인 필요",
+   "detail": "국한문 혼용 원문 표기 유지 여부"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'領臆 臍腹' 띄어쓰기 오류, '臍腹' 확인 필요",
+   "detail": "'臍腹'인지 '臑腹'인지"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'禁紂의'에서 '禁' 삭제 교정, 원문 확인 필요",
+   "detail": "불필요한 삽입인지"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'顔字一人' → '顔回 一人' 교정, 원문 확인 필요",
+   "detail": "인명 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'七十二人분'의 '분' 삭제 교정, 원문 확인 필요",
+   "detail": "불필요한 삽입인지"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "'그身を 修하고'의 'を'는 일본어 조사, '을'로 교정했으나 원문 확인 필요",
+   "detail": "OCR 혼입 가능성"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "문장 미완료 부분('無雙하나', '無變하' 등) 다음 청크 연결 확인 필요",
+   "detail": "청크 경계에서 문장 완성 여부"
+  },
+  {
+   "location": "page 4, 1단락",
+   "issue": "「発舜」은 원문 표기로 보이나 문맥상 '發舜' 또는 다른 표기 가능성 검토 필요",
+   "detail": "원문 전체에서 '発舜'으로 일관되나 한자 표기 확인 필요"
+  },
+  {
+   "location": "page 4, 1단락",
+   "issue": "「誣世心」의 의미 및 표기 확인",
+   "detail": "문맥상 '誣世心'이 적절한지 검토"
+  },
+  {
+   "location": "page 4, 2단락",
+   "issue": "「如切如磥」의 정확한 한자 표기 확인",
+   "detail": "'磥'자가 맞는지 원문 대조 필요"
+  },
+  {
+   "location": "page 4, 2단락",
+   "issue": "「驅羚伐奈」의 의미 불명",
+   "detail": "한자어 의미 파악 불가, 원문 대조 및 문맥 검토 필요"
+  },
+  {
+   "location": "page 4, 2단락",
+   "issue": "「燧分하고 喧分하니」의 의미 불명",
+   "detail": "문맥상 의미 파악 어려움, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, 2단락",
+   "issue": "「奪修하고 懶竊하는」의 의미 불명",
+   "detail": "한자어 의미 파악 불가, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, 3단락",
+   "issue": "「不肖○人」 부분의 문장 연결 확인",
+   "detail": "줄바꿈으로 인한 문장 분리 여부 확인 필요"
+  },
+  {
+   "location": "page 4, 4단락",
+   "issue": "「我的」의 표기 확인",
+   "detail": "국한문 혼용체에서 '我的' 사용이 적절한지 검토"
+  },
+  {
+   "location": "page 4, 4단락",
+   "issue": "「不肖를 免치 吳하나니」의 '吳'자 의미 불명",
+   "detail": "오자 가능성 있으나 문맥상 의미 파악 어려움"
+  },
+  {
+   "location": "page 4, 4단락",
+   "issue": "「我가 不肖을 免악은」의 교정 신뢰도",
+   "detail": "'免악은'을 '免함은'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 5단락",
+   "issue": "「性으로써 惡覺하니」의 '惡覺' 표기 확인",
+   "detail": "'惡覺'이 맞는지 '覺'만 있는지 원문 대조 필요"
+  },
+  {
+   "location": "page 4, 6단락",
+   "issue": "「天地父母」의 표기 확인",
+   "detail": "줄바꿈으로 '父\n母'로 분리되어 있었으나 '父母'로 연결 교정함, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 7단락",
+   "issue": "「鉄般百善」의 '鉄'자 표기 확인",
+   "detail": "'鐵般'이 맞는지 원문 대조 필요"
+  },
+  {
+   "location": "page 4, 8단락",
+   "issue": "「懇覺에서」의 '懇'자 오독 여부 확인",
+   "detail": "'慧覺'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 9단락",
+   "issue": "「其傑」의 의미 및 표기 확인",
+   "detail": "문맥상 의미 파악 어려움, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, 9단락",
+   "issue": "「营操」의 한자 표기 확인",
+   "detail": "'營操'가 맞는지 원문 대조 필요"
+  },
+  {
+   "location": "page 4, 9단락",
+   "issue": "「古雄」의 표기 확인",
+   "detail": "'고雄'을 '古雄'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 10단락",
+   "issue": "「事談을 醜酌하여」의 의미 불명",
+   "detail": "'醜酌'의 의미 파악 어려움, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, 11단락",
+   "issue": "「인의善늘」의 오독 교정 신뢰도",
+   "detail": "'人의 善을'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 11단락",
+   "issue": "「求\n할이라 합이」의 교정 신뢰도",
+   "detail": "'求할 것이라 함이'로 교정했으나 원문 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 15.82,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T02:15:16.112495+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 125.03,
+   "usage": {
+    "prompt_tokens": 7660,
+    "completion_tokens": 15482,
+    "total_tokens": 23142
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 52.93,
+   "usage": {
+    "prompt_tokens": 5261,
+    "completion_tokens": 4919,
+    "total_tokens": 10180,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 21.78,
+   "usage": {
+    "prompt_tokens": 5462,
+    "completion_tokens": 1698,
+    "total_tokens": 7160,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 148.93,
+   "dialogue_elapsed_sec": 39.91
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 87 > 80"
+  ],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1126,
+    "2": 1276,
+    "3": 1274,
+    "4": 1258
+   },
+   "ocr_page_chars": {
+    "1": 1166,
+    "2": 1321,
+    "3": 1319,
+    "4": 1303
+   },
+   "min_page_chars": 1126,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 87,
+   "audio": {
+    "narration": {
+     "duration_sec": 132.84,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 797277
+    },
+    "dialogue": {
+     "duration_sec": 185.04,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1110477
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T02:22:11+09:00"
+ }
+}
