@@ -1,0 +1,4607 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T10:48:36+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1963_1_6_145",
+  "number": "145",
+  "year": 1963,
+  "volume": 1,
+  "issue": 6,
+  "issue_month": "Oct 1963",
+  "title": "피부병(습진, 건선)의 치험례",
+  "authors": "권영식",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba63034.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba63034.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=145",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba63034.pdf",
+  "bytes": 247887,
+  "sha256": "1b6e3db9baeba19c147f0c9ffcace90ef3d3428e6da38ead08c40216fd2df42b",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.149,
+      "y1": 0.194,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.259,
+      "y1": 0.285,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.355,
+      "y1": 0.628,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.649,
+      "y1": 0.926,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 19.85,
+     "row_neighbors_avg": 20.48,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 6,
+   "word_count": 708
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.072,
+      "y1": 0.34,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.364,
+      "y1": 0.63,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.655,
+      "y1": 0.922,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 33.73,
+     "row_neighbors_avg": 20.29,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 86,
+   "word_count": 1050
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.071,
+      "y1": 0.341,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.362,
+      "y1": 0.631,
+      "n_columns": 30
+     },
+     {
+      "band": 2,
+      "y0": 0.652,
+      "y1": 0.923,
+      "n_columns": 44
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 40.75,
+     "row_neighbors_avg": 29.62,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 106,
+   "word_count": 1324
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.828,
+    0.056,
+    0.893,
+    0.072
+   ],
+   "word_count": 1,
+   "text": "1-184"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.174,
+    0.149,
+    0.828,
+    0.194
+   ],
+   "word_count": 12,
+   "text": "皮膚病(濕疹·乾癬)의 治驗例"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.32,
+    0.259,
+    0.644,
+    0.285
+   ],
+   "word_count": 6,
+   "text": "鶴堂·權 英 植"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.355,
+    0.891,
+    0.628
+   ],
+   "word_count": 364,
+   "text": "古方에 依하면 皮膚病 即 濕疹、 乾癬을 弁 癬이라 하고 弁癬은 肺氣風毒과 胃經濕熱이라 하고 風毒이 浮淺者는 弁라하고 風毒이 沉深 者は 弁이라하고 弁는 五種이 있고 弁도 弁是 五種이 있다 하였다。 弁의 五種은 一曰乾弁이 니 皮枯屑起이라 하고 二曰濕弁이니 厥腫作病 하며 流汁淋漓라 하고 三曰砂弁이니 細如砂子 하여 或痛或痒이라하고 四曰 虫弁이니 痒不知 痛하여 易於傳染이라 하고 五曰膿弁이니 含漿 稠膿하여 色厚厥痛이라한다。 厥瘡이 亦是五 種이 있는데 一曰濕弁이니 狀如虫行하여 搔 之汁出이라 하고 二曰頑弁이니 全然不知痛痒 이라 하고 三曰風弁或乾弁이니 搔生白屑이 라 하고 四曰馬弁이니 微痒이나 白點이相連 이라 하고 五曰牛弁이니 如牛領하여 皮厚且 堅이라 한다。 今에는 음은 弁陰이라 하여 弁 의 古方四의 弁陰에 該當하고 마른 음은 古 方五의 膿弁에 該當하고 무름은 弁의 一濕弁에 該當한 것으로 今에는 大概 濕疹、乾弁으로 區分하여 治療한다。 濕疹에는 頭部濕疹、顔面 濕疹、手足濕疹、陰部濕疹의 種類가 有한 데 或은 膿痂性과 或은 流汁性이 있고 乾弁도 도장弁、脫毛弁、白點弁(어루러기)、理髮弁 虫弁이 있다。 이것이 現代醫學으로도 잘治 癒되지 않는 病으로서 醫者를 올리본 病이라 한다。무종(水虫)藥만 하셔도 現下 數十種이 있으나 或治愈되었다가 即時更發되는 것이 多하고 敷十年痼疾이 된 것도 있다。이 病 은 生命을奪하는 것은 없으나 不治에 近한 病으로 苦莫苦於此病이다。古方에는 一上散을"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.649,
+    0.892,
+    0.926
+   ],
+   "word_count": 322,
+   "text": "塗하는 것이第一良策이라 하였으나此亦神通치 않으며亦是再發이容易함으로困難하고新方으로는사리지루散에加里類를使用하여塗하는데亦是神通치않다。筆者는 이곳에多年研究經驗한結果百人이면百人을다完治시킬수있는濕疹、乾癬藥을發見하였다。이治療藥의發見은筆者가東興製藥社의專務社員으로勤務할時に 어떤藥品(生藥)을써서製藥을하는는데그藥品毒으로顔面및手足이腫痛되여서一週間苦痛하던技術者들보았다。그런데그技術者の不治의頑癬이輕快히治療되었다。此濕疹과乾癬에對하여治療를研究하기로하여서良好한處方を得한것이다。그治療劑는塗藥인데簡限하다。番木籠油八五g에剛子油一五g를混合沸騰하여서洽處에貯藏하였다가患者에게使用하는것이다。文獻는漢方本草綱目에詳細히記載되어있고日本藥局方第四改正版生藥欄에詳細히記載되어있다。이글만을信用할것이아니라右文獻을또는其他文獻을參考하여보시기를바타나이다。自畫自讚이오나이藥으로皮膚病全體을治療할수있으며淋疾子宮病等에도잠실에넣어서適宜服用하면治療활수있는참으로生藥劑로좋은藥이오나誤用하면不意의損失을招來활것을警告하는바이라이處方의應用方式만잘習得하시면方中自有萬鍾祿할것입니다。그러나貧孤者에게無料施術도하여야할것을前提하여두는바이다。筆者가濕疹、乾癬、禿頭癬等"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.43,
+    0.933,
+    0.514,
+    0.945
+   ],
+   "word_count": 3,
+   "text": "- 2 -"
+  },
+  {
+   "id": 6,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.128,
+    0.045,
+    0.194,
+    0.06
+   ],
+   "word_count": 1,
+   "text": "1-185"
+  },
+  {
+   "id": 7,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.863,
+    0.072,
+    0.939,
+    0.34
+   ],
+   "word_count": 29,
+   "text": "數百人治治療하였으나 그中 難治라 하여서 數年式、十餘年間苦痛을當한患者의治療한 實例를記하여參考에供코자한다。"
+  },
+  {
+   "id": 8,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.835,
+    0.122,
+    0.857,
+    0.234
+   ],
+   "word_count": 8,
+   "text": "鐘路區 某職場勤務"
+  },
+  {
+   "id": 9,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.805,
+    0.211,
+    0.827,
+    0.289
+   ],
+   "word_count": 2,
+   "text": "女 林 ○ ○"
+  },
+  {
+   "id": 10,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.776,
+    0.224,
+    0.798,
+    0.289
+   ],
+   "word_count": 5,
+   "text": "當二十五歲"
+  },
+  {
+   "id": 11,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.748,
+    0.086,
+    0.771,
+    0.34
+   ],
+   "word_count": 14,
+   "text": "右者は 발목에 濕疹으로 因하여 三年間苦生"
+  },
+  {
+   "id": 12,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.073,
+    0.741,
+    0.339
+   ],
+   "word_count": 12,
+   "text": "하여온者로 恒常繡帶로 足項을 감고 있고"
+  },
+  {
+   "id": 13,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.692,
+    0.073,
+    0.714,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "甚할時に 잘步行을 못한다고 自訴하며西醫"
+  },
+  {
+   "id": 14,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.664,
+    0.073,
+    0.686,
+    0.339
+   ],
+   "word_count": 14,
+   "text": "의治療도數年 繼續하였으나 別無效果라고"
+  },
+  {
+   "id": 15,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.634,
+    0.073,
+    0.656,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "한다。來院時에는 母女가 來하였다。母云 此"
+  },
+  {
+   "id": 16,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.073,
+    0.629,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "病만 治療하여 주면 敷萬원을 謝禮하겠다 한"
+  },
+  {
+   "id": 17,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.073,
+    0.6,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "다。此言에 귀가 쓸린 것은 아니지만은 治療"
+  },
+  {
+   "id": 18,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.073,
+    0.571,
+    0.334
+   ],
+   "word_count": 11,
+   "text": "을 받는 사람에게 誠意有無는 알 수 있다。"
+  },
+  {
+   "id": 19,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.077,
+    0.542,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "一回治療에 前記藥品을塗하여 주고 十全犬"
+  },
+  {
+   "id": 20,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.073,
+    0.511,
+    0.34
+   ],
+   "word_count": 15,
+   "text": "補湯을服用케하였다。每隔三日治療을勸하여"
+  },
+  {
+   "id": 21,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.073,
+    0.484,
+    0.34
+   ],
+   "word_count": 15,
+   "text": "第五次에 完治되였다。治療中에 入浴을 禁하"
+  },
+  {
+   "id": 22,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.075,
+    0.459,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "고 男女情交를 禁하라 하였다。그랬던바 三個"
+  },
+  {
+   "id": 23,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.074,
+    0.431,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "月後에 再發되어 來하였다。 그래서 入浴與否"
+  },
+  {
+   "id": 24,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.074,
+    0.401,
+    0.34
+   ],
+   "word_count": 15,
+   "text": "와 情交與否을問하였다니 入浴은是認하니 情"
+  },
+  {
+   "id": 25,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.074,
+    0.374,
+    0.34
+   ],
+   "word_count": 15,
+   "text": "交는 不答한다。此를 注意시키고 再次 治療케"
+  },
+  {
+   "id": 26,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.074,
+    0.347,
+    0.34
+   ],
+   "word_count": 14,
+   "text": "하여 第三回에 完快되었다。治療費는 꼭꼭 넷"
+  },
+  {
+   "id": 27,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.075,
+    0.32,
+    0.228
+   ],
+   "word_count": 7,
+   "text": "으나 其後消息은 없었다。"
+  },
+  {
+   "id": 28,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.269,
+    0.124,
+    0.291,
+    0.216
+   ],
+   "word_count": 6,
+   "text": "抱川以下未詳"
+  },
+  {
+   "id": 29,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.241,
+    0.201,
+    0.264,
+    0.291
+   ],
+   "word_count": 8,
+   "text": "李上等兵(别名)"
+  },
+  {
+   "id": 30,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.088,
+    0.235,
+    0.34
+   ],
+   "word_count": 15,
+   "text": "右者は頸項에頑皮濕疹이發生하여二十年"
+  },
+  {
+   "id": 31,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.183,
+    0.075,
+    0.205,
+    0.34
+   ],
+   "word_count": 16,
+   "text": "間苦生하는데鐵道病院에서或은大學病院에"
+  },
+  {
+   "id": 32,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.075,
+    0.178,
+    0.34
+   ],
+   "word_count": 16,
+   "text": "서治療하면一年은無事하나更發又更發하여"
+  },
+  {
+   "id": 33,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.075,
+    0.149,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "서 恒常繡帶토 목을 감고 있다한다。第一回治"
+  },
+  {
+   "id": 34,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.911,
+    0.364,
+    0.934,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "療에別無差度라 한다。 그래서右藥으로約"
+  },
+  {
+   "id": 35,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.884,
+    0.364,
+    0.906,
+    0.63
+   ],
+   "word_count": 16,
+   "text": "三十分間摩擦하고 또輕粉으로 醃油摩擦하"
+  },
+  {
+   "id": 36,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.856,
+    0.364,
+    0.878,
+    0.63
+   ],
+   "word_count": 12,
+   "text": "였다。그後に消息을들이니治療日에歸家"
+  },
+  {
+   "id": 37,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.364,
+    0.85,
+    0.63
+   ],
+   "word_count": 8,
+   "text": "하여서 목이灼熱하여 不堪하여서 부채질을"
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.364,
+    0.821,
+    0.63
+   ],
+   "word_count": 7,
+   "text": "하면서徹夜하였다한다。그後消息이 없어서"
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.77,
+    0.364,
+    0.792,
+    0.63
+   ],
+   "word_count": 16,
+   "text": "完快與否에는 未確認이나 筆者는 完快된 것으로"
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.364,
+    0.764,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "로 認한다。 이곳에서 注意할 點은 治療後灼"
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.364,
+    0.736,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "熱不堪하지든 冷却하기 爲하여 扇風을 利用하"
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.364,
+    0.708,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "는 焦도 無妨하며 冷水洗도 종으나 冷水洗는"
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.364,
+    0.68,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "治療가多少遅延된다。그리고內服藥을或補"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.63,
+    0.364,
+    0.652,
+    0.535
+   ],
+   "word_count": 7,
+   "text": "或渴하여서 助力하여야 한다。"
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.599,
+    0.414,
+    0.621,
+    0.511
+   ],
+   "word_count": 4,
+   "text": "麻浦區 ○○○○"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.514,
+    0.564,
+    0.58
+   ],
+   "word_count": 5,
+   "text": "當二十四歲"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.377,
+    0.537,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "某女大生으로釜山野遊에서中毒으로濕疹"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.365,
+    0.508,
+    0.63
+   ],
+   "word_count": 17,
+   "text": "이 發生하여 顔面膿痂性濕疹으로 如癲患者이"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.365,
+    0.48,
+    0.629
+   ],
+   "word_count": 17,
+   "text": "라 大學附屬病院에 通行 治療하는 데 將近一"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.365,
+    0.453,
+    0.63
+   ],
+   "word_count": 16,
+   "text": "個月이나 無效라 한다。外塗右藥하고 内服防風"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.365,
+    0.424,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "通聖散하여서 未幾二週에 完治하였다。 그女"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.373,
+    0.365,
+    0.395,
+    0.63
+   ],
+   "word_count": 14,
+   "text": "는 그의 姨姪女十三歲兒女를 다리고와서 頭部"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.365,
+    0.368,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "濕疹을 治療받았다。그 少女는 乳兒時的 胎毒으"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.365,
+    0.34,
+    0.63
+   ],
+   "word_count": 12,
+   "text": "로 頭部가 헐었는데 그것이 不慾하고 至今까"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.365,
+    0.313,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "지 헐고 있다고 한다。其間に 別別治療를 다"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.365,
+    0.285,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "하였어도 無效라 한다。 膿痂가 頭髮과 混合하"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.365,
+    0.257,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "며 形言할 수 없는 문동患者와 近似하다。그"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.207,
+    0.365,
+    0.229,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "래서 前記藥品으로 治療하기 前에 理髮所に"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.18,
+    0.365,
+    0.202,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "가서 削髮케 하고 前記藥를 塗布하고 또 內服"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.365,
+    0.175,
+    0.63
+   ],
+   "word_count": 9,
+   "text": "藥으로 防風通聖散을 주었다。그리하였드니"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.365,
+    0.147,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "不過一個月에完治되었다。此兒의境遇에있"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.911,
+    0.655,
+    0.931,
+    0.922
+   ],
+   "word_count": 11,
+   "text": "어시 다른 腫瘡이라 하면 별서 死亡하였을 것"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.878,
+    0.655,
+    0.9,
+    0.922
+   ],
+   "word_count": 11,
+   "text": "이다。이것이皮膚病의濕疹類에屬하였기때"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.852,
+    0.655,
+    0.874,
+    0.922
+   ],
+   "word_count": 12,
+   "text": "문에 但苦有生이다。이 點을 把握하였기 때문에"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.655,
+    0.845,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "에 安心하고 皮膚治療劑로 成功한 것이다。이"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.794,
+    0.655,
+    0.816,
+    0.922
+   ],
+   "word_count": 12,
+   "text": "리한 大腫瘡을 볼때에 이러한 判斷力이 없으"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.655,
+    0.788,
+    0.922
+   ],
+   "word_count": 11,
+   "text": "면誤治하기 쉬운 것이다。그런故로醫者는"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.736,
+    0.655,
+    0.758,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "腫瘡에 對하여서 恒常新久觀察에 注意하여야"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.655,
+    0.731,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "한다。特히 腫瘡이 皮膚病에 屬한 것인지 其"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.655,
+    0.702,
+    0.922
+   ],
+   "word_count": 10,
+   "text": "他五臟所應으로된것인지잘判断함으로써皮"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.655,
+    0.674,
+    0.838
+   ],
+   "word_count": 11,
+   "text": "瘡病인 濕疹을 治療할 수 있다。"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.623,
+    0.705,
+    0.644,
+    0.821
+   ],
+   "word_count": 7,
+   "text": "서울 鍾路區 苑南洞"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.794,
+    0.618,
+    0.871
+   ],
+   "word_count": 4,
+   "text": "女 李 ○ ○"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.819,
+    0.589,
+    0.871
+   ],
+   "word_count": 4,
+   "text": "當四十年"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.668,
+    0.562,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "右者は 子宮病으로하여 小腹痛이 甚하고 또"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.655,
+    0.534,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "顔面に 黑色이 多하고 여드름 모양 粉刺가 甚"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.655,
+    0.506,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "한 女子이다。 그래서 子宮病을 治療하다가 그"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.655,
+    0.48,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "의 顔面을 보고醜한 것을 왜 治療치 않는나"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.655,
+    0.453,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "하였더니 그 女가 限死코 治療을 願하기로 朝"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.655,
+    0.424,
+    0.921
+   ],
+   "word_count": 16,
+   "text": "鮮白紙에 前記藥品을 발라서 顔面に 磨擦하여"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.373,
+    0.655,
+    0.395,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "주고 其餘油紙를 주면서 眼附近에 바르지 말"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.655,
+    0.368,
+    0.921
+   ],
+   "word_count": 12,
+   "text": "고 其外에 발으라 하였더니 그 女는 急한 마"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.655,
+    0.34,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "음으로 眼附近까지 磨擦하였다。自家磨擦한"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.655,
+    0.313,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "것으로 約一時間後에는 其油가 眼中까지 少許"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.655,
+    0.285,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "가 浸入한 것이라 目如拔하며 灼熱하여 不堪"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.655,
+    0.257,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "한 모양이라 即時 筆者醫院에 그女の夫을通"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.207,
+    0.655,
+    0.229,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "하여 目似拔이라 呼訴한다。筆者는 冷水로 洗"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.18,
+    0.655,
+    0.202,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "目하라 하고 또 黃連解毒湯을 三貼지어 주고"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.655,
+    0.175,
+    0.921
+   ],
+   "word_count": 11,
+   "text": "煎服하라 하였다。그런데 그 女는 正히 灼熱"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.655,
+    0.148,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "한 것을 不堪하여 ×大學病院에 가서 治療를"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.483,
+    0.936,
+    0.566,
+    0.948
+   ],
+   "word_count": 3,
+   "text": "- 3 -"
+  },
+  {
+   "id": 92,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.814,
+    0.044,
+    0.879,
+    0.06
+   ],
+   "word_count": 1,
+   "text": "1-186"
+  },
+  {
+   "id": 93,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.765,
+    0.074,
+    0.874,
+    0.341
+   ],
+   "word_count": 40,
+   "text": "받았다 한다。 그러나 其即時 鎮定이 되지 않 고 하여서 冷水洗로 翌日예야 安靜된 것이다。 그런데 異常한 것은 第三日에 泄潟하고 子宮 病이 治愈되고 顔面부스럼이 完治되었다。顔"
+  },
+  {
+   "id": 94,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.075,
+    0.764,
+    0.332
+   ],
+   "word_count": 9,
+   "text": "面이 고와저서 患者를 多數紹介한 일이있다。"
+  },
+  {
+   "id": 95,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.074,
+    0.735,
+    0.34
+   ],
+   "word_count": 15,
+   "text": "顔面은 胃陽明經이 있다。이 胃經으로 浸透하"
+  },
+  {
+   "id": 96,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.074,
+    0.708,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "여内分泌로 子宮에 浸透하여 子宮病이 治愈"
+  },
+  {
+   "id": 97,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.074,
+    0.677,
+    0.138
+   ],
+   "word_count": 2,
+   "text": "된 것이다。"
+  },
+  {
+   "id": 98,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.074,
+    0.658,
+    0.339
+   ],
+   "word_count": 12,
+   "text": "그리고 또한 理髪機械虫으로 因하여 圓形"
+  },
+  {
+   "id": 99,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.074,
+    0.634,
+    0.339
+   ],
+   "word_count": 15,
+   "text": "으로 頭部에 三四個所 落髮되어 百治不愈하는"
+  },
+  {
+   "id": 100,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.074,
+    0.614,
+    0.339
+   ],
+   "word_count": 13,
+   "text": "것을 右藥을 間日로 一個月間治療하였던바 完"
+  },
+  {
+   "id": 101,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.074,
+    0.594,
+    0.339
+   ],
+   "word_count": 12,
+   "text": "全히 治愈되어 髪生如前하게 되었다。 참으로"
+  },
+  {
+   "id": 102,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.074,
+    0.572,
+    0.339
+   ],
+   "word_count": 13,
+   "text": "神奇하다고 致賀를 받았다。以上과 같이 治療"
+  },
+  {
+   "id": 103,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.074,
+    0.545,
+    0.339
+   ],
+   "word_count": 14,
+   "text": "된事實이 數百人이라 하겠다。그治愈된理由"
+  },
+  {
+   "id": 104,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.074,
+    0.524,
+    0.339
+   ],
+   "word_count": 15,
+   "text": "는 簡單하다。強力한 殺菌殺虫으로 또는 皮膚"
+  },
+  {
+   "id": 105,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.074,
+    0.502,
+    0.338
+   ],
+   "word_count": 15,
+   "text": "營養을助함으로 잘 治愈되며 또 內服藥을 쓰"
+  },
+  {
+   "id": 106,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.074,
+    0.478,
+    0.244
+   ],
+   "word_count": 12,
+   "text": "면 錦上添花다。醫者 富留意焉"
+  },
+  {
+   "id": 107,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.433,
+    0.122,
+    0.457,
+    0.251
+   ],
+   "word_count": 8,
+   "text": "서울特別市鍾路○○洞"
+  },
+  {
+   "id": 108,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.375,
+    0.221,
+    0.397,
+    0.287
+   ],
+   "word_count": 4,
+   "text": "當二十五歲"
+  },
+  {
+   "id": 109,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.086,
+    0.37,
+    0.337
+   ],
+   "word_count": 11,
+   "text": "足部的凍傷으로洋靴를신지못하고草鞋"
+  },
+  {
+   "id": 110,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.324,
+    0.074,
+    0.347,
+    0.337
+   ],
+   "word_count": 14,
+   "text": "로通學한다。夜에는播痒證으로溫突에就"
+  },
+  {
+   "id": 111,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.301,
+    0.073,
+    0.325,
+    0.337
+   ],
+   "word_count": 11,
+   "text": "寝치 못하고 冷突에서 足을 내 놓고 就寢"
+  },
+  {
+   "id": 112,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.073,
+    0.302,
+    0.337
+   ],
+   "word_count": 10,
+   "text": "한다고 한다。그로서來院하여治療를願한"
+  },
+  {
+   "id": 113,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.073,
+    0.282,
+    0.337
+   ],
+   "word_count": 13,
+   "text": "다。筆者는凍傷에는종疑誘하였으나此藥品"
+  },
+  {
+   "id": 114,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.237,
+    0.073,
+    0.261,
+    0.337
+   ],
+   "word_count": 16,
+   "text": "이殺菌消炎의名藥임으로番木麴油九五%剛"
+  },
+  {
+   "id": 115,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.073,
+    0.239,
+    0.337
+   ],
+   "word_count": 14,
+   "text": "子油五%의比例로藥를調製하여서治療를하"
+  },
+  {
+   "id": 116,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.189,
+    0.073,
+    0.212,
+    0.337
+   ],
+   "word_count": 12,
+   "text": "였다。繼續一週日之施療하였더니意外에도"
+  },
+  {
+   "id": 117,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.073,
+    0.19,
+    0.337
+   ],
+   "word_count": 7,
+   "text": "完快하여서致賀를받은것까지는좋은데醫"
+  },
+  {
+   "id": 118,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.073,
+    0.165,
+    0.337
+   ],
+   "word_count": 14,
+   "text": "藥을工夫하지않는大學生으로서藥品內容을"
+  },
+  {
+   "id": 119,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.073,
+    0.142,
+    0.337
+   ],
+   "word_count": 12,
+   "text": "敎示하여 달라고 黑黑 哀願함으로 好言으로"
+  },
+  {
+   "id": 120,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.073,
+    0.113,
+    0.337
+   ],
+   "word_count": 11,
+   "text": "拒絕하기에 땀을 빼였다。内容を敎示하여도"
+  },
+  {
+   "id": 121,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.066,
+    0.071,
+    0.09,
+    0.336
+   ],
+   "word_count": 8,
+   "text": "無妨하나잘못배서잘못施療하다가가는不意"
+  },
+  {
+   "id": 122,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.362,
+    0.11,
+    0.464
+   ],
+   "word_count": 3,
+   "text": "銘心하여야한다。"
+  },
+  {
+   "id": 123,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.537,
+    0.09,
+    0.577
+   ],
+   "word_count": 1,
+   "text": "〈 끝〉"
+  },
+  {
+   "id": 124,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.771,
+    0.417,
+    0.794,
+    0.495
+   ],
+   "word_count": 6,
+   "text": "廣州郡樂生面"
+  },
+  {
+   "id": 125,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.743,
+    0.53,
+    0.766,
+    0.582
+   ],
+   "word_count": 0,
+   "text": "金〇〇"
+  },
+  {
+   "id": 126,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.379,
+    0.74,
+    0.631
+   ],
+   "word_count": 12,
+   "text": "시골서 大農家면서 한便으로는 서울東大門"
+  },
+  {
+   "id": 127,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.688,
+    0.367,
+    0.711,
+    0.631
+   ],
+   "word_count": 12,
+   "text": "市場에 物品을 販賣하는데 발의 무즘으로三"
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.667,
+    0.367,
+    0.69,
+    0.631
+   ],
+   "word_count": 14,
+   "text": "年間苦生하며別別治療를 다하였으나治療가"
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.367,
+    0.671,
+    0.631
+   ],
+   "word_count": 12,
+   "text": "아니 되고先病者の紹介를 받아서來院하였"
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.367,
+    0.649,
+    0.631
+   ],
+   "word_count": 12,
+   "text": "다。患部를診察하여본즉左右兩足의발등、"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.606,
+    0.367,
+    0.629,
+    0.631
+   ],
+   "word_count": 11,
+   "text": "발바닥만 除하고는膿痂性으로 濕疹이 되여"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.367,
+    0.601,
+    0.631
+   ],
+   "word_count": 14,
+   "text": "잘歩行도못하고痒後에痛하고痛後에痒하"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.367,
+    0.571,
+    0.631
+   ],
+   "word_count": 7,
+   "text": "여 어찌할 줄을 모르겠다고自訴한다。이것은"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.367,
+    0.549,
+    0.631
+   ],
+   "word_count": 6,
+   "text": "무종中에도 참심한무종이라 이러한 무종은"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.367,
+    0.522,
+    0.631
+   ],
+   "word_count": 12,
+   "text": "初見에普通醫가 보런 무종인지를 잘判断하"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.367,
+    0.495,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "기어려울程度の足疽이다。内水泡가生기어"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.367,
+    0.467,
+    0.628
+   ],
+   "word_count": 10,
+   "text": "서의는 것으로 자칫 잘못 判斷하면 疗으로誤"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.367,
+    0.439,
+    0.628
+   ],
+   "word_count": 10,
+   "text": "認하기 쉬운 蒸疥이다。그러서 이것을 治療하"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.367,
+    0.411,
+    0.628
+   ],
+   "word_count": 12,
+   "text": "는 데는 右藥을 反對로 處方하여야 되었기로"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.367,
+    0.389,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "剛子油八五% 番木麴油一五%로 混合하여"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.367,
+    0.368,
+    0.628
+   ],
+   "word_count": 14,
+   "text": "磨擦하여 주의時間を約三十分間要하였다。"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.367,
+    0.34,
+    0.628
+   ],
+   "word_count": 12,
+   "text": "그리고는 미리注意를 주었다。不堪の灼熱이"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.367,
+    0.313,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "生기거던 一時間後에 冷水洗하라 하였다。그"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.367,
+    0.286,
+    0.628
+   ],
+   "word_count": 15,
+   "text": "후 冷水洗하였다고 하고三次 治療로 完快케 되"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.367,
+    0.262,
+    0.628
+   ],
+   "word_count": 15,
+   "text": "였다。藥의 處方은 番木麴油剛子油이지만 病"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.367,
+    0.236,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "의輕重에 따라 分量을 加減하여 其中 番木麴"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.191,
+    0.367,
+    0.213,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "油만 使用할 病도 있고 或은 剛子油만을 使用"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.164,
+    0.367,
+    0.186,
+    0.628
+   ],
+   "word_count": 15,
+   "text": "할 病도있고或은 半半或三分之二其外에도 五"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.367,
+    0.162,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "分之一、十分之一的 剛子油를 坐境遇의 病도"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.367,
+    0.135,
+    0.628
+   ],
+   "word_count": 14,
+   "text": "多하다。薬中病이셔야 病方愈란 것을 醫者는"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.367,
+    0.11,
+    0.464
+   ],
+   "word_count": 3,
+   "text": "銘心하여야한다。"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.068,
+    0.846,
+    0.089,
+    0.871
+   ],
+   "word_count": 1,
+   "text": "〈 끝〉"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.652,
+    0.11,
+    0.916
+   ],
+   "word_count": 19,
+   "text": "細히 解明시켜서 數個月繼續服用한 然後에 冷情한"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.652,
+    0.135,
+    0.916
+   ],
+   "word_count": 13,
+   "text": "못하고 徒勞無功이 될것임으로 患者에게 病理를詳"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.652,
+    0.162,
+    0.916
+   ],
+   "word_count": 16,
+   "text": "斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.157,
+    0.652,
+    0.179,
+    0.916
+   ],
+   "word_count": 16,
+   "text": "筆者의 榮光으로 生覺하는 바이나 症을 正確히 判"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.174,
+    0.652,
+    0.196,
+    0.916
+   ],
+   "word_count": 11,
+   "text": "此藥을試用함으로肺病治療에도움이많다면"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.652,
+    0.214,
+    0.884
+   ],
+   "word_count": 19,
+   "text": "陳皮阿膠各一戈人蔘當節五味子甘草各五分"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.218,
+    0.664,
+    0.239,
+    0.916
+   ],
+   "word_count": 20,
+   "text": "潤肺湯熟地黃山藥枸杞子各二戈麥門冬天門冬"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.652,
+    0.214,
+    0.884
+   ],
+   "word_count": 19,
+   "text": "陳皮阿膠各一戈人蔘當節五味子甘草各五分"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.652,
+    0.19,
+    0.916
+   ],
+   "word_count": 11,
+   "text": "此藥을試用함으로肺病治療에도움이많다면"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.652,
+    0.162,
+    0.916
+   ],
+   "word_count": 16,
+   "text": "斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.652,
+    0.135,
+    0.916
+   ],
+   "word_count": 13,
+   "text": "못하고 徒勞無功이 될것임으로 患者에게 病理를詳"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.652,
+    0.11,
+    0.916
+   ],
+   "word_count": 19,
+   "text": "細히 解明시켜서 數個月繼續服用한 然後에 冷情한"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.429,
+    0.935,
+    0.512,
+    0.947
+   ],
+   "word_count": 1,
+   "text": "- 4 -"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.854,
+    0.703,
+    0.875,
+    0.784
+   ],
+   "word_count": 4,
+   "text": "△二八面에서V"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.826,
+    0.658,
+    0.849,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "抗生藥殺菌藥等으로 應急暫定治療하여 가지고 어찌"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.8,
+    0.658,
+    0.823,
+    0.923
+   ],
+   "word_count": 18,
+   "text": "發根의 効를 期待하리요 曲突徒薪無患降이요 焦頭"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.776,
+    0.658,
+    0.798,
+    0.884
+   ],
+   "word_count": 13,
+   "text": "癲類은 爲上客이라는 格言에 相當할것이다。"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.726,
+    0.668,
+    0.744,
+    0.922
+   ],
+   "word_count": 15,
+   "text": "위에 말한 것으로 大略診斷과 治療에 基礎가 되"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.658,
+    0.719,
+    0.922
+   ],
+   "word_count": 17,
+   "text": "리라고 본다。某條록 體質과 陰陽虛實을 精密히 觀"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.658,
+    0.698,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "察하여 病名보다 症에 宣하도록 研究努力할지어다。"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.668,
+    0.676,
+    0.888
+   ],
+   "word_count": 12,
+   "text": "愚見이나마 累驗한 바의 處方一二例를하면"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.671,
+    0.636,
+    0.866
+   ],
+   "word_count": 13,
+   "text": "一、顏色은 赤色을 帶하며 興憤된얼굴"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.671,
+    0.614,
+    0.741
+   ],
+   "word_count": 6,
+   "text": "二、脉은 洪數"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.671,
+    0.593,
+    0.866
+   ],
+   "word_count": 16,
+   "text": "三、感情은 易怒燥急呼吸은 吸小呼多"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.671,
+    0.571,
+    0.842
+   ],
+   "word_count": 16,
+   "text": "四、消化不良 或中滿不慾食(舌苔)"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.671,
+    0.55,
+    0.791
+   ],
+   "word_count": 9,
+   "text": "五、渴하고冷水를 好함"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.671,
+    0.529,
+    0.903
+   ],
+   "word_count": 13,
+   "text": "六、胸部가壓上하는것처럼膨滿하고熱煩함"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.671,
+    0.509,
+    0.842
+   ],
+   "word_count": 13,
+   "text": "七、便秘가 有하고 小便이 赤澁함"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.671,
+    0.489,
+    0.825
+   ],
+   "word_count": 14,
+   "text": "八、午後發熱夜則稍安時時咳嗽"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.668,
+    0.468,
+    0.918
+   ],
+   "word_count": 14,
+   "text": "이러한 病者는 陰虛의 度가 相當히 높은 것이 즉"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.657,
+    0.446,
+    0.802
+   ],
+   "word_count": 9,
+   "text": "補陰降火를兼하여 如스린다。"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.668,
+    0.426,
+    0.918
+   ],
+   "word_count": 20,
+   "text": "補陰降火湯 熟地黃五戈白芍藥 麥門冬去心山藥各"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.384,
+    0.657,
+    0.405,
+    0.918
+   ],
+   "word_count": 22,
+   "text": "二戈山茱萸 白茯苓 澤瀉牧丹皮各 一戈吉更 五味子各"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.352,
+    0.678,
+    0.364,
+    0.7
+   ],
+   "word_count": 2,
+   "text": "例二"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.668,
+    0.344,
+    0.842
+   ],
+   "word_count": 12,
+   "text": "一、顏色이蒼白 二、脉虛數"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.301,
+    0.668,
+    0.321,
+    0.863
+   ],
+   "word_count": 13,
+   "text": "三、消化不良 四、喜温不喜冷"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.668,
+    0.299,
+    0.829
+   ],
+   "word_count": 9,
+   "text": "五、微熱有 六、咳嗽"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.668,
+    0.279,
+    0.917
+   ],
+   "word_count": 13,
+   "text": "이러한 病者는 温平하게 補하고 肺를 潤취해야한"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.218,
+    0.668,
+    0.239,
+    0.916
+   ],
+   "word_count": 20,
+   "text": "潤肺湯熟地黃山藥枸杞子各二戈麥門冬天門冬"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.652,
+    0.214,
+    0.884
+   ],
+   "word_count": 19,
+   "text": "陳皮阿膠各一戈人蔘當節五味子甘草各五分"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.174,
+    0.668,
+    0.195,
+    0.9
+   ],
+   "word_count": 11,
+   "text": "此藥을試用함으로肺病治療에도움이많다면"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.652,
+    0.174,
+    0.916
+   ],
+   "word_count": 16,
+   "text": "筆者의 榮光으로 生覺하는 바이나 症을 正確히 判"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.652,
+    0.149,
+    0.916
+   ],
+   "word_count": 16,
+   "text": "斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.652,
+    0.129,
+    0.916
+   ],
+   "word_count": 13,
+   "text": "못하고 徒勞無功이 될것임으로 患者에게 病理를詳"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.652,
+    0.108,
+    0.916
+   ],
+   "word_count": 19,
+   "text": "細히 解明시켜서 數個月繼續服用한 然後에 冷情한"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-184\n\n# 皮膚病(濕疹·乾癬)의 治驗例\n\n## 鶴堂·權 英 植\n\n古方에 依하면 皮膚病 即 濕疹、 乾癬을 弁 癬이라 하고 弁癬은 肺氣風毒과 胃經濕熱이라 하고 風毒이 浮淺者는 弁라하고 風毒이 沉深 者は 弁이라하고 弁는 五種이 있고 弁도 弁是 五種이 있다 하였다。 弁의 五種은 一曰乾弁이 니 皮枯屑起이라 하고 二曰濕弁이니 厥腫作病 하며 流汁淋漓라 하고 三曰砂弁이니 細如砂子 하여 或痛或痒이라하고 四曰 虫弁이니 痒不知 痛하여 易於傳染이라 하고 五曰膿弁이니 含漿 稠膿하여 色厚厥痛이라한다。 厥瘡이 亦是五 種이 있는데 一曰濕弁이니 狀如虫行하여 搔 之汁出이라 하고 二曰頑弁이니 全然不知痛痒 이라 하고 三曰風弁或乾弁이니 搔生白屑이 라 하고 四曰馬弁이니 微痒이나 白點이相連 이라 하고 五曰牛弁이니 如牛領하여 皮厚且 堅이라 한다。 今에는 음은 弁陰이라 하여 弁 의 古方四의 弁陰에 該當하고 마른 음은 古 方五의 膿弁에 該當하고 무름은 弁의 一濕弁에 該當한 것으로 今에는 大概 濕疹、乾弁으로 區分하여 治療한다。 濕疹에는 頭部濕疹、顔面 濕疹、手足濕疹、陰部濕疹의 種類가 有한 데 或은 膿痂性과 或은 流汁性이 있고 乾弁도 도장弁、脫毛弁、白點弁(어루러기)、理髮弁 虫弁이 있다。 이것이 現代醫學으로도 잘治 癒되지 않는 病으로서 醫者를 올리본 病이라 한다。무종(水虫)藥만 하셔도 現下 數十種이 있으나 或治愈되었다가 即時更發되는 것이 多하고 敷十年痼疾이 된 것도 있다。이 病 은 生命을奪하는 것은 없으나 不治에 近한 病으로 苦莫苦於此病이다。古方에는 一上散을\n\n塗하는 것이第一良策이라 하였으나此亦神通치 않으며亦是再發이容易함으로困難하고新方으로는사리지루散에加里類를使用하여塗하는데亦是神通치않다。筆者는 이곳에多年研究經驗한結果百人이면百人을다完治시킬수있는濕疹、乾癬藥을發見하였다。이治療藥의發見은筆者가東興製藥社의專務社員으로勤務할時に 어떤藥品(生藥)을써서製藥을하는는데그藥品毒으로顔面및手足이腫痛되여서一週間苦痛하던技術者들보았다。그런데그技術者の不治의頑癬이輕快히治療되었다。此濕疹과乾癬에對하여治療를研究하기로하여서良好한處方を得한것이다。그治療劑는塗藥인데簡限하다。番木籠油八五g에剛子油一五g를混合沸騰하여서洽處에貯藏하였다가患者에게使用하는것이다。文獻는漢方本草綱目에詳細히記載되어있고日本藥局方第四改正版生藥欄에詳細히記載되어있다。이글만을信用할것이아니라右文獻을또는其他文獻을參考하여보시기를바타나이다。自畫自讚이오나이藥으로皮膚病全體을治療할수있으며淋疾子宮病等에도잠실에넣어서適宜服用하면治療활수있는참으로生藥劑로좋은藥이오나誤用하면不意의損失을招來활것을警告하는바이라이處方의應用方式만잘習得하시면方中自有萬鍾祿할것입니다。그러나貧孤者에게無料施術도하여야할것을前提하여두는바이다。筆者가濕疹、乾癬、禿頭癬等\n\n- 2 -\n\n**1-185**\n\n數百人治治療하였으나 그中 難治라 하여서 數年式、十餘年間苦痛을當한患者의治療한 實例를記하여參考에供코자한다。\n\n## 鐘路區 某職場勤務\n\n女 林 ○ ○\n\n當二十五歲\n\n右者は 발목에 濕疹으로 因하여 三年間苦生\n\n하여온者로 恒常繡帶로 足項을 감고 있고\n\n甚할時に 잘步行을 못한다고 自訴하며西醫\n\n의治療도數年 繼續하였으나 別無效果라고\n\n한다。來院時에는 母女가 來하였다。母云 此\n\n病만 治療하여 주면 敷萬원을 謝禮하겠다 한\n\n다。此言에 귀가 쓸린 것은 아니지만은 治療\n\n을 받는 사람에게 誠意有無는 알 수 있다。\n\n一回治療에 前記藥品을塗하여 주고 十全犬\n\n補湯을服用케하였다。每隔三日治療을勸하여\n\n第五次에 完治되였다。治療中에 入浴을 禁하\n\n고 男女情交를 禁하라 하였다。그랬던바 三個\n\n月後에 再發되어 來하였다。 그래서 入浴與否\n\n와 情交與否을問하였다니 入浴은是認하니 情\n\n交는 不答한다。此를 注意시키고 再次 治療케\n\n하여 第三回에 完快되었다。治療費는 꼭꼭 넷\n\n으나 其後消息은 없었다。\n\n## 抱川以下未詳\n\n李上等兵(别名)\n\n右者は頸項에頑皮濕疹이發生하여二十年\n\n間苦生하는데鐵道病院에서或은大學病院에\n\n서治療하면一年은無事하나更發又更發하여\n\n서 恒常繡帶토 목을 감고 있다한다。第一回治\n\n療에別無差度라 한다。 그래서右藥으로約\n\n三十分間摩擦하고 또輕粉으로 醃油摩擦하\n\n였다。그後に消息을들이니治療日에歸家\n\n하여서 목이灼熱하여 不堪하여서 부채질을\n\n하면서徹夜하였다한다。그後消息이 없어서\n\n完快與否에는 未確認이나 筆者는 完快된 것으로\n\n로 認한다。 이곳에서 注意할 點은 治療後灼\n\n熱不堪하지든 冷却하기 爲하여 扇風을 利用하\n\n는 焦도 無妨하며 冷水洗도 종으나 冷水洗는\n\n治療가多少遅延된다。그리고內服藥을或補\n\n或渴하여서 助力하여야 한다。\n\n## 麻浦區 ○○○○\n\n當二十四歲\n\n某女大生으로釜山野遊에서中毒으로濕疹\n\n이 發生하여 顔面膿痂性濕疹으로 如癲患者이\n\n라 大學附屬病院에 通行 治療하는 데 將近一\n\n個月이나 無效라 한다。外塗右藥하고 内服防風\n\n通聖散하여서 未幾二週에 完治하였다。 그女\n\n는 그의 姨姪女十三歲兒女를 다리고와서 頭部\n\n濕疹을 治療받았다。그 少女는 乳兒時的 胎毒으\n\n로 頭部가 헐었는데 그것이 不慾하고 至今까\n\n지 헐고 있다고 한다。其間に 別別治療를 다\n\n하였어도 無效라 한다。 膿痂가 頭髮과 混合하\n\n며 形言할 수 없는 문동患者와 近似하다。그\n\n래서 前記藥品으로 治療하기 前에 理髮所に\n\n가서 削髮케 하고 前記藥를 塗布하고 또 內服\n\n藥으로 防風通聖散을 주었다。그리하였드니\n\n不過一個月에完治되었다。此兒의境遇에있\n\n어시 다른 腫瘡이라 하면 별서 死亡하였을 것\n\n이다。이것이皮膚病의濕疹類에屬하였기때\n\n문에 但苦有生이다。이 點을 把握하였기 때문에\n\n에 安心하고 皮膚治療劑로 成功한 것이다。이\n\n리한 大腫瘡을 볼때에 이러한 判斷力이 없으\n\n면誤治하기 쉬운 것이다。그런故로醫者는\n\n腫瘡에 對하여서 恒常新久觀察에 注意하여야\n\n한다。特히 腫瘡이 皮膚病에 屬한 것인지 其\n\n他五臟所應으로된것인지잘判断함으로써皮\n\n瘡病인 濕疹을 治療할 수 있다。\n\n## 서울 鍾路區 苑南洞\n\n女 李 ○ ○\n\n當四十年\n\n右者は 子宮病으로하여 小腹痛이 甚하고 또\n\n顔面に 黑色이 多하고 여드름 모양 粉刺가 甚\n\n한 女子이다。 그래서 子宮病을 治療하다가 그\n\n의 顔面을 보고醜한 것을 왜 治療치 않는나\n\n하였더니 그 女가 限死코 治療을 願하기로 朝\n\n鮮白紙에 前記藥品을 발라서 顔面に 磨擦하여\n\n주고 其餘油紙를 주면서 眼附近에 바르지 말\n\n고 其外에 발으라 하였더니 그 女는 急한 마\n\n음으로 眼附近까지 磨擦하였다。自家磨擦한\n\n것으로 約一時間後에는 其油가 眼中까지 少許\n\n가 浸入한 것이라 目如拔하며 灼熱하여 不堪\n\n한 모양이라 即時 筆者醫院에 그女の夫을通\n\n하여 目似拔이라 呼訴한다。筆者는 冷水로 洗\n\n目하라 하고 또 黃連解毒湯을 三貼지어 주고\n\n煎服하라 하였다。그런데 그 女는 正히 灼熱\n\n한 것을 不堪하여 ×大學病院에 가서 治療를\n\n- 3 -\n\n1-186\n\n받았다 한다。 그러나 其即時 鎮定이 되지 않 고 하여서 冷水洗로 翌日예야 安靜된 것이다。 그런데 異常한 것은 第三日에 泄潟하고 子宮 病이 治愈되고 顔面부스럼이 完治되었다。顔\n\n面이 고와저서 患者를 多數紹介한 일이있다。\n\n顔面은 胃陽明經이 있다。이 胃經으로 浸透하\n\n여内分泌로 子宮에 浸透하여 子宮病이 治愈\n\n된 것이다。\n\n그리고 또한 理髪機械虫으로 因하여 圓形\n\n으로 頭部에 三四個所 落髮되어 百治不愈하는\n\n것을 右藥을 間日로 一個月間治療하였던바 完\n\n全히 治愈되어 髪生如前하게 되었다。 참으로\n\n神奇하다고 致賀를 받았다。以上과 같이 治療\n\n된事實이 數百人이라 하겠다。그治愈된理由\n\n는 簡單하다。強力한 殺菌殺虫으로 또는 皮膚\n\n營養을助함으로 잘 治愈되며 또 內服藥을 쓰\n\n면 錦上添花다。醫者 富留意焉\n\n## 서울特別市鍾路○○洞\n\n當二十五歲\n\n足部的凍傷으로洋靴를신지못하고草鞋\n\n로通學한다。夜에는播痒證으로溫突에就\n\n寝치 못하고 冷突에서 足을 내 놓고 就寢\n\n한다고 한다。그로서來院하여治療를願한\n\n다。筆者는凍傷에는종疑誘하였으나此藥品\n\n이殺菌消炎의名藥임으로番木麴油九五%剛\n\n子油五%의比例로藥를調製하여서治療를하\n\n였다。繼續一週日之施療하였더니意外에도\n\n完快하여서致賀를받은것까지는좋은데醫\n\n藥을工夫하지않는大學生으로서藥品內容을\n\n敎示하여 달라고 黑黑 哀願함으로 好言으로\n\n拒絕하기에 땀을 빼였다。内容を敎示하여도\n\n無妨하나잘못배서잘못施療하다가가는不意\n\n銘心하여야한다。\n\n〈 끝〉\n\n## 廣州郡樂生面\n\n金〇〇\n\n시골서 大農家면서 한便으로는 서울東大門\n\n市場에 物品을 販賣하는데 발의 무즘으로三\n\n年間苦生하며別別治療를 다하였으나治療가\n\n아니 되고先病者の紹介를 받아서來院하였\n\n다。患部를診察하여본즉左右兩足의발등、\n\n발바닥만 除하고는膿痂性으로 濕疹이 되여\n\n잘歩行도못하고痒後에痛하고痛後에痒하\n\n여 어찌할 줄을 모르겠다고自訴한다。이것은\n\n무종中에도 참심한무종이라 이러한 무종은\n\n初見에普通醫가 보런 무종인지를 잘判断하\n\n기어려울程度の足疽이다。内水泡가生기어\n\n서의는 것으로 자칫 잘못 判斷하면 疗으로誤\n\n認하기 쉬운 蒸疥이다。그러서 이것을 治療하\n\n는 데는 右藥을 反對로 處方하여야 되었기로\n\n剛子油八五% 番木麴油一五%로 混合하여\n\n磨擦하여 주의時間を約三十分間要하였다。\n\n그리고는 미리注意를 주었다。不堪の灼熱이\n\n生기거던 一時間後에 冷水洗하라 하였다。그\n\n후 冷水洗하였다고 하고三次 治療로 完快케 되\n\n였다。藥의 處方은 番木麴油剛子油이지만 病\n\n의輕重에 따라 分量을 加減하여 其中 番木麴\n\n油만 使用할 病도 있고 或은 剛子油만을 使用\n\n할 病도있고或은 半半或三分之二其外에도 五\n\n分之一、十分之一的 剛子油를 坐境遇의 病도\n\n多하다。薬中病이셔야 病方愈란 것을 醫者는\n\n銘心하여야한다。\n\n〈 끝〉\n\n細히 解明시켜서 數個月繼續服用한 然後에 冷情한\n\n못하고 徒勞無功이 될것임으로 患者에게 病理를詳\n\n斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지\n\n筆者의 榮光으로 生覺하는 바이나 症을 正確히 判\n\n此藥을試用함으로肺病治療에도움이많다면\n\n陳皮阿膠各一戈人蔘當節五味子甘草各五分\n\n潤肺湯熟地黃山藥枸杞子各二戈麥門冬天門冬\n\n陳皮阿膠各一戈人蔘當節五味子甘草各五分\n\n此藥을試用함으로肺病治療에도움이많다면\n\n斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지\n\n못하고 徒勞無功이 될것임으로 患者에게 病理를詳\n\n細히 解明시켜서 數個月繼續服用한 然後에 冷情한\n\n- 4 -\n\n## △二八面에서V\n\n抗生藥殺菌藥等으로 應急暫定治療하여 가지고 어찌\n\n發根의 効를 期待하리요 曲突徒薪無患降이요 焦頭\n\n癲類은 爲上客이라는 格言에 相當할것이다。\n\n위에 말한 것으로 大略診斷과 治療에 基礎가 되\n\n리라고 본다。某條록 體質과 陰陽虛實을 精密히 觀\n\n察하여 病名보다 症에 宣하도록 研究努力할지어다。\n\n愚見이나마 累驗한 바의 處方一二例를하면\n\n一、顏色은 赤色을 帶하며 興憤된얼굴\n\n二、脉은 洪數\n\n三、感情은 易怒燥急呼吸은 吸小呼多\n\n四、消化不良 或中滿不慾食(舌苔)\n\n五、渴하고冷水를 好함\n\n六、胸部가壓上하는것처럼膨滿하고熱煩함\n\n七、便秘가 有하고 小便이 赤澁함\n\n八、午後發熱夜則稍安時時咳嗽\n\n이러한 病者는 陰虛의 度가 相當히 높은 것이 즉\n\n補陰降火를兼하여 如스린다。\n\n補陰降火湯 熟地黃五戈白芍藥 麥門冬去心山藥各\n\n二戈山茱萸 白茯苓 澤瀉牧丹皮各 一戈吉更 五味子各\n\n## 例二\n\n一、顏色이蒼白 二、脉虛數\n\n三、消化不良 四、喜温不喜冷\n\n五、微熱有 六、咳嗽\n\n이러한 病者는 温平하게 補하고 肺를 潤취해야한\n\n潤肺湯熟地黃山藥枸杞子各二戈麥門冬天門冬\n\n陳皮阿膠各一戈人蔘當節五味子甘草各五分\n\n此藥을試用함으로肺病治療에도움이많다면\n\n筆者의 榮光으로 生覺하는 바이나 症을 正確히 判\n\n斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지\n\n못하고 徒勞無功이 될것임으로 患者에게 病理를詳\n\n細히 解明시켜서 數個月繼續服用한 然後에 冷情한",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-184\n皮膚病(濕疹·乾癬)의 治驗例\n鶴堂·權 英 植\n古方에 依하면 皮膚病 即 濕疹、 乾癬을 弁 癬이라 하고 弁癬은 肺氣風毒과 胃經濕熱이라 하고 風毒이 浮淺者는 弁라하고 風毒이 沉深 者は 弁이라하고 弁는 五種이 있고 弁도 弁是 五種이 있다 하였다。 弁의 五種은 一曰乾弁이 니 皮枯屑起이라 하고 二曰濕弁이니 厥腫作病 하며 流汁淋漓라 하고 三曰砂弁이니 細如砂子 하여 或痛或痒이라하고 四曰 虫弁이니 痒不知 痛하여 易於傳染이라 하고 五曰膿弁이니 含漿 稠膿하여 色厚厥痛이라한다。 厥瘡이 亦是五 種이 있는데 一曰濕弁이니 狀如虫行하여 搔 之汁出이라 하고 二曰頑弁이니 全然不知痛痒 이라 하고 三曰風弁或乾弁이니 搔生白屑이 라 하고 四曰馬弁이니 微痒이나 白點이相連 이라 하고 五曰牛弁이니 如牛領하여 皮厚且 堅이라 한다。 今에는 음은 弁陰이라 하여 弁 의 古方四의 弁陰에 該當하고 마른 음은 古 方五의 膿弁에 該當하고 무름은 弁의 一濕弁에 該當한 것으로 今에는 大概 濕疹、乾弁으로 區分하여 治療한다。 濕疹에는 頭部濕疹、顔面 濕疹、手足濕疹、陰部濕疹의 種類가 有한 데 或은 膿痂性과 或은 流汁性이 있고 乾弁도 도장弁、脫毛弁、白點弁(어루러기)、理髮弁 虫弁이 있다。 이것이 現代醫學으로도 잘治 癒되지 않는 病으로서 醫者를 올리본 病이라 한다。무종(水虫)藥만 하셔도 現下 數十種이 있으나 或治愈되었다가 即時更發되는 것이 多하고 敷十年痼疾이 된 것도 있다。이 病 은 生命을奪하는 것은 없으나 不治에 近한 病으로 苦莫苦於此病이다。古方에는 一上散을\n塗하는 것이第一良策이라 하였으나此亦神通치 않으며亦是再發이容易함으로困難하고新方으로는사리지루散에加里類를使用하여塗하는데亦是神通치않다。筆者는 이곳에多年研究經驗한結果百人이면百人을다完治시킬수있는濕疹、乾癬藥을發見하였다。이治療藥의發見은筆者가東興製藥社의專務社員으로勤務할時に 어떤藥品(生藥)을써서製藥을하는는데그藥品毒으로顔面및手足이腫痛되여서一週間苦痛하던技術者들보았다。그런데그技術者の不治의頑癬이輕快히治療되었다。此濕疹과乾癬에對하여治療를研究하기로하여서良好한處方を得한것이다。그治療劑는塗藥인데簡限하다。番木籠油八五g에剛子油一五g를混合沸騰하여서洽處에貯藏하였다가患者에게使用하는것이다。文獻는漢方本草綱目에詳細히記載되어있고日本藥局方第四改正版生藥欄에詳細히記載되어있다。이글만을信用할것이아니라右文獻을또는其他文獻을參考하여보시기를바타나이다。自畫自讚이오나이藥으로皮膚病全體을治療할수있으며淋疾子宮病等에도잠실에넣어서適宜服用하면治療활수있는참으로生藥劑로좋은藥이오나誤用하면不意의損失을招來활것을警告하는바이라이處方의應用方式만잘習得하시면方中自有萬鍾祿할것입니다。그러나貧孤者에게無料施術도하여야할것을前提하여두는바이다。筆者가濕疹、乾癬、禿頭癬等\n[FOOTER] - 2 -\n\n=== page 2 ===\n[HEADER] 1-185\n數百人治治療하였으나 그中 難治라 하여서 數年式、十餘年間苦痛을當한患者의治療한 實例를記하여參考에供코자한다。\n鐘路區 某職場勤務\n女 林 ○ ○\n當二十五歲\n右者は 발목에 濕疹으로 因하여 三年間苦生\n하여온者로 恒常繡帶로 足項을 감고 있고\n甚할時に 잘步行을 못한다고 自訴하며西醫\n의治療도數年 繼續하였으나 別無效果라고\n한다。來院時에는 母女가 來하였다。母云 此\n病만 治療하여 주면 敷萬원을 謝禮하겠다 한\n다。此言에 귀가 쓸린 것은 아니지만은 治療\n을 받는 사람에게 誠意有無는 알 수 있다。\n一回治療에 前記藥品을塗하여 주고 十全犬\n補湯을服用케하였다。每隔三日治療을勸하여\n第五次에 完治되였다。治療中에 入浴을 禁하\n고 男女情交를 禁하라 하였다。그랬던바 三個\n月後에 再發되어 來하였다。 그래서 入浴與否\n와 情交與否을問하였다니 入浴은是認하니 情\n交는 不答한다。此를 注意시키고 再次 治療케\n하여 第三回에 完快되었다。治療費는 꼭꼭 넷\n으나 其後消息은 없었다。\n抱川以下未詳\n李上等兵(别名)\n右者は頸項에頑皮濕疹이發生하여二十年\n間苦生하는데鐵道病院에서或은大學病院에\n서治療하면一年은無事하나更發又更發하여\n서 恒常繡帶토 목을 감고 있다한다。第一回治\n療에別無差度라 한다。 그래서右藥으로約\n三十分間摩擦하고 또輕粉으로 醃油摩擦하\n였다。그後に消息을들이니治療日에歸家\n하여서 목이灼熱하여 不堪하여서 부채질을\n하면서徹夜하였다한다。그後消息이 없어서\n完快與否에는 未確認이나 筆者는 完快된 것으로\n로 認한다。 이곳에서 注意할 點은 治療後灼\n熱不堪하지든 冷却하기 爲하여 扇風을 利用하\n는 焦도 無妨하며 冷水洗도 종으나 冷水洗는\n治療가多少遅延된다。그리고內服藥을或補\n或渴하여서 助力하여야 한다。\n麻浦區 ○○○○\n當二十四歲\n某女大生으로釜山野遊에서中毒으로濕疹\n이 發生하여 顔面膿痂性濕疹으로 如癲患者이\n라 大學附屬病院에 通行 治療하는 데 將近一\n個月이나 無效라 한다。外塗右藥하고 内服防風\n通聖散하여서 未幾二週에 完治하였다。 그女\n는 그의 姨姪女十三歲兒女를 다리고와서 頭部\n濕疹을 治療받았다。그 少女는 乳兒時的 胎毒으\n로 頭部가 헐었는데 그것이 不慾하고 至今까\n지 헐고 있다고 한다。其間に 別別治療를 다\n하였어도 無效라 한다。 膿痂가 頭髮과 混合하\n며 形言할 수 없는 문동患者와 近似하다。그\n래서 前記藥品으로 治療하기 前에 理髮所に\n가서 削髮케 하고 前記藥를 塗布하고 또 內服\n藥으로 防風通聖散을 주었다。그리하였드니\n不過一個月에完治되었다。此兒의境遇에있\n어시 다른 腫瘡이라 하면 별서 死亡하였을 것\n이다。이것이皮膚病의濕疹類에屬하였기때\n문에 但苦有生이다。이 點을 把握하였기 때문에\n에 安心하고 皮膚治療劑로 成功한 것이다。이\n리한 大腫瘡을 볼때에 이러한 判斷力이 없으\n면誤治하기 쉬운 것이다。그런故로醫者는\n腫瘡에 對하여서 恒常新久觀察에 注意하여야\n한다。特히 腫瘡이 皮膚病에 屬한 것인지 其\n他五臟所應으로된것인지잘判断함으로써皮\n瘡病인 濕疹을 治療할 수 있다。\n서울 鍾路區 苑南洞\n女 李 ○ ○\n當四十年\n右者は 子宮病으로하여 小腹痛이 甚하고 또\n顔面に 黑色이 多하고 여드름 모양 粉刺가 甚\n한 女子이다。 그래서 子宮病을 治療하다가 그\n의 顔面을 보고醜한 것을 왜 治療치 않는나\n하였더니 그 女가 限死코 治療을 願하기로 朝\n鮮白紙에 前記藥品을 발라서 顔面に 磨擦하여\n주고 其餘油紙를 주면서 眼附近에 바르지 말\n고 其外에 발으라 하였더니 그 女는 急한 마\n음으로 眼附近까지 磨擦하였다。自家磨擦한\n것으로 約一時間後에는 其油가 眼中까지 少許\n가 浸入한 것이라 目如拔하며 灼熱하여 不堪\n한 모양이라 即時 筆者醫院에 그女の夫을通\n하여 目似拔이라 呼訴한다。筆者는 冷水로 洗\n目하라 하고 또 黃連解毒湯을 三貼지어 주고\n煎服하라 하였다。그런데 그 女는 正히 灼熱\n한 것을 不堪하여 ×大學病院에 가서 治療를\n[FOOTER] - 3 -\n\n=== page 3 ===\n[HEADER] 1-186\n받았다 한다。 그러나 其即時 鎮定이 되지 않 고 하여서 冷水洗로 翌日예야 安靜된 것이다。 그런데 異常한 것은 第三日에 泄潟하고 子宮 病이 治愈되고 顔面부스럼이 完治되었다。顔\n面이 고와저서 患者를 多數紹介한 일이있다。\n顔面은 胃陽明經이 있다。이 胃經으로 浸透하\n여内分泌로 子宮에 浸透하여 子宮病이 治愈\n된 것이다。\n그리고 또한 理髪機械虫으로 因하여 圓形\n으로 頭部에 三四個所 落髮되어 百治不愈하는\n것을 右藥을 間日로 一個月間治療하였던바 完\n全히 治愈되어 髪生如前하게 되었다。 참으로\n神奇하다고 致賀를 받았다。以上과 같이 治療\n된事實이 數百人이라 하겠다。그治愈된理由\n는 簡單하다。強力한 殺菌殺虫으로 또는 皮膚\n營養을助함으로 잘 治愈되며 또 內服藥을 쓰\n면 錦上添花다。醫者 富留意焉\n서울特別市鍾路○○洞\n當二十五歲\n足部的凍傷으로洋靴를신지못하고草鞋\n로通學한다。夜에는播痒證으로溫突에就\n寝치 못하고 冷突에서 足을 내 놓고 就寢\n한다고 한다。그로서來院하여治療를願한\n다。筆者는凍傷에는종疑誘하였으나此藥品\n이殺菌消炎의名藥임으로番木麴油九五%剛\n子油五%의比例로藥를調製하여서治療를하\n였다。繼續一週日之施療하였더니意外에도\n完快하여서致賀를받은것까지는좋은데醫\n藥을工夫하지않는大學生으로서藥品內容을\n敎示하여 달라고 黑黑 哀願함으로 好言으로\n拒絕하기에 땀을 빼였다。内容を敎示하여도\n無妨하나잘못배서잘못施療하다가가는不意\n廣州郡樂生面\n金〇〇\n시골서 大農家면서 한便으로는 서울東大門\n市場에 物品을 販賣하는데 발의 무즘으로三\n年間苦生하며別別治療를 다하였으나治療가\n아니 되고先病者の紹介를 받아서來院하였\n다。患部를診察하여본즉左右兩足의발등、\n발바닥만 除하고는膿痂性으로 濕疹이 되여\n잘歩行도못하고痒後에痛하고痛後에痒하\n여 어찌할 줄을 모르겠다고自訴한다。이것은\n무종中에도 참심한무종이라 이러한 무종은\n初見에普通醫가 보런 무종인지를 잘判断하\n기어려울程度の足疽이다。内水泡가生기어\n서의는 것으로 자칫 잘못 判斷하면 疗으로誤\n認하기 쉬운 蒸疥이다。그러서 이것을 治療하\n는 데는 右藥을 反對로 處方하여야 되었기로\n剛子油八五% 番木麴油一五%로 混合하여\n磨擦하여 주의時間を約三十分間要하였다。\n그리고는 미리注意를 주었다。不堪の灼熱이\n生기거던 一時間後에 冷水洗하라 하였다。그\n후 冷水洗하였다고 하고三次 治療로 完快케 되\n였다。藥의 處方은 番木麴油剛子油이지만 病\n의輕重에 따라 分量을 加減하여 其中 番木麴\n油만 使用할 病도 있고 或은 剛子油만을 使用\n할 病도있고或은 半半或三分之二其外에도 五\n分之一、十分之一的 剛子油를 坐境遇의 病도\n多하다。薬中病이셔야 病方愈란 것을 醫者는\n銘心하여야한다。\n銘心하여야한다。\n〈 끝〉\n△二八面에서V\n抗生藥殺菌藥等으로 應急暫定治療하여 가지고 어찌\n發根의 効를 期待하리요 曲突徒薪無患降이요 焦頭\n癲類은 爲上客이라는 格言에 相當할것이다。\n위에 말한 것으로 大略診斷과 治療에 基礎가 되\n리라고 본다。某條록 體質과 陰陽虛實을 精密히 觀\n察하여 病名보다 症에 宣하도록 研究努力할지어다。\n愚見이나마 累驗한 바의 處方一二例를하면\n一、顏色은 赤色을 帶하며 興憤된얼굴\n二、脉은 洪數\n三、感情은 易怒燥急呼吸은 吸小呼多\n四、消化不良 或中滿不慾食(舌苔)\n五、渴하고冷水를 好함\n六、胸部가壓上하는것처럼膨滿하고熱煩함\n七、便秘가 有하고 小便이 赤澁함\n八、午後發熱夜則稍安時時咳嗽\n이러한 病者는 陰虛의 度가 相當히 높은 것이 즉\n補陰降火를兼하여 如스린다。\n補陰降火湯 熟地黃五戈白芍藥 麥門冬去心山藥各\n二戈山茱萸 白茯苓 澤瀉牧丹皮各 一戈吉更 五味子各\n例二\n一、顏色이蒼白 二、脉虛數\n三、消化不良 四、喜温不喜冷\n五、微熱有 六、咳嗽\n이러한 病者는 温平하게 補하고 肺를 潤취해야한\n潤肺湯熟地黃山藥枸杞子各二戈麥門冬天門冬\n潤肺湯熟地黃山藥枸杞子各二戈麥門冬天門冬\n陳皮阿膠各一戈人蔘當節五味子甘草各五分\n陳皮阿膠各一戈人蔘當節五味子甘草各五分\n陳皮阿膠各一戈人蔘當節五味子甘草各五分\n此藥을試用함으로肺病治療에도움이많다면\n此藥을試用함으로肺病治療에도움이많다면\n此藥을試用함으로肺病治療에도움이많다면\n筆者의 榮光으로 生覺하는 바이나 症을 正確히 判\n筆者의 榮光으로 生覺하는 바이나 症을 正確히 判\n斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지\n斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지\n斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지\n못하고 徒勞無功이 될것임으로 患者에게 病理를詳\n못하고 徒勞無功이 될것임으로 患者에게 病理를詳\n못하고 徒勞無功이 될것임으로 患者에게 病理를詳\n細히 解明시켜서 數個月繼續服用한 然後에 冷情한\n細히 解明시켜서 數個月繼續服用한 然後에 冷情한\n細히 解明시켜서 數個月繼續服用한 然後에 冷情한\n[FOOTER] 〈 끝〉\n[FOOTER] - 4 -",
+  "restored_original": "皮膚病(濕疹·乾癬)의 治驗例\n鶴堂·權英植\n古方에 依하면 皮膚病 即 濕疹、乾癬을 弁癬이라 하고 弁癬은 肺氣風毒과 胃經濕熱이라 하고 風毒이 浮淺者는 弁라 하고 風毒이 沉深者는 弁이라 하고 弁는 五種이 있고 弁도 弁是 五種이 있다 하였다。弁의 五種은 一曰乾弁이니 皮枯屑起이라 하고 二曰濕弁이니 厥腫作病하며 流汁淋漓라 하고 三曰砂弁이니 細如砂子하여 或痛或痒이라 하고 四曰虫弁이니 痒不知痛하여 易於傳染이라 하고 五曰膿弁이니 含漿稠膿하여 色厚厥痛이라 한다。厥瘡이 亦是五種이 있는데 一曰濕弁이니 狀如虫行하여 搔之汁出이라 하고 二曰頑弁이니 全然不知痛痒이라 하고 三曰風弁或乾弁이니 搔生白屑이라 하고 四曰馬弁이니 微痒이나 白點이相連이라 하고 五曰牛弁이니 如牛領하여 皮厚且堅이라 한다。今에는 음은 弁陰이라 하여 弁의 古方四의 弁陰에 該當하고 마른 음은 古方五의 膿弁에 該當하고 무름은 弁의 一濕弁에 該當한 것으로 今에는 大概 濕疹、乾弁으로 區分하여 治療한다。濕疹에는 頭部濕疹、顔面濕疹、手足濕疹、陰部濕疹의 種類가 有한데 或은 膿痂性과 或은 流汁性이 있고 乾弁도 도장弁、脫毛弁、白點弁(어루러기)、理髮弁、虫弁이 있다。이것이 現代醫學으로도 잘治療되지 않는 病으로서 醫者를 올리본 病이라 한다。무종(水虫)藥만 하셔도 現下 數十種이 있으나 或治愈되었다가 即時更發되는 것이 多하고 敷十年痼疾이 된 것도 있다。此病은 生命을 奪하는 것은 없으나 不治에 近한 病으로 苦莫苦於此病이다。古方에는 一上散을 塗하는 것이 第一良策이라 하였으나 此亦神通치 않으며 亦是再發이 容易함으로 困難하고 新方으로는 사리지루散에 加里類를 使用하여 塗하는데 亦是神通치 않다。筆者는 이곳에 多年研究經驗한 結果 百人이면 百人을 다 完治시킬 수 있는 濕疹、乾癬藥을 發見하였다。此治療藥의 發見은 筆者가 東興製藥社의 專務社員으로 勤務할 時에 어떤 藥品(生藥)을 써서 製藥을 하는데 그 藥品毒으로 顔面 및 手足이 腫痛되어 一週間 苦痛하던 技術者들을 보았다。그런데 그 技術者의 不治의 頑癬이 輕快히 治療되었다。此 濕疹과 乾癬에 對하여 治療를 研究하기로 하여서 良好한 處方을 얻은 것이다。그 治療劑는 塗藥인데 簡單하다。番木籠油 八五g에 剛子油 一五g를 混合沸騰하여서 洽處에 貯藏하였다가 患者에게 使用하는 것이다。文獻는 漢方本草綱目에 詳細히 記載되어 있고 日本藥局方 第四改正版 生藥欄에 詳細히 記載되어 있다。此 글만을 信用할 것이 아니라 右 文獻을 또는 其他 文獻을 參考하여 보시기를 바란다。自畫自讚이오나 이 藥으로 皮膚病 全部를 治療할 수 있으며 淋疾 子宮病 等에도 잠실에 넣어서 適宜服用하면 治療할 수 있는 참으로 生藥劑로 좋은 藥이오나 誤用하면 不意의 損失을 招來할 것을 警告하는 바이다。此 處方의 應用方式만 잘 習得하시면 方中 自有萬鍾祿할 것입니다。그러나 貧孤者에게 無料施術도 하여야 할 것을 前提하여 두는 바이다。筆者가 濕疹、乾癬、禿頭癬等\n\n數百人治治療하였으나 그中 難治라 하여서 數年式、十餘年間苦痛을當한患者의治療한 實例를記하여參考에供코자한다。\n鐘路區 某職場勤務\n女 林 ○ ○\n當二十五歲\n右者は 발목에 濕疹으로 因하여 三年間苦生\n하여온者로 恒常繡帶로 足項을 감고 있고\n甚할時に 잘步行을 못한다고 自訴하며西醫\n의治療도數年 繼續하였으나 別無效果라고\n한다。來院時에는 母女가 來하였다。母云 此\n病만 治療하여 주면 敷萬원을 謝禮하겠다 한\n다。此言에 귀가 쓸린 것은 아니지만은 治療\n을 받는 사람에게 誠意有無는 알 수 있다。\n一回治療에 前記藥品을塗하여 주고 十全犬\n補湯을服用케하였다。每隔三日治療을勸하여\n第五次에 完治되였다。治療中에 入浴을 禁하\n고 男女情交를 禁하라 하였다。그랬던바 三個\n月後에 再發되어 來하였다。 그래서 入浴與否\n와 情交與否을問하였다니 入浴은是認하니 情\n交는 不答한다。此를 注意시키고 再次 治療케\n하여 第三回에 完快되었다。治療費는 꼭꼭 넷\n으나 其後消息은 없었다。\n抱川以下未詳\n李上等兵(别名)\n右者は頸項에頑皮濕疹이發生하여二十年\n間苦生하는데鐵道病院에서或은大學病院에\n서治療하면一年은無事하나更發又更發하여\n서 恒常繡帶토 목을 감고 있다한다。第一回治\n療에別無差度라 한다。 그래서右藥으로約\n三十分間摩擦하고 또輕粉으로 醃油摩擦하\n였다。그後に消息을들이니治療日에歸家\n하여서 목이灼熱하여 不堪하여서 부채질을\n하면서徹夜하였다한다。그後消息이 없어서\n完快與否에는 未確認이나 筆者는 完快된 것으로\n로 認한다。 이곳에서 注意할 點은 治療後灼\n熱不堪하지든 冷却하기 爲하여 扇風을 利用하\n는 焦도 無妨하며 冷水洗도 종으나 冷水洗는\n治療가多少遅延된다。그리고內服藥을或補\n或渴하여서 助力하여야 한다。\n麻浦區 ○○○○\n當二十四歲\n某女大生으로釜山野遊에서中毒으로濕疹\n이 發生하여 顔面膿痂性濕疹으로 如癲患者이\n라 大學附屬病院에 通行 治療하는 데 將近一\n個月이나 無效라 한다。外塗右藥하고 内服防風\n通聖散하여서 未幾二週에 完治하였다。 그女\n는 그의 姨姪女十三歲兒女를 다리고와서 頭部\n濕疹을 治療받았다。그 少女는 乳兒時的 胎毒으\n로 頭部가 헐었는데 그것이 不慾하고 至今까\n지 헐고 있다고 한다。其間に 別別治療를 다\n하였어도 無效라 한다。 膿痂가 頭髮과 混合하\n며 形言할 수 없는 문동患者와 近似하다。그\n래서 前記藥品으로 治療하기 前에 理髮所に\n가서 削髮케 하고 前記藥를 塗布하고 또 內服\n藥으로 防風通聖散을 주었다。그리하였드니\n不過一個月에完治되었다。此兒의境遇에있\n어시 다른 腫瘡이라 하면 별서 死亡하였을 것\n이다。이것이皮膚病의濕疹類에屬하였기때\n문에 但苦有生이다。이 點을 把握하였기 때문에\n에 安心하고 皮膚治療劑로 成功한 것이다。이\n리한 大腫瘡을 볼때에 이러한 判斷力이 없으\n면誤治하기 쉬운 것이다。그런故로醫者는\n腫瘡에 對하여서 恒常新久觀察에 注意하여야\n한다。特히 腫瘡이 皮膚病에 屬한 것인지 其\n他五臟所應으로된것인지잘判断함으로써皮\n瘡病인 濕疹을 治療할 수 있다。\n서울 鍾路區 苑南洞\n女 李 ○ ○\n當四十年\n右者は 子宮病으로하여 小腹痛이 甚하고 또\n顔面に 黑色이 多하고 여드름 모양 粉刺가 甚\n한 女子이다。 그래서 子宮病을 治療하다가 그\n의 顔面을 보고醜한 것을 왜 治療치 않는나\n하였더니 그 女가 限死코 治療을 願하기로 朝\n鮮白紙에 前記藥品을 발라서 顔面に 磨擦하여\n주고 其餘油紙를 주면서 眼附近에 바르지 말\n고 其外에 발으라 하였더니 그 女는 急한 마\n음으로 眼附近까지 磨擦하였다。自家磨擦한\n것으로 約一時間後에는 其油가 眼中까지 少許\n가 浸入한 것이라 目如拔하며 灼熱하여 不堪\n한 모양이라 即時 筆者醫院에 그女の夫을通\n하여 目似拔이라 呼訴한다。筆者는 冷水로 洗\n目하라 하고 또 黃連解毒湯을 三貼지어 주고\n煎服하라 하였다。그런데 그 女는 正히 灼熱\n한 것을 不堪하여 ×大學病院에 가서 治療를\n\n받았다 한다. 그러나 其即時 鎭定이 되지 않고 하여서 冷水洗로 翌日에야 安靜된 것이다. 그런데 異常한 것은 第三日에 泄瀉하고 子宮病이 治癒되고 顔面부스럼이 完治되었다. 顔面이 고와져서 患者를 多數紹介한 일이 있다.\n顔面은 胃陽明經이 있다. 이 胃經으로 浸透하여 內分泌로 子宮에 浸透하여 子宮病이 治癒된 것이다.\n그리고 또한 理髮機械蟲으로 因하여 圓形으로 頭部에 三四個所 落髮되어 百治不愈하는 것을 右藥을 間日로 一個月間治療하였던바 完全히 治癒되어 髪生如前하게 되었다. 참으로 神奇하다고 致賀를 받았다. 以上과 같이 治療된 事實이 數百人이라 하겠다. 그 治癒된 理由는 簡單하다. 強力한 殺菌殺蟲으로 또는 皮膚營養을 助함으로 잘 治癒되며 또 內服藥을 쓰면 錦上添花다. 醫者 富留意焉\n서울特別市鍾路○○洞\n當二十五歲\n足部의 凍傷으로 洋靴를 신지못하고 草鞋로 通學한다. 夜에는 播痒證으로 溫突에 就寢치 못하고 冷突에서 足을 내 놓고 就寢한다고 한다. 그로서 來院하여 治療를 願한다. 筆者는 凍傷에는 種疑誘하였으나 此藥品이 殺菌消炎의 名藥임으로 番木麴油 九五%의 剛子油 五%의 比例로 藥를 調製하여서 治療를 하였다. 繼續 一週日之 施療하였더니 意外에도 完快하여서 致賀를 받은 것까지는 좋은데 醫藥을 工夫하지 않는 大學生으로서 藥品內容을 敎示하여 달라고 黑黑 哀願함으로 好言으로 拒絕하기에 땀을 빼였다. 內容을 敎示하여도 無妨하나 잘못 배워서 잘못 施療하다가가는 不意에 [판독불명] 廣州郡 樂生面\n金〇〇\n시골서 大農家면서 한便으로는 서울 東大門市場에 物品을 販賣하는데 발의 무좀으로 三年間 苦生하며 別別治療를 다하였으나 治療가 아니 되고 先病者의 紹介를 받아서 來院하였다. 患部를 診察하여 본즉 左右兩足의 발등, 발바닥만 除外하고는 膿痂性으로 濕疹이 되여 잘 步行도 못하고 痒後에 痛하고 痛後에 痒하여 어찌할 줄을 모르겠다고 自訴한다. 이것은 무좀 中에도 참심한 무좀이라 이러한 무좀은 初見에 普通醫가 보런 무좀인지를 잘 判斷하기 어려울 程度의 足疽이다. 內水泡가 生기어서의는 것으로 자칫 잘못 判斷하면 療으로 誤認하기 쉬운 蒸疥이다. 그러서 이것을 治療하는 데는 右藥을 反對로 處方하여야 되었기로 剛子油 八五% 番木麴油 一五%로 混合하여 磨擦하여 注意時間을 約 三十分間 要하였다. 그리고는 미리 注意를 주었다. 不堪의 灼熱이 生기거든 一時間後에 冷水洗하라 하였다. 그 후 冷水洗하였다고 하고 三次 治療로 完快케 되\n\n였다。藥의 處方은 番木麴油剛子油이지만 病의 輕重에 따라 分量을 加減하여 其中 番木麴油만 使用할 病도 있고 或은 剛子油만을 使用할 病도 있고 或은 半半 或 三分之二 其外에도 五分之一、十分之一의 剛子油를 坐境遇의 病도 多하다。藥中病이셔야 病方愈란 것을 醫者는 銘心하여야 한다。\n銘心하여야 한다。\n〈 끝〉\n△二八面에서 V\n抗生藥 殺菌藥 等으로 應急暫定治療하여 가지고 어찌 發根의 効를 期待하리요 曲突徒薪 無患降이요 焦頭 癲類은 爲上客이라는 格言에 相當할 것이다。\n위에 말한 것으로 大略 診斷과 治療에 基礎가 되리라고 본다。某條록 體質과 陰陽 虛實을 精密히 觀察하여 病名보다 症에 宣하도록 研究努力할지어다。\n愚見이나마 累驗한 바의 處方 一二例를 하면\n一、顏色은 赤色을 帶하며 興憤된 얼굴\n二、脉은 洪數\n三、感情은 易怒 燥急 呼吸은 吸小呼多\n四、消化不良 或 中滿 不慾食(舌苔)\n五、渴하고 冷水를 好함\n六、胸部가 壓上하는 것처럼 膨滿하고 熱煩함\n七、便秘가 有하고 小便이 赤澁함\n八、午後發熱 夜則稍安 時時咳嗽\n이러한 病者는 陰虛의 度가 相當히 높은 것이 즉 補陰降火를 兼하여 如스린다。\n補陰降火湯 熟地黃 五戈 白芍藥 麥門冬 去心 山藥 各 二戈 山茱萸 白茯苓 澤瀉 牧丹皮 各 一戈 吉更 五味子 各 例二\n\n一、顏色이蒼白 二、脉虛數\n三、消化不良 四、喜温不喜冷\n五、微熱有 六、咳嗽\n이러한 病者는 温平하게 補하고 肺를 潤취해야한\n潤肺湯 熟地黃 山藥 枸杞子 各二戈 麥門冬 天門冬\n陳皮 阿膠 各一戈 人蔘 當節 五味子 甘草 各五分\n此藥을 試用함으로 肺病治療에 도움이 많다면\n筆者의 榮光으로 生覺하는 바이나 症을 正確히 判\n斷하여 適宜藥을 長服치 않으면 所期の 效果를 얻지\n못하고 徒勞無功이 될것임으로 患者에게 病理를 詳\n細히 解明시켜서 數個月 繼續服用한 然後에 冷情한",
+  "modern_translation": "피부병(습진·건선)의 치험례\n학당·권영식\n고방(古方)에 의하면 피부병 즉 습진, 건선을 변선(癬)이라 하고, 변선은 폐기풍독(肺氣風毒)과 위경습열(胃經濕熱)이라 하였으며, 풍독이 부표(浮淺)한 것은 변(癬)이라 하고 풍독이 침심(沉深)한 것은 변이라 하였으며, 변에는 다섯 종류가 있고 변도 변시(弁是) 다섯 종류가 있다고 하였다. 변의 다섯 종류는 첫째는 건변(乾弁)이니 피부가 마르고 각질이 일어난다 하고, 둘째는 습변(濕弁)이니 붓고 종기가 생겨 병이 되며 진물이 흘러내린다 하고, 셋째는 사변(砂弁)이니 모래알처럼 가늘어 혹 아프거나 가렵다 하고, 넷째는 충변(虫弁)이니 가려워도 통증을 몰라 전염되기 쉽다 하고, 다섯째는 농변(膿弁)이니 고름이 진하고 농이 두꺼우며 색이 짙고 통증이 심하다 한다. 궤창(厥瘡)에도 다섯 종류가 있는데, 첫째는 습변이니 벌레가 기어가는 듯한 모양이며 긁으면 진물이 나온다 하고, 둘째는 완변(頑弁)이니 전혀 통증이나 가려움을 모른다 하고, 셋째는 풍변 또는 건변이니 긁으면 흰 각질이 생긴다 하고, 넷째는 마변(馬弁)이니 약간 가렵고 흰 점이 서로 이어진다 하고, 다섯째는 우변(牛弁)이니 소 목덜미처럼 피부가 두껍고 단단하다 한다. 지금의 습진은 변음(弁陰)이라 하여 변(癬)의 고방 네 번째 변음에 해당하고, 마른 습진은 고방 다섯 번째 농변에 해당하며, 무른 습진은 변(癬)의 첫째 습변에 해당하는 것으로, 지금은 대개 습진과 건선으로 구분하여 치료한다. 습진에는 두부 습진, 안면 습진, 수족 습진, 음부 습진의 종류가 있는데, 혹은 농가성(膿痂性)과 혹은 유즙성(流汁性)이 있고, 건선에도 도장선(倒狀癬), 탈모선(脫毛癬), 백점선(白點癬, 어루러기), 이발선(理髮癬), 충선(虫癬)이 있다. 이것이 현대 의학으로도 잘 치료되지 않는 병으로서 의사를 올려다보게 하는 병이라 한다. 무좀(수충) 약만 하더라도 현재 수십 종이 있으나 혹 치유되었다가 즉시 재발하는 것이 많고, 십여 년 된 고질이 된 것도 있다. 이 병은 생명을 빼앗는 것은 없으나 불치에 가까운 병으로, 고통 중에 이 병보다 더한 고통이 없다. 고방에는 일상산(一上散)을 바르는 것이 제일 좋은 계책이라 하였으나 이것도 신통하지 않으며 역시 재발이 쉬워 곤란하고, 신방(新方)으로는 사리지루산(四利地瘻散)에 가리류(加里類)를 사용하여 바르는데 역시 신통하지 않다. 필자는 이곳에서 다년간 연구한 결과 백 사람이면 백 사람을 모두 완치시킬 수 있는 습진·건선 약을 발견하였다. 이 치료약의 발견은 필자가 동흥제약사(東興製藥社)의 전무사원으로 근무할 때 어떤 약품(생약)을 써서 제약을 하는데 그 약품 독으로 얼굴 및 손발이 붓고 아파 일주일간 고통하던 기술자들을 보았다. 그런데 그 기술자의 불치의 완선(頑癬)이 경쾌하게 치료되었다. 이 습진과 건선에 대하여 치료를 연구하기로 하여 좋은 처방을 얻은 것이다. 그 치료제는 도포약인데 간단하다. 번목롱유(番木籠油) 85g에 강자유(剛子油) 15g를 혼합 비등하여 깨끗한 곳에 저장하였다가 환자에게 사용하는 것이다. 문헌은 한방 본초강목(本草綱目)에 상세히 기재되어 있고 일본 약국방(藥局方) 제4개정판 생약란에 상세히 기재되어 있다. 이 글만을 신용할 것이 아니라 위 문헌을 또는 기타 문헌을 참고하여 보시기를 바란다. 자화자찬이오나 이 약으로 피부병 전부를 치료할 수 있으며 임질, 자궁병 등에도 잠실에 넣어서 적당히 복용하면 치료할 수 있는 참으로 생약제로 좋은 약이오나 오용하면 뜻밖의 손실을 초래할 것을 경고하는 바이다. 이 처방의 응용 방식만 잘 습득하시면 방중에 저절로 만종록(萬鍾祿)이 있을 것입니다. 그러나 빈고(貧孤)한 자에게는 무료 시술도 하여야 할 것을 전제로 두는 바이다. 필자가 습진, 건선, 독두선(禿頭癬) 등 수백 인을 치료하였으나 그 중 난치라 하여 수년씩, 십여 년간 고통을 당한 환자의 치료한 실례를 기록하여 참고에 제공하고자 한다.\n\n종로구 모 직장 근무\n여 임○○\n당 25세\n위 사람은 발목에 습진으로 인하여 3년간 고생하여 온 자로 항상 수대(繡帶)로 발목을 감고 있고 심할 때는 잘 보행하지 못한다고 호소하며 서의(西醫) 치료도 수년 계속하였으나 별무효과라 한다. 내원 시에는 모녀가 왔다. 어머니가 말하기를 이 병만 치료하여 주면 수만원을 사례하겠다 한다. 이 말에 귀가 솔린 것은 아니지만 치료를 받는 사람에게 성의 유무는 알 수 있다. 1회 치료에 전기 약품을 발라 주고 십전대보탕(十全大補湯)을 복용케 하였다. 매 3일마다 치료를 권하여 제5차에 완치되었다. 치료 중에 입욕을 금하고 남녀 정교를 금하라 하였다. 그랬더니 3개월 후에 재발되어 왔다. 그래서 입욕 여부와 정교 여부를 물었더니 입욕은 시인하나 정교는 답하지 않는다. 이를 주의시키고 재차 치료케 하여 제3회에 완쾌되었다. 치료비는 꼭꼭 받았으나 그 후 소식은 없었다.\n\n포천 이하 미상\n이 상병(육군 병장, 별명)\n위 사람은 경항(頸項, 목과 뒷머리)에 완피 습진이 발생하여 20년간 고생하는데 철도병원에서 혹은 대학병원에서 치료하면 1년은 무사하나 재발 또 재발하여 항상 수대로 목을 감고 있다 한다. 제1회 치료에 별무차도라 한다. 그래서 위 약으로 약 30분간 마찰하고 또 경분(輕粉)으로 유마찰(油摩擦)하였다. 그 후에 소식을 들으니 치료일에 귀가하여서 목이 작열하여 견디지 못하여 부채질을 하면서 철야하였다 한다. 그 후 소식이 없어서 완쾌 여부에는 미확인이나 필자는 완쾌된 것으로 안다. 이곳에서 주의할 점은 치료 후 작열하여 견디지 못하거든 냉각하기 위하여 선풍(扇風)을 이용하는 것도 무방하며 냉수 씻기도 좋으나 냉수 씻기는 치료가 다소 지연된다. 그리고 내복약을 혹 보(補) 혹 갈(渴)하여서 조력하여야 한다.\n\n마포구 ○○○\n당 24세\n모 여대생으로 부산 야유회에서 중독으로 습진이 발생하여 안면 농가성 습진으로 미친 듯한 환자라 대학 부속병원에 통행 치료하는데 거의 1개월이나 무효라 한다. 외용에 위 약을 바르고 내복에 방풍통성산(防風通聖散)을 복용하여서 얼마 안 되어 2주에 완치하였다. 그 여자는 그의 이질녀(姨姪女) 13세 여아를 데리고 와서 두부 습진을 치료받았다. 그 소녀는 유아 때의 태독(胎毒)으로 두부가 헐었는데 그것이 낫지 않고 지금까지 헐고 있다고 한다. 그동안 별별 치료를 다하였어도 무효라 한다. 농가가 모발과 혼합하며 형언할 수 없는 문둥병 환자와 근사하다. 그래서 전기 약품으로 치료하기 전에 이발소에 가서 삭발케 하고 전기 약을 도포하고 또 내복약으로 방풍통성산을 주었다. 그랬더니 불과 1개월에 완치되었다. 이 아이의 경우에 다른 종창이라 하면 벌써 사망하였을 것이다. 이것이 피부병의 습진류에 속하였기 때문에 다만 고생만 있을 뿐이다. 이 점을 파악하였기 때문에 안심하고 피부 치료제로 성공한 것이다. 이러한 대종창을 볼 때에 이러한 판단력이 없으면 오치(誤治)하기 쉬운 것이다. 그런 고로 의사는 종창에 대하여 항상 신구(新舊) 관찰에 주의하여야 한다. 특히 종창이 피부병에 속한 것인지 기타 오장(五臟) 소응(所應)으로 된 것인지 잘 판단함으로써 피부병인 습진을 치료할 수 있다.\n\n서울 종로구 원남동\n여 이○○\n당 40세\n위 사람은 자궁병으로 인하여 소복통이 심하고 또 안면에 흑색이 많고 여드름 모양 분자가 심한 여자이다. 그래서 자궁병을 치료하다가 그의 안면을 보고 추한 것을 왜 치료하지 않느냐 하였더니 그 여자가 한사코 치료를 원하기로 조선 백지에 전기 약품을 발라서 안면에 마찰하여 주고 그 나머지 유지(油紙)를 주면서 눈 부근에 바르지 말고 그 외에 바르라 하였더니 그 여자는 급한 마음으로 눈 부근까지 마찰하였다. 자가 마찰한 것으로 약 1시간 후에는 그 기름이 눈 속까지 조금 스며든 것이라 눈이 빠질 듯하며 작열하여 견디지 못하는 모양이라 즉시 필자 의원에 그 여자의 남편을 통하여 눈이 빠질 듯하다고 호소한다. 필자는 냉수로 눈을 씻으라 하고 또 황련해독탕(黃連解毒湯)을 3첩 지어 주고 달여 복용하라 하였다. 그런데 그 여자는 정히 작열한 것을 견디지 못하여 ×대학병원에 가서 치료를 받았다 한다. 그러나 그 즉시 진정이 되지 않고 하여서 냉수 씻기로 다음 날에야 안정되었다. 그런데 이상한 것은 제3일에 설사하고 자궁병이 치유되고 안면 부스럼이 완치되었다. 안면이 고와져서 환자를 다수 소개한 일이 있다. 안면은 위양명경(胃陽明經)이 있다. 이 위경으로 침투하여 내분비로 자궁에 침투하여 자궁병이 치유된 것이다.\n\n그리고 또한 이발 기계충으로 인하여 원형으로 두부에 3, 4개소 탈모가 되어 백치불유(百治不愈)하는 것을 위 약을 하루 걸러 1개월간 치료하였던바 완전히 치유되어 머리털이 전과 같이 나게 되었다. 참으로 신기하다고 치하를 받았다. 이상과 같이 치료된 사실이 수백 인이라 하겠다. 그 치유된 이유는 간단하다. 강력한 살균·살충으로 또는 피부 영양을 도움으로써 잘 치유되며 또 내복약을 쓰면 금상첨화다. 의사 부유의언(醫者 富留意焉)\n\n서울 특별시 종로 ○○동\n당 25세\n족부의 동상으로 양화를 신지 못하고 초혜(草鞋)로 통학한다. 밤에는 작양증(播痒證)으로 온돌에 취침치 못하고 냉돌에서 발을 내놓고 취침한다고 한다. 그래서 내원하여 치료를 원한다. 필자는 동상에는 종유의(種疑誘)하였으나 이 약품이 살균 소염의 명약임으로 번목국유(番木麴油) 95%의 강자유 5%의 비율로 약을 조제하여서 치료를 하였다. 계속 1주일 시료하였더니 의외로 완쾌하여서 치하를 받은 것까지는 좋은데 의약(醫藥)을 공부하지 않는 대학생으로서 약품 내용을교시하여 달라고 애원함으로 좋은 말로 거절하기에 땀을 뺐다. 내용을교시하여도 무방하나 잘못 배워서 잘못 시료하다가가는 뜻밖에 [판독불명] 광주군 낙생면\n김○○\n시골서 대농가이면서 한편으로는 서울 동대문시장에 물품을 판매하는데 발의 무좀으로 3년간 고생하며 별별 치료를 다하였으나 치료가 아니 되고 선병자(先病者)의 소개를 받아서 내원하였다. 환부를 진찰하여 본즉 좌우 양발의 발등, 발바닥만 제외하고는 농가성으로 습진이 되어 잘 보행도 못하고 가렵다가 아프고 아프다가 가려워 어찌할 줄을 모르겠다고 호소한다. 이것은 무좀 중에도 참심한 무좀이라 이러한 무좀은 초견에 보통 의사가 본 무좀인지를 잘 판단하기 어려울 정도의 족저(足疽)이다. 내수포(內水泡)가 생김으로써의 것으로 자칫 잘못 판단하면 요(療)로 오인하기 쉬운 증기(蒸疥)이다. 그래서 이것을 치료하는 데는 위 약을 반대로 처방하여야 되었기로 강자유 85% 번목국유 15%로 혼합하여 마찰하여 주의 시간을 약 30분간 요하였다. 그리고는 미리 주의를 주었다. 견디지 못할 작열이 생기거든 1시간 후에 냉수 씻으라 하였다. 그 후 냉수 씻었다고 하고 3차 치료로 완쾌케 되었다. 약의 처방은 번목국유 강자유이지만 병의 경중에 따라 분량을 가감하며 그 중 번목국유만 사용할 병도 있고 혹은 강자유만을 사용할 병도 있고 혹은 반반, 혹은 3분의 2, 그 외에도 5분의 1, 10분의 1의 강자유를 쓸 경위의 병도 많다. 약중병(藥中病)이셔야 병방유(病方愈)란 것을 의사는 명심하여야 한다.\n명심하여야 한다.\n〈끝〉\n△28면에서 V\n항생약, 살균약 등으로 응급 잠정 치료하여 가지고 어찌 발근(發根)의 효를 기대하리요. 곡돌도신(曲突徒薪) 무환강(無患降)이요, 초두전류(焦頭癲類)는 위상객(爲上客)이라는 격언에 상당할 것이다.\n위에 말한 것으로 대략 진단과 치료에 기초가 되리라고 본다. 모조록(某條錄) 체질과 음양 허실을 정밀하게 관찰하여 병명보다 증(症)에 선(宣)하도록 연구 노력할지어다.\n우견(愚見)이나마 누험(累驗)한 바의 처방 일례를 하면\n1. 안색은 적색을 띠며 흥분된 얼굴\n2. 맥은 홍삭(洪數)\n3. 감정은 이노(易怒), 조급(燥急), 호흡은 흡소호다(吸小呼多)\n4. 소화 불량 혹은 중만(中滿), 불욕식(舌苔)\n5. 갈(渴)하고 냉수를 좋아함\n6. 흉부가 압상(壓上)하는 것처럼 팽만하고 열번(熱煩)함\n7. 변비가 있고 소변이 적삽(赤澁)함\n8. 오후 발열, 밤에는 조금 편안, 때때로 해수(咳嗽)\n이러한 병자는 음허(陰虛)의 정도가 상당히 높은 것이 즉 보음강화(補陰降火)를 겸하여 여(如)스린다.\n보음강화탕(補陰降火湯) 숙지황 5과, 백작약, 맥문동 거심(去心), 산약 각 2과, 산수유, 백복령, 택사, 목단피 각 1과, 길경, 오미자 각 예2\n\n1. 안색이 창백(蒼白)\n2. 맥 허수(虛數)\n3. 소화 불량\n4. 희온불희냉(喜溫不喜冷)\n5. 미열유(微熱有)\n6. 해수\n이러한 병자는 온평(溫平)하게 보(補)하고 폐를 윤취(潤取)해야 한다.\n윤폐탕(潤肺湯) 숙지황, 산약, 구기자 각 2과, 맥문동, 천문동, 진피, 아교 각 1과, 인삼, 당절(當節), 오미자, 감초 각 5분\n이 약을 시용함으로 폐병 치료에 도움이 많다면 필자의 영광으로 생각하는 바이나 증을 정확히 판단하여 적의약을 장복치 않으면 소기(所期)의 효과를 얻지 못하고 도로무공(徒勞無功)이 될 것임으로 환자에게 병리를 상세히 해명시켜서 수개월 계속 복용한 연후에 냉정한"
+ },
+ "summary": "1963년 권영식이 대한한의학회지에 발표한 피부병(습진·건선) 치험례이다. 저자는 고방의 변선(癬) 분류를 소개하고, 현대 의학으로도 난치인 습진과 건선을 치료하기 위해 동흥제약사 근무 중 발견한 번목롱유(85g)와 강자유(15g)를 혼합 비등하여 도포하는 간단한 외용약을 제시하였다. 이 약은 약품 독으로 고생하던 기술자의 완선이 경쾌히 치료된 경험에서 착안한 것이다. 저자는 이 약으로 습진·건선·독두선 등 수백 인을 치료한 실례를 기록하였는데, 발목 습진 3년 환자, 목 완피 습진 20년 환자, 안면 농가성 습진 여대생, 자궁병과 안면 부스럼을 겸한 40세 여성, 두부 탈모 환자, 동상 환자, 심한 무좀 환자 등의 치료 사례를 상세히 기술하였다. 치료 시 입욕·남녀 정교 금지, 작열 시 냉수 세척, 내복약(십전대보탕·방풍통성산·황련해독탕 등) 병용을 강조하였고, 병증의 경중에 따라 약 비율을 가감해야 함을 역설하였다. 말미에는 음허와 폐병에 대한 보음강화탕·윤폐탕 처방을 제시하며, 체질·음양 허실을 정밀히 관찰하여 병명보다 증에 따라 치료할 것을 당부하였다.",
+ "scripts": {
+  "podcast_title": "1963년 습진·건선 치험례",
+  "narration": "1963년 권영식 선생이 대한한의학회지에 발표한 피부병 치험례를 소개합니다. 습진과 건선은 당시 현대 의학으로도 잘 낫지 않아 의사를 올려다보게 하는 병이었습니다. 저자는 고방에서 말하는 변선, 즉 피부병의 다섯 가지 분류를 먼저 짚습니다. 마른 각질이 일어나는 건변, 진물이 흐르는 습변, 모래알처럼 가늘고 아프거나 가려운 사변, 가려워도 통증을 몰라 전염되기 쉬운 충변, 고름이 짙고 통증이 심한 농변으로 나눕니다. 지금의 습진은 이 가운데 변음의 넷째나 첫째 습변, 마른 습진은 다섯째 농변에 해당한다고 보았습니다. 저자는 동흥제약사에서 일하며 약품 독으로 얼굴과 손발이 붓고 아프던 기술자들을 보던 중, 불치의 완선이 뜻밖에 경쾌히 치료된 경험을 계기로 이 약을 연구하게 됩니다. 번목롱유 팔십오 그램과 강자유 십오 그램을 섞어 끓인 뒤 깨끗한 곳에 보관해 바르는 간단한 도포약입니다. 문헌에는 한방 본초강목과 일본 약국방 생약란에 상세히 적혀 있다고 덧붙입니다. 저자는 이 약으로 습진, 건선, 독두선 등 수백 명을 치료한 사례를 남겼습니다. 발목 습진 삼 년 환자, 목 완피 습진 이십 년 환자, 안면 농가성 습진 여대생, 자궁병과 안면 부스럼을 함께 앓던 사십 세 여성, 기계충으로 머리가 빠진 환자, 동상 환자, 심한 무좀 환자까지 다양합니다. 치료 중에는 입욕과 남녀 정교를 금하고, 바른 뒤 작열감이 심하면 냉수로 씻으며, 십전대보탕이나 방풍통성산, 황련해독탕 같은 내복약을 함께 쓰면 더 좋다고 말합니다. 약의 비율은 병증에 따라 번목롱유만 쓰거나 강자유만 쓰거나, 반반 또는 삼 대 일, 십 분의 일까지 조절해야 한다고 강조합니다. 마지막에는 음허와 폐병에 쓰는 보음강화탕과 윤폐탕을 제시하며, 병명보다 체질과 음양 허실을 정밀하게 살펴 증에 맞게 치료할 것을 당부합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1963년 권영식 선생이 대한한의학회지에 발표한 피부병 치험례를 함께 살펴보려 합니다. 습진과 건선은 당시 현대 의학으로도 잘 낫지 않아 의사를 올려다보게 하는 병이었다고 합니다. 선생은 고방의 변선 분류를 어떻게 풀었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "고방에서는 피부병을 변선이라 불렀고, 폐기의 풍독과 위경의 습열로 설명했습니다. 풍독이 얕게 뜨면 변, 깊게 가라앉으면 또 다른 변이라 보았고, 변에는 다섯 종류가 있다고 했습니다. 마른 각질이 일어나는 건변, 진물이 흐르는 습변, 모래알처럼 가늘고 아프거나 가려운 사변, 가려워도 통증을 몰라 전염되기 쉬운 충변, 고름이 짙고 통증이 심한 농변으로 나눴습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자가 이 치료약을 발견한 계기가 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "동흥제약사 전무사원으로 일하던 때, 어떤 생약으로 제약을 하다가 그 독 때문에 얼굴과 손발이 붓고 아파 일주일간 고생하던 기술자들을 보았습니다. 그런데 그 기술자의 불치 완선이 뜻밖에 경쾌히 치료된 것을 보고, 습진과 건선 치료를 본격적으로 연구해 좋은 처방을 얻었다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그 치료약은 어떤 방식이었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "번목롱유 팔십오 그램과 강자유 십오 그램을 섞어 끓인 뒤 깨끗한 곳에 보관해 바르는 간단한 도포약입니다. 문헌에는 한방 본초강목과 일본 약국방 제사개정판 생약란에 상세히 적혀 있다고 덧붙였습니다. 이 글만 믿지 말고 해당 문헌이나 다른 문헌도 참고하라고 권했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "실제 치료 사례도 다양했다고요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "발목 습진으로 삼 년 고생한 이십오 세 여성은 십전대보탕을 함께 쓰며 삼 일마다 치료해 다섯 번째에 완치했지만, 삼 개월 뒤 재발해 입욕과 정교 여부를 주의시키고 다시 치료해 세 번째에 나았습니다. 목 완피 습진 이십 년 환자는 약 삼십 분 마찰과 경분 유마찰을 했고, 치료 당일 작열이 심해 부채질을 하며 밤을 새웠다고 합니다. 작열이 견디기 어려우면 선풍으로 식히거나 냉수 씻기도 좋지만, 냉수 씻기는 치료가 다소 늦어질 수 있다고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "약 비율은 어떻게 조절해야 한다고 했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "번목롱유와 강자기의 비율은 병증의 경중에 따라 달라집니다. 번목롱유만 쓸 때도 있고 강자유만 쓸 때도 있으며, 반반, 삼 대 일, 오 분의 일, 십 분의 일 강자유를 쓰는 경우도 많다고 했습니다. 약으로 병을 다스리되 병증에 맞는 처방을 써야 병이 낫는다는 점을 의사가 명심해야 한다고 거듭 강조했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 함께 살펴본 1963년 치험례, 단순한 도포약 이야기처럼 보이지만 병증 판단과 체질 관찰을 끝까지 강조한 점이 인상적이었습니다. 함께해 주셔서 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1963년 권영식 선생이 대한한의학회지에 발표한 피부병 치험례를 함께 살펴보려 합니다. 습진과 건선은 당시 현대 의학으로도 잘 낫지 않아 의사를 올려다보게 하는 병이었다고 합니다. 선생은 고방의 변선 분류를 어떻게 풀었나요?\n\n전문가: 고방에서는 피부병을 변선이라 불렀고, 폐기의 풍독과 위경의 습열로 설명했습니다. 풍독이 얕게 뜨면 변, 깊게 가라앉으면 또 다른 변이라 보았고, 변에는 다섯 종류가 있다고 했습니다. 마른 각질이 일어나는 건변, 진물이 흐르는 습변, 모래알처럼 가늘고 아프거나 가려운 사변, 가려워도 통증을 몰라 전염되기 쉬운 충변, 고름이 짙고 통증이 심한 농변으로 나눴습니다.\n\n진행자: 저자가 이 치료약을 발견한 계기가 궁금합니다.\n\n전문가: 동흥제약사 전무사원으로 일하던 때, 어떤 생약으로 제약을 하다가 그 독 때문에 얼굴과 손발이 붓고 아파 일주일간 고생하던 기술자들을 보았습니다. 그런데 그 기술자의 불치 완선이 뜻밖에 경쾌히 치료된 것을 보고, 습진과 건선 치료를 본격적으로 연구해 좋은 처방을 얻었다고 합니다.\n\n진행자: 그 치료약은 어떤 방식이었나요?\n\n전문가: 번목롱유 팔십오 그램과 강자유 십오 그램을 섞어 끓인 뒤 깨끗한 곳에 보관해 바르는 간단한 도포약입니다. 문헌에는 한방 본초강목과 일본 약국방 제사개정판 생약란에 상세히 적혀 있다고 덧붙였습니다. 이 글만 믿지 말고 해당 문헌이나 다른 문헌도 참고하라고 권했습니다.\n\n진행자: 실제 치료 사례도 다양했다고요?\n\n전문가: 발목 습진으로 삼 년 고생한 이십오 세 여성은 십전대보탕을 함께 쓰며 삼 일마다 치료해 다섯 번째에 완치했지만, 삼 개월 뒤 재발해 입욕과 정교 여부를 주의시키고 다시 치료해 세 번째에 나았습니다. 목 완피 습진 이십 년 환자는 약 삼십 분 마찰과 경분 유마찰을 했고, 치료 당일 작열이 심해 부채질을 하며 밤을 새웠다고 합니다. 작열이 견디기 어려우면 선풍으로 식히거나 냉수 씻기도 좋지만, 냉수 씻기는 치료가 다소 늦어질 수 있다고 했습니다.\n\n진행자: 약 비율은 어떻게 조절해야 한다고 했나요?\n\n전문가: 번목롱유와 강자기의 비율은 병증의 경중에 따라 달라집니다. 번목롱유만 쓸 때도 있고 강자유만 쓸 때도 있으며, 반반, 삼 대 일, 오 분의 일, 십 분의 일 강자유를 쓰는 경우도 많다고 했습니다. 약으로 병을 다스리되 병증에 맞는 처방을 써야 병이 낫는다는 점을 의사가 명심해야 한다고 거듭 강조했습니다.\n\n진행자: 오늘 함께 살펴본 1963년 치험례, 단순한 도포약 이야기처럼 보이지만 병증 판단과 체질 관찰을 끝까지 강조한 점이 인상적이었습니다. 함께해 주셔서 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1963_1_6_145_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 131.42,
+   "bytes": 788781,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1963_1_6_145_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 11,
+   "gap_sec": 0.35,
+   "duration_sec": 186.58,
+   "bytes": 1119693,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "權 英 植",
+   "corrected": "權英植",
+   "reason": "저자명 띄어쓰기 교정"
+  },
+  {
+   "ocr": "弁 癬",
+   "corrected": "弁癬",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "弁라",
+   "corrected": "弁라",
+   "reason": "원문 유지(판독 불명 가능성 있으나 문맥상 유지)"
+  },
+  {
+   "ocr": "弁이라",
+   "corrected": "弁이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "弁는",
+   "corrected": "弁는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "弁도 弁是",
+   "corrected": "弁도 弁是",
+   "reason": "원문 유지(판독 불명 가능성)"
+  },
+  {
+   "ocr": "皮枯屑起이라",
+   "corrected": "皮枯屑起이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "厥腫作病 하며",
+   "corrected": "厥腫作病하며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "流汁淋漓라",
+   "corrected": "流汁淋漓라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "細如砂子 하여",
+   "corrected": "細如砂子하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "痒不知 痛",
+   "corrected": "痒不知痛",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "含漿 稠膿",
+   "corrected": "含漿稠膿",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "色厚厥痛이라한다",
+   "corrected": "色厚厥痛이라 한다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "五 種",
+   "corrected": "五種",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "搔 之汁出",
+   "corrected": "搔之汁出",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "全然不知痛痒 이라",
+   "corrected": "全然不知痛痒이라",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "搔生白屑이 라",
+   "corrected": "搔生白屑이라",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "白點이相連 이라",
+   "corrected": "白點이相連이라",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "如牛領하여",
+   "corrected": "如牛領하여",
+   "reason": "원문 유지(판독 불명 가능성)"
+  },
+  {
+   "ocr": "皮厚且 堅",
+   "corrected": "皮厚且堅",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "음은 弁陰이라 하여 弁 의",
+   "corrected": "음은 弁陰이라 하여 弁의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "古 方五",
+   "corrected": "古方五",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "該當하고 마른 음은",
+   "corrected": "該當하고 마른 음은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "無름은",
+   "corrected": "무름은",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "該當한 것으로",
+   "corrected": "該當한 것으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大概 濕疹、乾弁으로",
+   "corrected": "大概 濕疹、乾弁으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "種類가 有한 데",
+   "corrected": "種類가 有한데",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "理髮弁 虫弁",
+   "corrected": "理髮弁、虫弁",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "잘治 癒되지",
+   "corrected": "잘治療되지",
+   "reason": "오탈자 교정(治癒→治療)"
+  },
+  {
+   "ocr": "醫者를 올리본 病",
+   "corrected": "醫者를 올리본 病",
+   "reason": "원문 유지(판독 불명 가능성)"
+  },
+  {
+   "ocr": "無종(水虫)",
+   "corrected": "무종(水虫)",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "數十種이 있으나",
+   "corrected": "數十種이 있으나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "即時更發되는",
+   "corrected": "即時更發되는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "敷十年痼疾",
+   "corrected": "敷十年痼疾",
+   "reason": "원문 유지(판독 불명 가능성)"
+  },
+  {
+   "ocr": "生命을奪하는",
+   "corrected": "生命을 奪하는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不治에 近한 病으로 苦莫苦於此病이다",
+   "corrected": "不治에 近한 病으로 苦莫苦於此病이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一上散을",
+   "corrected": "一上散을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "此亦神通치 않으며",
+   "corrected": "此亦神通치 않으며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "再發이容易함으로",
+   "corrected": "再發이 容易함으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "사리지루散",
+   "corrected": "사리지루散",
+   "reason": "원문 유지(처방명 판독 불명 가능성)"
+  },
+  {
+   "ocr": "加里類",
+   "corrected": "加里類",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "神通치 않다",
+   "corrected": "神通치 않다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "百人이면百人을다",
+   "corrected": "百人이면 百人을 다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "完治시킬수있는",
+   "corrected": "完治시킬 수 있는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "發見하였다",
+   "corrected": "發見하였다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "東興製藥社",
+   "corrected": "東興製藥社",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "專務社員으로勤務할時に",
+   "corrected": "專務社員으로 勤務할 時에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "어떤藥品(生藥)을써서製藥을하는는데",
+   "corrected": "어떤 藥品(生藥)을 써서 製藥을 하는데",
+   "reason": "띄어쓰기 및 오탈자 교정"
+  },
+  {
+   "ocr": "그藥品毒으로顔面및手足이腫痛되여서",
+   "corrected": "그 藥品毒으로 顔面 및 手足이 腫痛되어",
+   "reason": "띄어쓰기 및 오탈자 교정"
+  },
+  {
+   "ocr": "一週間苦痛하던技術者들보았다",
+   "corrected": "一週間 苦痛하던 技術者들을 보았다",
+   "reason": "띄어쓰기 및 오탈자 교정"
+  },
+  {
+   "ocr": "그技術者の不治의頑癬이輕快히治療되었다",
+   "corrected": "그 技術者의 不治의 頑癬이 輕快히 治療되었다",
+   "reason": "띄어쓰기 교정 및 일본어 조사 교정"
+  },
+  {
+   "ocr": "此濕疹과乾癬에對하여治療를研究하기로하여서良好한處方을얻한것이다",
+   "corrected": "此 濕疹과 乾癬에 對하여 治療를 研究하기로 하여서 良好한 處方을 얻은 것이다",
+   "reason": "띄어쓰기 교정 및 오탈자 교정"
+  },
+  {
+   "ocr": "그治療劑는塗藥인데簡限하다",
+   "corrected": "그 治療劑는 塗藥인데 簡單하다",
+   "reason": "띄어쓰기 교정 및 오탈자 교정(簡限→簡單)"
+  },
+  {
+   "ocr": "番木籠油八五g에剛子油一五g를混合沸騰하여서洽處에貯藏하였다가",
+   "corrected": "番木籠油 八五g에 剛子油 一五g를 混合沸騰하여서 洽處에 貯藏하였다가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "患者에게使用하는것이다",
+   "corrected": "患者에게 使用하는 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "文獻는漢方本草綱目에詳細히記載되어있고日本藥局方第四改正版生藥欄에詳細히記載되어있다",
+   "corrected": "文獻는 漢方本草綱目에 詳細히 記載되어 있고 日本藥局方 第四改正版 生藥欄에 詳細히 記載되어 있다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이글만을信用할것이아니라右文獻을또는其他文獻을參考하여보시기를바타나이다",
+   "corrected": "此 글만을 信用할 것이 아니라 右 文獻을 또는 其他 文獻을 參考하여 보시기를 바란다",
+   "reason": "띄어쓰기 교정 및 오탈자 교정"
+  },
+  {
+   "ocr": "自畫自讚이오나이藥으로皮膚病全體을治療할수있으며",
+   "corrected": "自畫自讚이오나 이 藥으로 皮膚病 全部를 治療할 수 있으며",
+   "reason": "띄어쓰기 교정 및 오탈자 교정"
+  },
+  {
+   "ocr": "淋疾子宮病等에도잠실에넣어서適宜服用하면治療활수있는",
+   "corrected": "淋疾 子宮病 等에도 잠실에 넣어서 適宜服用하면 治療할 수 있는",
+   "reason": "띄어쓰기 교정 및 오탈자 교정"
+  },
+  {
+   "ocr": "참으로生藥劑로좋은藥이오나誤用하면不意의損失을招來활것을警告하는바이라",
+   "corrected": "참으로 生藥劑로 좋은 藥이오나 誤用하면 不意의 損失을 招來할 것을 警告하는 바이다",
+   "reason": "띄어쓰기 교정 및 오탈자 교정"
+  },
+  {
+   "ocr": "이處方의應用方式만잘習得하시면方中自有萬鍾祿할것입니다",
+   "corrected": "此 處方의 應用方式만 잘 習得하시면 方中 自有萬鍾祿할 것입니다",
+   "reason": "띄어쓰기 교정 및 오탈자 교정"
+  },
+  {
+   "ocr": "그러나貧孤者에게無料施術도하여야할것을前提하여두는바이다",
+   "corrected": "그러나 貧孤者에게 無料施術도 하여야 할 것을 前提하여 두는 바이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "筆者가濕疹、乾癬、禿頭癬等",
+   "corrected": "筆者가 濕疹、乾癬、禿頭癬等",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "數百人治治療하였으나",
+   "corrected": "數百人治療하였으나",
+   "reason": "治 중복 오탈자로 판단"
+  },
+  {
+   "ocr": "數年式",
+   "corrected": "數年式",
+   "reason": "판독 불명확, 원문 유지"
+  },
+  {
+   "ocr": "繡帶",
+   "corrected": "繡帶",
+   "reason": "수대(繡帶) 표기로 보이나 문맥상 띠/붕대류, 원문 유지"
+  },
+  {
+   "ocr": "足項",
+   "corrected": "足項",
+   "reason": "발목 부위 지칭으로 보이나 표기 불명, 원문 유지"
+  },
+  {
+   "ocr": "十全犬補湯",
+   "corrected": "十全大補湯",
+   "reason": "한의학 처방명으로 보아 십전대보탕이 타당"
+  },
+  {
+   "ocr": "治療을",
+   "corrected": "治療를",
+   "reason": "조사 오탈자"
+  },
+  {
+   "ocr": "完治되였다",
+   "corrected": "完治되었다",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "是認하니",
+   "corrected": "是認하니",
+   "reason": "문맥상 인정한다는 뜻으로 보이나 표기 불명, 원문 유지"
+  },
+  {
+   "ocr": "完快",
+   "corrected": "完快",
+   "reason": "완쾌 표기, 원문 유지"
+  },
+  {
+   "ocr": "治療費는 꼭꼭 넷",
+   "corrected": "治療費는 꼭꼭 냈",
+   "reason": "문맥상 지불했다는 뜻으로 교정"
+  },
+  {
+   "ocr": "頑皮濕疹",
+   "corrected": "頑皮濕疹",
+   "reason": "난치성 습진 묘사로 보이나 표기 불명, 원문 유지"
+  },
+  {
+   "ocr": "繡帶토",
+   "corrected": "繡帶로",
+   "reason": "조사 오탈자 교정"
+  },
+  {
+   "ocr": "別無差度",
+   "corrected": "別無差度",
+   "reason": "별무차도(효과 없음) 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "輕粉",
+   "corrected": "輕粉",
+   "reason": "경분(염화수은류) 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "醃油",
+   "corrected": "醃油",
+   "reason": "기름에 절인/기름류 표기로 보이나 불명, 원문 유지"
+  },
+  {
+   "ocr": "消息을들이니",
+   "corrected": "消息을 들으니",
+   "reason": "띄어쓰기/조사 교정"
+  },
+  {
+   "ocr": "歸家",
+   "corrected": "歸家",
+   "reason": "귀가 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "不堪하여서",
+   "corrected": "不堪하여서",
+   "reason": "불감(견딜 수 없음) 표기, 원문 유지"
+  },
+  {
+   "ocr": "徹夜",
+   "corrected": "徹夜",
+   "reason": "철야 표기, 원문 유지"
+  },
+  {
+   "ocr": "完快된 것으로\n로 認한다",
+   "corrected": "完快된 것으로 認한다",
+   "reason": "중복 줄바꿈/로 교정"
+  },
+  {
+   "ocr": "灼\n熱不堪하지든",
+   "corrected": "灼熱不堪하지든",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "扇風을 利用하\n는 焦도",
+   "corrected": "扇風을 利用하는 焦도",
+   "reason": "줄바꿈 교정, 초점/방법 의미로 보이나 불명"
+  },
+  {
+   "ocr": "冷水洗도 종으나",
+   "corrected": "冷水洗도 좋으나",
+   "reason": "종으나→좋으나 교정"
+  },
+  {
+   "ocr": "或補\n或渴하여서",
+   "corrected": "或補或渴하여서",
+   "reason": "줄바꿈 교정, 보(補)와 갈(渴) 대비 표기로 보이나 불명"
+  },
+  {
+   "ocr": "如癲患者이",
+   "corrected": "如癲患者이라",
+   "reason": "미친 듯한 환자라는 뜻으로 보이나 표기 불명, 원문 유지"
+  },
+  {
+   "ocr": "通行 治療",
+   "corrected": "通行 治療",
+   "reason": "통원 치료 의미로 보이나 원문 유지"
+  },
+  {
+   "ocr": "未幾二週",
+   "corrected": "未幾二週",
+   "reason": "얼마 안 되어 2주, 표기 불명, 원문 유지"
+  },
+  {
+   "ocr": "姨姪女",
+   "corrected": "姨姪女",
+   "reason": "이모 딸(조카) 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "乳兒時的",
+   "corrected": "乳兒時的",
+   "reason": "유아 시절, 원문 유지"
+  },
+  {
+   "ocr": "不慾하고",
+   "corrected": "不愈하고",
+   "reason": "낫지 않고(불유)로 교정"
+  },
+  {
+   "ocr": "문동患者",
+   "corrected": "문동患者",
+   "reason": "문둥(환) 환자 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "削髮",
+   "corrected": "削髮",
+   "reason": "삭발 표기, 원문 유지"
+  },
+  {
+   "ocr": "前記藥를",
+   "corrected": "前記藥을",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "그리하였드니",
+   "corrected": "그리하였더니",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "但苦有生",
+   "corrected": "但苦有生",
+   "reason": "고통만 있고 생명은 있다는 뜻으로 보이나 불명, 원문 유지"
+  },
+  {
+   "ocr": "이\n리한",
+   "corrected": "이러한",
+   "reason": "줄바꿈 교정"
+  },
+  {
+   "ocr": "新久觀察",
+   "corrected": "新久觀察",
+   "reason": "신구 관찰(새로움과 오래됨) 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "五臟所應",
+   "corrected": "五臟所應",
+   "reason": "오장 소응 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "粉刺",
+   "corrected": "粉刺",
+   "reason": "여드름(분자) 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "醜한 것을 왜 治療치 않는나",
+   "corrected": "醜한 것을 왜 治療치 않느냐",
+   "reason": "문맥상 종결어미 교정"
+  },
+  {
+   "ocr": "限死코",
+   "corrected": "限死코",
+   "reason": "죽기로/죽을 각오로, 원문 유지"
+  },
+  {
+   "ocr": "朝鮮白紙",
+   "corrected": "朝鮮白紙",
+   "reason": "조선 백지(한지) 표기, 원문 유지"
+  },
+  {
+   "ocr": "其餘油紙",
+   "corrected": "其餘油紙",
+   "reason": "남은 유지(油紙) 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "발으라",
+   "corrected": "바르라",
+   "reason": "바르라 교정"
+  },
+  {
+   "ocr": "其油가",
+   "corrected": "其油가",
+   "reason": "그 기름이, 원문 유지"
+  },
+  {
+   "ocr": "目如拔",
+   "corrected": "目如拔",
+   "reason": "눈이 뽑힐 듯하다는 뜻으로 보이나 원문 유지"
+  },
+  {
+   "ocr": "目似拔",
+   "corrected": "目似拔",
+   "reason": "눈 뽑힐 듯, 원문 유지"
+  },
+  {
+   "ocr": "三貼",
+   "corrected": "三貼",
+   "reason": "3첩 표기, 원문 유지"
+  },
+  {
+   "ocr": "×大學病院",
+   "corrected": "×大學病院",
+   "reason": "특정 대학병원 익명 표기, 원문 유지"
+  },
+  {
+   "ocr": "鎮定",
+   "corrected": "鎭定",
+   "reason": "한의학 문맥상 鎭定이 적절"
+  },
+  {
+   "ocr": "翌日예야",
+   "corrected": "翌日에야",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "泄潟",
+   "corrected": "泄瀉",
+   "reason": "한의학 용어상 泄瀉가 적절"
+  },
+  {
+   "ocr": "治愈",
+   "corrected": "治癒",
+   "reason": "한의학 표준 표기"
+  },
+  {
+   "ocr": "完治",
+   "corrected": "完治",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "고아저서",
+   "corrected": "고와져서",
+   "reason": "문맥상 '고와져서'가 적절"
+  },
+  {
+   "ocr": "内分泌",
+   "corrected": "內分泌",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "機械虫",
+   "corrected": "機械蟲",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "落髮",
+   "corrected": "落髮",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "百治不愈",
+   "corrected": "百治不愈",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "完全히",
+   "corrected": "完全히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治愈되어",
+   "corrected": "治癒되어",
+   "reason": "한의학 표준 표기"
+  },
+  {
+   "ocr": "髪生如前",
+   "corrected": "髪生如前",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "神奇",
+   "corrected": "神奇",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "致賀",
+   "corrected": "致賀",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治療된事實",
+   "corrected": "治療된 事實",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "治愈된理由",
+   "corrected": "治癒된 理由",
+   "reason": "한의학 표준 표기 및 띄어쓰기"
+  },
+  {
+   "ocr": "強力",
+   "corrected": "強力",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "殺虫",
+   "corrected": "殺蟲",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "皮膚營養",
+   "corrected": "皮膚營養",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "助함으로",
+   "corrected": "助함으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "內服藥",
+   "corrected": "內服藥",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "錦上添花",
+   "corrected": "錦上添花",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "醫者 富留意焉",
+   "corrected": "醫者 富留意焉",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "足部的",
+   "corrected": "足部의",
+   "reason": "문맥상 '의'가 적절"
+  },
+  {
+   "ocr": "洋靴를신지못하고",
+   "corrected": "洋靴를 신지못하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "草鞋로通學",
+   "corrected": "草鞋로 通學",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "播痒證",
+   "corrected": "播痒證",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "溫突에就寝치",
+   "corrected": "溫突에 就寢치",
+   "reason": "띄어쓰기 및 한자 표기"
+  },
+  {
+   "ocr": "冷突에서",
+   "corrected": "冷突에서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "就寢",
+   "corrected": "就寢",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "來院하여治療를願",
+   "corrected": "來院하여 治療를 願",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "種疑誘",
+   "corrected": "種疑誘",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "此藥品",
+   "corrected": "此藥品",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "殺菌消炎",
+   "corrected": "殺菌消炎",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "名藥임으로番木麴油",
+   "corrected": "名藥임으로 番木麴油",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "九五%剛子油",
+   "corrected": "九五%의 剛子油",
+   "reason": "문맥상 '의' 추가"
+  },
+  {
+   "ocr": "五%의比例로藥를",
+   "corrected": "五%의 比例로 藥를",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "調製하여서",
+   "corrected": "調製하여서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一週日之施療",
+   "corrected": "一週日之 施療",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "完快하여서",
+   "corrected": "完快하여서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "醫藥을工夫하지않는",
+   "corrected": "醫藥을 工夫하지 않는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大學生으로서",
+   "corrected": "大學生으로서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "藥品內容을敎示",
+   "corrected": "藥品內容을 敎示",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "黑黑",
+   "corrected": "黑黑",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "哀願함으로",
+   "corrected": "哀願함으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "好言으로拒絕",
+   "corrected": "好言으로 拒絕",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "땀을빼였다",
+   "corrected": "땀을 빼였다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "内容を",
+   "corrected": "內容을",
+   "reason": "일본어 가나 혼입 교정"
+  },
+  {
+   "ocr": "無妨하나",
+   "corrected": "無妨하나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "잘못배서",
+   "corrected": "잘못 배워서",
+   "reason": "문맥상 '배워서'가 적절"
+  },
+  {
+   "ocr": "잘못施療",
+   "corrected": "잘못 施療",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不意廣州郡",
+   "corrected": "不意에 [판독불명] 廣州郡",
+   "reason": "문맥상 '에' 및 지명 앞 판독불명 추정"
+  },
+  {
+   "ocr": "樂生面",
+   "corrected": "樂生面",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "金〇〇",
+   "corrected": "金〇〇",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大農家면서",
+   "corrected": "大農家면서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "한便으로는",
+   "corrected": "한便으로는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "東大門市場",
+   "corrected": "東大門市場",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "物品을販賣",
+   "corrected": "物品을 販賣",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "무즘",
+   "corrected": "무좀",
+   "reason": "문맥상 '무좀'이 적절"
+  },
+  {
+   "ocr": "三年間苦生",
+   "corrected": "三年間 苦生",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "別別治療",
+   "corrected": "別別治療",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治療가아니되고",
+   "corrected": "治療가 아니 되고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "先病者的",
+   "corrected": "先病者의",
+   "reason": "문맥상 '의'가 적절"
+  },
+  {
+   "ocr": "來院하였다",
+   "corrected": "來院하였다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "患部를診察하여본즉",
+   "corrected": "患部를 診察하여 본즉",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "左右兩足의",
+   "corrected": "左右兩足의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "발등、발바닥만",
+   "corrected": "발등, 발바닥만",
+   "reason": "쉼표 표기 통일"
+  },
+  {
+   "ocr": "除外하고는",
+   "corrected": "除外하고는",
+   "reason": "원문 유지(의미상 '제외하고는' 적절)"
+  },
+  {
+   "ocr": "膿痂性",
+   "corrected": "膿痂性",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "濕疹이되여",
+   "corrected": "濕疹이 되여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "步行도못하고",
+   "corrected": "步行도 못하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "痒後에痛하고",
+   "corrected": "痒後에 痛하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "痛後에痒하여",
+   "corrected": "痛後에 痒하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "自訴한다",
+   "corrected": "自訴한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "참심한무종",
+   "corrected": "참심한 무좀",
+   "reason": "문맥상 '무좀'이 적절"
+  },
+  {
+   "ocr": "初見에普通醫",
+   "corrected": "初見에 普通醫",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "보런",
+   "corrected": "보런",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "判斷하기어려울",
+   "corrected": "判斷하기 어려울",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "程度의足疽",
+   "corrected": "程度의 足疽",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "内水泡",
+   "corrected": "內水泡",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "生기어서의는",
+   "corrected": "生기어서의는",
+   "reason": "원문 유지(의미 불명이나 교정 근거 약함)"
+  },
+  {
+   "ocr": "疗으로誤認",
+   "corrected": "療으로 誤認",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "蒸疥",
+   "corrected": "蒸疥",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그러서",
+   "corrected": "그러서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "反對로",
+   "corrected": "反對로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "處方하여야",
+   "corrected": "處方하여야",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "되었기로",
+   "corrected": "되었기로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "剛子油八五%",
+   "corrected": "剛子油 八五%",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "番木麴油一五%",
+   "corrected": "番木麴油 一五%",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "混合하여磨擦",
+   "corrected": "混合하여 磨擦",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "注意時間을",
+   "corrected": "注意時間을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "約三十分間要",
+   "corrected": "約 三十分間 要",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不堪の",
+   "corrected": "不堪의",
+   "reason": "일본어 조사 혼입 교정"
+  },
+  {
+   "ocr": "灼熱이生기거던",
+   "corrected": "灼熱이 生기거던",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一時間後에",
+   "corrected": "一時間後에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "冷水洗하라",
+   "corrected": "冷水洗하라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "三次治療로",
+   "corrected": "三次 治療로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "完快케되",
+   "corrected": "完快케 되",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "使用할 病도있고",
+   "corrected": "使用할 病도 있고",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "十分之一的",
+   "corrected": "十分之一의",
+   "reason": "한자 '的'을 문맥상 '의'로 교정"
+  },
+  {
+   "ocr": "坐境遇",
+   "corrected": "坐境遇",
+   "reason": "판독 불명이나 원문 유지, 문맥상 '坐(坐)境遇'로 추정"
+  },
+  {
+   "ocr": "銘心하여야한다。",
+   "corrected": "銘心하여야 한다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "△二八面에서V",
+   "corrected": "△二八面에서 V",
+   "reason": "V 앞 띄어쓰기 추가"
+  },
+  {
+   "ocr": "抗生藥殺菌藥等",
+   "corrected": "抗生藥 殺菌藥 等",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "期待하리요",
+   "corrected": "期待하리요",
+   "reason": "원문 유지, '하리요'는 고어체 종결어미로 판단"
+  },
+  {
+   "ocr": "曲突徒薪無患降",
+   "corrected": "曲突徒薪 無患降",
+   "reason": "구절 구분을 위한 띄어쓰기 추가"
+  },
+  {
+   "ocr": "焦頭癲類은",
+   "corrected": "焦頭 癲類은",
+   "reason": "띄어쓰기 추가, '癲類'은 판독 불명이나 원문 유지"
+  },
+  {
+   "ocr": "相當할것이다。",
+   "corrected": "相當할 것이다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大略診斷과",
+   "corrected": "大略 診斷과",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "某條록",
+   "corrected": "某條록",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "陰陽虛實",
+   "corrected": "陰陽 虛實",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "症에 宣하도록",
+   "corrected": "症에 宣하도록",
+   "reason": "원문 유지, '宣'은 문맥상 '主' 또는 '着'의 오기로 의심되나 교정 보류"
+  },
+  {
+   "ocr": "研究努力할지어다。",
+   "corrected": "研究 努力할지어다。",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "顏色은 赤色을 帶하며 興憤된얼굴",
+   "corrected": "顏色은 赤色을 帶하며 興憤된 얼굴",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "易怒燥急呼吸은",
+   "corrected": "易怒 燥急 呼吸은",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "或中滿不慾食",
+   "corrected": "或 中滿 不慾食",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "渴하고冷水를",
+   "corrected": "渴하고 冷水를",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "胸部가壓上하는것처럼",
+   "corrected": "胸部가 壓上하는 것처럼",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "膨滿하고熱煩함",
+   "corrected": "膨滿하고 熱煩함",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "小便이 赤澁함",
+   "corrected": "小便이 赤澁함",
+   "reason": "원문 유지, '澁'은 '澁(삽)'으로 판단"
+  },
+  {
+   "ocr": "夜則稍安時時咳嗽",
+   "corrected": "夜則稍安 時時咳嗽",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "補陰降火를兼하여",
+   "corrected": "補陰降火를 兼하여",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "如스린다。",
+   "corrected": "如스린다。",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "熟地黃五戈白芍藥",
+   "corrected": "熟地黃 五戈 白芍藥",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "麥門冬去心山藥各",
+   "corrected": "麥門冬 去心 山藥 各",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "二戈山茱萸",
+   "corrected": "二戈 山茱萸",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "白茯苓 澤瀉牧丹皮各",
+   "corrected": "白茯苓 澤瀉 牧丹皮 各",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "一戈吉更",
+   "corrected": "一戈 吉更",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "五味子各",
+   "corrected": "五味子 各",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "例二",
+   "corrected": "例二",
+   "reason": "원문 유지, 문맥상 '例二'는 처방례 번호로 추정"
+  },
+  {
+   "ocr": "潤취해야한",
+   "corrected": "潤취해야한",
+   "reason": "원문 유지(판독 불명확, 문맥상 '潤肺해야 한'으로 추정되나 원문 표기 존중)"
+  },
+  {
+   "ocr": "潤肺湯熟地黃山藥枸杞子各二戈麥門冬天門冬",
+   "corrected": "潤肺湯 熟地黃 山藥 枸杞子 各二戈 麥門冬 天門冬",
+   "reason": "처방명·약재명·용량 구분을 위해 띄어쓰기 교정"
+  },
+  {
+   "ocr": "陳皮阿膠各一戈人蔘當節五味子甘草各五分",
+   "corrected": "陳皮 阿膠 各一戈 人蔘 當節 五味子 甘草 各五分",
+   "reason": "처방 구성 약재·용량 구분을 위해 띄어쓰기 교정"
+  },
+  {
+   "ocr": "此藥을試用함으로肺病治療에도움이많다면",
+   "corrected": "此藥을 試用함으로 肺病治療에 도움이 많다면",
+   "reason": "의미 단위 띄어쓰기 교정"
+  },
+  {
+   "ocr": "筆者의 榮光으로 生覺하는 바이나 症을 正確히 判",
+   "corrected": "筆者의 榮光으로 生覺하는 바이나 症을 正確히 判",
+   "reason": "원문 유지(반복 행은 OCR 중복으로 판단, 1회만 남김)"
+  },
+  {
+   "ocr": "斷하여 適宜藥을 長服치않으면 所期の 效果를 얻지",
+   "corrected": "斷하여 適宜藥을 長服치 않으면 所期の 效果를 얻지",
+   "reason": "'치않으면' → '치 않으면' 띄어쓰기 교정"
+  },
+  {
+   "ocr": "못하고 徒勞無功이 될것임으로 患者에게 病理를詳",
+   "corrected": "못하고 徒勞無功이 될것임으로 患者에게 病理를 詳",
+   "reason": "'를詳' → '를 詳' 띄어쓰기 교정"
+  },
+  {
+   "ocr": "細히 解明시켜서 數個月繼續服用한 然後에 冷情한",
+   "corrected": "細히 解明시켜서 數個月 繼續服用한 然後에 冷情한",
+   "reason": "'數個月繼續' → '數個月 繼續' 띄어쓰기 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 본문 초반",
+   "issue": "弁라/弁이라/弁는 등 '弁' 관련 표기가 반복되며 판독 불명 가능성 있음. 원문의 '弁' 자가 정확히 무엇인지 확인 필요.",
+   "detail": "古方 용어 '弁癬'의 '弁' 자가 원문 이미지에서 어떻게 표기되었는지 재확인 권장."
+  },
+  {
+   "location": "page 1, 五種 설명 부분",
+   "issue": "'如牛領하여'에서 '牛領'이 무엇인지 판독 불명. '牛癬' 또는 다른 글자일 가능성.",
+   "detail": "한의학 용어상 '牛癬' 등이 있는지 확인 필요."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "사리지루散 처방명 판독 불명. '사리지루'의 정확한 한자 표기 확인 필요.",
+   "detail": "원문 이미지에서 처방명 한자 확인 권장."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'番木籠油', '剛子油' 등 약재명 표기 확인 필요.",
+   "detail": "番木籠油는 '番木油' 또는 '木籠油' 등 변형 가능성. 剛子油도 확인 필요."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'洽處'의 의미 불명. '洽'이 맞는지, 다른 글자(예: 濁, 暗 등)인지 확인 필요.",
+   "detail": "저장 장소 관련 표현으로 보이나 정확한 한자 확인 권장."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'此 글만을 信用할 것이 아니라 右 文獻을 또는 其他 文獻을 參考하여 보시기를 바란다'에서 '바타나이다'가 '바란다'로 교정되었으나 원문 표기 확인 필요.",
+   "detail": "원문 이미지에서 '바타나이다'인지 '바란다'인지 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'自畫自讚이오나이'에서 '이오나이'가 '이오나'로 교정됨. 원문 표기 확인 필요.",
+   "detail": "원문 이미지에서 종결어미 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'治療할 수 있는'에서 '治療활수있는'으로 OCR된 부분 교정. 원문 확인 필요.",
+   "detail": "원문 이미지에서 '治療할'인지 '治療활'인지 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'方中 自有萬鍾祿'에서 '萬鍾祿' 의미 확인 필요.",
+   "detail": "한의학 문헌에서 '萬鍾祿' 표현이 있는지 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'貧孤者에게 無料施術도 하여야 할 것을 前提하여 두는 바이다'에서 '貧孤者' 의미 확인 필요.",
+   "detail": "'貧困한 者' 또는 '孤兒' 관련 표현인지 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'番木籠油 八五g에 剛子油 一五g'에서 단위 'g' 표기가 원문에 있는지 확인 필요.",
+   "detail": "원문 이미지에서 'g' 표기 여부 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'東興製藥社' 사명 표기 확인 필요.",
+   "detail": "원문 이미지에서 사명 한자 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'技術者의 不治의 頑癬'에서 '不治의 頑癬' 표현 확인 필요.",
+   "detail": "'不治'가 '不治의'인지 원문 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'輕快히 治療되었다'에서 '輕快히' 표현 확인 필요.",
+   "detail": "'輕快'가 적절한지 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'良好한 處方을 얻은 것이다'에서 '얻한것이다'가 '얻은 것이다'로 교정됨. 원문 확인 필요.",
+   "detail": "원문 이미지에서 '얻은'인지 '얻한'인지 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'簡單하다'로 교정된 '簡限하다' 원문 확인 필요.",
+   "detail": "원문 이미지에서 '簡限'인지 '簡單'인지 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'漢方本草綱目' 표기 확인 필요.",
+   "detail": "'漢方本草綱目'이 정확한 서명인지 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'日本藥局方 第四改正版 生藥欄' 표기 확인 필요.",
+   "detail": "원문 이미지에서 정확한 표기 확인."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'淋疾 子宮病 等에도 잠실에 넣어서'에서 '잠실' 의미 불명.",
+   "detail": "'잠실'이 무엇인지 확인 필요. '蠶室' 등 다른 글자 가능성."
+  },
+  {
+   "location": "page 1, 中段",
+   "issue": "'方中 自有萬鍾祿할 것입니다'에서 '萬鍾祿' 표현 확인 필요.",
+   "detail": "원문 이미지에서 정확한 표기 확인."
+  },
+  {
+   "location": "page 2 상단, 첫 문장",
+   "issue": "數百人治治療하였으나의 治 중복이 OCR 오류인지 원문 그대로인지 확인 필요",
+   "detail": "數百人治療하였으나로 읽는 것이 자연스러움"
+  },
+  {
+   "location": "page 2, 數年式",
+   "issue": "數年式의 式이 원문 표기인지 판독 불명",
+   "detail": "數年間/數年式 등 문맥 확인 필요"
+  },
+  {
+   "location": "page 2, 足項",
+   "issue": "足項이 발목/발등/발목 부위 지칭인지 불명",
+   "detail": "한의학/일상 용어 확인 필요"
+  },
+  {
+   "location": "page 2, 十全犬補湯",
+   "issue": "十全犬補湯이 십전대보탕(十全大補湯)의 OCR 오류인지 확인",
+   "detail": "처방명 대조 필요"
+  },
+  {
+   "location": "page 2, 是認하니",
+   "issue": "是認하니가 인정(是認)인지 다른 글자 판독 불명",
+   "detail": "문맥상 入浴은 인정한다는 뜻으로 읽힘"
+  },
+  {
+   "location": "page 2, 治療費는 꼭꼭 넷",
+   "issue": "꼭꼭 넷이 꼭꼭 냈(지불)인지 다른 의미인지 불명",
+   "detail": "문맥상 치료비를 꼬박꼬박 냈다로 추정"
+  },
+  {
+   "location": "page 2, 頑皮濕疹",
+   "issue": "頑皮濕疹 표기가 난치성 습진 의미인지 불명",
+   "detail": "皮/頑皮 등 용어 확인 필요"
+  },
+  {
+   "location": "page 2, 輕粉",
+   "issue": "輕粉이 경분(수은 화합물)인지 다른 가루인지 확인",
+   "detail": "외용 약재명 대조 필요"
+  },
+  {
+   "location": "page 2, 醃油",
+   "issue": "醃油가 기름에 절인/기름 종류인지 불명",
+   "detail": "외용법 용어 확인 필요"
+  },
+  {
+   "location": "page 2, 如癲患者이",
+   "issue": "如癲患者이 미친 듯한 환자라는 뜻인지 표기 불명",
+   "detail": "癲字 사용 의도 확인 필요"
+  },
+  {
+   "location": "page 2, 未幾二週",
+   "issue": "未幾二週가 얼마 안 되어 2주인지 표기 불명",
+   "detail": "문맥상 2주 내 완치 의미로 추정"
+  },
+  {
+   "location": "page 2, 姨姪女",
+   "issue": "姨姪女가 이모 딸(조카)인지 관계 표기 확인",
+   "detail": "가족 관계 용어 확인 필요"
+  },
+  {
+   "location": "page 2, 不慾하고",
+   "issue": "不慾하고가 不愈하고(낫지 않고)의 오탈자인지 확인",
+   "detail": "문맥상 낫지 않고로 교정함"
+  },
+  {
+   "location": "page 2, 문동患者",
+   "issue": "문동患者가 문둥(환) 환자 표기인지 확인",
+   "detail": "사회적/의학적 표기 검토 필요"
+  },
+  {
+   "location": "page 2, 但苦有生",
+   "issue": "但苦有生이 고통만 있고 생명 있다는 뜻인지 불명",
+   "detail": "한문식 표현 의도 확인 필요"
+  },
+  {
+   "location": "page 2, 五臟所應",
+   "issue": "五臟所應이 오장 소응(五臟所應) 표기인지 불명",
+   "detail": "한의학 용어 확인 필요"
+  },
+  {
+   "location": "page 2, 目如拔/目似拔",
+   "issue": "目如拔과 目似拔이 혼용/오탈자인지 확인",
+   "detail": "눈이 뽑힐 듯하다는 표현 일관성 확인 필요"
+  },
+  {
+   "location": "page 2, ×大學病院",
+   "issue": "×大學病院이 익명 처리된 특정 대학병원인지 확인",
+   "detail": "원문 익명 표기 유지 여부 검토"
+  },
+  {
+   "location": "page 2, 敷萬원",
+   "issue": "敷萬원이 몇 만 원(數萬원)인지 敷字 판독 불명",
+   "detail": "謝禮 금액 표기 확인 필요"
+  },
+  {
+   "location": "page 2, 足項/繡帶",
+   "issue": "足項과 繡帶가 발목 부위/띠 종류인지 용어 불명",
+   "detail": "당시 일상/의료 용어 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "其即時 鎭定의 '其'가 지시대명사인지 원문 확인 필요",
+   "detail": "문맥상 '그 즉시'로 읽히나 한자 표기 확인 요망"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "泄潟 → 泄瀉 교정 근거 약함",
+   "detail": "원문이 '泄潟'일 가능성 배제 불가, 한의학 용어 검토 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "顔面부스럼의 '부스럼' 표기",
+   "detail": "국한문 혼용 원문에서 한글 표기 유지 여부 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "胃陽明經의 경락 표기",
+   "detail": "胃陽明經이 위경(양명위경)을 지칭하는지 문맥 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "理髮機械蟲의 의미",
+   "detail": "'이발기계충'이 이발기계로 인한 기생충/피부염을 뜻하는지 판독 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "間日로 一個月間의 용법",
+   "detail": "'간일(하루 걸러)'로 한 달간 치료했다는 의미인지 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "醫者 富留意焉의 문장 종결",
+   "detail": "한문식 종결어구인지, 원문 누락 여부 확인"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "서울特別市鍾路○○洞의 ○○ 표기",
+   "detail": "지번 일부 가림/누락 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "當二十五歲의 주체",
+   "detail": "환자 정보인지 저자 정보인지 문맥 확인"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "播痒證의 용어",
+   "detail": "한의학 용어인지, '파양증' 판독이 맞는지 확인"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "種疑誘의 의미",
+   "detail": "원문 판독이 '종의유'인지, 문맥상 의미 불명"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "番木麴油 九五% / 剛子油 五%",
+   "detail": "약재명 및 비율 표기 정확성, '番木麴油' 정체 확인"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "一週日之 施療의 '之' 용법",
+   "detail": "'일주일 동안의 시술' 의미인지, 원문 표기 확인"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "黑黑 哀願의 '黑黑'",
+   "detail": "반복 한자 표기가 강조인지, 오탈자인지 확인"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "不意廣州郡 앞의 누락",
+   "detail": "'불의에' 이후 지명 연결부 판독불명, 원문 확인 필요"
+  },
+  {
+   "location": "page 3 중단",
+   "issue": "金〇〇의 성명 가림",
+   "detail": "개인정보 가림인지 원문 누락인지 확인"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "무좀/무즘 표기 혼용",
+   "detail": "동일 문서 내 '무좀'과 '무즘' 혼용, 원문 표기 확인"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "膿痂性 濕疹의 진단명",
+   "detail": "농가성 습진 표기 적절성, 한의학 진단명 검토"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "足疽 / 蒸疥의 용어",
+   "detail": "족저(足疽)와 증기(蒸疥) 구분이 원문 의도인지 확인"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "剛子油 八五% / 番木麴油 一五%",
+   "detail": "앞 사례와 반대 비율의 처방 의도, 원문 대조 필요"
+  },
+  {
+   "location": "番木麴油剛子油",
+   "issue": "약재명 판독 불명. '番木麴油'와 '剛子油'가 별개 약재인지, 복합 처방명인지 확인 필요",
+   "detail": "원문상 띄어쓰기 없이 연속 표기되어 있어 약재 구성 파악 어려움"
+  },
+  {
+   "location": "坐境遇",
+   "issue": "한자 판독 불명. '坐'가 맞는지, 다른 글자(예: 某些, 坐席 등)인지 확인 필요",
+   "detail": "문맥상 '坐境遇의 病도 多하다'로 읽히나 의미 파악 어려움"
+  },
+  {
+   "location": "藥中病이셔야 病方愈란 것",
+   "issue": "문장 의미 불명. '藥中病이셔야'가 '藥中에 病이 있어야'인지, 다른 판독인지 확인 필요",
+   "detail": "문맥상 '藥으로 병을 다스려야 병이 낫는다'는 취지일 가능성"
+  },
+  {
+   "location": "△二八面에서 V",
+   "issue": "지면 표시 또는 각주 기호로 보이나 '二八面'과 'V'의 의미 확인 필요",
+   "detail": "원문 하단 또는 여백 표기가 혼입되었을 가능성"
+  },
+  {
+   "location": "曲突徒薪無患降",
+   "issue": "성어 판독 확인. '曲突徒薪'은 '曲突徙薪'의 이체/오기 가능성, '無患降' 부분 의미 확인 필요",
+   "detail": "원문 그대로 두었으나 한문 성어 대조 필요"
+  },
+  {
+   "location": "焦頭癲類은 爲上客",
+   "issue": "한문 격언 판독 불명. '焦頭 癲類은 爲上客' 전체 의미와 '癲類은' 표기 확인 필요",
+   "detail": "유사 격언 존재 여부 및 문맥 적합성 검토 필요"
+  },
+  {
+   "location": "某條록",
+   "issue": "판독 불명. '某條록'이 '某條로', '某則록' 등인지 확인 필요",
+   "detail": "문맥상 '某條로' 또는 접속어일 가능성"
+  },
+  {
+   "location": "症에 宣하도록",
+   "issue": "'宣' 자 의미 불명. '主', '着', '先' 등의 오기 가능성 검토 필요",
+   "detail": "문맥상 '症에 主하도록' 등으로 읽힐 여지 있음"
+  },
+  {
+   "location": "如스린다。",
+   "issue": "문장 종결부 판독 불명. '如스린다'가 '如스리다/如하다' 계열인지 확인 필요",
+   "detail": "현대어 번역 시 의미 파악 위해 원문 재확인 필요"
+  },
+  {
+   "location": "補陰降火湯 처방 구성",
+   "issue": "약재명과 분량 표기(戈) 확인 필요. '五戈', '二戈', '一戈' 등이 '五錢', '二錢', '一錢'의 오기인지 검토 필요",
+   "detail": "한의학 처방 분량 단위 대조 필요"
+  },
+  {
+   "location": "例二",
+   "issue": "처방례 번호로 보이나 '例二'의 의미와 앞부분 '一二例'와의 관계 확인 필요",
+   "detail": "문맥상 두 번째 처방례를 가리키는 것으로 추정되나 명확치 않음"
+  },
+  {
+   "location": "〈 끝〉",
+   "issue": "원문 종료 표시로 보이나 위치상 앞 문단과 단절되어 있어 편집상 삽입 여부 확인 필요",
+   "detail": "원문 지면 구성상 '끝' 표시의 의미 검토"
+  },
+  {
+   "location": "page 3 상단 증상 목록",
+   "issue": "五、微熱有 — '有' 뒤에 서술어가 누락되었는지 확인 필요(예: 微熱有痰 등)",
+   "detail": "판독 누락 가능성"
+  },
+  {
+   "location": "page 3 처방 행",
+   "issue": "二戈 — '戈'가 단위(錢/分 등)인지, '戈' 자체가 오기인지 확인 필요",
+   "detail": "한의학 처방 단위 검토"
+  },
+  {
+   "location": "page 3 처방 행",
+   "issue": "當節 — '當歸'의 오기 가능성(當節은 일반적 약재명이 아님)",
+   "detail": "약재명 판독 재확인"
+  },
+  {
+   "location": "page 3 처방 행",
+   "issue": "天門冬 — 앞 행의 麥門冬과 중복 기재 여부, 처방 구성 확인 필요",
+   "detail": "처방 구성 검토"
+  },
+  {
+   "location": "page 3 문장 행",
+   "issue": "冷情한 — '冷靜한'의 오기 가능성(冷情은 일반적 표현이 아님)",
+   "detail": "한자어 판독 재확인"
+  },
+  {
+   "location": "page 3 전체",
+   "issue": "동일 행 3회 반복 — OCR 중복 추출인지, 원문 지면 반복인지 확인 필요",
+   "detail": "지면 구조 확인"
+  },
+  {
+   "location": "page 3 [FOOTER] - 4 -",
+   "issue": "지면 하단 페이지 번호 '- 4 -'가 실제 쪽수와 일치하는지 확인 필요 (전체 3쪽 문서에서 4쪽 표기는 오식 가능성)",
+   "detail": "원문 그대로 유지하되, 편집자가 실제 인쇄 쪽수를 확인할 것"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 19.8,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T05:13:07.476621+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 318.25,
+   "usage": {
+    "prompt_tokens": 7467,
+    "completion_tokens": 17372,
+    "total_tokens": 24839
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 139.82,
+   "usage": {
+    "prompt_tokens": 4339,
+    "completion_tokens": 3557,
+    "total_tokens": 7896,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 75.3,
+   "usage": {
+    "prompt_tokens": 4163,
+    "completion_tokens": 1986,
+    "total_tokens": 6149,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 152.77,
+   "dialogue_elapsed_sec": 43.39
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1963_1_6_145/document_parse_enhanced.json",
+  "layout_analysis": "working/1963_1_6_145/layout_analysis.json",
+  "ocr_reading_order": "working/1963_1_6_145/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1963_1_6_145/solar_restore_raw.json",
+  "solar_translate_raw": "working/1963_1_6_145/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1963_1_6_145/solar_scripts_raw.json",
+  "analysis": "working/1963_1_6_145/analysis.json",
+  "scripts": "working/1963_1_6_145/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1052,
+    "2": 1365,
+    "3": 1718
+   },
+   "ocr_page_chars": {
+    "1": 1111,
+    "2": 1442,
+    "3": 1815
+   },
+   "min_page_chars": 1052,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 79,
+   "audio": {
+    "narration": {
+     "duration_sec": 131.42,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 788781
+    },
+    "dialogue": {
+     "duration_sec": 186.58,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1119693
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T10:48:36+09:00"
+ }
+}

@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T10:24:50+09:00",
+ "updated_at_kst": "2026-12-23T10:48:36+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -61,7 +61,7 @@
    "issue": 6,
    "month": "Oct 1963",
    "status": "in_progress",
-   "articles_done": 8,
+   "articles_done": 9,
    "articles_total": 11
   },
   {
@@ -4470,19 +4470,23 @@
    "kind": "article",
    "pdf_filename": "ba63034.pdf",
    "pdf_url": "https://www.jkom.org/upload/ba63034.pdf",
-   "status": "in_progress",
+   "status": "done",
    "steps": {
-    "parse": "done"
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
    },
-   "updated_at_kst": "2026-12-23T10:24:50+09:00",
+   "updated_at_kst": "2026-12-23T10:48:36+09:00",
    "archive_json": "data/articles/1963_1_6_145.json",
-   "batch_failure": {
-    "phase": "restore",
-    "returncode": 1,
-    "ts": "2026-12-23T10:24:50+09:00",
-    "attempts": 2,
-    "status": "failed_retry"
-   }
+   "audio": {
+    "narration_sec": 131.42,
+    "dialogue_sec": 186.58
+   },
+   "review_candidates_count": 79,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
@@ -4490,9 +4494,9 @@
   "issues_done": 1,
   "issues_in_progress": 9,
   "issues_todo": 191,
-  "articles_done": 69,
+  "articles_done": 70,
   "articles_text_only": 2,
-  "articles_in_progress": 17,
+  "articles_in_progress": 16,
   "articles_needs_check": 0,
   "articles_total": 88
  }
