@@ -839,11 +839,16 @@ def _restore_one_chunk(meta: dict, page_count: int, chunk_text: str, workdir: Pa
         r1 = upstage_client.solar_json(
             RESTORE_CHUNK_SYSTEM, user_restore, RESTORE_SCHEMA, "jkom_restore",
             raw_path, max_tokens=RESTORE_CHUNK_MAX_TOKENS, timeout=RESTORE_CHUNK_TIMEOUT_SEC)
-    except upstage_client.SolarLengthExceeded as exc:
+    except (upstage_client.SolarLengthExceeded, upstage_client.SolarParseError) as exc:
+        # finish_reason=length 뿐 아니라, 모델이 finish_reason=stop 인데도 JSON을 중간에서 잘라
+        # 반환(Unterminated string 등)하는 사례도 같은 논리로 더 작은 청크로 쪼개 재시도한다.
+        # (재시도가 모두 파싱 실패하면 solar_json 이 SolarParseError 를 올린다.)
         if len(chunk_text) <= RESTORE_CHUNK_MIN_CHARS or depth >= RESTORE_CHUNK_MAX_DEPTH:
             raise
-        log.warning("    restore 청크 %s (%d자) finish_reason=length → 더 작게 분할 재시도 (depth %d)",
-                    label, len(chunk_text), depth + 1)
+        is_length = isinstance(exc, upstage_client.SolarLengthExceeded)
+        reason = "finish_reason=length" if is_length else "JSON 파싱 실패"
+        log.warning("    restore 청크 %s (%d자) %s → 더 작게 분할 재시도 (depth %d)",
+                    label, len(chunk_text), reason, depth + 1)
         sub = split_ocr_chunks(chunk_text, max_chars=max(RESTORE_CHUNK_MIN_CHARS, len(chunk_text) // 2))
         if len(sub) <= 1:
             half = max(RESTORE_CHUNK_MIN_CHARS, len(chunk_text) // 2)
@@ -854,9 +859,9 @@ def _restore_one_chunk(meta: dict, page_count: int, chunk_text: str, workdir: Pa
                                               f"{label}.{k}", k, len(sub), depth + 1))
         merged = merge_restore_results(results)
         append_api_log({"at": now_kst(), "article_dir": workdir.name,
-                        "step": "analyze.restore.length_split", "label": label,
-                        "from_chars": len(chunk_text), "to_chunks": len(sub),
-                        "usage": exc.usage})
+                        "step": ("analyze.restore.length_split" if is_length else "analyze.restore.parse_split"),
+                        "label": label, "from_chars": len(chunk_text), "to_chunks": len(sub),
+                        "usage": getattr(exc, "usage", None)})
         save_json(cache_path, merged)
         return merged
 

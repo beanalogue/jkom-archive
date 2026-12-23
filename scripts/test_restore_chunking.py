@@ -455,6 +455,50 @@ def test_step_restore_length_split():
             po.LOGS = orig_logs
 
 
+@test("step_restore: JSON 파싱 실패(SolarParseError) → 더 작은 청크로 분할 재시도해 완주")
+def test_step_restore_parse_split():
+    with tempfile.TemporaryDirectory() as td:
+        workdir = Path(td)
+        ocr_text = _long_ocr(pages=4, per_page=1500)
+        (workdir / "ocr_reading_order.txt").write_text(ocr_text, encoding="utf-8")
+        orig = uc.solar_json
+        orig_logs = po.LOGS
+        state = {"parse_raised": 0, "failed_sizes": [], "ok_sizes": []}
+
+        def fake(system, user, schema, name, raw_path, **kw):
+            body = user.split("(전체 원문을 나눈 일부입니다)\n")[1].split("\n\n위 청크 원문만")[0]
+            # 1,000자보다 큰 청크는 매번 "Unterminated string" 파싱 실패(145번 청크3 상황)로 실패시킨다.
+            if len(body) > 1000:
+                state["parse_raised"] += 1
+                state["failed_sizes"].append(len(body))
+                raise uc.SolarParseError(
+                    'solar-pro4 JSON parse failed: invalid JSON content: Unterminated string starting at: line 2 column 25')
+            state["ok_sizes"].append(len(body))
+            return {"parsed": {"original_corrected": body, "ocr_corrections": [],
+                               "review_candidates": []},
+                    "meta": {"response_model": "solar-pro4", "elapsed_sec": 4.0,
+                             "usage": {"prompt_tokens": 10, "completion_tokens": 20, "total_tokens": 30},
+                             "finish_reason": "stop", "max_tokens": 16000, "attempts": 4}}
+
+        uc.solar_json = fake
+        po.LOGS = workdir / "logs"
+        try:
+            log = _quiet_log()
+            restore = po.step_restore(_meta(), workdir, log, page_count=4)
+            check(state["parse_raised"] == 4, "1,545자 청크 4개 모두 파싱 실패 재현", state["parse_raised"])
+            check(max(state["ok_sizes"]) <= 1000, "분할 재시도 후 모든 호출 입력 ≤ 1,000자",
+                  max(state["ok_sizes"]))
+            check(sum(state["ok_sizes"]) >= 4 * 1500, "분할 조각을 합치면 원래 원문 이상", sum(state["ok_sizes"]))
+            check(len(restore["original_corrected"]) > 1000, "복원 본문 생성")
+            pack = json.loads((workdir / "solar_restore.json").read_text(encoding="utf-8"))
+            check(pack["analysis"]["original_corrected"] == restore["original_corrected"], "병합 저장")
+            api_log = (workdir / "logs" / "api_calls.jsonl").read_text(encoding="utf-8")
+            check("analyze.restore.parse_split" in api_log, "parse_split 로그 기록")
+        finally:
+            uc.solar_json = orig
+            po.LOGS = orig_logs
+
+
 @test("step_restore: 짧은 원문은 기존 단일 호출 경로 그대로")
 def test_step_restore_single():
     with tempfile.TemporaryDirectory() as td:
