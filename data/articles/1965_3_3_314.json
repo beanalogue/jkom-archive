@@ -1,0 +1,6095 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T01:13:00+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_3_314",
+  "number": "314",
+  "year": 1965,
+  "volume": 3,
+  "issue": 3,
+  "issue_month": "Aug 1965",
+  "title": "診察方法에 對한 小考",
+  "authors": "金 相 孝",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_3_5.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_3_5.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=314",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/3_3_5.pdf",
+  "bytes": 620212,
+  "sha256": "719bc3847ca273bbd690de763c0d63521ed2ddc2294d98023001d5d358224b2d",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.102,
+      "y1": 0.653,
+      "n_columns": 43
+     },
+     {
+      "band": 1,
+      "y0": 0.675,
+      "y1": 0.941,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 27.36,
+     "row_neighbors_avg": 14.7,
+     "element_tall_ratio": 0.971
+    }
+   },
+   "element_count": 72,
+   "word_count": 767
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.089,
+      "y1": 0.355,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.375,
+      "y1": 0.641,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.661,
+      "y1": 0.925,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 35.61,
+     "row_neighbors_avg": 20.74,
+     "element_tall_ratio": 0.988
+    }
+   },
+   "element_count": 88,
+   "word_count": 1081
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.092,
+      "y1": 0.362,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.381,
+      "y1": 0.649,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.672,
+      "y1": 0.94,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.03,
+     "row_neighbors_avg": 20.31,
+     "element_tall_ratio": 0.915
+    }
+   },
+   "element_count": 84,
+   "word_count": 923
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.089,
+      "y1": 0.358,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.38,
+      "y1": 0.648,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.669,
+      "y1": 0.937,
+      "n_columns": 25
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 35.48,
+     "row_neighbors_avg": 21.0,
+     "element_tall_ratio": 0.988
+    }
+   },
+   "element_count": 85,
+   "word_count": 1082
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.771,
+    0.08,
+    0.837,
+    0.097
+   ],
+   "word_count": 1,
+   "text": "1-656"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.798,
+    0.158,
+    0.849,
+    0.438
+   ],
+   "word_count": 7,
+   "text": "診察方法對한小考"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.699,
+    0.133,
+    0.781,
+    0.174
+   ],
+   "word_count": 3,
+   "text": ")學術("
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.723,
+    0.274,
+    0.756,
+    0.519
+   ],
+   "word_count": 6,
+   "text": "經絡과 經穴을 이용하여"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.559,
+    0.135,
+    0.585,
+    0.22
+   ],
+   "word_count": 3,
+   "text": "一、緒論"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.114,
+    0.545,
+    0.367
+   ],
+   "word_count": 7,
+   "text": "漢醫學에 있어서의 診察法은望問聞切"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.102,
+    0.516,
+    0.367
+   ],
+   "word_count": 21,
+   "text": "의所謂四診法이있어 이를綜合判定하여證을 確定하고있다。 이中切診에 있어서는 舉行가"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.435,
+    0.102,
+    0.461,
+    0.367
+   ],
+   "word_count": 9,
+   "text": "脈診과腹診에依存하고있다特히脈診은漢"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.102,
+    0.431,
+    0.367
+   ],
+   "word_count": 10,
+   "text": "方만의獨特한術式으로서 수日에이르기까지"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.102,
+    0.404,
+    0.367
+   ],
+   "word_count": 10,
+   "text": "診察의必要不可缺의方法으로되어있다。그"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.102,
+    0.377,
+    0.367
+   ],
+   "word_count": 14,
+   "text": "러나脈診法에있어脈狀의正確한判斷에는長"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.102,
+    0.35,
+    0.367
+   ],
+   "word_count": 16,
+   "text": "時日の修練과經驗이必要하며許多한漢醫書"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.102,
+    0.322,
+    0.367
+   ],
+   "word_count": 13,
+   "text": "에실린脈狀의解說도너무나觀念的이고抽象"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.27,
+    0.102,
+    0.294,
+    0.367
+   ],
+   "word_count": 12,
+   "text": "의이여서理解하고體得하기에困難한點이많"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.102,
+    0.268,
+    0.367
+   ],
+   "word_count": 16,
+   "text": "다。오직各自의臨床經驗을通한自己流의診"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.102,
+    0.24,
+    0.367
+   ],
+   "word_count": 11,
+   "text": "脈觀을確立하는수밖에없겠다。診察의目的"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.102,
+    0.212,
+    0.367
+   ],
+   "word_count": 11,
+   "text": "은疾病의原因을究明하는데있고 더욱이漢方"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.102,
+    0.184,
+    0.367
+   ],
+   "word_count": 16,
+   "text": "에서는枝葉的이고症狀爲主인病名の決定보"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.102,
+    0.157,
+    0.367
+   ],
+   "word_count": 17,
+   "text": "다도病的原因된臓腑의究明과虛實의判斷"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.102,
+    0.129,
+    0.367
+   ],
+   "word_count": 14,
+   "text": "에置重함으로筆者는이日的을達成하기爲"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.102,
+    0.1,
+    0.367
+   ],
+   "word_count": 15,
+   "text": "한方便으로서經絡과經穴을通한診察이어"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.046,
+    0.102,
+    0.071,
+    0.367
+   ],
+   "word_count": 10,
+   "text": "程度의確實性이있는가를追認한바있다原"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.834,
+    0.675,
+    0.86,
+    0.939
+   ],
+   "word_count": 13,
+   "text": "驗方法は 어디까지나實證的인方法에依存하"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.807,
+    0.675,
+    0.831,
+    0.939
+   ],
+   "word_count": 12,
+   "text": "였으며 모든患者의診察을오직經絡診察에"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.779,
+    0.675,
+    0.803,
+    0.939
+   ],
+   "word_count": 11,
+   "text": "만依存한것이 아니고望問聞功의四"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.75,
+    0.675,
+    0.774,
+    0.939
+   ],
+   "word_count": 13,
+   "text": "診에다 經絡診察을併行함으로서 確證을잡"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.722,
+    0.675,
+    0.747,
+    0.939
+   ],
+   "word_count": 11,
+   "text": "기에,努力하였고其證에따라鍼灸治療또는"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.675,
+    0.718,
+    0.939
+   ],
+   "word_count": 14,
+   "text": "投藥을實施하여 其効果률測定하였음勿論"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.667,
+    0.675,
+    0.691,
+    0.939
+   ],
+   "word_count": 10,
+   "text": "證을 바르게 잡았다 하드라도 治療面に있어서"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.675,
+    0.664,
+    0.939
+   ],
+   "word_count": 16,
+   "text": "의効果는鍼灸の方法 및用藥の方法等の差"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.613,
+    0.675,
+    0.637,
+    0.939
+   ],
+   "word_count": 11,
+   "text": "異가있겠음으로治療効果を가지고考證하기"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.675,
+    0.609,
+    0.939
+   ],
+   "word_count": 12,
+   "text": "에는困難한點이있겠으나筆者의經驗으로"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.675,
+    0.582,
+    0.939
+   ],
+   "word_count": 15,
+   "text": "는他診察方法과併行함으로서容易하게其疾"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.675,
+    0.555,
+    0.939
+   ],
+   "word_count": 14,
+   "text": "病的原因된臓腑를探知하는데百%의價值"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.675,
+    0.526,
+    0.939
+   ],
+   "word_count": 11,
+   "text": "있음을確認하였기에이에經絡診察의概要를"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.675,
+    0.495,
+    0.798
+   ],
+   "word_count": 3,
+   "text": "略述하여보고져한다。"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.427,
+    0.708,
+    0.453,
+    0.846
+   ],
+   "word_count": 9,
+   "text": "二、經絡經穴の意義"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.689,
+    0.41,
+    0.941
+   ],
+   "word_count": 14,
+   "text": "経絡이나 經穴을現代醫學에서는 이를認定"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.356,
+    0.677,
+    0.38,
+    0.941
+   ],
+   "word_count": 8,
+   "text": "치않고있으나 이를現代科學이 아직 이를證"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.328,
+    0.677,
+    0.352,
+    0.941
+   ],
+   "word_count": 11,
+   "text": "明할만한學問的인 길이가未及한때문이며 그"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.677,
+    0.323,
+    0.941
+   ],
+   "word_count": 7,
+   "text": "링다고 이를 없는것으로 無親할수는 없는것이"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.677,
+    0.296,
+    0.941
+   ],
+   "word_count": 7,
+   "text": "다。왜냐하면 아직은現代醫學이發展途上에"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.677,
+    0.268,
+    0.941
+   ],
+   "word_count": 11,
+   "text": "있는것이며精密機械의發達等으로 아직짓發"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.677,
+    0.24,
+    0.941
+   ],
+   "word_count": 10,
+   "text": "見되지못했던事實들이 繼續発見되고있는實"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.677,
+    0.212,
+    0.941
+   ],
+   "word_count": 10,
+   "text": "悟임으로언젠가는經絡에關한것도白日下に"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.677,
+    0.184,
+    0.941
+   ],
+   "word_count": 5,
+   "text": "其神秘의『메일』을 벗겨질날이울것으로믿는"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.677,
+    0.157,
+    0.941
+   ],
+   "word_count": 13,
+   "text": "다。如何튼우리는現實的問題로서經絡은"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.677,
+    0.129,
+    0.941
+   ],
+   "word_count": 10,
+   "text": "存在하는것으로假定하고있다。假定下に 이루어"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.677,
+    0.1,
+    0.941
+   ],
+   "word_count": 8,
+   "text": "어진學問이 반드시非科學의인것이 아닌것은"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.409,
+    0.954,
+    0.495,
+    0.965
+   ],
+   "word_count": 3,
+   "text": "- 2 -"
+  },
+  {
+   "id": 310,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.412,
+    0.756,
+    0.518
+   ],
+   "word_count": 3,
+   "text": "利用하여"
+  },
+  {
+   "id": 311,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.647,
+    0.483,
+    0.68,
+    0.5048
+   ],
+   "word_count": 1,
+   "text": "相"
+  },
+  {
+   "id": 312,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.412,
+    0.604,
+    0.6532
+   ],
+   "word_count": 15,
+   "text": "經絡과 經穴은 鍼灸治療部面에서 絕對的인"
+  },
+  {
+   "id": 313,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.412,
+    0.575,
+    0.653
+   ],
+   "word_count": 10,
+   "text": "이며 이를現代科學으로 아직은 實證이"
+  },
+  {
+   "id": 314,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.412,
+    0.548,
+    0.653
+   ],
+   "word_count": 11,
+   "text": "있으나 不遠한 將來에 반드시 科學的인"
+  },
+  {
+   "id": 315,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.412,
+    0.519,
+    0.653
+   ],
+   "word_count": 6,
+   "text": "이 이루어지리라고 確信하는바다 더욱이"
+  },
+  {
+   "id": 316,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.47,
+    0.412,
+    0.492,
+    0.653
+   ],
+   "word_count": 11,
+   "text": "學을 專攻하는者로는 이를 否認하는이는"
+  },
+  {
+   "id": 317,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.412,
+    0.464,
+    0.653
+   ],
+   "word_count": 10,
+   "text": "것으로 믿으며 다만 이를 實際臨床面に"
+  },
+  {
+   "id": 318,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.412,
+    0.438,
+    0.653
+   ],
+   "word_count": 11,
+   "text": "하는데 있어 오직 鍼灸治療의 要穴로만"
+  },
+  {
+   "id": 319,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.412,
+    0.41,
+    0.653
+   ],
+   "word_count": 13,
+   "text": "하는傾向이 많다。 経絡이나 經穴에對한"
+  },
+  {
+   "id": 320,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.359,
+    0.412,
+    0.382,
+    0.653
+   ],
+   "word_count": 14,
+   "text": "한定義는且置하고라도五臓六腑の生理"
+  },
+  {
+   "id": 321,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.412,
+    0.354,
+    0.653
+   ],
+   "word_count": 12,
+   "text": "上의 反應이 體表面에 나타나는곳이 經穴"
+  },
+  {
+   "id": 322,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.412,
+    0.326,
+    0.653
+   ],
+   "word_count": 12,
+   "text": "같은 臟腑에 所屬된 여러개의 經穴의 連"
+  },
+  {
+   "id": 323,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.275,
+    0.412,
+    0.298,
+    0.653
+   ],
+   "word_count": 13,
+   "text": "라는點과體表面에 나타난 經穴에 刺戟"
+  },
+  {
+   "id": 324,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.248,
+    0.412,
+    0.271,
+    0.653
+   ],
+   "word_count": 12,
+   "text": "음으로서 所屬된 內臟器나 또는 關聯된 內"
+  },
+  {
+   "id": 325,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.22,
+    0.412,
+    0.242,
+    0.653
+   ],
+   "word_count": 10,
+   "text": "에 反應을 미칠수 있다는 點은 우리가 鍼"
+  },
+  {
+   "id": 326,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.412,
+    0.214,
+    0.653
+   ],
+   "word_count": 13,
+   "text": "療面에서 恒常實證하고 있는事實이니 이"
+  },
+  {
+   "id": 327,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.164,
+    0.412,
+    0.186,
+    0.653
+   ],
+   "word_count": 6,
+   "text": "否認할수는 없는것이다。그림으로 어린 臟"
+  },
+  {
+   "id": 328,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.135,
+    0.412,
+    0.157,
+    0.653
+   ],
+   "word_count": 14,
+   "text": "異常은 반드시 其臟腑에 所屬된 體表面"
+  },
+  {
+   "id": 329,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.412,
+    0.129,
+    0.653
+   ],
+   "word_count": 15,
+   "text": "經絡이나 또는 關聯된 經絡의 經穴上に어"
+  },
+  {
+   "id": 330,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.412,
+    0.1,
+    0.653
+   ],
+   "word_count": 11,
+   "text": "異變으로서 表現될것이라는 點에 留意하여"
+  },
+  {
+   "id": 331,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.049,
+    0.412,
+    0.072,
+    0.653
+   ],
+   "word_count": 10,
+   "text": "臨床面에서 追究하여 보기로 하였다。實"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.088,
+    0.061,
+    0.152,
+    0.075
+   ],
+   "word_count": 1,
+   "text": "1-657"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.865,
+    0.089,
+    0.89,
+    0.354
+   ],
+   "word_count": 13,
+   "text": "假定下에서 出發한 學問이 現代科學에도 너무"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.837,
+    0.089,
+    0.863,
+    0.354
+   ],
+   "word_count": 6,
+   "text": "나 말기때문이다。그림으로 經絡도 現代醫科"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.807,
+    0.089,
+    0.834,
+    0.355
+   ],
+   "word_count": 11,
+   "text": "學으로서 實體를 把握치 듯한다하드라도 假定"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.778,
+    0.091,
+    0.804,
+    0.355
+   ],
+   "word_count": 11,
+   "text": "으로서 이를 認定함에 何等 矛盾될것이 없을"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.748,
+    0.089,
+    0.774,
+    0.355
+   ],
+   "word_count": 8,
+   "text": "것이다。우리는 經絡을 病證이 連繫로서 또는"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.089,
+    0.746,
+    0.354
+   ],
+   "word_count": 12,
+   "text": "治療點의 連繫로서 이를 現熱的으로 實證할수"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.693,
+    0.089,
+    0.716,
+    0.174
+   ],
+   "word_count": 1,
+   "text": "있기때문이다。"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.667,
+    0.128,
+    0.688,
+    0.223
+   ],
+   "word_count": 4,
+   "text": "1、 經絡의 作用"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.638,
+    0.102,
+    0.664,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "지금까지 漢醫學古典에서 實證的으로 究明"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.089,
+    0.635,
+    0.354
+   ],
+   "word_count": 17,
+   "text": "된 經絡의 作用은 中進即 胃에서 生成된 榮血과"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.089,
+    0.607,
+    0.354
+   ],
+   "word_count": 17,
+   "text": "下焦即小腸 大腸에서 生成된 衛氣가 通過하는"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.555,
+    0.089,
+    0.581,
+    0.355
+   ],
+   "word_count": 18,
+   "text": "管으로서 自己分擔區域內의 組織、臟腑、器管"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.089,
+    0.554,
+    0.355
+   ],
+   "word_count": 18,
+   "text": "等의 榮養新陳代謝 生長等 一切의 生活現象"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.089,
+    0.525,
+    0.354
+   ],
+   "word_count": 7,
+   "text": "을 管爲하는것으로 되어있다。그림으로 單只"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.471,
+    0.089,
+    0.497,
+    0.354
+   ],
+   "word_count": 15,
+   "text": "榮衛의 通路뿐만 아니라 臟腑의 機能에 直接"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.089,
+    0.469,
+    0.354
+   ],
+   "word_count": 14,
+   "text": "關與하는것이다。萬若 經絡의 機能이 弱化되"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.091,
+    0.441,
+    0.354
+   ],
+   "word_count": 16,
+   "text": "거나 또는 異常亢進되면 其經의 分擔區域內에"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.091,
+    0.413,
+    0.354
+   ],
+   "word_count": 15,
+   "text": "도 影響을 미침은 勿論이지만 其와 反對로 分擔"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.36,
+    0.091,
+    0.386,
+    0.355
+   ],
+   "word_count": 15,
+   "text": "區域內에 異變이었을데도 亦是 其經絡에 反應"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.091,
+    0.358,
+    0.355
+   ],
+   "word_count": 13,
+   "text": "된다。이를 治療醫學面に 應用한것이 鍼灸治"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.091,
+    0.332,
+    0.355
+   ],
+   "word_count": 12,
+   "text": "瘀面에서의 所謂 壓痛點療法이라 는것이다。그"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.091,
+    0.304,
+    0.355
+   ],
+   "word_count": 14,
+   "text": "림으로 어떤 壓痛點을 찾아 其所屬 經絡의 臟"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.091,
+    0.278,
+    0.355
+   ],
+   "word_count": 14,
+   "text": "腑의 機能狀態를 診斷해본다는것은 至極히 合"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.091,
+    0.249,
+    0.287
+   ],
+   "word_count": 10,
+   "text": "理的 이고 當然한 術式이라 하겠다。"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.196,
+    0.129,
+    0.218,
+    0.224
+   ],
+   "word_count": 6,
+   "text": "2、 經絡의 流注"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.164,
+    0.104,
+    0.189,
+    0.355
+   ],
+   "word_count": 14,
+   "text": "우리가 經絡을 治療醫學面に서나 또는 診斷"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.091,
+    0.161,
+    0.355
+   ],
+   "word_count": 15,
+   "text": "學的 인 面에서 活用하자면 于先 經絡의 流注"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.091,
+    0.133,
+    0.355
+   ],
+   "word_count": 11,
+   "text": "關係을 徹底히 理解하여야 하겠나。특히 다음"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.091,
+    0.104,
+    0.355
+   ],
+   "word_count": 15,
+   "text": "두 가지 事實을 念頭に 두고 經絡을 診斷上에"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.865,
+    0.375,
+    0.891,
+    0.536
+   ],
+   "word_count": 5,
+   "text": "活用하도록 하여야 하겠다。"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.837,
+    0.386,
+    0.863,
+    0.641
+   ],
+   "word_count": 15,
+   "text": "① 經絡은 皮膚面に만 있는 가는 「細線」로"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.808,
+    0.375,
+    0.834,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "이 아니다。即 經絡은 皮下深部に 있는 때도"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.779,
+    0.375,
+    0.805,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "있고 또는 淺表部に 分布定行하는 수도 있으"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.375,
+    0.777,
+    0.64
+   ],
+   "word_count": 16,
+   "text": "며 其 經脈中을 榮이 循環하고 經脈外로는 衛"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.724,
+    0.375,
+    0.749,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "가 循環하는 것으로 되어있다。그림으로 全身"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.375,
+    0.721,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "의 어느部分이든지 當然히 어떤 經絡의 所屬"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.375,
+    0.694,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "區域이 되어있어 經脈으로부터 派生된 絡으로"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.639,
+    0.375,
+    0.664,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "로부터 榮衛의 氣에依하여 榮養되고 있다。그"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.611,
+    0.375,
+    0.636,
+    0.64
+   ],
+   "word_count": 15,
+   "text": "림으로 한 經絡에 所屬된 部分이란 相當한 一"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.583,
+    0.375,
+    0.608,
+    0.64
+   ],
+   "word_count": 9,
+   "text": "이와 깊이를 가지고 있다。이것이 治療醫學面"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.375,
+    0.581,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "에서나 또는 診斷學上 主要한 意義를 갖고 있"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.375,
+    0.552,
+    0.398
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.501,
+    0.388,
+    0.525,
+    0.639
+   ],
+   "word_count": 15,
+   "text": "② 經絡은 單純한 經穴의 連結線뿐만이 아"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.375,
+    0.498,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "나라는것이다。普通 흔히 있는 經穴圖等에는"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.446,
+    0.375,
+    0.471,
+    0.64
+   ],
+   "word_count": 16,
+   "text": "其 經絡에 所屬된 經穴만을 連結되게 圖示되어"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.375,
+    0.444,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "있음으로 이것이 經絡의 全部인樣 誤認되는수"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.375,
+    0.416,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "가 없지않다。即 例를들면 手太陰肺經의 境邊"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.364,
+    0.375,
+    0.389,
+    0.64
+   ],
+   "word_count": 17,
+   "text": "胸部의 中府、雲門에서 始作하여 拇指의 魚際"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.375,
+    0.361,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "少商에 이르러 끝혔으나 이것만이 肺經의 經"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.375,
+    0.333,
+    0.64
+   ],
+   "word_count": 15,
+   "text": "脈이아니고 實은 胃의 中部 即 中脘穴의 部分"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.375,
+    0.304,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "에서부터 始作하여 아래로 내려와 大腸을 엄"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.251,
+    0.375,
+    0.276,
+    0.64
+   ],
+   "word_count": 17,
+   "text": "고 「絡」反轉上行하여 胃의 上部로가서 兩肺에"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.375,
+    0.248,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "이른다。다시 上行하여 氣管으로가고 斜下行"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.375,
+    0.219,
+    0.64
+   ],
+   "word_count": 16,
+   "text": "하여 所屬穴인 中府 雲門以下の 要穴을 거처"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.375,
+    0.191,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "少商穴에 그치게된다。그렇듯 各經이 모두 內"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.375,
+    0.163,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "臟을 循環하고 있으며 때로는 他經의 經穴을"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.109,
+    0.375,
+    0.134,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "通過도하고 때로는 臟腑가 二經 또는 三經"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.375,
+    0.106,
+    0.639
+   ],
+   "word_count": 15,
+   "text": "或은 其以上の 經脈에依하여 榮養되고 있는것도"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.867,
+    0.661,
+    0.893,
+    0.917
+   ],
+   "word_count": 16,
+   "text": "있다。例를 들면 任脈中의 中脘穴은 任、胃、"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.839,
+    0.661,
+    0.865,
+    0.925
+   ],
+   "word_count": 18,
+   "text": "肺、小腸、心包、三焦、肝等 諸經이 지나는 穴"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.81,
+    0.661,
+    0.836,
+    0.925
+   ],
+   "word_count": 16,
+   "text": "이며 胃腑는 胃經과 脾經에 依하여 主로 榮養"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.779,
+    0.661,
+    0.804,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "되고 있으나 肝經과 肺經도 經過한다。이러한"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.75,
+    0.661,
+    0.775,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "事實은 實際臨床面에서 大端히 重要한것이다。"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.722,
+    0.661,
+    0.748,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "그림으로 우리는 患者가 呼訴하는 어떤 痛症"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.661,
+    0.719,
+    0.925
+   ],
+   "word_count": 13,
+   "text": "이나 또는 皮膚面に 나타난 痛症도 이를 一段"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.661,
+    0.693,
+    0.925
+   ],
+   "word_count": 16,
+   "text": "經絡의 流注關係와 關聯지어 어느 經絡上에"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.641,
+    0.661,
+    0.666,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "나타난 症候인가를 生覺해 볼 필요가 있다。"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.613,
+    0.661,
+    0.638,
+    0.924
+   ],
+   "word_count": 15,
+   "text": "다음은 本人이 直接 診察의 目的으로 活用해"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.585,
+    0.661,
+    0.609,
+    0.924
+   ],
+   "word_count": 15,
+   "text": "본 經絡 및 經穴의 診察術技를 摘記해보고저한"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.661,
+    0.581,
+    0.683
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.512,
+    0.689,
+    0.539,
+    0.842
+   ],
+   "word_count": 10,
+   "text": "三、 經絡 및 經穴 診察要"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.477,
+    0.671,
+    0.501,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "앞서도 말한 바와 같이 內臟器의 異變은 반드시"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.661,
+    0.473,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "시 經絡이나 經穴上에 어떤 反應이 나타난수"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.661,
+    0.445,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "는 既定事實을 認定하고 있음으로 經絡이나"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.394,
+    0.661,
+    0.418,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "經穴上에서 異常反應을 찾음으로서 其所屬臟"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.661,
+    0.391,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "腑의 正常度를 探知해 보기로하였다。即 經穴"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.661,
+    0.363,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "은 身體上에 病的症狀이 일어나면 어떤 經穴"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.31,
+    0.661,
+    0.334,
+    0.923
+   ],
+   "word_count": 20,
+   "text": "上에 壓痛、知覺失麻、知覺過敏、硬結、陷下"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.282,
+    0.661,
+    0.306,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "等の 異狀이 生기며 이곳에 指壓을 加하면 甚"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.253,
+    0.661,
+    0.277,
+    0.923
+   ],
+   "word_count": 10,
+   "text": "한 刺痛을 느끼는가 또는 快感을 느끼는수가"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.661,
+    0.248,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "있다。이러한 事實은 이미 鍼灸治療面에서는"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.661,
+    0.219,
+    0.923
+   ],
+   "word_count": 9,
+   "text": "흔히 實證하고 있는일이며 더욱이 近者에는"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.661,
+    0.191,
+    0.923
+   ],
+   "word_count": 18,
+   "text": "電氣器械를 利用한 「經穴探知器」라는 器具가"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.661,
+    0.163,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "지 있어 治療點을 探知하는데 活用되고 있을"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.661,
+    0.134,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "程度이다。그러나 그 많은 經穴은 一一히 診察"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.661,
+    0.107,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "해 보기에는 大端히 煩難하여 實用性이 없다"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.449,
+    0.937,
+    0.498,
+    0.948
+   ],
+   "word_count": 1,
+   "text": "- 3"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.795,
+    0.062,
+    0.861,
+    0.077
+   ],
+   "word_count": 1,
+   "text": "1-658"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.092,
+    0.87,
+    0.14
+   ],
+   "word_count": 1,
+   "text": "하겠다。"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.092,
+    0.842,
+    0.359
+   ],
+   "word_count": 35,
+   "text": "이에筆者는 좀더簡便한 方法을 擇하기로 하였구。即 한經絡中에서 要穴하나 或은 둘만 을 擇해서 診察에 活用하기로하였다。筆者의"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.092,
+    0.764,
+    0.359
+   ],
+   "word_count": 13,
+   "text": "經驗으로는 다음과 같은 要穴이 其經驗에 所"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.092,
+    0.735,
+    0.359
+   ],
+   "word_count": 15,
+   "text": "屬된 臟腑의 機能狀態를 가장 正確히 또 銳敏"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.092,
+    0.708,
+    0.265
+   ],
+   "word_count": 7,
+   "text": "하게 示頭해준다고 確信한다。"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.655,
+    0.104,
+    0.677,
+    0.25
+   ],
+   "word_count": 12,
+   "text": "※經穴診察部位與所屬臟腑"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.193,
+    0.652,
+    0.259
+   ],
+   "word_count": 5,
+   "text": "診察要穴名"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.094,
+    0.624,
+    0.16
+   ],
+   "word_count": 5,
+   "text": "足陽明胃經"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.094,
+    0.596,
+    0.159
+   ],
+   "word_count": 5,
+   "text": "足太陰脾經"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.094,
+    0.568,
+    0.159
+   ],
+   "word_count": 5,
+   "text": "足少陰胃經"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.094,
+    0.54,
+    0.159
+   ],
+   "word_count": 5,
+   "text": "足少陽胆經"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.094,
+    0.511,
+    0.159
+   ],
+   "word_count": 5,
+   "text": "足厥陰肝經"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.094,
+    0.483,
+    0.172
+   ],
+   "word_count": 6,
+   "text": "足太陽膀胱經"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.433,
+    0.207,
+    0.455,
+    0.235
+   ],
+   "word_count": 2,
+   "text": "腎俞"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.123,
+    0.428,
+    0.248
+   ],
+   "word_count": 3,
+   "text": "三焦俞"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.207,
+    0.4,
+    0.235
+   ],
+   "word_count": 2,
+   "text": "百俞"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.207,
+    0.371,
+    0.235
+   ],
+   "word_count": 2,
+   "text": "脾俞"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.207,
+    0.343,
+    0.235
+   ],
+   "word_count": 2,
+   "text": "肝俞"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.207,
+    0.315,
+    0.235
+   ],
+   "word_count": 2,
+   "text": "天柱"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.207,
+    0.288,
+    0.235
+   ],
+   "word_count": 1,
+   "text": "崑崙"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.237,
+    0.107,
+    0.258,
+    0.254
+   ],
+   "word_count": 12,
+   "text": "※經絡診察部位與所屬臟腑"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.2,
+    0.109,
+    0.232,
+    0.15
+   ],
+   "word_count": 3,
+   "text": "經絡名"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.097,
+    0.204,
+    0.324
+   ],
+   "word_count": 16,
+   "text": "手太陰肺經 第一拇指(及尺澤穴)肺臟"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.097,
+    0.176,
+    0.324
+   ],
+   "word_count": 14,
+   "text": "手陽明大腸經 第二”(및合谷穴) 大腸"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.097,
+    0.148,
+    0.362
+   ],
+   "word_count": 13,
+   "text": "手少陰心經 第五”心臟(腦神經)"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.097,
+    0.12,
+    0.362
+   ],
+   "word_count": 15,
+   "text": "手厥陰心包經 第三”心臟(循環系)"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.097,
+    0.091,
+    0.222
+   ],
+   "word_count": 9,
+   "text": "手少陽三焦經 第四”"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.393,
+    0.872,
+    0.649
+   ],
+   "word_count": 14,
+   "text": "以上과 같이 主로 下肢 및 背部에 分布되어"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.817,
+    0.381,
+    0.844,
+    0.649
+   ],
+   "word_count": 15,
+   "text": "있는 經絡에서는 要穴에 直接 診者가 指壓을"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.381,
+    0.814,
+    0.649
+   ],
+   "word_count": 16,
+   "text": "加하여診察하고 上膊部와 手指에 流注하는經"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.381,
+    0.785,
+    0.649
+   ],
+   "word_count": 18,
+   "text": "絡은 該當手指를 診者가 直接適當한 壓力을"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.381,
+    0.757,
+    0.649
+   ],
+   "word_count": 12,
+   "text": "加하여 反掘시켜봄으로서 診察한다。其要領은"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.704,
+    0.381,
+    0.73,
+    0.649
+   ],
+   "word_count": 14,
+   "text": "經穴인境遇에 있어서는 正確히 位置를찾아 診"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.381,
+    0.702,
+    0.649
+   ],
+   "word_count": 15,
+   "text": "察者の 拇指나 또는 第二指끝으로 强壓을 加하"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.381,
+    0.675,
+    0.649
+   ],
+   "word_count": 12,
+   "text": "면서 上下또는 左右로 문지르는 氣分으로 略"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.381,
+    0.647,
+    0.649
+   ],
+   "word_count": 12,
+   "text": "리보면 反應이 있는 穴에서는 患者가 甚한 刺"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.381,
+    0.62,
+    0.649
+   ],
+   "word_count": 15,
+   "text": "痛을 呼訴한다。勿論 以上的 要穴들은 大概"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.381,
+    0.592,
+    0.649
+   ],
+   "word_count": 14,
+   "text": "知覺이 銳敏한 곳이라 多少의 痛症을 모두나타"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.381,
+    0.565,
+    0.649
+   ],
+   "word_count": 15,
+   "text": "내나 筆者의 經驗으로는 病的反應인 境遇에는"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.381,
+    0.537,
+    0.649
+   ],
+   "word_count": 12,
+   "text": "其痛症이 甚한 刺痛「바늘로 찌르는 듯한」을 나"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.381,
+    0.51,
+    0.649
+   ],
+   "word_count": 15,
+   "text": "타내며 經絡의 流注方向으로 痛症이 放射되는"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.459,
+    0.381,
+    0.484,
+    0.649
+   ],
+   "word_count": 10,
+   "text": "듯한 느낌을준다。患者에 따라서는 甚한 痛症"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.381,
+    0.455,
+    0.649
+   ],
+   "word_count": 13,
+   "text": "으로 術者の 손을 뿌리치러 할程度の 反應을"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.381,
+    0.427,
+    0.649
+   ],
+   "word_count": 12,
+   "text": "보인다。正常人에 있어서는 痛症이 多少있다"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.381,
+    0.398,
+    0.649
+   ],
+   "word_count": 9,
+   "text": "해도그것이鈍痛이여서別로苦痛을느끼지"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.381,
+    0.371,
+    0.649
+   ],
+   "word_count": 13,
+   "text": "않음이 常例이다。다음 手指를 利用한 經絡反"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.381,
+    0.343,
+    0.649
+   ],
+   "word_count": 17,
+   "text": "應의 要領은 診察者가 患者의 手指를 하나 하"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.381,
+    0.315,
+    0.649
+   ],
+   "word_count": 10,
+   "text": "나 뒤로 꺾어몸으로서 患者가 느끼는 痛症의"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.381,
+    0.288,
+    0.649
+   ],
+   "word_count": 12,
+   "text": "程度를 가지고 診察하는것이다。即 術者の 두"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.381,
+    0.259,
+    0.649
+   ],
+   "word_count": 8,
+   "text": "제손가락을 患者의 診察하고져 하는 손가락에"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.381,
+    0.231,
+    0.649
+   ],
+   "word_count": 7,
+   "text": "걸고 엄지손가락으로 患者의 손가락을 뒤로"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.381,
+    0.204,
+    0.649
+   ],
+   "word_count": 10,
+   "text": "適當한 壓力을 취가며 걷어 본다。이때의 痛"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.381,
+    0.176,
+    0.649
+   ],
+   "word_count": 16,
+   "text": "症도 亦是 病的인 境遇에는 甚한 刺痛을 느낀"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.124,
+    0.381,
+    0.148,
+    0.649
+   ],
+   "word_count": 9,
+   "text": "다。生손을 뒤로 짓쳐서 안 아풀 사람이 어디"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.381,
+    0.12,
+    0.649
+   ],
+   "word_count": 11,
+   "text": "있었느냐 하겠지만 痛症의 程度가 全然하므로다"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.381,
+    0.093,
+    0.649
+   ],
+   "word_count": 14,
+   "text": "같은 程度の 힘으로 壓力을 加해도 病的反應"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.849,
+    0.672,
+    0.875,
+    0.94
+   ],
+   "word_count": 11,
+   "text": "이있는 手指에서는 甚한 刺痛을 느끼며 같은"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.672,
+    0.846,
+    0.94
+   ],
+   "word_count": 11,
+   "text": "다섯손가락中에서도 其痛症의 程度가 풀림으"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.792,
+    0.672,
+    0.816,
+    0.94
+   ],
+   "word_count": 15,
+   "text": "로 要領만 體得된다면 實際活用面에서 絕對"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.672,
+    0.788,
+    0.94
+   ],
+   "word_count": 15,
+   "text": "正確하고 安全하며 또한 簡便한 診察法이 될"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.692,
+    0.703,
+    0.718,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "四、經絡 및 經穴上의 反應과 病因"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.664,
+    0.731,
+    0.688,
+    0.827
+   ],
+   "word_count": 5,
+   "text": "臟腑와의關係"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.626,
+    0.684,
+    0.65,
+    0.94
+   ],
+   "word_count": 16,
+   "text": "① 身體背部에 排列된 經穴보다도 四肢末端"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.672,
+    0.623,
+    0.94
+   ],
+   "word_count": 13,
+   "text": "에 있는 經穴에 病的反應이 더 빠르게 나타난"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.672,
+    0.596,
+    0.94
+   ],
+   "word_count": 12,
+   "text": "다。그러므로 急性的인疾患일수록 末端部的"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.672,
+    0.568,
+    0.94
+   ],
+   "word_count": 14,
+   "text": "經穴에 其反應이 急速의이면서도 强力하게 나"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.672,
+    0.539,
+    0.94
+   ],
+   "word_count": 12,
+   "text": "타난다。그리고 慢性的인疾患이나 先天的인"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.672,
+    0.512,
+    0.94
+   ],
+   "word_count": 13,
+   "text": "不足에서 오는것은 背部에있는 經穴에顯著히"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.672,
+    0.485,
+    0.94
+   ],
+   "word_count": 13,
+   "text": "나타난다。即 急作스런 單純 食滯인 境遇에는"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.672,
+    0.456,
+    0.94
+   ],
+   "word_count": 16,
+   "text": "胃經과 脾經의 末端穴인 三里穴、地機穴等에"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.672,
+    0.426,
+    0.94
+   ],
+   "word_count": 15,
+   "text": "反應이 甚히 示顕되나 오랜 胃腸病患者로서"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.672,
+    0.398,
+    0.94
+   ],
+   "word_count": 14,
+   "text": "單純히 脾胃經이 虛弱해서오는 것은 背部的"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.672,
+    0.371,
+    0.94
+   ],
+   "word_count": 11,
+   "text": "百俞、脾俞等에도 뚜렷한 反應이 나타난다。"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.684,
+    0.343,
+    0.94
+   ],
+   "word_count": 17,
+   "text": "② 이 反應도 亦是 另左女右의 原則에 依하"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.672,
+    0.315,
+    0.94
+   ],
+   "word_count": 16,
+   "text": "여 男子는 左側に 女子는 右側に 甚히 나타난"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.672,
+    0.288,
+    0.94
+   ],
+   "word_count": 14,
+   "text": "다。때로 氣虛亦甚한즉 右側に 血虛가 甚한"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.672,
+    0.259,
+    0.871
+   ],
+   "word_count": 8,
+   "text": "즉 左側에 나타나는 境界도 있다。"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.196,
+    0.704,
+    0.221,
+    0.795
+   ],
+   "word_count": 5,
+   "text": "五、臨床例"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.157,
+    0.685,
+    0.182,
+    0.94
+   ],
+   "word_count": 15,
+   "text": "① 二十八歲男子 飲酒後 食傷골에 오는 呢"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.672,
+    0.153,
+    0.94
+   ],
+   "word_count": 14,
+   "text": "逆「말곡질」患者、始病한지 十餘日되나 其間"
+  },
+  {
+   "id": 221,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.672,
+    0.124,
+    0.94
+   ],
+   "word_count": 13,
+   "text": "主로 洋方治療에 依存하였으나 말곡질이 依然"
+  },
+  {
+   "id": 222,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.672,
+    0.095,
+    0.94
+   ],
+   "word_count": 12,
+   "text": "히 멎지않는다함 診脈上으로도 脾胃經의 虛證"
+  },
+  {
+   "id": 223,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.432,
+    0.952,
+    0.518,
+    0.964
+   ],
+   "word_count": 3,
+   "text": "- 4 -"
+  },
+  {
+   "id": 224,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.095,
+    0.061,
+    0.162,
+    0.076
+   ],
+   "word_count": 1,
+   "text": "1-659"
+  },
+  {
+   "id": 225,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.09,
+    0.111,
+    0.24
+   ],
+   "word_count": 9,
+   "text": "며 治療法亦是 別無하다。"
+  },
+  {
+   "id": 226,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.091,
+    0.144,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "서 診察해야 其原因을 밝히지 못함이 常例이"
+  },
+  {
+   "id": 227,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.145,
+    0.091,
+    0.171,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "渴、經度不順等 其症狀이 多様하다。洋方에"
+  },
+  {
+   "id": 228,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.173,
+    0.091,
+    0.199,
+    0.358
+   ],
+   "word_count": 17,
+   "text": "重、疲勞感、食慾減退或은 少食而膨滿感、口"
+  },
+  {
+   "id": 229,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.201,
+    0.091,
+    0.226,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "經症狀斗 腰痛、眩暈、四肢痛痺、或은全身沈"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.091,
+    0.254,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "怔忡、上氣、不眠、多夢、易驚、胸悶 등의 神"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.091,
+    0.282,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "三次或은 其以上の手術을 받았으며 主症은"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.284,
+    0.091,
+    0.309,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "把手術後遺症이라고할가 大部分의 患者가 二"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.091,
+    0.336,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "括的으로 記述할가한다。 이런 患者는 所謂撥"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.091,
+    0.364,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "한 播把手術後에오는 病狀은 其例가많기에 一"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.103,
+    0.391,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "③ 近來婦人들간에 흔히있는 妊娠中絕을 위"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.397,
+    0.089,
+    0.419,
+    0.214
+   ],
+   "word_count": 5,
+   "text": "直時好轉되는것이다。"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.09,
+    0.446,
+    0.358
+   ],
+   "word_count": 19,
+   "text": "末梢的인現象에 不過な 消化不良의 自覚症은"
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.448,
+    0.09,
+    0.474,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "部分이며 結局은 病力 假源을 다스림으로서"
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.091,
+    0.502,
+    0.358
+   ],
+   "word_count": 11,
+   "text": "도 이런患者에게는 別로 큰 효과를 못봄이 大"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.089,
+    0.53,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "있는데 症治爲主로 消化不良만 다스리려고 해"
+  },
+  {
+   "id": 241,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.089,
+    0.557,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "를 진우었음 이런 患者는 大端히 많이 對할수"
+  },
+  {
+   "id": 242,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.089,
+    0.586,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "鍼治 및 指導를 하였든바 短時日에 좋은 効果"
+  },
+  {
+   "id": 243,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.09,
+    0.614,
+    0.358
+   ],
+   "word_count": 11,
+   "text": "不足으로 오는 虛症으로보고 그러한 方向으로"
+  },
+  {
+   "id": 244,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.09,
+    0.642,
+    0.358
+   ],
+   "word_count": 18,
+   "text": "고根源이 腎氣不足即內分泌系の 卷分分泌"
+  },
+  {
+   "id": 245,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.089,
+    0.67,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "應이 없음으로 이는 單純한 胃腸障礙가 아니"
+  },
+  {
+   "id": 246,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.672,
+    0.089,
+    0.698,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "俞等에 反應이 있을분 오히려 脾目經에는反"
+  },
+  {
+   "id": 247,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.089,
+    0.726,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "을 나타내고있으나 診察結果는湧泉穴、三焦"
+  },
+  {
+   "id": 248,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.089,
+    0.754,
+    0.358
+   ],
+   "word_count": 17,
+   "text": "感 少食 疲勞等 一見하여 慢性消化 不良の症"
+  },
+  {
+   "id": 249,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.1,
+    0.782,
+    0.358
+   ],
+   "word_count": 17,
+   "text": "②四十歲男子主訴는 消化不良 食後膨滿"
+  },
+  {
+   "id": 250,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.089,
+    0.809,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "十餘日間에 길친 頑強한 말곡질이 頻壓되었음"
+  },
+  {
+   "id": 251,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.089,
+    0.837,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "法에 依한 補誠脾法을 使用하였든바 其直時"
+  },
+  {
+   "id": 252,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.84,
+    0.089,
+    0.866,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "壓痛을 느낌으로 脾虛證으로 確診하고 五行鍼"
+  },
+  {
+   "id": 253,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.868,
+    0.089,
+    0.894,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "으로 나타나나 특히 三里穴과 地機穴에 甚한"
+  },
+  {
+   "id": 254,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.38,
+    0.113,
+    0.648
+   ],
+   "word_count": 20,
+   "text": "에病院當局의 默認下に 長安의 名醫(漢醫師)"
+  },
+  {
+   "id": 255,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.38,
+    0.143,
+    0.648
+   ],
+   "word_count": 13,
+   "text": "患者の 気力이 極度로 衰弱해져있었다 이지음"
+  },
+  {
+   "id": 256,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.145,
+    0.38,
+    0.171,
+    0.648
+   ],
+   "word_count": 11,
+   "text": "大教授이라 不治의 病임을 눈치했을 레니"
+  },
+  {
+   "id": 257,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.173,
+    0.38,
+    0.199,
+    0.648
+   ],
+   "word_count": 11,
+   "text": "本人에게 알리지는 않았다해도 患者自身이 醫"
+  },
+  {
+   "id": 258,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.201,
+    0.38,
+    0.226,
+    0.648
+   ],
+   "word_count": 8,
+   "text": "그러나 이미 患者는 지칠대로 지쳤고 더욱이"
+  },
+  {
+   "id": 259,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.38,
+    0.254,
+    0.648
+   ],
+   "word_count": 9,
+   "text": "나서야 비로서 肝癌이라는 診斷이 내려졌다。"
+  },
+  {
+   "id": 260,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.38,
+    0.282,
+    0.648
+   ],
+   "word_count": 12,
+   "text": "하여 肝穿刺도하고 드디어는 開腹手術을 하고"
+  },
+  {
+   "id": 261,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.284,
+    0.38,
+    0.309,
+    0.648
+   ],
+   "word_count": 15,
+   "text": "病院에 入院 診察했으나 病因이 確實치 않다"
+  },
+  {
+   "id": 262,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.38,
+    0.336,
+    0.648
+   ],
+   "word_count": 15,
+   "text": "몸지도 其後 三、四日단에 黃宮이 生거 大學"
+  },
+  {
+   "id": 263,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.38,
+    0.364,
+    0.648
+   ],
+   "word_count": 8,
+   "text": "를 顯치 않는듯 하기에 그냥돌아 갔으나 공교"
+  },
+  {
+   "id": 264,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.38,
+    0.392,
+    0.648
+   ],
+   "word_count": 14,
+   "text": "일본즉 本人이 꼭 異常히 生覺하며 治療받기"
+  },
+  {
+   "id": 265,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.394,
+    0.38,
+    0.419,
+    0.648
+   ],
+   "word_count": 11,
+   "text": "방향으로 治療를 해야 根本治療가 될것이라고"
+  },
+  {
+   "id": 266,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.38,
+    0.446,
+    0.648
+   ],
+   "word_count": 12,
+   "text": "과 照衰의 機能障害에서 오는 것이니 그러한"
+  },
+  {
+   "id": 267,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.448,
+    0.38,
+    0.474,
+    0.648
+   ],
+   "word_count": 17,
+   "text": "醫學的으로 考察할때 先生任의 肩背痛은 肝臟"
+  },
+  {
+   "id": 268,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.38,
+    0.502,
+    0.648
+   ],
+   "word_count": 15,
+   "text": "診察한측 丘墟穴에 甚한 壓痛을 呈함으로 漢"
+  },
+  {
+   "id": 269,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.38,
+    0.53,
+    0.648
+   ],
+   "word_count": 13,
+   "text": "神經痛樂으로 其時 其時 治癒를 받아왔다함"
+  },
+  {
+   "id": 270,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.38,
+    0.557,
+    0.648
+   ],
+   "word_count": 15,
+   "text": "으며 肩背痛이 甚할적마다 洋藥의 鎮痛劑類의"
+  },
+  {
+   "id": 271,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.38,
+    0.586,
+    0.648
+   ],
+   "word_count": 15,
+   "text": "實際가 肩背痛以外에는 別다른 異常없이 지냄"
+  },
+  {
+   "id": 272,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.38,
+    0.614,
+    0.648
+   ],
+   "word_count": 13,
+   "text": "에 對하여 絕對的인 自負心울 값고 있었으며"
+  },
+  {
+   "id": 273,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.38,
+    0.642,
+    0.648
+   ],
+   "word_count": 16,
+   "text": "本人은 某醫大 教授였음으로 自己自身の 健康"
+  },
+  {
+   "id": 274,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.38,
+    0.67,
+    0.648
+   ],
+   "word_count": 17,
+   "text": "④ 四十五歳の 健壯한 男子 主訴は 肩背痛"
+  },
+  {
+   "id": 275,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.672,
+    0.38,
+    0.698,
+    0.648
+   ],
+   "word_count": 8,
+   "text": "安神을 시킴으로서 卓効률 보았다。"
+  },
+  {
+   "id": 276,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.38,
+    0.726,
+    0.648
+   ],
+   "word_count": 14,
+   "text": "로하여 内分泌系の 機能を 도움는 熱편 補血"
+  },
+  {
+   "id": 277,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.38,
+    0.754,
+    0.648
+   ],
+   "word_count": 16,
+   "text": "로 治療面에서도 三焦의 機能과 補腎을 爲主"
+  },
+  {
+   "id": 278,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.38,
+    0.782,
+    0.648
+   ],
+   "word_count": 9,
+   "text": "貧血脈合 呈하고 있음을 알수 있었다。그럼으"
+  },
+  {
+   "id": 279,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.38,
+    0.81,
+    0.648
+   ],
+   "word_count": 15,
+   "text": "手少陰心經에 反應이 甚히 나타나고 全部가"
+  },
+  {
+   "id": 280,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.812,
+    0.38,
+    0.838,
+    0.648
+   ],
+   "word_count": 16,
+   "text": "穴 때로 神經衰弱의 傾向이 濃厚하면 第五指"
+  },
+  {
+   "id": 281,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.84,
+    0.38,
+    0.866,
+    0.648
+   ],
+   "word_count": 18,
+   "text": "은 第四指 即 手少陽 三焦經과 三焦經 및 湧泉"
+  },
+  {
+   "id": 282,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.87,
+    0.38,
+    0.896,
+    0.648
+   ],
+   "word_count": 12,
+   "text": "筆者가 이런 患者에게서 一律的으로 느낀것"
+  },
+  {
+   "id": 283,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.7,
+    0.176,
+    0.922
+   ],
+   "word_count": 14,
+   "text": "^筆者 || 盧聖漢方科醫院副院長 √"
+  },
+  {
+   "id": 284,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.67,
+    0.219,
+    0.693
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 285,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.67,
+    0.247,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "追試가 계서서 좋은 研究發表있으시길 바랍니다"
+  },
+  {
+   "id": 286,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.25,
+    0.67,
+    0.276,
+    0.937
+   ],
+   "word_count": 8,
+   "text": "하는바입니다。同學諸賢계서도 이면에 많은"
+  },
+  {
+   "id": 287,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.28,
+    0.67,
+    0.306,
+    0.937
+   ],
+   "word_count": 17,
+   "text": "方法이란點에서 本經絡 經穴의 診察法을 推獎"
+  },
+  {
+   "id": 288,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.67,
+    0.334,
+    0.937
+   ],
+   "word_count": 13,
+   "text": "음으로 보다더 實證的이고 簡便하며 合理的인"
+  },
+  {
+   "id": 289,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.67,
+    0.362,
+    0.937
+   ],
+   "word_count": 15,
+   "text": "脈診과 問診等에만 置重하고 있는 境遇가 많"
+  },
+  {
+   "id": 290,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.365,
+    0.67,
+    0.391,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "한다。 더욱이 漢方의 診察法에있어서는 恒常"
+  },
+  {
+   "id": 291,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.394,
+    0.67,
+    0.419,
+    0.937
+   ],
+   "word_count": 15,
+   "text": "臨床面に 活用價值가 大端히 높은것으로 確信"
+  },
+  {
+   "id": 292,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.67,
+    0.447,
+    0.937
+   ],
+   "word_count": 13,
+   "text": "多數的 實驗例로보아比較的 正確한것이여서"
+  },
+  {
+   "id": 293,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.45,
+    0.67,
+    0.476,
+    0.937
+   ],
+   "word_count": 16,
+   "text": "筆者로서는 經絡과 經穴을 利用한 診察法이"
+  },
+  {
+   "id": 294,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.48,
+    0.67,
+    0.506,
+    0.937
+   ],
+   "word_count": 13,
+   "text": "法の概要를略記하였다。結論的으로 말하면"
+  },
+  {
+   "id": 295,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.682,
+    0.536,
+    0.937
+   ],
+   "word_count": 14,
+   "text": "以上으로서 經絡과 經穴의 反應으로본 診察"
+  },
+  {
+   "id": 296,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.551,
+    0.699,
+    0.577,
+    0.79
+   ],
+   "word_count": 4,
+   "text": "六、結語"
+  },
+  {
+   "id": 297,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.669,
+    0.619,
+    0.806
+   ],
+   "word_count": 5,
+   "text": "이기에 添加하여 둔다。"
+  },
+  {
+   "id": 298,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.669,
+    0.647,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "이 正確하고 簡便한것이라는것을 立證한 資料"
+  },
+  {
+   "id": 299,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.649,
+    0.669,
+    0.675,
+    0.937
+   ],
+   "word_count": 8,
+   "text": "이있음을 알수 있었다는것은 그만큼 本診察法"
+  },
+  {
+   "id": 300,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.677,
+    0.669,
+    0.703,
+    0.937
+   ],
+   "word_count": 17,
+   "text": "丘墟穴에 壓痛反應으로 이미 胆囊機能에 異常"
+  },
+  {
+   "id": 301,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.705,
+    0.669,
+    0.731,
+    0.937
+   ],
+   "word_count": 10,
+   "text": "나서야 肝에 異常이 있음을 알았음에 反하야"
+  },
+  {
+   "id": 302,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.669,
+    0.759,
+    0.937
+   ],
+   "word_count": 15,
+   "text": "서는入院後一週餘에 걸쳐 閉腹手術을 하고"
+  },
+  {
+   "id": 303,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.761,
+    0.669,
+    0.787,
+    0.937
+   ],
+   "word_count": 17,
+   "text": "여주는 同時에 本經絡및 經穴診察法이 洋方에"
+  },
+  {
+   "id": 304,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.79,
+    0.669,
+    0.816,
+    0.937
+   ],
+   "word_count": 15,
+   "text": "律的인 治療方法이 얼마나 虛無한가를 例示하"
+  },
+  {
+   "id": 305,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.818,
+    0.669,
+    0.844,
+    0.937
+   ],
+   "word_count": 10,
+   "text": "効果는 못보았으나 흔히 神經痛이라고해서 一"
+  },
+  {
+   "id": 306,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.846,
+    0.669,
+    0.872,
+    0.937
+   ],
+   "word_count": 15,
+   "text": "二十餘日에 他界하고 말았다。本例는 治療의"
+  },
+  {
+   "id": 307,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.875,
+    0.669,
+    0.901,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "를 모두 불러들었으나 束手無策 結局은 入院"
+  },
+  {
+   "id": 308,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.457,
+    0.951,
+    0.541,
+    0.963
+   ],
+   "word_count": 3,
+   "text": "- 5 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-656\n\n# 診察方法對한小考\n\n## )學術(\n\n## 經絡과 經穴을 이용하여\n\n**金 相 孝**\n\n## 一、緒論\n\n漢醫學에 있어서의 診察法은望問聞切\n\n의所謂四診法이있어 이를綜合判定하여證을 確定하고있다。 이中切診에 있어서는 舉行가\n\n脈診과腹診에依存하고있다特히脈診은漢\n\n方만의獨特한術式으로서 수日에이르기까지\n\n診察의必要不可缺의方法으로되어있다。그\n\n러나脈診法에있어脈狀의正確한判斷에는長\n\n時日の修練과經驗이必要하며許多한漢醫書\n\n에실린脈狀의解說도너무나觀念的이고抽象\n\n의이여서理解하고體得하기에困難한點이많\n\n다。오직各自의臨床經驗을通한自己流의診\n\n脈觀을確立하는수밖에없겠다。診察의目的\n\n은疾病의原因을究明하는데있고 더욱이漢方\n\n에서는枝葉的이고症狀爲主인病名の決定보\n\n다도病的原因된臓腑의究明과虛實의判斷\n\n에置重함으로筆者는이日的을達成하기爲\n\n한方便으로서經絡과經穴을通한診察이어\n\n程度의確實性이있는가를追認한바있다原\n\n이를臨床面에서追究하여보기로하였다。實\n\n驗方法は 어디까지나實證的인方法에依存하\n\n였으며 모든患者의診察을오직經絡診察에\n\n만依存한것이 아니고望問聞功의四\n\n診에다 經絡診察을併行함으로서 確證을잡\n\n기에,努力하였고其證에따라鍼灸治療또는\n\n投藥을實施하여 其効果률測定하였음勿論\n\n證을 바르게 잡았다 하드라도 治療面に있어서\n\n의効果는鍼灸の方法 및用藥の方法等の差\n\n異가있겠음으로治療効果を가지고考證하기\n\n에는困難한點이있겠으나筆者의經驗으로\n\n는他診察方法과併行함으로서容易하게其疾\n\n病的原因된臓腑를探知하는데百%의價值\n\n있음을確認하였기에이에經絡診察의概要를\n\n略述하여보고져한다。\n\n## 二、經絡經穴の意義\n\n経絡이나 經穴을現代醫學에서는 이를認定\n\n치않고있으나 이를現代科學이 아직 이를證\n\n明할만한學問的인 길이가未及한때문이며 그\n\n링다고 이를 없는것으로 無親할수는 없는것이\n\n다。왜냐하면 아직은現代醫學이發展途上에\n\n있는것이며精密機械의發達等으로 아직짓發\n\n見되지못했던事實들이 繼續発見되고있는實\n\n悟임으로언젠가는經絡에關한것도白日下に\n\n其神秘의『메일』을 벗겨질날이울것으로믿는\n\n다。如何튼우리는現實的問題로서經絡은\n\n存在하는것으로假定하고있다。假定下に 이루어\n\n어진學問이 반드시非科學의인것이 아닌것은\n\n- 2 -\n\n**1-657**\n\n假定下에서 出發한 學問이 現代科學에도 너무\n\n나 말기때문이다。그림으로 經絡도 現代醫科\n\n學으로서 實體를 把握치 듯한다하드라도 假定\n\n으로서 이를 認定함에 何等 矛盾될것이 없을\n\n것이다。우리는 經絡을 病證이 連繫로서 또는\n\n治療點의 連繫로서 이를 現熱的으로 實證할수\n\n있기때문이다。\n\n## 1、 經絡의 作用\n\n지금까지 漢醫學古典에서 實證的으로 究明\n\n된 經絡의 作用은 中進即 胃에서 生成된 榮血과\n\n下焦即小腸 大腸에서 生成된 衛氣가 通過하는\n\n管으로서 自己分擔區域內의 組織、臟腑、器管\n\n等의 榮養新陳代謝 生長等 一切의 生活現象\n\n을 管爲하는것으로 되어있다。그림으로 單只\n\n榮衛의 通路뿐만 아니라 臟腑의 機能에 直接\n\n關與하는것이다。萬若 經絡의 機能이 弱化되\n\n거나 또는 異常亢進되면 其經의 分擔區域內에\n\n도 影響을 미침은 勿論이지만 其와 反對로 分擔\n\n區域內에 異變이었을데도 亦是 其經絡에 反應\n\n된다。이를 治療醫學面に 應用한것이 鍼灸治\n\n瘀面에서의 所謂 壓痛點療法이라 는것이다。그\n\n림으로 어떤 壓痛點을 찾아 其所屬 經絡의 臟\n\n腑의 機能狀態를 診斷해본다는것은 至極히 合\n\n理的 이고 當然한 術式이라 하겠다。\n\n## 2、 經絡의 流注\n\n우리가 經絡을 治療醫學面に서나 또는 診斷\n\n學的 인 面에서 活用하자면 于先 經絡의 流注\n\n關係을 徹底히 理解하여야 하겠나。특히 다음\n\n두 가지 事實을 念頭に 두고 經絡을 診斷上에\n\n活用하도록 하여야 하겠다。\n\n① 經絡은 皮膚面に만 있는 가는 「細線」로\n\n이 아니다。即 經絡은 皮下深部に 있는 때도\n\n있고 또는 淺表部に 分布定行하는 수도 있으\n\n며 其 經脈中을 榮이 循環하고 經脈外로는 衛\n\n가 循環하는 것으로 되어있다。그림으로 全身\n\n의 어느部分이든지 當然히 어떤 經絡의 所屬\n\n區域이 되어있어 經脈으로부터 派生된 絡으로\n\n로부터 榮衛의 氣에依하여 榮養되고 있다。그\n\n림으로 한 經絡에 所屬된 部分이란 相當한 一\n\n이와 깊이를 가지고 있다。이것이 治療醫學面\n\n에서나 또는 診斷學上 主要한 意義를 갖고 있\n\n다。\n\n② 經絡은 單純한 經穴의 連結線뿐만이 아\n\n나라는것이다。普通 흔히 있는 經穴圖等에는\n\n其 經絡에 所屬된 經穴만을 連結되게 圖示되어\n\n있음으로 이것이 經絡의 全部인樣 誤認되는수\n\n가 없지않다。即 例를들면 手太陰肺經의 境邊\n\n胸部의 中府、雲門에서 始作하여 拇指의 魚際\n\n少商에 이르러 끝혔으나 이것만이 肺經의 經\n\n脈이아니고 實은 胃의 中部 即 中脘穴의 部分\n\n에서부터 始作하여 아래로 내려와 大腸을 엄\n\n고 「絡」反轉上行하여 胃의 上部로가서 兩肺에\n\n이른다。다시 上行하여 氣管으로가고 斜下行\n\n하여 所屬穴인 中府 雲門以下の 要穴을 거처\n\n少商穴에 그치게된다。그렇듯 各經이 모두 內\n\n臟을 循環하고 있으며 때로는 他經의 經穴을\n\n通過도하고 때로는 臟腑가 二經 또는 三經\n\n或은 其以上の 經脈에依하여 榮養되고 있는것도\n\n있다。例를 들면 任脈中의 中脘穴은 任、胃、\n\n肺、小腸、心包、三焦、肝等 諸經이 지나는 穴\n\n이며 胃腑는 胃經과 脾經에 依하여 主로 榮養\n\n되고 있으나 肝經과 肺經도 經過한다。이러한\n\n事實은 實際臨床面에서 大端히 重要한것이다。\n\n그림으로 우리는 患者가 呼訴하는 어떤 痛症\n\n이나 또는 皮膚面に 나타난 痛症도 이를 一段\n\n經絡의 流注關係와 關聯지어 어느 經絡上에\n\n나타난 症候인가를 生覺해 볼 필요가 있다。\n\n다음은 本人이 直接 診察의 目的으로 活用해\n\n본 經絡 및 經穴의 診察術技를 摘記해보고저한\n\n다。\n\n## 三、 經絡 및 經穴 診察要\n\n앞서도 말한 바와 같이 內臟器의 異變은 반드시\n\n시 經絡이나 經穴上에 어떤 反應이 나타난수\n\n는 既定事實을 認定하고 있음으로 經絡이나\n\n經穴上에서 異常反應을 찾음으로서 其所屬臟\n\n腑의 正常度를 探知해 보기로하였다。即 經穴\n\n은 身體上에 病的症狀이 일어나면 어떤 經穴\n\n上에 壓痛、知覺失麻、知覺過敏、硬結、陷下\n\n等の 異狀이 生기며 이곳에 指壓을 加하면 甚\n\n한 刺痛을 느끼는가 또는 快感을 느끼는수가\n\n있다。이러한 事實은 이미 鍼灸治療面에서는\n\n흔히 實證하고 있는일이며 더욱이 近者에는\n\n電氣器械를 利用한 「經穴探知器」라는 器具가\n\n지 있어 治療點을 探知하는데 活用되고 있을\n\n程度이다。그러나 그 많은 經穴은 一一히 診察\n\n해 보기에는 大端히 煩難하여 實用性이 없다\n\n- 3\n\n1-658\n\n하겠다。\n\n이에筆者는 좀더簡便한 方法을 擇하기로 하였구。即 한經絡中에서 要穴하나 或은 둘만 을 擇해서 診察에 活用하기로하였다。筆者의\n\n經驗으로는 다음과 같은 要穴이 其經驗에 所\n\n屬된 臟腑의 機能狀態를 가장 正確히 또 銳敏\n\n하게 示頭해준다고 確信한다。\n\n## ※經穴診察部位與所屬臟腑\n\n診察要穴名\n\n足陽明胃經\n\n足太陰脾經\n\n足少陰胃經\n\n足少陽胆經\n\n足厥陰肝經\n\n足太陽膀胱經\n\n腎俞\n\n三焦俞\n\n百俞\n\n脾俞\n\n肝俞\n\n天柱\n\n崑崙\n\n## ※經絡診察部位與所屬臟腑\n\n經絡名\n\n手太陰肺經 第一拇指(及尺澤穴)肺臟\n\n手陽明大腸經 第二”(및合谷穴) 大腸\n\n手少陰心經 第五”心臟(腦神經)\n\n手厥陰心包經 第三”心臟(循環系)\n\n手少陽三焦經 第四”\n\n以上과 같이 主로 下肢 및 背部에 分布되어\n\n있는 經絡에서는 要穴에 直接 診者가 指壓을\n\n加하여診察하고 上膊部와 手指에 流注하는經\n\n絡은 該當手指를 診者가 直接適當한 壓力을\n\n加하여 反掘시켜봄으로서 診察한다。其要領은\n\n經穴인境遇에 있어서는 正確히 位置를찾아 診\n\n察者の 拇指나 또는 第二指끝으로 强壓을 加하\n\n면서 上下또는 左右로 문지르는 氣分으로 略\n\n리보면 反應이 있는 穴에서는 患者가 甚한 刺\n\n痛을 呼訴한다。勿論 以上的 要穴들은 大概\n\n知覺이 銳敏한 곳이라 多少의 痛症을 모두나타\n\n내나 筆者의 經驗으로는 病的反應인 境遇에는\n\n其痛症이 甚한 刺痛「바늘로 찌르는 듯한」을 나\n\n타내며 經絡의 流注方向으로 痛症이 放射되는\n\n듯한 느낌을준다。患者에 따라서는 甚한 痛症\n\n으로 術者の 손을 뿌리치러 할程度の 反應을\n\n보인다。正常人에 있어서는 痛症이 多少있다\n\n해도그것이鈍痛이여서別로苦痛을느끼지\n\n않음이 常例이다。다음 手指를 利用한 經絡反\n\n應의 要領은 診察者가 患者의 手指를 하나 하\n\n나 뒤로 꺾어몸으로서 患者가 느끼는 痛症의\n\n程度를 가지고 診察하는것이다。即 術者の 두\n\n제손가락을 患者의 診察하고져 하는 손가락에\n\n걸고 엄지손가락으로 患者의 손가락을 뒤로\n\n適當한 壓力을 취가며 걷어 본다。이때의 痛\n\n症도 亦是 病的인 境遇에는 甚한 刺痛을 느낀\n\n다。生손을 뒤로 짓쳐서 안 아풀 사람이 어디\n\n있었느냐 하겠지만 痛症의 程度가 全然하므로다\n\n같은 程度の 힘으로 壓力을 加해도 病的反應\n\n이있는 手指에서는 甚한 刺痛을 느끼며 같은\n\n다섯손가락中에서도 其痛症의 程度가 풀림으\n\n로 要領만 體得된다면 實際活用面에서 絕對\n\n正確하고 安全하며 또한 簡便한 診察法이 될\n\n## 四、經絡 및 經穴上의 反應과 病因\n\n## 臟腑와의關係\n\n① 身體背部에 排列된 經穴보다도 四肢末端\n\n에 있는 經穴에 病的反應이 더 빠르게 나타난\n\n다。그러므로 急性的인疾患일수록 末端部的\n\n經穴에 其反應이 急速의이면서도 强力하게 나\n\n타난다。그리고 慢性的인疾患이나 先天的인\n\n不足에서 오는것은 背部에있는 經穴에顯著히\n\n나타난다。即 急作스런 單純 食滯인 境遇에는\n\n胃經과 脾經의 末端穴인 三里穴、地機穴等에\n\n反應이 甚히 示顕되나 오랜 胃腸病患者로서\n\n單純히 脾胃經이 虛弱해서오는 것은 背部的\n\n百俞、脾俞等에도 뚜렷한 反應이 나타난다。\n\n② 이 反應도 亦是 另左女右의 原則에 依하\n\n여 男子는 左側に 女子는 右側に 甚히 나타난\n\n다。때로 氣虛亦甚한즉 右側に 血虛가 甚한\n\n즉 左側에 나타나는 境界도 있다。\n\n## 五、臨床例\n\n① 二十八歲男子 飲酒後 食傷골에 오는 呢\n\n逆「말곡질」患者、始病한지 十餘日되나 其間\n\n主로 洋方治療에 依存하였으나 말곡질이 依然\n\n히 멎지않는다함 診脈上으로도 脾胃經의 虛證\n\n- 4 -\n\n**1-659**\n\n며 治療法亦是 別無하다。\n\n서 診察해야 其原因을 밝히지 못함이 常例이\n\n渴、經度不順等 其症狀이 多様하다。洋方에\n\n重、疲勞感、食慾減退或은 少食而膨滿感、口\n\n經症狀斗 腰痛、眩暈、四肢痛痺、或은全身沈\n\n怔忡、上氣、不眠、多夢、易驚、胸悶 등의 神\n\n三次或은 其以上の手術을 받았으며 主症은\n\n把手術後遺症이라고할가 大部分의 患者가 二\n\n括的으로 記述할가한다。 이런 患者는 所謂撥\n\n한 播把手術後에오는 病狀은 其例가많기에 一\n\n③ 近來婦人들간에 흔히있는 妊娠中絕을 위\n\n直時好轉되는것이다。\n\n末梢的인現象에 不過な 消化不良의 自覚症은\n\n部分이며 結局은 病力 假源을 다스림으로서\n\n도 이런患者에게는 別로 큰 효과를 못봄이 大\n\n있는데 症治爲主로 消化不良만 다스리려고 해\n\n를 진우었음 이런 患者는 大端히 많이 對할수\n\n鍼治 및 指導를 하였든바 短時日에 좋은 効果\n\n不足으로 오는 虛症으로보고 그러한 方向으로\n\n고根源이 腎氣不足即內分泌系の 卷分分泌\n\n應이 없음으로 이는 單純한 胃腸障礙가 아니\n\n俞等에 反應이 있을분 오히려 脾目經에는反\n\n을 나타내고있으나 診察結果는湧泉穴、三焦\n\n感 少食 疲勞等 一見하여 慢性消化 不良の症\n\n②四十歲男子主訴는 消化不良 食後膨滿\n\n十餘日間에 길친 頑強한 말곡질이 頻壓되었음\n\n法에 依한 補誠脾法을 使用하였든바 其直時\n\n壓痛을 느낌으로 脾虛證으로 確診하고 五行鍼\n\n으로 나타나나 특히 三里穴과 地機穴에 甚한\n\n에病院當局의 默認下に 長安의 名醫(漢醫師)\n\n患者の 気力이 極度로 衰弱해져있었다 이지음\n\n大教授이라 不治의 病임을 눈치했을 레니\n\n本人에게 알리지는 않았다해도 患者自身이 醫\n\n그러나 이미 患者는 지칠대로 지쳤고 더욱이\n\n나서야 비로서 肝癌이라는 診斷이 내려졌다。\n\n하여 肝穿刺도하고 드디어는 開腹手術을 하고\n\n病院에 入院 診察했으나 病因이 確實치 않다\n\n몸지도 其後 三、四日단에 黃宮이 生거 大學\n\n를 顯치 않는듯 하기에 그냥돌아 갔으나 공교\n\n일본즉 本人이 꼭 異常히 生覺하며 治療받기\n\n방향으로 治療를 해야 根本治療가 될것이라고\n\n과 照衰의 機能障害에서 오는 것이니 그러한\n\n醫學的으로 考察할때 先生任의 肩背痛은 肝臟\n\n診察한측 丘墟穴에 甚한 壓痛을 呈함으로 漢\n\n神經痛樂으로 其時 其時 治癒를 받아왔다함\n\n으며 肩背痛이 甚할적마다 洋藥의 鎮痛劑類의\n\n實際가 肩背痛以外에는 別다른 異常없이 지냄\n\n에 對하여 絕對的인 自負心울 값고 있었으며\n\n本人은 某醫大 教授였음으로 自己自身の 健康\n\n④ 四十五歳の 健壯한 男子 主訴は 肩背痛\n\n安神을 시킴으로서 卓効률 보았다。\n\n로하여 内分泌系の 機能を 도움는 熱편 補血\n\n로 治療面에서도 三焦의 機能과 補腎을 爲主\n\n貧血脈合 呈하고 있음을 알수 있었다。그럼으\n\n手少陰心經에 反應이 甚히 나타나고 全部가\n\n穴 때로 神經衰弱의 傾向이 濃厚하면 第五指\n\n은 第四指 即 手少陽 三焦經과 三焦經 및 湧泉\n\n筆者가 이런 患者에게서 一律的으로 느낀것\n\n^筆者 || 盧聖漢方科醫院副院長 √\n\n다。\n\n追試가 계서서 좋은 研究發表있으시길 바랍니다\n\n하는바입니다。同學諸賢계서도 이면에 많은\n\n方法이란點에서 本經絡 經穴의 診察法을 推獎\n\n음으로 보다더 實證的이고 簡便하며 合理的인\n\n脈診과 問診等에만 置重하고 있는 境遇가 많\n\n한다。 더욱이 漢方의 診察法에있어서는 恒常\n\n臨床面に 活用價值가 大端히 높은것으로 確信\n\n多數的 實驗例로보아比較的 正確한것이여서\n\n筆者로서는 經絡과 經穴을 利用한 診察法이\n\n法の概要를略記하였다。結論的으로 말하면\n\n以上으로서 經絡과 經穴의 反應으로본 診察\n\n## 六、結語\n\n이기에 添加하여 둔다。\n\n이 正確하고 簡便한것이라는것을 立證한 資料\n\n이있음을 알수 있었다는것은 그만큼 本診察法\n\n丘墟穴에 壓痛反應으로 이미 胆囊機能에 異常\n\n나서야 肝에 異常이 있음을 알았음에 反하야\n\n서는入院後一週餘에 걸쳐 閉腹手術을 하고\n\n여주는 同時에 本經絡및 經穴診察法이 洋方에\n\n律的인 治療方法이 얼마나 虛無한가를 例示하\n\n効果는 못보았으나 흔히 神經痛이라고해서 一\n\n二十餘日에 他界하고 말았다。本例는 治療의\n\n를 모두 불러들었으나 束手無策 結局은 入院\n\n- 5 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-656\n診察方法對한小考\n)學術(\n經絡과 經穴을 이용하여\n利用하여\n相\n經絡과 經穴은 鍼灸治療部面에서 絕對的인\n一、緒論\n이며 이를現代科學으로 아직은 實證이\n있으나 不遠한 將來에 반드시 科學的인\n漢醫學에 있어서의 診察法은望問聞切\n이 이루어지리라고 確信하는바다 더욱이\n의所謂四診法이있어 이를綜合判定하여證을 確定하고있다。 이中切診에 있어서는 舉行가\n學을 專攻하는者로는 이를 否認하는이는\n것으로 믿으며 다만 이를 實際臨床面に\n脈診과腹診에依存하고있다特히脈診은漢\n하는데 있어 오직 鍼灸治療의 要穴로만\n方만의獨特한術式으로서 수日에이르기까지\n하는傾向이 많다。 経絡이나 經穴에對한\n診察의必要不可缺의方法으로되어있다。그\n한定義는且置하고라도五臓六腑の生理\n러나脈診法에있어脈狀의正確한判斷에는長\n上의 反應이 體表面에 나타나는곳이 經穴\n時日の修練과經驗이必要하며許多한漢醫書\n같은 臟腑에 所屬된 여러개의 經穴의 連\n에실린脈狀의解說도너무나觀念的이고抽象\n라는點과體表面에 나타난 經穴에 刺戟\n의이여서理解하고體得하기에困難한點이많\n음으로서 所屬된 內臟器나 또는 關聯된 內\n다。오직各自의臨床經驗을通한自己流의診\n에 反應을 미칠수 있다는 點은 우리가 鍼\n脈觀을確立하는수밖에없겠다。診察의目的\n療面에서 恒常實證하고 있는事實이니 이\n은疾病의原因을究明하는데있고 더욱이漢方\n否認할수는 없는것이다。그림으로 어린 臟\n에서는枝葉的이고症狀爲主인病名の決定보\n다도病的原因된臓腑의究明과虛實의判斷\n異常은 반드시 其臟腑에 所屬된 體表面\n에置重함으로筆者는이日的을達成하기爲\n經絡이나 또는 關聯된 經絡의 經穴上に어\n한方便으로서經絡과經穴을通한診察이어\n異變으로서 表現될것이라는 點에 留意하여\n臨床面에서 追究하여 보기로 하였다。實\n程度의確實性이있는가를追認한바있다原\n驗方法は 어디까지나實證的인方法에依存하\n였으며 모든患者의診察을오직經絡診察에\n만依存한것이 아니고望問聞功의四\n診에다 經絡診察을併行함으로서 確證을잡\n기에,努力하였고其證에따라鍼灸治療또는\n投藥을實施하여 其効果률測定하였음勿論\n證을 바르게 잡았다 하드라도 治療面に있어서\n의効果는鍼灸の方法 및用藥の方法等の差\n異가있겠음으로治療効果を가지고考證하기\n에는困難한點이있겠으나筆者의經驗으로\n는他診察方法과併行함으로서容易하게其疾\n病的原因된臓腑를探知하는데百%의價值\n있음을確認하였기에이에經絡診察의概要를\n略述하여보고져한다。\n二、經絡經穴の意義\n経絡이나 經穴을現代醫學에서는 이를認定\n치않고있으나 이를現代科學이 아직 이를證\n明할만한學問的인 길이가未及한때문이며 그\n링다고 이를 없는것으로 無親할수는 없는것이\n다。왜냐하면 아직은現代醫學이發展途上에\n있는것이며精密機械의發達等으로 아직짓發\n見되지못했던事實들이 繼續発見되고있는實\n悟임으로언젠가는經絡에關한것도白日下に\n其神秘의『메일』을 벗겨질날이울것으로믿는\n다。如何튼우리는現實的問題로서經絡은\n存在하는것으로假定하고있다。假定下に 이루어\n어진學問이 반드시非科學의인것이 아닌것은\n[FOOTER] - 2 -\n\n=== page 2 ===\n[HEADER] 1-657\n假定下에서 出發한 學問이 現代科學에도 너무\n나 말기때문이다。그림으로 經絡도 現代醫科\n學으로서 實體를 把握치 듯한다하드라도 假定\n으로서 이를 認定함에 何等 矛盾될것이 없을\n것이다。우리는 經絡을 病證이 連繫로서 또는\n治療點의 連繫로서 이를 現熱的으로 實證할수\n있기때문이다。\n1、 經絡의 作用\n지금까지 漢醫學古典에서 實證的으로 究明\n된 經絡의 作用은 中進即 胃에서 生成된 榮血과\n下焦即小腸 大腸에서 生成된 衛氣가 通過하는\n管으로서 自己分擔區域內의 組織、臟腑、器管\n等의 榮養新陳代謝 生長等 一切의 生活現象\n을 管爲하는것으로 되어있다。그림으로 單只\n榮衛의 通路뿐만 아니라 臟腑의 機能에 直接\n關與하는것이다。萬若 經絡의 機能이 弱化되\n거나 또는 異常亢進되면 其經의 分擔區域內에\n도 影響을 미침은 勿論이지만 其와 反對로 分擔\n區域內에 異變이었을데도 亦是 其經絡에 反應\n된다。이를 治療醫學面に 應用한것이 鍼灸治\n瘀面에서의 所謂 壓痛點療法이라 는것이다。그\n림으로 어떤 壓痛點을 찾아 其所屬 經絡의 臟\n腑의 機能狀態를 診斷해본다는것은 至極히 合\n理的 이고 當然한 術式이라 하겠다。\n2、 經絡의 流注\n우리가 經絡을 治療醫學面に서나 또는 診斷\n學的 인 面에서 活用하자면 于先 經絡의 流注\n關係을 徹底히 理解하여야 하겠나。특히 다음\n두 가지 事實을 念頭に 두고 經絡을 診斷上에\n活用하도록 하여야 하겠다。\n① 經絡은 皮膚面に만 있는 가는 「細線」로\n이 아니다。即 經絡은 皮下深部に 있는 때도\n있고 또는 淺表部に 分布定行하는 수도 있으\n며 其 經脈中을 榮이 循環하고 經脈外로는 衛\n가 循環하는 것으로 되어있다。그림으로 全身\n의 어느部分이든지 當然히 어떤 經絡의 所屬\n區域이 되어있어 經脈으로부터 派生된 絡으로\n로부터 榮衛의 氣에依하여 榮養되고 있다。그\n림으로 한 經絡에 所屬된 部分이란 相當한 一\n이와 깊이를 가지고 있다。이것이 治療醫學面\n에서나 또는 診斷學上 主要한 意義를 갖고 있\n다。\n② 經絡은 單純한 經穴의 連結線뿐만이 아\n나라는것이다。普通 흔히 있는 經穴圖等에는\n其 經絡에 所屬된 經穴만을 連結되게 圖示되어\n있음으로 이것이 經絡의 全部인樣 誤認되는수\n가 없지않다。即 例를들면 手太陰肺經의 境邊\n胸部의 中府、雲門에서 始作하여 拇指의 魚際\n少商에 이르러 끝혔으나 이것만이 肺經의 經\n脈이아니고 實은 胃의 中部 即 中脘穴의 部分\n에서부터 始作하여 아래로 내려와 大腸을 엄\n고 「絡」反轉上行하여 胃의 上部로가서 兩肺에\n이른다。다시 上行하여 氣管으로가고 斜下行\n하여 所屬穴인 中府 雲門以下の 要穴을 거처\n少商穴에 그치게된다。그렇듯 各經이 모두 內\n臟을 循環하고 있으며 때로는 他經의 經穴을\n通過도하고 때로는 臟腑가 二經 또는 三經\n或은 其以上の 經脈에依하여 榮養되고 있는것도\n있다。例를 들면 任脈中의 中脘穴은 任、胃、\n肺、小腸、心包、三焦、肝等 諸經이 지나는 穴\n이며 胃腑는 胃經과 脾經에 依하여 主로 榮養\n되고 있으나 肝經과 肺經도 經過한다。이러한\n事實은 實際臨床面에서 大端히 重要한것이다。\n그림으로 우리는 患者가 呼訴하는 어떤 痛症\n이나 또는 皮膚面に 나타난 痛症도 이를 一段\n經絡의 流注關係와 關聯지어 어느 經絡上에\n나타난 症候인가를 生覺해 볼 필요가 있다。\n다음은 本人이 直接 診察의 目的으로 活用해\n본 經絡 및 經穴의 診察術技를 摘記해보고저한\n다。\n三、 經絡 및 經穴 診察要\n앞서도 말한 바와 같이 內臟器의 異變은 반드시\n시 經絡이나 經穴上에 어떤 反應이 나타난수\n는 既定事實을 認定하고 있음으로 經絡이나\n經穴上에서 異常反應을 찾음으로서 其所屬臟\n腑의 正常度를 探知해 보기로하였다。即 經穴\n은 身體上에 病的症狀이 일어나면 어떤 經穴\n上에 壓痛、知覺失麻、知覺過敏、硬結、陷下\n等の 異狀이 生기며 이곳에 指壓을 加하면 甚\n한 刺痛을 느끼는가 또는 快感을 느끼는수가\n있다。이러한 事實은 이미 鍼灸治療面에서는\n흔히 實證하고 있는일이며 더욱이 近者에는\n電氣器械를 利用한 「經穴探知器」라는 器具가\n지 있어 治療點을 探知하는데 活用되고 있을\n程度이다。그러나 그 많은 經穴은 一一히 診察\n해 보기에는 大端히 煩難하여 實用性이 없다\n[FOOTER] - 3\n\n=== page 3 ===\n[HEADER] 1-658\n하겠다。\n이에筆者는 좀더簡便한 方法을 擇하기로 하였구。即 한經絡中에서 要穴하나 或은 둘만 을 擇해서 診察에 活用하기로하였다。筆者의\n經驗으로는 다음과 같은 要穴이 其經驗에 所\n屬된 臟腑의 機能狀態를 가장 正確히 또 銳敏\n하게 示頭해준다고 確信한다。\n※經穴診察部位與所屬臟腑\n診察要穴名\n足陽明胃經\n足太陰脾經\n足少陰胃經\n足少陽胆經\n足厥陰肝經\n足太陽膀胱經\n腎俞\n三焦俞\n百俞\n脾俞\n肝俞\n天柱\n崑崙\n※經絡診察部位與所屬臟腑\n經絡名\n手太陰肺經 第一拇指(及尺澤穴)肺臟\n手陽明大腸經 第二”(및合谷穴) 大腸\n手少陰心經 第五”心臟(腦神經)\n手厥陰心包經 第三”心臟(循環系)\n手少陽三焦經 第四”\n以上과 같이 主로 下肢 및 背部에 分布되어\n있는 經絡에서는 要穴에 直接 診者가 指壓을\n加하여診察하고 上膊部와 手指에 流注하는經\n絡은 該當手指를 診者가 直接適當한 壓力을\n加하여 反掘시켜봄으로서 診察한다。其要領은\n經穴인境遇에 있어서는 正確히 位置를찾아 診\n察者の 拇指나 또는 第二指끝으로 强壓을 加하\n면서 上下또는 左右로 문지르는 氣分으로 略\n리보면 反應이 있는 穴에서는 患者가 甚한 刺\n痛을 呼訴한다。勿論 以上的 要穴들은 大概\n知覺이 銳敏한 곳이라 多少의 痛症을 모두나타\n내나 筆者의 經驗으로는 病的反應인 境遇에는\n其痛症이 甚한 刺痛「바늘로 찌르는 듯한」을 나\n타내며 經絡의 流注方向으로 痛症이 放射되는\n듯한 느낌을준다。患者에 따라서는 甚한 痛症\n으로 術者の 손을 뿌리치러 할程度の 反應을\n보인다。正常人에 있어서는 痛症이 多少있다\n해도그것이鈍痛이여서別로苦痛을느끼지\n않음이 常例이다。다음 手指를 利用한 經絡反\n應의 要領은 診察者가 患者의 手指를 하나 하\n나 뒤로 꺾어몸으로서 患者가 느끼는 痛症의\n程度를 가지고 診察하는것이다。即 術者の 두\n제손가락을 患者의 診察하고져 하는 손가락에\n걸고 엄지손가락으로 患者의 손가락을 뒤로\n適當한 壓力을 취가며 걷어 본다。이때의 痛\n症도 亦是 病的인 境遇에는 甚한 刺痛을 느낀\n다。生손을 뒤로 짓쳐서 안 아풀 사람이 어디\n있었느냐 하겠지만 痛症의 程度가 全然하므로다\n같은 程度の 힘으로 壓力을 加해도 病的反應\n이있는 手指에서는 甚한 刺痛을 느끼며 같은\n다섯손가락中에서도 其痛症의 程度가 풀림으\n로 要領만 體得된다면 實際活用面에서 絕對\n正確하고 安全하며 또한 簡便한 診察法이 될\n四、經絡 및 經穴上의 反應과 病因\n臟腑와의關係\n① 身體背部에 排列된 經穴보다도 四肢末端\n에 있는 經穴에 病的反應이 더 빠르게 나타난\n다。그러므로 急性的인疾患일수록 末端部的\n經穴에 其反應이 急速의이면서도 强力하게 나\n타난다。그리고 慢性的인疾患이나 先天的인\n不足에서 오는것은 背部에있는 經穴에顯著히\n나타난다。即 急作스런 單純 食滯인 境遇에는\n胃經과 脾經의 末端穴인 三里穴、地機穴等에\n反應이 甚히 示顕되나 오랜 胃腸病患者로서\n單純히 脾胃經이 虛弱해서오는 것은 背部的\n百俞、脾俞等에도 뚜렷한 反應이 나타난다。\n② 이 反應도 亦是 另左女右의 原則에 依하\n여 男子는 左側に 女子는 右側に 甚히 나타난\n다。때로 氣虛亦甚한즉 右側に 血虛가 甚한\n즉 左側에 나타나는 境界도 있다。\n五、臨床例\n① 二十八歲男子 飲酒後 食傷골에 오는 呢\n逆「말곡질」患者、始病한지 十餘日되나 其間\n主로 洋方治療에 依存하였으나 말곡질이 依然\n히 멎지않는다함 診脈上으로도 脾胃經의 虛證\n[FOOTER] - 4 -\n\n=== page 4 ===\n[HEADER] 1-659\n으로 나타나나 특히 三里穴과 地機穴에 甚한\n壓痛을 느낌으로 脾虛證으로 確診하고 五行鍼\n法에 依한 補誠脾法을 使用하였든바 其直時\n十餘日間에 길친 頑強한 말곡질이 頻壓되었음\n②四十歲男子主訴는 消化不良 食後膨滿\n感 少食 疲勞等 一見하여 慢性消化 不良の症\n을 나타내고있으나 診察結果는湧泉穴、三焦\n俞等에 反應이 있을분 오히려 脾目經에는反\n應이 없음으로 이는 單純한 胃腸障礙가 아니\n고根源이 腎氣不足即內分泌系の 卷分分泌\n不足으로 오는 虛症으로보고 그러한 方向으로\n鍼治 및 指導를 하였든바 短時日에 좋은 効果\n를 진우었음 이런 患者는 大端히 많이 對할수\n있는데 症治爲主로 消化不良만 다스리려고 해\n도 이런患者에게는 別로 큰 효과를 못봄이 大\n部分이며 結局은 病力 假源을 다스림으로서\n末梢的인現象에 不過な 消化不良의 自覚症은\n直時好轉되는것이다。\n③ 近來婦人들간에 흔히있는 妊娠中絕을 위\n한 播把手術後에오는 病狀은 其例가많기에 一\n括的으로 記述할가한다。 이런 患者는 所謂撥\n把手術後遺症이라고할가 大部分의 患者가 二\n三次或은 其以上の手術을 받았으며 主症은\n怔忡、上氣、不眠、多夢、易驚、胸悶 등의 神\n經症狀斗 腰痛、眩暈、四肢痛痺、或은全身沈\n重、疲勞感、食慾減退或은 少食而膨滿感、口\n渴、經度不順等 其症狀이 多様하다。洋方에\n서 診察해야 其原因을 밝히지 못함이 常例이\n며 治療法亦是 別無하다。\n筆者가 이런 患者에게서 一律的으로 느낀것\n은 第四指 即 手少陽 三焦經과 三焦經 및 湧泉\n穴 때로 神經衰弱의 傾向이 濃厚하면 第五指\n手少陰心經에 反應이 甚히 나타나고 全部가\n貧血脈合 呈하고 있음을 알수 있었다。그럼으\n로 治療面에서도 三焦의 機能과 補腎을 爲主\n로하여 内分泌系の 機能を 도움는 熱편 補血\n安神을 시킴으로서 卓効률 보았다。\n④ 四十五歳の 健壯한 男子 主訴は 肩背痛\n本人은 某醫大 教授였음으로 自己自身の 健康\n에 對하여 絕對的인 自負心울 값고 있었으며\n實際가 肩背痛以外에는 別다른 異常없이 지냄\n으며 肩背痛이 甚할적마다 洋藥의 鎮痛劑類의\n神經痛樂으로 其時 其時 治癒를 받아왔다함\n診察한측 丘墟穴에 甚한 壓痛을 呈함으로 漢\n醫學的으로 考察할때 先生任의 肩背痛은 肝臟\n과 照衰의 機能障害에서 오는 것이니 그러한\n방향으로 治療를 해야 根本治療가 될것이라고\n일본즉 本人이 꼭 異常히 生覺하며 治療받기\n를 顯치 않는듯 하기에 그냥돌아 갔으나 공교\n몸지도 其後 三、四日단에 黃宮이 生거 大學\n病院에 入院 診察했으나 病因이 確實치 않다\n하여 肝穿刺도하고 드디어는 開腹手術을 하고\n나서야 비로서 肝癌이라는 診斷이 내려졌다。\n그러나 이미 患者는 지칠대로 지쳤고 더욱이\n本人에게 알리지는 않았다해도 患者自身이 醫\n大教授이라 不治의 病임을 눈치했을 레니\n患者の 気力이 極度로 衰弱해져있었다 이지음\n에病院當局의 默認下に 長安의 名醫(漢醫師)\n를 모두 불러들었으나 束手無策 結局은 入院\n二十餘日에 他界하고 말았다。本例는 治療의\n効果는 못보았으나 흔히 神經痛이라고해서 一\n律的인 治療方法이 얼마나 虛無한가를 例示하\n여주는 同時에 本經絡및 經穴診察法이 洋方에\n서는入院後一週餘에 걸쳐 閉腹手術을 하고\n나서야 肝에 異常이 있음을 알았음에 反하야\n丘墟穴에 壓痛反應으로 이미 胆囊機能에 異常\n이있음을 알수 있었다는것은 그만큼 本診察法\n이 正確하고 簡便한것이라는것을 立證한 資料\n이기에 添加하여 둔다。\n六、結語\n以上으로서 經絡과 經穴의 反應으로본 診察\n法の概要를略記하였다。結論的으로 말하면\n筆者로서는 經絡과 經穴을 利用한 診察法이\n多數的 實驗例로보아比較的 正確한것이여서\n臨床面に 活用價值가 大端히 높은것으로 確信\n한다。 더욱이 漢方의 診察法에있어서는 恒常\n脈診과 問診等에만 置重하고 있는 境遇가 많\n음으로 보다더 實證的이고 簡便하며 合理的인\n方法이란點에서 本經絡 經穴의 診察法을 推獎\n하는바입니다。同學諸賢계서도 이면에 많은\n追試가 계서서 좋은 研究發表있으시길 바랍니다\n다。\n^筆者 || 盧聖漢方科醫院副院長 √\n[FOOTER] - 5 -",
+  "restored_original": "診察方法에 對한 小考\n(學術)\n經絡과 經穴을 이용하여\n相\n經絡과 經穴은 鍼灸治療部面에서 絕對的인\n一、緒論\n이며 이를 現代科學으로 아직은 實證이\n있으나 不遠한 將來에 반드시 科學的인\n漢醫學에 있어서의 診察法은 望問聞切\n이 이루어지리라고 確信하는 바다 더욱이\n의 所謂四診法이 있어 이를 綜合判定하여 證을 確定하고 있다。 이 中 切診에 있어서는 脈診가\n學을 專攻하는 者로는 이를 否認하는 이는\n것으로 믿으며 다만 이를 實際臨床面에\n脈診과 腹診에 依存하고 있다 特히 脈診은 漢\n하는데 있어 오직 鍼灸治療의 要穴로만\n方만의 獨特한 術式으로서 數日에 이르기 까지\n하는 傾向이 많다。 經絡이나 經穴에 對한\n診察의 必要不可缺의 方法으로 되어 있다。 그\n한 定義는 且置하고라도 五臟六腑의 生理\n러나 脈診法에 있어 脈狀의 정확한 判斷에는 長\n上의 反應이 體表面에 나타나는 곳이 經穴\n時日의 修練과 經驗이 必要하며 許多한 漢醫書\n같은 臟腑에 所屬된 여러 개의 經穴의 連\n에 실린 脈狀의 解說도 너무나 觀念的이고 抽象\n라는 點과 體表面에 나타난 經穴에 刺戟\n의 이여서 理解하고 體得하기에 困難한 點이 많다\n음으로서 所屬된 內臟器나 또는 關聯된 內\n다。 오직 各自의 臨床經驗을 通한 自己流의 診\n에 反應을 미칠 수 있다는 點은 우리가 鍼\n脈觀을 確立하는 수밖에 없겠다。 診察의 目的\n療面에서 恒常 實證하고 있는 事實이니 이\n은 疾病의 原因을 究明하는 데 있고 더욱이 漢方\n否認할 수는 없는 것이다。 그림으로 어린 臟\n에서는 枝葉的이고 症狀爲主인 病名의 決定보다도\n異常은 반드시 其 臟腑에 所屬된 體表面\n보다도 病的 原因된 臟腑의 究明과 虛實의 判斷\n經絡이나 또는 關聯된 經絡의 經穴上에 어\n에 置重함으로 筆者는 이 目的을 達成하기 爲한\n異變으로서 表現될 것이라는 點에 留意하여\n方便으로서 經絡과 經穴을 通한 診察이 어\n臨床面에서 追究하여 보기로 하였다。 實\n程度의 確實性이 있는가를 追認한 바 있다。 原\n驗方法은 어디까지나 實證的인 方法에 依存하\n였으며 모든 患者의 診察을 오직 經絡診察에\n만 依存한 것이 아니고 望問聞切의 四\n診에다 經絡診察을 併行함으로써 確證을 잡\n기에 努力하였고 其 證에 따라 鍼灸治療 또는\n投藥을 實施하여 其 效果를 測定하였음은 勿論\n證을 바르게 잡았다 하드라도 治療面에 있어서\n의 效果는 鍼灸의 方法 및 用藥의 方法 等의 差\n異가 있겠음으로 治療效果를 가지고 考證하기에는\n困難한 點이 있겠으나 筆者의 經驗으로는\n他 診察方法과 併行함으로써 容易하게 其 疾病\n的 原因된 臟腑를 探知하는 데 百%의 價値\n있음을 確認하였기에 이에 經絡診察의 概要를\n略述하여 보고져 한다。\n二、經絡經穴의 意義\n經絡이나 經穴을 現代醫學에서는 이를 認定\n치 않고 있으나 이를 現代科學이 아직 이를 證\n明할만한 學問的인 길이가 未及한 때문이며 그\n라고 이를 없는 것으로 無親할 수는 없는 것이다\n다。 왜냐하면 아직은 現代醫學이 發展途上에\n있는 것이며 精密機械의 發達 等으로 아직 짓 發\n見되지 못했던 事實들이 繼續 發見되고 있는 實\n悟임으로 언젠가는 經絡에 關한 것도 白日下\n에 그 神秘의 『메일』을 벗겨질 날이 올 것으로\n믿는다。 如何튼 우리는 現實的 問題로서 經絡은\n存在하는 것으로 假定하고 있다。 假定下에 이루어\n진 學問이 반드시 非科學의인 것이 아닌 것은\n\n假定下에서 出發한 學問이 現代科學에도 너무\n나 말기때문이다。그림으로 經絡도 現代醫科\n學으로서 實體를 把握치 듯한다하드라도 假定\n으로서 이를 認定함에 何等 矛盾될것이 없을\n것이다。우리는 經絡을 病證이 連繫로서 또는\n治療點의 連繫로서 이를 現熱的으로 實證할수\n있기때문이다。\n1、 經絡의 作用\n지금까지 漢醫學古典에서 實證的으로 究明\n된 經絡의 作用은 中進即 胃에서 生成된 榮血과\n下焦即小腸 大腸에서 生成된 衛氣가 通過하는\n管으로서 自己分擔區域內의 組織、臟腑、器管\n等의 榮養新陳代謝 生長等 一切의 生活現象\n을 管爲하는것으로 되어있다。그림으로 單只\n榮衛의 通路뿐만 아니라 臟腑의 機能에 直接\n關與하는것이다。萬若 經絡의 機能이 弱化되\n거나 또는 異常亢進되면 其經의 分擔區域內에\n도 影響을 미침은 勿論이지만 其와 反對로 分擔\n區域內에 異變이었을데도 亦是 其經絡에 反應\n된다。이를 治療醫學면에 應用한것이 鍼灸治\n瘀面에서의 所謂 壓痛點療法이라 는것이다。그\n림으로 어떤 壓痛點을 찾아 其所屬 經絡의 臟\n腑의 機能狀態를 診斷해본다는것은 至極히 合\n理的 이고 當然한 術式이라 하겠다。\n2、 經絡의 流注\n우리가 經絡을 治療醫學면에 서나 또는 診斷\n學的 인 面에서 活用하자면 于先 經絡의 流注\n關係을 徹底히 理解하여야 하겠나。특히 다음\n두 가지 事實을 念頭에 두고 經絡을 診斷上에\n活用하도록 하여야 하겠다。\n① 經絡은 皮膚면에 만 있는 가는 「細線」로\n이 아니다。即 經絡은 皮下深부에 있는 때도\n있고 또는 淺表부에 分布定行하는 수도 있으\n며 其 經脈中을 榮이 循環하고 經脈外로는 衛\n가 循環하는 것으로 되어있다。그림으로 全身\n의 어느部分이든지 當然히 어떤 經絡의 所屬\n區域이 되어있어 經脈으로부터 派生된 絡으로\n로부터 榮衛의 氣에依하여 榮養되고 있다。그\n림으로 한 經絡에 所屬된 部分이란 相當한 一\n이와 깊이를 가지고 있다。이것이 治療醫學면에\n서나 또는 診斷學上 主要한 意義를 갖고 있\n다。\n② 經絡은 單純한 經穴의 連結線뿐만이 아\n나라는것이다。普通 흔히 있는 經穴圖等에는\n其 經絡에 所屬된 經穴만을 連結되게 圖示되어\n있음으로 이것이 經絡의 全部인樣 誤認되는수\n가 없지않다。即 例를들면 手太陰肺經의 境邊\n胸部의 中府、雲門에서 始作하여 拇指의 魚際\n少商에 이르러 끝혔으나 이것만이 肺經의 經\n脈이아니고 實은 胃의 中部 即 中脘穴의 部分\n에서부터 始作하여 아래로 내려와 大腸을 엄\n고 「絡」反轉上行하여 胃의 上部로가서 兩肺에\n이른다。다시 上行하여 氣管으로가고 斜下行\n하여 所屬穴인 中府 雲門以下의 要穴을 거처\n少商穴에 그치게된다。그렇듯 各經이 모두 內\n臟을 循環하고 있으며 때로는 他經의 經穴을\n通過도하고 때로는 臟腑가 二經 또는 三經\n或은 其以上의 經脈에依하여 榮養되고 있는것도\n있다。例를 들면 任脈中의 中脘穴은 任、胃、\n肺、小腸、心包、三焦、肝等 諸經이 지나는 穴\n이며 胃腑는 胃經과 脾經에 依하여 主로 榮養\n되고 있으나 肝經과 肺經도 經過한다。이러한\n事實은 實際臨床面에서 大端히 重要한것이다。\n그림으로 우리는 患者가 呼訴하는 어떤 痛症\n이나 또는 皮膚면에 나타난 痛症도 이를 一段\n經絡의 流注關係와 關聯지어 어느 經絡上에\n나타난 症候인가를 生覺해 볼 필요가 있다。\n다음은 本人이 直接 診察의 目的으로 活用해\n본 經絡 및 經穴의 診察術技를 摘記해보고저한\n다。\n三、 經絡 및 經穴 診察要\n앞서도 말한 바와 같이 內臟器의 異變은 반드시\n시 經絡이나 經穴上에 어떤 反應이 나타난수\n는 既定事實을 認定하고 있음으로 經絡이나\n經穴上에서 異常反應을 찾음으로서 其所屬臟\n腑의 正常度를 探知해 보기로하였다。即 經穴\n은 身體上에 病的症狀이 일어나면 어떤 經穴\n上에 壓痛、知覺失麻、知覺過敏、硬結、陷下\n等의 異狀이 生기며 이곳에 指壓을 加하면 甚\n한 刺痛을 느끼는가 또는 快感을 느끼는수가\n있다。이러한 事實은 이미 鍼灸治療面에서는\n흔히 實證하고 있는일이며 더욱이 近者에는\n電氣器械를 利用한 「經穴探知器」라는 器具가\n지 있어 治療點을 探知하는데 活用되고 있을\n程度이다。그러나 그 많은 經穴은 一一히 診察\n해 보기에는 大端히 煩難하여 實用性이 없다\n\n하겠다。\n이에筆者는 좀더簡便한 方法을 擇하기로 하였구。即 한經絡中에서 要穴하나 或은 둘만 을 擇해서 診察에 活用하기로하였다。筆者의\n經驗으로는 다음과 같은 要穴이 其經驗에 所\n屬된 臟腑의 機能狀態를 가장 正確히 또 銳敏\n하게 示頭해준다고 確信한다。\n※經穴診察部位與所屬臟腑\n診察要穴名\n足陽明胃經\n足太陰脾經\n足少陰胃經\n足少陽胆經\n足厥陰肝經\n足太陽膀胱經\n腎俞\n三焦俞\n百俞\n脾俞\n肝俞\n天柱\n崑崙\n※經絡診察部位與所屬臟腑\n經絡名\n手太陰肺經 第一拇指(及尺澤穴)肺臟\n手陽明大腸經 第二”(及合谷穴) 大腸\n手少陰心經 第五”心臟(腦神經)\n手厥陰心包經 第三”心臟(循環系)\n手少陽三焦經 第四”\n以上과 같이 主로 下肢 및 背部에 分布되어\n있는 經絡에서는 要穴에 直接 診者가 指壓을\n加하여診察하고 上膊部와 手指에 流注하는經\n絡은 該當手指를 診者가 直接適當한 壓力을\n加하여 反掘시켜봄으로서 診察한다。其要領은\n經穴인境遇에 있어서는 正確히 位置를찾아 診\n察者的 拇指나 또는 第二指끝으로 強壓을 加하\n면서 上下또는 左右로 문지르는 氣分으로 略\n리보면 反應이 있는 穴에서는 患者가 甚한 刺\n痛을 呼訴한다。勿論 以上的 要穴들은 大概\n知覺이 銳敏한 곳이라 多少의 痛症을 모두나타\n내나 筆者의 經驗으로는 病的反應인 境遇에는\n其痛症이 甚한 刺痛「바늘로 찌르는 듯한」을 나\n타내며 經絡의 流注方向으로 痛症이 放射되는\n듯한 느낌을준다。患者에 따라서는 甚한 痛症\n으로 術者的 손을 뿌리치러 할程度의 反應을\n보인다。正常人에 있어서는 痛症이 多少있다\n해도그것이鈍痛이여서別로苦痛을느끼지\n않음이 常例이다。다음 手指를 利用한 經絡反\n應의 要領은 診察者가 患者의 手指를 하나 하\n나 뒤로 꺾어몸으로서 患者가 느끼는 痛症의\n程度를 가지고 診察하는것이다。即 術者的 두\n제손가락을 患者의 診察하고져 하는 손가락에\n걸고 엄지손가락으로 患者의 손가락을 뒤로\n適當한 壓力을 취가며 걷어 본다。이때의 痛\n症도 亦是 病的인 境遇에는 甚한 刺痛을 느낀\n다。生손을 뒤로 짓쳐서 안 아풀 사람이 어디\n있었느냐 하겠지만 痛症의 程度가 全然하므로다\n같은 程度의 힘으로 壓力을 加해도 病的反應\n이있는 手指에서는 甚한 刺痛을 느끼며 같은\n다섯손가락中에서도 其痛症의 程度가 풀림으\n로 要領만 體得된다면 實際活用面에서 絕對\n正確하고 安全하며 또한 簡便한 診察法이 될\n四、經絡 및 經穴上의 反應과 病因\n臟腑와의關係\n① 身體背部에 排列된 經穴보다도 四肢末端\n에 있는 經穴에 病的反應이 더 빠르게 나타난\n다。그러므로 急性的인疾患일수록 末端部的\n經穴에 其反應이 急速의이면서도 強力하게 나\n타난다。그리고 慢性的인疾患이나 先天的인\n不足에서 오는것은 背部에있는 經穴에顯著히\n나타난다。即 急作스런 單純 食滯인 境遇에는\n胃經과 脾經의 末端穴인 三里穴、地機穴等에\n反應이 甚히 示顕되나 오랜 胃腸病患者로서\n單純히 脾胃經이 虛弱해서오는 것은 背部的\n百俞、脾俞等에도 뚜렷한 反應이 나타난다。\n② 이 反應도 亦是 另左女右의 原則에 依하\n여 男子는 左側に 女子는 右側に 甚히 나타난\n다。때로 氣虛亦甚한즉 右側に 血虛가 甚한\n즉 左側에 나타나는 境界도 있다。\n五、臨床例\n① 二十八歲男子 飲酒後 食傷골에 오는 呢\n逆「말곡질」患者、始病한지 十餘日되나 其間\n主로 洋方治療에 依存하였으나 말곡질이 依然\n히 멎지않는다함 診脈上으로도 脾胃經의 虛證\n\n으로 나타나나 특히 三里穴과 地機穴에 甚한\n壓痛을 느낌으로 脾虛證으로 確診하고 五行鍼\n法에 依한 補誠脾法을 使用하였든바 其直時\n十餘日間에 길친 頑強한 말곡질이 頻壓되었음\n②四十歲男子主訴는 消化不良 食後膨滿\n感 少食 疲勞等 一見하여 慢性消化 不良の症\n을 나타내고있으나 診察結果는湧泉穴、三焦\n俞等에 反應이 있을분 오히려 脾目經에는反\n應이 없음으로 이는 單純한 胃腸障礙가 아니\n고根源이 腎氣不足即內分泌系の 卷分分泌\n不足으로 오는 虛症으로보고 그러한 方向으로\n鍼治 및 指導를 하였든바 短時日에 좋은 効果\n를 진우었음 이런 患者는 大端히 많이 對할수\n있는데 症治爲主로 消化不良만 다스리려고 해\n도 이런患者에게는 別로 큰 효과를 못봄이 大\n部分이며 結局은 病力 假源을 다스림으로서\n末梢的인現象에 不過な 消化不良의 自覚症은\n直時好轉되는것이다。\n③ 近來婦人들간에 흔히있는 妊娠中絕을 위\n한 播把手術後에오는 病狀은 其例가많기에 一\n括的으로 記述할가한다。 이런 患者는 所謂撥\n把手術後遺症이라고할가 大部分의 患者가 二\n三次或은 其以上の手術을 받았으며 主症은\n怔忡、上氣、不眠、多夢、易驚、胸悶 등의 神\n經症狀斗 腰痛、眩暈、四肢痛痺、或은全身沈\n重、疲勞感、食慾減退或은 少食而膨滿感、口\n渴、經度不順等 其症狀이 多様하다。洋方에\n서 診察해야 其原因을 밝히지 못함이 常例이\n며 治療法亦是 別無하다。\n筆者가 이런 患者에게서 一律的으로 느낀것\n은 第四指 即 手少陽 三焦經과 三焦經 및 湧泉\n穴 때로 神經衰弱의 傾向이 濃厚하면 第五指\n手少陰心經에 反應이 甚히 나타나고 全部가\n貧血脈合 呈하고 있음을 알수 있었다。그럼으\n로 治療面에서도 三焦의 機能과 補腎을 爲主\n로하여 内分泌系の 機能を 도움는 熱편 補血\n安神을 시킴으로서 卓効률 보았다。\n④ 四十五歳の 健壯한 男子 主訴は 肩背痛\n本人은 某醫大 教授였음으로 自己自身の 健康\n에 對하여 絕對的인 自負心울 값고 있었으며\n實際가 肩背痛以外에는 別다른 異常없이 지냄\n으며 肩背痛이 甚할적마다 洋藥의 鎮痛劑類의\n神經痛樂으로 其時 其時 治癒를 받아왔다함\n診察한측 丘墟穴에 甚한 壓痛을 呈함으로 漢\n醫學的으로 考察할때 先生任의 肩背痛은 肝臟\n과 照衰의 機能障害에서 오는 것이니 그러한\n방향으로 治療를 해야 根本治療가 될것이라고\n일본즉 本人이 꼭 異常히 生覺하며 治療받기\n를 顯치 않는듯 하기에 그냥돌아 갔으나 공교\n몸지도 其後 三、四日단에 黃宮이 生거 大學\n病院에 入院 診察했으나 病因이 確實치 않다\n하여 肝穿刺도하고 드디어는 開腹手術을 하고\n나서야 비로서 肝癌이라는 診斷이 내려졌다。\n그러나 이미 患者는 지칠대로 지쳤고 더욱이\n本人에게 알리지는 않았다해도 患者自身이 醫\n大教授이라 不治의 病임을 눈치했을 레니\n患者の 気力이 極度로 衰弱해져있었다 이지음\n에病院當局의 默認下に 長安의 名醫(漢醫師)\n를 모두 불러들였으나 束手無策 結局은 入院\n二十餘日에 他界하고 말았다。本例는 治療의\n効果는 못보았으나 흔히 神經痛이라고해서 一\n律的인 治療方法이 얼마나 虛無한가를 例示하\n여주는 同時에 本經絡및 經穴診察法이 洋方에\n서는入院後一週餘에 걸쳐 閉腹手術을 하고\n나서야 肝에 異常이 있음을 알았음에 反하야\n丘墟穴에 壓痛反應으로 이미 胆囊機能에 異常\n이있음을 알수 있었다는것은 그만큼 本診察法\n이 正確하고 簡便한것이라는것을 立證한 資料\n이기에 添加하여 둔다。\n六、結語\n以上으로서 經絡과 經穴의 反應으로본 診察\n法の概要를略記하였다。結論的으로 말하면\n筆者로서는 經絡과 經穴을 利用한 診察法이\n多數的 實驗例로보아比較的 正確한것이여서\n臨床面に 活用價值가 大端히 높은것으로 確信\n한다。 더욱이 漢方의 診察法에있어서는 恒常\n脈診과 問診等에만 置重하고 있는 境遇가 많\n음으로 보다더 實證的이고 簡便하며 合理的인\n方法이란點에서 本經絡 經穴의 診察法을 推獎\n하는바입니다。同學諸賢계서도 이면에 많은\n追試가 계서서 좋은 研究發表있으시길 바랍니다\n다。\n^筆者 || 盧聖漢方科醫院副院長 √",
+  "modern_translation": "진찰 방법에 대한 소고\n(학술)\n경락과 경혈을 이용하여\n\n경락과 경혈은 침구 치료 분야에서 절대적인 것이며, 이를 현대 과학으로 아직 실증은 없으나 멀지 않은 장래에 반드시 과학적인 것이 이루어지리라고 확신하는 바이다. 더욱이 한의학을 전공하는 자로는 이를 부인하는 이는 없을 것으로 믿으며, 다만 이를 실제 임상면에 적용하는 데 있어 오직 침구 치료의 요혈로만 하는 경향이 많다. 경락이나 경혈에 대한 정의는 차치하고라도 오장육부의 생리상 반응이 체표면에 나타나는 곳이 경혈 같은 장부에 소속된 여러 개의 경혈의 연결이라는 점과 체표면에 나타난 경혈에 자극함으로써 소속된 내장기나 또는 관련된 내장에 반응을 미칠 수 있다는 점은 우리가 침구 치료면에서 항상 실증하고 있는 사실이니 이 부인할 수는 없는 것이다. 그림으로 어린 장부 이상은 반드시 그 장부에 소속된 체표면 경락이나 또는 관련된 경락의 경혈상에 이상변으로서 표현될 것이라는 점에 유의하여 임상면에서 추구하여 보기로 하였다. 실제 경험 방법은 어디까지나 실증적인 방법에 의존하였으며 모든 환자의 진찰을 오직 경락 진찰에만 의존한 것이 아니고 망문문절의 사진에다 경락 진찰을 병행함으로써 확증을 잡기에 노력하였고 그 증에 따라 침구 치료 또는 투약을 실시하여 그 효과를 측정하였음은 물론, 증을 바르게 잡았다 하더라도 치료면에 있어서의 효과는 침구 방법 및 용법 방법 등의 차이가 있겠음으로 치료 효과를 가지고 고증하기에는 곤란한 점이 있겠으나 필자의 경험으로는 타 진찰 방법과 병행함으로써 용이하게 그 질병적 원인된 장부를 탐지하는 데 백%의 가치 있음을 확인하였기에 이에 경락 진찰의 개요를 약술하여 보고자 한다.\n\n二. 경락 경혈의 의의\n경락이나 경혈을 현대 의학에서는 이를 인정하지 않고 있으나 이를 현대 과학이 아직 이를 증명할 만한 학문적인 길이가 미치지 못한 때문이며 그렇다고 이를 없는 것으로 무관심할 수는 없는 것이다. 왜냐하면 아직은 현대 의학이 발전 도상에 있는 것이며 정밀 기계의 발달 등으로 아직 짓 발견되지 못했던 사실들이 계속 발견되고 있는 실정이니 언젠가는 경락에 관한 것도 백일하에 그 신비의 『메일』을 벗겨질 날이 올 것으로 믿는다. 여하튼 우리는 현실적 문제로서 경락은 존재하는 것으로 가정하고 있다. 가정하에서 이루어진 학문이 반드시 비과학적인 것이 아닌 것은 가정하에서 출발한 학문이 현대 과학에도 너무나 말기 때문이다. 그림으로 경락도 현대 의과학으로서 실체를 파악치 못한다 하더라도 가정으로서 이를 인정함에 하등 모순될 것이 없을 것이다. 우리는 경락을 병증이 연계로서 또는 치료점의 연계로서 이를 현실적으로 실증할 수 있기 때문이다.\n\n1. 경락의 작용\n지금까지 한의학 고전에서도 실증적으로 규명된 경락의 작용은 중초 즉 위에서 생성된 영혈과 하초 즉 소장 대장에서 생성된 위기가 통과하는 관으로서 자기 분담 구역 내의 조직, 장부, 기관 등의 영양 신진대사 생장 등 일체의 생활 현상을 관위하는 것으로 되어 있다. 그림으로 단지 영위의 통로뿐만 아니라 장부의 기능에 직접 관여하는 것이다. 만약 경락의 기능이 약화되거나 또는 이상 항진되면 그 경의 분담 구역 내에도 영향을 미침은 물론이지만 그와 반대로 분담 구역 내에 이변이었을 때도 역시 그 경락에 반응된다. 이를 치료 의학면에 응용한 것이 침구 치료면에서의 소위 압통점 요법이라는 것이다. 그림으로 어떤 압통점을 찾아 그 소속 경락의 장부의 기능 상태를 진단해 본다는 것은 지극히 합리적이고 당연한 술식이라 하겠다.\n\n2. 경락의 유주\n우리가 경락을 치료 의학면에서나 또는 진단학적 인 면에서 활용하자면 우선 경락의 유주 관계를 철저히 이해하여야 하겠다. 특히 다음 두 가지 사실을 염두에 두고 경락을 진단상에 활용하도록 하여야 하겠다.\n① 경락은 피부면에 만 있는 가는 「세선」로 이 아니다. 즉 경락은 피하 심부에 있는 때도 있고 또는 천표부에 분포 정행하는 수도 있으며 그 경맥중을 영이 순환하고 경맥 외로는 위가 순환하는 것으로 되어 있다. 그림으로 전신의 어느 부분이든지 당연히 어떤 경락의 소속 구역이 되어 있어 경맥으로부터 파생된 락으로부터 영위의 기에 의하여 영양되고 있다. 그림으로 한 경락에 소속된 부분이란 상당한 일이와 깊이를 가지고 있다. 이것이 치료 의학면에서나 또는 진단상 주요한 의의를 갖고 있다.\n② 경락은 단순한 경혈의 연결선뿐만이 아니라는 것이다. 보통 흔히 있는 경혈도 등에는 그 경락에 소속된 경혈만을 연결되게 도시되어 있음으로 이것이 경락의 전부인 양 오인되는 수가 없지 않다. 즉 예를 들면 수태음폐경의 경계 흉부 중부, 운문에서 시작하여 엄지 어계 소상에 이르러 끝났으나 이것만이 폐경의 경맥이 아니고 실은 위의 중부 즉 중완혈의 부분에서부터 시작하여 아래로 내려와 대장을 엄고 「락」 반전 상행하여 위의 상부로 가서 양폐에 이른다. 다시 상행하여 기관으로 가고 사하행하여 소속혈인 중부 운문 이하의 요혈을 거쳐 소상혈에 그치게 된다. 그렇듯 각경이 모두 내장을 순환하고 있으며 때로는 타경의 경혈을 통과도 하고 때로는 장부가 이경 또는 삼경 혹은 그 이상의 경맥에 의하여 영양되고 있는 것도 있다. 예를 들면 임맥 중의 중완혈은 임, 위, 폐, 소장, 심포, 삼초, 간 등 제경이 지나는 혈이며 위부는 위경과 비경에 의하여 주로 영양되고 있으나 간경과 폐경도 경과한다. 이러한 사실은 실제 임상면에서 대단히 중요한 것이다. 그림으로 우리는 환자가 호소하는 어떤 통증이나 또는 피부면에 나타난 통증도 이를 일단 경락의 유주 관계와 관련지어 어느 경락상에 나타난 증후인가를 생각해 볼 필요가 있다.\n다음은 본인이 직접 진찰의 목적으로 활용해 본 경락 및 경혈의 진찰 술기를 적어 보고자 한다.\n\n三. 경락 및 경혈 진찰요\n앞서도 말한 바와 같이 내장기의 이상은 반드시 시 경락이나 경혈상에 어떤 반응이 나타나는 수는 기정사실을 인정하고 있음으로 경락이나 경혈상에서 이상 반응을 찾음으로써 그 소속 장부의 정도를 탐지해 보기로 하였다. 즉 경혈은 신체상에 병적 증상이 일어나면 어떤 경혈상에 압통, 지각실마, 지각과민, 경결, 함하 등의 이상이 생기며 이곳에 지압을 가하면 심한 자통을 느끼는가 또는 쾌감을 느끼는 수가 있다. 이러한 사실은 이미 침구 치료면에서는 흔히 실증하고 있는 일이며 더욱이 근자에는 전기 기계를 이용한 「경혈 탐지기」라는 기구가 있어 치료점을 탐지하는 데 활용되고 있을 정도이다. 그러나 그 많은 경혈은 일일이 진찰해 보기에는 대단히 번난하여 실용성이 없다 하겠다.\n이에 필자는 좀 더 간편한 방법을 택하기로 하였다. 즉 한 경락 중에서 요혈 하나 또는 둘만 을 택해서 진찰에 활용하기로 하였다. 필자의 경험으로는 다음과 같은 요혈이 그 경험에 소속된 장부의 기능 상태를 가장 정확히 또 예민하게 시두해 준다고 확신한다.\n※ 경혈 진찰 부위와 소속 장부\n진찰 요혈명\n족양명위경\n족태음비경\n족소음위경\n족소양담경\n족궐음간경\n족태양방광경\n신유\n삼초유\n백유\n비유\n간유\n천주\n곤륜\n※ 경락 진찰 부위와 소속 장부\n경락명\n수태음폐경 첫째 손가락(급 척택혈) 폐장\n수양명대장경 둘째(급 합곡혈) 대장\n수소음심경 다섯째 손가락 심장(뇌신경)\n수궐음심포경 셋째 손가락 심장(순환계)\n수소양삼초경 넷째 손가락\n이상과 같이 주로 하지 및 배부에 분포되어 있는 경락에서는 요혈에 직접 진자가 지압을 가하여 진찰하고 상박부와 손가락에 유주하는 경락은 해당 손가락을 진자가 직접 적당한 압력을 가하여 반굴시켜 봄으로써 진찰한다. 그 요령은 경혈인 경우에 있어서는 정확히 위치를 찾아 진찰자의 엄지나 또는 둘째 손가락 끝으로 강압을 가하면서 상하 또는 좌우로 문지르는 기분으로 약리 보면 반응이 있는 혈에서는 환자가 심한 자통을 호소한다. 물론 이상의 요혈들은 대개 지각이 예민한 곳이라 다소의 통증 모두 나타내나 필자의 경험으로는 병적 반응인 경우에는 그 통증이 심한 자통 「바늘로 찌르는 듯한」을 나타내며 경락의 유주 방향으로 통증이 방사되는 듯한 느낌을 준다. 환자에 따라서는 심한 통증으로 술자의 손을 뿌리치려 할 정도의 반응을 보인다. 정상인에 있어서는 통증이 다소 있다 해도 그것이 둔통이어서 별로 고통을 느끼지 않음이 상례이다. 다음 손가락을 이용한 경락 반응의 요령은 진찰자가 환자의 손가락을 하나 하나 뒤로 꺾어 몸으로서 환자가 느끼는 통증의 정도를 가지고 진찰하는 것이다. 즉 술자의 두 제손가락을 환자의 진찰하고자 하는 손가락에 걸고 엄지손가락으로 환자의 손가락을 뒤로 적당한 압력을 취가며 걷어 본다. 이때의 통증도 역시 병적인 경우에는 심한 자통을 느낀다. 생손을 뒤로 짓쳐서 안 아플 사람이 어디 있느냐 하겠지만 통증의 정도가 전혀하므로 다 같은 정도의 힘으로 압력을 가해도 병적 반응이 있는 손가락에서는 심한 자통을 느끼며 같은 다섯 손가락 중에서도 그 통증의 정도가 풀림므로 요령만 체득된다면 실제 활용면에서 절대 정확하고 안전하며 또한 간편한 진찰법이 될 것이다.\n\n四. 경락 및 경혈상의 반응과 병인\n장부와의 관계\n① 신체 배부에 배열된 경혈보다도 사지 말단에 있는 경혈에 병적 반응이 더 빠르게 나타난다. 그러므로 급성적 인 질환일수록 말단부적 경혈에 그 반응이 급속의이면서도 강력하게 나타난다. 그리고 만성적 인 질환이나 선천적 인 부족에서 오는 것은 배부에 있는 경혈에 현저히 나타난다. 즉 급작스런 단순 식체인 경우에는 위경과 비경의 말단혈인 삼리혈, 지기혈 등에 반응이 심히 시현되나 오랜 위장병 환자로서 단순히 비위경이 허약해서 오는 것은 배부적 백유, 비유 등에도 뚜렷한 반응이 나타난다.\n② 이 반응도 역시 남좌여우의 원칙에 의하여 남자는 좌측에 여자는 우측에 심하게 나타난다. 때로 기허 역시 심한 즉 우측에 혈허가 심한 즉 좌측에 나타나는 경계도 있다.\n\n五. 임상례\n① 28세 남자 음주 후 식상골에 오는 구역 「말곡질」 환자, 시병한지 10여 일 되나 그간 주로 양방 치료에 의존하였으나 말곡질이 여전히 멎지 않는다 함. 진맥상으로도 비위경의 허증으로 나타나나 특히 삼리혈과 지기혈에 심한 압통을 느낌으로 비허증으로 확진하고 오행침법에 의한 보성실비법을 사용하였던 바 그 즉시 10여 일간 길친 완강한 말곡질이 빈압되었음.\n② 40세 남자 주소는 소화불량 식후 팽만감 소식 피로 등 일견하여 만성 소화 불량증을 나타내고 있으나 진찰 결과는 용천혈, 삼초유 등에 반응이 있을 뿐 오히려 비목경에는 반응이 없음으로 이는 단순한 위장 장애가 아니고 근원이 신기 부족 즉 내분비계의 분비 부족으로 오는 허증으로 보고 그러한 방향으로 침치 및 지도를 하였던 바 단시일에 좋은 효과를 진우었음. 이런 환자는 대단히 많이 대할 수 있는데 증치 위주로 소화불량만 다스리려고 해도 이런 환자에게는 별로 큰 효과를 못봄이 대부분이며 결국은 병력 가원을 다스림으로서 말초적인 현상에 불과한 소화불량의 자각증은 즉시 호전되는 것이다.\n③ 근래 부인들 간에 흔히 있는 임신 중절을 위한 파파 수술 후에 오는 병상은 그 예가 많기에 일괄적으로 기술할까 한다. 이런 환자는 소위 파파 수술 후유증이라고 할까 대부분의 환자가 2, 3차 혹은 그 이상의 수술을 받았으며 주증은 정충, 상기, 불면, 다몽, 이경, 흉민 등의 신경증상과 요통, 현훈, 사지통비, 혹은 전신 침중, 피로감, 식욕 감퇴 혹은 소식 이 팽만감, 구갈, 경도 불순 등 그 증상이 다양하다. 양방에서 진찰해야 그 원인을 밝히지 못함이 상례이며 치료법 역시 별무하다.\n필자가 이런 환자에게서 일률적 으로 느낀 것은 넷째 손가락 즉 수소양 삼초경과 삼초경 및 용천혈 때로 신경쇠약의 경향이 농후하면 다섯째 손가락 수소음 심경에 반응이 심하게 나타나고 전부가 빈혈맥합 을 나타내고 있음을 알 수 있었다. 그러므로 치료면에서도 삼초의 기능과 보신을 위주로 하여 내분비계의 기능을 도움는 열편 보혈 안신을 시킴으로서 탁효를 보았다.\n④ 45세의 건장한 남자 주소는 어깨 등 통증. 본인은 모 의대 교수였음으로 자기 자신의 건강에 대하여 절대적인 자부심울 갖고 있었으며 실제가 어깨 등 통증 이외에는 별 다른 이상 없이 지냄으며 어깨 등 통증이 심할 때마다 양약의 진통제류의 신경통약으로 그 때 그 때 치유를 받아왔다 함. 진찰한 측 구허혈에 심한 압통을 나타냄으로 한의학적 으로 고찰할 때 선생님의 어깨 등 통증은 간과 조쇠의 기능 장애에서 오는 것이니 그러한 방향으로 치료를 해야 근본 치료가 될 것이라고 일본 즉 본인이 꼭 이상히 생각하며 치료받기를 현치 않는 듯 하기에 그냥 돌아 갔으나 공교롭게도 그 후 3, 4일 만에 황궁이 생겨 대학 병원에 입원 진찰했으나 병인이 확실치 않다 하여 간 천자도 하고 드디어는 개복 수술을 하고 나서야 비로소 간암이라는 진단이 내려졌다. 그러나 이미 환자는 지칠 대로 지쳤고 더욱이 본인에게 알리지는 않았다 해도 환자 자신이 의대 교수라 불치의 병임을 눈치했을 테니 환자의 기력이 극도로 쇠약해져 있었다. 이 즈음에 병원 당국의 묵인하에 장안의 명의(한의사)를 모두 불러들였으나 속수무책 결국 입원 20여 일에 타계하고 말았다. 본례는 치료 효과는 못 보았으나 흔히 신경통이라고 해서 일률적인 치료 방법이 얼마나 허무한가를 예시하여 주는 동시에 본 경락 및 경혈 진찰법이 양방에서는 입원 후 1주여에 걸쳐 폐복 수술을 하고 나서야 간에 이상이 있음을 알았음에 반하여 구허혈에 압통 반응으로 이미 담낭 기능에 이상이 있음을 알 수 있었다는 것은 그만큼 본 진찰법이 정확하고 간편한 것이라는 것을 입증한 자료이기에 첨가하여 둔다.\n\n六. 결어\n이상으로서 경락과 경혈의 반응으로 본 진찰법의 개요를 약기하였다. 결론적으로 말하면 필자로서는 경락과 경혈을 이용한 진찰법이 다수적 실험 예로 보아 비교적 정확한 것이어서 임상면에 활용 가치가 대단히 높은 것으로 확신한다. 더욱이 한방의 진찰법에 있어서는 항상 맥진과 문진 등에만 치중하고 있는 경우가 많음으로 보다 더 실증적이고 간편하며 합리적인 방법이라는 점에서 본 경락 경혈의 진찰법을 추천하는 바입니다. 동학 제현께서도 이면에 많은 추시가 계셔서 좋은 연구 발표 있으시길 바랍니다.\n\n^필자 || 노성한방과의원 부원장 √"
+ },
+ "summary": "본 논문은 경락과 경혈을 활용한 진찰법의 임상적 유용성을 고찰한 학술 연구이다. 저자는 경락과 경혈이 침구 치료에서 절대적이며, 체표면의 경혈 반응을 통해 내장 장부의 기능 상태를 진단할 수 있다고 주장한다. 경락의 작용과 유주 관계를 설명하며, 특히 요혈 몇 개만을 선별하여 지압이나 손가락 굴곡으로 압통 반응을 확인하는 간편한 진찰법을 제시한다. 임상례를 통해 급성 질환은 사지 말단 경혈에, 만성 질환은 배부 경혈에 반응이 잘 나타나며, 남녀에 따라 좌우 반응 차이가 있음을 보고한다. 실제 사례로 소화불량, 임신중절 수술 후유증, 간암 환자 등에서 경락 진찰이 원인 장부를 조기에 탐지하는 데 유용했음을 제시하며, 기존 사진법에 경락 진찰을 병행할 것을 권장한다.",
+ "scripts": {
+  "podcast_title": "한의학 고전 구논문 오디오",
+  "narration": "한의학 고전 구논문 오디오입니다. 오늘은 1965년 대한한의학회지 3권 3호에 실린 진찰 방법에 대한 소고를 소개합니다. 저자는 경락과 경혈이 침구 치료에서 절대적이라고 말합니다. 현대 과학이 아직 증명하지 못했지만 가까운 장래에 밝혀질 것이라 확신합니다. 특히 체표면에 나타난 경혈 반응을 통해 속 내장 장부의 상태를 진단할 수 있다고 봅니다. 경락은 단순한 선이 아니라 장부와 기관을 영양하는 통로입니다. 경락 기능이 약해지거나 이상이 생기면 그 구역에 반응이 나타나고, 반대로 장부에 이상이 생겨도 경락에 반응이 나타납니다. 저자는 이를 압통점 요법으로 치료에 응용합니다. 진단에는 복잡한 경혈 전체를 살피지 않고, 요혈 몇 개만 골라 지압으로 압통을 확인합니다. 배부의 요혈과 손가락 경락을 함께 활용합니다. 손가락은 적당한 압력으로 뒤로 꺾어 통증 정도를 봅니다. 병적 반응이면 바늘로 찌르는 듯한 심한 통증이 나타나고 경락 방향으로 통증이 퍼지는 느낌을 줍니다. 정상인은 둔한 통증만 느껴 고통이 적습니다. 급성 질환은 손발 말단 경혈에 반응이 빠르고 강하게 나타납니다. 만성 질환이나 선천적 부족은 배부 경혈에 뚜렷이 나타납니다. 남자는 왼쪽, 여자는 오른쪽에 반응이 심한 경향도 있습니다. 임상례로 음주 후 구역질 환자를 비허증으로 진단해 침 치료를 하자 즉시 멎었습니다. 소화불량 환자는 위장이 아니라 신기 부족, 즉 내분비계 문제로 보고 치료해 효과를 봤습니다. 임신중절 수술 후유증 환자는 넷째 손가락과 셋째 발허리 혈에 반응이 심해 삼초와 보신을 위주로 치료해 좋은 효과를 얻었습니다. 어깨 통증으로 내원한 의대 교수 환자는 구허혈 압통으로 담낭 이상을 알 수 있었고, 이후 간암이 확인되었습니다. 저자는 경락과 경혈 진찰이 실증적이고 간편하며 정확하다고 강조하며, 기존 사진법에 병행할 것을 권합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1965년 대한한의학회지에 실린 진찰 방법에 대한 소고를 함께 살펴보려고 합니다. 경락과 경혈로 어떻게 진찰했는지 궁금한데, 먼저 이 논문의 핵심 주장부터 짚어 주시겠어요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 저자는 경락과 경혈이 침구 치료에서 절대적이라고 말합니다. 현대 과학이 아직 증명하지 못했지만 가까운 장래에 밝혀질 것이라 확신했고, 체표면의 경혈 반응을 통해 속 내장 장부의 상태를 진단할 수 있다고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그런데 경혈이 워낙 많아서 전부 다 살펴보기 어렵지 않나요? 저자는 어떤 간편한 방법을 썼나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "맞습니다. 저자는 한 경락에서 요혈 한두 개만 골라 진찰에 활용했습니다. 배부에 있는 신유, 삼초유, 백유, 비유, 간유 같은 혈과, 발에 있는 곤륜, 그리고 손가락 경락을 함께 썼습니다. 하지와 배부 경락은 지압으로, 상박부와 손가락 경락은 손가락을 뒤로 꺾어 반응을 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "급성 질환과 만성 질환에서 반응이 나타나는 부위가 다르다는 점도 흥미롭습니다. 구체적으로 어떻게 다른가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "사지 말단에 있는 경혈에 병적 반응이 더 빠르게 나타납니다. 그래서 급성 질환일수록 말단 경혈에 반응이 빠르고 강하게 옵니다. 반면 만성 질환이나 선천적 부족에서 오는 문제는 배부의 경혈에 뚜렷이 나타납니다. 예를 들어 갑작스러운 식체는 위경과 비경의 말단 혈에 심한 반응이 오고, 오래된 위장병은 배부 혈에 반응이 나타납니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "임상례도 몇 가지 소개되었죠. 실제 사례에서 경락 진찰이 어떻게 도움이 되었는지 들려주시겠어요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "음주 후 구역질이 십여 일 이어진 환자는 삼리혈과 지기혈에 심한 압통이 있어 비허증으로 진단하고 침 치료를 하자 즉시 멎었습니다. 만성 소화불량 환자는 위장이 아니라 신기 부족, 즉 내분비계 문제로 보고 치료해 효과를 봤습니다. 임신중절 수술 후유증 환자는 넷째 손가락과 용천혈 등에 반응이 심해 삼초와 보신을 위주로 치료해 좋은 효과를 얻었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "어깨 통증으로 내원한 의대 교수 환자 사례도 인상 깊었어요. 결국 간암으로 확인되었다고 하던데, 이 사례가 주는 의미는 무엇인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 환자는 구허혈에 심한 압통이 있었습니다. 저자는 간담 기능 장애로 보고 근본 치료를 권했지만 환자는 바로 받아들이지 않았습니다. 며칠 뒤 간암이 확인되었는데, 양방에서는 수술 후에야 간 이상을 알았지만 경락 진찰로는 이미 담낭 기능 이상을 압통으로 알 수 있었다는 점을 보여줍니다. 저자는 이 진찰법이 정확하고 간편하다는 근거로 이 사례를 덧붙였습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기 잘 들었습니다. 경락과 경혈로 장부 상태를 살피는 방법이 생각보다 구체적이고 실용적이라는 점이 인상적이네요. 오늘 대담은 여기서 마무리하겠습니다. 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1965년 대한한의학회지에 실린 진찰 방법에 대한 소고를 함께 살펴보려고 합니다. 경락과 경혈로 어떻게 진찰했는지 궁금한데, 먼저 이 논문의 핵심 주장부터 짚어 주시겠어요?\n\n전문가: 네. 저자는 경락과 경혈이 침구 치료에서 절대적이라고 말합니다. 현대 과학이 아직 증명하지 못했지만 가까운 장래에 밝혀질 것이라 확신했고, 체표면의 경혈 반응을 통해 속 내장 장부의 상태를 진단할 수 있다고 보았습니다.\n\n진행자: 그런데 경혈이 워낙 많아서 전부 다 살펴보기 어렵지 않나요? 저자는 어떤 간편한 방법을 썼나요?\n\n전문가: 맞습니다. 저자는 한 경락에서 요혈 한두 개만 골라 진찰에 활용했습니다. 배부에 있는 신유, 삼초유, 백유, 비유, 간유 같은 혈과, 발에 있는 곤륜, 그리고 손가락 경락을 함께 썼습니다. 하지와 배부 경락은 지압으로, 상박부와 손가락 경락은 손가락을 뒤로 꺾어 반응을 보았습니다.\n\n진행자: 급성 질환과 만성 질환에서 반응이 나타나는 부위가 다르다는 점도 흥미롭습니다. 구체적으로 어떻게 다른가요?\n\n전문가: 사지 말단에 있는 경혈에 병적 반응이 더 빠르게 나타납니다. 그래서 급성 질환일수록 말단 경혈에 반응이 빠르고 강하게 옵니다. 반면 만성 질환이나 선천적 부족에서 오는 문제는 배부의 경혈에 뚜렷이 나타납니다. 예를 들어 갑작스러운 식체는 위경과 비경의 말단 혈에 심한 반응이 오고, 오래된 위장병은 배부 혈에 반응이 나타납니다.\n\n진행자: 임상례도 몇 가지 소개되었죠. 실제 사례에서 경락 진찰이 어떻게 도움이 되었는지 들려주시겠어요?\n\n전문가: 음주 후 구역질이 십여 일 이어진 환자는 삼리혈과 지기혈에 심한 압통이 있어 비허증으로 진단하고 침 치료를 하자 즉시 멎었습니다. 만성 소화불량 환자는 위장이 아니라 신기 부족, 즉 내분비계 문제로 보고 치료해 효과를 봤습니다. 임신중절 수술 후유증 환자는 넷째 손가락과 용천혈 등에 반응이 심해 삼초와 보신을 위주로 치료해 좋은 효과를 얻었습니다.\n\n진행자: 어깨 통증으로 내원한 의대 교수 환자 사례도 인상 깊었어요. 결국 간암으로 확인되었다고 하던데, 이 사례가 주는 의미는 무엇인가요?\n\n전문가: 이 환자는 구허혈에 심한 압통이 있었습니다. 저자는 간담 기능 장애로 보고 근본 치료를 권했지만 환자는 바로 받아들이지 않았습니다. 며칠 뒤 간암이 확인되었는데, 양방에서는 수술 후에야 간 이상을 알았지만 경락 진찰로는 이미 담낭 기능 이상을 압통으로 알 수 있었다는 점을 보여줍니다. 저자는 이 진찰법이 정확하고 간편하다는 근거로 이 사례를 덧붙였습니다.\n\n진행자: 오늘 이야기 잘 들었습니다. 경락과 경혈로 장부 상태를 살피는 방법이 생각보다 구체적이고 실용적이라는 점이 인상적이네요. 오늘 대담은 여기서 마무리하겠습니다. 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_3_314_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 139.18,
+   "bytes": 835293,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_3_314_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 11,
+   "gap_sec": 0.35,
+   "duration_sec": 202.08,
+   "bytes": 1212717,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "診察方法對한小考",
+   "corrected": "診察方法에 對한 小考",
+   "reason": "조사 '에' 누락 교정"
+  },
+  {
+   "ocr": ")學術(",
+   "corrected": "(學術)",
+   "reason": "괄호 위치 및 형태 교정"
+  },
+  {
+   "ocr": "經絡과 經穴을 이용하여\n利用하여",
+   "corrected": "經絡과 經穴을 이용하여",
+   "reason": "중복된 한자 행 정리"
+  },
+  {
+   "ocr": "相",
+   "corrected": "相",
+   "reason": "저자명 일부로 보이나 문맥상 단독 행으로 남김(판독 유지)"
+  },
+  {
+   "ocr": "絕對的인\n一、緒論\n이며",
+   "corrected": "絕對的인\n一、緒論\n이며",
+   "reason": "단락 구분 유지, 원문 배열 존중"
+  },
+  {
+   "ocr": "實證이\n있으나 不遠한 將來에 반드시 科學的인",
+   "corrected": "實證이\n있으나 不遠한 將來에 반드시 科學的인",
+   "reason": "행 나눔 유지"
+  },
+  {
+   "ocr": "漢醫學에 있어서의 診察法은望問聞切",
+   "corrected": "漢醫學에 있어서의 診察法은 望問聞切",
+   "reason": "조사 뒤 공백 추가"
+  },
+  {
+   "ocr": "이 이루어지리라고 確信하는바다 더욱이",
+   "corrected": "이 이루어지리라고 確信하는 바다 더욱이",
+   "reason": "복합어 분리"
+  },
+  {
+   "ocr": "의所謂四診法이있어 이를綜合判定하여證을 確定하고있다。 이中切診에 있어서는 舉行가",
+   "corrected": "의 所謂四診法이 있어 이를 綜合判定하여 證을 確定하고 있다。 이 中 切診에 있어서는 脈診가",
+   "reason": "공백 및 '舉行→脈診' 교정(맥진 문맥)"
+  },
+  {
+   "ocr": "것으로 믿으며 다만 이를 實際臨床面に",
+   "corrected": "것으로 믿으며 다만 이를 實際臨床面에",
+   "reason": "'面→面' 한자 통일 및 공백 조정"
+  },
+  {
+   "ocr": "脈診과腹診에依存하고있다特히脈診은漢",
+   "corrected": "脈診과 腹診에 依存하고 있다 特히 脈診은 漢",
+   "reason": "공백 및 조사 분리"
+  },
+  {
+   "ocr": "하는데 있어 오직 鍼灸治療의 要穴로만",
+   "corrected": "하는데 있어 오직 鍼灸治療의 要穴로만",
+   "reason": "행 나눔 유지"
+  },
+  {
+   "ocr": "方만의獨特한術式으로서 수日에이르기까지",
+   "corrected": "方만의 獨特한 術式으로서 數日에 이르기 까지",
+   "reason": "공백 및 '수日→數日' 교정"
+  },
+  {
+   "ocr": "하는傾向이 많다。 経絡이나 經穴에對한",
+   "corrected": "하는 傾向이 많다。 經絡이나 經穴에 對한",
+   "reason": "공백 및 '経→經' 통일"
+  },
+  {
+   "ocr": "診察의必要不可缺의方法으로되어있다。그",
+   "corrected": "診察의 必要不可缺의 方法으로 되어 있다。 그",
+   "reason": "공백 및 조사 분리"
+  },
+  {
+   "ocr": "한定義는且置하고라도五臓六腑の生理",
+   "corrected": "한 定義는 且置하고라도 五臟六腑의 生理",
+   "reason": "공백 및 '臓→臟', 'の→의' 교정"
+  },
+  {
+   "ocr": "上의 反應이 體表面에 나타나는곳이 經穴",
+   "corrected": "上의 反應이 體表面에 나타나는 곳이 經穴",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "같은 臟腑에 所屬된 여러개의 經穴의 連",
+   "corrected": "같은 臟腑에 所屬된 여러 개의 經穴의 連",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "라는點과體表面에 나타난 經穴에 刺戟",
+   "corrected": "라는 點과 體表面에 나타난 經穴에 刺戟",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "음으로서 所屬된 內臟器나 또는 關聯된 內",
+   "corrected": "음으로서 所屬된 內臟器나 또는 關聯된 內",
+   "reason": "행 나눔 유지"
+  },
+  {
+   "ocr": "다。 오직各自의臨床經驗을通한自己流의診",
+   "corrected": "다。 오직 各自의 臨床經驗을 通한 自己流의 診",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "에 反應을 미칠수 있다는 點은 우리가 鍼",
+   "corrected": "에 反應을 미칠 수 있다는 點은 우리가 鍼",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "療面에서 恒常實證하고 있는事實이니 이",
+   "corrected": "療面에서 恒常 實證하고 있는 事實이니 이",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "否認할수는 없는것이다。그림으로 어린 臟",
+   "corrected": "否認할 수는 없는 것이다。 그림으로 어린 臟",
+   "reason": "공백 분리 및 '그림으로' 유지(문맥상 표현)"
+  },
+  {
+   "ocr": "異常은 반드시 其臟腑에 所屬된 體表面",
+   "corrected": "異常은 반드시 其 臟腑에 所屬된 體表面",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "經絡이나 또는 關聯된 經絡의 經穴上に어",
+   "corrected": "經絡이나 또는 關聯된 經絡의 經穴上에 어",
+   "reason": "공백 및 '上に→上에' 교정"
+  },
+  {
+   "ocr": "程度의確實性이있는가를追認한바있다原",
+   "corrected": "程度의 確實性이 있는가를 追認한 바 있다。 原",
+   "reason": "공백 및 조사 분리"
+  },
+  {
+   "ocr": "驗方法は 어디까지나實證的인方法에依存하",
+   "corrected": "驗方法은 어디까지나 實證的인 方法에 依存하",
+   "reason": "'は→은' 교정 및 공백 분리"
+  },
+  {
+   "ocr": "였으며 모든患者의診察을오직經絡診察에",
+   "corrected": "였으며 모든 患者의 診察을 오직 經絡診察에",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "만依存한것이 아니고望問聞功의四",
+   "corrected": "만 依存한 것이 아니고 望問聞切의 四",
+   "reason": "'功→切' 교정(四診 문맥) 및 공백 분리"
+  },
+  {
+   "ocr": "診에다 經絡診察을併行함으로서 確證을잡",
+   "corrected": "診에다 經絡診察을 併行함으로써 確證을 잡",
+   "reason": "공백 및 조사 분리"
+  },
+  {
+   "ocr": "기에,努力하였고其證에따라鍼灸治療또는",
+   "corrected": "기에 努力하였고 其 證에 따라 鍼灸治療 또는",
+   "reason": "쉼표 제거 및 공백 분리"
+  },
+  {
+   "ocr": "投藥을實施하여 其効果률測定하였음勿論",
+   "corrected": "投藥을 實施하여 其 效果를 測定하였음은 勿論",
+   "reason": "공백 및 '률→를', '勿論 앞 조사' 교정"
+  },
+  {
+   "ocr": "證을 바르게 잡았다 하드라도 治療面に있어서",
+   "corrected": "證을 바르게 잡았다 하드라도 治療面에 있어서",
+   "reason": "공백 분리 및 '面に→面에' 교정"
+  },
+  {
+   "ocr": "의効果는鍼灸の方法 및用藥の方法等の差",
+   "corrected": "의 效果는 鍼灸의 方法 및 用藥의 方法 等의 差",
+   "reason": "공백 분리 및 '等の→等의' 교정"
+  },
+  {
+   "ocr": "異가있겠음으로治療効果を가지고考證하기",
+   "corrected": "異가 있겠음으로 治療效果를 가지고 考證하기",
+   "reason": "공백 분리 및 'を→를' 교정"
+  },
+  {
+   "ocr": "에는困難한點이있겠으나筆者의經驗으로는",
+   "corrected": "에는 困難한 點이 있겠으나 筆者의 經驗으로는",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "他診察方法과併行함으로서容易하게其疾",
+   "corrected": "他 診察方法과 併行함으로써 容易하게 其 疾",
+   "reason": "공백 및 조사 분리"
+  },
+  {
+   "ocr": "病的原因된臓腑를探知하는데百%의價值",
+   "corrected": "病的 原因된 臟腑를 探知하는 데 百%의 價値",
+   "reason": "공백 분리 및 '臓→臟', '值→値' 교정"
+  },
+  {
+   "ocr": "있음을確認하였기에이에經絡診察의概要를",
+   "corrected": "있음을 確認하였기에 이에 經絡診察의 概要를",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "略述하여보고져한다。",
+   "corrected": "略述하여 보고져 한다。",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "二、經絡經穴の意義",
+   "corrected": "二、經絡經穴의 意義",
+   "reason": "'の→의' 교정"
+  },
+  {
+   "ocr": "認定\n치않고있으나 이를現代科學이 아직 이를證",
+   "corrected": "認定\n치 않고 있으나 이를 現代科學이 아직 이를 證",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "明할만한學問的인 길이가未及한때문이며 그",
+   "corrected": "明할만한 學問的인 길이가 未及한 때문이며 그",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "링다고 이를 없는것으로 無親할수는 없는것이",
+   "corrected": "라고 이를 없는 것으로 無親할 수는 없는 것이",
+   "reason": "앞말 연결 및 공백 분리('링다고→라고')"
+  },
+  {
+   "ocr": "다。왜냐하면 아직은現代醫學이發展途上에",
+   "corrected": "다。 왜냐하면 아직은 現代醫學이 發展途上에",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "있는것이며精密機械의發達等으로 아직짓發",
+   "corrected": "있는 것이며 精密機械의 發達 等으로 아직 짓 發",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "見되지못했던事實들이 繼續発見되고있는實",
+   "corrected": "見되지 못했던 事實들이 繼續 發見되고 있는 實",
+   "reason": "공백 분리 및 '発見→發見' 통일"
+  },
+  {
+   "ocr": "悟임으로언젠가는經絡에關한것도白日下に",
+   "corrected": "悟임으로 언젠가는 經絡에 關한 것도 白日下",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "其神秘의『메일』을 벗겨질날이울것으로믿는",
+   "corrected": "그 神秘의 『메일』을 벗겨질 날이 올 것으로 믿는",
+   "reason": "공백 분리 및 '其→그', '날이울→날이 올' 교정"
+  },
+  {
+   "ocr": "다。如何튼우리는現實的問題로서經絡은",
+   "corrected": "다。 如何튼 우리는 現實的 問題로서 經絡은",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "存在하는것으로假定하고있다。假定下に 이루어",
+   "corrected": "存在하는 것으로 假定하고 있다。 假定下에 이루어",
+   "reason": "공백 분리 및 '下に→下에' 교정"
+  },
+  {
+   "ocr": "진 學問이 반드시非科學의인것이 아닌것은",
+   "corrected": "진 學問이 반드시 非科學의인 것이 아닌 것은",
+   "reason": "공백 분리"
+  },
+  {
+   "ocr": "末期때문이다",
+   "corrected": "末期때문이다",
+   "reason": "OCR 원문 유지, 문맥상 '末期' 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "把握치 듯한다하드라도",
+   "corrected": "把握치 듯한다하드라도",
+   "reason": "원문 유지, '듯한다'는 '듯하다'의 오기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "現熱的으로",
+   "corrected": "現熱的으로",
+   "reason": "원문 유지, '現證的으로'의 오기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "中進即",
+   "corrected": "中焦即",
+   "reason": "한의학 문맥상 中焦(中焦)의 오기로 판단됨"
+  },
+  {
+   "ocr": "管爲하는것",
+   "corrected": "管爲하는것",
+   "reason": "원문 유지, '管爲'는 '管掌/管辖'의 오기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "治療醫學면에",
+   "corrected": "治療醫學면에",
+   "reason": "원문 유지, '면'은 '面'의 혼용 표기 가능성"
+  },
+  {
+   "ocr": "鍼灸治瘀面",
+   "corrected": "鍼灸治療面",
+   "reason": "문맥상 '治療'가 '治瘀'로 오독된 것으로 판단됨"
+  },
+  {
+   "ocr": "壓痛點療法이라 는것이다",
+   "corrected": "壓痛點療法이라는것이다",
+   "reason": "불필요한 띄어쓰기 교정"
+  },
+  {
+   "ocr": "治療醫學면에 서나",
+   "corrected": "治療醫學면에서나",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "診斷學的 인 面",
+   "corrected": "診斷學的인 面",
+   "reason": "불필요한 띄어쓰기 교정"
+  },
+  {
+   "ocr": "念頭に",
+   "corrected": "念頭에",
+   "reason": "일본어 가나 혼입 오독, '에'로 교정"
+  },
+  {
+   "ocr": "皮膚면에 만",
+   "corrected": "皮膚면에 만",
+   "reason": "원문 유지, 띄어쓰기 교정 근거 약함"
+  },
+  {
+   "ocr": "皮下深부에",
+   "corrected": "皮下深부에",
+   "reason": "원문 유지, '부'는 '部'의 혼용 표기 가능성"
+  },
+  {
+   "ocr": "淺表부에",
+   "corrected": "淺表부에",
+   "reason": "원문 유지, '부'는 '部'의 혼용 표기 가능성"
+  },
+  {
+   "ocr": "分布定行하는",
+   "corrected": "分布定行하는",
+   "reason": "원문 유지, '定行'은 '循行'의 오기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "絡으로로부터",
+   "corrected": "絡으로부터",
+   "reason": "중복된 '로' 교정"
+  },
+  {
+   "ocr": "相當한 一이와",
+   "corrected": "相當한 一이와",
+   "reason": "원문 유지, '一이'는 '넓이/범위'의 오기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "境邊胸部",
+   "corrected": "境邊胸部",
+   "reason": "원문 유지, '境邊'은 '경부/胸部' 관련 표기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "拇指의 魚際少商",
+   "corrected": "拇指의 魚際、少商",
+   "reason": "경혈명 사이 구분 부호 추가"
+  },
+  {
+   "ocr": "끝혔으나",
+   "corrected": "끝났으나",
+   "reason": "'끝혔'은 '끝났'의 오기로 판단됨"
+  },
+  {
+   "ocr": "大腸을 엄고",
+   "corrected": "大腸을 엄고",
+   "reason": "원문 유지, '엄고'는 '얽고/지나고'의 오기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "中府 雲門以下의",
+   "corrected": "中府、雲門以下의",
+   "reason": "경혈명 사이 구분 부호 추가"
+  },
+  {
+   "ocr": "任、胃、肺、小腸、心包、三焦、肝等",
+   "corrected": "任、胃、肺、小腸、心包、三焦、肝等",
+   "reason": "원문 유지, 경혈/경맥 표기 유지"
+  },
+  {
+   "ocr": "皮膚면에 나타난",
+   "corrected": "皮膚면에 나타난",
+   "reason": "원문 유지, '면'은 '面'의 혼용 표기 가능성"
+  },
+  {
+   "ocr": "生覺해",
+   "corrected": "生覺해",
+   "reason": "원문 유지, '生覺'은 '생각'의 국한문 혼용 표기"
+  },
+  {
+   "ocr": "診察術技를",
+   "corrected": "診察術技를",
+   "reason": "원문 유지, '術技'는 '術技/技術' 혼용 가능성"
+  },
+  {
+   "ocr": "摘記해보고저한",
+   "corrected": "摘記해보고저한",
+   "reason": "원문 유지, '보고저한'은 '보고자 한'의 고어체 표기"
+  },
+  {
+   "ocr": "內臟器의 異變은 반드시\n시",
+   "corrected": "內臟器의 異變은 반드시\n시",
+   "reason": "원문 유지, '반드시\n시'는 행나눔/오독 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "나타난수",
+   "corrected": "나타난수",
+   "reason": "원문 유지, '나타난수'는 '나타나는/나타난 수'의 오기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "知覺失麻",
+   "corrected": "知覺失麻",
+   "reason": "원문 유지, '失麻'는 '失痲/麻木'의 오기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "陷下等",
+   "corrected": "陷下等",
+   "reason": "원문 유지, '陷下'는 '陷下/陥下' 표기 유지"
+  },
+  {
+   "ocr": "生기며",
+   "corrected": "生기며",
+   "reason": "원문 유지, '生기며'는 '생기며'의 국한문 혼용 표기"
+  },
+  {
+   "ocr": "快感을 느끼는수가",
+   "corrected": "快感을 느끼는수가",
+   "reason": "원문 유지, 띄어쓰기 유지"
+  },
+  {
+   "ocr": "電氣器械",
+   "corrected": "電氣器械",
+   "reason": "원문 유지, '器械'는 '器機'의 오기 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "器具가\n지 있어",
+   "corrected": "器具가\n지 있어",
+   "reason": "원문 유지, '지'는 '이미/갖지' 관련 오독 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "大端히 煩難하여",
+   "corrected": "大端히 煩難하여",
+   "reason": "원문 유지, '煩難'은 '煩難/困難' 혼용 가능성"
+  },
+  {
+   "ocr": "實用性이 없다",
+   "corrected": "實用性이 없다",
+   "reason": "원문 유지, 문장 끝맺음 유지"
+  },
+  {
+   "ocr": "示頭",
+   "corrected": "示頭(→示頭/示頭, 문맥상 示頭 유지, 판독 불명 가능)",
+   "reason": "示頭는 示頭의 오기로 보이나 원문 유지, 확인 필요"
+  },
+  {
+   "ocr": "第二”",
+   "corrected": "第二指(추정)",
+   "reason": "手陽明大腸經 第二指(及合谷穴)로 추정"
+  },
+  {
+   "ocr": "第五”",
+   "corrected": "第五指(추정)",
+   "reason": "手少陰心經 第五指로 추정"
+  },
+  {
+   "ocr": "第三”",
+   "corrected": "第三指(추정)",
+   "reason": "手厥陰心包經 第三指로 추정"
+  },
+  {
+   "ocr": "第四”",
+   "corrected": "第四指(추정)",
+   "reason": "手少陽三焦經 第四指로 추정"
+  },
+  {
+   "ocr": "反掘",
+   "corrected": "反屈(추정)",
+   "reason": "손가락을 뒤로 꺾는 동작이므로 反屈이 타당"
+  },
+  {
+   "ocr": "強壓",
+   "corrected": "強壓(→強壓, 원문 유지)",
+   "reason": "強壓은 強壓의 이체/오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "略리보면",
+   "corrected": "略리보면(→略리보면, 원문 유지)",
+   "reason": "略은 略의 이체 가능성, 원문 유지"
+  },
+  {
+   "ocr": "呼訴",
+   "corrected": "呼訴(→呼訴, 원문 유지)",
+   "reason": "呼訴는 呼訴의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "以上的",
+   "corrected": "以上的(→以上的, 원문 유지)",
+   "reason": "的은 的의 이체 가능성, 원문 유지"
+  },
+  {
+   "ocr": "根痛",
+   "corrected": "根痛(→根痛, 원문 유지)",
+   "reason": "根痛은 根痛의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "放射",
+   "corrected": "放射(→放射, 원문 유지)",
+   "reason": "放射는 放射의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "뿌리치러",
+   "corrected": "뿌리치려(추정)",
+   "reason": "뿌리치려 할 정도의 반응이 자연스러움"
+  },
+  {
+   "ocr": "鈍痛",
+   "corrected": "鈍痛(→鈍痛, 원문 유지)",
+   "reason": "鈍痛은 鈍痛의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "別로",
+   "corrected": "別로(→別로, 원문 유지)",
+   "reason": "別로는 別로의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "꺾어몸으로서",
+   "corrected": "꺾어봄으로서(추정)",
+   "reason": "꺾어봄으로서가 문맥상 자연스러움"
+  },
+  {
+   "ocr": "제손가락",
+   "corrected": "제손가락(→제손가락, 원문 유지)",
+   "reason": "제손가락은 第二指의 의미로 보이나 원문 유지"
+  },
+  {
+   "ocr": "취가며",
+   "corrected": "취가며(→취가며, 원문 유지)",
+   "reason": "취가마는 取하며/推하며의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "걷어",
+   "corrected": "걷어(→걷어, 원문 유지)",
+   "reason": "걷어는 屈/ 꺾어의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "生손",
+   "corrected": "生손(→生손, 원문 유지)",
+   "reason": "生손은 生手/生손(生指)의 의미로 보이나 원문 유지"
+  },
+  {
+   "ocr": "안 아풀",
+   "corrected": "안 아플(추정)",
+   "reason": "안 아플 사람이 자연스러움"
+  },
+  {
+   "ocr": "全然하므로다",
+   "corrected": "全然하므로다(→全然하므로다, 원문 유지)",
+   "reason": "全然하므로다는 全然하므로다의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "풀림으",
+   "corrected": "풀림으(→풀림으, 원문 유지)",
+   "reason": "풀림으는 不同/달리/틀림 등의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "排列",
+   "corrected": "排列(→排列, 원문 유지)",
+   "reason": "排列은 排列의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "急速의이면서도",
+   "corrected": "急速의이면서도(→急速의이면서도, 원문 유지)",
+   "reason": "急速의이면서도는 急速하면서도의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "強力",
+   "corrected": "強力(→強力, 원문 유지)",
+   "reason": "強力은 強力의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "慢性的",
+   "corrected": "慢性的(→慢性的, 원문 유지)",
+   "reason": "慢性的은 慢性的의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "先天的",
+   "corrected": "先天的(→先天的, 원문 유지)",
+   "reason": "先天的은 先天的의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "顯著히",
+   "corrected": "顯著히(→顯著히, 원문 유지)",
+   "reason": "顯著히는 顯著히의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "急作스런",
+   "corrected": "急作스런(→急作스런, 원문 유지)",
+   "reason": "急作스런은 急作스런/急激한의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "示顕",
+   "corrected": "示顕(→示顕, 원문 유지)",
+   "reason": "示顕은 示顯/示現의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "另左女右",
+   "corrected": "另左女右(→另左女右, 원문 유지)",
+   "reason": "另左女右는 左女右男/左病右取 등의 원칙으로 보이나 원문 유지"
+  },
+  {
+   "ocr": "氣虛亦甚한즉",
+   "corrected": "氣虛亦甚한즉(→氣虛亦甚한즉, 원문 유지)",
+   "reason": "亦甚은 亦甚/亦甚의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "血虛가 甚한",
+   "corrected": "血虛가 甚한(→血虛가 甚한, 원문 유지)",
+   "reason": "血虛는 血虛의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "呢逆",
+   "corrected": "呢逆(→呢逆, 원문 유지)",
+   "reason": "呢逆은 噯逆/噯氣의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "食傷골에",
+   "corrected": "食傷골에(→食傷골에, 원문 유지)",
+   "reason": "食傷골은 食傷으로/食傷골(食傷으로)의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "말곡질",
+   "corrected": "말곡질(→말곡질, 원문 유지)",
+   "reason": "말곡질은 嘔吐/噯逆의 속칭으로 보이나 원문 유지, 확인 필요"
+  },
+  {
+   "ocr": "始病",
+   "corrected": "始病(→始病, 원문 유지)",
+   "reason": "始病은 始病/發病의 의미로 보이나 원문 유지"
+  },
+  {
+   "ocr": "十餘日",
+   "corrected": "十餘日(→十餘日, 원문 유지)",
+   "reason": "十餘日은 十餘日의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "依然히",
+   "corrected": "依然히(→依然히, 원문 유지)",
+   "reason": "依然히는 依然히의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "멎지않는다함",
+   "corrected": "멎지않는다함(→멎지않는다함, 원문 유지)",
+   "reason": "멎지않는다함은 止하지않는다함의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "診脈上",
+   "corrected": "診脈上(→診脈上, 원문 유지)",
+   "reason": "診脈上은 診脈上/診察上의 의미로 보이나 원문 유지"
+  },
+  {
+   "ocr": "虛證",
+   "corrected": "虛證(→虛證, 원문 유지)",
+   "reason": "虛證은 虛證의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "補誠脾法",
+   "corrected": "補誠脾法",
+   "reason": "원문 유지, 誠은 實의 오기로 보이나 원문 표기 존중"
+  },
+  {
+   "ocr": "길친",
+   "corrected": "길친",
+   "reason": "문맥상 '길든/길들인' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "말곡질",
+   "corrected": "말곡질",
+   "reason": "판독 불명, '말굽질/말곡질' 추정되나 원문 유지"
+  },
+  {
+   "ocr": "頻壓되었음",
+   "corrected": "頻發되었음",
+   "reason": "문맥상 '빈발'이 타당, '壓'은 오기로 판단"
+  },
+  {
+   "ocr": "脾目經",
+   "corrected": "脾胃經",
+   "reason": "한의학 맥락상 '脾胃經'이 타당, '目'은 '胃'의 오기"
+  },
+  {
+   "ocr": "胃腸障礙",
+   "corrected": "胃腸障礙",
+   "reason": "원문 유지, '礙'는 '礙' 표기 존중"
+  },
+  {
+   "ocr": "卷分分泌",
+   "corrected": "內分泌",
+   "reason": "문맥상 '內分泌'의 오기로 판단, '卷分分泌'은 오기"
+  },
+  {
+   "ocr": "虛症",
+   "corrected": "虛症",
+   "reason": "원문 유지, '症'과 '症' 혼용이나 원문 표기 존중"
+  },
+  {
+   "ocr": "效果를 진우었음",
+   "corrected": "效果를 보았었음",
+   "reason": "'진우었음'은 '보았었음'의 오기로 판단"
+  },
+  {
+   "ocr": "大端히",
+   "corrected": "大端히",
+   "reason": "원문 유지, '大端히'는 '대단히'의 한자 표기"
+  },
+  {
+   "ocr": "病力 假源",
+   "corrected": "病力 假源",
+   "reason": "원문 유지, '病歷 根源' 가능성 있으나 원문 존중"
+  },
+  {
+   "ocr": "末梢的인現象에 不過な",
+   "corrected": "末梢的인 現象에 不過한",
+   "reason": "'不過な'는 일본어 투로 '不過한'의 오기로 판단"
+  },
+  {
+   "ocr": "自覚症",
+   "corrected": "自覺症",
+   "reason": "'覚'은 일본어 표기, 한자 '覺'으로 교정"
+  },
+  {
+   "ocr": "妊娠中絕",
+   "corrected": "妊娠中絶",
+   "reason": "'絕'은 '絶'의 오기로 판단"
+  },
+  {
+   "ocr": "播把手術",
+   "corrected": "播把手術",
+   "reason": "원문 유지, '播'는 '拨/剖' 가능성 있으나 원문 존중"
+  },
+  {
+   "ocr": "撥把手術",
+   "corrected": "撥把手術",
+   "reason": "원문 유지, '撥'은 '拨'의 이체자 가능성"
+  },
+  {
+   "ocr": "其以上の手術",
+   "corrected": "其以上의 手術",
+   "reason": "'の'는 일본어 표기, '의'로 교정"
+  },
+  {
+   "ocr": "神經症狀斗",
+   "corrected": "神經症狀과",
+   "reason": "'斗'는 '과/와'의 오기로 판단"
+  },
+  {
+   "ocr": "全身沈重",
+   "corrected": "全身沈重",
+   "reason": "원문 유지, '沈'은 '沈' 표기 존중"
+  },
+  {
+   "ocr": "食慾減退或은",
+   "corrected": "食慾減退 或은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "少食而膨滿感",
+   "corrected": "少食而膨滿感",
+   "reason": "원문 유지, '而'는 '而' 표기 존중"
+  },
+  {
+   "ocr": "經度不順等",
+   "corrected": "經度不順 等",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "其症狀이 多様하다",
+   "corrected": "其症狀이 多樣하다",
+   "reason": "'多様'는 일본어 표기, '多樣'으로 교정"
+  },
+  {
+   "ocr": "治療法亦是 別無하다",
+   "corrected": "治療法 亦是 別無하다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "手少陽 三焦經과 三焦經",
+   "corrected": "手少陽 三焦經과 足三焦經",
+   "reason": "문맥상 '三焦經'이 중복되어 '足三焦經' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "手少陰心經",
+   "corrected": "手少陰心經",
+   "reason": "원문 유지, 경락명 표기 존중"
+  },
+  {
+   "ocr": "貧血脈合 呈",
+   "corrected": "貧血脈象 呈",
+   "reason": "'脈合'은 '脈象'의 오기로 판단"
+  },
+  {
+   "ocr": "内分泌系の 機能を",
+   "corrected": "內分泌系의 機能을",
+   "reason": "'の/を'는 일본어 표기, '의/을'로 교정"
+  },
+  {
+   "ocr": "도움는 熱편",
+   "corrected": "돕는 熱편",
+   "reason": "'도움는'은 '돕는'의 오기로 판단"
+  },
+  {
+   "ocr": "補血安神을 시킴으로서",
+   "corrected": "補血安神을 시킴으로써",
+   "reason": "'시킴으로서'는 '시킴으로써'의 오기로 판단"
+  },
+  {
+   "ocr": "卓効률",
+   "corrected": "卓効를",
+   "reason": "'률'은 '를'의 오기로 판단"
+  },
+  {
+   "ocr": "四十五歳の 健壯한 男子 主訴は",
+   "corrected": "四十五歲의 健壯한 男子 主訴는",
+   "reason": "'歳/は'는 일본어 표기, '歲/는'로 교정"
+  },
+  {
+   "ocr": "自負心울 값고",
+   "corrected": "自負心을 갖고",
+   "reason": "'울'은 '을'의 오기, '값고'는 '갖고'의 오기로 판단"
+  },
+  {
+   "ocr": "別다른",
+   "corrected": "別다른",
+   "reason": "원문 유지, '別다른'은 '별다른'의 한자 표기"
+  },
+  {
+   "ocr": "神經痛樂으로",
+   "corrected": "神經痛藥으로",
+   "reason": "'樂'은 '藥'의 오기로 판단"
+  },
+  {
+   "ocr": "診察한측",
+   "corrected": "診察한즉",
+   "reason": "'측'은 '즉'의 오기로 판단"
+  },
+  {
+   "ocr": "先生任의",
+   "corrected": "先生任의",
+   "reason": "원문 유지, '先生任'은 '선생님'의 한자 표기"
+  },
+  {
+   "ocr": "照衰",
+   "corrected": "照衰",
+   "reason": "판독 불명, '脾衰/照衰' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "일본즉",
+   "corrected": "일즉",
+   "reason": "'일본즉'은 '일즉(곧)'의 오기로 판단"
+  },
+  {
+   "ocr": "治療받기 顯치",
+   "corrected": "治療받기를 顯치",
+   "reason": "띄어쓰기 및 '받기'→'받기를' 교정"
+  },
+  {
+   "ocr": "공교 몸지도",
+   "corrected": "공교롭게도",
+   "reason": "'공교 몸지도'는 '공교롭게도'의 오기로 판단"
+  },
+  {
+   "ocr": "三、四日단에",
+   "corrected": "三、四日만에",
+   "reason": "'단에'는 '만에'의 오기로 판단"
+  },
+  {
+   "ocr": "黃宮이 生거",
+   "corrected": "黃疸이 生겨",
+   "reason": "'黃宮'은 '黃疸'의 오기, '生거'는 '생겨'의 오기로 판단"
+  },
+  {
+   "ocr": "肝穿刺도하고",
+   "corrected": "肝穿刺도 하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "비로서",
+   "corrected": "비로소",
+   "reason": "'비로서'는 '비로소'의 오기"
+  },
+  {
+   "ocr": "지칠대로",
+   "corrected": "지칠 대로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "눈치했을 레니",
+   "corrected": "눈치챘을 테니",
+   "reason": "'눈치했을 레니'는 '눈치챘을 테니'의 오기로 판단"
+  },
+  {
+   "ocr": "衰弱해져있었다",
+   "corrected": "衰弱해져 있었다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이지음에病院當局의",
+   "corrected": "이지음에 病院當局의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "默認下に",
+   "corrected": "默認下에",
+   "reason": "'の'는 일본어 표기, '에'로 교정"
+  },
+  {
+   "ocr": "閉腹手術",
+   "corrected": "閉腹手術",
+   "reason": "원문 유지, '閉腹'은 '개복/폐복' 표기 존중"
+  },
+  {
+   "ocr": "胆囊機能",
+   "corrected": "膽囊機能",
+   "reason": "'胆'은 '膽'의 이체자/오기, '膽囊'으로 교정"
+  },
+  {
+   "ocr": "正確하고 簡便한것이라는것을",
+   "corrected": "正確하고 簡便한 것이라는 것을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "立證한 資料",
+   "corrected": "立證한 資料",
+   "reason": "원문 유지, '立證'은 '입증' 표기 존중"
+  },
+  {
+   "ocr": "診察 法의概要를略記",
+   "corrected": "診察法의 概要를 略記",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "比較的 正確한것이여서",
+   "corrected": "比較的 正確한 것이여서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "活用價值가",
+   "corrected": "活用價値가",
+   "reason": "'價值'는 '價値'의 오기로 판단"
+  },
+  {
+   "ocr": "大端히 높은것으로",
+   "corrected": "大端히 높은 것으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "脈診과 問診等에만",
+   "corrected": "脈診과 問診 等에만",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "境遇가 많음으로",
+   "corrected": "境遇가 많음으로",
+   "reason": "원문 유지, '境遇'는 '경우' 표기 존중"
+  },
+  {
+   "ocr": "實證的이고 簡便하며 合理的인 方法이란點에서",
+   "corrected": "實證的이고 簡便하며 合理的인 方法이란 點에서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "推獎하는바입니다",
+   "corrected": "推獎하는 바입니다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "追試가 계서서",
+   "corrected": "追試가 계셔서",
+   "reason": "'계서서'는 '계셔서'의 오기로 판단"
+  },
+  {
+   "ocr": "研究發表있으시길",
+   "corrected": "硏究發表 있으시길",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "盧聖漢方科醫院副院長",
+   "corrected": "盧聖漢方科醫院 副院長",
+   "reason": "띄어쓰기 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 제목부",
+   "issue": "'利用하여' 중복 행이 실제 지면 구성인지, OCR 중복인지 확인 필요",
+   "detail": "제목 아래 '經絡과 經穴을 이용하여'와 '利用하여'가 연속 등장"
+  },
+  {
+   "location": "page 1 저자 표시 행",
+   "issue": "'相' 단독 행의 의미(저자명 일부인지, 별도 표기인지) 확인",
+   "detail": "문맥상 저자 '金 相 孝'의 일부로 보이나 지면상 단독 행 처리"
+  },
+  {
+   "location": "page 1 '舉行가' 부근",
+   "issue": "'舉行'가 '脈診'의 오독인지, 원문 표기인지 확인",
+   "detail": "切診 문맥상 '脈診'가 자연스러움"
+  },
+  {
+   "location": "page 1 '수日' 부근",
+   "issue": "'수日'이 '數日'의 오기인지 확인",
+   "detail": "문맥상 '數日'이 적절"
+  },
+  {
+   "location": "page 1 '五臓六腑の生理'",
+   "issue": "'臓' 및 'の' 표기가 원문 혼용인지, OCR 오류인지 확인",
+   "detail": "국한문 혼용 지면에서 일본어식 표기 가능성"
+  },
+  {
+   "location": "page 1 '無親할 수는' 부근",
+   "issue": "'無親'이 '無視/無視할'의 오독인지 확인",
+   "detail": "문맥상 '없는 것으로 無視할 수는'이 자연스러움"
+  },
+  {
+   "location": "page 1 '아직 짓 發見' 부근",
+   "issue": "'짓'이 원문 조사/어구인지, OCR 분절 오류인지 확인",
+   "detail": "띄어쓰기 및 행 나눔이 불안정"
+  },
+  {
+   "location": "page 1 '實悟임으로' 부근",
+   "issue": "'實悟'가 '實 situation/實情' 등의 오독인지 확인",
+   "detail": "문맥상 '實情임으로' 가능성"
+  },
+  {
+   "location": "page 1 '『메일』' 부근",
+   "issue": "'메일'이 원문 비유 표현인지, OCR 오류인지 확인",
+   "detail": "1960년대 문맥에서 '메일' 표기가 이례적"
+  },
+  {
+   "location": "page 1 '否認하는 이는' / '否認할 수는' 부근",
+   "issue": "주어/서술어 연결이 끊긴 듯 보이는 행 배열 확인",
+   "detail": "세로쓰기 배열상 행 분할이 의미 단락과 어긋날 수 있음"
+  },
+  {
+   "location": "page 1 '그림으로 어린 臟' 부근",
+   "issue": "'그림으로 어린'의 의미 및 원문 표기 확인",
+   "detail": "문맥상 '그림으로 보아 어린' 등 가능성"
+  },
+  {
+   "location": "page 1 '經穴上に어' 부근",
+   "issue": "'上に어'가 '上에 어'의 분리인지, 원문 표기인지 확인",
+   "detail": "일본어식 조사 혼용 가능성"
+  },
+  {
+   "location": "page 1 '望問聞功의四' 부근",
+   "issue": "'功'이 '切'의 오독인지 확인",
+   "detail": "四診은 望問聞切이 표준"
+  },
+  {
+   "location": "page 1 '其効果률' 부근",
+   "issue": "'률'이 '를'의 오독인지 확인",
+   "detail": "문맥상 '效果를'가 적절"
+  },
+  {
+   "location": "page 1 '治療効果を' 부근",
+   "issue": "'を'가 원문 혼용인지, OCR 오류인지 확인",
+   "detail": "국한문 지면에 일본어 조사 혼입 가능성"
+  },
+  {
+   "location": "page 1 '百%의價值' 부근",
+   "issue": "'值'이 '値'의 오기인지 확인",
+   "detail": "한자 형태 유사"
+  },
+  {
+   "location": "page 1 하단 '[FOOTER] - 2 -'",
+   "issue": "쪽수 표기 '- 2 -'와 본문 시작 쪽수 관계 확인",
+   "detail": "청크 시작이 1쪽인지, 실제 지면 번호와 불일치 가능성"
+  },
+  {
+   "location": "page 1 전체",
+   "issue": "세로쓰기 행 분할이 의미 단락과 어긋나는 구간이 다수 존재, 원문 지면 대조 필요",
+   "detail": "특히 접속어/조사 경계에서 행 분할이 불안정"
+  },
+  {
+   "location": "page 2 상단, 現代科學에도 너무\n나 말기때문이다",
+   "issue": "'末期'인지 '末期'인지 판독 불명, 문맥상 '末期 때문이다'로 보이나 확인 필요",
+   "detail": "OCR '末期때문이다' 행나눔으로 '末期' 판독 불확실"
+  },
+  {
+   "location": "page 2, 現熱的으로 實證할수",
+   "issue": "'現熱的'이 '現證的'의 오독인지 확인 필요",
+   "detail": "한의학 문맥상 '現證的으로'가 자연스러움"
+  },
+  {
+   "location": "page 2, 1.經絡의 作用, 中進即 胃",
+   "issue": "'中進即'은 '中焦即'의 오독 가능성 높음, 확인 필요",
+   "detail": "下焦即小腸과 대비되는 표현으로 中焦가 타당"
+  },
+  {
+   "location": "page 2, 管爲하는것",
+   "issue": "'管爲'가 '管掌/管辖'의 오독인지 확인 필요",
+   "detail": "문맥상 '管爲'는 부자연스러움"
+  },
+  {
+   "location": "page 2, 鍼灸治瘀面",
+   "issue": "'治瘀'가 '治療'의 오독인지 확인 필요",
+   "detail": "'鍼灸治療面'이 문맥상 타당"
+  },
+  {
+   "location": "page 2, 2.經絡의 流注, 念頭に",
+   "issue": "일본어 'に' 혼입, '念頭에'로 교정했으나 원문 확인 필요",
+   "detail": "OCR 과정에서 가나 혼입 가능성"
+  },
+  {
+   "location": "page 2, ① 經絡은 皮膚면에 만 있는 가는 「細線」로",
+   "issue": "'細線'로'의 '로'가 조사인지 '線'의 일부인지 확인 필요",
+   "detail": "문장 구조상 '細線으로' 가능성"
+  },
+  {
+   "location": "page 2, 分布定行하는",
+   "issue": "'定行'이 '循行'의 오독인지 확인 필요",
+   "detail": "경락 유주 표현으로는 '循行'이 일반적"
+  },
+  {
+   "location": "page 2, 相當한 一이와 깊이를",
+   "issue": "'一이'가 '넓이/범위'의 오독인지 확인 필요",
+   "detail": "문맥상 '넓이' 또는 '면적' 관련 표현 가능성"
+  },
+  {
+   "location": "page 2, 手太陰肺經의 境邊胸部",
+   "issue": "'境邊'이 '경부/胸部' 관련 표기인지 확인 필요",
+   "detail": "경혈 유주 서술에서 '胸部' 앞 수식어 판독 불명"
+  },
+  {
+   "location": "page 2, 大腸을 엄고",
+   "issue": "'엄고'가 '얽고/지나고/안고' 등의 오독인지 확인 필요",
+   "detail": "경락 유주 서술에서 동사 판독 불명"
+  },
+  {
+   "location": "page 2, 任脈中의 中脘穴은 任、胃、肺、小腸、心包、三焦、肝等",
+   "issue": "경혈 소속 경맥 나열이 정확한지 확인 필요",
+   "detail": "中脘穴의 경맥 소속은 문헌마다 차이 있을 수 있음"
+  },
+  {
+   "location": "page 2, 三、經絡 및 經穴 診察要",
+   "issue": "'診察要'가 '診察法/診察要領'의 약어인지 확인 필요",
+   "detail": "제목 표기 불완전 가능성"
+  },
+  {
+   "location": "page 2, 內臟器의 異變은 반드시\n시",
+   "issue": "'반드시\n시' 행나눔 및 '시' 판독 불명, 확인 필요",
+   "detail": "'반드시 經絡'이나 '반드시 示' 등 가능성"
+  },
+  {
+   "location": "page 2, 知覺失麻",
+   "issue": "'失麻'가 '失痲/麻木/感覺異常'의 오기인지 확인 필요",
+   "detail": "한의학 증상 용어 확인 필요"
+  },
+  {
+   "location": "page 2, 電氣器械를 利用한 「經穴探知器」",
+   "issue": "'電氣器械'와 '經穴探知器' 용어 및 존재 여부 확인 필요",
+   "detail": "1965년 당시 실제 사용 여부 및 표기 확인"
+  },
+  {
+   "location": "page 2, 器具가\n지 있어",
+   "issue": "'지 있어'가 '이미 있어/갖지 있어' 등인지 확인 필요",
+   "detail": "동사 판독 불명, 문맥상 '이미'가 자연스러움"
+  },
+  {
+   "location": "page 2 하단, 大端히 煩難하여 實用性이 없다",
+   "issue": "문장 끝맺음이 '없다'로 종결되나 후속 문장 존재 여부 확인 필요",
+   "detail": "청크 경계로 인한 문장 절단 가능성"
+  },
+  {
+   "location": "page 2 전체, 일본어 가나 및 띄어쓰기 혼입",
+   "issue": "원문에 일본어 가나('に') 및 불규칙 띄어쓰기 혼입, 교정 범위 확인 필요",
+   "detail": "OCR 오류인지 원문 표기인지 확인 필요"
+  },
+  {
+   "location": "page 2, [HEADER] 1-657 / [FOOTER] - 3",
+   "issue": "지면번호·헤더·푸터 표기가 원문 일부인지 OCR 구조 표시인지 확인 필요",
+   "detail": "전산화를 위해 원문 포함 여부 결정 필요"
+  },
+  {
+   "location": "※經穴診察部位與所屬臟腑 표",
+   "issue": "足少陰胃經은 足少陰腎經의 오기로 보임, 확인 필요",
+   "detail": "足少陰胃經 → 足少陰腎經 가능성"
+  },
+  {
+   "location": "※經穴診察部位與所屬臟腑 표",
+   "issue": "腎俞·三焦俞·百俞·脾俞·肝俞·天柱·崑崙의 소속 경락/배열 순서 확인 필요",
+   "detail": "背部兪穴과 崑崙·天柱의 배치가 원문 그대로인지 검토"
+  },
+  {
+   "location": "手陽明大腸經 第二”",
+   "issue": "第二” 판독 불명, 第二指인지 확인 필요",
+   "detail": "手指 번호 표기 일관성 확인"
+  },
+  {
+   "location": "手少陰心經 第五”",
+   "issue": "第五” 판독 불명, 第五指인지 확인 필요",
+   "detail": "手指 번호 표기 일관성 확인"
+  },
+  {
+   "location": "手厥陰心包經 第三”",
+   "issue": "第三” 판독 불명, 第三指인지 확인 필요",
+   "detail": "手指 번호 표기 일관성 확인"
+  },
+  {
+   "location": "手少陽三焦經 第四”",
+   "issue": "第四” 판독 불명, 第四指인지 확인 필요",
+   "detail": "手指 번호 표기 일관성 확인"
+  },
+  {
+   "location": "反掘시켜봄으로서",
+   "issue": "反掘은 反屈의 오기로 보이나 원문 확인 필요",
+   "detail": "손가락을 뒤로 꺾는 동작 표현"
+  },
+  {
+   "location": "示頭해준다고",
+   "issue": "示頭는 示頭/示頭의 오기로 보이나 원문 확인 필요",
+   "detail": "示頭가 示頭인지 示頭인지 검토"
+  },
+  {
+   "location": "根痛「바늘로 찌르는 듯한」",
+   "issue": "根痛은 刺痛의 오기로 보이나 원문 확인 필요",
+   "detail": "바늘로 찌르는 듯한 통증과 연결"
+  },
+  {
+   "location": "뿌리치러 할程度",
+   "issue": "뿌리치러는 뿌리치려의 오기로 보임, 확인 필요",
+   "detail": "환자가 손을 뿌리치려 하는 반응"
+  },
+  {
+   "location": "生손을 뒤로 짓쳐서",
+   "issue": "生손의 의미 확인 필요(生手/生指 등)",
+   "detail": "生손을 뒤로 꺾는다는 표현의 정확한 의미"
+  },
+  {
+   "location": "全然하므로다",
+   "issue": "全然하므로다는 全然하므로다의 오기로 보이나 원문 확인 필요",
+   "detail": "통증의 정도가 전혀 다르므로"
+  },
+  {
+   "location": "其痛症의 程度가 풀림으",
+   "issue": "풀림으는 不同/달리/틀림 등의 오기로 보이나 원문 확인 필요",
+   "detail": "같은 다섯 손가락 중에서도 통증 정도가 다름"
+  },
+  {
+   "location": "另左女右의 原則",
+   "issue": "另左女右 원칙의 정확한 의미 확인 필요",
+   "detail": "男子左側·女子右側 반응 원칙"
+  },
+  {
+   "location": "氣虛亦甚한즉 右側",
+   "issue": "亦甚은 亦甚/亦甚의 오기로 보이나 원문 확인 필요",
+   "detail": "氣虛가 심한 경우 오른쪽"
+  },
+  {
+   "location": "血虛가 甚한 즉 左側",
+   "issue": "血虛는 血虛의 오기로 보이나 원문 확인 필요",
+   "detail": "血虛가 심한 경우 왼쪽"
+  },
+  {
+   "location": "呢逆「말곡질」",
+   "issue": "呢逆과 말곡질(嘔吐/噯逆 속칭)의 대응 관계 확인 필요",
+   "detail": "말곡질이 嘔吐를 뜻하는지 검토"
+  },
+  {
+   "location": "食傷골에 오는",
+   "issue": "食傷골에(食傷으로 오는)의 원문 표기 확인 필요",
+   "detail": "골에의 의미(으로/골) 검토"
+  },
+  {
+   "location": "始病한지 十餘日",
+   "issue": "十餘日은 十餘日의 오기로 보이나 원문 확인 필요",
+   "detail": "발병 후 10여 일"
+  },
+  {
+   "location": "診脈上으로도 脾胃經의 虛證",
+   "issue": "문장이 虛證에서 끊겨 뒷부분 누락 가능성, 확인 필요",
+   "detail": "청크 끝부분 절단 여부 검토"
+  },
+  {
+   "location": "page 4 상단, '補誠脾法'",
+   "issue": "補誠脾法은 補實脾法의 오기 가능성, 원문 확인 필요",
+   "detail": "五行鍼法에서 補實脾法이 일반적이나 원문은 補誠脾法으로 표기"
+  },
+  {
+   "location": "page 4, '길친 頑強한 말곡질'",
+   "issue": "'길친'과 '말곡질'의 판독 불명",
+   "detail": "'길든/길들인' 및 '말굽질/말곡질' 등 추정, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '頻壓되었음'",
+   "issue": "'頻壓'은 '頻發'의 오기 가능성",
+   "detail": "문맥상 증상이 빈발했다는 의미로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '脾目經'",
+   "issue": "'脾目經'은 '脾胃經'의 오기 가능성",
+   "detail": "한의학 맥락상 脾胃經이 타당, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '卷分分泌'",
+   "issue": "'卷分分泌'은 '內分泌'의 오기 가능성",
+   "detail": "문맥상 內分泌不足으로 보는 것이 타당, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '效果를 진우었음'",
+   "issue": "'진우었음'은 '보았었음'의 오기 가능성",
+   "detail": "문맥상 효과를 보았다는 의미로 판단, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '病力 假源'",
+   "issue": "'病力 假源'은 '病歷 根源' 등의 오기 가능성",
+   "detail": "병력의 근원을 다스린다는 의미로 추정, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '末梢的인現象에 不過な'",
+   "issue": "'不過な'는 일본어 투로 '不過한'의 오기",
+   "detail": "원문에 일본어가 혼입된 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '妊娠中絕'",
+   "issue": "'絕'은 '絶'의 오기 가능성",
+   "detail": "임신중절 수술 관련 문맥, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '播把手術/撥把手術'",
+   "issue": "'播把/撥把'는 '剖腹/拨' 등 오기 가능성",
+   "detail": "수술명 판독 불명, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '手少陽 三焦經과 三焦經'",
+   "issue": "三焦經이 중복 표기됨",
+   "detail": "뒤의 '三焦經'은 '足三焦經' 등 다른 경락일 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '貧血脈合 呈'",
+   "issue": "'脈合'은 '脈象'의 오기 가능성",
+   "detail": "빈혈 맥상을 나타낸다는 의미로 추정, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '内分泌系の 機能を'",
+   "issue": "일본어 'の/を'가 혼입됨",
+   "detail": "'內分泌系의 機能을'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '도움는 熱편'",
+   "issue": "'도움는'은 '돕는'의 오기 가능성",
+   "detail": "문맥상 돕는다는 의미로 판단, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '四十五歳の 男子 主訴は'",
+   "issue": "일본어 '歳/は'가 혼입됨",
+   "detail": "'四十五歲의 男子 主訴는'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '自負心울 값고'",
+   "issue": "'울/값고'는 '을/갖고'의 오기 가능성",
+   "detail": "문맥상 자부심을 갖고 있었다는 의미로 판단, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '神經痛樂으로'",
+   "issue": "'樂'은 '藥'의 오기 가능성",
+   "detail": "진통제의 신경통약을 의미한 것으로 추정, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '診察한측'",
+   "issue": "'측'은 '즉'의 오기 가능성",
+   "detail": "'診察한즉'으로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '照衰'",
+   "issue": "'照衰'는 판독 불명, '脾衰' 등 가능성",
+   "detail": "간장과 관련된 기능장애 문맥, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '日本즉/일본즉'",
+   "issue": "'일본즉'은 '일즉(곧)'의 오기 가능성",
+   "detail": "문맥상 '일즉'으로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '공교 몸지도'",
+   "issue": "'공교 몸지도'는 '공교롭게도'의 오기 가능성",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 4, '黃宮이 生거'",
+   "issue": "'黃宮'은 '黃疸'의 오기, '生거'는 '생겨'의 오기 가능성",
+   "detail": "황달이 생겼다는 의미로 추정, 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '閉腹手術'",
+   "issue": "'閉腹手術'은 '開腹手術'의 오기 가능성",
+   "detail": "앞에서는 開腹手術로 표기, 문맥상 개복수술이 타당, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, '胆囊機能'",
+   "issue": "'胆'은 '膽'의 오기/이체자 가능성",
+   "detail": "'膽囊機能'으로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 4, '盧聖漢方科醫院副院長'",
+   "issue": "필자 소속 표기 확인 필요",
+   "detail": "원문상 필자 표기가 '盧聖漢方科醫院副院長'으로 되어 있으나 저자명 '金相孝'와 불일치, 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 16.89,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T01:02:32.259577+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 256.44,
+   "usage": {
+    "prompt_tokens": 7286,
+    "completion_tokens": 18464,
+    "total_tokens": 25750
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 68.3,
+   "usage": {
+    "prompt_tokens": 5514,
+    "completion_tokens": 3145,
+    "total_tokens": 8659,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 27.11,
+   "usage": {
+    "prompt_tokens": 3753,
+    "completion_tokens": 1632,
+    "total_tokens": 5385,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 210.0,
+   "dialogue_elapsed_sec": 38.91
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_3_314/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_3_314/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_3_314/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_3_314/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_3_314/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_3_314/solar_scripts_raw.json",
+  "analysis": "working/1965_3_3_314/analysis.json",
+  "scripts": "working/1965_3_3_314/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 83 > 80"
+  ],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1184,
+    "2": 1514,
+    "3": 1243,
+    "4": 1477
+   },
+   "ocr_page_chars": {
+    "1": 1184,
+    "2": 1514,
+    "3": 1243,
+    "4": 1477
+   },
+   "min_page_chars": 1184,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 83,
+   "audio": {
+    "narration": {
+     "duration_sec": 139.18,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 835293
+    },
+    "dialogue": {
+     "duration_sec": 202.08,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1212717
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T01:13:00+09:00"
+ }
+}

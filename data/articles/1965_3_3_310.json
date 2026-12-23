@@ -1,0 +1,4406 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T00:29:57+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_3_310",
+  "number": "310",
+  "year": 1965,
+  "volume": 3,
+  "issue": 3,
+  "issue_month": "Aug 1965",
+  "title": "流行性腦炎에 對하여",
+  "authors": "金 鳳 吉",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_3_9.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_3_9.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=310",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/3_3_9.pdf",
+  "bytes": 476569,
+  "sha256": "d1bb7160e99bf07aaf6d6862a814c41722d57a14827372e1f0dd19cebf398067",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.087,
+      "y1": 0.641,
+      "n_columns": 38
+     },
+     {
+      "band": 1,
+      "y0": 0.66,
+      "y1": 0.93,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 24.97,
+     "row_neighbors_avg": 15.48,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 66,
+   "word_count": 771
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.111,
+      "y1": 0.379,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.395,
+      "y1": 0.94,
+      "n_columns": 56
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 39.95,
+     "row_neighbors_avg": 25.8,
+     "element_tall_ratio": 0.976
+    }
+   },
+   "element_count": 87,
+   "word_count": 1281
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.102,
+      "y1": 0.366,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.386,
+      "y1": 0.653,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.674,
+      "y1": 0.94,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 43.6,
+     "row_neighbors_avg": 26.39,
+     "element_tall_ratio": 0.976
+    }
+   },
+   "element_count": 86,
+   "word_count": 1413
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.799,
+    0.058,
+    0.865,
+    0.073
+   ],
+   "word_count": 1,
+   "text": "1-674"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.087,
+    0.655,
+    0.352
+   ],
+   "word_count": 30,
+   "text": "西紀一、九六三年八月一日字大韓漢醫學會報에揭載된題目夏季腦炎에點하여(木曜區"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.087,
+    0.599,
+    0.352
+   ],
+   "word_count": 15,
+   "text": "床講座)에權先生의 講義에서 樟藥이 發病時期"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.089,
+    0.571,
+    0.355
+   ],
+   "word_count": 8,
+   "text": "로브던지 腦炎에 들났었스며 古代에도 이런것"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.089,
+    0.544,
+    0.354
+   ],
+   "word_count": 12,
+   "text": "을 些이라 指稱한 것을 문하는 即夏末腦炎이"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.088,
+    0.517,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "瘧癘이라고單定하여 切하여 其學薄淺의 正로"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.089,
+    0.489,
+    0.355
+   ],
+   "word_count": 10,
+   "text": "서보전대 全혀 反對의 말숨을 드리게 되데 對"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.439,
+    0.089,
+    0.461,
+    0.355
+   ],
+   "word_count": 9,
+   "text": "하여 朱安하고 里棟스럼기 짝이 었습니다다"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.091,
+    0.434,
+    0.355
+   ],
+   "word_count": 11,
+   "text": "는腦炎에 對한 問題는世界醫學界에서아즉未"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.089,
+    0.408,
+    0.355
+   ],
+   "word_count": 15,
+   "text": "解決의 難問題로 봅니다。漢醫師로 朱熱毛"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.09,
+    0.38,
+    0.355
+   ],
+   "word_count": 17,
+   "text": "가數年間研究한結果를發表하여 漢醫學에"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.089,
+    0.353,
+    0.355
+   ],
+   "word_count": 12,
+   "text": "就業하시는諸賢에게少層라도參考될가하여"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.09,
+    0.326,
+    0.354
+   ],
+   "word_count": 9,
+   "text": "조심스럽고 두려운 마음으로 小見을 發表하러"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.089,
+    0.299,
+    0.355
+   ],
+   "word_count": 6,
+   "text": "합니다。그러면 첫재로 癰疾에 對하여 發술도"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.2,
+    0.11,
+    0.231,
+    0.188
+   ],
+   "word_count": 2,
+   "text": "癡 疾"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.16,
+    0.12,
+    0.185,
+    0.218
+   ],
+   "word_count": 3,
+   "text": "① 原 因"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.093,
+    0.144,
+    0.357
+   ],
+   "word_count": 24,
+   "text": "本病은「마라리아」原蘇이 赤風球白の發人 함에依하여發病하며 其原蘇이는三種이있음"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.094,
+    0.086,
+    0.359
+   ],
+   "word_count": 18,
+   "text": "니다 三日熱、西日熱、及熱帶「瘧」原因이 있"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.666,
+    0.088,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "을 現出한도 있고 更히間代性筋 變縮을 起함"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.662,
+    0.869,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "病狀에 依한 瘧疾을 分類하면 大概 温瘧 瘧瘧"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.815,
+    0.661,
+    0.839,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "寒瘧 牡瘧 牓瘧 勞瘧 老瘧 母瘧(脾腫症)等이"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.787,
+    0.661,
+    0.809,
+    0.752
+   ],
+   "word_count": 2,
+   "text": "있다고 봅니다。"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.728,
+    0.681,
+    0.762,
+    0.897
+   ],
+   "word_count": 8,
+   "text": "二、流行性腦炎에對하여"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.688,
+    0.689,
+    0.714,
+    0.772
+   ],
+   "word_count": 3,
+   "text": "① 原 因"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.673,
+    0.675,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "本病의 病原體는 現世界에서 아득 未詳의狀"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.622,
+    0.661,
+    0.647,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "態에있고傳染性이 있고 其媒介하는 것은 病初"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.66,
+    0.618,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "에있어서 患者의 唾液 또는 여기에 污染된手"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.661,
+    0.591,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "巾襯衣 등으로 思料된다고 보는 것이 妥當하"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.662,
+    0.562,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "다고 봅니다。本病은 小兒부터 壯年者에 多하"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.664,
+    0.532,
+    0.872
+   ],
+   "word_count": 9,
+   "text": "고 女性보다 男性에 많다고 봅니다。"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.468,
+    0.692,
+    0.493,
+    0.775
+   ],
+   "word_count": 2,
+   "text": "② 症 状"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.675,
+    0.456,
+    0.927
+   ],
+   "word_count": 14,
+   "text": "潜伏期は約二週間이다。發病は 徐徐이 或"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.664,
+    0.428,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "은 急劇이 發病합니다。初期에는 輕度이 發熱"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.664,
+    0.4,
+    0.927
+   ],
+   "word_count": 16,
+   "text": "全身倦怠頭痛 眩暈 嘔吐等を 하나 又는 急히"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.664,
+    0.371,
+    0.927
+   ],
+   "word_count": 12,
+   "text": "高熱을 내고 讀語를 할때도 있습니다。發病數"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.664,
+    0.344,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "日後에는 嗜眠、眼筋 麻痺를 이르키고 嗜眠은"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.664,
+    0.315,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "睡眠中 樞 的 障害에 依하여 發하는 것으로서"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.262,
+    0.664,
+    0.286,
+    0.927
+   ],
+   "word_count": 16,
+   "text": "深한生理的睡眠의類로서意識은消失치안"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.666,
+    0.258,
+    0.927
+   ],
+   "word_count": 16,
+   "text": "으나數日乃至數週間 持續함 然이나 重症에"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.665,
+    0.229,
+    0.927
+   ],
+   "word_count": 11,
+   "text": "있어서는 暗眠보다 多睡에 移進하여 드디어"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.666,
+    0.201,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "死에 至하는 것입니다。又는嗜眠부터 不安"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.666,
+    0.173,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "與奮에 至하는 데도 있습니다。眼筋麻痺는 睡"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.666,
+    0.145,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "眠과 共히 起하셔 眼瞼下垂症、外眼筋의 麻"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.666,
+    0.117,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "卑를 並行합니다。初期症狀부터 舞踏 樣運動"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.423,
+    0.941,
+    0.505,
+    0.954
+   ],
+   "word_count": 2,
+   "text": "- 20 -"
+  },
+  {
+   "id": 221,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.823,
+    0.311,
+    0.87,
+    0.5347
+   ],
+   "word_count": 6,
+   "text": "性腦炎에對하여"
+  },
+  {
+   "id": 222,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.311,
+    0.788,
+    0.4961
+   ],
+   "word_count": 8,
+   "text": "植先生の所論を 읽고"
+  },
+  {
+   "id": 223,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.311,
+    0.724,
+    0.5798
+   ],
+   "word_count": 5,
+   "text": "明 油 金 鳳 吉"
+  },
+  {
+   "id": 224,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.3747,
+    0.652,
+    0.6385
+   ],
+   "word_count": 26,
+   "text": "읍니다。本病은「아 노후에레스」에 屬한 蚊虫에 依하여 媒介傳染되는 것이 世界的으로 確定的 으로 되어있다고 봅니다。"
+  },
+  {
+   "id": 225,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.523,
+    0.4073,
+    0.548,
+    0.4951
+   ],
+   "word_count": 3,
+   "text": "② 症 候"
+  },
+  {
+   "id": 226,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.3903,
+    0.507,
+    0.6395
+   ],
+   "word_count": 12,
+   "text": "發作は、異常戦慄로서、發熱하는疾病으"
+  },
+  {
+   "id": 227,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.3795,
+    0.48,
+    0.6412
+   ],
+   "word_count": 12,
+   "text": "로共病狀이 人승 酷癇케 찬으로서癇이라名"
+  },
+  {
+   "id": 228,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.3781,
+    0.452,
+    0.6402
+   ],
+   "word_count": 11,
+   "text": "하여는 것입니다。專疾의 發作은一日間隔"
+  },
+  {
+   "id": 229,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.3802,
+    0.425,
+    0.6402
+   ],
+   "word_count": 12,
+   "text": "으로 發作하는 것과 二日間為으로 發作하는"
+  },
+  {
+   "id": 230,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.3788,
+    0.398,
+    0.6402
+   ],
+   "word_count": 15,
+   "text": "것도 있고 發作의 時間은 大概同一한時刻"
+  },
+  {
+   "id": 231,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.3781,
+    0.37,
+    0.6402
+   ],
+   "word_count": 14,
+   "text": "에 發作하나 或은 早發도 있고 是發할境"
+  },
+  {
+   "id": 232,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.3781,
+    0.343,
+    0.6402
+   ],
+   "word_count": 10,
+   "text": "週도 있습니다。發作하지안는때는 平常時와"
+  },
+  {
+   "id": 233,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.3781,
+    0.315,
+    0.6402
+   ],
+   "word_count": 13,
+   "text": "變할이 없는것이多합니다。惡寒戰慄은 一、二"
+  },
+  {
+   "id": 234,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.3781,
+    0.287,
+    0.6402
+   ],
+   "word_count": 15,
+   "text": "時間繼續하다가其後高熱이數時間發하다가"
+  },
+  {
+   "id": 235,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.3781,
+    0.259,
+    0.6402
+   ],
+   "word_count": 13,
+   "text": "多量の發汗과同時에下熱하게됩니다。그發作"
+  },
+  {
+   "id": 236,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.3781,
+    0.231,
+    0.6402
+   ],
+   "word_count": 12,
+   "text": "하기前に数次欠伸(하품)하게되며脈은發熱"
+  },
+  {
+   "id": 237,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.3781,
+    0.201,
+    0.6402
+   ],
+   "word_count": 16,
+   "text": "時は大概洪數하고惡寒時は沈澱합이多합니"
+  },
+  {
+   "id": 238,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.3802,
+    0.175,
+    0.6402
+   ],
+   "word_count": 15,
+   "text": "다。普通舌에는變化가 없고高熱時舌音가無"
+  },
+  {
+   "id": 239,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.3815,
+    0.144,
+    0.6402
+   ],
+   "word_count": 10,
+   "text": "한것이고하다。그리고 發作時は 口渇小便赤"
+  },
+  {
+   "id": 240,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.3815,
+    0.116,
+    0.6402
+   ],
+   "word_count": 11,
+   "text": "의의 症狀이있고 大便은 下痢과 便秘도 있고"
+  },
+  {
+   "id": 241,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.3815,
+    0.086,
+    0.6402
+   ],
+   "word_count": 9,
+   "text": "不常時の變할이 없는것도있음니다。漢方の"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.098,
+    0.082,
+    0.163,
+    0.097
+   ],
+   "word_count": 1,
+   "text": "1-675"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.111,
+    0.108,
+    0.379
+   ],
+   "word_count": 12,
+   "text": "온아니오나國內에계신三千餘漢醫師諸賢"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.112,
+    0.139,
+    0.379
+   ],
+   "word_count": 14,
+   "text": "면저의論撥를 我田引水柵으로 固執하는 것"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.112,
+    0.165,
+    0.378
+   ],
+   "word_count": 8,
+   "text": "罪惊하오나 외람이 反論하고 십습니다。그러"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.173,
+    0.112,
+    0.195,
+    0.378
+   ],
+   "word_count": 12,
+   "text": "로論할진대 瘧癒이 腦炎이라고認定하기에는"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.112,
+    0.224,
+    0.377
+   ],
+   "word_count": 14,
+   "text": "되는 것은 當然之事이 오나 然이나 病理學的으"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.112,
+    0.253,
+    0.377
+   ],
+   "word_count": 10,
+   "text": "하는말과같이 何病이든지 完全治療만 하면"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.112,
+    0.282,
+    0.376
+   ],
+   "word_count": 12,
+   "text": "恕를 伏望합니다。俗談에 問答는것이 매라고"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.289,
+    0.112,
+    0.309,
+    0.376
+   ],
+   "word_count": 10,
+   "text": "도있었사오니 저의 異論에 對하여 理解와 容"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.112,
+    0.337,
+    0.376
+   ],
+   "word_count": 11,
+   "text": "紙上으로 發表하여주시면 感謝하겠다는 發表"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.344,
+    0.112,
+    0.365,
+    0.376
+   ],
+   "word_count": 12,
+   "text": "서 瘧癒이 腦炎이 아니라는 證據가 있으시면"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.372,
+    0.112,
+    0.393,
+    0.376
+   ],
+   "word_count": 12,
+   "text": "먼저 謝過的의 달씀드립니다。然이나 權先生계"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.112,
+    0.419,
+    0.376
+   ],
+   "word_count": 13,
+   "text": "陰하여 權先生님께 對하여 失禮가 莫居을"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.427,
+    0.112,
+    0.448,
+    0.376
+   ],
+   "word_count": 17,
+   "text": "腦炎에 對한 問題로 權先生과 異論을 論함에"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.112,
+    0.477,
+    0.376
+   ],
+   "word_count": 7,
+   "text": "하여는 雙手를들어 贊祝하는바입니다。제가"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.112,
+    0.505,
+    0.376
+   ],
+   "word_count": 15,
+   "text": "炎患者를四十名을 快檢한였다는 經驗에 對"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.112,
+    0.533,
+    0.376
+   ],
+   "word_count": 16,
+   "text": "으로 單定하시고 前紀、四二八三年八月에 腦"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.112,
+    0.561,
+    0.376
+   ],
+   "word_count": 11,
+   "text": "수있습니다。然이나 權英植先生님께서 瘧癒"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.112,
+    0.589,
+    0.376
+   ],
+   "word_count": 13,
+   "text": "照觀察하여 불대 天壤之差異가있음을 可히알"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.112,
+    0.617,
+    0.376
+   ],
+   "word_count": 15,
+   "text": "以上瘧痰斗 腦炎에 對한 原因 症狀을 對"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.112,
+    0.644,
+    0.16
+   ],
+   "word_count": 1,
+   "text": "도된다。"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.649,
+    0.112,
+    0.669,
+    0.376
+   ],
+   "word_count": 14,
+   "text": "便은 秘結에 치우치는傾向이 있고 月經閉止"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.675,
+    0.112,
+    0.696,
+    0.376
+   ],
+   "word_count": 15,
+   "text": "여 頻數도 하다 往往尿閉、尿失禁도 하고 通"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.112,
+    0.723,
+    0.376
+   ],
+   "word_count": 16,
+   "text": "至하고 屢屢히 弛張한다。脈搏은 體溫에 高하"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.112,
+    0.751,
+    0.376
+   ],
+   "word_count": 17,
+   "text": "體溫는 經常上昇하여 三九度或은 其以上也"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.112,
+    0.78,
+    0.376
+   ],
+   "word_count": 11,
+   "text": "抗이強하고終日發言치 못하는것도 있습니다。"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.787,
+    0.112,
+    0.808,
+    0.376
+   ],
+   "word_count": 17,
+   "text": "지 運動性意思를 缺하고 他甄運動에 對하여 抵"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.815,
+    0.112,
+    0.837,
+    0.376
+   ],
+   "word_count": 16,
+   "text": "又는 顏貌強弱假面狀도 되고筋은 強剛하여저"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.844,
+    0.112,
+    0.866,
+    0.376
+   ],
+   "word_count": 15,
+   "text": "至朱함其他 稠顫搖掣等言發하는 것도 있다"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.872,
+    0.112,
+    0.894,
+    0.376
+   ],
+   "word_count": 20,
+   "text": "此運動은 下顎腹筋、上肢、頭筋兩側而 攀稱을"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.413,
+    0.113,
+    0.668
+   ],
+   "word_count": 19,
+   "text": "傷寒其、傷於四時之氣、皆能爲病而惟傷寒最"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.115,
+    0.432,
+    0.138,
+    0.514
+   ],
+   "word_count": 3,
+   "text": "①原 因"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.147,
+    0.442,
+    0.175,
+    0.461
+   ],
+   "word_count": 1,
+   "text": "記"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.401,
+    0.217,
+    0.424
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.401,
+    0.244,
+    0.666
+   ],
+   "word_count": 15,
+   "text": "卷瘧症門에 있으나 區區한 說明을 省略합니"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.251,
+    0.401,
+    0.272,
+    0.666
+   ],
+   "word_count": 15,
+   "text": "方的으로 瘧症病입니다。論撥는 辨證錄 第七"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.401,
+    0.3,
+    0.666
+   ],
+   "word_count": 9,
+   "text": "있습니다。그러면 제가 論定하려는 腦炎은 漢"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.401,
+    0.328,
+    0.666
+   ],
+   "word_count": 16,
+   "text": "月二日別紙外如聞 回報者接受事事實"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.401,
+    0.355,
+    0.666
+   ],
+   "word_count": 15,
+   "text": "對한 治療建義論文을 提出하였든바 同年九"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.401,
+    0.383,
+    0.666
+   ],
+   "word_count": 18,
+   "text": "字로 左記와 如知 保健社會部長官계 腦炎에"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.39,
+    0.401,
+    0.411,
+    0.666
+   ],
+   "word_count": 16,
+   "text": "로 瘧癒이라고 發表한 바 도 있고 同月二十七日"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.418,
+    0.401,
+    0.44,
+    0.666
+   ],
+   "word_count": 11,
+   "text": "많이 있었으나 외람이 제가 腦炎은 漢方的으"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.401,
+    0.47,
+    0.666
+   ],
+   "word_count": 16,
+   "text": "發表席上에서 腦炎에 對하여 討論時 各論也"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.401,
+    0.5,
+    0.666
+   ],
+   "word_count": 16,
+   "text": "目 저녁 麻浦分會同志視睦會에서 經驗秘方"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.507,
+    0.401,
+    0.528,
+    0.666
+   ],
+   "word_count": 10,
+   "text": "을 느낀다고 불수있습니다。昨年八月二十五"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.401,
+    0.556,
+    0.666
+   ],
+   "word_count": 17,
+   "text": "誰何來莫論하고 社會的으 로 大端한 未安感"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.401,
+    0.583,
+    0.666
+   ],
+   "word_count": 14,
+   "text": "事實에 비치어 불매 醫療에 就業 하시 는分은"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.401,
+    0.611,
+    0.666
+   ],
+   "word_count": 18,
+   "text": "餘名罹患되어 三分之一의 七百餘名이 犧牲된"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.617,
+    0.401,
+    0.64,
+    0.666
+   ],
+   "word_count": 19,
+   "text": "西紀、一九六四年年度에 腦炎이流行되어 二千"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.647,
+    0.395,
+    0.668,
+    0.43
+   ],
+   "word_count": 1,
+   "text": "니다。"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.674,
+    0.395,
+    0.696,
+    0.666
+   ],
+   "word_count": 11,
+   "text": "炎이 盛行하지 안을가 豫憂하여 마지 않습"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.395,
+    0.723,
+    0.666
+   ],
+   "word_count": 13,
+   "text": "에 毒感도 盛行되었음으로 今年는 特히 腦"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.395,
+    0.751,
+    0.666
+   ],
+   "word_count": 11,
+   "text": "고 보며 失農이 憂慮도 됩니다。가장去冬"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.395,
+    0.78,
+    0.666
+   ],
+   "word_count": 15,
+   "text": "盛行함으로 星炎가 甚한 것은 當然한 天候라"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.787,
+    0.401,
+    0.808,
+    0.666
+   ],
+   "word_count": 16,
+   "text": "特히 今年 乙巳年 은 歲金不及으로 炎火가"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.815,
+    0.395,
+    0.837,
+    0.583
+   ],
+   "word_count": 7,
+   "text": "면 可히 列明되리라고 믿습니다。"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.844,
+    0.395,
+    0.865,
+    0.666
+   ],
+   "word_count": 15,
+   "text": "닥처으는 夏李 腦炎發生時期에 投藥經驗하시"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.872,
+    0.395,
+    0.894,
+    0.666
+   ],
+   "word_count": 10,
+   "text": "先生님께서 詳察하시여 批判하시면서 앞으로"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.682,
+    0.113,
+    0.94
+   ],
+   "word_count": 19,
+   "text": "治法 惟補其脾 胃而止其吐 瀉則十人十生也、"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.682,
+    0.144,
+    0.94
+   ],
+   "word_count": 20,
+   "text": "而妄用風藥以倍耗其損傷之氣安得不速其死哉"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.151,
+    0.682,
+    0.173,
+    0.94
+   ],
+   "word_count": 20,
+   "text": "陰相養遂變成風以感人人亦卽爲其所惑但治風"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.682,
+    0.204,
+    0.94
+   ],
+   "word_count": 19,
+   "text": "日所受之濕盡行越出濕出而熱留臟腑之中無"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.682,
+    0.233,
+    0.94
+   ],
+   "word_count": 18,
+   "text": "脾胃而成吐瀉之延上吐下瀉則陰陽兩虧。平"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.241,
+    0.682,
+    0.263,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "入脬理便入臟腑況其飲食嘉寒而不喜熱以致損傷"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.271,
+    0.682,
+    0.293,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "小兒之易於成痃者因其骨脆皮薄不耐風邪故邪一"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.301,
+    0.682,
+    0.323,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "不識治法鐸聞師言甚悉因暢論之而且傳其方也、"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.682,
+    0.353,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "告無如傳世既久一時不可俾移且加言有論無方世"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.682,
+    0.383,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "矣並無有一醫闡其非者南昌喻嘉言頗知其失太聲"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.39,
+    0.682,
+    0.411,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "亡嗟嗟驚風二字自創立以來殺小兒者不審數百萬"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.418,
+    0.682,
+    0.44,
+    0.94
+   ],
+   "word_count": 20,
+   "text": "用金石腦屑香竄之藥以開其竅而鎖其驚無不立"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.682,
+    0.468,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "症母論其虛實投以抱龍丸不効改用牛黃丸又不効"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.475,
+    0.682,
+    0.496,
+    0.94
+   ],
+   "word_count": 22,
+   "text": "此、風起於內而不來於外也、人見小兒搖頭手勁等"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.503,
+    0.682,
+    0.524,
+    0.94
+   ],
+   "word_count": 19,
+   "text": "虛然而多食瓜果 濕留於久則變熱熱極則生風"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.682,
+    0.553,
+    0.94
+   ],
+   "word_count": 19,
+   "text": "是風熱濕三者 合之以成痙乎 小兒純陽原不宜"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.682,
+    0.58,
+    0.94
+   ],
+   "word_count": 20,
+   "text": "而不瀉或瀉而不吐人以爲驚風之抽摯也、誰知"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.587,
+    0.694,
+    0.608,
+    0.94
+   ],
+   "word_count": 18,
+   "text": "一、小兒頭搖手勁目眼上視身體發顫或吐"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.615,
+    0.694,
+    0.636,
+    0.829
+   ],
+   "word_count": 12,
+   "text": "左記(辨證錄痃症門一部)"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.678,
+    0.664,
+    0.94
+   ],
+   "word_count": 19,
+   "text": "節 重感則成痙者也 傷寒毒氣無身者不罹痙也"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.67,
+    0.682,
+    0.692,
+    0.94
+   ],
+   "word_count": 18,
+   "text": "以上學說為依據 傷寒毒氣在身者於春夏之"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.697,
+    0.678,
+    0.719,
+    0.94
+   ],
+   "word_count": 20,
+   "text": "熱極則生風驚發起是因風熱濕三者合之成痙也"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.726,
+    0.678,
+    0.748,
+    0.94
+   ],
+   "word_count": 20,
+   "text": "節於小兒多食瓜果水果者濕留於胃濕久則變熱"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.678,
+    0.777,
+    0.94
+   ],
+   "word_count": 22,
+   "text": "濕重感成痃怪發時可驚(入門)三伏中前後炎暑之"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.678,
+    0.806,
+    0.94
+   ],
+   "word_count": 20,
+   "text": "者皆因冬時觸寒所致非時行之氣也(活人)、寒"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.813,
+    0.678,
+    0.835,
+    0.94
+   ],
+   "word_count": 20,
+   "text": "暑病暑熱重於温也是以辛苦之人春夏多溫熱病"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.678,
+    0.864,
+    0.94
+   ],
+   "word_count": 20,
+   "text": "卽者其寒毒臟於肌膚中至春變爲溫病至夏變爲"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.678,
+    0.893,
+    0.937
+   ],
+   "word_count": 20,
+   "text": "毒者以其有殺駕之氣也、中而卽者七爲傷寒七"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.452,
+    0.956,
+    0.535,
+    0.968
+   ],
+   "word_count": 4,
+   "text": "- 2 1 -"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.798,
+    0.072,
+    0.865,
+    0.088
+   ],
+   "word_count": 1,
+   "text": "1-676"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.839,
+    0.114,
+    0.864,
+    0.204
+   ],
+   "word_count": 1,
+   "text": "方用救兒回生湯"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.809,
+    0.114,
+    0.837,
+    0.366
+   ],
+   "word_count": 15,
+   "text": "人蔘二錢 白朮三錢 茯苓一錢 砂仁三粒、炒"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.779,
+    0.102,
+    0.806,
+    0.366
+   ],
+   "word_count": 20,
+   "text": "黑乾姜五分、車前子一錢 厚朴三分 神曲三分 半"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.75,
+    0.102,
+    0.778,
+    0.366
+   ],
+   "word_count": 20,
+   "text": "夏五分 水煎服 此方以十歲為準 五歲者減半一劑"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.102,
+    0.749,
+    0.316
+   ],
+   "word_count": 17,
+   "text": "卽吐瀉止、二劑卽抽掣定、三劑卽全愈"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.114,
+    0.716,
+    0.366
+   ],
+   "word_count": 20,
+   "text": "此方補中有利調和於脾胃之內則陰陽有既濟之"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.66,
+    0.102,
+    0.688,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "歡自然無變動之害矣、或曰、補之是矣、少加去"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.102,
+    0.661,
+    0.366
+   ],
+   "word_count": 20,
+   "text": "風散熱之藥未為不可 夫熱當夏令或可少加黃連"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.603,
+    0.102,
+    0.631,
+    0.366
+   ],
+   "word_count": 20,
+   "text": "數分以解 其暑若值冬令更當增 入辛熱之品蓋小"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.102,
+    0.601,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "兒吐瀉之後熱必變寒況加時令之嚴寒乎、斷不可"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.102,
+    0.572,
+    0.366
+   ],
+   "word_count": 20,
+   "text": "用寒涼也 至於風藥母論四時但不可亂增萬不得"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.102,
+    0.544,
+    0.233
+   ],
+   "word_count": 11,
+   "text": "已少加柴胡二三分可也、"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.114,
+    0.51,
+    0.23
+   ],
+   "word_count": 9,
+   "text": "此症用加味六君子湯"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.114,
+    0.485,
+    0.366
+   ],
+   "word_count": 19,
+   "text": "人參八分、白朮三錢 茯苓二錢 甘草 半夏各三"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.102,
+    0.452,
+    0.366
+   ],
+   "word_count": 20,
+   "text": "分陳皮、黃連各二分 神曲、麥芽 防風各五分 水"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.397,
+    0.102,
+    0.421,
+    0.133
+   ],
+   "word_count": 3,
+   "text": "煎服、"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.114,
+    0.393,
+    0.366
+   ],
+   "word_count": 20,
+   "text": "二、小兒吐瀉之後口禁不出聲手足欂急人以爲"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.102,
+    0.361,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "鶯風之搗搧也 誰知是脾胃寒虛之痼病乎、小兒純"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.102,
+    0.332,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "陽先天腎氣原自完固無如後天之斷喪也 人生後天"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.102,
+    0.298,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "以脾胃為主 小兒喜食生冷傷其後天而先天亦損白"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.102,
+    0.264,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "然變症粉紘吐瀉之後無津液以潤腸胃更有何氣以"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.21,
+    0.102,
+    0.236,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "運動四支乎、此手足彎急搗搧之所以現也脾胃虧"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.102,
+    0.208,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "損肝木必來相侮脾胃又苦無津液以供給肝木之取"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.154,
+    0.102,
+    0.18,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "資則肝木大燥燥極生火火極生風又其常也肺金肝"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.102,
+    0.148,
+    0.366
+   ],
+   "word_count": 20,
+   "text": "木之魁脾胃也欲出其清肅之 令刳肝以報土母 之"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.102,
+    0.12,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "仇無奈、脾胃爲肝所傷則土弱而金不能強力離制"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.102,
+    0.091,
+    0.366
+   ],
+   "word_count": 21,
+   "text": "肝反爲肝之所凌而肺金長肝中之風火惟恐逼乾肺"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.841,
+    0.386,
+    0.867,
+    0.652
+   ],
+   "word_count": 21,
+   "text": "氣自顧不逞何能救母故不敢出聲也然則治法可不"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.386,
+    0.837,
+    0.519
+   ],
+   "word_count": 11,
+   "text": "急治肝以救脾胃之虧平、"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.399,
+    0.808,
+    0.478
+   ],
+   "word_count": 6,
+   "text": "方用治活兒湯"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.757,
+    0.4,
+    0.78,
+    0.652
+   ],
+   "word_count": 18,
+   "text": "白芍藥三錢茯苓五錢 人蔘二錢 白朮三錢 桅"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.386,
+    0.755,
+    0.652
+   ],
+   "word_count": 19,
+   "text": "子五分 麥芽五分 只散三分 半夏五分 甘草一分"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.703,
+    0.386,
+    0.727,
+    0.488
+   ],
+   "word_count": 8,
+   "text": "神曲五分 水煎服、"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.403,
+    0.699,
+    0.652
+   ],
+   "word_count": 19,
+   "text": "一劑欂急搗搧之症止 二劑口禁之聲出 三劑全"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.386,
+    0.672,
+    0.652
+   ],
+   "word_count": 20,
+   "text": "愈 此方平肝之氣以扶其脾胃之土脾胃之氣生而"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.386,
+    0.644,
+    0.652
+   ],
+   "word_count": 21,
+   "text": "肺氣自旺足以制肝何風火之不息哉或謂肺弱不能"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.386,
+    0.619,
+    0.652
+   ],
+   "word_count": 21,
+   "text": "制肝自宜補肺不知用補肺之藥必川潤劑不又助脾"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.386,
+    0.591,
+    0.652
+   ],
+   "word_count": 21,
+   "text": "胃之濕乎、痼病正苦濕也方中用茯苓之多正去其"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.386,
+    0.562,
+    0.652
+   ],
+   "word_count": 21,
+   "text": "濕而反可用濕乎、故不若平肝以安肺不可潤肺以"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.386,
+    0.536,
+    0.444
+   ],
+   "word_count": 5,
+   "text": "害脾胃耳、"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.4,
+    0.506,
+    0.534
+   ],
+   "word_count": 10,
+   "text": "此應用 四君子湯亦可効"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.4,
+    0.478,
+    0.652
+   ],
+   "word_count": 18,
+   "text": "人參一錢 茯苓二錢 白朮三錢 甘草 肉桂各二"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.386,
+    0.452,
+    0.553
+   ],
+   "word_count": 13,
+   "text": "分神曲、柴胡各三分、水煎服"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.399,
+    0.425,
+    0.653
+   ],
+   "word_count": 20,
+   "text": "三、小兒偶感風邪發熱身顫手背反張人以爲驚"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.388,
+    0.399,
+    0.653
+   ],
+   "word_count": 20,
+   "text": "風之角弓反張也 誰知是痼病中之寒邪乎、小兒"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.388,
+    0.371,
+    0.653
+   ],
+   "word_count": 21,
+   "text": "氣血未旺不耐傷寒壯熱故一時昏況非因風而動驚"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.388,
+    0.344,
+    0.652
+   ],
+   "word_count": 21,
+   "text": "也、治小兒之傷寒斷不可與大人一例回治動用風"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.388,
+    0.316,
+    0.652
+   ],
+   "word_count": 20,
+   "text": "藥以祛風蓋因虛入 風治其虛則風自外出況止犯"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.388,
+    0.287,
+    0.652
+   ],
+   "word_count": 20,
+   "text": "寒而不犯風是原無風也、何可 祛風哉倘輕施祛"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.388,
+    0.26,
+    0.652
+   ],
+   "word_count": 21,
+   "text": "風之藥則風門大閉內既無風可散勢必損傷正氣致"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.207,
+    0.388,
+    0.231,
+    0.652
+   ],
+   "word_count": 21,
+   "text": "營衛無所蔽而陰理不密且勿引外風深入內藏遂成"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.388,
+    0.201,
+    0.652
+   ],
+   "word_count": 20,
+   "text": "不可救之症矣、治法補其正氣而 少加散邪之味"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.388,
+    0.174,
+    0.631
+   ],
+   "word_count": 20,
+   "text": "寒既易解臟腑不傷手到便可奏功方用護子湯、"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.4,
+    0.144,
+    0.653
+   ],
+   "word_count": 18,
+   "text": "人蔘一錢 茯苓三錢 白朮二錢 柴胡五分 桂枝"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.39,
+    0.117,
+    0.653
+   ],
+   "word_count": 21,
+   "text": "二分、水煎服一劑驚定不必再劑亦何方法之神効"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.39,
+    0.087,
+    0.653
+   ],
+   "word_count": 20,
+   "text": "平、煮小兒初傷風 寒必先從太陽而入令 用桂枝"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.841,
+    0.674,
+    0.865,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "柴胡兩解其太陽少陽之邪則邪不敢遁入於陽明況"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.813,
+    0.674,
+    0.837,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "有人蔘以固其脾胃之氣則邪尤不敢入於中宮加入"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.675,
+    0.808,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "白朮以利腓臍茯苓以通膀胱則邪從外入者卽散卽"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.675,
+    0.778,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "無外邪而柴胡以舒肝氣桂枝以煖脾胃之土正有利"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.675,
+    0.752,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "益又何損哉無如世不知此等治法妄摺驚風夕色輕"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.675,
+    0.724,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "施發散鎮墊之味至殺兒無算醫工不悟而病家未知"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.672,
+    0.675,
+    0.696,
+    0.94
+   ],
+   "word_count": 21,
+   "text": "皆委天數而不責其悛誰知萬鬼啼號於夜台哉吾頎"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.675,
+    0.668,
+    0.906
+   ],
+   "word_count": 19,
+   "text": "世人盡消滅驚風二字名目庶幾小兒之福乎、"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.617,
+    0.687,
+    0.641,
+    0.807
+   ],
+   "word_count": 10,
+   "text": "此症亦可用、救嬰丹、"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.688,
+    0.613,
+    0.94
+   ],
+   "word_count": 18,
+   "text": "人蔘一錢 茯苓三錢 柴胡三分 白芍藥二錢 神"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.675,
+    0.585,
+    0.875
+   ],
+   "word_count": 15,
+   "text": "曲五分 砂仁一粒 炮差三分 水煎服、"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.699,
+    0.557,
+    0.939
+   ],
+   "word_count": 17,
+   "text": "八筆者|서울麻浦區孔德洞二四七의一號V"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.725,
+    0.514,
+    0.801
+   ],
+   "word_count": 5,
+   "text": "(三十頁에서)"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.687,
+    0.486,
+    0.939
+   ],
+   "word_count": 19,
+   "text": "瓦松六錢 香附子、玄胡索各二錢 牛夕一錢半"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.433,
+    0.675,
+    0.457,
+    0.939
+   ],
+   "word_count": 21,
+   "text": "肉桂(健者代黃芩) 當歸、桃仁、仁花三稜、蓬"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.405,
+    0.675,
+    0.429,
+    0.815
+   ],
+   "word_count": 10,
+   "text": "共各一錢二分 甘草五分"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.688,
+    0.399,
+    0.921
+   ],
+   "word_count": 17,
+   "text": "旦併用瓦松一斤半 牛夕八兩煎湯 隨時服"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.688,
+    0.371,
+    0.822
+   ],
+   "word_count": 8,
+   "text": "⑦ 小門放氣 交腸症"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.688,
+    0.341,
+    0.858
+   ],
+   "word_count": 12,
+   "text": "先用 五苓散五貼 次用 猪脂飲"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.688,
+    0.313,
+    0.729
+   ],
+   "word_count": 2,
+   "text": "處 方"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.262,
+    0.687,
+    0.285,
+    0.727
+   ],
+   "word_count": 3,
+   "text": "猪脂飲"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.688,
+    0.256,
+    0.927
+   ],
+   "word_count": 18,
+   "text": "人髮一兩燒存性 猪脂一握猛煎 頓服數次差"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.203,
+    0.687,
+    0.227,
+    0.94
+   ],
+   "word_count": 18,
+   "text": "小門大便出以七 先用 五苓散五貼 以補中益"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.175,
+    0.675,
+    0.199,
+    0.797
+   ],
+   "word_count": 9,
+   "text": "氣溫 加當歸一錢半用"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.145,
+    0.688,
+    0.171,
+    0.801
+   ],
+   "word_count": 7,
+   "text": "⑧ 連珠瘡·庫癒"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.688,
+    0.14,
+    0.94
+   ],
+   "word_count": 19,
+   "text": "蛇草(忠南地方田野)多生)汁塗又乾則煎"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.674,
+    0.115,
+    0.69
+   ],
+   "word_count": 1,
+   "text": "飲"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.059,
+    0.774,
+    0.085,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "八筆者·東仁堂漢醫院長V"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.417,
+    0.952,
+    0.501,
+    0.965
+   ],
+   "word_count": 4,
+   "text": "- 2 2 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-674\n\n# 流行性腦炎對하여\n\n| 權英植先生之所論을 읽고 |\n\n**明 汕 金 鳳 吉**\n\n西紀一、九六三年八月一日字大韓漢醫學會報에揭載된題目夏季腦炎에點하여(木曜區\n\n床講座)에權先生의 講義에서 樟藥이 發病時期\n\n로브던지 腦炎에 들났었스며 古代에도 이런것\n\n을 些이라 指稱한 것을 문하는 即夏末腦炎이\n\n瘧癘이라고單定하여 切하여 其學薄淺의 正로\n\n서보전대 全혀 反對의 말숨을 드리게 되데 對\n\n하여 朱安하고 里棟스럼기 짝이 었습니다다\n\n는腦炎에 對한 問題는世界醫學界에서아즉未\n\n解決의 難問題로 봅니다。漢醫師로 朱熱毛\n\n가數年間研究한結果를發表하여 漢醫學에\n\n就業하시는諸賢에게少層라도參考될가하여\n\n조심스럽고 두려운 마음으로 小見을 發表하러\n\n합니다。그러면 첫재로 癰疾에 對하여 發술도\n\n## 癡 疾\n\n## ① 原 因\n\n本病은「마라리아」原蘇이 赤風球白の發人 함에依하여發病하며 其原蘇이는三種이있음\n\n니다 三日熱、西日熱、及熱帶「瘧」原因이 있\n\n을 現出한도 있고 更히間代性筋 變縮을 起함\n\n病狀에 依한 瘧疾을 分類하면 大概 温瘧 瘧瘧\n\n寒瘧 牡瘧 牓瘧 勞瘧 老瘧 母瘧(脾腫症)等이\n\n있다고 봅니다。\n\n## 二、流行性腦炎에對하여\n\n## ① 原 因\n\n本病의 病原體는 現世界에서 아득 未詳의狀\n\n態에있고傳染性이 있고 其媒介하는 것은 病初\n\n에있어서 患者의 唾液 또는 여기에 污染된手\n\n巾襯衣 등으로 思料된다고 보는 것이 妥當하\n\n다고 봅니다。本病은 小兒부터 壯年者에 多하\n\n고 女性보다 男性에 많다고 봅니다。\n\n## ② 症 状\n\n潜伏期は約二週間이다。發病は 徐徐이 或\n\n은 急劇이 發病합니다。初期에는 輕度이 發熱\n\n全身倦怠頭痛 眩暈 嘔吐等を 하나 又는 急히\n\n高熱을 내고 讀語를 할때도 있습니다。發病數\n\n日後에는 嗜眠、眼筋 麻痺를 이르키고 嗜眠은\n\n睡眠中 樞 的 障害에 依하여 發하는 것으로서\n\n深한生理的睡眠의類로서意識은消失치안\n\n으나數日乃至數週間 持續함 然이나 重症에\n\n있어서는 暗眠보다 多睡에 移進하여 드디어\n\n死에 至하는 것입니다。又는嗜眠부터 不安\n\n與奮에 至하는 데도 있습니다。眼筋麻痺는 睡\n\n眠과 共히 起하셔 眼瞼下垂症、外眼筋의 麻\n\n卑를 並行합니다。初期症狀부터 舞踏 樣運動\n\n- 20 -\n\n**1-675**\n\n온아니오나國內에계신三千餘漢醫師諸賢\n\n면저의論撥를 我田引水柵으로 固執하는 것\n\n罪惊하오나 외람이 反論하고 십습니다。그러\n\n로論할진대 瘧癒이 腦炎이라고認定하기에는\n\n되는 것은 當然之事이 오나 然이나 病理學的으\n\n하는말과같이 何病이든지 完全治療만 하면\n\n恕를 伏望합니다。俗談에 問答는것이 매라고\n\n도있었사오니 저의 異論에 對하여 理解와 容\n\n紙上으로 發表하여주시면 感謝하겠다는 發表\n\n서 瘧癒이 腦炎이 아니라는 證據가 있으시면\n\n먼저 謝過的의 달씀드립니다。然이나 權先生계\n\n陰하여 權先生님께 對하여 失禮가 莫居을\n\n腦炎에 對한 問題로 權先生과 異論을 論함에\n\n하여는 雙手를들어 贊祝하는바입니다。제가\n\n炎患者를四十名을 快檢한였다는 經驗에 對\n\n으로 單定하시고 前紀、四二八三年八月에 腦\n\n수있습니다。然이나 權英植先生님께서 瘧癒\n\n照觀察하여 불대 天壤之差異가있음을 可히알\n\n以上瘧痰斗 腦炎에 對한 原因 症狀을 對\n\n도된다。\n\n便은 秘結에 치우치는傾向이 있고 月經閉止\n\n여 頻數도 하다 往往尿閉、尿失禁도 하고 通\n\n至하고 屢屢히 弛張한다。脈搏은 體溫에 高하\n\n體溫는 經常上昇하여 三九度或은 其以上也\n\n抗이強하고終日發言치 못하는것도 있습니다。\n\n지 運動性意思를 缺하고 他甄運動에 對하여 抵\n\n又는 顏貌強弱假面狀도 되고筋은 強剛하여저\n\n至朱함其他 稠顫搖掣等言發하는 것도 있다\n\n此運動은 下顎腹筋、上肢、頭筋兩側而 攀稱을\n\n傷寒其、傷於四時之氣、皆能爲病而惟傷寒最\n\n## ①原 因\n\n## 記\n\n다。\n\n卷瘧症門에 있으나 區區한 說明을 省略합니\n\n方的으로 瘧症病입니다。論撥는 辨證錄 第七\n\n있습니다。그러면 제가 論定하려는 腦炎은 漢\n\n月二日別紙外如聞 回報者接受事事實\n\n對한 治療建義論文을 提出하였든바 同年九\n\n字로 左記와 如知 保健社會部長官계 腦炎에\n\n로 瘧癒이라고 發表한 바 도 있고 同月二十七日\n\n많이 있었으나 외람이 제가 腦炎은 漢方的으\n\n發表席上에서 腦炎에 對하여 討論時 各論也\n\n目 저녁 麻浦分會同志視睦會에서 經驗秘方\n\n을 느낀다고 불수있습니다。昨年八月二十五\n\n誰何來莫論하고 社會的으 로 大端한 未安感\n\n事實에 비치어 불매 醫療에 就業 하시 는分은\n\n餘名罹患되어 三分之一의 七百餘名이 犧牲된\n\n西紀、一九六四年年度에 腦炎이流行되어 二千\n\n니다。\n\n炎이 盛行하지 안을가 豫憂하여 마지 않습\n\n에 毒感도 盛行되었음으로 今年는 特히 腦\n\n고 보며 失農이 憂慮도 됩니다。가장去冬\n\n盛行함으로 星炎가 甚한 것은 當然한 天候라\n\n特히 今年 乙巳年 은 歲金不及으로 炎火가\n\n면 可히 列明되리라고 믿습니다。\n\n닥처으는 夏李 腦炎發生時期에 投藥經驗하시\n\n先生님께서 詳察하시여 批判하시면서 앞으로\n\n治法 惟補其脾 胃而止其吐 瀉則十人十生也、\n\n而妄用風藥以倍耗其損傷之氣安得不速其死哉\n\n陰相養遂變成風以感人人亦卽爲其所惑但治風\n\n日所受之濕盡行越出濕出而熱留臟腑之中無\n\n脾胃而成吐瀉之延上吐下瀉則陰陽兩虧。平\n\n入脬理便入臟腑況其飲食嘉寒而不喜熱以致損傷\n\n小兒之易於成痃者因其骨脆皮薄不耐風邪故邪一\n\n不識治法鐸聞師言甚悉因暢論之而且傳其方也、\n\n告無如傳世既久一時不可俾移且加言有論無方世\n\n矣並無有一醫闡其非者南昌喻嘉言頗知其失太聲\n\n亡嗟嗟驚風二字自創立以來殺小兒者不審數百萬\n\n用金石腦屑香竄之藥以開其竅而鎖其驚無不立\n\n症母論其虛實投以抱龍丸不効改用牛黃丸又不効\n\n此、風起於內而不來於外也、人見小兒搖頭手勁等\n\n虛然而多食瓜果 濕留於久則變熱熱極則生風\n\n是風熱濕三者 合之以成痙乎 小兒純陽原不宜\n\n而不瀉或瀉而不吐人以爲驚風之抽摯也、誰知\n\n一、小兒頭搖手勁目眼上視身體發顫或吐\n\n左記(辨證錄痃症門一部)\n\n節 重感則成痙者也 傷寒毒氣無身者不罹痙也\n\n以上學說為依據 傷寒毒氣在身者於春夏之\n\n熱極則生風驚發起是因風熱濕三者合之成痙也\n\n節於小兒多食瓜果水果者濕留於胃濕久則變熱\n\n濕重感成痃怪發時可驚(入門)三伏中前後炎暑之\n\n者皆因冬時觸寒所致非時行之氣也(活人)、寒\n\n暑病暑熱重於温也是以辛苦之人春夏多溫熱病\n\n卽者其寒毒臟於肌膚中至春變爲溫病至夏變爲\n\n毒者以其有殺駕之氣也、中而卽者七爲傷寒七\n\n- 2 1 -\n\n1-676\n\n## 方用救兒回生湯\n\n人蔘二錢 白朮三錢 茯苓一錢 砂仁三粒、炒\n\n黑乾姜五分、車前子一錢 厚朴三分 神曲三分 半\n\n夏五分 水煎服 此方以十歲為準 五歲者減半一劑\n\n卽吐瀉止、二劑卽抽掣定、三劑卽全愈\n\n此方補中有利調和於脾胃之內則陰陽有既濟之\n\n歡自然無變動之害矣、或曰、補之是矣、少加去\n\n風散熱之藥未為不可 夫熱當夏令或可少加黃連\n\n數分以解 其暑若值冬令更當增 入辛熱之品蓋小\n\n兒吐瀉之後熱必變寒況加時令之嚴寒乎、斷不可\n\n用寒涼也 至於風藥母論四時但不可亂增萬不得\n\n已少加柴胡二三分可也、\n\n此症用加味六君子湯\n\n人參八分、白朮三錢 茯苓二錢 甘草 半夏各三\n\n分陳皮、黃連各二分 神曲、麥芽 防風各五分 水\n\n煎服、\n\n二、小兒吐瀉之後口禁不出聲手足欂急人以爲\n\n鶯風之搗搧也 誰知是脾胃寒虛之痼病乎、小兒純\n\n陽先天腎氣原自完固無如後天之斷喪也 人生後天\n\n以脾胃為主 小兒喜食生冷傷其後天而先天亦損白\n\n然變症粉紘吐瀉之後無津液以潤腸胃更有何氣以\n\n運動四支乎、此手足彎急搗搧之所以現也脾胃虧\n\n損肝木必來相侮脾胃又苦無津液以供給肝木之取\n\n資則肝木大燥燥極生火火極生風又其常也肺金肝\n\n木之魁脾胃也欲出其清肅之 令刳肝以報土母 之\n\n仇無奈、脾胃爲肝所傷則土弱而金不能強力離制\n\n肝反爲肝之所凌而肺金長肝中之風火惟恐逼乾肺\n\n氣自顧不逞何能救母故不敢出聲也然則治法可不\n\n急治肝以救脾胃之虧平、\n\n方用治活兒湯\n\n白芍藥三錢茯苓五錢 人蔘二錢 白朮三錢 桅\n\n子五分 麥芽五分 只散三分 半夏五分 甘草一分\n\n神曲五分 水煎服、\n\n一劑欂急搗搧之症止 二劑口禁之聲出 三劑全\n\n愈 此方平肝之氣以扶其脾胃之土脾胃之氣生而\n\n肺氣自旺足以制肝何風火之不息哉或謂肺弱不能\n\n制肝自宜補肺不知用補肺之藥必川潤劑不又助脾\n\n胃之濕乎、痼病正苦濕也方中用茯苓之多正去其\n\n濕而反可用濕乎、故不若平肝以安肺不可潤肺以\n\n害脾胃耳、\n\n此應用 四君子湯亦可効\n\n人參一錢 茯苓二錢 白朮三錢 甘草 肉桂各二\n\n分神曲、柴胡各三分、水煎服\n\n三、小兒偶感風邪發熱身顫手背反張人以爲驚\n\n風之角弓反張也 誰知是痼病中之寒邪乎、小兒\n\n氣血未旺不耐傷寒壯熱故一時昏況非因風而動驚\n\n也、治小兒之傷寒斷不可與大人一例回治動用風\n\n藥以祛風蓋因虛入 風治其虛則風自外出況止犯\n\n寒而不犯風是原無風也、何可 祛風哉倘輕施祛\n\n風之藥則風門大閉內既無風可散勢必損傷正氣致\n\n營衛無所蔽而陰理不密且勿引外風深入內藏遂成\n\n不可救之症矣、治法補其正氣而 少加散邪之味\n\n寒既易解臟腑不傷手到便可奏功方用護子湯、\n\n人蔘一錢 茯苓三錢 白朮二錢 柴胡五分 桂枝\n\n二分、水煎服一劑驚定不必再劑亦何方法之神効\n\n平、煮小兒初傷風 寒必先從太陽而入令 用桂枝\n\n柴胡兩解其太陽少陽之邪則邪不敢遁入於陽明況\n\n有人蔘以固其脾胃之氣則邪尤不敢入於中宮加入\n\n白朮以利腓臍茯苓以通膀胱則邪從外入者卽散卽\n\n無外邪而柴胡以舒肝氣桂枝以煖脾胃之土正有利\n\n益又何損哉無如世不知此等治法妄摺驚風夕色輕\n\n施發散鎮墊之味至殺兒無算醫工不悟而病家未知\n\n皆委天數而不責其悛誰知萬鬼啼號於夜台哉吾頎\n\n世人盡消滅驚風二字名目庶幾小兒之福乎、\n\n此症亦可用、救嬰丹、\n\n人蔘一錢 茯苓三錢 柴胡三分 白芍藥二錢 神\n\n曲五分 砂仁一粒 炮差三分 水煎服、\n\n八筆者|서울麻浦區孔德洞二四七의一號V\n\n(三十頁에서)\n\n瓦松六錢 香附子、玄胡索各二錢 牛夕一錢半\n\n肉桂(健者代黃芩) 當歸、桃仁、仁花三稜、蓬\n\n共各一錢二分 甘草五分\n\n旦併用瓦松一斤半 牛夕八兩煎湯 隨時服\n\n⑦ 小門放氣 交腸症\n\n先用 五苓散五貼 次用 猪脂飲\n\n處 方\n\n猪脂飲\n\n人髮一兩燒存性 猪脂一握猛煎 頓服數次差\n\n小門大便出以七 先用 五苓散五貼 以補中益\n\n氣溫 加當歸一錢半用\n\n⑧ 連珠瘡·庫癒\n\n蛇草(忠南地方田野)多生)汁塗又乾則煎\n\n飲\n\n八筆者·東仁堂漢醫院長V\n\n- 2 2 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-674\n性腦炎에對하여\n植先生の所論を 읽고\n明 油 金 鳳 吉\n西紀一、九六三年八月一日字大韓漢醫學會報에揭載된題目夏季腦炎에點하여(木曜區\n읍니다。本病은「아 노후에레스」에 屬한 蚊虫에 依하여 媒介傳染되는 것이 世界的으로 確定的 으로 되어있다고 봅니다。\n床講座)에權先生의 講義에서 樟藥이 發病時期\n로브던지 腦炎에 들났었스며 古代에도 이런것\n② 症 候\n을 些이라 指稱한 것을 문하는 即夏末腦炎이\n瘧癘이라고單定하여 切하여 其學薄淺의 正로\n發作は、異常戦慄로서、發熱하는疾病으\n서보전대 全혀 反對의 말숨을 드리게 되데 對\n로共病狀이 人승 酷癇케 찬으로서癇이라名\n하여 朱安하고 里棟스럼기 짝이 었습니다다\n하여는 것입니다。專疾의 發作은一日間隔\n는腦炎에 對한 問題는世界醫學界에서아즉未\n으로 發作하는 것과 二日間為으로 發作하는\n解決의 難問題로 봅니다。漢醫師로 朱熱毛\n것도 있고 發作의 時間은 大概同一한時刻\n가數年間研究한結果를發表하여 漢醫學에\n에 發作하나 或은 早發도 있고 是發할境\n就業하시는諸賢에게少層라도參考될가하여\n週도 있습니다。發作하지안는때는 平常時와\n조심스럽고 두려운 마음으로 小見을 發表하러\n變할이 없는것이多합니다。惡寒戰慄은 一、二\n합니다。그러면 첫재로 癰疾에 對하여 發술도\n時間繼續하다가其後高熱이數時間發하다가\n多量の發汗과同時에下熱하게됩니다。그發作\n癡 疾\n하기前に数次欠伸(하품)하게되며脈은發熱\n時は大概洪數하고惡寒時は沈澱합이多합니\n① 原 因\n다。普通舌에는變化가 없고高熱時舌音가無\n本病은「마라리아」原蘇이 赤風球白の發人 함에依하여發病하며 其原蘇이는三種이있음\n한것이고하다。그리고 發作時は 口渇小便赤\n의의 症狀이있고 大便은 下痢과 便秘도 있고\n니다 三日熱、西日熱、及熱帶「瘧」原因이 있\n不常時の變할이 없는것도있음니다。漢方の\n病狀에 依한 瘧疾을 分類하면 大概 温瘧 瘧瘧\n寒瘧 牡瘧 牓瘧 勞瘧 老瘧 母瘧(脾腫症)等이\n있다고 봅니다。\n二、流行性腦炎에對하여\n① 原 因\n本病의 病原體는 現世界에서 아득 未詳의狀\n態에있고傳染性이 있고 其媒介하는 것은 病初\n에있어서 患者의 唾液 또는 여기에 污染된手\n巾襯衣 등으로 思料된다고 보는 것이 妥當하\n다고 봅니다。本病은 小兒부터 壯年者에 多하\n고 女性보다 男性에 많다고 봅니다。\n② 症 状\n潜伏期は約二週間이다。發病は 徐徐이 或\n은 急劇이 發病합니다。初期에는 輕度이 發熱\n全身倦怠頭痛 眩暈 嘔吐等を 하나 又는 急히\n高熱을 내고 讀語를 할때도 있습니다。發病數\n日後에는 嗜眠、眼筋 麻痺를 이르키고 嗜眠은\n睡眠中 樞 的 障害에 依하여 發하는 것으로서\n深한生理的睡眠의類로서意識은消失치안\n으나數日乃至數週間 持續함 然이나 重症에\n있어서는 暗眠보다 多睡에 移進하여 드디어\n死에 至하는 것입니다。又는嗜眠부터 不安\n與奮에 至하는 데도 있습니다。眼筋麻痺는 睡\n眠과 共히 起하셔 眼瞼下垂症、外眼筋의 麻\n卑를 並行합니다。初期症狀부터 舞踏 樣運動\n을 現出한도 있고 更히間代性筋 變縮을 起함\n[FOOTER] - 20 -\n\n=== page 2 ===\n[HEADER] 1-675\n此運動은 下顎腹筋、上肢、頭筋兩側而 攀稱을\n至朱함其他 稠顫搖掣等言發하는 것도 있다\n又는 顏貌強弱假面狀도 되고筋은 強剛하여저\n지 運動性意思를 缺하고 他甄運動에 對하여 抵\n抗이強하고終日發言치 못하는것도 있습니다。\n體溫는 經常上昇하여 三九度或은 其以上也\n至하고 屢屢히 弛張한다。脈搏은 體溫에 高하\n여 頻數도 하다 往往尿閉、尿失禁도 하고 通\n便은 秘結에 치우치는傾向이 있고 月經閉止\n도된다。\n以上瘧痰斗 腦炎에 對한 原因 症狀을 對\n照觀察하여 불대 天壤之差異가있음을 可히알\n수있습니다。然이나 權英植先生님께서 瘧癒\n으로 單定하시고 前紀、四二八三年八月에 腦\n炎患者를四十名을 快檢한였다는 經驗에 對\n하여는 雙手를들어 贊祝하는바입니다。제가\n腦炎에 對한 問題로 權先生과 異論을 論함에\n陰하여 權先生님께 對하여 失禮가 莫居을\n먼저 謝過的의 달씀드립니다。然이나 權先生계\n서 瘧癒이 腦炎이 아니라는 證據가 있으시면\n紙上으로 發表하여주시면 感謝하겠다는 發表\n도있었사오니 저의 異論에 對하여 理解와 容\n恕를 伏望합니다。俗談에 問答는것이 매라고\n하는말과같이 何病이든지 完全治療만 하면\n되는 것은 當然之事이 오나 然이나 病理學的으\n로論할진대 瘧癒이 腦炎이라고認定하기에는\n罪惊하오나 외람이 反論하고 십습니다。그러\n면저의論撥를 我田引水柵으로 固執하는 것\n온아니오나國內에계신三千餘漢醫師諸賢\n先生님께서 詳察하시여 批判하시면서 앞으로\n毒者以其有殺駕之氣也、中而卽者七爲傷寒七\n닥처으는 夏李 腦炎發生時期에 投藥經驗하시\n卽者其寒毒臟於肌膚中至春變爲溫病至夏變爲\n면 可히 列明되리라고 믿습니다。\n暑病暑熱重於温也是以辛苦之人春夏多溫熱病\n特히 今年 乙巳年 은 歲金不及으로 炎火가\n者皆因冬時觸寒所致非時行之氣也(活人)、寒\n盛行함으로 星炎가 甚한 것은 當然한 天候라\n濕重感成痃怪發時可驚(入門)三伏中前後炎暑之\n고 보며 失農이 憂慮도 됩니다。가장去冬\n節於小兒多食瓜果水果者濕留於胃濕久則變熱\n에 毒感도 盛行되었음으로 今年는 特히 腦\n熱極則生風驚發起是因風熱濕三者合之成痙也\n炎이 盛行하지 안을가 豫憂하여 마지 않습\n以上學說為依據 傷寒毒氣在身者於春夏之\n니다。\n節 重感則成痙者也 傷寒毒氣無身者不罹痙也\n西紀、一九六四年年度에 腦炎이流行되어 二千\n左記(辨證錄痃症門一部)\n餘名罹患되어 三分之一의 七百餘名이 犧牲된\n一、小兒頭搖手勁目眼上視身體發顫或吐\n事實에 비치어 불매 醫療에 就業 하시 는分은\n而不瀉或瀉而不吐人以爲驚風之抽摯也、誰知\n誰何來莫論하고 社會的으 로 大端한 未安感\n是風熱濕三者 合之以成痙乎 小兒純陽原不宜\n을 느낀다고 불수있습니다。昨年八月二十五\n虛然而多食瓜果 濕留於久則變熱熱極則生風\n目 저녁 麻浦分會同志視睦會에서 經驗秘方\n此、風起於內而不來於外也、人見小兒搖頭手勁等\n發表席上에서 腦炎에 對하여 討論時 各論也\n症母論其虛實投以抱龍丸不効改用牛黃丸又不効\n많이 있었으나 외람이 제가 腦炎은 漢方的으\n用金石腦屑香竄之藥以開其竅而鎖其驚無不立\n로 瘧癒이라고 發表한 바 도 있고 同月二十七日\n亡嗟嗟驚風二字自創立以來殺小兒者不審數百萬\n字로 左記와 如知 保健社會部長官계 腦炎에\n矣並無有一醫闡其非者南昌喻嘉言頗知其失太聲\n對한 治療建義論文을 提出하였든바 同年九\n告無如傳世既久一時不可俾移且加言有論無方世\n月二日別紙外如聞 回報者接受事事實\n不識治法鐸聞師言甚悉因暢論之而且傳其方也、\n있습니다。그러면 제가 論定하려는 腦炎은 漢\n小兒之易於成痃者因其骨脆皮薄不耐風邪故邪一\n方的으로 瘧症病입니다。論撥는 辨證錄 第七\n入脬理便入臟腑況其飲食嘉寒而不喜熱以致損傷\n卷瘧症門에 있으나 區區한 說明을 省略합니\n脾胃而成吐瀉之延上吐下瀉則陰陽兩虧。平\n다。\n日所受之濕盡行越出濕出而熱留臟腑之中無\n記\n陰相養遂變成風以感人人亦卽爲其所惑但治風\n而妄用風藥以倍耗其損傷之氣安得不速其死哉\n①原 因\n傷寒其、傷於四時之氣、皆能爲病而惟傷寒最\n治法 惟補其脾 胃而止其吐 瀉則十人十生也、\n[FOOTER] - 2 1 -\n\n=== page 3 ===\n[HEADER] 1-676\n方用救兒回生湯\n人蔘二錢 白朮三錢 茯苓一錢 砂仁三粒、炒\n黑乾姜五分、車前子一錢 厚朴三分 神曲三分 半\n夏五分 水煎服 此方以十歲為準 五歲者減半一劑\n卽吐瀉止、二劑卽抽掣定、三劑卽全愈\n此方補中有利調和於脾胃之內則陰陽有既濟之\n歡自然無變動之害矣、或曰、補之是矣、少加去\n風散熱之藥未為不可 夫熱當夏令或可少加黃連\n數分以解 其暑若值冬令更當增 入辛熱之品蓋小\n兒吐瀉之後熱必變寒況加時令之嚴寒乎、斷不可\n用寒涼也 至於風藥母論四時但不可亂增萬不得\n已少加柴胡二三分可也、\n此症用加味六君子湯\n人參八分、白朮三錢 茯苓二錢 甘草 半夏各三\n分陳皮、黃連各二分 神曲、麥芽 防風各五分 水\n煎服、\n二、小兒吐瀉之後口禁不出聲手足欂急人以爲\n鶯風之搗搧也 誰知是脾胃寒虛之痼病乎、小兒純\n陽先天腎氣原自完固無如後天之斷喪也 人生後天\n以脾胃為主 小兒喜食生冷傷其後天而先天亦損白\n然變症粉紘吐瀉之後無津液以潤腸胃更有何氣以\n運動四支乎、此手足彎急搗搧之所以現也脾胃虧\n損肝木必來相侮脾胃又苦無津液以供給肝木之取\n資則肝木大燥燥極生火火極生風又其常也肺金肝\n木之魁脾胃也欲出其清肅之 令刳肝以報土母 之\n仇無奈、脾胃爲肝所傷則土弱而金不能強力離制\n肝反爲肝之所凌而肺金長肝中之風火惟恐逼乾肺\n氣自顧不逞何能救母故不敢出聲也然則治法可不\n急治肝以救脾胃之虧平、\n方用治活兒湯\n白芍藥三錢茯苓五錢 人蔘二錢 白朮三錢 桅\n子五分 麥芽五分 只散三分 半夏五分 甘草一分\n神曲五分 水煎服、\n一劑欂急搗搧之症止 二劑口禁之聲出 三劑全\n愈 此方平肝之氣以扶其脾胃之土脾胃之氣生而\n肺氣自旺足以制肝何風火之不息哉或謂肺弱不能\n制肝自宜補肺不知用補肺之藥必川潤劑不又助脾\n胃之濕乎、痼病正苦濕也方中用茯苓之多正去其\n濕而反可用濕乎、故不若平肝以安肺不可潤肺以\n害脾胃耳、\n此應用 四君子湯亦可効\n人參一錢 茯苓二錢 白朮三錢 甘草 肉桂各二\n分神曲、柴胡各三分、水煎服\n三、小兒偶感風邪發熱身顫手背反張人以爲驚\n風之角弓反張也 誰知是痼病中之寒邪乎、小兒\n氣血未旺不耐傷寒壯熱故一時昏況非因風而動驚\n也、治小兒之傷寒斷不可與大人一例回治動用風\n藥以祛風蓋因虛入 風治其虛則風自外出況止犯\n寒而不犯風是原無風也、何可 祛風哉倘輕施祛\n風之藥則風門大閉內既無風可散勢必損傷正氣致\n營衛無所蔽而陰理不密且勿引外風深入內藏遂成\n不可救之症矣、治法補其正氣而 少加散邪之味\n寒既易解臟腑不傷手到便可奏功方用護子湯、\n人蔘一錢 茯苓三錢 白朮二錢 柴胡五分 桂枝\n二分、水煎服一劑驚定不必再劑亦何方法之神効\n平、煮小兒初傷風 寒必先從太陽而入令 用桂枝\n柴胡兩解其太陽少陽之邪則邪不敢遁入於陽明況\n有人蔘以固其脾胃之氣則邪尤不敢入於中宮加入\n白朮以利腓臍茯苓以通膀胱則邪從外入者卽散卽\n無外邪而柴胡以舒肝氣桂枝以煖脾胃之土正有利\n益又何損哉無如世不知此等治法妄摺驚風夕色輕\n施發散鎮墊之味至殺兒無算醫工不悟而病家未知\n皆委天數而不責其悛誰知萬鬼啼號於夜台哉吾頎\n世人盡消滅驚風二字名目庶幾小兒之福乎、\n此症亦可用、救嬰丹、\n人蔘一錢 茯苓三錢 柴胡三分 白芍藥二錢 神\n曲五分 砂仁一粒 炮差三分 水煎服、\n八筆者|서울麻浦區孔德洞二四七의一號V\n(三十頁에서)\n瓦松六錢 香附子、玄胡索各二錢 牛夕一錢半\n肉桂(健者代黃芩) 當歸、桃仁、仁花三稜、蓬\n共各一錢二分 甘草五分\n旦併用瓦松一斤半 牛夕八兩煎湯 隨時服\n⑦ 小門放氣 交腸症\n先用 五苓散五貼 次用 猪脂飲\n處 方\n猪脂飲\n人髮一兩燒存性 猪脂一握猛煎 頓服數次差\n小門大便出以七 先用 五苓散五貼 以補中益\n氣溫 加當歸一錢半用\n⑧ 連珠瘡·庫癒\n蛇草(忠南地方田野)多生)汁塗又乾則煎\n飲\n八筆者·東仁堂漢醫院長V\n[FOOTER] - 2 2 -",
+  "restored_original": "性腦炎에對하여\n植先生の所論を 읽고\n明 油 金 鳳 吉\n西紀一、九六三年八月一日字大韓漢醫學會報에揭載된題目夏季腦炎에點하여(木曜區\n床講座)에權先生의 講義에서 樟藥이 發病時期\n로브던지 腦炎에 들났었스며 古代에도 이런것\n을 些이라 指稱한 것을 문하는 即夏末腦炎이\n瘧癘이라고單定하여 切하여 其學薄淺의 正로\n서보전대 全혀 反對의 말숨을 드리게 되데 對\n하여는 것입니다。專疾의 發作은一日間隔\n으로 發作하는 것과 二日間為으로 發作하는\n것도 있고 發作의 時間은 大概同一한時刻\n에 發作하나 或은 早發도 있고 是發할境\n週도 있습니다。發作하지안는때는 平常時와\n變할이 없는것이多합니다。惡寒戰慄은 一、二\n時間繼續하다가其後高熱이數時間發하다가\n多量の發汗과同時에下熱하게됩니다。그發作\n하기전에数次欠伸(하품)하게되며脈은發熱\n時は大概洪數하고惡寒時は沈澱합이多합니\n다。普通舌에는變化가 없고高熱時舌音가無\n한것이고하다。그리고 發作時は 口渇小便赤\n니다 三日熱、西日熱、及熱帶「瘧」原因이 있\n病狀에 依한 瘧疾을 分類하면 大概 温瘧 瘧瘧\n寒瘧 牡瘧 牓瘧 勞瘧 老瘧 母瘧(脾腫症)等이\n있다고 봅니다。\n二、流行性腦炎에對하여\n① 原 因\n本病의 病原體는 現世界에서 아득 未詳의狀\n態에있고傳染性이 있고 其媒介하는 것은 病初\n에있어서 患者의 唾液 또는 여기에 污染된手\n巾襯衣 등으로 思料된다고 보는 것이 妥當하\n다고 봅니다。本病은 小兒부터 壯年者에 多하\n고 女性보다 男性에 많다고 봅니다。\n② 症 状\n潜伏期は約二週間이다。發病は 徐徐이 或\n은 急劇이 發病합니다。初期에는 輕度이 發熱\n全身倦怠頭痛 眩暈 嘔吐等を 하나 又는 急히\n高熱을 내고 讀語를 할때도 있습니다。發病數\n日後에는 嗜眠、眼筋 麻痺를 이르키고 嗜眠은\n睡眠中 樞 的 障害에 依하여 發하는 것으로서\n深한生理的睡眠의類로서意識은消失치안\n으나數日乃至數週間 持續함 然이나 重症에\n있어서는 暗眠보다 多睡에 移進하여 드디어\n死에 至하는 것입니다。又는嗜眠부터 不安\n與奮에 至하는 데도 있습니다。眼筋麻痺는 睡\n眠과 共히 起하셔 眼瞼下垂症、外眼筋의 麻\n卑를 並行합니다。初期症狀부터 舞踏 樣運動\n을 現出한도 있고 更히間代性筋 變縮을 起함\n\n此運動은 下顎腹筋、上肢、頭筋兩側而 攀稱을\n至朱함其他 稠顫搖掣等言發하는 것도 있다\n又는 顏貌強弱假面狀도 되고筋은 強剛하여저\n지 運動性意思를 缺하고 他甄運動에 對하여 抵\n抗이強하고終日發言치 못하는것도 있습니다。\n體溫는 經常上昇하여 三九度或은 其以上也\n至하고 屢屢히 弛張한다。脈搏은 體溫에 高하\n여 頻數도 하다 往往尿閉、尿失禁도 하고 通\n便은 秘結에 치우치는傾向이 있고 月經閉止\n도된다。\n以上瘧痰斗 腦炎에 對한 原因 症狀을 對\n照觀察하여 불대 天壤之差異가있음을 可히알\n수있습니다。然이나 權英植先生님께서 瘧癒\n으로 單定하시고 前紀、四二八三年八月에 腦\n炎患者를四十名을 快檢한였다는 經驗에 對\n하여는 雙手를들어 贊祝하는바입니다。제가\n腦炎에 對한 問題로 權先生과 異論을 論함에\n陰하여 權先生님께 對하여 失禮가 莫居을\n먼저 謝過的의 달씀드립니다。然이나 權先生계\n서 瘧癒이 腦炎이 아니라는 證據가 있으시면\n紙上으로 發表하여주시면 感謝하겠다는 發表\n도있었사오니 저의 異論에 對하여 理解와 容\n恕를 伏望합니다。俗談에 問答는것이 매라고\n하는말과같이 何病이든지 完全治療만 하면\n되는 것은 當然之事이 오나 然이나 病理學的으\n로論할진대 瘧癒이 腦炎이라고認定하기에는\n罪惊하오나 외람이 反論하고 십습니다。그러\n면저의論撥를 我田引水柵으로 固執하는 것\n온아니오나國內에계신三千餘漢醫師諸賢\n先生님께서 詳察하시여 批判하시면서 앞으로\n毒者以其有殺駕之氣也、中而卽者七爲傷寒七\n닥처으는 夏李 腦炎發生時期에 投藥經驗하시\n면 可히 列明되리라고 믿습니다。\n暑病暑熱重於温也是以辛苦之人春夏多溫熱病\n特히 今年 乙巳年 은 歲金不及으로 炎火가\n盛行함으로 星炎가 甚한 것은 當然한 天候라\n고 보며 失農이 憂慮도 됩니다。가장去冬\n節에 毒感도 盛行되었음으로 今年는 特히 腦\n炎이 盛行하지 안을가 豫憂하여 마지 않습\n니다。\n西紀、一九六四年年度에 腦炎이流行되어 二千\n餘名罹患되어 三分之一의 七百餘名이 犧牲된\n事實에 비치어 불매 醫療에 就業 하시 는分은\n昨年八月二十五\n目 저녁 麻浦分會同志視睦會에서 經驗秘方\n發表席上에서 腦炎에 對하여 討論時 各論\n많이 있었으나 외람이 제가 腦炎은 漢方的으\n로 瘧癒이라고 發表한 바 도 있고 同月二十七\n字로 左記와 如知 保健社會部長官계 腦炎에\n對한 治療建義論文을 提出하였든바 同年九\n月二日別紙外如聞 回報者接受事事實\n있습니다。그러면 제가 論定하려는 腦炎은 漢\n方的으로 瘧症病입니다。論撥는 辨證錄 第七\n卷瘧症門에 있으나 區區한 說明을 省略합니\n다。\n記\n①原 因\n治法 惟補其脾 胃而止其吐 瀉則十人十生也、\n\n方用救兒回生湯\n人蔘二錢 白朮三錢 茯苓一錢 砂仁三粒、炒\n黑乾姜五分、車前子一錢 厚朴三分 神曲三分 半\n夏五分 水煎服 此方以十歲為準 五歲者減半一劑\n卽吐瀉止、二劑卽抽掣定、三劑卽全愈\n此方補中有利調和於脾胃之內則陰陽有既濟之\n歡自然無變動之害矣、或曰、補之是矣、少加去\n風散熱之藥未為不可 夫熱當夏令或可少加黃連\n數分以解 其暑若值冬令更當增 入辛熱之品蓋小\n兒吐瀉之後熱必變寒況加時令之嚴寒乎、斷不可\n用寒涼也 至於風藥母論四時但不可亂增萬不得\n已少加柴胡二三分可也、\n此症用加味六君子湯\n人參八分、白朮三錢 茯苓二錢 甘草 半夏各三\n分陳皮、黃連各二分 神曲、麥芽 防風各五分 水\n煎服、\n二、小兒吐瀉之後口禁不出聲手足欂急人以爲\n鶯風之搗搧也 誰知是脾胃寒虛之痼病乎、小兒純\n陽先天腎氣原自完固無如後天之斷喪也 人生後天\n以脾胃為主 小兒喜食生冷傷其後天而先天亦損白\n然變症粉紘吐瀉之後無津液以潤腸胃更有何氣以\n運動四支乎、此手足彎急搗搧之所以現也脾胃虧\n損肝木必來相侮脾胃又苦無津液以供給肝木之取\n資則肝木大燥燥極生火火極生風又其常也肺金肝\n木之魁脾胃也欲出其清肅之 令刳肝以報土母 之\n仇無奈、脾胃爲肝所傷則土弱而金不能強力離制\n肝反爲肝之所凌而肺金長肝中之風火惟恐逼乾肺\n氣自顧不逞何能救母故不敢出聲也然則治法可不\n急治肝以救脾胃之虧平、\n方用治活兒湯\n白芍藥三錢茯苓五錢 人蔘二錢 白朮三錢 桅\n子五分 麥芽五分 只散三分 半夏五分 甘草一分\n神曲五分 水煎服、\n一劑欂急搗搧之症止 二劑口禁之聲出 三劑全\n愈 此方平肝之氣以扶其脾胃之土脾胃之氣生而\n肺氣自旺足以制肝何風火之不息哉或謂肺弱不能\n制肝自宜補肺不知用補肺之藥必川潤劑不又助脾\n胃之濕乎、痼病正苦濕也方中用茯苓之多正去其\n濕而反可用濕乎、故不若平肝以安肺不可潤肺以\n害脾胃耳、\n此應用 四君子湯亦可効\n人參一錢 茯苓二錢 白朮三錢 甘草 肉桂各二\n分神曲、柴胡各三分、水煎服\n三、小兒偶感風邪發熱身顫手背反張人以爲驚\n風之角弓反張也 誰知是痼病中之寒邪乎、小兒\n氣血未旺不耐傷寒壯熱故一時昏況非因風而動驚\n也、治小兒之傷寒斷不可與大人一例回治動用風\n藥以祛風蓋因虛入 風治其虛則風自外出況止犯\n寒而不犯風是原無風也、何可 祛風哉倘輕施祛\n風之藥則風門大閉內既無風可散勢必損傷正氣致\n營衛無所蔽而陰理不密且勿引外風深入內藏遂成\n不可救之症矣、治法補其正氣而 少加散邪之味\n寒既易解臟腑不傷手到便可奏功方用護子湯、\n人蔘一錢 茯苓三錢 白朮二錢 柴胡五分 桂枝\n二分、水煎服一劑驚定不必再劑亦何方法之神効\n平、煮小兒初傷風 寒必先從太陽而入令 用桂枝\n柴胡兩解其太陽少陽之邪則邪不敢遁入於陽明況\n有人蔘以固其脾胃之氣則邪尤不敢入於中宮加入\n白朮以利腓臍茯苓以通膀胱則邪從外入者卽散卽\n無外邪而柴胡以舒肝氣桂枝以煖脾胃之土正有利\n益又何損哉無如世不知此等治法妄摺驚風夕色輕\n施發散鎮墊之味至殺兒無算醫工不悟而病家未知\n皆委天數而不責其悛誰知萬鬼啼號於夜台哉吾頎\n世人盡消滅驚風二字名目庶幾小兒之福乎、\n此症亦可用、救嬰丹、\n人蔘一錢 茯苓三錢 柴胡三分 白芍藥二錢 神\n曲五分 砂仁一粒 炮差三分 水煎服、\n八筆者|서울麻浦區孔德洞二四七의一號V\n(三十頁에서)\n瓦松六錢 香附子、玄胡索各二錢 牛夕一錢半\n肉桂(健者代黃芩) 當歸、桃仁、仁花三稜、蓬\n共各一錢二分 甘草五分\n旦併用瓦松一斤半 牛夕八兩煎湯 隨時服\n⑦ 小門放氣 交腸症\n先用 五苓散五貼 次用 猪脂飲\n處 方\n猪脂飲\n人髮一兩燒存性 猪脂一握猛煎 頓服數次差\n小門大便出以七 先用 五苓散五貼 以補中益\n氣溫 加當歸一錢半用\n⑧ 連珠瘡·庫癒\n蛇草(忠南地方田野)多生)汁塗又乾則煎\n飲\n八筆者·東仁堂漢醫院長V",
+  "modern_translation": "유행성 뇌염에 대하여\n植先生의 소론을 읽고\n明油 金鳳吉\n서기 1963년 8월 1일자 대한한의학회보에 게재된 제목 '하계 뇌염에 대하여(목요구 상강좌)'에서 權先生의 강의 중 樟藥이 발병 시기로 보나 뇌염에 들렸었으며 고대에도 이런 것을 些이라 지칭한 것을 묻는 즉 하말 뇌염이 瘧癘이라고 단정하여切하여 그 학박천의 정로로서 보전대 전혀 반대의 말숨을 드리게 되데 대하여 하는 것입니다. 전질의 발작은 일일 간격으로 발작하는 것과 2일 간격으로 발작하는 것도 있고 발작의 시간은 대개 동일한 시각에 발작하나 혹은 조발도 있고 시발할 경우도 있습니다. 발작하지 않는 때는 평상시와 다를이 없는 것이 많습니다. 오한 전율은 1, 2시간 계속하다가 그 후 고열이 수시간 발하다가 다량의 발한과 동시에 하열하게 됩니다. 그 발작하기 전에 수차 하품하게 되며 맥은 발열 시는 대개 홍삭하고 오한 시는 침지합이 많습니다. 보통 혀에는 변화가 없고 고열 시 설음이 없는 것이고 하다. 그리고 발작 시는 구갈 소변 적니다 3일열, 서일열, 및 열대 '학' 원인이 있는 병상에 의한 학질을 분류하면 대개 온학, 학학, 한학, 모학, 방학, 노학, 노학, 모학(비종증) 등이 있다고 봅니다.\n\n2. 유행성 뇌염에 대하여\n① 원인\n본병의 병원체는 현재 세계에서 아직 미상의 상태에 있고 전염성이 있고 그 매개하는 것은 병초에 있어서 환자의 타액 또는 여기에 오염된 수건, 속옷 등으로 사료된다고 보는 것이 타당하다고 봅니다. 본병은 소아부터 장년자에 많고 여성보다 남성에 많다고 봅니다.\n② 증상\n잠복기는 약 2주간이다. 발병은 서서히 혹은 급격으로 발병합니다. 초기에는 경도 발열, 전신 권태, 두통, 현훈, 구토 등을 하나 혹은 급히 고열을 내고 독서(讀語)를 할 때도 있습니다. 발병 수일 후에는 기면, 안근 마비를 일으키고 기면은 수면 중 중추적 장애에 의하여 발하는 것으로서 깊은 생리적 수면의 류로서 의식은 소실치 않으나 수일 내지 수주간 지속함. 그러나 중증에 있어서는 암면보다 다수에 이민하여 드디어 사에 이르는 것입니다. 혹은 기면부터 불안과 분에 이르는 데도 있습니다. 안근 마비는 수면과 함께 일어나 안검하수 증상, 외안근의 마비를 병행합니다. 초기 증상부터 무도 양운동을 현출한 한도 있고 다시 간대성 근 변축을 일으킴.\n\n이 운동은 하악복근, 상지, 두근 양측에 이르러 반칭을 지주함. 기타 조전요착 등 언발하는 것도 있다. 혹은 안모 강약 가면상도 되고 근은 강강하여져 운동성 의사를 결하고 타견운동에 대하여 저항이 강하고 종일 발언치 못하는 것도 있습니다. 체온은 경상 상승하여 39도 혹은 그 이상에 이르고 누누히 이장한다. 맥박은 체온에 비하여 빈수도 하다. 왕왕 요폐, 요실금도 하고 통변은 비결에 치우치는 경향이 있고 월경 폐지도 된다.\n\n이상 학담과 뇌염에 대한 원인 증상을 대조 관찰하여 볼 때 천양지 차이가 있음을 가히 알 수 있습니다. 그러나 권영식 선생님께서 학유로 단정하시고 전기 4283년 8월에 뇌염 환자를 40명을 쾌검하였다는 경험에 대하여는 쌍수를 들어 찬축하는 바입니다. 제가 뇌염에 대한 문제로 권선생과 이견을 논함에 인하여 권선생님께 대하여 실례가 막거를 먼저 사과의 말씀을 드립니다. 그러나 권선생께서 학유가 뇌염이 아니라는 증거가 있으시면 지상으로 발표하여 주시면 감사하겠다는 발표도 있었사오니 저의 이견에 대하여 이해와 용서를 복망합니다. 속담에 문답는 것이 매라고 하는 말과 같이 하병이든지 완전 치료만 하면 되는 것은 당연지사이나 그러나 병리학적으로 논할진대 학유가 뇌염이라고 인정하기에는 죄경하오나 외람이 반론하고자 싶습니다. 그러면 저의 논발을 아전인수책으로 고집하는 것은 아니오나 국내에 계신 3천여 한의사 제현 선생님께서 상찰하시어 비판하시면서 앞으로 독자이기유살가지기야, 중즉자칠위상한칠 닥처으는 하리 뇌염 발생 시기에 투약 경험하시면 가히 열명되리라고 믿습니다.\n\n서병 서열 중어온야 시이고지인 춘하다 온열병 특히 금년 을사년은 세금불급으로 염화가 성행함으로 성염이 심한 것은 당연한 천후라고 보며 실농도 우려가 됩니다. 가장 거동절에 독감도 성행되었음으로 금년은 특히 뇌염이 성행하지 않을까 예유하여 마지 않습니다.\n\n서기 1964년 연도에 뇌염이 유행되어 2천여 명 이환되어 3분의 1의 700여 명이 희생된 사실에 비추어 볼 때 의료에 취업하시는 분은 작년 8월 25일 저녁 마포분회 동지 시목회에서 경험 비방 발표 석상에서 뇌염에 대하여 토론 시 각론 많이 있었으나 외람이 제가 뇌염은 한방적으로 학유라고 발표한 바도 있고 동월 27일자로 좌기와 여히 보건사회부 장관께 뇌염에 대한 치료 건의 논문을 제출하였던바 동년 9월 2일 별지 외여문 회보자 접수 사실 있습니다. 그러면 제가 논정하려는 뇌염은 한방적으로 학증병입니다. 논발은 변증록 제7권 학증문에 있으나 구구한 설명을 생략합니다.\n\n기록\n① 원인\n치법 유보기비 위이지기토 사즉십인십생야,\n방용 구아회생탕\n인삼 2전, 백출 3전, 복령 1전, 사인 3립, 초흑건강 5분, 차전자 1전, 후박 3분, 신국 3분, 반하 5분, 수전복. 차방 이십세 위준, 오세자 감반일제 즉 토사지, 이제 즉 추체정, 삼제 즉 전유.\n차방 보중유리 조화어비위지내 즉 음양 유기제지환 자연 무변동지해의, 혹왈, 보지시의, 소가거 풍산열지약 미위불가. 부열 당하령 혹가 소가 황련 수분 이해 기서 약치동령 갱당증 입 신열지품 개소아 토사지후 열필변한 황가시령지엄한호, 단불가 용한량야. 지어풍약모론 사시 단불가 란증만 부득이 소가 시호 2,3분 가야.\n\n이증 용 가미육군자탕\n인삼 8분, 백출 3전, 복령 2전, 감초, 반하 각 3분, 진피, 황련 각 2분, 신국, 맥아, 방풍 각 5분, 수전복.\n\n2. 소아 토사지후 구금불출성 수족박급 인이위풍지도처야 수지 시비위지한허지고병호. 소아 순양 선천 신기 원자완고 무여 후천지단상야. 인생 후천 이 비위위주, 소아 희식 생랭 상기 후천 이선천 역손백 연변증 분홍 토사지후 무진액이 윤장위 갱유 하기 이 운동 사지하호. 차 수족반급 도처지 소이현야. 비위휴손 간목 필래 상모 비위 우고무진액이 공급 간목지취자 즉 간목 대조 조극생화 화극생풍 우기상야. 폐금 간목지귀 비위야 욕출기 청숙지령 고간 이보 토모지구 무내, 비위 위간소상 즉 토약이 금 불능강력리제 간 반위간지 소릉 이 폐금 장간중지풍화 유공핍건 폐기 자고불령 하능구모고 불감출성야. 연즉 치법 가불 급치간 이구비위지휴평.\n\n방용 치활아탕\n백작약 3전, 복령 5전, 인삼 2전, 백출 3전, 치자 5분, 맥아 5분, 지산 3분, 반하 5분, 감초 1분, 신국 5분, 수전복.\n일제 박급 도처지증지, 이제 구금지성출, 삼제 전유. 차방 평간지기 이부기 비위지토, 비위지기생 이 폐기 자왕 족이제간 하풍화지불식재. 혹위 폐약 불능제간 자의 보폐 부지용 보폐지약 필 천윤제 불우조 비위지습호, 고병 정고습야. 방중 용 복령지다 정거기습 이반가용습호, 고 불약 평간 이안폐 불가 윤폐 이해비위이.\n\n차응용 사군자탕 역가효\n인삼 1전, 복령 2전, 백출 3전, 감초, 육계 각 2분, 신국, 시호 각 3분, 수전복.\n\n3. 소아 우감풍사 발열 신전 수배 반장 인이위경풍지 각궁반장야 수지 시고병중지한사야. 소아 기혈미왕 불내상한 장열고 일시혼황 비인풍이동경야. 치소아지상한 단불가 여대인 일례 회치 동용 풍약 이거풍 개허입풍 치기허 즉 풍자외출 황지범한 이불범풍 시원무풍야 하가 거풍재. 당경시 거풍지약 즉 풍문대폐 내기무풍 가산세 필 손상정기 치영위 무소폐 이 음리 불밀 차물 인외풍 심입내장 수성 불가구지증야. 치법 보기정기 이 소가 산사지미, 한기이 해장부 불상 수도편가주공방. 방용 호자탕\n인삼 1전, 복령 3전, 백출 2전, 시호 5분, 계지 2분, 수전복. 일제 경정부필재제 역하방법지신효평. 자소아 초상풍한 필선종 태양이입 령용 계지 시호 양해기 태양 소양지사 즉 사불감 둔입어 양명 황유인삼 이고기 비위지기 즉 사우불감입어 중궁 가입 백출 이리비제 복령이 통방광 즉 사종외입자 즉산 즉 무외사이 시호 이서간기 계지 이난비위지토 정유리익 우하손재. 무여세 부지차등 치법 망접 경풍석색 경시 발산진정지미 지살아무산 의공불오이 병가미지 개위천수 이불책기견 수지 만귀제호어야대재 오기 세인 진소멸 경풍이자 명목 서기 소아지복호.\n\n이증 역가용, 구영단\n인삼 1전, 복령 3전, 시호 3분, 백작약 2전, 신국 5분, 사인 1립, 포차 3분, 수전복.\n\n팔필자|서울 마포구 공덕동 247의 1호\n(30쪽에서)\n\n와송 6전, 향부자, 현호색 각 2전, 우슬 1전 반, 육계(건강자 대황금), 당귀, 도인, 인화, 삼릉, 봉공 각 1전 2분, 감초 5분.\n단 병용 와송 1근 반, 우슬 8량 전탕 수시복.\n\n⑦ 소문방기 교장증\n선용 오령산 5첩, 차용 저지방.\n처 방\n저지방\n인발 1냥 소존성, 저지방 1줌 맹전, 돈복수차 차. 소문대변출 이칠 선용 오령산 5첩 이 보중익기온. 가당귀 1전 반용.\n\n⑧ 연주창, 고학\n사초(충남 지방 전야 다생) 즙도 우건즉 전음.\n\n팔필자· 동인당 한의원장"
+ },
+ "summary": "1965년 대한한의학회보에 게재된 金鳳吉의 논문으로, 유행성 뇌염을 한방적으로 학질(瘧疾)과 동일시할 수 있는지에 대한 논쟁을 다루고 있다. 저자는 권영식 선생이 뇌염을 학질로 단정하고 1950년 8월 뇌염 환자 40명을 검사한 경험을 높이 평가하면서도, 병리학적으로 학질과 뇌염은 천양지 차이가 있다고 반박한다. 저자는 뇌염의 원인, 증상, 잠복기, 고열, 기면, 안근 마비, 경련 등의 임상 양상을 상세히 기술하고, 이를 학질과 비교한다. 또한 소아 토사, 경풍, 학질 등에 대한 한방 처방(구아회생탕, 가미육군자탕, 치활아탕, 호자탕, 구영단 등)을 제시하며, 뇌염 치료에 한방적 접근이 필요함을 주장한다. 1964년 뇌염 유행으로 2천여 명 이환, 700여 명 희생된 사실을 언급하며, 보건사회부에 치료 건의 논문을 제출한 경험도 소개한다. 저자는 국내 한의사들의 비판과 경험을 통해 뇌염 발생 시기 투약 경험이 밝혀지기를 기대하며, 금년 을사년의 천후로 뇌염 유행을 우려한다.",
+ "scripts": {
+  "podcast_title": "1965년 한의학회지 구논문 이야기",
+  "narration": "1965년 대한한의학회보에 실린 금봉길 선생의 유행성 뇌염에 대하여를 함께 살펴봅니다. 이 글은 당시 유행하던 뇌염을 한방에서 학질과 같은 병으로 볼 수 있는지를 두고 벌어진 논쟁을 담고 있습니다. 저자는 권영식 선생이 뇌염을 학질로 단정하고 환자 사십 명을 검사한 경험을 존중하면서도, 병리학적으로 보면 학질과 뇌염은 하늘과 땅 차이만큼 다르다고 조심스럽게 반박합니다. 글에서는 뇌염의 원인과 증상을 자세히 적고 있습니다. 잠복기는 약 이 주이며, 초기에는 열이 나고 머리가 아프며 어지럽고 토하기도 합니다. 며칠 지나면 깊이 잠드는 기면 상태가 오고 눈 근육 마비도 나타납니다. 심한 경우 경련이 일어나고 체온은 삼십구 도 이상까지 오릅니다. 저자는 이런 모습이 학질과 크게 다르다고 봅니다. 그러면서 소아에게 쓰는 여러 한방 처방을 소개합니다. 구아회생탕이나 가미육군자탕, 치활아탕, 호자탕 같은 처방을 상황에 따라 쓰자고 제안합니다. 또한 천후가 좋지 않아 금년에 뇌염이 더 퍼질까 걱정하며, 이미 천여 명이 넘는 환자가 나오고 수백 명이 희생된 현실을 언급합니다. 저자는 국내 한의사들이 함께 살피고 비판해 주길 바라며, 뇌염 발생 시기에 실제로 약을 써 본 경험이 더 밝혀지기를 기대합니다. 이 글은 뇌염을 둘러싼 한방의 고민과 논의를 차분히 보여 줍니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1965년 대한한의학회보에 실린 금봉길 선생의 유행성 뇌염에 대하여를 함께 읽어 보겠습니다. 이 글은 당시 뇌염을 두고 어떤 이야기를 나누고 있었는지 보여 줍니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 글은 뇌염을 한방에서 학질과 같은 병으로 볼 수 있는지를 두고 벌어진 논쟁을 담고 있습니다. 저자는 권영식 선생이 뇌염을 학질로 단정하고 환자 사십 명을 검사한 경험을 존중하면서도, 병리학적으로는 학질과 뇌염이 하늘과 땅 차이만큼 다르다고 조심스럽게 말하고 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자는 이런 차이를 지적하면서도 권영식 선생의 경험 자체를 부정하지는 않았군요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "맞습니다. 저자는 권영식 선생에게 실례가 될까 먼저 사과한다고 밝히면서도, 학질이 뇌염이 아니라는 증거가 있으면 지면으로 알려 달라고 정중하게 요청합니다. 다만 병리학적으로 볼 때 학질을 뇌염이라고 인정하기는 어렵다고 자신의 반론을 내놓고 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "글에는 치료 이야기도 나오나요? 어떤 처방을 소개했는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 저자는 소아에게 쓰는 여러 처방을 소개합니다. 구아회생탕이나 가미육군자탕, 치활아탕, 호자탕, 구영단 같은 처방을 상황에 따라 쓰자고 제안합니다. 예를 들어 아이가 토하고 사지가 뻣뻣해지는 증상에는 치활아탕을, 초기 감기처럼 열이 나고 놀라는 증상에는 호자탕을 언급합니다. 비위, 즉 소화기를 도우면서 간이나 폐의 균형도 함께 보자는 흐름이 보입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "당시 실제 유행 상황도 언급되었나요? 얼마나 심각한 해였는지 알고 싶습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 서기 1964년에 뇌염이 크게 유행해 이천여 명이 걸리고 칠백여 명이 희생된 사실을 말합니다. 또 금년 을사년은 천후가 좋지 않아 염화가 성행하니 뇌염이 더 퍼지지 않을까 걱정한다고 적고 있습니다. 독감도 함께 돌았기 때문에 특히 더 우려된다는 분위기입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자는 이런 상황에서 한의사들에게 무엇을 기대한다고 말했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 국내에 계신 삼천여 한의사 제현께서 이 글을 살피고 비판해 주길 바란다고 말합니다. 그리고 앞으로 뇌염 발생 시기에 실제로 약을 써 본 경험이 밝혀지면 열 명 정도는 가히 알 수 있으리라고 믿는다고 적고 있습니다. 치료만 잘되면 된다는 말도 있지만, 병리학적으로 따져 보자는 태도를 잃지 않고 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기는 여기서 마무리하겠습니다. 1965년 한의학계의 고민을 들려주신 전문가께 감사드립니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "감사합니다. 이 글은 뇌염을 둘러싼 한방의 고민과 논의를 차분히 보여 줍니다. 다음 시간에도 옛 논문 속 이야기를 함께 읽어 보겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1965년 대한한의학회보에 실린 금봉길 선생의 유행성 뇌염에 대하여를 함께 읽어 보겠습니다. 이 글은 당시 뇌염을 두고 어떤 이야기를 나누고 있었는지 보여 줍니다.\n\n전문가: 네, 이 글은 뇌염을 한방에서 학질과 같은 병으로 볼 수 있는지를 두고 벌어진 논쟁을 담고 있습니다. 저자는 권영식 선생이 뇌염을 학질로 단정하고 환자 사십 명을 검사한 경험을 존중하면서도, 병리학적으로는 학질과 뇌염이 하늘과 땅 차이만큼 다르다고 조심스럽게 말하고 있습니다.\n\n진행자: 저자는 이런 차이를 지적하면서도 권영식 선생의 경험 자체를 부정하지는 않았군요.\n\n전문가: 맞습니다. 저자는 권영식 선생에게 실례가 될까 먼저 사과한다고 밝히면서도, 학질이 뇌염이 아니라는 증거가 있으면 지면으로 알려 달라고 정중하게 요청합니다. 다만 병리학적으로 볼 때 학질을 뇌염이라고 인정하기는 어렵다고 자신의 반론을 내놓고 있습니다.\n\n진행자: 글에는 치료 이야기도 나오나요? 어떤 처방을 소개했는지 궁금합니다.\n\n전문가: 네, 저자는 소아에게 쓰는 여러 처방을 소개합니다. 구아회생탕이나 가미육군자탕, 치활아탕, 호자탕, 구영단 같은 처방을 상황에 따라 쓰자고 제안합니다. 예를 들어 아이가 토하고 사지가 뻣뻣해지는 증상에는 치활아탕을, 초기 감기처럼 열이 나고 놀라는 증상에는 호자탕을 언급합니다. 비위, 즉 소화기를 도우면서 간이나 폐의 균형도 함께 보자는 흐름이 보입니다.\n\n진행자: 당시 실제 유행 상황도 언급되었나요? 얼마나 심각한 해였는지 알고 싶습니다.\n\n전문가: 저자는 서기 1964년에 뇌염이 크게 유행해 이천여 명이 걸리고 칠백여 명이 희생된 사실을 말합니다. 또 금년 을사년은 천후가 좋지 않아 염화가 성행하니 뇌염이 더 퍼지지 않을까 걱정한다고 적고 있습니다. 독감도 함께 돌았기 때문에 특히 더 우려된다는 분위기입니다.\n\n진행자: 저자는 이런 상황에서 한의사들에게 무엇을 기대한다고 말했나요?\n\n전문가: 저자는 국내에 계신 삼천여 한의사 제현께서 이 글을 살피고 비판해 주길 바란다고 말합니다. 그리고 앞으로 뇌염 발생 시기에 실제로 약을 써 본 경험이 밝혀지면 열 명 정도는 가히 알 수 있으리라고 믿는다고 적고 있습니다. 치료만 잘되면 된다는 말도 있지만, 병리학적으로 따져 보자는 태도를 잃지 않고 있습니다.\n\n진행자: 오늘 이야기는 여기서 마무리하겠습니다. 1965년 한의학계의 고민을 들려주신 전문가께 감사드립니다.\n\n전문가: 감사합니다. 이 글은 뇌염을 둘러싼 한방의 고민과 논의를 차분히 보여 줍니다. 다음 시간에도 옛 논문 속 이야기를 함께 읽어 보겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_3_310_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 97.66,
+   "bytes": 586173,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_3_310_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 12,
+   "gap_sec": 0.35,
+   "duration_sec": 186.84,
+   "bytes": 1121277,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "性腦炎에對하여",
+   "corrected": "流行性腦炎에對하여",
+   "reason": "제목 누락 교정"
+  },
+  {
+   "ocr": "明 油",
+   "corrected": "明 油",
+   "reason": "저자 표기 유지(판독 불명)"
+  },
+  {
+   "ocr": "西紀一、九六三年八月一日字",
+   "corrected": "西紀一九六三年八月一日字",
+   "reason": "쉼표 오독 교정"
+  },
+  {
+   "ocr": "題目夏季腦炎에點하여",
+   "corrected": "題目夏季腦炎에點하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "木曜區",
+   "corrected": "木曜區",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "床講座",
+   "corrected": "床講座",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "樟藥",
+   "corrected": "樟藥",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "로브던지",
+   "corrected": "로브던지",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "들났었스며",
+   "corrected": "들났었스며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "些이라",
+   "corrected": "些이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "문하는",
+   "corrected": "문하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "即夏末腦炎이",
+   "corrected": "即夏末腦炎이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "瘧癘이라고單定하여",
+   "corrected": "瘧癘이라고單定하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "切하여",
+   "corrected": "切하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "其學薄淺의 正로",
+   "corrected": "其學薄淺의 正로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "서보전대",
+   "corrected": "서보전대",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "말숨을",
+   "corrected": "말숨을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "되데 對",
+   "corrected": "되데 對",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "專疾",
+   "corrected": "專疾",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一日間隔",
+   "corrected": "一日間隔",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二日間為으로",
+   "corrected": "二日間爲으로",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "是發할境",
+   "corrected": "是發할境",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "週도",
+   "corrected": "週도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "發汗과同時에下熱하게됩니다",
+   "corrected": "發汗과同時에下熱하게됩니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "数次欠伸",
+   "corrected": "數次欠伸",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "時は大概洪數하고",
+   "corrected": "時는大概洪數하고",
+   "reason": "일본어 혼용 교정"
+  },
+  {
+   "ocr": "沈澱합이多합니",
+   "corrected": "沈澱합이多합니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "舌音가無",
+   "corrected": "舌音가無",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "口渇小便赤",
+   "corrected": "口渇小便赤",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "三日熱、西日熱、及熱帶「瘧」原因이 있",
+   "corrected": "三日熱、西日熱、及熱帶「瘧」原因이 있",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "温瘧 瘧瘧",
+   "corrected": "溫瘧 瘧瘧",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "寒瘧 牡瘧 牓瘧 勞瘧 老瘧 母瘧",
+   "corrected": "寒瘧 牡瘧 牓瘧 勞瘧 老瘧 母瘧",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "潜伏期は約二週間이다",
+   "corrected": "潛伏期는約二週間이다",
+   "reason": "일본어 혼용 교정"
+  },
+  {
+   "ocr": "發病は 徐徐이",
+   "corrected": "發病은 徐徐이",
+   "reason": "일본어 혼용 교정"
+  },
+  {
+   "ocr": "急劇이",
+   "corrected": "急劇이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "輕度이",
+   "corrected": "輕度이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "讀語를",
+   "corrected": "讀語를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "嗜眠、眼筋 麻痺를",
+   "corrected": "嗜眠、眼筋 麻痺를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "樞 的 障害",
+   "corrected": "樞 的 障害",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "深한生理的睡眠의類로서",
+   "corrected": "深한生理的睡眠의類로서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "意識은消失치안",
+   "corrected": "意識은消失치안",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "數日乃至數週間 持續함",
+   "corrected": "數日乃至數週間 持續함",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "暗眠보다 多睡에 移進하여",
+   "corrected": "暗眠보다 多睡에 移進하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "不安 與奮에",
+   "corrected": "不安 與奮에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "眼瞼下垂症、外眼筋의 麻 卑를",
+   "corrected": "眼瞼下垂症、外眼筋의 麻痹를",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "舞踏 樣運動",
+   "corrected": "舞踏 樣運動",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "間代性筋 變縮을",
+   "corrected": "間代性筋 變縮을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "此運動은",
+   "corrected": "此症狀은",
+   "reason": "문맥상 '症狀'의 오독으로 판단"
+  },
+  {
+   "ocr": "攀稱을",
+   "corrected": "攀稱을",
+   "reason": "판독 유지, 의미 불명확"
+  },
+  {
+   "ocr": "至朱함",
+   "corrected": "至朱함",
+   "reason": "판독 유지, 의미 불명확"
+  },
+  {
+   "ocr": "稠顫搖掣",
+   "corrected": "痙攣搖掣",
+   "reason": "한의학 증상 용어로 교정"
+  },
+  {
+   "ocr": "他甄運動",
+   "corrected": "他甄運動",
+   "reason": "판독 유지, '他癲運動' 가능성 있음"
+  },
+  {
+   "ocr": "三九度",
+   "corrected": "三九度",
+   "reason": "39도의 국한문 표기 유지"
+  },
+  {
+   "ocr": "瘧痰斗",
+   "corrected": "瘧痰等",
+   "reason": "문맥상 '等'의 오독으로 판단"
+  },
+  {
+   "ocr": "快檢한였다는",
+   "corrected": "快檢하였다는",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "論함에\n陰하여",
+   "corrected": "論함에\n있어",
+   "reason": "문맥상 '있어'의 오독으로 판단"
+  },
+  {
+   "ocr": "失禮가 莫居을",
+   "corrected": "失禮가 莫大함을",
+   "reason": "문맥상 '莫大함을'의 오독으로 판단"
+  },
+  {
+   "ocr": "謝過的의 달씀드립니다",
+   "corrected": "謝過的으로 말씀드립니다",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "權先生계\n서",
+   "corrected": "權先生께서",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "問答는것이 매라고",
+   "corrected": "問答는 것이 매라고",
+   "reason": "띄어쓰기 및 오탈자 교정"
+  },
+  {
+   "ocr": "罪惊하오나",
+   "corrected": "罪驚하오나",
+   "reason": "한자 오독 교정"
+  },
+  {
+   "ocr": "反論하고 십습니다",
+   "corrected": "反論하고 싶습니다",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "論撥를",
+   "corrected": "論筆를",
+   "reason": "문맥상 '論筆'의 오독으로 판단"
+  },
+  {
+   "ocr": "我田引水柵으로",
+   "corrected": "我田引水格으로",
+   "reason": "문맥상 '格'의 오독으로 판단"
+  },
+  {
+   "ocr": "온아니오나",
+   "corrected": "온 아니오나",
+   "reason": "띄어쓰기 및 오탈자 교정"
+  },
+  {
+   "ocr": "國內에계신",
+   "corrected": "國內에 계신",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "毒者以其有殺駕之氣也",
+   "corrected": "毒者以其有殺己之氣也",
+   "reason": "문맥상 '殺己'의 오독으로 판단"
+  },
+  {
+   "ocr": "中而卽者七爲傷寒七",
+   "corrected": "中而卽者七爲傷寒七",
+   "reason": "판독 유지, 의미 불명확"
+  },
+  {
+   "ocr": "닥처으는 夏李",
+   "corrected": "닥쳐오는 夏李",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "投藥經驗하시\n면",
+   "corrected": "投藥經驗하시면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "暑病暑熱重於温也是以辛苦之人春夏多溫熱病",
+   "corrected": "暑病暑熱重於溫也, 是以辛苦之人春夏多溫熱病",
+   "reason": "한문 문장 부호 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "歲金不及으로 炎火가",
+   "corrected": "歲金不及으로 炎火가",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "星炎가",
+   "corrected": "星炎가",
+   "reason": "판독 유지, '星炎'은 문맥상 불명"
+  },
+  {
+   "ocr": "去冬\n節에",
+   "corrected": "去冬節에",
+   "reason": "줄바꿈 오기로 판단, 통합 교정"
+  },
+  {
+   "ocr": "今年는",
+   "corrected": "今年는",
+   "reason": "판독 유지, '今年은' 가능성 있음"
+  },
+  {
+   "ocr": "豫憂하여 마지 않습\n니다",
+   "corrected": "豫憂하여 마지 않습니다",
+   "reason": "줄바꿈 오기로 판단, 통합 교정"
+  },
+  {
+   "ocr": "二千\n餘名",
+   "corrected": "二千餘名",
+   "reason": "줄바꿈 오기로 판단, 통합 교정"
+  },
+  {
+   "ocr": "三分之一의 七百餘名",
+   "corrected": "三分之一의 七百餘名",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "醫療에 就業 하시 는分은",
+   "corrected": "醫療에 就業하시는 분은",
+   "reason": "띄어쓰기 및 오탈자 교정"
+  },
+  {
+   "ocr": "昨年八月二十五\n目 저녁",
+   "corrected": "昨年八月二十五日 저녁",
+   "reason": "'日' 누락으로 판단, 교정"
+  },
+  {
+   "ocr": "麻浦分會同志視睦會",
+   "corrected": "麻浦分會同志視睦會",
+   "reason": "판독 유지, '視睦會'는 '親睦會' 가능성 있음"
+  },
+  {
+   "ocr": "各論\n많이 있었으나",
+   "corrected": "各論이 많이 있었으나",
+   "reason": "'이' 누락으로 판단, 교정"
+  },
+  {
+   "ocr": "發表한 바 도 있고",
+   "corrected": "發表한 바도 있고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "同月二十七\n字로",
+   "corrected": "同月二十七日字로",
+   "reason": "'日' 누락으로 판단, 교정"
+  },
+  {
+   "ocr": "如知",
+   "corrected": "如左",
+   "reason": "문맥상 '如左'의 오독으로 판단"
+  },
+  {
+   "ocr": "長官계",
+   "corrected": "長官께",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "提出하였든바",
+   "corrected": "提出하였든바",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "同年九\n月二日",
+   "corrected": "同年九月二日",
+   "reason": "줄바꿈 오기로 판단, 통합 교정"
+  },
+  {
+   "ocr": "別紙外如聞 回報者接受事事實",
+   "corrected": "別紙外如聞 回報者接受事實",
+   "reason": "중복 문자 '事' 정리"
+  },
+  {
+   "ocr": "瘧症病입니다",
+   "corrected": "瘧症病입니다",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "論撥는",
+   "corrected": "論筆는",
+   "reason": "문맥상 '論筆'의 오독으로 판단"
+  },
+  {
+   "ocr": "省略합니\n다",
+   "corrected": "省略합니다",
+   "reason": "줄바꿈 오기로 판단, 통합 교정"
+  },
+  {
+   "ocr": "治法 惟補其脾 胃而止其吐 瀉則十人十生也、",
+   "corrected": "治法 惟補其脾胃而止其吐瀉, 則十人十生也",
+   "reason": "한문 문장 부호 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "人參八分",
+   "corrected": "人蔘八分",
+   "reason": "앞부분과 약재명 통일"
+  },
+  {
+   "ocr": "白朮三錢 茯苓二錢 甘草 半夏各三",
+   "corrected": "白朮三錢 茯苓二錢 甘草 半夏各三",
+   "reason": "원문 유지(띄어쓰기 혼재는 OCR 특성)"
+  },
+  {
+   "ocr": "分陳皮、黃連各二分",
+   "corrected": "分 陳皮、黃連各二分",
+   "reason": "행말 연결부 띄어쓰기 보정"
+  },
+  {
+   "ocr": "神曲、麥芽 防風各五分",
+   "corrected": "神曲、麥芽 防風各五分",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鶯風",
+   "corrected": "驚風",
+   "reason": "문맥상 경풍(驚風)이 타당"
+  },
+  {
+   "ocr": "搗搧",
+   "corrected": "搗搧",
+   "reason": "원문 유지(搗搧은 고전에서 쓰이는 표기)"
+  },
+  {
+   "ocr": "白然變症粉紘",
+   "corrected": "白然變症粉紘",
+   "reason": "판독 불명확, 교정 근거 약함"
+  },
+  {
+   "ocr": "令刳肝以報土母 之",
+   "corrected": "令刳肝以報土母之",
+   "reason": "불필요 공백 정리"
+  },
+  {
+   "ocr": "強力離制",
+   "corrected": "強力離制",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "肺金長肝中之風火",
+   "corrected": "肺金長肝中之風火",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "不逞",
+   "corrected": "不逞",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治活兒湯",
+   "corrected": "治活兒湯",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "桅子",
+   "corrected": "梔子",
+   "reason": "한의학 약재명상 치자(梔子)가 타당"
+  },
+  {
+   "ocr": "只散",
+   "corrected": "只散",
+   "reason": "판독 불명확, 교정 근거 약함"
+  },
+  {
+   "ocr": "川潤劑",
+   "corrected": "川潤劑",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "肉桂各二",
+   "corrected": "肉桂各二",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "角弓反張",
+   "corrected": "角弓反張",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "回治",
+   "corrected": "回治",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "因虛入 風",
+   "corrected": "因虛入風",
+   "reason": "불필요 공백 정리"
+  },
+  {
+   "ocr": "何可 祛風哉",
+   "corrected": "何可祛風哉",
+   "reason": "불필요 공백 정리"
+  },
+  {
+   "ocr": "腓臍",
+   "corrected": "腓臍",
+   "reason": "판독 불명확, 교정 근거 약함"
+  },
+  {
+   "ocr": "妄摺",
+   "corrected": "妄摺",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "夕色",
+   "corrected": "夕色",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鎮墊",
+   "corrected": "鎮墊",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "吾頎",
+   "corrected": "吾頎",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "炮差",
+   "corrected": "炮差",
+   "reason": "판독 불명확, 교정 근거 약함"
+  },
+  {
+   "ocr": "八筆者|서울麻浦區孔德洞二四七의一號V",
+   "corrected": "八筆者|서울麻浦區孔德洞二四七의一號V",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "牛夕",
+   "corrected": "牛夕",
+   "reason": "판독 불명확, 교정 근거 약함"
+  },
+  {
+   "ocr": "肉桂(健者代黃芩)",
+   "corrected": "肉桂(健者代黃芩)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "仁花三稜、蓬",
+   "corrected": "仁花三稜、蓬",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "共各一錢二分",
+   "corrected": "共各一錢二分",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "小門放氣 交腸症",
+   "corrected": "小門放氣 交腸症",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "猪脂飲",
+   "corrected": "猪脂飲",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "人髮",
+   "corrected": "人髮",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "小門大便出以七",
+   "corrected": "小門大便出以七",
+   "reason": "판독 불명확, 교정 근거 약함"
+  },
+  {
+   "ocr": "庫癒",
+   "corrected": "庫癒",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "蛇草(忠南地方田野)多生)",
+   "corrected": "蛇草(忠南地方田野)多生)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "八筆者·東仁堂漢醫院長V",
+   "corrected": "八筆者·東仁堂漢醫院長V",
+   "reason": "원문 유지"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목부",
+   "issue": "‘性腦炎에對하여’ 앞 ‘流行’ 누락 가능성",
+   "detail": "메타데이터 제목과 불일치, 원문 판독성 낮음"
+  },
+  {
+   "location": "저자명",
+   "issue": "‘明 油 金 鳳 吉’ 판독 불명",
+   "detail": "‘明油’가 이름인지 수식어인지 확인 필요"
+  },
+  {
+   "location": "‘木曜區’",
+   "issue": "의미 불명, 오기 가능성",
+   "detail": "‘木曜區’가 무엇인지 문맥상 불분명"
+  },
+  {
+   "location": "‘床講座’",
+   "issue": "판독 불명",
+   "detail": "‘講座’ 앞의 글자가 ‘床’인지 확인 필요"
+  },
+  {
+   "location": "‘樟藥’",
+   "issue": "약재명 판독 불명",
+   "detail": "‘樟’이 맞는지, 다른 약재명인지 확인 필요"
+  },
+  {
+   "location": "‘些이라 指稱’",
+   "issue": "‘些’ 의미 불명",
+   "detail": "‘些’가 ‘夏’ 등의 오독인지 확인 필요"
+  },
+  {
+   "location": "‘其學薄淺의 正로’",
+   "issue": "문장 의미 불명",
+   "detail": "‘正로’ 등 표현 어색, 원문 확인 필요"
+  },
+  {
+   "location": "‘是發할境 週도’",
+   "issue": "‘是發’·‘境週’ 판독 불명",
+   "detail": "‘是發’이 ‘始發’인지 등 확인 필요"
+  },
+  {
+   "location": "‘舌音가無’",
+   "issue": "‘舌音’ 의미 불명",
+   "detail": "‘舌音’이 ‘舌紅’ 등의 오독인지 확인 필요"
+  },
+  {
+   "location": "‘三日熱、西日熱’",
+   "issue": "‘西日熱’ 용어 불명",
+   "detail": "‘西日熱’이 무엇인지 확인 필요"
+  },
+  {
+   "location": "‘牓瘧’",
+   "issue": "약재명/병증명 판독 불명",
+   "detail": "‘牓’이 맞는지 확인 필요"
+  },
+  {
+   "location": "‘母瘧(脾腫症)’",
+   "issue": "괄호 병기 의미 확인 필요",
+   "detail": "‘母瘧’와 ‘脾腫症’ 관계 확인 필요"
+  },
+  {
+   "location": "‘病原體는 現世界에서 아득 未詳’",
+   "issue": "‘아득’ 의미 불명",
+   "detail": "‘아득’이 ‘아직’의 오기인지 확인 필요"
+  },
+  {
+   "location": "‘手巾襯衣’",
+   "issue": "‘手巾襯衣’ 표기 확인 필요",
+   "detail": "‘手巾’과 ‘襯衣’ 결합이 자연스러운지 확인 필요"
+  },
+  {
+   "location": "‘潛伏期は約二週間이다’",
+   "issue": "일본어 혼용 표기",
+   "detail": "‘は’를 ‘는’으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "‘發病は 徐徐이’",
+   "issue": "일본어 혼용 표기",
+   "detail": "‘は’를 ‘은’으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "‘讀語를 할때도’",
+   "issue": "‘讀語’ 의미 불명",
+   "detail": "‘讀語’가 ‘讀書’ 등인지 확인 필요"
+  },
+  {
+   "location": "‘樞 的 障害’",
+   "issue": "‘樞的’ 표기 확인 필요",
+   "detail": "‘樞的’이 ‘中樞的’ 등의 약어인지 확인 필요"
+  },
+  {
+   "location": "‘暗眠보다 多睡에 移進’",
+   "issue": "의미 불명",
+   "detail": "‘暗眠’·‘多睡’ 대비 표현 확인 필요"
+  },
+  {
+   "location": "‘外眼筋의 麻 卑를’",
+   "issue": "‘麻卑’ 판독 불명",
+   "detail": "‘麻痹’인지 확인 필요"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "'此運動은' - '此症狀은'의 오독 여부 확인 필요",
+   "detail": "문맥상 '症狀'이 타당하나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "'攀稱을', '至朱함' 판독 불명",
+   "detail": "의미 파악이 어려운 구절, 원문 대조 필요"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "'稠顫搖掣' - '痙攣搖掣' 등 한의학 용어 확인 필요",
+   "detail": "경련 관련 증상으로 보이나 정확한 표기 확인 필요"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "'他甄運動' - '他癲運動' 가능성",
+   "detail": "신경학적 용어로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'權英植先生' 인용 출처 및 '四二八三年' 연도 확인",
+   "detail": "1955년(4283년) 8월 뇌염 환자 40명 검사 경험 관련 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'失禮가 莫居을' - '莫大함을' 등 교정 타당성 확인",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'謝過的의 달씀드립니다' - 원문 표기 확인",
+   "detail": "교정안의 타당성 및 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'毒者以其有殺駕之氣也' - '殺己' 등 한자 확인",
+   "detail": "인용문의 정확한 한자 표기 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'中而卽者七爲傷寒七' 판독 불명",
+   "detail": "의미 파악이 어려운 구절, 원문 대조 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'夏李' - '夏至' 등 확인 필요",
+   "detail": "문맥상 계절 관련 용어로 보이나 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'星炎가 甚한 것' - '星炎' 용어 확인",
+   "detail": "천문·기후 관련 용어로 보이나 정확한 의미 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'去冬節에 毒感도 盛行' 부분 줄바꿈 및 누락 확인",
+   "detail": "원문 이미지에서 줄바꿈 및 문자 누락 여부 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'昨年八月二十五日' - '日' 누락 여부 확인",
+   "detail": "원문에서 '日' 자 존재 여부 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'麻浦分會同志視睦會' - '視睦會' 표기 확인",
+   "detail": "'親睦會'의 오독 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'同月二十七日字로' - '日' 누락 여부 확인",
+   "detail": "원문에서 '日' 자 존재 여부 확인 필요"
+  },
+  {
+   "location": "page 2 중단",
+   "issue": "'如知' - '如左' 등 확인 필요",
+   "detail": "공문서 표현상 '如左'가 타당하나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "'別紙外如聞 回報者接受事實' - 문장 구조 확인",
+   "detail": "보건사회부 장관 회신 관련 문장, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "'辨證錄 第七卷 瘧症門' 인용 출처 확인",
+   "detail": "저서명 및 권수 정확한 표기 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "'治法 惟補其脾胃而止其吐瀉' 한문 원문 확인",
+   "detail": "『活人書』·『入門』 등 인용 맥락 확인 필요"
+  },
+  {
+   "location": "page 2 전체",
+   "issue": "세로쓰기 원문의 줄바꿈·띄어쓰기 복원 정확도",
+   "detail": "OCR 구조상 줄바꿈이 실제 원문과 다를 수 있어 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, 救兒回生湯 조목",
+   "issue": "砂仁三粒、炒 / 黑乾姜五分 등 약재명과 수량 표기가 띄어쓰기·쉼표 기준으로 불안정하여 재확인 필요",
+   "detail": "炒黑乾姜이 한 약재인지 분리인지 모호"
+  },
+  {
+   "location": "page 3, 加味六君子湯 조목",
+   "issue": "甘草 半夏各三 / 分陳皮、黃連各二分 등 행 분할 표기가 모호",
+   "detail": "甘草·半夏가 각 3분인지, 甘草는 별도인지 확인 필요"
+  },
+  {
+   "location": "page 3, 二항 手足欂急 조목",
+   "issue": "鶯風之搗搧의 ‘鶯’이 ‘驚’의 오판독 가능성",
+   "detail": "문맥상 경풍(驚風)이 타당하나 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 二항 治活兒湯 조목",
+   "issue": "只散三分의 ‘只散’이 약재명인지 판독 불명",
+   "detail": "원지(芫花)·지실 등 가능성 있으나 단정 어려움"
+  },
+  {
+   "location": "page 3, 二항 治活兒湯 조목",
+   "issue": "桅子五分의 ‘桅’가 ‘梔’인지 확인 필요",
+   "detail": "한의학 약재명상 치자(梔子)가 타당"
+  },
+  {
+   "location": "page 3, 二항 四君子湯 조목",
+   "issue": "肉桂各二 / 分神曲、柴胡各三分 등 행 분할 표기 모호",
+   "detail": "甘草·肉桂가 각 2분인지 재확인 필요"
+  },
+  {
+   "location": "page 3, 三항 護子湯 조목",
+   "issue": "腓臍의 ‘腓臍’가 해부·생리 용어로서 판독 불명",
+   "detail": "脾臟·腎臟 등 다른 글자 가능성"
+  },
+  {
+   "location": "page 3, 三항 救嬰丹 조목",
+   "issue": "炮差三分의 ‘炮差’가 약재명인지 판독 불명",
+   "detail": "炮砂(망초) 등 가능성 있으나 확인 필요"
+  },
+  {
+   "location": "page 3, 瓦松·香附子 조목",
+   "issue": "牛夕一錢半의 ‘牛夕’가 약재명인지 판독 불명",
+   "detail": "우슬(牛膝) 가능성 있으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3, ⑦ 小門放氣 交腸症",
+   "issue": "小門大便出以七의 ‘以七’ 의미가 불명",
+   "detail": "숫자·어미 오기 가능성"
+  },
+  {
+   "location": "page 3, ⑧ 連珠瘡·庫癒",
+   "issue": "蛇草(忠南地方田野)多生) 괄호 닫힘 불일치",
+   "detail": "원문 표기 오류 가능성"
+  },
+  {
+   "location": "page 3, ⑧ 連珠瘡·庫癒",
+   "issue": "庫癒의 ‘癒’ 자 의미 및 병증명 확인 필요",
+   "detail": "瘡과 병기된 명칭의 정확한 판독 필요"
+  },
+  {
+   "location": "page 3, 말미 서명란",
+   "issue": "八筆者|서울麻浦區孔德洞二四七의一號V / 八筆者·東仁堂漢醫院長V의 ‘八筆者’ 의미와 ‘V’ 표기 확인 필요",
+   "detail": "지면 하단 서명·필자 표기 관행 확인 필요"
+  },
+  {
+   "location": "page 3, (三十頁에서)",
+   "issue": "청크 말미의 (三十頁에서)가 이전 쪽 연결 표시인지 확인 필요",
+   "detail": "3쪽 내 위치 표기인지, 30쪽 인용 표시인지 모호"
+  },
+  {
+   "location": "page 3, [HEADER] 1-676 / [FOOTER] - 2 2 -",
+   "issue": "헤더·푸터 숫자가 권호·쪽수·게재번호와 어떻게 대응하는지 확인 필요",
+   "detail": "1-676 및 - 2 2 -의 정확한 의미 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 17.79,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T00:23:23.934675+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 75.51,
+   "usage": {
+    "prompt_tokens": 6068,
+    "completion_tokens": 10888,
+    "total_tokens": 16956
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 39.57,
+   "usage": {
+    "prompt_tokens": 3804,
+    "completion_tokens": 2861,
+    "total_tokens": 6665,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 18.97,
+   "usage": {
+    "prompt_tokens": 3439,
+    "completion_tokens": 1183,
+    "total_tokens": 4622,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 198.74,
+   "dialogue_elapsed_sec": 34.52
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_3_310/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_3_310/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_3_310/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_3_310/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_3_310/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_3_310/solar_scripts_raw.json",
+  "analysis": "working/1965_3_3_310/analysis.json",
+  "scripts": "working/1965_3_3_310/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 888,
+    "2": 1203,
+    "3": 1125
+   },
+   "ocr_page_chars": {
+    "1": 1122,
+    "2": 1519,
+    "3": 1421
+   },
+   "min_page_chars": 888,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 55,
+   "audio": {
+    "narration": {
+     "duration_sec": 97.66,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 586173
+    },
+    "dialogue": {
+     "duration_sec": 186.84,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1121277
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T00:29:58+09:00"
+ }
+}
