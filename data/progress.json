@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T02:44:04+09:00",
+ "updated_at_kst": "2026-12-24T03:41:40+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -180,8 +180,8 @@
    "volume": 3,
    "issue": 5,
    "month": "Oct 1965",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 9,
    "articles_total": 11
   },
   {
@@ -190,8 +190,8 @@
    "volume": 3,
    "issue": 6,
    "month": "Dec 1965",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 1,
    "articles_total": 11
   },
   {
@@ -8114,17 +8114,360 @@
    },
    "review_candidates_count": 20,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_5_337",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "337",
+   "title": "오행설(五行說)",
+   "authors": "이창빈",
+   "kind": "article",
+   "pdf_filename": "ba65050.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65050.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:49:05+09:00",
+   "archive_json": "data/articles/1965_3_5_337.json",
+   "batch_failure": {
+    "phase": "tts",
+    "returncode": 1,
+    "ts": "2026-12-24T02:49:05+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1965_3_5_338",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "338",
+   "title": "황제내경(黃帝內經)강의(6)",
+   "authors": "한동석",
+   "kind": "article",
+   "pdf_filename": "ba65051.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65051.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:54:15+09:00",
+   "archive_json": "data/articles/1965_3_5_338.json",
+   "audio": {
+    "narration_sec": 71.23,
+    "dialogue_sec": 189.38
+   },
+   "review_candidates_count": 77,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_5_339",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "339",
+   "title": "동의수세보원(東醫壽世保元)강해(2)",
+   "authors": "허탁",
+   "kind": "article",
+   "pdf_filename": "ba65052.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65052.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T02:58:13+09:00",
+   "archive_json": "data/articles/1965_3_5_339.json",
+   "audio": {
+    "narration_sec": 106.46,
+    "dialogue_sec": 220.73
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_5_340",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "340",
+   "title": "이상정신증후의 해설",
+   "authors": "홍원식",
+   "kind": "article",
+   "pdf_filename": "ba65053.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65053.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:02:23+09:00",
+   "archive_json": "data/articles/1965_3_5_340.json",
+   "audio": {
+    "narration_sec": 108.26,
+    "dialogue_sec": 207.38
+   },
+   "review_candidates_count": 34,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_5_341",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "341",
+   "title": "현대의학상으로 본 상한론(傷寒論)",
+   "authors": "김정수",
+   "kind": "article",
+   "pdf_filename": "ba65054.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65054.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:07:20+09:00",
+   "archive_json": "data/articles/1965_3_5_341.json",
+   "audio": {
+    "narration_sec": 73.2,
+    "dialogue_sec": 194.02
+   },
+   "review_candidates_count": 87,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_5_342",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "342",
+   "title": "중풍론",
+   "authors": "이병행",
+   "kind": "article",
+   "pdf_filename": "ba65055.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65055.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:14:41+09:00",
+   "archive_json": "data/articles/1965_3_5_342.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T03:14:41+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1965_3_5_343",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "343",
+   "title": "모든 병의 원인은?(1)",
+   "authors": "이수호",
+   "kind": "article",
+   "pdf_filename": "ba65056.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65056.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:18:18+09:00",
+   "archive_json": "data/articles/1965_3_5_343.json",
+   "audio": {
+    "narration_sec": 69.94,
+    "dialogue_sec": 208.51
+   },
+   "review_candidates_count": 52,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_5_344",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "344",
+   "title": "자간(子癎)에 대한 임상적 고찰",
+   "authors": "이종해",
+   "kind": "article",
+   "pdf_filename": "ba65057.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65057.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:23:03+09:00",
+   "archive_json": "data/articles/1965_3_5_344.json",
+   "audio": {
+    "narration_sec": 128.3,
+    "dialogue_sec": 203.69
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_5_345",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "345",
+   "title": "체온과 음양",
+   "authors": "이기순",
+   "kind": "article",
+   "pdf_filename": "ba65058.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65058.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:26:27+09:00",
+   "archive_json": "data/articles/1965_3_5_345.json",
+   "audio": {
+    "narration_sec": 75.24,
+    "dialogue_sec": 185.06
+   },
+   "review_candidates_count": 23,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_5_346",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "346",
+   "title": "약정(藥情)에 대하여",
+   "authors": "신길구",
+   "kind": "article",
+   "pdf_filename": "ba65059.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65059.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:30:35+09:00",
+   "archive_json": "data/articles/1965_3_5_346.json",
+   "audio": {
+    "narration_sec": 120.53,
+    "dialogue_sec": 186.17
+   },
+   "review_candidates_count": 50,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_5_347",
+   "year": 1965,
+   "volume": 3,
+   "issue": 5,
+   "number": "347",
+   "title": "자하거(紫河車)에 대한 고찰",
+   "authors": "장종범",
+   "kind": "article",
+   "pdf_filename": "ba65060.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65060.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:35:53+09:00",
+   "archive_json": "data/articles/1965_3_5_347.json",
+   "audio": {
+    "narration_sec": 118.92,
+    "dialogue_sec": 203.28
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_348",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "348",
+   "title": "한방진단학의 연혁과 전망",
+   "authors": "김상효",
+   "kind": "article",
+   "pdf_filename": "ba65061.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65061.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:41:40+09:00",
+   "archive_json": "data/articles/1965_3_6_348.json",
+   "audio": {
+    "narration_sec": 118.7,
+    "dialogue_sec": 173.64
+   },
+   "review_candidates_count": 89,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 5,
-  "issues_in_progress": 12,
-  "issues_todo": 184,
-  "articles_done": 200,
+  "issues_in_progress": 14,
+  "issues_todo": 182,
+  "articles_done": 210,
   "articles_text_only": 2,
-  "articles_in_progress": 8,
+  "articles_in_progress": 10,
   "articles_needs_check": 1,
-  "articles_total": 210
+  "articles_total": 222
  }
 }
