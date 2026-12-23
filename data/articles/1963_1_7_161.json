@@ -1,0 +1,4226 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T12:40:29+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1963_1_7_161",
+  "number": "161",
+  "year": 1963,
+  "volume": 1,
+  "issue": 7,
+  "issue_month": "Nov 1963",
+  "title": "황금탕(黃芩湯) 급 황금가반하생강탕(黃芩加半夏生薑湯)의 치험례",
+  "authors": "맹화섭",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba63051.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba63051.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=161",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba63051.pdf",
+  "bytes": 256737,
+  "sha256": "1e3b7e6d3e6629a7637ecf934e7417ce227b4880d2e910d231b2461ae5693cba",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.087,
+      "y1": 0.354,
+      "n_columns": 20
+     },
+     {
+      "band": 1,
+      "y0": 0.368,
+      "y1": 0.644,
+      "n_columns": 6
+     },
+     {
+      "band": 2,
+      "y0": 0.661,
+      "y1": 0.934,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.15,
+     "row_neighbors_avg": 16.87,
+     "element_tall_ratio": 0.963
+    }
+   },
+   "element_count": 56,
+   "word_count": 849
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.081,
+      "y1": 0.35,
+      "n_columns": 3
+     },
+     {
+      "band": 1,
+      "y0": 0.372,
+      "y1": 0.638,
+      "n_columns": 22
+     },
+     {
+      "band": 2,
+      "y0": 0.661,
+      "y1": 0.929,
+      "n_columns": 23
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 23.42,
+     "row_neighbors_avg": 18.03,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 50,
+   "word_count": 762
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.079,
+      "y1": 0.345,
+      "n_columns": 26
+     },
+     {
+      "band": 1,
+      "y0": 0.37,
+      "y1": 0.636,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.674,
+      "y1": 0.928,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 29.03,
+     "row_neighbors_avg": 20.82,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 83,
+   "word_count": 1105
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.786,
+    0.06,
+    0.852,
+    0.076
+   ],
+   "word_count": 1,
+   "text": "1-234"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.803,
+    0.162,
+    0.85,
+    0.28
+   ],
+   "word_count": 2,
+   "text": "黄芩湯及"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.578,
+    0.099,
+    0.604,
+    0.147
+   ],
+   "word_count": 3,
+   "text": "黃芩湯"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.097,
+    0.565,
+    0.332
+   ],
+   "word_count": 16,
+   "text": "黃芩大棗各一錢五分芍藥甘草各一錢"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.099,
+    0.522,
+    0.219
+   ],
+   "word_count": 8,
+   "text": "黃芩加半夏生姜湯"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.097,
+    0.484,
+    0.351
+   ],
+   "word_count": 17,
+   "text": "黃芩大棗各一錢五分芍藥甘草各一錢半"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.099,
+    0.452,
+    0.221
+   ],
+   "word_count": 9,
+   "text": "夏二錢生姜一錢五分"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.097,
+    0.425,
+    0.351
+   ],
+   "word_count": 13,
+   "text": "傷寒論에는太陽이與少陽으로合病하야自"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.087,
+    0.397,
+    0.351
+   ],
+   "word_count": 10,
+   "text": "下利者=與黃芩湯하고若嘔者=黃芩加半夏"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.087,
+    0.371,
+    0.351
+   ],
+   "word_count": 12,
+   "text": "生姜湯으로主之하라하였으며金匱要略에는"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.087,
+    0.341,
+    0.351
+   ],
+   "word_count": 16,
+   "text": "乾嘔而下利者=黃芩加半夏生姜湯으로主之하"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.087,
+    0.311,
+    0.153
+   ],
+   "word_count": 1,
+   "text": "라하였다。"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.099,
+    0.28,
+    0.354
+   ],
+   "word_count": 13,
+   "text": "傷寒論에 말하기를太陽이與少陽으로合病"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.226,
+    0.088,
+    0.251,
+    0.354
+   ],
+   "word_count": 14,
+   "text": "하여自下利者라 함은此는外邪(惡寒)는已"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.197,
+    0.088,
+    0.223,
+    0.354
+   ],
+   "word_count": 10,
+   "text": "罷하였으나熱이裡에入하였음으로病邪가"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.088,
+    0.193,
+    0.354
+   ],
+   "word_count": 8,
+   "text": "表에在합이아닌것이다그림으로太陽病藥"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.088,
+    0.163,
+    0.354
+   ],
+   "word_count": 15,
+   "text": "(桂枝湯)에서外邪를疎散하는桂枝를不用하"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.088,
+    0.135,
+    0.354
+   ],
+   "word_count": 15,
+   "text": "고芍藥만을用하였으며少陽病藥(小柴胡湯)"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.088,
+    0.107,
+    0.354
+   ],
+   "word_count": 15,
+   "text": "에서外邪를疎散하는柴胡를不用하고黄芩"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.053,
+    0.088,
+    0.08,
+    0.354
+   ],
+   "word_count": 13,
+   "text": "판을用하였으니此二味는 모두清熱止利에"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.84,
+    0.66,
+    0.867,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "의味가甘함으로서腸胃의弱함을補한다하"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.673,
+    0.811,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "太陽病은表熱이므로發熱惡寒頭痛身體"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.66,
+    0.782,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "痛等の症狀起할것이요少陽病은胸脇의"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.66,
+    0.754,
+    0.927
+   ],
+   "word_count": 17,
+   "text": "熱과肝の熱과経絡上の膽經的作用變動으로"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.66,
+    0.727,
+    0.927
+   ],
+   "word_count": 16,
+   "text": "胸脇苦滿心下痞嘔食不振口苦咽乾目眩等"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.675,
+    0.66,
+    0.699,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "의症状起할것이니黃芩湯의證도太陽少"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.66,
+    0.672,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "陽의合病임으로以上二個症候群中에서 어느"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.66,
+    0.643,
+    0.927
+   ],
+   "word_count": 12,
+   "text": "짓인가 나타날 것이요以上症候가全然不現"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.66,
+    0.611,
+    0.927
+   ],
+   "word_count": 10,
+   "text": "하면目標가서지않을것이요下剃나腹痛은"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.66,
+    0.584,
+    0.927
+   ],
+   "word_count": 14,
+   "text": "太陽病이나少陽病에는本히無한症狀이다。"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.676,
+    0.556,
+    0.929
+   ],
+   "word_count": 16,
+   "text": "二病이同時に現하여二病의症候群範圍"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.662,
+    0.528,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "만이라면併病이라稱하나合病은二病的症"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.662,
+    0.498,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "候와 새로운症候(例 下利)가同時に現하는"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.662,
+    0.471,
+    0.755
+   ],
+   "word_count": 4,
+   "text": "것이特徵이다。"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.677,
+    0.445,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "臨床經驗에서補足하려함은黃芩湯證의下"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.395,
+    0.665,
+    0.419,
+    0.93
+   ],
+   "word_count": 17,
+   "text": "剃는泥狀便粘液便이多하며腹痛을隨伴함"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.367,
+    0.665,
+    0.391,
+    0.93
+   ],
+   "word_count": 16,
+   "text": "이多하고腹痛은上腹部나臍部가多하며下"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.665,
+    0.361,
+    0.769
+   ],
+   "word_count": 5,
+   "text": "腹部에도現한다。"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.309,
+    0.677,
+    0.333,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "脉의特徵은無하나沈하던가弱또는遲함"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.666,
+    0.307,
+    0.931
+   ],
+   "word_count": 9,
+   "text": "이 아니고때로는大하거나弦또는但只數하"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.666,
+    0.277,
+    0.732
+   ],
+   "word_count": 1,
+   "text": "기도하다。"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.226,
+    0.679,
+    0.25,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "腹證에도 뚜렷한 特徵은無하고心下痞也"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.666,
+    0.222,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "實際로는拘隘되지 않으며腸炎大腸炎인때에"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.666,
+    0.194,
+    0.932
+   ],
+   "word_count": 15,
+   "text": "抵抗壓痛이 有한部位가現할 분이므로發熱"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.666,
+    0.166,
+    0.932
+   ],
+   "word_count": 17,
+   "text": "或은悪寒或은頭痛을伴하고腹部에著明한"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.666,
+    0.138,
+    0.932
+   ],
+   "word_count": 14,
+   "text": "所見이無하며腹痛を訴하고脉이數할때는"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.668,
+    0.111,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "먼저黃芩湯을想起케하는것이다(龍野一雄)"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.679,
+    0.082,
+    0.933
+   ],
+   "word_count": 15,
+   "text": "吉益東洞은論하되黃芩은心下痞를治하고"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.422,
+    0.942,
+    0.506,
+    0.955
+   ],
+   "word_count": 3,
+   "text": "- 16 -"
+  },
+  {
+   "id": 191,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.054,
+    0.312,
+    0.771,
+    0.3546
+   ],
+   "word_count": 35,
+   "text": "一夏\n二錢半\n야야\n加半夏\n略에는\n主之하\n는己\n로合病\n病邪가\n不用하\n陽病藥\n柴胡湯)\n止利에\n黃芩\n卫"
+  },
+  {
+   "id": 192,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.726,
+    0.3626,
+    0.775,
+    0.582
+   ],
+   "word_count": 7,
+   "text": "生姜湯의 治験例"
+  },
+  {
+   "id": 193,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.3746,
+    0.69,
+    0.5498
+   ],
+   "word_count": 3,
+   "text": "孟 華 燮"
+  },
+  {
+   "id": 194,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.3731,
+    0.62,
+    0.6371
+   ],
+   "word_count": 28,
+   "text": "効가有하며甘草와大棗를加함은腸胃를和緩케함이며其胃가虛하지않음으로人蔘을不用한것이다。"
+  },
+  {
+   "id": 195,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.3746,
+    0.535,
+    0.6377
+   ],
+   "word_count": 93,
+   "text": "萬若에嘔者는少腸病證에喜嘔의症候로서其氣가上逆함이니生姜半夏를加用하여降逆止嘔케함이며此湯의方名을黃芩湯이라한것은其意味가少陽之熱을清化케함으로因함이니萬若에表邪가仍盛하면黃芩湯證이아니니마땅히柴胡桂枝湯으로서二經의合病之邪를解할것이다。(陳繼文註釋)"
+  },
+  {
+   "id": 196,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.3746,
+    0.335,
+    0.6394
+   ],
+   "word_count": 57,
+   "text": "金置要略에 말하기를乾嘔者라 함은熱이上逆함이오下利者는熱이제함을더해줌이니黃芩湯으로서其熱을清케하여其痢함을治하고半夏生姜을加하여其의逆氣를降케하여嘔함을治한다하였다(陳繼文註釋)"
+  },
+  {
+   "id": 197,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.055,
+    0.379,
+    0.192,
+    0.6427
+   ],
+   "word_count": 56,
+   "text": "또한醫方集解에는虛하여不實한者は苦함으로서堅之하고酸함으로서收之한다하는論理에依據하여黃芩芍藥의苦하고酸함으로서腸胃之氣를堅歟한다하며弱하여不足한者は甘함으로서補之한다하여甘草大棗"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.124,
+    0.043,
+    0.19,
+    0.059
+   ],
+   "word_count": 1,
+   "text": "1-235"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.765,
+    0.081,
+    0.936,
+    0.35
+   ],
+   "word_count": 65,
+   "text": "芍藥大棗甘草는腹直筋이 攣急됨을補之於 下한다하여黃芩湯은 下利하고腹이拘急하 며心下痞者를治한다고하였다。 以上伸景先生의指示와諸家의論據에依 하여筆者가治驗한數例를들어서參考에供 하고저한다。"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.726,
+    0.114,
+    0.753,
+    0.29
+   ],
+   "word_count": 9,
+   "text": "第一例 (感冒中嘔而下痢)"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.372,
+    0.936,
+    0.638
+   ],
+   "word_count": 44,
+   "text": "것이요 軟便泄渴는 腸에炎症이 有한것이며 嘔吐는 熱氣上逆함이라 推察하고 黃芩加半夏 生姜湯二貼을 投與하였더니 翌日에 來院하여 諸症이 減半하였다 하기예 更히 三貼을 投與 하였더니 完快의 治驗하였다。"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.749,
+    0.402,
+    0.777,
+    0.622
+   ],
+   "word_count": 13,
+   "text": "第三例 (虛證人의 盲腸炎治驗)"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.661,
+    0.795,
+    0.927
+   ],
+   "word_count": 27,
+   "text": "三十五歳の 中年婦人으로 妊娠 七個月인데 急作히 發熱 腹痛 下痢가 甚하여 病院에 診察"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.372,
+    0.734,
+    0.638
+   ],
+   "word_count": 29,
+   "text": "시골 사는三十代 獨身女人이 서울親家에 왔다가夜間에 中國料理及 果實을 먹고 發病"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.372,
+    0.68,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "하여 腹痛이 極甚함으로 醫師의 往診을 請하"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.372,
+    0.651,
+    0.638
+   ],
+   "word_count": 11,
+   "text": "여 본즉盲腸炎으로 診斷이 나렸으며 醫師로"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.372,
+    0.621,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "부터 注射와 藥物治療를 받는 中인데 漢藥으로"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.372,
+    0.594,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "施療하여 보고자 한다고 그 女의 親父가 來院"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.372,
+    0.564,
+    0.638
+   ],
+   "word_count": 12,
+   "text": "하여 往診을 請하기에 그러한 重病에는 萬若"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.372,
+    0.536,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "을念慮하여入院하여專門醫의手術을받어"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.372,
+    0.511,
+    0.638
+   ],
+   "word_count": 11,
+   "text": "야 한다고 勸하였더니 自己마님은 體質이 甚"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.46,
+    0.372,
+    0.482,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "弱하여 手術도不可能한 程度임으로 死生間"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.372,
+    0.453,
+    0.638
+   ],
+   "word_count": 12,
+   "text": "手術은斷念할수 밖에 없다고 하며 強請함으"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.372,
+    0.426,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "로 應診하여본즉 果然想像以上の 虛弱인이었"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.375,
+    0.372,
+    0.397,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "고平素에는便秘있으며 胃腸도 좋치못한便이"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.372,
+    0.368,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "라 하며 現症狀은 發熱乾嘔而下利 軟泄이었으"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.372,
+    0.34,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "며 腹痛을 訴하였다。脉은 稍히 數하니 無力"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.289,
+    0.372,
+    0.311,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "하였고 腹按則 比較的 虛軟하니 心下가 瘡하"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.372,
+    0.283,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "고右下腹이拒按하며臍傍에動悸가有하며"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.372,
+    0.256,
+    0.638
+   ],
+   "word_count": 16,
+   "text": "拘攣이 有하고 右足筋도 拘攣이 왔다 發熱嘔"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.372,
+    0.228,
+    0.638
+   ],
+   "word_count": 18,
+   "text": "而下利下腹痛腹及足筋의 拘攣을 目標로 黃"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.372,
+    0.2,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "芩加半夏生姜湯 二貼을 投與하였더니 病勢"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.372,
+    0.172,
+    0.638
+   ],
+   "word_count": 13,
+   "text": "稍減하였다 하기예、更히 三貼을 投與한즉 病"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.081,
+    0.149,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "하며 投藥을 要求하기에 口渴은 內熱이 有한"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.809,
+    0.691,
+    0.837,
+    0.896
+   ],
+   "word_count": 13,
+   "text": "第四例 (妊娠中 盲腸炎治驗)"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.715,
+    0.661,
+    0.738,
+    0.927
+   ],
+   "word_count": 12,
+   "text": "을 받은즉 盲腸炎이라 하며 妊娠中임으로 綜"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.661,
+    0.709,
+    0.927
+   ],
+   "word_count": 11,
+   "text": "合病院으로 가서 手術을 받으라 하였다고 한"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.661,
+    0.68,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "다。그女の 男便되는분이 來院하여 施療를 請"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.661,
+    0.651,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "하기늘筆者 亦是 病院에 入院하여 專門醫의"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.661,
+    0.621,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "手術을 받으라고 勸하였으나 妊娠七個月에 手"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.661,
+    0.594,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "術도 極難하니、手術도覺悟하는하나 于先漢藥"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.661,
+    0.564,
+    0.927
+   ],
+   "word_count": 11,
+   "text": "으로 治療하여 보겠다고 再三 請함으로 往診"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.661,
+    0.536,
+    0.927
+   ],
+   "word_count": 14,
+   "text": "하여 본즉 脉은 數하고 腹滿虛軟하며 右下腹"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.661,
+    0.511,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "에 拒按拘攣이 음으로 深思熟考하여 보았으나"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.46,
+    0.661,
+    0.482,
+    0.927
+   ],
+   "word_count": 17,
+   "text": "妊娠中에는 諸般病證에 安胎爲先하고 次治病"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.661,
+    0.453,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "證의 基本을 生覺이니할 수 없어 黃芩은 安胎"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.661,
+    0.426,
+    0.927
+   ],
+   "word_count": 17,
+   "text": "清熱하고 芍藥甘草는 治拘急하고 甘草 大棗는"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.375,
+    0.661,
+    0.397,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "和緩함을 目標로 하여 黃芩湯은 熱入於裏下"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.661,
+    0.368,
+    0.927
+   ],
+   "word_count": 11,
+   "text": "利的 適方이오 實보다는 虛狀에 尤適함으로"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.661,
+    0.34,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "此藥二貼을 投與하였더니 安胎가 되며 病勢가"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.289,
+    0.661,
+    0.311,
+    0.927
+   ],
+   "word_count": 13,
+   "text": "漸減하는지라 更히 三貼式 一次 都合八貼으로"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.661,
+    0.283,
+    0.797
+   ],
+   "word_count": 6,
+   "text": "完快된 治驗이 有하다。"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.219,
+    0.692,
+    0.248,
+    0.927
+   ],
+   "word_count": 16,
+   "text": "第五例 (筋引性神經痛의 治驗其一)"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.679,
+    0.205,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "二十代青年으로 印刷職工을 하는 분인데 感"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.154,
+    0.664,
+    0.177,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "胃에 罹하여 洋方治療를 받아 感胃는 愈하였"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.666,
+    0.149,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "으나 更히 下痢頻頻 腹痛後重하여 또 洋方治"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.486,
+    0.941,
+    0.568,
+    0.954
+   ],
+   "word_count": 3,
+   "text": "- 17 -"
+  },
+  {
+   "id": 108,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.812,
+    0.04,
+    0.876,
+    0.057
+   ],
+   "word_count": 1,
+   "text": "1-236"
+  },
+  {
+   "id": 109,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.079,
+    0.877,
+    0.345
+   ],
+   "word_count": 38,
+   "text": "療을 받아 下痢도 愈하였는데 卽而 兩足의 筋 肉이 拘攣하여 縮而不伸함으로 步行은 姑捨하 고 轉側도 不能하여、 다시 洋方治療를 받았으"
+  },
+  {
+   "id": 110,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.079,
+    0.792,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "나 毫無効差라하며 往診을 講함으로 應診하"
+  },
+  {
+   "id": 111,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.079,
+    0.764,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "여 본추 感冒와 下痢로 日久呻吟하여 身體極"
+  },
+  {
+   "id": 112,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.079,
+    0.735,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "衰하였고 脉도 虛而稍數하며 腹診則 下腹에"
+  },
+  {
+   "id": 113,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.079,
+    0.708,
+    0.345
+   ],
+   "word_count": 17,
+   "text": "若干의 振水音이 有하고 按則 微히 攣急 微痛"
+  },
+  {
+   "id": 114,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.079,
+    0.679,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "을 訴하며 便行을 間則 稍히 軟便이며 아직도"
+  },
+  {
+   "id": 115,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.628,
+    0.079,
+    0.652,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "後重氣가 微有하다 함으로 傷寒論에 (前略) 脚"
+  },
+  {
+   "id": 116,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.6,
+    0.079,
+    0.624,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "攣急을(中略)以攻其表하면 此는 誤也니(中"
+  },
+  {
+   "id": 117,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.079,
+    0.596,
+    0.345
+   ],
+   "word_count": 16,
+   "text": "略)芍藥甘草湯을與之하면 其腳이 卽伸이라"
+  },
+  {
+   "id": 118,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.079,
+    0.568,
+    0.345
+   ],
+   "word_count": 17,
+   "text": "(後略)는 句節과 微利와 後重을 參酌하여 黃"
+  },
+  {
+   "id": 119,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.079,
+    0.539,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "岑湯을 二貼 投與하였더니 下腹이 清涼爽快"
+  },
+  {
+   "id": 120,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.079,
+    0.511,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "하고 兩足拘攣이 減半하다 함으로 更以二貼을"
+  },
+  {
+   "id": 121,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.459,
+    0.079,
+    0.482,
+    0.345
+   ],
+   "word_count": 16,
+   "text": "服用케 하고 다음에 芍藥甘草湯五貼을 投與하"
+  },
+  {
+   "id": 122,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.079,
+    0.455,
+    0.256
+   ],
+   "word_count": 9,
+   "text": "었더니 完快된 治驗이 有하다。"
+  },
+  {
+   "id": 123,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.389,
+    0.107,
+    0.416,
+    0.343
+   ],
+   "word_count": 15,
+   "text": "第六例 (筋引性神經痛的治驗其二)"
+  },
+  {
+   "id": 124,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.091,
+    0.38,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "二十代的男學生으로榮養이不良한편이었"
+  },
+  {
+   "id": 125,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.329,
+    0.079,
+    0.352,
+    0.345
+   ],
+   "word_count": 6,
+   "text": "는데 물을 길러 갔다가 물지계를지고 일어"
+  },
+  {
+   "id": 126,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.079,
+    0.325,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "서려하는데 急作히 兩脚이 無力하고 筋引하여"
+  },
+  {
+   "id": 127,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.079,
+    0.297,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "艱平히 물을지고 歸家하여 그길로 臥席하였"
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.245,
+    0.079,
+    0.268,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "음으로 醫師의 診察을 받으니 筋肉痲痺인데"
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.079,
+    0.239,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "相當한 時日과 療養이 必要하다 함으로 家勢"
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.079,
+    0.209,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "가 不裕하여 施療가 不能하다 하며 往診을"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.157,
+    0.079,
+    0.18,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "誘함으로 應診하여 본즉 兩足筋肉의 伸縮만 不"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.079,
+    0.15,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "能할뿐 他의 症狀은 없었으며 脉은 數而無力"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.079,
+    0.121,
+    0.345
+   ],
+   "word_count": 16,
+   "text": "함으로 芍藥甘草湯을與之하면 其脚이 卽伸이"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.066,
+    0.079,
+    0.09,
+    0.345
+   ],
+   "word_count": 17,
+   "text": "라 한 傷寒論句節을 生覺하고 多少 虛熱이 兼"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.37,
+    0.88,
+    0.636
+   ],
+   "word_count": 11,
+   "text": "함을 參酌하여 黃芩湯 二貼을 投與하였더니"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.37,
+    0.852,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "拘攣이 減半되었음으로 更히 芍藥甘草湯 四貼"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.37,
+    0.823,
+    0.605
+   ],
+   "word_count": 12,
+   "text": "을 投與하였더니 完快된 治驗이 有하다。"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.757,
+    0.399,
+    0.783,
+    0.591
+   ],
+   "word_count": 12,
+   "text": "第七例 (慢性痢疾의 治驗)"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.383,
+    0.747,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "五十五歳の 女人인데 痢疾로 苦痛을 받든"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.371,
+    0.719,
+    0.636
+   ],
+   "word_count": 14,
+   "text": "中 洋方治療로 愈하였으나 愈後가 不良하여"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.371,
+    0.691,
+    0.636
+   ],
+   "word_count": 11,
+   "text": "자치하면 更發하여 月餘동안이나 呻吟한다 하"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.639,
+    0.371,
+    0.663,
+    0.636
+   ],
+   "word_count": 16,
+   "text": "며 近日에도 更發하여 白痢에 若干 赤痢가 混"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.611,
+    0.371,
+    0.634,
+    0.636
+   ],
+   "word_count": 13,
+   "text": "하며 嘔逆이 併發하여 不食臥席이라 하기애"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.371,
+    0.605,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "診察하여 反측 脉은 細하나 若干 數한 便이며"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.554,
+    0.371,
+    0.577,
+    0.636
+   ],
+   "word_count": 17,
+   "text": "腹은 虛軟無力하며 腾傍動悸가 甚하여 下腹은"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.371,
+    0.549,
+    0.636
+   ],
+   "word_count": 16,
+   "text": "按則微痛하고 多少拘攣이 有함으로 黃芩湯은"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.371,
+    0.521,
+    0.636
+   ],
+   "word_count": 17,
+   "text": "治痢의 萬世之祖方임을 想起하여 黃芩加半夏"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.469,
+    0.371,
+    0.492,
+    0.636
+   ],
+   "word_count": 17,
+   "text": "生姜湯 四貼을 投與하여 完快된 治驗이 有함"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.428,
+    0.385,
+    0.455,
+    0.636
+   ],
+   "word_count": 17,
+   "text": "第八例 (麻疹腹痛及蛔虫腹痛の治驗)"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.397,
+    0.384,
+    0.42,
+    0.636
+   ],
+   "word_count": 16,
+   "text": "丁茶山先生の 麻科를 보면 麻疹에 初中 消"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.371,
+    0.392,
+    0.636
+   ],
+   "word_count": 17,
+   "text": "三期를 莫論하고 腹痛 下痢에 朱氏黄芩湯을"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.371,
+    0.364,
+    0.636
+   ],
+   "word_count": 13,
+   "text": "愛用하였으며 腸胃에 熱甚하여 動蛔가 되면"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.315,
+    0.371,
+    0.338,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "麻疹中 諸般變證이 生한다 하고 動蛔에는 桃"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.287,
+    0.371,
+    0.311,
+    0.636
+   ],
+   "word_count": 17,
+   "text": "仁 艾葉 使君子 川椒 石雄黃之類를 加用한다"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.371,
+    0.284,
+    0.636
+   ],
+   "word_count": 14,
+   "text": "하고 若有 嘔逆이면 加用 半夏 生姜하라 하였"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.371,
+    0.255,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "으며 方名도 桃仁 艾葉을 加하면 下蛔黃芩湯"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.371,
+    0.228,
+    0.636
+   ],
+   "word_count": 13,
+   "text": "이라하고 半夏 生姜을 加하면 上蛔黃芩湯이라"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.371,
+    0.199,
+    0.636
+   ],
+   "word_count": 14,
+   "text": "하였다 筆者의 經驗으로는 麻疹中에는 勿論이"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.371,
+    0.171,
+    0.636
+   ],
+   "word_count": 15,
+   "text": "나 一般病에도 熱入於裏하여 熱腹痛 動蛔에는"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.371,
+    0.144,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "此藥으로 屢屢 神効하였기로 添記하는 바이다"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.371,
+    0.116,
+    0.436
+   ],
+   "word_count": 5,
+   "text": "朱氏黃芩湯"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.066,
+    0.384,
+    0.088,
+    0.601
+   ],
+   "word_count": 15,
+   "text": "白芍炒六錢 黃芩一錢五分 灸甘草一錢"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.677,
+    0.761,
+    0.919
+   ],
+   "word_count": 15,
+   "text": "(서울 安岩洞一一六、孟華愛漢醫院)"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.765,
+    0.674,
+    0.79,
+    0.776
+   ],
+   "word_count": 7,
+   "text": "則調雄黃末五分"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.674,
+    0.812,
+    0.928
+   ],
+   "word_count": 17,
+   "text": "烏梅三枚 使君子 五分 卽名 上蛔黃芩湯 急"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.75,
+    0.674,
+    0.774,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "(서울 安岩洞一一六、孟華愛漢醫院)"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.688,
+    0.705,
+    0.714,
+    0.796
+   ],
+   "word_count": 6,
+   "text": "八學會消息V"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.646,
+    0.676,
+    0.679,
+    0.899
+   ],
+   "word_count": 15,
+   "text": "◎十一月中木曜臨床講座開講案内"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.677,
+    0.622,
+    0.912
+   ],
+   "word_count": 15,
+   "text": "臨床講座は 會員諸位の 熱熱하신 聲援"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.677,
+    0.595,
+    0.912
+   ],
+   "word_count": 8,
+   "text": "로 종은 成果를 길우고 있는바이오나 한"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.677,
+    0.568,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "가지 遺感은 第六回에 亘하여 聽講하시"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.677,
+    0.549,
+    0.912
+   ],
+   "word_count": 15,
+   "text": "는 先生任은 恒常固定되고 만 先生任의"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.677,
+    0.529,
+    0.912
+   ],
+   "word_count": 8,
+   "text": "얼굴은 별로 뭡기 어려움고 더욱 九月中"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.677,
+    0.504,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "木曜講座에는 아주 僅少한 聽衆이어서"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.463,
+    0.677,
+    0.485,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "十月中에는 이를 中断하였던바、一回부터"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.439,
+    0.677,
+    0.461,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "六回까지 酷暑雨中을 不顧하시고 나오신"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.677,
+    0.439,
+    0.912
+   ],
+   "word_count": 9,
+   "text": "先生님에 對하여는 禮가 되지 못했을분"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.677,
+    0.414,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "만 아니라 學會의 基本方針에도 어긋나"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.677,
+    0.391,
+    0.912
+   ],
+   "word_count": 13,
+   "text": "는 일이라 思料되어 繼續每月一回開催"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.677,
+    0.369,
+    0.912
+   ],
+   "word_count": 9,
+   "text": "키로 되었아오니 遠近을 不拘하시고 多"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.677,
+    0.344,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "數聽講하시어 우리의 臨床生活에 좋은参"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.677,
+    0.322,
+    0.912
+   ],
+   "word_count": 6,
+   "text": "考가 되도록 하심을 바라마지 않습니다。"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.276,
+    0.708,
+    0.299,
+    0.847
+   ],
+   "word_count": 9,
+   "text": "十一月中 開講計劃表"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.25,
+    0.677,
+    0.274,
+    0.912
+   ],
+   "word_count": 17,
+   "text": "第七回 臨床講座 十一月二十八日(第四"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.693,
+    0.234,
+    0.823
+   ],
+   "word_count": 9,
+   "text": "一、日時題目 및 講師"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.692,
+    0.212,
+    0.912
+   ],
+   "word_count": 17,
+   "text": "I 自午後 七時 八時(六〇分)切針과 精宮의"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.753,
+    0.179,
+    0.912
+   ],
+   "word_count": 8,
+   "text": "效用……安貞珖先生"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.692,
+    0.158,
+    0.83
+   ],
+   "word_count": 13,
+   "text": "II 自午後 八時 九時(六〇分)"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.735,
+    0.121,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "臨床經驗數例……孟華燮先生"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.429,
+    0.941,
+    0.513,
+    0.954
+   ],
+   "word_count": 4,
+   "text": "— 1 8 —"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-234\n\n# 黄芩湯及\n\n# 黄芩加半夏生姜湯之治驗例\n\n孟 華 燮\n\n## 黃芩湯\n\n黃芩大棗各一錢五分芍藥甘草各一錢\n\n黃芩加半夏生姜湯\n\n黃芩大棗各一錢五分芍藥甘草各一錢半\n\n夏二錢生姜一錢五分\n\n傷寒論에는太陽이與少陽으로合病하야自\n\n下利者=與黃芩湯하고若嘔者=黃芩加半夏\n\n生姜湯으로主之하라하였으며金匱要略에는\n\n乾嘔而下利者=黃芩加半夏生姜湯으로主之하\n\n라하였다。\n\n傷寒論에 말하기를太陽이與少陽으로合病\n\n하여自下利者라 함은此는外邪(惡寒)는已\n\n罷하였으나熱이裡에入하였음으로病邪가\n\n表에在합이아닌것이다그림으로太陽病藥\n\n(桂枝湯)에서外邪를疎散하는桂枝를不用하\n\n고芍藥만을用하였으며少陽病藥(小柴胡湯)\n\n에서外邪를疎散하는柴胡를不用하고黄芩\n\n판을用하였으니此二味는 모두清熱止利에\n\n의味가甘함으로서腸胃의弱함을補한다하\n\n太陽病은表熱이므로發熱惡寒頭痛身體\n\n痛等の症狀起할것이요少陽病은胸脇의\n\n熱과肝の熱과経絡上の膽經的作用變動으로\n\n胸脇苦滿心下痞嘔食不振口苦咽乾目眩等\n\n의症状起할것이니黃芩湯의證도太陽少\n\n陽의合病임으로以上二個症候群中에서 어느\n\n짓인가 나타날 것이요以上症候가全然不現\n\n하면目標가서지않을것이요下剃나腹痛은\n\n太陽病이나少陽病에는本히無한症狀이다。\n\n二病이同時に現하여二病의症候群範圍\n\n만이라면併病이라稱하나合病은二病的症\n\n候와 새로운症候(例 下利)가同時に現하는\n\n것이特徵이다。\n\n臨床經驗에서補足하려함은黃芩湯證의下\n\n剃는泥狀便粘液便이多하며腹痛을隨伴함\n\n이多하고腹痛은上腹部나臍部가多하며下\n\n腹部에도現한다。\n\n脉의特徵은無하나沈하던가弱또는遲함\n\n이 아니고때로는大하거나弦또는但只數하\n\n기도하다。\n\n腹證에도 뚜렷한 特徵은無하고心下痞也\n\n實際로는拘隘되지 않으며腸炎大腸炎인때에\n\n抵抗壓痛이 有한部位가現할 분이므로發熱\n\n或은悪寒或은頭痛을伴하고腹部에著明한\n\n所見이無하며腹痛を訴하고脉이數할때는\n\n먼저黃芩湯을想起케하는것이다(龍野一雄)\n\n吉益東洞은論하되黃芩은心下痞를治하고\n\n- 16 -\n\n**1-235**\n\n芍藥大棗甘草는腹直筋이 攣急됨을補之於 下한다하여黃芩湯은 下利하고腹이拘急하 며心下痞者를治한다고하였다。 以上伸景先生의指示와諸家의論據에依 하여筆者가治驗한數例를들어서參考에供 하고저한다。\n\n### 第一例 (感冒中嘔而下痢)\n\n것이요 軟便泄渴는 腸에炎症이 有한것이며 嘔吐는 熱氣上逆함이라 推察하고 黃芩加半夏 生姜湯二貼을 投與하였더니 翌日에 來院하여 諸症이 減半하였다 하기예 更히 三貼을 投與 하였더니 完快의 治驗하였다。\n\n### 第三例 (虛證人의 盲腸炎治驗)\n\n三十五歳の 中年婦人으로 妊娠 七個月인데 急作히 發熱 腹痛 下痢가 甚하여 病院에 診察\n\n시골 사는三十代 獨身女人이 서울親家에 왔다가夜間에 中國料理及 果實을 먹고 發病\n\n하여 腹痛이 極甚함으로 醫師의 往診을 請하\n\n여 본즉盲腸炎으로 診斷이 나렸으며 醫師로\n\n부터 注射와 藥物治療를 받는 中인데 漢藥으로\n\n施療하여 보고자 한다고 그 女의 親父가 來院\n\n하여 往診을 請하기에 그러한 重病에는 萬若\n\n을念慮하여入院하여專門醫의手術을받어\n\n야 한다고 勸하였더니 自己마님은 體質이 甚\n\n弱하여 手術도不可能한 程度임으로 死生間\n\n手術은斷念할수 밖에 없다고 하며 強請함으\n\n로 應診하여본즉 果然想像以上の 虛弱인이었\n\n고平素에는便秘있으며 胃腸도 좋치못한便이\n\n라 하며 現症狀은 發熱乾嘔而下利 軟泄이었으\n\n며 腹痛을 訴하였다。脉은 稍히 數하니 無力\n\n하였고 腹按則 比較的 虛軟하니 心下가 瘡하\n\n고右下腹이拒按하며臍傍에動悸가有하며\n\n拘攣이 有하고 右足筋도 拘攣이 왔다 發熱嘔\n\n而下利下腹痛腹及足筋의 拘攣을 目標로 黃\n\n芩加半夏生姜湯 二貼을 投與하였더니 病勢\n\n稍減하였다 하기예、更히 三貼을 投與한즉 病\n\n하며 投藥을 要求하기에 口渴은 內熱이 有한\n\n것이요 軟便泄渴는 腸에炎症이 有한것이며\n\n嘔吐는 熱氣上逆함이라 推察하고 黃芩加半夏\n\n生姜湯二貼을 投與하였더니 翌日에 來院하여\n\n諸症이 減半하였다 하기예 更히 三貼을 投與\n\n하였더니 完快의 治驗하였다。\n\n### 第四例 (妊娠中 盲腸炎治驗)\n\n三十五歳の 中年婦人으로 妊娠 七個月인데\n\n急作히 發熱 腹痛 下痢가 甚하여 病院에 診察\n\n을 받은즉 盲腸炎이라 하며 妊娠中임으로 綜\n\n合病院으로 가서 手術을 받으라 하였다고 한\n\n다。그女の 男便되는분이 來院하여 施療를 請\n\n하기늘筆者 亦是 病院에 入院하여 專門醫의\n\n手術을 받으라고 勸하였으나 妊娠七個月에 手\n\n術도 極難하니、手術도覺悟하는하나 于先漢藥\n\n으로 治療하여 보겠다고 再三 請함으로 往診\n\n하여 본즉 脉은 數하고 腹滿虛軟하며 右下腹\n\n에 拒按拘攣이 음으로 深思熟考하여 보았으나\n\n妊娠中에는 諸般病證에 安胎爲先하고 次治病\n\n證의 基本을 生覺이니할 수 없어 黃芩은 安胎\n\n清熱하고 芍藥甘草는 治拘急하고 甘草 大棗는\n\n和緩함을 目標로 하여 黃芩湯은 熱入於裏下\n\n利的 適方이오 實보다는 虛狀에 尤適함으로\n\n此藥二貼을 投與하였더니 安胎가 되며 病勢가\n\n漸減하는지라 更히 三貼式 一次 都合八貼으로\n\n完快된 治驗이 有하다。\n\n### 第五例 (筋引性神經痛의 治驗其一)\n\n二十代青年으로 印刷職工을 하는 분인데 感\n\n胃에 罹하여 洋方治療를 받아 感胃는 愈하였\n\n으나 更히 下痢頻頻 腹痛後重하여 또 洋方治\n\n**- 17 -**\n\n1-236\n\n療을 받아 下痢도 愈하였는데 卽而 兩足의 筋 肉이 拘攣하여 縮而不伸함으로 步行은 姑捨하 고 轉側도 不能하여、 다시 洋方治療를 받았으\n\n나 毫無効差라하며 往診을 講함으로 應診하\n\n여 본추 感冒와 下痢로 日久呻吟하여 身體極\n\n衰하였고 脉도 虛而稍數하며 腹診則 下腹에\n\n若干의 振水音이 有하고 按則 微히 攣急 微痛\n\n을 訴하며 便行을 間則 稍히 軟便이며 아직도\n\n後重氣가 微有하다 함으로 傷寒論에 (前略) 脚\n\n攣急을(中略)以攻其表하면 此는 誤也니(中\n\n略)芍藥甘草湯을與之하면 其腳이 卽伸이라\n\n(後略)는 句節과 微利와 後重을 參酌하여 黃\n\n岑湯을 二貼 投與하였더니 下腹이 清涼爽快\n\n하고 兩足拘攣이 減半하다 함으로 更以二貼을\n\n服用케 하고 다음에 芍藥甘草湯五貼을 投與하\n\n었더니 完快된 治驗이 有하다。\n\n## 第六例 (筋引性神經痛的治驗其二)\n\n二十代的男學生으로榮養이不良한편이었\n\n는데 물을 길러 갔다가 물지계를지고 일어\n\n서려하는데 急作히 兩脚이 無力하고 筋引하여\n\n艱平히 물을지고 歸家하여 그길로 臥席하였\n\n음으로 醫師의 診察을 받으니 筋肉痲痺인데\n\n相當한 時日과 療養이 必要하다 함으로 家勢\n\n가 不裕하여 施療가 不能하다 하며 往診을\n\n誘함으로 應診하여 본즉 兩足筋肉의 伸縮만 不\n\n能할뿐 他의 症狀은 없었으며 脉은 數而無力\n\n함으로 芍藥甘草湯을與之하면 其脚이 卽伸이\n\n라 한 傷寒論句節을 生覺하고 多少 虛熱이 兼\n\n함을 參酌하여 黃芩湯 二貼을 投與하였더니\n\n拘攣이 減半되었음으로 更히 芍藥甘草湯 四貼\n\n을 投與하였더니 完快된 治驗이 有하다。\n\n## 第七例 (慢性痢疾의 治驗)\n\n五十五歳の 女人인데 痢疾로 苦痛을 받든\n\n中 洋方治療로 愈하였으나 愈後가 不良하여\n\n자치하면 更發하여 月餘동안이나 呻吟한다 하\n\n며 近日에도 更發하여 白痢에 若干 赤痢가 混\n\n하며 嘔逆이 併發하여 不食臥席이라 하기애\n\n診察하여 反측 脉은 細하나 若干 數한 便이며\n\n腹은 虛軟無力하며 腾傍動悸가 甚하여 下腹은\n\n按則微痛하고 多少拘攣이 有함으로 黃芩湯은\n\n治痢의 萬世之祖方임을 想起하여 黃芩加半夏\n\n生姜湯 四貼을 投與하여 完快된 治驗이 有함\n\n## 第八例 (麻疹腹痛及蛔虫腹痛の治驗)\n\n丁茶山先生の 麻科를 보면 麻疹에 初中 消\n\n三期를 莫論하고 腹痛 下痢에 朱氏黄芩湯을\n\n愛用하였으며 腸胃에 熱甚하여 動蛔가 되면\n\n麻疹中 諸般變證이 生한다 하고 動蛔에는 桃\n\n仁 艾葉 使君子 川椒 石雄黃之類를 加用한다\n\n하고 若有 嘔逆이면 加用 半夏 生姜하라 하였\n\n으며 方名도 桃仁 艾葉을 加하면 下蛔黃芩湯\n\n이라하고 半夏 生姜을 加하면 上蛔黃芩湯이라\n\n하였다 筆者의 經驗으로는 麻疹中에는 勿論이\n\n나 一般病에도 熱入於裏하여 熱腹痛 動蛔에는\n\n此藥으로 屢屢 神効하였기로 添記하는 바이다\n\n朱氏黃芩湯\n\n白芍炒六錢 黃芩一錢五分 灸甘草一錢\n\n(서울 安岩洞一一六、孟華愛漢醫院)\n\n則調雄黃末五分\n\n烏梅三枚 使君子 五分 卽名 上蛔黃芩湯 急\n\n(서울 安岩洞一一六、孟華愛漢醫院)\n\n## 八學會消息V\n\n## ◎十一月中木曜臨床講座開講案内\n\n臨床講座は 會員諸位の 熱熱하신 聲援\n\n로 종은 成果를 길우고 있는바이오나 한\n\n가지 遺感은 第六回에 亘하여 聽講하시\n\n는 先生任은 恒常固定되고 만 先生任의\n\n얼굴은 별로 뭡기 어려움고 더욱 九月中\n\n木曜講座에는 아주 僅少한 聽衆이어서\n\n十月中에는 이를 中断하였던바、一回부터\n\n六回까지 酷暑雨中을 不顧하시고 나오신\n\n先生님에 對하여는 禮가 되지 못했을분\n\n만 아니라 學會의 基本方針에도 어긋나\n\n는 일이라 思料되어 繼續每月一回開催\n\n키로 되었아오니 遠近을 不拘하시고 多\n\n數聽講하시어 우리의 臨床生活에 좋은参\n\n考가 되도록 하심을 바라마지 않습니다。\n\n## 十一月中 開講計劃表\n\n第七回 臨床講座 十一月二十八日(第四\n\n一、日時題目 및 講師\n\nI 自午後 七時 八時(六〇分)切針과 精宮의\n\n效用……安貞珖先生\n\nII 自午後 八時 九時(六〇分)\n\n臨床經驗數例……孟華燮先生\n\n**— 1 8 —**",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-234\n黄芩湯及\n一夏\n二錢半\n야야\n加半夏\n略에는\n主之하\n는己\n로合病\n病邪가\n不用하\n陽病藥\n柴胡湯)\n止利에\n黃芩\n卫\n黃芩湯\n黃芩大棗各一錢五分芍藥甘草各一錢\n黃芩加半夏生姜湯\n黃芩大棗各一錢五分芍藥甘草各一錢半\n夏二錢生姜一錢五分\n傷寒論에는太陽이與少陽으로合病하야自\n下利者=與黃芩湯하고若嘔者=黃芩加半夏\n生姜湯으로主之하라하였으며金匱要略에는\n乾嘔而下利者=黃芩加半夏生姜湯으로主之하\n라하였다。\n傷寒論에 말하기를太陽이與少陽으로合病\n하여自下利者라 함은此는外邪(惡寒)는已\n罷하였으나熱이裡에入하였음으로病邪가\n表에在합이아닌것이다그림으로太陽病藥\n(桂枝湯)에서外邪를疎散하는桂枝를不用하\n고芍藥만을用하였으며少陽病藥(小柴胡湯)\n에서外邪를疎散하는柴胡를不用하고黄芩\n판을用하였으니此二味는 모두清熱止利에\n生姜湯의 治験例\n孟 華 燮\n効가有하며甘草와大棗를加함은腸胃를和緩케함이며其胃가虛하지않음으로人蔘을不用한것이다。\n萬若에嘔者는少腸病證에喜嘔의症候로서其氣가上逆함이니生姜半夏를加用하여降逆止嘔케함이며此湯의方名을黃芩湯이라한것은其意味가少陽之熱을清化케함으로因함이니萬若에表邪가仍盛하면黃芩湯證이아니니마땅히柴胡桂枝湯으로서二經의合病之邪를解할것이다。(陳繼文註釋)\n金置要略에 말하기를乾嘔者라 함은熱이上逆함이오下利者는熱이제함을더해줌이니黃芩湯으로서其熱을清케하여其痢함을治하고半夏生姜을加하여其의逆氣를降케하여嘔함을治한다하였다(陳繼文註釋)\n또한醫方集解에는虛하여不實한者は苦함으로서堅之하고酸함으로서收之한다하는論理에依據하여黃芩芍藥의苦하고酸함으로서腸胃之氣를堅歟한다하며弱하여不足한者は甘함으로서補之한다하여甘草大棗\n의味가甘함으로서腸胃의弱함을補한다하\n太陽病은表熱이므로發熱惡寒頭痛身體\n痛等の症狀起할것이요少陽病은胸脇의\n熱과肝の熱과経絡上の膽經的作用變動으로\n胸脇苦滿心下痞嘔食不振口苦咽乾目眩等\n의症状起할것이니黃芩湯의證도太陽少\n陽의合病임으로以上二個症候群中에서 어느\n짓인가 나타날 것이요以上症候가全然不現\n하면目標가서지않을것이요下剃나腹痛은\n太陽病이나少陽病에는本히無한症狀이다。\n二病이同時に現하여二病의症候群範圍\n만이라면併病이라稱하나合病은二病的症\n候와 새로운症候(例 下利)가同時に現하는\n것이特徵이다。\n臨床經驗에서補足하려함은黃芩湯證의下\n剃는泥狀便粘液便이多하며腹痛을隨伴함\n이多하고腹痛은上腹部나臍部가多하며下\n腹部에도現한다。\n脉의特徵은無하나沈하던가弱또는遲함\n이 아니고때로는大하거나弦또는但只數하\n기도하다。\n腹證에도 뚜렷한 特徵은無하고心下痞也\n實際로는拘隘되지 않으며腸炎大腸炎인때에\n抵抗壓痛이 有한部位가現할 분이므로發熱\n或은悪寒或은頭痛을伴하고腹部에著明한\n所見이無하며腹痛を訴하고脉이數할때는\n먼저黃芩湯을想起케하는것이다(龍野一雄)\n吉益東洞은論하되黃芩은心下痞를治하고\n[FOOTER] - 16 -\n\n=== page 2 ===\n[HEADER] 1-235\n芍藥大棗甘草는腹直筋이 攣急됨을補之於 下한다하여黃芩湯은 下利하고腹이拘急하 며心下痞者를治한다고하였다。 以上伸景先生의指示와諸家의論據에依 하여筆者가治驗한數例를들어서參考에供 하고저한다。\n第一例 (感冒中嘔而下痢)\n하며 投藥을 要求하기에 口渴은 內熱이 有한\n것이요 軟便泄渴는 腸에炎症이 有한것이며 嘔吐는 熱氣上逆함이라 推察하고 黃芩加半夏 生姜湯二貼을 投與하였더니 翌日에 來院하여 諸症이 減半하였다 하기예 更히 三貼을 投與 하였더니 完快의 治驗하였다。\n第三例 (虛證人의 盲腸炎治驗)\n시골 사는三十代 獨身女人이 서울親家에 왔다가夜間에 中國料理及 果實을 먹고 發病\n하여 腹痛이 極甚함으로 醫師의 往診을 請하\n여 본즉盲腸炎으로 診斷이 나렸으며 醫師로\n부터 注射와 藥物治療를 받는 中인데 漢藥으로\n施療하여 보고자 한다고 그 女의 親父가 來院\n하여 往診을 請하기에 그러한 重病에는 萬若\n을念慮하여入院하여專門醫의手術을받어\n야 한다고 勸하였더니 自己마님은 體質이 甚\n弱하여 手術도不可能한 程度임으로 死生間\n手術은斷念할수 밖에 없다고 하며 強請함으\n로 應診하여본즉 果然想像以上の 虛弱인이었\n고平素에는便秘있으며 胃腸도 좋치못한便이\n라 하며 現症狀은 發熱乾嘔而下利 軟泄이었으\n며 腹痛을 訴하였다。脉은 稍히 數하니 無力\n하였고 腹按則 比較的 虛軟하니 心下가 瘡하\n고右下腹이拒按하며臍傍에動悸가有하며\n拘攣이 有하고 右足筋도 拘攣이 왔다 發熱嘔\n而下利下腹痛腹及足筋의 拘攣을 目標로 黃\n芩加半夏生姜湯 二貼을 投與하였더니 病勢\n稍減하였다 하기예、更히 三貼을 投與한즉 病\n第四例 (妊娠中 盲腸炎治驗)\n三十五歳の 中年婦人으로 妊娠 七個月인데 急作히 發熱 腹痛 下痢가 甚하여 病院에 診察\n을 받은즉 盲腸炎이라 하며 妊娠中임으로 綜\n合病院으로 가서 手術을 받으라 하였다고 한\n다。그女の 男便되는분이 來院하여 施療를 請\n하기늘筆者 亦是 病院에 入院하여 專門醫의\n手術을 받으라고 勸하였으나 妊娠七個月에 手\n術도 極難하니、手術도覺悟하는하나 于先漢藥\n으로 治療하여 보겠다고 再三 請함으로 往診\n하여 본즉 脉은 數하고 腹滿虛軟하며 右下腹\n에 拒按拘攣이 음으로 深思熟考하여 보았으나\n妊娠中에는 諸般病證에 安胎爲先하고 次治病\n證의 基本을 生覺이니할 수 없어 黃芩은 安胎\n清熱하고 芍藥甘草는 治拘急하고 甘草 大棗는\n和緩함을 目標로 하여 黃芩湯은 熱入於裏下\n利的 適方이오 實보다는 虛狀에 尤適함으로\n此藥二貼을 投與하였더니 安胎가 되며 病勢가\n漸減하는지라 更히 三貼式 一次 都合八貼으로\n完快된 治驗이 有하다。\n第五例 (筋引性神經痛의 治驗其一)\n二十代青年으로 印刷職工을 하는 분인데 感\n胃에 罹하여 洋方治療를 받아 感胃는 愈하였\n으나 更히 下痢頻頻 腹痛後重하여 또 洋方治\n[FOOTER] - 17 -\n\n=== page 3 ===\n[HEADER] 1-236\n療을 받아 下痢도 愈하였는데 卽而 兩足의 筋 肉이 拘攣하여 縮而不伸함으로 步行은 姑捨하 고 轉側도 不能하여、 다시 洋方治療를 받았으\n나 毫無効差라하며 往診을 講함으로 應診하\n여 본추 感冒와 下痢로 日久呻吟하여 身體極\n衰하였고 脉도 虛而稍數하며 腹診則 下腹에\n若干의 振水音이 有하고 按則 微히 攣急 微痛\n을 訴하며 便行을 間則 稍히 軟便이며 아직도\n後重氣가 微有하다 함으로 傷寒論에 (前略) 脚\n攣急을(中略)以攻其表하면 此는 誤也니(中\n略)芍藥甘草湯을與之하면 其腳이 卽伸이라\n(後略)는 句節과 微利와 後重을 參酌하여 黃\n岑湯을 二貼 投與하였더니 下腹이 清涼爽快\n하고 兩足拘攣이 減半하다 함으로 更以二貼을\n服用케 하고 다음에 芍藥甘草湯五貼을 投與하\n었더니 完快된 治驗이 有하다。\n第六例 (筋引性神經痛的治驗其二)\n二十代的男學生으로榮養이不良한편이었\n는데 물을 길러 갔다가 물지계를지고 일어\n서려하는데 急作히 兩脚이 無力하고 筋引하여\n艱平히 물을지고 歸家하여 그길로 臥席하였\n음으로 醫師의 診察을 받으니 筋肉痲痺인데\n相當한 時日과 療養이 必要하다 함으로 家勢\n가 不裕하여 施療가 不能하다 하며 往診을\n誘함으로 應診하여 본즉 兩足筋肉의 伸縮만 不\n能할뿐 他의 症狀은 없었으며 脉은 數而無力\n함으로 芍藥甘草湯을與之하면 其脚이 卽伸이\n라 한 傷寒論句節을 生覺하고 多少 虛熱이 兼\n함을 參酌하여 黃芩湯 二貼을 投與하였더니\n拘攣이 減半되었음으로 更히 芍藥甘草湯 四貼\n을 投與하였더니 完快된 治驗이 有하다。\n第七例 (慢性痢疾의 治驗)\n五十五歳の 女人인데 痢疾로 苦痛을 받든\n中 洋方治療로 愈하였으나 愈後가 不良하여\n자치하면 更發하여 月餘동안이나 呻吟한다 하\n며 近日에도 更發하여 白痢에 若干 赤痢가 混\n하며 嘔逆이 併發하여 不食臥席이라 하기애\n診察하여 反측 脉은 細하나 若干 數한 便이며\n腹은 虛軟無力하며 腾傍動悸가 甚하여 下腹은\n按則微痛하고 多少拘攣이 有함으로 黃芩湯은\n治痢의 萬世之祖方임을 想起하여 黃芩加半夏\n生姜湯 四貼을 投與하여 完快된 治驗이 有함\n第八例 (麻疹腹痛及蛔虫腹痛の治驗)\n丁茶山先生の 麻科를 보면 麻疹에 初中 消\n三期를 莫論하고 腹痛 下痢에 朱氏黄芩湯을\n愛用하였으며 腸胃에 熱甚하여 動蛔가 되면\n麻疹中 諸般變證이 生한다 하고 動蛔에는 桃\n仁 艾葉 使君子 川椒 石雄黃之類를 加用한다\n하고 若有 嘔逆이면 加用 半夏 生姜하라 하였\n으며 方名도 桃仁 艾葉을 加하면 下蛔黃芩湯\n이라하고 半夏 生姜을 加하면 上蛔黃芩湯이라\n하였다 筆者의 經驗으로는 麻疹中에는 勿論이\n나 一般病에도 熱入於裏하여 熱腹痛 動蛔에는\n此藥으로 屢屢 神効하였기로 添記하는 바이다\n朱氏黃芩湯\n白芍炒六錢 黃芩一錢五分 灸甘草一錢\n烏梅三枚 使君子 五分 卽名 上蛔黃芩湯 急\n則調雄黃末五分\n(서울 安岩洞一一六、孟華愛漢醫院)\n(서울 安岩洞一一六、孟華愛漢醫院)\n八學會消息V\n◎十一月中木曜臨床講座開講案内\n臨床講座は 會員諸位の 熱熱하신 聲援\n로 종은 成果를 길우고 있는바이오나 한\n가지 遺感은 第六回에 亘하여 聽講하시\n는 先生任은 恒常固定되고 만 先生任의\n얼굴은 별로 뭡기 어려움고 더욱 九月中\n木曜講座에는 아주 僅少한 聽衆이어서\n十月中에는 이를 中断하였던바、一回부터\n六回까지 酷暑雨中을 不顧하시고 나오신\n先生님에 對하여는 禮가 되지 못했을분\n만 아니라 學會의 基本方針에도 어긋나\n는 일이라 思料되어 繼續每月一回開催\n키로 되었아오니 遠近을 不拘하시고 多\n數聽講하시어 우리의 臨床生活에 좋은参\n考가 되도록 하심을 바라마지 않습니다。\n十一月中 開講計劃表\n第七回 臨床講座 十一月二十八日(第四\n一、日時題目 및 講師\nI 自午後 七時 八時(六〇分)切針과 精宮의\n效用……安貞珖先生\nII 自午後 八時 九時(六〇分)\n臨床經驗數例……孟華燮先生\n[FOOTER] — 1 8 —",
+  "restored_original": "黃芩湯及\n黃芩加半夏生薑湯\n略에는\n主之하\n는己\n로合病\n病邪가\n不用하\n陽病藥\n柴胡湯)\n止利에\n黃芩\n卫\n黃芩湯\n黃芩大棗各一錢五分芍藥甘草各一錢\n黃芩加半夏生姜湯\n黃芩大棗各一錢五分芍藥甘草各一錢半\n夏二錢生姜一錢五分\n傷寒論에는太陽이與少陽으로合病하야自\n下利者=與黃芩湯하고若嘔者=黃芩加半夏\n生姜湯으로主之하라하였으며金匱要略에는\n乾嘔而下利者=黃芩加半夏生姜湯으로主之하\n라하였다。\n傷寒論에 말하기를太陽이與少陽으로合病\n하여自下利者라 함은此는外邪(惡寒)는已\n罷하였으나熱이裡에入하였음으로病邪가\n表에在합이아닌것이다그림으로太陽病藥\n(桂枝湯)에서外邪를疎散하는桂枝를不用하\n고芍藥만을用하였으며少陽病藥(小柴胡湯)\n에서外邪를疎散하는柴胡를不用하고黄芩\n판을用하였으니此二味는 모두清熱止利에\n生姜湯의 治験例\n孟 華 燮\n効가有하며甘草와大棗를加함은腸胃를和緩케함이며其胃가虛하지않음으로人蔘을不用한것이다。\n萬若에嘔者는少腸病證에喜嘔의症候로서其氣가上逆함이니生姜半夏를加用하여降逆止嘔케함이며此湯의方名을黃芩湯이라한것은其意味가少陽之熱을清化케함으로因함이니萬若에表邪가仍盛하면黃芩湯證이아니니마땅히柴胡桂枝湯으로서二經의合病之邪를解할것이다。(陳繼文註釋)\n金置要略에 말하기를乾嘔者라 함은熱이上逆함이오下利者는熱이제함을더해줌이니黃芩湯으로서其熱을清케하여其痢함을治하고半夏生姜을加하여其의逆氣를降케하여嘔함을治한다하였다(陳繼文註釋)\n또한醫方集解에는虛하여不實한者は苦함으로서堅之하고酸함으로서收之한다하는論理에依據하여黃芩芍藥의苦하고酸함으로서腸胃之氣를堅歟한다하며弱하여不足한者は甘함으로서補之한다하여甘草大棗\n의味가甘함으로서腸胃의弱함을補한다하\n太陽病은表熱이므로發熱惡寒頭痛身體\n痛等の症狀起할것이요少陽病은胸脇의\n熱과肝の熱과経絡上の膽經的作用變動으로\n胸脇苦滿心下痞嘔食不振口苦咽乾目眩等\n의症状起할것이니黃芩湯의證도太陽少\n陽의合病임으로以上二個症候群中에서 어느\n짓인가 나타날 것이요以上症候가全然不現\n하면目標가서지않을것이요下剃나腹痛은\n太陽病이나少陽病에는本히無한症狀이다。\n二病이同時에現하여二病의症候群範圍\n만이라면併病이라稱하나合病은二病的症\n候와 새로운症候(例 下利)가同時에現하는\n것이特徵이다。\n臨床經驗에서補足하려함은黃芩湯證의下\n剃는泥狀便粘液便이多하며腹痛을隨伴함\n이多하고腹痛은上腹部나臍部가多하며下\n腹部에도現한다。\n脉의特徵은無하나沈하던가弱또는遲함\n이 아니고때로는大하거나弦또는但只數하\n기도하다。\n腹證에도 뚜렷한 特徵은無하고心下痞也\n實際로는拘隘되지 않으며腸炎大腸炎인때에\n抵抗壓痛이 有한部位가現할 분이므로發熱\n或은悪寒或은頭痛을伴하고腹部에著明한\n所見이無하며腹痛を訴하고脉이數할때는\n먼저黃芩湯을想起케하는것이다(龍野一雄)\n吉益東洞은論하되黃芩은心下痞를治하고\n\n芍藥大棗甘草는腹直筋이 攣急됨을補之於 下한다하여黃芩湯은 下利하고腹이拘急하 며心下痞者를治한다고하였다。 以上伸景先生의指示와諸家의論據에依 하여筆者가治驗한數例를들어서參考에供 하고저한다。\n第一例 (感冒中嘔而下痢)\n하며 投藥을 要求하기에 口渴은 內熱이 有한\n것이요 軟便泄渴는 腸에炎症이 有한것이며 嘔吐는 熱氣上逆함이라 推察하고 黃芩加半夏 生姜湯二貼을 投與하였더니 翌日에 來院하여 諸症이 減半하였다 하기예 更히 三貼을 投與 하였더니 完快의 治驗하였다。\n第三例 (虛證人의 盲腸炎治驗)\n시골 사는三十代 獨身女人이 서울親家에 왔다가夜間에 中國料理及 果實을 먹고 發病\n하여 腹痛이 極甚함으로 醫師의 往診을 請하\n여 본즉盲腸炎으로 診斷이 나렸으며 醫師로\n부터 注射와 藥物治療를 받는 中인데 漢藥으로\n施療하여 보고자 한다고 그 女의 親父가 來院\n하여 往診을 請하기에 그러한 重病에는 萬若\n을念慮하여入院하여專門醫의手術을받어\n야 한다고 勸하였더니 自己마님은 體質이 甚\n弱하여 手術도不可能한 程度임으로 死生間\n手術은斷念할수 밖에 없다고 하며 強請함으\n로 應診하여본즉 果然想像以上の 虛弱인이었\n고平素에는便秘있으며 胃腸도 좋치못한便이\n라 하며 現症狀은 發熱乾嘔而下利 軟泄이었으\n며 腹痛을 訴하였다。脉은 稍히 數하니 無力\n하였고 腹按則 比較的 虛軟하니 心下가 瘡하\n고右下腹이拒按하며臍傍에動悸가有하며\n拘攣이 有하고 右足筋도 拘攣이 왔다 發熱嘔\n而下利下腹痛腹及足筋의 拘攣을 目標로 黃\n芩加半夏生姜湯 二貼을 投與하였더니 病勢\n稍減하였다 하기예、更히 三貼을 投與한즉 病\n第四例 (妊娠中 盲腸炎治驗)\n三十五歳の 中年婦人으로 妊娠 七個月인데 急作히 發熱 腹痛 下痢가 甚하여 病院에 診察\n을 받은즉 盲腸炎이라 하며 妊娠中임으로 綜\n合病院으로 가서 手術을 받으라 하였다고 한\n다。그女の 男便되는분이 來院하여 施療를 請\n하기늘筆者 亦是 病院에 入院하여 專門醫의\n手術을 받으라고 勸하였으나 妊娠七個月에 手\n術도 極難하니、手術도覺悟하는하나 于先漢藥\n으로 治療하여 보겠다고 再三 請함으로 往診\n하여 본즉 脉은 數하고 腹滿虛軟하며 右下腹\n에 拒按拘攣이 음으로 深思熟考하여 보았으나\n妊娠中에는 諸般病證에 安胎爲先하고 次治病\n證의 基本을 生覺이니할 수 없어 黃芩은 安胎\n清熱하고 芍藥甘草는 治拘急하고 甘草 大棗는\n和緩함을 目標로 하여 黃芩湯은 熱入於裏下\n利的 適方이오 實보다는 虛狀에 尤適함으로\n此藥二貼을 投與하였더니 安胎가 되며 病勢가\n漸減하는지라 更히 三貼式 一次 都合八貼으로\n完快된 治驗이 有하다。\n第五例 (筋引性神經痛의 治驗其一)\n二十代青年으로 印刷職工을 하는 분인데 感\n胃에 罹하여 洋方治療를 받아 感胃는 愈하였\n으나 更히 下痢頻頻 腹痛後重하여 또 洋方治\n\n療을 받아 下痢도 愈하였는데 卽而 兩足의 筋 肉이 拘攣하여 縮而不伸함으로 步行은 姑捨하 고 轉側도 不能하여、 다시 洋方治療를 받았으\n나 毫無効差라하며 往診을 講함으로 應診하\n여 본추 感冒와 下痢로 日久呻吟하여 身體極\n衰하였고 脉도 虛而稍數하며 腹診則 下腹에\n若干의 振水音이 有하고 按則 微히 攣急 微痛\n을 訴하며 便行을 間則 稍히 軟便이며 아직도\n後重氣가 微有하다 함으로 傷寒論에 (前略) 脚\n攣急을(中略)以攻其表하면 此는 誤也니(中\n略)芍藥甘草湯을與之하면 其腳이 卽伸이라\n(後略)는 句節과 微利와 後重을 參酌하여 黃\n岑湯을 二貼 投與하였더니 下腹이 清涼爽快\n하고 兩足拘攣이 減半하다 함으로 更以二貼을\n服用케 하고 다음에 芍藥甘草湯五貼을 投與하\n였더니 完快된 治驗이 有하다。\n第六例 (筋引性神經痛的治驗其二)\n二十代的男學生으로榮養이不良한편이었\n는데 물을 길러 갔다가 물지계를지고 일어\n서려하는데 急作히 兩脚이 無力하고 筋引하여\n艱平히 물을지고 歸家하여 그길로 臥席하였\n음으로 醫師의 診察을 받으니 筋肉痲痺인데\n相當한 時日과 療養이 必要하다 함으로 家勢\n가 不裕하여 施療가 不能하다 하며 往診을\n誘함으로 應診하여 본즉 兩足筋肉의 伸縮만 不\n能할뿐 他의 症狀은 없었으며 脉은 數而無力\n함으로 芍藥甘草湯을與之하면 其脚이 卽伸이\n라 한 傷寒論句節을 生覺하고 多少 虛熱이 兼\n함을 參酌하여 黃芩湯 二貼을 投與하였더니\n拘攣이 減半되었음으로 更히 芍藥甘草湯 四貼\n을 投與하였더니 完快된 治驗이 有하다。\n第七例 (慢性痢疾의 治驗)\n五十五歳の 女人인데 痢疾로 苦痛을 받든\n中 洋方治療로 愈하였으나 愈後가 不良하여\n자치하면 更發하여 月餘동안이나 呻吟한다 하\n며 近日에도 更發하여 白痢에 若干 赤痢가 混\n하며 嘔逆이 併發하여 不食臥席이라 하기애\n診察하여 反측 脉은 細하나 若干 數한 便이며\n腹은 虛軟無力하며 腾傍動悸가 甚하여 下腹은\n按則微痛하고 多少拘攣이 有함으로 黃芩湯은\n治痢의 萬世之祖方임을 想起하여 黃芩加半夏\n生姜湯 四貼을 投與하여 完快된 治驗이 有함\n第八例 (麻疹腹痛及蛔虫腹痛の治驗)\n丁茶山先生の 麻科를 보면 麻疹에 初中 消\n三期를 莫論하고 腹痛 下痢에 朱氏黄芩湯을\n愛用하였으며 腸胃에 熱甚하여 動蛔가 되면\n麻疹中 諸般變證이 生한다 하고 動蛔에는 桃\n仁 艾葉 使君子 川椒 石雄黃之類를 加用한다\n하고 若有 嘔逆이면 加用 半夏 生姜하라 하였\n으며 方名도 桃仁 艾葉을 加하면 下蛔黃芩湯\n이라하고 半夏 生姜을 加하면 上蛔黃芩湯이라\n하였다 筆者의 經驗으로는 麻疹中에는 勿論이\n나 一般病에도 熱入於裏하여 熱腹痛 動蛔에는\n此藥으로 屢屢 神効하였기로 添記하는 바이다\n朱氏黃芩湯\n白芍炒六錢 黃芩一錢五分 灸甘草一錢\n烏梅三枚 使君子 五分 卽名 上蛔黃芩湯 急\n則調雄黃末五分\n(서울 安岩洞一一六、孟華愛漢醫院)\n(서울 安岩洞一一六、孟華愛漢醫院)\n八學會消息V\n◎十一月中木曜臨床講座開講案内\n臨床講座は 會員諸位の 熱熱하신 聲援\n로 종은 成果를 길우고 있는바이오나 한\n가지 遺感은 第六回에 亘하여 聽講하시\n는 先生任은 恒常固定되고 만 先生任의\n얼굴은 별로 뭡기 어려움고 더욱 九月中\n木曜講座에는 아주 僅少한 聽衆이어서\n十月中에는 이를 中断하였던바、一回부터\n六回까지 酷暑雨中을 不顧하시고 나오신\n先生님에 對하여는 禮가 되지 못했을분\n만 아니라 學會의 基本方針에도 어긋나\n는 일이라 思料되어 繼續每月一回開催\n키로 되었아오니 遠近을 不拘하시고 多\n數聽講하시어 우리의 臨床生活에 좋은参\n考가 되도록 하심을 바라마지 않습니다。\n十一月中 開講計劃表\n第七回 臨床講座 十一月二十八日(第四\n一、日時題目 및 講師\nI 自午後 七時 八時(六〇分)切針과 精宮의\n效用……安貞珖先生\nII 自午後 八時 九時(六〇分)\n臨床經驗數例……孟華燮先生",
+  "modern_translation": "황금탕 및 황금가반하생강탕\n\n『약략(略)』에는 주치(主之)하는 바 이미 합병(合病)으로 병사(病邪)가 불용(不用)하는 양병약(陽病藥)인 시호탕(柴胡湯)으로 지이(止利)에 황금을 쓴다.\n\n황금탕: 황금, 대조 각 1전 5분, 작약, 감초 각 1전.\n황금가반하생강탕: 황금, 대조 각 1전 5분, 작약, 감초 각 1전 반, 반하 2전, 생강 1전 5분.\n\n『상한론(傷寒論)』에는 태양(太陽)이 소양(少陽)과 합병(合病)하여 스스로 하리(下利)하는 자는 황금탕을 주고, 만약 구토(嘔吐)하는 자는 황금가반하생강탕으로 주치(主之)한다고 하였으며, 『금궤요략(金匱要略)』에는 건구(乾嘔)하면서 하리하는 자는 황금가반하생강탕으로 주치한다고 하였다.\n\n『상한론』에 말하기를, 태양이 소양과 합병하여 스스로 하리하는 자라 함은 이는 외사(外邪, 오한)는 이미 파(罷)하였으나 열이 이(裏)에 들어갔음으로 병사가 표(表)에 있음이 아닌 것이다. 그러므로 태양병약(계지탕)에서 외사를 소산(疎散)하는 계지를 불용(不用)하고 작약만을 사용하였으며, 소양병약(소시호탕)에서 외사를 소산하는 시호를 불용하고 황금판을 사용하였으니, 이 두 미(味)는 모두 청열지이(淸熱止利)에 효(効)가 있으며, 감초와 대조를 가함은 장위(腸胃)를 화완(和緩)케 함이며, 그 위(胃)가 허(虛)하지 않음으로 인삼을 불용(不用)한 것이다.\n\n만약 구토하는 자는 소장병(少腸病) 증에 희구(喜嘔)의 증후로서 그 기가 상역(上逆)함이니, 생강, 반하를 가용(加用)하여 강역지구(降逆止嘔)케 함이며, 이 탕의 방명을 황금탕이라 한 것은 그 의미가 소양의 열을 청화(淸化)케 함으로 인함이니, 만약 표사(表邪)가 잉성(仍盛)하면 황금탕증이 아니니 마땅히 시호계지탕(柴胡桂枝湯)으로써 이경(二經)의 합병지사(合病之邪)를 해(解)할 것이다. (진계문주석)\n\n『금궤요략』에 말하기를, 건구자라 함은 열이 상역함이요, 하리자는 열이 제(濟)함을 더해줌이니, 황금탕으로써 그 열을 청케 하여 그 이(痢)함을 치(治)하고, 반하, 생강을 가하여 그 역기(逆氣)를 강케 하여 구토함을 치료한다고 하였다. (진계문주석)\n\n또한 『의방집해(醫方集解)』에는 허(虛)하여 부실(不實)한 자는 고(苦)함으로써 견지(堅之)하고, 산(酸)함으로써 수지(收之)한다는 논리에 의거하여, 황금, 작약의 고(苦)하고 산(酸)함으로써 장위지기를 견지(堅歟)한다 하며, 약(弱)하여 부족(不足)한 자는 감(甘)함으로써 보지(補之)한다 하여, 감초, 대조의 미(味)가 감(甘)함으로써 장위의 약함을 보(補)한다고 하였다.\n\n태양병은 표열(表熱)이므로 발열, 오한, 두통, 신체통 등의 증상이 일어날 것이요, 소양병은 흉협(胸脇)의 열과 간의 열과 경락상의 담경적 작용 변동으로 흉협고만(胸脇苦滿), 심하비(心下痞), 구토, 식불진(食不振), 구고(口苦), 인건(咽乾), 목현(目眩) 등의 증상이 일어날 것이니, 황금탕의 증도 태양, 소양의 합병임으로 이상 두 개의 증후군 중에서 어느 짓인가 나타날 것이요, 이상 증후가 전혀 불현(不現)하면 목표가 서지 않을 것이요, 하리(下利)나 복통은 태양병이나 소양병에는 본래 무(無)한 증상이다.\n\n두 병이 동시에 나타나 두 병의 증후군 범위만이라면 병병(併病)이라 칭하나, 합병(合病)은 두 병적 증후와 새로운 증후(예: 하리)가 동시에 나타나는 것이 특징이다.\n\n임상경험에서 보충하려 함은 황금탕증의 하리는 니상변(泥狀便), 점액변(粘液便)이 많으며 복통을 수반함이 많고, 복통은 상복부나 제부(臍部)가 많으며 하복부에도 나타난다.\n\n맥(脉)의 특징은 없으나 침(沈)하던가 약(弱) 또는 지(遲)함이 아니고 때로는 대(大)하거나 현(弦) 또는 단지 수(數)하기도 하다.\n\n복증(腹證)에도 뚜렷한 특징은 없고, 심하비(心下痞)도 실제로는 구애(拘隘)되지 않으며, 장염, 대장염인 때에 저항압통(抵抗壓痛)이 있는 부위가 나타날 뿐이므로, 발열 또는 오한 또는 두통을 동반하고 복부에 현저한 소견이 없으며 복통을 호소하고 맥이 수(數)할 때는 먼저 황금탕을 생각하게 하는 것이다. (용야일웅)\n\n길익동동(吉益東洞)은 논하되, 황금은 심하비를 치(治)하고, 작약, 대조, 감초는 복직근(腹直筋)이 련급(攣急)됨을 보지(補之)하여 하(下)한다 하여, 황금탕은 하리하고 복이 구급(拘急)하며 심하비자를 치료한다고 하였다.\n\n이상 신경(伸景) 선생의 지시와 제가(諸家)의 논거에 의하여 필자가 치험(治驗)한 수례를 들어서 참고에 공(供)코자 한다.\n\n제1례 (감모 중 구이하며 하리)\n[원문 누락으로 인해 번역 생략]\n하며 투약을 요구하기에, 구갈(口渴)은 내열(內熱)이 있는 것이요, 연변설갈(軟便泄渴)은 장에 염증이 있는 것이며, 구토는 열기상역(熱氣上逆)함이라 추찰(推察)하고 황금가반하생강탕 2첩을 투여(投與)하였더니, 익일(翌日)에 내원(來院)하여 제증(諸症)이 감반(減半)하였다 하기예, 다시 3첩을 투여하였더니 완쾌(完快)의 치험하였다.\n\n제3례 (허증인의 맹장염 치험)\n시골 사는 30대 독신 여인이 서울 친가에 왔다가 야간에 중국요리 및 과실을 먹고 발병하여, 복통이 극심함으로 의사의 왕진(往診)을 청하여 본즉 맹장염으로 진단이 나렸으며, 의사로부터 주사와 약물치료를 받는 중인데 한약으로 시료(施療)하여 보고자 한다고 그 여인의 친부가 내원하여 왕진을 청하기에, 그러한 중병에는 만약(萬若)을 염려하여 입원하여 전문의의 수술을 받아야 한다고 권하였더니, 자기 마님은 체질이 심약(甚弱)하여 수술도 불가능한 정도임으로 사생간 수술은 단념할 수밖에 없다고 하며 강청(強請)함으로 응진(應診)하여 본즉 과연 상상 이상의 허약인이었고, 평소에는 변비 있으며 위장도 좋지 못한 편이라 하며, 현 증상은 발열, 건구(乾嘔)하며 하리, 연설(軟泄)이었으며, 복통을 호소하였다. 맥은 조금 수(數)하니 무력하였고, 복안(腹按)하면 비교적 허연(虛軟)하니 심하(心下)가 창(瘡)하고, 우하복(右下腹)이 거안(拒按)하며, 제방(臍傍)에 동계(動悸)가 있으며, 구련(拘攣)이 있고, 우족근(右足筋)도 구련이 왔다. 발열, 구(嘔)하며 하리, 하복통, 복 및 족근의 구련을 목표로 황금가반하생강탕 2첩을 투여하였더니 병세(病勢)가 초감(稍減)하였다 하기예, 다시 3첩을 투여한즉 병[원문 절단으로 인해 번역 중단]\n\n제4례 (임신 중 맹장염 치험)\n35세의 중년 부인으로 임신 7개월인데 급작히 발열, 복통, 하리(下痢)가 심하여 병원에 진찰을 받은즉 맹장염이라 하며, 임신중임으로 종합병원으로 가서 수술을 받으라 하였다고 한다. 그 여인의 남편 되는 분이 내원하여 시료를 청하기늘, 필자 역시 병원에 입원하여 전문의의 수술을 받으라고 권하였으나, 임신 7개월에 수술도 극난(極難)하니, 수술도 각오하는 하나 우선 한약으로 치료하여 보겠다고 재삼 청함으로 왕진하여 본즉, 맥은 수(數)하고 복만(腹滿) 허연(虛軟)하며, 우하복에 거안(拒按) 구련(拘攣)이 있음으로, 심사숙고하여 보았으나, 임신중에는 제반 병증에 안태(安胎)를 위선(爲先)하고 차치병증(次治病證)의 기본을 생각이니할 수 없어, 황금은 안태청열(安胎淸熱)하고, 작약, 감초는 치구급(治拘急)하고, 감초, 대조는 화완(和緩)함을 목표로 하여, 황금탕은 열입어리(熱入於裏) 하리적 적방(適方)이오, 실(實)보다는 허상(虛狀)에 더욱 적합함으로, 이 약 2첩을 투여하였더니 안태가 되며 병세가 점감(漸減)하는지라, 다시 3첩씩 1차 도합 8첩으로 완쾌된 치험이 있다.\n\n제5례 (근인성 신경통의 치험 그 1)\n20대 청년으로 인쇄직공을 하는 분인데, 감모(感冒)에 이(罹)하여 양방치료를 받아 감모는 유(愈)하였으나, 다시 하리빈빈(下痢頻頻), 복통후중(腹痛後重)하여 또 양방치료를 받아 하리도 유하였는데, 즉 양족(兩足)의 근육(筋肉)이 구련(拘攣)하여 축이불신(縮而不伸)함으로, 보행은 고사(姑捨)하고 전측(轉側)도 불능하여, 다시 양방치료를 받았으나 호무효차(毫無効差)라 하며 왕진을 강(講)함으로 응진하여 본추, 감모와 하리로 일구신음(日久呻吟)하여 신체극쇠(身體極衰)하였고, 맥도 허이초수(虛而稍數)하며, 복진(腹診)하면 하복에 약간의 진수음(振水音)이 있고, 안(按)하면 미(微)히 련급(攣急), 미통(微痛)을 호소하며, 변행(便行)을 간(間)하면 조금 연변(軟便)이며 아직도 후중(後重)기가 미유(微有)하다 함으로, 상한론에 (전략) 각련급(脚攣急)을 (중략) 이공기표(以攻其表)하면 이는 오야(誤也)니 (중략) 작약감초탕을 여지(與之)하면 그 각(脚)이 즉신(卽伸)이라 (후략)는 구절과 미이(微利)와 후중을 참작(參酌)하여 황금탕을 2첩 투여하였더니, 하복이 청량상쾌(淸涼爽快)하고 양족구련이 감반(減半)하다 함으로, 다시 2첩을 복용케 하고, 다음에 작약감초탕 5첩을 투여하였더니 완쾌된 치험이 있다.\n\n제6례 (근인성 신경통적 치험 그 2)\n20대 남자 학생으로 영양이 불량한 편이었는데, 물을 길러 갔다가 물지계를 지고 일어서려 하는데, 급작히 양각(兩脚)이 무력하고 근인(筋引)하여 간평(艱平)히 물을 지고 귀가하여 그길로 와석(臥席)하였음으로, 의사의 진찰을 받으니 근육마비인데 상당한 시일과 요양이 필요하다 함으로, 가세(家勢)가 불유(不裕)하여 시료가 불능하다 하며 왕진을 유(誘)함으로 응진하여 본즉, 양족 근육(筋肉)의 신축(伸縮)만 불능할 뿐 타의 증상은 없었으며, 맥은 수이무력(數而無力)함으로, 작약감초탕을 여지하면 그 각이 즉신이라 한 상한론 구절을 생각하고, 다소 허열(虛熱)이 겸함을 참작하여 황금탕 2첩을 투여하였더니, 구련이 감반되었음으로, 다시 작약감초탕 4첩을 투여하였더니 완쾌된 치험이 있다.\n\n제7례 (만성 이질의 치험)\n55세의 여인으로 이질로 고통을 받든 중, 양방치료로 유하였으나 유후(愈後)가 불량하여, 자치(自致)하면 갱발(更發)하여 월여(月餘) 동안이나 신음한다 하며, 근일에도 갱발하여 백리(白痢)에 약간의 적리(赤痢)가 혼(混)하며, 구역(嘔逆)이 병발(併發)하여 불식와석(不食臥席)이라 하기애, 진찰하여 반측(反側) 맥은 세(細)하나 약간의 수(數)한 편이며, 복은 허연무력(虛軟無力)하며, 제방동계가 심하여 하복은 안(按)하면 미통(微痛)하고, 다소 구련이 있음으로, 황금탕은 치리(治痢)의 만세조방(萬世之祖方)임을 상기(想起)하여, 황금가반하생강탕 4첩을 투여하여 완쾌된 치험이 있다.\n\n제8례 (마진복통 및 회충복통의 치험)\n정다산(丁茶山) 선생의 마과(麻科)를 보면, 마진에 초(初), 중(中), 소(消) 3기를 막론(莫論)하고, 복통, 하리에 주씨황금탕(朱氏黃芩湯)을 애용(愛用)하였으며, 장위(腸胃)에 열심(熱甚)하여 동회(動蛔)가 되면, 마진 중 제반 변증(變證)이 생한다 하고, 동회에는 도인(桃仁), 애엽(艾葉), 사군자(使君子), 천초(川椒), 석웅황(石雄黃) 지류를 가용(加用)한다 하고, 만약 구역(嘔逆)이 있으면 반하, 생강을 가용하라 하였으며, 방명도 도인, 애엽을 가하면 하회황금탕(下蛔黃芩湯)이라 하고, 반하, 생강을 가하면 상회황금탕(上蛔黃芩湯)이라 하였다. 필자의 경험으로는 마진 중에는 물론이나, 일반병에도 열입어리(熱入於裏)하여 열복통, 동회에는 이 약으로 누누(屢屢) 신효(神効)하였기로 첨기(添記)하는 바이다.\n\n주씨황금탕: 백작초(白芍炒) 6전, 황금 1전 5분, 구감초(灸甘草) 1전, 오매(烏梅) 3매, 사군자 5분, 즉명 상회황금탕, 급(急)하면 웅황말(雄黃末) 5분을 조(調)한다.\n\n(서울 안암동 116, 맹화애한의원)\n\n제8회 소식\n◎ 11월 중 목요 임상강좌 개강 안내\n임상강좌는 회원 제위(諸位)의 열열(熱熱)하신 성원(聲援)으로 좋은 성과를 길우고 있는 바이오나, 한 가지 유감(遺憾)은 제6회에 긍(亘)하여 청강하시는 선생님은 항상 고정되고 만 선생님의 얼굴은 별로 뭡기 어려움고, 더욱 9월 중 목요강좌에는 아주 근소한 청중이어서 10월 중에는 이를 중단하였던 바, 1회부터 6회까지 혹서우중(酷暑雨中)을 불고(不顧)하고 나오신 선생님에 대하여는 예가 되지 못했을 뿐 만 아니라 학회의 기본 방침에도 어긋나는 일이라 사료(思料)되어, 계속 매월 1회 개최키로 되었아오니, 원근(遠近)을 불구(不拘)하시고 다수 청강하시어 우리의 임상생활에 좋은 참고가 되도록 하심을 바라 마지 않습니다.\n\n11월 중 개강 계획표\n제7회 임상강좌 11월 28일 (제4일)\n\n일, 시, 제목 및 강사\nI. 자(自) 오후 7시~8시 (60분) 침(鍼)과 정궁(精宮)의 효용…… 안정광(安貞珖) 선생\nII. 자(自) 오후 8시~9시 (60분) 임상경험 수례(數例)…… 맹화섭(孟華燮) 선생"
+ },
+ "summary": "이 글은 1963년 맹화섭이 발표한 황금탕과 황금가반하생강탕의 치험례이다. 상한론과 금궤요략을 근거로 태양·소양 합병 시 하리와 구토에 쓰는 두 처방의 구성과 의미를 해설하고, 허증 맹장염, 임신 중 맹장염, 근인성 신경통, 만성 이질, 마진·회충 복통 등 8가지 임상 사례를 제시하였다. 저자는 발열·구토·하리·복통·근구련 등을 목표로 두 처방을 활용하여 완쾌된 경험을 정리하였으며, 말미에는 학회 임상강좌 일정도 함께 실려 있다.",
+ "scripts": {
+  "podcast_title": "1960년대 대한한의학회지 구논문 소개",
+  "narration": "1963년 대한한의학회지에 실린 맹화섭 선생의 글을 함께 살펴봅니다. 이 글은 황금탕과 황금가반하생강탕의 치험례를 담고 있습니다. 두 처방은 상한론과 금궤요략에서 태양병과 소양병이 합쳐질 때 쓰는 약입니다. 태양병은 겉의 열로 발열, 오한, 두통, 몸살이 나타나고, 소양병은 가슴과 옆구리의 열로 속이 답답하고 구토, 입이 쓰고 어지러움이 나타납니다. 두 병이 합쳐져 스스로 설사하거나 구토할 때 황금탕을 쓰고, 구토가 심하면 반하와 생강을 더한 황금가반하생강탕을 씁니다. 황금탕은 황금, 대조, 작약, 감초로 열을 내리고 설사를 멈추며, 황금가반하생강탕은 반하와 생강을 더해 위로 치미는 기운을 내립니다. 저자는 허증 맹장염, 임신 중 맹장염, 근인성 신경통, 만성 이질, 마진이나 회충으로 인한 복통 등 여덟 가지 임상 경험을 전합니다. 발열, 구토, 설사, 복통, 다리 근육의 경련을 목표로 두 처방을 써서 나은 사례를 정리했습니다. 이 글은 옛 처방을 오늘의 임상에 어떻게 이어 붙였는지 보여 주는 소중한 기록입니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1963년 대한한의학회지에 실린 맹화섭 선생의 글을 함께 읽어보겠습니다. 어떤 내용인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 이 글은 황금탕과 황금가반하생강탕의 치험례입니다. 상한론과 금궤요략을 근거로 두 처방의 구성과 의미를 풀고, 여덟 가지 임상 사례를 정리한 글입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "두 처방은 어떤 병에 쓰는 건가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "태양병과 소양병이 합쳐질 때 씁니다. 태양병은 겉의 열로 발열, 오한, 두통, 몸살이 생기고, 소양병은 가슴과 옆구리의 열로 속이 답답하고 구토, 입이 쓰고 어지러움이 나타납니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "합쳐지면 어떤 증상이 새로 생기나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "두 병적 증상에 더해 설사나 구토 같은 새로운 증상이 함께 나타나는 것이 특징입니다. 스스로 설사하면 황금탕을, 구토가 있으면 황금가반하생강탕을 쓴다고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "황금탕의 구성은 어떻게 되나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "황금과 대조가 각 한 돈 오 분, 작약과 감초가 각 한 돈입니다. 열을 내리고 설사를 멈추며, 감초와 대조가 위와 장을 부드럽게 한다고 설명했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "구토가 있으면 무엇이 달라지나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "황금가반하생강탕을 씁니다. 황금, 대조, 작약, 감초는 같고 반하 두 돈, 생강 한 돈 오 분을 더해 위로 치미는 기운을 내리고 구토를 멎게 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자는 어떤 환자들을 치료했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "허증이 심한 맹장염, 임신 일곱 달의 맹장염, 감기와 설사 뒤 다리 근육이 경련한 신경통, 만성 이질, 마진과 회충으로 인한 복통 등 여덟 사례를 전합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "임신 중 맹장염 사례가 특히 눈에 띄네요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 저자는 임신 중에는 태아를 먼저 안정시키고 병을 치료해야 한다고 생각했습니다. 황금은 열을 내리고 태아를 안정시키며, 작약과 감초는 근육의 경련을 다스리고, 감초와 대조가 장과 위를 부드럽게 한다고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "근육성 신경통 사례도 흥미롭습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "감기와 설사 뒤 양다리의 근육이 당겨 펴지 못하던 환자에게 황금탕을 먼저 쓰고, 이어서 작약감초탕을 써서 나은 사례입니다. 상한론의 구절을 참고해 허열을 함께 고려했다고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이 글이 오늘 우리에게 주는 의미는 무엇일까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "옛 처방을 그대로 외우는 것이 아니라, 발열, 구토, 설사, 복통, 근육 경련 같은 목표를 보고 처방을 골라 쓴 임상 감각을 보여 줍니다. 말미의 임상강좌 일정까지 실려 있어 당시 학회의 분위기도 함께 느낄 수 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 감사합니다. 다음 시간에 또 다른 구논문으로 찾아뵙겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1963년 대한한의학회지에 실린 맹화섭 선생의 글을 함께 읽어보겠습니다. 어떤 내용인가요?\n\n전문가: 네. 이 글은 황금탕과 황금가반하생강탕의 치험례입니다. 상한론과 금궤요략을 근거로 두 처방의 구성과 의미를 풀고, 여덟 가지 임상 사례를 정리한 글입니다.\n\n진행자: 두 처방은 어떤 병에 쓰는 건가요?\n\n전문가: 태양병과 소양병이 합쳐질 때 씁니다. 태양병은 겉의 열로 발열, 오한, 두통, 몸살이 생기고, 소양병은 가슴과 옆구리의 열로 속이 답답하고 구토, 입이 쓰고 어지러움이 나타납니다.\n\n진행자: 합쳐지면 어떤 증상이 새로 생기나요?\n\n전문가: 두 병적 증상에 더해 설사나 구토 같은 새로운 증상이 함께 나타나는 것이 특징입니다. 스스로 설사하면 황금탕을, 구토가 있으면 황금가반하생강탕을 쓴다고 했습니다.\n\n진행자: 황금탕의 구성은 어떻게 되나요?\n\n전문가: 황금과 대조가 각 한 돈 오 분, 작약과 감초가 각 한 돈입니다. 열을 내리고 설사를 멈추며, 감초와 대조가 위와 장을 부드럽게 한다고 설명했습니다.\n\n진행자: 구토가 있으면 무엇이 달라지나요?\n\n전문가: 황금가반하생강탕을 씁니다. 황금, 대조, 작약, 감초는 같고 반하 두 돈, 생강 한 돈 오 분을 더해 위로 치미는 기운을 내리고 구토를 멎게 합니다.\n\n진행자: 저자는 어떤 환자들을 치료했나요?\n\n전문가: 허증이 심한 맹장염, 임신 일곱 달의 맹장염, 감기와 설사 뒤 다리 근육이 경련한 신경통, 만성 이질, 마진과 회충으로 인한 복통 등 여덟 사례를 전합니다.\n\n진행자: 임신 중 맹장염 사례가 특히 눈에 띄네요.\n\n전문가: 네. 저자는 임신 중에는 태아를 먼저 안정시키고 병을 치료해야 한다고 생각했습니다. 황금은 열을 내리고 태아를 안정시키며, 작약과 감초는 근육의 경련을 다스리고, 감초와 대조가 장과 위를 부드럽게 한다고 보았습니다.\n\n진행자: 근육성 신경통 사례도 흥미롭습니다.\n\n전문가: 감기와 설사 뒤 양다리의 근육이 당겨 펴지 못하던 환자에게 황금탕을 먼저 쓰고, 이어서 작약감초탕을 써서 나은 사례입니다. 상한론의 구절을 참고해 허열을 함께 고려했다고 했습니다.\n\n진행자: 이 글이 오늘 우리에게 주는 의미는 무엇일까요?\n\n전문가: 옛 처방을 그대로 외우는 것이 아니라, 발열, 구토, 설사, 복통, 근육 경련 같은 목표를 보고 처방을 골라 쓴 임상 감각을 보여 줍니다. 말미의 임상강좌 일정까지 실려 있어 당시 학회의 분위기도 함께 느낄 수 있습니다.\n\n진행자: 오늘 말씀 감사합니다. 다음 시간에 또 다른 구논문으로 찾아뵙겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1963_1_7_161_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 80.64,
+   "bytes": 484077,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1963_1_7_161_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 19,
+   "gap_sec": 0.35,
+   "duration_sec": 191.64,
+   "bytes": 1150077,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "一夏",
+   "corrected": "黃芩加半夏生薑湯",
+   "reason": "제목 누락으로 추정, 문맥상 '黃芩加半夏生薑湯'으로 교정"
+  },
+  {
+   "ocr": "야야",
+   "corrected": "略에는",
+   "reason": "판독 오류로 추정, 문맥상 '略에는'으로 교정"
+  },
+  {
+   "ocr": "는己",
+   "corrected": "는己",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "로合病",
+   "corrected": "로合病",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "不用하",
+   "corrected": "不用하",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "陽病藥",
+   "corrected": "陽病藥",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "柴胡湯)",
+   "corrected": "柴胡湯)",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "止利에",
+   "corrected": "止利에",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "黄芩",
+   "corrected": "黃芩",
+   "reason": "한자 통일(黃→黃)"
+  },
+  {
+   "ocr": "卫",
+   "corrected": "衛",
+   "reason": "한자 오류 추정, 문맥상 '衛'로 교정"
+  },
+  {
+   "ocr": "黄芩湯",
+   "corrected": "黃芩湯",
+   "reason": "한자 통일(黃→黃)"
+  },
+  {
+   "ocr": "黄芩大棗各一錢五分芍藥甘草各一錢",
+   "corrected": "黃芩大棗各一錢五分芍藥甘草各一錢",
+   "reason": "한자 통일(黃→黃)"
+  },
+  {
+   "ocr": "黄芩加半夏生姜湯",
+   "corrected": "黃芩加半夏生姜湯",
+   "reason": "한자 통일(黃→黃)"
+  },
+  {
+   "ocr": "黄芩大棗各一錢五分芍藥甘草各一錢半",
+   "corrected": "黃芩大棗各一錢五分芍藥甘草各一錢半",
+   "reason": "한자 통일(黃→黃)"
+  },
+  {
+   "ocr": "夏二錢生姜一錢五分",
+   "corrected": "半夏二錢生姜一錢五分",
+   "reason": "문맥상 '半夏'로 교정"
+  },
+  {
+   "ocr": "下利者=與黃芩湯하고若嘔者=黃芩加半夏",
+   "corrected": "下利者=與黃芩湯하고若嘔者=黃芩加半夏",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "生姜湯으로主之하라하였으며金匱要略에는",
+   "corrected": "生姜湯으로主之하라하였으며金匱要略에는",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "乾嘔而下利者=黃芩加半夏生姜湯으로主之하",
+   "corrected": "乾嘔而下利者=黃芩加半夏生姜湯으로主之하",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "라하였다。",
+   "corrected": "라하였다。",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "下利者라 함은此는外邪(惡寒)는已",
+   "corrected": "下利者라 함은此는外邪(惡寒)는已",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "罷하였으나熱이裡에入하였음으로病邪가",
+   "corrected": "罷하였으나熱이裡에入하였음으로病邪가",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "表에在합이아닌것이다그림으로太陽病藥",
+   "corrected": "表에在합이아닌것이다그림으로太陽病藥",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "(桂枝湯)에서外邪를疎散하는桂枝를不用하",
+   "corrected": "(桂枝湯)에서外邪를疎散하는桂枝를不用하",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "고芍藥만을用하였으며少陽病藥(小柴胡湯)",
+   "corrected": "고芍藥만을用하였으며少陽病藥(小柴胡湯)",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "에서外邪를疎散하는柴胡를不用하고黄芩",
+   "corrected": "에서外邪를疎散하는柴胡를不用하고黃芩",
+   "reason": "한자 통일(黃→黃)"
+  },
+  {
+   "ocr": "판을用하였으니此二味는 모두清熱止利에",
+   "corrected": "판을用하였으니此二味는 모두清熱止利에",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "生姜湯의 治験例",
+   "corrected": "生姜湯의 治験例",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "孟 華 燮",
+   "corrected": "孟 華 燮",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "効가有하며甘草와大棗를加함은腸胃를和緩케함이며其胃가虛하지않음으로人蔘을不用한것이다。",
+   "corrected": "効가有하며甘草와大棗를加함은腸胃를和緩케함이며其胃가虛하지않음으로人蔘을不用한것이다。",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "萬若에嘔者는少腸病證에喜嘔의症候로서其氣가上逆함이니生姜半夏를加用하여降逆止嘔케함이며此湯의方名을黃芩湯이라한것은其意味가少陽之熱을清化케함으로因함이니萬若에表邪가仍盛하면黃芩湯證이아니니마땅히柴胡桂枝湯으로서二經의合病之邪를解할것이다。(陳繼文註釋)",
+   "corrected": "萬若에嘔者는少腸病證에喜嘔의症候로서其氣가上逆함이니生姜半夏를加用하여降逆止嘔케함이며此湯의方名을黃芩湯이라한것은其意味가少陽之熱을清化케함으로因함이니萬若에表邪가仍盛하면黃芩湯證이아니니마땅히柴胡桂枝湯으로서二經의合病之邪를解할것이다。(陳繼文註釋)",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "金置要略에 말하기를乾嘔者라 함은熱이上逆함이오下利者는熱이제함을더해줌이니黃芩湯으로서其熱을清케하여其痢함을治하고半夏生姜을加하여其의逆氣를降케하여嘔함을治한다하였다(陳繼文註釋)",
+   "corrected": "金匱要略에 말하기를乾嘔者라 함은熱이上逆함이오下利者는熱이제함을더해줌이니黃芩湯으로서其熱을清케하여其痢함을治하고半夏生姜을加하여其의逆氣를降케하여嘔함을治한다하였다(陳繼文註釋)",
+   "reason": "문맥상 '金匱要略'으로 교정"
+  },
+  {
+   "ocr": "또한醫方集解에는虛하여不實한者は苦함으로서堅之하고酸함으로서收之한다하는論理에依據하여黃芩芍藥의苦하고酸함으로서腸胃之氣를堅歟한다하며弱하여不足한者は甘함으로서補之한다하여甘草大棗",
+   "corrected": "또한醫方集解에는虛하여不實한者は苦함으로서堅之하고酸함으로서收之한다하는論理에依據하여黃芩芍藥의苦하고酸함으로서腸胃之氣를堅歟한다하며弱하여不足한者は甘함으로서補之한다하여甘草大棗",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "의味가甘함으로서腸胃의弱함을補한다하",
+   "corrected": "의味가甘함으로서腸胃의弱함을補한다하",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "太陽病은表熱이므로發熱惡寒頭痛身體",
+   "corrected": "太陽病은表熱이므로發熱惡寒頭痛身體",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "痛等の症狀起할것이요少陽病은胸脇의",
+   "corrected": "痛等の症狀起할것이요少陽病은胸脇의",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "熱과肝の熱과経絡上の膽經的作用變動으로",
+   "corrected": "熱과肝の熱과経絡上の膽經的作用變動으로",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "胸脇苦滿心下痞嘔食不振口苦咽乾目眩等",
+   "corrected": "胸脇苦滿心下痞嘔食不振口苦咽乾目眩等",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "의症状起할것이니黃芩湯의證도太陽少",
+   "corrected": "의症状起할것이니黃芩湯의證도太陽少",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "陽의合病임으로以上二個症候群中에서 어느",
+   "corrected": "陽의合病임으로以上二個症候群中에서 어느",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "짓인가 나타날 것이요以上症候가全然不現",
+   "corrected": "짓인가 나타날 것이요以上症候가全然不現",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "하면目標가서지않을것이요下剃나腹痛은",
+   "corrected": "하면目標가서지않을것이요下利나腹痛은",
+   "reason": "문맥상 '下剃'는 '下利'의 오기로 추정"
+  },
+  {
+   "ocr": "太陽病이나少陽病에는本히無한症狀이다。",
+   "corrected": "太陽病이나少陽病에는本히無한症狀이다。",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "二病이同時에現하여二病의症候群範圍",
+   "corrected": "二病이同時에現하여二病의症候群範圍",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "만이라면併病이라稱하나合病은二病的症",
+   "corrected": "만이라면併病이라稱하나合病은二病的症",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "候와 새로운症候(例 下利)가同時에現하는",
+   "corrected": "候와 새로운症候(例 下利)가同時에現하는",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "것이特徵이다。",
+   "corrected": "것이特徵이다。",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "臨床經驗에서補足하려함은黃芩湯證의下",
+   "corrected": "臨床經驗에서補足하려함은黃芩湯證의下",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "剃는泥狀便粘液便이多하며腹痛을隨伴함",
+   "corrected": "利는泥狀便粘液便이多하며腹痛을隨伴함",
+   "reason": "문맥상 '剃'는 '利'의 오기로 추정"
+  },
+  {
+   "ocr": "이多하고腹痛은上腹部나臍部가多하며下",
+   "corrected": "이多하고腹痛은上腹部나臍部가多하며下",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "腹部에도現한다。",
+   "corrected": "腹部에도現한다。",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "脉의特徵은無하나沈하던가弱또는遲함",
+   "corrected": "脉의特徵은無하나沈하던가弱또는遲함",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "이 아니고때로는大하거나弦또는但只數하",
+   "corrected": "이 아니고때로는大하거나弦또는但只數하",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "기도하다。",
+   "corrected": "기도하다。",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "腹證에도 뚜렷한 特徵은無하고心下痞也",
+   "corrected": "腹證에도 뚜렷한 特徵은無하고心下痞也",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "實際로는拘隘되지 않으며腸炎大腸炎인때에",
+   "corrected": "實際로는拘隘되지 않으며腸炎大腸炎인때에",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "抵抗壓痛이 有한部位가現할 분이므로發熱",
+   "corrected": "抵抗壓痛이 有한部位가現할 분이므로發熱",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "或은悪寒或은頭痛을伴하고腹部에著明한",
+   "corrected": "或은悪寒或은頭痛을伴하고腹部에著明한",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "所見이無하며腹痛を訴하고脉이數할때는",
+   "corrected": "所見이無하며腹痛を訴하고脉이數할때는",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "먼저黃芩湯을想起케하는것이다(龍野一雄)",
+   "corrected": "먼저黃芩湯을想起케하는것이다(龍野一雄)",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "吉益東洞은論하되黃芩은心下痞를治하고",
+   "corrected": "吉益東洞은論하되黃芩은心下痞를治하고",
+   "reason": "의미 불명, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "心下痞者를治",
+   "corrected": "心下痞者를 治",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "以上伸景先生의指示와諸家의論據에依 하여",
+   "corrected": "以上伸景先生의 指示와 諸家의 論據에 依하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "治驗한數例를들어서參考에供 하고저한다",
+   "corrected": "治驗한 數例를 들어서 參考에 供하고저 한다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "黃芩加半夏 生姜湯",
+   "corrected": "黃芩加半夏生薑湯",
+   "reason": "처방명 표기 통일(생姜→生薑)"
+  },
+  {
+   "ocr": "完快의 治驗하였다",
+   "corrected": "完快의 治驗을 하였다",
+   "reason": "문맥상 조사 보완"
+  },
+  {
+   "ocr": "三十代 獨身女人이",
+   "corrected": "三十代 獨身女子가",
+   "reason": "문맥상 '女人'보다 '女子'가 자연스러우나 원문 유지, 교정 보류(의미 변화 가능)"
+  },
+  {
+   "ocr": "中國料理及 果實을",
+   "corrected": "中國料理及果實을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "醫師의 往診을 請하\n여 본즉",
+   "corrected": "醫師의 往診을 請하여 본즉",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "診斷이 나렸으며",
+   "corrected": "診斷이 났으며",
+   "reason": "문맥상 '나렸으며'보다 '났으며'가 자연스러움"
+  },
+  {
+   "ocr": "그 女의 親父가",
+   "corrected": "그 女의 親父가",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "萬若\n을念慮하여",
+   "corrected": "萬一을 念慮하여",
+   "reason": "문맥상 '萬若'보다 '萬一'이 적절, 줄바꿈 제거"
+  },
+  {
+   "ocr": "手術을받어\n야 한다고",
+   "corrected": "手術을 받아야 한다고",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "自己마님은",
+   "corrected": "自己 마님은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "手術도不可能한",
+   "corrected": "手術도 不可能한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "死生間\n手術은斷念할수 밖에",
+   "corrected": "死生間 手術은 斷念할 수 밖에",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "強請함으\n로",
+   "corrected": "強請함으로",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "想像以上の",
+   "corrected": "想像 以上의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "虛弱인이었\n고",
+   "corrected": "虛弱한 이었고",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "平素에는便秘있으며",
+   "corrected": "平素에는 便秘가 있으며",
+   "reason": "띄어쓰기 및 조사 보완"
+  },
+  {
+   "ocr": "胃腸도 좋치못한便이\n라 하며",
+   "corrected": "胃腸도 좋지 못한 便이라 하며",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "發熱乾嘔而下利 軟泄이었으\n며",
+   "corrected": "發熱乾嘔而下利 軟泄이었으며",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "脉은 稍히 數하니",
+   "corrected": "脈은 稍히 數하니",
+   "reason": "'脉'은 '脈'의 이체자, 문맥상 '脈'이 적절"
+  },
+  {
+   "ocr": "心下가 瘡하\n고",
+   "corrected": "心下가 脹하고",
+   "reason": "문맥상 '瘡'보다 '脹'이 적절(복부 팽만감), 판독 불확실로 [?] 표시 검토 필요"
+  },
+  {
+   "ocr": "臍傍에動悸가有하며",
+   "corrected": "臍傍에 動悸가 有하며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "拘攣이 왔다",
+   "corrected": "拘攣이 왔다",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "發熱嘔\n而下利下腹痛腹及足筋의",
+   "corrected": "發熱嘔而下利 下腹痛 腹及足筋의",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "黃\n芩加半夏生姜湯",
+   "corrected": "黃芩加半夏生薑湯",
+   "reason": "줄바꿈 제거 및 처방명 표기 통일"
+  },
+  {
+   "ocr": "病勢\n稍減하였다",
+   "corrected": "病勢 稍減하였다",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "三十五歳の",
+   "corrected": "三十五歲의",
+   "reason": "'歳'는 '歲'의 일본식 표기, 국한문 원문 유지하되 교정 검토"
+  },
+  {
+   "ocr": "急作히",
+   "corrected": "急作히",
+   "reason": "원문 유지('急作'은 '갑자기'의 의미, 교정 불필요)"
+  },
+  {
+   "ocr": "病院에 診察\n을 받은즉",
+   "corrected": "病院에 診察을 받은즉",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "綜\n合病院으로",
+   "corrected": "綜合病院으로",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "그女の",
+   "corrected": "그 女의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "男便되는분이",
+   "corrected": "男便 되는 분이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "來院하여 施療를 請\n하기늘",
+   "corrected": "來院하여 施療를 請하기늘",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "筆者 亦是",
+   "corrected": "筆者 亦是",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "手術도 極難하니、手術도覺悟하는하나",
+   "corrected": "手術도 極難하니、手術도 覺悟하는 하나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "于先漢藥\n으로",
+   "corrected": "于先 漢藥으로",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "再三 請함으로",
+   "corrected": "再三 請함으로",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "往診\n하여 본즉",
+   "corrected": "往診하여 본즉",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "脉은 數하고",
+   "corrected": "脈은 數하고",
+   "reason": "'脉'은 '脈'의 이체자, 문맥상 '脈'이 적절"
+  },
+  {
+   "ocr": "腹滿虛軟하며",
+   "corrected": "腹滿 虛軟하며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "拒按拘攣이 음으로",
+   "corrected": "拒按 拘攣이 있음으로",
+   "reason": "'음으로'는 '있음으로'의 오기로 추정"
+  },
+  {
+   "ocr": "深思熟考하여 보았으나",
+   "corrected": "深思熟考하여 보았으나",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "諸般病證에 安胎爲先하고",
+   "corrected": "諸般病證에 安胎爲先하고",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "次治病\n證의 基本을 生覺이니할 수 없어",
+   "corrected": "次治病證의 基本을 生覺이니 할 수 없어",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "生覺이니할",
+   "corrected": "生覺이니 할",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "黃芩湯은 熱入於裏下\n利的 適方이오",
+   "corrected": "黃芩湯은 熱入於裏 下利的 適方이오",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "實보다는 虛狀에 尤適함으로",
+   "corrected": "實보다는 虛狀에 尤適함으로",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "此藥二貼을",
+   "corrected": "此藥 二貼을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "完快된 治驗이 有하다",
+   "corrected": "完快된 治驗이 有하다",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "筋引性神經痛",
+   "corrected": "筋引性神經痛",
+   "reason": "원문 유지('筋引'은 '근육을 당기는' 의미로 추정, 교정 보류)"
+  },
+  {
+   "ocr": "感\n胃에 罹하여",
+   "corrected": "感胃에 罹하여",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "洋方治療를 받아",
+   "corrected": "洋方治療를 받아",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "感胃는 愈하였\n으나",
+   "corrected": "感胃는 愈하였으나",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "更히 下痢頻頻 腹痛後重하여",
+   "corrected": "更히 下痢頻頻 腹痛後重하여",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "또 洋方治\n",
+   "corrected": "또 洋方治",
+   "reason": "줄바꿈 제거, 원문 절단부 유지"
+  },
+  {
+   "ocr": "本추",
+   "corrected": "本추",
+   "reason": "원문 유지, 문맥상 '본추'로 읽힘"
+  },
+  {
+   "ocr": "筋 肉",
+   "corrected": "筋肉",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "姑捨하 고",
+   "corrected": "姑捨하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "毫無効差",
+   "corrected": "毫無効差",
+   "reason": "원문 유지, '毫無效差'로 볼 수 있으나 원문 표기 존중"
+  },
+  {
+   "ocr": "往診을 講함으로",
+   "corrected": "往診을 請함으로",
+   "reason": "문맥상 '請함'이 타당하나 원문 '講' 유지, 검토 필요"
+  },
+  {
+   "ocr": "本추 感冒",
+   "corrected": "本추 感冒",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "脉",
+   "corrected": "脈",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "若干의 振水音",
+   "corrected": "若干의 振水音",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "微히 攣急 微痛",
+   "corrected": "微히 攣急 微痛",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "便行을 間則",
+   "corrected": "便行이 間則",
+   "reason": "조사 교정 추정, 원문 유지"
+  },
+  {
+   "ocr": "後重氣",
+   "corrected": "後重氣",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "黃岑湯",
+   "corrected": "黃芩湯",
+   "reason": "문맥상 '黃芩湯'이 타당, '岑'은 오독 가능성"
+  },
+  {
+   "ocr": "清涼爽快",
+   "corrected": "清涼爽快",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "筋引性神經痛的治驗其二",
+   "corrected": "筋引性神經痛的治驗其二",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二十代的男學生",
+   "corrected": "二十代的男學生",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "榮養",
+   "corrected": "榮養",
+   "reason": "원문 유지, '營養'으로 볼 수 있음"
+  },
+  {
+   "ocr": "물지계를지고",
+   "corrected": "물지계를 지고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "艱平히",
+   "corrected": "艱辛히",
+   "reason": "문맥상 '艱辛히'로 추정, 원문 '艱平'은 오독 가능성"
+  },
+  {
+   "ocr": "筋肉痲痺",
+   "corrected": "筋肉痲痺",
+   "reason": "원문 유지, '痲痺'는 '麻痺'로 볼 수 있음"
+  },
+  {
+   "ocr": "家勢가 不裕",
+   "corrected": "家勢가 不裕",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "脉은 數而無力",
+   "corrected": "脈은 數而無力",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "生覺",
+   "corrected": "生覺",
+   "reason": "원문 유지, '생각'의 한자 표기"
+  },
+  {
+   "ocr": "多少 虛熱",
+   "corrected": "多少 虛熱",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "完快된 治驗",
+   "corrected": "完快된 治驗",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "五十五歳の 女人",
+   "corrected": "五十五歳の 女人",
+   "reason": "원문 유지, 일본어 연령 표기 혼용"
+  },
+  {
+   "ocr": "痢疾로 苦痛을 받든",
+   "corrected": "痢疾로 苦痛을 받든",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "愈하였으나 愈後가 不良",
+   "corrected": "愈하였으나 愈後가 不良",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "자치하면",
+   "corrected": "自炊하면",
+   "reason": "문맥상 '자취하면'으로 추정, 원문 '자치'는 오독 가능성"
+  },
+  {
+   "ocr": "白痢에 若干 赤痢가 混",
+   "corrected": "白痢에 若干 赤痢가 混",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "嘔逆이 併發",
+   "corrected": "嘔逆이 併發",
+   "reason": "원문 유지, '嘔逆'은 '嘔逆'으로 유지"
+  },
+  {
+   "ocr": "不食臥席이라 하기애",
+   "corrected": "不食臥席이라 하기애",
+   "reason": "원문 유지, '하기애'는 '하기에'의 오독 가능성"
+  },
+  {
+   "ocr": "反측 脉",
+   "corrected": "反側 脈",
+   "reason": "한자 및 띄어쓰기 교정 추정"
+  },
+  {
+   "ocr": "腹은 虛軟無力",
+   "corrected": "腹은 虛軟無力",
+   "reason": "한자 교정, '腹은'은 '腹은'의 오독"
+  },
+  {
+   "ocr": "腾傍動悸",
+   "corrected": "脇傍動悸",
+   "reason": "문맥상 '脇傍動悸'로 추정, '腾'은 오독 가능성"
+  },
+  {
+   "ocr": "下腹은 按則微痛",
+   "corrected": "下腹은 按則微痛",
+   "reason": "한자 교정"
+  },
+  {
+   "ocr": "多少拘攣",
+   "corrected": "多少拘攣",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "萬世之祖方",
+   "corrected": "萬世之祖方",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "黃芩加半夏生姜湯",
+   "corrected": "黃芩加半夏生薑湯",
+   "reason": "제목과 통일, '生姜'은 '生薑'으로 볼 수 있음"
+  },
+  {
+   "ocr": "丁茶山先生の 麻科",
+   "corrected": "丁茶山先生의 麻科",
+   "reason": "일본어 조사 'の'를 한국어 '의'로 교정"
+  },
+  {
+   "ocr": "朱氏黄芩湯",
+   "corrected": "朱氏黃芩湯",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "腸胃에 熱甚",
+   "corrected": "腸胃에 熱甚",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "動蛔에는 桃仁 艾葉 使君子 川椒 石雄黃之類",
+   "corrected": "動蛔에는 桃仁 艾葉 使君子 川椒 石雄黃之類",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "上蛔黃芩湯",
+   "corrected": "上蛔黃芩湯",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "熱入於裏",
+   "corrected": "熱入於裏",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "屢屢 神効",
+   "corrected": "屢屢 神効",
+   "reason": "원문 유지, '神効'는 '神效'로 볼 수 있음"
+  },
+  {
+   "ocr": "白芍炒六錢",
+   "corrected": "白芍炒六錢",
+   "reason": "원문 유지, 약재명 표기"
+  },
+  {
+   "ocr": "黃芩一錢五分",
+   "corrected": "黃芩一錢五分",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "灸甘草一錢",
+   "corrected": "灸甘草一錢",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "烏梅三枚",
+   "corrected": "烏梅三枚",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "使君子 五分",
+   "corrected": "使君子 五分",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "卽名 上蛔黃芩湯 急則調雄黃末五分",
+   "corrected": "卽名 上蛔黃芩湯 急則調雄黃末五分",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "安岩洞一一六",
+   "corrected": "安岩洞一一六",
+   "reason": "원문 유지, 번지 표기"
+  },
+  {
+   "ocr": "孟華愛漢醫院",
+   "corrected": "孟華燮漢醫院",
+   "reason": "저자명 '맹화섭'과 통일, '愛'는 '燮'의 오독 가능성"
+  },
+  {
+   "ocr": "八學會消息V",
+   "corrected": "八學會消息V",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "臨床講座は",
+   "corrected": "臨床講座는",
+   "reason": "일본어 조사 'は'를 한국어 '는'으로 교정"
+  },
+  {
+   "ocr": "會員諸位の",
+   "corrected": "會員諸位의",
+   "reason": "일본어 조사 'の'를 한국어 '의'로 교정"
+  },
+  {
+   "ocr": "熱熱하신",
+   "corrected": "熱熱하신",
+   "reason": "원문 유지, '열열'로 읽힘"
+  },
+  {
+   "ocr": "聲援로",
+   "corrected": "聲援으로",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "종은 成果",
+   "corrected": "좋은 成果",
+   "reason": "'종은'은 '좋은'의 오독 가능성"
+  },
+  {
+   "ocr": "길우고",
+   "corrected": "이루고",
+   "reason": "문맥상 '이루고'로 추정, '길우고'는 오독 가능성"
+  },
+  {
+   "ocr": "유感은",
+   "corrected": "遺感은",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "第六回에 亘하여",
+   "corrected": "第六回에 亘하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "聽講하시",
+   "corrected": "聽講하시",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "先生任은",
+   "corrected": "先生任은",
+   "reason": "원문 유지, '先生任'은 '先生任'으로 유지"
+  },
+  {
+   "ocr": "恒常固定되고",
+   "corrected": "恒常固定되고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "만 先生任의",
+   "corrected": "만 先生任의",
+   "reason": "원문 유지, '만'은 '다른'의 오독 가능성"
+  },
+  {
+   "ocr": "얼굴은 별로 뭡기 어려움고",
+   "corrected": "얼굴은 별로 보기 어렵고",
+   "reason": "문맥상 교정 추정, '뭡기'는 '보기'의 오독 가능성"
+  },
+  {
+   "ocr": "九月中 木曜講座",
+   "corrected": "九月中 木曜講座",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "僅少한 聽衆",
+   "corrected": "僅少한 聽衆",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "十月中에는 이를 中断",
+   "corrected": "十月中에는 이를 中断",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一回부터 六回까지",
+   "corrected": "一回부터 六回까지",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "酷暑雨中을 不顧",
+   "corrected": "酷暑雨中을 不顧",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "先生님에 對하여는",
+   "corrected": "先生님에 對하여는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "禮가 되지 못했을분",
+   "corrected": "禮가 되지 못했을분",
+   "reason": "원문 유지, '못했을분'은 '못했을 뿐'의 오독 가능성"
+  },
+  {
+   "ocr": "學會의 基本方針",
+   "corrected": "學會의 基本方針",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "思料되어",
+   "corrected": "思料되어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "繼續每月一回開催",
+   "corrected": "繼續每月一回開催",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "遠近을 不拘",
+   "corrected": "遠近을 不拘",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "數聽講하시어",
+   "corrected": "數聽講하시어",
+   "reason": "원문 유지, '數'는 '많이'의 의미로 추정"
+  },
+  {
+   "ocr": "臨床生活에 좋은参考",
+   "corrected": "臨床生活에 좋은參考",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "바라마지 않습니다。",
+   "corrected": "바라마지 않습니다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "十一月中 開講計劃表",
+   "corrected": "十一月中 開講計劃表",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "第七回 臨床講座 十一月二十八日(第四",
+   "corrected": "第七回 臨床講座 十一月二十八日(第四",
+   "reason": "원문 유지, 괄호 안 내용 누락 가능성"
+  },
+  {
+   "ocr": "一、日時題目 및 講師",
+   "corrected": "一、日時題目 및 講師",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自午後 七時 八時(六〇分)",
+   "corrected": "自午後 七時 八時(六〇分)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "切針과 精宮의 效用",
+   "corrected": "切針과 精宮의 效用",
+   "reason": "원문 유지, '精宮'은 '精宮'으로 유지, 검토 필요"
+  },
+  {
+   "ocr": "安貞珖先生",
+   "corrected": "安貞珖先生",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自午後 八時 九時(六〇分)",
+   "corrected": "自午後 八時 九時(六〇分)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "臨床經驗數例",
+   "corrected": "臨床經驗數例",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "孟華燮先生",
+   "corrected": "孟華燮先生",
+   "reason": "저자명과 통일"
+  },
+  {
+   "ocr": "— 1 8 —",
+   "corrected": "— 1 8 —",
+   "reason": "원문 유지, 페이지 번호 표기"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 제목부",
+   "issue": "제목 '黃芩湯及黃芩加半夏生薑湯'의 OCR 판독이 '黄芩湯及一夏'로 깨져 있음. 원문 대조 필요.",
+   "detail": "제목 라인에서 '一夏'만 보이고 '黃芩加半夏生薑湯'이 누락된 것으로 보임."
+  },
+  {
+   "location": "page 1 상단 부제/약재 분량부",
+   "issue": "약재 분량 표기 '黃芩大棗各一錢五分芍藥甘草各一錢' 등이 줄바꿈 없이 붙어 있어 판독 오류 가능성.",
+   "detail": "원문 레이아웃 확인 필요."
+  },
+  {
+   "location": "page 1 중간 '金置要略'",
+   "issue": " '金置要略'은 '金匱要略'의 오기로 보임.",
+   "detail": "한의학 고전 명칭이므로 '金匱要略'으로 교정 제안."
+  },
+  {
+   "location": "page 1 중간 '下剃나腹痛은'",
+   "issue": " '下剃'는 '下利'의 오기로 추정됨.",
+   "detail": "문맥상 '下利'가 타당하므로 원문 대조 필요."
+  },
+  {
+   "location": "page 1 중간 '下剃는泥狀便'",
+   "issue": " '下剃'는 '下利'의 오기로 추정됨.",
+   "detail": "문맥상 '下利'가 타당하므로 원문 대조 필요."
+  },
+  {
+   "location": "page 1 중간 '堅歟한다'",
+   "issue": " '堅歟'는 '堅之' 또는 '堅勵' 등의 오기로 추정됨.",
+   "detail": "문맥상 '堅之'가 자연스러우므로 원문 대조 필요."
+  },
+  {
+   "location": "page 1 중간 '其痢함을治하고'",
+   "issue": " '其痢함'은 '其痢'을 의미하는지, '其下利'를 의미하는지 불분명.",
+   "detail": "문맥상 '其下利' 또는 '其痢'의 오기 가능성."
+  },
+  {
+   "location": "page 1 중간 '但只數하기도'",
+   "issue": " '但只數'는 '但數' 또는 '只數'의 오기로 추정됨.",
+   "detail": "맥상 표현이므로 원문 대조 필요."
+  },
+  {
+   "location": "page 1 중간 '分이므로'",
+   "issue": " '分이므로'는 '分이므로' 또는 'ので'의 혼용 가능성.",
+   "detail": "문맥상 '分이므로'가 자연스러우나 원문 대조 필요."
+  },
+  {
+   "location": "page 1 중간 '拘隘되지 않으며'",
+   "issue": " '拘隘'는 '拘礙' 또는 '拘碍'의 오기로 추정됨.",
+   "detail": "문맥상 '拘礙'가 자연스러우므로 원문 대조 필요."
+  },
+  {
+   "location": "page 1 중간 '著明한'",
+   "issue": " '著明'은 '著明' 또는 '明確'의 오기 가능성.",
+   "detail": "문맥상 '著明'이 자연스러우나 원문 대조 필요."
+  },
+  {
+   "location": "page 1 중간 '想起케하는것이다'",
+   "issue": " '想起케하는것이다'는 '想起케하는것이다' 또는 '想起させるものである'의 혼용 가능성.",
+   "detail": "문맥상 자연스러우나 원문 대조 필요."
+  },
+  {
+   "location": "page 1 중간 '吉益東洞은論하되'",
+   "issue": " '吉益東洞'은 일본 한의학자로 보이나 원문 표기 확인 필요.",
+   "detail": "인명 표기 정확성 확인 필요."
+  },
+  {
+   "location": "page 1 중간 '龍野一雄'",
+   "issue": " '龍野一雄'은 일본 한의학자로 보이나 원문 표기 확인 필요.",
+   "detail": "인명 표기 정확성 확인 필요."
+  },
+  {
+   "location": "page 1 중간 '陳繼文註釋'",
+   "issue": " '陳繼文註釋'은 인용 출처로 보이나 원문 표기 확인 필요.",
+   "detail": "인용 출처 정확성 확인 필요."
+  },
+  {
+   "location": "page 1 중간 '醫方集解'",
+   "issue": " '醫方集解'는 고전 의서로 보이나 원문 표기 확인 필요.",
+   "detail": "의서 명칭 정확성 확인 필요."
+  },
+  {
+   "location": "page 1 중간 '金匱要略'",
+   "issue": " '金匱要略'은 고전 의서로 보이나 원문 표기 확인 필요.",
+   "detail": "의서 명칭 정확성 확인 필요."
+  },
+  {
+   "location": "page 1 중간 '傷寒論'",
+   "issue": " '傷寒論'은 고전 의서로 보이나 원문 표기 확인 필요.",
+   "detail": "의서 명칭 정확성 확인 필요."
+  },
+  {
+   "location": "page 1 중간 '太陽病藥(桂枝湯)'",
+   "issue": " '太陽病藥(桂枝湯)'은 문맥상 자연스러우나 원문 표기 확인 필요.",
+   "detail": "원문 표기 확인 필요."
+  },
+  {
+   "location": "page 1 중간 '少陽病藥(小柴胡湯)'",
+   "issue": " '少陽病藥(小柴胡湯)'은 문맥상 자연스러우나 원문 표기 확인 필요.",
+   "detail": "원문 표기 확인 필요."
+  },
+  {
+   "location": "page 2, 第一例 직전",
+   "issue": "'第一例 (感冒中嘔而下痢)' 제목만 있고 본문 시작 부분이 누락됨. '하며 投藥을 要求하기에' 앞 문장이 잘린 것으로 보임. 원문 누락 여부 확인 필요.",
+   "detail": "第一例의 환자 정보(연령, 성별, 증상 경과 등)가 생략된 것으로 추정됨."
+  },
+  {
+   "location": "page 2, 第三例",
+   "issue": "'心下가 瘡하고'에서 '瘡'은 종기를 뜻하므로 문맥상 '脹'(팽만)이 더 적절함. OCR 판독 오류 가능성 높음.",
+   "detail": "한의학 문맥상 '心下痞' 또는 '心下脹'이 자연스러움. 원문 확인 필요."
+  },
+  {
+   "location": "page 2, 第三例",
+   "issue": "'拒按拘攣이 음으로'에서 '음으로'는 '있음으로'의 오기로 추정됨.",
+   "detail": "문맥상 '拒按 拘攣이 있음으로'가 자연스러움. OCR 오류 가능성."
+  },
+  {
+   "location": "page 2, 第四例",
+   "issue": "'三十五歳の'에서 '歳'는 일본식 표기. 국한문 원문이라면 '歲'가 적절함.",
+   "detail": "원문이 국한문 혼용임을 고려할 때 '歲'로 교정할지 원문 유지할지 판단 필요."
+  },
+  {
+   "location": "page 2, 第四例",
+   "issue": "'手術도覺悟하는하나'는 '手術도 覺悟하는 하나'로 띄어쓰기 필요. '覺悟하는 하나'의 의미가 모호함.",
+   "detail": "'수술을 각오하는 바이나' 또는 '수술을 각오하는 것이나' 정도로 해석 가능. 원문 확인 필요."
+  },
+  {
+   "location": "page 2, 第四例",
+   "issue": "'生覺이니할 수 없어'에서 '生覺이니'는 '생각이니'의 의미이나 문장이 부자연스러움.",
+   "detail": "'生覺하지 않을 수 없어' 또는 '生覺이니 할 수 없어' 등 원문 확인 필요."
+  },
+  {
+   "location": "page 2, 第五例",
+   "issue": "'筋引性神經痛'에서 '筋引'의 의미가 모호함. '근육을 당기는' 의미의 '筋引'인지, 다른 글자(예: 筋痛, 筋痺 등)의 오판독인지 확인 필요.",
+   "detail": "한의학 용어로서 '筋引'이 사용되는지 문헌 확인 필요."
+  },
+  {
+   "location": "page 2, 第五例",
+   "issue": "第五例 본문이 '또 洋方治'에서 절단됨. 이후 내용이 누락됨.",
+   "detail": "청크 3/3에서 이어질 것으로 예상되나, 청크 경계에서 문장 절단 여부 확인 필요."
+  },
+  {
+   "location": "page 2, 第三例",
+   "issue": "'三十代 獨身女人'에서 '女人'은 '女子'의 오판독 가능성. 또는 원문 그대로 '女人'일 수 있음.",
+   "detail": "1960년대 국한문 문헌에서 '女人' 표기가 일반적이었는지 확인 필요."
+  },
+  {
+   "location": "page 2, 第三例",
+   "issue": "'平素에는便秘있으며'에서 '便秘있으며'는 '便秘가 있으며'의 생략형으로 보임.",
+   "detail": "원문 그대로인지, 조사 생략이 의도된 것인지 확인 필요."
+  },
+  {
+   "location": "page 2, 第三例",
+   "issue": "'胃腸도 좋치못한'에서 '좋치못한'은 '좋지 못한'의 오기 가능성.",
+   "detail": "구어체 표현으로 원문 그대로일 수 있으나, 표기 오류 여부 확인 필요."
+  },
+  {
+   "location": "page 2, 第三例",
+   "issue": "'發熱乾嘔而下利 軟泄이었으'에서 '乾嘔'는 '헛구역'의 의미로 적절하나, '下利'와 '軟泄'의 병기 의미 확인 필요.",
+   "detail": "한의학 증상 기술로서 자연스러운지 문헌 확인 필요."
+  },
+  {
+   "location": "page 2, 第三例",
+   "issue": "'脉은 稍히 數하니'에서 '稍히'는 '조금'의 의미이나, 맥진 기술로서 '稍數' 또는 '稍微數' 등 표현이 적절한지 확인 필요.",
+   "detail": "한의학 맥진 용어로서 '稍히 數하니'가 일반적인 표현인지 확인 필요."
+  },
+  {
+   "location": "page 2, 第三例",
+   "issue": "'腹按則 比較的 虛軟하니'에서 '虛軟'은 '허하고 연하다'는 의미로 적절하나, ' comparatively soft' 정도의 의미로 이해됨.",
+   "detail": "한의학 복진 기술로서 자연스러운 표현인지 확인 필요."
+  },
+  {
+   "location": "page 2, 第三例",
+   "issue": "'右足筋도 拘攣이 왔다'에서 '왔다'는 '발생했다'의 의미로 구어체 표현. 원문 그대로인지 확인 필요.",
+   "detail": "1960년대 문헌에서 이러한 구어체 표현이 사용되었는지 확인 필요."
+  },
+  {
+   "location": "page 2, 第四例",
+   "issue": "'急作히'는 '갑자기'의 의미로 '急作'이 적절한 한자어인지 확인 필요. '急作'은 '갑자기 일어나다'의 의미로 사용 가능하나, '急發' 또는 '忽發' 등이 더 일반적일 수 있음.",
+   "detail": "한의학 문헌에서 '急作히' 표기가 일반적인지 확인 필요."
+  },
+  {
+   "location": "page 2, 第四例",
+   "issue": "'手術도 極難하니、手術도覺悟하는하나'에서 쉼표 뒤 '手術도覺悟하는하나'의 문장 구조가 모호함.",
+   "detail": "'수술을 각오하는 바이나' 또는 '수술을 각오하는 것이나' 등으로 해석 가능하나 원문 확인 필요."
+  },
+  {
+   "location": "page 2, 第四例",
+   "issue": "'于先漢藥으로'에서 '于先'은 '우선'의 의미로 적절하나, '于先' 표기가 일반적인지 확인 필요.",
+   "detail": "'우선'은 '于先' 외에 '先先', '爲先' 등으로도 표기됨. 원문 표기 확인 필요."
+  },
+  {
+   "location": "page 2, 第五例",
+   "issue": "'感胃에 罹하여'에서 '感胃'는 '위장 감기' 또는 '위장염'의 의미로 이해되나, '感胃'가 정식 의학 용어인지 확인 필요.",
+   "detail": "'感胃'는 '感冒'의 오기 가능성 또는 당시 colloquial 표현일 수 있음. 원문 확인 필요."
+  },
+  {
+   "location": "page 2, 第五例",
+   "issue": "'下痢頻頻 腹痛後重하여'에서 '後重'은 이질(痢疾)의 전형적 증상인 '후중(後重, 뒤가 무지근한 증상)'을 의미함. 적절한 기술임.",
+   "detail": "한의학 증상 기술로서 적절하나, '後重'의 한자 표기 확인 필요."
+  },
+  {
+   "location": "page 3, 第六例 앞",
+   "issue": "'筋引性神經痛的治驗其二'에서 '筋引'는 '근육이 당겨지는' 의미로 보이나 정확한 용어 확인 필요",
+   "detail": "한의학 용어로 '근인(筋引)'이 사용되는지 검토"
+  },
+  {
+   "location": "page 3, 第六例",
+   "issue": "'물지계를지고'에서 '물지계'는 '물지게'의 오독 가능성",
+   "detail": "'물지게를 지고'로 교정 여부 검토"
+  },
+  {
+   "location": "page 3, 第六例",
+   "issue": "'艱平히'는 '艱辛히'의 오독으로 추정",
+   "detail": "문맥상 '간신히'로 읽는 것이 타당, 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 第七例",
+   "issue": "'五十五歳の 女人'에서 일본어 '歳' 사용, 원문 그대로인지 확인",
+   "detail": "1963년 국한문 혼용 논문에서 일본어 표기 혼용 가능성, 원문 확인"
+  },
+  {
+   "location": "page 3, 第七例",
+   "issue": "'자치하면'은 '자취하면(自炊)'의 오독 가능성",
+   "detail": "문맥상 '자취하면'으로 읽는 것이 자연스러움, 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 第七例",
+   "issue": "'하기애'는 '하기에'의 오독 가능성",
+   "detail": "구어체 종결어미로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 第七例",
+   "issue": "'腾傍動悸'에서 '腾傍'은 '脇傍'의 오독 가능성",
+   "detail": "한의학에서 '협하(脇下) 동계'로 보는 것이 타당, 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 第七例",
+   "issue": "'黃芩加半夏生姜湯'의 '生姜'은 제목 '生薑'과 표기 불일치",
+   "detail": "원문 표기 유지 여부 또는 통일 여부 검토"
+  },
+  {
+   "location": "page 3, 第八例",
+   "issue": "'丁茶山先生の 麻科'에서 일본어 조사 'の' 사용",
+   "detail": "원문 그대로인지, '의'로 교정할지 검토"
+  },
+  {
+   "location": "page 3, 第八例",
+   "issue": "'朱氏黄芩湯' 처방 구성에서 '白芍炒六錢'의 의미 확인",
+   "detail": "'백작약 초(炒) 6전'으로 읽히나 정확한 약재명 및 수치법 확인 필요"
+  },
+  {
+   "location": "page 3, 第八例",
+   "issue": "'上蛔黃芩湯'과 '下蛔黃芩湯' 명칭의 출처 확인",
+   "detail": "정약용 '麻科' 또는 '朱氏' 관련 문헌 인용 여부 확인 필요"
+  },
+  {
+   "location": "page 3, 第八例",
+   "issue": "'急則調雄黃末五分'에서 '雄黃'은 '석웅황(石雄黃)'과 동일 약재인지 확인",
+   "detail": "약재명 표기 일관성 검토"
+  },
+  {
+   "location": "page 3, 학회 소식",
+   "issue": "'臨床講座は'에서 일본어 조사 'は' 사용",
+   "detail": "원문 그대로인지, 당시 학회 소식지에 일본어 혼용 관행 있었는지 확인"
+  },
+  {
+   "location": "page 3, 학회 소식",
+   "issue": "'熱熱하신'은 '열열하신'으로 읽히나 강조 표현인지 확인",
+   "detail": "의도적 반복인지 오탈자인지 검토"
+  },
+  {
+   "location": "page 3, 학회 소식",
+   "issue": "'종은 成果'는 '좋은 成果'의 오독 가능성",
+   "detail": "문맥상 '좋은'이 타당, 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 학회 소식",
+   "issue": "'길우고'는 '이루고'의 오독 가능성",
+   "detail": "문맥상 '이루고'로 읽는 것이 자연스러움, 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 학회 소식",
+   "issue": "'뭡기 어려움고'는 '보기 어렵고'의 오독 가능성",
+   "detail": "문맥상 '보기 어렵고'로 교정 여부 검토, 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 학회 소식",
+   "issue": "'先生任'은 '先生任'으로 읽히나 '先生님들'의 의미인지 확인",
+   "detail": "당시 존칭 표기 관행 확인 필요"
+  },
+  {
+   "location": "page 3, 학회 소식",
+   "issue": "'切針과 精宮의 效用'에서 '精宮'의 의미 확인",
+   "detail": "한의학 용어로 '정궁'이 사용되는지, '정궁(精宮)'이 해부학적 용어인지 검토"
+  },
+  {
+   "location": "page 3, 학회 소식",
+   "issue": "'十一月二十八日(第四'에서 괄호 안 내용 누락 가능성",
+   "detail": "'第四曜日' 또는 '第四木曜日' 등 누락된 내용 확인 필요"
+  },
+  {
+   "location": "page 3, 주소 표기",
+   "issue": "'孟華愛漢醫院'에서 '愛'는 저자명 '맹화섭(孟華燮)'과 불일치",
+   "detail": "'孟華燮漢醫院'이 맞는지 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 전체",
+   "issue": "원문에 일본어 조사('の', 'は') 및 일본어 연령 표기('歳') 혼용",
+   "detail": "1963년 당시 국한문 혼용 논문에서 일본어 잔재 표기 관행인지, OCR 오독인지 확인 필요"
+  },
+  {
+   "location": "page 3, 전체",
+   "issue": "'黃岑湯'(page 3 상단)은 '黃芩湯'의 오독 가능성",
+   "detail": "문맥상 '황금탕'이므로 '黃芩湯'이 타당, 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 전체",
+   "issue": "가로쓰기 본문 내 세로쓰기 잔재 또는 혼합 표기 존재 가능성",
+   "detail": "OCR 방향 인식 오류 여부 확인, 원문 대조 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 15.82,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T07:02:00.204003+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 165.57,
+   "usage": {
+    "prompt_tokens": 5355,
+    "completion_tokens": 16863,
+    "total_tokens": 22218
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 56.88,
+   "usage": {
+    "prompt_tokens": 3944,
+    "completion_tokens": 3903,
+    "total_tokens": 7847,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 11.98,
+   "usage": {
+    "prompt_tokens": 4482,
+    "completion_tokens": 1103,
+    "total_tokens": 5585,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 55.66,
+   "dialogue_elapsed_sec": 67.71
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1963_1_7_161/document_parse_enhanced.json",
+  "layout_analysis": "working/1963_1_7_161/layout_analysis.json",
+  "ocr_reading_order": "working/1963_1_7_161/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1963_1_7_161/solar_restore_raw.json",
+  "solar_translate_raw": "working/1963_1_7_161/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1963_1_7_161/solar_scripts_raw.json",
+  "analysis": "working/1963_1_7_161/analysis.json",
+  "scripts": "working/1963_1_7_161/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1155,
+    "2": 1029,
+    "3": 1393
+   },
+   "ocr_page_chars": {
+    "1": 1156,
+    "2": 1030,
+    "3": 1394
+   },
+   "min_page_chars": 1029,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 64,
+   "audio": {
+    "narration": {
+     "duration_sec": 80.64,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 484077
+    },
+    "dialogue": {
+     "duration_sec": 191.64,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1150077
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T12:40:29+09:00"
+ }
+}

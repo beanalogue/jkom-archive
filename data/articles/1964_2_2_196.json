@@ -1,0 +1,3858 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T13:12:26+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_2_196",
+  "number": "196",
+  "year": 1964,
+  "volume": 2,
+  "issue": 2,
+  "issue_month": "Feb 1964",
+  "title": "流産後에 미치는 全身的 影響",
+  "authors": "姜 孝 信",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_2_11[1].pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_2_11[1].pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=196",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/2_2_11[1].pdf",
+  "bytes": 299195,
+  "sha256": "be168e7eeb8b23fe885d599e5b218d4bdce919e1605a5ee34eb21ded38130815",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.081,
+      "y1": 0.482,
+      "n_columns": 42
+     },
+     {
+      "band": 1,
+      "y0": 0.508,
+      "y1": 0.701,
+      "n_columns": 31
+     },
+     {
+      "band": 2,
+      "y0": 0.726,
+      "y1": 0.917,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 28.5,
+     "row_neighbors_avg": 19.42,
+     "element_tall_ratio": 0.971
+    }
+   },
+   "element_count": 104,
+   "word_count": 948
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.08,
+      "y1": 0.273,
+      "n_columns": 31
+     },
+     {
+      "band": 1,
+      "y0": 0.298,
+      "y1": 0.49,
+      "n_columns": 31
+     },
+     {
+      "band": 2,
+      "y0": 0.516,
+      "y1": 0.708,
+      "n_columns": 30
+     },
+     {
+      "band": 3,
+      "y0": 0.735,
+      "y1": 0.926,
+      "n_columns": 23
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 31.89,
+     "row_neighbors_avg": 22.67,
+     "element_tall_ratio": 0.983
+    }
+   },
+   "element_count": 117,
+   "word_count": 1149
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.819,
+    0.043,
+    0.886,
+    0.058
+   ],
+   "word_count": 1,
+   "text": "1-308"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.795,
+    0.119,
+    0.84,
+    0.243
+   ],
+   "word_count": 3,
+   "text": "流産後"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.081,
+    0.53,
+    0.272
+   ],
+   "word_count": 12,
+   "text": "核의物質的破壞의戰爭으로因한"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.483,
+    0.081,
+    0.504,
+    0.272
+   ],
+   "word_count": 10,
+   "text": "恐怖가 아니고、人間自德가敵이되"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.083,
+    0.478,
+    0.211
+   ],
+   "word_count": 5,
+   "text": "고 있음을 잘 알고 있다。"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.093,
+    0.452,
+    0.272
+   ],
+   "word_count": 10,
+   "text": "可恐할程度로 늘어나는天文學的"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.081,
+    0.43,
+    0.272
+   ],
+   "word_count": 11,
+   "text": "数字의人口數는膨脹의废가 아니라"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.081,
+    0.407,
+    0.272
+   ],
+   "word_count": 11,
+   "text": "窒息의要素로되어分析的生活方法"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.083,
+    0.381,
+    0.266
+   ],
+   "word_count": 10,
+   "text": "도破綻을가지와世紀的苦憫이요、"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.339,
+    0.083,
+    0.36,
+    0.272
+   ],
+   "word_count": 7,
+   "text": "課題로되어비렸다。이로因해及其"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.083,
+    0.335,
+    0.272
+   ],
+   "word_count": 11,
+   "text": "也的前例에없던非道德的(人道的"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.081,
+    0.308,
+    0.272
+   ],
+   "word_count": 13,
+   "text": "立場)이고、非倫理的(宗教的立場)이"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.081,
+    0.287,
+    0.272
+   ],
+   "word_count": 13,
+   "text": "며、非仁術的行為인家族計劃이란"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.081,
+    0.262,
+    0.272
+   ],
+   "word_count": 9,
+   "text": "새로운術語가登場했고、이를研究"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.081,
+    0.237,
+    0.266
+   ],
+   "word_count": 11,
+   "text": "하는醫學徒는爲政者나經濟學者、"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.19,
+    0.081,
+    0.211,
+    0.271
+   ],
+   "word_count": 14,
+   "text": "法律學者的政治的資料로提供기에"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.081,
+    0.186,
+    0.132
+   ],
+   "word_count": 1,
+   "text": "이르렸다。"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.093,
+    0.159,
+    0.271
+   ],
+   "word_count": 6,
+   "text": "이問題は數年前부터우리나라에"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.081,
+    0.132,
+    0.271
+   ],
+   "word_count": 13,
+   "text": "심각한社會的、政治的、醫學的立場"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.081,
+    0.106,
+    0.271
+   ],
+   "word_count": 8,
+   "text": "에서表面化되어無覺이야기만해도"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.87,
+    0.519,
+    0.891,
+    0.604
+   ],
+   "word_count": 3,
+   "text": "A、月經과妊娠"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.519,
+    0.865,
+    0.699
+   ],
+   "word_count": 9,
+   "text": "月經은女子의生理的作用의 한證"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.819,
+    0.508,
+    0.84,
+    0.699
+   ],
+   "word_count": 8,
+   "text": "狀인데、古典에선女子가十四歲에"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.508,
+    0.814,
+    0.699
+   ],
+   "word_count": 11,
+   "text": "達하면天癸가至하여任脉이通하고"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.508,
+    0.788,
+    0.699
+   ],
+   "word_count": 8,
+   "text": "太衝脉이旺盛해짐으로週期的으로"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.508,
+    0.762,
+    0.699
+   ],
+   "word_count": 8,
+   "text": "生理的子宮出血을하며、妊娠할수"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.508,
+    0.736,
+    0.699
+   ],
+   "word_count": 8,
+   "text": "있고四十九歲에이로리任脉이虛매"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.508,
+    0.71,
+    0.699
+   ],
+   "word_count": 11,
+   "text": "지며、太衝脉이衰弱해서天癸가竭"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.663,
+    0.508,
+    0.684,
+    0.699
+   ],
+   "word_count": 10,
+   "text": "하여地道가不通하면月經이공이지"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.637,
+    0.508,
+    0.658,
+    0.699
+   ],
+   "word_count": 4,
+   "text": "계되고妊娠할수없게된다고했다"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.521,
+    0.626,
+    0.701
+   ],
+   "word_count": 11,
+   "text": "한편西洋醫學에서도卵素의機能"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.51,
+    0.599,
+    0.701
+   ],
+   "word_count": 9,
+   "text": "이十二(十四歲부터始作한다고보았"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.51,
+    0.573,
+    0.701
+   ],
+   "word_count": 8,
+   "text": "으며、一八二七年Baer의Karl Ernst"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.51,
+    0.547,
+    0.701
+   ],
+   "word_count": 10,
+   "text": "가처음으로人間の卵素를發見하여"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.501,
+    0.51,
+    0.522,
+    0.701
+   ],
+   "word_count": 14,
+   "text": "月經은濾胞의破壊 곧排卵과密接"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.475,
+    0.51,
+    0.496,
+    0.701
+   ],
+   "word_count": 8,
+   "text": "한關係가있다고보았다。即卵素機"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.51,
+    0.469,
+    0.701
+   ],
+   "word_count": 8,
+   "text": "能과月經은「홀문」으로連結되어"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.51,
+    0.442,
+    0.701
+   ],
+   "word_count": 10,
+   "text": "있다。月經間歇期의中間에濾胞가"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.395,
+    0.51,
+    0.416,
+    0.701
+   ],
+   "word_count": 11,
+   "text": "破裂되고黃體가形成된다。 곧濾胞"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.51,
+    0.39,
+    0.701
+   ],
+   "word_count": 11,
+   "text": "가破裂되면濾胞膜으로부터顆粒層"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.343,
+    0.51,
+    0.364,
+    0.701
+   ],
+   "word_count": 12,
+   "text": "이漸進的으로脉管化하면서顆粒細"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.51,
+    0.342,
+    0.701
+   ],
+   "word_count": 12,
+   "text": "胞가大端히増殖한다。이増殖이極"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.509,
+    0.316,
+    0.701
+   ],
+   "word_count": 8,
+   "text": "期에達한것이滿花期黃體인데、이"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.51,
+    0.29,
+    0.701
+   ],
+   "word_count": 10,
+   "text": "때에卵子가受胎되지않으면黃體는"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.243,
+    0.51,
+    0.264,
+    0.701
+   ],
+   "word_count": 12,
+   "text": "退行的變化를 일으켜서顆粒細胞는"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.217,
+    0.509,
+    0.238,
+    0.701
+   ],
+   "word_count": 13,
+   "text": "漸進的으로消失되어淡在性機能層"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.191,
+    0.509,
+    0.212,
+    0.701
+   ],
+   "word_count": 11,
+   "text": "이脫落하면서出血(月經)을 일으킨"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.509,
+    0.186,
+    0.528
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.521,
+    0.159,
+    0.701
+   ],
+   "word_count": 12,
+   "text": "換言하면排卵後發育하는黃體는"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.51,
+    0.132,
+    0.701
+   ],
+   "word_count": 13,
+   "text": "子宮粘膜의分泌를促進시켜서受胎"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.51,
+    0.105,
+    0.701
+   ],
+   "word_count": 7,
+   "text": "되지않을때月經이생기도록脫落膜"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.868,
+    0.727,
+    0.89,
+    0.917
+   ],
+   "word_count": 7,
+   "text": "으르變化시킨다。그러므로月經은"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.841,
+    0.726,
+    0.863,
+    0.917
+   ],
+   "word_count": 12,
+   "text": "子宮의浅在性或은機能層에서일어"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.726,
+    0.838,
+    0.917
+   ],
+   "word_count": 11,
+   "text": "나는現狀이며、月經前을妊娠前狀態"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.726,
+    0.812,
+    0.917
+   ],
+   "word_count": 10,
+   "text": "라고도 한다。受胎가失敗하면粘膜"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.726,
+    0.785,
+    0.917
+   ],
+   "word_count": 9,
+   "text": "은壞死脫落되어서月經이생긴다고"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.726,
+    0.759,
+    0.917
+   ],
+   "word_count": 11,
+   "text": "한다。이月經前期에排卵된卵子が"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.726,
+    0.733,
+    0.917
+   ],
+   "word_count": 7,
+   "text": "受胎케 되면妊娠을 하게 되는 것이"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.661,
+    0.738,
+    0.682,
+    0.917
+   ],
+   "word_count": 10,
+   "text": "한편性腺의分泌는制限되어있어"
+  },
+  {
+   "id": 63,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.634,
+    0.726,
+    0.655,
+    0.917
+   ],
+   "word_count": 15,
+   "text": "四十<五十歳면子宮、卵素가萎縮을"
+  },
+  {
+   "id": 64,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.726,
+    0.628,
+    0.917
+   ],
+   "word_count": 12,
+   "text": "갖어와排卵의中止를招來하여月經"
+  },
+  {
+   "id": 65,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.726,
+    0.602,
+    0.863
+   ],
+   "word_count": 3,
+   "text": "이止하게된다는것이다。"
+  },
+  {
+   "id": 66,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.738,
+    0.577,
+    0.917
+   ],
+   "word_count": 8,
+   "text": "이와같이十四歳(절대적数は아"
+  },
+  {
+   "id": 67,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.726,
+    0.552,
+    0.917
+   ],
+   "word_count": 11,
+   "text": "님)以後生殖器의機能が完全하면"
+  },
+  {
+   "id": 68,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.726,
+    0.525,
+    0.917
+   ],
+   "word_count": 9,
+   "text": "서부터生殖機能이消滅할때까지(五"
+  },
+  {
+   "id": 69,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.477,
+    0.726,
+    0.498,
+    0.917
+   ],
+   "word_count": 7,
+   "text": "十以前<절대적은아님>妊娠을할"
+  },
+  {
+   "id": 70,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.451,
+    0.726,
+    0.472,
+    0.917
+   ],
+   "word_count": 6,
+   "text": "수있는것이다。 妊娠은病이아닌"
+  },
+  {
+   "id": 71,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.726,
+    0.446,
+    0.917
+   ],
+   "word_count": 8,
+   "text": "順이기때문女性으로서의當然한生"
+  },
+  {
+   "id": 72,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.726,
+    0.42,
+    0.896
+   ],
+   "word_count": 4,
+   "text": "理作用이라고보아야할것이다。"
+  },
+  {
+   "id": 73,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.738,
+    0.39,
+    0.917
+   ],
+   "word_count": 14,
+   "text": "即妊娠은男性의陽的素因과女性"
+  },
+  {
+   "id": 74,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.343,
+    0.726,
+    0.364,
+    0.917
+   ],
+   "word_count": 9,
+   "text": "의陰的素因이結合하여 새로운하"
+  },
+  {
+   "id": 75,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.317,
+    0.726,
+    0.338,
+    0.917
+   ],
+   "word_count": 13,
+   "text": "나의生命體로發端하는陰陽調和인"
+  },
+  {
+   "id": 76,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.738,
+    0.287,
+    0.917
+   ],
+   "word_count": 11,
+   "text": "陰陽素因이結合하여生命體로"
+  },
+  {
+   "id": 77,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.726,
+    0.261,
+    0.917
+   ],
+   "word_count": 9,
+   "text": "形成시키기까지엔그母體的生理變"
+  },
+  {
+   "id": 78,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.726,
+    0.235,
+    0.874
+   ],
+   "word_count": 7,
+   "text": "化は極히復雜해지게된다。"
+  },
+  {
+   "id": 79,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.726,
+    0.209,
+    0.917
+   ],
+   "word_count": 16,
+   "text": "消化機能抗進、血液循環促進、腦下"
+  },
+  {
+   "id": 80,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.162,
+    0.726,
+    0.183,
+    0.917
+   ],
+   "word_count": 13,
+   "text": "垂體前葉의肥大와甲状腺肥大、胎"
+  },
+  {
+   "id": 81,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.726,
+    0.157,
+    0.917
+   ],
+   "word_count": 11,
+   "text": "盤에서 나오는性腺、刺戟之문의大"
+  },
+  {
+   "id": 82,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.726,
+    0.131,
+    0.917
+   ],
+   "word_count": 14,
+   "text": "量分泌、副腎皮質肥大、卵巢에서의"
+  },
+  {
+   "id": 83,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.726,
+    0.104,
+    0.917
+   ],
+   "word_count": 14,
+   "text": "黄體變化 등으로子宮擴大、乳房肥大"
+  },
+  {
+   "id": 84,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.445,
+    0.934,
+    0.526,
+    0.946
+   ],
+   "word_count": 3,
+   "text": "- 18 -"
+  },
+  {
+   "id": 202,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.648,
+    0.2361,
+    0.679,
+    0.3901
+   ],
+   "word_count": 8,
+   "text": "東醫大婦人科教室"
+  },
+  {
+   "id": 203,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.6,
+    0.2788,
+    0.635,
+    0.4348
+   ],
+   "word_count": 3,
+   "text": "姜 孝 信"
+  },
+  {
+   "id": 204,
+   "page": 1,
+   "category": "table",
+   "bbox": [
+    0.687,
+    0.211,
+    0.887,
+    0.4161
+   ],
+   "word_count": 7,
+   "text": "|  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- |\n|  |  | 全身的 | 에 |  |  |\n|  |  | 全身的 | 미치는 |  |  |\n|  |  | 影響 |  |  |  |\n"
+  },
+  {
+   "id": 205,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.2941,
+    0.585,
+    0.4825
+   ],
+   "word_count": 5,
+   "text": "얼굴을 불히던 시골 아낙들까지相當"
+  },
+  {
+   "id": 206,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.2941,
+    0.559,
+    0.4381
+   ],
+   "word_count": 8,
+   "text": "한 醫學常識을 얻게 되었다。"
+  },
+  {
+   "id": 207,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.3053,
+    0.532,
+    0.4766
+   ],
+   "word_count": 6,
+   "text": "이것은 常識에서 끝남이 아니고、"
+  },
+  {
+   "id": 208,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.487,
+    0.2941,
+    0.508,
+    0.4825
+   ],
+   "word_count": 12,
+   "text": "容易하게 實踐에 옮겨지 避妊方法을"
+  },
+  {
+   "id": 209,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.2941,
+    0.482,
+    0.4825
+   ],
+   "word_count": 12,
+   "text": "研究하기로 담 流産의 魔力에 끌려 시"
+  },
+  {
+   "id": 210,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.2941,
+    0.46,
+    0.4825
+   ],
+   "word_count": 14,
+   "text": "골의 裔婦人科、外科醫들의 手苦를 더"
+  },
+  {
+   "id": 211,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.2941,
+    0.434,
+    0.4766
+   ],
+   "word_count": 7,
+   "text": "해주고 있음이 날로 增加하고 있다。"
+  },
+  {
+   "id": 212,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.3053,
+    0.409,
+    0.4825
+   ],
+   "word_count": 13,
+   "text": "經濟的 打算이나 安逸한 生活方法"
+  },
+  {
+   "id": 213,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.2941,
+    0.387,
+    0.4825
+   ],
+   "word_count": 7,
+   "text": "을 摸索함에선 어절수 없을지 모르나"
+  },
+  {
+   "id": 214,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.339,
+    0.2941,
+    0.36,
+    0.4825
+   ],
+   "word_count": 11,
+   "text": "醫學的 見地에선 憂慮됨이 적지 않다。"
+  },
+  {
+   "id": 215,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.3064,
+    0.334,
+    0.4825
+   ],
+   "word_count": 6,
+   "text": "그러므로 流産은 옛날부터 어떠한"
+  },
+  {
+   "id": 216,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.286,
+    0.2941,
+    0.307,
+    0.4825
+   ],
+   "word_count": 10,
+   "text": "危機나 死頃에 이른 妊婦에 있어서"
+  },
+  {
+   "id": 217,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.2941,
+    0.279,
+    0.4825
+   ],
+   "word_count": 11,
+   "text": "母體를 求하기 爲한 方法으로 행하여"
+  },
+  {
+   "id": 218,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.2941,
+    0.252,
+    0.36
+   ],
+   "word_count": 2,
+   "text": "졌던 것이다。"
+  },
+  {
+   "id": 219,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.3366,
+    0.229,
+    0.3488
+   ],
+   "word_count": 1,
+   "text": "Ⅱ"
+  },
+  {
+   "id": 220,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.3064,
+    0.207,
+    0.4825
+   ],
+   "word_count": 7,
+   "text": "그러면 이제 流産으로 因하여 일어"
+  },
+  {
+   "id": 221,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.2941,
+    0.18,
+    0.4825
+   ],
+   "word_count": 13,
+   "text": "나는 生理的 變化와 病理的 變化를"
+  },
+  {
+   "id": 222,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.2941,
+    0.155,
+    0.4825
+   ],
+   "word_count": 6,
+   "text": "살려 보겠는데、이에 앞서 우선 月經"
+  },
+  {
+   "id": 223,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.2941,
+    0.129,
+    0.4825
+   ],
+   "word_count": 11,
+   "text": "과 妊娠에 對해 論추어 봄이 順理감"
+  },
+  {
+   "id": 225,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.2263,
+    0.212,
+    0.2702
+   ],
+   "word_count": 4,
+   "text": "一 提供키에"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.083,
+    0.046,
+    0.15,
+    0.063
+   ],
+   "word_count": 1,
+   "text": "1-309"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.081,
+    0.095,
+    0.25
+   ],
+   "word_count": 7,
+   "text": "보아 其機能은廣範開한 것이다。"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.08,
+    0.121,
+    0.271
+   ],
+   "word_count": 9,
+   "text": "甲狀腺·大腦下垂體)을總摘한다고"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.081,
+    0.148,
+    0.271
+   ],
+   "word_count": 9,
+   "text": "宮·生殖腺·副腎·胸腺·副甲狀腺·"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.081,
+    0.173,
+    0.272
+   ],
+   "word_count": 11,
+   "text": "内分泌(腎·命門……攝護腺、又乙子"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.081,
+    0.199,
+    0.272
+   ],
+   "word_count": 5,
+   "text": "生殖作用(生殖器의 機能과 作用一切)"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.081,
+    0.225,
+    0.272
+   ],
+   "word_count": 9,
+   "text": "으나漢方에선泌尿(膀胱、腎臟)作用"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.23,
+    0.081,
+    0.251,
+    0.272
+   ],
+   "word_count": 10,
+   "text": "선單純히小便을걸러내는器官으로"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.093,
+    0.276,
+    0.272
+   ],
+   "word_count": 10,
+   "text": "腎은生理學上에있어서洋醫學에"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.081,
+    0.308,
+    0.139
+   ],
+   "word_count": 1,
+   "text": "한것이다。"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.313,
+    0.081,
+    0.334,
+    0.273
+   ],
+   "word_count": 8,
+   "text": "臓器의惡影響은 큰 것이며、 또重大"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.081,
+    0.361,
+    0.273
+   ],
+   "word_count": 10,
+   "text": "다고 하였을 때陰陽不調理로보는他"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.081,
+    0.387,
+    0.273
+   ],
+   "word_count": 12,
+   "text": "能인 妊娠의生理的作用을 忽變시켰"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.392,
+    0.081,
+    0.413,
+    0.273
+   ],
+   "word_count": 8,
+   "text": "能이라보기때문에腎의順理的機"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.081,
+    0.438,
+    0.273
+   ],
+   "word_count": 14,
+   "text": "其他内分泌作用까지腎的作用과機"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.443,
+    0.093,
+    0.464,
+    0.268
+   ],
+   "word_count": 12,
+   "text": "漢方醫學에선子宮·邱巢的機能、"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.469,
+    0.081,
+    0.489,
+    0.207
+   ],
+   "word_count": 4,
+   "text": "의 變化를들추어,브자。"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.494,
+    0.096,
+    0.515,
+    0.273
+   ],
+   "word_count": 7,
+   "text": "그러면 이제流産에서 오는各臓器"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.081,
+    0.541,
+    0.151
+   ],
+   "word_count": 1,
+   "text": "같은것이다。"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.081,
+    0.566,
+    0.273
+   ],
+   "word_count": 11,
+   "text": "이건其後에 미치는生理的影響은"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.081,
+    0.591,
+    0.273
+   ],
+   "word_count": 11,
+   "text": "수 있다。流産は自然的이지、人爲的"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.595,
+    0.081,
+    0.615,
+    0.273
+   ],
+   "word_count": 13,
+   "text": "流產과人爲的流產의二類分할"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.081,
+    0.639,
+    0.273
+   ],
+   "word_count": 10,
+   "text": "流産이라 하는데、流産에는自然的"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.081,
+    0.664,
+    0.273
+   ],
+   "word_count": 11,
+   "text": "變시켜胎兒를母體로부터早出함을"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.081,
+    0.69,
+    0.273
+   ],
+   "word_count": 14,
+   "text": "正常한生理的變化가中絕、或은急"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.695,
+    0.096,
+    0.716,
+    0.273
+   ],
+   "word_count": 8,
+   "text": "以上에서 본 바와 같은 姬娘에서의"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.096,
+    0.742,
+    0.164
+   ],
+   "word_count": 3,
+   "text": "B、流產"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.081,
+    0.766,
+    0.224
+   ],
+   "word_count": 9,
+   "text": "는一身二生命의役活이다。"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.771,
+    0.081,
+    0.792,
+    0.273
+   ],
+   "word_count": 14,
+   "text": "의生理的變化는出產時까지繼續되"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.081,
+    0.817,
+    0.273
+   ],
+   "word_count": 8,
+   "text": "의諸變化를 일으킨다。이렇한 姬娘"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.822,
+    0.081,
+    0.843,
+    0.273
+   ],
+   "word_count": 13,
+   "text": "肝機能障害、呼吸促進、冠神經萎縮:"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.847,
+    0.081,
+    0.868,
+    0.273
+   ],
+   "word_count": 11,
+   "text": "心腸의變化、血壓上異、胃의變位、"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.298,
+    0.095,
+    0.483
+   ],
+   "word_count": 16,
+   "text": "虛로因한心臟搏動抗進、呼吸促迫、"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.298,
+    0.121,
+    0.49
+   ],
+   "word_count": 9,
+   "text": "그리고肺는皮毛를主한마하여血"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.298,
+    0.148,
+    0.483
+   ],
+   "word_count": 11,
+   "text": "여 睡痰咳嗽(肺結核)證을 가지온다。"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.298,
+    0.173,
+    0.49
+   ],
+   "word_count": 11,
+   "text": "症을 보이며 血汗肢의炎症을 隨伴하"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.298,
+    0.199,
+    0.49
+   ],
+   "word_count": 12,
+   "text": "肺가焦하여宗氣를傷함으르盜汗의"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.298,
+    0.225,
+    0.49
+   ],
+   "word_count": 10,
+   "text": "液循環이促해지며微熱이持續되면"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.23,
+    0.298,
+    0.251,
+    0.49
+   ],
+   "word_count": 10,
+   "text": "金屬인 肺에 影響을 미치게 된다。血"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.298,
+    0.276,
+    0.49
+   ],
+   "word_count": 9,
+   "text": "오라도록弱해있으면火克金에依해"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.298,
+    0.302,
+    0.49
+   ],
+   "word_count": 7,
+   "text": "症을發하게된다。이와같이心臟이"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.298,
+    0.327,
+    0.49
+   ],
+   "word_count": 12,
+   "text": "러지런感情의變化가甚限지고健忘"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.298,
+    0.353,
+    0.49
+   ],
+   "word_count": 4,
+   "text": "한다고보았다。그럼으로心臟이弱"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.357,
+    0.298,
+    0.378,
+    0.49
+   ],
+   "word_count": 10,
+   "text": "心……(入門)』이라하여感情도主宰"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.298,
+    0.403,
+    0.49
+   ],
+   "word_count": 14,
+   "text": "主君主之官有血間之心……有神明之"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.407,
+    0.298,
+    0.428,
+    0.49
+   ],
+   "word_count": 13,
+   "text": "君臟也神明屬焉……心者一身之"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.298,
+    0.453,
+    0.49
+   ],
+   "word_count": 12,
+   "text": "心悸抗進의 惺惺等이 發하게 되며"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.298,
+    0.479,
+    0.49
+   ],
+   "word_count": 12,
+   "text": "다。血虛則心臟의搏動이促하여저"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.298,
+    0.505,
+    0.49
+   ],
+   "word_count": 10,
+   "text": "腎水虧則血虛하여虛火가의하지된"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.298,
+    0.531,
+    0.49
+   ],
+   "word_count": 6,
+   "text": "인心에異狀을가지오게된다。"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.298,
+    0.557,
+    0.49
+   ],
+   "word_count": 10,
+   "text": "熊르 나타나지만水克火로 即火屬"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.311,
+    0.583,
+    0.49
+   ],
+   "word_count": 12,
+   "text": "여기서腎水虧則腎自癒는瘡的狀"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.59,
+    0.3,
+    0.611,
+    0.369
+   ],
+   "word_count": 1,
+   "text": "해주고있다。"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.3,
+    0.637,
+    0.49
+   ],
+   "word_count": 13,
+   "text": "火熾라 하여 肝心脾肺의 惡影響을 말"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.3,
+    0.663,
+    0.49
+   ],
+   "word_count": 16,
+   "text": "肺氣而喘嘔頻腎水虧則在陽無主而虛"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.3,
+    0.689,
+    0.49
+   ],
+   "word_count": 15,
+   "text": "則心腎不交而神色敗腎水虧則衰傷"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.3,
+    0.715,
+    0.49
+   ],
+   "word_count": 16,
+   "text": "生腎水虧則水不歸源而脾痰起腎水虧"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.3,
+    0.74,
+    0.49
+   ],
+   "word_count": 16,
+   "text": "五臟之本故腎水虧則肝失所癒而血燥"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.745,
+    0.311,
+    0.766,
+    0.49
+   ],
+   "word_count": 15,
+   "text": "償陰所屬推腎為主蓋腎傷精血之海"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.771,
+    0.3,
+    0.792,
+    0.353
+   ],
+   "word_count": 1,
+   "text": "일으킨다。"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.3,
+    0.817,
+    0.49
+   ],
+   "word_count": 12,
+   "text": "器가慈柔를잉어生理的副作用을"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.822,
+    0.3,
+    0.843,
+    0.49
+   ],
+   "word_count": 12,
+   "text": "陰臟損이기든腎水升弱於之谷臟"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.847,
+    0.311,
+    0.868,
+    0.49
+   ],
+   "word_count": 10,
+   "text": "이와 같이 腎은 水를 爲主三 하는"
+  },
+  {
+   "id": 148,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.526,
+    0.093,
+    0.707
+   ],
+   "word_count": 11,
+   "text": "單純한腎의機能不調가 이와같이"
+  },
+  {
+   "id": 149,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.516,
+    0.148,
+    0.618
+   ],
+   "word_count": 3,
+   "text": "主官한마고보았다。"
+  },
+  {
+   "id": 150,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.516,
+    0.173,
+    0.708
+   ],
+   "word_count": 11,
+   "text": "라면 障臟의 機能、胃腸의 機能까지"
+  },
+  {
+   "id": 151,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.516,
+    0.199,
+    0.708
+   ],
+   "word_count": 7,
+   "text": "成한다고 보았다。한편 漢方에서 脾"
+  },
+  {
+   "id": 152,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.516,
+    0.225,
+    0.708
+   ],
+   "word_count": 13,
+   "text": "球亦赤血球量破壞하며白血球量生"
+  },
+  {
+   "id": 153,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.23,
+    0.516,
+    0.251,
+    0.708
+   ],
+   "word_count": 9,
+   "text": "을 養한다고 보았다。洋方에선 白血"
+  },
+  {
+   "id": 154,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.516,
+    0.276,
+    0.708
+   ],
+   "word_count": 13,
+   "text": "여消化와 榮養을 맡아 全身의肌肉"
+  },
+  {
+   "id": 155,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.516,
+    0.302,
+    0.708
+   ],
+   "word_count": 14,
+   "text": "水穀精微以潤肌體而面肉滑澤이라하"
+  },
+  {
+   "id": 156,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.516,
+    0.327,
+    0.708
+   ],
+   "word_count": 15,
+   "text": "則能磨水穀以養四肢脾屬于中運布"
+  },
+  {
+   "id": 157,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.526,
+    0.353,
+    0.708
+   ],
+   "word_count": 15,
+   "text": "『脾居中完磨水穀以養四臟脾氣壯"
+  },
+  {
+   "id": 158,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.357,
+    0.516,
+    0.378,
+    0.597
+   ],
+   "word_count": 3,
+   "text": "要視하고있다。"
+  },
+  {
+   "id": 159,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.516,
+    0.403,
+    0.708
+   ],
+   "word_count": 7,
+   "text": "이며、諸臟의母라고보아상당히重"
+  },
+  {
+   "id": 160,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.407,
+    0.516,
+    0.428,
+    0.708
+   ],
+   "word_count": 13,
+   "text": "오는대漢醫學上의脾는後天的臟器"
+  },
+  {
+   "id": 161,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.516,
+    0.453,
+    0.708
+   ],
+   "word_count": 12,
+   "text": "에依해土臟器인脾에異狀을가지"
+  },
+  {
+   "id": 162,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.516,
+    0.48,
+    0.708
+   ],
+   "word_count": 12,
+   "text": "겠다。肝의機能이低下되면木克土"
+  },
+  {
+   "id": 163,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.516,
+    0.505,
+    0.708
+   ],
+   "word_count": 10,
+   "text": "肝의機能과作用底下에서온다고보"
+  },
+  {
+   "id": 164,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.516,
+    0.531,
+    0.708
+   ],
+   "word_count": 8,
+   "text": "같은神經質的性質이나타나제됨은"
+  },
+  {
+   "id": 165,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.516,
+    0.557,
+    0.708
+   ],
+   "word_count": 12,
+   "text": "謂、消化不良、小便不利「히스테리」"
+  },
+  {
+   "id": 166,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.516,
+    0.583,
+    0.708
+   ],
+   "word_count": 11,
+   "text": "情도이에時屬시켰다。貧血、榮養失"
+  },
+  {
+   "id": 167,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.59,
+    0.516,
+    0.611,
+    0.708
+   ],
+   "word_count": 10,
+   "text": "이라하여 開爭力を 맡아 憤怒의 感"
+  },
+  {
+   "id": 168,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.516,
+    0.637,
+    0.708
+   ],
+   "word_count": 8,
+   "text": "한다고 보았다。한편 肝은 照軍之官"
+  },
+  {
+   "id": 169,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.516,
+    0.663,
+    0.708
+   ],
+   "word_count": 12,
+   "text": "하며、胆汁을分泌하고解寒作用도"
+  },
+  {
+   "id": 170,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.516,
+    0.689,
+    0.708
+   ],
+   "word_count": 14,
+   "text": "生成破壞하는作用과滋養分을貯藏"
+  },
+  {
+   "id": 171,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.516,
+    0.715,
+    0.708
+   ],
+   "word_count": 11,
+   "text": "였다고 하며洋方醫學에선赤血球量"
+  },
+  {
+   "id": 172,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.516,
+    0.74,
+    0.708
+   ],
+   "word_count": 13,
+   "text": "則異狀을招來한다。肝은 血을 藏하"
+  },
+  {
+   "id": 173,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.745,
+    0.516,
+    0.766,
+    0.708
+   ],
+   "word_count": 12,
+   "text": "이 有한주 金克木하여 木에 屬한 肝"
+  },
+  {
+   "id": 174,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.771,
+    0.529,
+    0.792,
+    0.708
+   ],
+   "word_count": 14,
+   "text": "消耗性微熱斗流汗咳嗽唾痰の症"
+  },
+  {
+   "id": 175,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.516,
+    0.817,
+    0.708
+   ],
+   "word_count": 12,
+   "text": "皮膚가乾燥하며毛癢이焦落된다。"
+  },
+  {
+   "id": 176,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.822,
+    0.516,
+    0.843,
+    0.708
+   ],
+   "word_count": 13,
+   "text": "熱로因時皮膚의津液이枯渇하여"
+  },
+  {
+   "id": 177,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.847,
+    0.516,
+    0.868,
+    0.708
+   ],
+   "word_count": 14,
+   "text": "毛細血管收縮等으로因합과消耗注微"
+  },
+  {
+   "id": 178,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.791,
+    0.121,
+    0.916
+   ],
+   "word_count": 6,
+   "text": "서울特別市支部白"
+  },
+  {
+   "id": 179,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.124,
+    0.764,
+    0.155,
+    0.916
+   ],
+   "word_count": 6,
+   "text": "大韓漢醫師會"
+  },
+  {
+   "id": 180,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.751,
+    0.231,
+    0.904
+   ],
+   "word_count": 19,
+   "text": "一、診療簿一冊當五〇원 一、診斷書一冊當五〇원"
+  },
+  {
+   "id": 181,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.245,
+    0.748,
+    0.267,
+    0.852
+   ],
+   "word_count": 2,
+   "text": "하시기 바랍니다。"
+  },
+  {
+   "id": 182,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.282,
+    0.748,
+    0.304,
+    0.914
+   ],
+   "word_count": 8,
+   "text": "신분은左記代金으로購入"
+  },
+  {
+   "id": 183,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.748,
+    0.344,
+    0.914
+   ],
+   "word_count": 8,
+   "text": "가備道되어 있으니必要하"
+  },
+  {
+   "id": 184,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.359,
+    0.761,
+    0.384,
+    0.914
+   ],
+   "word_count": 11,
+   "text": "診療簿와各種診斷書用紙"
+  },
+  {
+   "id": 185,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.401,
+    0.764,
+    0.434,
+    0.788
+   ],
+   "word_count": 1,
+   "text": "廣"
+  },
+  {
+   "id": 186,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.735,
+    0.495,
+    0.854
+   ],
+   "word_count": 7,
+   "text": "는學問의缺點이라。"
+  },
+  {
+   "id": 187,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.5,
+    0.735,
+    0.522,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "있지않은데이는生命을爲主로하"
+  },
+  {
+   "id": 188,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.735,
+    0.549,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "인지流産에對해선別로研究되어"
+  },
+  {
+   "id": 189,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.554,
+    0.746,
+    0.576,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "漢方醫學에서는이렇한短點때문"
+  },
+  {
+   "id": 190,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.735,
+    0.603,
+    0.876
+   ],
+   "word_count": 6,
+   "text": "大部分에서 나타나고 있다。"
+  },
+  {
+   "id": 191,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.608,
+    0.735,
+    0.629,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "疾患과證狀을보게되는데、流產婦"
+  },
+  {
+   "id": 192,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.634,
+    0.735,
+    0.656,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "化不良·貧血·心臟衰弱·肺結核等의"
+  },
+  {
+   "id": 193,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.66,
+    0.735,
+    0.681,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "肥満體質 이 되고(内分泌異狀)、消"
+  },
+  {
+   "id": 194,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.735,
+    0.708,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "다든가, 리했던 사람이 急作스리"
+  },
+  {
+   "id": 195,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.735,
+    0.734,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "중을 메가 100。肥大人이 瘦瘡해진"
+  },
+  {
+   "id": 196,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.735,
+    0.76,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "는後證은무섭도록廢觀를만들어"
+  },
+  {
+   "id": 197,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.765,
+    0.735,
+    0.786,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "절한治療와 몸調理를못하여생기"
+  },
+  {
+   "id": 198,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.79,
+    0.747,
+    0.811,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "그러므로流產婦들이流產後的적"
+  },
+  {
+   "id": 199,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.82,
+    0.735,
+    0.841,
+    0.765
+   ],
+   "word_count": 1,
+   "text": "이다。"
+  },
+  {
+   "id": 200,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.846,
+    0.735,
+    0.868,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "全臓器와全身에 悪影響을 주는 것"
+  },
+  {
+   "id": 201,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.425,
+    0.941,
+    0.508,
+    0.954
+   ],
+   "word_count": 3,
+   "text": "- 19 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-308\n\n# 流産後\n\n## 東醫大婦人科教室 姜 孝 信\n\n# 東醫大婦人科教室\n\n얼글을 붉히던 시골 아낙들까지相當\n\n한醫學常識을 얻게 되었다。\n\n核의物質的破壞의戰爭으로因한\n\n恐怖가 아니고、人間自德가敵이되\n\n고 있음을 잘 알고 있다。\n\n可恐할程度로 늘어나는天文學的\n\n数字의人口數는膨脹의废가 아니라\n\n窒息의要素로되어分析的生活方法\n\n도破綻을가지와世紀的苦憫이요、\n\n課題로되어비렸다。이로因해及其\n\n也的前例에없던非道德的(人道的\n\n立場)이고、非倫理的(宗教的立場)이\n\n며、非仁術的行為인家族計劃이란\n\n새로운術語가登場했고、이를研究\n\n하는醫學徒는爲政者나經濟學者、\n\n法律學者的政治的資料로提供기에\n\n이르렸다。\n\n이問題は數年前부터우리나라에\n\n심각한社會的、政治的、醫學的立場\n\n에서表面化되어無覺이야기만해도\n\nA、月經과妊娠\n\n月經은女子의生理的作用의 한證\n\n狀인데、古典에선女子가十四歲에\n\n達하면天癸가至하여任脉이通하고\n\n太衝脉이旺盛해짐으로週期的으로\n\n生理的子宮出血을하며、妊娠할수\n\n있고四十九歲에이로리任脉이虛매\n\n지며、太衝脉이衰弱해서天癸가竭\n\n하여地道가不通하면月經이공이지\n\n계되고妊娠할수없게된다고했다\n\n한편西洋醫學에서도卵素의機能\n\n이十二(十四歲부터始作한다고보았\n\n으며、一八二七年Baer의Karl Ernst\n\n가처음으로人間の卵素를發見하여\n\n月經은濾胞의破壊 곧排卵과密接\n\n한關係가있다고보았다。即卵素機\n\n能과月經은「홀문」으로連結되어\n\n있다。月經間歇期의中間에濾胞가\n\n破裂되고黃體가形成된다。 곧濾胞\n\n가破裂되면濾胞膜으로부터顆粒層\n\n이漸進的으로脉管化하면서顆粒細\n\n胞가大端히増殖한다。이増殖이極\n\n期에達한것이滿花期黃體인데、이\n\n때에卵子가受胎되지않으면黃體는\n\n退行的變化를 일으켜서顆粒細胞는\n\n漸進的으로消失되어淡在性機能層\n\n이脫落하면서出血(月經)을 일으킨\n\n다。\n\n換言하면排卵後發育하는黃體는\n\n子宮粘膜의分泌를促進시켜서受胎\n\n되지않을때月經이생기도록脫落膜\n\n으르變化시킨다。그러므로月經은\n\n子宮의浅在性或은機能層에서일어\n\n나는現狀이며、月經前을妊娠前狀態\n\n라고도 한다。受胎가失敗하면粘膜\n\n은壞死脫落되어서月經이생긴다고\n\n한다。이月經前期에排卵된卵子が\n\n受胎케 되면妊娠을 하게 되는 것이\n\n한편性腺의分泌는制限되어있어\n\n四十<五十歳면子宮、卵素가萎縮을\n\n갖어와排卵의中止를招來하여月經\n\n이止하게된다는것이다。\n\n이와같이十四歳(절대적数は아\n\n님)以後生殖器의機能が完全하면\n\n서부터生殖機能이消滅할때까지(五\n\n十以前<절대적은아님>妊娠을할\n\n수있는것이다。 妊娠은病이아닌\n\n順이기때문女性으로서의當然한生\n\n理作用이라고보아야할것이다。\n\n即妊娠은男性의陽的素因과女性\n\n의陰的素因이結合하여 새로운하\n\n나의生命體로發端하는陰陽調和인\n\n陰陽素因이結合하여生命體로\n\n形成시키기까지엔그母體的生理變\n\n化は極히復雜해지게된다。\n\n消化機能抗進、血液循環促進、腦下\n\n垂體前葉의肥大와甲状腺肥大、胎\n\n盤에서 나오는性腺、刺戟之문의大\n\n量分泌、副腎皮質肥大、卵巢에서의\n\n黄體變化 등으로子宮擴大、乳房肥大\n\n- 18 -\n\n**1-309**\n\n보아 其機能은廣範開한 것이다。\n\n甲狀腺·大腦下垂體)을總摘한다고\n\n宮·生殖腺·副腎·胸腺·副甲狀腺·\n\n内分泌(腎·命門……攝護腺、又乙子\n\n生殖作用(生殖器의 機能과 作用一切)\n\n으나漢方에선泌尿(膀胱、腎臟)作用\n\n선單純히小便을걸러내는器官으로\n\n腎은生理學上에있어서洋醫學에\n\n한것이다。\n\n臓器의惡影響은 큰 것이며、 또重大\n\n다고 하였을 때陰陽不調理로보는他\n\n能인 妊娠의生理的作用을 忽變시켰\n\n能이라보기때문에腎의順理的機\n\n其他内分泌作用까지腎的作用과機\n\n漢方醫學에선子宮·邱巢的機能、\n\n의 變化를들추어,브자。\n\n그러면 이제流産에서 오는各臓器\n\n같은것이다。\n\n이건其後에 미치는生理的影響은\n\n수 있다。流産は自然的이지、人爲的\n\n流產과人爲的流產의二類分할\n\n流産이라 하는데、流産에는自然的\n\n變시켜胎兒를母體로부터早出함을\n\n正常한生理的變化가中絕、或은急\n\n以上에서 본 바와 같은 姬娘에서의\n\nB、流產\n\n는一身二生命의役活이다。\n\n의生理的變化는出產時까지繼續되\n\n의諸變化를 일으킨다。이렇한 姬娘\n\n肝機能障害、呼吸促進、冠神經萎縮:\n\n心腸의變化、血壓上異、胃의變位、\n\n虛로因한心臟搏動抗進、呼吸促迫、\n\n그리고肺는皮毛를主한마하여血\n\n여 睡痰咳嗽(肺結核)證을 가지온다。\n\n症을 보이며 血汗肢의炎症을 隨伴하\n\n肺가焦하여宗氣를傷함으르盜汗의\n\n液循環이促해지며微熱이持續되면\n\n金屬인 肺에 影響을 미치게 된다。血\n\n오라도록弱해있으면火克金에依해\n\n症을發하게된다。이와같이心臟이\n\n러지런感情의變化가甚限지고健忘\n\n한다고보았다。그럼으로心臟이弱\n\n心……(入門)』이라하여感情도主宰\n\n主君主之官有血間之心……有神明之\n\n君臟也神明屬焉……心者一身之\n\n心悸抗進의 惺惺等이 發하게 되며\n\n다。血虛則心臟의搏動이促하여저\n\n腎水虧則血虛하여虛火가의하지된\n\n인心에異狀을가지오게된다。\n\n熊르 나타나지만水克火로 即火屬\n\n여기서腎水虧則腎自癒는瘡的狀\n\n해주고있다。\n\n火熾라 하여 肝心脾肺의 惡影響을 말\n\n肺氣而喘嘔頻腎水虧則在陽無主而虛\n\n則心腎不交而神色敗腎水虧則衰傷\n\n生腎水虧則水不歸源而脾痰起腎水虧\n\n五臟之本故腎水虧則肝失所癒而血燥\n\n償陰所屬推腎為主蓋腎傷精血之海\n\n일으킨다。\n\n器가慈柔를잉어生理的副作用을\n\n陰臟損이기든腎水升弱於之谷臟\n\n이와 같이 腎은 水를 爲主三 하는\n\n單純한腎의機能不調가 이와같이\n\n主官한마고보았다。\n\n라면 障臟의 機能、胃腸의 機能까지\n\n成한다고 보았다。한편 漢方에서 脾\n\n球亦赤血球量破壞하며白血球量生\n\n을 養한다고 보았다。洋方에선 白血\n\n여消化와 榮養을 맡아 全身의肌肉\n\n水穀精微以潤肌體而面肉滑澤이라하\n\n則能磨水穀以養四肢脾屬于中運布\n\n『脾居中完磨水穀以養四臟脾氣壯\n\n要視하고있다。\n\n이며、諸臟의母라고보아상당히重\n\n오는대漢醫學上의脾는後天的臟器\n\n에依해土臟器인脾에異狀을가지\n\n겠다。肝의機能이低下되면木克土\n\n肝의機能과作用底下에서온다고보\n\n같은神經質的性質이나타나제됨은\n\n謂、消化不良、小便不利「히스테리」\n\n情도이에時屬시켰다。貧血、榮養失\n\n이라하여 開爭力を 맡아 憤怒의 感\n\n한다고 보았다。한편 肝은 照軍之官\n\n하며、胆汁을分泌하고解寒作用도\n\n生成破壞하는作用과滋養分을貯藏\n\n였다고 하며洋方醫學에선赤血球量\n\n則異狀을招來한다。肝은 血을 藏하\n\n이 有한주 金克木하여 木에 屬한 肝\n\n消耗性微熱斗流汗咳嗽唾痰の症\n\n皮膚가乾燥하며毛癢이焦落된다。\n\n熱로因時皮膚의津液이枯渇하여\n\n毛細血管收縮等으로因합과消耗注微\n\n서울特別市支部白\n\n## 大韓漢醫師會\n\n一、診療簿一冊當五〇원 一、診斷書一冊當五〇원\n\n하시기 바랍니다。\n\n신분은左記代金으로購入\n\n가備道되어 있으니必要하\n\n診療簿와各種診斷書用紙\n\n## 廣\n\n는學問의缺點이라。\n\n있지않은데이는生命을爲主로하\n\n인지流産에對해선別로研究되어\n\n漢方醫學에서는이렇한短點때문\n\n大部分에서 나타나고 있다。\n\n疾患과證狀을보게되는데、流產婦\n\n化不良·貧血·心臟衰弱·肺結核等의\n\n肥満體質 이 되고(内分泌異狀)、消\n\n다든가, 리했던 사람이 急作스리\n\n중을 메가 100。肥大人이 瘦瘡해진\n\n는後證은무섭도록廢觀를만들어\n\n절한治療와 몸調理를못하여생기\n\n그러므로流產婦들이流產後的적\n\n이다。\n\n全臓器와全身에 悪影響을 주는 것\n\n**- 19 -**",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-308\n|  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- |\n|  |  | 全身的 | 에 |  |  |\n|  |  | 全身的 | 미치는 |  |  |\n|  |  | 影響 |  |  |  |\n流産後\n東醫大婦人科教室\n姜 孝 信\n얼굴을 불히던 시골 아낙들까지相當\n한 醫學常識을 얻게 되었다。\n이것은 常識에서 끝남이 아니고、\n核의物質的破壞의戰爭으로因한\n容易하게 實踐에 옮겨지 避妊方法을\n恐怖가 아니고、人間自德가敵이되\n研究하기로 담 流産의 魔力에 끌려 시\n고 있음을 잘 알고 있다。\n골의 裔婦人科、外科醫들의 手苦를 더\n可恐할程度로 늘어나는天文學的\n해주고 있음이 날로 增加하고 있다。\n数字의人口數는膨脹의废가 아니라\n經濟的 打算이나 安逸한 生活方法\n窒息의要素로되어分析的生活方法\n을 摸索함에선 어절수 없을지 모르나\n도破綻을가지와世紀的苦憫이요、\n課題로되어비렸다。이로因해及其\n醫學的 見地에선 憂慮됨이 적지 않다。\n也的前例에없던非道德的(人道的\n그러므로 流産은 옛날부터 어떠한\n立場)이고、非倫理的(宗教的立場)이\n危機나 死頃에 이른 妊婦에 있어서\n며、非仁術的行為인家族計劃이란\n母體를 求하기 爲한 方法으로 행하여\n새로운術語가登場했고、이를研究\n졌던 것이다。\n하는醫學徒는爲政者나經濟學者、\nⅡ\n一 提供키에\n法律學者的政治的資料로提供기에\n그러면 이제 流産으로 因하여 일어\n이르렸다。\n나는 生理的 變化와 病理的 變化를\n이問題は數年前부터우리나라에\n살려 보겠는데、이에 앞서 우선 月經\n심각한社會的、政治的、醫學的立場\n과 妊娠에 對해 論추어 봄이 順理감\n에서表面化되어無覺이야기만해도\nA、月經과妊娠\n月經은女子의生理的作用의 한證\n狀인데、古典에선女子가十四歲에\n達하면天癸가至하여任脉이通하고\n太衝脉이旺盛해짐으로週期的으로\n生理的子宮出血을하며、妊娠할수\n있고四十九歲에이로리任脉이虛매\n지며、太衝脉이衰弱해서天癸가竭\n하여地道가不通하면月經이공이지\n계되고妊娠할수없게된다고했다\n한편西洋醫學에서도卵素의機能\n이十二(十四歲부터始作한다고보았\n으며、一八二七年Baer의Karl Ernst\n가처음으로人間の卵素를發見하여\n月經은濾胞의破壊 곧排卵과密接\n한關係가있다고보았다。即卵素機\n能과月經은「홀문」으로連結되어\n있다。月經間歇期의中間에濾胞가\n破裂되고黃體가形成된다。 곧濾胞\n가破裂되면濾胞膜으로부터顆粒層\n이漸進的으로脉管化하면서顆粒細\n胞가大端히増殖한다。이増殖이極\n期에達한것이滿花期黃體인데、이\n때에卵子가受胎되지않으면黃體는\n退行的變化를 일으켜서顆粒細胞는\n漸進的으로消失되어淡在性機能層\n이脫落하면서出血(月經)을 일으킨\n다。\n換言하면排卵後發育하는黃體는\n子宮粘膜의分泌를促進시켜서受胎\n되지않을때月經이생기도록脫落膜\n으르變化시킨다。그러므로月經은\n子宮의浅在性或은機能層에서일어\n나는現狀이며、月經前을妊娠前狀態\n라고도 한다。受胎가失敗하면粘膜\n은壞死脫落되어서月經이생긴다고\n한다。이月經前期에排卵된卵子が\n受胎케 되면妊娠을 하게 되는 것이\n한편性腺의分泌는制限되어있어\n四十<五十歳면子宮、卵素가萎縮을\n갖어와排卵의中止를招來하여月經\n이止하게된다는것이다。\n이와같이十四歳(절대적数は아\n님)以後生殖器의機能が完全하면\n서부터生殖機能이消滅할때까지(五\n十以前<절대적은아님>妊娠을할\n수있는것이다。 妊娠은病이아닌\n順이기때문女性으로서의當然한生\n理作用이라고보아야할것이다。\n即妊娠은男性의陽的素因과女性\n의陰的素因이結合하여 새로운하\n나의生命體로發端하는陰陽調和인\n陰陽素因이結合하여生命體로\n形成시키기까지엔그母體的生理變\n化は極히復雜해지게된다。\n消化機能抗進、血液循環促進、腦下\n垂體前葉의肥大와甲状腺肥大、胎\n盤에서 나오는性腺、刺戟之문의大\n量分泌、副腎皮質肥大、卵巢에서의\n黄體變化 등으로子宮擴大、乳房肥大\n[FOOTER] - 18 -\n\n=== page 2 ===\n[HEADER] 1-309\n心腸의變化、血壓上異、胃의變位、\n肝機能障害、呼吸促進、冠神經萎縮:\n의諸變化를 일으킨다。이렇한 姬娘\n의生理的變化는出產時까지繼續되\n는一身二生命의役活이다。\nB、流產\n以上에서 본 바와 같은 姬娘에서의\n正常한生理的變化가中絕、或은急\n變시켜胎兒를母體로부터早出함을\n流産이라 하는데、流産에는自然的\n流產과人爲的流產의二類分할\n수 있다。流産は自然的이지、人爲的\n이건其後에 미치는生理的影響은\n같은것이다。\n그러면 이제流産에서 오는各臓器\n의 變化를들추어,브자。\n漢方醫學에선子宮·邱巢的機能、\n其他内分泌作用까지腎的作用과機\n能이라보기때문에腎의順理的機\n能인 妊娠의生理的作用을 忽變시켰\n다고 하였을 때陰陽不調理로보는他\n臓器의惡影響은 큰 것이며、 또重大\n한것이다。\n腎은生理學上에있어서洋醫學에\n선單純히小便을걸러내는器官으로\n으나漢方에선泌尿(膀胱、腎臟)作用\n生殖作用(生殖器의 機能과 作用一切)\n内分泌(腎·命門……攝護腺、又乙子\n宮·生殖腺·副腎·胸腺·副甲狀腺·\n甲狀腺·大腦下垂體)을總摘한다고\n보아 其機能은廣範開한 것이다。\n이와 같이 腎은 水를 爲主三 하는\n陰臟損이기든腎水升弱於之谷臟\n器가慈柔를잉어生理的副作用을\n일으킨다。\n償陰所屬推腎為主蓋腎傷精血之海\n五臟之本故腎水虧則肝失所癒而血燥\n生腎水虧則水不歸源而脾痰起腎水虧\n則心腎不交而神色敗腎水虧則衰傷\n肺氣而喘嘔頻腎水虧則在陽無主而虛\n火熾라 하여 肝心脾肺의 惡影響을 말\n해주고있다。\n여기서腎水虧則腎自癒는瘡的狀\n熊르 나타나지만水克火로 即火屬\n인心에異狀을가지오게된다。\n腎水虧則血虛하여虛火가의하지된\n다。血虛則心臟의搏動이促하여저\n心悸抗進의 惺惺等이 發하게 되며\n君臟也神明屬焉……心者一身之\n主君主之官有血間之心……有神明之\n心……(入門)』이라하여感情도主宰\n한다고보았다。그럼으로心臟이弱\n러지런感情의變化가甚限지고健忘\n症을發하게된다。이와같이心臟이\n오라도록弱해있으면火克金에依해\n金屬인 肺에 影響을 미치게 된다。血\n液循環이促해지며微熱이持續되면\n肺가焦하여宗氣를傷함으르盜汗의\n症을 보이며 血汗肢의炎症을 隨伴하\n여 睡痰咳嗽(肺結核)證을 가지온다。\n그리고肺는皮毛를主한마하여血\n虛로因한心臟搏動抗進、呼吸促迫、\n毛細血管收縮等으로因합과消耗注微\n熱로因時皮膚의津液이枯渇하여\n皮膚가乾燥하며毛癢이焦落된다。\n消耗性微熱斗流汗咳嗽唾痰の症\n이 有한주 金克木하여 木에 屬한 肝\n則異狀을招來한다。肝은 血을 藏하\n였다고 하며洋方醫學에선赤血球量\n生成破壞하는作用과滋養分을貯藏\n하며、胆汁을分泌하고解寒作用도\n한다고 보았다。한편 肝은 照軍之官\n이라하여 開爭力を 맡아 憤怒의 感\n情도이에時屬시켰다。貧血、榮養失\n謂、消化不良、小便不利「히스테리」\n같은神經質的性質이나타나제됨은\n肝의機能과作用底下에서온다고보\n겠다。肝의機能이低下되면木克土\n에依해土臟器인脾에異狀을가지\n오는대漢醫學上의脾는後天的臟器\n이며、諸臟의母라고보아상당히重\n要視하고있다。\n『脾居中完磨水穀以養四臟脾氣壯\n則能磨水穀以養四肢脾屬于中運布\n水穀精微以潤肌體而面肉滑澤이라하\n여消化와 榮養을 맡아 全身의肌肉\n을 養한다고 보았다。洋方에선 白血\n球亦赤血球量破壞하며白血球量生\n成한다고 보았다。한편 漢方에서 脾\n라면 障臟의 機能、胃腸의 機能까지\n主官한마고보았다。\n單純한腎의機能不調가 이와같이\n全臓器와全身에 悪影響을 주는 것\n이다。\n그러므로流產婦들이流產後的적\n절한治療와 몸調理를못하여생기\n는後證은무섭도록廢觀를만들어\n중을 메가 100。肥大人이 瘦瘡해진\n다든가, 리했던 사람이 急作스리\n肥満體質 이 되고(内分泌異狀)、消\n化不良·貧血·心臟衰弱·肺結核等의\n疾患과證狀을보게되는데、流產婦\n大部分에서 나타나고 있다。\n漢方醫學에서는이렇한短點때문\n인지流産에對해선別로研究되어\n있지않은데이는生命을爲主로하\n는學問의缺點이라。\n廣\n診療簿와各種診斷書用紙\n가備道되어 있으니必要하\n신분은左記代金으로購入\n하시기 바랍니다。\n一、診療簿一冊當五〇원 一、診斷書一冊當五〇원\n大韓漢醫師會\n서울特別市支部白\n[FOOTER] - 19 -",
+  "restored_original": "얼굴을 불히던 시골 아낙들까지相當\n한 醫學常識을 얻게 되었다。\n이것은 常識에서 끝남이 아니고、\n核의物質的破壞의戰爭으로因한\n容易하게 實踐에 옮겨지 避妊方法을\n恐怖가 아니고、人間自德가敵이되\n研究하기로 담 流産의 魔力에 끌려 시\n고 있음을 잘 알고 있다。\n골의 裔婦人科、外科醫들의 手苦를 더\n可恐할程度로 늘어나는天文學的\n해주고 있음이 날로 增加하고 있다。\n数字의人口數는膨脹의废가 아니라\n經濟的 打算이나 安逸한 生活方法\n窒息의要素로되어分析的生活方法\n을 摸索함에선 어절수 없을지 모르나\n도破綻을가지와世紀的苦憫이요、\n課題로되어비렸다。이로因해及其\n醫學的 見地에선 憂慮됨이 적지 않다。\n也的前例에없던非道德的(人道的\n그러므로 流産은 옛날부터 어떠한\n立場)이고、非倫理的(宗教的立場)이\n危機나 死頃에 이른 妊婦에 있어서\n며、非仁術的行為인家族計劃이란\n母體를 求하기 爲한 方法으로 행하여\n새로운術語가登場했고、이를研究\n졌던 것이다。\n하는醫學徒는爲政者나經濟學者、\nⅡ\n一 提供키에\n法律學者的政治的資料로提供기에\n이르렸다。\n그러면 이제 流産으로 因하여 일어\n나는 生理的 變化와 病理的 變化를\n살려 보겠는데、이에 앞서 우선 月經\n과 妊娠에 對해 論추어 봄이 順理감\nA、月經과妊娠\n月經은女子의生理的作用의 한證\n狀인데、古典에선女子가十四歲에\n達하면天癸가至하여任脉이通하고\n太衝脉이旺盛해짐으로週期的으로\n生理的子宮出血을하며、妊娠할수\n있고四十九歲에이로리任脉이虛매\n지며、太衝脉이衰弱해서天癸가竭\n하여地道가不通하면月經이공이지\n계되고妊娠할수없게된다고했다\n한편西洋醫學에서도卵素의機能\n이十二(十四歲부터始作한다고보았\n으며、一八二七年Baer의Karl Ernst\n가처음으로人間の卵素를發見하여\n月經은濾胞의破壊 곧排卵과密接\n한關係가있다고보았다。即卵素機\n能과月經은「홀문」으로連結되어\n있다。月經間歇期의中間에濾胞가\n破裂되고黃體가形成된다。 곧濾胞\n가破裂되면濾胞膜으로부터顆粒層\n이漸進的으로脉管化하면서顆粒細\n胞가大端히増殖한다。이増殖이極\n期에達한것이滿花期黃體인데、이\n때에卵子가受胎되지않으면黃體는\n退行的變化를 일으켜서顆粒細胞는\n漸進的으로消失되어淡在性機能層\n이脫落하면서出血(月經)을 일으킨\n다。\n換言하면排卵後發育하는黃體는\n子宮粘膜의分泌를促進시켜서受胎\n되지않을때月經이생기도록脫落膜\n으르變化시킨다。그러므로月經은\n子宮의浅在性或은機能層에서일어\n나는現狀이며、月經前을妊娠前狀態\n라고도 한다。受胎가失敗하면粘膜\n은壞死脫落되어서月經이생긴다고\n한다。이月經前期에排卵된卵子が\n受胎케 되면妊娠을 하게 되는 것이\n한편性腺의分泌는制限되어있어\n四十<五十歳면子宮、卵素가萎縮을\n갖어와排卵의中止를招來하여月經\n이止하게된다는것이다。\n이와같이十四歳(절대적数は아\n님)以後生殖器의機能が完全하면\n서부터生殖機能이消滅할때까지(五\n十以前<절대적은아님>妊娠을할\n수있는것이다。 妊娠은病이아닌\n順이기때문女性으로서의當然한生\n理作用이라고보아야할것이다。\n即妊娠은男性의陽的素因과女性\n의陰的素因이結合하여 새로운하\n나의生命體로發端하는陰陽調和인\n陰陽素因이結合하여生命體로\n形成시키기까지엔그母體的生理變\n化は極히復雜해지게된다。\n消化機能抗進、血液循環促進、腦下\n垂體前葉의肥大와甲状腺肥大、胎\n盤에서 나오는性腺、刺戟之문의大\n量分泌、副腎皮質肥大、卵巢에서의\n黄體變化 등으로子宮擴大、乳房肥大\n\n心臟의變化、血壓上異、胃의變位、\n肝機能障害、呼吸促進、冠神經萎縮:\n의諸變化를 일으킨다。이렇한 姙娠\n의生理的變化는出產時까지繼續되\n는一身二生命의役活이다。\nB、流產\n以上에서 본 바와 같은 姙娠에서의\n正常한生理的變化가中絕、或은急\n變시켜胎兒를母體로부터早出함을\n流產이라 하는데、流產에는自然的\n流產과人爲的流產의二類로分할\n수 있다。流產은自然的이지、人爲的\n이건其後에 미치는生理的影響은\n같은것이다。\n그러면 이제流產에서 오는各臓器\n의 變化를들추어,보자。\n漢方醫學에선子宮·邱巢的機能、\n其他内分泌作用까지腎的作用과機\n能이라보기때문에腎의順理的機\n能인 妊娠의生理的作用을 忽變시켰\n다고 하였을 때陰陽不調理로보는他\n臓器의惡影響은 큰 것이며、 또重大\n한것이다。\n腎은生理學上에있어서洋醫學에\n선單純히小便을걸러내는器官으로\n보나漢方에선泌尿(膀胱、腎臟)作用\n生殖作用(生殖器의 機能과 作用一切)\n内分泌(腎·命門……攝護腺、又乙子\n宮·生殖腺·副腎·胸腺·副甲狀腺·\n甲狀腺·大腦下垂體)을總括한다고\n보아 其機能은廣範圍한 것이다。\n이와 같이 腎은 水를 爲主로 하는\n陰臟이기든腎水升弱於之谷臟\n器가慈柔를잉어生理的副作用을\n일으킨다。\n償陰所屬推腎為主蓋腎傷精血之海\n五臟之本故腎水虧則肝失所癒而血燥\n生腎水虧則水不歸源而脾痰起腎水虧\n則心腎不交而神色敗腎水虧則衰傷\n肺氣而喘嘔頻腎水虧則在陽無主而虛\n火熾라 하여 肝心脾肺의 惡影響을 말\n해주고있다。\n여기서腎水虧則腎自癒는瘡的狀\n熊르 나타나지만水克火로 即火屬\n인心에異狀을가지오게된다。\n腎水虧則血虛하여虛火가의하지된\n다。血虛則心臟의搏動이促하여저\n心悸亢進의 惺惺等이 發하게 되며\n君臟也神明屬焉……心者一身之\n主君主之官有血間之心……有神明之\n心……(入門)』이라하여感情도主宰\n한다고보았다。그럼으로心臟이弱\n해지면感情의變化가甚해지고健忘\n症을發하게된다。이와같이心臟이\n오라도록弱해있으면火克金에依해\n金屬인 肺에 影響을 미치게 된다。血\n液循環이促해지며微熱이持續되면\n肺가焦하여宗氣를傷함으르盜汗의\n症을 보이며 血汗肢의炎症을 隨伴하\n여 睡痰咳嗽(肺結核)證을 가지온다。\n그리고肺는皮毛를主한마하여血\n虛로因한心臟搏動亢進、呼吸促迫、\n毛細血管收縮等으로因합과消耗注微\n熱로因時皮膚의津液이枯渇하여\n皮膚가乾燥하며毛癢이焦落된다。\n消耗性微熱과流汗咳嗽唾痰의症\n이 有한주 金克木하여 木에 屬한 肝\n則異狀을招來한다。肝은 血을 藏하\n였다고 하며洋方醫學에선赤血球量\n生成破壞하는作用과滋養分을貯藏\n하며、胆汁을分泌하고解寒作用도\n한다고 보았다。한편 肝은 將軍之官\n이라하여 開爭力を 맡아 憤怒의 感\n情도이에屬시켰다。貧血、榮養失\n調、消化不良、小便不利「히스테리」\n같은神經質的性質이나타나제됨은\n肝의機能과作用底下에서온다고보\n겠다。肝의機能이低下되면木克土\n에依해土臟器인脾에異狀을가지\n오는대漢醫學上의脾는後天的臟器\n이며、諸臟의母라고보아상당히重\n要視하고있다。\n『脾居中完磨水穀以養四臟脾氣壯\n則能磨水穀以養四肢脾屬于中運布\n水穀精微以潤肌體而面肉滑澤이라하\n여消化와 榮養을 맡아 全身의肌肉\n을 養한다고 보았다。洋方에선 白血\n球亦赤血球量破壞하며白血球量生\n成한다고 보았다。한편 漢方에서 脾\n라면 臟臟의 機能、胃腸의 機能까지\n主官한마고보았다。\n單純한腎의機能不調가 이와같이\n全臓器와全身에 悪影響을 주는 것\n이다。\n그러므로流產婦들이流產後的적\n절한治療와 몸調理를못하여생기\n는後證은무섭도록廢觀를만들어\n중을 메가 100。肥大人이 瘦瘡해진\n다든가, 리했던 사람이 急作스리\n肥満體質 이 되고(内分泌異狀)、消\n化不良·貧血·心臟衰弱·肺結核等의\n疾患과證狀을보게되는데、流產婦\n大部分에서 나타나고 있다。\n漢方醫學에서는이렇한短點때문\n인지流産에對해선別로研究되어\n있지않은데이는生命을爲主로하\n는學問의缺點이라。\n廣\n診療簿와各種診斷書用紙\n가備道되어 있으니必要하\n신분은左記代金으로購入\n하시기 바랍니다。\n一、診療簿一冊當五〇원 一、診斷書一冊當五〇원\n大韓漢醫師會\n서울特別市支部白",
+  "modern_translation": "얼굴을 붉히던 시골 아낙네들까지 상당한 의학 상식을 얻게 되었다.\n이것은 상식에서 그치지 않고, 핵물질의 물질적 파괴를 가져오는 전쟁으로 인해 쉽게 실천에 옮길 수 있는 피임 방법을 공포가 아닌, 인간 스스로 적이 되고 있음을 잘 알고 연구하기로 담(다음) 유산의 마력에 끌려가고 있음을 잘 알고 있다.\n골(산부인과, 외과 의사들)의 수고를 더 가히 두려울 정도로 늘어나는 천문학적인 숫자로 해주고 있음이 날로 증가하고 있다.\n숫자의 인구수는 팽창의 폐단이 아니라 경제적 타산이나 안일한 생활 방법, 질식의 요소로 되어 분석적 생활 방법을 모색함에 있어서는 어쩔 수 없을지 모르나 도 파탄(破綻)을 가져와 세기적 고뇌요 과제로 되어 버렸다. 이로 인해 의학적 견지에서는 우려됨이 적지 않다.\n그러므로 전례에 없던 비도덕적(인도적 입장)이고, 비윤리적(종교적 입장)이며, 비인술적 행위인 가족 계획이란 새로운 술어가 등장했고, 이를 연구하는 의학도는 위정자나 경제학자, 법률학자의 정치적 자료로 제공하기에 이르렀다.\n그러면 이제 유산으로 인하여 일어나는 생리적 변화와 병리적 변화를 살펴보겠는데, 이에 앞서 우선 월경과 임신에 대해 논해 봄이 순리일 것이다.\n\nA. 월경과 임신\n월경은 여자의 생리적 작용의 한 증상인데, 고전에서는 여자가 14세에 달하면 천계(天癸)가 이르러 임맥(任脈)이 통하고 태충맥(太衝脈)이 왕성해짐으로 주기적으로 생리적 자궁 출혈을 하며, 임신할 수 있고 49세에 이르면 임맥이 허해지며 태충맥이 쇠약해서 천계가 고갈하여 지도(地道)가 불통하면 월경이 끊어지게 되고 임신할 수 없게 된다고 했다.\n한편 서양 의학에서도 난소의 기능이 12(14세부터 시작한다고 보았으며), 1827년 Baer의 Karl Ernst가 처음으로 인간의 난소를 발견하여 월경은 난포의 파괴 곧 배란과 밀접한 관계가 있다고 보았다. 즉 난소 기능과 월경은 ‘홀몬(호르몬)’으로 연결되어 있다. 월경 간기(間歇期)의 중간에 난포가 파열되고 황체가 형성된다. 곧 난포가 파열되면 난포막으로부터 과립층이 점진적으로 맥관화(脈管化)하면서 과립 세포가 대단히 증식한다. 이 증식이 극기에 달한 것이 만화기(滿花期) 황체인데, 이때에 난자가 수태되지 않으면 황체는 퇴행적 변화를 일으켜서 과립 세포는 점진적으로 소멸되어 재성(在性) 기능층이 탈락하면서 출혈(월경)을 일으킨다.\n换言하면 배란 후 발육하는 황체는 자궁 점막의 분비를 촉진시켜서 수태되지 않을 때 월경이 생기도록 탈락막으로 변화시킨다. 그러므로 월경은 자궁의 천재성(淺在性) 혹은 기능층에서 일어나는 현상이며, 월경 전을 임신 전 상태라고도 한다. 수태가 실패하면 점막은 괴사 탈락되어서 월경이 생긴다고 한다. 이 월경 전기에 배란된 난자가 수태케 되면 임신을 하게 되는 것이다.\n한편 성선의 분비는 제한되어 있어 40~50세면 자궁, 난소가 위축을 가져와 배란의 중지를 초래하여 월경이 멈추게 된다는 것이다.\n이와 같이 14세(절대적 수는 아님) 이후 생식기의 기능이 완전하면서부터 생식 기능이 소멸할 때까지(50세 이전<절대적은 아님> 임신을 할 수 있는 것이다. 임신은 병이 아닌 순리이기 때문에 여성으로서의 당연한 생리 작용이라고 보아야 할 것이다.\n즉 임신은 남성의 양적 소인과 여성의 음적 소인이 결합하여 새로운 하나의 생명체로 발단하는 음양 조화인 음양 소인이 결합하여 생명체로 형성시키기까지엔 그 모체적 생리 변화는 극히 복잡해지게 된다.\n소화 기능 항진, 혈액 순환 촉진, 뇌하수체 전엽의 비대와 갑상선 비대, 태반에서 나오는 성선 자극 문의(호르몬) 대량 분비, 부신 피질 비대, 난소에서의 황체 변화 등으로 자궁 확대, 유방 비대, 심장의 변화, 혈압 상승, 위의 변위, 간 기능 장애, 호흡 촉진, 관상동맥 위축 등의 여러 변화를 일으킨다. 이러한 임신의 생리적 변화는 출산 시까지 계속되는 일신(一身) 이생명(二生命)의 역활(역할)이다.\n\nB. 유산\n이상에서 본 바와 같은 임신에서의 정상적인 생리적 변화가 중단, 혹은 급변시켜 태아를 모체로부터 조출(早出)함을 유산이라 하는데, 유산에는 자연적 유산과 인위적 유산의 두 종류로 나눌 수 있다. 유산은 자연적이든 인위적이든 그 후에 미치는 생리적 영향은 같은 것이다.\n그러면 이제 유산에서 오는 각 장기의 변화를 들추어 보자.\n한방 의학에선 자궁·구분적(丘巢的) 기능, 기타 내분비 작용까지 신(腎)의 작용과 기능으로 보기 때문에 신의 순리적 기능인 임신의 생리적 작용을 홀변(忽變)시켰다고 하였을 때 음양 부조리로 보는 타 장기의 악영향은 큰 것이며, 또 중대한 것이다.\n신은 생리학상에 있어서 양의학에선 단순히 소변을 걸러내는 기관으로 보나 한방에선 비뇨(방광, 신장) 작용, 생식 작용(생식기의 기능과 작용 일체), 내분비(신·명문(命門)……섭호선(攝護腺, 전립선), 자궁·생식선·부신·흉선·부갑상선·갑상선·뇌하수체)를 총괄한다고 보아 그 기능은 광범위한 것이다.\n이와 같이 신은 물을 위주로 하는 음장(陰臟)이기 때문에 신수(腎水)가 승약(升弱)하면 지곡장(之谷臟) 기가 자유(慈柔)를 입어 생리적 부작용을 일으킨다.\n상음소속추신위주(償陰所屬推腎為主) 개신상징정지해(蓋腎傷精血之海) 오장지본(五臟之本) 고 신수휴즉간실소유이혈조생(故腎水虧則肝失所癒而血燥生) 신수휴즉수불귀원이비담기(腎水虧則水不歸源而脾痰起) 신수휴즉심신불교이신색패(腎水虧則心腎不交而神色敗) 신수휴즉쇠상폐기이천구빈(腎水虧則衰傷肺氣而喘嘔頻) 신수휴즉재양무주이허화치(腎水虧則在陽無主而虛火熾)라 하여 간·심·비·폐의 악영향을 말해주고 있다.\n여기서 신수휴즉신자휴(腎水虧則腎自癒)는 창적(瘡的) 상태(熊)로 나타나지만 수극화(水克火)로 즉 화속(火屬)인 심(心)에 이상을 가져오게 된다.\n신수휴즉혈허(腎水虧則血虛)하여 허화(虛火)가 의지하게 된다. 혈허즉심장(血虛則心臟)의 박동이 촉하여져 심계항진(心悸亢進)의 성성(惺惺) 등이 발하게 되며 군장야신명속언(君臟也神明屬焉)……심자일신지주군주지관(心者一身之主君主之官) 유혈간지심(有血間之心)……유신명지심(有神明之心)……(입문(入門))이라 하여 감정도 주재한다고 보았다. 그러므로 심장이 약해지면 감정의 변화가 심해지고 건망증을 발하게 된다. 이와 같이 심장이 오래도록 약해 있으면 화극금(火克金)에 의해 금속인 폐에 영향을 미치게 된다. 혈액 순환이 촉해지며 미열(微熱)이 지속되면 폐가 초(焦)하여 종기(宗氣)를 상함으로 도한(盜汗)의 증을 보이며 혈한지체(血汗肢體)의 염증을 수반하여 수담해수(睡痰咳嗽, 폐결핵) 증을 가져온다.\n그리고 폐는 피모(皮毛)를 주(主)한다 하여 혈허로 인한 심장 박동 항진, 호흡 촉박, 모세혈관 수축 등으로 인한 합(合)과 소모성 미열로 인한 시(時) 피부의 진액이 고갈하여 피부가 건조하며 모질(毛癢)이 초락(焦落)된다.\n소모성 미열과 유한(流汗) 해수(咳嗽) 타담(唾痰)의 증이 있는 주(主) 금극목(金克木)하여 목에 속한 간(肝) 즉 이상을 초래한다. 간은 혈을 장(藏)하였다고 하며 양방 의학에선 적혈구량 생성 파괴하는 작용과 자양분을 저장하며, 담즙을 분비하고 해한(解寒) 작용도 한다고 보았다. 한편 간은 장군지관(將軍之官)이라 하여 개쟁력(開爭力)을 맡아 분노의 감정도 이에 속시켰다. 빈혈, 영양 실조, 소화 불량, 소변 불리, ‘히스테리’ 같은 신경질적 성질이 나타나제(나타나) 됨은 간의 기능과 작용 하에서 온다고 보겠다. 간의 기능이 저하되면 목극토(木克土)에 의해 토장기(土臟器)인 비(脾)에 이상을 가져오는데 한의학상의 비는 후천적 장기이며, 제장(諸臟)의 어머니라고 보아 상당히 중요시하고 있다.\n‘비거중완(脾居中完) 마수곡(磨水穀) 이양사장(以養四臟) 비기장(脾氣壯) 즉능마수곡(則能磨水穀) 이양사지(以養四肢) 비속우중운(脾屬于中運) 포수곡정미(布水穀精微) 이윤기체(以潤肌體) 이면육활택(而面肉滑澤)이라 하여 소화와 영양을 맡아 전신의 근육을 양(養)한다고 보았다. 양방에선 백혈구 역시 적혈구량 파괴하며 백혈구량 생성한다고 보았다. 한편 한방에서 비라면 장장(臟臟)의 기능, 위장의 기능까지 주관한다고 보았다.\n단순한 신의 기능 부조가 이와 같이 전 장기와 전신에 악영향을 주는 것이다.\n그러므로 유산부들이 유산 후 적절한 치료와 몸 조리(調理)를 못하여 생기는 후유증은 무섭도록 폐관(廢觀)을 만들어 중(重)이 100. 비대인(肥大人)이 수창(瘦瘡)해진다든가, 리(痢)했던 사람이 급작스레 비만 체질이 되고(내분비 이상), 소화 불량·빈혈·심장 쇠약·폐결핵 등의 질환과 증상을 보게 되는데, 유산부 대부분에서 나타나고 있다.\n한방 의학에서는 이러한 단점 때문인지 유산에 대해선 별로 연구되어 있지 않은데 이는 생명을 위주로 하는 학문의 단점이라.\n\n[광고]\n진료부와 각종 진단서 용지가 비치되어 있으니 필요하신 분은 좌기(左記) 대금으로 구입하시기 바랍니다.\n1. 진료부 1책 당 50원\n1. 진단서 1책 당 50원\n대한한의사협회 서울특별시지부"
+ },
+ "summary": "1964년 강효신의 논문으로, 유산이 여성의 전신에 미치는 생리적·병리적 영향을 한의학 및 서양의학 관점에서 고찰한다. 월경과 임신의 생리적 기전을 고전 의학과 서양 의학(호르몬, 난소 기능, 황체 변화 등)으로 설명하고, 임신이 병이 아닌 순리적 생리 작용임을 강조한다. 유산은 자연적·인위적 구분 없이 모체의 생리적 변화를 중단시키며, 한의학에서는 신(腎)의 기능 부조가 음양 불균형을 초래해 간·심·비·폐 등 전신 장기에 악영향을 미친다고 본다. 유산 후 적절한 치료와 조리를 못하면 내분비 이상, 소화 불량, 빈혈, 심장 쇠약, 폐결핵 등 후유증이 대부분 나타나며, 당시 가족 계획 담론과 의학적·정치적 자료화 경향도 언급된다. 한방에서 유산 연구가 부족한 점을 생명 중심 학문의 한계로 지적한다.",
+ "scripts": {
+  "podcast_title": "1964년 대한한의학회지 구논문 소개",
+  "narration": "1964년 대한한의학회지에 실린 강효신의 논문입니다. 제목은 유산 후에 미치는 전신적 영향입니다. 이 글은 월경과 임신이 여성의 몸에서 어떻게 일어나는지 먼저 설명합니다. 마흔아홉 살쯤 되면 이 맥이 쇠약해져 월경이 끊어진다고 했습니다. 임신은 병이 아니라 음과 양이 만나 새 생명을 만드는 순리적 생리 작용입니다. 자궁이 확대되고 유방이 비대해지며 심장 변화와 혈압 상승, 간 기능 장애, 호흡 촉진 같은 여러 변화가 출산까지 이어집니다. 자연 유산이든 인위 유산이든 그 뒤의 생리적 영향은 같습니다. 신의 순리적 기능을 갑자기 바꾸면 음양 부조리가 생겨 다른 장기에 큰 악영향을 줍니다. 신수가 부족하면 혈이 허해져 심계항진이 나타나고 감정이 흔들리며 건망증이 생깁니다. 폐는 피모를 주관하므로 피부가 건조해지고 가려움도 생깁니다. 목극토로 비에 이상이 오면 소화와 영양이 떨어져 전신 근육이 약해집니다. 당시 가족 계획이라는 새로운 술어가 등장하고 의학 연구가 정치적 자료로 제공되기도 했습니다. 한방 의학은 생명을 위주로 하는 학문이라 유산에 대한 연구가 부족하다고 논문은 지적합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1964년 대한한의학회지에 실린 강효신의 논문을 소개합니다. 제목이 유산 후에 미치는 전신적 영향인데, 어떤 내용인지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 글은 유산이 여성의 몸에 어떤 생리적, 병리적 변화를 남기는지 한의학 관점과 서양 의학 관점을 함께 살핀 논문입니다. 먼저 월경과 임신을 설명하고, 이어서 유산 뒤의 변화를 다룹니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "임신은 병이 아니라 순리한 생리 작용이라고 강조한 점이 인상적입니다. 임신 중에는 몸에 어떤 변화가 생기나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "소화 기능이 항진되고 혈액 순환이 촉진됩니다. 뇌하수체 전엽과 갑상선이 비대해지고 태반에서 성선 자극 호르몬이 대량 분비됩니다. 부신 피질이 비대해지고 난소의 황체 변화도 일어납니다. 자궁 확대, 유방 비대, 심장 변화, 혈압 상승, 위의 변위, 간 기능 장애, 호흡 촉진, 관상동맥 위축 같은 변화가 출산까지 이어집니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "유산은 이런 정상적 변화를 중단시키는 일이군요. 자연 유산과 인위 유산은 영향이 다른가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "논문은 자연적이든 인위적이든 유산 뒤에 미치는 생리적 영향은 같다고 봅니다. 중요한 것은 임신의 정상적 생리 변화가 중단되거나 급변해 태아를 모체에서 일찍 내보낸다는 점입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "한의학에서는 유산 뒤의 전신 변화를 어떻게 설명하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "한의학에서는 자궁과 내분비 작용까지 신의 기능과 연결해서 봅니다. 신의 순리적 기능을 갑자기 바꾸면 음양 부조리가 생겨 다른 장기에 큰 악영향을 준다고 봅니다. 신은 물을 위주로 하는 음장이라 신수가 약해지면 여러 장기로 문제가 번집니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "신수가 약해지면 구체적으로 어떤 장기들에 문제가 생기나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "신수가 부족하면 혈이 허해져 심계항진이 나타나고 감정이 흔들리며 건망증이 생깁니다. 오래가면 화극금으로 폐에 영향을 주어 미열, 도한, 해수 같은 증상이 나타납니다. 폐는 피모를 주관하므로 피부가 건조해지고 가려움도 생깁니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "유산 후 조리를 제대로 못하면 실제로 어떤 후유증이 나타나나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "적절한 치료와 몸 조리를 못하면 내분비 이상, 소화 불량, 빈혈, 심장 쇠약, 폐결핵 같은 후유증이 대부분 나타난다고 합니다. 살이 빠지거나 갑자기 비만 체질이 되는 변화도 내분비 이상에서 온다고 봅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 설명을 들으니 유산 뒤의 몸 조리가 얼마나 중요한지 잘 알겠습니다. 감사합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 유산은 자연적이든 인위적이든 전신에 큰 영향을 남기므로 적절한 치료와 조리가 매우 중요합니다. 오늘 소개한 논문은 그 점을 한의학 관점에서 잘 보여줍니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1964년 대한한의학회지에 실린 강효신의 논문을 소개합니다. 제목이 유산 후에 미치는 전신적 영향인데, 어떤 내용인지 궁금합니다.\n\n전문가: 이 글은 유산이 여성의 몸에 어떤 생리적, 병리적 변화를 남기는지 한의학 관점과 서양 의학 관점을 함께 살핀 논문입니다. 먼저 월경과 임신을 설명하고, 이어서 유산 뒤의 변화를 다룹니다.\n\n진행자: 임신은 병이 아니라 순리한 생리 작용이라고 강조한 점이 인상적입니다. 임신 중에는 몸에 어떤 변화가 생기나요?\n\n전문가: 소화 기능이 항진되고 혈액 순환이 촉진됩니다. 뇌하수체 전엽과 갑상선이 비대해지고 태반에서 성선 자극 호르몬이 대량 분비됩니다. 부신 피질이 비대해지고 난소의 황체 변화도 일어납니다. 자궁 확대, 유방 비대, 심장 변화, 혈압 상승, 위의 변위, 간 기능 장애, 호흡 촉진, 관상동맥 위축 같은 변화가 출산까지 이어집니다.\n\n진행자: 유산은 이런 정상적 변화를 중단시키는 일이군요. 자연 유산과 인위 유산은 영향이 다른가요?\n\n전문가: 논문은 자연적이든 인위적이든 유산 뒤에 미치는 생리적 영향은 같다고 봅니다. 중요한 것은 임신의 정상적 생리 변화가 중단되거나 급변해 태아를 모체에서 일찍 내보낸다는 점입니다.\n\n진행자: 한의학에서는 유산 뒤의 전신 변화를 어떻게 설명하나요?\n\n전문가: 한의학에서는 자궁과 내분비 작용까지 신의 기능과 연결해서 봅니다. 신의 순리적 기능을 갑자기 바꾸면 음양 부조리가 생겨 다른 장기에 큰 악영향을 준다고 봅니다. 신은 물을 위주로 하는 음장이라 신수가 약해지면 여러 장기로 문제가 번집니다.\n\n진행자: 신수가 약해지면 구체적으로 어떤 장기들에 문제가 생기나요?\n\n전문가: 신수가 부족하면 혈이 허해져 심계항진이 나타나고 감정이 흔들리며 건망증이 생깁니다. 오래가면 화극금으로 폐에 영향을 주어 미열, 도한, 해수 같은 증상이 나타납니다. 폐는 피모를 주관하므로 피부가 건조해지고 가려움도 생깁니다.\n\n진행자: 유산 후 조리를 제대로 못하면 실제로 어떤 후유증이 나타나나요?\n\n전문가: 적절한 치료와 몸 조리를 못하면 내분비 이상, 소화 불량, 빈혈, 심장 쇠약, 폐결핵 같은 후유증이 대부분 나타난다고 합니다. 살이 빠지거나 갑자기 비만 체질이 되는 변화도 내분비 이상에서 온다고 봅니다.\n\n진행자: 오늘 설명을 들으니 유산 뒤의 몸 조리가 얼마나 중요한지 잘 알겠습니다. 감사합니다.\n\n전문가: 네, 유산은 자연적이든 인위적이든 전신에 큰 영향을 남기므로 적절한 치료와 조리가 매우 중요합니다. 오늘 소개한 논문은 그 점을 한의학 관점에서 잘 보여줍니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_2_196_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 86.5,
+   "bytes": 519213,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_2_196_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 14,
+   "gap_sec": 0.35,
+   "duration_sec": 194.35,
+   "bytes": 1166349,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "불히던",
+   "corrected": "불히던",
+   "reason": "판독 유지, 문맥상 '불히던' 가능성 있으나 확인 필요"
+  },
+  {
+   "ocr": "自德가",
+   "corrected": "自體가",
+   "reason": "문맥상 '自體가'로 교정"
+  },
+  {
+   "ocr": "裔婦人科",
+   "corrected": "婦人科",
+   "reason": "'裔'는 오기로 판단, '婦人科'로 교정"
+  },
+  {
+   "ocr": "数字",
+   "corrected": "數字",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "膨脹의废",
+   "corrected": "膨脹의 廢",
+   "reason": "'废'는 '廢'의 오기로 판단"
+  },
+  {
+   "ocr": "窒息의要素로되어分析的生活方法",
+   "corrected": "窒息의 要素로 되어 分析的 生活方法",
+   "reason": "띄어쓰기 및 문맥 교정"
+  },
+  {
+   "ocr": "도破綻을가지와",
+   "corrected": "도 破綻을 가져오며",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "世紀的苦憫이요、",
+   "corrected": "世紀的 苦憫이요、",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "課題로되어비렸다。",
+   "corrected": "課題로 되어 버렸다。",
+   "reason": "문맥 및 표기 교정"
+  },
+  {
+   "ocr": "也的前例에없던",
+   "corrected": "這的 前例에 없던",
+   "reason": "'也的'는 '這的'의 오기로 판단"
+  },
+  {
+   "ocr": "死頃",
+   "corrected": "死境",
+   "reason": "'死頃'은 '死境'의 오기로 판단"
+  },
+  {
+   "ocr": "論추어",
+   "corrected": "論하여",
+   "reason": "문맥상 '論하여'로 교정"
+  },
+  {
+   "ocr": "順理감",
+   "corrected": "順理감",
+   "reason": "판독 유지, '順理일' 가능성 있으나 확인 필요"
+  },
+  {
+   "ocr": "任脉이虛매",
+   "corrected": "任脉이 虛하여",
+   "reason": "'虛매'는 '虛하여'의 오기로 판단"
+  },
+  {
+   "ocr": "月經이공이지계되고",
+   "corrected": "月經이 閉止되고",
+   "reason": "'공이지계'는 '閉止'의 오기로 판단"
+  },
+  {
+   "ocr": "卵素의機能",
+   "corrected": "卵巢의 機能",
+   "reason": "'卵素'는 '卵巢'의 오기로 판단"
+  },
+  {
+   "ocr": "十二(十四歲부터",
+   "corrected": "十二(十四歲부터",
+   "reason": "판독 유지, '十二'는 '十二歲' 가능성 있으나 확인 필요"
+  },
+  {
+   "ocr": "一八二七年Baer의Karl Ernst",
+   "corrected": "一八二七年 Baer의 Karl Ernst",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "人間の卵素를",
+   "corrected": "人間의 卵巢를",
+   "reason": "'卵素'는 '卵巢'의 오기로 판단"
+  },
+  {
+   "ocr": "홀문",
+   "corrected": "홀문",
+   "reason": "판독 유지, '홀몬(호르몬)' 가능성 있으나 확인 필요"
+  },
+  {
+   "ocr": "脉管化",
+   "corrected": "脈管化",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "大端히",
+   "corrected": "大端히",
+   "reason": "판독 유지, '大端히'는 '大端히' 가능성 있으나 확인 필요"
+  },
+  {
+   "ocr": "滿花期黃體",
+   "corrected": "滿花期黃體",
+   "reason": "판독 유지, '滿花期'는 '滿開期' 가능성 있으나 확인 필요"
+  },
+  {
+   "ocr": "淡在性機能層",
+   "corrected": "腺在性 機能層",
+   "reason": "'淡在性'은 '腺在性'의 오기로 판단"
+  },
+  {
+   "ocr": "分泌를",
+   "corrected": "分泌를",
+   "reason": "판독 유지, '分泌를'은 '分泌를' 가능성 있으나 확인 필요"
+  },
+  {
+   "ocr": "脫落膜으르",
+   "corrected": "脫落膜으로",
+   "reason": "'으르'는 '으로'의 오기로 판단"
+  },
+  {
+   "ocr": "現狀이며",
+   "corrected": "現狀이며",
+   "reason": "판독 유지, '現狀이며'는 '現狀이며' 가능성 있으나 확인 필요"
+  },
+  {
+   "ocr": "四十<五十歳면",
+   "corrected": "四十<五十歲면",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "萎縮을갖어와",
+   "corrected": "萎縮을 가져와",
+   "reason": "띄어쓰기 및 문맥 교정"
+  },
+  {
+   "ocr": "機能が",
+   "corrected": "機能이",
+   "reason": "'が'는 '이'의 오기로 판단"
+  },
+  {
+   "ocr": "生殖機能이消滅할때까지(五",
+   "corrected": "生殖機能이 消滅할 때까지(五",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "五十以前<절대적은아님>",
+   "corrected": "五十以前<절대적은 아님>",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "順이기때문",
+   "corrected": "順이기 때문",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "陰陽調和인",
+   "corrected": "陰陽調和인",
+   "reason": "판독 유지, 문맥상 적절"
+  },
+  {
+   "ocr": "陰陽素因이結合하여生命體로",
+   "corrected": "陰陽素因이 結合하여 生命體로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "変化は",
+   "corrected": "변화는",
+   "reason": "'は'는 '는'의 오기로 판단"
+  },
+  {
+   "ocr": "復雜해지게된다。",
+   "corrected": "復雜해지게 된다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "刺戟之문",
+   "corrected": "刺戟之門",
+   "reason": "'문'은 '門'의 오기로 판단"
+  },
+  {
+   "ocr": "大量分泌、副腎皮質肥大、卵巢에서의",
+   "corrected": "大量分泌、副腎皮質肥大、卵巢에서의",
+   "reason": "판독 유지, 문맥상 적절"
+  },
+  {
+   "ocr": "心腸",
+   "corrected": "心臟",
+   "reason": "문맥상 '심장'의 오독"
+  },
+  {
+   "ocr": "姬娘",
+   "corrected": "姙娠",
+   "reason": "문맥상 '임신'의 오독"
+  },
+  {
+   "ocr": "二類分할",
+   "corrected": "二類로分할",
+   "reason": "조사 누락 교정"
+  },
+  {
+   "ocr": "流產は",
+   "corrected": "流產은",
+   "reason": "일본어 조사 오독 교정"
+  },
+  {
+   "ocr": "브자",
+   "corrected": "보자",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "邱巢的",
+   "corrected": "邱巢的",
+   "reason": "원문 유지(판독 불명 가능성 있으나 교정 근거 약함)"
+  },
+  {
+   "ocr": "總摘",
+   "corrected": "總括",
+   "reason": "문맥상 '총괄'의 오독"
+  },
+  {
+   "ocr": "廣範開",
+   "corrected": "廣範圍",
+   "reason": "문맥상 '광범위'의 오독"
+  },
+  {
+   "ocr": "三",
+   "corrected": "로",
+   "reason": "문맥상 조사 교정"
+  },
+  {
+   "ocr": "이기든",
+   "corrected": "이기든",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "慈柔를잉어",
+   "corrected": "慈柔를잉어",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "瘡的狀",
+   "corrected": "瘡的狀",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "熊르",
+   "corrected": "熊르",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "가지오게된다",
+   "corrected": "가지오게된다",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "가의하지된",
+   "corrected": "가의하지된",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "促하여저",
+   "corrected": "促하여저",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "心悸抗進",
+   "corrected": "心悸亢進",
+   "reason": "한의학 용어상 '항진'이 적절"
+  },
+  {
+   "ocr": "主君主之官",
+   "corrected": "主君主之官",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "弱러지런",
+   "corrected": "弱해지면",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "甚限지고",
+   "corrected": "甚해지고",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "오라도록",
+   "corrected": "오라도록",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "促해지며",
+   "corrected": "促해지며",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "血汗肢",
+   "corrected": "血汗肢",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "睡痰咳嗽",
+   "corrected": "睡痰咳嗽",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "主한마하여",
+   "corrected": "主한마하여",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "因합과",
+   "corrected": "因합과",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "因時",
+   "corrected": "因時",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "毛癢이焦落된다",
+   "corrected": "毛癢이焦落된다",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "斗",
+   "corrected": "과",
+   "reason": "문맥상 조사 교정"
+  },
+  {
+   "ocr": "の症",
+   "corrected": "의症",
+   "reason": "일본어 조사 오독 교정"
+  },
+  {
+   "ocr": "有한주",
+   "corrected": "有한주",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "開爭力",
+   "corrected": "開爭力",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "時屬시켰다",
+   "corrected": "屬시켰다",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "謂",
+   "corrected": "調",
+   "reason": "문맥상 '실조'의 오독"
+  },
+  {
+   "ocr": "底下에서",
+   "corrected": "底下에서",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "脾居中完",
+   "corrected": "脾居中完",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "面肉滑澤",
+   "corrected": "面肉滑澤",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "白血球亦",
+   "corrected": "白血球亦",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "障臟",
+   "corrected": "臟臟",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "的적",
+   "corrected": "的적",
+   "reason": "원문 유지(교정 근거 약함)"
+  },
+  {
+   "ocr": "廢觀를",
+   "corrected": "廢觀를",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "중을 메가 100。",
+   "corrected": "중을 메가 100。",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "瘦瘡해진",
+   "corrected": "瘦瘡해진",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "리했던",
+   "corrected": "리했던",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "急作스리",
+   "corrected": "急作스리",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "流産",
+   "corrected": "流產",
+   "reason": "원문 표기 유지(혼용 가능성)"
+  },
+  {
+   "ocr": "備道",
+   "corrected": "備道",
+   "reason": "원문 유지(교정 근거 약함)"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단, '얼굴을 불히던'",
+   "issue": "'불히던' 판독 불명, '불히던' 또는 '불히던' 가능성 확인 필요",
+   "detail": "문맥상 '얼굴을 붉히던' 가능성 있으나 원문 확인 필요"
+  },
+  {
+   "location": "page 1, '自德가'",
+   "issue": "'自德가'는 '自體가'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '自體가'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '裔婦人科'",
+   "issue": "'裔'는 오기로 판단, '婦人科'로 교정했으나 원문 확인 필요",
+   "detail": "'骨의 裔婦人科' 전체 문맥 확인 필요"
+  },
+  {
+   "location": "page 1, '膨脹의废'",
+   "issue": "'废'는 '廢'의 오기로 판단, 원문 확인 필요",
+   "detail": "'膨脹의 廢가 아니라'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '도破綻을가지와'",
+   "issue": "'가지와'는 '가져오며'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '破綻을 가져오며'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '也的前例에없던'",
+   "issue": "'也的'는 '這的'의 오기로 보이나 원문 확인 필요",
+   "detail": "'這的 前例에 없던'으로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '死頃'",
+   "issue": "'死頃'은 '死境'의 오기로 보이나 원문 확인 필요",
+   "detail": "'死境에 이른'으로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '論추어'",
+   "issue": "'論추어'는 '論하여'의 오기로 보이나 원문 확인 필요",
+   "detail": "'論하여 봄'으로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '順理감'",
+   "issue": "'順理감'은 '順理일' 가능성 있으나 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 1, '任脉이虛매'",
+   "issue": "'虛매'는 '虛하여'의 오기로 보이나 원문 확인 필요",
+   "detail": "'任脉이 虛하여'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '月經이공이지계되고'",
+   "issue": "'공이지계'는 '閉止'의 오기로 보이나 원문 확인 필요",
+   "detail": "'月經이 閉止되고'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '卵素'",
+   "issue": "'卵素'는 '卵巢'의 오기로 보이나 원문 확인 필요",
+   "detail": "여러 곳에서 '卵素'로 표기되어 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '홀문'",
+   "issue": "'홀문'은 '홀몬(호르몬)' 가능성 있으나 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 1, '大端히'",
+   "issue": "'大端히'는 '大端히' 가능성 있으나 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 1, '滿花期黃體'",
+   "issue": "'滿花期'는 '滿開期' 가능성 있으나 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 1, '淡在性機能層'",
+   "issue": "'淡在性'은 '腺在性'의 오기로 보이나 원문 확인 필요",
+   "detail": "'腺在性 機能層'으로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '分泌를'",
+   "issue": "'分泌를'은 '分泌를' 가능성 있으나 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 1, '四十<五十歳면'",
+   "issue": "'四十<五十歳면'은 '四十<五十歲면'으로 교정했으나 원문 확인 필요",
+   "detail": "한자 표기 통일했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '機能が'",
+   "issue": "'が'는 '이'의 오기로 보이나 원문 확인 필요",
+   "detail": "'機能이'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 1, '刺戟之문'",
+   "issue": "'문'은 '門'의 오기로 보이나 원문 확인 필요",
+   "detail": "'刺戟之門'으로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 2 상단, 心腸의變化",
+   "issue": "'심장'인지 '심장'인지 판독 확인 필요, 문맥상 心臟으로 교정했으나 원문 확인 필요",
+   "detail": "OCR이 心腸으로 판독, 한의학적 문맥상 心臟이 타당하나 원문 대조 필요"
+  },
+  {
+   "location": "page 2, 姬娘/姙娠",
+   "issue": "'희랑'으로 판독된 부분이 '임신'인지 확인 필요",
+   "detail": "문맥상 임신 관련 서술이나 한자 판독 불명확"
+  },
+  {
+   "location": "page 2, 邱巢的機能",
+   "issue": "'구소적 기능'의 의미와 한자 표기 확인 필요",
+   "detail": "한의학 용어인지 판독 불명, 원문 확인 필요"
+  },
+  {
+   "location": "page 2, 總摘/總括",
+   "issue": "'총절'인지 '총괄'인지 확인 필요",
+   "detail": "문맥상 내분비 작용을 총괄한다는 의미로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, 廣範開/廣範圍",
+   "issue": "'광범개'인지 '광범위'인지 확인 필요",
+   "detail": "문맥상 광범위가 타당하나 원문 대조 필요"
+  },
+  {
+   "location": "page 2, 腎水升弱於之谷臟器가慈柔를잉어",
+   "issue": "구절 전체가 판독 불명확, 의미 파악 어려움",
+   "detail": "원문 확인 및 한자 판독 재검토 필요"
+  },
+  {
+   "location": "page 2, 瘡的狀熊르",
+   "issue": "'창적상웅르' 판독 불명, 의미 파악 어려움",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2, 心悸抗進/心悸亢進",
+   "issue": "'항진'인지 '항진(亢進)'인지 확인, 한의학 용어상 心悸亢進이 적절",
+   "detail": "OCR은 抗進으로 판독, 亢進으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, 君臟也神明屬焉……心者一身之主君主之官",
+   "issue": "인용문 정확한 출처와 표기 확인 필요",
+   "detail": "『入門』 인용으로 보이나 원문 대조 필요"
+  },
+  {
+   "location": "page 2, 血汗肢의炎症",
+   "issue": "'혈한지'인지 판독 불명, 의미 파악 어려움",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2, 睡痰咳嗽(肺結核)",
+   "issue": "'수담해수'인지 판독 불명, 폐결핵 관련 증상 표현 확인 필요",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2, 毛癢이焦落된다",
+   "issue": "'모양이 초락된다' 의미 파악 어려움, 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2, 因합과 消耗注微熱로因時",
+   "issue": "'인합과', '인시' 등 조사/어미 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2, 開爭力",
+   "issue": "'개쟁력' 의미 파악 어려움, 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2, 脾居中完磨水穀",
+   "issue": "'비거중완' 부분 원문 확인 필요, 인용문 정확성 검토",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 2, 障臟/臟臟",
+   "issue": "'장장'인지 '장장(臟臟)'인지 확인 필요",
+   "detail": "문맥상 臟臟으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, 廢觀를만들어중을 메가 100。肥大人이 瘦瘡해진",
+   "issue": "구절 전체 판독 불명, 의미 파악 어려움",
+   "detail": "원문 확인 및 한자 판독 재검토 필요"
+  },
+  {
+   "location": "page 2, 리했던 사람이 急作스리",
+   "issue": "'리했던', '급작스리' 등 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 診療簿/診斷書 代金",
+   "issue": "광고 부분의 금액 표기(五〇원) 및 문구 원문 확인 필요",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "page 2, 大韓漢醫師會 서울特別市支部白",
+   "issue": "'백(白)' 표기 의미 확인, 공고문 끝맺음 표기 검토",
+   "detail": "원문 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 19.08,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T09:29:01.776505+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 41.19,
+   "usage": {
+    "prompt_tokens": 3957,
+    "completion_tokens": 7782,
+    "total_tokens": 11739
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 20.0,
+   "usage": {
+    "prompt_tokens": 3015,
+    "completion_tokens": 2529,
+    "total_tokens": 5544,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 11.57,
+   "usage": {
+    "prompt_tokens": 3144,
+    "completion_tokens": 1532,
+    "total_tokens": 4676,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 98.83,
+   "dialogue_elapsed_sec": 55.09
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1964_2_2_196/document_parse_enhanced.json",
+  "layout_analysis": "working/1964_2_2_196/layout_analysis.json",
+  "ocr_reading_order": "working/1964_2_2_196/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1964_2_2_196/solar_restore_raw.json",
+  "solar_translate_raw": "working/1964_2_2_196/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1964_2_2_196/solar_scripts_raw.json",
+  "analysis": "working/1964_2_2_196/analysis.json",
+  "scripts": "working/1964_2_2_196/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 2,
+   "page_chars": {
+    "1": 1407,
+    "2": 1524
+   },
+   "ocr_page_chars": {
+    "1": 1467,
+    "2": 1589
+   },
+   "min_page_chars": 1407,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 40,
+   "audio": {
+    "narration": {
+     "duration_sec": 86.5,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 519213
+    },
+    "dialogue": {
+     "duration_sec": 194.35,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1166349
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T13:12:26+09:00"
+ }
+}

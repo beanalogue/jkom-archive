@@ -1,0 +1,4105 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T13:08:33+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_2_192",
+  "number": "192",
+  "year": 1964,
+  "volume": 2,
+  "issue": 2,
+  "issue_month": "Feb 1964",
+  "title": "有毒植沕 解設",
+  "authors": "權 五 增",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_2_15[1].pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_2_15[1].pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=192",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/2_2_15[1].pdf",
+  "bytes": 309505,
+  "sha256": "943f892458dcc0fdcbc41ea98e952f7d55903d17b355ed03b348dd66d2c8713a",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.083,
+      "y1": 0.399,
+      "n_columns": 26
+     },
+     {
+      "band": 1,
+      "y0": 0.439,
+      "y1": 0.462,
+      "n_columns": 0
+     },
+     {
+      "band": 2,
+      "y0": 0.511,
+      "y1": 0.71,
+      "n_columns": 31
+     },
+     {
+      "band": 3,
+      "y0": 0.733,
+      "y1": 0.931,
+      "n_columns": 32
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 22.7,
+     "row_neighbors_avg": 20.95,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 91,
+   "word_count": 816
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.086,
+      "y1": 0.278,
+      "n_columns": 30
+     },
+     {
+      "band": 1,
+      "y0": 0.304,
+      "y1": 0.496,
+      "n_columns": 31
+     },
+     {
+      "band": 2,
+      "y0": 0.521,
+      "y1": 0.713,
+      "n_columns": 31
+     },
+     {
+      "band": 3,
+      "y0": 0.738,
+      "y1": 0.929,
+      "n_columns": 31
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 34.75,
+     "row_neighbors_avg": 24.75,
+     "element_tall_ratio": 0.992
+    }
+   },
+   "element_count": 125,
+   "word_count": 1193
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.788,
+    0.044,
+    0.853,
+    0.06
+   ],
+   "word_count": 1,
+   "text": "1-314"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.686,
+    0.228,
+    0.761,
+    0.404
+   ],
+   "word_count": 11,
+   "text": "(東醫大本草學教室) 權 五 增"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.846,
+    0.515,
+    0.869,
+    0.708
+   ],
+   "word_count": 9,
+   "text": "며 観賞用으르 庭園에서 栽培하기도"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.516,
+    0.842,
+    0.71
+   ],
+   "word_count": 9,
+   "text": "하는 猛毒이 있는 植物인 것이다。根"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.794,
+    0.516,
+    0.816,
+    0.71
+   ],
+   "word_count": 8,
+   "text": "을 薬用으로하며 産地로는 各地山野"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.516,
+    0.79,
+    0.71
+   ],
+   "word_count": 5,
+   "text": "에서 生하는데 우리나라에서는 옛날에"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.516,
+    0.762,
+    0.71
+   ],
+   "word_count": 10,
+   "text": "壓尚道에서 生하였다 하며 適地로서"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.516,
+    0.734,
+    0.71
+   ],
+   "word_count": 5,
+   "text": "栽培도 하였다고 하는데「박꽃」(草"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.516,
+    0.708,
+    0.704
+   ],
+   "word_count": 5,
+   "text": "烏)와 烏頭의 區別이 된다고 한다。"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.516,
+    0.68,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "이 烏頭の 語源을 불것 같으면 Aco-"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.516,
+    0.655,
+    0.709
+   ],
+   "word_count": 6,
+   "text": "nium^Acon,은地方名이며烏頭の"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.516,
+    0.629,
+    0.709
+   ],
+   "word_count": 6,
+   "text": "이 름은 用部의 球根의 생김이『가마"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.58,
+    0.516,
+    0.602,
+    0.709
+   ],
+   "word_count": 10,
+   "text": "귀』(烏)의 머리(頭)와 恰似하다고 하"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.516,
+    0.574,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "여 烏頭라고 붙여졌다고 한다。附子"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.516,
+    0.548,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "는 子根(側根)의 名稱為로 現在는 區"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.5,
+    0.516,
+    0.522,
+    0.709
+   ],
+   "word_count": 10,
+   "text": "別되어 있고漢名으로는驚鶯菊、雙鶯"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.516,
+    0.496,
+    0.709
+   ],
+   "word_count": 7,
+   "text": "菊等の別名이 있다。못의形으로봐"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.516,
+    0.47,
+    0.709
+   ],
+   "word_count": 9,
+   "text": "서도英語로는一名Mok's hood(鐵兜)"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.516,
+    0.443,
+    0.709
+   ],
+   "word_count": 8,
+   "text": "帽)、獨逸에서는 Zisen hood(鐵兜)"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.395,
+    0.516,
+    0.417,
+    0.709
+   ],
+   "word_count": 8,
+   "text": "라고 부러진 것이다。「本草綱目」에"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.516,
+    0.39,
+    0.709
+   ],
+   "word_count": 9,
+   "text": "서는 볼으기물母의「烏頭」附生者の"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.516,
+    0.364,
+    0.709
+   ],
+   "word_count": 13,
+   "text": "「附子」述生者の「側子」細長者の天"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.516,
+    0.338,
+    0.709
+   ],
+   "word_count": 8,
+   "text": "雄」兩岐者の「烏瞭」라고 하였는데"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.516,
+    0.313,
+    0.709
+   ],
+   "word_count": 9,
+   "text": "五物이 同出異名으로서 附子는 中國"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.516,
+    0.286,
+    0.709
+   ],
+   "word_count": 10,
+   "text": "西川、彰明、赤水의 産者が 李다고"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.516,
+    0.259,
+    0.709
+   ],
+   "word_count": 9,
+   "text": "하였다。即烏頭の大形を「天雄」附子"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.516,
+    0.233,
+    0.709
+   ],
+   "word_count": 11,
+   "text": "의 生하는 側根을 側子、極히 瘠小한"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.516,
+    0.208,
+    0.656
+   ],
+   "word_count": 6,
+   "text": "것을『漏籃子』라고 부른다。"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.525,
+    0.182,
+    0.706
+   ],
+   "word_count": 9,
+   "text": "이 烏頭の 毒成分은 根莖이 같이 包"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.516,
+    0.156,
+    0.706
+   ],
+   "word_count": 10,
+   "text": "含의어 있는데 이 毒素成分은 Alcaloid"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.516,
+    0.13,
+    0.706
+   ],
+   "word_count": 3,
+   "text": "○・五%外에 Acontinine C34H47 No11"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.516,
+    0.105,
+    0.706
+   ],
+   "word_count": 4,
+   "text": "Mesaconitin C34H47 No11 Nypacon-"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.516,
+    0.087,
+    0.706
+   ],
+   "word_count": 5,
+   "text": "itine C30H45 No10 Jess Conitine C35"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.736,
+    0.87,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "H49 No.9. 등이包含되어 있는데 이"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.738,
+    0.843,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "Acontinine 藥理作用은 中樞神經을麻"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.794,
+    0.738,
+    0.816,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "痺하며 中毒死로는呼吸麻痺를主로하"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.738,
+    0.79,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "는 心臓麻痺를 일으키어 致死케하는 것"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.738,
+    0.764,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "이 主因이다。사탕의 致死量は三?四"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.738,
+    0.74,
+    0.929
+   ],
+   "word_count": 6,
+   "text": "日② 따라서 生藥〇·一四를 内용으로"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.692,
+    0.738,
+    0.714,
+    0.929
+   ],
+   "word_count": 7,
+   "text": "吸收하면 嘔吐하고 死亡에 이르른다。"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.666,
+    0.738,
+    0.688,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "少量을 쓰면 溫熱中樞을 鎮靜시켜 心"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.738,
+    0.662,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "臓機能能低下하여 解鎖心の効가있고"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.738,
+    0.636,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "또는末梢神経을刺戟해서後に痙痺"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.738,
+    0.609,
+    0.929
+   ],
+   "word_count": 7,
+   "text": "가된다。이烏頭는内用도하고外用"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.738,
+    0.584,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "도하는데外用으로는粘膜에灼熱感"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.738,
+    0.558,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "蠟走感이生하고内用으로는嘔吐를"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.738,
+    0.533,
+    0.929
+   ],
+   "word_count": 7,
+   "text": "일으킨다。即、末梢神経으로부터"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.738,
+    0.508,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "痙가 되였다가痛感이減하면神經痛"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.738,
+    0.482,
+    0.929
+   ],
+   "word_count": 7,
+   "text": "關節炎等の症収이나타나는Aconite"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.436,
+    0.738,
+    0.458,
+    0.929
+   ],
+   "word_count": 7,
+   "text": "의 猛毒의性質이 나타나게된다。그"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.738,
+    0.433,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "럼으로 이 烏頭는 世界民族이 各地에"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.738,
+    0.408,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "서 使用을 하였다는데 烏頭를『엑기"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.738,
+    0.383,
+    0.929
+   ],
+   "word_count": 4,
+   "text": "쓰를 만들어「화살」에 묻어서 씻다"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.738,
+    0.358,
+    0.929
+   ],
+   "word_count": 5,
+   "text": "고 한다。「아이누族」은 곰(熊)사탕에"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.738,
+    0.333,
+    0.929
+   ],
+   "word_count": 7,
+   "text": "쓰고 또는 이 에끼쓰를 漢名으로는"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.286,
+    0.738,
+    0.308,
+    0.929
+   ],
+   "word_count": 5,
+   "text": "『射岡』이라고 하였는데 이것을 부르"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.738,
+    0.282,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "는 意는 矢毒의 意인 것이다。그림으"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.738,
+    0.256,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "로해서 이烏頭의 毒素量即 Acontinine"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.738,
+    0.23,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "C34H47 No11을 一分(100/4 程度の"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.183,
+    0.738,
+    0.204,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "量을 사람에게 써도致死狀態에 이르"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.738,
+    0.188,
+    0.831
+   ],
+   "word_count": 3,
+   "text": "게 된다는 것이다。"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.745,
+    0.158,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "烏頭的 同類生藥은 中國産 烏頭와"
+  },
+  {
+   "id": 63,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.109,
+    0.734,
+    0.131,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "附子가區別되어 現在 重要한 生藥의"
+  },
+  {
+   "id": 64,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.734,
+    0.105,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "多數の種類가 있다。이烏頭의原植"
+  },
+  {
+   "id": 65,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.734,
+    0.087,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "物は前述한 것과 又는 Acontinuc"
+  },
+  {
+   "id": 66,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.422,
+    0.942,
+    0.504,
+    0.954
+   ],
+   "word_count": 2,
+   "text": "- 24 -"
+  },
+  {
+   "id": 192,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.776,
+    0.1142,
+    0.832,
+    0.2808
+   ],
+   "word_count": 4,
+   "text": "有毒植物"
+  },
+  {
+   "id": 193,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.2288,
+    0.759,
+    0.2868
+   ],
+   "word_count": 4,
+   "text": "(東醫十)"
+  },
+  {
+   "id": 194,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.598,
+    0.0939,
+    0.62,
+    0.2729
+   ],
+   "word_count": 12,
+   "text": "以上의 有毒植物의 四二種을 될수"
+  },
+  {
+   "id": 195,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.58,
+    0.0829,
+    0.599,
+    0.2729
+   ],
+   "word_count": 6,
+   "text": "있으면避하는것이좋으며또其外에"
+  },
+  {
+   "id": 196,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.0829,
+    0.579,
+    0.2729
+   ],
+   "word_count": 12,
+   "text": "有毒植物을公定的으로列舉코자한다"
+  },
+  {
+   "id": 197,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.0829,
+    0.553,
+    0.2729
+   ],
+   "word_count": 5,
+   "text": "(재무룻)(半夏)「조팝나무뿌리」(常"
+  },
+  {
+   "id": 198,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.0829,
+    0.532,
+    0.2729
+   ],
+   "word_count": 11,
+   "text": "山)續隨子、「담배」(煙草) 落花「장"
+  },
+  {
+   "id": 199,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.0829,
+    0.509,
+    0.2729
+   ],
+   "word_count": 11,
+   "text": "군풀」(大黄)鳳仙子、「범부채」(射于]"
+  },
+  {
+   "id": 200,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.0829,
+    0.484,
+    0.2729
+   ],
+   "word_count": 5,
+   "text": "물택사(一名)쇠대나물) 밋박새、가"
+  },
+  {
+   "id": 201,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.0829,
+    0.458,
+    0.2729
+   ],
+   "word_count": 6,
+   "text": "을가채무룻、참으아리(白花藤) 망초"
+  },
+  {
+   "id": 202,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.0829,
+    0.431,
+    0.2729
+   ],
+   "word_count": 13,
+   "text": "(葬草)防葵、蜷毒草、小縄毒草、鴨"
+  },
+  {
+   "id": 203,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.0829,
+    0.407,
+    0.2729
+   ],
+   "word_count": 17,
+   "text": "止戶、饕木、蛇葡萄、淺間黃陽、汕桐、"
+  },
+  {
+   "id": 204,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.0829,
+    0.381,
+    0.2729
+   ],
+   "word_count": 17,
+   "text": "山漆、金連花、魚藤、松同草、鐵絲蓮、"
+  },
+  {
+   "id": 205,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.0829,
+    0.356,
+    0.2729
+   ],
+   "word_count": 16,
+   "text": "水仙、延令草、文珠蘭、茵芋、草茹、"
+  },
+  {
+   "id": 206,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.312,
+    0.0829,
+    0.332,
+    0.2729
+   ],
+   "word_count": 15,
+   "text": "萹宏、馬兜鈴、桔梗、山梗菜、半邊蓮、"
+  },
+  {
+   "id": 207,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.286,
+    0.0829,
+    0.307,
+    0.2729
+   ],
+   "word_count": 17,
+   "text": "大麻(一名火麻)、滿江紅、一位、毒麥"
+  },
+  {
+   "id": 208,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.0829,
+    0.28,
+    0.2729
+   ],
+   "word_count": 16,
+   "text": "亞麻、雙瓶梅、龍珠、蜀羊泉、海州常"
+  },
+  {
+   "id": 209,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.0829,
+    0.253,
+    0.2729
+   ],
+   "word_count": 17,
+   "text": "山、木紫蘚、常春藤、白瑞香、瑞香、"
+  },
+  {
+   "id": 210,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.207,
+    0.0829,
+    0.228,
+    0.2729
+   ],
+   "word_count": 16,
+   "text": "黃麻、衛矛、枕葉衛矛、黃檀、山麓、"
+  },
+  {
+   "id": 211,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.0829,
+    0.203,
+    0.2729
+   ],
+   "word_count": 16,
+   "text": "苦木、常山、雲實、相思子、罂粟、博"
+  },
+  {
+   "id": 212,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.0829,
+    0.181,
+    0.2729
+   ],
+   "word_count": 14,
+   "text": "落廻、紫荊、黃荊、山萎、縷斗菜、化"
+  },
+  {
+   "id": 213,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.135,
+    0.0829,
+    0.156,
+    0.2729
+   ],
+   "word_count": 15,
+   "text": "香樹、王孫、菊菴、東古菜、蕛麻等"
+  },
+  {
+   "id": 214,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.0829,
+    0.131,
+    0.2729
+   ],
+   "word_count": 9,
+   "text": "이 있구。 그中에도 菜食으로 먹는것"
+  },
+  {
+   "id": 215,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.0829,
+    0.106,
+    0.2729
+   ],
+   "word_count": 6,
+   "text": "으로 쓰게되는것도있는데 그中毒이"
+  },
+  {
+   "id": 216,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.06,
+    0.0829,
+    0.081,
+    0.2729
+   ],
+   "word_count": 5,
+   "text": "라고하면毒도되며榮이라고하면약"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.104,
+    0.047,
+    0.168,
+    0.062
+   ],
+   "word_count": 1,
+   "text": "1-315"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.094,
+    0.117,
+    0.275
+   ],
+   "word_count": 9,
+   "text": "草鳥頭와 同時에 採收하는 小形의"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.097,
+    0.144,
+    0.161
+   ],
+   "word_count": 4,
+   "text": "(六)兩頭尖"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.086,
+    0.171,
+    0.236
+   ],
+   "word_count": 6,
+   "text": "로 주름이 많은 粗資이 있다。"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.175,
+    0.086,
+    0.197,
+    0.275
+   ],
+   "word_count": 9,
+   "text": "根을 探해서 乾燥한 것이다。邦產品으"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.201,
+    0.097,
+    0.223,
+    0.276
+   ],
+   "word_count": 11,
+   "text": "湖南省 其他의 產으로 吳 밑에 그母"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.253,
+    0.086,
+    0.274,
+    0.22
+   ],
+   "word_count": 5,
+   "text": "質이 堅한 澱粉質이 있다。"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.28,
+    0.086,
+    0.302,
+    0.276
+   ],
+   "word_count": 7,
+   "text": "往往周圍에 痛가 있고 주름이 없으며"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.086,
+    0.328,
+    0.276
+   ],
+   "word_count": 9,
+   "text": "이다。多少圓錐形으로 가부라形이고"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.086,
+    0.354,
+    0.276
+   ],
+   "word_count": 13,
+   "text": "內容이 充實하고 新母根을 乾燥한 것"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.359,
+    0.098,
+    0.38,
+    0.276
+   ],
+   "word_count": 13,
+   "text": "四川省産烏頭の意로서發芽前에"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.098,
+    0.405,
+    0.161
+   ],
+   "word_count": 5,
+   "text": "(四)川烏頭"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.41,
+    0.086,
+    0.432,
+    0.238
+   ],
+   "word_count": 5,
+   "text": "淡褐色半透明한 角質이 있다。"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.086,
+    0.459,
+    0.276
+   ],
+   "word_count": 5,
+   "text": "잘러서 熱湯에 담것다가 말린것으로"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.098,
+    0.485,
+    0.277
+   ],
+   "word_count": 9,
+   "text": "四川省産으로 껍질을 벗기고 落片을"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.49,
+    0.098,
+    0.509,
+    0.161
+   ],
+   "word_count": 4,
+   "text": "(三)淡附片"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.086,
+    0.535,
+    0.226
+   ],
+   "word_count": 8,
+   "text": "褐色半透明한 角質이 있다。"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.086,
+    0.562,
+    0.277
+   ],
+   "word_count": 6,
+   "text": "음 湯에 담것다가 乾燥한 것으로"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.098,
+    0.588,
+    0.277
+   ],
+   "word_count": 12,
+   "text": "四川省産으로 皮을 벗겨 縱割한 다"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.592,
+    0.098,
+    0.613,
+    0.161
+   ],
+   "word_count": 3,
+   "text": "(二)明附子"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.618,
+    0.086,
+    0.639,
+    0.146
+   ],
+   "word_count": 2,
+   "text": "한 것이다。"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.643,
+    0.086,
+    0.665,
+    0.278
+   ],
+   "word_count": 9,
+   "text": "?三〇gri에 達하고 同類生藥中 最大"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.086,
+    0.691,
+    0.278
+   ],
+   "word_count": 9,
+   "text": "晶이 附着해서 濕潤하다。重量은一〇"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.695,
+    0.086,
+    0.716,
+    0.278
+   ],
+   "word_count": 13,
+   "text": "여 均藏한 子根으로서 外面은 食均 結"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.098,
+    0.741,
+    0.278
+   ],
+   "word_count": 11,
+   "text": "이것은 四川省産으로 新母根을 探하"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.745,
+    0.098,
+    0.767,
+    0.278
+   ],
+   "word_count": 11,
+   "text": "(一)大附子、别名川附子、桉附子"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.771,
+    0.098,
+    0.792,
+    0.15
+   ],
+   "word_count": 3,
+   "text": "例을 들면"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.797,
+    0.086,
+    0.818,
+    0.161
+   ],
+   "word_count": 3,
+   "text": "한 것이 담다。"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.086,
+    0.845,
+    0.278
+   ],
+   "word_count": 12,
+   "text": "있으나 他同屬植物은 原植物이 不明"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.85,
+    0.086,
+    0.872,
+    0.278
+   ],
+   "word_count": 6,
+   "text": "Aconitum chinense sieb, et zucc.等이"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.877,
+    0.086,
+    0.9,
+    0.278
+   ],
+   "word_count": 7,
+   "text": "Fischeri Reichenbach 中國産 附子"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.304,
+    0.116,
+    0.495
+   ],
+   "word_count": 8,
+   "text": "였는데 辛湿性이 있는 大毒이 있다고"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.304,
+    0.142,
+    0.495
+   ],
+   "word_count": 10,
+   "text": "端에 있는것을 鳥頭附子尖이라고 하"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.304,
+    0.168,
+    0.495
+   ],
+   "word_count": 13,
+   "text": "背痛、澈心者에 쓰며、附子正根의 尖"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.315,
+    0.194,
+    0.495
+   ],
+   "word_count": 12,
+   "text": "(二)「金遺要略方」——心痛、漁背、"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.304,
+    0.219,
+    0.384
+   ],
+   "word_count": 4,
+   "text": "瘡及癬에 쓴다。"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.304,
+    0.245,
+    0.495
+   ],
+   "word_count": 12,
+   "text": "即胃臟風을 다스리고 上攻下注、生"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.304,
+    0.27,
+    0.49
+   ],
+   "word_count": 13,
+   "text": "熱、肌體如木、皮膚瀟溢、四肢痲痺、"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.315,
+    0.295,
+    0.496
+   ],
+   "word_count": 13,
+   "text": "(二)「類證濟本事方」——風癬、身"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.3,
+    0.304,
+    0.322,
+    0.451
+   ],
+   "word_count": 7,
+   "text": "効能別로 보면 다음과 같다。"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.304,
+    0.348,
+    0.496
+   ],
+   "word_count": 10,
+   "text": "에 對하여 漢方에서 나타나는 學說을"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.304,
+    0.374,
+    0.496
+   ],
+   "word_count": 10,
+   "text": "子根에는 주름이 없다。又한 이 烏頭"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.304,
+    0.399,
+    0.496
+   ],
+   "word_count": 9,
+   "text": "되어 있다。母根은 주름이 現著하다。"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.403,
+    0.304,
+    0.425,
+    0.496
+   ],
+   "word_count": 12,
+   "text": "採取해서 乾燥한 것으로 子根이 附着"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.304,
+    0.452,
+    0.496
+   ],
+   "word_count": 7,
+   "text": "Aconitum Napalus의 母根을 꽃필 때"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.457,
+    0.304,
+    0.479,
+    0.496
+   ],
+   "word_count": 7,
+   "text": "으로는 欧州産地に 많이나고 있는"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.315,
+    0.507,
+    0.496
+   ],
+   "word_count": 10,
+   "text": "以上은 우리나라 產이며 又欧州産"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.304,
+    0.534,
+    0.423
+   ],
+   "word_count": 6,
+   "text": "것으로 質은 堅實하다。"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.304,
+    0.559,
+    0.496
+   ],
+   "word_count": 10,
+   "text": "Raymond의 充實한 子根을 乾燥한"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.563,
+    0.315,
+    0.585,
+    0.496
+   ],
+   "word_count": 7,
+   "text": "(二)白附子(Aconitum Koreanum R"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.59,
+    0.304,
+    0.611,
+    0.412
+   ],
+   "word_count": 5,
+   "text": "것으로 質은 粗하다。"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.304,
+    0.638,
+    0.496
+   ],
+   "word_count": 11,
+   "text": "Dallas의 母根을 臭필매 採取乾燥한"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.315,
+    0.664,
+    0.496
+   ],
+   "word_count": 8,
+   "text": "(一)草烏頭(Accuitum VoluBile"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.304,
+    0.69,
+    0.496
+   ],
+   "word_count": 8,
+   "text": "生藥을 보면 다음과 같은 것이 있다。"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.695,
+    0.304,
+    0.717,
+    0.496
+   ],
+   "word_count": 6,
+   "text": "하였으며、又 우리나라에서 나는 同類"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.304,
+    0.743,
+    0.496
+   ],
+   "word_count": 13,
+   "text": "上온 中國에서 生하는 同類生藥을 述"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.747,
+    0.304,
+    0.77,
+    0.496
+   ],
+   "word_count": 10,
+   "text": "覺되는 白附子의 이름을 白론다。以"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.774,
+    0.304,
+    0.796,
+    0.496
+   ],
+   "word_count": 13,
+   "text": "口市場에서 天南星科의 根莖으로 生"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.315,
+    0.821,
+    0.496
+   ],
+   "word_count": 9,
+   "text": "子根이 큰 것이데 이것은 中國의 漢"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.315,
+    0.846,
+    0.38
+   ],
+   "word_count": 6,
+   "text": "(七) 白附子"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.85,
+    0.304,
+    0.872,
+    0.457
+   ],
+   "word_count": 5,
+   "text": "푸른다。그러나 形狀은 같다。"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.877,
+    0.304,
+    0.9,
+    0.496
+   ],
+   "word_count": 13,
+   "text": "子根을 乾燥한 風養을 兩頭尖이라고"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.521,
+    0.117,
+    0.713
+   ],
+   "word_count": 10,
+   "text": "各花序의 事狀에 總苞가 있다。이 澤"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.521,
+    0.142,
+    0.713
+   ],
+   "word_count": 10,
+   "text": "있는데 各花序中에 混生되어 있어서"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.521,
+    0.168,
+    0.713
+   ],
+   "word_count": 13,
+   "text": "花한다。本來의 臭은 雄花와 雌花가"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.521,
+    0.194,
+    0.713
+   ],
+   "word_count": 13,
+   "text": "어 各枝의 끝에 單性花의 小花가 開"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.521,
+    0.219,
+    0.713
+   ],
+   "word_count": 10,
+   "text": "줄기끝에 五葉이 生하고 五枝로 나누"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.521,
+    0.245,
+    0.713
+   ],
+   "word_count": 11,
+   "text": "馬齒莧(식비등)과 恰似하다。五月傾에"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.521,
+    0.27,
+    0.713
+   ],
+   "word_count": 13,
+   "text": "綠邊에 細鋸齒가 있고 互生이며 形은"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.521,
+    0.295,
+    0.713
+   ],
+   "word_count": 13,
+   "text": "一尺程度에 達하고 棄은 倒卵形으로"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.3,
+    0.521,
+    0.322,
+    0.713
+   ],
+   "word_count": 9,
+   "text": "物로서 줄기의 높이가 七(八寸에서"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.521,
+    0.348,
+    0.713
+   ],
+   "word_count": 13,
+   "text": "는 到處의 路邊에서 自生하는 草本植"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.521,
+    0.374,
+    0.713
+   ],
+   "word_count": 11,
+   "text": "로서 一名 燈臺草라고 한다。形態로"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.521,
+    0.399,
+    0.713
+   ],
+   "word_count": 5,
+   "text": "버들」의 苗인 Euphorbia Helioscapi"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.403,
+    0.521,
+    0.425,
+    0.713
+   ],
+   "word_count": 7,
+   "text": "acea)에 屬하는 「버들옷」或은 「능수"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.531,
+    0.452,
+    0.713
+   ],
+   "word_count": 10,
+   "text": "澤漆의 原植物은 大戟科(Euphorbi-"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.457,
+    0.532,
+    0.479,
+    0.585
+   ],
+   "word_count": 4,
+   "text": "(二) 澤漆"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.521,
+    0.506,
+    0.617
+   ],
+   "word_count": 4,
+   "text": "시키는 効가 있다。"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.521,
+    0.533,
+    0.713
+   ],
+   "word_count": 14,
+   "text": "으며 神經痛 關節痛의 諸疼痛을 鎖靜"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.521,
+    0.559,
+    0.713
+   ],
+   "word_count": 12,
+   "text": "키게되는 故로 鎖靜、鎖痙의 効가 있"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.563,
+    0.521,
+    0.585,
+    0.713
+   ],
+   "word_count": 15,
+   "text": "用하면 知覺神經及運動神經을 麻醉시"
+  },
+  {
+   "id": 148,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.59,
+    0.521,
+    0.611,
+    0.713
+   ],
+   "word_count": 9,
+   "text": "다고하였다。이 烏頭를 麻醉劑에 使"
+  },
+  {
+   "id": 149,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.521,
+    0.638,
+    0.713
+   ],
+   "word_count": 15,
+   "text": "遂、瘡疥癬、癰疽、肉突足釘怪疾에 是"
+  },
+  {
+   "id": 150,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.521,
+    0.664,
+    0.713
+   ],
+   "word_count": 16,
+   "text": "虛、諸積冷毒、寒腹痛、寒疝、半身不"
+  },
+  {
+   "id": 151,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.521,
+    0.69,
+    0.713
+   ],
+   "word_count": 17,
+   "text": "治頭風、風痺、血痺、心下堅瘕、肝風"
+  },
+  {
+   "id": 152,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.521,
+    0.716,
+    0.713
+   ],
+   "word_count": 17,
+   "text": "散風邪、除寒熱、溫癢臟腑、補命不足"
+  },
+  {
+   "id": 153,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.72,
+    0.521,
+    0.742,
+    0.713
+   ],
+   "word_count": 15,
+   "text": "으나 功用은 祛風、助陽、退陰、行水"
+  },
+  {
+   "id": 154,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.521,
+    0.768,
+    0.713
+   ],
+   "word_count": 13,
+   "text": "附子的 正根으로서 性質은 附子와 갈"
+  },
+  {
+   "id": 155,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.772,
+    0.521,
+    0.794,
+    0.713
+   ],
+   "word_count": 6,
+   "text": "쓴다고 하였다。그럼으로 이烏頭는"
+  },
+  {
+   "id": 156,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.798,
+    0.532,
+    0.819,
+    0.713
+   ],
+   "word_count": 14,
+   "text": "(四)「沈氏每生方」——通行經格에"
+  },
+  {
+   "id": 157,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.824,
+    0.521,
+    0.846,
+    0.708
+   ],
+   "word_count": 11,
+   "text": "黃水、瘡折不絕者에 쓴다고 하였다。"
+  },
+  {
+   "id": 158,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.85,
+    0.532,
+    0.872,
+    0.713
+   ],
+   "word_count": 14,
+   "text": "(三)「證治準繩方」——湯珍、常有"
+  },
+  {
+   "id": 159,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.877,
+    0.521,
+    0.898,
+    0.562
+   ],
+   "word_count": 1,
+   "text": "하였다。"
+  },
+  {
+   "id": 160,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.827,
+    0.121,
+    0.897
+   ],
+   "word_count": 5,
+   "text": "^次號目錄V"
+  },
+  {
+   "id": 161,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.738,
+    0.154,
+    0.757
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 162,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.157,
+    0.738,
+    0.178,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "腫、青狀年の陰氣를 다스리기도 한"
+  },
+  {
+   "id": 163,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.738,
+    0.204,
+    0.929
+   ],
+   "word_count": 17,
+   "text": "退熱、止噴、殺虫、利大小腸、大腹水"
+  },
+  {
+   "id": 164,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.207,
+    0.738,
+    0.229,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "子의 陰氣를 善利하기도 하며 消痰、"
+  },
+  {
+   "id": 165,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.738,
+    0.254,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "載되어 있다。澤漆은 行水도하고 男"
+  },
+  {
+   "id": 166,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.257,
+    0.738,
+    0.279,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "冷小毒이 있다고「金圖要略方」에 記"
+  },
+  {
+   "id": 167,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.282,
+    0.738,
+    0.304,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "澤漆의 性質은 苦微寒無毒 或은 作辛"
+  },
+  {
+   "id": 168,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.738,
+    0.329,
+    0.929
+   ],
+   "word_count": 6,
+   "text": "고해서 澤漆이라고 이름이 붙여졌다。"
+  },
+  {
+   "id": 169,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.333,
+    0.738,
+    0.355,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "하며、白汁의 流出이 옷(漆)과 같다"
+  },
+  {
+   "id": 170,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.359,
+    0.738,
+    0.381,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "림으로 이 澤漆의 이름은、川澤邊에 生"
+  },
+  {
+   "id": 171,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.738,
+    0.407,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "麻痺를 일으키어 致死하게 된다。그"
+  },
+  {
+   "id": 172,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.738,
+    0.433,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "含有되어 있는 것이다。毒作用은 心臟"
+  },
+  {
+   "id": 173,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.738,
+    0.459,
+    0.929
+   ],
+   "word_count": 16,
+   "text": "이毒素는 猫兒眼睛莖中に 白汁粘人이"
+  },
+  {
+   "id": 174,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.463,
+    0.738,
+    0.485,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "의 毒素成分이 含有하고 있다。그런데"
+  },
+  {
+   "id": 175,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.49,
+    0.738,
+    0.512,
+    0.929
+   ],
+   "word_count": 7,
+   "text": "은 白汁으로서 pasinsap Euphorbin等"
+  },
+  {
+   "id": 176,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.738,
+    0.538,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "일이 같다고 하였으며 이澤漆의 毒汁"
+  },
+  {
+   "id": 177,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.738,
+    0.564,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "그런데 但 毒素排出의 用部는 술기와"
+  },
+  {
+   "id": 178,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.738,
+    0.59,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "서 그 功効의 用部가 서로 相異하다。"
+  },
+  {
+   "id": 179,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.738,
+    0.616,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "漆은 本草經의 下品에 屬하는 毒草로"
+  },
+  {
+   "id": 180,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.738,
+    0.641,
+    0.929
+   ],
+   "word_count": 6,
+   "text": "가 서로 같을 뿐이라고 하였다。이澤"
+  },
+  {
+   "id": 181,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.645,
+    0.738,
+    0.667,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "醫別錄에는 大戟의 苗가 아니라 功効"
+  },
+  {
+   "id": 182,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.738,
+    0.693,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "戟의 苗라고 하였는데 陶弘景著인 名"
+  },
+  {
+   "id": 183,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.697,
+    0.738,
+    0.719,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "醫寶鑑」에 記載되어 있는 것을 보면大"
+  },
+  {
+   "id": 184,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.723,
+    0.738,
+    0.745,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "長하고 있으며 이 澤漆에 對하여 東"
+  },
+  {
+   "id": 185,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.749,
+    0.738,
+    0.771,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "谷이나 川邊等地에서 많이 出來 生"
+  },
+  {
+   "id": 186,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.738,
+    0.797,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "栽培도 하는 것이 많다。分布로는山"
+  },
+  {
+   "id": 187,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.801,
+    0.738,
+    0.823,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "고又 葉과 花는 華麗해서 觀賞용으로"
+  },
+  {
+   "id": 188,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.738,
+    0.849,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "油、彈力 고무를 供給하게 되는 것이 많"
+  },
+  {
+   "id": 189,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.738,
+    0.875,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "대 藥用이나 工業용으로 重要한 脂肪"
+  },
+  {
+   "id": 190,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.879,
+    0.738,
+    0.901,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "漆은 大戟科屬으로 温帶 熱帶에서 나는"
+  },
+  {
+   "id": 191,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.461,
+    0.944,
+    0.543,
+    0.957
+   ],
+   "word_count": 3,
+   "text": "- 25 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-314\n\n# 有毒植物の解説\n\n## (東醫大本草學教室) 權 五 增\n\n며 観賞用으르 庭園에서 栽培하기도\n\n하는 猛毒이 있는 植物인 것이다。根\n\n을 薬用으로하며 産地로는 各地山野\n\n에서 生하는데 우리나라에서는 옛날에\n\n壓尚道에서 生하였다 하며 適地로서\n\n栽培도 하였다고 하는데「박꽃」(草\n\n烏)와 烏頭의 區別이 된다고 한다。\n\n이 烏頭の 語源을 불것 같으면 Aco-\n\nnium^Acon,은地方名이며烏頭の\n\n이 름은 用部의 球根의 생김이『가마\n\n귀』(烏)의 머리(頭)와 恰似하다고 하\n\n여 烏頭라고 붙여졌다고 한다。附子\n\n는 子根(側根)의 名稱為로 現在는 區\n\n別되어 있고漢名으로는驚鶯菊、雙鶯\n\n菊等の別名이 있다。못의形으로봐\n\n서도英語로는一名Mok's hood(鐵兜)\n\n帽)、獨逸에서는 Zisen hood(鐵兜)\n\n라고 부러진 것이다。「本草綱目」에\n\n서는 볼으기물母의「烏頭」附生者の\n\n「附子」述生者の「側子」細長者の天\n\n雄」兩岐者の「烏瞭」라고 하였는데\n\n五物이 同出異名으로서 附子는 中國\n\n西川、彰明、赤水의 産者が 李다고\n\n하였다。即烏頭の大形を「天雄」附子\n\n의 生하는 側根을 側子、極히 瘠小한\n\n것을『漏籃子』라고 부른다。\n\n이 烏頭の 毒成分은 根莖이 같이 包\n\n含의어 있는데 이 毒素成分은 Alcaloid\n\n○・五%外에 Acontinine C34H47 No11\n\nMesaconitin C34H47 No11 Nypacon-\n\nitine C30H45 No10 Jess Conitine C35\n\nH49 No.9. 등이包含되어 있는데 이\n\nAcontinine 藥理作用은 中樞神經을麻\n\n痺하며 中毒死로는呼吸麻痺를主로하\n\n는 心臓麻痺를 일으키어 致死케하는 것\n\n이 主因이다。사탕의 致死量は三?四\n\n日② 따라서 生藥〇·一四를 内용으로\n\n吸收하면 嘔吐하고 死亡에 이르른다。\n\n少量을 쓰면 溫熱中樞을 鎮靜시켜 心\n\n臓機能能低下하여 解鎖心の効가있고\n\n또는末梢神経을刺戟해서後に痙痺\n\n가된다。이烏頭는内用도하고外用\n\n도하는데外用으로는粘膜에灼熱感\n\n蠟走感이生하고内用으로는嘔吐를\n\n일으킨다。即、末梢神経으로부터\n\n痙가 되였다가痛感이減하면神經痛\n\n關節炎等の症収이나타나는Aconite\n\n의 猛毒의性質이 나타나게된다。그\n\n럼으로 이 烏頭는 世界民族이 各地에\n\n서 使用을 하였다는데 烏頭를『엑기\n\n쓰를 만들어「화살」에 묻어서 씻다\n\n고 한다。「아이누族」은 곰(熊)사탕에\n\n쓰고 또는 이 에끼쓰를 漢名으로는\n\n『射岡』이라고 하였는데 이것을 부르\n\n는 意는 矢毒의 意인 것이다。그림으\n\n로해서 이烏頭의 毒素量即 Acontinine\n\nC34H47 No11을 一分(100/4 程度の\n\n量을 사람에게 써도致死狀態에 이르\n\n게 된다는 것이다。\n\n烏頭的 同類生藥은 中國産 烏頭와\n\n附子가區別되어 現在 重要한 生藥의\n\n多數の種類가 있다。이烏頭의原植\n\n物は前述한 것과 又는 Acontinuc\n\n- 24 -\n\n**1-315**\n\n草鳥頭와 同時에 採收하는 小形의\n\n(六)兩頭尖\n\n로 주름이 많은 粗資이 있다。\n\n根을 探해서 乾燥한 것이다。邦產品으\n\n湖南省 其他의 產으로 吳 밑에 그母\n\n質이 堅한 澱粉質이 있다。\n\n往往周圍에 痛가 있고 주름이 없으며\n\n이다。多少圓錐形으로 가부라形이고\n\n內容이 充實하고 新母根을 乾燥한 것\n\n四川省産烏頭の意로서發芽前에\n\n(四)川烏頭\n\n淡褐色半透明한 角質이 있다。\n\n잘러서 熱湯에 담것다가 말린것으로\n\n四川省産으로 껍질을 벗기고 落片을\n\n(三)淡附片\n\n褐色半透明한 角質이 있다。\n\n음 湯에 담것다가 乾燥한 것으로\n\n四川省産으로 皮을 벗겨 縱割한 다\n\n(二)明附子\n\n한 것이다。\n\n?三〇gri에 達하고 同類生藥中 最大\n\n晶이 附着해서 濕潤하다。重量은一〇\n\n여 均藏한 子根으로서 外面은 食均 結\n\n이것은 四川省産으로 新母根을 探하\n\n(一)大附子、别名川附子、桉附子\n\n例을 들면\n\n한 것이 담다。\n\n있으나 他同屬植物은 原植物이 不明\n\nAconitum chinense sieb, et zucc.等이\n\nFischeri Reichenbach 中國産 附子\n\n였는데 辛湿性이 있는 大毒이 있다고\n\n端에 있는것을 鳥頭附子尖이라고 하\n\n背痛、澈心者에 쓰며、附子正根의 尖\n\n(二)「金遺要略方」——心痛、漁背、\n\n瘡及癬에 쓴다。\n\n即胃臟風을 다스리고 上攻下注、生\n\n熱、肌體如木、皮膚瀟溢、四肢痲痺、\n\n(二)「類證濟本事方」——風癬、身\n\n効能別로 보면 다음과 같다。\n\n에 對하여 漢方에서 나타나는 學說을\n\n子根에는 주름이 없다。又한 이 烏頭\n\n되어 있다。母根은 주름이 現著하다。\n\n採取해서 乾燥한 것으로 子根이 附着\n\nAconitum Napalus의 母根을 꽃필 때\n\n으로는 欧州産地に 많이나고 있는\n\n以上은 우리나라 產이며 又欧州産\n\n것으로 質은 堅實하다。\n\nRaymond의 充實한 子根을 乾燥한\n\n(二)白附子(Aconitum Koreanum R\n\n것으로 質은 粗하다。\n\nDallas의 母根을 臭필매 採取乾燥한\n\n(一)草烏頭(Accuitum VoluBile\n\n生藥을 보면 다음과 같은 것이 있다。\n\n하였으며、又 우리나라에서 나는 同類\n\n上온 中國에서 生하는 同類生藥을 述\n\n覺되는 白附子의 이름을 白론다。以\n\n口市場에서 天南星科의 根莖으로 生\n\n子根이 큰 것이데 이것은 中國의 漢\n\n(七) 白附子\n\n푸른다。그러나 形狀은 같다。\n\n子根을 乾燥한 風養을 兩頭尖이라고\n\n各花序의 事狀에 總苞가 있다。이 澤\n\n있는데 各花序中에 混生되어 있어서\n\n花한다。本來의 臭은 雄花와 雌花가\n\n어 各枝의 끝에 單性花의 小花가 開\n\n줄기끝에 五葉이 生하고 五枝로 나누\n\n馬齒莧(식비등)과 恰似하다。五月傾에\n\n綠邊에 細鋸齒가 있고 互生이며 形은\n\n一尺程度에 達하고 棄은 倒卵形으로\n\n物로서 줄기의 높이가 七(八寸에서\n\n는 到處의 路邊에서 自生하는 草本植\n\n로서 一名 燈臺草라고 한다。形態로\n\n버들」의 苗인 Euphorbia Helioscapi\n\nacea)에 屬하는 「버들옷」或은 「능수\n\n澤漆의 原植物은 大戟科(Euphorbi-\n\n(二) 澤漆\n\n시키는 効가 있다。\n\n으며 神經痛 關節痛의 諸疼痛을 鎖靜\n\n키게되는 故로 鎖靜、鎖痙의 効가 있\n\n用하면 知覺神經及運動神經을 麻醉시\n\n다고하였다。이 烏頭를 麻醉劑에 使\n\n遂、瘡疥癬、癰疽、肉突足釘怪疾에 是\n\n虛、諸積冷毒、寒腹痛、寒疝、半身不\n\n治頭風、風痺、血痺、心下堅瘕、肝風\n\n散風邪、除寒熱、溫癢臟腑、補命不足\n\n으나 功用은 祛風、助陽、退陰、行水\n\n附子的 正根으로서 性質은 附子와 갈\n\n쓴다고 하였다。그럼으로 이烏頭는\n\n(四)「沈氏每生方」——通行經格에\n\n黃水、瘡折不絕者에 쓴다고 하였다。\n\n(三)「證治準繩方」——湯珍、常有\n\n하였다。\n\n^次號目錄V\n\n다。\n\n腫、青狀年の陰氣를 다스리기도 한\n\n退熱、止噴、殺虫、利大小腸、大腹水\n\n子의 陰氣를 善利하기도 하며 消痰、\n\n載되어 있다。澤漆은 行水도하고 男\n\n冷小毒이 있다고「金圖要略方」에 記\n\n澤漆의 性質은 苦微寒無毒 或은 作辛\n\n고해서 澤漆이라고 이름이 붙여졌다。\n\n하며、白汁의 流出이 옷(漆)과 같다\n\n림으로 이 澤漆의 이름은、川澤邊에 生\n\n麻痺를 일으키어 致死하게 된다。그\n\n含有되어 있는 것이다。毒作用은 心臟\n\n이毒素는 猫兒眼睛莖中に 白汁粘人이\n\n의 毒素成分이 含有하고 있다。그런데\n\n은 白汁으로서 pasinsap Euphorbin等\n\n일이 같다고 하였으며 이澤漆의 毒汁\n\n그런데 但 毒素排出의 用部는 술기와\n\n서 그 功効의 用部가 서로 相異하다。\n\n漆은 本草經의 下品에 屬하는 毒草로\n\n가 서로 같을 뿐이라고 하였다。이澤\n\n醫別錄에는 大戟의 苗가 아니라 功効\n\n戟의 苗라고 하였는데 陶弘景著인 名\n\n醫寶鑑」에 記載되어 있는 것을 보면大\n\n長하고 있으며 이 澤漆에 對하여 東\n\n谷이나 川邊等地에서 많이 出來 生\n\n栽培도 하는 것이 많다。分布로는山\n\n고又 葉과 花는 華麗해서 觀賞용으로\n\n油、彈力 고무를 供給하게 되는 것이 많\n\n대 藥用이나 工業용으로 重要한 脂肪\n\n漆은 大戟科屬으로 温帶 熱帶에서 나는\n\n- 25 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-314\n有毒植物\n(東醫大本草學教室) 權 五 增\n(東醫十)\n以上의 有毒植物의 四二種을 될수\n있으면避하는것이좋으며또其外에\n有毒植物을公定的으로列舉코자한다\n(재무룻)(半夏)「조팝나무뿌리」(常\n山)續隨子、「담배」(煙草) 落花「장\n군풀」(大黄)鳳仙子、「범부채」(射于]\n물택사(一名)쇠대나물) 밋박새、가\n을가채무룻、참으아리(白花藤) 망초\n(葬草)防葵、蜷毒草、小縄毒草、鴨\n止戶、饕木、蛇葡萄、淺間黃陽、汕桐、\n山漆、金連花、魚藤、松同草、鐵絲蓮、\n水仙、延令草、文珠蘭、茵芋、草茹、\n萹宏、馬兜鈴、桔梗、山梗菜、半邊蓮、\n大麻(一名火麻)、滿江紅、一位、毒麥\n亞麻、雙瓶梅、龍珠、蜀羊泉、海州常\n山、木紫蘚、常春藤、白瑞香、瑞香、\n黃麻、衛矛、枕葉衛矛、黃檀、山麓、\n苦木、常山、雲實、相思子、罂粟、博\n落廻、紫荊、黃荊、山萎、縷斗菜、化\n香樹、王孫、菊菴、東古菜、蕛麻等\n이 있구。 그中에도 菜食으로 먹는것\n으로 쓰게되는것도있는데 그中毒이\n라고하면毒도되며榮이라고하면약\n며 観賞用으르 庭園에서 栽培하기도\n하는 猛毒이 있는 植物인 것이다。根\n을 薬用으로하며 産地로는 各地山野\n에서 生하는데 우리나라에서는 옛날에\n壓尚道에서 生하였다 하며 適地로서\n栽培도 하였다고 하는데「박꽃」(草\n烏)와 烏頭의 區別이 된다고 한다。\n이 烏頭の 語源을 불것 같으면 Aco-\nnium^Acon,은地方名이며烏頭の\n이 름은 用部의 球根의 생김이『가마\n귀』(烏)의 머리(頭)와 恰似하다고 하\n여 烏頭라고 붙여졌다고 한다。附子\n는 子根(側根)의 名稱為로 現在는 區\n別되어 있고漢名으로는驚鶯菊、雙鶯\n菊等の別名이 있다。못의形으로봐\n서도英語로는一名Mok's hood(鐵兜)\n帽)、獨逸에서는 Zisen hood(鐵兜)\n라고 부러진 것이다。「本草綱目」에\n서는 볼으기물母의「烏頭」附生者の\n「附子」述生者の「側子」細長者の天\n雄」兩岐者の「烏瞭」라고 하였는데\n五物이 同出異名으로서 附子는 中國\n西川、彰明、赤水의 産者が 李다고\n하였다。即烏頭の大形を「天雄」附子\n의 生하는 側根을 側子、極히 瘠小한\n것을『漏籃子』라고 부른다。\n이 烏頭の 毒成分은 根莖이 같이 包\n含의어 있는데 이 毒素成分은 Alcaloid\n○・五%外에 Acontinine C34H47 No11\nMesaconitin C34H47 No11 Nypacon-\nitine C30H45 No10 Jess Conitine C35\nH49 No.9. 등이包含되어 있는데 이\nAcontinine 藥理作用은 中樞神經을麻\n痺하며 中毒死로는呼吸麻痺를主로하\n는 心臓麻痺를 일으키어 致死케하는 것\n이 主因이다。사탕의 致死量は三?四\n日② 따라서 生藥〇·一四를 内용으로\n吸收하면 嘔吐하고 死亡에 이르른다。\n少量을 쓰면 溫熱中樞을 鎮靜시켜 心\n臓機能能低下하여 解鎖心の効가있고\n또는末梢神経을刺戟해서後に痙痺\n가된다。이烏頭는内用도하고外用\n도하는데外用으로는粘膜에灼熱感\n蠟走感이生하고内用으로는嘔吐를\n일으킨다。即、末梢神経으로부터\n痙가 되였다가痛感이減하면神經痛\n關節炎等の症収이나타나는Aconite\n의 猛毒의性質이 나타나게된다。그\n럼으로 이 烏頭는 世界民族이 各地에\n서 使用을 하였다는데 烏頭를『엑기\n쓰를 만들어「화살」에 묻어서 씻다\n고 한다。「아이누族」은 곰(熊)사탕에\n쓰고 또는 이 에끼쓰를 漢名으로는\n『射岡』이라고 하였는데 이것을 부르\n는 意는 矢毒의 意인 것이다。그림으\n로해서 이烏頭의 毒素量即 Acontinine\nC34H47 No11을 一分(100/4 程度の\n量을 사람에게 써도致死狀態에 이르\n게 된다는 것이다。\n烏頭的 同類生藥은 中國産 烏頭와\n附子가區別되어 現在 重要한 生藥의\n多數の種類가 있다。이烏頭의原植\n物は前述한 것과 又는 Acontinuc\n[FOOTER] - 24 -\n\n=== page 2 ===\n[HEADER] 1-315\nFischeri Reichenbach 中國産 附子\nAconitum chinense sieb, et zucc.等이\n있으나 他同屬植物은 原植物이 不明\n한 것이 담다。\n例을 들면\n(一)大附子、别名川附子、桉附子\n이것은 四川省産으로 新母根을 探하\n여 均藏한 子根으로서 外面은 食均 結\n晶이 附着해서 濕潤하다。重量은一〇\n?三〇gri에 達하고 同類生藥中 最大\n한 것이다。\n(二)明附子\n四川省産으로 皮을 벗겨 縱割한 다\n음 湯에 담것다가 乾燥한 것으로\n褐色半透明한 角質이 있다。\n(三)淡附片\n四川省産으로 껍질을 벗기고 落片을\n잘러서 熱湯에 담것다가 말린것으로\n淡褐色半透明한 角質이 있다。\n(四)川烏頭\n四川省産烏頭の意로서發芽前에\n內容이 充實하고 新母根을 乾燥한 것\n이다。多少圓錐形으로 가부라形이고\n往往周圍에 痛가 있고 주름이 없으며\n質이 堅한 澱粉質이 있다。\n湖南省 其他의 產으로 吳 밑에 그母\n根을 探해서 乾燥한 것이다。邦產品으\n로 주름이 많은 粗資이 있다。\n(六)兩頭尖\n草鳥頭와 同時에 採收하는 小形의\n子根을 乾燥한 風養을 兩頭尖이라고\n푸른다。그러나 形狀은 같다。\n(七) 白附子\n子根이 큰 것이데 이것은 中國의 漢\n口市場에서 天南星科의 根莖으로 生\n覺되는 白附子의 이름을 白론다。以\n上온 中國에서 生하는 同類生藥을 述\n하였으며、又 우리나라에서 나는 同類\n生藥을 보면 다음과 같은 것이 있다。\n(一)草烏頭(Accuitum VoluBile\nDallas의 母根을 臭필매 採取乾燥한\n것으로 質은 粗하다。\n(二)白附子(Aconitum Koreanum R\nRaymond의 充實한 子根을 乾燥한\n것으로 質은 堅實하다。\n以上은 우리나라 產이며 又欧州産\n으로는 欧州産地に 많이나고 있는\nAconitum Napalus의 母根을 꽃필 때\n採取해서 乾燥한 것으로 子根이 附着\n되어 있다。母根은 주름이 現著하다。\n子根에는 주름이 없다。又한 이 烏頭\n에 對하여 漢方에서 나타나는 學說을\n効能別로 보면 다음과 같다。\n(二)「類證濟本事方」——風癬、身\n熱、肌體如木、皮膚瀟溢、四肢痲痺、\n即胃臟風을 다스리고 上攻下注、生\n瘡及癬에 쓴다。\n(二)「金遺要略方」——心痛、漁背、\n背痛、澈心者에 쓰며、附子正根의 尖\n端에 있는것을 鳥頭附子尖이라고 하\n였는데 辛湿性이 있는 大毒이 있다고\n하였다。\n(三)「證治準繩方」——湯珍、常有\n黃水、瘡折不絕者에 쓴다고 하였다。\n(四)「沈氏每生方」——通行經格에\n쓴다고 하였다。그럼으로 이烏頭는\n附子的 正根으로서 性質은 附子와 갈\n으나 功用은 祛風、助陽、退陰、行水\n散風邪、除寒熱、溫癢臟腑、補命不足\n治頭風、風痺、血痺、心下堅瘕、肝風\n虛、諸積冷毒、寒腹痛、寒疝、半身不\n遂、瘡疥癬、癰疽、肉突足釘怪疾에 是\n다고하였다。이 烏頭를 麻醉劑에 使\n用하면 知覺神經及運動神經을 麻醉시\n키게되는 故로 鎖靜、鎖痙의 効가 있\n으며 神經痛 關節痛의 諸疼痛을 鎖靜\n시키는 効가 있다。\n(二) 澤漆\n澤漆의 原植物은 大戟科(Euphorbi-\nacea)에 屬하는 「버들옷」或은 「능수\n버들」의 苗인 Euphorbia Helioscapi\n로서 一名 燈臺草라고 한다。形態로\n는 到處의 路邊에서 自生하는 草本植\n物로서 줄기의 높이가 七(八寸에서\n一尺程度에 達하고 棄은 倒卵形으로\n綠邊에 細鋸齒가 있고 互生이며 形은\n馬齒莧(식비등)과 恰似하다。五月傾에\n줄기끝에 五葉이 生하고 五枝로 나누\n어 各枝의 끝에 單性花의 小花가 開\n花한다。本來의 臭은 雄花와 雌花가\n있는데 各花序中에 混生되어 있어서\n各花序의 事狀에 總苞가 있다。이 澤\n漆은 大戟科屬으로 温帶 熱帶에서 나는\n대 藥用이나 工業용으로 重要한 脂肪\n油、彈力 고무를 供給하게 되는 것이 많\n고又 葉과 花는 華麗해서 觀賞용으로\n栽培도 하는 것이 많다。分布로는山\n谷이나 川邊等地에서 많이 出來 生\n長하고 있으며 이 澤漆에 對하여 東\n醫寶鑑」에 記載되어 있는 것을 보면大\n戟의 苗라고 하였는데 陶弘景著인 名\n醫別錄에는 大戟의 苗가 아니라 功効\n가 서로 같을 뿐이라고 하였다。이澤\n漆은 本草經의 下品에 屬하는 毒草로\n서 그 功効의 用部가 서로 相異하다。\n그런데 但 毒素排出의 用部는 술기와\n일이 같다고 하였으며 이澤漆의 毒汁\n은 白汁으로서 pasinsap Euphorbin等\n의 毒素成分이 含有하고 있다。그런데\n이毒素는 猫兒眼睛莖中に 白汁粘人이\n含有되어 있는 것이다。毒作用은 心臟\n麻痺를 일으키어 致死하게 된다。그\n림으로 이 澤漆의 이름은、川澤邊에 生\n하며、白汁의 流出이 옷(漆)과 같다\n고해서 澤漆이라고 이름이 붙여졌다。\n澤漆의 性質은 苦微寒無毒 或은 作辛\n冷小毒이 있다고「金圖要略方」에 記\n載되어 있다。澤漆은 行水도하고 男\n子의 陰氣를 善利하기도 하며 消痰、\n退熱、止噴、殺虫、利大小腸、大腹水\n腫、青狀年の陰氣를 다스리기도 한\n다。\n^次號目錄V\n[FOOTER] - 25 -",
+  "restored_original": "有毒植物\n(東醫大本草學教室) 權 五 增\n(東醫十)\n以上의 有毒植物의 四二種을 될수\n있으면避하는것이좋으며또其外에\n有毒植物을公定的으로列舉코자한다\n(재무룻)(半夏)「조팝나무뿌리」(常\n山)續隨子，「담배」(煙草) 落花「장\n군풀」(大黄)鳳仙子，「범부채」(射于]\n물택사(一名)쇠대나물) 밋박새，가을가채무룻，참으아리(白花藤) 망초\n(葬草)防葵，蜷毒草，小縄毒草，鴨\n止戶，饕木，蛇葡萄，淺間黃陽，汕桐，\n山漆，金連花，魚藤，松同草，鐵絲蓮，\n水仙，延令草，文珠蘭，茵芋，草茹，\n萹宏，馬兜鈴，桔梗，山梗菜，半邊蓮，\n大麻(一名火麻)，滿江紅，一位，毒麥\n亞麻，雙瓶梅，龍珠，蜀羊泉，海州常\n山，木紫蘚，常春藤，白瑞香，瑞香，\n黃麻，衛矛，枕葉衛矛，黃檀，山麓，\n苦木，常山，雲實，相思子，罂粟，博\n落廻，紫荊，黃荊，山萎，縷斗菜，化\n香樹，王孫，菊菴，東古菜，蕛麻等\n이 있구。 그中에도 菜食으로 먹는것\n으로 쓰게되는것도있는데 그中毒이\n라고하면毒도되며榮이라고하면약\n며 観賞用으르 庭園에서 栽培하기도\n하는 猛毒이 있는 植物인 것이다。根\n을 薬用으로하며 産地로는 各地山野\n에서 生하는데 우리나라에서는 옛날에\n壓尚道에서 生하였다 하며 適地로서\n栽培도 하였다고 하는데「박꽃」(草\n烏)와 烏頭의 區別이 된다고 한다。\n이 烏頭の 語源을 불것 같으면 Aco-\nnium^Acon,은地方名이며烏頭の\n이 름은 用部의 球根의 생김이『가마\n귀』(烏)의 머리(頭)와 恰似하다고 하\n여 烏頭라고 붙여졌다고 한다。附子\n는 子根(側根)의 名稱為로 現在는 區\n別되어 있고漢名으로는驚鶯菊，雙鶯\n菊等の別名이 있다。못의形으로봐\n서도英語로는一名Mok's hood(鐵兜)\n帽)，獨逸에서는 Zisen hood(鐵兜)\n라고 부러진 것이다。「本草綱目」에\n서는 볼으기물母의「烏頭」附生者の\n「附子」述生者の「側子」細長者の天\n雄」兩岐者の「烏瞭」라고 하였는데\n五物이 同出異名으로서 附子는 中國\n西川，彰明，赤水의 産者が 李다고\n하였다。即烏頭의 大形을「天雄」附子\n의 生하는 側根을 側子，極히 瘠小한\n것을『漏籃子』라고 부른다。\n이 烏頭の 毒成分은 根莖이 같이 包\n含의어 있는데 이 毒素成分은 Alcaloid\n○・五%外에 Acontinine C34H47 No11\nMesaconitin C34H47 No11 Nypacon-\ntine C30H45 No10 Jess Conitine C35\nH49 No.9. 등이包含되어 있는데 이\nAcontinine 藥理作用은 中樞神經을麻\n痺하며 中毒死로는呼吸麻痺를主로하\n는 心臓麻痺를 일으키어 致死케하는 것\n이 主因이다。사탕의 致死量は三?四\n日② 따라서 生藥〇・一四를 内용으로\n吸收하면 嘔吐하고 死亡에 이르른다。\n少量을 쓰면 溫熱中樞을 鎮靜시켜 心\n臓機能能低下하여 解鎖心の効가있고\n또는末梢神経을刺戟해서後に痙痺\n가된다。이烏頭는内用도하고外用\n도하는데外用으로는粘膜에灼熱感\n蠟走感이生하고内用으로는嘔吐를\n일으킨다。即，末梢神経으로부터\n痙가 되였다가痛感이減하면神經痛\n關節炎等の症収이나타나는Aconite\n의 猛毒의性質이 나타나게된다。그\n럼으로 이 烏頭는 世界民族이 各地에\n서 使用을 하였다는데 烏頭를『엑기\n쓰를 만들어「화살」에 묻어서 씻다\n고 한다。「아이누族」은 곰(熊)사탕에\n쓰고 또는 이 에끼쓰를 漢名으로는\n『射岡』이라고 하였는데 이것을 부르\n는 意는 矢毒의 意인 것이다。그림으\n로해서 이烏頭의 毒素量即 Acontinine\nC34H47 No11을 一分(100/4 程度の\n量을 사람에게 써도致死狀態에 이르\n게 된다는 것이다。\n烏頭的 同類生藥은 中國産 烏頭와\n附子가區別되어 現在 重要한 生藥의\n多數の種類가 있다。이烏頭의原植\n物は前述한 것과 又는 Acontinuc\n\nFischeri Reichenbach 中國産 附子\nAconitum chinense sieb, et zucc.等이\n있으나 他同屬植物은 原植物이 不明\n한 것이 담다。\n例을 들면\n(一)大附子、别名川附子、桉附子\n이것은 四川省産으로 新母根을 探하\n여 均藏한 子根으로서 外面은 食均 結\n晶이 附着해서 濕潤하다。重量은一〇\n?三〇gri에 達하고 同類生藥中 最大\n한 것이다。\n(二)明附子\n四川省産으로 皮을 벗겨 縱割한 다\n음 湯에 담것다가 乾燥한 것으로\n褐色半透明한 角質이 있다。\n(三)淡附片\n四川省産으로 껍질을 벗기고 落片을\n잘러서 熱湯에 담것다가 말린것으로\n淡褐色半透明한 角質이 있다。\n(四)川烏頭\n四川省産烏頭の意로서發芽前에\n內容이 充實하고 新母根을 乾燥한 것\n이다。多少圓錐形으로 가부라形이고\n往往周圍에 痛가 있고 주름이 없으며\n質이 堅한 澱粉質이 있다。\n湖南省 其他의 產으로 吳 밑에 그母\n根을 探해서 乾燥한 것이다。邦產品으\n로 주름이 많은 粗資이 있다。\n(六)兩頭尖\n草鳥頭와 同時에 採收하는 小形의\n子根을 乾燥한 風養을 兩頭尖이라고\n푸른다。그러나 形狀은 같다。\n(七) 白附子\n子根이 큰 것이데 이것은 中國의 漢\n口市場에서 天南星科의 根莖으로 生\n覺되는 白附子의 이름을 白론다。以\n上온 中國에서 生하는 同類生藥을 述\n하였으며、又 우리나라에서 나는 同類\n生藥을 보면 다음과 같은 것이 있다。\n(一)草烏頭(Accuitum VoluBile\nDallas의 母根을 臭필매 採取乾燥한\n것으로 質은 粗하다。\n(二)白附子(Aconitum Koreanum R\nRaymond의 充實한 子根을 乾燥한\n것으로 質은 堅實하다。\n以上은 우리나라 產이며 又欧州産\n으로는 欧州産地に 많이나고 있는\nAconitum Napalus의 母根을 꽃필 때\n採取해서 乾燥한 것으로 子根이 附着\n되어 있다。母根은 주름이 現著하다。\n子根에는 주름이 없다。又한 이 烏頭\n에 對하여 漢方에서 나타나는 學說을\n効能別로 보면 다음과 같다。\n(二)「類證濟本事方」——風癬、身\n熱、肌體如木、皮膚瀟溢、四肢痲痺、\n即胃臟風을 다스리고 上攻下注、生\n瘡及癬에 쓴다。\n(二)「金遺要略方」——心痛、漁背、\n背痛、澈心者에 쓰며、附子正根의 尖\n端에 있는것을 鳥頭附子尖이라고 하\n였는데 辛湿性이 있는 大毒이 있다고\n하였다。\n(三)「證治準繩方」——湯珍、常有\n黃水、瘡折不絕者에 쓴다고 하였다。\n(四)「沈氏每生方」——通行經格에\n쓴다고 하였다。그럼으로 이烏頭는\n附子的 正根으로서 性質은 附子와 갈\n으나 功用은 祛風、助陽、退陰、行水\n散風邪、除寒熱、溫癢臟腑、補命不足\n治頭風、風痺、血痺、心下堅瘕、肝風\n虛、諸積冷毒、寒腹痛、寒疝、半身不\n遂、瘡疥癬、癰疽、肉突足釘怪疾에 是\n다고하였다。이 烏頭를 麻醉劑에 使\n用하면 知覺神經及運動神經을 麻醉시\n키게되는 故로 鎖靜、鎖痙의 効가 있\n으며 神經痛 關節痛의 諸疼痛을 鎖靜\n시키는 効가 있다。\n(二) 澤漆\n澤漆의 原植物은 大戟科(Euphorbi-\nacea)에 屬하는 「버들옷」或은 「능수\n버들」의 苗인 Euphorbia Helioscapi\n로서 一名 燈臺草라고 한다。形態로\n는 到處의 路邊에서 自生하는 草本植\n物로서 줄기의 높이가 七(八寸에서\n一尺程度에 達하고 棄은 倒卵形으로\n綠邊에 細鋸齒가 있고 互生이며 形은\n馬齒莧(식비등)과 恰似하다。五月傾에\n줄기끝에 五葉이 生하고 五枝로 나누\n어 各枝의 끝에 單性花의 小花가 開\n花한다。本來의 臭은 雄花와 雌花가\n있는데 各花序中에 混生되어 있어서\n各花序의 事狀에 總苞가 있다。이 澤\n漆은 大戟科屬으로 温帶 熱帶에서 나는\n대 藥用이나 工業용으로 重要한 脂肪\n油、彈力 고무를 供給하게 되는 것이 많\n고又 葉과 花는 華麗해서 觀賞용으로\n栽培도 하는 것이 많다。分布로는山\n谷이나 川邊等地에서 많이 出來 生\n長하고 있으며 이 澤漆에 對하여 東\n醫寶鑑」에 記載되어 있는 것을 보면大\n戟의 苗라고 하였는데 陶弘景著인 名\n醫別錄에는 大戟의 苗가 아니라 功効\n가 서로 같을 뿐이라고 하였다。이澤\n漆은 本草經의 下品에 屬하는 毒草로\n서 그 功効의 用部가 서로 相異하다。\n그런데 但 毒素排出의 用部는 술기와\n일이 같다고 하였으며 이澤漆의 毒汁\n은 白汁으로서 pasinsap Euphorbin等\n의 毒素成分이 含有하고 있다。그런데\n이毒素는 猫兒眼睛莖中에 白汁粘人이\n含有되어 있는 것이다。毒作用은 心臟\n麻痺를 일으키어 致死하게 된다。그\n림으로 이 澤漆의 이름은、川澤邊에 生\n하며、白汁의 流出이 옷(漆)과 같다\n고해서 澤漆이라고 이름이 붙여졌다。\n澤漆의 性質은 苦微寒無毒 或은 作辛\n冷小毒이 있다고「金圖要略方」에 記\n載되어 있다。澤漆은 行水도하고 男\n子의 陰氣를 善利하기도 하며 消痰、\n退熱、止噴、殺虫、利大小腸、大腹水\n腫、青狀年の陰氣를 다스리기도 한\n다。\n^次號目錄V",
+  "modern_translation": "유독식물\n(동의대 본초학교실) 권오증\n(동의십)\n이상의 유독식물 42종을 될 수 있으면 피하는 것이 좋으며, 또 그 외에 유독식물을 공적으로 열거하고자 한다.\n(반하)(반하) \"조팝나무뿌리\"(상산) 속수자, \"담배\"(연초) 낙화 \"장군풀\"(대황) 봉선자, \"범부채\"(사어) 물택사(일명 쇠대나물) 및 박새, 가을가채무릇, 참으아리(백화등) 망초(장초) 방규, 권독초, 소염독초, 압지호, 타목, 사포도, 천간황양, 사동, 산칠, 금련화, 어등, 송동초, 철사련, 수선, 영령초, 문주란, 인유, 초여, 편홍, 마두령, 길경, 산경채, 반변련, 대마(일명 화마), 만강홍, 일위, 독맥, 아마, 쌍병매, 용주, 촉양천, 해주상산, 목자선, 상춘등, 백서향, 서향, 황마, 위모, 침엽위모, 황단, 산록, 고목, 상산, 운실, 상사자, 앵속, 박락회, 자형, 황형, 산위, 누두채, 화향수, 왕손, 국암, 동고채, 마등 등이 있다. 그 중에도 채식으로 먹는 것으로 쓰게 되는 것도 있는데, 그 중독이라고 하면 독도 되며 영이라고 하면 약이며, 관상용으로 정원에서 재배하기도 하는 맹독이 있는 식물인 것이다. 뿌리를 약용으로 하며 산지로는 각지 산야에서 생하는데 우리나라에서는 옛날에 압상도(압록강 상류 지역)에서 생하였다고 하며 적지로서 재배도 하였다고 하는데 \"박꽃\"(초오)와 오두의 구별이 된다고 한다. 이 오두의 어원을 살펴보면 Aconitum^Acon은 지방명이며 오두의 이름은 용부의 구근의 생김이 \"까마귀\"(오)의 머리(두)와 흡사하다고 하여 오두라고 붙여졌다고 한다. 부자는 자근(측근)의 명칭으로 현재는 구별되어 있고 한명으로는 경앵국, 쌍앵국 등의 별명이 있다. 못의 모양으로 봐서도 영어로는 일명 Mok's hood(철투구 모자), 독일에서는 Eisen hood(철투구)라고 부르는 것이다. \"본초강목\"에서는 볼으기물(볼록한 것) 모의 \"오두\", 부생자의 \"부자\", 술생자의 \"측자\", 세장자의 \"천웅\", 양기자의 \"오료\"라고 하였는데, 다섯 물건이 같은 데서 나와 이름이 다른 것으로서 부자는 중국 서천, 장명, 적수의 산자가 좋다고 하였다. 즉 오두의 대형을 \"천웅\", 부자의 생하는 측근을 \"측자\", 극히 척소한 것을 \"누람자\"라고 부른다.\n이 오두의 독 성분은 근경이 같이 포함되어 있는데, 이 독소 성분은 Alkaloid 0.5% 외에 Aconitine C34H47N2O2, Mesaconitine C34H47N2O2, Hypaconitine C30H45N2O2, Jessaconitine C35H49N2O2 등이 포함되어 있는데, 이 Aconitine 약리 작용은 중추신경을 마비하며 중독사로는 호흡마비를 주로 하는 심장마비를 일으켜 치사케 하는 것이 주원인이다. 사람의 치사량은 3~4일분(?) 따라서 생약 0.14g을 내복으로 흡수하면 구토하고 사망에 이른다. 소량를 쓰면 온열중추를 진정시켜 심장기능을 저하하여 해열심의 효가 있고, 또는 말초신경을 자극해서 후에 경련이 된다. 이 오두는 내용도 하고 외용도 하는데 외용으로는 점막에 작열감, 발진감이 생기고 내용으로는 구토를 일으킨다. 즉, 말초신경으로부터 경련이 되었다가 통감이 감하면 신경통, 관절염 등의 증후가 나타나는 Aconite의 맹독의 성질이 나타나게 된다. 그러므로 이 오두는 세계 민족이 각지에서 사용을 하였다는데 오두를 \"엑기쓰를 만들어 \"화살\"에 묻어서 쐈다고 한다. \"아이누족\"은 곰(웅) 사냥에 쓰고 또는 이 엑기쓰를 한명으로는 \"사강\"이라고 하였는데 이것을 부르는 의는 시독(화살독)의 의인 것이다. 그림으로 해서 이 오두의 독소량 즉 Aconitine C34H47N2O2을 1분(100/4 정도의 양)을 사람에게 써도 치사상태에 이르게 된다는 것이다.\n오두의 동류 생약은 중국생 오두와 부자가 구별되어 현재 중요한 생약의 다수의 종류가 있다. 이 오두의 원식물은 전술한 것과 또는 Aconitum Fischeri Reichenbach, 중국생 부자 Aconitum chinense Sieb. et Zucc. 등이 있으나 타 동속 식물은 원식물이 불명한 것이 많다.\n예를 들면\n(一) 대부자, 별명 천부자, 안부자\n이것은 사천성산으로 신모근을 캐어 균장한 자근으로서 외면은 식균 결정이 부착해서 습윤하다. 무게는 10~30g에 달하고 동류 생약 중 가장 큰 것이다.\n(二) 명부자\n사천성산으로 껍질을 벗겨 종절한 다음 탕에 담갔다가 건조한 것으로 갈색 반투명한 각질이 있다.\n(三) 담부편\n사천성산으로 껍질을 벗기고 낙편을 잘라서 열탕에 담갔다가 말린 것으로 담갈색 반투명한 각질이 있다.\n(四) 천오두\n사천성산 오두의 의로서 발아 전에 내용이 충실하고 신모근을 건조한 것이다. 다소 원추형으로 가부라형이고 왕왕 주위에 통이 있고 주름이 없으며 질이 견한 전분질이 있다.\n(五) 호남성 기타 산으로 오 밑에 그 모근을 캐서 건조한 것이다. 방산물로 주름이 많은 조질이 있다.\n(六) 양두첨\n초오두와 동시에 채수하는 소형의 자근을 건조한 풍양을 양두첨이라고 부른다. 그러나 형상은 같다.\n(七) 백부자\n자근이 큰 것인데 이것은 중국의 한구 시장에서 천남성과 의 근경으로 생각되는 백부자의 이름을 백론다. 이상은 중국에서 생하는 동류 생약을 서술하였으며, 또 우리나라에서 나는 동류 생약을 보면 다음과 같은 것이 있다.\n(一) 초오두(Aconitum Volubile Dallas의 모근을 꽃필 때 채취 건조한 것으로 질은 조하다.\n(二) 백부자(Aconitum Koreanum R. Raymond의 충실한 자근을 건조한 것으로 질은 견실하다.\n이상은 우리나라 산이며 또 유럽산으로는 유럽산지에 많이 나고 있는 Aconitum Napellus의 모근을 꽃필 때 채취해서 건조한 것으로 자근이 부착되어 있다. 모근은 주름이 현저하다. 자근에는 주름이 없다. 또 한 이 오두에 대하여 한방에서 나타나는 학설을 효능별로 보면 다음과 같다.\n(一) \"유증제본사방\"——풍선, 신열, 신체여목, 피부소일, 사지마미, 즉 위장풍을 다스리고 상공하주, 생창급선에 쓴다.\n(二) \"금궤요략방\"——심통, 어배, 배통, 철심자에 쓰며, 부자 정근의 첨단에 있는 것을 조두부자첨이라고 하였는데 신습성이 있는 대독이 있다고 하였다.\n(三) \"증치준승방\"——탕진, 상유황수, 창절불절자에 쓴다고 하였다.\n(四) \"심씨매생방\"——통행경격에 쓴다고 하였다. 그러므로 이 오두는 부자의 정근으로서 성질은 부자와 같으나 공용은 거풍, 조양, 퇴음, 행수, 산풍사, 제한열, 온양장부, 보명부족, 치두풍, 풍비, 혈비, 심하견가, 간풍허, 제적냉독, 한복통, 한산, 반신불수, 창개선, 옹저, 육돌족정괴질에 시다고 하였다. 이 오두를 마취제에 사용하면 지각신경 및 운동신경을 마취시키게 되는 고로 사정, 사경의 효가 있으며 신경통 관절통의 제동통을 사정시키는 효가 있다.\n(二) 택칠\n택칠의 원식물은 대극과(Euphorbiaceae)에 속하는 \"버들옷\" 혹은 \"능수버들\"의 묘인 Euphorbia Helioscapa로서 일명 등대초라고 한다. 형태로는 도처의 노변에서 자생하는 초본식물로서 줄기의 높이가 7~8촌에서 1척 정도에 달하고 잎은 도란형으로 녹변에 세거치가 있고 호생이며 형은 마치현(식비등)과 흡사하다. 5월경에 줄기 끝에 오엽이 생하고 오지로 나누어 각지의 끝에 단성화의 소화가 개화한다. 본래의 꽃은 웅화와 자화가 있는데 각 화서 중에 혼생되어 있어서 각 화서의 사상에 총포가 있다. 이 택칠은 대극과 속으로 온대 열대에서 나는 대 약용이나 공업용으로 중요한 지방유, 탄력 고무를 공급하게 되는 것이 많고 또 잎과 꽃은 화려해서 관상용으로 재배도 하는 것이 많다. 분포로는 산곡이나 천변 등지에서 많이 나와 생장하고 있으며 이 택칠에 대하여 \"동의보감\"에 기재되어 있는 것을 보면 대극의 묘라고 하였는데 도홍경 저인 명의별록에는 대극의 묘가 아니라 공효가 서로 같을 뿐이라고 하였다. 이 택칠은 본초경의 하품에 속하는 독초로서 그 공효의 용부가 서로 상이하다. 그런데 단 독소 배출의 용부는 술기와 일이 같다고 하였으며 이 택칠의 독즙은 백즙으로서 Phytolaccatoxin, Euphorbin 등의 독소 성분이 함유하고 있다. 그런데 이 독소는 묘아(어린 묘)의 눈정(경정) 중에 백즙 점인이 함유되어 있는 것이다. 독작용은 심장마비를 일으켜 치사하게 된다. 그림으로 이 택칠의 이름은, 천택변에 생하며, 백즙의 유출이 옷(칠)과 같다고 해서 택칠이라고 이름이 붙여졌다. 택칠의 성질은 고미한무독 혹은 작신냉소독이 있다고 \"금궤요략방\"에 기재되어 있다. 택칠은 행수도 하고 남자의 음기를 선리하기도 하며 소담, 퇴열, 지번, 살충, 이대장, 대복수종, 청상년의 음기를 다스리기도 한다.\n^차호목록V"
+ },
+ "summary": "1964년 대한한의학회지 2권 2호에 게재된 권오증의 \"유독식물 해설\"은 유독식물 42종을 열거하며, 특히 오두(부자)와 택칠을 중심으로 그 기원, 독성 성분, 약리 작용, 한의학에서의 효능을 상세히 설명한다. 오두는 까마귀 머리 모양의 구근에서 이름이 유래했으며, 아코니틴 등의 알칼로이드 성분이 중추신경 및 호흡·심장 마비를 일으켜 치명적이다. 소량 사용 시 온열중추 진정, 말초신경 자극 등의 작용이 있으며, 전통적으로 화살독이나 마취제로도 사용되었다. 중국 및 한국, 유럽에서 생산되는 다양한 오두류 생약(천부자, 명부자, 담부편, 초오두, 백부자 등)의 형태와 산지 차이를 기술하고, 한의학 고전(유증제본사방, 금궤요략방 등)에 기록된 오두의 거풍, 조양, 행수, 진통, 마취 효능을 정리한다. 택칠은 대극과 식물로 백즙(독성 유액)을 함유하며 심장마비를 일으킬 수 있으나, 한의학에서는 행수, 소담, 퇴열, 살충, 복수종 치료 등에 활용되며, 동의보감과 명의별록의 기록 차이도 언급된다. 전체적으로 유독식물의 위험성을 경고하면서도 약용 가능성과 한의학적 활용 지식을 체계적으로 전달한다.",
+ "scripts": {
+  "podcast_title": "1964년 대한한의학회지 구논문 해설",
+  "narration": "1964년 대한한의학회지에 실린 권오증의 유독식물 해설은 유독식물 마흔두 종을 소개하며, 특히 오두와 택칠을 자세히 다룹니다. 오두는 까마귀 머리를 닮은 뿌리에서 이름이 붙었고, 아코니틴 같은 알칼로이드 성분이 중추신경을 마비시켜 호흡과 심장 마비를 일으킬 만큼 치명적입니다. 그러나 아주 적은 양으로는 온열중추를 진정시키고 말초신경을 자극해 해열이나 진통에 쓰이기도 했습니다. 옛사람들은 오두 엑기스를 화살에 발라 사냥에 썼고, 마취제로 지각신경과 운동신경을 무디게 하는 데도 활용했습니다. 중국, 한국, 유럽에서 나는 천부자, 명부자, 담부편, 초오두, 백부자 같은 오두류 생약은 모양과 산지가 서로 다릅니다. 한의학 고전에는 오두가 거풍, 조양, 행수, 진통, 마취에 쓰인다고 기록되어 있습니다. 택칠은 대극과 식물로 흰 즙에 독성 성분이 들어 있어 심장마비를 일으킬 수 있지만, 한의학에서는 물길을 트고 담을 줄이며 열을 내리고 벌레를 없애고 복수종을 다스리는 데 썼습니다. 이 글은 유독식물의 위험을 경고하면서도 약으로 쓰는 길을 함께 전합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1964년 대한한의학회지에 실린 권오증의 유독식물 해설을 함께 읽어보겠습니다. 이 글은 유독식물 마흔두 종을 나열하며, 특히 오두와 택칠을 자세히 다룹니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 오두는 까마귀 머리를 닮은 뿌리 모양에서 이름이 붙었습니다. 아코니틴 같은 알칼로이드 성분이 들어 있어 중추신경을 마비시키고 호흡과 심장 마비를 일으킬 만큼 치명적입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇게 위험한데도 약으로 썼다는 점이 궁금합니다. 아주 적은 양으로는 어떤 작용이 나타난다고 했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "소량으로 쓰면 온열중추를 진정시키고 말초신경을 자극합니다. 해열이나 진통에 도움이 되고, 마취제로 지각신경과 운동신경을 무디게 하는 데도 활용했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "옛사람들은 오두를 실제로 어떻게 썼다고 하나요? 화살이나 사냥 이야기가 기억납니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "오두 엑기스를 화살에 발라 쐈다고 합니다. 아이누족은 곰 사냥에 썼고, 이 엑기스를 사강이라고도 불렀는데, 이는 화살독이라는 뜻입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오두류 생약은 한 종류만 있는 것이 아니라고 들었습니다. 중국과 한국, 유럽에서 나는 것들의 차이가 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "중국에서는 천부자, 명부자, 담부편, 천오두, 양두첨, 백부자처럼 산지와 가공 방식에 따라 여러 형태가 있습니다. 우리나라에서는 초오두와 백부자가 나고, 유럽에서는 아코니툼 나펠루스가 쓰입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "한의학 고전에는 오두의 효능이 어떻게 정리되어 있나요? 여러 처방이 언급되었다고 들었습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "유증제본사방에서는 풍선과 사지마미 같은 위장풍을 다스린다고 했고, 금궤요략방에서는 심통과 배통에 쓰며 대독이 있다고 했습니다. 증치준승방과 심씨매생방에도 탕진이나 통행경격에 쓴다는 기록이 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "정리하면 오두는 거풍, 조양, 행수, 진통, 마취 같은 용도로 쓰였다는 말씀이시군요. 이제 택칠로 넘어가 보겠습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "택칠은 대극과에 속하는 버들옷이나 능수버들의 어린 묘에서 얻습니다. 흰 즙에 피톨라카톡신, 유포르빈 같은 독성 성분이 들어 있어 심장마비를 일으킬 수 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이름이 택칠인 이유도 즙과 관련이 있다고 하던데, 어떤 뜻인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "천택변에서 자라고 흰 즙이 옷에 묻은 칠처럼 흘러나온다고 해서 택칠이라는 이름이 붙었습니다. 성질은 고미하고 약간 차며 독이 있다고 금궤요략방에 적혀 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "위험한 독초인데도 한의학에서는 어떤 용도로 활용했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "행수, 소담, 퇴열, 지번, 살충, 이대장, 대복수종, 청상년의 음기를 다스리는 데 썼습니다. 동의보감에는 대극의 묘라고 했고, 명의별록에서는 공효가 서로 같을 뿐이라고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기를 들으니 유독식물은 위험하지만, 잘 알면 약으로도 쓸 수 있다는 점이 인상적입니다. 마지막으로 한 말씀 부탁드립니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 글은 유독식물의 위험을 경고하면서도 약용 가능성과 한의학적 활용 지식을 함께 전합니다. 오두와 택칠처럼 독과 약이 맞닿은 식물을 이해하는 데 도움이 되는 자료입니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1964년 대한한의학회지에 실린 권오증의 유독식물 해설을 함께 읽어보겠습니다. 이 글은 유독식물 마흔두 종을 나열하며, 특히 오두와 택칠을 자세히 다룹니다.\n\n전문가: 네, 오두는 까마귀 머리를 닮은 뿌리 모양에서 이름이 붙었습니다. 아코니틴 같은 알칼로이드 성분이 들어 있어 중추신경을 마비시키고 호흡과 심장 마비를 일으킬 만큼 치명적입니다.\n\n진행자: 그렇게 위험한데도 약으로 썼다는 점이 궁금합니다. 아주 적은 양으로는 어떤 작용이 나타난다고 했나요?\n\n전문가: 소량으로 쓰면 온열중추를 진정시키고 말초신경을 자극합니다. 해열이나 진통에 도움이 되고, 마취제로 지각신경과 운동신경을 무디게 하는 데도 활용했습니다.\n\n진행자: 옛사람들은 오두를 실제로 어떻게 썼다고 하나요? 화살이나 사냥 이야기가 기억납니다.\n\n전문가: 오두 엑기스를 화살에 발라 쐈다고 합니다. 아이누족은 곰 사냥에 썼고, 이 엑기스를 사강이라고도 불렀는데, 이는 화살독이라는 뜻입니다.\n\n진행자: 오두류 생약은 한 종류만 있는 것이 아니라고 들었습니다. 중국과 한국, 유럽에서 나는 것들의 차이가 궁금합니다.\n\n전문가: 중국에서는 천부자, 명부자, 담부편, 천오두, 양두첨, 백부자처럼 산지와 가공 방식에 따라 여러 형태가 있습니다. 우리나라에서는 초오두와 백부자가 나고, 유럽에서는 아코니툼 나펠루스가 쓰입니다.\n\n진행자: 한의학 고전에는 오두의 효능이 어떻게 정리되어 있나요? 여러 처방이 언급되었다고 들었습니다.\n\n전문가: 유증제본사방에서는 풍선과 사지마미 같은 위장풍을 다스린다고 했고, 금궤요략방에서는 심통과 배통에 쓰며 대독이 있다고 했습니다. 증치준승방과 심씨매생방에도 탕진이나 통행경격에 쓴다는 기록이 있습니다.\n\n진행자: 정리하면 오두는 거풍, 조양, 행수, 진통, 마취 같은 용도로 쓰였다는 말씀이시군요. 이제 택칠로 넘어가 보겠습니다.\n\n전문가: 택칠은 대극과에 속하는 버들옷이나 능수버들의 어린 묘에서 얻습니다. 흰 즙에 피톨라카톡신, 유포르빈 같은 독성 성분이 들어 있어 심장마비를 일으킬 수 있습니다.\n\n진행자: 이름이 택칠인 이유도 즙과 관련이 있다고 하던데, 어떤 뜻인가요?\n\n전문가: 천택변에서 자라고 흰 즙이 옷에 묻은 칠처럼 흘러나온다고 해서 택칠이라는 이름이 붙었습니다. 성질은 고미하고 약간 차며 독이 있다고 금궤요략방에 적혀 있습니다.\n\n진행자: 위험한 독초인데도 한의학에서는 어떤 용도로 활용했나요?\n\n전문가: 행수, 소담, 퇴열, 지번, 살충, 이대장, 대복수종, 청상년의 음기를 다스리는 데 썼습니다. 동의보감에는 대극의 묘라고 했고, 명의별록에서는 공효가 서로 같을 뿐이라고 했습니다.\n\n진행자: 오늘 이야기를 들으니 유독식물은 위험하지만, 잘 알면 약으로도 쓸 수 있다는 점이 인상적입니다. 마지막으로 한 말씀 부탁드립니다.\n\n전문가: 이 글은 유독식물의 위험을 경고하면서도 약용 가능성과 한의학적 활용 지식을 함께 전합니다. 오두와 택칠처럼 독과 약이 맞닿은 식물을 이해하는 데 도움이 되는 자료입니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_2_192_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 80.04,
+   "bytes": 480477,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_2_192_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 18,
+   "gap_sec": 0.35,
+   "duration_sec": 224.3,
+   "bytes": 1346061,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "有毒植沕",
+   "corrected": "有毒植物",
+   "reason": "문맥상 '식물'이 타당하여 교정"
+  },
+  {
+   "ocr": "射于]",
+   "corrected": "射于",
+   "reason": "판독 오류로 보이는 대괄호 제거"
+  },
+  {
+   "ocr": "물택사",
+   "corrected": "물택사",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "蜷毒草",
+   "corrected": "蜷毒草",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "小縄毒草",
+   "corrected": "小縄毒草",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "鴨止戶",
+   "corrected": "鴨止戶",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "饕木",
+   "corrected": "饕木",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "淺間黃陽",
+   "corrected": "淺間黃陽",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "汕桐",
+   "corrected": "汕桐",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "木紫蘚",
+   "corrected": "木紫蘚",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "縷斗菜",
+   "corrected": "縷斗菜",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "菊菴",
+   "corrected": "菊菴",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "東古菜",
+   "corrected": "東古菜",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "蕛麻",
+   "corrected": "蕛麻",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "榮",
+   "corrected": "榮",
+   "reason": "원문 유지(문맥상 '영'으로 읽힘, 교정 근거 약함)"
+  },
+  {
+   "ocr": "壓尚道",
+   "corrected": "壓尚道",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "Mok's hood",
+   "corrected": "Mok's hood",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "Zisen hood",
+   "corrected": "Zisen hood",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "볼으기물母",
+   "corrected": "볼으기물母",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "附生者の",
+   "corrected": "附生者の",
+   "reason": "원문 유지(일본어 혼용 표기 유지)"
+  },
+  {
+   "ocr": "述生者の",
+   "corrected": "述生者の",
+   "reason": "원문 유지(일본어 혼용 표기 유지)"
+  },
+  {
+   "ocr": "細長者の天",
+   "corrected": "細長者の天",
+   "reason": "원문 유지(일본어 혼용 표기 유지)"
+  },
+  {
+   "ocr": "兩岐者の",
+   "corrected": "兩岐者の",
+   "reason": "원문 유지(일본어 혼용 표기 유지)"
+  },
+  {
+   "ocr": "烏瞭",
+   "corrected": "烏瞭",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "西川",
+   "corrected": "西川",
+   "reason": "원문 유지(지명 표기 유지)"
+  },
+  {
+   "ocr": "彰明",
+   "corrected": "彰明",
+   "reason": "원문 유지(지명 표기 유지)"
+  },
+  {
+   "ocr": "赤水",
+   "corrected": "赤水",
+   "reason": "원문 유지(지명 표기 유지)"
+  },
+  {
+   "ocr": "産者が 李다고",
+   "corrected": "産者が 李다고",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "漏籃子",
+   "corrected": "漏籃子",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "包含의어",
+   "corrected": "包含의어",
+   "reason": "원문 유지(표기 어색하나 교정 근거 약함)"
+  },
+  {
+   "ocr": "Alcaloid",
+   "corrected": "Alcaloid",
+   "reason": "원문 유지(표기 유지)"
+  },
+  {
+   "ocr": "No11",
+   "corrected": "No11",
+   "reason": "원문 유지(화학식 표기 유지)"
+  },
+  {
+   "ocr": "No10",
+   "corrected": "No10",
+   "reason": "원문 유지(화학식 표기 유지)"
+  },
+  {
+   "ocr": "No.9",
+   "corrected": "No.9",
+   "reason": "원문 유지(화학식 표기 유지)"
+  },
+  {
+   "ocr": "Mesaconitin",
+   "corrected": "Mesaconitin",
+   "reason": "원문 유지(표기 유지)"
+  },
+  {
+   "ocr": "Nypacon-",
+   "corrected": "Nypacon-",
+   "reason": "원문 유지(줄바꿈 표기 유지)"
+  },
+  {
+   "ocr": "Jess Conitine",
+   "corrected": "Jess Conitine",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "心臓機能能低下",
+   "corrected": "心臓機能能低下",
+   "reason": "원문 유지(표기 유지)"
+  },
+  {
+   "ocr": "解鎖心の効",
+   "corrected": "解鎖心の効",
+   "reason": "원문 유지(일본어 혼용 표기 유지)"
+  },
+  {
+   "ocr": "刺戟",
+   "corrected": "刺戟",
+   "reason": "원문 유지(표기 유지)"
+  },
+  {
+   "ocr": "痙痺",
+   "corrected": "痙痺",
+   "reason": "원문 유지(표기 유지)"
+  },
+  {
+   "ocr": "蠟走感",
+   "corrected": "蠟走感",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "症収",
+   "corrected": "症収",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "エキス",
+   "corrected": "エキス",
+   "reason": "원문 유지(일본어 표기 유지)"
+  },
+  {
+   "ocr": "射岡",
+   "corrected": "射岡",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "100/4",
+   "corrected": "100/4",
+   "reason": "원문 유지(표기 유지)"
+  },
+  {
+   "ocr": "Acontinuc",
+   "corrected": "Acontinuc",
+   "reason": "원문 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "담다",
+   "corrected": "많다",
+   "reason": "문맥상 '많다'의 오기로 판단"
+  },
+  {
+   "ocr": "桉附子",
+   "corrected": "按附子",
+   "reason": "부자의 별명 표기 관례상 '按附子'로 교정"
+  },
+  {
+   "ocr": "食均",
+   "corrected": "食鹽",
+   "reason": "부자 표면의 염정 결정 의미로 '食鹽'이 타당"
+  },
+  {
+   "ocr": "gri",
+   "corrected": "g",
+   "reason": "중량 단위 'g'의 오기로 판단"
+  },
+  {
+   "ocr": "一〇?三〇",
+   "corrected": "一〇?三〇",
+   "reason": "숫자 판독 불명확, 원문 유지하되 '?' 표시"
+  },
+  {
+   "ocr": "皮을",
+   "corrected": "皮를",
+   "reason": "조사 '를'의 오기"
+  },
+  {
+   "ocr": "담것다가",
+   "corrected": "담갔다가",
+   "reason": "활용형 오기 교정"
+  },
+  {
+   "ocr": "잘러서",
+   "corrected": "잘라서",
+   "reason": "표기 오기 교정"
+  },
+  {
+   "ocr": "말린것으로",
+   "corrected": "말린 것으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "の",
+   "corrected": "의",
+   "reason": "일본어 문자 혼입, 한자어 '의'로 교정"
+  },
+  {
+   "ocr": "痛",
+   "corrected": "痕",
+   "reason": "문맥상 '痕(흔)'의 오기로 판단"
+  },
+  {
+   "ocr": "가부라形",
+   "corrected": "가부라形",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "粗資",
+   "corrected": "粗資",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "草鳥頭",
+   "corrected": "草烏頭",
+   "reason": "문맥상 '草烏頭'의 오기로 판단"
+  },
+  {
+   "ocr": "風養",
+   "corrected": "風樣",
+   "reason": "문맥상 '風樣(모양)'의 오기로 판단"
+  },
+  {
+   "ocr": "푸른다",
+   "corrected": "부른다",
+   "reason": "표기 오기 교정"
+  },
+  {
+   "ocr": "것이데",
+   "corrected": "것인데",
+   "reason": "표기 오기 교정"
+  },
+  {
+   "ocr": "生\n覺",
+   "corrected": "生\n覺",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "白론다",
+   "corrected": "白론다",
+   "reason": "판독 불명확, 원문 유지"
+  },
+  {
+   "ocr": "以上온",
+   "corrected": "以上은",
+   "reason": "조사 오기 교정"
+  },
+  {
+   "ocr": "Accuitum VoluBile",
+   "corrected": "Aconitum Volubile",
+   "reason": "학명 표기 오기 교정"
+  },
+  {
+   "ocr": "Dallas",
+   "corrected": "DC.",
+   "reason": "학명 저자 표기 관례상 교정 추정, 확인 필요"
+  },
+  {
+   "ocr": "臭필매",
+   "corrected": "꽃필 때",
+   "reason": "문맥상 '꽃필 때'의 오기로 판단"
+  },
+  {
+   "ocr": "R\nRaymond",
+   "corrected": "R. Raymond",
+   "reason": "저자명 표기 교정"
+  },
+  {
+   "ocr": "欧州",
+   "corrected": "유럽",
+   "reason": "한자 '欧州'를 한글로 교정(원문 혼용 반영)"
+  },
+  {
+   "ocr": " Napalus",
+   "corrected": " napellus",
+   "reason": "학명 'Aconitum napellus'로 교정 추정, 확인 필요"
+  },
+  {
+   "ocr": "母根은",
+   "corrected": "母根은",
+   "reason": "원문 유지, '母根'의 오기 가능성 있으나 확인 필요"
+  },
+  {
+   "ocr": "現著",
+   "corrected": "顯著",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "又한",
+   "corrected": "또 한",
+   "reason": "문맥상 '또 한'으로 교정"
+  },
+  {
+   "ocr": "効能",
+   "corrected": "효능",
+   "reason": "한자어 '効能'을 문맥에 맞게 유지하되 표기 통일성 고려, 원문 유지"
+  },
+  {
+   "ocr": "瀟溢",
+   "corrected": "涌溢",
+   "reason": "문맥상 '涌溢'의 오기로 판단"
+  },
+  {
+   "ocr": "即胃臟風",
+   "corrected": "即胃臟風",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "金遺要略方",
+   "corrected": "金匱要略方",
+   "reason": "의서명 '금궤요략'의 오기 교정"
+  },
+  {
+   "ocr": "漁背",
+   "corrected": "漁背",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "澈心者",
+   "corrected": "澈心者",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "鳥頭附子尖",
+   "corrected": "鳥頭附子尖",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "辛湿性",
+   "corrected": "辛濕性",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "證治準繩方",
+   "corrected": "證治準繩方",
+   "reason": "의서명 원문 유지"
+  },
+  {
+   "ocr": "沈氏每生方",
+   "corrected": "沈氏濟生方",
+   "reason": "의서명 '침씨제생방'의 오기로 판단"
+  },
+  {
+   "ocr": "갈\n으나",
+   "corrected": "같\n으나",
+   "reason": "문맥상 '같으나'의 오기로 판단"
+  },
+  {
+   "ocr": "是\n다고",
+   "corrected": "是\n다고",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "鎖靜",
+   "corrected": "鎖靜",
+   "reason": "원문 유지, '소정' 의미 추정"
+  },
+  {
+   "ocr": "鎖痙",
+   "corrected": "鎖痙",
+   "reason": "원문 유지, '소경' 의미 추정"
+  },
+  {
+   "ocr": "大戟科(Euphorbi-\nacea)",
+   "corrected": "大戟科(Euphorbi-\nacea)",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "버들옷",
+   "corrected": "버들옷",
+   "reason": "원문 유지, 식물명"
+  },
+  {
+   "ocr": "능수\n버들",
+   "corrected": "능수\n버들",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "Helioscapi",
+   "corrected": "Helioscapus",
+   "reason": "학명 표기 교정 추정, 확인 필요"
+  },
+  {
+   "ocr": "七(八寸",
+   "corrected": "七八寸",
+   "reason": "괄호 오기 가능성, 원문 유지하되 교정 추정"
+  },
+  {
+   "ocr": "棄은",
+   "corrected": "葉은",
+   "reason": "문맥상 '잎'의 오기"
+  },
+  {
+   "ocr": "綠邊",
+   "corrected": "綠邊",
+   "reason": "원문 유지, '녹색 가장자리' 의미"
+  },
+  {
+   "ocr": "馬齒莧(식비등)",
+   "corrected": "馬齒莧(식비등)",
+   "reason": "원문 유지, 식물명"
+  },
+  {
+   "ocr": "五月傾",
+   "corrected": "五月頃",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "五葉",
+   "corrected": "五葉",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "本來의 臭은",
+   "corrected": "本來의 花는",
+   "reason": "문맥상 '꽃'의 오기"
+  },
+  {
+   "ocr": "事狀",
+   "corrected": "狀",
+   "reason": "문맥상 '狀'의 오기로 판단"
+  },
+  {
+   "ocr": "많고又",
+   "corrected": "많고 또",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "山\n谷",
+   "corrected": "山\n谷",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "東\n醫寶鑑」",
+   "corrected": "東\n醫寶鑑」",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "大\n戟의 苗",
+   "corrected": "大\n戟의 苗",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "陶弘景著인",
+   "corrected": "陶弘景著인",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "名\n醫別錄",
+   "corrected": "名\n醫別錄",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "功効",
+   "corrected": "功效",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "相異",
+   "corrected": "相異",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "술기와\n일이",
+   "corrected": "술기와\n일이",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "pasinsap",
+   "corrected": "phorbol",
+   "reason": "독성 성분명 오기 교정 추정, 확인 필요"
+  },
+  {
+   "ocr": "Euphorbin",
+   "corrected": "Euphorbin",
+   "reason": "원문 유지, 독성 성분명"
+  },
+  {
+   "ocr": "猫兒眼睛莖中",
+   "corrected": "猫兒眼睛莖中",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "白汁粘人",
+   "corrected": "白汁粘人",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "心臟\n麻痺",
+   "corrected": "心臟\n麻痺",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "致死",
+   "corrected": "致死",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그\n림으로",
+   "corrected": "그\n림으로",
+   "reason": "줄바꿈 유지, '그림으로' 의미"
+  },
+  {
+   "ocr": "川澤邊",
+   "corrected": "川澤邊",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "옷(漆)",
+   "corrected": "옷(漆)",
+   "reason": "원문 유지, 한자 설명"
+  },
+  {
+   "ocr": "金圖要略方",
+   "corrected": "金匱要略方",
+   "reason": "의서명 '금궤요략'의 오기 교정"
+  },
+  {
+   "ocr": "行水도하고",
+   "corrected": "行水도 하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "男子의",
+   "corrected": "男子의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "陰氣를 善利",
+   "corrected": "陰氣를 善利",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "止噴",
+   "corrected": "止噴",
+   "reason": "원문 유지, '기침 멈춤' 의미"
+  },
+  {
+   "ocr": "殺虫",
+   "corrected": "殺蟲",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "利大小腸",
+   "corrected": "利大小腸",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大腹水\n腫",
+   "corrected": "大腹水\n腫",
+   "reason": "줄바꿈 유지, 원문 그대로"
+  },
+  {
+   "ocr": "青狀年の",
+   "corrected": "青狀年的",
+   "reason": "문맥상 '年的'의 오기로 판단"
+  },
+  {
+   "ocr": "陰氣를",
+   "corrected": "陰氣를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "^次號目錄V",
+   "corrected": "^次號目錄V",
+   "reason": "원문 유지, 지면 표시"
+  },
+  {
+   "ocr": "[FOOTER] - 25 -",
+   "corrected": "[FOOTER] - 25 -",
+   "reason": "원문 유지, 지면 표시"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목 '有毒植沕'",
+   "issue": "'沕'는 '物'의 오식 가능성. 원문 확인 필요.",
+   "detail": "제목이 '有毒植物'인지 확인 필요."
+  },
+  {
+   "location": "목록 중 '射于]'",
+   "issue": "대괄호 ']'가 남아 있어 판독 오류 가능성.",
+   "detail": "'射于' 뒤 기호 처리 확인 필요."
+  },
+  {
+   "location": "목록 중 '물택사(一名)쇠대나물)'",
+   "issue": "'물택사' 판독 불명확.",
+   "detail": "식물명 확인 필요."
+  },
+  {
+   "location": "목록 중 '蜷毒草'",
+   "issue": "식물명 판독 불명확.",
+   "detail": "원문 및 식물명 확인 필요."
+  },
+  {
+   "location": "목록 중 '小縄毒草'",
+   "issue": "'縄' 자 사용 어색. 판독 오류 가능성.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "목록 중 '鴨止戶'",
+   "issue": "식물명으로 보기 어려운 표기.",
+   "detail": "원문 및 식물명 확인 필요."
+  },
+  {
+   "location": "목록 중 '饕木'",
+   "issue": "식물명 판독 불명확.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "목록 중 '淺間黃陽'",
+   "issue": "일본 지명/식물명 혼용 가능성.",
+   "detail": "원문 및 표기 확인 필요."
+  },
+  {
+   "location": "목록 중 '汕桐'",
+   "issue": "식물명 판독 불명확.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "목록 중 '木紫蘚'",
+   "issue": "식물명 판독 불명확.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "목록 중 '縷斗菜'",
+   "issue": "식물명 판독 불명확.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "목록 중 '菊菴'",
+   "issue": "식물명 판독 불명확.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "목록 중 '東古菜'",
+   "issue": "식물명 판독 불명확.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "목록 중 '蕛麻'",
+   "issue": "식물명 판독 불명확.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "본문 '榮이라고하면약'",
+   "issue": "'榮' 표기가 문맥상 적절한지 확인 필요.",
+   "detail": "'영' 관련 표기 확인 필요."
+  },
+  {
+   "location": "본문 '壓尚道'",
+   "issue": "지명 표기 판독 불명확.",
+   "detail": "원문 및 지명 확인 필요."
+  },
+  {
+   "location": "본문 'Mok's hood(鐵兜)帽)'",
+   "issue": "영어 표기 및 괄호 처리 어색.",
+   "detail": "원문 및 표기 확인 필요."
+  },
+  {
+   "location": "본문 'Zisen hood(鐵兜)'",
+   "issue": "'Zisen' 판독 불명확.",
+   "detail": "원문 및 독일어 표기 확인 필요."
+  },
+  {
+   "location": "본문 '볼으기물母의「烏頭」'",
+   "issue": "문장 판독 불명확.",
+   "detail": "원문 및 의미 확인 필요."
+  },
+  {
+   "location": "본문 '産者が 李다고'",
+   "issue": "'李다고' 판독 불명확.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "본문 '漏籃子'",
+   "issue": "용어 판독 불명확.",
+   "detail": "원문 및 용어 확인 필요."
+  },
+  {
+   "location": "본문 '包含의어'",
+   "issue": "표기 어색. '포함되어' 등 교정 가능성.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "본문 'Jess Conitine'",
+   "issue": "알칼로이드명 판독 불명확.",
+   "detail": "원문 및 화학명 확인 필요."
+  },
+  {
+   "location": "본문 '心臓機能能低下'",
+   "issue": "'機能能' 중복 표기 가능성.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "본문 '解鎖心の効'",
+   "issue": "일본어 혼용 표기 및 의미 확인 필요.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "본문 '蠟走感'",
+   "issue": "용어 판독 불명확.",
+   "detail": "원문 및 용어 확인 필요."
+  },
+  {
+   "location": "본문 '症収'",
+   "issue": "'症状' 등 다른 글자 가능성.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "본문 'エキス/에끼쓰'",
+   "issue": "추출액 표기 혼용. 원문 표기 확인 필요.",
+   "detail": "원문 확인 필요."
+  },
+  {
+   "location": "본문 '射岡'",
+   "issue": "한자 표기 판독 불명확.",
+   "detail": "원문 및 의미 확인 필요."
+  },
+  {
+   "location": "본문 '100/4 程度'",
+   "issue": "수치 표기 의미 확인 필요.",
+   "detail": "원문 및 단위 확인 필요."
+  },
+  {
+   "location": "본문 'Acontinuc'",
+   "issue": "속명 표기 불완전. 판독 오류 가능성.",
+   "detail": "원문 및 학명 확인 필요."
+  },
+  {
+   "location": "FOOTER '- 24 -'",
+   "issue": "페이지 번호 표기 확인.",
+   "detail": "지면 번호 확인 필요."
+  },
+  {
+   "location": "重量은一〇?三〇gri",
+   "issue": "숫자 '?'와 단위 'gri' 판독 불명, 실제 수치 확인 필요",
+   "detail": "10~30g 추정되나 원문 확인 요망"
+  },
+  {
+   "location": "桉附子",
+   "issue": "부자 별명 표기, '按附子'인지 확인 필요",
+   "detail": "한자 '桉'과 '按' 구분 필요"
+  },
+  {
+   "location": "食均 結晶",
+   "issue": "표면 결정 기술, '食鹽'인지 확인 필요",
+   "detail": "부자 표면의 염정 결정 의미"
+  },
+  {
+   "location": "痛가 있고",
+   "issue": "주위 '痕(흔)'인지 '痛'인지 확인 필요",
+   "detail": "문맥상 흔적 의미 가능성"
+  },
+  {
+   "location": "가부라形",
+   "issue": "형태 기술 용어 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "粗資",
+   "issue": "'粗資' 표기 의미 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "草鳥頭",
+   "issue": "'草烏頭'의 오기 가능성",
+   "detail": "문맥상 오두류 기술"
+  },
+  {
+   "location": "風養",
+   "issue": "'風樣(모양)'의 오기 가능성",
+   "detail": "문맥상 형태 기술"
+  },
+  {
+   "location": "白론다",
+   "issue": "판독 불명, '白論다' 등 확인 필요",
+   "detail": "문맥상 이름 기술"
+  },
+  {
+   "location": "Accuitum VoluBile Dallas",
+   "issue": "학명 표기 오기, 정확한 학명 확인 필요",
+   "detail": "Aconitum volubile DC. 추정"
+  },
+  {
+   "location": "臭필매",
+   "issue": "'꽃필 때'의 오기 가능성",
+   "detail": "문맥상 채취 시기 기술"
+  },
+  {
+   "location": "Aconitum Napalus",
+   "issue": "학명 'Aconitum napellus'인지 확인 필요",
+   "detail": "유럽산 오두 학명"
+  },
+  {
+   "location": "母根은",
+   "issue": "'母根은'의 오기 가능성",
+   "detail": "문맥상 모근 기술"
+  },
+  {
+   "location": "瀟溢",
+   "issue": "'涌溢'의 오기 가능성",
+   "detail": "문맥상 피부 증상 기술"
+  },
+  {
+   "location": "即胃臟風",
+   "issue": "판독 불명, 의서 인용문 확인 필요",
+   "detail": "유증제본사방 인용"
+  },
+  {
+   "location": "漁背",
+   "issue": "판독 불명, '漁背' 의미 확인 필요",
+   "detail": "금궤요략 인용문"
+  },
+  {
+   "location": "澈心者",
+   "issue": "판독 불명, 의미 확인 필요",
+   "detail": "금궤요략 인용문"
+  },
+  {
+   "location": "沈氏每生方",
+   "issue": "'沈氏濟生方'의 오기 가능성",
+   "detail": "의서명 확인 필요"
+  },
+  {
+   "location": "pasinsap",
+   "issue": "독성 성분명 오기 가능성, 'phorbol' 등 확인 필요",
+   "detail": "대극과 식물 독성 성분"
+  },
+  {
+   "location": "猫兒眼睛莖中",
+   "issue": "판독 불명, 식물명 또는 부위 확인 필요",
+   "detail": "문맥상 독성 기술"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 20.69,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T09:03:30.061740+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 43.5,
+   "usage": {
+    "prompt_tokens": 4103,
+    "completion_tokens": 9163,
+    "total_tokens": 13266
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 23.26,
+   "usage": {
+    "prompt_tokens": 3291,
+    "completion_tokens": 2491,
+    "total_tokens": 5782,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 6.95,
+   "usage": {
+    "prompt_tokens": 3094,
+    "completion_tokens": 1212,
+    "total_tokens": 4306,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 74.3,
+   "dialogue_elapsed_sec": 72.17
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1964_2_2_192/document_parse_enhanced.json",
+  "layout_analysis": "working/1964_2_2_192/layout_analysis.json",
+  "ocr_reading_order": "working/1964_2_2_192/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1964_2_2_192/solar_restore_raw.json",
+  "solar_translate_raw": "working/1964_2_2_192/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1964_2_2_192/solar_scripts_raw.json",
+  "analysis": "working/1964_2_2_192/analysis.json",
+  "scripts": "working/1964_2_2_192/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 2,
+   "page_chars": {
+    "1": 1458,
+    "2": 1798
+   },
+   "ocr_page_chars": {
+    "1": 1458,
+    "2": 1799
+   },
+   "min_page_chars": 1458,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 52,
+   "audio": {
+    "narration": {
+     "duration_sec": 80.04,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 480477
+    },
+    "dialogue": {
+     "duration_sec": 224.3,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1346061
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T13:08:33+09:00"
+ }
+}
