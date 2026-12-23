@@ -1,0 +1,5595 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T00:40:29+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_3_311",
+  "number": "311",
+  "year": 1965,
+  "volume": 3,
+  "issue": 3,
+  "issue_month": "Aug 1965",
+  "title": "四?辯證의 小考",
+  "authors": "李 建 昌",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_3_8.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_3_8.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=311",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 638408,
+  "sha256": "8dbe8f32fc754a1d1d00c249a6ac5257e7be4d6e812403c326a3c72f51afe7c6",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.088,
+      "y1": 0.361,
+      "n_columns": 23
+     },
+     {
+      "band": 1,
+      "y0": 0.398,
+      "y1": 0.645,
+      "n_columns": 21
+     },
+     {
+      "band": 2,
+      "y0": 0.667,
+      "y1": 0.934,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 29.28,
+     "row_neighbors_avg": 18.98,
+     "element_tall_ratio": 0.973
+    }
+   },
+   "element_count": 75,
+   "word_count": 908
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.087,
+      "y1": 0.35,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.371,
+      "y1": 0.634,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.659,
+      "y1": 0.921,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.42,
+     "row_neighbors_avg": 20.73,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 87,
+   "word_count": 1080
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.084,
+      "y1": 0.352,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.374,
+      "y1": 0.642,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.665,
+      "y1": 0.931,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 28.64,
+     "row_neighbors_avg": 18.39,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 85,
+   "word_count": 965
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.094,
+      "y1": 0.358,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.376,
+      "y1": 0.646,
+      "n_columns": 2
+     },
+     {
+      "band": 2,
+      "y0": 0.675,
+      "y1": 0.916,
+      "n_columns": 15
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 20.69,
+     "row_neighbors_avg": 15.11,
+     "element_tall_ratio": 0.722
+    }
+   },
+   "element_count": 20,
+   "word_count": 771
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.796,
+    0.061,
+    0.862,
+    0.077
+   ],
+   "word_count": 1,
+   "text": "1-670"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.762,
+    0.113,
+    0.847,
+    0.154
+   ],
+   "word_count": 2,
+   "text": ")(學術)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.801,
+    0.19,
+    0.85,
+    0.456
+   ],
+   "word_count": 7,
+   "text": "一 四象辨證의 小考"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.086,
+    0.681,
+    0.352
+   ],
+   "word_count": 32,
+   "text": "一八九四年에 우리나라 醫聖 李濟馬先生이 黃帝內經 靈樞通天篇에 五態人論을 苦心 研究"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.086,
+    0.623,
+    0.352
+   ],
+   "word_count": 16,
+   "text": "하여 劃期的인 新醫學說을 世上에 發表하였으"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.086,
+    0.596,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "니 이것이 곧 四象醫學인 것이다。이 四象醫"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.086,
+    0.569,
+    0.352
+   ],
+   "word_count": 13,
+   "text": "學이 發表된지 歲月은 비록 잡지단은 飛躍的"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.086,
+    0.54,
+    0.352
+   ],
+   "word_count": 15,
+   "text": "發展을 하고 있음은 國民保健에 至大 한 貢獻"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.087,
+    0.51,
+    0.352
+   ],
+   "word_count": 10,
+   "text": "이라 하지 않은 수 없다。사람은 千態萬狀의"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.459,
+    0.087,
+    0.482,
+    0.352
+   ],
+   "word_count": 14,
+   "text": "形態를 가지고 있고 또한 各人各色의 特異한"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.087,
+    0.454,
+    0.352
+   ],
+   "word_count": 14,
+   "text": "喜怒哀樂이 性情이 있어 生理的으로 다를뿐더"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.087,
+    0.427,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "러 또한 이에 適應되는 飲食藥物이 다르다는"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.087,
+    0.399,
+    0.292
+   ],
+   "word_count": 11,
+   "text": "原理를 易學을 通하여 發明하였다。"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.102,
+    0.37,
+    0.353
+   ],
+   "word_count": 9,
+   "text": "그래서 사람은 네가지 體質로 나누어 四象"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.087,
+    0.341,
+    0.214
+   ],
+   "word_count": 5,
+   "text": "人이라 名目하였으니、"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.101,
+    0.314,
+    0.353
+   ],
+   "word_count": 16,
+   "text": "太陰人이란 哀性이 遠散하고 怒情이 促急함"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.089,
+    0.285,
+    0.353
+   ],
+   "word_count": 16,
+   "text": "으로 哀性이 遠散함은 一身의 氣가 肺藏에 물"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.089,
+    0.258,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "리게되어 肺臟은 더욱 盛實하게 된다。怒氣가"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.207,
+    0.089,
+    0.229,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "促急關係로 相對的인 肝臟은 깍기게 됨으로"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.089,
+    0.202,
+    0.353
+   ],
+   "word_count": 16,
+   "text": "太陰人은 自然肺臟이 커서 實하고 肝臟은 적"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.089,
+    0.178,
+    0.23
+   ],
+   "word_count": 5,
+   "text": "이 虛하여 지는 것이다。"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.102,
+    0.149,
+    0.353
+   ],
+   "word_count": 17,
+   "text": "少陽人은 怒性이 宏抱한 데서 哀情이 促急함으"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.091,
+    0.121,
+    0.353
+   ],
+   "word_count": 16,
+   "text": "로 怒性이 宏抱한 데서 一身의 氣가 脾臟으로"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.089,
+    0.092,
+    0.355
+   ],
+   "word_count": 13,
+   "text": "集結하여 脾臟은 더욱 盛實하여지나 哀情이促"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.852,
+    0.666,
+    0.873,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "보이고 허리와 脊柱部位며 腹部位가 虛弱한"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.665,
+    0.846,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "氣勢을 보이고 肺藏이 實하고 肝藏이 虛함으"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.666,
+    0.818,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "로 呼吸氣管이 優勢하여 톤톤하고 肝部位가"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.665,
+    0.79,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "弱한便이다。그러므로 婦人은 腰脊이 充實치,"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.665,
+    0.762,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "못하여 子宮이 不充한 關係로 生產을 못하는"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.665,
+    0.734,
+    0.93
+   ],
+   "word_count": 11,
+   "text": "便이 많다。顏貌은 동근 便이면서도 이마 넓"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.681,
+    0.665,
+    0.704,
+    0.93
+   ],
+   "word_count": 10,
+   "text": "이가 發達되었고 양불빠가 多少나온 便이며"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.665,
+    0.676,
+    0.93
+   ],
+   "word_count": 11,
+   "text": "턱이 廣潤한 便은 않습니다。皮膚는 회고도 堅"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.623,
+    0.665,
+    0.647,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "滋한便이고 허리 部位가 體格에 出하여 가늘"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.666,
+    0.618,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "고 腹部가 弱하고 가슴 部位가 充實하고 脚力"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.666,
+    0.59,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "이 疲弱한 便이다。그리고 身體가 大體로 瘦"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.666,
+    0.561,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "瘡하여 肥潤한 便이 못되고 心性은 性質이 大"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.666,
+    0.534,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "端이疎迪하고材幹이있고交遇가能하나謀"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.666,
+    0.505,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "義膽大하지을 못하고擇交心이發達하였고前"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.453,
+    0.666,
+    0.477,
+    0.93
+   ],
+   "word_count": 17,
+   "text": "進性이 強하고 後退性이 弱하다。果斷性质과 突"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.426,
+    0.666,
+    0.449,
+    0.93
+   ],
+   "word_count": 17,
+   "text": "然的으로 不義者人身攻擊心이 있고 疎通性이"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.666,
+    0.422,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "조은 便에 比하여 事業에 失敗가 있으면 後悔"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.666,
+    0.401,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "와 怒哀之心이 過하여 暫時煩腦한다。自尊心"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.666,
+    0.372,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "이 過하면서 竊取心이 隱然中 發作한다。修養"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.666,
+    0.344,
+    0.93
+   ],
+   "word_count": 16,
+   "text": "에 있어 放縱至括하여 不溫한 言辭을 暴辨하"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.666,
+    0.323,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "는 太陽人도 있다。怒氣가 暴發하여 分間할수"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.666,
+    0.295,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "없는 일을 發作할 때도 있다。特히 有名하고"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.666,
+    0.267,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "도 偉大한 사람이나니면 白痴가 되는 太陽人"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.666,
+    0.239,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "도 있다。外部나 内部의 으로 自身の 잘못된"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.666,
+    0.209,
+    0.93
+   ],
+   "word_count": 8,
+   "text": "점이 있으면 平時보다 으젓한 체울하다가相"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.666,
+    0.178,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "對方的 눈치를 잘 참작하여 多少의 不美點"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.666,
+    0.149,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "을 캐서 怒發大發하나 其性이 不曲之心으로"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.666,
+    0.121,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "正伸强直하라고 한다。悲哀之心이極度に達"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.666,
+    0.092,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "하면 暴怒로 치우치기 쉽고 특히 聽神經이發"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.431,
+    0.945,
+    0.514,
+    0.957
+   ],
+   "word_count": 3,
+   "text": "- 16 -"
+  },
+  {
+   "id": 250,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.707,
+    0.4679,
+    0.744,
+    0.4903
+   ],
+   "word_count": 1,
+   "text": "建"
+  },
+  {
+   "id": 251,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.412,
+    0.682,
+    0.6419
+   ],
+   "word_count": 16,
+   "text": "關係로 腎藏의 氣은 총격함으로 少陽人 實腎虛하였다。"
+  },
+  {
+   "id": 252,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.412,
+    0.631,
+    0.6414
+   ],
+   "word_count": 14,
+   "text": "人은 喜性이 廣張하고 樂情이 促急함으"
+  },
+  {
+   "id": 253,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.412,
+    0.604,
+    0.6419
+   ],
+   "word_count": 14,
+   "text": "性이 廣張하면 一身의 氣가 肝臟으로 集"
+  },
+  {
+   "id": 254,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.412,
+    0.579,
+    0.6419
+   ],
+   "word_count": 10,
+   "text": "肝臟은 성실하다 樂情이 促急하여 相"
+  },
+  {
+   "id": 255,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.412,
+    0.556,
+    0.6419
+   ],
+   "word_count": 6,
+   "text": "肺臟을 총격함으로 肺小함이니 그러므로"
+  },
+  {
+   "id": 256,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.412,
+    0.533,
+    0.5493
+   ],
+   "word_count": 7,
+   "text": "을 肝大肺小라고 한다。"
+  },
+  {
+   "id": 257,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.483,
+    0.412,
+    0.508,
+    0.6419
+   ],
+   "word_count": 14,
+   "text": "人은 樂性이 深確하고 喜情이 促急함으"
+  },
+  {
+   "id": 258,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.412,
+    0.48,
+    0.6419
+   ],
+   "word_count": 13,
+   "text": "性이 深確하면 一身의 氣가 腎臟으로"
+  },
+  {
+   "id": 259,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.427,
+    0.412,
+    0.451,
+    0.6419
+   ],
+   "word_count": 11,
+   "text": "됨으로 腎은 盛實하다 喜情이 促急"
+  },
+  {
+   "id": 260,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.412,
+    0.423,
+    0.6419
+   ],
+   "word_count": 10,
+   "text": "氣가 脾臟을 총격하여 脾臟이 작게"
+  },
+  {
+   "id": 261,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.37,
+    0.412,
+    0.394,
+    0.6419
+   ],
+   "word_count": 12,
+   "text": "少陰人은 腎大脾小라 한다. 이와 같이"
+  },
+  {
+   "id": 262,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.412,
+    0.366,
+    0.6419
+   ],
+   "word_count": 14,
+   "text": "一身의 君主로서 喜怒哀樂의 性謂의"
+  },
+  {
+   "id": 263,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.412,
+    0.338,
+    0.6419
+   ],
+   "word_count": 12,
+   "text": "肺脾肝腎의 四臟에 미치는 影響을"
+  },
+  {
+   "id": 264,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.285,
+    0.412,
+    0.31,
+    0.6419
+   ],
+   "word_count": 12,
+   "text": "大小虛實的 差를 가지고 있음이「四象體"
+  },
+  {
+   "id": 265,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.412,
+    0.282,
+    0.6419
+   ],
+   "word_count": 6,
+   "text": "大義」인 것이다。그러므로 이에 따른"
+  },
+  {
+   "id": 266,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.412,
+    0.253,
+    0.6419
+   ],
+   "word_count": 9,
+   "text": "다르고藥理가 다르다。또한形態性情"
+  },
+  {
+   "id": 267,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.412,
+    0.226,
+    0.6419
+   ],
+   "word_count": 10,
+   "text": "好의 모든生活様式도 같지 아니하다。"
+  },
+  {
+   "id": 268,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.174,
+    0.412,
+    0.198,
+    0.6419
+   ],
+   "word_count": 13,
+   "text": "四象人의 辨證法을 概論하면 大略다음"
+  },
+  {
+   "id": 269,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.105,
+    0.412,
+    0.138,
+    0.5598
+   ],
+   "word_count": 6,
+   "text": "太陽人의 辨證"
+  },
+  {
+   "id": 270,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.412,
+    0.09,
+    0.6431
+   ],
+   "word_count": 16,
+   "text": "體人의 體形과 氣像은 頭腦部가 盛壯하여"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.097,
+    0.054,
+    0.16,
+    0.069
+   ],
+   "word_count": 1,
+   "text": "1-671"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.087,
+    0.896,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "達하였다。또한 陽의 作用이 他性人보다 明哲"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.087,
+    0.866,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "하여 創作力이 至大하며 大衆의 統率力이 強"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.089,
+    0.837,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "한便이다。二러나 太陽人이 世上에 稀少한"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.088,
+    0.809,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "關係로 많은 經験論을 略하는 바이다。太陽人"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.088,
+    0.78,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "의 食物性으로는 凝冷한 것을 掘取하라 한다"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.088,
+    0.752,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "温熱한 食物은 臟胃을 損傷하여 反盲症을 이"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.089,
+    0.724,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "르키고 消化不良症을 招來케한다 生活物을 暗"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.088,
+    0.697,
+    0.345
+   ],
+   "word_count": 10,
+   "text": "好르하되 大路 延복、 云、 조지、 스타、 세우、"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.088,
+    0.67,
+    0.35
+   ],
+   "word_count": 2,
+   "text": "冷채소、모릴、프도、다리、모과、영도、등속"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.088,
+    0.642,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "이다。健康狀態로는서는 面色이 회고 小便量이"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.088,
+    0.61,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "많이 順調롭고 反冒症이 없고 肌肉이 潤強瘦"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.088,
+    0.579,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "痛한 때이며 以上 反對現狀이 나타나면 自然"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.088,
+    0.552,
+    0.19
+   ],
+   "word_count": 5,
+   "text": "不健康한 것이다。"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.472,
+    0.109,
+    0.504,
+    0.268
+   ],
+   "word_count": 7,
+   "text": "二、少陽人之 辨證"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.1,
+    0.455,
+    0.35
+   ],
+   "word_count": 18,
+   "text": "少陽人의 體形과 氣像은 胸廓部位와 肩背筋"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.088,
+    0.428,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "等上體가 특히 盛壯하고 腰部位는 體弱하면서"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.09,
+    0.401,
+    0.35
+   ],
+   "word_count": 18,
+   "text": "도 堅忍屈强이 充足하고 膀胱之坐勢即彎部位"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.089,
+    0.371,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "가 勢弱하며 下體가 上體에 比하여 肥潤强筋"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.089,
+    0.344,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "의 發達이 盛壯칠 못하고 眼光視力이 發達되"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.088,
+    0.314,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "있고 顏面이 明朗하고도 똑똑한 便으로 보이"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.088,
+    0.286,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "며 眉目이 밝고 口唇이 얇고 입이 過히 크지"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.089,
+    0.257,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "못하고 턱이 뾰족한 便이고 皮膚色이 大體로"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.088,
+    0.228,
+    0.35
+   ],
+   "word_count": 13,
+   "text": "최고도 燥滋하여 肌肉이 肥潤하질 못한便이 많"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.088,
+    0.198,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "다。또 少陽人은 大概聲音이 強直하고도 細亮"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.088,
+    0.171,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "하며 머리가 南北이나고도 큰便이며 손등이것"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.088,
+    0.142,
+    0.35
+   ],
+   "word_count": 11,
+   "text": "칠고 마디가 盛勢한 便에 出하여 끝이 뾰족한"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.088,
+    0.115,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "便이 多數이고 겨울철에 皮膚가 잘 트이며 손"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.371,
+    0.895,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "발이 특히 차고 春夏秋冬 四時을 莫諭하고 손"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.371,
+    0.866,
+    0.634
+   ],
+   "word_count": 10,
+   "text": "바닥에 담이 常時 있는것을 알 수 있다。腎臓"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.371,
+    0.837,
+    0.634
+   ],
+   "word_count": 10,
+   "text": "機能이 弱한 便이며 앉어면 기대안기를 잘한"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.371,
+    0.809,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "다。水氣不足으로 因하여 血氣가 燥滋할으로"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.371,
+    0.78,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "소양승이 잘 發生한다。女子로서는 腎膀胱機"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.371,
+    0.752,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "能이 弱한 關係子宮의 發音不全으로 生產이"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.371,
+    0.724,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "困難한 사람도 多數있는 것이다。少陽人은 男"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.371,
+    0.696,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "女을 不同하고 大體로 胃虛陰氣가 不足한 것"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.371,
+    0.669,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "이다。少陽人은 同情心이 限고 反面에 偏私心"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.371,
+    0.64,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "이 過하며 哀千萬人하는 心情이 있어 사소한"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.371,
+    0.611,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "感動의 聞見之事에도 논물 어릴때가 많다。外"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.371,
+    0.583,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "界을 亜히 生覺하고 家庭을 輕忍히 生覺하는"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.371,
+    0.555,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "마음이 苦다。反面에 家庭事음 外界心이 重한"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.371,
+    0.527,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "대 符合시키라 하나 自然 失計을 한다。擇交"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.371,
+    0.499,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "心이 明則하여 進就가 발는 同時에 相對方이"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.371,
+    0.472,
+    0.634
+   ],
+   "word_count": 18,
+   "text": "多少라도 義範이 不合理한 境遇면 不顧前事하"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.371,
+    0.442,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "고 擇交心이 後退하는 特證이 있다。內應心이"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.371,
+    0.414,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "明白하고 每事に 甚히 聽明하여 事務에 迅速明"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.371,
+    0.384,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "敏하며 多少 去친便이 있다。舉事に 힘을 쓰"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.371,
+    0.355,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "며 速成으로 完結하려 하고 無理로 끝내라고"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.371,
+    0.327,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "하다가 勞力傷氣을 發하여 身體에 異常을 일"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.275,
+    0.371,
+    0.298,
+    0.634
+   ],
+   "word_count": 6,
+   "text": "으키는 수가 많다。몸이 날신하고 날내어서短"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.247,
+    0.371,
+    0.27,
+    0.626
+   ],
+   "word_count": 14,
+   "text": "距離競定에 特技가 있고 輕運動을 좋아하며、"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.22,
+    0.371,
+    0.243,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "喜怒哀樂에 感動變化가 甚하여 聞見之事에 感"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.371,
+    0.215,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "動的인 便이 恒時있고 感傷的이며 多感的이며"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.371,
+    0.192,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "情緒的이고도 内省的인 便이 많다。修養에 있"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.371,
+    0.171,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "이淨遊輕簿한 때가 있고 時時로 言語와 怒氣"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.371,
+    0.142,
+    0.634
+   ],
+   "word_count": 11,
+   "text": "을 참지 못하고 發表時 善惡을 가리지 아니하"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.371,
+    0.115,
+    0.634
+   ],
+   "word_count": 9,
+   "text": "여 相對方的 感情을 살폐가 일수이다。그러나"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.659,
+    0.895,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "理解가 빨리 後悔心음 發作 表示하고 사람의"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.659,
+    0.866,
+    0.921
+   ],
+   "word_count": 18,
+   "text": "長短是非善悪을 갈判斷하여 有名한 法律家도"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.659,
+    0.837,
+    0.921
+   ],
+   "word_count": 16,
+   "text": "많이 있고 事務家와 哲學家며 醫學者도 少陽"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.659,
+    0.809,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "인이 많은 便이다。 그리고 自身的 잘못된 點"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.659,
+    0.78,
+    0.921
+   ],
+   "word_count": 9,
+   "text": "이 있으면 참지 못하고 하소연을 하여·發表을"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.659,
+    0.752,
+    0.921
+   ],
+   "word_count": 9,
+   "text": "할라 한다。그리지 못하면 남이 알程度로苦"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.659,
+    0.724,
+    0.921
+   ],
+   "word_count": 11,
+   "text": "憫을 하여 結局은 發表을 하게끔 된다。그리"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.659,
+    0.696,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "고 少陽人은 怒懺心이 苦이 있고 安靜하는"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.659,
+    0.669,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "마음을 잡지 못할때가 같다。居處에는風通氣"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.659,
+    0.64,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "涼한 곳을 取하고 就寝時도 夜燈을 실어하고"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.659,
+    0.611,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "通風된 곳으로 머리를 두기 좋아한다。少陽人"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.659,
+    0.583,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "의 健康狀態로서는 恒時大便이 善通되어야"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.659,
+    0.555,
+    0.921
+   ],
+   "word_count": 12,
+   "text": "고 驚懼心이 없이 健忘症을 일으키지 말어야"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.659,
+    0.527,
+    0.921
+   ],
+   "word_count": 12,
+   "text": "하며 理想的에 치우치는 空想을 恒時삼가야하"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.659,
+    0.499,
+    0.921
+   ],
+   "word_count": 11,
+   "text": "고 哀怒之心을 삼가야 할것이다。이에 反對證"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.659,
+    0.472,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "状이 나타나면 即時 健康에 異常이 오는 것이"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.659,
+    0.442,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "다。理想心 過하여 貧然心이 不足하여 娛樂"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.659,
+    0.414,
+    0.921
+   ],
+   "word_count": 9,
+   "text": "에도 별로 소질이 없어 利得을 보지 못한다。"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.659,
+    0.385,
+    0.921
+   ],
+   "word_count": 16,
+   "text": "少陽人의 結婚關係는 少陰人을 擇하여 살면"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.659,
+    0.355,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "가장理想的인 家庭生活을 할 수 있을 것이다"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.659,
+    0.327,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "같은 少陽人들 끼리 살면 理想에 치우친 衝突"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.275,
+    0.659,
+    0.298,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "이 甚하여 病的인 生活이 될것이다。少陽人의"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.257,
+    0.659,
+    0.28,
+    0.921
+   ],
+   "word_count": 12,
+   "text": "食物性に 있어서는 生冷物을 좋아하는 便이며"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.23,
+    0.659,
+    0.253,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "輕清淡薄한 飲食을 亦是 좋아한다 만일 甚히"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.659,
+    0.225,
+    0.921
+   ],
+   "word_count": 12,
+   "text": "더운 飲料水률 마실적에 或是臟胃가 조이고"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.659,
+    0.199,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "뒤틀리는듯한 症勢가 생길때가 있고 普通有鱗"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.659,
+    0.171,
+    0.921
+   ],
+   "word_count": 4,
+   "text": "생선、돼지고기배 추、고추 등속 오이、설탕"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.659,
+    0.142,
+    0.921
+   ],
+   "word_count": 2,
+   "text": "우유、배수박、팥、녹두、참기름、된장국 등을"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.659,
+    0.115,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "攝取하면 營養機能이 좋아지는 것이다。돈까"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.456,
+    0.932,
+    0.539,
+    0.945
+   ],
+   "word_count": 3,
+   "text": "- 17 -"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.782,
+    0.049,
+    0.849,
+    0.065
+   ],
+   "word_count": 1,
+   "text": "1-672"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.086,
+    0.855,
+    0.258
+   ],
+   "word_count": 4,
+   "text": "스, 오|르밀, 사시미, 냉면,"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.773,
+    0.103,
+    0.807,
+    0.268
+   ],
+   "word_count": 7,
+   "text": "三、 太陰人의 辨證"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.097,
+    0.761,
+    0.352
+   ],
+   "word_count": 14,
+   "text": "太陰人의 體形氣像은 허리통이 盛壯하고 미"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.084,
+    0.732,
+    0.352
+   ],
+   "word_count": 13,
+   "text": "리통이 全身에 出하여 多少 적은便이며 手足"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.084,
+    0.704,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "이 긴便도 있지만 大體로 모지고 통통한 便이"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.649,
+    0.084,
+    0.674,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "며 발바닥의 넓이가 있고手足은普通 더운使"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.084,
+    0.646,
+    0.352
+   ],
+   "word_count": 15,
+   "text": "이다。皮膚色은堅實하고浮軟하며潤滑肥大"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.084,
+    0.618,
+    0.352
+   ],
+   "word_count": 4,
+   "text": "한지라顏色은최고도부드러워보이고또는"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.084,
+    0.59,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "불근색을 띠고 暗黑色을된 肥厚하고도 堅實美"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.084,
+    0.562,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "가있는 사람도 있다。口唇이 厚重하게 發達"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.084,
+    0.534,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "이 되었고 對人相對時 입술을 실죽이는 (驕意"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.084,
+    0.504,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "之心)便이 있고 어깨가 튼튼하여 보이고步行"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.084,
+    0.475,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "時多少氣분이나면 어깨 上半身を 兩便으로"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.423,
+    0.084,
+    0.447,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "기웃등 거리며 걷는 便이 많다。反面에 少陰"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.394,
+    0.084,
+    0.418,
+    0.352
+   ],
+   "word_count": 8,
+   "text": "인은 氣분이 종으면 머리와 팔을 많이 흔들면"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.365,
+    0.084,
+    0.388,
+    0.352
+   ],
+   "word_count": 10,
+   "text": "서 걷는 便이다。太陰人은 허리통이 글거"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.084,
+    0.358,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "서腹部位도 發達하여 배가 나온 사람이 많다"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.084,
+    0.331,
+    0.352
+   ],
+   "word_count": 6,
+   "text": "눈동자가 매섭게 치키어울 너붙은 사람도 있"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.084,
+    0.302,
+    0.352
+   ],
+   "word_count": 12,
+   "text": "다。眼廓周圍가 두드러저 나온 太陰人도 있다"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.25,
+    0.084,
+    0.274,
+    0.352
+   ],
+   "word_count": 13,
+   "text": "眼光이 明朗한 빛이 없고 衝血된 사람도 있다"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.084,
+    0.246,
+    0.352
+   ],
+   "word_count": 13,
+   "text": "嗅神經이 發達하여 嗅覺神經이 明敏하고 코"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.084,
+    0.217,
+    0.352
+   ],
+   "word_count": 8,
+   "text": "생김새가 높고 나짐이 美麗한便이다。그리고"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.163,
+    0.084,
+    0.188,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "太陰人은 恒時몸에 담기운이 있고 남보다 특"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.084,
+    0.159,
+    0.352
+   ],
+   "word_count": 7,
+   "text": "별히 말이 많아 겨울철에 찬밥을 먹어도 땀이"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.084,
+    0.13,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "난다고 하는 사람들들이 夏前期에는 他人에比"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.084,
+    0.101,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "하여動作에 있어 特別히 말이 나는 것이다。"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.048,
+    0.095,
+    0.073,
+    0.352
+   ],
+   "word_count": 17,
+   "text": "太陰人은 內庭之事에 細心偏重하고 反面에"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.374,
+    0.855,
+    0.642
+   ],
+   "word_count": 14,
+   "text": "外界는多少輕忽히生覺함이 있고多少 덜털"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.801,
+    0.374,
+    0.826,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "하며外飾을 過히 좋아하지 않는다。貪慾心이"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.773,
+    0.374,
+    0.798,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "過하면서 大膽한 일을 잘하나 佞이 많아 뒷심"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.374,
+    0.771,
+    0.642
+   ],
+   "word_count": 13,
+   "text": "이 없고 凡事을 廣範圍的으로 일을 잘 별이기"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.374,
+    0.744,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "는하나 뒷감당을組織的으로收獲을 잘 늦하"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.374,
+    0.716,
+    0.642
+   ],
+   "word_count": 15,
+   "text": "는關係로失敗의原因이 될때가 많다 太陰人"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.664,
+    0.374,
+    0.688,
+    0.642
+   ],
+   "word_count": 10,
+   "text": "이沈默한便이면서도소의性質로 불끈하는"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.637,
+    0.374,
+    0.662,
+    0.642
+   ],
+   "word_count": 9,
+   "text": "性質이 있고 고만 폭심한 일을 할때가 있다。"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.374,
+    0.634,
+    0.642
+   ],
+   "word_count": 10,
+   "text": "身體을 잘 움직이지는 아니 하여 動作하기를"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.374,
+    0.605,
+    0.642
+   ],
+   "word_count": 13,
+   "text": "삶어하고 反對現狀으로 極甚勤勉하고 몸시勤"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.374,
+    0.577,
+    0.642
+   ],
+   "word_count": 9,
+   "text": "儉切約하는 사람이 있다。무는 일이든지 微動"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.374,
+    0.548,
+    0.642
+   ],
+   "word_count": 8,
+   "text": "의이어서 火를 잘 내지 않고 곡 참는다。그러"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.374,
+    0.521,
+    0.642
+   ],
+   "word_count": 9,
+   "text": "나性質이 한번 나면 물불을 가리지 아니할때"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.374,
+    0.493,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "가있다。太陰人은 고집이 세고意志가頑固"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.374,
+    0.466,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "하여 哀怒之心을 外形에 나타내지를 아니하고"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.374,
+    0.442,
+    0.642
+   ],
+   "word_count": 15,
+   "text": "沈한默 表宿으로 動作調節이 되지 않는 反面"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.39,
+    0.374,
+    0.414,
+    0.642
+   ],
+   "word_count": 5,
+   "text": "에 부지런하고 너그럽고 선선하고 융통성이"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.374,
+    0.387,
+    0.642
+   ],
+   "word_count": 8,
+   "text": "홀릉하여 시 원하고 변변하다는 名稱을 듣는"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.374,
+    0.358,
+    0.642
+   ],
+   "word_count": 13,
+   "text": "사람이 많다。大事業을 成就함에 長技가 있고"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.374,
+    0.331,
+    0.642
+   ],
+   "word_count": 15,
+   "text": "居處几節에 禮儀가 嚴準하여 內明하고도 점진"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.374,
+    0.302,
+    0.642
+   ],
+   "word_count": 12,
+   "text": "하다고하는 形容詞을 받게 되는 太陰人도 許"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.374,
+    0.274,
+    0.642
+   ],
+   "word_count": 14,
+   "text": "多하다 그리고 義挾心이 過하여 他人的 空然"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.374,
+    0.246,
+    0.642
+   ],
+   "word_count": 10,
+   "text": "한일에 干涉을 잘하는 일이 있고 男子로서"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.374,
+    0.217,
+    0.642
+   ],
+   "word_count": 14,
+   "text": "好人이라고稱號을 받게 되는 太陰人 은 女子"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.163,
+    0.374,
+    0.188,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "가 많이 따르는 反面에 뒷감당을 잘處理 못"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.374,
+    0.159,
+    0.642
+   ],
+   "word_count": 12,
+   "text": "한다。恐妻家도 太陰人中 가장 많다고 불수있"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.374,
+    0.13,
+    0.642
+   ],
+   "word_count": 18,
+   "text": "그。有名於 政治家名俳優辦家事業家等이 많"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.374,
+    0.101,
+    0.642
+   ],
+   "word_count": 16,
+   "text": "이 있고 英雄豪傑이며 賤人도 太陰人中 多數"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.048,
+    0.374,
+    0.073,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "이라고 볼수 있다。健康狀態로서는 恒時받기"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.665,
+    0.855,
+    0.931
+   ],
+   "word_count": 11,
+   "text": "운이 몸에 흡족하면 大體로 無病體인 것이다。"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.801,
+    0.665,
+    0.826,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "不健康狀態로서는 몸에서 汗液分泌調節이 중"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.773,
+    0.665,
+    0.798,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "지 못하고 調胃가 되지 못하고 下痢症이 있는"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.665,
+    0.771,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "것과 血壓에異常이 오는 것이다。太陰人의食"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.72,
+    0.665,
+    0.744,
+    0.923
+   ],
+   "word_count": 9,
+   "text": "物性으로서는 밀가루加工食品、콩、소고기、"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.665,
+    0.716,
+    0.923
+   ],
+   "word_count": 4,
+   "text": "무、미역、호박、生鮮、도라지、연근、호도、"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.664,
+    0.665,
+    0.688,
+    0.931
+   ],
+   "word_count": 1,
+   "text": "고구마、감자、토란、고사리、마、복숭아、은"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.637,
+    0.665,
+    0.662,
+    0.931
+   ],
+   "word_count": 4,
+   "text": "행、밤、을무、곰탕、설농탕、파나나 等屬이"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.665,
+    0.634,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "大體로 臟胃에 잘 맞는 것이라고 볼수 있다。"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.665,
+    0.605,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "太陰人은 특히 食性이 좋아서 飲食을 가리지"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.665,
+    0.577,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "아니하고 好食家이며 食道樂인 便이 많고 暴"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.665,
+    0.548,
+    0.931
+   ],
+   "word_count": 16,
+   "text": "飲暴食을 잘하는 關係로 調胃에 異常을 召來"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.665,
+    0.521,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "케 되는 것이다。 特이 注意가 必要한 것이"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.423,
+    0.682,
+    0.457,
+    0.846
+   ],
+   "word_count": 8,
+   "text": "四、 少陰人의 辨證"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.675,
+    0.411,
+    0.931
+   ],
+   "word_count": 17,
+   "text": "少陰人의 體形과 氣像은 腰以上 上體가 弱"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.36,
+    0.665,
+    0.384,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "勢하면서 下體는 大體로 盛勢한지라 胸廓部位"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.665,
+    0.356,
+    0.931
+   ],
+   "word_count": 16,
+   "text": "가全體에 比하여 劣等感이 있고 反面에 腰以"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.665,
+    0.328,
+    0.931
+   ],
+   "word_count": 18,
+   "text": "下膀胱之坐勢即下 焦部位臀部位足脚部位가 盛"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.275,
+    0.665,
+    0.299,
+    0.931
+   ],
+   "word_count": 17,
+   "text": "壯闊지라 體形이 短小靜雅한 者와 反面에 身"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.247,
+    0.665,
+    0.271,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "長體弱하여 額貌가 긴(長)말상도 있는 것이"
+  },
+  {
+   "id": 221,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.219,
+    0.665,
+    0.243,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "다。自身이 對人不對人율 莫論하고 암전할려"
+  },
+  {
+   "id": 222,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.665,
+    0.216,
+    0.931
+   ],
+   "word_count": 11,
+   "text": "고하고 부끄러운 氣가 內包되어 있고 容貌가"
+  },
+  {
+   "id": 223,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.164,
+    0.665,
+    0.188,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "美麗하고 明朗하고 愛嬌性이 있고 女子로서는"
+  },
+  {
+   "id": 224,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.665,
+    0.159,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "美人이 많으며 家事에 침착 세밀하여 組織整"
+  },
+  {
+   "id": 225,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.665,
+    0.13,
+    0.931
+   ],
+   "word_count": 18,
+   "text": "頓等經濟關係等生活力이 強하며 皮膚色은 早"
+  },
+  {
+   "id": 226,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.665,
+    0.101,
+    0.931
+   ],
+   "word_count": 10,
+   "text": "드립고도 연약하게 보이며 顏色은 白而潤하고"
+  },
+  {
+   "id": 227,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.048,
+    0.665,
+    0.073,
+    0.926
+   ],
+   "word_count": 17,
+   "text": "鐵黑色 또는 黃美色을 된消化不良症勢을 가진"
+  },
+  {
+   "id": 228,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.412,
+    0.944,
+    0.495,
+    0.957
+   ],
+   "word_count": 3,
+   "text": "- 18 -"
+  },
+  {
+   "id": 229,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.084,
+    0.064,
+    0.152,
+    0.079
+   ],
+   "word_count": 1,
+   "text": "1-673"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.396,
+    0.091,
+    0.568
+   ],
+   "word_count": 12,
+   "text": "(서울中區四象藥漢醫院院長)"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.094,
+    0.877,
+    0.358
+   ],
+   "word_count": 274,
+   "text": "사람도 많이있다。交友에 特長이 있고 무슨일 이던지 細密하고 社父生活에 特長이 있고 性質이 溫寒內強하여 過激性即 過斷性이 적고坐談的인 雄辯을 잘한다。少陰人은 頭有撞心卽 머리로 任意대로 자량하는 마음이 있어 言語動作에 머리짓을 자량함이 많이있으니 잘弊滅한즉大人の識見이 있는것이다。가슴으로도자량합이 있어서言語動作에 가슴으로妙한動作을 잘한다。少陰人은理智的이며智能的이고社交的이면서도引算的이고材質이 있어 天才的인發明家가 많고 儒家審樂家聲樂家文筆家科學家等이 많다고 분수 있다。少陰人은味覺神經이發達하였다。例을 들어太陽人은 味覺神經이發達하여 소리만 들어도飲食物의 맛을 알수 있고少陰人은眼神經이發達하여飲食物의 人온臭覚神經이發達하여냄새을말고飲食 맛을알수있고少陰人온前記와같이味覚神經 이發達하여먹어서飲食맛을알수있드시四 象人의臟腑各性에따라太陽人少陽人太陰人 少陰人의智能感度을四大別하여四象體質鑑定 이될수도있는것이다。例을들어列舉하자면 不知其數일것이다。少陰人온心臟이 튼튼하 여忍耐性이強하여마라톤같은競技는가장 特長이있다고불수있다。그리고少陰人온 致密하게잘하며經濟的으로살림을잘하는지 서도무엇인지心理的으로安定치못하는마"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.376,
+    0.877,
+    0.646
+   ],
+   "word_count": 268,
+   "text": "(서울中區四象藥漢醫院長) 음이어 사소한 일에 늘 마음은安定치 높하고不安한 다슴을遥想할때가 많다。그리고다슬는 있어도 빨리動作하지 않은 性備이있어 겨울은 마음이 있다。또는 질투하는 다음이 있고 不 또한 일울 外部에서 하여 놓고家庭에 돌아와서 正色을 떠여 突然한 일에 자기가 잘 한것 같이 시비을 민저 건다。現實主義가 되어 交際上親交上親切이 程度에지나치며 自己上官에게 비위를 제일 잘 마춘다고 볼 수 있다。審修驕奢에 남에게 지지 아니하라하고親熟人和 交迦하기를 좋아한다。그리고極秘密을 잘 지키는便이 強하다。平時神經質이었으며 神經質을 발작할때 자극을 더 바드면 더욱 神經質을 내어 一種의 정신 분련 증세와류사한 짓을 한다。또한 少陰人의 腎精力은四象人巾 가장 전달性이 弱하다。女子에게는多産率이 많으며 몸은 弱한데도 多産하되身體에 過히 손상됨을 물르는 지라 만일 기분마음이 나 즐거운 気分를 中和치 못하면 反對狀態로 몸에 큰 지장을 가져 오게 된다。少陰人의健狀狀態로서는 消化만 잘 되면 無病體이며病的狀態로 보아 一日間에 굳은 大便을 數次보는 것 飲食맛이 急作히 늘어 平時 보통량의倍식 먹는것 등이다。少陰人의 적합한 食物性으로서는 더운性質을 가진 탐고기、염소고기노루고기、보신탕、참새고기、제란、시금치、무등속 콩 등속마늘、생강 파 후추가루、사과대추、감、참외、들기름、면실류、참쌀가공식품등 복음밥、제란컵밥、"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.344,
+    0.675,
+    0.64,
+    0.708
+   ],
+   "word_count": 4,
+   "text": "原稿募集"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.624,
+    0.728,
+    0.699,
+    0.802
+   ],
+   "word_count": 9,
+   "text": "◇臨床治驗 枚數制限없음"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.751,
+    0.626,
+    0.916
+   ],
+   "word_count": 48,
+   "text": "枚數|二〇〇字 原稿紙 三十枚内外 要領|어민疾患에 어떻게 處方을 셋더니 治療되었。一년 반듯이 그治療된 原因(病理및 藥理) 을 알기쉽게 現代文으로써야"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.714,
+    0.507,
+    0.868
+   ],
+   "word_count": 22,
+   "text": "◇時論吳批判文散文 枚數|二〇〇字原稿紙十五枚內"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.728,
+    0.457,
+    0.802
+   ],
+   "word_count": 5,
+   "text": "◇診療餘窓"
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.365,
+    0.714,
+    0.432,
+    0.904
+   ],
+   "word_count": 36,
+   "text": "枚數|二〇〇字 原稿紙 六枚內外 內容|趣味·藝術鑑想·喫煙·茶· 風物等·廣範圍한 素材를 가"
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.751,
+    0.364,
+    0.915
+   ],
+   "word_count": 6,
+   "text": "지고 文學的이고 자미있게"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.3,
+    0.751,
+    0.339,
+    0.915
+   ],
+   "word_count": 13,
+   "text": "다를것(素材에맞는寫眞이나 挿齋가있으면同封바람)"
+  },
+  {
+   "id": 241,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.728,
+    0.299,
+    0.89
+   ],
+   "word_count": 7,
+   "text": "◇編輯者에게보내는便紙"
+  },
+  {
+   "id": 242,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.714,
+    0.274,
+    0.916
+   ],
+   "word_count": 21,
+   "text": "本報를더종계 만들수 있는忠告 內容에對한 感命깊었던 所感批評 을기타없이 적어 보내주십시오。"
+  },
+  {
+   "id": 243,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.191,
+    0.728,
+    0.214,
+    0.788
+   ],
+   "word_count": 4,
+   "text": "應募規定"
+  },
+  {
+   "id": 244,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.726,
+    0.189,
+    0.915
+   ],
+   "word_count": 12,
+   "text": "①投稿文이 아직他紙에發表되"
+  },
+  {
+   "id": 245,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.738,
+    0.169,
+    0.854
+   ],
+   "word_count": 2,
+   "text": "지않은 것이어야함"
+  },
+  {
+   "id": 246,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.726,
+    0.13,
+    0.915
+   ],
+   "word_count": 14,
+   "text": "서울特別市中區南大門路五街二十"
+  },
+  {
+   "id": 247,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.769,
+    0.105,
+    0.904
+   ],
+   "word_count": 10,
+   "text": "大韓漢醫學會報編輯部"
+  },
+  {
+   "id": 248,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.439,
+    0.945,
+    0.526,
+    0.958
+   ],
+   "word_count": 3,
+   "text": "- 19 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-670\n\n# )(學術)\n\n# 一 四象辨證의 小考\n\n李建·昌\n\n一八九四年에 우리나라 醫聖 李濟馬先生이 黃帝內經 靈樞通天篇에 五態人論을 苦心 研究\n\n하여 劃期的인 新醫學說을 世上에 發表하였으\n\n니 이것이 곧 四象醫學인 것이다。이 四象醫\n\n學이 發表된지 歲月은 비록 잡지단은 飛躍的\n\n發展을 하고 있음은 國民保健에 至大 한 貢獻\n\n이라 하지 않은 수 없다。사람은 千態萬狀의\n\n形態를 가지고 있고 또한 各人各色의 特異한\n\n喜怒哀樂이 性情이 있어 生理的으로 다를뿐더\n\n러 또한 이에 適應되는 飲食藥物이 다르다는\n\n原理를 易學을 通하여 發明하였다。\n\n그래서 사람은 네가지 體質로 나누어 四象\n\n人이라 名目하였으니、\n\n太陰人이란 哀性이 遠散하고 怒情이 促急함\n\n으로 哀性이 遠散함은 一身의 氣가 肺藏에 물\n\n리게되어 肺臟은 더욱 盛實하게 된다。怒氣가\n\n促急關係로 相對的인 肝臟은 깍기게 됨으로\n\n太陰人은 自然肺臟이 커서 實하고 肝臟은 적\n\n이 虛하여 지는 것이다。\n\n少陽人은 怒性이 宏抱한 데서 哀情이 促急함으\n\n로 怒性이 宏抱한 데서 一身의 氣가 脾臟으로\n\n集結하여 脾臟은 더욱 盛實하여지나 哀情이促\n\n## 一、太陽人之 辨證\n\n太陽人의 體形과 氣像은 頭腦部가 盛壯하여\n\n보이고 허리와 脊柱部位며 腹部位가 虛弱한\n\n氣勢을 보이고 肺藏이 實하고 肝藏이 虛함으\n\n로 呼吸氣管이 優勢하여 톤톤하고 肝部位가\n\n弱한便이다。그러므로 婦人은 腰脊이 充實치,\n\n못하여 子宮이 不充한 關係로 生產을 못하는\n\n便이 많다。顏貌은 동근 便이면서도 이마 넓\n\n이가 發達되었고 양불빠가 多少나온 便이며\n\n턱이 廣潤한 便은 않습니다。皮膚는 회고도 堅\n\n滋한便이고 허리 部位가 體格에 出하여 가늘\n\n고 腹部가 弱하고 가슴 部位가 充實하고 脚力\n\n이 疲弱한 便이다。그리고 身體가 大體로 瘦\n\n瘡하여 肥潤한 便이 못되고 心性은 性質이 大\n\n端이疎迪하고材幹이있고交遇가能하나謀\n\n義膽大하지을 못하고擇交心이發達하였고前\n\n進性이 強하고 後退性이 弱하다。果斷性质과 突\n\n然的으로 不義者人身攻擊心이 있고 疎通性이\n\n조은 便에 比하여 事業에 失敗가 있으면 後悔\n\n와 怒哀之心이 過하여 暫時煩腦한다。自尊心\n\n이 過하면서 竊取心이 隱然中 發作한다。修養\n\n에 있어 放縱至括하여 不溫한 言辭을 暴辨하\n\n는 太陽人도 있다。怒氣가 暴發하여 分間할수\n\n없는 일을 發作할 때도 있다。特히 有名하고\n\n도 偉大한 사람이나니면 白痴가 되는 太陽人\n\n도 있다。外部나 内部의 으로 自身の 잘못된\n\n점이 있으면 平時보다 으젓한 체울하다가相\n\n對方的 눈치를 잘 참작하여 多少의 不美點\n\n을 캐서 怒發大發하나 其性이 不曲之心으로\n\n正伸强直하라고 한다。悲哀之心이極度に達\n\n하면 暴怒로 치우치기 쉽고 특히 聽神經이發\n\n- 16 -\n\n**1-671**\n\n達하였다。또한 陽의 作用이 他性人보다 明哲\n\n하여 創作力이 至大하며 大衆의 統率力이 強\n\n한便이다。二러나 太陽人이 世上에 稀少한\n\n關係로 많은 經験論을 略하는 바이다。太陽人\n\n의 食物性으로는 凝冷한 것을 掘取하라 한다\n\n温熱한 食物은 臟胃을 損傷하여 反盲症을 이\n\n르키고 消化不良症을 招來케한다 生活物을 暗\n\n好르하되 大路 延복、 云、 조지、 스타、 세우、\n\n冷채소、모릴、프도、다리、모과、영도、등속\n\n이다。健康狀態로는서는 面色이 회고 小便量이\n\n많이 順調롭고 反冒症이 없고 肌肉이 潤強瘦\n\n痛한 때이며 以上 反對現狀이 나타나면 自然\n\n不健康한 것이다。\n\n## 二、少陽人之 辨證\n\n少陽人의 體形과 氣像은 胸廓部位와 肩背筋\n\n等上體가 특히 盛壯하고 腰部位는 體弱하면서\n\n도 堅忍屈强이 充足하고 膀胱之坐勢即彎部位\n\n가 勢弱하며 下體가 上體에 比하여 肥潤强筋\n\n의 發達이 盛壯칠 못하고 眼光視力이 發達되\n\n있고 顏面이 明朗하고도 똑똑한 便으로 보이\n\n며 眉目이 밝고 口唇이 얇고 입이 過히 크지\n\n못하고 턱이 뾰족한 便이고 皮膚色이 大體로\n\n최고도 燥滋하여 肌肉이 肥潤하질 못한便이 많\n\n다。또 少陽人은 大概聲音이 強直하고도 細亮\n\n하며 머리가 南北이나고도 큰便이며 손등이것\n\n칠고 마디가 盛勢한 便에 出하여 끝이 뾰족한\n\n便이 多數이고 겨울철에 皮膚가 잘 트이며 손\n\n발이 특히 차고 春夏秋冬 四時을 莫諭하고 손\n\n바닥에 담이 常時 있는것을 알 수 있다。腎臓\n\n機能이 弱한 便이며 앉어면 기대안기를 잘한\n\n다。水氣不足으로 因하여 血氣가 燥滋할으로\n\n소양승이 잘 發生한다。女子로서는 腎膀胱機\n\n能이 弱한 關係子宮의 發音不全으로 生產이\n\n困難한 사람도 多數있는 것이다。少陽人은 男\n\n女을 不同하고 大體로 胃虛陰氣가 不足한 것\n\n이다。少陽人은 同情心이 限고 反面에 偏私心\n\n이 過하며 哀千萬人하는 心情이 있어 사소한\n\n感動의 聞見之事에도 논물 어릴때가 많다。外\n\n界을 亜히 生覺하고 家庭을 輕忍히 生覺하는\n\n마음이 苦다。反面에 家庭事음 外界心이 重한\n\n대 符合시키라 하나 自然 失計을 한다。擇交\n\n心이 明則하여 進就가 발는 同時에 相對方이\n\n多少라도 義範이 不合理한 境遇면 不顧前事하\n\n고 擇交心이 後退하는 特證이 있다。內應心이\n\n明白하고 每事に 甚히 聽明하여 事務에 迅速明\n\n敏하며 多少 去친便이 있다。舉事に 힘을 쓰\n\n며 速成으로 完結하려 하고 無理로 끝내라고\n\n하다가 勞力傷氣을 發하여 身體에 異常을 일\n\n으키는 수가 많다。몸이 날신하고 날내어서短\n\n距離競定에 特技가 있고 輕運動을 좋아하며、\n\n喜怒哀樂에 感動變化가 甚하여 聞見之事에 感\n\n動的인 便이 恒時있고 感傷的이며 多感的이며\n\n情緒的이고도 内省的인 便이 많다。修養에 있\n\n이淨遊輕簿한 때가 있고 時時로 言語와 怒氣\n\n을 참지 못하고 發表時 善惡을 가리지 아니하\n\n여 相對方的 感情을 살폐가 일수이다。그러나\n\n理解가 빨리 後悔心음 發作 表示하고 사람의\n\n長短是非善悪을 갈判斷하여 有名한 法律家도\n\n많이 있고 事務家와 哲學家며 醫學者도 少陽\n\n인이 많은 便이다。 그리고 自身的 잘못된 點\n\n이 있으면 참지 못하고 하소연을 하여·發表을\n\n할라 한다。그리지 못하면 남이 알程度로苦\n\n憫을 하여 結局은 發表을 하게끔 된다。그리\n\n고 少陽人은 怒懺心이 苦이 있고 安靜하는\n\n마음을 잡지 못할때가 같다。居處에는風通氣\n\n涼한 곳을 取하고 就寝時도 夜燈을 실어하고\n\n通風된 곳으로 머리를 두기 좋아한다。少陽人\n\n의 健康狀態로서는 恒時大便이 善通되어야\n\n고 驚懼心이 없이 健忘症을 일으키지 말어야\n\n하며 理想的에 치우치는 空想을 恒時삼가야하\n\n고 哀怒之心을 삼가야 할것이다。이에 反對證\n\n状이 나타나면 即時 健康에 異常이 오는 것이\n\n다。理想心 過하여 貧然心이 不足하여 娛樂\n\n에도 별로 소질이 없어 利得을 보지 못한다。\n\n少陽人의 結婚關係는 少陰人을 擇하여 살면\n\n가장理想的인 家庭生活을 할 수 있을 것이다\n\n같은 少陽人들 끼리 살면 理想에 치우친 衝突\n\n이 甚하여 病的인 生活이 될것이다。少陽人의\n\n食物性に 있어서는 生冷物을 좋아하는 便이며\n\n輕清淡薄한 飲食을 亦是 좋아한다 만일 甚히\n\n더운 飲料水률 마실적에 或是臟胃가 조이고\n\n뒤틀리는듯한 症勢가 생길때가 있고 普通有鱗\n\n생선、돼지고기배 추、고추 등속 오이、설탕\n\n우유、배수박、팥、녹두、참기름、된장국 등을\n\n攝取하면 營養機能이 좋아지는 것이다。돈까\n\n- 17 -\n\n1-672\n\n스, 오|르밀, 사시미, 냉면,\n\n# 三、 太陰人의 辨證\n\n太陰人의 體形氣像은 허리통이 盛壯하고 미\n\n리통이 全身에 出하여 多少 적은便이며 手足\n\n이 긴便도 있지만 大體로 모지고 통통한 便이\n\n며 발바닥의 넓이가 있고手足은普通 더운使\n\n이다。皮膚色은堅實하고浮軟하며潤滑肥大\n\n한지라顏色은최고도부드러워보이고또는\n\n불근색을 띠고 暗黑色을된 肥厚하고도 堅實美\n\n가있는 사람도 있다。口唇이 厚重하게 發達\n\n이 되었고 對人相對時 입술을 실죽이는 (驕意\n\n之心)便이 있고 어깨가 튼튼하여 보이고步行\n\n時多少氣분이나면 어깨 上半身を 兩便으로\n\n기웃등 거리며 걷는 便이 많다。反面에 少陰\n\n인은 氣분이 종으면 머리와 팔을 많이 흔들면\n\n서 걷는 便이다。太陰人은 허리통이 글거\n\n서腹部位도 發達하여 배가 나온 사람이 많다\n\n눈동자가 매섭게 치키어울 너붙은 사람도 있\n\n다。眼廓周圍가 두드러저 나온 太陰人도 있다\n\n眼光이 明朗한 빛이 없고 衝血된 사람도 있다\n\n嗅神經이 發達하여 嗅覺神經이 明敏하고 코\n\n생김새가 높고 나짐이 美麗한便이다。그리고\n\n太陰人은 恒時몸에 담기운이 있고 남보다 특\n\n별히 말이 많아 겨울철에 찬밥을 먹어도 땀이\n\n난다고 하는 사람들들이 夏前期에는 他人에比\n\n하여動作에 있어 特別히 말이 나는 것이다。\n\n太陰人은 內庭之事에 細心偏重하고 反面에\n\n外界는多少輕忽히生覺함이 있고多少 덜털\n\n하며外飾을 過히 좋아하지 않는다。貪慾心이\n\n過하면서 大膽한 일을 잘하나 佞이 많아 뒷심\n\n이 없고 凡事을 廣範圍的으로 일을 잘 별이기\n\n는하나 뒷감당을組織的으로收獲을 잘 늦하\n\n는關係로失敗의原因이 될때가 많다 太陰人\n\n이沈默한便이면서도소의性質로 불끈하는\n\n性質이 있고 고만 폭심한 일을 할때가 있다。\n\n身體을 잘 움직이지는 아니 하여 動作하기를\n\n삶어하고 反對現狀으로 極甚勤勉하고 몸시勤\n\n儉切約하는 사람이 있다。무는 일이든지 微動\n\n의이어서 火를 잘 내지 않고 곡 참는다。그러\n\n나性質이 한번 나면 물불을 가리지 아니할때\n\n가있다。太陰人은 고집이 세고意志가頑固\n\n하여 哀怒之心을 外形에 나타내지를 아니하고\n\n沈한默 表宿으로 動作調節이 되지 않는 反面\n\n에 부지런하고 너그럽고 선선하고 융통성이\n\n홀릉하여 시 원하고 변변하다는 名稱을 듣는\n\n사람이 많다。大事業을 成就함에 長技가 있고\n\n居處几節에 禮儀가 嚴準하여 內明하고도 점진\n\n하다고하는 形容詞을 받게 되는 太陰人도 許\n\n多하다 그리고 義挾心이 過하여 他人的 空然\n\n한일에 干涉을 잘하는 일이 있고 男子로서\n\n好人이라고稱號을 받게 되는 太陰人 은 女子\n\n가 많이 따르는 反面에 뒷감당을 잘處理 못\n\n한다。恐妻家도 太陰人中 가장 많다고 불수있\n\n그。有名於 政治家名俳優辦家事業家等이 많\n\n이 있고 英雄豪傑이며 賤人도 太陰人中 多數\n\n이라고 볼수 있다。健康狀態로서는 恒時받기\n\n운이 몸에 흡족하면 大體로 無病體인 것이다。\n\n不健康狀態로서는 몸에서 汗液分泌調節이 중\n\n지 못하고 調胃가 되지 못하고 下痢症이 있는\n\n것과 血壓에異常이 오는 것이다。太陰人의食\n\n物性으로서는 밀가루加工食品、콩、소고기、\n\n무、미역、호박、生鮮、도라지、연근、호도、\n\n고구마、감자、토란、고사리、마、복숭아、은\n\n행、밤、을무、곰탕、설농탕、파나나 等屬이\n\n大體로 臟胃에 잘 맞는 것이라고 볼수 있다。\n\n太陰人은 특히 食性이 좋아서 飲食을 가리지\n\n아니하고 好食家이며 食道樂인 便이 많고 暴\n\n飲暴食을 잘하는 關係로 調胃에 異常을 召來\n\n케 되는 것이다。 特이 注意가 必要한 것이\n\n## 四、 少陰人의 辨證\n\n少陰人의 體形과 氣像은 腰以上 上體가 弱\n\n勢하면서 下體는 大體로 盛勢한지라 胸廓部位\n\n가全體에 比하여 劣等感이 있고 反面에 腰以\n\n下膀胱之坐勢即下 焦部位臀部位足脚部位가 盛\n\n壯闊지라 體形이 短小靜雅한 者와 反面에 身\n\n長體弱하여 額貌가 긴(長)말상도 있는 것이\n\n다。自身이 對人不對人율 莫論하고 암전할려\n\n고하고 부끄러운 氣가 內包되어 있고 容貌가\n\n美麗하고 明朗하고 愛嬌性이 있고 女子로서는\n\n美人이 많으며 家事에 침착 세밀하여 組織整\n\n頓等經濟關係等生活力이 強하며 皮膚色은 早\n\n드립고도 연약하게 보이며 顏色은 白而潤하고\n\n鐵黑色 또는 黃美色을 된消化不良症勢을 가진\n\n**- 18 -**\n\n**1-673**\n\n(서울中區四象藥漢醫院院長)\n\n사람도 많이있다。交友에 特長이 있고 무슨일 이던지 細密하고 社父生活에 特長이 있고 性質이 溫寒內強하여 過激性即 過斷性이 적고坐談的인 雄辯을 잘한다。少陰人은 頭有撞心卽 머리로 任意대로 자량하는 마음이 있어 言語動作에 머리짓을 자량함이 많이있으니 잘弊滅한즉大人の識見이 있는것이다。가슴으로도자량합이 있어서言語動作에 가슴으로妙한動作을 잘한다。少陰人은理智的이며智能的이고社交的이면서도引算的이고材質이 있어 天才的인發明家가 많고 儒家審樂家聲樂家文筆家科學家等이 많다고 분수 있다。少陰人은味覺神經이發達하였다。例을 들어太陽人은 味覺神經이發達하여 소리만 들어도飲食物의 맛을 알수 있고少陰人은眼神經이發達하여飲食物의 人온臭覚神經이發達하여냄새을말고飲食 맛을알수있고少陰人온前記와같이味覚神經 이發達하여먹어서飲食맛을알수있드시四 象人의臟腑各性에따라太陽人少陽人太陰人 少陰人의智能感度을四大別하여四象體質鑑定 이될수도있는것이다。例을들어列舉하자면 不知其數일것이다。少陰人온心臟이 튼튼하 여忍耐性이強하여마라톤같은競技는가장 特長이있다고불수있다。그리고少陰人온 致密하게잘하며經濟的으로살림을잘하는지 서도무엇인지心理的으로安定치못하는마\n\n(서울中區四象藥漢醫院長) 음이어 사소한 일에 늘 마음은安定치 높하고不安한 다슴을遥想할때가 많다。그리고다슬는 있어도 빨리動作하지 않은 性備이있어 겨울은 마음이 있다。또는 질투하는 다음이 있고 不 또한 일울 外部에서 하여 놓고家庭에 돌아와서 正色을 떠여 突然한 일에 자기가 잘 한것 같이 시비을 민저 건다。現實主義가 되어 交際上親交上親切이 程度에지나치며 自己上官에게 비위를 제일 잘 마춘다고 볼 수 있다。審修驕奢에 남에게 지지 아니하라하고親熟人和 交迦하기를 좋아한다。그리고極秘密을 잘 지키는便이 強하다。平時神經質이었으며 神經質을 발작할때 자극을 더 바드면 더욱 神經質을 내어 一種의 정신 분련 증세와류사한 짓을 한다。또한 少陰人의 腎精力은四象人巾 가장 전달性이 弱하다。女子에게는多産率이 많으며 몸은 弱한데도 多産하되身體에 過히 손상됨을 물르는 지라 만일 기분마음이 나 즐거운 気分를 中和치 못하면 反對狀態로 몸에 큰 지장을 가져 오게 된다。少陰人의健狀狀態로서는 消化만 잘 되면 無病體이며病的狀態로 보아 一日間에 굳은 大便을 數次보는 것 飲食맛이 急作히 늘어 平時 보통량의倍식 먹는것 등이다。少陰人의 적합한 食物性으로서는 더운性質을 가진 탐고기、염소고기노루고기、보신탕、참새고기、제란、시금치、무등속 콩 등속마늘、생강 파 후추가루、사과대추、감、참외、들기름、면실류、참쌀가공식품등 복음밥、제란컵밥、\n\n# 原稿募集\n\n## ◇臨床治驗 枚數制限없음\n\n枚數|二〇〇字 原稿紙 三十枚内外 要領|어민疾患에 어떻게 處方을 셋더니 治療되었。一년 반듯이 그治療된 原因(病理및 藥理) 을 알기쉽게 現代文으로써야\n\n◇時論吳批判文散文 枚數|二〇〇字原稿紙十五枚內\n\n◇診療餘窓\n\n枚數|二〇〇字 原稿紙 六枚內外 內容|趣味·藝術鑑想·喫煙·茶· 風物等·廣範圍한 素材를 가\n\n지고 文學的이고 자미있게\n\n다를것(素材에맞는寫眞이나 挿齋가있으면同封바람)\n\n◇編輯者에게보내는便紙\n\n本報를더종계 만들수 있는忠告 內容에對한 感命깊었던 所感批評 을기타없이 적어 보내주십시오。\n\n應募規定\n\n①投稿文이 아직他紙에發表되\n\n지않은 것이어야함\n\n서울特別市中區南大門路五街二十\n\n大韓漢醫學會報編輯部\n\n- 19 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-670\n一 四象辨證의 小考\n)(學術)\n一八九四年에 우리나라 醫聖 李濟馬先生이 黃帝內經 靈樞通天篇에 五態人論을 苦心 研究\n하여 劃期的인 新醫學說을 世上에 發表하였으\n니 이것이 곧 四象醫學인 것이다。이 四象醫\n學이 發表된지 歲月은 비록 잡지단은 飛躍的\n發展을 하고 있음은 國民保健에 至大 한 貢獻\n이라 하지 않은 수 없다。사람은 千態萬狀의\n形態를 가지고 있고 또한 各人各色의 特異한\n喜怒哀樂이 性情이 있어 生理的으로 다를뿐더\n러 또한 이에 適應되는 飲食藥物이 다르다는\n原理를 易學을 通하여 發明하였다。\n그래서 사람은 네가지 體質로 나누어 四象\n人이라 名目하였으니、\n太陰人이란 哀性이 遠散하고 怒情이 促急함\n으로 哀性이 遠散함은 一身의 氣가 肺藏에 물\n리게되어 肺臟은 더욱 盛實하게 된다。怒氣가\n促急關係로 相對的인 肝臟은 깍기게 됨으로\n太陰人은 自然肺臟이 커서 實하고 肝臟은 적\n이 虛하여 지는 것이다。\n少陽人은 怒性이 宏抱한 데서 哀情이 促急함으\n로 怒性이 宏抱한 데서 一身의 氣가 脾臟으로\n集結하여 脾臟은 더욱 盛實하여지나 哀情이促\n建\n關係로 腎藏의 氣은 총격함으로 少陽人 實腎虛하였다。\n人은 喜性이 廣張하고 樂情이 促急함으\n性이 廣張하면 一身의 氣가 肝臟으로 集\n肝臟은 성실하다 樂情이 促急하여 相\n肺臟을 총격함으로 肺小함이니 그러므로\n을 肝大肺小라고 한다。\n人은 樂性이 深確하고 喜情이 促急함으\n性이 深確하면 一身의 氣가 腎臟으로\n됨으로 腎은 盛實하다 喜情이 促急\n氣가 脾臟을 총격하여 脾臟이 작게\n少陰人은 腎大脾小라 한다. 이와 같이\n一身의 君主로서 喜怒哀樂의 性謂의\n肺脾肝腎의 四臟에 미치는 影響을\n大小虛實的 差를 가지고 있음이「四象體\n大義」인 것이다。그러므로 이에 따른\n다르고藥理가 다르다。또한形態性情\n好의 모든生活様式도 같지 아니하다。\n四象人의 辨證法을 概論하면 大略다음\n太陽人의 辨證\n體人의 體形과 氣像은 頭腦部가 盛壯하여\n보이고 허리와 脊柱部位며 腹部位가 虛弱한\n氣勢을 보이고 肺藏이 實하고 肝藏이 虛함으\n로 呼吸氣管이 優勢하여 톤톤하고 肝部位가\n弱한便이다。그러므로 婦人은 腰脊이 充實치,\n못하여 子宮이 不充한 關係로 生產을 못하는\n便이 많다。顏貌은 동근 便이면서도 이마 넓\n이가 發達되었고 양불빠가 多少나온 便이며\n턱이 廣潤한 便은 않습니다。皮膚는 회고도 堅\n滋한便이고 허리 部位가 體格에 出하여 가늘\n고 腹部가 弱하고 가슴 部位가 充實하고 脚力\n이 疲弱한 便이다。그리고 身體가 大體로 瘦\n瘡하여 肥潤한 便이 못되고 心性은 性質이 大\n端이疎迪하고材幹이있고交遇가能하나謀\n義膽大하지을 못하고擇交心이發達하였고前\n進性이 強하고 後退性이 弱하다。果斷性质과 突\n然的으로 不義者人身攻擊心이 있고 疎通性이\n조은 便에 比하여 事業에 失敗가 있으면 後悔\n와 怒哀之心이 過하여 暫時煩腦한다。自尊心\n이 過하면서 竊取心이 隱然中 發作한다。修養\n에 있어 放縱至括하여 不溫한 言辭을 暴辨하\n는 太陽人도 있다。怒氣가 暴發하여 分間할수\n없는 일을 發作할 때도 있다。特히 有名하고\n도 偉大한 사람이나니면 白痴가 되는 太陽人\n도 있다。外部나 内部의 으로 自身の 잘못된\n점이 있으면 平時보다 으젓한 체울하다가相\n對方的 눈치를 잘 참작하여 多少의 不美點\n을 캐서 怒發大發하나 其性이 不曲之心으로\n正伸强直하라고 한다。悲哀之心이極度に達\n하면 暴怒로 치우치기 쉽고 특히 聽神經이發\n[FOOTER] - 16 -\n\n=== page 2 ===\n[HEADER] 1-671\n達하였다。또한 陽의 作用이 他性人보다 明哲\n하여 創作力이 至大하며 大衆의 統率力이 強\n한便이다。二러나 太陽人이 世上에 稀少한\n關係로 많은 經験論을 略하는 바이다。太陽人\n의 食物性으로는 凝冷한 것을 掘取하라 한다\n温熱한 食物은 臟胃을 損傷하여 反盲症을 이\n르키고 消化不良症을 招來케한다 生活物을 暗\n好르하되 大路 延복、 云、 조지、 스타、 세우、\n冷채소、모릴、프도、다리、모과、영도、등속\n이다。健康狀態로는서는 面色이 회고 小便量이\n많이 順調롭고 反冒症이 없고 肌肉이 潤強瘦\n痛한 때이며 以上 反對現狀이 나타나면 自然\n不健康한 것이다。\n二、少陽人之 辨證\n少陽人의 體形과 氣像은 胸廓部位와 肩背筋\n等上體가 특히 盛壯하고 腰部位는 體弱하면서\n도 堅忍屈强이 充足하고 膀胱之坐勢即彎部位\n가 勢弱하며 下體가 上體에 比하여 肥潤强筋\n의 發達이 盛壯칠 못하고 眼光視力이 發達되\n있고 顏面이 明朗하고도 똑똑한 便으로 보이\n며 眉目이 밝고 口唇이 얇고 입이 過히 크지\n못하고 턱이 뾰족한 便이고 皮膚色이 大體로\n최고도 燥滋하여 肌肉이 肥潤하질 못한便이 많\n다。또 少陽人은 大概聲音이 強直하고도 細亮\n하며 머리가 南北이나고도 큰便이며 손등이것\n칠고 마디가 盛勢한 便에 出하여 끝이 뾰족한\n便이 多數이고 겨울철에 皮膚가 잘 트이며 손\n발이 특히 차고 春夏秋冬 四時을 莫諭하고 손\n바닥에 담이 常時 있는것을 알 수 있다。腎臓\n機能이 弱한 便이며 앉어면 기대안기를 잘한\n다。水氣不足으로 因하여 血氣가 燥滋할으로\n소양승이 잘 發生한다。女子로서는 腎膀胱機\n能이 弱한 關係子宮의 發音不全으로 生產이\n困難한 사람도 多數있는 것이다。少陽人은 男\n女을 不同하고 大體로 胃虛陰氣가 不足한 것\n이다。少陽人은 同情心이 限고 反面에 偏私心\n이 過하며 哀千萬人하는 心情이 있어 사소한\n感動의 聞見之事에도 논물 어릴때가 많다。外\n界을 亜히 生覺하고 家庭을 輕忍히 生覺하는\n마음이 苦다。反面에 家庭事음 外界心이 重한\n대 符合시키라 하나 自然 失計을 한다。擇交\n心이 明則하여 進就가 발는 同時에 相對方이\n多少라도 義範이 不合理한 境遇면 不顧前事하\n고 擇交心이 後退하는 特證이 있다。內應心이\n明白하고 每事に 甚히 聽明하여 事務에 迅速明\n敏하며 多少 去친便이 있다。舉事に 힘을 쓰\n며 速成으로 完結하려 하고 無理로 끝내라고\n하다가 勞力傷氣을 發하여 身體에 異常을 일\n으키는 수가 많다。몸이 날신하고 날내어서短\n距離競定에 特技가 있고 輕運動을 좋아하며、\n喜怒哀樂에 感動變化가 甚하여 聞見之事에 感\n動的인 便이 恒時있고 感傷的이며 多感的이며\n情緒的이고도 内省的인 便이 많다。修養에 있\n이淨遊輕簿한 때가 있고 時時로 言語와 怒氣\n을 참지 못하고 發表時 善惡을 가리지 아니하\n여 相對方的 感情을 살폐가 일수이다。그러나\n理解가 빨리 後悔心음 發作 表示하고 사람의\n長短是非善悪을 갈判斷하여 有名한 法律家도\n많이 있고 事務家와 哲學家며 醫學者도 少陽\n인이 많은 便이다。 그리고 自身的 잘못된 點\n이 있으면 참지 못하고 하소연을 하여·發表을\n할라 한다。그리지 못하면 남이 알程度로苦\n憫을 하여 結局은 發表을 하게끔 된다。그리\n고 少陽人은 怒懺心이 苦이 있고 安靜하는\n마음을 잡지 못할때가 같다。居處에는風通氣\n涼한 곳을 取하고 就寝時도 夜燈을 실어하고\n通風된 곳으로 머리를 두기 좋아한다。少陽人\n의 健康狀態로서는 恒時大便이 善通되어야\n고 驚懼心이 없이 健忘症을 일으키지 말어야\n하며 理想的에 치우치는 空想을 恒時삼가야하\n고 哀怒之心을 삼가야 할것이다。이에 反對證\n状이 나타나면 即時 健康에 異常이 오는 것이\n다。理想心 過하여 貧然心이 不足하여 娛樂\n에도 별로 소질이 없어 利得을 보지 못한다。\n少陽人의 結婚關係는 少陰人을 擇하여 살면\n가장理想的인 家庭生活을 할 수 있을 것이다\n같은 少陽人들 끼리 살면 理想에 치우친 衝突\n이 甚하여 病的인 生活이 될것이다。少陽人의\n食物性に 있어서는 生冷物을 좋아하는 便이며\n輕清淡薄한 飲食을 亦是 좋아한다 만일 甚히\n더운 飲料水률 마실적에 或是臟胃가 조이고\n뒤틀리는듯한 症勢가 생길때가 있고 普通有鱗\n생선、돼지고기배 추、고추 등속 오이、설탕\n우유、배수박、팥、녹두、참기름、된장국 등을\n攝取하면 營養機能이 좋아지는 것이다。돈까\n[FOOTER] - 17 -\n\n=== page 3 ===\n[HEADER] 1-672\n스, 오|르밀, 사시미, 냉면,\n三、 太陰人의 辨證\n太陰人의 體形氣像은 허리통이 盛壯하고 미\n리통이 全身에 出하여 多少 적은便이며 手足\n이 긴便도 있지만 大體로 모지고 통통한 便이\n며 발바닥의 넓이가 있고手足은普通 더운使\n이다。皮膚色은堅實하고浮軟하며潤滑肥大\n한지라顏色은최고도부드러워보이고또는\n불근색을 띠고 暗黑色을된 肥厚하고도 堅實美\n가있는 사람도 있다。口唇이 厚重하게 發達\n이 되었고 對人相對時 입술을 실죽이는 (驕意\n之心)便이 있고 어깨가 튼튼하여 보이고步行\n時多少氣분이나면 어깨 上半身を 兩便으로\n기웃등 거리며 걷는 便이 많다。反面에 少陰\n인은 氣분이 종으면 머리와 팔을 많이 흔들면\n서 걷는 便이다。太陰人은 허리통이 글거\n서腹部位도 發達하여 배가 나온 사람이 많다\n눈동자가 매섭게 치키어울 너붙은 사람도 있\n다。眼廓周圍가 두드러저 나온 太陰人도 있다\n眼光이 明朗한 빛이 없고 衝血된 사람도 있다\n嗅神經이 發達하여 嗅覺神經이 明敏하고 코\n생김새가 높고 나짐이 美麗한便이다。그리고\n太陰人은 恒時몸에 담기운이 있고 남보다 특\n별히 말이 많아 겨울철에 찬밥을 먹어도 땀이\n난다고 하는 사람들들이 夏前期에는 他人에比\n하여動作에 있어 特別히 말이 나는 것이다。\n太陰人은 內庭之事에 細心偏重하고 反面에\n外界는多少輕忽히生覺함이 있고多少 덜털\n하며外飾을 過히 좋아하지 않는다。貪慾心이\n過하면서 大膽한 일을 잘하나 佞이 많아 뒷심\n이 없고 凡事을 廣範圍的으로 일을 잘 별이기\n는하나 뒷감당을組織的으로收獲을 잘 늦하\n는關係로失敗의原因이 될때가 많다 太陰人\n이沈默한便이면서도소의性質로 불끈하는\n性質이 있고 고만 폭심한 일을 할때가 있다。\n身體을 잘 움직이지는 아니 하여 動作하기를\n삶어하고 反對現狀으로 極甚勤勉하고 몸시勤\n儉切約하는 사람이 있다。무는 일이든지 微動\n의이어서 火를 잘 내지 않고 곡 참는다。그러\n나性質이 한번 나면 물불을 가리지 아니할때\n가있다。太陰人은 고집이 세고意志가頑固\n하여 哀怒之心을 外形에 나타내지를 아니하고\n沈한默 表宿으로 動作調節이 되지 않는 反面\n에 부지런하고 너그럽고 선선하고 융통성이\n홀릉하여 시 원하고 변변하다는 名稱을 듣는\n사람이 많다。大事業을 成就함에 長技가 있고\n居處几節에 禮儀가 嚴準하여 內明하고도 점진\n하다고하는 形容詞을 받게 되는 太陰人도 許\n多하다 그리고 義挾心이 過하여 他人的 空然\n한일에 干涉을 잘하는 일이 있고 男子로서\n好人이라고稱號을 받게 되는 太陰人 은 女子\n가 많이 따르는 反面에 뒷감당을 잘處理 못\n한다。恐妻家도 太陰人中 가장 많다고 불수있\n그。有名於 政治家名俳優辦家事業家等이 많\n이 있고 英雄豪傑이며 賤人도 太陰人中 多數\n이라고 볼수 있다。健康狀態로서는 恒時받기\n운이 몸에 흡족하면 大體로 無病體인 것이다。\n不健康狀態로서는 몸에서 汗液分泌調節이 중\n지 못하고 調胃가 되지 못하고 下痢症이 있는\n것과 血壓에異常이 오는 것이다。太陰人의食\n物性으로서는 밀가루加工食品、콩、소고기、\n무、미역、호박、生鮮、도라지、연근、호도、\n고구마、감자、토란、고사리、마、복숭아、은\n행、밤、을무、곰탕、설농탕、파나나 等屬이\n大體로 臟胃에 잘 맞는 것이라고 볼수 있다。\n太陰人은 특히 食性이 좋아서 飲食을 가리지\n아니하고 好食家이며 食道樂인 便이 많고 暴\n飲暴食을 잘하는 關係로 調胃에 異常을 召來\n케 되는 것이다。 特이 注意가 必要한 것이\n四、 少陰人의 辨證\n少陰人의 體形과 氣像은 腰以上 上體가 弱\n勢하면서 下體는 大體로 盛勢한지라 胸廓部位\n가全體에 比하여 劣等感이 있고 反面에 腰以\n下膀胱之坐勢即下 焦部位臀部位足脚部位가 盛\n壯闊지라 體形이 短小靜雅한 者와 反面에 身\n長體弱하여 額貌가 긴(長)말상도 있는 것이\n다。自身이 對人不對人율 莫論하고 암전할려\n고하고 부끄러운 氣가 內包되어 있고 容貌가\n美麗하고 明朗하고 愛嬌性이 있고 女子로서는\n美人이 많으며 家事에 침착 세밀하여 組織整\n頓等經濟關係等生活力이 強하며 皮膚色은 早\n드립고도 연약하게 보이며 顏色은 白而潤하고\n鐵黑色 또는 黃美色을 된消化不良症勢을 가진\n[FOOTER] - 18 -\n\n=== page 4 ===\n[HEADER] 1-673\n사람도 많이있다。交友에 特長이 있고 무슨일 이던지 細密하고 社父生活에 特長이 있고 性質이 溫寒內強하여 過激性即 過斷性이 적고坐談的인 雄辯을 잘한다。少陰人은 頭有撞心卽 머리로 任意대로 자량하는 마음이 있어 言語動作에 머리짓을 자량함이 많이있으니 잘弊滅한즉大人の識見이 있는것이다。가슴으로도자량합이 있어서言語動作에 가슴으로妙한動作을 잘한다。少陰人은理智的이며智能的이고社交的이면서도引算的이고材質이 있어 天才的인發明家가 많고 儒家審樂家聲樂家文筆家科學家等이 많다고 분수 있다。少陰人은味覺神經이發達하였다。例을 들어太陽人은 味覺神經이發達하여 소리만 들어도飲食物의 맛을 알수 있고少陰人은眼神經이發達하여飲食物의 人온臭覚神經이發達하여냄새을말고飲食 맛을알수있고少陰人온前記와같이味覚神經 이發達하여먹어서飲食맛을알수있드시四 象人의臟腑各性에따라太陽人少陽人太陰人 少陰人의智能感度을四大別하여四象體質鑑定 이될수도있는것이다。例을들어列舉하자면 不知其數일것이다。少陰人온心臟이 튼튼하 여忍耐性이強하여마라톤같은競技는가장 特長이있다고불수있다。그리고少陰人온 致密하게잘하며經濟的으로살림을잘하는지 서도무엇인지心理的으로安定치못하는마\n(서울中區四象藥漢醫院長) 음이어 사소한 일에 늘 마음은安定치 높하고不安한 다슴을遥想할때가 많다。그리고다슬는 있어도 빨리動作하지 않은 性備이있어 겨울은 마음이 있다。또는 질투하는 다음이 있고 不 또한 일울 外部에서 하여 놓고家庭에 돌아와서 正色을 떠여 突然한 일에 자기가 잘 한것 같이 시비을 민저 건다。現實主義가 되어 交際上親交上親切이 程度에지나치며 自己上官에게 비위를 제일 잘 마춘다고 볼 수 있다。審修驕奢에 남에게 지지 아니하라하고親熟人和 交迦하기를 좋아한다。그리고極秘密을 잘 지키는便이 強하다。平時神經質이었으며 神經質을 발작할때 자극을 더 바드면 더욱 神經質을 내어 一種의 정신 분련 증세와류사한 짓을 한다。또한 少陰人의 腎精力은四象人巾 가장 전달性이 弱하다。女子에게는多産率이 많으며 몸은 弱한데도 多産하되身體에 過히 손상됨을 물르는 지라 만일 기분마음이 나 즐거운 気分를 中和치 못하면 反對狀態로 몸에 큰 지장을 가져 오게 된다。少陰人의健狀狀態로서는 消化만 잘 되면 無病體이며病的狀態로 보아 一日間에 굳은 大便을 數次보는 것 飲食맛이 急作히 늘어 平時 보통량의倍식 먹는것 등이다。少陰人의 적합한 食物性으로서는 더운性質을 가진 탐고기、염소고기노루고기、보신탕、참새고기、제란、시금치、무등속 콩 등속마늘、생강 파 후추가루、사과대추、감、참외、들기름、면실류、참쌀가공식품등 복음밥、제란컵밥、\n(서울中區四象藥漢醫院院長)\n◇臨床治驗 枚數制限없음\n原稿募集\n枚數|二〇〇字 原稿紙 三十枚内外 要領|어민疾患에 어떻게 處方을 셋더니 治療되었。一년 반듯이 그治療된 原因(病理및 藥理) 을 알기쉽게 現代文으로써야\n◇時論吳批判文散文 枚數|二〇〇字原稿紙十五枚內\n◇診療餘窓\n枚數|二〇〇字 原稿紙 六枚內外 內容|趣味·藝術鑑想·喫煙·茶· 風物等·廣範圍한 素材를 가\n지고 文學的이고 자미있게\n다를것(素材에맞는寫眞이나 挿齋가있으면同封바람)\n◇編輯者에게보내는便紙\n本報를더종계 만들수 있는忠告 內容에對한 感命깊었던 所感批評 을기타없이 적어 보내주십시오。\n應募規定\n①投稿文이 아직他紙에發表되\n지않은 것이어야함\n서울特別市中區南大門路五街二十\n大韓漢醫學會報編輯部\n[FOOTER] - 19 -",
+  "restored_original": "一 四象辨證의 小考\n(一)學術\n一八九四年에 우리나라 醫聖 李濟馬先生이 黃帝內經 靈樞通天篇에 五態人論을 苦心 研究\n하여 劃期的인 新醫學說을 世上에 發表하였으\n니 이것이 곧 四象醫學인 것이다。이 四象醫\n學이 發表된지 歲月은 비록 잡지단은 飛躍的\n發展을 하고 있음은 國民保健에 至大 한 貢獻\n이라 하지 않은 수 없다。사람은 千態萬狀의\n形態를 가지고 있고 또한 各人各色의 特異한\n喜怒哀樂이 性情이 있어 生理的으로 다를뿐더\n러 또한 이에 適應되는 飲食藥物이 다르다는\n原理를 易學을 通하여 發明하였다。\n그래서 사람은 네가지 體質로 나누어 四象\n人이라 名目하였으니、\n太陰人이란 哀性이 遠散하고 怒情이 促急함\n으로 哀性이 遠散함은 一身의 氣가 肺藏에 물\n리게되어 肺臟은 더욱 盛實하게 된다。怒氣가\n促急關係로 相對的인 肝臟은 깍기게 됨으로\n太陰人은 自然肺臟이 커서 實하고 肝臟은 적\n이 虛하여 지는 것이다。\n少陽人은 怒性이 宏抱한 데서 哀情이 促急함으\n로 怒性이 宏抱한 데서 一身의 氣가 脾臟으로\n集結하여 脾臟은 더욱 盛實하여지나 哀情이促\n建\n關係로 腎藏의 氣은 총격함으로 少陽人 實腎虛하였다。\n人은 喜性이 廣張하고 樂情이 促急함으\n性이 廣張하면 一身의 氣가 肝臟으로 集\n肝臟은 성실하다 樂情이 促急하여 相\n肺臟을 총격함으로 肺小함이니 그러므로\n을 肝大肺小라고 한다。\n人은 樂性이 深確하고 喜情이 促急함으\n性이 深確하면 一身의 氣가 腎臟으로\n됨으로 腎은 盛實하다 喜情이 促急\n氣가 脾臟을 총격하여 脾臟이 작게\n少陰人은 腎大脾小라 한다. 이와 같이\n一身의 君主로서 喜怒哀樂의 性謂의\n肺脾肝腎의 四臟에 미치는 影響을\n大小虛實的 差를 가지고 있음이「四象體\n大義」인 것이다。그러므로 이에 따른\n다르고藥理가 다르다。또한形態性情\n好의 모든生活様式도 같지 아니하다。\n四象人의 辨證法을 概論하면 大略다음\n太陽人의 辨證\n體人의 體形과 氣像은 頭腦部가 盛壯하여\n보이고 허리와 脊柱部位며 腹部位가 虛弱한\n氣勢을 보이고 肺藏이 實하고 肝藏이 虛함으\n로 呼吸氣管이 優勢하여 톤톤하고 肝部位가\n弱한便이다。그러므로 婦人은 腰脊이 充實치,\n못하여 子宮이 不充한 關係로 生產을 못하는\n便이 많다。顏貌은 동근 便이면서도 이마 넓\n이가 發達되었고 양불빠가 多少나온 便이며\n턱이 廣潤한 便은 않습니다。皮膚는 회고도 堅\n滋한便이고 허리 部位가 體格에 出하여 가늘\n고 腹部가 弱하고 가슴 部位가 充實하고 脚力\n이 疲弱한 便이다。그리고 身體가 大體로 瘦\n瘡하여 肥潤한 便이 못되고 心性은 性質이 大\n端이疎迪하고材幹이있고交遇가能하나謀\n義膽大하지을 못하고擇交心이發達하였고前\n進性이 強하고 後退性이 弱하다。果斷性质과 突\n然的으로 不義者人身攻擊心이 있고 疎通性이\n조은 便에 比하여 事業에 失敗가 있으면 後悔\n와 怒哀之心이 過하여 暫時煩腦한다。自尊心\n이 過하면서 竊取心이 隱然中 發作한다。修養\n에 있어 放縱至括하여 不溫한 言辭을 暴辨하\n는 太陽人도 있다。怒氣가 暴發하여 分間할수\n없는 일을 發作할 때도 있다。特히 有名하고\n도 偉大한 사람이나니면 白痴가 되는 太陽人\n도 있다。外部나 内部의 으로 自身の 잘못된\n점이 있으면 平時보다 으젓한 체울하다가相\n對方的 눈치를 잘 참작하여 多少의 不美點\n을 캐서 怒發大發하나 其性이 不曲之心으로\n正伸强直하라고 한다。悲哀之心이極度に達\n하면 暴怒로 치우치기 쉽고 특히 聽神經이發\n\n達하였다。또한 陽의 作用이 他性人보다 明哲\n하여 創作力이 至大하며 大衆의 統率力이 強\n한便이다。二러나 太陽人이 世上에 稀少한\n關係로 많은 經験論을 略하는 바이다。太陽人\n의 食物性으로는 凝冷한 것을 掘取하라 한다\n温熱한 食物은 臟胃을 損傷하여 反盲症을 이\n르키고 消化不良症을 招來케한다 生活物을 暗\n好르하되 大路 延복、 云、 조지、 스타、 세우、\n冷채소、모릴、프도、다리、모과、영도、등속\n이다。健康狀態로는서는 面色이 회고 小便量이\n많이 順調롭고 反冒症이 없고 肌肉이 潤強瘦\n痛한 때이며 以上 反對現狀이 나타나면 自然\n不健康한 것이다。\n二、少陽人之 辨證\n少陽人의 體形과 氣像은 胸廓部位와 肩背筋\n等上體가 특히 盛壯하고 腰部位는 體弱하면서\n도 堅忍屈强이 充足하고 膀胱之坐勢即彎部位\n가 勢弱하며 下體가 上體에 比하여 肥潤强筋\n의 發達이 盛壯칠 못하고 眼光視力이 發達되\n있고 顏面이 明朗하고도 똑똑한 便으로 보이\n며 眉目이 밝고 口唇이 얇고 입이 過히 크지\n못하고 턱이 뾰족한 便이고 皮膚色이 大體로\n최고도 燥滋하여 肌肉이 肥潤하질 못한便이 많\n다。또 少陽人은 大概聲音이 強直하고도 細亮\n하며 머리가 南北이나고도 큰便이며 손등이것\n칠고 마디가 盛勢한 便에 出하여 끝이 뾰족한\n便이 多數이고 겨울철에 皮膚가 잘 트이며 손\n발이 특히 차고 春夏秋冬 四時을 莫諭하고 손\n바닥에 담이 常時 있는것을 알 수 있다。腎臓\n機能이 弱한 便이며 앉어면 기대안기를 잘한\n다。水氣不足으로 因하여 血氣가 燥滋할으로\n소양승이 잘 發生한다。女子로서는 腎膀胱機\n能이 弱한 關係子宮의 發音不全으로 生產이\n困難한 사람도 多數있는 것이다。少陽人은 男\n女을 不同하고 大體로 胃虛陰氣가 不足한 것\n이다。少陽人은 同情心이 限고 反面에 偏私心\n이 過하며 哀千萬人하는 心情이 있어 사소한\n感動의 聞見之事에도 논물 어릴때가 많다。外\n界을 亜히 生覺하고 家庭을 輕忍히 生覺하는\n마음이 苦다。反面에 家庭事음 外界心이 重한\n대 符合시키라 하나 自然 失計을 한다。擇交\n心이 明則하여 進就가 발는 同時에 相對方이\n多少라도 義範이 不合理한 境遇면 不顧前事하\n고 擇交心이 後退하는 特證이 있다。內應心이\n明白하고 每事に 甚히 聽明하여 事務에 迅速明\n敏하며 多少 去친便이 있다。舉事に 힘을 쓰\n며 速成으로 完結하려 하고 無理로 끝내라고\n하다가 勞力傷氣을 發하여 身體에 異常을 일\n으키는 수가 많다。몸이 날신하고 날내어서短\n距離競定에 特技가 있고 輕運動을 좋아하며、\n喜怒哀樂에 感動變化가 甚하여 聞見之事에 感\n動的인 便이 恒時있고 感傷的이며 多感的이며\n情緒的이고도 内省的인 便이 많다。修養에 있\n이淨遊輕簿한 때가 있고 時時로 言語와 怒氣\n을 참지 못하고 發表時 善惡을 가리지 아니하\n여 相對方的 感情을 살폐가 일수이다。그러나\n理解가 빨리 後悔心음 發作 表示하고 사람의\n長短是非善悪을 갈判斷하여 有名한 法律家도\n많이 있고 事務家와 哲學家며 醫學者도 少陽\n인이 많은 便이다。 그리고 自身的 잘못된 點\n이 있으면 참지 못하고 하소연을 하여·發表을\n할라 한다。그리지 못하면 남이 알程度로苦\n憫을 하여 結局은 發表을 하게끔 된다。그리\n고 少陽人은 怒懺心이 苦이 있고 安靜하는\n마음을 잡지 못할때가 같다。居處에는風通氣\n涼한 곳을 取하고 就寝時도 夜燈을 실어하고\n通風된 곳으로 머리를 두기 좋아한다。少陽人\n의 健康狀態로서는 恒時大便이 善通되어야\n고 驚懼心이 없이 健忘症을 일으키지 말어야\n하며 理想的에 치우치는 空想을 恒時삼가야하\n고 哀怒之心을 삼가야 할것이다。이에 反對證\n状이 나타나면 即時 健康에 異常이 오는 것이\n다。理想心 過하여 貧然心이 不足하여 娛樂\n에도 별로 소질이 없어 利得을 보지 못한다。\n少陽人의 結婚關係는 少陰人을 擇하여 살면\n가장理想的인 家庭生活을 할 수 있을 것이다\n같은 少陽人들 끼리 살면 理想에 치우친 衝突\n이 甚하여 病的인 生活이 될것이다。少陽人의\n食物性に 있어서는 生冷物을 좋아하는 便이며\n輕清淡薄한 飲食을 亦是 좋아한다 만일 甚히\n더운 飲料水률 마실적에 或是臟胃가 조이고\n뒤틀리는듯한 症勢가 생길때가 있고 普通有鱗\n생선、돼지고기배 추、고추 등속 오이、설탕\n우유、배수박、팥、녹두、참기름、된장국 등을\n攝取하면 營養機能이 좋아지는 것이다。돈까\n\n三、 太陰人의 辨證\n太陰人의 體形氣像은 허리통이 盛壯하고 미리통이 全身에 出하여 多少 적은便이며 手足이 긴便도 있지만 大體로 모지고 통통한 便이며 발바닥의 넓이가 있고 手足은 普通 더운使이다。皮膚色은 堅實하고 浮軟하며 潤滑肥大한지라 顔色은 최고도 부드러워 보이고 또는 불근색을 띠고 暗黑色을 띤 肥厚하고도 堅實美가 있는 사람도 있다。口唇이 厚重하게 發達이 되었고 對人相對時 입술을 실죽이는 (驕意之心)便이 있고 어깨가 튼튼하여 보이고 步行時 多少 기분이나면 어깨 上半身을 兩便으로 기웃등 거리며 걷는 便이 많다。反面에 少陰人은 氣分이 종으면 머리와 팔을 많이 흔들면서 걷는 便이다。太陰人은 허리통이 굵어서 腹部位도 發達하여 배가 나온 사람이 많다. 눈동자가 매섭게 치키어울 너붙은 사람도 있다. 眼廓周圍가 두드러저 나온 太陰人도 있다. 眼光이 明朗한 빛이 없고 衝血된 사람도 있다. 嗅神經이 發達하여 嗅覺神經이 明敏하고 코 생김새가 높고 나짐이 美麗한便이다. 그리고 太陰人은 恒時 몸에 담기운이 있고 남보다 특별히 말이 많아 겨울철에 찬밥을 먹어도 땀이 난다고 하는 사람들이 夏前期에는 他人에 比하여 動作에 있어 특별히 말이 나는 것이다. 太陰人은 內庭之事에 細心偏重하고 反面에 外界는 多少 輕忽히 生覺함이 있고 多少 덜털하며 外飾을 過히 좋아하지 않는다. 貪慾心이 過하면서 大膽한 일을 잘하나 佞이 많아 뒷심이 없고 凡事을 廣範圍的으로 일을 잘 벌이기는 하나 뒷감당을 組織的으로 收獲을 잘 늦하는 關係로 失敗의 原因이 될 때가 많다. 太陰人이 沈默한 便이면서도 소의 性質로 불끈하는 性質이 있고 고만 폭심한 일을 할 때가 있다. 身體을 잘 움직이지는 아니 하여 動作하기를 싫어하고 反對現狀으로 極甚 勤勉하고 몸시 勤儉切約하는 사람이 있다. 무는 일이든지 微動의이어서 火를 잘 내지 않고 곧 참는다. 그러나 性質이 한번 나면 물불을 가리지 아니할 때가 있다. 太陰人은 고집이 세고 意志가 頑固하여 哀怒之心을 外形에 나타내지를 아니하고 沈한 默 表宿으로 動作調節이 되지 않는 反面에 부지런하고 너그럽고 선선하고 융통성이 홀릉하여 시원하고 변변하다는 名稱을 듣는 사람이 많다. 大事業을 成就함에 長技가 있고 居處几節에 禮儀가 嚴準하여 內明하고도 점전하다고 하는 形容詞을 받게 되는 太陰人도 許多하다. 그리고 義挾心이 過하여 他人的 空然한 일에 干涉을 잘하는 일이 있고 男子로서 好人이라고 稱號을 받게 되는 太陰人은 女子가 많이 따르는 反面에 뒷감당을 잘 處理 못 한다. 恐妻家도 太陰人中 가장 많다고 볼 수 있다. 有名한 政治家 名俳優 辦家 事業家 等이 많이 있고 英雄豪傑이며 賤人도 太陰人中 多數이라고 볼 수 있다. 健康狀態로서는 恒時 받기운이 몸에 흡족하면 大體로 無病體인 것이다. 不健康狀態로서는 몸에서 汗液分泌調節이 중지 못하고 調胃가 되지 못하고 下痢症이 있는 것과 血壓에 異常이 오는 것이다. 太陰人의 食物性으로서는 밀가루 加工食品、콩、소고기、무、미역、호박、生鮮、도라지、연근、호도、고구마、감자、토란、고사리、마、복숭아、은행、밤、을무、곰탕、설농탕、파나나 等屬이 大體로 臟胃에 잘 맞는 것이라고 볼 수 있다. 太陰人은 특히 食性이 좋아서 飲食을 가리지 아니하고 好食家이며 食道樂인 便이 많고 暴飲暴食을 잘하는 關係로 調胃에 異常을 召來케 되는 것이다. 特히 注意가 必要한 것이\n四、 少陰人의 辨證\n少陰人의 體形과 氣像은 腰以上 上體가 弱勢하면서 下體는 大體로 盛勢한지라 胸廓部位가 全體에 比하여 劣等感이 있고 反面에 腰以下 膀胱之坐勢 即 下焦部位 臀部位 足脚部位가 盛壯闊지라 體形이 短小靜雅한 者와 反面에 身長體弱하여 額貌가 긴(長)말상도 있는 것이다. 自身이 對人 不對人을 莫論하고 암전할려고 하고 부끄러운 氣가 內包되어 있고 容貌가 美麗하고 明朗하고 愛嬌性이 있고 女子로서는 美人이 많으며 家事에 침착 세밀하여 組織整頓 等 經濟關係 等 生活力이 強하며 皮膚色은 早드립고도 연약하게 보이며 顔色은 白而潤하고 鐵黑色 또는 黃美色을 띤 消化不良症勢을 가진\n\n사람도 많이 있다。交友에 特長이 있고 무슨 일이던지 細密하고 社會生活에 特長이 있고 性質이 溫和內強하여 過激性即 過斷性이 적고 坐談的인 雄辯을 잘한다。少陰人은 頭有撞心卽 머리로 任意대로 자량하는 마음이 있어 言語動作에 머리짓을 자량함이 많이 있으니 잘 弊滅한즉 大人의 識見이 있는 것이다。가슴으로도 자량함이 있어서 言語動作에 가슴으로 妙한 動作을 잘한다。少陰人은 理智的이며 智能的이고 社交的이면서도 引算的이고 材質이 있어 天才的인 發明家가 많고 儒家 審樂家 聲樂家 文筆家 科學家 등이 많다고 볼 수 있다。少陰人은 味覺神經이 發達하였다。例를 들어 太陽人은 味覺神經이 發達하여 소리만 들어도 飮食物의 맛을 알 수 있고 少陰人은 眼神經이 發達하여 飮食物의 人온 嗅覺神經이 發達하여 냄새를 맡고 飮食 맛을 알 수 있고 少陰人은 前記와 같이 味覺神經이 發達하여 먹어서 飮食 맛을 알 수 있듯이 四象人의 臟腑各性에 따라 太陽人 少陽人 太陰人 少陰人의 智能感度를 四大別하여 四象體質鑑定이 될 수도 있는 것이다。例를 들어 列擧하자면 不知其數일 것이다。少陰人은 心臟이 튼튼하여 忍耐性이 強하여 마라톤 같은 競技는 가장 特長이 있다고 볼 수 있다。그리고 少陰人은 緻密하게 잘하며 經濟的으로 살림을 잘하는 것인지 서도 무엇인지 心理的으로 安定치 못하는 마\n(서울中區四象藥漢醫院長) 음이 있어 사소한 일에 늘 마음은 安定치 못하고 不安한 마음을 遙想할 때가 많다。그리고 다슬는 있어도 빨리 動作하지 않은 性癖이 있어 겨울은 마음이 있다。또는 질투하는 마음이 있고 不 또한 일을 外部에서 하여 놓고 家庭에 돌아와서 正色을 떠여 突然한 일에 자기가 잘 한 것 같이 시비를 먼저 건다。現實主義가 되어 交際上 親交上 親切이 程度에 지나치며 自己 上官에게 비위를 제일 잘 맞춘다고 볼 수 있다。審修驕奢에 남에게 지지 아니하라 하고 親熟人 和交迦하기를 좋아한다。그리고 極秘密을 잘 지키는 便이 強하다。平時 神經質이었으며 神經質을 발작할 때 자극을 더 받으면 더욱 神經質을 내어 一種의 정신 분련 증세와 유사한 짓을 한다。또한 少陰人의 腎精力은 四象人 중 가장 傳達性이 弱하다。女子에게는 多産率이 많으며 몸은 弱한데도 多産하되 身體에 過히 손상됨을 물르는 지라 만일 기분 마음이 나 즐거운 氣分를 中和치 못하면 反對狀態로 몸에 큰 지장을 가져 오게 된다。少陰人의 健狀狀態로서는 消化만 잘 되면 無病體이며 病的狀態로 보아 一日間에 굳은 大便을 數次 보는 것 飮食 맛이 急作히 늘어 平時 보통량의 倍식 먹는 것 등이다。少陰人의 적합한 食物性으로서는 더운 性質을 가진 탐고기、염소고기 노루고기、보신탕、참새고기、제란、시금치、무 등속 콩 등속 마늘、생강 파 후추가루、사과 대추、감、참외、들기름、면실류、참쌀 가공식품 등 복음밥、제란 컵밥、\n(서울中區四象藥漢醫院院長)\n◇臨床治驗 枚數制限없음\n原稿募集\n枚數|二〇〇字 原稿紙 三十枚內外 要領|어민疾患에 어떻게 處方을 셋더니 治療되었。一년 반듯이 그 治療된 原因(病理 및 藥理) 을 알기 쉽게 現代文으로써야\n◇時論 吳批判文 散文 枚數|二〇〇字 原稿紙 十五枚內\n◇診療餘窓\n枚數|二〇〇字 原稿紙 六枚內外 內容|趣味·藝術鑑想·喫煙·茶·風物等·廣範圍한 素材를 가지고 文學的이고 자미있게\n다를 것(素材에 맞는 寫眞이나 挿齋가 있으면 同封바람)\n◇編輯者에게 보내는 便紙\n本報를 더 종계 만들 수 있는 忠告 內容에 對한 感命 깊었던 所感 批評을 기타 없이 적어 보내주십시오。\n應募規定\n①投稿文이 아직 他紙에 發表되지 않은 것이어야 함\n서울特別市 中區 南大門路 五街 二十\n大韓漢醫學會報 編輯部",
+  "modern_translation": "1. 사상의학의 소고\n(1) 학술\n1894년에 우리나라 의성 이제마 선생이 『황제내경』 영추통천편의 오태인론을 고심 연구하여 획기적인 신의학설을 세상에 발표하였으니, 이것이 곧 사상의학인 것이다. 이 사상의학이 발표된 지 세월은 비록 짧지만, 의학계는 비약적인 발전을 하고 있으며 국민 보건에 지대한 공헌을 하고 있다고 하지 않을 수 없다. 사람은 천태만상의 형태를 가지고 있고, 또한 각인각색의 특이한 희노애락의 성정이 있어 생리적으로 다를 뿐만 아니라, 또한 이에 적응되는 음식 약물도 다르다는 원리를 역학을 통하여 발명하였다.\n그래서 사람을 네 가지 체질로 나누어 사상인이라 명목하였으니,\n태음인은 애성이 원산하고 노정이 촉급함으로, 애성이 원산함은 일신의 기가 폐장에 물리게 되어 폐장은 더욱 성실하게 된다. 노기가 촉급 관계로 상대적인 간장은 깎이게 됨으로, 태음인은 자연 폐장이 커서 실하고 간장은 적어 허하여 지는 것이다.\n소양인은 노성이 굉포한 데서 애정이 촉급함으로, 노성이 굉포한 데서 일신의 기가 비장으로 집결하여 비장은 더욱 성실하여지나, 애정이 촉급 관계로 신장의 기은 총격함으로 소양인은 실신허하였다.\n소양인은 희성이 광장하고 낙정이 촉급함으로, 희성이 광장하면 일신의 기가 간장으로 집결하여 간장은 성실하다. 낙정이 촉급하여 상대인 폐장을 총격함으로 폐소함이니 그러므로 간을 간대폐소라고 한다.\n소음인은 낙성이 심확하고 희정이 촉급함으로, 낙성이 심확하면 일신의 기가 신장으로 집결됨으로 신은 성실하다. 희정이 촉급하여 기가 비장을 총격하여 비장이 작게 됨으로 소음인은 신대비소라 한다. 이와 같이 일신의 군주로서 희노애락의 성위의 폐비간신의 사장에 미치는 영향을 대소유실의 차를 가지고 있음이 「사상체질대의」인 것이다. 그러므로 이에 따른 생리도 다르고 약리도 다르다. 또한 형태 성정 기호의 모든 생활 양식도 같지 아니하다.\n사상인의 변증법을 개론하면 대략 다음과 같다.\n\n태양인의 변증\n태양인의 체형과 기상은 두뇌부가 성장하여 보이고 허리와 척주부위며 복부위가 허약한 기세를 보이고 폐장이 실하고 간장이 허함으로 호흡기관이 우세하여 톤톤하고 간부위가 약한 편이다. 그러므로 부인은 요척이 충실치 못하여 자궁이 불충한 관계로 생산을 못하는 편이 많다. 안모는 동근 편이면서 이마 넓이가 발달되었고 양볼이 다소 나온 편이며 턱이 광윤한 편은 아닙니다. 피부는 회고도 견자한 편이고 허리 부위가 체격에 비하여 가늘고 복부가 약하고 가슴 부위가 충실하고 각력이 피약한 편이다. 그리고 신체가 대체로 수창하여 비윤한 편이 못되고 심성은 성질이 대단히 소달하고 재간이 있고 교우가 능하나 모의는 담대하지 못하고 택교심이 발달하였고 전진성이 강하고 후퇴성이 약하다. 과단성과 갑작스럽게 불의자에게 인신공격심이 있고 소통이 좋은 편에 비하여 사업에 실패가 있으면 후회와 노애지심이 과하여 잠시 번뇌한다. 자존심이 과하면서 절취심이 은연중 발작한다. 수양에 있어 방종지괄하여 불온한 언사를 폭변하는 태양인도 있다. 노기가 폭발하여 분간할 수 없는 일을 발작할 때도 있다. 특히 유명하고 위대한 사람이 아니면 백치가 되는 태양인도 있다. 외부나 내부의 잘못으로 자신의 잘못된 점이 있으면 평시보다 으젓한 체하다가 상대방의 눈치를 잘 참작하여 다소의 불미점을 캐서 노발대발하나 그성이 불곡지심으로 정신강직하라고 한다. 비애지심이 극도에 달하면 폭노로 치우치기 쉽고 특히 청신경이 발달하였다. 또한 양의 작용이 타성인보다 명철하여 창작력이 지대하며 대중의 통솔력이 강한 편이다. 그러나 태양인이 세상에 희소한 관계로 많은 경험론을 략하는 바이다. 태양인의 음식성으로는 응냉한 것을 굴취하라 한다. 온열한 식물은 장위를 손상하여 반맹증을 일으키고 소화불량증을 초래케한다. 생활물을 암호하되 대로 연복, 운, 조지, 스타, 세우, 냉채소, 모릴, 프도, 다리, 모과, 영도 등속이다. 건강상태로서는 면색이 회하고 소변량이 많이 순조롭고 반모증이 없고 근육이 윤강수통한 때이며 이상 반대현상이 나타나면 자연 불건강한 것이다.\n\n2. 소양인의 변증\n소양인의 체형과 기상은 흉곽부위와 견배근 등 상체가 특히 성장이고 허리부위는 체약하면서도 견인굴강이 충족하고 방광지좌세 즉 완부위가 세약하며 하체가 상체에 비하여 비윤강근의 발달이 성장치 못하고 안광시력이 발달되어 있고 안면이 명랑하고도 똑똑한 편으로 보이며 미목이 밝고 구순이 얇고 입이 과히 크지 못하고 턱이 뾰족한 편이고 피부색이 대체로 최고도 조사하며 근육이 비윤하질 못한 편이 많다. 또 소양인은 대개 성음이 강직하고도 세량하며 머리가 남북이나고도 큰 편이며 손등이 칠고 마디가 성세한 편에 비하여 끝이 뾰족한 편이 다수이고 겨울철에 피부가 잘 트이며 손발이 특히 차고 춘하추동 사시를 막론하고 손바닥에 담이 상시 있는 것을 알 수 있다. 신장 기능이 약한 편이며 앉으면 기대앉기를 잘한다. 수기 부족으로 인하여 혈기가 조사함으로 소양승이 잘 발생한다. 여자로서는 신방광 기능이 약한 관계로 자궁의 발음불전으로 생산이 곤란한 사람도 다수 있는 것이다. 소양인은 남녀를 불문하고 대체로 위허음기가 부족한 것이다. 소양인은 동정심이 한하고 반면에 편사심이 과하며 애천만인하는 심정이 있어 사소한 감동의 문견지사에도 눈물 어릴 때가 많다. 외부를 아히 생각하고 가정을 경인히 생각하는 마음이 고다. 반면에 가정사를 외부심이 중한 데 부합시키라 하나 자연 실계를 한다. 택교심이 명즉하여 진취가 발는 동시에 상대방이 다소라도 의범이 불합리한 경우면 불고전사하고 택교심이 후퇴하는 특증이 있다. 내응심이 명백하고 매사에 심히 청명하여 사무에 신속명민하며 다소 거친 편이 있다. 거사에 힘을 쓰며 속성으로 완결하려 하고 무리로 끝내라고 하다가 노력상기를 발하여 신체에 이상을 일으키는 수가 많다. 몸이 날신하고 날내어서 단거리경정에 특기가 있고 경운동을 좋아하며, 희노애락에 감동변화가 심하여 문견지사에 감동적인 편이 항시 있고 감상적이며 다감적이며 정서적이면서도 내성적인 편이 많다. 수양에 있어 정유경박한 때가 있고 시시로 언어와 노기를 참지 못하고 발표시 선악을 가리지 아니하여 상대방의 감정을 살피는 일이 일수이다. 그러나 이해가 빨리 후회심을 발작 표시하고 사람의 장단시비선악을 갈판단하여 유명한 법률가도 많이 있고 사무가와 철학가며 의학자도 소양인이 많은 편이다. 그리고 자신의 잘못된 점이 있으면 참지 못하고 하소연을 하여 발표를 할라 한다. 그렇지 못하면 남이 알 정도로 고민을 하여 결국은 발표를 하게끔 된다. 그리고 소양인은 노참심이 고가 있고 안정하는 마음을 잡지 못할 때가 같다. 거처에는 풍통기량한 곳을 취하고 취침시도 야등을 실어하고 통풍된 곳으로 머리를 두기 좋아한다. 소양인의 건강상태로서는 항시 대변이 선통되어야 하고 경구심이 없이 건망증을 일으키지 말아야 하며 이상에 치우치는 공상을 항시 삼가야 하고 애노지심을 삼가야 할 것이다. 이에 반대증상이 나타나면 즉시 건강에 이상이 오는 것이다. 이상심 과하여 빈연심이 부족하여 오락에도 별로 소질이 없어 이득을 보지 못한다. 소양인의 결혼관계는 소음인을 택하여 살면 가장 이상적인 가정생활을 할 수 있을 것이다. 같은 소양인들끼리 살면 이상에 치우친 충돌이 심하여 병적인 생활이 될 것이다. 소양인의 음식성에 있어서는 생랭물을 좋아하는 편이며 경청담박한 음식을 역시 좋아한다. 만일 심히 더운 음료수를 마실 적에 혹시 장위가 조이고 뒤틀리는 듯한 증세가 생길 때가 있고 보통 유린생선, 돼지고기, 배추, 고추 등속, 오이, 설탕, 우유, 배, 수박, 팥, 녹두, 참기름, 된장국 등을 섭취하면 영양기능이 좋아지는 것이다. 돈까\n\n3. 태음인의 변증\n태음인의 체형기상은 허리통이 성장이고 미리통이 전신에 비하여 다소 적은 편이며 수족이 긴 편도 있지만 대체로 모지고 통통한 편이며 발바닥의 넓이가 있고 수족은 보통 더운 편이다. 피부색은 견실하고 부연하며 윤활비대한지라 안색은 최고도 부드러워 보이고 또는 불근색을 띠고 암흑색을 띤 비후하고도 견실미가 있는 사람도 있다. 구순이 후중하게 발달이 되었고 대인상대시 입술을 실죽이는 (교의지심) 편이 있고 어깨가 튼튼하여 보이고 보행시 다소 기분이 나면 어깨 상반신을 양편으로 기웃등 거리며 걷는 편이 많다. 반면에 소음인은 기분이 좋으면 머리와 팔을 많이 흔들면서 걷는 편이다. 태음인은 허리통이 굵어서 복부위도 발달하여 배가 나온 사람이 많다. 눈동자가 매섭게 치키어울 너붙은 사람도 있다. 안곽주위가 두드러져 나온 태음인도 있다. 안광이 명랑한 빛이 없고 충혈된 사람도 있다. 후신경이 발달하여 후각신경이 명민하고 코 생김새가 높고 나짐이 미려한 편이다. 그리고 태음인은 항시 몸에 담기운이 있고 남보다 특별히 말이 많아 겨울철에 찬밥을 먹어도 땀이 난다고 하는 사람들이 하전기에는 타인에 비하여 동작에 있어 특별히 말이 나는 것이다. 태음인은 내정지사에 세심편중하고 반면에 외부는 다소 경홀히 생각함이 있고 다소 덜털하며 외식을 과히 좋아하지 않는다. 탐욕심이 과하면서 대담한 일을 잘하나 영이 많아 뒷심이 없고 범사를 광범위적으로 일을 잘 벌이기는 하나 뒷감당을 조직적으로 수확을 잘 늦하는 관계로 실패의 원인이 될 때가 많다. 태음인이 침묵한 편이면서도 소의 성질로 불끈하는 성질이 있고 고만 폭심한 일을 할 때가 있다. 신체를 잘 움직이지는 아니 하여 동작하기를 싫어하고 반대현상으로 극심 근면하고 몹시 근검절약하는 사람이 있다. 무슨 일이든지 미동이어서 화를 잘 내지 않고 곧 참는다. 그러나 성질이 한번 나면 물불을 가리지 아니할 때가 있다. 태음인은 고집이 세고 의지가 완고하여 애노지심을 외형에 나타내지를 아니하고 침한 묵 표숙으로 동작조절이 되지 않는 반면에 부지런하고 너그럽고 선선하고 융통성이 홀릉하여 시원하고 변변하다는 명칭을 듣는 사람이 많다. 대사업을 성취함에 장기가 있고 거처기절에 예의가 엄준하여 내명하고도 점전하다고 하는 형용사를 받게 되는 태음인도 허다하다. 그리고 의협심이 과하여 타인의 공연한 일에 간섭을 잘하는 일이 있고 남자로서 호인이라고 칭호를 받게 되는 태음인은 여자가 많이 따르는 반면에 뒷감당을 잘 처리 못 한다. 공처가도 태음인 중 가장 많다고 볼 수 있다. 유명한 정치가 명배우 변가 사업가 등이 많이 있고 영웅호걸이며 천인도 태음인 중 다수이라고 볼 수 있다. 건강상태로서는 항시 받기운이 몸에 흡족하면 대체로 무병체인 것이다. 불건강상태로서는 몸에서 한액분비조절이 중지 못하고 조위가 되지 못하고 하리증이 있는 것과 혈압에 이상이 오는 것이다. 태음인의 음식성으로서 밀가루 가공식품, 콩, 소고기, 무, 미역, 호박, 생선, 도라지, 연근, 호도, 고구마, 감자, 토란, 고사리, 마, 복숭아, 은행, 밤, 을무, 곰탕, 설농탕, 파나나 등속이 대체로 장위에 잘 맞는 것이라고 볼 수 있다. 태음인은 특히 식성이 좋아서 음식을 가리지 아니하고 호식가이며 식도락인 편이 많고 폭음폭식을 잘하는 관계로 조위에 이상을 초래케 되는 것이다. 특히 주의가 필요한 것이\n\n4. 소음인의 변증\n소음인의 체형과 기상은 요 이상 상체가 약세하면서 하체는 대체로 성세한지라 흉곽부위가 전체에 비하여 열등감이 있고 반면에 요 이하 방광지좌세 즉 하초부위 둔부위 족각부위가 성장활지라 체형이 단소정아한 자와 반면에 신장체약하여 액모가 긴(長)말상도 있는 것이다. 자신이 대인과 부대인을 막론하고 암전할려고 하고 부끄러운 기가 내포되어 있고 용모가 미려하고 명랑하고 애교성이 있고 여자로서는 미인이 많으며 가사에 침착 세밀하여 조직정돈 등 경제관계 등 생활력이 강하며 피부색은 조드립고도 연약하게 보이며 안색은 백이윤하고 철흑색 또는 황미색을 띤 소화불량증세를 가진 사람도 많이 있다. 교우에 특장이 있고 무슨 일이던지 세밀하고 사회생활에 특장이 있고 성질이 온화내강하여 과격성 즉 과단성이 적고 좌담적인 웅변을 잘한다. 소음인은 두유당심 즉 머리로 임의대로 자량하는 마음이 있어 언어동작에 머리짓을 자량함이 많이 있으니 잘 폐멸한즉 대인의 식견이 있는 것이다. 가슴으로도 자량함이 있어서 언어동작에 가슴으로 묘한 동작을 잘한다. 소음인은 이지적이며 지능적이고 사교적이면서도 인산적이고 재질이 있어 천재적인 발명가가 많고 유가 심악가 성악가 문필가 과학가 등이 많다고 볼 수 있다. 소음인은 미각신경이 발달하였다. 예를 들어 태양인은 미각신경이 발달하여 소리만 들어도 음식물의 맛을 알 수 있고 소음인은 안신경이 발달하여 음식물의 인온 후각신경이 발달하여 냄새를 맡고 음식 맛을 알 수 있고 소음인은 전기와 같이 미각신경이 발달하여 먹어서 음식 맛을 알 수 있듯이 사상인의 장부각성에 따라 태양인 소양인 태음인 소음인의 지능감도를 사대별하여 사상체질감정이 될 수도 있는 것이다. 예를 들어 열거하자면 부지기일 것이다. 소음인은 심장이 튼튼하여 인내성이 강하여 마라톤 같은 경기는 가장 특장이 있다고 볼 수 있다. 그리고 소음인은 치밀하게 잘하며 경제적으로 살림을 잘하는 것인지 서도 무엇인지 심리적으로 안정치 못하는 (서울중구사상약한의원장) 마음이 있어 사소한 일에 늘 마음은 안정치 못하고 불안한 마음을 연상할 때가 많다. 그리고 다슬는 있어도 빨리 동작하지 않은 성벽이 있어 겨울은 마음이 있다. 또는 질투하는 마음이 있고 불 또한 일을 외부에서 하여 놓고 가정에 돌아와서 정색을 떠여 돌연한 일에 자기가 잘 한 것 같이 시비를 먼저 건다. 현실주의가 되어 교제상 친교상 친절이 정도에 지나치며 자기 상관에게 비위를 제일 잘 맞춘다고 볼 수 있다. 심수교사에 남에게 지지 아니하라 하고 친숙인 화교하기를 좋아한다. 그리고 극비밀을 잘 지키는 편이 강하다. 평시 신경질이었으며 신경질을 발작할 때 자극을 더 받으면 더욱 신경질을 내어 일종의 정신 분련 증세와 유사한 짓을 한다. 또한 소음인의 신정력은 사상인 중 가장 전달성이 약하다. 여자에게는 다산율이 많으며 몸은 약한데도 다산하되 신체에 과히 손상됨을 물르는 지라 만일 기분 마음이 나 즐거운 기분을 중화치 못하면 반대상태로 몸에 큰 지장을 가져 오게 된다. 소음인의 건상상태로서는 소화만 잘 되면 무병체이며 병적상태로 보아 일일간에 굳은 대변을 수차 보는 것 음식 맛이 급작히 늘어 평소 보통량의 배식 먹는 것 등이다. 소음인의 적합한 음식성으로서 더운 성질을 가진 탐고기, 염소고기, 노루고기, 보신탕, 참새고기, 제란, 시금치, 무 등속, 콩 등속, 마늘, 생강, 파, 후추가루, 사과, 대추, 감, 참외, 들기름, 면실류, 참쌀 가공식품 등 복음밥, 제란 컵밥,\n(서울중구사상약한의원장)\n◇임상치험 매수제한없음\n원고모집\n매수|200자 원고지 30매내외 요령|어인질환에 어떻게 처방을 셋더니 치료되었다. 일년 반듯이 그 치료된 원인(병리 및 약리)을 알기 쉽게 현대문으로 써야\n◇시론 오비판문 산문 매수|200자 원고지 15매내\n◇진료여창\n매수|200자 원고지 6매내외 내용|취미·예술감상·끽연·다·풍물등·광범위한 소재를 가지고 문학적이고 자미있게\n다를 것(소재에 맞는 사진이나 삽제가 있으면 동봉바람)\n◇편집자에게 보내는 편지\n본보를 더 종계 만들 수 있는 충고 내용에 대한 감명 깊었던 소감 비평을 기타 없이 적어 보내주십시오.\n응모규정\n①투고문이 아직 타지에 발표되지 않은 것이어야 함\n서울특별시 중구 남대문로 오가 이십\n대한한의사학회보 편집부"
+ },
+ "summary": "이 글은 1965년 대한한의사학회보에 게재된 이제마 선생의 사상의학 관련 소고이다. 저자는 사상의학의 학술적 기원을 황제내경 영추통천편의 오태인론에서 찾고, 희노애락의 성정이 폐비간신 사장에 미치는 영향을 통해 네 가지 체질(태양인, 소양인, 태음인, 소음인)을 구분한다고 설명한다. 각 체질별로 체형, 기질, 성격, 건강 상태, 적합한 음식 등을 상세히 기술하며, 체질에 따른 생리·약리·생활 양식의 차이를 강조한다. 태양인은 폐대간소, 소양인은 비대신소, 태음인은 간대폐소, 소음인은 신대비소의 특징을 지니며, 각 체질에 맞는 음식과 생활 습관이 건강을 좌우한다고 본다. 말미에는 임상 치험 원고 모집과 편집부 연락처가 수록되어 있다.",
+ "scripts": {
+  "podcast_title": "1965년 대한한의사학회보 사상의학 소고",
+  "narration": "안녕하세요. 오늘은 1965년 대한한의사학회보에 실린 사상의학 소고를 함께 살펴보겠습니다. 이 글은 이제마 선생이 황제내경의 오태인론을 바탕으로 발표한 사상의학의 학술적 기원과 네 가지 체질의 특징을 담고 있습니다. 저자는 사람의 희노애락 성정이 폐비간신 사장에 미치는 영향을 통해 체질을 구분한다고 설명합니다. 태양인은 폐장이 크고 간장이 작아 호흡기관이 우세하며, 성질이 소달하고 창작력과 통솔력이 강한 편입니다. 소양인은 비장이 크고 신장이 작아 상체가 발달하고 성음이 강직하며, 동정심이 적고 편사심이 많은 특징이 있습니다. 태음인은 간장이 크고 폐장이 작아 허리와 복부가 발달하고, 탐욕심이 있으나 대담한 일을 잘하며 말수가 많은 편입니다. 소음인은 신장이 크고 비장이 작아 하체가 발달하고, 성질이 온화내강하며 미각과 후각 신경이 발달한 특징이 있습니다. 각 체질마다 생리, 약리, 생활 양식, 적합한 음식이 다르다고 강조합니다. 예를 들어 태양인은 응냉한 음식을, 소양인은 생랭물을, 태음인은 밀가루 가공식품과 소고기를, 소음인은 더운 성질의 음식을 잘 맞는다고 기술합니다. 이 글은 체질에 따른 건강 상태와 음식 선택이 중요함을 말하며, 말미에는 임상 치험 원고 모집 안내도 함께 실려 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1965년 대한한의사학회보에 실린 사상의학 소고를 함께 살펴보려고 합니다. 먼저 이 글이 사상의학의 학술적 기원을 어디에서 찾고 있는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 이 글은 이제마 선생이 1894년에 황제내경 영추통천편의 오태인론을 연구하여 사상의학을 발표했다고 설명합니다. 사람의 희노애락 성정이 폐비간신 사장에 미치는 영향을 통해 네 가지 체질을 구분한다는 점이 핵심입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 네 가지 체질은 각각 어떤 장부 특징을 가지고 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "태양인은 폐장이 크고 간장이 작아 폐대간소라고 합니다. 소양인은 비장이 크고 신장이 작아 비대신소, 태음인은 간장이 크고 폐장이 작아 간대폐소, 소음인은 신장이 크고 비장이 작아 신대비소라고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "체질마다 체형과 성격도 다를 것 같은데, 태양인의 특징은 어떻게 나와 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "태양인은 두뇌부가 성장해 보이고 허리와 복부가 약하며, 호흡기관이 우세하다고 합니다. 성질은 소달하고 재간이 있으며 교우에 능하지만, 노기가 폭발하거나 비애지심이 극도에 달하면 폭노로 치우치기 쉽다고 기술합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "소양인은 어떤 체형과 성격을 보인다고 설명하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "소양인은 흉곽과 상체가 특히 성장하고 허리부위는 약하며, 안광시력이 발달하고 안면이 명랑한 편이라고 합니다. 동정심이 적고 편사심이 많으며, 외부를 아히 생각하고 가정을 경인히 생각하는 마음이 고다고 기술합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "태음인의 체형과 성격은 어떻게 기술되어 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "태음인은 허리통이 성장하고 복부가 발달해 배가 나온 사람이 많으며, 피부색이 견실하고 부연하다고 합니다. 내정지사에 세심편중하고 외부는 다소 경홀히 생각하며, 탐욕심이 있으나 대담한 일을 잘한다고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "소음인은 어떤 특징이 있나요? 체형과 성격, 음식까지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "소음인은 상체가 약세하고 하체가 성세한 편이며, 용모가 미려하고 애교성이 있으며 가사에 침착 세밀하다고 합니다. 성질이 온화내강하고 과단성이 적으며, 미각과 후각 신경이 발달했다고 설명합니다. 음식은 더운 성질의 탐고기, 염소고기, 노루고기, 보신탕, 마늘, 생강, 파, 사과, 대추, 감 등이 잘 맞는다고 나옵니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 이 글이 강조하는 핵심은 무엇인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "체질마다 생리, 약리, 생활 양식, 적합한 음식이 다르다는 점을 강조합니다. 각 체질의 건강 상태와 반대 증상을 살피며 음식과 생활 습관을 조절해야 한다는 내용입니다. 말미에는 임상 치험 원고 모집과 편집부 연락처도 함께 실려 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 감사합니다. 1965년 학회보에 담긴 사상의학 소고를 통해 체질과 건강의 관계를 다시 생각해 볼 수 있었습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1965년 대한한의사학회보에 실린 사상의학 소고를 함께 살펴보려고 합니다. 먼저 이 글이 사상의학의 학술적 기원을 어디에서 찾고 있는지 궁금합니다.\n\n전문가: 네. 이 글은 이제마 선생이 1894년에 황제내경 영추통천편의 오태인론을 연구하여 사상의학을 발표했다고 설명합니다. 사람의 희노애락 성정이 폐비간신 사장에 미치는 영향을 통해 네 가지 체질을 구분한다는 점이 핵심입니다.\n\n진행자: 그렇다면 네 가지 체질은 각각 어떤 장부 특징을 가지고 있나요?\n\n전문가: 태양인은 폐장이 크고 간장이 작아 폐대간소라고 합니다. 소양인은 비장이 크고 신장이 작아 비대신소, 태음인은 간장이 크고 폐장이 작아 간대폐소, 소음인은 신장이 크고 비장이 작아 신대비소라고 설명합니다.\n\n진행자: 체질마다 체형과 성격도 다를 것 같은데, 태양인의 특징은 어떻게 나와 있나요?\n\n전문가: 태양인은 두뇌부가 성장해 보이고 허리와 복부가 약하며, 호흡기관이 우세하다고 합니다. 성질은 소달하고 재간이 있으며 교우에 능하지만, 노기가 폭발하거나 비애지심이 극도에 달하면 폭노로 치우치기 쉽다고 기술합니다.\n\n진행자: 소양인은 어떤 체형과 성격을 보인다고 설명하나요?\n\n전문가: 소양인은 흉곽과 상체가 특히 성장하고 허리부위는 약하며, 안광시력이 발달하고 안면이 명랑한 편이라고 합니다. 동정심이 적고 편사심이 많으며, 외부를 아히 생각하고 가정을 경인히 생각하는 마음이 고다고 기술합니다.\n\n진행자: 태음인의 체형과 성격은 어떻게 기술되어 있나요?\n\n전문가: 태음인은 허리통이 성장하고 복부가 발달해 배가 나온 사람이 많으며, 피부색이 견실하고 부연하다고 합니다. 내정지사에 세심편중하고 외부는 다소 경홀히 생각하며, 탐욕심이 있으나 대담한 일을 잘한다고 설명합니다.\n\n진행자: 소음인은 어떤 특징이 있나요? 체형과 성격, 음식까지 궁금합니다.\n\n전문가: 소음인은 상체가 약세하고 하체가 성세한 편이며, 용모가 미려하고 애교성이 있으며 가사에 침착 세밀하다고 합니다. 성질이 온화내강하고 과단성이 적으며, 미각과 후각 신경이 발달했다고 설명합니다. 음식은 더운 성질의 탐고기, 염소고기, 노루고기, 보신탕, 마늘, 생강, 파, 사과, 대추, 감 등이 잘 맞는다고 나옵니다.\n\n진행자: 마지막으로 이 글이 강조하는 핵심은 무엇인가요?\n\n전문가: 체질마다 생리, 약리, 생활 양식, 적합한 음식이 다르다는 점을 강조합니다. 각 체질의 건강 상태와 반대 증상을 살피며 음식과 생활 습관을 조절해야 한다는 내용입니다. 말미에는 임상 치험 원고 모집과 편집부 연락처도 함께 실려 있습니다.\n\n진행자: 오늘 말씀 감사합니다. 1965년 학회보에 담긴 사상의학 소고를 통해 체질과 건강의 관계를 다시 생각해 볼 수 있었습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_3_311_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 93.38,
+   "bytes": 560541,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_3_311_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 15,
+   "gap_sec": 0.35,
+   "duration_sec": 203.5,
+   "bytes": 1221213,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": ")(學術)",
+   "corrected": "(一)學術",
+   "reason": "괄호 앞 기호가 '一'의 오독으로 보임"
+  },
+  {
+   "ocr": "잡지단은",
+   "corrected": "잡지단은",
+   "reason": "문맥상 '잡지단'은 '잡지(雜誌)' 관련 오독 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "至大 한",
+   "corrected": "至大한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "깍기게",
+   "corrected": "깍기게",
+   "reason": "판독 불명, '깍이게' 등 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "少陽人 實腎虛하였다。",
+   "corrected": "少陽人은 腎實虛하였다。",
+   "reason": "앞 문맥상 '少陽人은' 누락 및 '實腎虛'는 '腎實虛' 가능성"
+  },
+  {
+   "ocr": "肝臟은 성실하다",
+   "corrected": "肝臟은 盛實하다",
+   "reason": "'성실'은 '盛實'의 오독 가능성"
+  },
+  {
+   "ocr": "肺小함이니",
+   "corrected": "肺小하니",
+   "reason": "문맥상 '함이니'는 과잉 판독 가능성"
+  },
+  {
+   "ocr": "少陰人은 腎大脾小라 한다.",
+   "corrected": "少陰人은 腎大脾小라 한다.",
+   "reason": "앞부분 '人은' 등 누락으로 보이나 원문 구조상 유지"
+  },
+  {
+   "ocr": "性謂의",
+   "corrected": "性情의",
+   "reason": "'性謂'는 '性情'의 오독 가능성"
+  },
+  {
+   "ocr": "大略다음",
+   "corrected": "大略 다음과",
+   "reason": "띄어쓰기 및 조사 누락 교정"
+  },
+  {
+   "ocr": "體人의",
+   "corrected": "太陽人의",
+   "reason": "앞 제목 '太陽人의 辨證'과 연결하여 '太陽人의' 누락 가능성"
+  },
+  {
+   "ocr": "톤톤하고",
+   "corrected": "튼튼하고",
+   "reason": "'톤톤'은 '튼튼'의 오독 가능성"
+  },
+  {
+   "ocr": "腰脊이 充實치,",
+   "corrected": "腰脊이 充實치",
+   "reason": "불필요한 쉼표 제거"
+  },
+  {
+   "ocr": "양불빠가",
+   "corrected": "양볼이",
+   "reason": "'양불빠'는 '양볼이'의 오독 가능성"
+  },
+  {
+   "ocr": "회고도 堅\n滋한",
+   "corrected": "희고도 堅實한",
+   "reason": "'회고도'는 '희고도', '滋한'은 '實한' 등 오독 가능성"
+  },
+  {
+   "ocr": "體格에 出하여",
+   "corrected": "體格에 비해",
+   "reason": "'出하여'는 '비해' 등 문맥상 오독 가능성"
+  },
+  {
+   "ocr": "瘦\n瘡하여",
+   "corrected": "瘦瘠하여",
+   "reason": "'瘡'은 '瘠'의 오독 가능성"
+  },
+  {
+   "ocr": "大\n端이疎迪하고",
+   "corrected": "大端이 疎迪하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "交遇가能하나",
+   "corrected": "交遇가 能하나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "謀\n義膽大하지을",
+   "corrected": "謀義膽大하지를",
+   "reason": "줄바꿈 및 '을→를' 교정"
+  },
+  {
+   "ocr": "擇交心이發達하였고",
+   "corrected": "擇交心이 發達하였고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "조은",
+   "corrected": "좋은",
+   "reason": "'조은'은 '좋은'의 오독 가능성"
+  },
+  {
+   "ocr": "失敗가",
+   "corrected": "失敗가",
+   "reason": "한자 '失'의 한글 혼용 표기 유지, 띄어쓰기 확인"
+  },
+  {
+   "ocr": "暫時煩腦",
+   "corrected": "暫時煩惱",
+   "reason": "'腦'는 '惱'의 오독 가능성"
+  },
+  {
+   "ocr": "竊取心",
+   "corrected": "竊取心",
+   "reason": "한자어 유지, 문맥상 의미 확인 필요"
+  },
+  {
+   "ocr": "放縱至括하여",
+   "corrected": "放縱至括하여",
+   "reason": "'至括'은 판독 불명, '방종지괄' 등 의미 확인 필요"
+  },
+  {
+   "ocr": "不溫한",
+   "corrected": "不穩한",
+   "reason": "'溫'은 '穩'의 오독 가능성"
+  },
+  {
+   "ocr": "暴辨하는",
+   "corrected": "暴辯하는",
+   "reason": "'辨'은 '辯'의 오독 가능성"
+  },
+  {
+   "ocr": "分間할수",
+   "corrected": "分揀할 수",
+   "reason": "'分間'은 '分揀'의 오기 가능성, 띄어쓰기 교정"
+  },
+  {
+   "ocr": "사람이나니면",
+   "corrected": "사람이거나 아니면",
+   "reason": "문맥상 '사람이거나 아니면' 가능성"
+  },
+  {
+   "ocr": "白痴가",
+   "corrected": "白痴가",
+   "reason": "한자어 유지"
+  },
+  {
+   "ocr": "外部나 内部의 으로",
+   "corrected": "外部나 內部의 刺戟으로",
+   "reason": "'의 으로'는 조사 누락 및 '刺戟' 등 누락 가능성"
+  },
+  {
+   "ocr": "으젓한 체울하다가",
+   "corrected": "으젓한 체하다가",
+   "reason": "'체울하다가'는 '체하다가'의 오독 가능성"
+  },
+  {
+   "ocr": "對方的",
+   "corrected": "對方의",
+   "reason": "'的'은 '의'의 오독 가능성"
+  },
+  {
+   "ocr": "怒發大發하나",
+   "corrected": "怒發大發하나",
+   "reason": "한자어 연속 표기 유지, 띄어쓰기 확인"
+  },
+  {
+   "ocr": "不曲之心",
+   "corrected": "不曲之心",
+   "reason": "한자어 유지"
+  },
+  {
+   "ocr": "正伸强直하라고",
+   "corrected": "正伸强直하다고",
+   "reason": "'하라고'는 '하다고'의 오독 가능성"
+  },
+  {
+   "ocr": "悲哀之心이極度に達",
+   "corrected": "悲哀之心이 極度에 達",
+   "reason": "띄어쓰기 및 일본어 '達' 혼용 가능성, '達하면'으로 이어짐"
+  },
+  {
+   "ocr": "聽神經이發",
+   "corrected": "聽神經이 發",
+   "reason": "띄어쓰기 교정, 뒷말 누락 가능성"
+  },
+  {
+   "ocr": "二러나",
+   "corrected": "그러나",
+   "reason": "문맥상 접속사 '그러나'의 오독"
+  },
+  {
+   "ocr": "反盲症",
+   "corrected": "反盲症[?]",
+   "reason": "한의학 용어로서 판독 불명, '反嘔' 등 가능성"
+  },
+  {
+   "ocr": "生活物을 暗好르하되",
+   "corrected": "生活物을 暗好르하되[?]",
+   "reason": "'暗好르'의 판독 불명, '暗好하며' 등 가능성"
+  },
+  {
+   "ocr": "延복",
+   "corrected": "延복[?]",
+   "reason": "음식명 판독 불명, '연복' 등 가능성"
+  },
+  {
+   "ocr": "모릴",
+   "corrected": "모릴[?]",
+   "reason": "음식명 판독 불명, '모밀' 등 가능성"
+  },
+  {
+   "ocr": "프도",
+   "corrected": "프도[?]",
+   "reason": "음식명 판독 불명, '포도' 등 가능성"
+  },
+  {
+   "ocr": "反冒症",
+   "corrected": "反冒症[?]",
+   "reason": "한의학 증상명 판독 불명"
+  },
+  {
+   "ocr": "肌肉이 潤強瘦痛한",
+   "corrected": "肌肉이 潤強瘦痛한[?]",
+   "reason": "'瘦痛'의 의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "盛壯칠",
+   "corrected": "盛壯치",
+   "reason": "'칠'은 '치'의 오독 가능성"
+  },
+  {
+   "ocr": "發達되있고",
+   "corrected": "發達되어 있고",
+   "reason": "연결 어미 교정"
+  },
+  {
+   "ocr": "最高도 燥滋하여",
+   "corrected": "最高도 燥滋하여[?]",
+   "reason": "'最高도'의 의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "南北이나고도",
+   "corrected": "南北이나고도[?]",
+   "reason": "'南北'의 의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "손등이것칠고",
+   "corrected": "손등이 거칠고",
+   "reason": "문맥상 '거칠고'의 오독 가능성"
+  },
+  {
+   "ocr": "盛勢한",
+   "corrected": "盛勢한[?]",
+   "reason": "'盛勢'의 의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "莫諭하고",
+   "corrected": "莫論하고",
+   "reason": "문맥상 '莫論하고'의 오독 가능성"
+  },
+  {
+   "ocr": "담이",
+   "corrected": "담이[?]",
+   "reason": "'담'의 의미 불명, '땀' 가능성"
+  },
+  {
+   "ocr": "腎臓",
+   "corrected": "腎臟",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "앉어면",
+   "corrected": "앉으면",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "기대안기를",
+   "corrected": "기대안기를[?]",
+   "reason": "의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "燥滋할으로",
+   "corrected": "燥滋함으로",
+   "reason": "문맥상 연결 교정"
+  },
+  {
+   "ocr": "소양승",
+   "corrected": "소양승[?]",
+   "reason": "한의학 용어 판독 불명"
+  },
+  {
+   "ocr": "發音不全",
+   "corrected": "發育不全[?]",
+   "reason": "문맥상 '發育不全' 가능성"
+  },
+  {
+   "ocr": "同情心이 限고",
+   "corrected": "同情心이 限고[?]",
+   "reason": "'限고'의 의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "偏私心",
+   "corrected": "偏私心[?]",
+   "reason": "용어 판독 불명"
+  },
+  {
+   "ocr": "哀千萬人",
+   "corrected": "哀千萬人[?]",
+   "reason": "의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "논물",
+   "corrected": "눈물",
+   "reason": "문맥상 '눈물'의 오독"
+  },
+  {
+   "ocr": "亜히",
+   "corrected": "亞히[?]",
+   "reason": "의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "輕忍히",
+   "corrected": "輕忍히[?]",
+   "reason": "의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "마음이 苦다",
+   "corrected": "마음이 苦다[?]",
+   "reason": "'苦다'의 의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "家庭事음",
+   "corrected": "家庭事는",
+   "reason": "문맥상 조사 교정"
+  },
+  {
+   "ocr": "失計을",
+   "corrected": "失計를",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "明則하여",
+   "corrected": "明晳하여[?]",
+   "reason": "의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "발는",
+   "corrected": "빠른",
+   "reason": "문맥상 '빠른'의 오독 가능성"
+  },
+  {
+   "ocr": "義範",
+   "corrected": "義範[?]",
+   "reason": "의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "每事に",
+   "corrected": "每事에",
+   "reason": "일본어 조사 혼입 교정"
+  },
+  {
+   "ocr": "去친便",
+   "corrected": "去친便[?]",
+   "reason": "의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "舉事に",
+   "corrected": "舉事에",
+   "reason": "일본어 조사 혼입 교정"
+  },
+  {
+   "ocr": "날내어서",
+   "corrected": "날래어서",
+   "reason": "문맥상 '날래어서'의 오독 가능성"
+  },
+  {
+   "ocr": "短距離競定",
+   "corrected": "短距離競走[?]",
+   "reason": "'競定'의 의미 불명, '競走' 가능성"
+  },
+  {
+   "ocr": "살폐가",
+   "corrected": "살피는 것이",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "갈判斷하여",
+   "corrected": "잘判斷하여",
+   "reason": "문맥상 '잘'의 오독 가능성"
+  },
+  {
+   "ocr": "하소연을 하여·發表을",
+   "corrected": "하소연을 하여 發表를",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "할라 한다",
+   "corrected": "하려 한다",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "그리지",
+   "corrected": "그렇지",
+   "reason": "문맥상 '그렇지'의 오독"
+  },
+  {
+   "ocr": "알程度로苦憫",
+   "corrected": "알程度로 苦憫",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "怒懺心",
+   "corrected": "怒懺心[?]",
+   "reason": "한의학 용어 판독 불명"
+  },
+  {
+   "ocr": "安靜하는",
+   "corrected": "安靜하는[?]",
+   "reason": "'安靜'의 의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "같다가",
+   "corrected": "같다",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "風通氣涼",
+   "corrected": "風通氣涼[?]",
+   "reason": "의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "夜燈을 실어하고",
+   "corrected": "夜燈을 실어하고[?]",
+   "reason": "'실어하고'의 의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "善通되어야",
+   "corrected": "잘通되어야",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "驚懼心",
+   "corrected": "驚懼心[?]",
+   "reason": "한의학 용어 판독 불명"
+  },
+  {
+   "ocr": "三가야하",
+   "corrected": "삼가야 하",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "貧然心",
+   "corrected": "貧然心[?]",
+   "reason": "의미 불명, 판독 불명"
+  },
+  {
+   "ocr": "食物性に",
+   "corrected": "食物性에",
+   "reason": "일본어 조사 혼입 교정"
+  },
+  {
+   "ocr": "飲料水률",
+   "corrected": "飲料水를",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "或是臟胃",
+   "corrected": "或是 臟胃",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "有鱗생선",
+   "corrected": "有鱗 생선",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "돼지고기배 추",
+   "corrected": "돼지고기, 배추",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "배수박",
+   "corrected": "배, 수박",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "돈까",
+   "corrected": "돈까[?]",
+   "reason": "의미 불명, 판독 불명, 지면 절단 가능성"
+  },
+  {
+   "ocr": "미리통",
+   "corrected": "미리통",
+   "reason": "원문 유지, 문맥상 '미리통'으로 판독됨"
+  },
+  {
+   "ocr": "多少 적은便",
+   "corrected": "多少 적은 便",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "手足은普通",
+   "corrected": "手足은 普通",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "데운使",
+   "corrected": "더운使",
+   "reason": "문맥상 '더운'으로 교정"
+  },
+  {
+   "ocr": "顔色은最高도부드러워보이고",
+   "corrected": "顔色은 최고도 부드러워 보이고",
+   "reason": "띄어쓰기 및 '最高→최고' 교정"
+  },
+  {
+   "ocr": "불근색을 띠고 暗黑色을된",
+   "corrected": "불근색을 띠고 暗黑色을 띤",
+   "reason": "'된→띤' 교정"
+  },
+  {
+   "ocr": "步行時多少氣분이나면",
+   "corrected": "步行時 多少 기분이나면",
+   "reason": "띄어쓰기 및 '氣분→기분' 교정"
+  },
+  {
+   "ocr": "어깨 上半身を 兩便으로",
+   "corrected": "어깨 上半身을 兩便으로",
+   "reason": "일본어 조사 'を→을' 교정"
+  },
+  {
+   "ocr": "少陰인은 氣분이 종으면",
+   "corrected": "少陰人은 氣分이 종으면",
+   "reason": "'氣분→기분' 교정"
+  },
+  {
+   "ocr": "허리통이 글거서",
+   "corrected": "허리통이 굵어서",
+   "reason": "'글거서→굵어서' 교정"
+  },
+  {
+   "ocr": "치키어울 너붙은",
+   "corrected": "치키어울 너붙은",
+   "reason": "원문 유지, 판독 불명확 가능성 있음"
+  },
+  {
+   "ocr": "眼廓周圍가 두드러저",
+   "corrected": "眼廓周圍가 두드러저",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "恒時몸에",
+   "corrected": "恒時 몸에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "특별히 말이 많아",
+   "corrected": "특별히 말이 많아",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "겨울철에 찬밥을 먹어도 땀이 난다고 하는 사람들들이",
+   "corrected": "겨울철에 찬밥을 먹어도 땀이 난다고 하는 사람들이",
+   "reason": "'사람들들이→사람들이' 교정"
+  },
+  {
+   "ocr": "夏前期에는",
+   "corrected": "夏前期에는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "外界는多少輕忽히生覺함이",
+   "corrected": "外界는 多少 輕忽히 生覺함이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "多少 덜털하며",
+   "corrected": "多少 덜털하며",
+   "reason": "원문 유지, '덜털하며' 의미 불명확"
+  },
+  {
+   "ocr": "凡事을 廣範圍的으로 일을 잘 별이기",
+   "corrected": "凡事을 廣範圍的으로 일을 잘 벌이기",
+   "reason": "'별이기→벌이기' 교정"
+  },
+  {
+   "ocr": "뒷감당을組織的으로收獲을 잘 늦하",
+   "corrected": "뒷감당을 組織的으로 收獲을 잘 늦하는",
+   "reason": "띄어쓰기 및 '늦하→늦하는' 교정"
+  },
+  {
+   "ocr": "소의性質로",
+   "corrected": "소의 性質로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "고만 폭심한 일을 할때가",
+   "corrected": "고만 폭심한 일을 할 때가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "動作하기를 삶어하고",
+   "corrected": "動作하기를 싫어하고",
+   "reason": "'삶어하고→싫어하고' 교정"
+  },
+  {
+   "ocr": "反對現狀으로 極甚勤勉하고",
+   "corrected": "反對現狀으로 極甚 勤勉하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "몸시勤儉切約하는",
+   "corrected": "몸시 勤儉切約하는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "무는 일이든지 微動의이어서",
+   "corrected": "무는 일이든지 微動의 이어서",
+   "reason": "띄어쓰기 교정, 의미 불명확"
+  },
+  {
+   "ocr": "火를 잘 내지 않고 곡 참는다",
+   "corrected": "火를 잘 내지 않고 곧 참는다",
+   "reason": "'곡→곧' 교정"
+  },
+  {
+   "ocr": "意志가頑固하여",
+   "corrected": "意志가 頑固하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "沈한默 表宿으로",
+   "corrected": "沈한 默 表宿으로",
+   "reason": "띄어쓰기 교정, '表宿' 의미 불명확"
+  },
+  {
+   "ocr": "융통성이 홀릉하여",
+   "corrected": "융통성이 홀릉하여",
+   "reason": "원문 유지, '홀릉하여' 의미 불명확"
+  },
+  {
+   "ocr": "시 원하고",
+   "corrected": "시원하고",
+   "reason": "'시 원하고→시원하고' 교정"
+  },
+  {
+   "ocr": "거處几節에",
+   "corrected": "居處几節에",
+   "reason": "'거→居' 교정, 한자 표기 통일"
+  },
+  {
+   "ocr": "嚴準하여",
+   "corrected": "嚴準하여",
+   "reason": "원문 유지, '嚴準' 표기"
+  },
+  {
+   "ocr": "점전하다고",
+   "corrected": "점전하다고",
+   "reason": "원문 유지, '점전하다' 의미 불명확"
+  },
+  {
+   "ocr": "許多하다 그리고",
+   "corrected": "許多하다. 그리고",
+   "reason": "문장 부호 추가"
+  },
+  {
+   "ocr": "他人的 空然한일에",
+   "corrected": "他人的 空然한 일에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "稱號을 받게 되는 太陰人 은",
+   "corrected": "稱號을 받게 되는 太陰人은",
+   "reason": "'太陰人 은→太陰人은' 교정"
+  },
+  {
+   "ocr": "잘處理 못 한다",
+   "corrected": "잘 處理 못 한다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "불수있 그",
+   "corrected": "볼 수 있다",
+   "reason": "'불수있 그→볼 수 있다' 교정"
+  },
+  {
+   "ocr": "有名於 政治家名俳優辦家事業家等",
+   "corrected": "有名한 政治家 名俳優 辦家 事業家 等",
+   "reason": "'於→한' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "汗液分泌調節이 중지 못하고",
+   "corrected": "汗液分泌調節이 중지 못하고",
+   "reason": "원문 유지, '중지' 의미 불명확"
+  },
+  {
+   "ocr": "밀가루加工食品、콩、소고기",
+   "corrected": "밀가루 加工食品、콩、소고기",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "파나나",
+   "corrected": "파나나",
+   "reason": "원문 유지, '바나나'의 오기로 추정"
+  },
+  {
+   "ocr": "을무",
+   "corrected": "을무",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "特이 注意가 必要한 것이",
+   "corrected": "特히 注意가 必要한 것이",
+   "reason": "'特이→特히' 교정"
+  },
+  {
+   "ocr": "少陰人의 體形과 氣像은 腰以上 上體가 弱勢하면서",
+   "corrected": "少陰人의 體形과 氣像은 腰以上 上體가 弱勢하면서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "下焦部位臀部位足脚部位가",
+   "corrected": "下焦部位 臀部位 足脚部位가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "短小靜雅한 者와",
+   "corrected": "短小靜雅한 者와",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "額貌가 긴(長)말상도",
+   "corrected": "額貌가 긴(長) 말상도",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "對人不對人율",
+   "corrected": "對人 不對人을",
+   "reason": "'不對人율→不對人을' 교정"
+  },
+  {
+   "ocr": "암전할려",
+   "corrected": "암전할려",
+   "reason": "원문 유지, '암전하다' 의미 불명확"
+  },
+  {
+   "ocr": "組織整頓等經濟關係等",
+   "corrected": "組織整頓 等 經濟關係 等",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "皮膚色은 早드립고도",
+   "corrected": "皮膚色은 早드립고도",
+   "reason": "원문 유지, '早드립고도' 의미 불명확"
+  },
+  {
+   "ocr": "鐵黑色 또는 黃美色을 된消化不良症勢을",
+   "corrected": "鐵黑色 또는 黃美色을 띤 消化不良症勢을",
+   "reason": "'된→띤' 교정"
+  },
+  {
+   "ocr": "社父生活",
+   "corrected": "社會生活",
+   "reason": "문맥상 '社會生活'이 타당함"
+  },
+  {
+   "ocr": "溫寒內強",
+   "corrected": "溫和內強",
+   "reason": "성질 묘사에 '溫和'가 적합함"
+  },
+  {
+   "ocr": "자량하는",
+   "corrected": "자량하는",
+   "reason": "원문 유지(판독 불명확하나 문맥상 '자량(自量)'으로 추정)"
+  },
+  {
+   "ocr": "잘弊滅한즉",
+   "corrected": "잘 弊滅한즉",
+   "reason": "띄어쓰기 및 한자 표기 보정"
+  },
+  {
+   "ocr": "大人の識見",
+   "corrected": "大人의 識見",
+   "reason": "혼용 표기 정리"
+  },
+  {
+   "ocr": "자량합이",
+   "corrected": "자량함이",
+   "reason": "문맥상 '자량함이'로 교정"
+  },
+  {
+   "ocr": "例을 들어",
+   "corrected": "例를 들어",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "飲食物의 人온臭覚神經이發達하여냄새을말고",
+   "corrected": "飮食物의 人온 嗅覺神經이 發達하여 냄새를 맡고",
+   "reason": "띄어쓰기 및 한자·한글 표기 정리"
+  },
+  {
+   "ocr": "少陰人온",
+   "corrected": "少陰人은",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "味覚神經 이發達하여먹어서",
+   "corrected": "味覺神經이 發達하여 먹어서",
+   "reason": "띄어쓰기 및 한자 표기 정리"
+  },
+  {
+   "ocr": "四 象人",
+   "corrected": "四象人",
+   "reason": "불필요한 공백 제거"
+  },
+  {
+   "ocr": "智能感度을四大別하여",
+   "corrected": "智能感度를 四大別하여",
+   "reason": "조사 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "心臟이 튼튼하 여",
+   "corrected": "心臟이 튼튼하여",
+   "reason": "불필요한 공백 제거"
+  },
+  {
+   "ocr": "마라톤같은競技",
+   "corrected": "마라톤 같은 競技",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "致密하게",
+   "corrected": "緻密하게",
+   "reason": "문맥상 '緻密'이 적합함"
+  },
+  {
+   "ocr": "잘하며經濟的으로살림을잘하는지 서도",
+   "corrected": "잘하며 經濟的으로 살림을 잘하는 것인지 서도",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "마\n(서울中區四象藥漢醫院長) 음이어",
+   "corrected": "마\n(서울中區四象藥漢醫院長) 음이 있어",
+   "reason": "줄바꿈 및 문맥 교정"
+  },
+  {
+   "ocr": "安定치 높하고",
+   "corrected": "安定치 못하고",
+   "reason": "문맥상 '못하고'로 교정"
+  },
+  {
+   "ocr": "다슴을遥想할때가",
+   "corrected": "마음을 遙想할 때가",
+   "reason": "한자·한글 표기 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "다슬는",
+   "corrected": "다슬는",
+   "reason": "원문 유지(판독 불명확, '다슬'은 문맥상 특정 어휘로 추정)"
+  },
+  {
+   "ocr": "性備이",
+   "corrected": "性癖이",
+   "reason": "문맥상 '性癖'이 적합함"
+  },
+  {
+   "ocr": "겨울은 마음이 있다",
+   "corrected": "겨울은 마음이 있다",
+   "reason": "원문 유지(판독 불명확, 문맥상 의미 불명)"
+  },
+  {
+   "ocr": "不 또한 일울",
+   "corrected": "不 또한 일을",
+   "reason": "조사 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "正色을 떠여",
+   "corrected": "正色을 떠여",
+   "reason": "원문 유지(판독 불명확, '떠여'는 '떠서' 등으로 추정 가능)"
+  },
+  {
+   "ocr": "시비을 민저 건다",
+   "corrected": "시비를 먼저 건다",
+   "reason": "조사 및 어휘 교정"
+  },
+  {
+   "ocr": "親交上親切이",
+   "corrected": "親交上 親切이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "비위를 제일 잘 마춘다고",
+   "corrected": "비위를 제일 잘 맞춘다고",
+   "reason": "어휘 교정"
+  },
+  {
+   "ocr": "審修驕奢",
+   "corrected": "審修驕奢",
+   "reason": "원문 유지(한자어 판독 불명확, 문맥상 '驕奢' 관련 표현으로 추정)"
+  },
+  {
+   "ocr": "親熟人和 交迦하기를",
+   "corrected": "親熟人 和交迦하기를",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "便이 強하다",
+   "corrected": "便이 強하다",
+   "reason": "원문 유지('便'은 문맥상 '편'으로 추정)"
+  },
+  {
+   "ocr": "바드면",
+   "corrected": "받으면",
+   "reason": "문맥상 '받으면'으로 교정"
+  },
+  {
+   "ocr": "분련 증세와류사한",
+   "corrected": "분련 증세와 유사한",
+   "reason": "띄어쓰기 및 어휘 교정"
+  },
+  {
+   "ocr": "巾",
+   "corrected": "중",
+   "reason": "문맥상 '中'의 오기로 판단됨"
+  },
+  {
+   "ocr": "傳달性이",
+   "corrected": "傳達性이",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "多産하되身體에",
+   "corrected": "多産하되 身體에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "물르는 지라",
+   "corrected": "물르는 지라",
+   "reason": "원문 유지(판독 불명확, '무르는' 등으로 추정 가능)"
+  },
+  {
+   "ocr": "기분마음이 나",
+   "corrected": "기분 마음이 나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "気分를",
+   "corrected": "氣分를",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "健狀狀態",
+   "corrected": "健狀狀態",
+   "reason": "원문 유지(판독 불명확, '건강 상태' 등으로 추정 가능)"
+  },
+  {
+   "ocr": "消化만 잘 되면 無病體이며",
+   "corrected": "消化만 잘 되면 無病體이며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一日間에",
+   "corrected": "一日間에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "數次보는 것",
+   "corrected": "數次 보는 것",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "急作히",
+   "corrected": "急作히",
+   "reason": "원문 유지('急作'은 '갑자기' 등의 의미로 추정)"
+  },
+  {
+   "ocr": "倍식",
+   "corrected": "倍식",
+   "reason": "원문 유지(판독 불명확, '倍食' 등으로 추정 가능)"
+  },
+  {
+   "ocr": "탐고기",
+   "corrected": "탐고기",
+   "reason": "원문 유지(약재·식품명 판독 불명확)"
+  },
+  {
+   "ocr": "제란",
+   "corrected": "제란",
+   "reason": "원문 유지(약재·식품명 판독 불명확)"
+  },
+  {
+   "ocr": "무등속 콩 등속마늘",
+   "corrected": "무 등속 콩 등속 마늘",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "후추가루",
+   "corrected": "후추가루",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "참쌀가공식품등",
+   "corrected": "참쌀 가공식품 등",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "복음밥",
+   "corrected": "복음밥",
+   "reason": "원문 유지(음식명 판독 불명확)"
+  },
+  {
+   "ocr": "제란컵밥",
+   "corrected": "제란 컵밥",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "枚數制限없음",
+   "corrected": "枚數 制限없음",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "原稿募集",
+   "corrected": "原稿募集",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "枚數|二〇〇字 原稿紙 三十枚內外",
+   "corrected": "枚數|二〇〇字 原稿紙 三十枚內外",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "어민疾患에",
+   "corrected": "어민 疾患에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "셋더니",
+   "corrected": "셋더니",
+   "reason": "원문 유지(판독 불명확, '썼더니' 등으로 추정 가능)"
+  },
+  {
+   "ocr": "治療되었。一년",
+   "corrected": "治療되었。一년",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "반듯이",
+   "corrected": "반듯이",
+   "reason": "원문 유지('반드시'의 오기로 추정되나 원문 표기 유지)"
+  },
+  {
+   "ocr": "알기쉽게 現代文으로써야",
+   "corrected": "알기 쉽게 現代文으로써야",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "時論吳批判文散文",
+   "corrected": "時論 吳批判文 散文",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "枚數|二〇〇字 原稿紙 十五枚內",
+   "corrected": "枚數|二〇〇字 原稿紙 十五枚內",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "診療餘窓",
+   "corrected": "診療餘窓",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "枚數|二〇〇字 原稿紙 六枚內外",
+   "corrected": "枚數|二〇〇字 原稿紙 六枚內外",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "趣味·藝術鑑想·喫煙·茶· 風物等",
+   "corrected": "趣味·藝術鑑想·喫煙·茶·風物等",
+   "reason": "불필요한 공백 제거"
+  },
+  {
+   "ocr": "廣範圍한",
+   "corrected": "廣範圍한",
+   "reason": "원문 유지('廣範圍'는 '廣範圍'의 오기 가능성 있으나 원문 유지)"
+  },
+  {
+   "ocr": "자미있게",
+   "corrected": "자미있게",
+   "reason": "원문 유지('자미있게'는 '재미있게'의 오기 가능성 있으나 원문 표기 유지)"
+  },
+  {
+   "ocr": "素材에맞는寫眞이나 挿齋가있으면",
+   "corrected": "素材에 맞는 寫眞이나 挿齋가 있으면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "同封바람",
+   "corrected": "同封바람",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "編輯者에게보내는便紙",
+   "corrected": "編輯者에게 보내는 便紙",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "本報를더종계",
+   "corrected": "本報를 더 종계",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "만들수 있는",
+   "corrected": "만들 수 있는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "忠告 內容에對한",
+   "corrected": "忠告 內容에 對한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "感命깊었던",
+   "corrected": "感命 깊었던",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "所感批評 을기타없이",
+   "corrected": "所感 批評을 기타 없이",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "應募規定",
+   "corrected": "應募規定",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "①投稿文이",
+   "corrected": "① 投稿文이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "아직他紙에發表되",
+   "corrected": "아직 他紙에 發表되",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "지않은 것이어야함",
+   "corrected": "않은 것이어야 함",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "서울特別市中區南大門路五街二十",
+   "corrected": "서울特別市 中區 南大門路 五街 二十",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大韓漢醫學會報編輯部",
+   "corrected": "大韓漢醫學會報 編輯部",
+   "reason": "띄어쓰기 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 제목부",
+   "issue": "'四?辯證' 제목에서 '?' 판독 불명, '四象辨證'인지 확인 필요",
+   "detail": "메타데이터 제목과 본문 '四象辨證의 小考' 일치 여부 확인"
+  },
+  {
+   "location": "page 1 본문 '깍기게'",
+   "issue": "'깍기게' 판독 불명, '깍이게/깎이게' 등 확인 필요",
+   "detail": "太陰人 肝臟 관련 표현"
+  },
+  {
+   "location": "page 1 본문 '少陽人 實腎虛'",
+   "issue": "'實腎虛' 표현 및 앞부분 '人은' 등 누락 가능성",
+   "detail": "少陽人 腎臟 관련 문장 구조 확인"
+  },
+  {
+   "location": "page 1 본문 '肝臟은 성실하다'",
+   "issue": "'성실'이 '盛實'인지 확인 필요",
+   "detail": "四臟 虛實 표현"
+  },
+  {
+   "location": "page 1 본문 '肺小함이니'",
+   "issue": "'함이니' 과잉 판독 가능성",
+   "detail": "少陽人 肺小 관련 문장"
+  },
+  {
+   "location": "page 1 본문 '性謂의'",
+   "issue": "'性謂'가 '性情'의 오독인지 확인",
+   "detail": "喜怒哀樂 관련 표현"
+  },
+  {
+   "location": "page 1 본문 '大略다음'",
+   "issue": "'大略 다음' 조사 누락 가능성",
+   "detail": "四象人 辨證法 概論 도입부"
+  },
+  {
+   "location": "page 1 본문 '體人의'",
+   "issue": "'太陽人의' 누락 가능성",
+   "detail": "太陽人 辨證 첫 문장"
+  },
+  {
+   "location": "page 1 본문 '톤톤하고'",
+   "issue": "'튼튼하고' 오독 가능성",
+   "detail": "呼吸氣管 優勢 표현"
+  },
+  {
+   "location": "page 1 본문 '양불빠가'",
+   "issue": "'양볼이' 오독 가능성",
+   "detail": "顏貌 묘사 부분"
+  },
+  {
+   "location": "page 1 본문 '회고도 堅滋한'",
+   "issue": "'희고도 堅實한' 등 오독 가능성",
+   "detail": "皮膚 묘사 부분"
+  },
+  {
+   "location": "page 1 본문 '體格에 出하여'",
+   "issue": "'體格에 비해' 등 오독 가능성",
+   "detail": "허리 部位 묘사"
+  },
+  {
+   "location": "page 1 본문 '瘦瘡하여'",
+   "issue": "'瘦瘠하여' 오독 가능성",
+   "detail": "身體 體型 묘사"
+  },
+  {
+   "location": "page 1 본문 '放縱至括하여'",
+   "issue": "'至括' 판독 불명, 의미 확인 필요",
+   "detail": "修養 관련 표현"
+  },
+  {
+   "location": "page 1 본문 '不溫한'",
+   "issue": "'不穩한' 오독 가능성",
+   "detail": "言辭 관련 표현"
+  },
+  {
+   "location": "page 1 본문 '暴辨하는'",
+   "issue": "'暴辯하는' 오독 가능성",
+   "detail": "言辭 暴辯 표현"
+  },
+  {
+   "location": "page 1 본문 '分間할수'",
+   "issue": "'分揀할 수' 오기 가능성",
+   "detail": "怒氣 暴發 관련 표현"
+  },
+  {
+   "location": "page 1 본문 '사람이나니면'",
+   "issue": "'사람이거나 아니면' 등 판독 불명",
+   "detail": "偉大한 사람 관련 표현"
+  },
+  {
+   "location": "page 1 본문 '外部나 内部의 으로'",
+   "issue": "'外部나 內部의 刺戟으로' 등 누락 가능성",
+   "detail": "自身 잘못된 점 관련 표현"
+  },
+  {
+   "location": "page 1 본문 '對方的'",
+   "issue": "'對方의' 오독 가능성",
+   "detail": "相對方 눈치 관련 표현"
+  },
+  {
+   "location": "page 2 상단 '二러나'",
+   "issue": "'그러나'의 오독 가능성, 원문 확인 필요",
+   "detail": "접속사 문맥상 '그러나'로 보이나 원문 대조 필요"
+  },
+  {
+   "location": "page 2 '反盲症'",
+   "issue": "한의학 증상명 판독 불명",
+   "detail": "'反盲'이 '反嘔' 등 다른 증상명일 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 '生活物을 暗好르하되'",
+   "issue": "'暗好르' 판독 불명",
+   "detail": "'暗好하며' 등 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 음식 목록 '延복、 云、 조지、 스타、 세우'",
+   "issue": "음식명 판독 불명 다수",
+   "detail": "원문 대조하여 정확한 음식명 확인 필요"
+  },
+  {
+   "location": "page 2 '모릴、프도、다리、모과、영도'",
+   "issue": "음식명 판독 불명",
+   "detail": "'모밀, 포도, 다리(?)' 등 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 '反冒症'",
+   "issue": "증상명 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '肌肉이 潤強瘦痛한'",
+   "issue": "'瘦痛' 의미 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '最高도 燥滋하여'",
+   "issue": "'最高도' 의미 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '머리가 南北이나고도'",
+   "issue": "'南北' 의미 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '손등이것칠고'",
+   "issue": "'것칠고' 판독 불명",
+   "detail": "'거칠고' 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 '盛勢한 便'",
+   "issue": "'盛勢' 의미 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '四時을 莫諭하고'",
+   "issue": "'莫諭' 판독 불명",
+   "detail": "'莫論' 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 '손바닥에 담이'",
+   "issue": "'담' 의미 불명",
+   "detail": "'땀' 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 '기대안기를'",
+   "issue": "의미 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '소양승'",
+   "issue": "한의학 용어 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '子宮의 發音不全'",
+   "issue": "'發音不全' 의미 불명",
+   "detail": "'發育不全' 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 '同情心이 限고'",
+   "issue": "'限고' 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '哀千萬人'",
+   "issue": "의미 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '外界을 亜히 生覺하고'",
+   "issue": "'亜히' 판독 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2 '돈까'",
+   "issue": "의미 불명, 지면 절단 가능성",
+   "detail": "원문 확인 필요, 다음 청크 연계 확인"
+  },
+  {
+   "location": "page 3, 三 太陰人 辨證 초반",
+   "issue": "'미리통' 표기 — '미리'가 '머리'의 오기인지 확인 필요",
+   "detail": "원문 '미리통'이 '머리통'의 오기일 가능성"
+  },
+  {
+   "location": "page 3, 太陰人 體形氣像",
+   "issue": "'데운使' — '더운使'로 교정했으나 원문이 '데운'인지 확인",
+   "detail": "OCR 판독 오류 가능성"
+  },
+  {
+   "location": "page 3, 顔色描述",
+   "issue": "'最高도 부드러워' — '最高'가 '가장'의 의미인지, 원문 표기 확인",
+   "detail": "한자 '最高'와 한글 혼용 문맥"
+  },
+  {
+   "location": "page 3, 暗黑色을된",
+   "issue": "'된'을 '띤'으로 교정했으나 원문 재확인 필요",
+   "detail": "판독 불명확"
+  },
+  {
+   "location": "page 3, 肩部 步行描述",
+   "issue": "'어깨 上半身を 兩便으로' — 일본어 조사 'を' 혼입 경위 확인",
+   "detail": "입력 오류 또는 OCR 혼입 가능성"
+  },
+  {
+   "location": "page 3, 少陰人 步行",
+   "issue": "'氣분이 종으면' — '종으면'의 의미 및 표기 확인",
+   "detail": "'기분이 좋으면'의 오기 가능성"
+  },
+  {
+   "location": "page 3, 腹部 發達",
+   "issue": "'허리통이 글거서' — '글거서'가 '굵어서'의 오기인지 확인",
+   "detail": "문맥상 '굵어서'로 추정"
+  },
+  {
+   "location": "page 3, 眼球 描述",
+   "issue": "'치키어울 너붙은' — 판독 불명, 원문 확인 필요",
+   "detail": "의미 파악 어려움"
+  },
+  {
+   "location": "page 3, 太陰人 言語 特性",
+   "issue": "'사람들들이' 중복 — '사람들이'로 교정했으나 원문 확인",
+   "detail": "오탈자 가능성"
+  },
+  {
+   "location": "page 3, 外界 態度",
+   "issue": "'덜털하며' — 의미 불명, 원문 확인 필요",
+   "detail": "'덜털하다' 어휘 확인 불가"
+  },
+  {
+   "location": "page 3, 仕事 處理",
+   "issue": "'별이기' — '벌이기'의 오기인지 확인",
+   "detail": "문맥상 '벌이기'로 추정"
+  },
+  {
+   "location": "page 3, 收獲 關係",
+   "issue": "'늦하' — '늦하는'의 의미 및 표기 확인",
+   "detail": "의미 불명확"
+  },
+  {
+   "location": "page 3, 動作 忌避",
+   "issue": "'삶어하고' — '싫어하고'의 오기인지 확인",
+   "detail": "문맥상 '싫어하고'로 추정"
+  },
+  {
+   "location": "page 3, 性質 表現",
+   "issue": "'沈한 默 表宿' — '表宿' 의미 불명, 원문 확인 필요",
+   "detail": "한자 표기 확인 불가"
+  },
+  {
+   "location": "page 3, 融通性 描述",
+   "issue": "'홀릉하여' — 의미 불명, 원문 확인 필요",
+   "detail": "'홀륭하다' 등의 오기 가능성"
+  },
+  {
+   "location": "page 3, 居處 禮儀",
+   "issue": "'거處几節' — '거'가 '居'의 오기인지 확인",
+   "detail": "한자 표기 통일 필요"
+  },
+  {
+   "location": "page 3, 太陰人 稱號",
+   "issue": "'太陰人 은' — 띄어쓰기 오류, '太陰人은'으로 교정",
+   "detail": "단순 띄어쓰기 오류"
+  },
+  {
+   "location": "page 3, 恐妻家 記述",
+   "issue": "'불수있 그' — '볼 수 있다'로 교정, 원문 확인",
+   "detail": "OCR 분절 오류 가능성"
+  },
+  {
+   "location": "page 3, 食物性 列擧",
+   "issue": "'파나나' — '바나나'의 오기인지 확인",
+   "detail": "과일명 표기 확인"
+  },
+  {
+   "location": "page 3, 食物性 列擧",
+   "issue": "'을무' — 판독 불명, 어떤 식품인지 확인 필요",
+   "detail": "의미 파악 어려움"
+  },
+  {
+   "location": "page 3, 少陰人 體形",
+   "issue": "'早드립고도' — 의미 불명, 원문 확인 필요",
+   "detail": "'조드립고도' 등 추정 불가"
+  },
+  {
+   "location": "page 3, 顔色 描述",
+   "issue": "'鐵黑色 또는 黃美色을 된' — '된'을 '띤'으로 교정, 원문 확인",
+   "detail": "판독 불명확"
+  },
+  {
+   "location": "page 3, 末尾",
+   "issue": "원문 끝 '消化不良症勢을 가진'에서 문장 미완료 — 다음 청크 연결 확인",
+   "detail": "청크 경계에서 문장 절단 가능성"
+  },
+  {
+   "location": "page 4, 상단 본문",
+   "issue": "'四?辯證'의 제목 물음표 — 원문에서 '四象辯證'인지 '四?辯證'인지 확인 필요",
+   "detail": "메타데이터 제목에 '四?辯證'으로 표기되어 있어 '四象辯證' 등 정확한 제목 확인 필요"
+  },
+  {
+   "location": "page 4, 본문 중 '머리로 任意대로 자량하는 마음'",
+   "issue": "'자량(自量)' 표기 — 문맥상 의미 파악 필요, 다른 판본 대조 권장",
+   "detail": "동일 어휘가 반복 등장하므로 저자의 의도적 용어인지 확인"
+  },
+  {
+   "location": "page 4, '잘 弊滅한즉'",
+   "issue": "'弊滅' 한자 표기 — 문맥상 의미 불명, 오탈자 가능성",
+   "detail": "'弊滅'이 '밝혀' 또는 다른 어휘의 오독인지 검토"
+  },
+  {
+   "location": "page 4, '大人의 識見'",
+   "issue": "'大人' 표기 — '大人'이 '대인'인지 '大人'인지 문맥 확인",
+   "detail": "한자어 혼용 문맥에서 의미 파악 필요"
+  },
+  {
+   "location": "page 4, '胸으로도 자량함이' 관련 부분",
+   "issue": "'가슴으로도 자량함이' — '자량'의 반복 사용, 용어 정의 필요",
+   "detail": "저자가 특정 개념으로 사용했는지 확인"
+  },
+  {
+   "location": "page 4, '太陽人은 味覺神經이 發達하여 소리만 들어도 飮食物의 맛을 알 수 있고'",
+   "issue": "감각 신경 서술 — 태양인 미각 관련 서술의 한의학 문헌 근거 확인",
+   "detail": "사상의학 문헌과 대조하여 정확성 검토"
+  },
+  {
+   "location": "page 4, '少陰人은 眼神經이 發達하여 飮食物의 人온 嗅覺神經이 發達하여'",
+   "issue": "'人온' 및 문장 구조 불명 — 오탈자 또는 판독 오류 가능성",
+   "detail": "'人온'이 '온' 관련 표현인지, 문장 연결 오류인지 확인"
+  },
+  {
+   "location": "page 4, '四象人의 臟腑各性에 따라 太陽人 少陽人 太陰人 少陰人의 智能感度를 四大別하여'",
+   "issue": "'四大別' 표기 — '四大別'이 '사대별'인지 용어 확인",
+   "detail": "사상의학 용어로서 적절한지 검토"
+  },
+  {
+   "location": "page 4, '心臟이 튼튼하여 忍耐性이 強하여 마라톤 같은 競技'",
+   "issue": "마라톤 언급 — 1965년 시점에서 마라톤이 특기로 언급되는 문맥의 적절성",
+   "detail": "시대적 맥락과 한의학 서술의 연관성 확인"
+  },
+  {
+   "location": "page 4, '緻密하게 잘하며 經濟的으로 살림을 잘하는 것인지 서도'",
+   "issue": "'것인지 서도' — 문장 연결 불명, 오탈자 가능성",
+   "detail": "'것인지 서도'가 '것인지서도' 또는 다른 표현인지 확인"
+  },
+  {
+   "location": "page 4, '마\n(서울中區四象藥漢醫院長) 음이 있어'",
+   "issue": "줄바꿈 및 삽입 표기 — '(서울中區四象藥漢醫院長)'이 저자 표기인지, 문장 중간 삽입 경위 확인",
+   "detail": "동일 표기가 상단과 하단에 반복 등장하므로 편집 구조 확인"
+  },
+  {
+   "location": "page 4, '安定치 못하고 不安한 마음을 遙想할 때가 많다'",
+   "issue": "'遙想' 표기 — '遙想'이 '상상' 또는 '요상'인지 의미 확인",
+   "detail": "문맥상 '마음을 떠올린다'는 의미인지 검토"
+  },
+  {
+   "location": "page 4, '다슬는 있어도 빨리 動作하지 않은 性癖이 있어 겨울은 마음이 있다'",
+   "issue": "'다슬는', '겨울은 마음이 있다' — 판독 불명, 의미 파악 불가",
+   "detail": "원문 재확인 및 다른 판본 대조 필요"
+  },
+  {
+   "location": "page 4, '또는 질투하는 마음이 있고 不 또한 일을 外部에서 하여 놓고'",
+   "issue": "'不 또한 일울' — '不' 및 '일울' 표기 불명, 오탈자 가능성",
+   "detail": "'不'이 문장 일부인지, '일울'이 '일을'의 오기인지 확인"
+  },
+  {
+   "location": "page 4, '正色을 떠여 突然한 일에'",
+   "issue": "'正色을 떠여' — '떠여' 표기 불명, '떠서' 또는 다른 어휘인지 확인",
+   "detail": "문맥상 '정색을 떠서'인지 검토"
+  },
+  {
+   "location": "page 4, '現實主義가 되어 交際上 親交上 親切이 程度에 지나치며'",
+   "issue": "'交際上 親交上 親切' — 중복 표현 여부 및 의미 확인",
+   "detail": "저자의 의도적 반복인지, 오탈자인지 검토"
+  },
+  {
+   "location": "page 4, '自己 上官에게 비위를 제일 잘 맞춘다고'",
+   "issue": "'上官' 표기 — 일반 사회생활 서술에서 '상관' 용어가 적절한지 확인",
+   "detail": "문맥상 '윗사람' 의미인지, 특정 직역 표현인지 검토"
+  },
+  {
+   "location": "page 4, '審修驕奢에 남에게 지지 아니하라 하고'",
+   "issue": "'審修驕奢' — 한자어 판독 불명, 의미 파악 불가",
+   "detail": "'審修'와 '驕奢'의 결합 의미 및 오탈자 가능성 검토"
+  },
+  {
+   "location": "page 4, '親熟人 和交迦하기를 좋아한다'",
+   "issue": "'和交迦' 표기 — '화교가' 또는 다른 용어인지 판독 불명",
+   "detail": "문맥상 '친숙한 사람과 화교(和交)하기를'인지 확인"
+  },
+  {
+   "location": "page 4, '極秘密을 잘 지키는 便이 強하다'",
+   "issue": "'便이 強하다' — '便'이 '편'인지, '비밀을 지키는 편'이라는 의미인지 확인",
+   "detail": "문맥상 자연스러운 표현인지 검토"
+  },
+  {
+   "location": "page 4, '一種의 정신 분련 증세와 유사한 짓'",
+   "issue": "'분련 증세' — '분련'이 '분열' 또는 다른 용어인지 확인",
+   "detail": "정신의학 용어로서 적절성 및 오탈자 가능성 검토"
+  },
+  {
+   "location": "page 4, '少陰人의 腎精力은 四象人 巾 가장 傳達性이 弱하다'",
+   "issue": "'巾' 표기 — '中'의 오기로 보이나 원문 재확인 필요",
+   "detail": "'四象人 중'으로 읽는 것이 타당한지 확인"
+  },
+  {
+   "location": "page 4, '女子에게는 多産率이 많으며 몸은 弱한데도 多産하되 身體에 過히 손상됨을 물르는 지라'",
+   "issue": "'물르는 지라' — '무르는' 또는 '모르는' 등 판독 불명",
+   "detail": "문맥상 '신체에 과히 손상됨을 모르는지라'인지 확인"
+  },
+  {
+   "location": "page 4, '만일 기분 마음이 나 즐거운 氣分를 中和치 못하면'",
+   "issue": "'기분 마음이 나' — 문장 구조 불명, 띄어쓰기 및 의미 확인",
+   "detail": "'기분 마음이 나'가 '기분, 마음이 나'인지 다른 구조인지 검토"
+  },
+  {
+   "location": "page 4, '反對狀態로 몸에 큰 지장을 가져 오게 된다'",
+   "issue": "'反對狀態' 표기 — '반대 상태'가 문맥상 적절한지 확인",
+   "detail": "앞선 '中和'와 대비되는 표현인지 검토"
+  },
+  {
+   "location": "page 4, '少陰人의 健狀狀態로서는 消化만 잘 되면 無病體이며'",
+   "issue": "'健狀狀態' — '건강 상태'의 오기 가능성, 원문 확인 필요",
+   "detail": "동일 표현이 반복되는지, 저자의 용어인지 확인"
+  },
+  {
+   "location": "page 4, '病的狀態로 보아 一日間에 굳은 大便을 數次 보는 것'",
+   "issue": "'一日間에' — '하루 동안에' 의미인지, '일간' 표기 적절성 확인",
+   "detail": "문맥상 '하루 동안'으로 읽는 것이 자연스러운지 검토"
+  },
+  {
+   "location": "page 4, '飲食 맛이 急作히 늘어 平時 보통량의 倍식 먹는 것'",
+   "issue": "'急作히', '倍식' — 판독 불명, '갑자기', '倍食' 등 추정",
+   "detail": "원문 재확인 및 다른 판본 대조 필요"
+  },
+  {
+   "location": "page 4, '少陰人의 적합한 食物性으로서는 더운 性質을 가진 탐고기、염소고기 노루고기'",
+   "issue": "'탐고기' — 약재·식품명 판독 불명, '곰탕' 또는 다른 음식명 가능성",
+   "detail": "사상의학 식이 서술에서 실제 음식명 확인 필요"
+  },
+  {
+   "location": "page 4, '보신탕、참새고기、제란、시금치、무 등속 콩 등속 마늘'",
+   "issue": "'제란' — 식품명 판독 불명, '계란' 또는 다른 용어 가능성",
+   "detail": "문맥상 음식 목록이므로 실제 명칭 확인 필요"
+  },
+  {
+   "location": "page 4, '참쌀 가공식품 등 복음밥、제란 컵밥'",
+   "issue": "'복음밥', '제란 컵밥' — 음식명 판독 불명, 실제 음식명 확인 필요",
+   "detail": "사상의학 식이 권고 목록에서 정확한 명칭 확인"
+  },
+  {
+   "location": "page 4, 하단 모집 안내 '◇臨床治驗 枚數制限없음'",
+   "issue": "'枚數制限없음' — 띄어쓰기 및 표기 방식 확인, 편집 형식 검토",
+   "detail": "원문 편집상 붙여 쓴 것인지 확인"
+  },
+  {
+   "location": "page 4, '原稿募集' 항목 '枚數|二〇〇字 原稿紙 三十枚內外'",
+   "issue": "'二〇〇字' — '200자' 표기인지, '二〇〇' 표기 유지 적절성 확인",
+   "detail": "원문 표기 방식대로 유지할지 검토"
+  },
+  {
+   "location": "page 4, '要領|어민疾患에 어떻게 處方을 셋더니 治療되었。一년'",
+   "issue": "'셋더니', '治療되었。一년' — 판독 불명 및 문장 연결 불명",
+   "detail": "'썼더니', '치료되었다. 1년' 등 추정, 원문 재확인 필요"
+  },
+  {
+   "location": "page 4, '반듯이 그 治療된 原因(病理 및 藥理) 을 알기 쉽게 現代文으로써야'",
+   "issue": "'반듯이' — '반드시'의 오기 가능성, 원문 표기 유지 여부 검토",
+   "detail": "문맥상 '반드시'로 교정할지 원문 유지할지 판단 필요"
+  },
+  {
+   "location": "page 4, '◇時論 吳批判文 散文'",
+   "issue": "'吳批判文' — '오비판문' 표기 불명, '時論·批判文·散文' 등 구분 확인 필요",
+   "detail": "모집 항목 구분인지, 특정 필자명인지 확인"
+  },
+  {
+   "location": "page 4, '◇診療餘窓' 항목",
+   "issue": "'診療餘窓' — 제목 표기 적절성 및 의미 확인",
+   "detail": "'진료여창'이 '진료 후 여담' 의미인지 검토"
+  },
+  {
+   "location": "page 4, '素材에 맞는 寫眞이나 挿齋가 있으면 同封바람'",
+   "issue": "'挿齋' — '挿齋'가 '挿畫' 또는 '挿圖'의 오기 가능성",
+   "detail": "문맥상 '삽화' 또는 '삽입 그림' 의미인지 확인"
+  },
+  {
+   "location": "page 4, '本報를 더 종계 만들 수 있는 忠告'",
+   "issue": "'종계' — '종계'가 '좋게' 또는 다른 어휘의 오기 가능성",
+   "detail": "문맥상 '더 좋게 만들 수 있는'인지 확인"
+  },
+  {
+   "location": "page 4, '感命 깊었던 所感 批評을 기타 없이 적어 보내주십시오'",
+   "issue": "'感命' — '감명' 표기 적절성 및 의미 확인",
+   "detail": "'감명 깊었던'이 자연스러운 표현인지 검토"
+  },
+  {
+   "location": "page 4, '應募規定 ①投稿文이 아직 他紙에 發表되지 않은 것이어야 함'",
+   "issue": "규정 문구 — 원문 표기 유지 적절성 및 편집 형식 확인",
+   "detail": "당시 모집 규정 문구의 전형적 표현인지 확인"
+  },
+  {
+   "location": "page 4, 하단 주소 '서울特別市 中區 南大門路 五街 二十'",
+   "issue": "주소 표기 — '南大門路 五街 二十' 표기 적절성 및 번지 확인",
+   "detail": "1965년 당시 주소 표기 방식과 일치하는지 확인"
+  },
+  {
+   "location": "page 4, '[FOOTER] - 19 -'",
+   "issue": "페이지 번호 '19' — 4쪽 원문의 페이지 번호가 19인지, 전체 간행물 기준인지 확인",
+   "detail": "권호·쪽수 체계와 일치하는지 검토"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 20.98,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T00:30:01.333378+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 250.95,
+   "usage": {
+    "prompt_tokens": 7421,
+    "completion_tokens": 19357,
+    "total_tokens": 26778
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 88.39,
+   "usage": {
+    "prompt_tokens": 5523,
+    "completion_tokens": 3613,
+    "total_tokens": 9136,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 20.43,
+   "usage": {
+    "prompt_tokens": 4220,
+    "completion_tokens": 1331,
+    "total_tokens": 5551,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 194.24,
+   "dialogue_elapsed_sec": 43.83
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 106 > 80"
+  ],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1231,
+    "2": 1550,
+    "3": 1501,
+    "4": 1331
+   },
+   "ocr_page_chars": {
+    "1": 1233,
+    "2": 1552,
+    "3": 1503,
+    "4": 1333
+   },
+   "min_page_chars": 1231,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 106,
+   "audio": {
+    "narration": {
+     "duration_sec": 93.38,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 560541
+    },
+    "dialogue": {
+     "duration_sec": 203.5,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1221213
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T00:40:29+09:00"
+ }
+}
