@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T03:41:40+09:00",
+ "updated_at_kst": "2026-12-24T04:30:28+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -191,7 +191,7 @@
    "issue": 6,
    "month": "Dec 1965",
    "status": "in_progress",
-   "articles_done": 1,
+   "articles_done": 10,
    "articles_total": 11
   },
   {
@@ -200,8 +200,8 @@
    "volume": 4,
    "issue": 1,
    "month": "Jan 1966",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 1,
    "articles_total": 14
   },
   {
@@ -8457,17 +8457,332 @@
    },
    "review_candidates_count": 89,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_349",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "349",
+   "title": "황제내경(黃帝內經)강의(7)",
+   "authors": "한동석",
+   "kind": "article",
+   "pdf_filename": "ba65062.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65062.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:47:57+09:00",
+   "archive_json": "data/articles/1965_3_6_349.json",
+   "audio": {
+    "narration_sec": 63.07,
+    "dialogue_sec": 140.14
+   },
+   "review_candidates_count": 71,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_350",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "350",
+   "title": "동의수세보원(東醫壽世保元)강의(3)",
+   "authors": "허탁",
+   "kind": "article",
+   "pdf_filename": "ba65063.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65063.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:52:09+09:00",
+   "archive_json": "data/articles/1965_3_6_350.json",
+   "audio": {
+    "narration_sec": 80.04,
+    "dialogue_sec": 190.15
+   },
+   "review_candidates_count": 70,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_351",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "351",
+   "title": "Stress와 심장(2)",
+   "authors": "이수호(역)",
+   "kind": "article",
+   "pdf_filename": "ba65064.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65064.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:55:31+09:00",
+   "archive_json": "data/articles/1965_3_6_351.json",
+   "audio": {
+    "narration_sec": 68.06,
+    "dialogue_sec": 185.81
+   },
+   "review_candidates_count": 55,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_352",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "352",
+   "title": "음양론적 유전법칙에 대한 소고",
+   "authors": "윤용빈",
+   "kind": "article",
+   "pdf_filename": "ba65065.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65065.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T03:58:35+09:00",
+   "archive_json": "data/articles/1965_3_6_352.json",
+   "audio": {
+    "narration_sec": 84.48,
+    "dialogue_sec": 218.45
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_353",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "353",
+   "title": "신경쇠약의 한방요법",
+   "authors": "오흥근",
+   "kind": "article",
+   "pdf_filename": "ba65066.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65066.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T04:04:02+09:00",
+   "archive_json": "data/articles/1965_3_6_353.json",
+   "audio": {
+    "narration_sec": 110.62,
+    "dialogue_sec": 202.27
+   },
+   "review_candidates_count": 79,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_354",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "354",
+   "title": "속섬수고(續蟾 考)",
+   "authors": "안정후",
+   "kind": "article",
+   "pdf_filename": "ba65067.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65067.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T04:08:13+09:00",
+   "archive_json": "data/articles/1965_3_6_354.json",
+   "audio": {
+    "narration_sec": 74.18,
+    "dialogue_sec": 201.96
+   },
+   "review_candidates_count": 72,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_355",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "355",
+   "title": "불수의근진전에 대한 치험",
+   "authors": "맹화섭",
+   "kind": "article",
+   "pdf_filename": "ba65068.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65068.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T04:11:13+09:00",
+   "archive_json": "data/articles/1965_3_6_355.json",
+   "audio": {
+    "narration_sec": 83.66,
+    "dialogue_sec": 199.25
+   },
+   "review_candidates_count": 34,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_356",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "356",
+   "title": "위생설",
+   "authors": "홍종기",
+   "kind": "article",
+   "pdf_filename": "ba65069.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65069.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T04:15:48+09:00",
+   "archive_json": "data/articles/1965_3_6_356.json",
+   "audio": {
+    "narration_sec": 135.74,
+    "dialogue_sec": 171.0
+   },
+   "review_candidates_count": 43,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_357",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "357",
+   "title": "제도상으로 고찰한 이조시대의 의료기구",
+   "authors": "우성학인",
+   "kind": "article",
+   "pdf_filename": "ba65070.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65070.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T04:18:54+09:00",
+   "archive_json": "data/articles/1965_3_6_357.json",
+   "audio": {
+    "narration_sec": 80.06,
+    "dialogue_sec": 192.84
+   },
+   "review_candidates_count": 35,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_6_358",
+   "year": 1965,
+   "volume": 3,
+   "issue": 6,
+   "number": "358",
+   "title": "강원도 양양군 강현면 면민의 질병분포개황",
+   "authors": "김남주",
+   "kind": "article",
+   "pdf_filename": "ba65071.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba65071.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T04:26:59+09:00",
+   "archive_json": "data/articles/1965_3_6_358.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T04:26:59+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1966_4_1_359",
+   "year": 1966,
+   "volume": 4,
+   "issue": 1,
+   "number": "359",
+   "title": "향약구급방(鄕藥救急方)의 방중향약목(方中鄕藥目) 연구(1)",
+   "authors": "이덕봉",
+   "kind": "article",
+   "pdf_filename": "ba66001.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66001.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T04:30:28+09:00",
+   "archive_json": "data/articles/1966_4_1_359.json",
+   "audio": {
+    "narration_sec": 64.13,
+    "dialogue_sec": 187.1
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 5,
-  "issues_in_progress": 14,
-  "issues_todo": 182,
-  "articles_done": 210,
+  "issues_in_progress": 15,
+  "issues_todo": 181,
+  "articles_done": 220,
   "articles_text_only": 2,
-  "articles_in_progress": 10,
+  "articles_in_progress": 11,
   "articles_needs_check": 1,
-  "articles_total": 222
+  "articles_total": 233
  }
 }
