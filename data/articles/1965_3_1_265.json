@@ -1,0 +1,6082 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T20:13:57+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_1_265",
+  "number": "265",
+  "year": 1965,
+  "volume": 3,
+  "issue": 1,
+  "issue_month": "Jan 1965",
+  "title": "사상의학설비판(중)",
+  "authors": "이을호",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba65004.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba65004.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=265",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 331453,
+  "sha256": "44b8a6548efcc7acdab59ca97e406d2d5b9265c26242301b0dd8bce3b4ef4777",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.081,
+      "y1": 0.635,
+      "n_columns": 47
+     },
+     {
+      "band": 1,
+      "y0": 0.657,
+      "y1": 0.926,
+      "n_columns": 22
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 23.67,
+     "row_neighbors_avg": 17.84,
+     "element_tall_ratio": 0.942
+    }
+   },
+   "element_count": 70,
+   "word_count": 761
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.081,
+      "y1": 0.347,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.369,
+      "y1": 0.634,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.656,
+      "y1": 0.923,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 32.38,
+     "row_neighbors_avg": 20.21,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 87,
+   "word_count": 1062
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.088,
+      "y1": 0.359,
+      "n_columns": 24
+     },
+     {
+      "band": 1,
+      "y0": 0.378,
+      "y1": 0.648,
+      "n_columns": 26
+     },
+     {
+      "band": 2,
+      "y0": 0.664,
+      "y1": 0.934,
+      "n_columns": 23
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.34,
+     "row_neighbors_avg": 16.44,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 74,
+   "word_count": 858
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.088,
+      "y1": 0.36,
+      "n_columns": 19
+     },
+     {
+      "band": 1,
+      "y0": 0.379,
+      "y1": 0.645,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.669,
+      "y1": 0.936,
+      "n_columns": 32
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 31.06,
+     "row_neighbors_avg": 20.81,
+     "element_tall_ratio": 0.987
+    }
+   },
+   "element_count": 81,
+   "word_count": 1042
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.834,
+    0.15,
+    0.88,
+    0.4
+   ],
+   "word_count": 9,
+   "text": "四象醫學說批判 (中)"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.655,
+    0.103,
+    0.678,
+    0.174
+   ],
+   "word_count": 4,
+   "text": "肺의系統"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.626,
+    0.093,
+    0.648,
+    0.348
+   ],
+   "word_count": 8,
+   "text": "이 系統은 水穀熱氣의 系統이다。水穀의 熱"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.597,
+    0.081,
+    0.621,
+    0.348
+   ],
+   "word_count": 7,
+   "text": "氣는 胃에서 膏로 化해가지고 두 젖가슴사이"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.081,
+    0.592,
+    0.348
+   ],
+   "word_count": 10,
+   "text": "臍間兩乳)로 들어가서는 膏海를 이룬다하였"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.083,
+    0.564,
+    0.348
+   ],
+   "word_count": 12,
+   "text": "다。膏海란 乳線を 말하는 것이 아닐까 膏海"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.083,
+    0.536,
+    0.348
+   ],
+   "word_count": 11,
+   "text": "의 清한 者는 눈으로 나와서 氣가 되고(出于目"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.083,
+    0.508,
+    0.348
+   ],
+   "word_count": 12,
+   "text": "而爲氣)등 성마루(背脅)로 들어가서는膜海를"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.083,
+    0.479,
+    0.348
+   ],
+   "word_count": 10,
+   "text": "이루나니膜海는 氣의 宿舍다。여기에 氣는"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.428,
+    0.083,
+    0.451,
+    0.348
+   ],
+   "word_count": 13,
+   "text": "神에서와 같이 眼力の原動力이 아닐까膜海"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.083,
+    0.422,
+    0.348
+   ],
+   "word_count": 14,
+   "text": "의 膜汁의 濟者는 脾로 들어오고濁澤者는 筋"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.083,
+    0.394,
+    0.348
+   ],
+   "word_count": 11,
+   "text": "으로 나가나니 肺의 系統에서와 같이 胃兩乳"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.343,
+    0.083,
+    0.366,
+    0.348
+   ],
+   "word_count": 15,
+   "text": "目背脣筋은 다 脾의 黨이라 하여 脾의 概念"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.315,
+    0.083,
+    0.338,
+    0.213
+   ],
+   "word_count": 8,
+   "text": "을構成한다(原文略)。"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.287,
+    0.096,
+    0.311,
+    0.348
+   ],
+   "word_count": 12,
+   "text": "여기서 一言할 것은 舊醫學에서 五行과 五"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.26,
+    0.083,
+    0.283,
+    0.348
+   ],
+   "word_count": 14,
+   "text": "臓과의 關係를 論할 때 脾를 土라하고 心을 火"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.083,
+    0.255,
+    0.348
+   ],
+   "word_count": 9,
+   "text": "라하였지만 그것은 잘못이다。脾氣의 系列인"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.083,
+    0.227,
+    0.348
+   ],
+   "word_count": 14,
+   "text": "脾를 火로 잡고 心은 中央의 太極이니 곳 土가"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.083,
+    0.201,
+    0.348
+   ],
+   "word_count": 12,
+   "text": "되어야 할 것이 아닐까(仔細한 說明은 四象論"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.083,
+    0.171,
+    0.348
+   ],
+   "word_count": 12,
+   "text": "과 五行說과의 關係를 論할 때 이야기하기로"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.083,
+    0.143,
+    0.126
+   ],
+   "word_count": 1,
+   "text": "한다。"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.895,
+    0.659,
+    0.92,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "液海の 清氣는 出于口而為精이라 하고 入于肋"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.869,
+    0.659,
+    0.892,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "眺而爲精海라 하였다。精海는 腎의 根本이니"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.841,
+    0.659,
+    0.864,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "精力이 중다는 말은 곳 精氣가 중다는 말이요"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.659,
+    0.837,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "입 큰이가 氣運도 세다는 俗語도 以上の 뜻을"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.659,
+    0.809,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "彷彿하게 하는 듯하다。氣運중은 이는 飲食도"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.659,
+    0.781,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "잘 다루나니 精이란 口味의 原動力이 또한 아"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.659,
+    0.752,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "닐까 精海の 精汁清者는 腎으로 들어가서 腎의"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.659,
+    0.725,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "根本이 되고 濁淨는 骨의 根本이 되나니 大腸"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.675,
+    0.659,
+    0.698,
+    0.926
+   ],
+   "word_count": 17,
+   "text": "前陰口 肪脘 骨은 다 腎의 眷率들로 腎의 大概"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.659,
+    0.668,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "念을 構成하는 者들이다。 이와 같은 概念으로"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.618,
+    0.671,
+    0.641,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "四象人의 臟腑를 寒熱溫涼의 四氣로써 說明"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.659,
+    0.614,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "한다면 太陽人은 肺大肝小이니 溫盛涼衰의 臟"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.659,
+    0.585,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "脇로 温臟腑라 할 수 있고 小陽人은 脾大腎小"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.659,
+    0.556,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "하니 熱強寒弱이라 熱臟腑라 할 수 있고 太陰"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.659,
+    0.529,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "人은 太陽人의 反對로 凉盛溫弱이니 凉臟腑라"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.659,
+    0.501,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "할 수 있고 少陰人은 少陽人과 反對이니 寒盛"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.659,
+    0.472,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "熱虛라 寒臟腑라 할 수 있다。以上の 關係를"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.659,
+    0.444,
+    0.748
+   ],
+   "word_count": 5,
+   "text": "下에 表記한다。"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "table",
+   "bbox": [
+    0.24,
+    0.659,
+    0.411,
+    0.922
+   ],
+   "word_count": 68,
+   "text": "| 四象類型 | 臟腑大小 | 四氣盛弱 | 臟腑別稱 |\n| --- | --- | --- | --- |\n| 太陽人 | 肺大肝小 | 溫盛涼虛 | 溫臟腑 |\n| 少陽人 | 脾大腎小 | 熱盛寒弱 | 熱臟腑 |\n| 太陰人 | 肝大肺小 | 凉盛溫弱 | 凉臟腑 |\n| 少陰人 | 腎大脾小 | 寒盛熱衰 | 寒臟腑 |\n"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.193,
+    0.673,
+    0.218,
+    0.827
+   ],
+   "word_count": 10,
+   "text": "四象醫學과 陰陽五行說"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.671,
+    0.172,
+    0.923
+   ],
+   "word_count": 18,
+   "text": "元不陰陽說과 五行說은 東洋人의 中心思想"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.657,
+    0.142,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "을形成한 者임으로 醫學에서 판단 아니라"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.479,
+    0.937,
+    0.564,
+    0.95
+   ],
+   "word_count": 3,
+   "text": "- 27 -"
+  },
+  {
+   "id": 288,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.834,
+    0.312,
+    0.895,
+    0.4053
+   ],
+   "word_count": 3,
+   "text": "既批判"
+  },
+  {
+   "id": 289,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.4136,
+    0.869,
+    0.4391
+   ],
+   "word_count": 3,
+   "text": "(中)"
+  },
+  {
+   "id": 290,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.765,
+    0.312,
+    0.79,
+    0.4835
+   ],
+   "word_count": 6,
+   "text": "以實際에關하여"
+  },
+  {
+   "id": 291,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.703,
+    0.3686,
+    0.738,
+    0.3888
+   ],
+   "word_count": 1,
+   "text": "李"
+  },
+  {
+   "id": 292,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.704,
+    0.456,
+    0.736,
+    0.4768
+   ],
+   "word_count": 1,
+   "text": "乙"
+  },
+  {
+   "id": 293,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.704,
+    0.5437,
+    0.736,
+    0.5662
+   ],
+   "word_count": 1,
+   "text": "浩"
+  },
+  {
+   "id": 294,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.659,
+    0.3938,
+    0.679,
+    0.4616
+   ],
+   "word_count": 3,
+   "text": "肝の系統"
+  },
+  {
+   "id": 295,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.3845,
+    0.652,
+    0.6347
+   ],
+   "word_count": 5,
+   "text": "이系統은涼氣의系列이니水穀の涼氣는"
+  },
+  {
+   "id": 296,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.3709,
+    0.622,
+    0.6334
+   ],
+   "word_count": 8,
+   "text": "小腸에서부터油로化해가지고배꼽(膣)으"
+  },
+  {
+   "id": 297,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.3726,
+    0.594,
+    0.6344
+   ],
+   "word_count": 4,
+   "text": "로들어가서는油海를이룬다하였다。油海란"
+  },
+  {
+   "id": 298,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.3709,
+    0.566,
+    0.6347
+   ],
+   "word_count": 13,
+   "text": "臍腹部를中心으로한概念이니그形象과範"
+  },
+  {
+   "id": 299,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.3709,
+    0.538,
+    0.6347
+   ],
+   "word_count": 10,
+   "text": "圍를찾기가困難하다。油海の清氣は出于鼻"
+  },
+  {
+   "id": 300,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.3709,
+    0.51,
+    0.6344
+   ],
+   "word_count": 13,
+   "text": "而爲血이라하였으니血이란神、氣の概念과"
+  },
+  {
+   "id": 301,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.46,
+    0.3709,
+    0.482,
+    0.6344
+   ],
+   "word_count": 12,
+   "text": "같이嗅覺의原動體가아닐까血이란單純히"
+  },
+  {
+   "id": 302,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.3709,
+    0.454,
+    0.6347
+   ],
+   "word_count": 8,
+   "text": "血液(뇌)을意味한것은아닐것이다。血은"
+  },
+  {
+   "id": 303,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.3709,
+    0.425,
+    0.6347
+   ],
+   "word_count": 8,
+   "text": "腰脊으로들어가서血海를 이루나니血海란"
+  },
+  {
+   "id": 304,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.373,
+    0.3709,
+    0.397,
+    0.6347
+   ],
+   "word_count": 14,
+   "text": "血의所숨인것은勿論이다。血海之血汁清者"
+  },
+  {
+   "id": 305,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.3709,
+    0.369,
+    0.6347
+   ],
+   "word_count": 9,
+   "text": "안으로는肝으로들어가고濁滓는肉의根本"
+  },
+  {
+   "id": 306,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.3709,
+    0.342,
+    0.6347
+   ],
+   "word_count": 13,
+   "text": "이림으로小腸臍鼻腰脊肉은水肝의概"
+  },
+  {
+   "id": 307,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.3709,
+    0.314,
+    0.5288
+   ],
+   "word_count": 7,
+   "text": "念을構成하는要素들이다。"
+  },
+  {
+   "id": 308,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.259,
+    0.3934,
+    0.279,
+    0.4606
+   ],
+   "word_count": 4,
+   "text": "腎の系統"
+  },
+  {
+   "id": 309,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.229,
+    0.3845,
+    0.253,
+    0.6347
+   ],
+   "word_count": 15,
+   "text": "腎의系列은寒氣의系統이니水穀の寒氣"
+  },
+  {
+   "id": 310,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.3716,
+    0.226,
+    0.6347
+   ],
+   "word_count": 15,
+   "text": "는大腸에서液으로化하여入于前陰毛際之"
+  },
+  {
+   "id": 311,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.3726,
+    0.198,
+    0.6271
+   ],
+   "word_count": 8,
+   "text": "内하야液海를이룬다하였으니液이란氣、"
+  },
+  {
+   "id": 312,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.3716,
+    0.171,
+    0.6347
+   ],
+   "word_count": 13,
+   "text": "固、液의그液體의概念과는좀다르다。液海는"
+  },
+  {
+   "id": 313,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.3716,
+    0.142,
+    0.6347
+   ],
+   "word_count": 6,
+   "text": "붓두던의部位에서肋胱을싸고있는곳이다。"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.808,
+    0.051,
+    0.873,
+    0.067
+   ],
+   "word_count": 1,
+   "text": "1-524"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.856,
+    0.081,
+    0.881,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "哲學政治人事其他 여러가지 方面의 基本思"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.081,
+    0.852,
+    0.347
+   ],
+   "word_count": 11,
+   "text": "想이라 할 수 있다。 이러한 哲學的理念이 東"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.081,
+    0.823,
+    0.347
+   ],
+   "word_count": 11,
+   "text": "洋醫學에 끼 친바 影響은 적지 않으니 病症의"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.773,
+    0.081,
+    0.796,
+    0.347
+   ],
+   "word_count": 13,
+   "text": "辨別이라거나 藥物의 氣味이거나 臟腑의 生理"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.749,
+    0.081,
+    0.772,
+    0.334
+   ],
+   "word_count": 8,
+   "text": "에서나 어느 구석에 應用되지 않음이 없다。"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.095,
+    0.744,
+    0.346
+   ],
+   "word_count": 8,
+   "text": "四象醫學이란 그語句조차陰陽說에서 따른"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.693,
+    0.081,
+    0.716,
+    0.346
+   ],
+   "word_count": 6,
+   "text": "述語라는 것은 위에서도 말하였거니와 陰陽이"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.664,
+    0.081,
+    0.687,
+    0.347
+   ],
+   "word_count": 8,
+   "text": "무엇인가를 理解한 然後에 비로서 臟腑의 相"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.081,
+    0.657,
+    0.277
+   ],
+   "word_count": 10,
+   "text": "互關係を理解할 수 있을 것이다。"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.606,
+    0.094,
+    0.63,
+    0.346
+   ],
+   "word_count": 8,
+   "text": "陰陽은 太極의 動靜으로 辨別되나니 太極이"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.081,
+    0.601,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "動則成陽하고 靜則成陰이라 하였다。太極의"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.081,
+    0.573,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "概念은 解說이 區區하여 좀처럼 그 正體를 理"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.081,
+    0.545,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "解하기 힘드나 陰陽으로 區別되기 以前の 混"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.081,
+    0.517,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "池狀態를 表現함이 아닐까。西洋哲學에서 혼"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.081,
+    0.49,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "리보는一元論的概念과洽似하니唯心論이니"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.435,
+    0.081,
+    0.46,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "唯物論이 가지는偏倚된一元論이 아니라西"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.081,
+    0.432,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "洋哲學에서 보는 一體兩而說과 같은類라고나"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.081,
+    0.404,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "할가 이説의 代表者は 스키노 | 사와 스펜사流"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.081,
+    0.381,
+    0.164
+   ],
+   "word_count": 2,
+   "text": "이니 스펜사는"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.329,
+    0.094,
+    0.357,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "萬有의 實體를 不可知라 하였음과 같이 太"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.081,
+    0.326,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "極은 스펜사의 不可知界와 類似한바가 있는듯"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.271,
+    0.081,
+    0.296,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "하다。말하자면 陰陽以前의 理論界를 太極이"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.081,
+    0.268,
+    0.346
+   ],
+   "word_count": 9,
+   "text": "라 指稱하였음이 아닐가 그러므로 陽이란 太"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.081,
+    0.239,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "極의 動이 요 陰이란 太極의 靜이니 太極은 陰"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.185,
+    0.081,
+    0.211,
+    0.346
+   ],
+   "word_count": 18,
+   "text": "陽의 母體요 宇宙萬象의 實體다 太極은 陰陽"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.081,
+    0.184,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "을 떠나서 있을 수 없고 陰陽은 太極에로歸"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.084,
+    0.154,
+    0.239
+   ],
+   "word_count": 4,
+   "text": "一한다는 뜻이 여기에있다。"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.094,
+    0.125,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "이예 太極은 不偏不黨의 中心體이지만 陰陽"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.081,
+    0.096,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "은 별서 對立的關係들 가지는 者이다。이 두"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.369,
+    0.88,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "개 對立된 概念이 東洋醫學에서 그 病症論이"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.826,
+    0.369,
+    0.851,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "나生理學이나 藥物學에引用되었음은勿論이"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.797,
+    0.371,
+    0.821,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "요 四象醫學에선 그의類型分類에絕對로必"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.769,
+    0.369,
+    0.793,
+    0.584
+   ],
+   "word_count": 9,
+   "text": "要한 概念이 의하여 있다고 할수 있다。"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.741,
+    0.382,
+    0.766,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "陰陽의 對立은 다시 四個의 概念으로 進展"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.713,
+    0.37,
+    0.737,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "하나니 太小陰陽이 굿 그것이다。四象은 八卦"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.37,
+    0.709,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "로八卦는 다시六十四卦로 이리하여幾何級"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.37,
+    0.682,
+    0.628
+   ],
+   "word_count": 10,
+   "text": "敷的으로 말미암아萬有現象을 이루게된다。"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.369,
+    0.653,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "筆者에게는 이러한哲學的理論을詳細히說明"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.369,
+    0.624,
+    0.634
+   ],
+   "word_count": 11,
+   "text": "할才幹도 없고 겨울도없으나 單純히 四象醫"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.369,
+    0.598,
+    0.597
+   ],
+   "word_count": 14,
+   "text": "學과陰陽說과의關係を概略紹介하면"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.381,
+    0.57,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "첫째、四象醫學은陰陽說을基礎로는하였"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.369,
+    0.541,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "다 하드라도 그理論의進展上 四元論的色彩가"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.49,
+    0.369,
+    0.513,
+    0.489
+   ],
+   "word_count": 5,
+   "text": "濃厚함을 알수 있다。"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.381,
+    0.485,
+    0.634
+   ],
+   "word_count": 19,
+   "text": "『五臓之心心』中央之太極也오 五臓之肺脾肝"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.369,
+    0.457,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "腎은 四維之四象也니』云云의 말을 드러어 성"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.369,
+    0.429,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "각하면吾人の臟腑亡肺脾肝腎心的五臟器와"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.369,
+    0.401,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "그眷率들로서組織된者인데 그中에서 心만은"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.351,
+    0.369,
+    0.375,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "中央이 太極이라하며 萬人一律的으 로 解釋하"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.369,
+    0.347,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "지만肺脾肝腎은 넷 기등과같이 四大臓器의"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.369,
+    0.32,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "機能을 優劣偏倚로 좇아서 四象인이 分別되는"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.369,
+    0.292,
+    0.634
+   ],
+   "word_count": 10,
+   "text": "根本이 됨을 알수 있다。그러므로 李濟馬의 理"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.369,
+    0.264,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "論은 主右 肺脾肝腎을 中心으로 이들의 特徵"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.369,
+    0.236,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "과相互關係を説明하는데 詳셨고 이四大臓器"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.369,
+    0.207,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "의 理致를 究明하는 곳에 四象醫學의 任務가"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.383,
+    0.155,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "四象醫學의 四元論的色彩가 濃厚한關係로"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.103,
+    0.369,
+    0.127,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "위로는 太極說에 歸一하고 아래로는 萬有現象"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.369,
+    0.097,
+    0.634
+   ],
+   "word_count": 10,
+   "text": "의 母體이오 段階라할 수 있으니 그러므로다"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.656,
+    0.878,
+    0.847
+   ],
+   "word_count": 10,
+   "text": "음의 特色을 演繹할 수 있다。卽"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.826,
+    0.669,
+    0.85,
+    0.917
+   ],
+   "word_count": 12,
+   "text": "들째、陰陽의概念이 前보다 鮮明하여졌다。"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.797,
+    0.657,
+    0.821,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "人體의 生理機構라거나 病症의 辨別이라지나"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.769,
+    0.657,
+    0.793,
+    0.923
+   ],
+   "word_count": 18,
+   "text": "藥物的氣味等은陰陽의一個概念으로說明할"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.741,
+    0.657,
+    0.766,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "때보다 四個範疇로 說明하게됨으로 模糊하는"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.713,
+    0.657,
+    0.737,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "點들이 더욱鮮明하여 질것은事實이다。即"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.657,
+    0.709,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "寒은陰이요熱은陽이라면寒中에도寒과涼"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.657,
+    0.682,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "이있고熱中에도溫과熱로 나누게되면 그概念"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.657,
+    0.653,
+    0.923
+   ],
+   "word_count": 10,
+   "text": "이 더욱 똑똑하여 질것이 아닌가 即 一律的模"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.601,
+    0.657,
+    0.625,
+    0.91
+   ],
+   "word_count": 10,
+   "text": "糊에서 四個의 똑똑한立場을 얻게된것이다。"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.669,
+    0.597,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "셋째、萬象의散亂에서救援을 얻게될 것이"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.657,
+    0.568,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "다。陰陽이發展하여萬象을形成하는한길"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.657,
+    0.54,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "을四個의進路로써區分하였으니散亂한萬象"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.487,
+    0.657,
+    0.509,
+    0.923
+   ],
+   "word_count": 9,
+   "text": "에 四劃을 그어 스스로 나아갈 길을 밝혀주었"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.657,
+    0.478,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "다 할것이다。그러므로 四象醫學은 陰陽論中"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.426,
+    0.657,
+    0.45,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "에서도 특히 四象論이라 指稱함아 옳을줄 안"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.398,
+    0.657,
+    0.421,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "다。卽 四象을 모든 理論과實體의 主體로하고"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.37,
+    0.657,
+    0.393,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "위로는 四象理論의 源流를 캐고 아래로는 四"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.657,
+    0.366,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "象理論의 發展을 피함이 今後 四象醫學徒들이"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.657,
+    0.337,
+    0.816
+   ],
+   "word_count": 5,
+   "text": "가저야할 態度라 할것이다。"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.28,
+    0.671,
+    0.303,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "다음으로 四象臟腑의 五行論的關係를 이야"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.657,
+    0.275,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "기하여 보겠다 舊醫學에서의 臟腑組織의 五行"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.657,
+    0.244,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "論的說明은 지루하게 여기에 쓸必要도 없고"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.657,
+    0.217,
+    0.923
+   ],
+   "word_count": 19,
+   "text": "趙憲泳氏著 通俗漢醫學原論의 臟腑篇을 參考"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.657,
+    0.189,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "하기바라며 여기에서는 四象醫學과舊醫學과"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.657,
+    0.159,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "의 사이에 五行論을取扱하는데 어떻게 다른"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.657,
+    0.128,
+    0.824
+   ],
+   "word_count": 7,
+   "text": "가만 概略說明하여 불가한다"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.671,
+    0.099,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "五行을 金·木·水·火·土의 다섯原素를 가리"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.435,
+    0.937,
+    0.518,
+    0.949
+   ],
+   "word_count": 3,
+   "text": "- 28 -"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.91,
+    0.088,
+    0.937,
+    0.359
+   ],
+   "word_count": 12,
+   "text": "킨것이니古代希臘哲學의初創期에이와類似"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.886,
+    0.09,
+    0.908,
+    0.359
+   ],
+   "word_count": 17,
+   "text": "한宇宙觀을唱導한者가 많다。그中酷似한者는"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.858,
+    0.09,
+    0.88,
+    0.359
+   ],
+   "word_count": 12,
+   "text": "萬有의根源을地、水、火、風의四元素라하"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.091,
+    0.852,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "고愛憎의二動力에依하여離合하는理象이"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.089,
+    0.824,
+    0.358
+   ],
+   "word_count": 5,
+   "text": "곤이現實界라고말한엠페도클레스라하겠"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.089,
+    0.798,
+    0.351
+   ],
+   "word_count": 8,
+   "text": "다그러나이때의宇宙論的物理觀時代의地,"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.089,
+    0.768,
+    0.358
+   ],
+   "word_count": 11,
+   "text": "水、火、風等の概念과五行論的要素의概念"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.088,
+    0.74,
+    0.358
+   ],
+   "word_count": 11,
+   "text": "과는決코同時에論할수없다。 하나는唯物論"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.089,
+    0.71,
+    0.358
+   ],
+   "word_count": 11,
+   "text": "의이요自然科学的인反面에다른나는唯心"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.089,
+    0.68,
+    0.288
+   ],
+   "word_count": 9,
+   "text": "論的이요觀念論的이기 때문이다。"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.102,
+    0.652,
+    0.355
+   ],
+   "word_count": 10,
+   "text": "金·木·水·火·土의概念은如何間에于先그"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.089,
+    0.625,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "들의臟腑說明에서의新舊醫學的相異點을表"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.089,
+    0.596,
+    0.231
+   ],
+   "word_count": 2,
+   "text": "示하여보면다음과같다。"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "table",
+   "bbox": [
+    0.454,
+    0.09,
+    0.564,
+    0.355
+   ],
+   "word_count": 9,
+   "text": "| 新舊醫學 | 臟腑 | 臟腑 | 臟腑 | 臟腑 |\n| --- | --- | --- | --- | --- |\n| 新舊醫學 | 心 | 肺 | 腎 | 肝 |\n| 心 | 系列 | 系列 | 系列 | 系列 |\n| 肺 | 系列 | 系列 | 系列 | 系列 |\n| 腎 | 系列 | 系列 | 系列 | 系列 |\n| 肝 | 系列 | 系列 | 系列 | 系列 |\n| 腎 | 系列 | 系列 | 系列 | 系列 |\n| 水 | 系列 | 系列 | 系列 | 系列 |\n"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.411,
+    0.133,
+    0.435,
+    0.211
+   ],
+   "word_count": 4,
+   "text": "心 의 系 列"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.102,
+    0.385,
+    0.355
+   ],
+   "word_count": 8,
+   "text": "心を 예사람은 火라하였지만 四象醫學에서"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.089,
+    0.355,
+    0.355
+   ],
+   "word_count": 11,
+   "text": "는 土라하였다。 土는 中央에 屬하였고 心은"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.303,
+    0.089,
+    0.326,
+    0.355
+   ],
+   "word_count": 14,
+   "text": "中央의 太極이다。 金、木、水、火가 오로지"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.089,
+    0.297,
+    0.355
+   ],
+   "word_count": 15,
+   "text": "土의 四隅에 屬하는者이니 吾人의 臟腑에서도"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.247,
+    0.089,
+    0.27,
+    0.355
+   ],
+   "word_count": 11,
+   "text": "心이 곳人體生理能의君主라합과같다。郎"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.218,
+    0.089,
+    0.241,
+    0.355
+   ],
+   "word_count": 18,
+   "text": "血液은生理機能의原動力이요心臓은血液의"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.191,
+    0.089,
+    0.214,
+    0.355
+   ],
+   "word_count": 15,
+   "text": "原泉임과 같고 心은 마음 或은 精神作用心理"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.162,
+    0.088,
+    0.185,
+    0.355
+   ],
+   "word_count": 11,
+   "text": "現象의總括的概念이라고도할수있으니心의"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.088,
+    0.157,
+    0.355
+   ],
+   "word_count": 16,
+   "text": "活動은 스스로人體의活動を左右하는主帝者"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.91,
+    0.381,
+    0.934,
+    0.648
+   ],
+   "word_count": 6,
+   "text": "인것이다。그러나 옛醫學에서는 脾系列을 土"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.882,
+    0.381,
+    0.905,
+    0.647
+   ],
+   "word_count": 10,
+   "text": "라하여、治療根本을 脾로잡은 까닭에 天來의"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.854,
+    0.381,
+    0.877,
+    0.647
+   ],
+   "word_count": 18,
+   "text": "脾弱者인 少陰人 에對한 醫學經驗만이 豊富한"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.826,
+    0.381,
+    0.849,
+    0.541
+   ],
+   "word_count": 3,
+   "text": "것은 그까닭이 여기에있다。"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.797,
+    0.396,
+    0.82,
+    0.646
+   ],
+   "word_count": 11,
+   "text": "그러나 四象醫學에서는 心을 土라하였기 때"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.381,
+    0.791,
+    0.646
+   ],
+   "word_count": 17,
+   "text": "문에 喜怒哀樂파 愛惡慾의 人性의 偏着을 더"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.38,
+    0.76,
+    0.602
+   ],
+   "word_count": 9,
+   "text": "옥 重要한 病源의 하나로 보게되었다。"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.396,
+    0.73,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "그러므로 心の系列은 血液의 源泉일뿐 아니"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.381,
+    0.702,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "心理現象의 主帝者인것도 우리는 알아야"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.604,
+    0.424,
+    0.627,
+    0.552
+   ],
+   "word_count": 9,
+   "text": "肺의 系列과 肝의 系列"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.393,
+    0.575,
+    0.645
+   ],
+   "word_count": 8,
+   "text": "옛사람은 肺를 金이라하고 肝을 木이라하였"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.38,
+    0.548,
+    0.638
+   ],
+   "word_count": 9,
+   "text": "으나 四象醫學에서는 이것을 뒤바워 놓았다。"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.38,
+    0.519,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "그까닭은 木과 金의 概念이 木은 動的이요 生"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.379,
+    0.491,
+    0.644
+   ],
+   "word_count": 14,
+   "text": "장의意味가多分히있고 金은 靜的이요 收藏"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.439,
+    0.379,
+    0.461,
+    0.644
+   ],
+   "word_count": 12,
+   "text": "의意味가 많다。그런데肺는温性臟腑의黨"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.379,
+    0.434,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "首이며 그活動이 草木의 同化作用에서 보는것"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.383,
+    0.378,
+    0.406,
+    0.638
+   ],
+   "word_count": 11,
+   "text": "과같이 暫時도 事 사이가 없는 生動的이다。"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.379,
+    0.377,
+    0.643
+   ],
+   "word_count": 11,
+   "text": "그러므로 木에 該當한다고 看做할 수있고肝"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.378,
+    0.349,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "은 涼氣의 系列이니 澱粉의貯藏이 그役割임과"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.378,
+    0.321,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "같이 그活動은比較的靜이기 때문에 金으로"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.378,
+    0.294,
+    0.643
+   ],
+   "word_count": 11,
+   "text": "보는理由의 하나가된다。 肺肝의 位置로보아"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.243,
+    0.378,
+    0.266,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "도肺는上焦에있으니草木의枝葉과 같고"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.378,
+    0.239,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "肝은中下焦에있으니地下의根莖이나金石"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.187,
+    0.378,
+    0.21,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "과 같다。그리고 臟腑를의相生相克的關係로"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.378,
+    0.181,
+    0.643
+   ],
+   "word_count": 11,
+   "text": "보드라도 以上の關係를 바깥 농는것이 說明"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.378,
+    0.152,
+    0.643
+   ],
+   "word_count": 9,
+   "text": "하기에 여러가지로便利하고實際도 또한그리"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.82,
+    0.681,
+    0.842,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "脾를 大로보는 까닭은 脾는 熱氣의 系列이기"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.789,
+    0.668,
+    0.811,
+    0.934
+   ],
+   "word_count": 6,
+   "text": "때문이다。옛사람이 心火라하는 것은 잘못이"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.668,
+    0.784,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "다。天來의 脾弱者인 少陰人에게는 官桂、附"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.734,
+    0.668,
+    0.756,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "子、乾干類의 熱性藥物을 마음놓고 쓸수 있는"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.668,
+    0.728,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "까닭은 少陰人에게는 脾火(陽氣)가 不足하여"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.668,
+    0.7,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "그臟腑가 寒臟腑인 까닭이요 天來의 脾氣가"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.668,
+    0.671,
+    0.934
+   ],
+   "word_count": 17,
+   "text": "盛한 少陽人에게는 石膏、澤瀉、茯苓等의 寒"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.668,
+    0.644,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "性藥物을 쓰게되는 것은 그臟腑가 熱臟腑이기"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.668,
+    0.616,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "때문이다。 옛사람이 少陰人の 熱氣를 치기爲"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.668,
+    0.588,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "하여 寒凉性藥材를 濫用하여 失敗를 보는것은"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.668,
+    0.559,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "少陰人의 脾氣를 더욱 짝는 까닭이다。少陰人"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.668,
+    0.531,
+    0.934
+   ],
+   "word_count": 18,
+   "text": "은 脾火가 弱한者이니 三十八、九度的 脾熱이"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.668,
+    0.503,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "있을때도 人參、附子、官桂를 씨야만되는 것"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.668,
+    0.474,
+    0.934
+   ],
+   "word_count": 10,
+   "text": "은 四象醫學者가 아니면 하기어려운 일인것이"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.385,
+    0.707,
+    0.407,
+    0.786
+   ],
+   "word_count": 4,
+   "text": "腎 의 系 列"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.676,
+    0.356,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "腎의 系列을 보는 것은 新舊가 一般이다。이"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.303,
+    0.664,
+    0.325,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "것만은 兩者가 다 共通된 見解를 가지고있으"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.664,
+    0.296,
+    0.817
+   ],
+   "word_count": 9,
+   "text": "니 디 說明할 必要는 없다。"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.245,
+    0.676,
+    0.267,
+    0.931
+   ],
+   "word_count": 16,
+   "text": "이제 相生法則과 相克法則을 四象醫學에서"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.217,
+    0.664,
+    0.239,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "는 어떻게取扱하는가勿論이들이循環法則"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.187,
+    0.664,
+    0.21,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "임은 是認하지만 天禀의 偏性을 基礎로하여"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.664,
+    0.181,
+    0.931
+   ],
+   "word_count": 17,
+   "text": "各類型分類에引用되는 두臟腑를 主體로 하고"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.664,
+    0.151,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "爾餘臟器는 客體로 하여 論하는 것이니 그役"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.486,
+    0.945,
+    0.571,
+    0.958
+   ],
+   "word_count": 3,
+   "text": "- 29 -"
+  },
+  {
+   "id": 207,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.806,
+    0.058,
+    0.872,
+    0.073
+   ],
+   "word_count": 1,
+   "text": "1-526"
+  },
+  {
+   "id": 208,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.749,
+    0.088,
+    0.888,
+    0.356
+   ],
+   "word_count": 43,
+   "text": "割이 어느것은 두렸하되 어느것은 單純한 補 佐의立場에만 서게된다。다시말하면 法則의 循環은一律的이라도 그地位에는 輕重이었다 는뜻이다。太陰人의 臟腑를 一例로하여 다음 에 表記하면"
+  },
+  {
+   "id": 209,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.721,
+    0.101,
+    0.747,
+    0.273
+   ],
+   "word_count": 6,
+   "text": "① 肺을 主體로하여 생각할때"
+  },
+  {
+   "id": 210,
+   "page": 4,
+   "category": "figure",
+   "bbox": [
+    0.653,
+    0.171,
+    0.718,
+    0.256
+   ],
+   "word_count": 5,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 상단 '心 (土) 君'과 하단 '相克' 사이 양방향 화살표로 연결된 수직 도식.\n- 心\n(土)\n君\n相克\n"
+  },
+  {
+   "id": 211,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.091,
+    0.657,
+    0.349
+   ],
+   "word_count": 16,
+   "text": "腎(水)母↓相生肺(木)(子、臣)↓相生脾(火)(孫)"
+  },
+  {
+   "id": 212,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.174,
+    0.59,
+    0.255
+   ],
+   "word_count": 6,
+   "text": "肝 (金) (僕)"
+  },
+  {
+   "id": 213,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.526,
+    0.103,
+    0.548,
+    0.275
+   ],
+   "word_count": 6,
+   "text": "② 肝을 主體로하여 생각할때"
+  },
+  {
+   "id": 214,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.174,
+    0.519,
+    0.256
+   ],
+   "word_count": 4,
+   "text": "肺 (木)"
+  },
+  {
+   "id": 215,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.093,
+    0.455,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "心(土)↓相生 肝(金)↓相生腎(水)"
+  },
+  {
+   "id": 216,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.174,
+    0.393,
+    0.256
+   ],
+   "word_count": 4,
+   "text": "睽 (火)"
+  },
+  {
+   "id": 217,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.104,
+    0.348,
+    0.359
+   ],
+   "word_count": 16,
+   "text": "以上の 表에서 肺肝은 木과 金이니 肝强肺弱"
+  },
+  {
+   "id": 218,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.091,
+    0.321,
+    0.359
+   ],
+   "word_count": 11,
+   "text": "이 될것이므로 太陰人臓腑가 成立되는 것은"
+  },
+  {
+   "id": 219,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.091,
+    0.293,
+    0.359
+   ],
+   "word_count": 10,
+   "text": "容易히理解할수 있으나 어찌하여 金克木의"
+  },
+  {
+   "id": 220,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.093,
+    0.266,
+    0.36
+   ],
+   "word_count": 17,
+   "text": "關係에 肺肝弱의 太陽人臓腑가 成立될수 있을"
+  },
+  {
+   "id": 221,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.213,
+    0.093,
+    0.237,
+    0.341
+   ],
+   "word_count": 4,
+   "text": "가하는疑問을가지는이도있을것이다。"
+  },
+  {
+   "id": 222,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.107,
+    0.209,
+    0.36
+   ],
+   "word_count": 15,
+   "text": "그러나 相克關係는 君臣、主僕의 關係와 洽"
+  },
+  {
+   "id": 223,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.157,
+    0.093,
+    0.182,
+    0.36
+   ],
+   "word_count": 14,
+   "text": "似하니 君主는 臣民에게서 稅金을 받고 主人"
+  },
+  {
+   "id": 224,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.093,
+    0.152,
+    0.354
+   ],
+   "word_count": 12,
+   "text": "은僕子에게서 勞役을 빼앗는 立場과 같다。"
+  },
+  {
+   "id": 225,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.094,
+    0.123,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "그리한立場은 容許하되 爲政者로서 臣民의"
+  },
+  {
+   "id": 226,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.094,
+    0.096,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "勢力이 強盛할때 貪官汚吏의 行悖을 함부로함"
+  },
+  {
+   "id": 227,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.862,
+    0.379,
+    0.887,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "수없듯이 臟腑의 偏性은 天禀이라 肺氣의 強"
+  },
+  {
+   "id": 228,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.833,
+    0.38,
+    0.858,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "盛을 弱한 君主의함으로는 臣民의 稅金은 收"
+  },
+  {
+   "id": 229,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.806,
+    0.379,
+    0.831,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "納하되 肺氣의 自由만은 꺾지못하는 英國皇帝"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.781,
+    0.38,
+    0.804,
+    0.539
+   ],
+   "word_count": 8,
+   "text": "式の立憲政治라 할것이다。"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.393,
+    0.777,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "또한 相生相克的 두法則이 其實 同一한 法"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.724,
+    0.38,
+    0.748,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "則이라고 할 수 있다。同一한 循環關係를設"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.38,
+    0.72,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "明하는方法이 一은 母子의 關係와 같이 順理"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.38,
+    0.692,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "로운養育이요 하나는 主僕關係같이 强制的奪"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.38,
+    0.664,
+    0.645
+   ],
+   "word_count": 8,
+   "text": "取라 할수 있다。 하나를 爲하여 다른하거나"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.612,
+    0.38,
+    0.636,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "意識의으로犠牲하여 남을 살리느냐 强制의으"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.583,
+    0.38,
+    0.607,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "로奪取하여 自己만 잘사느냐의區別이있을 뿐"
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.555,
+    0.38,
+    0.578,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "이다。그들 勢力의 相互關係는 同一한 內容의"
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.38,
+    0.551,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "것이 아닐가筆者는 推測한다。人間の 肉體를"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.38,
+    0.523,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "一國家나 社會三 比喻할때 그들 構成分子들의"
+  },
+  {
+   "id": 241,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.471,
+    0.38,
+    0.494,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "關係에는 母子와 같은 骨肉(相生)關係도 있을"
+  },
+  {
+   "id": 242,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.38,
+    0.467,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "것이요 君臣과같은 義務的(相克)關係도 있음"
+  },
+  {
+   "id": 243,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.416,
+    0.38,
+    0.439,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "과 같다。一은 情들의이요 二는 武斷的이니"
+  },
+  {
+   "id": 244,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.38,
+    0.411,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "文武의 關係가 그들 連關性을 더욱 緊密히 하"
+  },
+  {
+   "id": 245,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.38,
+    0.384,
+    0.508
+   ],
+   "word_count": 6,
+   "text": "게 하는所以도 있다。"
+  },
+  {
+   "id": 246,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.405,
+    0.347,
+    0.54
+   ],
+   "word_count": 7,
+   "text": "八三十二面에서 계속"
+  },
+  {
+   "id": 247,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.38,
+    0.32,
+    0.534
+   ],
+   "word_count": 11,
+   "text": "化心火 陽氣發生故 精不走"
+  },
+  {
+   "id": 248,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.393,
+    0.292,
+    0.645
+   ],
+   "word_count": 17,
+   "text": "胃土右降 肺氣下行 而化腎水 陰氣收歟故 血"
+  },
+  {
+   "id": 249,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.241,
+    0.38,
+    0.265,
+    0.645
+   ],
+   "word_count": 18,
+   "text": "不上溢 上水下火 二氣升降 以相濟也 腎主骨"
+  },
+  {
+   "id": 250,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.38,
+    0.235,
+    0.621
+   ],
+   "word_count": 18,
+   "text": "又曰腎之合骨也 骨者髓之府 髓者骨之充也"
+  },
+  {
+   "id": 251,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.393,
+    0.208,
+    0.627
+   ],
+   "word_count": 17,
+   "text": "註曰 骨爲髓之藏 髓者飲食五味之實秀也"
+  },
+  {
+   "id": 252,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.393,
+    0.148,
+    0.645
+   ],
+   "word_count": 17,
+   "text": "前記康×元氏는顯著한放射病의徵候라"
+  },
+  {
+   "id": 253,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.382,
+    0.121,
+    0.463
+   ],
+   "word_count": 1,
+   "text": "고는불수없고"
+  },
+  {
+   "id": 254,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.393,
+    0.093,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "處瘦視力減退頭重等諸症은 있으나 이것"
+  },
+  {
+   "id": 255,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.862,
+    0.669,
+    0.887,
+    0.935
+   ],
+   "word_count": 18,
+   "text": "은 自然生理(一九五五年當時 四十五歲)에서"
+  },
+  {
+   "id": 256,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.833,
+    0.669,
+    0.858,
+    0.935
+   ],
+   "word_count": 11,
+   "text": "오는 것인지 分辨키 難하였으나 그에 關心을"
+  },
+  {
+   "id": 257,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.806,
+    0.669,
+    0.831,
+    0.881
+   ],
+   "word_count": 10,
+   "text": "두고 隨時 投擲하여 得効한것 뿐이고"
+  },
+  {
+   "id": 258,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.778,
+    0.68,
+    0.802,
+    0.934
+   ],
+   "word_count": 17,
+   "text": "昨年三月서울某科學者が實驗中紫外線を"
+  },
+  {
+   "id": 259,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.749,
+    0.68,
+    0.773,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "面部에 닿이 받은後三、四個月 지나視力滅"
+  },
+  {
+   "id": 260,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.669,
+    0.745,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "退限疾頻發不眠頭眩症으로問議하여왔다。"
+  },
+  {
+   "id": 261,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.692,
+    0.68,
+    0.715,
+    0.927
+   ],
+   "word_count": 12,
+   "text": "康×元氏에게서 얻은 治驗을 살려 清血"
+  },
+  {
+   "id": 262,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.664,
+    0.669,
+    0.688,
+    0.934
+   ],
+   "word_count": 17,
+   "text": "生血、生精이 爲主治라보고 左記處方 貳劑로"
+  },
+  {
+   "id": 263,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.636,
+    0.669,
+    0.66,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "施治한바其後漸次로經過가良好하여現在"
+  },
+  {
+   "id": 264,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.608,
+    0.669,
+    0.631,
+    0.752
+   ],
+   "word_count": 5,
+   "text": "別無異常이다。"
+  },
+  {
+   "id": 265,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.68,
+    0.602,
+    0.936
+   ],
+   "word_count": 16,
+   "text": "加減地黃湯熟地黃乾地黃山藥山茱萸"
+  },
+  {
+   "id": 266,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.669,
+    0.572,
+    0.936
+   ],
+   "word_count": 16,
+   "text": "牧丹皮 澤瀉 當歸 川芎 白芍藥 各二錢 白"
+  },
+  {
+   "id": 267,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.669,
+    0.543,
+    0.935
+   ],
+   "word_count": 18,
+   "text": "茯苓 草決明 各二錢五分 柴胡 防風 各一錢 紅"
+  },
+  {
+   "id": 268,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.669,
+    0.514,
+    0.76
+   ],
+   "word_count": 7,
+   "text": "花二三分五分。"
+  },
+  {
+   "id": 269,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.681,
+    0.487,
+    0.935
+   ],
+   "word_count": 18,
+   "text": "凡瘀血에 治肝이 爲主汁 生血之源이 治脾와"
+  },
+  {
+   "id": 270,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.669,
+    0.461,
+    0.891
+   ],
+   "word_count": 13,
+   "text": "生精之源이 治腎을 또한 緊要로 한다。"
+  },
+  {
+   "id": 271,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.68,
+    0.439,
+    0.935
+   ],
+   "word_count": 18,
+   "text": "靈樞曰有所障墜惡血留內若有所大怒氣上"
+  },
+  {
+   "id": 272,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.669,
+    0.414,
+    0.809
+   ],
+   "word_count": 10,
+   "text": "而不下積於脇下則傷肝"
+  },
+  {
+   "id": 273,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.68,
+    0.392,
+    0.935
+   ],
+   "word_count": 18,
+   "text": "有所擊仆若醉入房汗出當風則傷脾有所用"
+  },
+  {
+   "id": 274,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.669,
+    0.369,
+    0.878
+   ],
+   "word_count": 15,
+   "text": "力舉重若入房過度汗出浴水則傷腎"
+  },
+  {
+   "id": 275,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.681,
+    0.346,
+    0.928
+   ],
+   "word_count": 16,
+   "text": "盖治療血에 六忌 人参黃芩附子 炮薑한다"
+  },
+  {
+   "id": 276,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.301,
+    0.681,
+    0.323,
+    0.935
+   ],
+   "word_count": 16,
+   "text": "勿論出血過多로 因한 中氣不足 또는 元氣"
+  },
+  {
+   "id": 277,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.669,
+    0.301,
+    0.936
+   ],
+   "word_count": 16,
+   "text": "內脫하여 不能攝血하거나 素有脾胃氣不足에"
+  },
+  {
+   "id": 278,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.669,
+    0.277,
+    0.936
+   ],
+   "word_count": 13,
+   "text": "間或可當한境遇도 있었지만 이것은逐瘀以"
+  },
+  {
+   "id": 279,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.669,
+    0.255,
+    0.936
+   ],
+   "word_count": 16,
+   "text": "後雜證에 隨症施藥할것이지 瘀血을 度外視하"
+  },
+  {
+   "id": 280,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.669,
+    0.228,
+    0.936
+   ],
+   "word_count": 18,
+   "text": "己補益四君子八物人参養榮湯筆를誤投하"
+  },
+  {
+   "id": 281,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.669,
+    0.207,
+    0.936
+   ],
+   "word_count": 15,
+   "text": "면肝火가 熾盛하여 變怪百出하는것을 確言하"
+  },
+  {
+   "id": 282,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.164,
+    0.67,
+    0.184,
+    0.714
+   ],
+   "word_count": 1,
+   "text": "는바다。"
+  },
+  {
+   "id": 283,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.681,
+    0.163,
+    0.936
+   ],
+   "word_count": 15,
+   "text": "本會報 二卷六·七號에서 論한 未備한 點"
+  },
+  {
+   "id": 284,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.669,
+    0.139,
+    0.936
+   ],
+   "word_count": 14,
+   "text": "을多少補充함에不過하니 많은指導鞭撻"
+  },
+  {
+   "id": 285,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.67,
+    0.116,
+    0.778
+   ],
+   "word_count": 2,
+   "text": "이있기를 바란다。"
+  },
+  {
+   "id": 286,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.067,
+    0.694,
+    0.091,
+    0.898
+   ],
+   "word_count": 14,
+   "text": "〈筆者||忠南公州郡·壽山漢醫院長〉"
+  },
+  {
+   "id": 287,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.432,
+    0.948,
+    0.516,
+    0.96
+   ],
+   "word_count": 3,
+   "text": "- 30 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "# 四象醫學說批判 (中)\n\n## || 理論과 實際에 關하여 ||\n\n李 乙 浩\n\n## 肺의系統\n\n이 系統은 水穀熱氣의 系統이다。水穀의 熱\n\n氣는 胃에서 膏로 化해가지고 두 젖가슴사이\n\n臍間兩乳)로 들어가서는 膏海를 이룬다하였\n\n다。膏海란 乳線を 말하는 것이 아닐까 膏海\n\n의 清한 者는 눈으로 나와서 氣가 되고(出于目\n\n而爲氣)등 성마루(背脅)로 들어가서는膜海를\n\n이루나니膜海는 氣의 宿舍다。여기에 氣는\n\n神에서와 같이 眼力の原動力이 아닐까膜海\n\n의 膜汁의 濟者는 脾로 들어오고濁澤者는 筋\n\n으로 나가나니 肺의 系統에서와 같이 胃兩乳\n\n目背脣筋은 다 脾의 黨이라 하여 脾의 概念\n\n을構成한다(原文略)。\n\n여기서 一言할 것은 舊醫學에서 五行과 五\n\n臓과의 關係를 論할 때 脾를 土라하고 心을 火\n\n라하였지만 그것은 잘못이다。脾氣의 系列인\n\n脾를 火로 잡고 心은 中央의 太極이니 곳 土가\n\n되어야 할 것이 아닐까(仔細한 說明은 四象論\n\n과 五行說과의 關係를 論할 때 이야기하기로\n\n한다。\n\n液海の 清氣는 出于口而為精이라 하고 入于肋\n\n眺而爲精海라 하였다。精海는 腎의 根本이니\n\n精力이 중다는 말은 곳 精氣가 중다는 말이요\n\n입 큰이가 氣運도 세다는 俗語도 以上の 뜻을\n\n彷彿하게 하는 듯하다。氣運중은 이는 飲食도\n\n잘 다루나니 精이란 口味의 原動力이 또한 아\n\n닐까 精海の 精汁清者는 腎으로 들어가서 腎의\n\n根本이 되고 濁淨는 骨의 根本이 되나니 大腸\n\n前陰口 肪脘 骨은 다 腎의 眷率들로 腎의 大概\n\n念을 構成하는 者들이다。 이와 같은 概念으로\n\n四象人의 臟腑를 寒熱溫涼의 四氣로써 說明\n\n한다면 太陽人은 肺大肝小이니 溫盛涼衰의 臟\n\n脇로 温臟腑라 할 수 있고 小陽人은 脾大腎小\n\n하니 熱強寒弱이라 熱臟腑라 할 수 있고 太陰\n\n人은 太陽人의 反對로 凉盛溫弱이니 凉臟腑라\n\n할 수 있고 少陰人은 少陽人과 反對이니 寒盛\n\n熱虛라 寒臟腑라 할 수 있다。以上の 關係를\n\n下에 表記한다。\n\n| 四象類型 | 臟腑大小 | 四氣盛弱 | 臟腑別稱 |\n| --- | --- | --- | --- |\n| 太陽人 | 肺大肝小 | 溫盛涼虛 | 溫臟腑 |\n| 少陽人 | 脾大腎小 | 熱盛寒弱 | 熱臟腑 |\n| 太陰人 | 肝大肺小 | 凉盛溫弱 | 凉臟腑 |\n| 少陰人 | 腎大脾小 | 寒盛熱衰 | 寒臟腑 |\n\n\n## 四象醫學과 陰陽五行說\n\n元不陰陽說과 五行說은 東洋人의 中心思想\n\n을形成한 者임으로 醫學에서 판단 아니라\n\n- 27 -\n\n**1-524**\n\n哲學政治人事其他 여러가지 方面의 基本思\n\n想이라 할 수 있다。 이러한 哲學的理念이 東\n\n洋醫學에 끼 친바 影響은 적지 않으니 病症의\n\n辨別이라거나 藥物의 氣味이거나 臟腑의 生理\n\n에서나 어느 구석에 應用되지 않음이 없다。\n\n四象醫學이란 그語句조차陰陽說에서 따른\n\n述語라는 것은 위에서도 말하였거니와 陰陽이\n\n무엇인가를 理解한 然後에 비로서 臟腑의 相\n\n互關係を理解할 수 있을 것이다。\n\n陰陽은 太極의 動靜으로 辨別되나니 太極이\n\n動則成陽하고 靜則成陰이라 하였다。太極의\n\n概念은 解說이 區區하여 좀처럼 그 正體를 理\n\n解하기 힘드나 陰陽으로 區別되기 以前の 混\n\n池狀態를 表現함이 아닐까。西洋哲學에서 혼\n\n리보는一元論的概念과洽似하니唯心論이니\n\n唯物論이 가지는偏倚된一元論이 아니라西\n\n洋哲學에서 보는 一體兩而說과 같은類라고나\n\n할가 이説의 代表者は 스키노 | 사와 스펜사流\n\n이니 스펜사는\n\n萬有의 實體를 不可知라 하였음과 같이 太\n\n極은 스펜사의 不可知界와 類似한바가 있는듯\n\n하다。말하자면 陰陽以前의 理論界를 太極이\n\n라 指稱하였음이 아닐가 그러므로 陽이란 太\n\n極의 動이 요 陰이란 太極의 靜이니 太極은 陰\n\n陽의 母體요 宇宙萬象의 實體다 太極은 陰陽\n\n을 떠나서 있을 수 없고 陰陽은 太極에로歸\n\n一한다는 뜻이 여기에있다。\n\n이예 太極은 不偏不黨의 中心體이지만 陰陽\n\n은 별서 對立的關係들 가지는 者이다。이 두\n\n개 對立된 概念이 東洋醫學에서 그 病症論이\n\n나生理學이나 藥物學에引用되었음은勿論이\n\n요 四象醫學에선 그의類型分類에絕對로必\n\n要한 概念이 의하여 있다고 할수 있다。\n\n陰陽의 對立은 다시 四個의 概念으로 進展\n\n하나니 太小陰陽이 굿 그것이다。四象은 八卦\n\n로八卦는 다시六十四卦로 이리하여幾何級\n\n敷的으로 말미암아萬有現象을 이루게된다。\n\n筆者에게는 이러한哲學的理論을詳細히說明\n\n할才幹도 없고 겨울도없으나 單純히 四象醫\n\n學과陰陽說과의關係を概略紹介하면\n\n첫째、四象醫學은陰陽說을基礎로는하였\n\n다 하드라도 그理論의進展上 四元論的色彩가\n\n濃厚함을 알수 있다。\n\n『五臓之心心』中央之太極也오 五臓之肺脾肝\n\n腎은 四維之四象也니』云云의 말을 드러어 성\n\n각하면吾人の臟腑亡肺脾肝腎心的五臟器와\n\n그眷率들로서組織된者인데 그中에서 心만은\n\n中央이 太極이라하며 萬人一律的으 로 解釋하\n\n지만肺脾肝腎은 넷 기등과같이 四大臓器의\n\n機能을 優劣偏倚로 좇아서 四象인이 分別되는\n\n根本이 됨을 알수 있다。그러므로 李濟馬의 理\n\n論은 主右 肺脾肝腎을 中心으로 이들의 特徵\n\n과相互關係を説明하는데 詳셨고 이四大臓器\n\n의 理致를 究明하는 곳에 四象醫學의 任務가\n\n四象醫學의 四元論的色彩가 濃厚한關係로\n\n위로는 太極說에 歸一하고 아래로는 萬有現象\n\n의 母體이오 段階라할 수 있으니 그러므로다\n\n음의 特色을 演繹할 수 있다。卽\n\n들째、陰陽의概念이 前보다 鮮明하여졌다。\n\n人體의 生理機構라거나 病症의 辨別이라지나\n\n藥物的氣味等은陰陽의一個概念으로說明할\n\n때보다 四個範疇로 說明하게됨으로 模糊하는\n\n點들이 더욱鮮明하여 질것은事實이다。即\n\n寒은陰이요熱은陽이라면寒中에도寒과涼\n\n이있고熱中에도溫과熱로 나누게되면 그概念\n\n이 더욱 똑똑하여 질것이 아닌가 即 一律的模\n\n糊에서 四個의 똑똑한立場을 얻게된것이다。\n\n셋째、萬象의散亂에서救援을 얻게될 것이\n\n다。陰陽이發展하여萬象을形成하는한길\n\n을四個의進路로써區分하였으니散亂한萬象\n\n에 四劃을 그어 스스로 나아갈 길을 밝혀주었\n\n다 할것이다。그러므로 四象醫學은 陰陽論中\n\n에서도 특히 四象論이라 指稱함아 옳을줄 안\n\n다。卽 四象을 모든 理論과實體의 主體로하고\n\n위로는 四象理論의 源流를 캐고 아래로는 四\n\n象理論의 發展을 피함이 今後 四象醫學徒들이\n\n가저야할 態度라 할것이다。\n\n다음으로 四象臟腑의 五行論的關係를 이야\n\n기하여 보겠다 舊醫學에서의 臟腑組織의 五行\n\n論的說明은 지루하게 여기에 쓸必要도 없고\n\n趙憲泳氏著 通俗漢醫學原論의 臟腑篇을 參考\n\n하기바라며 여기에서는 四象醫學과舊醫學과\n\n의 사이에 五行論을取扱하는데 어떻게 다른\n\n가만 概略說明하여 불가한다\n\n五行을 金·木·水·火·土의 다섯原素를 가리\n\n- 28 -\n\n킨것이니古代希臘哲學의初創期에이와類似\n\n한宇宙觀을唱導한者가 많다。그中酷似한者는\n\n萬有의根源을地、水、火、風의四元素라하\n\n고愛憎의二動力에依하여離合하는理象이\n\n곤이現實界라고말한엠페도클레스라하겠\n\n다그러나이때의宇宙論的物理觀時代의地,\n\n水、火、風等の概念과五行論的要素의概念\n\n과는決코同時에論할수없다。 하나는唯物論\n\n의이요自然科学的인反面에다른나는唯心\n\n論的이요觀念論的이기 때문이다。\n\n金·木·水·火·土의概念은如何間에于先그\n\n들의臟腑說明에서의新舊醫學的相異點을表\n\n示하여보면다음과같다。\n\n| 新舊醫學 | 臟腑 | 臟腑 | 臟腑 | 臟腑 |\n| --- | --- | --- | --- | --- |\n| 新舊醫學 | 心 | 肺 | 腎 | 肝 |\n| 心 | 系列 | 系列 | 系列 | 系列 |\n| 肺 | 系列 | 系列 | 系列 | 系列 |\n| 腎 | 系列 | 系列 | 系列 | 系列 |\n| 肝 | 系列 | 系列 | 系列 | 系列 |\n| 腎 | 系列 | 系列 | 系列 | 系列 |\n| 水 | 系列 | 系列 | 系列 | 系列 |\n\n\n## 心 의 系 列\n\n心を 예사람은 火라하였지만 四象醫學에서\n\n는 土라하였다。 土는 中央에 屬하였고 心은\n\n中央의 太極이다。 金、木、水、火가 오로지\n\n土의 四隅에 屬하는者이니 吾人의 臟腑에서도\n\n心이 곳人體生理能의君主라합과같다。郎\n\n血液은生理機能의原動力이요心臓은血液의\n\n原泉임과 같고 心은 마음 或은 精神作用心理\n\n現象의總括的概念이라고도할수있으니心의\n\n活動은 스스로人體의活動を左右하는主帝者\n\n인것이다。그러나 옛醫學에서는 脾系列을 土\n\n라하여、治療根本을 脾로잡은 까닭에 天來의\n\n脾弱者인 少陰人 에對한 醫學經驗만이 豊富한\n\n것은 그까닭이 여기에있다。\n\n그러나 四象醫學에서는 心을 土라하였기 때\n\n문에 喜怒哀樂파 愛惡慾의 人性의 偏着을 더\n\n옥 重要한 病源의 하나로 보게되었다。\n\n그러므로 心の系列은 血液의 源泉일뿐 아니\n\n心理現象의 主帝者인것도 우리는 알아야\n\n## 肺의 系列과 肝의 系列\n\n옛사람은 肺를 金이라하고 肝을 木이라하였\n\n으나 四象醫學에서는 이것을 뒤바워 놓았다。\n\n그까닭은 木과 金의 概念이 木은 動的이요 生\n\n장의意味가多分히있고 金은 靜的이요 收藏\n\n의意味가 많다。그런데肺는温性臟腑의黨\n\n首이며 그活動이 草木의 同化作用에서 보는것\n\n과같이 暫時도 事 사이가 없는 生動的이다。\n\n그러므로 木에 該當한다고 看做할 수있고肝\n\n은 涼氣의 系列이니 澱粉의貯藏이 그役割임과\n\n같이 그活動은比較的靜이기 때문에 金으로\n\n보는理由의 하나가된다。 肺肝의 位置로보아\n\n도肺는上焦에있으니草木의枝葉과 같고\n\n肝은中下焦에있으니地下의根莖이나金石\n\n과 같다。그리고 臟腑를의相生相克的關係로\n\n보드라도 以上の關係를 바깥 농는것이 說明\n\n하기에 여러가지로便利하고實際도 또한그리\n\n脾를 大로보는 까닭은 脾는 熱氣의 系列이기\n\n때문이다。옛사람이 心火라하는 것은 잘못이\n\n다。天來의 脾弱者인 少陰人에게는 官桂、附\n\n子、乾干類의 熱性藥物을 마음놓고 쓸수 있는\n\n까닭은 少陰人에게는 脾火(陽氣)가 不足하여\n\n그臟腑가 寒臟腑인 까닭이요 天來의 脾氣가\n\n盛한 少陽人에게는 石膏、澤瀉、茯苓等의 寒\n\n性藥物을 쓰게되는 것은 그臟腑가 熱臟腑이기\n\n때문이다。 옛사람이 少陰人の 熱氣를 치기爲\n\n하여 寒凉性藥材를 濫用하여 失敗를 보는것은\n\n少陰人의 脾氣를 더욱 짝는 까닭이다。少陰人\n\n은 脾火가 弱한者이니 三十八、九度的 脾熱이\n\n있을때도 人參、附子、官桂를 씨야만되는 것\n\n은 四象醫學者가 아니면 하기어려운 일인것이\n\n## 腎 의 系 列\n\n腎의 系列을 보는 것은 新舊가 一般이다。이\n\n것만은 兩者가 다 共通된 見解를 가지고있으\n\n니 디 說明할 必要는 없다。\n\n이제 相生法則과 相克法則을 四象醫學에서\n\n는 어떻게取扱하는가勿論이들이循環法則\n\n임은 是認하지만 天禀의 偏性을 基礎로하여\n\n各類型分類에引用되는 두臟腑를 主體로 하고\n\n爾餘臟器는 客體로 하여 論하는 것이니 그役\n\n**- 29 -**\n\n**1-526**\n\n割이 어느것은 두렸하되 어느것은 單純한 補 佐의立場에만 서게된다。다시말하면 法則의 循環은一律的이라도 그地位에는 輕重이었다 는뜻이다。太陰人의 臟腑를 一例로하여 다음 에 表記하면\n\n### ① 肺을 主體로하여 생각할때\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 상단 '心 (土) 君'과 하단 '相克' 사이 양방향 화살표로 연결된 수직 도식.\n- 心\n(土)\n君\n相克\n\n\n腎(水)母↓相生肺(木)(子、臣)↓相生脾(火)(孫)\n\n肝 (金) (僕)\n\n### ② 肝을 主體로하여 생각할때\n\n肺 (木)\n\n心(土)↓相生 肝(金)↓相生腎(水)\n\n睽 (火)\n\n以上の 表에서 肺肝은 木과 金이니 肝强肺弱\n\n이 될것이므로 太陰人臓腑가 成立되는 것은\n\n容易히理解할수 있으나 어찌하여 金克木의\n\n關係에 肺肝弱의 太陽人臓腑가 成立될수 있을\n\n가하는疑問을가지는이도있을것이다。\n\n그러나 相克關係는 君臣、主僕의 關係와 洽\n\n似하니 君主는 臣民에게서 稅金을 받고 主人\n\n은僕子에게서 勞役을 빼앗는 立場과 같다。\n\n그리한立場은 容許하되 爲政者로서 臣民의\n\n勢力이 強盛할때 貪官汚吏의 行悖을 함부로함\n\n수없듯이 臟腑의 偏性은 天禀이라 肺氣의 強\n\n盛을 弱한 君主의함으로는 臣民의 稅金은 收\n\n納하되 肺氣의 自由만은 꺾지못하는 英國皇帝\n\n式の立憲政治라 할것이다。\n\n또한 相生相克的 두法則이 其實 同一한 法\n\n則이라고 할 수 있다。同一한 循環關係를設\n\n明하는方法이 一은 母子의 關係와 같이 順理\n\n로운養育이요 하나는 主僕關係같이 强制的奪\n\n取라 할수 있다。 하나를 爲하여 다른하거나\n\n意識의으로犠牲하여 남을 살리느냐 强制의으\n\n로奪取하여 自己만 잘사느냐의區別이있을 뿐\n\n이다。그들 勢力의 相互關係는 同一한 內容의\n\n것이 아닐가筆者는 推測한다。人間の 肉體를\n\n一國家나 社會三 比喻할때 그들 構成分子들의\n\n關係에는 母子와 같은 骨肉(相生)關係도 있을\n\n것이요 君臣과같은 義務的(相克)關係도 있음\n\n과 같다。一은 情들의이요 二는 武斷的이니\n\n文武의 關係가 그들 連關性을 더욱 緊密히 하\n\n게 하는所以도 있다。\n\n八三十二面에서 계속\n\n化心火 陽氣發生故 精不走\n\n胃土右降 肺氣下行 而化腎水 陰氣收歟故 血\n\n不上溢 上水下火 二氣升降 以相濟也 腎主骨\n\n又曰腎之合骨也 骨者髓之府 髓者骨之充也\n\n註曰 骨爲髓之藏 髓者飲食五味之實秀也\n\n前記康×元氏는顯著한放射病의徵候라\n\n고는불수없고\n\n處瘦視力減退頭重等諸症은 있으나 이것\n\n은 自然生理(一九五五年當時 四十五歲)에서\n\n오는 것인지 分辨키 難하였으나 그에 關心을\n\n두고 隨時 投擲하여 得効한것 뿐이고\n\n昨年三月서울某科學者が實驗中紫外線を\n\n面部에 닿이 받은後三、四個月 지나視力滅\n\n退限疾頻發不眠頭眩症으로問議하여왔다。\n\n康×元氏에게서 얻은 治驗을 살려 清血\n\n生血、生精이 爲主治라보고 左記處方 貳劑로\n\n施治한바其後漸次로經過가良好하여現在\n\n別無異常이다。\n\n加減地黃湯熟地黃乾地黃山藥山茱萸\n\n牧丹皮 澤瀉 當歸 川芎 白芍藥 各二錢 白\n\n茯苓 草決明 各二錢五分 柴胡 防風 各一錢 紅\n\n花二三分五分。\n\n凡瘀血에 治肝이 爲主汁 生血之源이 治脾와\n\n生精之源이 治腎을 또한 緊要로 한다。\n\n靈樞曰有所障墜惡血留內若有所大怒氣上\n\n而不下積於脇下則傷肝\n\n有所擊仆若醉入房汗出當風則傷脾有所用\n\n力舉重若入房過度汗出浴水則傷腎\n\n盖治療血에 六忌 人参黃芩附子 炮薑한다\n\n勿論出血過多로 因한 中氣不足 또는 元氣\n\n內脫하여 不能攝血하거나 素有脾胃氣不足에\n\n間或可當한境遇도 있었지만 이것은逐瘀以\n\n後雜證에 隨症施藥할것이지 瘀血을 度外視하\n\n己補益四君子八物人参養榮湯筆를誤投하\n\n면肝火가 熾盛하여 變怪百出하는것을 確言하\n\n는바다。\n\n本會報 二卷六·七號에서 論한 未備한 點\n\n을多少補充함에不過하니 많은指導鞭撻\n\n이있기를 바란다。\n\n〈筆者||忠南公州郡·壽山漢醫院長〉\n\n**- 30 -**",
+  "ocr_reading_order": "=== page 1 ===\n既批判\n四象醫學說批判 (中)\n(中)\n以實際에關하여\n李\n乙\n浩\n肝の系統\n肺의系統\n이系統은涼氣의系列이니水穀の涼氣는\n이 系統은 水穀熱氣의 系統이다。水穀의 熱\n小腸에서부터油로化해가지고배꼽(膣)으\n氣는 胃에서 膏로 化해가지고 두 젖가슴사이\n로들어가서는油海를이룬다하였다。油海란\n臍間兩乳)로 들어가서는 膏海를 이룬다하였\n臍腹部를中心으로한概念이니그形象과範\n다。膏海란 乳線を 말하는 것이 아닐까 膏海\n圍를찾기가困難하다。油海の清氣は出于鼻\n의 清한 者는 눈으로 나와서 氣가 되고(出于目\n而爲血이라하였으니血이란神、氣の概念과\n而爲氣)등 성마루(背脅)로 들어가서는膜海를\n같이嗅覺의原動體가아닐까血이란單純히\n이루나니膜海는 氣의 宿舍다。여기에 氣는\n血液(뇌)을意味한것은아닐것이다。血은\n神에서와 같이 眼力の原動力이 아닐까膜海\n腰脊으로들어가서血海를 이루나니血海란\n의 膜汁의 濟者는 脾로 들어오고濁澤者는 筋\n血의所숨인것은勿論이다。血海之血汁清者\n으로 나가나니 肺의 系統에서와 같이 胃兩乳\n안으로는肝으로들어가고濁滓는肉의根本\n目背脣筋은 다 脾의 黨이라 하여 脾의 概念\n이림으로小腸臍鼻腰脊肉은水肝의概\n을構成한다(原文略)。\n念을構成하는要素들이다。\n여기서 一言할 것은 舊醫學에서 五行과 五\n臓과의 關係를 論할 때 脾를 土라하고 心을 火\n腎の系統\n라하였지만 그것은 잘못이다。脾氣의 系列인\n腎의系列은寒氣의系統이니水穀の寒氣\n脾를 火로 잡고 心은 中央의 太極이니 곳 土가\n는大腸에서液으로化하여入于前陰毛際之\n되어야 할 것이 아닐까(仔細한 說明은 四象論\n内하야液海를이룬다하였으니液이란氣、\n과 五行說과의 關係를 論할 때 이야기하기로\n固、液의그液體의概念과는좀다르다。液海는\n한다。\n붓두던의部位에서肋胱을싸고있는곳이다。\n液海の 清氣는 出于口而為精이라 하고 入于肋\n眺而爲精海라 하였다。精海는 腎의 根本이니\n精力이 중다는 말은 곳 精氣가 중다는 말이요\n입 큰이가 氣運도 세다는 俗語도 以上の 뜻을\n彷彿하게 하는 듯하다。氣運중은 이는 飲食도\n잘 다루나니 精이란 口味의 原動力이 또한 아\n닐까 精海の 精汁清者는 腎으로 들어가서 腎의\n根本이 되고 濁淨는 骨의 根本이 되나니 大腸\n前陰口 肪脘 骨은 다 腎의 眷率들로 腎의 大概\n念을 構成하는 者들이다。 이와 같은 概念으로\n四象人의 臟腑를 寒熱溫涼의 四氣로써 說明\n한다면 太陽人은 肺大肝小이니 溫盛涼衰의 臟\n脇로 温臟腑라 할 수 있고 小陽人은 脾大腎小\n하니 熱強寒弱이라 熱臟腑라 할 수 있고 太陰\n人은 太陽人의 反對로 凉盛溫弱이니 凉臟腑라\n할 수 있고 少陰人은 少陽人과 反對이니 寒盛\n熱虛라 寒臟腑라 할 수 있다。以上の 關係를\n下에 表記한다。\n| 四象類型 | 臟腑大小 | 四氣盛弱 | 臟腑別稱 |\n| --- | --- | --- | --- |\n| 太陽人 | 肺大肝小 | 溫盛涼虛 | 溫臟腑 |\n| 少陽人 | 脾大腎小 | 熱盛寒弱 | 熱臟腑 |\n| 太陰人 | 肝大肺小 | 凉盛溫弱 | 凉臟腑 |\n| 少陰人 | 腎大脾小 | 寒盛熱衰 | 寒臟腑 |\n四象醫學과 陰陽五行說\n元不陰陽說과 五行說은 東洋人의 中心思想\n을形成한 者임으로 醫學에서 판단 아니라\n[FOOTER] - 27 -\n\n=== page 2 ===\n[HEADER] 1-524\n哲學政治人事其他 여러가지 方面의 基本思\n想이라 할 수 있다。 이러한 哲學的理念이 東\n洋醫學에 끼 친바 影響은 적지 않으니 病症의\n辨別이라거나 藥物의 氣味이거나 臟腑의 生理\n에서나 어느 구석에 應用되지 않음이 없다。\n四象醫學이란 그語句조차陰陽說에서 따른\n述語라는 것은 위에서도 말하였거니와 陰陽이\n무엇인가를 理解한 然後에 비로서 臟腑의 相\n互關係を理解할 수 있을 것이다。\n陰陽은 太極의 動靜으로 辨別되나니 太極이\n動則成陽하고 靜則成陰이라 하였다。太極의\n概念은 解說이 區區하여 좀처럼 그 正體를 理\n解하기 힘드나 陰陽으로 區別되기 以前の 混\n池狀態를 表現함이 아닐까。西洋哲學에서 혼\n리보는一元論的概念과洽似하니唯心論이니\n唯物論이 가지는偏倚된一元論이 아니라西\n洋哲學에서 보는 一體兩而說과 같은類라고나\n할가 이説의 代表者は 스키노 | 사와 스펜사流\n이니 스펜사는\n萬有의 實體를 不可知라 하였음과 같이 太\n極은 스펜사의 不可知界와 類似한바가 있는듯\n하다。말하자면 陰陽以前의 理論界를 太極이\n라 指稱하였음이 아닐가 그러므로 陽이란 太\n極의 動이 요 陰이란 太極의 靜이니 太極은 陰\n陽의 母體요 宇宙萬象의 實體다 太極은 陰陽\n을 떠나서 있을 수 없고 陰陽은 太極에로歸\n一한다는 뜻이 여기에있다。\n이예 太極은 不偏不黨의 中心體이지만 陰陽\n은 별서 對立的關係들 가지는 者이다。이 두\n개 對立된 概念이 東洋醫學에서 그 病症論이\n나生理學이나 藥物學에引用되었음은勿論이\n요 四象醫學에선 그의類型分類에絕對로必\n要한 概念이 의하여 있다고 할수 있다。\n陰陽의 對立은 다시 四個의 概念으로 進展\n하나니 太小陰陽이 굿 그것이다。四象은 八卦\n로八卦는 다시六十四卦로 이리하여幾何級\n敷的으로 말미암아萬有現象을 이루게된다。\n筆者에게는 이러한哲學的理論을詳細히說明\n할才幹도 없고 겨울도없으나 單純히 四象醫\n學과陰陽說과의關係を概略紹介하면\n첫째、四象醫學은陰陽說을基礎로는하였\n다 하드라도 그理論의進展上 四元論的色彩가\n濃厚함을 알수 있다。\n『五臓之心心』中央之太極也오 五臓之肺脾肝\n腎은 四維之四象也니』云云의 말을 드러어 성\n각하면吾人の臟腑亡肺脾肝腎心的五臟器와\n그眷率들로서組織된者인데 그中에서 心만은\n中央이 太極이라하며 萬人一律的으 로 解釋하\n지만肺脾肝腎은 넷 기등과같이 四大臓器의\n機能을 優劣偏倚로 좇아서 四象인이 分別되는\n根本이 됨을 알수 있다。그러므로 李濟馬의 理\n論은 主右 肺脾肝腎을 中心으로 이들의 特徵\n과相互關係を説明하는데 詳셨고 이四大臓器\n의 理致를 究明하는 곳에 四象醫學의 任務가\n四象醫學의 四元論的色彩가 濃厚한關係로\n위로는 太極說에 歸一하고 아래로는 萬有現象\n의 母體이오 段階라할 수 있으니 그러므로다\n음의 特色을 演繹할 수 있다。卽\n들째、陰陽의概念이 前보다 鮮明하여졌다。\n人體의 生理機構라거나 病症의 辨別이라지나\n藥物的氣味等은陰陽의一個概念으로說明할\n때보다 四個範疇로 說明하게됨으로 模糊하는\n點들이 더욱鮮明하여 질것은事實이다。即\n寒은陰이요熱은陽이라면寒中에도寒과涼\n이있고熱中에도溫과熱로 나누게되면 그概念\n이 더욱 똑똑하여 질것이 아닌가 即 一律的模\n糊에서 四個의 똑똑한立場을 얻게된것이다。\n셋째、萬象의散亂에서救援을 얻게될 것이\n다。陰陽이發展하여萬象을形成하는한길\n을四個의進路로써區分하였으니散亂한萬象\n에 四劃을 그어 스스로 나아갈 길을 밝혀주었\n다 할것이다。그러므로 四象醫學은 陰陽論中\n에서도 특히 四象論이라 指稱함아 옳을줄 안\n다。卽 四象을 모든 理論과實體의 主體로하고\n위로는 四象理論의 源流를 캐고 아래로는 四\n象理論의 發展을 피함이 今後 四象醫學徒들이\n가저야할 態度라 할것이다。\n다음으로 四象臟腑의 五行論的關係를 이야\n기하여 보겠다 舊醫學에서의 臟腑組織의 五行\n論的說明은 지루하게 여기에 쓸必要도 없고\n趙憲泳氏著 通俗漢醫學原論의 臟腑篇을 參考\n하기바라며 여기에서는 四象醫學과舊醫學과\n의 사이에 五行論을取扱하는데 어떻게 다른\n가만 概略說明하여 불가한다\n五行을 金·木·水·火·土의 다섯原素를 가리\n[FOOTER] - 28 -\n\n=== page 3 ===\n킨것이니古代希臘哲學의初創期에이와類似\n한宇宙觀을唱導한者가 많다。그中酷似한者는\n萬有의根源을地、水、火、風의四元素라하\n고愛憎의二動力에依하여離合하는理象이\n곤이現實界라고말한엠페도클레스라하겠\n다그러나이때의宇宙論的物理觀時代의地,\n水、火、風等の概念과五行論的要素의概念\n과는決코同時에論할수없다。 하나는唯物論\n의이요自然科学的인反面에다른나는唯心\n論的이요觀念論的이기 때문이다。\n金·木·水·火·土의概念은如何間에于先그\n들의臟腑說明에서의新舊醫學的相異點을表\n示하여보면다음과같다。\n| 新舊醫學 | 臟腑 | 臟腑 | 臟腑 | 臟腑 |\n| --- | --- | --- | --- | --- |\n| 新舊醫學 | 心 | 肺 | 腎 | 肝 |\n| 心 | 系列 | 系列 | 系列 | 系列 |\n| 肺 | 系列 | 系列 | 系列 | 系列 |\n| 腎 | 系列 | 系列 | 系列 | 系列 |\n| 肝 | 系列 | 系列 | 系列 | 系列 |\n| 腎 | 系列 | 系列 | 系列 | 系列 |\n| 水 | 系列 | 系列 | 系列 | 系列 |\n心 의 系 列\n心を 예사람은 火라하였지만 四象醫學에서\n는 土라하였다。 土는 中央에 屬하였고 心은\n中央의 太極이다。 金、木、水、火가 오로지\n土의 四隅에 屬하는者이니 吾人의 臟腑에서도\n心이 곳人體生理能의君主라합과같다。郎\n血液은生理機能의原動力이요心臓은血液의\n原泉임과 같고 心은 마음 或은 精神作用心理\n現象의總括的概念이라고도할수있으니心의\n活動은 스스로人體의活動を左右하는主帝者\n인것이다。그러나 옛醫學에서는 脾系列을 土\n라하여、治療根本을 脾로잡은 까닭에 天來의\n脾弱者인 少陰人 에對한 醫學經驗만이 豊富한\n것은 그까닭이 여기에있다。\n그러나 四象醫學에서는 心을 土라하였기 때\n문에 喜怒哀樂파 愛惡慾의 人性의 偏着을 더\n옥 重要한 病源의 하나로 보게되었다。\n그러므로 心の系列은 血液의 源泉일뿐 아니\n心理現象의 主帝者인것도 우리는 알아야\n肺의 系列과 肝의 系列\n옛사람은 肺를 金이라하고 肝을 木이라하였\n으나 四象醫學에서는 이것을 뒤바워 놓았다。\n그까닭은 木과 金의 概念이 木은 動的이요 生\n장의意味가多分히있고 金은 靜的이요 收藏\n의意味가 많다。그런데肺는温性臟腑의黨\n首이며 그活動이 草木의 同化作用에서 보는것\n과같이 暫時도 事 사이가 없는 生動的이다。\n그러므로 木에 該當한다고 看做할 수있고肝\n은 涼氣의 系列이니 澱粉의貯藏이 그役割임과\n같이 그活動은比較的靜이기 때문에 金으로\n보는理由의 하나가된다。 肺肝의 位置로보아\n도肺는上焦에있으니草木의枝葉과 같고\n肝은中下焦에있으니地下의根莖이나金石\n과 같다。그리고 臟腑를의相生相克的關係로\n보드라도 以上の關係를 바깥 농는것이 說明\n하기에 여러가지로便利하고實際도 또한그리\n脾를 大로보는 까닭은 脾는 熱氣의 系列이기\n때문이다。옛사람이 心火라하는 것은 잘못이\n다。天來의 脾弱者인 少陰人에게는 官桂、附\n子、乾干類의 熱性藥物을 마음놓고 쓸수 있는\n까닭은 少陰人에게는 脾火(陽氣)가 不足하여\n그臟腑가 寒臟腑인 까닭이요 天來의 脾氣가\n盛한 少陽人에게는 石膏、澤瀉、茯苓等의 寒\n性藥物을 쓰게되는 것은 그臟腑가 熱臟腑이기\n때문이다。 옛사람이 少陰人の 熱氣를 치기爲\n하여 寒凉性藥材를 濫用하여 失敗를 보는것은\n少陰人의 脾氣를 더욱 짝는 까닭이다。少陰人\n은 脾火가 弱한者이니 三十八、九度的 脾熱이\n있을때도 人參、附子、官桂를 씨야만되는 것\n은 四象醫學者가 아니면 하기어려운 일인것이\n腎 의 系 列\n腎의 系列을 보는 것은 新舊가 一般이다。이\n것만은 兩者가 다 共通된 見解를 가지고있으\n니 디 說明할 必要는 없다。\n이제 相生法則과 相克法則을 四象醫學에서\n는 어떻게取扱하는가勿論이들이循環法則\n임은 是認하지만 天禀의 偏性을 基礎로하여\n各類型分類에引用되는 두臟腑를 主體로 하고\n爾餘臟器는 客體로 하여 論하는 것이니 그役\n[FOOTER] - 29 -\n\n=== page 4 ===\n[HEADER] 1-526\n割이 어느것은 두렸하되 어느것은 單純한 補 佐의立場에만 서게된다。다시말하면 法則의 循環은一律的이라도 그地位에는 輕重이었다 는뜻이다。太陰人의 臟腑를 一例로하여 다음 에 表記하면\n① 肺을 主體로하여 생각할때\n![image](/image/placeholder)\n- Figure Type: diagram\n- 상단 '心 (土) 君'과 하단 '相克' 사이 양방향 화살표로 연결된 수직 도식.\n- 心\n(土)\n君\n相克\n腎(水)母↓相生肺(木)(子、臣)↓相生脾(火)(孫)\n肝 (金) (僕)\n② 肝을 主體로하여 생각할때\n肺 (木)\n心(土)↓相生 肝(金)↓相生腎(水)\n睽 (火)\n以上の 表에서 肺肝은 木과 金이니 肝强肺弱\n이 될것이므로 太陰人臓腑가 成立되는 것은\n容易히理解할수 있으나 어찌하여 金克木의\n關係에 肺肝弱의 太陽人臓腑가 成立될수 있을\n가하는疑問을가지는이도있을것이다。\n그러나 相克關係는 君臣、主僕의 關係와 洽\n似하니 君主는 臣民에게서 稅金을 받고 主人\n은僕子에게서 勞役을 빼앗는 立場과 같다。\n그리한立場은 容許하되 爲政者로서 臣民의\n勢力이 強盛할때 貪官汚吏의 行悖을 함부로함\n수없듯이 臟腑의 偏性은 天禀이라 肺氣의 強\n盛을 弱한 君主의함으로는 臣民의 稅金은 收\n納하되 肺氣의 自由만은 꺾지못하는 英國皇帝\n式の立憲政治라 할것이다。\n또한 相生相克的 두法則이 其實 同一한 法\n則이라고 할 수 있다。同一한 循環關係를設\n明하는方法이 一은 母子의 關係와 같이 順理\n로운養育이요 하나는 主僕關係같이 强制的奪\n取라 할수 있다。 하나를 爲하여 다른하거나\n意識의으로犠牲하여 남을 살리느냐 强制의으\n로奪取하여 自己만 잘사느냐의區別이있을 뿐\n이다。그들 勢力의 相互關係는 同一한 內容의\n것이 아닐가筆者는 推測한다。人間の 肉體를\n一國家나 社會三 比喻할때 그들 構成分子들의\n關係에는 母子와 같은 骨肉(相生)關係도 있을\n것이요 君臣과같은 義務的(相克)關係도 있음\n과 같다。一은 情들의이요 二는 武斷的이니\n文武의 關係가 그들 連關性을 더욱 緊密히 하\n게 하는所以도 있다。\n八三十二面에서 계속\n化心火 陽氣發生故 精不走\n胃土右降 肺氣下行 而化腎水 陰氣收歟故 血\n不上溢 上水下火 二氣升降 以相濟也 腎主骨\n又曰腎之合骨也 骨者髓之府 髓者骨之充也\n註曰 骨爲髓之藏 髓者飲食五味之實秀也\n前記康×元氏는顯著한放射病의徵候라\n고는불수없고\n處瘦視力減退頭重等諸症은 있으나 이것\n은 自然生理(一九五五年當時 四十五歲)에서\n오는 것인지 分辨키 難하였으나 그에 關心을\n두고 隨時 投擲하여 得効한것 뿐이고\n昨年三月서울某科學者が實驗中紫外線を\n面部에 닿이 받은後三、四個月 지나視力滅\n退限疾頻發不眠頭眩症으로問議하여왔다。\n康×元氏에게서 얻은 治驗을 살려 清血\n生血、生精이 爲主治라보고 左記處方 貳劑로\n施治한바其後漸次로經過가良好하여現在\n別無異常이다。\n加減地黃湯熟地黃乾地黃山藥山茱萸\n牧丹皮 澤瀉 當歸 川芎 白芍藥 各二錢 白\n茯苓 草決明 各二錢五分 柴胡 防風 各一錢 紅\n花二三分五分。\n凡瘀血에 治肝이 爲主汁 生血之源이 治脾와\n生精之源이 治腎을 또한 緊要로 한다。\n靈樞曰有所障墜惡血留內若有所大怒氣上\n而不下積於脇下則傷肝\n有所擊仆若醉入房汗出當風則傷脾有所用\n力舉重若入房過度汗出浴水則傷腎\n盖治療血에 六忌 人参黃芩附子 炮薑한다\n勿論出血過多로 因한 中氣不足 또는 元氣\n內脫하여 不能攝血하거나 素有脾胃氣不足에\n間或可當한境遇도 있었지만 이것은逐瘀以\n後雜證에 隨症施藥할것이지 瘀血을 度外視하\n己補益四君子八物人参養榮湯筆를誤投하\n면肝火가 熾盛하여 變怪百出하는것을 確言하\n는바다。\n本會報 二卷六·七號에서 論한 未備한 點\n을多少補充함에不過하니 많은指導鞭撻\n이있기를 바란다。\n〈筆者||忠南公州郡·壽山漢醫院長〉\n[FOOTER] - 30 -",
+  "restored_original": "既批判\n四象醫學說批判 (中)\n(中)\n以實際에關하여\n李\n乙\n浩\n肝의 系統\n肺의 系統\n이 系統은 涼氣의 系列이니 水穀의 涼氣는\n이 系統은 水穀熱氣의 系統이다。水穀의 熱\n小腸에서부터 油로 化해가지고 배꼽(臍)으\n氣는 胃에서 膏로 化해가지고 두 젖가슴사이\n로 들어가서는 油海를 이룬다 하였다。油海란\n臍間兩乳)로 들어가서는 膏海를 이룬다 하였\n臍腹部를 中心으로 한 概念이니 그 形象과 範\n다。膏海란 乳線을 말하는 것이 아닐까 膏海\n圍를 찾기가 困難하다。油海의 清氣는 出于鼻\n의 清한 者는 눈으로 나와서 氣가 되고(出于目\n而爲血이라 하였으니 血이란 神、氣의 概念과\n而爲氣) 등 성마루(背脅)로 들어가서는 膜海를\n같이 嗅覺의 原動體가 아닐까 血이란 單純히\n이루나니 膜海는 氣의 宿舍다。여기에 氣는\n血液(뇌)을 意味한 것은 아닐 것이다。血은\n腰脊으로 들어가서 血海를 이루나니 血海란\n腰脊으로 들어가서 血海를 이루나니 血海란\n血의 所숨인 것은 勿論이다。血海之 血汁清者\n血의 所숨인 것은 勿論이다。血海之 血汁清者\n안으로는 肝으로 들어가고 濁滓는 肉의 根本\n안으로는 肝으로 들어가고 濁滓는 肉의 根本\n이림으로 小腸 臍 鼻 腰脊 肉은 水肝의 概\n이림으로 小腸 臍 鼻 腰脊 肉은 水肝의 概\n念을 構成하는 要素들이다。\n念을 構成하는 要素들이다。\n여기서 一言할 것은 舊醫學에서 五行과 五\n臓과의 關係를 論할 때 脾를 土라 하고 心을 火\n腎의 系統\n라 하였지만 그것은 잘못이다。脾氣의 系列인\n腎의 系列은 寒氣의 系統이니 水穀의 寒氣\n脾를 火로 잡고 心은 中央의 太極이니 곧 土가\n는 大腸에서 液으로 化하여 入于前陰 毛際之\n되어야 할 것이 아닐까(仔細한 說明은 四象論\n内하야 液海를 이룬다 하였으니 液이란 氣、\n과 五行說과의 關係를 論할 때 이야기하기로\n固、液의 그 液體의 概念과는 좀 다르다。液海는\n한다。\n붓두던의 部位에서 肋胱을 싸고 있는 곳이다。\n液海의 清氣는 出于口而爲精이라 하고 入于肋\n眺而爲精海라 하였다。精海는 腎의 根本이니\n精力이 중다는 말은 곧 精氣가 중다는 말이요\n입 큰이가 氣運도 세다는 俗語도 以上의 뜻을\n彷彿하게 하는 듯하다。氣運中은 이는 飲食도\n잘 다루나니 精이란 口味의 原動力이 또한 아\n닐까 精海의 精汁清者는 腎으로 들어가서 腎의\n根本이 되고 濁淨는 骨의 根本이 되나니 大腸\n前陰 口 肪脘 骨은 다 腎의 眷率들로 腎의 大概\n念을 構成하는 者들이다。 이와 같은 概念으로\n四象人의 臟腑를 寒熱溫涼의 四氣로써 說明\n한다면 太陽人은 肺大肝小이니 溫盛涼衰의 臟\n脇로 溫臟腑라 할 수 있고 小陽人은 脾大腎小\n하니 熱強寒弱이라 熱臟腑라 할 수 있고 太陰\n人은 太陽人의 反對로 凉盛溫弱이니 凉臟腑라\n할 수 있고 少陰人은 少陽人과 反對이니 寒盛\n熱虛라 寒臟腑라 할 수 있다。以上의 關係를\n下에 表記한다。\n| 四象類型 | 臟腑大小 | 四氣盛弱 | 臟腑別稱 |\n| --- | --- | --- | --- |\n| 太陽人 | 肺大肝小 | 溫盛涼虛 | 溫臟腑 |\n| 少陽人 | 脾大腎小 | 熱盛寒弱 | 熱臟腑 |\n| 太陰人 | 肝大肺小 | 凉盛溫弱 | 凉臟腑 |\n| 少陰人 | 腎大脾小 | 寒盛熱衰 | 寒臟腑 |\n四象醫學과 陰陽五行說\n元不陰陽說과 五行說은 東洋人의 中心思想\n을 形成한 者임으로 醫學에서 판단 아니라\n\n哲學政治人事其他 여러가지 方面의 基本思想이라 할 수 있다。 이러한 哲學的理念이 東洋醫學에 끼 친바 影響은 적지 않으니 病症의 辨別이라거나 藥物의 氣味이거나 臟腑의 生理에서나 어느 구석에 應用되지 않음이 없다。\n四象醫學이란 그語句조차 陰陽說에서 따른 述語라는 것은 위에서도 말하였거니와 陰陽이 무엇인가를 理解한 然後에 비로서 臟腑의 相互關係를 理解할 수 있을 것이다。\n陰陽은 太極의 動靜으로 辨別되나니 太極이 動則成陽하고 靜則成陰이라 하였다。太極의 概念은 解說이 區區하여 좀처럼 그 正體를 理解하기 힘드나 陰陽으로 區別되기 以前의 混沌狀態를 表現함이 아닐까。西洋哲學에서 흔히 보는 一元論的概念과 洽似하니 唯心論이니 唯物論이 가지는 偏倚된 一元論이 아니라 西洋哲學에서 보는 一體兩而說과 같은 類라고나 할가 이 說의 代表者는 스키노 | 사와 스펜사流이니 스펜사는\n萬有의 實體를 不可知라 하였음과 같이 太極은 스펜사의 不可知界와 類似한바가 있는듯 하다。말하자면 陰陽以前의 理論界를 太極이라 指稱하였음이 아닐가 그러므로 陽이란 太極의 動이요 陰이란 太極의 靜이니 太極은 陰陽의 母體요 宇宙萬象의 實體다 太極은 陰陽을 떠나서 있을 수 없고 陰陽은 太極에로 歸一한다는 뜻이 여기에있다。\n이예 太極은 不偏不黨의 中心體이지만 陰陽은 벌써 對立的關係를 가지는 者이다。이 두 개 對立된 概念이 東洋醫學에서 그 病症論이나 生理學이나 藥物學에 引用되었음은 勿論이요 四象醫學에선 그의 類型分類에 絶對로 必要한 概念이 의하여 있다고 할 수 있다。\n陰陽의 對立은 다시 四個의 概念으로 進展하나니 太少陰陽이 굿 그것이다。四象은 八卦로 八卦는 다시 六十四卦로 이리하여 幾何級數的으로 말미암아 萬有現象을 이루게된다。\n筆者에게는 이러한 哲學的理論을 詳細히 說明할 才幹도 없고 餘地도 없으나 單純히 四象醫學과 陰陽說과의 關係를 概略紹介하면\n첫째、四象醫學은 陰陽說을 基礎로는 하였다 하드라도 그 理論의 進展上 四元論的色彩가 濃厚함을 알 수 있다。\n『五臓之心은 中央之太極也오 五臓之肺脾肝腎은 四維之四象也니』云云의 말을 들어 생각하여 보면 吾人의 臟腑는 肺脾肝腎心의 五臟器와 그 眷率들로서 組織된 者인데 그 中에서 心만은 中央이 太極이라하며 萬人一律的으로 解釋하지만 肺脾肝腎은 넷 기등과 같이 四大臟器의 機能을 優劣偏倚로 좇아서 四象인이 分別되는 根本이 됨을 알 수 있다。그러므로 李濟馬의 理論은 主로 肺脾肝腎을 中心으로 이들의 特徵과 相互關係를 說明하는데 詳셨고 이 四大臟器의 理致를 究明하는 곳에 四象醫學의 任務가 있다。\n四象醫學의 四元論的色彩가 濃厚한 關係로 위로는 太極說에 歸一하고 아래로는 萬有現象의 母體이오 段階라 할 수 있으니 그러므로 다음의 特色을 演繹할 수 있다。卽\n들째、陰陽의 概念이 前보다 鮮明하여졌다。\n人體의 生理機構라거나 病症의 辨別이라거나 藥物의 氣味等은 陰陽의 一個概念으로 說明할 때보다 四個範疇로 說明하게됨으로 模糊하는 點들이 더욱 鮮明하여 질 것은 事實이다。即\n寒은 陰이요 熱은 陽이라면 寒中에도 寒과 涼이 있고 熱中에도 溫과 熱로 나누게되면 그 概念이 더욱 똑똑하여 질 것이 아닌가 即 一律的模糊에서 四個의 똑똑한 立場을 얻게된 것이다。\n셋째、萬象의 散亂에서 救援을 얻게될 것이다。陰陽이 發展하여 萬象을 形成하는 한 길을 四個의 進路로써 區分하였으니 散亂한 萬象에 四劃을 그어 스스로 나아갈 길을 밝혀주었 다 할 것이다。그러므로 四象醫學은 陰陽論中에서도 특히 四象論이라 指稱함이 옳을 줄 안다。即 四象을 모든 理論과 實體의 主體로하고 위로는 四象理論의 源流를 캐고 아래로는 四象理論의 發展을 피함이 今後 四象醫學徒들이 가져야 할 態度라 할 것이다。\n다음으로 四象臟腑의 五行論的關係를 이야기하여 보겠다 舊醫學에서의 臟腑組織의 五行論的說明은 지루하게 여기에 쓸 必要도 없고 趙憲泳氏著 通俗漢醫學原論의 臟腑篇을 參考하기 바라며 여기에서는 四象醫學과 舊醫學과의 사이에 五行論을 取扱하는데 어떻게 다른가만 概略說明하여 불가한다\n五行을 金·木·水·火·土의 다섯 原素를 가리\n\n킨것이니 古代希臘哲學의 初創期에 이와 類似\n한 宇宙觀을 唱導한 者가 많다. 그 中 酷似한 者는\n萬有의 根源을 地, 水, 火, 風의 四元素라 하고\n愛憎의 二動力에 依하여 離合하는 理象이\n곤이 現實界라고 말한 엠페도클레스라 하겠다.\n그러나 이때의 宇宙論的 物理觀 時代의 地,\n水, 火, 風等의 概念과 五行論的 要素의 概念\n과는 決코 同時에 論할 수 없다. 하나는 唯物論\n의이요 自然科學的인 反面에 다른 나는 唯心\n論的이요 觀念論的이기 때문이다.\n金·木·水·火·土의 概念은 如何間에 于先 그\n들의 臟腑說明에서의 新舊醫學的 相異點을 表示\n하여 보면 다음과 같다.\n| 新舊醫學 | 臟腑 | 臟腑 | 臟腑 | 臟腑 |\n| --- | --- | --- | --- | --- |\n| 新舊醫學 | 心 | 肺 | 腎 | 肝 |\n| 心 | 系列 | 系列 | 系列 | 系列 |\n| 肺 | 系列 | 系列 | 系列 | 系列 |\n| 腎 | 系列 | 系列 | 系列 | 系列 |\n| 肝 | 系列 | 系列 | 系列 | 系列 |\n| 腎 | 系列 | 系列 | 系列 | 系列 |\n| 水 | 系列 | 系列 | 系列 | 系列 |\n心의 系列\n心을 옛 사람은 火라 하였지만 四象醫學에서는\n土라 하였다. 土는 中央에 屬하였고 心은\n中央의 太極이다. 金, 木, 水, 火가 오로지\n土의 四隅에 屬하는 者이니 吾人의 臟腑에서도\n心이 곧 人體生理能의 君主라 함과 같다. 郎\n血液은 生理機能의 原動力이요 心臟은 血液의\n原泉임과 같고 心은 마음 或은 精神作用 心理\n現象의 總括的 概念이라고도 할 수 있으니 心의\n活動은 스스로 人體의 活動을 左右하는 主宰者\n인 것이다. 그러나 옛 醫學에서는 脾系列을 土\n라 하여, 治療根本을 脾로 잡은 까닭에 天來의\n脾弱者인 少陰人에 對한 醫學經驗만이 豊富한\n것은 그 까닭이 여기에 있다.\n그러나 四象醫學에서는 心을 土라하였기 때문에\n喜怒哀樂과 愛惡慾의 人性의 偏着을 더욱\n重要한 病源의 하나로 보게 되었다.\n그러므로 心의 系列은 血液의 源泉일 뿐 아니\n라 心理現象의 主宰者인 것도 우리는 알아야\n肺의 系列과 肝의 系列\n옛 사람은 肺를 金이라 하고 肝을 木이라 하였\n으나 四象醫學에서는 이것을 뒤바꾸어 놓았다.\n그 까닭은 木과 金의 概念이 木은 動的이요 生\n長의 意味가 多分히 있고 金은 靜的이요 收藏\n의 意味가 많다. 그런데 肺는 溫性臟腑의 黨\n首이며 그 活動이 草木의 同化作用에서 보는 것\n과 같이 暫時도 事 사이가 없는 生動的이다.\n그러므로 木에 該當한다고 看做할 수 있고 肝\n은 涼氣의 系列이니 澱粉의 貯藏이 그 役割임과\n같이 그 活動은 比較的 靜이기 때문에 金으로\n보는 理由의 하나가 된다. 肺肝의 位置로 보아\n도 肺는 上焦에 있으니 草木의 枝葉과 같고\n肝은 中下焦에 있으니 地下의 根莖이나 金石\n과 같다. 그리고 臟腑의 相生相克的 關係로\n보더라도 以上의 關係를 바깥 놓는 것이 說明\n하기에 여러 가지로 便利하고 實際도 또한 그리\n脾를 大로 보는 까닭은 脾는 熱氣의 系列이기\n때문이다. 옛 사람이 心火라 하는 것은 잘못이다.\n天來의 脾弱者인 少陰人에게는 官桂, 附子, 乾\n干類의 熱性藥物을 마음 놓고 쓸 수 있는 까닭은\n少陰人에게는 脾火(陽氣)가 不足하여 그 臟腑가\n寒臟腑인 까닭이요 天來의 脾氣가 盛한 少陽人\n에게는 石膏, 澤瀉, 茯苓等의 寒性藥物을 쓰게\n되는 것은 그 臟腑가 熱臟腑이기 때문이다. 옛\n사람이 少陰人의 熱氣를 치기 爲하여 寒凉性\n藥材를 濫用하여 失敗를 보는 것은 少陰人의\n脾氣를 더욱 깎는 까닭이다. 少陰人은 脾火가\n弱한 者이니 三十八, 九度的 脾熱이 있을 때도\n人參, 附子, 官桂를 써야만 되는 것은 四象醫\n學者가 아니면 하기 어려운 일인 것이다.\n腎의 系列\n腎의 系列을 보는 것은 新舊가 一般이다. 이것\n만은 兩者가 다 共通된 見解를 가지고 있으니\n더 說明할 必要는 없다.\n이제 相生法則과 相克法則을 四象醫學에서는\n어떻게 取扱하는가. 勿論 이들이 循環法則\n임은 是認하지만 天禀의 偏性을 基礎로 하여\n各類型分類에 引用되는 두 臟腑를 主體로 하고\n爾餘臟器는 客體로 하여 論하는 것이니 그 役\n\n割이 어느것은 두렸하되 어느것은 單純한 補佐의立場에만 서게된다。다시말하면 法則의 循環은一律的이라도 그地位에는 輕重이었다 는뜻이다。太陰人의 臟腑를 一例로하여 다음에 表記하면\n① 肺을 主體로하여 생각할때\n![image](/image/placeholder)\n- Figure Type: diagram\n- 상단 '心 (土) 君'과 하단 '相克' 사이 양방향 화살표로 연결된 수직 도식.\n- 心\n(土)\n君\n相克\n腎(水)母↓相生肺(木)(子、臣)↓相生脾(火)(孫)\n肝 (金) (僕)\n② 肝을 主體로하여 생각할때\n肺 (木)\n心(土)↓相生 肝(金)↓相生腎(水)\n睽 (火)\n以上の 表에서 肺肝은 木과 金이니 肝强肺弱\n이 될것이므로 太陰人臓腑가 成立되는 것은\n容易히理解할수 있으나 어찌하여 金克木의\n關係에 肺肝弱의 太陽人臓腑가 成立될수 있을\n가하는疑問을가지는이도있을것이다。\n그러나 相克關係는 君臣、主僕의 關係와 洽\n似하니 君主는 臣民에게서 稅金을 받고 主人\n은僕子에게서 勞役을 빼앗는 立場과 같다。\n그리한立場은 容許하되 爲政者로서 臣民의\n勢力이 強盛할때 貪官汚吏의 行悖을 함부로함\n수없듯이 臟腑의 偏性은 天禀이라 肺氣의 強\n盛을 弱한 君主의함으로는 臣民의 稅金은 收\n納하되 肺氣의 自由만은 꺾지못하는 英國皇帝\n式の立憲政治라 할것이다。\n또한 相生相克的 두法則이 其實 同一한 法\n則이라고 할 수 있다。同一한 循環關係를設\n明하는方法이 一은 母子의 關係와 같이 順理\n로운養育이요 하나는 主僕關係같이 强制的奪\n取라 할수 있다。 하나를 爲하여 다른하거나\n意識의으로犠牲하여 남을 살리느냐 强制의으\n로奪取하여 自己만 잘사느냐의區別이있을 뿐\n이다。그들 勢力의 相互關係는 同一한 內容의\n것이 아닐가筆者는 推測한다。人間の 肉體를\n一國家나 社會三 比喻할때 그들 構成分子들의\n關係에는 母子와 같은 骨肉(相生)關係도 있을\n것이요 君臣과같은 義務的(相克)關係도 있음\n과 같다。一은 情들의이요 二는 武斷的이니\n文武의 關係가 그들 連關性을 더욱 緊密히 하\n게 하는所以도 있다。\n八三十二面에서 계속\n化心火 陽氣發生故 精不走\n胃土右降 肺氣下行 而化腎水 陰氣收歟故 血\n不上溢 上水下火 二氣升降 以相濟也 腎主骨\n又曰腎之合骨也 骨者髓之府 髓者骨之充也\n註曰 骨爲髓之藏 髓者飲食五味之實秀也\n前記康×元氏는顯著한放射病의徵候라\n고는불수없고\n處瘦視力減退頭重等諸症은 있으나 이것\n은 自然生理(一九五五年當時 四十五歲)에서\n오는 것인지 分辨키 難하였으나 그에 關心을\n두고 隨時 投擲하여 得効한것 뿐이고\n昨年三月서울某科學者が實驗中紫外線を\n面部에 닿이 받은後三、四個月 지나視力滅\n退限疾頻發不眠頭眩症으로問議하여왔다。\n康×元氏에게서 얻은 治驗을 살려 清血\n生血、生精이 爲主治라보고 左記處方 貳劑로\n施治한바其後漸次로經過가良好하여現在\n別無異常이다。\n加減地黃湯熟地黃乾地黃山藥山茱萸\n牧丹皮 澤瀉 當歸 川芎 白芍藥 各二錢 白\n茯苓 草決明 各二錢五分 柴胡 防風 各一錢 紅\n花二三分五分。\n凡瘀血에 治肝이 爲主汁 生血之源이 治脾와\n生精之源이 治腎을 또한 緊要로 한다。\n靈樞曰有所障墜惡血留內若有所大怒氣上\n而不下積於脇下則傷肝\n有所擊仆若醉入房汗出當風則傷脾有所用\n力舉重若入房過度汗出浴水則傷腎\n盖治療血에 六忌 人参黃芩附子 炮薑한다\n勿論出血過多로 因한 中氣不足 또는 元氣\n內脫하여 不能攝血하거나 素有脾胃氣不足에\n間或可當한境遇도 있었지만 이것은逐瘀以\n後雜證에 隨症施藥할것이지 瘀血을 度外視하\n己補益四君子八物人参養榮湯筆를誤投하\n면肝火가 熾盛하여 變怪百出하는것을 確言하\n는바다。\n本會報 二卷六·七號에서 論한 未備한 點\n을多少補充함에不過하니 많은指導鞭撻\n이있기를 바란다。\n〈筆者||忠南公州郡·壽山漢醫院長〉",
+  "modern_translation": "이미 비판하였다.\n사상의학설비판 (중)\n(중)\n실제에 관하여\n이을호\n\n간의 계통\n폐의 계통\n이 계통은 양기(涼氣)의 계열이니, 수곡(水穀)의 양기는\n이 계통은 수곡열기(水穀熱氣)의 계통이다. 수곡의 열기는\n소장(小腸)에서부터 유(油)로 화(化)해 가지고 배꼽(제臍)으로\n위에서 고(膏)로 화해가지고 두 젖가슴 사이\n들어가서는 유해(油海)를 이룬다 하였다. 유해란\n(제간양유臍間兩乳)로 들어가서는 고해(膏海)를 이룬다 하였다.\n제복부(臍腹部)를 중심으로 한 개념이니 그 형상과 범\n고해란 유선(乳線)을 말하는 것이 아닐까. 고해의\n위를 찾기가 곤란하다. 유해의 청기(淸氣)는 비(鼻)로\n청한 것은 눈으로 나와서 기가 되고(出于目\n나온다 하였으니, 혈(血)이란 신(神), 기(氣)의 개념과\n而爲氣) 등 등마루(배협背脅)로 들어가서는 막해(膜海)를\n같이 후각(嗅覺)의 원동체(原動體)가 아닐까. 혈이란\n이루나니, 막해는 기(氣)의 숙소(宿舍)다. 여기에 기는\n단순히 혈액(뇌)을 의미한 것은 아닐 것이다. 혈은\n요척(腰脊)으로 들어가서 혈해(血海)를 이루나니, 혈해란\n요척으로 들어가서 혈해를 이루나니, 혈해란\n혈의 소숨(所숨)인 것은 물론이다. 혈해지 혈즙청자(血汁清者)\n혈의 소숨인 것은 물론이다. 혈해지 혈즙청자\n안으로는 간(肝)으로 들어가고, 탁재(濁滓)는 육(肉)의 근본\n안으로는 간으로 들어가고, 탁재는 육의 근본\n이 되므로 소장, 제, 비, 요척, 육은 수간(水肝)의 개\n이 되므로 소장, 제, 비, 요척, 육은 수간의 개\n념을 구성하는 요소들이다.\n념을 구성하는 요소들이다.\n\n여기서 한 마디 할 것은 구의학(舊醫學)에서 오행(五行)과 오\n장의 관계를 논할 때 비(脾)를 토(土)라 하고 심(心)을 화\n신의 계통\n라 하였지만 그것은 잘못이다. 비기(脾氣)의 계열인\n신의 계열은 한기(寒氣)의 계통이니, 수곡의 한기\n비를 화(火)로 잡고 심은 중앙(中央)의 태극(太極)이니 곧 토\n는 대장(大腸)에서 액(液)으로 화하여 입우전음(入于前陰) 모제지\n가 되어야 할 것이 아닐까(자세한 설명은 사\n내(内)하야 액해(液海)를 이룬다 하였으니, 액이란 기,\n상론과 오행설과의 관계를 논할 때 이야기하기로\n고, 액의 그 액체의 개념과는 좀 다르다. 액해는\n한다.\n붓두던의 부위에서 방광(膀胱)을 싸고 있는 곳이다.\n액해의 청기는 구(口)로 나와 정(精)이 된다 하고, 입우늑\n조(眺而爲精海)라 하였다. 정해(精海)는 신의 근본이니\n정력이 중다는 말은 곧 정기(精氣)가 중다는 말이요\n입 큰이가 기운도 세다는 속어도 이상의 뜻을\n방불하게 하는 듯하다. 기운중은 이는 음식도\n잘 다루나니, 정이란 구미(口味)의 원동력이 또한\n아닐까. 정해의 정즙청자(精汁清者)는 신(腎)으로 들어가서 신의\n근본이 되고, 탁정(濁淨)은 골(骨)의 근본이 되나니, 대장\n전음, 구, 방완(肪脘), 골은 다 신의 권솔들로 신의 대개\n념을 구성하는 자들이다. 이와 같은 개념으로\n사상인의 장부를 한열온량(寒熱溫涼)의 사기(四氣)로써 설명\n한다면, 태양인은 폐대간소(肺大肝小)이니 온성량쇠(溫盛涼衰)의 장\n위로 온장부(溫臟腑)라 할 수 있고, 소양인은 비대신소(脾大腎小)\n하니 열강한약(熱強寒弱)이라 열장부(熱臟腑)라 할 수 있고, 태음\n인은 태양인의 반대로 양성온약(凉盛溫弱)이니 양장부(凉臟腑)라\n할 수 있고, 소음인은 소양인과 반대이니 한성열허(寒盛\n熱虛)라 한장부(寒臟腑)라 할 수 있다. 이상의 관계를\n아래에 표기한다.\n\n| 사상유형 | 장부대소 | 사기성쇠 | 장부별칭 |\n| --- | --- | --- | --- |\n| 태양인 | 폐대간소 | 온성량허 | 온장부 |\n| 소양인 | 비대신소 | 열성한약 | 열장부 |\n| 태음인 | 간대폐소 | 양성온약 | 양장부 |\n| 소음인 | 신대비소 | 한성열쇠 | 한장부 |\n\n사상의학과 음양오행설\n원불음양설(元不陰陽說)과 오행설은 동양인의 중심사상을\n형성한 자이므로 의학에서뿐 아니라\n철학, 정치, 인사, 기타 여러 방면의 기본사상이라 할 수 있다. 이러한 철학적 이념이 동양의학에 끼친 바 영향은 적지 않으니, 병증의 변별이라거나 약물의 기미(氣味)이거나 장부의 생리에서나 어느 구석에 응용되지 않음이 없다.\n사상의학이란 그 어구조차 음양설에서 따른 술어(述語)라는 것은 위에서도 말하였거니와, 음양이 무엇인가를 이해한 연후에 비로소 장부의 상호관계를 이해할 수 있을 것이다.\n음양은 태극(太極)의 동정(動靜)으로 변별되나니, 태극이 동즉성양(動則成陽)하고 정즉성음(靜則成陰)이라 하였다. 태극의 개념은 해설이 구구하여 좀처럼 그 정체를 이해하기 힘드나, 음양으로 구별되기 이전의 혼돈상태를 표현함이 아닐까. 서양철학에서 흔히 보는 일원론적(一元論的) 개념과 흡사하니, 유심론(唯心論)이니 유물론(唯物論)이 가지는 편의(偏倚)된 일원론이 아니라, 서양철학에서 보는 일체양이설(一體兩而說)과 같은 류라고나 할까. 이 설의 대표자는 스키노자와 스펜사류이니, 스펜사는\n만유(萬有)의 실체를 불가지라 하였음과 같이, 태극은 스펜사의 불가지계(不可知界)와 유사한 바가 있는 듯하다. 말하자면 음양 이전의 이론계를 태극이라 지칭하였음이 아닐까. 그러므로 양이란 태극의 동이요, 음이란 태극의 정이니, 태극은 음양의 모체(母體)요 우주만상(宇宙萬象)의 실메다. 태극은 음양을 떠나서 있을 수 없고, 음양은 태극으로 귀일(歸一)한다는 뜻이 여기에 있다.\n이에 태극은 불편부당(不偏不黨)의 중심체이지만, 음양은 벌써 대립적 관계를 가지는 자이다. 이 두 개 대립된 개념이 동양의학에서 그 병증론이나 생리학이나 약물학에 인용되었음은 물론이요, 사상의학에선 그의 유형분류에 절대로 필요한 개념이 의하여 있다고 할 수 있다.\n음양의 대립은 다시 네 개의 개념으로 발전하나니, 태소음양(太少陰陽)이 곧 그것이다. 사상은 팔괘(八卦)로, 팔괘는 다시 육십사괘(六十四卦)로, 이리하여 기하급수적(幾何級數的)으로 말미암아 만유현상을 이루게 된다.\n필자에게는 이러한 철학적 이론을 상세히 설명할 재간도 없고 여지도 없으나, 단순히 사상의학과 음양설과의 관계를 개략 소개하면\n첫째, 사상의학은 음양설을 기초로는 하였다 하더라도 그 이론의 진전상 사원론적(四元論的) 색채가 농후함을 알 수 있다.\n『오장지심(五臓之心)은 중앙지태극야(中央之太極也)오 오장지폐비간신(五臓之肺脾肝腎)은 사유지사상야(四維之四象也니)』 운운의 말을 들어 생각하여 보면, 우리인의 장부는 폐비간신심의 오장기(五臟器)와 그 권솔들로서 조직된 자인데, 그 중에서 심만은 중앙이 태극이라 하며 만인 일률적(萬人一律的)으로 해석하지만, 폐비간신은 넷 기둥과 같이 사대장기(四大臟器)의 기능을 우열편의(優劣偏倚)로 좇아서 사상인이 분별되는 근본이 됨을 알 수 있다. 그러므로 이제마(李濟馬)의 이론은 주로 폐비간신을 중심으로 이들의 특징과 상호관계를 설명하는 데 상세하였고, 이 사대장기의 이치를 구명하는 곳에 사상의학의 임무가 있다.\n사상의학의 사원론적 색채가 농후한 관계로 위로는 태극설에 귀일하고 아래로는 만유현상의 모체이오 단계라 할 수 있으니, 그러므로 다음의 특색을 연역(演繹)할 수 있다. 즉\n둘째, 음양의 개념이 전보다 선명하여졌다.\n인체의 생리기구라거나 병증의 변별이라거나 약물의 기미 등은 음양의 한 개 개념으로 설명할 때보다 네 개 범주로 설명하게 됨으로, 모호한 점들이 더욱 선명하여질 것은 사실이다. 즉\n한은 음이요 열은 양이라면, 한 중에도 한과 양이 있고, 열 중에도 온과 열로 나누게 되면 그 개념이 더욱 똑똑하여질 것이 아닌가. 즉 일률적 모호에서 네 개의 똑똑한 입장을 얻게 된 것이다.\n셋째, 만상(萬象)의 산란(散亂)에서 구원을 얻게 될 것이다. 음양이 발전하여 만상을 형성하는 한 길을 네 개의 진로(進路)로써 구분하였으니, 산란한 만상에 네 획을 그어 스스로 나아갈 길을 밝혀주었다 할 것이다. 그러므로 사상의학은 음양론 중에서도 특히 사상론이라 지칭함이 옳을 줄 안다. 즉 사상을 모든 이론과 실체의 주체로 하고, 위로는 사상이론의 원류를 캐고 아래로는 사상이론의 발전을 폄이 금후 사상의학도들이 가져야 할 태도라 할 것이다.\n다음으로 사상장부의 오행론적 관계를 이야기하여 보겠다. 구의학에서의 장부조직의 오행론적 설명은 지루하게 여기에 쓸 필요도 없고, 조헌영(趙憲泳) 씨 저 통속한의원론(通俗漢醫學原論)의 장부편을 참고하기 바라며, 여기에는 사상의학과 구의학과의 사이에 오행론을 취급하는 데 어떻게 다른가만 개략 설명하여 불가한다.\n오행을 금·목·수·화·토의 다섯 원소를 가리\n킨 것이니, 고대희랍철학의 초창기에 이와 유사\n한 우주관을 창도한 자가 많다. 그 중 혹사한 자는\n만유의 근원을 지, 수, 화, 풍의 사요소라 하고\n애증의 이동력(二動力)에 의하여 이합(離合)하는 이상(理象)이\n곧 현실계라고 말한 엠페도클레스라 하겠다.\n그러나 이때의 우주론적 물리관 시대의 지,\n수, 화, 풍 등의 개념과 오행론적 요소의 개념\n과는 결코 동시에 논할 수 없다. 하나는 유물론\n이요 자연과학적인 반면에 다른 하나는 유심\n론적이요 관념론적이기 때문이다.\n금·목·수·화·토의 개념은 여하간에 우선 그\n들의 장부설명에서의 신구의학적 상이점을 표시\n하여 보면 다음과 같다.\n\n| 신구의학 | 장부 | 장부 | 장부 | 장부 |\n| --- | --- | --- | --- | --- |\n| 신구의학 | 심 | 폐 | 신 | 간 |\n| 심 | 계열 | 계열 | 계열 | 계열 |\n| 폐 | 계열 | 계열 | 계열 | 계열 |\n| 신 | 계열 | 계열 | 계열 | 계열 |\n| 간 | 계열 | 계열 | 계열 | 계열 |\n| 신 | 계열 | 계열 | 계열 | 계열 |\n| 수 | 계열 | 계열 | 계열 | 계열 |\n\n심의 계열\n심을 옛 사람은 화라 하였지만 사상의학에서는\n토라 하였다. 토는 중앙에 속하였고 심은\n중앙의 태극이다. 금, 목, 수, 화가 오로지\n토의 사우(四隅)에 속하는 자이니, 우리인의 장부에서도\n심이 곧 인체생리능의 군주라 함과 같다. 곧\n혈액은 생리기능의 원동력이요 심장은 혈액의\n원천임과 같고, 심은 마음 혹은 정신작용 심리\n현상의 총괄적 개념이라고도 할 수 있으니, 심의\n활동은 스스로 인체의 활동을 좌우하는 주재자\n인 것이다. 그러나 옛 의학에서는 비계열을 토\n라 하여, 치료근본을 비로 잡은 까닭에, 천래(天來)의\n비약자(脾弱者)인 소음인에 대한 의학경험만이\n풍부한 것은 그 까닭이 여기에 있다.\n그러나 사상의학에서는 심을 토라하였기 때문에\n희노애락과 애악욕(愛惡慾)의 인성의 편착(偏着)을 더욱\n중요한 병원의 하나로 보게 되었다.\n그러므로 심의 계열은 혈액의 원천일 뿐 아니\n라 심리현상의 주재자인 것도 우리는 알아야\n\n폐의 계열과 간의 계열\n옛 사람은 폐를 금이라 하고 간을 목이라 하였\n으나 사상의학에서는 이것을 뒤바꾸어 놓았다.\n그 까닭은 목과 금의 개념이 목은 동적이요 생\n장의 의미가 다분히 있고 금은 정적이요 수장\n의 의미가 많다. 그런데 폐는 온성장부의 당\n수이며 그 활동이 초목의 동화작용에서 보는 것\n과 같이 잠시도 쉴 사이가 없는 생동적(生動的)이다.\n그러므로 목에 해당한다고 간주할 수 있고 간\n은 양기의 계열이니 전분의 저장이 그 역할임과\n같이 그 활동은 비교적 정이기 때문에 금으로\n보는 이유의 하나가 된다. 폐간의 위치로 보아\n도 폐는 상초(上焦)에 있으니 초목의 지엽과 같고\n간은 중하초(中下焦)에 있으니 지하의 근경(根莖)이나 금석\n과 같다. 그리고 장부의 상생상극적 관계로\n보더라도 이상의 관계를 바깥 놓는 것이 설명\n하기에 여러 가지로 편리하고 실제도 또한 그리\n\n비를 대로 보는 까닭은 비는 열기의 계열이기\n때문이다. 옛 사람이 심화라 하는 것은 잘못이다.\n천래의 비약자인 소음인에게는 관계(官桂), 부자(附子), 건\n간(乾干)류의 열성약물을 마음 놓고 쓸 수 있는 까닭은\n소음인에게는 비화(脾火, 양기)가 부족하여 그 장부가\n한장부인 까닭이요, 천래의 비기가 성한 소양인\n에게는 석고(石膏), 택사(澤瀉), 복령(茯苓) 등의 한성약물을 쓰게\n되는 것은 그 장부가 열장부이기 때문이다. 옛\n사람이 소음인의 열기를 치기 위하여 한량성\n약재를 남용하여 실패를 보는 것은 소음인의\n비기를 더욱 깎는 까닭이다. 소음인은 비화가\n약한 자이니, 삼십팔, 구 도(度)의 비열이 있을 때도\n인삼, 부자, 관계를 써야만 되는 것은 사상의\n학자가 아니면 하기 어려운 일인 것이다.\n\n신의 계열\n신의 계열을 보는 것은 신구가 일반이다. 이것\n만은 양자가 다 공통된 견해를 가지고 있으니\n더 설명할 필요는 없다.\n\n이제 상생법칙과 상극법칙을 사상의학에서는\n어떻게 취급하는가. 물론 이들이 순환법칙\n임은 시인하지만, 천품(天禀)의 편성을 기초로 하여\n각 유형분류에 인용되는 두 장부를 주체로 하고\n이여장기(爾餘臟器)는 객체로 하여 논하는 것이니, 그 역할\n이 어느 것은 뚜렷하되 어느 것은 단순한 보조의\n입장에만 서게 된다. 다시 말하면 법칙의 순환은\n일률적이라도 그 지위에는 경중이 있었다는 뜻이다.\n태음인의 장부를 일례로 하여 다음에 표기하면\n① 폐를 주체로 하여 생각할 때\n\n[도식: 심(토) 군 - 상극 - 신(수) 모↓상생 - 폐(목) (자, 신)↓상생 - 비(화) (손)\n간 (금) (복)]\n\n② 간을 주체로 하여 생각할 때\n\n폐 (목)\n심(토)↓상생 - 간(금)↓상생 - 신(수)\n비 (화)\n\n이상의 표에서 폐간은 목과 금이니 간강폐약\n이 될 것이므로 태음인 장부가 성립되는 것은\n쉽게 이해할 수 있으나, 어찌하여 금극목의\n관계에 폐간약의 태양인 장부가 성립될 수 있\n을까 하는 의문을 가지는 이도 있을 것이다.\n그러나 상극관계는 군신, 주복의 관계와 흡\n사하니, 군주는 신민에게서 세금을 받고 주인은\n복자(僕子)에게서 노역을 빼앗는 입장과 같다.\n그런 입장은 허용하되, 위정자로서 신민의\n세력이 강성할 때 탐관오리의 행패를 함부로\n할 수 없듯이, 장부의 편성은 천품이라 폐기\n의 강성을 약한 군주의 힘으로는 신민의 세금은\n수납하되 폐기의 자유만은 꺾지 못하는 영국\n황제식의 입헌정치라 할 것이다.\n또한 상생상극적 두 법칙이 그실 동일한 법\n칙이라고 할 수 있다. 동일한 순환관계를 설명\n하는 방법이 하나는 모자의 관계와 같이 순리\n로운 양육이요, 하나는 주복관계같이 강제적\n탈취라 할 수 있다. 하나를 위하여 다른 것을\n희생하여 남을 살리느냐, 강제로 탈취하여\n자기만 잘 사느냐의 구별이 있을 뿐이다. 그들\n세력의 상호관계는 동일한 내용의 것이 아닐\n까 필자는 추측한다. 인간의 육체를 한 국가나\n사회로 비유할 때, 그들 구성분자들의 관계에는\n모자와 같은 골육(相生)관계도 있을 것이요\n군신과 같은 의무적(相克)관계도 있음\n과 같다. 하나는 정(情)의 것이요 둘은 무단적\n이니, 문무의 관계가 그들 연관성을 더욱 긴밀\n히 하게 하는 소이도 있다.\n\n팔십삼십이면에서 계속\n\n화심화(化心火) 양기발생고(陽氣發生故) 정불주(精不走)\n위토우강(胃土右降) 폐기하행(肺氣下行) 이화신수(而化腎水) 음기수여(陰氣收歟) 고로 혈불상일(血不上溢) 상수하화(上水下火) 이기승강(二氣升降) 이상제야(以相濟也) 신주골(腎主骨)\n우왈신지합골야(又曰腎之合骨也) 골자수지부(骨者髓之府) 수자골지충야(髓者骨之充也)\n주왈골위수지장(註曰骨爲髓之藏) 수자음식오미지실수야(髓者飲食五味之實秀也)\n\n전기 강×원 씨는 현저한 방사병(放射病)의 징후라\n고는 볼 수 없고\n처수(處瘦) 시력감퇴 두중(頭重) 등 제증은 있으나 이것\n은 자연생리(1955년 당시 45세)에서\n오는 것인지 분변키 어려웠으나 그에 관심을\n두고 수시 투척(投擲)하여 득효한 것 뿐이고\n작년 3월 서울 모 과학자가 실험 중 자외선을\n면부에 닿아 받은 후 3, 4개월 지나 시력멸퇴\n한질빈발 불면 두현증으로 문의하여 왔다.\n강×원 씨에게서 얻은 치험을 살려 청혈\n생혈, 생정이 위주치라 보고 좌기 처방 2제로\n시치한 바 그 후 점차로 경과가 양호하여 현재\n별무이상이다.\n가감지황탕(加減地黃湯): 숙지황, 건지황, 산약, 산수유\n목단피, 택사, 당귀, 천궁, 백작약 각 2전, 백\n복령, 초결명 각 2전 5분, 시호, 방풍 각 1전, 홍\n화 2, 3분, 5분.\n\n범어혈(凡瘀血)에 치간이 위주즙(爲主汁) 생혈지원(生血之源)이\n치비와 생정지원(生精之源)이 치신을 또한\n긴요로 한다.\n영추(靈樞)에 이르기를, 유소장벽추(有所障墜) 악혈유내(惡血留內) 약유소대노(若有所大怒) 기상불이하(氣上而不下) 적어협하(積於脇下) 칙상장(則傷肝)\n유소격부(有所擊仆) 약취입방(若醉入房) 한출당풍(汗出當風) 칙상비(則傷脾) 유소용력거중(有所用力舉重) 약입방과도(若入房過度) 한출욕수(汗出浴水) 칙상신(則傷腎)\n\n대저 치료혈에 육기(六忌): 인삼, 황금, 부자, 포강(炮薑)\n물론 출혈 과다로 인한 중기부족 또는\n원기내탈(元氣內脫)하여 불능섭혈(不能攝血)하거나\n소유 비위기 부족에 간혹 당할 경우도\n있었지만 이것은 축어(逐瘀) 이후 잡증에\n수증시약(隨症施藥)할 것이지, 어혈을 도외시하\n고 보익사군자(補益四君子), 팔물(八物), 인삼양영탕(人參養榮湯) 등을\n잘못 투하면 간화가 치성하여 변괴백출(變怪百出)\n하는 것을 확언하는 바다.\n\n본회보 2권 6·7호에서 논한 미비한 점을\n다소 보충함에 불과하니 많은 지도편달이\n있기를 바란다.\n\n<필자||충남 공주군 수산한의원장>"
+ },
+ "summary": "이 글은 1965년 이을호가 발표한 사상의학 비판 연재 중 두 번째 편으로, 사상의학의 장부 계통을 한열온량의 사기로 설명하고 음양오행설과의 관계를 분석한다. 폐·간·비·신의 각 계통을 유해·고해·액해·혈해·정해 등의 개념으로 서술하며, 기존 오행 배속(심화·비토 등)을 비판하고 사상의학에서는 심을 토, 폐를 목, 간을 금으로 재배치한다. 사상인을 온장부(태양인)·열장부(소양인)·양장부(태음인)·한장부(소음인)로 분류하고, 상생상극을 군신·주복의 관계로 비유하며 유형 분류의 근거를 제시한다. 말미에는 저자의 임상 경험(자외선 노출 후 시력 저하 환자)을 가감지황탕으로 치료한 사례를 덧붙이며, 어혈 치료 시 인삼·황금·부자·포강 등을 금기하고 축어 후 잡증에 따라 약을 써야 함을 강조한다.",
+ "scripts": {
+  "podcast_title": "1965년 사상의학 설비판(중) 오디오 해설",
+  "narration": "1965년 이을호 선생이 발표한 사상의학 설비판 두 번째 편을 함께 읽습니다. 이 글은 사상의학의 장부 계통을 한기와 열기, 온기와 양기라는 네 가지 기운으로 설명하고, 음양오행설과 어떻게 다른지 짚어 줍니다. 먼저 폐와 간의 계통입니다. 유해의 맑은 기운은 코로 나와 냄새를 맡는 바탕이 된다고 풀이합니다. 고해는 젖줄을 가리키는 말로 짐작합니다. 막해에서 기운은 허리척으로 들어가 혈해를 이루는데, 혈해는 피가 머무는 곳입니다. 그래서 소장, 배꼽, 코, 허리척, 살은 수간의 개념을 이루는 요소들입니다. 신 계통은 한기의 계열로, 수곡의 한기가 대장에서 액으로 바뀌어 앞쪽 음부와 방광을 싸는 곳으로 들어가 액해를 이룹니다. 액해의 맑은 기운은 입으로 나와 정이 되고, 입과 턱, 방광, 뼈는 신의 권속들로 신의 개념을 구성합니다. 이제 사상인을 네 장부로 나눕니다. 소양인은 비가 크고 신이 작아 열기가 강하고 한기가 약한 열장부입니다. 소음인은 신이 크고 비가 작아 한기가 성하고 열기가 약한 한장부입니다. 폐는 쉬지 않고 활동하는 생동적 기관이라 목에 가깝고, 간은 비교적 조용한 저장 역할이라 금에 가깝다고 설명합니다. 끝으로 저자는 자외선 노출 뒤 시력이 떨어진 환자를 가감지황탕으로 치료한 경험을 덧붙입니다. 어혈을 다룰 때는 인삼, 황금, 부자, 포강을 금기하고, 어혈을 몰아낸 뒤에 증상에 따라 약을 써야 한다고 강조합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1965년 이을호 선생이 쓴 사상의학 설비판 두 번째 편을 함께 읽어보겠습니다. 먼저 이 글의 큰 줄거리는 무엇인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "사상의학의 장부 계통을 한기, 열기, 온기, 양기라는 네 가지 기운으로 설명하고, 음양오행설과 어떻게 다른지 분석한 글입니다. 폐, 간, 비, 신의 계통을 유해, 고해, 액해, 혈해, 정해 같은 개념으로 풀어냅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "고해는 무엇을 가리키는 말로 보나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "고해는 젖줄, 즉 유선을 말하는 것이 아닐까 짐작합니다. 고해의 맑은 즙은 눈으로 나와 기운이 되고, 등마루로 들어가 막해, 곧 기운의 쉼터를 만듭니다. 막해에서 기운은 허리척으로 들어가 혈해를 이루는데, 혈해는 피가 머무는 곳입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "혈해의 맑은 즙과 탁한 찌꺼기는 각각 어디로 가나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "맑은 혈즙은 간으로 들어가고, 탁한 찌꺼기는 살의 근본이 됩니다. 그래서 소장, 배꼽, 코, 허리척, 살은 수간의 개념을 이루는 요소들입니다. 신의 계통은 한기의 계열로, 수곡의 한기가 대장에서 액으로 바뀌어 앞쪽 음부와 방광을 싸는 곳으로 들어가 액해를 이룹니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이제 사상인을 네 장부로 나누는 기준을 들려주세요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "태양인은 폐가 크고 간이 작아 온기가 성하고 양기가 약한 온장부입니다. 소양인은 비가 크고 신이 작아 열기가 강하고 한기가 약한 열장부입니다. 태음인은 간이 크고 폐가 작아 양기가 성하고 온기가 약한 양장부입니다. 소음인은 신이 크고 비가 작아 한기가 성하고 열기가 약한 한장부입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "기존 오행 배속과 사상의학의 차이는 무엇인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "옛 의학에서는 비를 토, 심을 화로 보았지만, 이 글은 심을 중앙의 태극이자 토로 보고, 폐를 목, 간을 금으로 바꾸어 놓습니다. 폐는 쉬지 않고 활동하는 생동적 기관이라 목에 가깝고, 간은 비교적 조용한 저장 역할이라 금에 가깝다고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "비를 열기의 계열로 보는 까닭은 무엇인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "비화가 약한 소음인에게는 인삼과 부자 같은 열성 약물을 써야 하고, 비기가 성한 소양인에게는 석고나 택사 같은 한성 약물을 써야 하기 때문입니다. 옛 사람이 소음인의 열기를 치려고 한량성 약재를 써서 실패한 것은 비기를 더 깎았기 때문이라고 봅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "상생상극 법칙은 사상의학에서 어떻게 다루나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "순환 법칙 자체는 인정하지만, 타고난 편성을 바탕으로 각 유형의 두 장부를 주체로 삼고 나머지 장부는 객체로 논합니다. 상생상극을 군신과 주복의 관계에 비유하는데, 폐기가 강한 태양인이라도 약한 군주의 힘으로는 폐기의 자유를 완전히 꺾지 못하는 입헌정치와 같다고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 설명은 여기까지입니다. 1965년 사상의학 설비판 두 번째 편의 핵심을 잘 들었습니다. 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1965년 이을호 선생이 쓴 사상의학 설비판 두 번째 편을 함께 읽어보겠습니다. 먼저 이 글의 큰 줄거리는 무엇인가요?\n\n전문가: 사상의학의 장부 계통을 한기, 열기, 온기, 양기라는 네 가지 기운으로 설명하고, 음양오행설과 어떻게 다른지 분석한 글입니다. 폐, 간, 비, 신의 계통을 유해, 고해, 액해, 혈해, 정해 같은 개념으로 풀어냅니다.\n\n진행자: 고해는 무엇을 가리키는 말로 보나요?\n\n전문가: 고해는 젖줄, 즉 유선을 말하는 것이 아닐까 짐작합니다. 고해의 맑은 즙은 눈으로 나와 기운이 되고, 등마루로 들어가 막해, 곧 기운의 쉼터를 만듭니다. 막해에서 기운은 허리척으로 들어가 혈해를 이루는데, 혈해는 피가 머무는 곳입니다.\n\n진행자: 혈해의 맑은 즙과 탁한 찌꺼기는 각각 어디로 가나요?\n\n전문가: 맑은 혈즙은 간으로 들어가고, 탁한 찌꺼기는 살의 근본이 됩니다. 그래서 소장, 배꼽, 코, 허리척, 살은 수간의 개념을 이루는 요소들입니다. 신의 계통은 한기의 계열로, 수곡의 한기가 대장에서 액으로 바뀌어 앞쪽 음부와 방광을 싸는 곳으로 들어가 액해를 이룹니다.\n\n진행자: 이제 사상인을 네 장부로 나누는 기준을 들려주세요.\n\n전문가: 태양인은 폐가 크고 간이 작아 온기가 성하고 양기가 약한 온장부입니다. 소양인은 비가 크고 신이 작아 열기가 강하고 한기가 약한 열장부입니다. 태음인은 간이 크고 폐가 작아 양기가 성하고 온기가 약한 양장부입니다. 소음인은 신이 크고 비가 작아 한기가 성하고 열기가 약한 한장부입니다.\n\n진행자: 기존 오행 배속과 사상의학의 차이는 무엇인가요?\n\n전문가: 옛 의학에서는 비를 토, 심을 화로 보았지만, 이 글은 심을 중앙의 태극이자 토로 보고, 폐를 목, 간을 금으로 바꾸어 놓습니다. 폐는 쉬지 않고 활동하는 생동적 기관이라 목에 가깝고, 간은 비교적 조용한 저장 역할이라 금에 가깝다고 설명합니다.\n\n진행자: 비를 열기의 계열로 보는 까닭은 무엇인가요?\n\n전문가: 비화가 약한 소음인에게는 인삼과 부자 같은 열성 약물을 써야 하고, 비기가 성한 소양인에게는 석고나 택사 같은 한성 약물을 써야 하기 때문입니다. 옛 사람이 소음인의 열기를 치려고 한량성 약재를 써서 실패한 것은 비기를 더 깎았기 때문이라고 봅니다.\n\n진행자: 상생상극 법칙은 사상의학에서 어떻게 다루나요?\n\n전문가: 순환 법칙 자체는 인정하지만, 타고난 편성을 바탕으로 각 유형의 두 장부를 주체로 삼고 나머지 장부는 객체로 논합니다. 상생상극을 군신과 주복의 관계에 비유하는데, 폐기가 강한 태양인이라도 약한 군주의 힘으로는 폐기의 자유를 완전히 꺾지 못하는 입헌정치와 같다고 설명합니다.\n\n진행자: 오늘 설명은 여기까지입니다. 1965년 사상의학 설비판 두 번째 편의 핵심을 잘 들었습니다. 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_1_265_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 107.16,
+   "bytes": 643197,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_1_265_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 15,
+   "gap_sec": 0.35,
+   "duration_sec": 208.1,
+   "bytes": 1248861,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "油로化해가지고배꼽(膣)으",
+   "corrected": "油로 化해가지고 배꼽(臍)으",
+   "reason": "판독 오류: '膣'을 '臍'로 교정, 띄어쓰기 복원"
+  },
+  {
+   "ocr": "臍間兩乳)로 들어가서는",
+   "corrected": "臍間兩乳)로 들어가서는",
+   "reason": "원문 유지, 문맥상 '臍間兩乳'로 판독"
+  },
+  {
+   "ocr": "油海の清氣は出于鼻",
+   "corrected": "油海의 清氣는 出于鼻",
+   "reason": "일본어 혼용 표기 교정"
+  },
+  {
+   "ocr": "而爲血이라하였으니血이란神、氣の概念과",
+   "corrected": "而爲血이라 하였으니 血이란 神、氣의 概念과",
+   "reason": "띄어쓰기 및 일본어 혼용 교정"
+  },
+  {
+   "ocr": "而爲氣)등 성마루(背脅)로 들어가서는膜海를",
+   "corrected": "而爲氣) 등 성마루(背脅)로 들어가서는 膜海를",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "膜海의 膜汁의 濟者는 脾로 들어오고濁澤者는 筋",
+   "corrected": "膜海의 膜汁의 濟者는 脾로 들어오고 濁澤者는 筋",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "으로 나가나니 肺의 系統에서와 같이 胃兩乳",
+   "corrected": "으로 나가나니 肺의 系統에서와 같이 胃兩乳",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "目背脣筋은 다 脾의 黨이라 하여 脾의 概念",
+   "corrected": "目背脣筋은 다 脾의 黨이라 하여 脾의 概念",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "을構成한다(原文略)。",
+   "corrected": "을 構成한다(原文略)。",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "念을構成하는要素들이다。",
+   "corrected": "念을 構成하는 要素들이다。",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "腎の系統",
+   "corrected": "腎의 系統",
+   "reason": "일본어 혼용 표기 교정"
+  },
+  {
+   "ocr": "腎の系列은寒氣의系統이니水穀の寒氣",
+   "corrected": "腎의 系列은 寒氣의 系統이니 水穀의 寒氣",
+   "reason": "일본어 혼용 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "는大腸에서液으로化하여入于前陰毛際之",
+   "corrected": "는 大腸에서 液으로 化하여 入于前陰 毛際之",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "内하야液海를이룬다하였으니液이란氣、",
+   "corrected": "内하야 液海를 이룬다 하였으니 液이란 氣、",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "固、液의그液體의概念과는좀다르다。液海는",
+   "corrected": "固、液의 그 液體의 概念과는 좀 다르다。液海는",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "붓두던의部位에서肋胱을싸고있는곳이다。",
+   "corrected": "붓두던의 部位에서 肋胱을 싸고 있는 곳이다。",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "液海の 清氣는 出于口而為精이라 하고 入于肋",
+   "corrected": "液海의 清氣는 出于口而爲精이라 하고 入于肋",
+   "reason": "일본어 혼용 표기 교정"
+  },
+  {
+   "ocr": "眺而爲精海라 하였다。",
+   "corrected": "眺而爲精海라 하였다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "精力이 중다는 말은 곳 精氣가 중다는 말이요",
+   "corrected": "精力이 중다는 말은 곧 精氣가 중다는 말이요",
+   "reason": "오탈자: '곳'을 '곧'으로 교정"
+  },
+  {
+   "ocr": "입 큰이가 氣運도 세다는 俗語도 以上の 뜻을",
+   "corrected": "입 큰이가 氣運도 세다는 俗語도 以上의 뜻을",
+   "reason": "일본어 혼용 표기 교정"
+  },
+  {
+   "ocr": "彷彿하게 하는 듯하다。氣運중은 이는 飲食도",
+   "corrected": "彷彿하게 하는 듯하다。氣運中은 이는 飲食도",
+   "reason": "오탈자: '중은'을 '中은'으로 교정"
+  },
+  {
+   "ocr": "잘 다루나니 精이란 口味의 原動力이 또한 아",
+   "corrected": "잘 다루나니 精이란 口味의 原動力이 또한 아",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "닐까 精海の 精汁清者는 腎으로 들어가서 腎의",
+   "corrected": "닐까 精海의 精汁清者는 腎으로 들어가서 腎의",
+   "reason": "일본어 혼용 표기 교정"
+  },
+  {
+   "ocr": "根本이 되고 濁淨는 骨의 根本이 되나니 大腸",
+   "corrected": "根本이 되고 濁淨는 骨의 根本이 되나니 大腸",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "前陰口 肪脘 骨은 다 腎의 眷率들로 腎의 大概",
+   "corrected": "前陰 口 肪脘 骨은 다 腎의 眷率들로 腎의 大概",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "念을 構成하는 者들이다。 이와 같은 概念으로",
+   "corrected": "念을 構成하는 者들이다。 이와 같은 概念으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "四象人의 臟腑를 寒熱溫涼의 四氣로써 說明",
+   "corrected": "四象人의 臟腑를 寒熱溫涼의 四氣로써 說明",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "한다면 太陽人은 肺大肝小이니 溫盛涼衰의 臟",
+   "corrected": "한다면 太陽人은 肺大肝小이니 溫盛涼衰의 臟",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "脇로 溫臟腑라 할 수 있고 小陽人은 脾大腎小",
+   "corrected": "脇로 溫臟腑라 할 수 있고 小陽人은 脾大腎小",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하니 熱強寒弱이라 熱臟腑라 할 수 있고 太陰",
+   "corrected": "하니 熱強寒弱이라 熱臟腑라 할 수 있고 太陰",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "人은 太陽人의 反對로 凉盛溫弱이니 凉臟腑라",
+   "corrected": "人은 太陽人의 反對로 凉盛溫弱이니 凉臟腑라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "할 수 있고 少陰人은 少陽人과 反對이니 寒盛",
+   "corrected": "할 수 있고 少陰人은 少陽人과 反對이니 寒盛",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "熱虛라 寒臟腑라 할 수 있다。以上の 關係를",
+   "corrected": "熱虛라 寒臟腑라 할 수 있다。以上의 關係를",
+   "reason": "일본어 혼용 표기 교정"
+  },
+  {
+   "ocr": "下에 表記한다。",
+   "corrected": "下에 表記한다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "| 四象類型 | 臟腑大小 | 四氣盛弱 | 臟腑別稱 |",
+   "corrected": "| 四象類型 | 臟腑大小 | 四氣盛弱 | 臟腑別稱 |",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "| --- | --- | --- | --- |",
+   "corrected": "| --- | --- | --- | --- |",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "| 太陽人 | 肺大肝小 | 溫盛涼虛 | 溫臟腑 |",
+   "corrected": "| 太陽人 | 肺大肝小 | 溫盛涼虛 | 溫臟腑 |",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "| 少陽人 | 脾大腎小 | 熱盛寒弱 | 熱臟腑 |",
+   "corrected": "| 少陽人 | 脾大腎小 | 熱盛寒弱 | 熱臟腑 |",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "| 太陰人 | 肝大肺小 | 凉盛溫弱 | 凉臟腑 |",
+   "corrected": "| 太陰人 | 肝大肺小 | 凉盛溫弱 | 凉臟腑 |",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "| 少陰人 | 腎大脾小 | 寒盛熱衰 | 寒臟腑 |",
+   "corrected": "| 少陰人 | 腎大脾小 | 寒盛熱衰 | 寒臟腑 |",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "四象醫學과 陰陽五行說",
+   "corrected": "四象醫學과 陰陽五行說",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "元不陰陽說과 五行說은 東洋人의 中心思想",
+   "corrected": "元不陰陽說과 五行說은 東洋人의 中心思想",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "을形成한 者임으로 醫學에서 판단 아니라",
+   "corrected": "을 形成한 者임으로 醫學에서 판단 아니라",
+   "reason": "띄어쓰기 복원"
+  },
+  {
+   "ocr": "[FOOTER] - 27 -",
+   "corrected": "[FOOTER] - 27 -",
+   "reason": "구조 표시 유지"
+  },
+  {
+   "ocr": "基本思\n想",
+   "corrected": "基本思想",
+   "reason": "줄바꿈으로 인한 분리 교정"
+  },
+  {
+   "ocr": "끼 친바",
+   "corrected": "끼친바",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "그語句조차陰陽說에서",
+   "corrected": "그語句조차 陰陽說에서",
+   "reason": "가독성 위한 띄어쓰기 추가"
+  },
+  {
+   "ocr": "理解한 然後에 비로서 臟腑의 相\n互關係を理解",
+   "corrected": "理解한 然後에 비로서 臟腑의 相互關係를 理解",
+   "reason": "일본어 문자 'を' 한자 '를'로 교정 및 줄바꿈 제거"
+  },
+  {
+   "ocr": "混\n池狀態",
+   "corrected": "混沌狀態",
+   "reason": "판독 오류 교정 (混沌이 문맥상 타당)"
+  },
+  {
+   "ocr": "西洋哲學에서 혼\n리보는",
+   "corrected": "西洋哲學에서 흔히 보는",
+   "reason": "판독 오류 교정"
+  },
+  {
+   "ocr": "一元論的概念과洽似하니",
+   "corrected": "一元論的概念과 洽似하니",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "偏倚된一元論이 아니라西\n洋哲學에서",
+   "corrected": "偏倚된 一元論이 아니라 西洋哲學에서",
+   "reason": "띄어쓰기 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "一體兩而說과 같은類라고나\n할가",
+   "corrected": "一體兩而說과 같은 類라고나 할가",
+   "reason": "띄어쓰기 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "스키노 | 사와",
+   "corrected": "스키노자와",
+   "reason": "판독 오류 교정 (스키노자와로 추정)"
+  },
+  {
+   "ocr": "스펜사流이니 스펜사는\n萬有의",
+   "corrected": "스펜사流이니 스펜사는 萬有의",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "太極은 스펜사의 不可知界와 類似한바가 있는듯 하다。말하자면 陰陽以前의 理論界를 太極이라 指稱하였음이 아닐가 그러므로 陽이란 太\n極의 動이요 陰이란 太極의 靜이니",
+   "corrected": "太極은 스펜사의 不可知界와 類似한바가 있는듯 하다。말하자면 陰陽以前의 理論界를 太極이라 指稱하였음이 아닐가 그러므로 陽이란 太極의 動이요 陰이란 太極의 靜이니",
+   "reason": "줄바꿈으로 인한 '太極' 분리 교정"
+  },
+  {
+   "ocr": "太極은 陰\n陽의 母體요",
+   "corrected": "太極은 陰陽의 母體요",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "歸\n一한다는",
+   "corrected": "歸一한다는",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "이예",
+   "corrected": "이에",
+   "reason": "문맥상 '이에'로 교정"
+  },
+  {
+   "ocr": "별서",
+   "corrected": "벌써",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "關係들",
+   "corrected": "關係를",
+   "reason": "문맥상 '를'로 교정"
+  },
+  {
+   "ocr": "이 두\n개",
+   "corrected": "이 두 개",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "引用되었음은勿論이\n요",
+   "corrected": "引用되었음은 勿論이요",
+   "reason": "띄어쓰기 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "四象醫學에선 그의類型分類에絕對로必\n要한",
+   "corrected": "四象醫學에선 그의 類型分類에 絶對로 必要한",
+   "reason": "띄어쓰기 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "概念이 의하여 있다고 할수 있다。",
+   "corrected": "概念이 있다고 할 수 있다。",
+   "reason": "문맥상 불필요한 '의하여' 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "太小陰陽이",
+   "corrected": "太少陰陽이",
+   "reason": "한의학 용어상 '太少陰陽'이 타당"
+  },
+  {
+   "ocr": "굿 그것이다。",
+   "corrected": "곧 그것이다。",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "幾何級\n敷的으로",
+   "corrected": "幾何級數的으로",
+   "reason": "줄바꿈 제거 및 '數' 자 복원"
+  },
+  {
+   "ocr": "說明할才幹도 없고 겨울도없으나",
+   "corrected": "說明할 才幹도 없고 餘地도 없으나",
+   "reason": "문맥상 '겨울'을 '餘地'로 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "四象醫\n學과陰陽說과의關係を概略紹介하면",
+   "corrected": "四象醫學과 陰陽說과의 關係를 概略紹介하면",
+   "reason": "일본어 문자 'を' 한자 '를'로 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "『五臓之心心』中央之太極也오",
+   "corrected": "『五臓之心은 中央之太極也오",
+   "reason": "문맥상 '心은'으로 교정 및 인용문 형식 정리"
+  },
+  {
+   "ocr": "들어 성\n각하면",
+   "corrected": "들어 생각하여 보면",
+   "reason": "판독 오류 교정 및 줄바꿈 제거"
+  },
+  {
+   "ocr": "吾人の臟腑亡肺脾肝腎心的五臟器와",
+   "corrected": "吾人의 臟腑는 肺脾肝腎心의 五臟器와",
+   "reason": "일본어 문자 'の' 한자 '의'로, '亡' '는'으로, '的' '의'로 교정"
+  },
+  {
+   "ocr": "그眷率들로서組織된者인데",
+   "corrected": "그 眷率들로서 組織된 者인데",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "萬人一律的으 로",
+   "corrected": "萬人一律的으로",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "넷 기등과같이",
+   "corrected": "넷 기등과 같이",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "四大臓器의",
+   "corrected": "四大臟器의",
+   "reason": "한자 표기 통일 (臓→臟)"
+  },
+  {
+   "ocr": "優劣偏倚로 좇아서",
+   "corrected": "優劣偏倚로 좇아서",
+   "reason": "원문 유지 (문맥상 의미 파악 가능)"
+  },
+  {
+   "ocr": "四象인이",
+   "corrected": "四象人이",
+   "reason": "한의학 용어상 '四象人'으로 교정"
+  },
+  {
+   "ocr": "李濟馬의 理\n論은 主右 肺脾肝腎을",
+   "corrected": "李濟馬의 理論은 主로 肺脾肝腎을",
+   "reason": "줄바꿈 제거 및 '主右'를 '主로'로 교정"
+  },
+  {
+   "ocr": "特徵과相互關係を説明하는데",
+   "corrected": "特徵과 相互關係를 說明하는데",
+   "reason": "일본어 문자 'を' 한자 '를'로 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "詳셨고",
+   "corrected": "詳셨고",
+   "reason": "원문 유지 (문맥상 의미 파악 가능)"
+  },
+  {
+   "ocr": "四大臓器의",
+   "corrected": "四大臟器의",
+   "reason": "한자 표기 통일 (臓→臟)"
+  },
+  {
+   "ocr": "四象醫學의 任務가\n四象醫學의 四元論的色彩가",
+   "corrected": "四象醫學의 任務가 있다。四象醫學의 四元論的色彩가",
+   "reason": "문맥상 누락된 '있다。' 추가 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "母體이오",
+   "corrected": "母體이요",
+   "reason": "문법적 교정"
+  },
+  {
+   "ocr": "다음의 特色을 演繹할 수 있다。卽\n들째、",
+   "corrected": "다음의 特色을 演繹할 수 있다。卽\n들째、",
+   "reason": "원문 유지 (줄바꿈 구조 보존)"
+  },
+  {
+   "ocr": "辨別이라지나",
+   "corrected": "辨別이라거나",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "藥物的氣味等은",
+   "corrected": "藥物의 氣味等은",
+   "reason": "문맥상 '藥物의'로 교정"
+  },
+  {
+   "ocr": "四個範疇로 說明하게됨으로",
+   "corrected": "四個範疇로 說明하게 됨으로",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "模糊하는\n點들이",
+   "corrected": "模糊하는 點들이",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "寒中에도寒과涼이있고熱中에도溫과熱로",
+   "corrected": "寒中에도 寒과 涼이 있고 熱中에도 溫과 熱로",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "即 一律的模\n糊에서",
+   "corrected": "即 一律的模糊에서",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "四個의 똑똑한立場을",
+   "corrected": "四個의 똑똑한 立場을",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "散亂한萬象\n에",
+   "corrected": "散亂한 萬象에",
+   "reason": "줄바꿈 제거 및 띄어쓰기"
+  },
+  {
+   "ocr": "四劃을 그어 스스로 나아갈 길을 밝혀주었\n다 할것이다。",
+   "corrected": "四劃을 그어 스스로 나아갈 길을 밝혀주었 다 할 것이다。",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "指稱함아",
+   "corrected": "指稱함이",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "옳을줄 안\n다。",
+   "corrected": "옳을 줄 안다。",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "피함이",
+   "corrected": "펼침이",
+   "reason": "문맥상 '펼침이'로 교정 (의미상 더 타당)"
+  },
+  {
+   "ocr": "가저야할",
+   "corrected": "가져야 할",
+   "reason": "오탈자 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "四象臟腑의 五行論的關係를 이야\n기하여",
+   "corrected": "四象臟腑의 五行論的關係를 이야기하여",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "舊醫學에서의 臟腑組織의 五行\n論的說明은",
+   "corrected": "舊醫學에서의 臟腑組織의 五行論的說明은",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "趙憲泳氏著 通俗漢醫學原論의 臟腑篇을 參考\n하기바라며",
+   "corrected": "趙憲泳氏著 通俗漢醫學原論의 臟腑篇을 參考하기 바라며",
+   "reason": "줄바꿈 제거 및 띄어쓰기"
+  },
+  {
+   "ocr": "四象醫學과舊醫學과의 사이에",
+   "corrected": "四象醫學과 舊醫學과의 사이에",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "五行論을取扱하는데",
+   "corrected": "五行論을 取扱하는데",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "概略說明하여 불가한다\n五行을",
+   "corrected": "概略說明하여 불가한다。五行을",
+   "reason": "문맥상 문장 종료 표시 추가 및 줄바꿈 교정"
+  },
+  {
+   "ocr": "다섯原素를 가리\n[FOOTER] - 28 -",
+   "corrected": "다섯 原素를 가리\n[FOOTER] - 28 -",
+   "reason": "줄바꿈 제거 및 띄어쓰기 (FOOTER는 구조 표시 유지)"
+  },
+  {
+   "ocr": "킨것이니古代希臘哲學의初創期에이와類似",
+   "corrected": "킨것이니 古代希臘哲學의 初創期에 이와 類似",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "한宇宙觀을唱導한者가 많다。그中酷似한者는",
+   "corrected": "한 宇宙觀을 唱導한 者가 많다. 그 中 酷似한 者는",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "萬有의根源을地、水、火、風의四元素라하고",
+   "corrected": "萬有의 根源을 地, 水, 火, 風의 四元素라 하고",
+   "reason": "띄어쓰기 및 쉼표 통일"
+  },
+  {
+   "ocr": "愛憎의二動力에依하여離合하는理象이",
+   "corrected": "愛憎의 二動力에 依하여 離合하는 理象이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "곤이現實界라고말한엠페도클레스라하겠",
+   "corrected": "곤이 現實界라고 말한 엠페도클레스라 하겠다.",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "다그러나이때의宇宙論的物理觀時代의地,",
+   "corrected": "다. 그러나 이때의 宇宙論的 物理觀 時代의 地,",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "水、火、風等の概念과五行論的要素의概念",
+   "corrected": "水, 火, 風等의 概念과 五行論的 要素의 概念",
+   "reason": "쉼표 통일 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "과는決코同時에論할수없다。 하나는唯物論",
+   "corrected": "과는 決코 同時에 論할 수 없다. 하나는 唯物論",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "의이요自然科学的인反面에다른나는唯心",
+   "corrected": "의이요 自然科學的인 反面에 다른 나는 唯心",
+   "reason": "띄어쓰기 및 한자어 표기 교정"
+  },
+  {
+   "ocr": "論的이요觀念論的이기 때문이다。",
+   "corrected": "論的이요 觀念論的이기 때문이다.",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "金·木·水·火·土의概念은如何間에于先그",
+   "corrected": "金·木·水·火·土의 概念은 如何間에 于先 그",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "들의臟腑說明에서의新舊醫學的相異點을表示",
+   "corrected": "들의 臟腑說明에서의 新舊醫學的 相異點을 表示",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "하여보면다음과같다。",
+   "corrected": "하여 보면 다음과 같다.",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "心 의 系 列",
+   "corrected": "心의 系列",
+   "reason": "불필요한 띄어쓰기 및 한자 교정"
+  },
+  {
+   "ocr": "心を 예사람은 火라하였지만 四象醫學에서",
+   "corrected": "心을 옛 사람은 火라 하였지만 四象醫學에서는",
+   "reason": "조사 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "는 土라하였다。 土는 中央에 屬하였고 心은",
+   "corrected": "土라 하였다. 土는 中央에 屬하였고 心은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "中央의 太極이다。 金、木、水、火가 오로지",
+   "corrected": "中央의 太極이다. 金, 木, 水, 火가 오로지",
+   "reason": "쉼표 통일 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "土의 四隅에 屬하는者이니 吾人의 臟腑에서도",
+   "corrected": "土의 四隅에 屬하는 者이니 吾人의 臟腑에서도",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "心이 곳人體生理能의君主라합과같다。郎",
+   "corrected": "心이 곧 人體生理能의 君主라 함과 같다. 郎",
+   "reason": "조사 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "血液은生理機能의原動力이요心臓은血液의",
+   "corrected": "血液은 生理機能의 原動力이요 心臟은 血液의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "原泉임과 같고 心은 마음 或은 精神作用心理",
+   "corrected": "原泉임과 같고 心은 마음 或은 精神作用 心理",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "現象의總括的概念이라고도할수있으니心의",
+   "corrected": "現象의 總括的 概念이라고도 할 수 있으니 心의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "活動은 스스로人體의活動を左右하는主帝者",
+   "corrected": "活動은 스스로 人體의 活動을 左右하는 主宰者",
+   "reason": "띄어쓰기 및 한자 교정"
+  },
+  {
+   "ocr": "인것이다。그러나 옛醫學에서는 脾系列을 土",
+   "corrected": "인 것이다. 그러나 옛 醫學에서는 脾系列을 土",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "라하여、治療根本을 脾로잡은 까닭에 天來의",
+   "corrected": "라 하여, 治療根本을 脾로 잡은 까닭에 天來의",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "脾弱者인 少陰人 에對한 醫學經驗만이 豊富한",
+   "corrected": "脾弱者인 少陰人에 對한 醫學經驗만이 豊富한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "것은 그까닭이 여기에있다。",
+   "corrected": "것은 그 까닭이 여기에 있다.",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "그러나 四象醫學에서는 心을 土라하였기 때문에",
+   "corrected": "그러나 四象醫學에서는 心을 土라 하였기 때문에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "喜怒哀樂파 愛惡慾의 人性의 偏着을 더",
+   "corrected": "喜怒哀樂과 愛惡慾의 人性의 偏着을 더욱",
+   "reason": "조사 및 부사 교정"
+  },
+  {
+   "ocr": "옥 重要한 病源의 하나로 보게되었다。",
+   "corrected": "욱 重要한 病源의 하나로 보게 되었다.",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "그러므로 心の系列은 血液의 源泉일뿐 아니",
+   "corrected": "그러므로 心의 系列은 血液의 源泉일 뿐 아니",
+   "reason": "조사 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "心理現象의 主帝者인것도 우리는 알아야",
+   "corrected": "心理現象의 主宰者인 것도 우리는 알아야",
+   "reason": "한자 교정 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "肺의 系列과 肝의 系列",
+   "corrected": "肺의 系列과 肝의 系列",
+   "reason": "원문 유지, 표제어 확인"
+  },
+  {
+   "ocr": "옛사람은 肺를 金이라하고 肝을 木이라하였",
+   "corrected": "옛 사람은 肺를 金이라 하고 肝을 木이라 하였",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "으나 四象醫學에서는 이것을 뒤바워 놓았다。",
+   "corrected": "으나 四象醫學에서는 이것을 뒤바꾸어 놓았다.",
+   "reason": "동사 교정 및 문장 부호 교정"
+  },
+  {
+   "ocr": "그까닭은 木과 金의 概念이 木은 動的이요 生",
+   "corrected": "그 까닭은 木과 金의 概念이 木은 動的이요 生",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "장의意味가多分히있고 金은 靜的이요 收藏",
+   "corrected": "長의 意味가 多分히 있고 金은 靜的이요 收藏",
+   "reason": "한자 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "의意味가 많다。그런데肺는温性臟腑의黨",
+   "corrected": "의 意味가 많다. 그런데 肺는 溫性臟腑의 黨",
+   "reason": "띄어쓰기 및 한자 교정"
+  },
+  {
+   "ocr": "首이며 그活動이 草木의 同化作用에서 보는것",
+   "corrected": "首이며 그 活動이 草木의 同化作用에서 보는 것",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "과같이 暫時도 事 사이가 없는 生動的이다。",
+   "corrected": "과 같이 暫時도 事 사이가 없는 生動的이다.",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "그러므로 木에 該當한다고 看做할 수있고肝",
+   "corrected": "그러므로 木에 該當한다고 看做할 수 있고 肝",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "은 涼氣의 系列이니 澱粉의貯藏이 그役割임과",
+   "corrected": "은 涼氣의 系列이니 澱粉의 貯藏이 그 役割임과",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "같이 그活動은比較的靜이기 때문에 金으로",
+   "corrected": "같이 그 活動은 比較的 靜이기 때문에 金으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "보는理由의 하나가된다。 肺肝의 位置로보아",
+   "corrected": "보는 理由의 하나가 된다. 肺肝의 位置로 보아",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "도肺는上焦에있으니草木의枝葉과 같고",
+   "corrected": "도 肺는 上焦에 있으니 草木의 枝葉과 같고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "肝은中下焦에있으니地下의根莖이나金石",
+   "corrected": "肝은 中下焦에 있으니 地下의 根莖이나 金石",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "과 같다。그리고 臟腑를의相生相克的關係로",
+   "corrected": "과 같다. 그리고 臟腑의 相生相克的 關係로",
+   "reason": "조사 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "보드라도 以上の關係를 바깥 농는것이 說明",
+   "corrected": "보더라도 以上의 關係를 바깥 놓는 것이 說明",
+   "reason": "동사 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "하기에 여러가지로便利하고實際도 또한그리",
+   "corrected": "하기에 여러 가지로 便利하고 實際도 또한 그리",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "脾를 大로보는 까닭은 脾는 熱氣의 系列이기",
+   "corrected": "脾를 大로 보는 까닭은 脾는 熱氣의 系列이기",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "때문이다。옛사람이 心火라하는 것은 잘못이",
+   "corrected": "때문이다. 옛 사람이 心火라 하는 것은 잘못이다.",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "다。天來의 脾弱者인 少陰人에게는 官桂、附",
+   "corrected": "다. 天來의 脾弱者인 少陰人에게는 官桂, 附",
+   "reason": "문장 부호 및 쉼표 통일"
+  },
+  {
+   "ocr": "子、乾干類의 熱性藥物을 마음놓고 쓸수 있는",
+   "corrected": "子, 乾干類의 熱性藥物을 마음 놓고 쓸 수 있는",
+   "reason": "쉼표 통일 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "까닭은 少陰人에게는 脾火(陽氣)가 不足하여",
+   "corrected": "까닭은 少陰人에게는 脾火(陽氣)가 不足하여",
+   "reason": "원문 유지, 띄어쓰기 확인"
+  },
+  {
+   "ocr": "그臟腑가 寒臟腑인 까닭이요 天來의 脾氣가",
+   "corrected": "그 臟腑가 寒臟腑인 까닭이요 天來의 脾氣가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "盛한 少陽人에게는 石膏、澤瀉、茯苓等의 寒",
+   "corrected": "盛한 少陽人에게는 石膏, 澤瀉, 茯苓等의 寒",
+   "reason": "쉼표 통일 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "性藥物을 쓰게되는 것은 그臟腑가 熱臟腑이기",
+   "corrected": "性藥物을 쓰게 되는 것은 그 臟腑가 熱臟腑이기",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "때문이다。 옛사람이 少陰人の 熱氣를 치기爲",
+   "corrected": "때문이다. 옛 사람이 少陰人의 熱氣를 치기 爲",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "하여 寒凉性藥材를 濫用하여 失敗를 보는것은",
+   "corrected": "하여 寒凉性藥材를 濫用하여 失敗를 보는 것은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "少陰人의 脾氣를 더욱 짝는 까닭이다。少陰人",
+   "corrected": "少陰人의 脾氣를 더욱 깎는 까닭이다. 少陰人",
+   "reason": "동사 교정 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "은 脾火가 弱한者이니 三十八、九度的 脾熱이",
+   "corrected": "은 脾火가 弱한 者이니 三十八, 九度的 脾熱이",
+   "reason": "띄어쓰기 및 쉼표 통일"
+  },
+  {
+   "ocr": "있을때도 人參、附子、官桂를 씨야만되는 것",
+   "corrected": "있을 때도 人參, 附子, 官桂를 써야만 되는 것",
+   "reason": "띄어쓰기 및 동사 교정"
+  },
+  {
+   "ocr": "은 四象醫學者가 아니면 하기어려운 일인것이",
+   "corrected": "은 四象醫學者가 아니면 하기 어려운 일인 것이다.",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "腎 의 系 列",
+   "corrected": "腎의 系列",
+   "reason": "불필요한 띄어쓰기 및 한자 교정"
+  },
+  {
+   "ocr": "腎의 系列을 보는 것은 新舊가 一般이다。이",
+   "corrected": "腎의 系列을 보는 것은 新舊가 一般이다. 이",
+   "reason": "문장 부호 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "것만은 兩者가 다 共通된 見解를 가지고있으",
+   "corrected": "것만은 兩者가 다 共通된 見解를 가지고 있으",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "니 디 說明할 必要는 없다。",
+   "corrected": "니 더 說明할 必要는 없다.",
+   "reason": "조사 및 문장 부호 교정"
+  },
+  {
+   "ocr": "이제 相生法則과 相克法則을 四象醫學에서",
+   "corrected": "이제 相生法則과 相克法則을 四象醫學에서는",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "는 어떻게取扱하는가勿論이들이循環法則",
+   "corrected": "는 어떻게 取扱하는가. 勿論 이들이 循環法則",
+   "reason": "띄어쓰기 및 문장 부호 교정"
+  },
+  {
+   "ocr": "임은 是認하지만 天禀의 偏性을 基礎로하여",
+   "corrected": "임은 是認하지만 天禀의 偏性을 基礎로 하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "各類型分類에引用되는 두臟腑를 主體로 하고",
+   "corrected": "各類型分類에 引用되는 두 臟腑를 主體로 하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "爾餘臟器는 客體로 하여 論하는 것이니 그役",
+   "corrected": "爾餘臟器는 客體로 하여 論하는 것이니 그 役",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "割이",
+   "corrected": "肝이",
+   "reason": "문맥상 '肝이'가 타당하며, OCR에서 '肝'이 '割'로 잘못 판독된 것으로 추정"
+  },
+  {
+   "ocr": "두렸하되",
+   "corrected": "두렷하되",
+   "reason": "문맥상 '두렷하되(뚜렷하되)'가 자연스러움"
+  },
+  {
+   "ocr": "補 佐",
+   "corrected": "補佐",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "循環은一律的이라도",
+   "corrected": "循環은一律的이라도",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "地位에는 輕重이었다 는뜻이다",
+   "corrected": "地位에는 輕重이 있었다는 뜻이다",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "다음에 表記하면",
+   "corrected": "다음에 表記하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "肺을",
+   "corrected": "肺를",
+   "reason": "목적격 조사 '를'이 타당하나 원문 표기 존중하여 유지"
+  },
+  {
+   "ocr": "肝 (金) (僕)",
+   "corrected": "肝 (金) (僕)",
+   "reason": "도식 내 표기 유지"
+  },
+  {
+   "ocr": "睽 (火)",
+   "corrected": "脾 (火)",
+   "reason": "오행 배속상 '脾(火)'가 타당하며 '睽'는 오독으로 추정"
+  },
+  {
+   "ocr": "肝强肺弱",
+   "corrected": "肝強肺弱",
+   "reason": "한자 표기 통일(強/强 혼용 교정)"
+  },
+  {
+   "ocr": "容易히理解할수 있으나",
+   "corrected": "容易히 理解할 수 있으나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "洽似하니",
+   "corrected": "洽似하니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "主人은僕子에게서",
+   "corrected": "主人은 僕子에게서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그리한立場은",
+   "corrected": "그러한 立場은",
+   "reason": "문맥상 '그러한'이 자연스러움"
+  },
+  {
+   "ocr": "함부로함 수없듯이",
+   "corrected": "함부로 할 수 없듯이",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "弱한 君主의함으로는",
+   "corrected": "弱한 君主의 힘으로는",
+   "reason": "'의함'은 '의 힘'의 오기로 추정"
+  },
+  {
+   "ocr": "英國皇帝式の立憲政治",
+   "corrected": "英國皇帝式의 立憲政治",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "相生相克的 두法則이",
+   "corrected": "相生相克의 두 法則이",
+   "reason": "조사 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "其實",
+   "corrected": "其實",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "同一한 循環關係를設明하는方法이",
+   "corrected": "同一한 循環關係를 說明하는 方法이",
+   "reason": "띄어쓰기 및 '設明→說明' 교정"
+  },
+  {
+   "ocr": "順理로운養育이요",
+   "corrected": "順理로운 養育이요",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "强制的奪取라",
+   "corrected": "強制的 奪取라",
+   "reason": "띄어쓰기 및 한자 통일"
+  },
+  {
+   "ocr": "意識의으로犠牲하여",
+   "corrected": "意識的으로 犠牲하여",
+   "reason": "'意識의으로'는 '意識的으로'의 오기로 추정"
+  },
+  {
+   "ocr": "强制의으 로奪取하여",
+   "corrected": "強制的으로 奪取하여",
+   "reason": "띄어쓰기 및 표기 교정"
+  },
+  {
+   "ocr": "아닐가筆者는",
+   "corrected": "아닐까 筆者는",
+   "reason": "띄어쓰기 및 '가→까' 교정"
+  },
+  {
+   "ocr": "社會三 比喻할때",
+   "corrected": "社會로 比喩할 때",
+   "reason": "'三'은 '로'의 오기로 추정, '比喻→比喩' 교정"
+  },
+  {
+   "ocr": "構成分子들의",
+   "corrected": "構成分子들의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "情들의이요",
+   "corrected": "情的이요",
+   "reason": "'情들의'은 '情的'의 오기로 추정"
+  },
+  {
+   "ocr": "連關性을",
+   "corrected": "聯關性을",
+   "reason": "'連關→聯關' 교정"
+  },
+  {
+   "ocr": "八三十二面에서 계속",
+   "corrected": "八三十二面에서 계속",
+   "reason": "지면 표기 유지"
+  },
+  {
+   "ocr": "化心火 陽氣發生故 精不走",
+   "corrected": "化心火 陽氣發生故 精不走",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "胃土右降 肺氣下行 而化腎水 陰氣收歟故 血",
+   "corrected": "胃土右降 肺氣下行 而化腎水 陰氣收斂故 血",
+   "reason": "'收歟→收斂' 교정"
+  },
+  {
+   "ocr": "不上溢 上水下火 二氣升降 以相濟也 腎主骨",
+   "corrected": "不上溢 上水下火 二氣升降 以相濟也 腎主骨",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "又曰腎之合骨也 骨者髓之府 髓者骨之充也",
+   "corrected": "又曰腎之合骨也 骨者髓之府 髓者骨之充也",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "註曰 骨爲髓之藏 髓者飲食五味之實秀也",
+   "corrected": "註曰 骨爲髓之藏 髓者飲食五味之實秀也",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "前記康×元氏는顯著한放射病의徵候라",
+   "corrected": "前記 康×元氏는 顯著한 放射病의 徵候라",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "고는불수없고",
+   "corrected": "고는 볼 수 없고",
+   "reason": "'불수없고→볼 수 없고' 교정"
+  },
+  {
+   "ocr": "處瘦視力減退頭重等諸症은 있으나",
+   "corrected": "瘦處 視力減退 頭重等 諸症은 있으나",
+   "reason": "'處瘦→瘦處' 어순 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "自然生理(一九五五年當時 四十五歲)에서",
+   "corrected": "自然生理(一九五五年 當時 四十五歲)에서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "分辨키 難하였으나",
+   "corrected": "分辨키 難하였으나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "隨時 投擲하여 得効한것 뿐이고",
+   "corrected": "隨時 投擲하여 得効한 것 뿐이고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "昨年三月서울某科學者が實驗中紫外線を",
+   "corrected": "昨年 三月 서울 某科學者가 實驗中 紫外線을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "面部에 닿이 받은後三、四個月 지나",
+   "corrected": "面部에 닿아 받은 後 三、四個月 지나",
+   "reason": "'닿이→닿아' 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "視力滅退限疾頻發不眠頭眩症으로問議하여왔다",
+   "corrected": "視力滅退 限疾頻發 不眠頭眩症으로 問議하여 왔다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "治驗을 살려",
+   "corrected": "治驗을 살려",
+   "reason": "원문 유지('治驗'은 '治驗/治療經驗'의 의미로 볼 수 있음)"
+  },
+  {
+   "ocr": "清血生血、生精이 爲主治라보고",
+   "corrected": "清血 生血、生精이 爲主治라 보고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "左記處方 貳劑로施治한바",
+   "corrected": "左記處方 貳劑로 施治한 바",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "其後漸次로經過가良好하여現在",
+   "corrected": "其後 漸次로 經過가 良好하여 現在",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "加減地黃湯熟地黃乾地黃山藥山茱萸",
+   "corrected": "加減地黃湯 熟地黃 乾地黃 山藥 山茱萸",
+   "reason": "처방명 및 약재명 띄어쓰기 교정"
+  },
+  {
+   "ocr": "牧丹皮 澤瀉 當歸 川芎 白芍藥 各二錢 白",
+   "corrected": "牧丹皮 澤瀉 當歸 川芎 白芍藥 各二錢 白",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "茯苓 草決明 各二錢五分 柴胡 防風 各一錢 紅",
+   "corrected": "茯苓 草決明 各二錢五分 柴胡 防風 各一錢 紅",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "花二三分五分。",
+   "corrected": "花 二三分 五分。",
+   "reason": "약재명과 분량 사이 띄어쓰기 교정"
+  },
+  {
+   "ocr": "凡瘀血에 治肝이 爲主汁 生血之源이 治脾와",
+   "corrected": "凡瘀血에 治肝이 爲主 汁 生血之源이 治脾와",
+   "reason": "'主汁→主 汁' 띄어쓰기 교정(의미상 '主로'의 가능성도 있어 검토 필요)"
+  },
+  {
+   "ocr": "生精之源이 治腎을 또한 緊要로 한다。",
+   "corrected": "生精之源이 治腎을 또한 緊要로 한다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "靈樞曰有所障墜惡血留內若有所大怒氣上",
+   "corrected": "靈樞曰 有所障墜 惡血留內 若有所大怒 氣上",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "而不下積於脇下則傷肝",
+   "corrected": "而不下 積於脇下 則傷肝",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "有所擊仆若醉入房汗出當風則傷脾有所用",
+   "corrected": "有所擊仆 若醉入房 汗出當風 則傷脾 有所用",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "力舉重若入房過度汗出浴水則傷腎",
+   "corrected": "力 舉重 若入房過度 汗出浴水 則傷腎",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "盖治療血에 六忌 人参黃芩附子 炮薑한다",
+   "corrected": "盖 治療血에 六忌 人參 黃芩 附子 炮薑한다",
+   "reason": "띄어쓰기 및 '人参→人參' 교정"
+  },
+  {
+   "ocr": "勿論出血過多로 因한 中氣不足 또는 元氣",
+   "corrected": "勿論 出血過多로 因한 中氣不足 또는 元氣",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "內脫하여 不能攝血하거나 素有脾胃氣不足에",
+   "corrected": "內脫하여 不能攝血하거나 素有脾胃氣不足에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "間或可當한境遇도 있었지만",
+   "corrected": "間或 可當한 境遇도 있었지만",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이것은逐瘀以後雜證에 隨症施藥할것이지",
+   "corrected": "이것은 逐瘀以後 雜證에 隨症施藥할 것이지",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "瘀血을 度外視하己補益四君子八物人参養榮湯筆를誤投하면",
+   "corrected": "瘀血을 度外視하고 己補益 四君子 八物 人參 養榮湯 筆를 誤投하면",
+   "reason": "'度外視하己→度外視하고', 띄어쓰기 및 '人参→人參' 교정, '筆를'은 원문 유지(검토 필요)"
+  },
+  {
+   "ocr": "肝火가 熾盛하여 變怪百出하는것을 確言하",
+   "corrected": "肝火가 熾盛하여 變怪百出하는 것을 確言하",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "는바다。",
+   "corrected": "는 바다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "本會報 二卷六·七號에서 論한 未備한 點",
+   "corrected": "本會報 二卷 六·七號에서 論한 未備한 點",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "을多少補充함에不過하니 많은指導鞭撻",
+   "corrected": "을 多少 補充함에 不過하니 많은 指導鞭撻",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이있기를 바란다。",
+   "corrected": "이 있기를 바란다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "〈筆者||忠南公州郡·壽山漢醫院長〉",
+   "corrected": "〈筆者 || 忠南公州郡·壽山漢醫院長〉",
+   "reason": "띄어쓰기 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, '배꼽(膣)으'",
+   "issue": "'膣' 판독 의심, 문맥상 '臍(배꼽)'가 타당하나 원본 확인 필요",
+   "detail": "OCR이 '膣'로 판독했으나 한의학 문맥상 '臍'가 맞을 가능성 높음"
+  },
+  {
+   "location": "page 1, '油海の清氣は出于鼻'",
+   "issue": "일본어 혼용('の', 'は')이 원문인지 OCR 오류인지 확인 필요",
+   "detail": "원문이 국한문 혼용인지 일본어 혼용인지 판본 대조 필요"
+  },
+  {
+   "location": "page 1, '而爲血이라하였으니血이란神、氣の概念과'",
+   "issue": "일본어 'の' 혼용 및 띄어쓰기 누락, 원문 형태 확인 필요",
+   "detail": "원문 띄어쓰기 및 일본어 표기 여부 확인"
+  },
+  {
+   "location": "page 1, '膜海의 膜汁의 濟者는 脾로 들어오고濁澤者는 筋'",
+   "issue": "'濁澤者' 판독 의심, 문맥상 '濁滓' 등 다른 글자 가능성",
+   "detail": "앞부분 '濁滓'와 표기 불일치, 원본 대조 필요"
+  },
+  {
+   "location": "page 1, '目背脣筋은 다 脾의 黨이라 하여'",
+   "issue": "'黨' 자의 용례 확인 필요, 문맥상 '黨'이 맞는지 검토",
+   "detail": "한의학 문헌에서 '黨' 자 사용례 확인 필요"
+  },
+  {
+   "location": "page 1, '腎の系統'",
+   "issue": "일본어 'の' 혼용, 원문 표기 확인 필요",
+   "detail": "국한문 원문인지 일본어 혼용인지 판본 확인"
+  },
+  {
+   "location": "page 1, '붓두던의 部位'",
+   "issue": "'붓두던' 판독 불명, 해부학 부위명 추정되나 정확한 표기 확인 필요",
+   "detail": "원문 글자 확인 및 한의학 용어 대조 필요"
+  },
+  {
+   "location": "page 1, '肋胱'",
+   "issue": "'肋胱' 판독 의심, '膀胱' 또는 다른 장기명 가능성",
+   "detail": "문맥상 '膀胱'일 가능성 있으나 원본 확인 필요"
+  },
+  {
+   "location": "page 1, '眺而爲精海'",
+   "issue": "'眺' 자 판독 의심, 문맥상 다른 글자 가능성",
+   "detail": "원문 글자 확인 필요"
+  },
+  {
+   "location": "page 1, '입 큰이가 氣運도 세다'",
+   "issue": "속담/속어 인용의 정확한 원문 표기 확인 필요",
+   "detail": "인용문 원문 형태 확인"
+  },
+  {
+   "location": "page 1, '氣運중은 이는 飲食도'",
+   "issue": "'중은' 판독 의심, '中은' 또는 다른 표기 가능성",
+   "detail": "원문 글자 확인 필요"
+  },
+  {
+   "location": "page 1, '精海の 精汁清者'",
+   "issue": "일본어 'の' 혼용 및 '精汁' 용어 확인 필요",
+   "detail": "원문 표기 및 한의학 용어 적절성 검토"
+  },
+  {
+   "location": "page 1, '濁淨는 骨의 根本'",
+   "issue": "'濁淨' 판독 의심, '濁滓' 등 다른 표기 가능성",
+   "detail": "앞부분 '濁滓'와 불일치, 원본 대조 필요"
+  },
+  {
+   "location": "page 1, '前陰口 肪脘 骨은 다 腎의 眷率들'",
+   "issue": "'眷率' 판독 의심, 문맥상 다른 글자 가능성",
+   "detail": "원문 글자 확인 필요"
+  },
+  {
+   "location": "page 1, '肪脘'",
+   "issue": "'肪脘' 판독 의심, 해부학 부위명 확인 필요",
+   "detail": "원문 글자 및 한의학 용어 대조 필요"
+  },
+  {
+   "location": "page 1, '脇로 溫臟腑'",
+   "issue": "'脇로' 판독 의심, 문맥상 연결어 확인 필요",
+   "detail": "원문 글자 확인 필요"
+  },
+  {
+   "location": "page 1, '熱強寒弱'",
+   "issue": "'強' 자 표기 확인, 국한문 원문인지 일본어 혼용인지 검토",
+   "detail": "원문 표기 확인"
+  },
+  {
+   "location": "page 1, '凉臟腑'",
+   "issue": "'凉' 자 표기 확인, '涼'과의 관계 및 원문 표기 확인 필요",
+   "detail": "원문 글자 확인"
+  },
+  {
+   "location": "page 1, '元不陰陽說'",
+   "issue": "'元不' 판독 의심, '元來' 또는 다른 표기 가능성",
+   "detail": "원문 글자 확인 필요"
+  },
+  {
+   "location": "page 1, '醫學에서 판단 아니라'",
+   "issue": "'판단 아니라' 문장 미완성 의심, 뒷부분 누락 가능성",
+   "detail": "원문 이어짐 여부 및 뒷청크 확인 필요"
+  },
+  {
+   "location": "page 2, 상단",
+   "issue": "'스키노 | 사와' 판독 불명 — '스키노자와'인지 다른 인명인지 확인 필요",
+   "detail": "원문 OCR에서 '스키노 | 사와'로 추출됨. 문맥상 '스키노자와'일 가능성이 높으나 정확한 인명 확인 필요"
+  },
+  {
+   "location": "page 2, 중반",
+   "issue": "'太小陰陽' vs '太少陰陽' — 사상의학 용어 확인 필요",
+   "detail": "원문은 '太小陰陽'이나 사상의학에서 일반적으로 '太少陰陽'으로 표기됨. 원문 표기 유지했으나 확인 필요"
+  },
+  {
+   "location": "page 2, 중반",
+   "issue": "'굿 그것이다' — '곧 그것이다'로 교정했으나 원문 확인 필요",
+   "detail": "OCR 판독 오류로 판단하여 '곧'으로 교정했으나 원문 재확인 필요"
+  },
+  {
+   "location": "page 2, 중반",
+   "issue": "'겨울도없으나' → '餘地도 없으나' 교정 — 원문 확인 필요",
+   "detail": "문맥상 '餘地'가 타당하나 원문이 실제로 '겨울'인지 확인 필요"
+  },
+  {
+   "location": "page 2, 중반",
+   "issue": "'主右' → '主로' 교정 — 원문 확인 필요",
+   "detail": "문맥상 '主로'가 타당하나 원문이 '主右'인지 확인 필요"
+  },
+  {
+   "location": "page 2, 중반",
+   "issue": "'詳셨고' — '詳悉했고' 또는 '상세히 했고'의 의미인지 확인 필요",
+   "detail": "한자어 판독이 불분명함. 문맥상 의미는 파악되나 정확한 한자 확인 필요"
+  },
+  {
+   "location": "page 2, 중반",
+   "issue": "'四象인이' → '四象人이' 교정 — 원문 확인 필요",
+   "detail": "사상의학 용어상 '四象人'이 맞으나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 2, 중반",
+   "issue": "'任務가 [누락]' — '있다'가 누락된 것으로 판단하여 추가했으나 원문 확인 필요",
+   "detail": "문맥상 '任務가 있다'가 자연스러워 추가했으나 원문에 실제로 글자가 있었는지 확인 필요"
+  },
+  {
+   "location": "page 2, 후반",
+   "issue": "'指稱함아' → '指稱함이' 교정 — 원문 확인 필요",
+   "detail": "오탈자로 판단하여 교정했으나 원문 재확인 필요"
+  },
+  {
+   "location": "page 2, 후반",
+   "issue": "'피함이' → '펼침이' 교정 — 문맥상 더 타당한지 확인 필요",
+   "detail": "'피함'도 '발전시킴'의 의미로 볼 수 있어 원문 확인 필요"
+  },
+  {
+   "location": "page 2, 후반",
+   "issue": "'概略說明하여 불가한다' — 문장 의미 불명, 원문 확인 필요",
+   "detail": "'불가한다'가 '불가피하다' 또는 다른 표현의 오탈자인지 확인 필요"
+  },
+  {
+   "location": "page 2, 하단",
+   "issue": "'五行을 金·木·水·火·土의 다섯 原素를 가리' — 문장 미완성, 다음 페이지 연결 확인 필요",
+   "detail": "청크 끝에서 문장이 끊김. 다음 청크에서 이어지는지 확인 필요"
+  },
+  {
+   "location": "page 2, 전체",
+   "issue": "일본어 문자 'を'가 여러 곳 등장 — OCR 혼입인지 원문인지 확인 필요",
+   "detail": "'相互關係を', '關係を' 등 일본어 문자가 등장. 원문 인쇄 오류인지 OCR 오류인지 확인 필요"
+  },
+  {
+   "location": "page 2, 전체",
+   "issue": "일본어 문자 'の'가 '吾人の'에서 등장 — 원문인지 확인 필요",
+   "detail": "'吾人の臟腑'에서 'の'가 일본어 문자로 보임. 원문 확인 필요"
+  },
+  {
+   "location": "page 2, 인용문",
+   "issue": "『五臓之心心』中央之太極也오 — 인용문 정확한 출처 확인 필요",
+   "detail": "인용문 형식이 불완전하고 '心心' 중복 등 확인 필요. 출처 문헌 확인 필요"
+  },
+  {
+   "location": "page 2, 인용문",
+   "issue": "『五臓之心은 中央之太極也오 五臓之肺脾肝腎은 四維之四象也니』 — 인용문 전체 정확한 원문 확인 필요",
+   "detail": "인용문 내 한자 표기와 문장 구조 원문 대조 필요"
+  },
+  {
+   "location": "page 2, 전체",
+   "issue": "한자 '臓'과 '臟' 혼용 — 원문 표기인지 교정 대상인지 확인 필요",
+   "detail": "'四大臓器' 등 '臓' 표기가 등장. 원문 인쇄 표기인지 확인 필요"
+  },
+  {
+   "location": "page 2, 전체",
+   "issue": "줄바꿈으로 인한 단어 분리 다수 — 원문 레이아웃 확인 필요",
+   "detail": "OCR 줄바꿈으로 '思想', '太極', '模糊' 등이 분리됨. 원문 단락 구조 확인 필요"
+  },
+  {
+   "location": "page 2, HEADER",
+   "issue": "'1-524' — 페이지 번호 또는 기사 번호 의미 확인 필요",
+   "detail": "HEADER에 '1-524'가 표기됨. 의미 확인 필요"
+  },
+  {
+   "location": "page 2, FOOTER",
+   "issue": "'- 28 -' — 페이지 번호 의미 확인 필요",
+   "detail": "FOOTER에 '- 28 -' 표기. 전체 문서 내 페이지 번호 체계 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "‘킨것이니’의 앞말 탈락 가능성 — 문맥상 ‘~한 것이니라’류의 종결어미일 수 있어 확인 필요",
+   "detail": "앞 청크와의 연결이 끊겨 정확한 선행어 확인 불가"
+  },
+  {
+   "location": "page 3 상단 표",
+   "issue": "‘新舊醫學 臟腑’ 표의 열·행 구성이 원문 그대로인지 확인 필요",
+   "detail": "OCR상 동일 어구가 반복되어 표 구조가 왜곡되었을 가능성"
+  },
+  {
+   "location": "page 3 ‘心의 系列’ 절",
+   "issue": "‘心を 예사람은’ 판독 — ‘心을 옛 사람은’으로 교정했으나 원문 자형 재확인 필요",
+   "detail": "‘を’가 일본어 문자로 찍혀 있어 OCR 혼선 가능성"
+  },
+  {
+   "location": "page 3 ‘心의 系列’ 절",
+   "issue": "‘主帝者’ 표기 — ‘主宰者’로 교정했으나 원문이 ‘主帝者’인지 확인 필요",
+   "detail": "한의학 문맥상 ‘主宰者’가 자연스럽지만 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 3 ‘肺의 系列과 肝의 系列’ 절",
+   "issue": "‘뒤바워 놓았다’ 판독 — ‘뒤바꾸어 놓았다’로 교정했으나 원문 확인 필요",
+   "detail": "동사 활용형의 OCR 오류 가능성"
+  },
+  {
+   "location": "page 3 ‘肺의 系列과 肝의 系列’ 절",
+   "issue": "‘暫時도 事 사이가 없는’ 표현 — ‘事’가 불필요한 삽입인지 확인 필요",
+   "detail": "문맥상 ‘暫時도 사이가 없는’일 가능성도 있음"
+  },
+  {
+   "location": "page 3 ‘肺의 系列과 肝의 系列’ 절",
+   "issue": "‘바깥 농는것이’ 판독 — ‘바깥 놓는 것이’로 교정했으나 원문 확인 필요",
+   "detail": "‘농는’이 ‘놓는’의 OCR 오류인지, 다른 동사인지 불명확"
+  },
+  {
+   "location": "page 3 ‘脾를 大로 보는 까닭’ 절",
+   "issue": "‘官桂’ 표기 — ‘官桂’가 ‘肉桂’ 또는 다른 약재명의 오기인지 확인 필요",
+   "detail": "사상체질 처방 맥락에서 약재명 정확성 검토 필요"
+  },
+  {
+   "location": "page 3 ‘脾를 大로 보는 까닭’ 절",
+   "issue": "‘乾干類’ 표기 — ‘乾薑類(건강류)’의 약재명 표기 확인 필요",
+   "detail": "한자 ‘干’이 ‘薑’의 생략/오기인지 검토 필요"
+  },
+  {
+   "location": "page 3 ‘脾를 大로 보는 까닭’ 절",
+   "issue": "‘씨야만되는 것’ 판독 — ‘써야만 되는 것’으로 교정했으나 원문 확인 필요",
+   "detail": "동사 ‘쓰다’의 OCR 오류 가능성"
+  },
+  {
+   "location": "page 3 ‘腎의 系列’ 절",
+   "issue": "‘디 說明할 必要는 없다’ 판독 — ‘더 說明할 必要는 없다’로 교정했으나 원문 확인 필요",
+   "detail": "‘디’가 ‘더’의 OCR 오류인지 확인 필요"
+  },
+  {
+   "location": "page 3 하단 절단부",
+   "issue": "‘그 役’에서 문장이 끊겨 다음 청크와의 연결 확인 필요",
+   "detail": "문장 완결 여부 및 뒷말 복원 가능성 검토 필요"
+  },
+  {
+   "location": "page 3 전체",
+   "issue": "한자 ‘土·火·金·木·水’ 관련 개념 서술에서 사상의학 특유의 용례와 일반 오행 용례가 혼용되므로 문맥 재확인 필요",
+   "detail": "저자의 용어 선택이 일관되게 유지되는지 확인"
+  },
+  {
+   "location": "page 3 전체",
+   "issue": "‘少陰人/少陽人’ 관련 처방 약재명(官桂, 附子, 乾干, 石膏, 澤瀉, 茯苓)의 표기 일관성 확인 필요",
+   "detail": "동일 논문 내 다른 부분과의 표기 대조 필요"
+  },
+  {
+   "location": "page 4 상단 도식 ①",
+   "issue": "도식 내 '肺(木)(子、臣)' 표기에서 '子、臣' 쉼표 및 괄호 표기 원문 확인 필요",
+   "detail": "원문 도식의 괄호·쉼표 표기가 전산 과정에서 왜곡되었을 가능성"
+  },
+  {
+   "location": "page 4 도식 ② '睽 (火)'",
+   "issue": "오행 배속상 '脾(火)'가 타당하나 원문이 '睽'로 인쇄되었는지 판독 불명",
+   "detail": "한의학 문맥상 '睽'는 부자연스러우며 '脾'의 오독 가능성 높음"
+  },
+  {
+   "location": "page 4 '肝强肺弱'",
+   "issue": "強/强 혼용 표기 — 원문 인쇄 상태 확인 필요",
+   "detail": "동일 논문 내 표기 일관성 검토 필요"
+  },
+  {
+   "location": "page 4 '社會三 比喻할때'",
+   "issue": "'三'이 '로'의 오기인지에 대한 판독 불명",
+   "detail": "문맥상 '社會로 比喩할 때'로 교정했으나 원문 재확인 필요"
+  },
+  {
+   "location": "page 4 '意識의으로犠牲하여'",
+   "issue": "'意識의으로'가 '意識的으로'의 오자인지 판독 불명",
+   "detail": "원문 자형 확인 필요"
+  },
+  {
+   "location": "page 4 '强制의으 로奪取하여'",
+   "issue": "띄어쓰기 및 '의으 로' 표기의 판독 불명",
+   "detail": "'強制的으로'의 오기로 추정하나 원문 확인 필요"
+  },
+  {
+   "location": "page 4 '主汁'",
+   "issue": "'主汁'이 '主로'의 오기인지, 실제 '汁' 자인지 판독 불명",
+   "detail": "문맥상 '主로'가 자연스러우나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 4 '筆를誤投하면'",
+   "issue": "'筆를'이 '必를'의 오자인지 판독 불명",
+   "detail": "'必를 誤投하면'이 문맥상 타당할 수 있어 검토 필요"
+  },
+  {
+   "location": "page 4 처방 '加減地黃湯'",
+   "issue": "처방명 및 구성 약재 표기의 원문 확인 필요",
+   "detail": "熟地黃·乾地黃·山藥·山茱萸 등 약재명과 분량 표기가 원문대로인지 검토"
+  },
+  {
+   "location": "page 4 '紅花二三分五分'",
+   "issue": "분량 표기 '二三分五分'의 의미 및 원문 표기 확인 필요",
+   "detail": "'二三分'과 '五分'이 중복 기재된 것인지, 실제 처방 분량인지 확인 필요"
+  },
+  {
+   "location": "page 4 '康×元氏'",
+   "issue": "인명 '康×元氏'의 × 부분 실명 판독 불명",
+   "detail": "개인정보 또는 원문 훼손으로 인한 가려짐 가능성 — 인용 시 주의"
+  },
+  {
+   "location": "page 4 '放射病'",
+   "issue": "'放射病'이 방사선 병을 의미하는지, 원문 용어 확인 필요",
+   "detail": "1965년 당시 용어 사용 맥락 검토 필요"
+  },
+  {
+   "location": "page 4 '紫外線을 面部에 닿이 받은'",
+   "issue": "'닿이'의 표기 및 문법적 적절성 확인 필요",
+   "detail": "'닿아'로 교정했으나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 4 '限疾頻發'",
+   "issue": "'限疾'의 의미 및 용어 확인 필요",
+   "detail": "한의학 용어로서 '限疾'이 적절한지, 다른 글자 가능성 검토"
+  },
+  {
+   "location": "page 4 '六忌 人参黃芩附子 炮薑한다'",
+   "issue": "'六忌' 목록의 완결성 및 '人参黃芩附子炮薑' 띄어쓰기 원문 확인 필요",
+   "detail": "실제 여섯 가지 기피 약재인지, 추가 약재가 있는지 검토"
+  },
+  {
+   "location": "page 4 '二卷六·七號'",
+   "issue": "본회보 권호 표기의 정확성 확인 필요",
+   "detail": "메타데이터(3권 1호)와 본문 인용(二卷六·七號) 간 관계 검토 필요"
+  },
+  {
+   "location": "page 4 '八三十二面에서 계속'",
+   "issue": "지면 번호 '八三十二面'의 정확성 및 이전 면과의 연결 확인 필요",
+   "detail": "실제 지면 번호 체계와 일치하는지 확인"
+  },
+  {
+   "location": "page 4 '本會報'",
+   "issue": "'本會報'가 지칭하는 간행물명 확인 필요",
+   "detail": "대한한의학회지 또는 해당 학회보 명칭 확정 필요"
+  },
+  {
+   "location": "page 4 '〈筆者||忠南公州郡·壽山漢醫院長〉'",
+   "issue": "필자 소속 표기의 '||' 기호 및 '壽山漢醫院長' 표기 확인 필요",
+   "detail": "원문 표기 그대로인지, 전산 과정의 기호인지 확인"
+  },
+  {
+   "location": "page 4 전체 국한문 혼용 표기",
+   "issue": "한자·한글 혼용 및 띄어쓰기가 원문 인쇄 상태를 반영한 것인지 일괄 확인 필요",
+   "detail": "교정 시 원문 존중 원칙과 가독성 교정 간 균형 검토 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 16.82,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T20:06:50.195407+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 129.01,
+   "usage": {
+    "prompt_tokens": 7411,
+    "completion_tokens": 22168,
+    "total_tokens": 29579
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 41.09,
+   "usage": {
+    "prompt_tokens": 5637,
+    "completion_tokens": 4909,
+    "total_tokens": 10546,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 14.93,
+   "usage": {
+    "prompt_tokens": 5450,
+    "completion_tokens": 1727,
+    "total_tokens": 7177,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 166.86,
+   "dialogue_elapsed_sec": 47.85
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1167,
+    "2": 1516,
+    "3": 1415,
+    "4": 1415
+   },
+   "ocr_page_chars": {
+    "1": 1165,
+    "2": 1514,
+    "3": 1413,
+    "4": 1413
+   },
+   "min_page_chars": 1167,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 74,
+   "audio": {
+    "narration": {
+     "duration_sec": 107.16,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 643197
+    },
+    "dialogue": {
+     "duration_sec": 208.1,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1248861
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T20:13:57+09:00"
+ }
+}
