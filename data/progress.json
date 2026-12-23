@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T16:54:46+09:00",
+ "updated_at_kst": "2026-12-23T18:09:09+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -120,8 +120,8 @@
    "volume": 2,
    "issue": 6,
    "month": "Jul 1964",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 9,
    "articles_total": 10
   },
   {
@@ -130,8 +130,8 @@
    "volume": 2,
    "issue": 8,
    "month": "Oct 1964",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 1,
    "articles_total": 15
   },
   {
@@ -5593,17 +5593,335 @@
    },
    "review_candidates_count": 13,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_237",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "237",
+   "title": "체질의학에 대한 소고",
+   "authors": "권영식",
+   "kind": "article",
+   "pdf_filename": "ba64033.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64033.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T17:04:06+09:00",
+   "archive_json": "data/articles/1964_2_6_237.json",
+   "audio": {
+    "narration_sec": 84.65,
+    "dialogue_sec": 173.83
+   },
+   "review_candidates_count": 61,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_238",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "238",
+   "title": "충수염의 한의학적 고찰",
+   "authors": "이은팔",
+   "kind": "article",
+   "pdf_filename": "ba64034.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64034.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T17:11:13+09:00",
+   "archive_json": "data/articles/1964_2_6_238.json",
+   "audio": {
+    "narration_sec": 83.59,
+    "dialogue_sec": 197.98
+   },
+   "review_candidates_count": 109,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_239",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "239",
+   "title": "임상락수(臨床落穗)",
+   "authors": "채인식",
+   "kind": "article",
+   "pdf_filename": "ba64035.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64035.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T17:16:35+09:00",
+   "archive_json": "data/articles/1964_2_6_239.json",
+   "audio": {
+    "narration_sec": 104.98,
+    "dialogue_sec": 199.7
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_240",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "240",
+   "title": "동서의학의 장단점에 대한 비교(중풍과 고혈압의 차이점과 치료면)",
+   "authors": "이기순",
+   "kind": "article",
+   "pdf_filename": "ba64036.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64036.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T17:21:21+09:00",
+   "archive_json": "data/articles/1964_2_6_240.json",
+   "audio": {
+    "narration_sec": 110.62,
+    "dialogue_sec": 211.03
+   },
+   "review_candidates_count": 15,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_241",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "241",
+   "title": "동무(東武)이제마(李濟馬)전(2)",
+   "authors": "홍순용",
+   "kind": "article",
+   "pdf_filename": "ba64037.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64037.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T17:31:16+09:00",
+   "archive_json": "data/articles/1964_2_6_241.json",
+   "audio": {
+    "narration_sec": 118.22,
+    "dialogue_sec": 198.94
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_242",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "242",
+   "title": "한방의학과 현대화문제",
+   "authors": "이종형",
+   "kind": "article",
+   "pdf_filename": "ba64038.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64038.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T17:39:55+09:00",
+   "archive_json": "data/articles/1964_2_6_242.json",
+   "audio": {
+    "narration_sec": 114.34,
+    "dialogue_sec": 177.96
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_243",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "243",
+   "title": "중시하자 어혈병",
+   "authors": "박인빈",
+   "kind": "article",
+   "pdf_filename": "ba64039.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64039.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T17:48:43+09:00",
+   "archive_json": "data/articles/1964_2_6_243.json",
+   "audio": {
+    "narration_sec": 129.67,
+    "dialogue_sec": 211.18
+   },
+   "review_candidates_count": 82,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_244",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "244",
+   "title": "설진(舌診)에 대한 우반(愚反)(1)",
+   "authors": "안병국",
+   "kind": "article",
+   "pdf_filename": "ba64040.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64040.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T17:53:59+09:00",
+   "archive_json": "data/articles/1964_2_6_244.json",
+   "audio": {
+    "narration_sec": 77.45,
+    "dialogue_sec": 214.58
+   },
+   "review_candidates_count": 39,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_245",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "245",
+   "title": "뇨혈증의 임상치험례",
+   "authors": "조충희",
+   "kind": "article",
+   "pdf_filename": "ba64041.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64041.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T17:59:39+09:00",
+   "archive_json": "data/articles/1964_2_6_245.json",
+   "audio": {
+    "narration_sec": 98.18,
+    "dialogue_sec": 227.14
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1964_2_6_246",
+   "year": 1964,
+   "volume": 2,
+   "issue": 6,
+   "number": "246",
+   "title": "자화지정(紫花地丁)과 황화지정(黃花地丁)에 대하여",
+   "authors": "맹화섭",
+   "kind": "article",
+   "pdf_filename": "ba64042.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64042.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done"
+   },
+   "updated_at_kst": "2026-12-23T18:04:10+09:00",
+   "archive_json": "data/articles/1964_2_6_246.json",
+   "batch_failure": {
+    "phase": "tts",
+    "returncode": 1,
+    "ts": "2026-12-23T18:04:10+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1964_2_8_256",
+   "year": 1964,
+   "volume": 2,
+   "issue": 8,
+   "number": "256",
+   "title": "팔미방(八味方)응용례",
+   "authors": "이구협",
+   "kind": "article",
+   "pdf_filename": "ba64052.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba64052.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T18:09:09+09:00",
+   "archive_json": "data/articles/1964_2_8_256.json",
+   "audio": {
+    "narration_sec": 98.02,
+    "dialogue_sec": 188.26
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 5,
-  "issues_in_progress": 6,
-  "issues_todo": 190,
-  "articles_done": 120,
+  "issues_in_progress": 8,
+  "issues_todo": 188,
+  "articles_done": 130,
   "articles_text_only": 2,
-  "articles_in_progress": 2,
+  "articles_in_progress": 3,
   "articles_needs_check": 0,
-  "articles_total": 124
+  "articles_total": 135
  }
 }
