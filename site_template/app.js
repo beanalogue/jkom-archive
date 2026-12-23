@@ -184,6 +184,72 @@
       .catch(function () { toast("복사가 되지 않았습니다. 주소창의 주소를 직접 복사해 주세요."); });
   }
 
+  /* ------------------------------ NLM (Vancouver) citation ------------------------------ */
+  // 지면 쪽수: article.pages 는 원문 PDF 쪽수(개수)이고, 실제 인용에 쓰는 지면 쪽번호는
+  // OCR footer(예: '( 4 )', '- 28 -')에 있다. 모든 쪽의 footer 가 숫자 하나씩으로 읽히고
+  // 1씩 이어질 때만 쪽 범위를 쓰고, 아니면 쪽 표기를 생략한다(지어내지 않는다).
+  function nlmPages(art) {
+    var a = art.article || {};
+    var n = Number(a.pages) || 0;
+    if (n < 1) return "";
+    var byPage = {};
+    (art.elements || []).forEach(function (e) {
+      if (!e || e.category !== "footer") return;
+      var t = String(e.text || "").replace(/\s+/g, "").replace(/[–—−]/g, "-");
+      var m = t.match(/^[(\[]?-?(\d+)-?[)\]]?$/);
+      if (!m) return;
+      var p = Number(e.page);
+      (byPage[p] = byPage[p] || {})[m[1]] = true;
+    });
+    var vals = [];
+    for (var i = 1; i <= n; i++) {
+      var keys = byPage[i] ? Object.keys(byPage[i]) : [];
+      if (keys.length !== 1) return "";
+      vals.push(Number(keys[0]));
+    }
+    for (var j = 1; j < vals.length; j++) {
+      if (vals[j] !== vals[j - 1] + 1) return "";
+    }
+    return vals.length === 1 ? String(vals[0]) : vals[0] + "-" + vals[vals.length - 1];
+  }
+
+  // "孟 華 燮" 처럼 한자 한 글자씩 띄어 쓴 이름은 붙이고, "(卷 頭 言)" 같은 항목 표제는 저자로 쓰지 않는다.
+  function nlmAuthors(raw) {
+    var s = String(raw == null ? "" : raw).replace(/\s+/g, " ").trim();
+    if (!s || /^\(.*\)$/.test(s)) return "";
+    var list = s.split(/\s*,\s*/).filter(Boolean).map(function (name) {
+      var parts = name.split(" ");
+      var cjk = /^[\u3400-\u9FFF\uF900-\uFAFF?]$/;
+      if (parts.length > 1 && parts.every(function (p) { return cjk.test(p); })) return parts.join("");
+      return name;
+    });
+    if (list.length > 6) list = list.slice(0, 6).concat(["et al."]);
+    return list.join(", ");
+  }
+
+  function nlmCitation(art) {
+    var a = art.article || {};
+    var title = String(a.title || "").trim();
+    if (!title) return "";
+    var authors = nlmAuthors(a.authors);
+    var journal = String(a.journal || "대한한의학회지").trim();
+    var loc = "";
+    if (a.year != null && a.year !== "") loc += String(a.year);
+    if (a.volume != null && a.volume !== "") loc += (loc ? ";" : "") + a.volume;
+    if (a.issue != null && a.issue !== "") loc += "(" + a.issue + ")";
+    var pg = nlmPages(art);
+    if (pg) loc += ":" + pg;
+    if (loc) loc += ".";
+    function dot(s) { return /[.?!]$/.test(s) ? s : s + "."; }
+    var parts = [];
+    if (authors) parts.push(dot(authors));
+    parts.push(dot(title));
+    parts.push(journal + " [인터넷].");
+    if (loc) parts.push(loc);
+    parts.push("Available from: " + articleShareUrl(a.id || state.articleId || ""));
+    return parts.join(" ");
+  }
+
   /* ------------------------------ heatmap tooltip ------------------------------ */
   function ensureHeatTip() {
     if (heatTipEl) return heatTipEl;
@@ -884,6 +950,7 @@
     var hasAudio = !!(audio.narration && audio.narration.file && audio.dialogue && audio.dialogue.file);
     var modernTitle = (art.blog && art.blog.title) || "";
     var hanjaTitle = (a.title_hanja && a.title_hanja !== a.title) ? a.title_hanja : "";
+    var citation = nlmCitation(art);
 
     document.title = (a.title ? a.title + " · " : "") + "대한한의학회지 구논문 디지털 아카이브";
 
@@ -957,6 +1024,14 @@
         (modernTitle ? '<p class="detail-modern-title">' + esc(modernTitle) + "</p>" : "") +
         (hanjaTitle ? '<p class="detail-hanja">' + esc(hanjaTitle) + "</p>" : "") +
         '<p class="detail-authors"><span class="by">지은이</span>' + esc(a.authors) + "</p>" +
+        (citation ?
+          '<div class="detail-cite" role="group" aria-label="NLM(Vancouver) 인용 문헌">' +
+            '<div class="detail-cite-head">' +
+              '<span class="detail-cite-label">NLM(Vancouver) 인용</span>' +
+              '<button type="button" class="copy-btn detail-cite-copy" data-copy-citation aria-label="NLM 인용 문헌 복사" title="NLM 인용 문헌 복사">복사</button>' +
+            "</div>" +
+            '<p class="detail-cite-text" id="detail-cite-text">' + esc(citation) + "</p>" +
+          "</div>" : "") +
         '<p class="ai-badge">원문 판독·번역·음성은 AI 초안으로 검수 전입니다</p>' +
         '<div class="detail-actions">' + actions + "</div>" +
       "</header>" +
@@ -1003,6 +1078,25 @@
         copyAndToast(articleShareUrl(btn.getAttribute("data-copy-article-link")), "논문 링크를 복사했습니다.");
       });
     });
+
+    // NLM 인용 복사 — 버튼에 '복사됨 ✓' 를 1.8초 표시
+    var citeBtn = app.querySelector("[data-copy-citation]");
+    if (citeBtn && citation) {
+      var citeReset = null;
+      citeBtn.addEventListener("click", function () {
+        copyText(citation).then(function () {
+          citeBtn.textContent = "복사됨 ✓";
+          citeBtn.classList.add("is-copied");
+          if (citeReset) clearTimeout(citeReset);
+          citeReset = setTimeout(function () {
+            citeBtn.textContent = "복사";
+            citeBtn.classList.remove("is-copied");
+          }, 1800);
+        }).catch(function () {
+          toast("인용 문헌을 복사하지 못했습니다. 문장을 길게 눌러 직접 복사해 주세요.");
+        });
+      });
+    }
 
     // script toggles
     Array.prototype.forEach.call(app.querySelectorAll(".script-toggle"), function (btn) {

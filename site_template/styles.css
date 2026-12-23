@@ -1032,8 +1032,49 @@ img, svg { max-width: 100%; }
   line-height: 1.6;
 }
 .detail-hanja::before { content: "원제 · "; font-family: var(--sans); font-size: 12px; font-weight: 600; }
-.detail-authors { margin: 10px 0 16px; font-size: 15.5px; color: var(--ink-2); }
+.detail-authors { margin: 10px 0 10px; font-size: 15.5px; color: var(--ink-2); }
 .detail-authors .by { color: var(--muted); font-size: 12.5px; font-weight: 600; margin-right: 6px; }
+
+/* NLM(Vancouver) 인용 문헌 — 지은이 줄 바로 아래 */
+.detail-cite {
+  margin: 0 0 14px;
+  padding: 9px 12px 10px 13px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--teal);
+  border-radius: var(--radius-sm);
+  min-width: 0;
+}
+.detail-cite-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 2px;
+}
+.detail-cite-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--teal-dark);
+  line-height: 1.6;
+}
+.detail-cite-text {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 13.5px;
+  line-height: 1.72;
+  color: var(--ink-2);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.detail-cite-copy { flex: none; }
+.detail-cite-copy.is-copied {
+  border-color: var(--teal);
+  background: var(--teal-soft);
+  color: var(--teal-dark);
+}
 .detail-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 
 /* ---------- audio ---------- */
@@ -2041,6 +2082,8 @@ table.corrections-table td.fixed { color: var(--teal-dark); font-weight: 600; }
 
   .detail-head { padding: 22px 18px 20px; }
   .detail-title { font-size: 24px; }
+  .detail-cite { padding: 8px 10px 9px 11px; }
+  .detail-cite-text { font-size: 12.5px; line-height: 1.68; }
   .detail-actions .btn { flex: 1 1 44%; }
   .detail-actions .btn-primary { flex: 1 1 100%; }
   .audio-card { padding: 16px 14px; }
