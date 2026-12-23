@@ -1,0 +1,3701 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T13:22:53+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_2_199",
+  "number": "199",
+  "year": 1964,
+  "volume": 2,
+  "issue": 2,
+  "issue_month": "Feb 1964",
+  "title": "召松齋 慢筆(一)",
+  "authors": "申 佶 求",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_2_8[1].pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_2_8[1].pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=199",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 305018,
+  "sha256": "d8340089b1770815fdc9907f95939a996eece6d0302a2fbd7ffbf0d983a202e5",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.088,
+      "y1": 0.492,
+      "n_columns": 42
+     },
+     {
+      "band": 1,
+      "y0": 0.515,
+      "y1": 0.707,
+      "n_columns": 27
+     },
+     {
+      "band": 2,
+      "y0": 0.731,
+      "y1": 0.923,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.4,
+     "row_neighbors_avg": 17.51,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 98,
+   "word_count": 835
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.081,
+      "y1": 0.274,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.296,
+      "y1": 0.487,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.512,
+      "y1": 0.704,
+      "n_columns": 30
+     },
+     {
+      "band": 3,
+      "y0": 0.743,
+      "y1": 0.911,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 22.25,
+     "row_neighbors_avg": 21.0,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 118,
+   "word_count": 995
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.779,
+    0.057,
+    0.843,
+    0.072
+   ],
+   "word_count": 1,
+   "text": "1-304"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.744,
+    0.123,
+    0.801,
+    0.39
+   ],
+   "word_count": 7,
+   "text": "召松齋漫筆(一)"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.1,
+    0.611,
+    0.28
+   ],
+   "word_count": 11,
+   "text": "最近外貨關係로外國에서輸"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.088,
+    0.582,
+    0.278
+   ],
+   "word_count": 8,
+   "text": "入되던藥材가順調롭게 드러오"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.088,
+    0.556,
+    0.279
+   ],
+   "word_count": 8,
+   "text": "지 못할 뿐아니라、價格조차天井"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.088,
+    0.528,
+    0.279
+   ],
+   "word_count": 12,
+   "text": "不知로昂騰하여醫治에重大한"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.088,
+    0.502,
+    0.279
+   ],
+   "word_count": 9,
+   "text": "問題를 일으키고 있다。漢方治療"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.088,
+    0.474,
+    0.277
+   ],
+   "word_count": 9,
+   "text": "面에서는 杜冲·款冬花·甘草·"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.088,
+    0.448,
+    0.278
+   ],
+   "word_count": 12,
+   "text": "栢子仁·酸棗仁·三七根·益智仁"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.398,
+    0.088,
+    0.421,
+    0.278
+   ],
+   "word_count": 12,
+   "text": "鏡面·黃連等の價格이繼續的으"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.088,
+    0.392,
+    0.279
+   ],
+   "word_count": 11,
+   "text": "로騰貴하고國內產生藥도生產"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.088,
+    0.364,
+    0.279
+   ],
+   "word_count": 11,
+   "text": "不足과一部謀利輩의買點等으로"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.312,
+    0.088,
+    0.335,
+    0.279
+   ],
+   "word_count": 11,
+   "text": "亦是品貴高騰하여 가는現狀이"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.284,
+    0.088,
+    0.306,
+    0.279
+   ],
+   "word_count": 7,
+   "text": "요、洋方에서는 가장 많이 쓰이는"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.253,
+    0.088,
+    0.276,
+    0.279
+   ],
+   "word_count": 6,
+   "text": "感氣藥인『아스피린』이든지正潟"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.225,
+    0.088,
+    0.248,
+    0.279
+   ],
+   "word_count": 7,
+   "text": "藥인『구와노진』이漸次로在庫"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.088,
+    0.221,
+    0.279
+   ],
+   "word_count": 12,
+   "text": "가絶乏되는同時에輸入할道理"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.088,
+    0.194,
+    0.279
+   ],
+   "word_count": 4,
+   "text": "가없어서唐慌할뿐아니라이것"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.088,
+    0.166,
+    0.279
+   ],
+   "word_count": 7,
+   "text": "을代用할藥材가아직없고그렇"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.088,
+    0.134,
+    0.279
+   ],
+   "word_count": 6,
+   "text": "다고하여束手無策으로있을수"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.088,
+    0.108,
+    0.279
+   ],
+   "word_count": 10,
+   "text": "도없는實로切迫한危機에處"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.088,
+    0.081,
+    0.152
+   ],
+   "word_count": 1,
+   "text": "하고있다。"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.515,
+    0.852,
+    0.706
+   ],
+   "word_count": 7,
+   "text": "效를 보았기로 이제 同薬諸氏の"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.515,
+    0.823,
+    0.706
+   ],
+   "word_count": 8,
+   "text": "參考에供코자하여說明키로한다"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.77,
+    0.515,
+    0.794,
+    0.706
+   ],
+   "word_count": 7,
+   "text": "다만系統的이 아님으로題하여"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.515,
+    0.768,
+    0.688
+   ],
+   "word_count": 8,
+   "text": "召松齋漫筆이라고 한 것이다。"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.688,
+    0.527,
+    0.712,
+    0.707
+   ],
+   "word_count": 7,
+   "text": "龍葵는 茄科에 属한『가마중』"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.661,
+    0.515,
+    0.685,
+    0.707
+   ],
+   "word_count": 6,
+   "text": "(감누라지)『黃海地方。』『가막사"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.515,
+    0.655,
+    0.706
+   ],
+   "word_count": 7,
+   "text": "리』忠清地方。『먹대파리』全"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.515,
+    0.627,
+    0.706
+   ],
+   "word_count": 7,
+   "text": "雜地方。)인데 들이나 발에 나는"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.515,
+    0.601,
+    0.706
+   ],
+   "word_count": 7,
+   "text": "一年生草木이다。줄기는 높이가"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.515,
+    0.575,
+    0.706
+   ],
+   "word_count": 7,
+   "text": "九〇센치 가량、葉은互生하는데"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.515,
+    0.549,
+    0.706
+   ],
+   "word_count": 9,
+   "text": "卵形 또는 橢圓形을 이루고 꽃은"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.515,
+    0.522,
+    0.706
+   ],
+   "word_count": 12,
+   "text": "緊織花序이며 五一七月頃에 고추"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.515,
+    0.495,
+    0.706
+   ],
+   "word_count": 7,
+   "text": "꽃과 같은 흰꽃이 三一八개가된"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.515,
+    0.467,
+    0.706
+   ],
+   "word_count": 7,
+   "text": "다。열매는球形의漿果로서처"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.515,
+    0.44,
+    0.706
+   ],
+   "word_count": 8,
+   "text": "음에는青色이지만成熟하면黑"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.515,
+    0.412,
+    0.706
+   ],
+   "word_count": 8,
+   "text": "色이 된다。열매는食用하고苗와"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.515,
+    0.384,
+    0.706
+   ],
+   "word_count": 9,
+   "text": "출기와葉과根은藥用に이지"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.526,
+    0.327,
+    0.706
+   ],
+   "word_count": 9,
+   "text": "本草綱目에依하면苗와"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.515,
+    0.299,
+    0.706
+   ],
+   "word_count": 12,
+   "text": "과根의氣味는苦微甘滑하고無"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.515,
+    0.272,
+    0.706
+   ],
+   "word_count": 11,
+   "text": "毒하다苗는食하면疲勞를解하"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.222,
+    0.515,
+    0.245,
+    0.706
+   ],
+   "word_count": 11,
+   "text": "고睡氣를拂하고虛熱腫을去하"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.515,
+    0.217,
+    0.706
+   ],
+   "word_count": 12,
+   "text": "며(唐本草)風을治하고男子의"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.167,
+    0.515,
+    0.19,
+    0.706
+   ],
+   "word_count": 12,
+   "text": "元氣와婦人의敗血을補益하며"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.515,
+    0.162,
+    0.706
+   ],
+   "word_count": 10,
+   "text": "(蘇頌)熱을消하고血을散하고"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.515,
+    0.134,
+    0.706
+   ],
+   "word_count": 8,
+   "text": "丹石毒을壓하는데마땅히食한"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.515,
+    0.108,
+    0.706
+   ],
+   "word_count": 11,
+   "text": "다。(李時珍)龍葵苗를米와같이"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.515,
+    0.081,
+    0.706
+   ],
+   "word_count": 7,
+   "text": "粥을쓰어먹으면熱을去하고睡"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.731,
+    0.851,
+    0.891
+   ],
+   "word_count": 8,
+   "text": "眠을 직계한다。(食醫心鏡)"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.744,
+    0.823,
+    0.923
+   ],
+   "word_count": 8,
+   "text": "莖葉과根은짓이거서土와和"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.77,
+    0.731,
+    0.794,
+    0.923
+   ],
+   "word_count": 9,
+   "text": "合하여丁鹽이나火丹에 붙이면"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.731,
+    0.768,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "주고(孟訛)癰疽腫毒과跌仆損"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.731,
+    0.739,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "傷을治하고消腫散血하며(李時"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.688,
+    0.731,
+    0.711,
+    0.923
+   ],
+   "word_count": 10,
+   "text": "珍)根은木通과胡荽(고수)을"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.731,
+    0.681,
+    0.923
+   ],
+   "word_count": 10,
+   "text": "配合하여煎湯하여服하면小便"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.744,
+    0.622,
+    0.923
+   ],
+   "word_count": 5,
+   "text": "높은데서 멀어져서死境에이"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.731,
+    0.595,
+    0.923
+   ],
+   "word_count": 10,
+   "text": "른데莖葉을搗汁하여服用하고"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.731,
+    0.567,
+    0.923
+   ],
+   "word_count": 7,
+   "text": "그지기는患處에 붙인다。(唐瑤"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.731,
+    0.537,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "經驗方)火焰丹腫에葉에醋을넣"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.731,
+    0.509,
+    0.923
+   ],
+   "word_count": 4,
+   "text": "고細研하여바르면범어케부은"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.731,
+    0.481,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "것을消한다。(蘇頌圖經本草)諸"
+  },
+  {
+   "id": 63,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.731,
+    0.453,
+    0.923
+   ],
+   "word_count": 9,
+   "text": "瘧惡腫에莖葉을酒에갈어서먹"
+  },
+  {
+   "id": 64,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.731,
+    0.425,
+    0.923
+   ],
+   "word_count": 7,
+   "text": "고지기는붙이며(普濟方)癰疽"
+  },
+  {
+   "id": 65,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.373,
+    0.731,
+    0.396,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "發背(등창)에龍葵末一兩과鹿射"
+  },
+  {
+   "id": 66,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.344,
+    0.731,
+    0.367,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "香末一分을和勻하여患處에발"
+  },
+  {
+   "id": 67,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.731,
+    0.339,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "르며(蘇頌圖經本草)或은蝦蟇"
+  },
+  {
+   "id": 68,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.731,
+    0.311,
+    0.923
+   ],
+   "word_count": 9,
+   "text": "(머구리)一個와龍葵莖葉을짓이"
+  },
+  {
+   "id": 69,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.731,
+    0.282,
+    0.916
+   ],
+   "word_count": 6,
+   "text": "거 붙이면 그效가 如神하다。"
+  },
+  {
+   "id": 70,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.731,
+    0.254,
+    0.923
+   ],
+   "word_count": 7,
+   "text": "(袖珍方)벼룩이나 이를 없애는"
+  },
+  {
+   "id": 71,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.731,
+    0.225,
+    0.923
+   ],
+   "word_count": 5,
+   "text": "데龍葵葉을자리밑에까라놓으"
+  },
+  {
+   "id": 72,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.174,
+    0.731,
+    0.197,
+    0.916
+   ],
+   "word_count": 1,
+   "text": "면다음날에모두죽어버린다。"
+  },
+  {
+   "id": 73,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.731,
+    0.169,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "產後에腸出不收에는龍葵一握률"
+  },
+  {
+   "id": 74,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.731,
+    0.134,
+    0.923
+   ],
+   "word_count": 6,
+   "text": "水煎하여 먼저薫하고다음에셋"
+  },
+  {
+   "id": 75,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.731,
+    0.106,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "으면收斂된다。(救急方)吐血不"
+  },
+  {
+   "id": 76,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.055,
+    0.731,
+    0.078,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "止에龍葵苗五錢、人蔘二錢量을"
+  },
+  {
+   "id": 77,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.412,
+    0.935,
+    0.495,
+    0.947
+   ],
+   "word_count": 3,
+   "text": "- 14 -"
+  },
+  {
+   "id": 197,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.659,
+    0.2933,
+    0.692,
+    0.4476
+   ],
+   "word_count": 3,
+   "text": "申 佶 求"
+  },
+  {
+   "id": 198,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.3139,
+    0.611,
+    0.4902
+   ],
+   "word_count": 9,
+   "text": "일지기 漢陽朝의聖主이신世"
+  },
+  {
+   "id": 199,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.3011,
+    0.582,
+    0.4902
+   ],
+   "word_count": 8,
+   "text": "宗大王께서는國産薬으로民衆의"
+  },
+  {
+   "id": 200,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.3018,
+    0.556,
+    0.4898
+   ],
+   "word_count": 8,
+   "text": "疾病을治療코자하시는宸念으로"
+  },
+  {
+   "id": 201,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.3009,
+    0.528,
+    0.4907
+   ],
+   "word_count": 11,
+   "text": "서.處方에中國産藥材·所謂唐材를"
+  },
+  {
+   "id": 202,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.3032,
+    0.501,
+    0.4905
+   ],
+   "word_count": 8,
+   "text": "쓰지않고 鄧曲에서 生產하는 藥"
+  },
+  {
+   "id": 203,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.3018,
+    0.472,
+    0.4905
+   ],
+   "word_count": 11,
+   "text": "材단을使用하여『鄧藥集成方』을"
+  },
+  {
+   "id": 204,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.3009,
+    0.444,
+    0.4917
+   ],
+   "word_count": 7,
+   "text": "編纂케 하시었다。 그리하여傳來"
+  },
+  {
+   "id": 205,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.3009,
+    0.414,
+    0.4905
+   ],
+   "word_count": 10,
+   "text": "하는民間療法の藥이많이記載"
+  },
+  {
+   "id": 206,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.364,
+    0.3009,
+    0.387,
+    0.4902
+   ],
+   "word_count": 7,
+   "text": "되었다。그런데國土가三八線이"
+  },
+  {
+   "id": 207,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.3009,
+    0.359,
+    0.4902
+   ],
+   "word_count": 9,
+   "text": "란 魔線으로 兩斷이 된 오늘날에"
+  },
+  {
+   "id": 208,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.3009,
+    0.331,
+    0.4902
+   ],
+   "word_count": 10,
+   "text": "있어서는國産藥의供給이不足"
+  },
+  {
+   "id": 209,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.3009,
+    0.304,
+    0.4902
+   ],
+   "word_count": 6,
+   "text": "하고게다가輸入되는外國藥材"
+  },
+  {
+   "id": 210,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.254,
+    0.3009,
+    0.277,
+    0.4902
+   ],
+   "word_count": 11,
+   "text": "는外貨關係로輸入이不能하여"
+  },
+  {
+   "id": 211,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.225,
+    0.3009,
+    0.248,
+    0.4902
+   ],
+   "word_count": 12,
+   "text": "實로洋方이나漢方治療률勿論"
+  },
+  {
+   "id": 212,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.3009,
+    0.218,
+    0.4644
+   ],
+   "word_count": 5,
+   "text": "하고一大威脅을받고있다。"
+  },
+  {
+   "id": 213,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.3127,
+    0.19,
+    0.4898
+   ],
+   "word_count": 6,
+   "text": "筆者는 일찌기 우리나라의 傳"
+  },
+  {
+   "id": 214,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.3009,
+    0.163,
+    0.4898
+   ],
+   "word_count": 9,
+   "text": "來하는民間藥으로有効한것을"
+  },
+  {
+   "id": 215,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.3009,
+    0.136,
+    0.4898
+   ],
+   "word_count": 11,
+   "text": "蒐集하여 既成處方에 配合하여"
+  },
+  {
+   "id": 216,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.3009,
+    0.109,
+    0.4898
+   ],
+   "word_count": 6,
+   "text": "施療도하여 보고또는 이것을君"
+  },
+  {
+   "id": 217,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.059,
+    0.3009,
+    0.082,
+    0.4898
+   ],
+   "word_count": 9,
+   "text": "藥으로하여使用한바意外의神"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.087,
+    0.048,
+    0.152,
+    0.063
+   ],
+   "word_count": 1,
+   "text": "1-305"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.081,
+    0.872,
+    0.274
+   ],
+   "word_count": 12,
+   "text": "作末하여 毎回二錢重을 新汲水에 먹는다。(聖濟總錄)"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.79,
+    0.094,
+    0.814,
+    0.274
+   ],
+   "word_count": 6,
+   "text": "龍葵子丁腫을治하고(唐本"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.084,
+    0.785,
+    0.274
+   ],
+   "word_count": 7,
+   "text": "草)明目輕身이 매우종으며(甄"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.084,
+    0.755,
+    0.274
+   ],
+   "word_count": 8,
+   "text": "權)治風하고男子元氣와婦人敗"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.703,
+    0.084,
+    0.726,
+    0.218
+   ],
+   "word_count": 6,
+   "text": "血을補益한다。(蘇頌)"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.096,
+    0.7,
+    0.274
+   ],
+   "word_count": 7,
+   "text": "우리나라俗方으로는民間에서"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.083,
+    0.673,
+    0.274
+   ],
+   "word_count": 4,
+   "text": "肉滯로 고생할때「가마종」을 내"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.083,
+    0.647,
+    0.274
+   ],
+   "word_count": 6,
+   "text": "려 먹으면 잘 남는다고 하여 개장"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.083,
+    0.62,
+    0.274
+   ],
+   "word_count": 7,
+   "text": "국먹고 탈이난데 龍葵莖葉한몽큼"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.083,
+    0.592,
+    0.274
+   ],
+   "word_count": 5,
+   "text": "(一握)대려먹어效驗을많이본"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.083,
+    0.565,
+    0.274
+   ],
+   "word_count": 8,
+   "text": "다。筆者는 이것을 보고 犬肉은"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.083,
+    0.537,
+    0.274
+   ],
+   "word_count": 9,
+   "text": "아니라牛肉·猪肉·羊肉·鸡肉"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.083,
+    0.509,
+    0.274
+   ],
+   "word_count": 13,
+   "text": "其他鳥獸肉等과腥穢油膩(動物性"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.083,
+    0.481,
+    0.274
+   ],
+   "word_count": 12,
+   "text": "脂肪)等の滯累에應用하여屢試"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.096,
+    0.427,
+    0.274
+   ],
+   "word_count": 10,
+   "text": "龍葵의 성분은全草에極少量의"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.083,
+    0.398,
+    0.274
+   ],
+   "word_count": 4,
+   "text": "『알칼로이드』가含有되었는데이"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.083,
+    0.374,
+    0.274
+   ],
+   "word_count": 9,
+   "text": "것은散腫作用이 있으며果實에"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.083,
+    0.353,
+    0.274
+   ],
+   "word_count": 3,
+   "text": "는 B-Carotene, Solanine와『사"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.083,
+    0.329,
+    0.256
+   ],
+   "word_count": 6,
+   "text": "포닌』等を含有하였다고한다。"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.286,
+    0.096,
+    0.308,
+    0.274
+   ],
+   "word_count": 9,
+   "text": "筆者의見解에依하면龍葵가"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.083,
+    0.286,
+    0.274
+   ],
+   "word_count": 10,
+   "text": "肉滯量治療하는것은本邦의固"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.083,
+    0.262,
+    0.274
+   ],
+   "word_count": 8,
+   "text": "有한民間藥이오、다른書籍에는"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.218,
+    0.083,
+    0.239,
+    0.274
+   ],
+   "word_count": 10,
+   "text": "言及한 것이 없다。距今三年前に"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.083,
+    0.218,
+    0.274
+   ],
+   "word_count": 10,
+   "text": "産後三日이되어도母體에서乳汁"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.083,
+    0.194,
+    0.274
+   ],
+   "word_count": 6,
+   "text": "이不下하여不得已』우유』를服"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.083,
+    0.172,
+    0.274
+   ],
+   "word_count": 6,
+   "text": "用체 한바過食이되어그것으로"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.083,
+    0.149,
+    0.274
+   ],
+   "word_count": 6,
+   "text": "말미암아熱이율르고意識을없고"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.083,
+    0.126,
+    0.274
+   ],
+   "word_count": 7,
+   "text": "眼睛을둘리지못하고氣息이奄"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.083,
+    0.103,
+    0.274
+   ],
+   "word_count": 10,
+   "text": "奄한 것을筆者가左記處方一一"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.857,
+    0.296,
+    0.882,
+    0.487
+   ],
+   "word_count": 8,
+   "text": "二貼으로快癒한例가있고、其他"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.833,
+    0.296,
+    0.856,
+    0.456
+   ],
+   "word_count": 6,
+   "text": "肉滯에도 많이應用하였다。"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.805,
+    0.32,
+    0.828,
+    0.456
+   ],
+   "word_count": 9,
+   "text": "龍葵煎、拙方治牛乳滯"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.773,
+    0.309,
+    0.796,
+    0.487
+   ],
+   "word_count": 12,
+   "text": "◇龍葵一兩·山查肉五錢紫檀香"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.75,
+    0.296,
+    0.773,
+    0.487
+   ],
+   "word_count": 13,
+   "text": "二錢右清水煎取汁茶匙로每三"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.726,
+    0.296,
+    0.749,
+    0.487
+   ],
+   "word_count": 10,
+   "text": "分마다一匙式服用케하여以瘥"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.296,
+    0.725,
+    0.487
+   ],
+   "word_count": 10,
+   "text": "爲度、兒의大小를보아茶匙量"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.309,
+    0.681,
+    0.487
+   ],
+   "word_count": 13,
+   "text": "◇加味內消散、拙方治諸肉滯"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.634,
+    0.309,
+    0.657,
+    0.487
+   ],
+   "word_count": 12,
+   "text": "龍葵五一七錢陳皮、半夏·白茯苓"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.61,
+    0.296,
+    0.633,
+    0.487
+   ],
+   "word_count": 12,
+   "text": "苓·枳實·山查肉·神麴香附子·"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.296,
+    0.611,
+    0.487
+   ],
+   "word_count": 14,
+   "text": "三稜·蓬茏·紫檀香·乾薑蘿蕗子"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.296,
+    0.587,
+    0.443
+   ],
+   "word_count": 11,
+   "text": "各一錢清水煎服二一三貼"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.309,
+    0.563,
+    0.487
+   ],
+   "word_count": 13,
+   "text": "◇龍葵散證治準繩方治惡瘡出"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.309,
+    0.52,
+    0.487
+   ],
+   "word_count": 12,
+   "text": "龍葵·景天·黃連去蘆·白靈丹"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.296,
+    0.495,
+    0.487
+   ],
+   "word_count": 13,
+   "text": "龍骨·木龍子·乳香·黃蜀葵花谷"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.309,
+    0.445,
+    0.48
+   ],
+   "word_count": 14,
+   "text": "研爲細末。入賦粉小許。蜜調。"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.296,
+    0.422,
+    0.412
+   ],
+   "word_count": 9,
+   "text": "隨瘡大小。紙攤貼之"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.309,
+    0.399,
+    0.487
+   ],
+   "word_count": 13,
+   "text": "◇龍葵散和漢藥用植物學方治"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.32,
+    0.377,
+    0.412
+   ],
+   "word_count": 7,
+   "text": "發瘡痒痛又疼痛"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.309,
+    0.355,
+    0.487
+   ],
+   "word_count": 10,
+   "text": "龍葵 一〇·〇瓦·輕粉·巴豆"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.309,
+    0.311,
+    0.484
+   ],
+   "word_count": 12,
+   "text": "研末。和勻。一回○·四一一"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.296,
+    0.287,
+    0.386
+   ],
+   "word_count": 7,
+   "text": "○瓦清水頓服。"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.309,
+    0.263,
+    0.487
+   ],
+   "word_count": 15,
+   "text": "(註)三·七五瓦가一錢과匹敵함。"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.313,
+    0.219,
+    0.487
+   ],
+   "word_count": 11,
+   "text": "一般으로狗肉滯에杏仁을 먹"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.296,
+    0.195,
+    0.487
+   ],
+   "word_count": 9,
+   "text": "지만、그보담龍葵一握吾一一二"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.296,
+    0.172,
+    0.487
+   ],
+   "word_count": 10,
+   "text": "次煎服하는것이經驗上有效하고"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.296,
+    0.149,
+    0.487
+   ],
+   "word_count": 13,
+   "text": "不然이면拙方加味內消散을使用"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.296,
+    0.126,
+    0.487
+   ],
+   "word_count": 6,
+   "text": "하는것이 좋다。그리고前記方中"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.296,
+    0.103,
+    0.487
+   ],
+   "word_count": 9,
+   "text": "에紫檀香은消滯할문아니라療"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.836,
+    0.512,
+    0.883,
+    0.704
+   ],
+   "word_count": 20,
+   "text": "血을淨化하는關係로(清의雷大震은響香을代用하였다。)"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.812,
+    0.524,
+    0.836,
+    0.704
+   ],
+   "word_count": 13,
+   "text": "蘿蔔子丁動物性蛋白質을消化"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.512,
+    0.814,
+    0.704
+   ],
+   "word_count": 7,
+   "text": "합으로써加入한것이다。龍葵의"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.512,
+    0.79,
+    0.704
+   ],
+   "word_count": 8,
+   "text": "根은春藥에使用한다는말을들"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.512,
+    0.767,
+    0.704
+   ],
+   "word_count": 5,
+   "text": "었으나、該處方을언지못하였고"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.512,
+    0.744,
+    0.704
+   ],
+   "word_count": 9,
+   "text": "一說에는有毒하다고하니事實그"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.512,
+    0.722,
+    0.704
+   ],
+   "word_count": 3,
+   "text": "리한지,여기에對하여아시는분"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.512,
+    0.699,
+    0.704
+   ],
+   "word_count": 5,
+   "text": "이었으면敎示하기를 바라마지"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.512,
+    0.678,
+    0.591
+   ],
+   "word_count": 1,
+   "text": "않는바이다。"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.512,
+    0.654,
+    0.704
+   ],
+   "word_count": 14,
+   "text": "(筆者 서울大學校藥學大學講師)"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.512,
+    0.598,
+    0.603
+   ],
+   "word_count": 6,
+   "text": "十三頁에서繼續"
+  },
+  {
+   "id": 148,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.524,
+    0.562,
+    0.704
+   ],
+   "word_count": 11,
+   "text": "八月二十五日差度는날마다顕著"
+  },
+  {
+   "id": 149,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.512,
+    0.541,
+    0.704
+   ],
+   "word_count": 1,
+   "text": "하다。오늘은일어나앉었다。얼마나"
+  },
+  {
+   "id": 150,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.512,
+    0.519,
+    0.704
+   ],
+   "word_count": 9,
+   "text": "반가온지 알 수 없다。右手足도 손끝"
+  },
+  {
+   "id": 151,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.512,
+    0.495,
+    0.704
+   ],
+   "word_count": 7,
+   "text": "을 조금 놀리는듯 하다。音聲도입밖"
+  },
+  {
+   "id": 152,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.45,
+    0.512,
+    0.473,
+    0.704
+   ],
+   "word_count": 4,
+   "text": "에 나오지만 아직 무슨말인지알아들"
+  },
+  {
+   "id": 153,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.512,
+    0.444,
+    0.704
+   ],
+   "word_count": 4,
+   "text": "으로施療했다。"
+  },
+  {
+   "id": 154,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.524,
+    0.412,
+    0.704
+   ],
+   "word_count": 8,
+   "text": "이런式으로毎日달라지더니八月"
+  },
+  {
+   "id": 155,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.512,
+    0.398,
+    0.704
+   ],
+   "word_count": 11,
+   "text": "二十七日에는 말을했고八月三十日예"
+  },
+  {
+   "id": 156,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.512,
+    0.374,
+    0.704
+   ],
+   "word_count": 12,
+   "text": "는便所出入을했고九月五日에는右"
+  },
+  {
+   "id": 157,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.512,
+    0.353,
+    0.704
+   ],
+   "word_count": 7,
+   "text": "手로밥을먹고九月九日에는집행이"
+  },
+  {
+   "id": 158,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.31,
+    0.512,
+    0.332,
+    0.704
+   ],
+   "word_count": 7,
+   "text": "를집고外出했다。其後아직집행이"
+  },
+  {
+   "id": 159,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.512,
+    0.311,
+    0.704
+   ],
+   "word_count": 5,
+   "text": "를집고다니지만걸거나病身같은態"
+  },
+  {
+   "id": 160,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.512,
+    0.287,
+    0.61
+   ],
+   "word_count": 2,
+   "text": "는 보이지않는다。"
+  },
+  {
+   "id": 161,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.524,
+    0.263,
+    0.704
+   ],
+   "word_count": 10,
+   "text": "回顧전대精神이 腰腦한데는清心"
+  },
+  {
+   "id": 162,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.218,
+    0.512,
+    0.241,
+    0.704
+   ],
+   "word_count": 7,
+   "text": "원이중고 種疾에는 號이좋았다。右"
+  },
+  {
+   "id": 163,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.512,
+    0.219,
+    0.704
+   ],
+   "word_count": 12,
+   "text": "不還에는加味四君子湯을쓰고左不"
+  },
+  {
+   "id": 164,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.512,
+    0.194,
+    0.704
+   ],
+   "word_count": 10,
+   "text": "파이藥法으로 많은患者에게效驗"
+  },
+  {
+   "id": 165,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.54,
+    0.128,
+    0.682
+   ],
+   "word_count": 10,
+   "text": "서울鐘路區世宗路一七七"
+  },
+  {
+   "id": 166,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.078,
+    0.587,
+    0.102,
+    0.692
+   ],
+   "word_count": 7,
+   "text": "世宗堂漢醫院長"
+  },
+  {
+   "id": 167,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.814,
+    0.766,
+    0.851,
+    0.879
+   ],
+   "word_count": 5,
+   "text": "紙上交換臺"
+  },
+  {
+   "id": 168,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.743,
+    0.77,
+    0.909
+   ],
+   "word_count": 11,
+   "text": "問 當年五十九歲의 男子里"
+  },
+  {
+   "id": 169,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.756,
+    0.744,
+    0.909
+   ],
+   "word_count": 8,
+   "text": "約十年前 左偏頭痛이"
+  },
+  {
+   "id": 170,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.756,
+    0.722,
+    0.909
+   ],
+   "word_count": 7,
+   "text": "있어各方治療를 하여頭"
+  },
+  {
+   "id": 171,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.756,
+    0.699,
+    0.909
+   ],
+   "word_count": 8,
+   "text": "痛症은治癒되었으나其後"
+  },
+  {
+   "id": 172,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.756,
+    0.678,
+    0.909
+   ],
+   "word_count": 11,
+   "text": "에下鰲筋即下關頰車、禾"
+  },
+  {
+   "id": 173,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.756,
+    0.654,
+    0.909
+   ],
+   "word_count": 12,
+   "text": "髒、地倉、大迎、承榮部位"
+  },
+  {
+   "id": 174,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.756,
+    0.632,
+    0.909
+   ],
+   "word_count": 10,
+   "text": "가言語飲食時量除外하"
+  },
+  {
+   "id": 175,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.756,
+    0.609,
+    0.909
+   ],
+   "word_count": 4,
+   "text": "고는恒時「설록설록」거리"
+  },
+  {
+   "id": 176,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.756,
+    0.585,
+    0.909
+   ],
+   "word_count": 9,
+   "text": "는데他部에는何等異狀이"
+  },
+  {
+   "id": 177,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.756,
+    0.562,
+    0.814
+   ],
+   "word_count": 1,
+   "text": "없습니다。"
+  },
+  {
+   "id": 178,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.769,
+    0.531,
+    0.909
+   ],
+   "word_count": 10,
+   "text": "上記穴及風市曲髪穴에"
+  },
+  {
+   "id": 179,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.756,
+    0.509,
+    0.909
+   ],
+   "word_count": 7,
+   "text": "刺鍼하여 보았으나別無効"
+  },
+  {
+   "id": 180,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.756,
+    0.485,
+    0.909
+   ],
+   "word_count": 6,
+   "text": "果입니다。難治病 일까요"
+  },
+  {
+   "id": 181,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.44,
+    0.756,
+    0.462,
+    0.909
+   ],
+   "word_count": 9,
+   "text": "不然이면·留針의 遲速에"
+  },
+  {
+   "id": 182,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.756,
+    0.44,
+    0.859
+   ],
+   "word_count": 4,
+   "text": "關係가 있는가요。"
+  },
+  {
+   "id": 183,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.769,
+    0.411,
+    0.909
+   ],
+   "word_count": 9,
+   "text": "斯界權威家의下敎를바"
+  },
+  {
+   "id": 184,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.756,
+    0.388,
+    0.803
+   ],
+   "word_count": 1,
+   "text": "탑니다。"
+  },
+  {
+   "id": 185,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.744,
+    0.365,
+    0.909
+   ],
+   "word_count": 10,
+   "text": "答 本病은難治病에屬합니"
+  },
+  {
+   "id": 186,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.756,
+    0.344,
+    0.909
+   ],
+   "word_count": 8,
+   "text": "다。다음治穴과補渴法에"
+  },
+  {
+   "id": 187,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.756,
+    0.322,
+    0.909
+   ],
+   "word_count": 10,
+   "text": "依하여約二週日間繼續하"
+  },
+  {
+   "id": 188,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.756,
+    0.299,
+    0.88
+   ],
+   "word_count": 5,
+   "text": "면有差할 것입니다。"
+  },
+  {
+   "id": 189,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.756,
+    0.275,
+    0.911
+   ],
+   "word_count": 8,
+   "text": "但、健側에施術하여야됨"
+  },
+  {
+   "id": 190,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.744,
+    0.23,
+    0.911
+   ],
+   "word_count": 13,
+   "text": "曲池、合谷|子午搗臼法(補"
+  },
+  {
+   "id": 191,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.756,
+    0.205,
+    0.803
+   ],
+   "word_count": 4,
+   "text": "渴兼法)"
+  },
+  {
+   "id": 192,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.162,
+    0.746,
+    0.184,
+    0.886
+   ],
+   "word_count": 11,
+   "text": "風市—赤鳳迎源法(渴法)"
+  },
+  {
+   "id": 193,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.746,
+    0.161,
+    0.898
+   ],
+   "word_count": 13,
+   "text": "地倉、頬車|逼氣法(渴法)"
+  },
+  {
+   "id": 194,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.774,
+    0.128,
+    0.897
+   ],
+   "word_count": 5,
+   "text": "東隱權寧俊"
+  },
+  {
+   "id": 195,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.439,
+    0.935,
+    0.521,
+    0.948
+   ],
+   "word_count": 3,
+   "text": "- 15 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-304\n\n# 召松齋漫筆(一)\n\n## 申 佶 求\n\n最近外貨關係로外國에서輸\n\n入되던藥材가順調롭게 드러오\n\n지 못할 뿐아니라、價格조차天井\n\n不知로昂騰하여醫治에重大한\n\n問題를 일으키고 있다。漢方治療\n\n面에서는 杜冲·款冬花·甘草·\n\n栢子仁·酸棗仁·三七根·益智仁\n\n鏡面·黃連等の價格이繼續的으\n\n로騰貴하고國內產生藥도生產\n\n不足과一部謀利輩의買點等으로\n\n亦是品貴高騰하여 가는現狀이\n\n요、洋方에서는 가장 많이 쓰이는\n\n感氣藥인『아스피린』이든지正潟\n\n藥인『구와노진』이漸次로在庫\n\n가絶乏되는同時에輸入할道理\n\n가없어서唐慌할뿐아니라이것\n\n을代用할藥材가아직없고그렇\n\n다고하여束手無策으로있을수\n\n도없는實로切迫한危機에處\n\n하고있다。\n\n效를 보았기로 이제 同薬諸氏の\n\n參考에供코자하여說明키로한다\n\n다만系統的이 아님으로題하여\n\n召松齋漫筆이라고 한 것이다。\n\n龍葵는 茄科에 属한『가마중』\n\n(감누라지)『黃海地方。』『가막사\n\n리』忠清地方。『먹대파리』全\n\n雜地方。)인데 들이나 발에 나는\n\n一年生草木이다。줄기는 높이가\n\n九〇센치 가량、葉은互生하는데\n\n卵形 또는 橢圓形을 이루고 꽃은\n\n緊織花序이며 五一七月頃에 고추\n\n꽃과 같은 흰꽃이 三一八개가된\n\n다。열매는球形의漿果로서처\n\n음에는青色이지만成熟하면黑\n\n色이 된다。열매는食用하고苗와\n\n출기와葉과根은藥用に이지\n\n本草綱目에依하면苗와\n\n과根의氣味는苦微甘滑하고無\n\n毒하다苗는食하면疲勞를解하\n\n고睡氣를拂하고虛熱腫을去하\n\n며(唐本草)風을治하고男子의\n\n元氣와婦人의敗血을補益하며\n\n(蘇頌)熱을消하고血을散하고\n\n丹石毒을壓하는데마땅히食한\n\n다。(李時珍)龍葵苗를米와같이\n\n粥을쓰어먹으면熱을去하고睡\n\n眠을 직계한다。(食醫心鏡)\n\n莖葉과根은짓이거서土와和\n\n合하여丁鹽이나火丹에 붙이면\n\n주고(孟訛)癰疽腫毒과跌仆損\n\n傷을治하고消腫散血하며(李時\n\n珍)根은木通과胡荽(고수)을\n\n配合하여煎湯하여服하면小便\n\n높은데서 멀어져서死境에이\n\n른데莖葉을搗汁하여服用하고\n\n그지기는患處에 붙인다。(唐瑤\n\n經驗方)火焰丹腫에葉에醋을넣\n\n고細研하여바르면범어케부은\n\n것을消한다。(蘇頌圖經本草)諸\n\n瘧惡腫에莖葉을酒에갈어서먹\n\n고지기는붙이며(普濟方)癰疽\n\n發背(등창)에龍葵末一兩과鹿射\n\n香末一分을和勻하여患處에발\n\n르며(蘇頌圖經本草)或은蝦蟇\n\n(머구리)一個와龍葵莖葉을짓이\n\n거 붙이면 그效가 如神하다。\n\n(袖珍方)벼룩이나 이를 없애는\n\n데龍葵葉을자리밑에까라놓으\n\n면다음날에모두죽어버린다。\n\n產後에腸出不收에는龍葵一握률\n\n水煎하여 먼저薫하고다음에셋\n\n으면收斂된다。(救急方)吐血不\n\n止에龍葵苗五錢、人蔘二錢量을\n\n- 14 -\n\n**1-305**\n\n作末하여 毎回二錢重을 新汲水에 먹는다。(聖濟總錄)\n\n龍葵子丁腫을治하고(唐本\n\n草)明目輕身이 매우종으며(甄\n\n權)治風하고男子元氣와婦人敗\n\n血을補益한다。(蘇頌)\n\n우리나라俗方으로는民間에서\n\n肉滯로 고생할때「가마종」을 내\n\n려 먹으면 잘 남는다고 하여 개장\n\n국먹고 탈이난데 龍葵莖葉한몽큼\n\n(一握)대려먹어效驗을많이본\n\n다。筆者는 이것을 보고 犬肉은\n\n아니라牛肉·猪肉·羊肉·鸡肉\n\n其他鳥獸肉等과腥穢油膩(動物性\n\n脂肪)等の滯累에應用하여屢試\n\n龍葵의 성분은全草에極少量의\n\n『알칼로이드』가含有되었는데이\n\n것은散腫作用이 있으며果實에\n\n는 B-Carotene, Solanine와『사\n\n포닌』等を含有하였다고한다。\n\n筆者의見解에依하면龍葵가\n\n肉滯量治療하는것은本邦의固\n\n有한民間藥이오、다른書籍에는\n\n言及한 것이 없다。距今三年前に\n\n産後三日이되어도母體에서乳汁\n\n이不下하여不得已』우유』를服\n\n用체 한바過食이되어그것으로\n\n말미암아熱이율르고意識을없고\n\n眼睛을둘리지못하고氣息이奄\n\n奄한 것을筆者가左記處方一一\n\n二貼으로快癒한例가있고、其他\n\n肉滯에도 많이應用하였다。\n\n龍葵煎、拙方治牛乳滯\n\n◇龍葵一兩·山查肉五錢紫檀香\n\n二錢右清水煎取汁茶匙로每三\n\n分마다一匙式服用케하여以瘥\n\n爲度、兒의大小를보아茶匙量\n\n◇加味內消散、拙方治諸肉滯\n\n龍葵五一七錢陳皮、半夏·白茯苓\n\n苓·枳實·山查肉·神麴香附子·\n\n三稜·蓬茏·紫檀香·乾薑蘿蕗子\n\n各一錢清水煎服二一三貼\n\n◇龍葵散證治準繩方治惡瘡出\n\n龍葵·景天·黃連去蘆·白靈丹\n\n龍骨·木龍子·乳香·黃蜀葵花谷\n\n研爲細末。入賦粉小許。蜜調。\n\n隨瘡大小。紙攤貼之\n\n◇龍葵散和漢藥用植物學方治\n\n發瘡痒痛又疼痛\n\n龍葵 一〇·〇瓦·輕粉·巴豆\n\n研末。和勻。一回○·四一一\n\n○瓦清水頓服。\n\n(註)三·七五瓦가一錢과匹敵함。\n\n一般으로狗肉滯에杏仁을 먹\n\n지만、그보담龍葵一握吾一一二\n\n次煎服하는것이經驗上有效하고\n\n不然이면拙方加味內消散을使用\n\n하는것이 좋다。그리고前記方中\n\n에紫檀香은消滯할문아니라療\n\n血을淨化하는關係로(清의雷大震은響香을代用하였다。)\n\n蘿蔔子丁動物性蛋白質을消化\n\n합으로써加入한것이다。龍葵의\n\n根은春藥에使用한다는말을들\n\n었으나、該處方을언지못하였고\n\n一說에는有毒하다고하니事實그\n\n리한지,여기에對하여아시는분\n\n이었으면敎示하기를 바라마지\n\n않는바이다。\n\n(筆者 서울大學校藥學大學講師)\n\n十三頁에서繼續\n\n八月二十五日差度는날마다顕著\n\n하다。오늘은일어나앉었다。얼마나\n\n반가온지 알 수 없다。右手足도 손끝\n\n을 조금 놀리는듯 하다。音聲도입밖\n\n에 나오지만 아직 무슨말인지알아들\n\n으로施療했다。\n\n이런式으로毎日달라지더니八月\n\n二十七日에는 말을했고八月三十日예\n\n는便所出入을했고九月五日에는右\n\n手로밥을먹고九月九日에는집행이\n\n를집고外出했다。其後아직집행이\n\n를집고다니지만걸거나病身같은態\n\n는 보이지않는다。\n\n回顧전대精神이 腰腦한데는清心\n\n원이중고 種疾에는 號이좋았다。右\n\n不還에는加味四君子湯을쓰고左不\n\n파이藥法으로 많은患者에게效驗\n\n서울鐘路區世宗路一七七\n\n## 世宗堂漢醫院長\n\n## 紙上交換臺\n\n問 當年五十九歲의 男子里\n\n約十年前 左偏頭痛이\n\n있어各方治療를 하여頭\n\n痛症은治癒되었으나其後\n\n에下鰲筋即下關頰車、禾\n\n髒、地倉、大迎、承榮部位\n\n가言語飲食時量除外하\n\n고는恒時「설록설록」거리\n\n는데他部에는何等異狀이\n\n없습니다。\n\n上記穴及風市曲髪穴에\n\n刺鍼하여 보았으나別無効\n\n果입니다。難治病 일까요\n\n不然이면·留針의 遲速에\n\n關係가 있는가요。\n\n斯界權威家의下敎를바\n\n탑니다。\n\n答 本病은難治病에屬합니\n\n다。다음治穴과補渴法에\n\n依하여約二週日間繼續하\n\n면有差할 것입니다。\n\n但、健側에施術하여야됨\n\n曲池、合谷|子午搗臼法(補\n\n渴兼法)\n\n風市—赤鳳迎源法(渴法)\n\n地倉、頬車|逼氣法(渴法)\n\n東隱權寧俊\n\n- 15 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-304\n召松齋漫筆(一)\n申 佶 求\n最近外貨關係로外國에서輸\n일지기 漢陽朝의聖主이신世\n入되던藥材가順調롭게 드러오\n宗大王께서는國産薬으로民衆의\n지 못할 뿐아니라、價格조차天井\n疾病을治療코자하시는宸念으로\n不知로昂騰하여醫治에重大한\n서.處方에中國産藥材·所謂唐材를\n問題를 일으키고 있다。漢方治療\n쓰지않고 鄧曲에서 生產하는 藥\n面에서는 杜冲·款冬花·甘草·\n材단을使用하여『鄧藥集成方』을\n栢子仁·酸棗仁·三七根·益智仁\n編纂케 하시었다。 그리하여傳來\n鏡面·黃連等の價格이繼續的으\n하는民間療法の藥이많이記載\n로騰貴하고國內產生藥도生產\n되었다。그런데國土가三八線이\n不足과一部謀利輩의買點等으로\n란 魔線으로 兩斷이 된 오늘날에\n亦是品貴高騰하여 가는現狀이\n있어서는國産藥의供給이不足\n요、洋方에서는 가장 많이 쓰이는\n하고게다가輸入되는外國藥材\n는外貨關係로輸入이不能하여\n感氣藥인『아스피린』이든지正潟\n藥인『구와노진』이漸次로在庫\n實로洋方이나漢方治療률勿論\n가絶乏되는同時에輸入할道理\n하고一大威脅을받고있다。\n가없어서唐慌할뿐아니라이것\n筆者는 일찌기 우리나라의 傳\n을代用할藥材가아직없고그렇\n來하는民間藥으로有効한것을\n蒐集하여 既成處方에 配合하여\n다고하여束手無策으로있을수\n施療도하여 보고또는 이것을君\n도없는實로切迫한危機에處\n藥으로하여使用한바意外의神\n하고있다。\n效를 보았기로 이제 同薬諸氏の\n參考에供코자하여說明키로한다\n다만系統的이 아님으로題하여\n召松齋漫筆이라고 한 것이다。\n龍葵는 茄科에 属한『가마중』\n(감누라지)『黃海地方。』『가막사\n리』忠清地方。『먹대파리』全\n雜地方。)인데 들이나 발에 나는\n一年生草木이다。줄기는 높이가\n九〇센치 가량、葉은互生하는데\n卵形 또는 橢圓形을 이루고 꽃은\n緊織花序이며 五一七月頃에 고추\n꽃과 같은 흰꽃이 三一八개가된\n다。열매는球形의漿果로서처\n음에는青色이지만成熟하면黑\n色이 된다。열매는食用하고苗와\n출기와葉과根은藥用に이지\n本草綱目에依하면苗와\n과根의氣味는苦微甘滑하고無\n毒하다苗는食하면疲勞를解하\n고睡氣를拂하고虛熱腫을去하\n며(唐本草)風을治하고男子의\n元氣와婦人의敗血을補益하며\n(蘇頌)熱을消하고血을散하고\n丹石毒을壓하는데마땅히食한\n다。(李時珍)龍葵苗를米와같이\n粥을쓰어먹으면熱을去하고睡\n眠을 직계한다。(食醫心鏡)\n莖葉과根은짓이거서土와和\n合하여丁鹽이나火丹에 붙이면\n주고(孟訛)癰疽腫毒과跌仆損\n傷을治하고消腫散血하며(李時\n珍)根은木通과胡荽(고수)을\n配合하여煎湯하여服하면小便\n높은데서 멀어져서死境에이\n른데莖葉을搗汁하여服用하고\n그지기는患處에 붙인다。(唐瑤\n經驗方)火焰丹腫에葉에醋을넣\n고細研하여바르면범어케부은\n것을消한다。(蘇頌圖經本草)諸\n瘧惡腫에莖葉을酒에갈어서먹\n고지기는붙이며(普濟方)癰疽\n發背(등창)에龍葵末一兩과鹿射\n香末一分을和勻하여患處에발\n르며(蘇頌圖經本草)或은蝦蟇\n(머구리)一個와龍葵莖葉을짓이\n거 붙이면 그效가 如神하다。\n(袖珍方)벼룩이나 이를 없애는\n데龍葵葉을자리밑에까라놓으\n면다음날에모두죽어버린다。\n產後에腸出不收에는龍葵一握률\n水煎하여 먼저薫하고다음에셋\n으면收斂된다。(救急方)吐血不\n止에龍葵苗五錢、人蔘二錢量을\n[FOOTER] - 14 -\n\n=== page 2 ===\n[HEADER] 1-305\n作末하여 毎回二錢重을 新汲水에 먹는다。(聖濟總錄)\n龍葵子丁腫을治하고(唐本\n草)明目輕身이 매우종으며(甄\n權)治風하고男子元氣와婦人敗\n血을補益한다。(蘇頌)\n우리나라俗方으로는民間에서\n肉滯로 고생할때「가마종」을 내\n려 먹으면 잘 남는다고 하여 개장\n국먹고 탈이난데 龍葵莖葉한몽큼\n(一握)대려먹어效驗을많이본\n다。筆者는 이것을 보고 犬肉은\n아니라牛肉·猪肉·羊肉·鸡肉\n其他鳥獸肉等과腥穢油膩(動物性\n脂肪)等の滯累에應用하여屢試\n龍葵의 성분은全草에極少量의\n『알칼로이드』가含有되었는데이\n것은散腫作用이 있으며果實에\n는 B-Carotene, Solanine와『사\n포닌』等を含有하였다고한다。\n筆者의見解에依하면龍葵가\n肉滯量治療하는것은本邦의固\n有한民間藥이오、다른書籍에는\n言及한 것이 없다。距今三年前に\n産後三日이되어도母體에서乳汁\n이不下하여不得已』우유』를服\n用체 한바過食이되어그것으로\n말미암아熱이율르고意識을없고\n眼睛을둘리지못하고氣息이奄\n奄한 것을筆者가左記處方一一\n二貼으로快癒한例가있고、其他\n肉滯에도 많이應用하였다。\n龍葵煎、拙方治牛乳滯\n◇龍葵一兩·山查肉五錢紫檀香\n二錢右清水煎取汁茶匙로每三\n分마다一匙式服用케하여以瘥\n爲度、兒의大小를보아茶匙量\n◇加味內消散、拙方治諸肉滯\n龍葵五一七錢陳皮、半夏·白茯苓\n苓·枳實·山查肉·神麴香附子·\n三稜·蓬茏·紫檀香·乾薑蘿蕗子\n各一錢清水煎服二一三貼\n◇龍葵散證治準繩方治惡瘡出\n龍葵·景天·黃連去蘆·白靈丹\n龍骨·木龍子·乳香·黃蜀葵花谷\n研爲細末。入賦粉小許。蜜調。\n隨瘡大小。紙攤貼之\n◇龍葵散和漢藥用植物學方治\n發瘡痒痛又疼痛\n龍葵 一〇·〇瓦·輕粉·巴豆\n研末。和勻。一回○·四一一\n○瓦清水頓服。\n(註)三·七五瓦가一錢과匹敵함。\n一般으로狗肉滯에杏仁을 먹\n지만、그보담龍葵一握吾一一二\n次煎服하는것이經驗上有效하고\n不然이면拙方加味內消散을使用\n하는것이 좋다。그리고前記方中\n에紫檀香은消滯할문아니라療\n血을淨化하는關係로(清의雷大震은響香을代用하였다。)\n蘿蔔子丁動物性蛋白質을消化\n합으로써加入한것이다。龍葵의\n根은春藥에使用한다는말을들\n었으나、該處方을언지못하였고\n一說에는有毒하다고하니事實그\n리한지,여기에對하여아시는분\n이었으면敎示하기를 바라마지\n않는바이다。\n(筆者 서울大學校藥學大學講師)\n十三頁에서繼續\n八月二十五日差度는날마다顕著\n하다。오늘은일어나앉었다。얼마나\n반가온지 알 수 없다。右手足도 손끝\n을 조금 놀리는듯 하다。音聲도입밖\n에 나오지만 아직 무슨말인지알아들\n으로施療했다。\n이런式으로毎日달라지더니八月\n二十七日에는 말을했고八月三十日예\n는便所出入을했고九月五日에는右\n手로밥을먹고九月九日에는집행이\n를집고外出했다。其後아직집행이\n를집고다니지만걸거나病身같은態\n는 보이지않는다。\n回顧전대精神이 腰腦한데는清心\n원이중고 種疾에는 號이좋았다。右\n不還에는加味四君子湯을쓰고左不\n파이藥法으로 많은患者에게效驗\n서울鐘路區世宗路一七七\n世宗堂漢醫院長\n紙上交換臺\n問 當年五十九歲의 男子里\n約十年前 左偏頭痛이\n있어各方治療를 하여頭\n痛症은治癒되었으나其後\n에下鰲筋即下關頰車、禾\n髒、地倉、大迎、承榮部位\n가言語飲食時量除外하\n고는恒時「설록설록」거리\n는데他部에는何等異狀이\n없습니다。\n上記穴及風市曲髪穴에\n刺鍼하여 보았으나別無効\n果입니다。難治病 일까요\n不然이면·留針의 遲速에\n關係가 있는가요。\n斯界權威家의下敎를바\n탑니다。\n答 本病은難治病에屬합니\n다。다음治穴과補渴法에\n依하여約二週日間繼續하\n면有差할 것입니다。\n但、健側에施術하여야됨\n曲池、合谷|子午搗臼法(補\n渴兼法)\n風市—赤鳳迎源法(渴法)\n地倉、頬車|逼氣法(渴法)\n東隱權寧俊\n[FOOTER] - 15 -",
+  "restored_original": "召松齋漫筆(一)\n申 佶 求\n最近外貨關係로外國에서輸\n入되던藥材가順調롭게 드러오\n지 못할 뿐아니라、價格조차天井\n不知로昂騰하여醫治에重大한\n問題를 일으키고 있다。漢方治療\n面에서는 杜冲·款冬花·甘草·\n栢子仁·酸棗仁·三七根·益智仁\n鏡面·黃連等の價格이繼續的으\n로騰貴하고國內產生藥도生產\n不足과一部謀利輩의買點等으로\n亦是品貴高騰하여 가는現狀이\n요、洋方에서는 가장 많이 쓰이는\n感氣藥인『아스피린』이든지正潟\n藥인『구와노진』이漸次로在庫\n가絶乏되는同時에輸入할道理\n가없어서唐慌할뿐아니라이것\n을代用할藥材가아직없고그렇\n다고하여束手無策으로있을수\n도없는實로切迫한危機에處\n하고있다。\n筆者는 일찌기 우리나라의 傳\n來하는民間藥으로有効한것을\n蒐集하여 既成處方에 配合하여\n施療도하여 보고또는 이것을君\n藥으로하여使用한바意外의神\n效를 보았기로 이제 同薬諸氏의\n參考에供코자하여說明키로한다\n다만系統的이 아님으로題하여\n召松齋漫筆이라고 한 것이다。\n龍葵는 茄科에 属한『가마중』\n(감누라지)『黃海地方。』『가막사\n리』忠清地方。『먹대파리』全\n雜地方。)인데 들이나 발에 나는\n一年生草木이다。줄기는 높이가\n九〇센치 가량、葉은互生하는데\n卵形 또는 橢圓形을 이루고 꽃은\n緊織花序이며 五一七月頃에 고추\n꽃과 같은 흰꽃이 三一八개가된\n다。열매는球形의漿果로서처\n음에는青色이지만成熟하면黑\n色이 된다。열매는食用하고苗와\n출기와葉과根은藥用に이지\n本草綱目에依하면苗와\n과根의氣味는苦微甘滑하고無\n毒하다苗는食하면疲勞를解하\n고睡氣를拂하고虛熱腫을去하\n며(唐本草)風을治하고男子의\n元氣와婦人의敗血을補益하며\n(蘇頌)熱을消하고血을散하고\n丹石毒을壓하는데마땅히食한\n다。(李時珍)龍葵苗를米와같이\n粥을쓰어먹으면熱을去하고睡\n眠을 직계한다。(食醫心鏡)\n莖葉과根은짓이거서土와和\n合하여丁鹽이나火丹에 붙이면\n주고(孟訛)癰疽腫毒과跌仆損\n傷을治하고消腫散血하며(李時\n珍)根은木通과胡荽(고수)을\n配合하여煎湯하여服하면小便\n높은데서 멀어져서死境에이\n른데莖葉을搗汁하여服用하고\n그지기는患處에 붙인다。(唐瑤\n經驗方)火焰丹腫에葉에醋을넣\n고細研하여바르면범어케부은\n것을消한다。(蘇頌圖經本草)諸\n瘧惡腫에莖葉을酒에갈어서먹\n고지기는붙이며(普濟方)癰疽\n發背(등창)에龍葵末一兩과鹿射\n香末一分을和勻하여患處에발\n르며(蘇頌圖經本草)或은蝦蟇\n(머구리)一個와龍葵莖葉을짓이\n거 붙이면 그效가 如神하다。\n(袖珍方)벼룩이나 이를 없애는\n데龍葵葉을자리밑에까라놓으\n면다음날에모두죽어버린다。\n產後에腸出不收에는龍葵一握률\n水煎하여 먼저薰하고다음에셋\n으면收斂된다。(救急方)吐血不\n止에龍葵苗五錢、人蔘二錢量을\n\n作末하여 毎回二錢重을 新汲水에 먹는다。(聖濟總錄)\n龍葵子丁腫을治하고(唐本\n草)明目輕身이 매우종으며(甄\n權)治風하고男子元氣와婦人敗\n血을補益한다。(蘇頌)\n우리나라俗方으로는民間에서\n肉滯로 고생할때「가마종」을 내\n려 먹으면 잘 남는다고 하여 개장\n국먹고 탈이난데 龍葵莖葉한몽큼\n(一握)대려먹어效驗을많이본\n다。筆者는 이것을 보고 犬肉은\n아니라牛肉·猪肉·羊肉·鸡肉\n其他鳥獸肉等과腥穢油膩(動物性\n脂肪)等の滯累에應用하여屢試\n龍葵의 성분은全草에極少量의\n『알칼로이드』가含有되었는데이\n것은散腫作用이 있으며果實에\n는 B-Carotene, Solanine와『사\n포닌』等을含有하였다고한다。\n筆者의見解에依하면龍葵가\n肉滯를治療하는것은本邦의固\n有한民間藥이오、다른書籍에는\n言及한 것이 없다。距今三年전에\n産後三日이되어도母體에서乳汁\n이不下하여不得已『우유』를服\n用한바過食이되어그것으로\n말미암아熱이일르고意識을잃고\n眼睛을둘리지못하고氣息이奄\n奄한 것을筆者가左記處方으로\n一二貼으로快癒한例가있고、其他\n肉滯에도 많이應用하였다。\n龍葵煎、拙方治牛乳滯\n◇龍葵一兩·山查肉五錢紫檀香\n二錢右清水煎取汁茶匙로每三\n分마다一匙式服用케하여以瘥\n爲度、兒의大小를보아茶匙量\n◇加味內消散、拙方治諸肉滯\n龍葵五一七錢陳皮、半夏·白茯苓\n·枳實·山查肉·神麴香附子·\n三稜·蓬茏·紫檀香·乾薑蘿蔔子\n各一錢清水煎服二一三貼\n◇龍葵散證治準繩方治惡瘡出\n龍葵·景天·黃連去蘆·白靈丹\n龍骨·木龍子·乳香·黃蜀葵花\n研爲細末。入賦粉小許。蜜調。\n隨瘡大小。紙攤貼之\n◇龍葵散和漢藥用植物學方治\n發瘡痒痛又疼痛\n龍葵 一〇·〇瓦·輕粉·巴豆\n研末。和勻。一回○·四一一\n○瓦清水頓服。\n(註)三·七五瓦가一錢과匹敵함。\n一般으로狗肉滯에杏仁을 먹\n지만、그보담龍葵一握을一一二\n次煎服하는것이經驗上有效하고\n不然이면拙方加味內消散을使用\n하는것이 좋다。그리고前記方中\n에紫檀香은消滯할뿐만아니라療\n血을淨化하는關係로(清의雷大震은\n響香을代用하였다。)\n蘿蔔子는動物性蛋白質을消化\n함으로써加入한것이다。龍葵의\n根은春藥에使用한다는말을들\n었으나、該處方을言지못하였고\n一說에는有毒하다고하니事實그\n러한지,여기에對하여아시는분\n이었으면敎示하기를 바라마지\n않는바이다。\n(筆者 서울大學校藥學大學講師)\n十三頁에서繼續\n八月二十五日差度는날마다顕著\n하다。오늘은일어나앉었다。얼마나\n반가온지 알 수 없다。右手足도 손끝\n을 조금 놀리는듯 하다。音聲도입밖\n에 나오지만 아직 무슨말인지알아들\n을 수 없어 施療했다。\n이런式으로毎日달라지더니八月\n二十七日에는 말을했고八月三十日에\n는便所出入을했고九月五日에는右\n手로밥을먹고九月九日에는지팡이\n를집고外出했다。其後아직지팡이\n를집고다니지만걸거나病身같은態\n는 보이지않는다。\n回顧컨대精神이 腰腦한데는清心\n원이중고 種疾에는 號이좋았다。右\n不還에는加味四君子湯을쓰고左不\n파이藥法으로 많은患者에게效驗\n서울鐘路區世宗路一七七\n世宗堂漢醫院長\n紙上交換臺\n問 當年五十九歲의 男子里\n約十年前 左偏頭痛이\n있어各方治療를 하여頭\n痛症은治癒되었으나其後\n에下鰲筋即下關頰車、禾\n髒、地倉、大迎、承榮部位\n가言語飲食時量除外하\n고는恒時「설록설록」거리\n는데他部에는何等異狀이\n없습니다。\n上記穴及風市曲髪穴에\n刺鍼하여 보았으나別無効\n果입니다。難治病 일까요\n不然이면·留針의 遲速에\n關係가 있는가요。\n斯界權威家의下敎를바\n탑니다。\n答 本病은難治病에屬합니\n다。다음治穴과補渴法에\n依하여約二週日間繼續하\n면有差할 것입니다。\n但、健側에施術하여야됨\n曲池、合谷|子午搗臼法(補\n渴兼法)\n風市—赤鳳迎源法(渴法)\n地倉、頰車|逼氣法(渴法)\n東隱權寧俊",
+  "modern_translation": "소송재만필(1)\n신길구\n\n최근 외화 관계로 외국에서 수입되던 약재가 순조롭게 들어오지 못할 뿐 아니라, 가격조차 천정부지로 올라 의료에 중대한 문제를 일으키고 있다. 한방 치료 면에서는 두충·권동화·감초·백자인·산조인·삼칠근·익지인·경면·황련 등의 가격이 계속적으로 등귀하고, 국내 생산 약도 생산 부족과 일부 모리배의 매점 등으로 역시 품귀하고 고가로 되어 가는 현상이며, 양방에서는 가장 많이 쓰이는 감기약인 아스피린이나 정장약인 구와노진이 점차 재고가 고갈되는 동시에 수입할 도리가 없어서 당황할 뿐 아니라, 이것을 대용할 약재가 아직 없고 그렇다고 하여 속수무책으로 있을 수도 없는 실로 절박한 위기에 처해 있다.\n\n필자는 일찍이 우리나라의 전해 오는 민간약으로 유효한 것을 수집하여 기성 처방에 배합하여 시술도 해 보고, 또는 이것을 군약으로 하여 사용한 바 의외의 신효를 보았기로, 이제 동약 여러 씨의 참고에 제공하고자 설명하기로 한다. 다만 계통적이지 않음으로 제목을 소송재만필이라고 한 것이다.\n\n용규(龍葵)는 가지과에 속한 ‘가마중’(감누라지, 황해 지방), ‘가막사리’(충청 지방), ‘먹대파리’(전라도 지방)인데, 들이나 밭에 나는 일년생 초목이다. 줄기는 높이가 90센티미터 가량, 잎은 호생하는데 난형 또는 타원형을 이루고, 꽃은 취산화서이며 5~7월경 고추꽃과 같은 흰꽃이 3~8개가 된다. 열매는 구형 장과로 처음에는 청색이지만 성숙하면 흑색이 된다. 열매는 식용하고, 묘와 줄기와 잎과 뿌리는 약용으로 쓴다.\n\n본초강목에 의하면 묘와 과 뿌리의 기미는 고미감활하고 무독하다. 묘는 먹으면 피로를 풀고 수기를 떨치며 허열종을 없애며(당본초), 풍을 치료하고 남자의 원기와 부인의 패혈을 보익하며(소송), 열을 식히고 혈을 흩뜨리며 단석독을 누르는데 마땅히 먹는다(이시진). 용규묘를 쌀과 같이 죽을 쑤어 먹으면 열을 없애고 수면을 직계한다(식의심경).\n\n경엽과 뿌리는 짓찧어 흙과 합하여 정염이나 화단에 붙이면 낫고(맹와), 옹저종독과 질부손상을 치료하고 소종산혈하며(이시진), 뿌리는 목통과 호유(고수)를 배합하여 전탕하여 복용하면 소변이 높은 데서 멀어져서 사경에 이른 데 경엽을 도즙하여 복용하고 그 찌꺼기는 환처에 붙인다(당요경험방). 화염단종에 잎에 식초를 넣고 세연하여 바르면 범어케 부은 것을 없앤다(소송도경본초). 제학악종에 경엽을 술에 갈아서 먹고 찌꺼기는 붙이며(보제방), 옹저발배(등창)에 용규말 일량과 녹사향말 일분을 화균하여 환처에 바르며(소송도경본초), 혹은 하마(머구리) 한 개와 용규경엽을 짓찧어 붙이면 그 효가 여신하다(수진방). 벼룩이나 이를 없애는 데 용규잎을 자리 밑에 깔아 놓으면 다음날에 모두 죽어버린다. 산후에 장출불수에는 용규 일악을 물로 달여 먼저 훈하고 다음에 씻으면 수렴된다(구급방). 토혈부지에 용규묘 오전, 인삼 이전 양을 작말하여 매회 이전중을 신급수(새로 길은 물)에 먹는다(성제총록).\n\n용규자 정종(丁腫)을 치료하고(당본초), 명목경신이 매우 좋으며(견권), 치풍하고 남자 원기와 부인 패혈을 보익한다(소송).\n\n우리나라 속방으로는 민간에서 육체로 고생할 때 ‘가마중’을 내려 먹으면 잘 낫는다고 하여 개장국 먹고 탈이 난 데 용규경엽 한 움큼(1악)을 달여 먹어 효험을 많이 본다. 필자는 이것을 보고 견육은 아니라 소고기·돼지고기·양고기·닭고기 기타 조수육 등과 성예유나(동물성 지방) 등의 체적에 응용하여 누차 시험하였다.\n\n용규의 성분은 전초에 극소량의 알칼로이드가 함유되었는데 이것은 산종작용이 있으며, 과실에는 B-카로틴, 솔라닌과 사포닌 등을 함유하였다고 한다.\n\n필자의 견해에 의하면 용규가 육체를 치료하는 것은 본방의 고유한 민간약이오, 다른 서적에는 언급한 것이 없다. 거금 3년 전에 산후 3일이 되어도 모체에서 유즙이 불하하여 부득이 우유를 복용한 바 과식이 되어 그것으로 말미암아 열이 일고 의식을 잃고 눈동자를 둘리지 못하고 기식이 엄엄한 것을 필자가 좌기 처방으로 1~2첩으로 쾌유한 예가 있고, 기타 육체에도 많이 응용하였다.\n\n용규전, 졸방 치 우유체\n◇ 용규 1량·산사육 5전·자단향 2전, 우 청수전취즙, 차시로 매 3분마다 1시식 복용케 하여 이쾌위도, 아의 대소를 보아 차시량\n◇ 가미내소산, 졸방 치 제육체\n용규 5~7전·진피·반하·백복령·지실·산사육·신국·향부자·삼릉·봉롱·자단향·건강·나복자 각 1전, 청수전복, 2~3첩\n◇ 용규산, 증치준승방 치 악창출\n용규·경천·황련거노·백령단·용골·목룡자·유향·황촉규화, 연위세말, 입분가루 소허, 밀조, 수창대소, 지탄첩지\n◇ 용규산, 화한약용식물학방 치 발창양통우동통\n용규 10.0와·경분·파두연말, 화균, 일회 0.4~1.0와 청수돈복.\n(註) 3.75와가 1전과 필적함.\n\n일반으로 구육체에 행인을 먹지만, 그것보다 용규 일악을 1~2차 전복하는 것이 경험상 유효하고, 불연이면 졸방 가미내소산을 사용하는 것이 좋다. 그리고 전기 방중에 자단향은 소체할 뿐만 아니라 요혈을 정화하는 관계로(청의 뇌대진은 향향을 대용하였다). 나복자는 동물성 단백질을 소화함으로써 가입한 것이다. 용규의 뿌리는 춘약에 사용한다는 말을 들었으나, 해당 처방을 말하지 못하였고 일설에는 유독하다고 하니 사실 그러한지, 여기에 대하여 아시는 분이었으면교시하기를 바라마지 않는 바이다.\n(필자 서울대학교 약학대학 강사)\n\n13쪽에서 계속\n\n8월 25일 차도는 날마다 현저하다. 오늘은 일어나 앉았다. 얼마나 반가운지 알 수 없다. 우수족도 손끝을 조금 놀리는 듯하다. 음성도 입밖에 나오지만 아직 무슨 말인지 알아들을 수 없어 시술했다.\n\n이런 식으로 매일 달라지더니 8월 27일에는 말을 했고, 8월 30일에는 변소 출입을 했고, 9월 5일에는 우수로 밥을 먹고, 9월 9일에는 지팡이를 집고 외출했다. 그 후 아직 지팡이를 집고 다니지만 걸거나 병신 같은 태도는 보이지 않는다.\n\n회고컨대 정신이 요뇌한데는 청심원이 중하고 종질에는 호이 좋았다. 우불환에는 가미사군자탕을 쓰고 좌불\n\n서울 종로구 세종로 177\n세종당한의원장\n\n지상환환대\n\n문: 당년 59세의 남자, 약 10년 전 좌편두통이 있어 각방 치료를 하여 두통증은 치유되었으나 그 후에 하악근 즉 하관·협거·화료·지창·대영·승영 부위가 언어·음식 시 외에는 항시 ‘설록설록’거리는데, 타부에는 하등 이상이 없습니다.\n\n상기 혈 및 풍시·곡빈혈에 자침하여 보았으나 별무효과입니다. 난치병일까요, 불연이면 유침의 지속에 관계가 있는가요. 사계 권위자의 하교를 바랍니다.\n\n답: 본병은 난치병에 속합니다. 다음 치혈과 보삽법에 의하여 약 2주일간 계속하면 유차할 것입니다. 단, 건측에 시술하여야 됨.\n\n곡지·합곡 - 자오구법(보삽겸법)\n풍시 - 적봉영원법(삽법)\n지창·협거 - 핍기법(삽법)\n동은 권녕준"
+ },
+ "summary": "1964년 대한한의학회지에 실린 신길구의 소송재만필(1)은 외화 부족으로 인한 수입 약재 및 양약의 품귀와 가격 폭등 문제를 지적하며 시작한다. 저자는 민간약인 용규(가마중)의 효능을 본초강목 등 고전 문헌과 국내 속방을 통해 상세히 소개하고, 용규가 육류 체증(육체) 치료에 유효한 고유 민간약임을 강조한다. 용규의 전초·잎·뿌리·열매의 약성과 알칼로이드, B-카로틴, 솔라닌, 사포닌 등의 성분을 언급하며, 우유 체증과 각종 육류 체증에 대한 저자의 실제 처방(용규전, 가미내소산, 용규산 등)과 임상 경험(산후 유즙 불하로 인한 의식 장애 쾌유 사례)을 제시한다. 말미에는 뇌졸중으로 추정되는 환자의 회복 경과 기록, 서울 세종당한의원장의 소개, 그리고 59세 남성의 좌편두통 후유증(설록거리는 증상)에 대한 침구 문의와 권녕준의 답변(난치병이나 건측 보삽법으로 2주간 치료 권유)이 수록되어 있다.",
+ "scripts": {
+  "podcast_title": "소송재만필(1) - 용규와 민간약 이야기",
+  "narration": "1964년 대한한의학회지에 실린 소송재만필 첫 회는 외화 부족으로 수입 약재와 양약이 품귀하고 가격이 치솟는 현실을 짚으며 시작합니다. 저자는 두충, 감초, 아스피린 같은 약재가 귀해지고 대용할 약도 마땅치 않아 의료 현장이 절박한 위기에 놓였다고 말합니다. 이런 상황에서 저자는 우리 민간에서 전해 오는 약재, 특히 용규, 즉 가마중에 주목합니다. 용규는 들이나 밭에 자라는 일년생 풀로, 줄기는 약 구십 센티미터까지 자라고, 흰 꽃이 피며, 열매는 익으면 검게 변합니다. 열매는 먹을 수 있고, 묘와 줄기, 잎, 뿌리는 약으로 씁니다. 본초강목과 여러 고전에는 용규가 피로를 풀고, 열을 내리며, 혈을 흩뜨리고, 종기나 등창 같은 종독을 가라앉히는 데 쓴다고 적혀 있습니다. 민간에서는 개장국 먹고 탈이 났을 때 용규 잎과 줄기를 한 움큼 달여 먹으면 잘 낫는다고 전해집니다. 저자는 이 경험을 바탕으로 소고기, 돼지고기, 닭고기 같은 육류 체증과 동물성 지방으로 인한 체적에도 용규를 여러 번 시험해 보았다고 말합니다. 용규 전초에는 아주 적은 양의 알칼로이드가 들어 있고, 열매에는 비카로틴, 솔라닌, 사포닌 같은 성분이 들어 있다고 알려져 있습니다. 저자는 산후 유즙이 잘 나오지 않아 우유를 과하게 먹어 열이 나고 의식을 잃었던 환자가 용규를 쓴 처방으로 하루 이틀 만에 좋아진 사례를 소개합니다. 아울러 용규전, 가미내소산, 용규산 같은 처방을 제시하며, 우유 체증에는 행인보다 용규 한 움큼을 한두 차례 달여 먹는 편이 경험상 더 유효하다고 말합니다. 마지막으로 뇌졸중으로 보이는 환자의 회복 경과와, 십 년 전 좌편두통 뒤 턱 주변 근육이 자꾸 설록거리는 오십구 세 남성 환자의 침구 문의, 그리고 건측에 보삽법을 써서 이 주일 정도 치료해 보라는 답변이 실려 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1964년 대한한의학회지에 실린 소송재만필 첫 회를 함께 살펴보려고 합니다. 먼저 이 글이 어떤 시대 배경에서 쓰였는지 짚어 주실 수 있을까요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 글은 외화 부족으로 외국에서 들여오던 약재가 잘 들어오지 못하고 가격까지 크게 오르던 상황을 먼저 이야기합니다. 한방에서는 두충, 감초, 산조인 같은 약재 값이 계속 오르고, 양방에서는 아스피린이나 구와노진 같은 약도 재고가 바닥나 당황스럽다고 적고 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "소송재만필이라는 제목이 그런 뜻이었군요. 오늘 특히 눈여겨볼 약재는 무엇인가요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "바로 용규, 즉 가마중입니다. 용규는 가지과에 속하는 일년생 풀로, 들이나 밭에서 자라며 줄기는 약 구십 센티미터까지 자랍니다. 잎은 어긋나고, 오월이나 칠월쯤 고추꽃 비슷한 흰 꽃이 피며, 열매는 둥글고 처음에는 푸르다가 익으면 검게 변합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자가 직접 경험한 사례도 소개되어 있나요. 어떤 상황에서 용규가 도움이 되었나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 산후 삼 일이 지나도 젖이 잘 나오지 않아 부득이 우유를 먹였는데, 과식이 되어 열이 나고 의식을 잃고 눈동자를 제대로 움직이지 못하며 숨소리가 약해진 환자가 있었다고 합니다. 저자가 용규를 쓴 처방으로 한두 첩 만에 쾌유한 예가 있었고, 그 밖에도 여러 육체 증상에 많이 응용했다고 적고 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "구체적인 처방도 나와 있나요. 우유 체증이나 다른 육류 체증에는 어떤 처방을 썼나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "우유 체증에는 용규 한 냥, 산사육 닷 전, 자단향 두 전을 맑은 물에 달여 수시로 조금씩 복용하게 하는 처방을 제시했습니다. 여러 육류 체증에는 용규 닷 전 내지 일곱 전에 진피, 반하, 백복령, 지실, 산사육, 신국, 향부자, 삼릉, 봉롱, 자단향, 건강, 나복자 등을 각각 한 전씩 넣어 달여 먹는 가미내소산 같은 처방을 소개했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기를 들으니, 약재와 양약이 귀하던 시대에 민간약을 다시 살피려 했던 저자의 시선이 잘 느껴집니다. 마지막으로 한 말씀 부탁드려요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 소송재만필 첫 회는 수입 약재와 양약이 부족하던 현실을 짚고, 용규라는 민간약의 고전 기록과 국내 속방, 저자의 실제 경험을 함께 보여 줍니다. 다만 뿌리의 독성 같은 부분은 아직 분명하지 않으니, 민간약을 다룰 때는 문헌과 경험을 함께 살피며 신중하게 접근하는 태도가 필요하다는 점을 잊지 않으면 좋겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1964년 대한한의학회지에 실린 소송재만필 첫 회를 함께 살펴보려고 합니다. 먼저 이 글이 어떤 시대 배경에서 쓰였는지 짚어 주실 수 있을까요.\n\n전문가: 네, 이 글은 외화 부족으로 외국에서 들여오던 약재가 잘 들어오지 못하고 가격까지 크게 오르던 상황을 먼저 이야기합니다. 한방에서는 두충, 감초, 산조인 같은 약재 값이 계속 오르고, 양방에서는 아스피린이나 구와노진 같은 약도 재고가 바닥나 당황스럽다고 적고 있습니다.\n\n진행자: 소송재만필이라는 제목이 그런 뜻이었군요. 오늘 특히 눈여겨볼 약재는 무엇인가요.\n\n전문가: 바로 용규, 즉 가마중입니다. 용규는 가지과에 속하는 일년생 풀로, 들이나 밭에서 자라며 줄기는 약 구십 센티미터까지 자랍니다. 잎은 어긋나고, 오월이나 칠월쯤 고추꽃 비슷한 흰 꽃이 피며, 열매는 둥글고 처음에는 푸르다가 익으면 검게 변합니다.\n\n진행자: 저자가 직접 경험한 사례도 소개되어 있나요. 어떤 상황에서 용규가 도움이 되었나요.\n\n전문가: 네, 산후 삼 일이 지나도 젖이 잘 나오지 않아 부득이 우유를 먹였는데, 과식이 되어 열이 나고 의식을 잃고 눈동자를 제대로 움직이지 못하며 숨소리가 약해진 환자가 있었다고 합니다. 저자가 용규를 쓴 처방으로 한두 첩 만에 쾌유한 예가 있었고, 그 밖에도 여러 육체 증상에 많이 응용했다고 적고 있습니다.\n\n진행자: 구체적인 처방도 나와 있나요. 우유 체증이나 다른 육류 체증에는 어떤 처방을 썼나요.\n\n전문가: 우유 체증에는 용규 한 냥, 산사육 닷 전, 자단향 두 전을 맑은 물에 달여 수시로 조금씩 복용하게 하는 처방을 제시했습니다. 여러 육류 체증에는 용규 닷 전 내지 일곱 전에 진피, 반하, 백복령, 지실, 산사육, 신국, 향부자, 삼릉, 봉롱, 자단향, 건강, 나복자 등을 각각 한 전씩 넣어 달여 먹는 가미내소산 같은 처방을 소개했습니다.\n\n진행자: 오늘 이야기를 들으니, 약재와 양약이 귀하던 시대에 민간약을 다시 살피려 했던 저자의 시선이 잘 느껴집니다. 마지막으로 한 말씀 부탁드려요.\n\n전문가: 네, 소송재만필 첫 회는 수입 약재와 양약이 부족하던 현실을 짚고, 용규라는 민간약의 고전 기록과 국내 속방, 저자의 실제 경험을 함께 보여 줍니다. 다만 뿌리의 독성 같은 부분은 아직 분명하지 않으니, 민간약을 다룰 때는 문헌과 경험을 함께 살피며 신중하게 접근하는 태도가 필요하다는 점을 잊지 않으면 좋겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_2_199_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 127.8,
+   "bytes": 767037,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_2_199_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 10,
+   "gap_sec": 0.35,
+   "duration_sec": 175.8,
+   "bytes": 1055037,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "最近外貨關係로外國에서輸\n入되던藥材가順調롭게 드러오",
+   "corrected": "最近外貨關係로外國에서輸\n入되던藥材가順調롭게 드러오",
+   "reason": "원문 유지, 단락 연결 확인"
+  },
+  {
+   "ocr": "지 못할 뿐아니라、價格조차天井\n不知로昂騰하여醫治에重大한",
+   "corrected": "지 못할 뿐아니라、價格조차天井\n不知로昂騰하여醫治에重大한",
+   "reason": "원문 유지, '天井不知'는 관용적 표현 가능성"
+  },
+  {
+   "ocr": "問題를 일으키고 있다。漢方治療\n面에서는 杜冲·款冬花·甘草·",
+   "corrected": "問題를 일으키고 있다。漢方治療\n面에서는 杜冲·款冬花·甘草·",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "栢子仁·酸棗仁·三七根·益智仁\n鏡面·黃連等の價格이繼續的으",
+   "corrected": "栢子仁·酸棗仁·三七根·益智仁\n鏡面·黃連等の價格이繼續的으",
+   "reason": "원문 유지, '鏡面'은 약재명 가능성"
+  },
+  {
+   "ocr": "로騰貴하고國內產生藥도生產\n不足과一部謀利輩의買點等으로",
+   "corrected": "로騰貴하고國內產生藥도生產\n不足과一部謀利輩의買點等으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "亦是品貴高騰하여 가는現狀이\n요、洋方에서는 가장 많이 쓰이는",
+   "corrected": "亦是品貴高騰하여 가는現狀이\n요、洋方에서는 가장 많이 쓰이는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "感氣藥인『아스피린』이든지正潟\n藥인『구와노진』이漸次로在庫",
+   "corrected": "感氣藥인『아스피린』이든지正潟\n藥인『구와노진』이漸次로在庫",
+   "reason": "'正潟藥'은 '正痧藥' 또는 '正邪藥' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "가絶乏되는同時에輸入할道理\n가없어서唐慌할뿐아니라이것",
+   "corrected": "가絶乏되는同時에輸入할道理\n가없어서唐慌할뿐아니라이것",
+   "reason": "원문 유지, '唐慌'은 '唐慌(唐慌)' 가능성"
+  },
+  {
+   "ocr": "을代用할藥材가아직없고그렇\n다고하여束手無策으로있을수",
+   "corrected": "을代用할藥材가아직없고그렇\n다고하여束手無策으로있을수",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "도없는實로切迫한危機에處\n하고있다。",
+   "corrected": "도없는實로切迫한危機에處\n하고있다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "筆者는 일찌기 우리나라의 傳\n來하는民間藥으로有効한것을",
+   "corrected": "筆者는 일찌기 우리나라의 傳\n來하는民間藥으로有効한것을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "蒐集하여 既成處方에 配合하여\n施療도하여 보고또는 이것을君",
+   "corrected": "蒐集하여 既成處方에 配合하여\n施療도하여 보고또는 이것을君",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "藥으로하여使用한바意外의神\n效를 보았기로 이제 同薬諸氏의",
+   "corrected": "藥으로하여使用한바意外의神\n效를 보았기로 이제 同薬諸氏의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "參考에供코자하여說明키로한다\n다만系統的이 아님으로題하여",
+   "corrected": "參考에供코자하여說明키로한다\n다만系統的이 아님으로題하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "召松齋漫筆이라고 한 것이다。\n龍葵는 茄科에 属한『가마중』",
+   "corrected": "召松齋漫筆이라고 한 것이다。\n龍葵는 茄科에 属한『가마중』",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(감누라지)『黃海地方。』『가막사\n리』忠清地方。『먹대파리』全",
+   "corrected": "(감누라지)『黃海地方。』『가막사\n리』忠清地方。『먹대파리』全",
+   "reason": "원문 유지, 방언 표기 확인 필요"
+  },
+  {
+   "ocr": "雜地方。)인데 들이나 발에 나는\n一年生草木이다。줄기는 높이가",
+   "corrected": "雜地方。)인데 들이나 발에 나는\n一年生草木이다。줄기는 높이가",
+   "reason": "원문 유지, '全雜地方'은 '全羅地方' 가능성"
+  },
+  {
+   "ocr": "九〇센치 가량、葉은互生하는데\n卵形 또는 橢圓形을 이루고 꽃은",
+   "corrected": "九〇센치 가량、葉은互生하는데\n卵形 또는 橢圓形을 이루고 꽃은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "緊織花序이며 五一七月頃에 고추\n꽃과 같은 흰꽃이 三一八개가된",
+   "corrected": "緊織花序이며 五一七月頃에 고추\n꽃과 같은 흰꽃이 三一八개가된",
+   "reason": "'緊織花序'는 '緊軸花序' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "다。열매는球形의漿果로서처\n음에는青色이지만成熟하면黑",
+   "corrected": "다。열매는球形의漿果로서처\n음에는青色이지만成熟하면黑",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "色이 된다。열매는食用하고苗와\n출기와葉과根은藥用に이지",
+   "corrected": "色이 된다。열매는食用하고苗와\n줄기와葉과根은藥用に이지",
+   "reason": "'출기'는 '줄기'의 오기로 판단"
+  },
+  {
+   "ocr": "本草綱目에依하면苗와\n과根의氣味는苦微甘滑하고無",
+   "corrected": "本草綱目에依하면苗와\n줄기와根의氣味는苦微甘滑하고無",
+   "reason": "'과根'은 '줄기와根'의 오기로 판단"
+  },
+  {
+   "ocr": "毒하다苗는食하면疲勞를解하\n고睡氣를拂하고虛熱腫을去하",
+   "corrected": "毒하다苗는食하면疲勞를解하\n고睡氣를拂하고虛熱腫을去하",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "며(唐本草)風을治하고男子의\n元氣와婦人의敗血을補益하며",
+   "corrected": "며(唐本草)風을治하고男子의\n元氣와婦人의敗血을補益하며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(蘇頌)熱을消하고血을散하고\n丹石毒을壓하는데마땅히食한",
+   "corrected": "(蘇頌)熱을消하고血을散하고\n丹石毒을壓하는데마땅히食한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다。(李時珍)龍葵苗를米와같이\n粥을쓰어먹으면熱을去하고睡",
+   "corrected": "다。(李時珍)龍葵苗를米와같이\n粥을쓰어먹으면熱을去하고睡",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "眠을 직계한다。(食醫心鏡)\n莖葉과根은짓이거서土와和",
+   "corrected": "眠을 직계한다。(食醫心鏡)\n莖葉과根은짓이거서土와和",
+   "reason": "'직계'는 '직제' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "合하여丁鹽이나火丹에 붙이면\n주고(孟訛)癰疽腫毒과跌仆損",
+   "corrected": "合하여丁鹽이나火丹에 붙이면\n주고(孟訛)癰疽腫毒과跌仆損",
+   "reason": "'孟訛'는 '孟詁' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "傷을治하고消腫散血하며(李時\n珍)根은木通과胡荽(고수)을",
+   "corrected": "傷을治하고消腫散血하며(李時\n珍)根은木通과胡荽(고수)을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "配合하여煎湯하여服하면小便\n높은데서 멀어져서死境에이",
+   "corrected": "配合하여煎湯하여服하면小便\n높은데서 멀어져서死境에이",
+   "reason": "'小便 높은데서'는 '小便이 높은데서' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "른데莖葉을搗汁하여服用하고\n그지기는患處에 붙인다。(唐瑤",
+   "corrected": "른데莖葉을搗汁하여服用하고\n그지기는患處에 붙인다。(唐瑤",
+   "reason": "'그지기는'은 '그 잎은' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "經驗方)火焰丹腫에葉에醋을넣\n고細研하여바르면범어케부은",
+   "corrected": "經驗方)火焰丹腫에葉에醋을넣\n고細研하여바르면범어케부은",
+   "reason": "'범어케'는 '범벅이' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "것을消한다。(蘇頌圖經本草)諸\n瘧惡腫에莖葉을酒에갈어서먹",
+   "corrected": "것을消한다。(蘇頌圖經本草)諸\n瘧惡腫에莖葉을酒에갈아서먹",
+   "reason": "'갈어서'는 '갈아서'의 오기로 판단"
+  },
+  {
+   "ocr": "고지기는붙이며(普濟方)癰疽\n發背(등창)에龍葵末一兩과鹿射",
+   "corrected": "고지기는붙이며(普濟方)癰疽\n發背(등창)에龍葵末一兩과鹿射",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "香末一分을和勻하여患處에발\n르며(蘇頌圖經本草)或은蝦蟇",
+   "corrected": "香末一分을和勻하여患處에발\n르며(蘇頌圖經本草)或은蝦蟇",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(머구리)一個와龍葵莖葉을짓이\n거 붙이면 그效가 如神하다。",
+   "corrected": "(머구리)一個와龍葵莖葉을짓이\n거 붙이면 그效가 如神하다。",
+   "reason": "'짓이거'는 '짓이겨' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "(袖珍方)벼룩이나 이를 없애는\n데龍葵葉을자리밑에까라놓으",
+   "corrected": "(袖珍方)벼룩이나 이를 없애는\n데龍葵葉을자리밑에까라놓으",
+   "reason": "'까라놓으'는 '깔아놓으' 가능성, 원문 유지"
+  },
+  {
+   "ocr": "면다음날에모두죽어버린다。\n產後에腸出不收에는龍葵一握率",
+   "corrected": "면다음날에모두죽어버린다。\n產後에腸出不收에는龍葵一握率",
+   "reason": "원문 유지, '率'은 '률' 표기"
+  },
+  {
+   "ocr": "水煎하여 먼저薰하고다음에셋\n으면收斂된다。(救急方)吐血不",
+   "corrected": "水煎하여 먼저薰하고다음에셋\n으면收斂된다。(救急方)吐血不",
+   "reason": "'薰'은 '훈' 표기, 원문 유지"
+  },
+  {
+   "ocr": "止에龍葵苗五錢、人蔘二錢量을",
+   "corrected": "止에龍葵苗五錢、人蔘二錢量을",
+   "reason": "원문 유지, 문장 미완료 상태"
+  },
+  {
+   "ocr": "龍葵子丁腫을治하고(唐本\n草)明目輕身이 매우종으며(甄\n權)治風하고男子元氣와婦人敗\n血을補益한다。(蘇頌)",
+   "corrected": "龍葵子丁腫을治하고(唐本\n草)明目輕身이 매우좋으며(甄\n權)治風하고男子元氣와婦人敗\n血을補益한다。(蘇頌)",
+   "reason": "종으며→좋으며"
+  },
+  {
+   "ocr": "肉滯로 고생할때「가마종」을 내\n려 먹으면 잘 남는다고 하여",
+   "corrected": "肉滯로 고생할때「가마종」을 내\n려 먹으면 잘 낫는다고 하여",
+   "reason": "남는다→낫는다"
+  },
+  {
+   "ocr": "龍葵莖葉한몽큼\n(一握)대려먹어效驗을많이본\n다。",
+   "corrected": "龍葵莖葉한움큼\n(一握)대려먹어效驗을많이본\n다。",
+   "reason": "몽큼→움큼"
+  },
+  {
+   "ocr": "腥穢油膩(動物性\n脂肪)等の滯累에應用하여屢試",
+   "corrected": "腥穢油膩(動物性\n脂肪)等の滯累에應用하여屢試",
+   "reason": "누락 없음, 문맥상 유지"
+  },
+  {
+   "ocr": "『알칼로이드』가含有되었는데이\n것은散腫作用이 있으며果實에\n는 B-Carotene, Solanine와『사\n포닌』等을含有하였다고한다。",
+   "corrected": "『알칼로이드』가含有되었는데이\n것은散腫作用이 있으며果實에\n는 B-Carotene, Solanine와『사\n포닌』等을含有하였다고한다。",
+   "reason": "누락 없음, 문맥 유지"
+  },
+  {
+   "ocr": "距今三年전에\n産後三日이되어도母體에서乳汁\n이不下하여不得已』우유』를服\n用체 한바過食이되어그것으로\n말미암아熱이율르고意識을없고\n眼睛을둘리지못하고氣息이奄\n奄한 것을筆者가左記處方一一\n二貼으로快癒한例가있고、其他\n肉滯에도 많이應用하였다。",
+   "corrected": "距今三年전에\n産後三日이되어도母體에서乳汁\n이不下하여不得已『우유』를服\n用한바過食이되어그것으로\n말미암아熱이일르고意識을잃고\n眼睛을둘리지못하고氣息이奄\n奄한 것을筆者가左記處方으로\n一二貼으로快癒한例가있고、其他\n肉滯에도 많이應用하였다。",
+   "reason": "』우유』→『우유』, 用체→用한, 熱이율르고→熱이일르고, 意識을없고→意識을잃고, 左記處方一一\n二貼→左記處方으로\n一二貼"
+  },
+  {
+   "ocr": "龍葵一兩·山查肉五錢紫檀香\n二錢右清水煎取汁茶匙로每三\n分마다一匙式服用케하여以瘥\n爲度、兒의大小를보아茶匙量",
+   "corrected": "龍葵一兩·山查肉五錢紫檀香\n二錢右清水煎取汁茶匙로每三\n分마다一匙式服用케하여以瘥\n爲度、兒의大小를보아茶匙量",
+   "reason": "누락 없음, 문맥 유지"
+  },
+  {
+   "ocr": "龍葵五一七錢陳皮、半夏·白茯苓\n苓·枳實·山查肉·神麴香附子·\n三稜·蓬茏·紫檀香·乾薑蘿蕗子\n各一錢清水煎服二一三貼",
+   "corrected": "龍葵五一七錢陳皮、半夏·白茯苓\n·枳實·山查肉·神麴香附子·\n三稜·蓬茏·紫檀香·乾薑蘿蔔子\n各一錢清水煎服二一三貼",
+   "reason": "苓·→·, 蘿蕗子→蘿蔔子"
+  },
+  {
+   "ocr": "龍葵·景天·黃連去蘆·白靈丹\n龍骨·木龍子·乳香·黃蜀葵花谷\n研爲細末。入賦粉小許。蜜調。\n隨瘡大小。紙攤貼之",
+   "corrected": "龍葵·景天·黃連去蘆·白靈丹\n龍骨·木龍子·乳香·黃蜀葵花\n研爲細末。入賦粉小許。蜜調。\n隨瘡大小。紙攤貼之",
+   "reason": "花谷→花"
+  },
+  {
+   "ocr": "龍葵 一〇·〇瓦·輕粉·巴豆\n研末。和勻。一回○·四一一\n○瓦清水頓服。",
+   "corrected": "龍葵 一〇·〇瓦·輕粉·巴豆\n研末。和勻。一回○·四一一\n○瓦清水頓服。",
+   "reason": "누락 없음, 문맥 유지"
+  },
+  {
+   "ocr": "一般으로狗肉滯에杏仁을 먹\n지만、그보담龍葵一握吾一一二\n次煎服하는것이經驗上有效하고",
+   "corrected": "一般으로狗肉滯에杏仁을 먹\n지만、그보담龍葵一握을一一二\n次煎服하는것이經驗上有效하고",
+   "reason": "吾→을"
+  },
+  {
+   "ocr": "紫檀香은消滯할문아니라療\n血을淨化하는關係로(清의雷大震은\n響香을代用하였다。)",
+   "corrected": "紫檀香은消滯할뿐만아니라療\n血을淨化하는關係로(清의雷大震은\n響香을代用하였다。)",
+   "reason": "문아니라→뿐만아니라"
+  },
+  {
+   "ocr": "蘿蔔子丁動物性蛋白質을消化\n합으로써加入한것이다。",
+   "corrected": "蘿蔔子는動物性蛋白質을消化\n함으로써加入한것이다。",
+   "reason": "蘿蔔子丁→蘿蔔子는, 합으로써→함으로써"
+  },
+  {
+   "ocr": "該處方을언지못하였고",
+   "corrected": "該處方을言지못하였고",
+   "reason": "언지못→言지못"
+  },
+  {
+   "ocr": "八月二十五日差度는날마다顕著\n하다。오늘은일어나앉었다。얼마나\n반가온지 알 수 없다。右手足도 손끝\n을 조금 놀리는듯 하다。音聲도입밖\n에 나오지만 아직 무슨말인지알아들\n으로施療했다。",
+   "corrected": "八月二十五日差度는날마다顕著\n하다。오늘은일어나앉었다。얼마나\n반가온지 알 수 없다。右手足도 손끝\n을 조금 놀리는듯 하다。音聲도입밖\n에 나오지만 아직 무슨말인지알아들\n을 수 없어 施療했다。",
+   "reason": "알아들\n으로→알아들\n을 수 없어"
+  },
+  {
+   "ocr": "八月三十日예\n는便所出入을했고",
+   "corrected": "八月三十日에\n는便所出入을했고",
+   "reason": "日예→日에"
+  },
+  {
+   "ocr": "九月九日에는집행이\n를집고外出했다。其後아직집행이\n를집고다니지만",
+   "corrected": "九月九日에는지팡이\n를집고外出했다。其後아직지팡이\n를집고다니지만",
+   "reason": "집행이→지팡이"
+  },
+  {
+   "ocr": "回顧전대精神이 腰腦한데는清心\n원이중고 種疾에는 號이좋았다。右\n不還에는加味四君子湯을쓰고左不\n파이藥法으로 많은患者에게效驗",
+   "corrected": "回顧컨대精神이 腰腦한데는清心\n원이중고 種疾에는 號이좋았다。右\n不還에는加味四君子湯을쓰고左不\n파이藥法으로 많은患者에게效驗",
+   "reason": "전대→컨대"
+  },
+  {
+   "ocr": "當年五十九歲의 男子里\n約十年前 左偏頭痛이",
+   "corrected": "當年五十九歲의 男子로\n約十年前 左偏頭痛이",
+   "reason": "男子里→男子로"
+  },
+  {
+   "ocr": "下鰲筋即下關頰車、禾\n髒、地倉、大迎、承榮部位\n가言語飲食時量除外하\n고는恒時「설록설록」거리\n는데",
+   "corrected": "下鰲筋即下關頰車、禾\n髒、地倉、大迎、承榮部位\n가言語飲食時量除外하\n고는恒時「설록설록」거리\n는데",
+   "reason": "누락 없음, 문맥 유지"
+  },
+  {
+   "ocr": "上記穴及風市曲髪穴에\n刺鍼하여 보았으나別無効\n果입니다。",
+   "corrected": "上記穴及風市曲髪穴에\n刺鍼하여 보았으나別無効\n果입니다。",
+   "reason": "누락 없음, 문맥 유지"
+  },
+  {
+   "ocr": "斯界權威家의下敎를바\n탑니다。",
+   "corrected": "斯界權威家의下敎를바\n랍니다。",
+   "reason": "바\n탑니다→바\n랍니다"
+  },
+  {
+   "ocr": "答 本病은難治病에屬합니\n다。다음治穴과補渴法에\n依하여約二週日間繼續하\n면有差할 것입니다。",
+   "corrected": "答 本病은難治病에屬합니\n다。다음治穴과補渴法에\n依하여約二週日間繼續하\n면有差할 것입니다。",
+   "reason": "누락 없음, 문맥 유지"
+  },
+  {
+   "ocr": "但、健側에施術하여야됨\n曲池、合谷|子午搗臼法(補\n渴兼法)",
+   "corrected": "但、健側에施術하여야됨\n曲池、合谷|子午搗臼法(補\n渴兼法)",
+   "reason": "누락 없음, 문맥 유지"
+  },
+  {
+   "ocr": "風市—赤鳳迎源法(渴法)\n地倉、頰車|逼氣法(渴法)\n東隱權寧俊",
+   "corrected": "風市—赤鳳迎源法(渴法)\n地倉、頰車|逼氣法(渴法)\n東隱權寧俊",
+   "reason": "누락 없음, 문맥 유지"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 상단 단락",
+   "issue": "'天井不知' 표현의 정확한 의미 및 표기 확인 필요",
+   "detail": "관용어인지 오타인지 불분명"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'正潟藥' 표기 확인",
+   "detail": "'正痧藥' 또는 '正邪藥' 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'구와노진' 약명 확인",
+   "detail": "외래어 표기 및 실제 약명 확인 필요"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'唐慌' 표기 확인",
+   "detail": "'唐慌'인지 '唐慌(唐慌)'인지 불분명"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'全雜地方' 표기 확인",
+   "detail": "'全羅地方'의 오기 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'緊織花序' 표기 확인",
+   "detail": "'緊軸花序' 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'三一八개' 표기 확인",
+   "detail": "'3~8개' 또는 '38개' 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'출기' 표기 확인",
+   "detail": "'줄기'의 오기로 판단되나 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'과根' 표기 확인",
+   "detail": "'줄기와根'의 오기로 판단되나 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'直계' 표기 확인",
+   "detail": "'직제' 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'孟訛' 표기 확인",
+   "detail": "'孟詁' 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'小便 높은데서' 표현 확인",
+   "detail": "'小便이 높은데서' 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'그지기는' 표기 확인",
+   "detail": "'그 잎은' 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'범어케' 표기 확인",
+   "detail": "'범벅이' 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'갈어서' 표기 확인",
+   "detail": "'갈아서'의 오기로 판단"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'짓이거' 표기 확인",
+   "detail": "'짓이겨' 가능성"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "'까라놓으' 표기 확인",
+   "detail": "'깔아놓으' 가능성"
+  },
+  {
+   "location": "page 1, 하단",
+   "issue": "문장 미완료 상태 확인",
+   "detail": "'吐血不止에龍葵苗五錢、人蔘二錢量을' 이후 내용 누락 가능성"
+  },
+  {
+   "location": "page 1, 전체",
+   "issue": "방언 표기('감누라지', '가막사리', '먹대파리', '머구리')의 정확성 확인",
+   "detail": "지역별 방언 표기 검증 필요"
+  },
+  {
+   "location": "page 1, 전체",
+   "issue": "인용 출처(唐本草, 蘇頌, 李時珍, 食醫心鏡, 孟訛, 唐瑤經驗方, 蘇頌圖經本草, 普濟方, 袖珍方, 救急方)의 정확한 서지 확인",
+   "detail": "일부 출처 표기 변형 가능성"
+  },
+  {
+   "location": "page 2 상단, 聖濟總錄 인용부",
+   "issue": "인용 출처 표기 및 원문 대조 필요(聖濟總錄 인용 범위 확인)",
+   "detail": "원문 인용이 축약되어 있어 정확한 출전 확인 필요"
+  },
+  {
+   "location": "page 2 상단, 龍葵子 관련 唐本草·甄權·蘇頌 인용부",
+   "issue": "인용 서적명 및 저자 표기 확인",
+   "detail": "唐本草, 甄權, 蘇頌 인용의 정확한 출전 검토 필요"
+  },
+  {
+   "location": "page 2 중반, 「가마종」 표기",
+   "issue": "민간용어 판독 및 의미 확인",
+   "detail": "가마종의 실체와 민간요법 맥락 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 犬肉은\n아니라牛肉·猪肉·羊肉·鸡肉",
+   "issue": "문장 연결 및 판독 확인",
+   "detail": "아니라 앞 줄바꿈으로 인한 문장 단절 여부 확인"
+  },
+  {
+   "location": "page 2 중반, 屢試 이후 문장",
+   "issue": "문장 종결 여부 및 누락 확인",
+   "detail": "屢試 뒤 서술이 끊긴 듯 보여 원문 대조 필요"
+  },
+  {
+   "location": "page 2 중반, B-Carotene, Solanine 표기",
+   "issue": "외래어·성분명 표기 및 띄어쓰기 확인",
+   "detail": "현대적 표기와 혼용 여부 검토"
+  },
+  {
+   "location": "page 2 중반, 不得已』우유』를服\n用체 한바",
+   "issue": "인용부호 및 오타 확인",
+   "detail": "』우유』의 인용부호 방향과 用체→用한 교정 타당성 확인"
+  },
+  {
+   "location": "page 2 중반, 熱이율르고意識을없고",
+   "issue": " severely corrupted phrase",
+   "detail": "열이율르고/의식을없고의 원문 복원 필요"
+  },
+  {
+   "location": "page 2 중반, 左記處方一一\n二貼",
+   "issue": "처방 횟수 표기 확인",
+   "detail": "一一\n二貼이 一二貼인지, 또는 다른 표기인지 확인"
+  },
+  {
+   "location": "page 2 중반, 山查肉",
+   "issue": "약재명 확인",
+   "detail": "山查肉이 山楂肉의 이형 표기인지 검토"
+  },
+  {
+   "location": "page 2 중반, 白茯苓\n苓·枳實",
+   "issue": "중복 글자 및 줄바꿈 확인",
+   "detail": "白茯苓 다음 苓 중복이 OCR 오류인지 원문 확인"
+  },
+  {
+   "location": "page 2 중반, 蓬茏",
+   "issue": "약재명 확인",
+   "detail": "蓬茏의 정확한 약재명 및 표기 확인"
+  },
+  {
+   "location": "page 2 중반, 乾薑蘿蕗子",
+   "issue": "약재명 판독 확인",
+   "detail": "蘿蕗子가 蘿蔔子인지, 또는 다른 약재인지 확인"
+  },
+  {
+   "location": "page 2 중반, 入賦粉小許",
+   "issue": "용어 확인",
+   "detail": "賦粉이 麩粉 등 다른 용어인지 확인"
+  },
+  {
+   "location": "page 2 중반, 龍葵 一〇·〇瓦",
+   "issue": "단위 및 숫자 표기 확인",
+   "detail": "一〇·〇瓦의 표기 의미와 瓦/錢 환산 확인"
+  },
+  {
+   "location": "page 2 중반, 一回○·四一一\n○瓦",
+   "issue": "숫자 표기 확인",
+   "detail": "○·四一一\n○瓦의 판독 및 의미 확인"
+  },
+  {
+   "location": "page 2 중반, 龍葵一握吾一一二\n次",
+   "issue": "오타 및 문장 확인",
+   "detail": "吾→을 교정 타당성 및 一一二\n次의 의미 확인"
+  },
+  {
+   "location": "page 2 중반, 清의雷大震은\n響香을代用",
+   "issue": "인용 인물 및 약재명 확인",
+   "detail": "雷大震 인명과 響香 약재명 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 龍葵의\n根은春藥에使用",
+   "issue": "약재 부위 및 용도 확인",
+   "detail": "뿌리의 춘약 사용 관련 문헌 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 十三頁에서繼續",
+   "issue": "지면 연결 표기 확인",
+   "detail": "실제 이어짐 페이지 번호 확인"
+  },
+  {
+   "location": "page 2 하단, 右手로밥을먹고九月九日에는집행이\n를집고",
+   "issue": "집행이→지팡이 교정 확인",
+   "detail": "집행이가 지팡이의 오기인지 문맥상 확인"
+  },
+  {
+   "location": "page 2 하단, 回顧전대精神이 腰腦한데는清心\n원이중고 種疾에는 號이좋았다。",
+   "issue": "문장 의미 및 판독 확인",
+   "detail": "清心원이중고, 號이좋았다의 의미 파악 필요"
+  },
+  {
+   "location": "page 2 하단, 左不\n파이藥法",
+   "issue": "용어 확인",
+   "detail": "左不\n파이藥法의 의미와 표기 확인"
+  },
+  {
+   "location": "page 2 하단, 世宗堂漢醫院長",
+   "issue": "기관명 및 주소 확인",
+   "detail": "서울鐘路區世宗路一七七와 기관명 일치 여부 확인"
+  },
+  {
+   "location": "page 2 하단, 紙上交換臺 질문·답변",
+   "issue": "한의학 상담 내용 및 처방 용어 확인",
+   "detail": ": "
+  },
+  {
+   "location": "page 2 하단, 下鰲筋即下關頰車、禾\n髒、地倉、大迎、承榮部位",
+   "issue": "경혈명 및 표기 확인",
+   "detail": "下鰲筋, 禾\n髒 등 표기 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 風市—赤鳳迎源法(渴法)",
+   "issue": "침법 명칭 확인",
+   "detail": "赤鳳迎源法 등 명칭의 출처 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 東隱權寧俊",
+   "issue": "답변자 표기 확인",
+   "detail": "東隱權寧俊의 서명 표기 확인"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 19.87,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T13:17:45.719222+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 71.83,
+   "usage": {
+    "prompt_tokens": 3700,
+    "completion_tokens": 10173,
+    "total_tokens": 13873
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 22.67,
+   "usage": {
+    "prompt_tokens": 2701,
+    "completion_tokens": 2084,
+    "total_tokens": 4785,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 15.58,
+   "usage": {
+    "prompt_tokens": 2683,
+    "completion_tokens": 1976,
+    "total_tokens": 4659,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 128.55,
+   "dialogue_elapsed_sec": 40.09
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 2,
+   "page_chars": {
+    "1": 1173,
+    "2": 1353
+   },
+   "ocr_page_chars": {
+    "1": 1266,
+    "2": 1461
+   },
+   "min_page_chars": 1173,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 48,
+   "audio": {
+    "narration": {
+     "duration_sec": 127.8,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 767037
+    },
+    "dialogue": {
+     "duration_sec": 175.8,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1055037
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T13:22:53+09:00"
+ }
+}

@@ -1,0 +1,3983 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T13:28:05+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_2_200",
+  "number": "200",
+  "year": 1964,
+  "volume": 2,
+  "issue": 2,
+  "issue_month": "Feb 1964",
+  "title": "中風 治驗例(診療日誌에서)",
+  "authors": "金 晩 軾",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_2_7[1].pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_2_7[1].pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=200",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 281284,
+  "sha256": "67b14cbe413e3492e37fcd73a460379402f48fc118fc64024c4154edd733eb4f",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 6,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.121,
+      "y1": 0.156,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.174,
+      "y1": 0.197,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.216,
+      "y1": 0.241,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.296,
+      "y1": 0.487,
+      "n_columns": 16
+     },
+     {
+      "band": 4,
+      "y0": 0.512,
+      "y1": 0.706,
+      "n_columns": 15
+     },
+     {
+      "band": 5,
+      "y0": 0.731,
+      "y1": 0.923,
+      "n_columns": 13
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 21.28,
+     "row_neighbors_avg": 21.9,
+     "element_tall_ratio": 0.936
+    }
+   },
+   "element_count": 49,
+   "word_count": 848
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.077,
+      "y1": 0.269,
+      "n_columns": 48
+     },
+     {
+      "band": 1,
+      "y0": 0.297,
+      "y1": 0.488,
+      "n_columns": 31
+     },
+     {
+      "band": 2,
+      "y0": 0.516,
+      "y1": 0.707,
+      "n_columns": 32
+     },
+     {
+      "band": 3,
+      "y0": 0.735,
+      "y1": 0.928,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 31.14,
+     "row_neighbors_avg": 22.67,
+     "element_tall_ratio": 0.993
+    }
+   },
+   "element_count": 142,
+   "word_count": 1073
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.772,
+    0.049,
+    0.84,
+    0.066
+   ],
+   "word_count": 1,
+   "text": "1-302"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.218,
+    0.121,
+    0.674,
+    0.156
+   ],
+   "word_count": 5,
+   "text": "中風治驗例"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.316,
+    0.174,
+    0.574,
+    0.197
+   ],
+   "word_count": 5,
+   "text": "(診療日誌에서)"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.301,
+    0.216,
+    0.582,
+    0.241
+   ],
+   "word_count": 3,
+   "text": "金 晚 軾"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.042,
+    0.296,
+    0.065,
+    0.487
+   ],
+   "word_count": 7,
+   "text": "透가 되어서, 톨을, 뚜착도, 못하고, 오"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.296,
+    0.111,
+    0.487
+   ],
+   "word_count": 13,
+   "text": "니 어겠밤 자고 나서부터 그림다고 한 다。 意號이 없고 말을 못하며 全天下"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.296,
+    0.164,
+    0.487
+   ],
+   "word_count": 15,
+   "text": "하다。食滯가 아니라 中風이였다。언 제부터 그런가 하고 家族에게 골었더"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.296,
+    0.216,
+    0.487
+   ],
+   "word_count": 13,
+   "text": "손목을 끌어 당기어 脈율 집흐니 兩 脉이 浮大하여 펄펄 불이 이러나는듯"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.296,
+    0.27,
+    0.487
+   ],
+   "word_count": 13,
+   "text": "案內대로 안房으로 드러가서 이불을 들치니 오줌지린 냄새가 코를 찌른다。"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.296,
+    0.325,
+    0.487
+   ],
+   "word_count": 15,
+   "text": "가 모여서 우굴거리는 품이 금방 初舞 이라도 날듯한 氣分이였다。主人의"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.329,
+    0.296,
+    0.376,
+    0.487
+   ],
+   "word_count": 23,
+   "text": "택시에 몸을 싣고 中學洞 어느 韓式瓦家로 直行했다。隣近親戚男女多數"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.296,
+    0.428,
+    0.487
+   ],
+   "word_count": 17,
+   "text": "로만 生覺했다。 急히 鍼筒 하나 만을 간직하고 青年의 뒤를 따라 나셨다。"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.432,
+    0.296,
+    0.48,
+    0.487
+   ],
+   "word_count": 20,
+   "text": "아마 急食濟로 因하야 關格이 되여서 말도 못하고 急한 危境에 빠진 것으"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.296,
+    0.526,
+    0.487
+   ],
+   "word_count": 21,
+   "text": "青年은 더 以上 말 못하고 죽기前に 빨 리 가자고만 催促한다。 내 生覺에는"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.296,
+    0.578,
+    0.487
+   ],
+   "word_count": 15,
+   "text": "못하고 죽어가니 빨리 往診을 가자는 것이다。仔細한 것을 물어 보아도 그"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.296,
+    0.655,
+    0.487
+   ],
+   "word_count": 27,
+   "text": "아침 食事를 마치고 診察室에 자리 잡고 앉자마자 한 青年이 허덕이며 뒤 여든다。六十老人이 어젯밤 부터 말도"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.668,
+    0.311,
+    0.695,
+    0.394
+   ],
+   "word_count": 5,
+   "text": "病名卒中風"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.307,
+    0.771,
+    0.487
+   ],
+   "word_count": 20,
+   "text": "證狀 不省人事全身不遂舌強不 語水穀不入遺尿"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.774,
+    0.318,
+    0.822,
+    0.476
+   ],
+   "word_count": 18,
+   "text": "初診 一九六三年 八月二十日 脈狀 兩寸脈浮大"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.318,
+    0.85,
+    0.466
+   ],
+   "word_count": 9,
+   "text": "患者 李○鎬 男 六十二歲"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.512,
+    0.171,
+    0.706
+   ],
+   "word_count": 52,
+   "text": "人蔘黃莖各五錢 白茯苓當節熟 地黃白虎陳皮各一錢益智仁八分 升脈肉桂甘草各五分生于五片大 得二枚水煎化야竹力三週式調服"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.178,
+    0.535,
+    0.201,
+    0.598
+   ],
+   "word_count": 5,
+   "text": "蓼莪湯處力"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.21,
+    0.512,
+    0.258,
+    0.705
+   ],
+   "word_count": 12,
+   "text": "주고明日證勢에 따라서 다시通知 하라고일러 보냈다。"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.512,
+    0.311,
+    0.705
+   ],
+   "word_count": 23,
+   "text": "는一時에一錢重을冷水服하고蓼莪 湯은一貼式水煎空心服하라고일리"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.512,
+    0.364,
+    0.705
+   ],
+   "word_count": 25,
+   "text": "一錢重枰 蓼莪湯二貼을주고牛黃清心元은一回一丸式 混水服하고靈砂"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.512,
+    0.416,
+    0.705
+   ],
+   "word_count": 24,
+   "text": "문에座席에서 모두敷聲을 올린다。 歸院하여牛黃清心元二個와靈砂粉末"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.42,
+    0.512,
+    0.468,
+    0.705
+   ],
+   "word_count": 17,
+   "text": "다。 指端에서 방을지여 나오는血色 은 모두 死血인양 黑色을 帶하였기대"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.512,
+    0.518,
+    0.705
+   ],
+   "word_count": 24,
+   "text": "리고 鍼筒을 고내서 全身要穴에 鍼刺 하고 三陵鍼으로十井穴을 刺鍼出血點"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.512,
+    0.568,
+    0.705
+   ],
+   "word_count": 20,
+   "text": "脉을 잡고 深呼吸을 몇番하면서 마음 을 가라 앉이고 方途를 研究했다。그"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.512,
+    0.621,
+    0.705
+   ],
+   "word_count": 16,
+   "text": "모두가 나의 하는 일을 注視하고 있는 지이다。 나는 操心 스러웠다。患者의"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.625,
+    0.512,
+    0.672,
+    0.705
+   ],
+   "word_count": 9,
+   "text": "고 있다。모여 앉은사람, 이러서서 내려다 보는 사람이 방안에 곽찼다。"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.675,
+    0.512,
+    0.723,
+    0.705
+   ],
+   "word_count": 14,
+   "text": "證은 아니리라고 生覺했다。열에는 발로 뵈이는 점은 女子가 自구만을"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.726,
+    0.512,
+    0.774,
+    0.705
+   ],
+   "word_count": 17,
+   "text": "자못念應는 되지마는眼開하고鼻肝 聲이 없는 것으로 보아 반드시不治"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.778,
+    0.524,
+    0.8,
+    0.705
+   ],
+   "word_count": 11,
+   "text": "典審에 遺尿者は 不可救라했으니"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.804,
+    0.512,
+    0.852,
+    0.705
+   ],
+   "word_count": 11,
+   "text": "줌을 막 싸공개며 아직 飲食을 먹지 못하고 있다고 한다。"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.047,
+    0.731,
+    0.171,
+    0.923
+   ],
+   "word_count": 47,
+   "text": "지고 종체로 다시 오르지 않는다。 그러나 飲食을 攝取못하는 弱한 患 者에게는 連服을 禁한다。昨日도 血 壓을 整調하기 爲하야 靈砂을 一錢重 服用했는데 效藥를 본 모양으로 오늘"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.731,
+    0.274,
+    0.923
+   ],
+   "word_count": 48,
+   "text": "침칠하며 血壓이 높아질때에 靈砂를 粉末하여 一錢重式 一日一回空心冷水 服하면 四、五日連服으로 快清해지며 甚한 患者도 限十日連服하면 快差해"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.731,
+    0.359,
+    0.923
+   ],
+   "word_count": 27,
+   "text": "이다。靈砂는 血壓을 調整하는 데 도 음이 된다。나는 間間 靈砂의 利用 을 많이 한다。後頭가 비비하고 눈이"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.731,
+    0.434,
+    0.923
+   ],
+   "word_count": 22,
+   "text": "서 나은 것이 分明한 故로 蓼莪湯으로 補虛하야 遺尿을 멈추고 血壓을"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.731,
+    0.49,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "높아질 念慮가 있다고 生覺되기 때문에 이었다。 그러나 遺尿함을 보니 虛에"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.731,
+    0.514,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "양으로서 蓼莪湯을 주면 或血壓이 더"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.731,
+    0.572,
+    0.923
+   ],
+   "word_count": 22,
+   "text": "脉은 本是 浮脉이지만 이患者는 特히 脈이 浮大 하였으니 血壓이 높은 모"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.731,
+    0.625,
+    0.923
+   ],
+   "word_count": 22,
+   "text": "는 없다。實은 昨日 投藥時に 蓼莪湯 을 좀 망시켰든 것이다。 中風患者의"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.731,
+    0.675,
+    0.923
+   ],
+   "word_count": 19,
+   "text": "것은 그쳤다고 한다。 그리고 意識도 多小는 恢復이 된 듯하지만 確認할 수"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.731,
+    0.7,
+    0.923
+   ],
+   "word_count": 9,
+   "text": "湯이 奏效했든지 자리에서 放尿하는"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.703,
+    0.731,
+    0.751,
+    0.923
+   ],
+   "word_count": 23,
+   "text": "로 갔더니 이 患者에게 第一 念慮되는 證勢는 遺尿症이였는데 昨日의 蓼莪"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.754,
+    0.731,
+    0.802,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "고 물었드니 病勢는 어떤지 알수없 다는 것이다。궁금한 心情으로 患家"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.805,
+    0.731,
+    0.855,
+    0.923
+   ],
+   "word_count": 22,
+   "text": "八月二十一日午前に 다시青年이 와서往診을晴하기에病勢가어떻냐"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.411,
+    0.937,
+    0.495,
+    0.949
+   ],
+   "word_count": 1,
+   "text": "- 12 -"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.099,
+    0.046,
+    0.163,
+    0.06
+   ],
+   "word_count": 1,
+   "text": "1-303"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.078,
+    0.89,
+    0.269
+   ],
+   "word_count": 8,
+   "text": "血壓은 더 울으지 않고 遺尿만 멋었"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.847,
+    0.079,
+    0.865,
+    0.201
+   ],
+   "word_count": 5,
+   "text": "으니 참 多毕한 일이다。"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.089,
+    0.84,
+    0.269
+   ],
+   "word_count": 10,
+   "text": "脈狀寸口脈이浮大하나若子平穩"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.089,
+    0.812,
+    0.269
+   ],
+   "word_count": 9,
+   "text": "體狀意識은多少恢復된듯하며左"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.077,
+    0.787,
+    0.268
+   ],
+   "word_count": 8,
+   "text": "手指와足指는若干움직이고舌強不"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.741,
+    0.077,
+    0.761,
+    0.268
+   ],
+   "word_count": 11,
+   "text": "語如前、米飲程度는嚥下할수있다。"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.088,
+    0.736,
+    0.268
+   ],
+   "word_count": 7,
+   "text": "今日도 錢治와 藥治量 兼했다。 錢"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.078,
+    0.711,
+    0.268
+   ],
+   "word_count": 12,
+   "text": "은全身要穴에 錢하고 藥은 牛黄清心"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.664,
+    0.077,
+    0.684,
+    0.268
+   ],
+   "word_count": 12,
+   "text": "元一個外小續命湯二貼을投與했다。"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.101,
+    0.66,
+    0.147
+   ],
+   "word_count": 4,
+   "text": "小續命湯"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.089,
+    0.635,
+    0.269
+   ],
+   "word_count": 12,
+   "text": "防風一錢半 防己肉桂杏仁黃芩"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.078,
+    0.609,
+    0.269
+   ],
+   "word_count": 13,
+   "text": "白芍藥人蓼川芎臟黃甘草各一錢"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.077,
+    0.584,
+    0.258
+   ],
+   "word_count": 14,
+   "text": "附子五分干三召二竹力三題調服"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.089,
+    0.558,
+    0.269
+   ],
+   "word_count": 12,
+   "text": "八月二十二日今日부터는毎日往"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.077,
+    0.532,
+    0.269
+   ],
+   "word_count": 8,
+   "text": "診하기로約束되어있었기에午前中"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.077,
+    0.506,
+    0.269
+   ],
+   "word_count": 10,
+   "text": "에自進하여往診하였다。或時나밤"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.077,
+    0.481,
+    0.269
+   ],
+   "word_count": 6,
+   "text": "동안에惡化되지나앉안나하는不安"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.077,
+    0.453,
+    0.269
+   ],
+   "word_count": 4,
+   "text": "한心情으로조마한마음도없지않었"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.407,
+    0.077,
+    0.427,
+    0.269
+   ],
+   "word_count": 7,
+   "text": "다。大門을 드러서니 마루와 房안에"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.077,
+    0.4,
+    0.269
+   ],
+   "word_count": 7,
+   "text": "서 기다리고 있는 家族들이 반가운"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.354,
+    0.077,
+    0.374,
+    0.269
+   ],
+   "word_count": 6,
+   "text": "낮으로맞어준다다。아마病勢가惡化"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.328,
+    0.077,
+    0.348,
+    0.269
+   ],
+   "word_count": 6,
+   "text": "되지는 않은 모양이다。案內하는대로"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.077,
+    0.322,
+    0.269
+   ],
+   "word_count": 7,
+   "text": "안房으로 드러가보니忠者は말은하"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.077,
+    0.296,
+    0.269
+   ],
+   "word_count": 8,
+   "text": "지못하나마意識은퇴好轉되여서醫"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.077,
+    0.269,
+    0.269
+   ],
+   "word_count": 9,
+   "text": "師의診察을認識하는듯하였고左便"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.222,
+    0.077,
+    0.242,
+    0.269
+   ],
+   "word_count": 7,
+   "text": "手足은 펴힘있게 움직기며完全히"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.077,
+    0.216,
+    0.269
+   ],
+   "word_count": 9,
+   "text": "全身不遂에서右不遂로轉換되었고"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.077,
+    0.19,
+    0.264
+   ],
+   "word_count": 9,
+   "text": "食事는米飲을少量式받아넘긴다。"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.077,
+    0.164,
+    0.269
+   ],
+   "word_count": 12,
+   "text": "患者에서는中風은病院에入院하는"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.118,
+    0.077,
+    0.138,
+    0.269
+   ],
+   "word_count": 9,
+   "text": "것보다絕對로漢醫에게依托하여治"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.077,
+    0.113,
+    0.269
+   ],
+   "word_count": 9,
+   "text": "療받는것이 多다는確固한信念을"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.516,
+    0.894,
+    0.707
+   ],
+   "word_count": 9,
+   "text": "으르시 伴히半身不遂나不語者에서"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.847,
+    0.516,
+    0.868,
+    0.707
+   ],
+   "word_count": 11,
+   "text": "酒洗九蒸九燦야加味하면好成果를"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.516,
+    0.842,
+    0.707
+   ],
+   "word_count": 7,
+   "text": "길우며製丸里服하여도종다。폭蒸爆"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.516,
+    0.816,
+    0.707
+   ],
+   "word_count": 9,
+   "text": "을忠實히하여야藥效도종고嘔喉"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.77,
+    0.516,
+    0.79,
+    0.623
+   ],
+   "word_count": 6,
+   "text": "痛等副作用도없다。"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.527,
+    0.767,
+    0.707
+   ],
+   "word_count": 12,
+   "text": "八月二十三日오늘은病勢가惡化"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.516,
+    0.74,
+    0.707
+   ],
+   "word_count": 6,
+   "text": "되었을念慮는別로 없었지만그러나"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.694,
+    0.516,
+    0.715,
+    0.707
+   ],
+   "word_count": 6,
+   "text": "忠家앞에當到하니마음이조마했다。"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.67,
+    0.516,
+    0.691,
+    0.707
+   ],
+   "word_count": 5,
+   "text": "或時別症이나생기지않었나하는"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.516,
+    0.667,
+    0.707
+   ],
+   "word_count": 5,
+   "text": "마음이 앞선다。大門에 들어서니 이"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.516,
+    0.642,
+    0.707
+   ],
+   "word_count": 6,
+   "text": "지된 심인지 집안이意外로중용하고"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.516,
+    0.617,
+    0.707
+   ],
+   "word_count": 7,
+   "text": "関散하다。 여름이라門을 활작열어"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.516,
+    0.592,
+    0.707
+   ],
+   "word_count": 1,
+   "text": "놓았는데사람의그림자가퇴이지않"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.516,
+    0.567,
+    0.707
+   ],
+   "word_count": 9,
+   "text": "는다。多少疑訝心율가지고主人율"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.516,
+    0.54,
+    0.707
+   ],
+   "word_count": 11,
+   "text": "찾었드니患者의婦人老姿가患者열"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.516,
+    0.514,
+    0.707
+   ],
+   "word_count": 1,
+   "text": "이누어서잠들었다가일어나며반가"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.516,
+    0.488,
+    0.707
+   ],
+   "word_count": 4,
+   "text": "히는다。어젯밤은平安하자고아"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.516,
+    0.461,
+    0.707
+   ],
+   "word_count": 1,
+   "text": "침에는밥드한술잡수셨기때문에"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.516,
+    0.436,
+    0.707
+   ],
+   "word_count": 6,
+   "text": "安心이 되여서親戚들은다돌아가고"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.516,
+    0.409,
+    0.707
+   ],
+   "word_count": 4,
+   "text": "집안이중용해저서自己도한잠들었"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.364,
+    0.516,
+    0.384,
+    0.707
+   ],
+   "word_count": 5,
+   "text": "다는것이다。그제서야 나도安心이"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.516,
+    0.359,
+    0.707
+   ],
+   "word_count": 6,
+   "text": "된다。患者도平穩한낮으로잠이들"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.516,
+    0.334,
+    0.707
+   ],
+   "word_count": 3,
+   "text": "어 있다。나는슬머시脈을집히보"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.516,
+    0.308,
+    0.707
+   ],
+   "word_count": 7,
+   "text": "았니脈狀도퇴平穩해졌다。그러"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.516,
+    0.284,
+    0.707
+   ],
+   "word_count": 4,
+   "text": "자患者는눈을뜨고쳐다보며무엇이"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.516,
+    0.26,
+    0.707
+   ],
+   "word_count": 5,
+   "text": "라고입을熱心히놀리고있으나音"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.516,
+    0.237,
+    0.707
+   ],
+   "word_count": 2,
+   "text": "盤도잘나오지않지니와무슨말인"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.516,
+    0.212,
+    0.707
+   ],
+   "word_count": 5,
+   "text": "지도모지分別할수없다。이제는意"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.167,
+    0.516,
+    0.188,
+    0.707
+   ],
+   "word_count": 5,
+   "text": "識도월신恢復되여서서말을하느라고"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.516,
+    0.162,
+    0.707
+   ],
+   "word_count": 1,
+   "text": "애쓴다。어디앞으지않느냐고묻었"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.516,
+    0.137,
+    0.707
+   ],
+   "word_count": 7,
+   "text": "드니앞으지않다는表情으로對答한"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.516,
+    0.111,
+    0.704
+   ],
+   "word_count": 10,
+   "text": "다。今日도昨日同様鍼治를했다。"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.875,
+    0.735,
+    0.897,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "今日は鍼刺할때마다 조금알아하는"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.852,
+    0.735,
+    0.873,
+    0.926
+   ],
+   "word_count": 3,
+   "text": "表情을한다。앞은줄드알게된모양"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.735,
+    0.848,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "이다。婦人의請心元을繼續服用할것"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.735,
+    0.823,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "을請하기에牛黃清心元一個와加味"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.776,
+    0.735,
+    0.797,
+    0.876
+   ],
+   "word_count": 9,
+   "text": "四君子湯二貼을投與했다。"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.747,
+    0.742,
+    0.927
+   ],
+   "word_count": 12,
+   "text": "八月二十四日 날마다差度가顯著"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.735,
+    0.716,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "하다。今日は食事도 제법 받아 먹으"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.67,
+    0.735,
+    0.691,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "며果實도間食으로먹었다고한다。"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.735,
+    0.665,
+    0.926
+   ],
+   "word_count": 1,
+   "text": "무어라고말을하지만잘알어들을수"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.618,
+    0.735,
+    0.638,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "는 없고精神力도퇴종아졌다。이런"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.592,
+    0.735,
+    0.612,
+    0.926
+   ],
+   "word_count": 4,
+   "text": "式으로 나가면 몇날이안가서말도"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.735,
+    0.586,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "할것으로推側된다。年令은六十이"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.735,
+    0.561,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "념었으나 이家庭에서는 아직이분이"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.735,
+    0.535,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "기등의役割을하는모양인데一日速"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.735,
+    0.508,
+    0.926
+   ],
+   "word_count": 4,
+   "text": "히恢復되여야지이모양으로오래간"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.735,
+    0.482,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "다면 큰 일났다 고 婦人 은 걱정 한다。"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.735,
+    0.455,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "每日 조금式差度률보게되어이제는"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.735,
+    0.429,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "免死나 되니가 빨리 낮기를願하는"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.381,
+    0.735,
+    0.402,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "마음에서 여러가지로速效方法を要"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.735,
+    0.375,
+    0.805
+   ],
+   "word_count": 2,
+   "text": "請하고있다。"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.328,
+    0.746,
+    0.348,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "脈診을 하니兩脈이퇴平穩해졌"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.735,
+    0.323,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "으며 처음에比해서遺尿人事不省"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.735,
+    0.297,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "不食全身不遂不語等症이全部사라"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.735,
+    0.27,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "지고只今은右不遂와言語不明等證"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.222,
+    0.735,
+    0.243,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "으로轉換했다。婦人에게는 앞으로"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.735,
+    0.217,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "約一週日이면便所出入程度는될것"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.735,
+    0.192,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "이라고말하고繼續하여同一한治法"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.145,
+    0.735,
+    0.166,
+    0.817
+   ],
+   "word_count": 4,
+   "text": "으로施療했다。"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.838,
+    0.14,
+    0.928
+   ],
+   "word_count": 5,
+   "text": "(十五頁下에서속)"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.456,
+    0.942,
+    0.54,
+    0.954
+   ],
+   "word_count": 3,
+   "text": "- 13 -"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.873,
+    0.212,
+    0.895,
+    0.2686
+   ],
+   "word_count": 4,
+   "text": "還尿만 덧었"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.218,
+    0.842,
+    0.2686
+   ],
+   "word_count": 4,
+   "text": "若斗平穩"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.212,
+    0.816,
+    0.2686
+   ],
+   "word_count": 2,
+   "text": "한듯하며左"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.212,
+    0.788,
+    0.2686
+   ],
+   "word_count": 4,
+   "text": "이고舌强不"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.212,
+    0.762,
+    0.2686
+   ],
+   "word_count": 1,
+   "text": "일수있다。"
+  },
+  {
+   "id": 148,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.212,
+    0.738,
+    0.2686
+   ],
+   "word_count": 3,
+   "text": "察했다。鮫"
+  },
+  {
+   "id": 149,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.692,
+    0.212,
+    0.712,
+    0.2686
+   ],
+   "word_count": 4,
+   "text": "牛黃清心"
+  },
+  {
+   "id": 151,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.218,
+    0.639,
+    0.2686
+   ],
+   "word_count": 4,
+   "text": "杏仁黄芩"
+  },
+  {
+   "id": 152,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.212,
+    0.611,
+    0.2686
+   ],
+   "word_count": 5,
+   "text": "日草谷一錢"
+  },
+  {
+   "id": 153,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.212,
+    0.584,
+    0.2686
+   ],
+   "word_count": 4,
+   "text": "二題調服"
+  },
+  {
+   "id": 154,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.212,
+    0.559,
+    0.2686
+   ],
+   "word_count": 3,
+   "text": "每日往"
+  },
+  {
+   "id": 156,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.218,
+    0.507,
+    0.2686
+   ],
+   "word_count": 4,
+   "text": "或時、夕 밤"
+  },
+  {
+   "id": 163,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.212,
+    0.322,
+    0.2686
+   ],
+   "word_count": 3,
+   "text": "는 말은 하"
+  },
+  {
+   "id": 164,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.275,
+    0.212,
+    0.295,
+    0.2686
+   ],
+   "word_count": 3,
+   "text": "轉되어서醫"
+  },
+  {
+   "id": 165,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.248,
+    0.212,
+    0.268,
+    0.2686
+   ],
+   "word_count": 3,
+   "text": "아였고左便"
+  },
+  {
+   "id": 166,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.212,
+    0.242,
+    0.2686
+   ],
+   "word_count": 2,
+   "text": "며 완전히"
+  },
+  {
+   "id": 168,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.212,
+    0.192,
+    0.2686
+   ],
+   "word_count": 2,
+   "text": "이 넘긴다。"
+  },
+  {
+   "id": 172,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.87,
+    0.2979,
+    0.889,
+    0.4861
+   ],
+   "word_count": 4,
+   "text": "가지고 있었기. 대군에 治療하기에는"
+  },
+  {
+   "id": 173,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.2975,
+    0.864,
+    0.4861
+   ],
+   "word_count": 11,
+   "text": "더욱 힘이 났었다. 實地로 累次治験한"
+  },
+  {
+   "id": 174,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.819,
+    0.2969,
+    0.838,
+    0.4861
+   ],
+   "word_count": 13,
+   "text": "結果 中風症은 洋方治療보다도 漢方"
+  },
+  {
+   "id": 175,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.792,
+    0.2969,
+    0.812,
+    0.4861
+   ],
+   "word_count": 10,
+   "text": "治療가 꼭 좋은 成果를 걷우는 듯 했"
+  },
+  {
+   "id": 176,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.2969,
+    0.787,
+    0.4861
+   ],
+   "word_count": 12,
+   "text": "다。 簡單한 口眼噴斜 같은 것도 鍼治"
+  },
+  {
+   "id": 177,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.2975,
+    0.761,
+    0.4861
+   ],
+   "word_count": 12,
+   "text": "를 兼하여 漢方으로 治療하면 洋方에"
+  },
+  {
+   "id": 178,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.2975,
+    0.736,
+    0.4861
+   ],
+   "word_count": 9,
+   "text": "서 오랫동안 效果를 얻지 못했던 이 도"
+  },
+  {
+   "id": 179,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.692,
+    0.2975,
+    0.712,
+    0.4861
+   ],
+   "word_count": 11,
+   "text": "短時日內에 잘 治療가 되는것 등으로"
+  },
+  {
+   "id": 180,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.667,
+    0.2975,
+    0.686,
+    0.4861
+   ],
+   "word_count": 12,
+   "text": "보아 아마도 中風은 漢方治療가 優位"
+  },
+  {
+   "id": 181,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.643,
+    0.2975,
+    0.662,
+    0.4861
+   ],
+   "word_count": 11,
+   "text": "이 있는것 生覺이 든다。 이患者에 對"
+  },
+  {
+   "id": 182,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.618,
+    0.2975,
+    0.637,
+    0.4861
+   ],
+   "word_count": 8,
+   "text": "해서도 宅家에서도 그렇게 生覺하지"
+  },
+  {
+   "id": 183,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.592,
+    0.2975,
+    0.612,
+    0.4861
+   ],
+   "word_count": 10,
+   "text": "만 筆者도 그렇게 生覺이 되여서 必"
+  },
+  {
+   "id": 184,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.2975,
+    0.587,
+    0.4861
+   ],
+   "word_count": 12,
+   "text": "際의 信念으로 臨床에 着手하고 있는"
+  },
+  {
+   "id": 185,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.2975,
+    0.557,
+    0.4861
+   ],
+   "word_count": 12,
+   "text": "것이다。 今日도 鍼治와 藥治를 兼했"
+  },
+  {
+   "id": 186,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.2975,
+    0.532,
+    0.3141
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 187,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.3093,
+    0.507,
+    0.4873
+   ],
+   "word_count": 13,
+   "text": "鍼治는 四關을 補하고 曲地와 風市"
+  },
+  {
+   "id": 188,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.2975,
+    0.481,
+    0.4873
+   ],
+   "word_count": 14,
+   "text": "下三里를 補하고 藥物은 加味四君子"
+  },
+  {
+   "id": 189,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.2981,
+    0.455,
+    0.3757
+   ],
+   "word_count": 5,
+   "text": "湯을 投與했다。"
+  },
+  {
+   "id": 190,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.41,
+    0.3085,
+    0.43,
+    0.3774
+   ],
+   "word_count": 6,
+   "text": "加味四君子湯"
+  },
+  {
+   "id": 191,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.3085,
+    0.405,
+    0.4879
+   ],
+   "word_count": 13,
+   "text": "人蓼 白朮 各二錢 白茯苓 陳皮 南"
+  },
+  {
+   "id": 192,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.2987,
+    0.377,
+    0.4879
+   ],
+   "word_count": 14,
+   "text": "星 只角 烏藥 羌活 當歸 黃芩 黃連並"
+  },
+  {
+   "id": 193,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.2991,
+    0.351,
+    0.4881
+   ],
+   "word_count": 14,
+   "text": "酒炒 各一錢 蒼荪 九蒸 九爆 一兩 甘"
+  },
+  {
+   "id": 194,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.2991,
+    0.326,
+    0.4654
+   ],
+   "word_count": 13,
+   "text": "草 五分 一日二點 竹力二匙 調服"
+  },
+  {
+   "id": 195,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.3101,
+    0.295,
+    0.4881
+   ],
+   "word_count": 12,
+   "text": "이患者는 右不遂이니 氣虛로 因한"
+  },
+  {
+   "id": 196,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.2985,
+    0.269,
+    0.4881
+   ],
+   "word_count": 12,
+   "text": "疾患으로서 四君子湯을 為主야 右"
+  },
+  {
+   "id": 197,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.2991,
+    0.242,
+    0.4881
+   ],
+   "word_count": 10,
+   "text": "와같이 加味한 것이다。 右不遂者에게"
+  },
+  {
+   "id": 198,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.2994,
+    0.214,
+    0.4881
+   ],
+   "word_count": 12,
+   "text": "右와如히 加減하야 여러番 治験한바"
+  },
+  {
+   "id": 199,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.2994,
+    0.188,
+    0.4881
+   ],
+   "word_count": 9,
+   "text": "있구。 靈砂는 多시 服用 사키러다가"
+  },
+  {
+   "id": 200,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.2994,
+    0.162,
+    0.4881
+   ],
+   "word_count": 11,
+   "text": "食物을 많이 못먹고 空腹이 繼續되는"
+  },
+  {
+   "id": 201,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.118,
+    0.3004,
+    0.137,
+    0.4881
+   ],
+   "word_count": 12,
+   "text": "患者이기에 靈砂의 服用은 選한 것이"
+  },
+  {
+   "id": 202,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.3004,
+    0.112,
+    0.4881
+   ],
+   "word_count": 13,
+   "text": "다。 茶養은 一般的으로 中風에 靈藥"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-302\n\n# 中風治驗例\n\n## (診療日誌에서)\n\n### 金 晚 軾\n\n透가 되어서, 톨을, 뚜착도, 못하고, 오\n\n니 어겠밤 자고 나서부터 그림다고 한 다。 意號이 없고 말을 못하며 全天下\n\n하다。食滯가 아니라 中風이였다。언 제부터 그런가 하고 家族에게 골었더\n\n손목을 끌어 당기어 脈율 집흐니 兩 脉이 浮大하여 펄펄 불이 이러나는듯\n\n案內대로 안房으로 드러가서 이불을 들치니 오줌지린 냄새가 코를 찌른다。\n\n가 모여서 우굴거리는 품이 금방 初舞 이라도 날듯한 氣分이였다。主人의\n\n택시에 몸을 싣고 中學洞 어느 韓式瓦家로 直行했다。隣近親戚男女多數\n\n로만 生覺했다。 急히 鍼筒 하나 만을 간직하고 青年의 뒤를 따라 나셨다。\n\n아마 急食濟로 因하야 關格이 되여서 말도 못하고 急한 危境에 빠진 것으\n\n青年은 더 以上 말 못하고 죽기前に 빨 리 가자고만 催促한다。 내 生覺에는\n\n못하고 죽어가니 빨리 往診을 가자는 것이다。仔細한 것을 물어 보아도 그\n\n아침 食事를 마치고 診察室에 자리 잡고 앉자마자 한 青年이 허덕이며 뒤 여든다。六十老人이 어젯밤 부터 말도\n\n## 病名卒中風\n\n證狀 不省人事全身不遂舌強不 語水穀不入遺尿\n\n初診 一九六三年 八月二十日 脈狀 兩寸脈浮大\n\n患者 李○鎬 男 六十二歲\n\n人蔘黃莖各五錢 白茯苓當節熟 地黃白虎陳皮各一錢益智仁八分 升脈肉桂甘草各五分生于五片大 得二枚水煎化야竹力三週式調服\n\n## 蓼莪湯處力\n\n주고明日證勢에 따라서 다시通知 하라고일러 보냈다。\n\n는一時에一錢重을冷水服하고蓼莪 湯은一貼式水煎空心服하라고일리\n\n一錢重枰 蓼莪湯二貼을주고牛黃清心元은一回一丸式 混水服하고靈砂\n\n문에座席에서 모두敷聲을 올린다。 歸院하여牛黃清心元二個와靈砂粉末\n\n다。 指端에서 방을지여 나오는血色 은 모두 死血인양 黑色을 帶하였기대\n\n리고 鍼筒을 고내서 全身要穴에 鍼刺 하고 三陵鍼으로十井穴을 刺鍼出血點\n\n脉을 잡고 深呼吸을 몇番하면서 마음 을 가라 앉이고 方途를 研究했다。그\n\n모두가 나의 하는 일을 注視하고 있는 지이다。 나는 操心 스러웠다。患者의\n\n고 있다。모여 앉은사람, 이러서서 내려다 보는 사람이 방안에 곽찼다。\n\n證은 아니리라고 生覺했다。열에는 발로 뵈이는 점은 女子가 自구만을\n\n자못念應는 되지마는眼開하고鼻肝 聲이 없는 것으로 보아 반드시不治\n\n典審에 遺尿者は 不可救라했으니\n\n줌을 막 싸공개며 아직 飲食을 먹지 못하고 있다고 한다。\n\n지고 종체로 다시 오르지 않는다。 그러나 飲食을 攝取못하는 弱한 患 者에게는 連服을 禁한다。昨日도 血 壓을 整調하기 爲하야 靈砂을 一錢重 服用했는데 效藥를 본 모양으로 오늘\n\n침칠하며 血壓이 높아질때에 靈砂를 粉末하여 一錢重式 一日一回空心冷水 服하면 四、五日連服으로 快清해지며 甚한 患者도 限十日連服하면 快差해\n\n이다。靈砂는 血壓을 調整하는 데 도 음이 된다。나는 間間 靈砂의 利用 을 많이 한다。後頭가 비비하고 눈이\n\n서 나은 것이 分明한 故로 蓼莪湯으로 補虛하야 遺尿을 멈추고 血壓을\n\n높아질 念慮가 있다고 生覺되기 때문에 이었다。 그러나 遺尿함을 보니 虛에\n\n양으로서 蓼莪湯을 주면 或血壓이 더\n\n脉은 本是 浮脉이지만 이患者는 特히 脈이 浮大 하였으니 血壓이 높은 모\n\n는 없다。實은 昨日 投藥時に 蓼莪湯 을 좀 망시켰든 것이다。 中風患者의\n\n것은 그쳤다고 한다。 그리고 意識도 多小는 恢復이 된 듯하지만 確認할 수\n\n湯이 奏效했든지 자리에서 放尿하는\n\n로 갔더니 이 患者에게 第一 念慮되는 證勢는 遺尿症이였는데 昨日의 蓼莪\n\n고 물었드니 病勢는 어떤지 알수없 다는 것이다。궁금한 心情으로 患家\n\n八月二十一日午前に 다시青年이 와서往診을晴하기에病勢가어떻냐\n\n- 12 -\n\n**1-303**\n\n血壓은 더 울으지 않고 遺尿만 멋었\n\n으니 참 多毕한 일이다。\n\n脈狀寸口脈이浮大하나若子平穩\n\n體狀意識은多少恢復된듯하며左\n\n手指와足指는若干움직이고舌強不\n\n語如前、米飲程度는嚥下할수있다。\n\n今日도 錢治와 藥治量 兼했다。 錢\n\n은全身要穴에 錢하고 藥은 牛黄清心\n\n元一個外小續命湯二貼을投與했다。\n\n小續命湯\n\n防風一錢半 防己肉桂杏仁黃芩\n\n白芍藥人蓼川芎臟黃甘草各一錢\n\n附子五分干三召二竹力三題調服\n\n八月二十二日今日부터는毎日往\n\n診하기로約束되어있었기에午前中\n\n에自進하여往診하였다。或時나밤\n\n동안에惡化되지나앉안나하는不安\n\n한心情으로조마한마음도없지않었\n\n다。大門을 드러서니 마루와 房안에\n\n서 기다리고 있는 家族들이 반가운\n\n낮으로맞어준다다。아마病勢가惡化\n\n되지는 않은 모양이다。案內하는대로\n\n안房으로 드러가보니忠者は말은하\n\n지못하나마意識은퇴好轉되여서醫\n\n師의診察을認識하는듯하였고左便\n\n手足은 펴힘있게 움직기며完全히\n\n全身不遂에서右不遂로轉換되었고\n\n食事는米飲을少量式받아넘긴다。\n\n患者에서는中風은病院에入院하는\n\n것보다絕對로漢醫에게依托하여治\n\n療받는것이 多다는確固한信念을\n\n으르시 伴히半身不遂나不語者에서\n\n酒洗九蒸九燦야加味하면好成果를\n\n길우며製丸里服하여도종다。폭蒸爆\n\n을忠實히하여야藥效도종고嘔喉\n\n痛等副作用도없다。\n\n八月二十三日오늘은病勢가惡化\n\n되었을念慮는別로 없었지만그러나\n\n忠家앞에當到하니마음이조마했다。\n\n或時別症이나생기지않었나하는\n\n마음이 앞선다。大門에 들어서니 이\n\n지된 심인지 집안이意外로중용하고\n\n関散하다。 여름이라門을 활작열어\n\n놓았는데사람의그림자가퇴이지않\n\n는다。多少疑訝心율가지고主人율\n\n찾었드니患者의婦人老姿가患者열\n\n이누어서잠들었다가일어나며반가\n\n히는다。어젯밤은平安하자고아\n\n침에는밥드한술잡수셨기때문에\n\n安心이 되여서親戚들은다돌아가고\n\n집안이중용해저서自己도한잠들었\n\n다는것이다。그제서야 나도安心이\n\n된다。患者도平穩한낮으로잠이들\n\n어 있다。나는슬머시脈을집히보\n\n았니脈狀도퇴平穩해졌다。그러\n\n자患者는눈을뜨고쳐다보며무엇이\n\n라고입을熱心히놀리고있으나音\n\n盤도잘나오지않지니와무슨말인\n\n지도모지分別할수없다。이제는意\n\n識도월신恢復되여서서말을하느라고\n\n애쓴다。어디앞으지않느냐고묻었\n\n드니앞으지않다는表情으로對答한\n\n다。今日도昨日同様鍼治를했다。\n\n今日は鍼刺할때마다 조금알아하는\n\n表情을한다。앞은줄드알게된모양\n\n이다。婦人의請心元을繼續服用할것\n\n을請하기에牛黃清心元一個와加味\n\n四君子湯二貼을投與했다。\n\n八月二十四日 날마다差度가顯著\n\n하다。今日は食事도 제법 받아 먹으\n\n며果實도間食으로먹었다고한다。\n\n무어라고말을하지만잘알어들을수\n\n는 없고精神力도퇴종아졌다。이런\n\n式으로 나가면 몇날이안가서말도\n\n할것으로推側된다。年令은六十이\n\n념었으나 이家庭에서는 아직이분이\n\n기등의役割을하는모양인데一日速\n\n히恢復되여야지이모양으로오래간\n\n다면 큰 일났다 고 婦人 은 걱정 한다。\n\n每日 조금式差度률보게되어이제는\n\n免死나 되니가 빨리 낮기를願하는\n\n마음에서 여러가지로速效方法を要\n\n請하고있다。\n\n脈診을 하니兩脈이퇴平穩해졌\n\n으며 처음에比해서遺尿人事不省\n\n不食全身不遂不語等症이全部사라\n\n지고只今은右不遂와言語不明等證\n\n으로轉換했다。婦人에게는 앞으로\n\n約一週日이면便所出入程度는될것\n\n이라고말하고繼續하여同一한治法\n\n으로施療했다。\n\n(十五頁下에서속)\n\n- 13 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-302\n中風治驗例\n(診療日誌에서)\n金 晚 軾\n患者 李○鎬 男 六十二歲\n初診 一九六三年 八月二十日 脈狀 兩寸脈浮大\n證狀 不省人事全身不遂舌強不 語水穀不入遺尿\n病名卒中風\n아침 食事를 마치고 診察室에 자리 잡고 앉자마자 한 青年이 허덕이며 뒤 여든다。六十老人이 어젯밤 부터 말도\n못하고 죽어가니 빨리 往診을 가자는 것이다。仔細한 것을 물어 보아도 그\n青年은 더 以上 말 못하고 죽기前に 빨 리 가자고만 催促한다。 내 生覺에는\n아마 急食濟로 因하야 關格이 되여서 말도 못하고 急한 危境에 빠진 것으\n로만 生覺했다。 急히 鍼筒 하나 만을 간직하고 青年의 뒤를 따라 나셨다。\n택시에 몸을 싣고 中學洞 어느 韓式瓦家로 直行했다。隣近親戚男女多數\n가 모여서 우굴거리는 품이 금방 初舞 이라도 날듯한 氣分이였다。主人의\n案內대로 안房으로 드러가서 이불을 들치니 오줌지린 냄새가 코를 찌른다。\n손목을 끌어 당기어 脈율 집흐니 兩 脉이 浮大하여 펄펄 불이 이러나는듯\n하다。食滯가 아니라 中風이였다。언 제부터 그런가 하고 家族에게 골었더\n니 어겠밤 자고 나서부터 그림다고 한 다。 意號이 없고 말을 못하며 全天下\n透가 되어서, 톨을, 뚜착도, 못하고, 오\n줌을 막 싸공개며 아직 飲食을 먹지 못하고 있다고 한다。\n典審에 遺尿者は 不可救라했으니\n자못念應는 되지마는眼開하고鼻肝 聲이 없는 것으로 보아 반드시不治\n證은 아니리라고 生覺했다。열에는 발로 뵈이는 점은 女子가 自구만을\n고 있다。모여 앉은사람, 이러서서 내려다 보는 사람이 방안에 곽찼다。\n모두가 나의 하는 일을 注視하고 있는 지이다。 나는 操心 스러웠다。患者의\n脉을 잡고 深呼吸을 몇番하면서 마음 을 가라 앉이고 方途를 研究했다。그\n리고 鍼筒을 고내서 全身要穴에 鍼刺 하고 三陵鍼으로十井穴을 刺鍼出血點\n다。 指端에서 방을지여 나오는血色 은 모두 死血인양 黑色을 帶하였기대\n문에座席에서 모두敷聲을 올린다。 歸院하여牛黃清心元二個와靈砂粉末\n一錢重枰 蓼莪湯二貼을주고牛黃清心元은一回一丸式 混水服하고靈砂\n는一時에一錢重을冷水服하고蓼莪 湯은一貼式水煎空心服하라고일리\n주고明日證勢에 따라서 다시通知 하라고일러 보냈다。\n蓼莪湯處力\n人蔘黃莖各五錢 白茯苓當節熟 地黃白虎陳皮各一錢益智仁八分 升脈肉桂甘草各五分生于五片大 得二枚水煎化야竹力三週式調服\n八月二十一日午前に 다시青年이 와서往診을晴하기에病勢가어떻냐\n고 물었드니 病勢는 어떤지 알수없 다는 것이다。궁금한 心情으로 患家\n로 갔더니 이 患者에게 第一 念慮되는 證勢는 遺尿症이였는데 昨日의 蓼莪\n湯이 奏效했든지 자리에서 放尿하는\n것은 그쳤다고 한다。 그리고 意識도 多小는 恢復이 된 듯하지만 確認할 수\n는 없다。實은 昨日 投藥時に 蓼莪湯 을 좀 망시켰든 것이다。 中風患者의\n脉은 本是 浮脉이지만 이患者는 特히 脈이 浮大 하였으니 血壓이 높은 모\n양으로서 蓼莪湯을 주면 或血壓이 더\n높아질 念慮가 있다고 生覺되기 때문에 이었다。 그러나 遺尿함을 보니 虛에\n서 나은 것이 分明한 故로 蓼莪湯으로 補虛하야 遺尿을 멈추고 血壓을\n이다。靈砂는 血壓을 調整하는 데 도 음이 된다。나는 間間 靈砂의 利用 을 많이 한다。後頭가 비비하고 눈이\n침칠하며 血壓이 높아질때에 靈砂를 粉末하여 一錢重式 一日一回空心冷水 服하면 四、五日連服으로 快清해지며 甚한 患者도 限十日連服하면 快差해\n지고 종체로 다시 오르지 않는다。 그러나 飲食을 攝取못하는 弱한 患 者에게는 連服을 禁한다。昨日도 血 壓을 整調하기 爲하야 靈砂을 一錢重 服用했는데 效藥를 본 모양으로 오늘\n[FOOTER] - 12 -\n\n=== page 2 ===\n[HEADER] 1-303\n還尿만 덧었\n血壓은 더 울으지 않고 遺尿만 멋었\n으니 참 多毕한 일이다。\n若斗平穩\n脈狀寸口脈이浮大하나若子平穩\n한듯하며左\n體狀意識은多少恢復된듯하며左\n이고舌强不\n手指와足指는若干움직이고舌強不\n일수있다。\n語如前、米飲程度는嚥下할수있다。\n察했다。鮫\n今日도 錢治와 藥治量 兼했다。 錢\n牛黃清心\n은全身要穴에 錢하고 藥은 牛黄清心\n元一個外小續命湯二貼을投與했다。\n小續命湯\n杏仁黄芩\n防風一錢半 防己肉桂杏仁黃芩\n日草谷一錢\n白芍藥人蓼川芎臟黃甘草各一錢\n附子五分干三召二竹力三題調服\n二題調服\n每日往\n八月二十二日今日부터는毎日往\n診하기로約束되어있었기에午前中\n或時、夕 밤\n에自進하여往診하였다。或時나밤\n동안에惡化되지나앉안나하는不安\n한心情으로조마한마음도없지않었\n다。大門을 드러서니 마루와 房안에\n서 기다리고 있는 家族들이 반가운\n낮으로맞어준다다。아마病勢가惡化\n되지는 않은 모양이다。案內하는대로\n안房으로 드러가보니忠者は말은하\n는 말은 하\n지못하나마意識은퇴好轉되여서醫\n轉되어서醫\n師의診察을認識하는듯하였고左便\n아였고左便\n手足은 펴힘있게 움직기며完全히\n며 완전히\n全身不遂에서右不遂로轉換되었고\n이 넘긴다。\n食事는米飲을少量式받아넘긴다。\n患者에서는中風은病院에入院하는\n것보다絕對로漢醫에게依托하여治\n療받는것이 多다는確固한信念을\n가지고 있었기. 대군에 治療하기에는\n더욱 힘이 났었다. 實地로 累次治験한\n結果 中風症은 洋方治療보다도 漢方\n治療가 꼭 좋은 成果를 걷우는 듯 했\n다。 簡單한 口眼噴斜 같은 것도 鍼治\n를 兼하여 漢方으로 治療하면 洋方에\n서 오랫동안 效果를 얻지 못했던 이 도\n短時日內에 잘 治療가 되는것 등으로\n보아 아마도 中風은 漢方治療가 優位\n이 있는것 生覺이 든다。 이患者에 對\n해서도 宅家에서도 그렇게 生覺하지\n만 筆者도 그렇게 生覺이 되여서 必\n際의 信念으로 臨床에 着手하고 있는\n것이다。 今日도 鍼治와 藥治를 兼했\n다。\n鍼治는 四關을 補하고 曲地와 風市\n下三里를 補하고 藥物은 加味四君子\n湯을 投與했다。\n加味四君子湯\n人蓼 白朮 各二錢 白茯苓 陳皮 南\n星 只角 烏藥 羌活 當歸 黃芩 黃連並\n酒炒 各一錢 蒼荪 九蒸 九爆 一兩 甘\n草 五分 一日二點 竹力二匙 調服\n이患者는 右不遂이니 氣虛로 因한\n疾患으로서 四君子湯을 為主야 右\n와같이 加味한 것이다。 右不遂者에게\n右와如히 加減하야 여러番 治験한바\n있구。 靈砂는 多시 服用 사키러다가\n食物을 많이 못먹고 空腹이 繼續되는\n患者이기에 靈砂의 服用은 選한 것이\n다。 茶養은 一般的으로 中風에 靈藥\n으르시 伴히半身不遂나不語者에서\n酒洗九蒸九燦야加味하면好成果를\n길우며製丸里服하여도종다。폭蒸爆\n을忠實히하여야藥效도종고嘔喉\n痛等副作用도없다。\n八月二十三日오늘은病勢가惡化\n되었을念慮는別로 없었지만그러나\n忠家앞에當到하니마음이조마했다。\n或時別症이나생기지않었나하는\n마음이 앞선다。大門에 들어서니 이\n지된 심인지 집안이意外로중용하고\n関散하다。 여름이라門을 활작열어\n놓았는데사람의그림자가퇴이지않\n는다。多少疑訝心율가지고主人율\n찾었드니患者의婦人老姿가患者열\n이누어서잠들었다가일어나며반가\n히는다。어젯밤은平安하자고아\n침에는밥드한술잡수셨기때문에\n安心이 되여서親戚들은다돌아가고\n집안이중용해저서自己도한잠들었\n다는것이다。그제서야 나도安心이\n된다。患者도平穩한낮으로잠이들\n어 있다。나는슬머시脈을집히보\n았니脈狀도퇴平穩해졌다。그러\n자患者는눈을뜨고쳐다보며무엇이\n라고입을熱心히놀리고있으나音\n盤도잘나오지않지니와무슨말인\n지도모지分別할수없다。이제는意\n識도월신恢復되여서서말을하느라고\n애쓴다。어디앞으지않느냐고묻었\n드니앞으지않다는表情으로對答한\n다。今日도昨日同様鍼治를했다。\n今日は鍼刺할때마다 조금알아하는\n表情을한다。앞은줄드알게된모양\n이다。婦人의請心元을繼續服用할것\n을請하기에牛黃清心元一個와加味\n四君子湯二貼을投與했다。\n八月二十四日 날마다差度가顯著\n하다。今日は食事도 제법 받아 먹으\n며果實도間食으로먹었다고한다。\n무어라고말을하지만잘알어들을수\n는 없고精神力도퇴종아졌다。이런\n式으로 나가면 몇날이안가서말도\n할것으로推側된다。年令은六十이\n념었으나 이家庭에서는 아직이분이\n기등의役割을하는모양인데一日速\n히恢復되여야지이모양으로오래간\n다면 큰 일났다 고 婦人 은 걱정 한다。\n每日 조금式差度률보게되어이제는\n免死나 되니가 빨리 낮기를願하는\n마음에서 여러가지로速效方法を要\n請하고있다。\n脈診을 하니兩脈이퇴平穩해졌\n으며 처음에比해서遺尿人事不省\n不食全身不遂不語等症이全部사라\n지고只今은右不遂와言語不明等證\n으로轉換했다。婦人에게는 앞으로\n約一週日이면便所出入程度는될것\n이라고말하고繼續하여同一한治法\n으로施療했다。\n(十五頁下에서속)\n[FOOTER] - 13 -",
+  "restored_original": "中風治驗例\n(診療日誌에서)\n金 晚 軾\n患者 李○鎬 男 六十二歲\n初診 一九六三年 八月二十日 脈狀 兩寸脈浮大\n證狀 不省人事全身不遂舌強不 語水穀不入遺尿\n病名卒中風\n아침 食事를 마치고 診察室에 자리 잡고 앉자마자 한 青年이 허덕이며 뒤 여든다。六十老人이 어젯밤 부터 말도\n못하고 죽어가니 빨리 往診을 가자는 것이다。仔細한 것을 물어 보아도 그\n青年은 더 以上 말 못하고 죽기前에 빨 리 가자고만 催促한다。 내 生覺에는\n아마 急食濟로 因하야 關格이 되여서 말도 못하고 急한 危境에 빠진 것으\n로만 生覺했다。 急히 鍼筒 하나 만을 간직하고 青年의 뒤를 따라 나셨다。\n택시에 몸을 싣고 中學洞 어느 韓式瓦家로 直行했다。隣近親戚男女多數\n가 모여서 우굴거리는 품이 금방 初舞 이라도 날듯한 氣分이였다。主人의\n案內대로 안房으로 드러가서 이불을 들치니 오줌지린 냄새가 코를 찌른다。\n손목을 끌어 당기어 脈을 집으니 兩 脉이 浮大하여 펄펄 불이 이러나는듯\n하다。食滯가 아니라 中風이였다。언 제부터 그런가 하고 家族에게 물었더\n니 어젯밤 자고 나서부터 그렇다고 한 다。 意昏이 없고 말을 못하며 全身不\n遂가 되어서, 足을, 足踏도, 못하고, 오\n줌을 막 싸대며 아직 飲食을 먹지 못하고 있다고 한다。\n典審에 遺尿者는 不可救라했으니\n자못念慮는 되지마는眼開하고鼻孔 聲이 없는 것으로 보아 반드시不治\n證은 아니리라고 生覺했다。열에는 발로 뵈이는 점은 女子가 自구만을\n고 있다。모여 앉은사람, 이러서서 내려다 보는 사람이 방안에 곽찼다。\n모두가 나의 하는 일을 注視하고 있는 지이다。 나는 操心 스러웠다。患者의\n脉을 잡고 深呼吸을 몇番하면서 마음 을 가라 앉이고 方途를 研究했다。그\n리고 鍼筒을 고내서 全身要穴에 鍼刺 하고 三陵鍼으로十井穴을 刺鍼出血點\n다。 指端에서 방을지여 나오는血色 은 모두 死血인양 黑色을 帶하였기대\n문에座席에서 모두敷聲을 올린다。 歸院하여牛黃清心元二個와靈砂粉末\n一錢重枰 蓼莪湯二貼을주고牛黃清心元은一回一丸式 混水服하고靈砂\n는一時에一錢重을冷水服하고蓼莪 湯은一貼式水煎空心服하라고일리\n주고明日證勢에 따라서 다시通知 하라고일러 보냈다。\n蓼莪湯處方\n人蔘黃耆各五錢 白茯苓當歸熟 地黃白朮陳皮各一錢益智仁八分 升麻肉桂甘草各五分生于五片大 棗二枚水煎和야竹瀝三週式調服\n八月二十一日午前에 다시青年이 와서往診을請하기에病勢가어떻냐\n고 물었드니 病勢는 어떤지 알수없 다는 것이다。궁금한 心情으로 患家\n로 갔더니 이 患者에게 第一 念慮되는 證勢는 遺尿症이였는데 昨日의 蓼莪\n湯이 奏效했든지 자리에서 放尿하는\n것은 그쳤다고 한다。 그리고 意識도 多小는 恢復이 된 듯하지만 確認할 수\n는 없다。實은 昨日 投藥時에 蓼莪湯 을 좀 망쳤든 것이다。 中風患者의\n脉은 本是 浮脉이지만 이患者는 特히 脈이 浮大 하였으니 血壓이 높은 모\n양으로서 蓼莪湯을 주면 或血壓이 더\n높아질 念慮가 있다고 生覺되기 때문에 이었다。 그러나 遺尿함을 보니 虛에\n서 나은 것이 分明한 故로 蓼莪湯으로 補虛하야 遺尿을 멈추고 血壓을\n이다。靈砂는 血壓을 調整하는 데 도 음이 된다。나는 間間 靈砂의 利用 을 많이 한다。後頭가 비비하고 눈이\n침칠하며 血壓이 높아질때에 靈砂를 粉末하여 一錢重式 一日一回空心冷水 服하면 四、五日連服으로 快清해지며 甚한 患者도 限十日連服하면 快差해\n지고 종체로 다시 오르지 않는다。 그러나 飲食을 攝取못하는 弱한 患 者에게는 連服을 禁한다。昨日도 血 壓을 整調하기 爲하야 靈砂을 一錢重 服用했는데 效藥를 본 모양으로 오늘\n\n還尿만 덧었\n血壓은 더 울으지 않고 遺尿만 멋었\n으니 참 多毕한 일이다。\n若斗平穩\n脈狀寸口脈이浮大하나若子平穩\n한듯하며左\n體狀意識은多少恢復된듯하며左\n이고舌強不\n手指와足指는若干움직이고舌強不\n일수있다。\n語如前、米飲程度는嚥下할수있다。\n察했다。鮫\n今日도 錢治와 藥治量 兼했다。 錢\n牛黃清心\n은全身要穴에 錢하고 藥은 牛黄清心\n元一個外小續命湯二貼을投與했다。\n小續命湯\n杏仁黄芩\n防風一錢半 防己肉桂杏仁黃芩\n日草谷一錢\n白芍藥人蓼川芎臟黃甘草各一錢\n附子五分干三召二竹力三題調服\n二題調服\n每日往\n八月二十二日今日부터는毎日往\n診하기로約束되어있었기에午前中\n或時、夕 밤\n에自進하여往診하였다。或時나밤\n동안에惡化되지나앉안나하는不安\n한心情으로조마한마음도없지않었\n다。大門을 드러서니 마루와 房안에\n서 기다리고 있는 家族들이 반가운\n낮으로맞어준다다。아마病勢가惡化\n되지는 않은 모양이다。案內하는대로\n안房으로 드러가보니忠者は말은하\n는 말은 하\n지못하나마意識은퇴好轉되여서醫\n轉되어서醫\n師의診察을認識하는듯하였고左便\n아였고左便\n手足은 펴힘있게 움직기며完全히\n며 완전히\n全身不遂에서右不遂로轉換되었고\n이 넘긴다。\n食事는米飲을少量式받아넘긴다。\n患者에서는中風은病院에入院하는\n것보다絕對로漢醫에게依托하여治\n療받는것이 多다는確固한信念을\n가지고 있었기. 대군에 治療하기에는\n더욱 힘이 났었다. 實地로 累次治験한\n結果 中風症은 洋方治療보다도 漢方\n治療가 꼭 좋은 成果를 걷우는 듯 했\n다。 簡單한 口眼噴斜 같은 것도 鍼治\n를 兼하여 漢方으로 治療하면 洋方에\n서 오랫동안 效果를 얻지 못했던 이 도\n短時日內에 잘 治療가 되는것 등으로\n보아 아마도 中風은 漢方治療가 優位\n이 있는것 生覺이 든다。 이患者에 對\n해서도 宅家에서도 그렇게 生覺하지만 筆\n者도 그렇게 生覺이 되여서 必\n際의 信念으로 臨床에 着手하고 있는\n것이다。 今日도 鍼治와 藥治를 兼했\n다。\n鍼治는 四關을 補하고 曲地와 風市\n下三里를 補하고 藥物은 加味四君子\n湯을 投與했다。\n加味四君子湯\n人蓼 白朮 各二錢 白茯苓 陳皮 南\n星 只角 烏藥 羌活 當歸 黃芩 黃連並\n酒炒 各一錢 蒼荪 九蒸 九爆 一兩 甘\n草 五分 一日二點 竹力二匙 調服\n이患者는 右不遂이니 氣虛로 因한\n疾患으로서 四君子湯을 為主야 右\n와같이 加味한 것이다。 右不遂者에게\n右와如히 加減하야 여러番 治験한바\n있구。 靈砂는 多시 服用 사키러다가\n食物을 많이 못먹고 空腹이 繼續되는\n患者이기에 靈砂의 服用은 選한 것이\n다。 茶養은 一般的으로 中風에 靈藥\n으르시 伴히半身不遂나不語者에서\n酒洗九蒸九燦야加味하면好成果를\n길우며製丸里服하여도종다。폭蒸爆\n을忠實히하여야藥效도종고嘔喉\n痛等副作用도없다。\n八月二十三日오늘은病勢가惡化\n되었을念慮는別로 없었지만그러나\n忠家앞에當到하니마음이조마했다。\n或時別症이나생기지않었나하는\n마음이 앞선다。大門에 들어서니 이\n지된 심인지 집안이意外로중용하고\n関散하다。 여름이라門을 활작열어\n놓았는데사람의그림자가퇴이지않\n는다。多少疑訝心율가지고主人율\n찾었드니患者의婦人老姿가患者열\n이누어서잠들었다가일어나며반가\n히는다。어젯밤은平安하자고아\n침에는밥드한술잡수셨기때문에\n安心이 되여서親戚들은다돌아가고\n집안이중용해저서自己도한잠들었\n다는것이다。그제서야 나도安心이\n된다。患者도平穩한낮으로잠이들\n어 있다。나는슬머시脈을집히보\n았니脈狀도퇴平穩해졌다。그러\n자患者는눈을뜨고쳐다보며무엇이\n라고입을熱心히놀리고있으나音\n盤도잘나오지않지니와무슨말인\n지도모지分別할수없다。이제는意\n識도월신恢復되여서서말을하느라고\n애쓴다。어디앞으지않느냐고묻었\n드니앞으지않다는表情으로對答한\n다。今日도昨日同様鍼治를했다。\n今日は鍼刺할때마다 조금알아하는\n表情을한다。앞은줄드알게된모양\n이다。婦人의請心元을繼續服用할것\n을請하기에牛黃清心元一個와加味\n四君子湯二貼을投與했다。\n八月二十四日 날마다差度가顯著\n하다。今日は食事도 제법 받아 먹으\n며果實도間食으로먹었다고한다。\n무어라고말을하지만잘알어들을수\n는 없고精神力도퇴종아졌다。이런\n式으로 나가면 몇날이안가서말도\n할것으로推側된다。年令은六十이\n념었으나 이家庭에서는 아직이분이\n기등의役割을하는모양인데一日速\n히恢復되여야지이모양으로오래간\n다면 큰 일났다 고 婦人 은 걱정 한다。\n每日 조금式差度률보게되어이제는\n免死나 되니가 빨리 낮기를願하는\n마음에서 여러가지로速效方法を要\n請하고있다。\n脈診을 하니兩脈이퇴平穩해졌\n으며 처음에比해서遺尿人事不省\n不食全身不遂不語等症이全部사라\n지고只今은右不遂와言語不明等證\n으로轉換했다。婦人에게는 앞으로\n約一週日이면便所出入程度는될것\n이라고말하고繼續하여同一한治法\n으로施療했다。\n(十五頁下에서속)",
+  "modern_translation": "중풍 치료 경험례\n(진료 일지에서)\n김만식\n\n환자 이○호, 남성, 62세\n초진 1963년 8월 20일. 맥상: 양촌맥이 부대(浮大)함.\n증상: 인사불성(人事不省), 전신불수(全身不遂), 혀가 굳어 말을 못 함, 물이나 음식을 삼키지 못함, 유뇨(遺尿).\n병명: 졸중풍(卒中風).\n\n아침 식사를 마치고 진료실에 자리 잡고 앉자마자 한 청년이 허덕이며 뒤따라 들어온다. 60세 노인이 어젯밤부터 말도 못하고 죽어가니 빨리 왕진을 가자는 것이다. 자세한 것을 물어 보아도 그 청년은 더 이상 말 못하고 죽기 전에 빨리 가자고만 재촉한다. 내 생각에는 아마 급체(急食)로 인해 관격(關格)이 되어서 말도 못하고 급한 위경에 빠진 것으로만 생각했다. 급히 침통 하나만 챙겨서 청년의 뒤를 따라 나섰다. 택시에 몸을 싣고 중학동 어느 한식 와가로 직행했다. 인근 친척 남녀 다수가 모여서 우글거리는 품이 금방 초상이라도 날 듯한 기분이었다. 주인의 안내대로 안방으로 들어가서 이불을 들치니 오줌 지린 냄새가 코를 찌른다. 손목을 끌어당겨 맥을 집으니 양맥이 부대하여 펄펄 불이 일어나는 듯하다. 식체가 아니라 중풍이었다. 언제부터 그런가 하고 가족에게 물었더니 어젯밤 자고 나서부터 그렇다고 한다. 의식이 없고 말을 못하며 전신불수가 되어서, 발을, 발 딛는 것도 못하고, 오줌을 막 싸대며 아직 음식을 먹지 못하고 있다고 한다.\n\n전례에 유뇨자는 불가구(不可救)라 했으니 자못 염려는 되지만, 눈을 뜨고 비공(鼻孔)에 소리가 없는 것으로 보아 반드시 불치증은 아니리라고 생각했다. 열에는 발로 보이는 점은 여자가 자위만을 하고 있다. 모여 앉은 사람, 일어서서 내려다보는 사람이 방안에 꽉 찼다. 모두가 내가 하는 일을 주시하고 있는 터이다. 나는 조심스러웠다. 환자의 맥을 잡고 심호흡을 몇 번 하면서 마음을 가라앉히고 방도(方途)를 연구했다. 그리고 침통을 꺼내어 전신 요혈(要穴)에 침자(鍼刺)하고 삼릉침(三稜鍼)으로 십정혈(十井穴)을 자침하여 출혈시켰다. 손가락 끝에서 방을 지며 나오는 혈색은 모두 사혈(死血)인 양 흑색을 띠었기에 좌석에서 모두 비명을 올린다. 귀원하여 우황청심원(牛黃淸心元) 2개와영사분말(靈砂粉末) 1전(錢) 무게, 평요탕(平蓼湯) 2첩을 주고, 우황청심원은 1회 1환씩 혼수(混水) 복용하고, 영사는 일시에 1전 무게를 냉수 복용하고, 평요탕은 1첩씩 수전(水煎)하여 공심(空心) 복용하라고 일러 주고, 내일 증세에 따라서 다시 통지하라고 일러 보냈다.\n\n평요탕 처방\n인삼(人蔘), 황기(黃耆) 각 5전, 백복령(白茯苓), 당귀(當歸), 숙지황(熟地黃), 백출(白朮), 진피(陳皮) 각 1전, 익지인(益智仁) 8분, 승마(升麻), 육계(肉桂), 감초(甘草) 각 5분, 생우(生于) 5편, 대조(大棗) 2매. 물로 달여 죽력(竹瀝) 3주(週)씩 타서 복용.\n\n8월 21일 오전에 다시 청년이 와서 왕진을 청하기에 병세가 어떠냐고 물었더니 병세가 어떤지 알 수 없다는 것이다. 궁금한 심정으로 환가로 갔더니 이 환자에게 제일 염려되는 증세는 유뇨증이었는데, 어제의 평요탕이 주효했는지 자리에서 방뇨하는 것은 그쳤다고 한다. 그리고 의식도 다소는 회복된 듯하지만 확인할 수는 없다. 실은 어제 투약 시에 평요탕을 좀 망쳤든 것이다. 중풍 환자의 맥은 본시 부맥이지만 이 환자는 특히 맥이 부대하였으니 혈압이 높은 모양으로서 평요탕을 주면 혹 혈압이 더 높아질 염려가 있다고 생각되었기 때문이다. 그러나 유뇨함을 보니 허에서 나은 것이 분명한 고로 평요탕으로 보허하여 유뇨를 멈추고 혈압을 [이다]. 영사는 혈압을 조정하는 데도 도움이 된다. 나는 간간 영사의 이용을 많이 한다. 후두가 비비하고 눈이 침침하며 혈압이 높아질 때에 영사를 분말하여 1전 무게씩 1일 1회 공심 냉수 복용하면 4, 5일 연복으로 쾌청해지며 심한 환자도 한 10일 연복하면 쾌차해지고 종체로 다시 오르지 않는다. 그러나 음식을 섭취하지 못하는 약한 환자에게는 연복을 금한다. 어제도 혈압을 정조하기 위하여 영사를 1전 무게 복용했는데 효약을 본 모양으로 오늘 [환뇨만 덧었] [혈압은 더 오르지 않고 유뇨만 멋었]으니 참 다행한 일이다.\n\n[약두평온]\n맥상: 촌구맥이 부대하나 약두평온한 듯하며 좌[체상 의식은 다소 회복된 듯하며 좌]이고 혀가 굳어[불] 수지와 족지는 약간 움직이고 혀가 굳어[불] [일수 있다].\n어[여전, 미음 정도는 연하할 수 있다].\n[찰했다]. [교]\n오늘도 침치와 약치를 겸했다. 침은 전신 요혈에 침하고 약은 우황청심원 1개 외에 소속명탕(小續命湯) 2첩을 투여했다.\n소속명탕\n행인(杏仁), 황금(黃芩), 방풍(防風) 1전 반, 방기(防己), 육계(肉桂), 행인, 황금, 일초곡(一草谷) 1전, 백작약(白芍藥), 인요(人蓼), 천궁(川芎), 장황(臟黃), 감초 각 1전, 부자(附子) 5분, 간(干) 3, 조(召) 2, 죽력(竹力) 3, 제(題) 조복.\n2제 조복. 매일 왕[진].\n\n8월 22일. 오늘부터는 매일 왕진하기로 약속되어 있었기에 오전 중, 혹은 시, 저녁 밤에 자진하여 왕진하였다. 혹은 시나 밤 동안에 악화되지나 않나 하는 불안한 심정으로 조마한 마음도 없지 않았다. 대문을 들어서니 마루와 방 안에서 기다리고 있는 가족들이 반가운 낯으로 맞아준다. 아마 병세가 악화되지는 않은 모양이다. 안내하는 대로 안방으로 들어가 보니 충자(忠者)는 말은[하는 말은 하]지 못하나마 의식이[는 퇴 호전되어서] [의]사의 진찰을 인식하는 듯하였고 좌편[아였고 좌편] 손발은 펴힘 있게 움직기며 완전히[며 완전히] 전신불수에서 우불수(右不遂)로 전환되었고[이 넘긴다].\n식사는 미음을 소량씩 받아넘긴다.\n환자에게서는 중풍은 병원에 입원하는 것보다 절대로 한의에게 의탁하여 치료받는 것이 많다는 확고한 신념을 가지고 있었기. 대군에 치료하기에는 더욱 힘이 났었다. 실지로 누차 치험한 결과 중풍증은 양방 치료보다도 한방 치료가 꼭 좋은 성과를 걷는 듯 했다. 간단한 구안와사(口眼喎斜) 같은 것도 침치를 겸하여 한방으로 치료하면 양방에서 오랫동안 효과를 얻지 못했던 이도 단시일 내에 잘 치료가 되는 것 등으로 보아 아마도 중풍은 한방 치료가 우위이 있는 것 생각이 든다. 이 환자에 대해서도 택가에서도 그렇게 생각하지만 필자도 그렇게 생각이 되어서 필[제의 신념으로 임상에 착수하고 있는 것이다]. 오늘도 침치와 약치를 겸했다.\n침치는 사관(四關)을 보하고 곡지(曲池)와 풍시(風市), 하삼리(下三里)를 보하고 약물은 가미사군자탕(加味四君子湯)을 투여했다.\n가미사군자탕\n인요(人蓼), 백출(白朮) 각 2전, 백복령(白茯苓), 진피(陳皮), 남[성], 지각(只角), 오약(烏藥), 강활(羌活), 당귀(當歸), 황금(黃芩), 황련(黃連) 병주초(並酒炒) 각 1전, 창손(蒼荪), 구증(九蒸), 구폭(九爆) 일양(一兩), 감초 5분. 1일 2점, 죽력 2시(匙) 조복.\n이 환자는 우불수이니 기허(氣虛)로 인한 질환으로서 사군자탕을 위주하여 우측과 같이 가미한 것이다. 우불수자에게 우측과 여히 가감(加減)하여 여러 번 치험한 바 있구. 영사는 다시 복용 시키려다가 음식을 많이 못 먹고 공복이 계속되는 환자이기에 영사의 복용은 선(選)한 것이다. 차약(茶藥)은 일반적으로 중풍에 영약으르시 반히 반신불수나 불어자에서 주세(酒洗) 구증구찬(九蒸九燦)야 가미하면 호성과를 길우며 제환리복(製丸里服)하여도 종다. 폭증폭(暴蒸爆)을 충실히 하여야 약효도 종고 구토(嘔吐) 인후통(咽喉痛) 등 부작용도 없다.\n\n8월 23일. 오늘은 병세가 악화되었을 염려는 별로 없었지만 그러나 충가(忠家) 앞에 당도하니 마음이 조마했다. 혹은 시 별증이나 생기지 않았나 하는 마음이 앞선다. 대문에 들어서니 이[지된 심인지 집안이 의외]로 [중용하고] [관심하다]. 여름이라 문을 활짝 열어 놓았는데 사람의 그림자가 띄이지 않는다. 다소 의아심을 가지고 주인을 찾았더니 환자의 부인 노자(老姿)가 환자가 열이 누워서 잠들었다가 일어나며 반가히[는다]. 어젯밤은 평안하자고 아침에는 밥 한 술 잡수셨기 때문에 안심이 되어서 친척들은 다 돌아가고 집안이 중용해져서 자기도 한 잠들었다는 것이다. 그제서야 나도 안심이 된다. 환자도 평온한 낯으로 잠들어 있다. 나는 슬며시 맥을 집히 보았니 맥상도 퇴 평온해졌다. 그러자 환자는 눈을 뜨고 쳐다보며 뭐라고 입을 열심히 놀리고 있으나 음[반]도 잘 나오지 않으니 무슨 말인지도 모지 분별할 수 없다. 이제는 의식도 월신(月新) 회복되어서서 말을 하느라고 애쓴다. 어디 아프지 않느냐고 물었더니 아프지 않다는 표정으로 대답한다. 오늘도 어제처럼 침치를 했다. [금일은] 침자할 때마다 조금 알아하는 표정을 한다. [앞은 줄 드 알게 된 모양이다]. 부인의 청심원을 계속 복용할 것을 청하기에 우황청심원 1개와 가미사군자탕 2첩을 투여했다.\n\n8월 24일. 날마다 차도(差度)가 현저하다. [금일은] 식사도 제법 받아 먹으며 과실도 간식으로 먹었다고 한다. 무어라고 말을 하지만 잘 알아들을 수는 없고 정신력도 퇴 종아졌다. 이런 식으로 나가면 몇 날이 안 가서 말도 할 것으로 추측된다. 연령은 60이 [념었]으나 이 가정에서는 아직 이분이 기등의 역할을 하는 모양인데 1일 속히 회복되어야지 이 모양으로 오래간다면 큰 일났다고 부인은 걱정한다. 매일 조금식 차도를 보게 되어 이제는 면사(免死)나 되니까 빨리 낫기를 원하는 마음에서 여러 가지로 속효 방법을 요청하고 있다.\n맥진을 하니 양맥이 퇴 평온해졌으며 처음에 비해서 유뇨, 인사불성, 불식, 전신불수, 불어 등 증이 전부 사라지고 지금은 우불수와 언어불명 등 증으로 전환했다. 부인에게는 앞으로 약 1주일이면 변소 출입 정도는 될 것이라고 말하고 계속하여 동일한 치법으로 시료(施療)했다.\n(15쪽 아래에서 계속)"
+ },
+ "summary": "1963년 8월 20일, 62세 남성 이○호가 중풍(卒中風)으로 쓰러져 인사불성, 전신불수, 언어불능, 유뇨, 음식 섭취 불가 상태로 왕진 치료를 받았다. 초진 시 맥은 양촌맥이 부대(浮大)하였고, 저자는 침으로 전신 요혈과 십정혈을 자침 출혈시키고 우황청심원, 영사분말, 평요탕을 처방하였다. 8월 21일 유뇨가 멈추고 의식이 다소 회복되었으며, 혈압이 높을 것을 우려했으나 허증(虛證)으로 인한 유뇨였기에 평요탕으로 보허하여 효과를 보았다. 8월 22일에는 전신불수가 우불수로 전환되고 미음을 삼킬 수 있게 되었으며, 소속명탕과 가미사군자탕을 투여하고 침 치료를 병행하였다. 저자는 중풍 치료에 한방과 침 치료가 양방보다 우수하다는 신념을 가지고 임상에 임하였다. 8월 23일 병세가 안정되고 의식이 더욱 회복되어 말을 시도하였으며, 8월 24일에는 식사와 간식을 섭취할 정도로 차도가 현저해졌다. 유뇨, 인사불성, 불식, 전신불수, 불어 등 초기 증상이 대부분 사라지고 우불수와 언어불명만 남아, 저자는 약 1주일이면 변소 출입이 가능할 것이라 전망하며 동일 치법을 지속하였다.",
+ "scripts": {
+  "podcast_title": "1964년 대한한의학회지 구논문 소개",
+  "narration": "1963년 8월 20일, 예순두 살 남성이 갑자기 쓰러져 말도 못하고 몸도 움직이지 못하는 중풍 증세로 왕진 치료를 받았습니다. 진찰해 보니 맥이 크게 떠 있고, 오줌을 가리지 못하며 의식도 없었습니다. 저자는 침으로 온몸의 중요한 혈과 손가락 끝 혈을 찔러 검은 피를 빼내고, 우황청심원과 영사분말, 평요탕을 처방했습니다. 다음 날 오줌이 멈추고 의식이 조금 돌아왔습니다. 혈압이 높을 걱정이 있었지만, 몸이 허해서 생긴 증상이었기에 보하는 약으로 효과를 보았습니다. 이틀 뒤에는 오른쪽 팔다리만 못 쓰는 상태로 바뀌었고, 미음을 조금씩 넘길 수 있게 되었습니다. 저자는 중풍에는 한방과 침 치료가 더 낫다는 믿음으로 치료에 임했습니다. 며칠이 지나자 식사도 하고 말도 시도하게 되었고, 처음의 심한 증상들은 대부분 사라졌습니다. 저자는 앞으로 일주일쯤이면 화장실 정도는 다닐 수 있을 것이라 전망하며 같은 치료법을 이어 갔습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1964년에 실린 중풍 치료 경험례를 함께 살펴보겠습니다. 어떤 환자였나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "예순두 살 남성으로, 어느 날 아침 갑자기 의식을 잃고 말도 못 하고 몸도 못 움직이는 상태로 왕진을 요청받았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "처음 진찰할 때 어떤 점이 가장 눈에 띄었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "맥이 크게 떠 있었고, 오줌을 가리지 못하며, 혀가 굳어 말도 못 하고 음식도 삼키지 못하는 상태였습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그때 바로 어떤 치료를 시작했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "침으로 온몸의 중요한 혈과 손가락 끝 혈을 찔러 검은 피를 빼내고, 우황청심원과 영사분말, 평요탕을 처방했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "평요탕은 어떤 약으로 이루어졌나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "인삼과 황기를 중심으로 복령, 당귀, 숙지황, 백출, 진피 등을 넣고 죽력을 타서 먹는 처방이었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "약을 쓴 뒤 첫날 변화는 어땠나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "오줌을 가리지 못하던 증상이 멈췄고, 의식도 조금 돌아온 듯했지만 아직 확실히 알 수는 없는 상태였습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "혈압이 높을까 봐 걱정했다고 들었는데, 왜 평요탕을 계속 썼나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "맥이 크게 떠 있어 혈압이 높아 보일 수 있었지만, 오줌을 못 가리는 것이 허증에서 온 것이 분명해서 몸을 보하는 약이 필요하다고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이틀째에는 몸 상태가 어떻게 바뀌었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "온몸을 못 쓰던 것이 오른쪽만 못 쓰는 상태로 바뀌었고, 미음을 조금씩 넘길 수 있을 만큼 나아졌습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이때는 어떤 약과 치료를 더했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "침으로 사관과 곡지, 풍시, 아래삼리 등을 보하고, 소속명탕과 가미사군자탕을 함께 쓰며 침과 약을 병행했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "저자는 중풍 치료에 대해 어떤 생각을 가지고 있었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "중풍은 병원에 입원하는 것보다 한의사에게 치료받는 것이 낫다는 믿음이 있었고, 실제로 여러 번 경험하며 한방과 침 치료가 더 좋은 성과를 보인다고 생각했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "며칠 뒤에는 환자가 얼마나 좋아졌나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "의식이 더 돌아와 말을 하려고 애쓰고, 식사도 어느 정도 받아 먹으며 처음의 심한 증상들이 대부분 사라졌습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "네, 오늘은 1963년 중풍 왕진 치료 기록을 함께 들었습니다. 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1964년에 실린 중풍 치료 경험례를 함께 살펴보겠습니다. 어떤 환자였나요?\n\n전문가: 예순두 살 남성으로, 어느 날 아침 갑자기 의식을 잃고 말도 못 하고 몸도 못 움직이는 상태로 왕진을 요청받았습니다.\n\n진행자: 처음 진찰할 때 어떤 점이 가장 눈에 띄었나요?\n\n전문가: 맥이 크게 떠 있었고, 오줌을 가리지 못하며, 혀가 굳어 말도 못 하고 음식도 삼키지 못하는 상태였습니다.\n\n진행자: 그때 바로 어떤 치료를 시작했나요?\n\n전문가: 침으로 온몸의 중요한 혈과 손가락 끝 혈을 찔러 검은 피를 빼내고, 우황청심원과 영사분말, 평요탕을 처방했습니다.\n\n진행자: 평요탕은 어떤 약으로 이루어졌나요?\n\n전문가: 인삼과 황기를 중심으로 복령, 당귀, 숙지황, 백출, 진피 등을 넣고 죽력을 타서 먹는 처방이었습니다.\n\n진행자: 약을 쓴 뒤 첫날 변화는 어땠나요?\n\n전문가: 오줌을 가리지 못하던 증상이 멈췄고, 의식도 조금 돌아온 듯했지만 아직 확실히 알 수는 없는 상태였습니다.\n\n진행자: 혈압이 높을까 봐 걱정했다고 들었는데, 왜 평요탕을 계속 썼나요?\n\n전문가: 맥이 크게 떠 있어 혈압이 높아 보일 수 있었지만, 오줌을 못 가리는 것이 허증에서 온 것이 분명해서 몸을 보하는 약이 필요하다고 보았습니다.\n\n진행자: 이틀째에는 몸 상태가 어떻게 바뀌었나요?\n\n전문가: 온몸을 못 쓰던 것이 오른쪽만 못 쓰는 상태로 바뀌었고, 미음을 조금씩 넘길 수 있을 만큼 나아졌습니다.\n\n진행자: 이때는 어떤 약과 치료를 더했나요?\n\n전문가: 침으로 사관과 곡지, 풍시, 아래삼리 등을 보하고, 소속명탕과 가미사군자탕을 함께 쓰며 침과 약을 병행했습니다.\n\n진행자: 저자는 중풍 치료에 대해 어떤 생각을 가지고 있었나요?\n\n전문가: 중풍은 병원에 입원하는 것보다 한의사에게 치료받는 것이 낫다는 믿음이 있었고, 실제로 여러 번 경험하며 한방과 침 치료가 더 좋은 성과를 보인다고 생각했습니다.\n\n진행자: 며칠 뒤에는 환자가 얼마나 좋아졌나요?\n\n전문가: 의식이 더 돌아와 말을 하려고 애쓰고, 식사도 어느 정도 받아 먹으며 처음의 심한 증상들이 대부분 사라졌습니다.\n\n진행자: 네, 오늘은 1963년 중풍 왕진 치료 기록을 함께 들었습니다. 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_2_200_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 68.45,
+   "bytes": 410925,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_2_200_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 21,
+   "gap_sec": 0.35,
+   "duration_sec": 160.03,
+   "bytes": 960429,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "뒤 여든다",
+   "corrected": "뒤여든다",
+   "reason": "띄어쓰기 오류"
+  },
+  {
+   "ocr": "죽기前에 빨 리",
+   "corrected": "죽기前에 빨리",
+   "reason": "띄어쓰기 오류"
+  },
+  {
+   "ocr": "急食濟",
+   "corrected": "急食滯",
+   "reason": "한의학 용어상 '食滯'가 적절"
+  },
+  {
+   "ocr": "關格이 되여서",
+   "corrected": "關格이 되어서",
+   "reason": "표기 통일"
+  },
+  {
+   "ocr": "鍼筒 하나 만을",
+   "corrected": "鍼筒 하나만",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "우굴거리는",
+   "corrected": "우글거리는",
+   "reason": "표준어 표기"
+  },
+  {
+   "ocr": "初舞",
+   "corrected": "初舞",
+   "reason": "원문 유지, 문맥상 '初舞'로 판독"
+  },
+  {
+   "ocr": "안房으로 드러가서",
+   "corrected": "안房으로 들어가서",
+   "reason": "'드러가서'는 '들어가서'의 오기"
+  },
+  {
+   "ocr": "脈율 집흐니",
+   "corrected": "脈을 집으니",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "兩 脉이",
+   "corrected": "兩 脈이",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "이러나는듯",
+   "corrected": "일어나는듯",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "언 제부터",
+   "corrected": "언제부터",
+   "reason": "띄어쓰기 오류"
+  },
+  {
+   "ocr": "家族에게 골었더",
+   "corrected": "家族에게 물었더",
+   "reason": "문맥상 '물었더'의 오기"
+  },
+  {
+   "ocr": "어겠밤",
+   "corrected": "어젯밤",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "그림다고",
+   "corrected": "그렇다고",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "한 다",
+   "corrected": "한다",
+   "reason": "띄어쓰기 오류"
+  },
+  {
+   "ocr": "意號이",
+   "corrected": "意昏이",
+   "reason": "한의학 용어상 '意昏'이 적절"
+  },
+  {
+   "ocr": "全天下\n透가",
+   "corrected": "全身不\n遂가",
+   "reason": "문맥상 '全身不遂'의 오기"
+  },
+  {
+   "ocr": "톨을, 뚜착도,",
+   "corrected": "足을, 足踏도,",
+   "reason": "문맥상 '足·足踏'의 오기"
+  },
+  {
+   "ocr": "싸공개며",
+   "corrected": "싸대며",
+   "reason": "문맥상 '싸대며'의 오기"
+  },
+  {
+   "ocr": "典審에",
+   "corrected": "典審에",
+   "reason": "원문 유지, '典審'은 인용 출처로 보임"
+  },
+  {
+   "ocr": "不可救라했으니",
+   "corrected": "不可救라 했으니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "念應는",
+   "corrected": "念慮는",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "眼開하고鼻肝",
+   "corrected": "眼開하고鼻孔",
+   "reason": "문맥상 '鼻孔'의 오기"
+  },
+  {
+   "ocr": "不治\n證은",
+   "corrected": "不治\n證은",
+   "reason": "원문 유지, 줄바꿈 보존"
+  },
+  {
+   "ocr": "열에는 발로 뵈이는 점은",
+   "corrected": "열에는 발로 뵈이는 점은",
+   "reason": "원문 유지, 판독 불명 부분"
+  },
+  {
+   "ocr": "女子가 自구만을\n고 있다",
+   "corrected": "女子가 自구만을\n고 있다",
+   "reason": "원문 유지, 판독 불명 부분"
+  },
+  {
+   "ocr": "이러서서",
+   "corrected": "일어서서",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "곽찼다",
+   "corrected": "가득찼다",
+   "reason": "문맥상 '가득찼다'의 오기"
+  },
+  {
+   "ocr": "注視하고 있는 지이다",
+   "corrected": "注視하고 있는 것이다",
+   "reason": "문맥상 '것이다'의 오기"
+  },
+  {
+   "ocr": "操心 스러웠다",
+   "corrected": "操心스러웠다",
+   "reason": "띄어쓰기 오류"
+  },
+  {
+   "ocr": "가라 앉이고",
+   "corrected": "가라앉히고",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "鍼筒을 고내서",
+   "corrected": "鍼筒을 꺼내서",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "鍼刺 하고",
+   "corrected": "鍼刺하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "刺鍼出血點\n다",
+   "corrected": "刺鍼出血點\n다",
+   "reason": "원문 유지, '點다'는 판독 불명"
+  },
+  {
+   "ocr": "방을지여",
+   "corrected": "방을지어",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "血色 은",
+   "corrected": "血色은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "死血인양",
+   "corrected": "死血인양",
+   "reason": "원문 유지, '인양'은 '인 양'으로 볼 수 있으나 원문 존중"
+  },
+  {
+   "ocr": "帶하였기대\n때문에",
+   "corrected": "帶하였기에\n때문에",
+   "reason": "문맥상 '기에'로 교정"
+  },
+  {
+   "ocr": "모두敷聲을",
+   "corrected": "모두 敷聲을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "枰 蓼莪湯",
+   "corrected": "과 蓼莪湯",
+   "reason": "문맥상 '과'의 오기"
+  },
+  {
+   "ocr": "一錢重枰",
+   "corrected": "一錢重과",
+   "reason": "문맥상 '과'의 오기"
+  },
+  {
+   "ocr": "하라고일리\n주고",
+   "corrected": "하라고 일러\n주고",
+   "reason": "띄어쓰기 및 오기 교정"
+  },
+  {
+   "ocr": "蓼莪湯處力",
+   "corrected": "蓼莪湯處方",
+   "reason": "문맥상 '處方'의 오기"
+  },
+  {
+   "ocr": "人蔘黃莖各五錢",
+   "corrected": "人蔘黃耆各五錢",
+   "reason": "약재명 '黃耆'의 오기"
+  },
+  {
+   "ocr": "白茯苓當節熟",
+   "corrected": "白茯苓當歸熟",
+   "reason": "약재명 '當歸'의 오기"
+  },
+  {
+   "ocr": "白虎陳皮",
+   "corrected": "白朮陳皮",
+   "reason": "약재명 '白朮'의 오기"
+  },
+  {
+   "ocr": "升脈肉桂",
+   "corrected": "升麻肉桂",
+   "reason": "약재명 '升麻'의 오기"
+  },
+  {
+   "ocr": "生于五片大 得二枚",
+   "corrected": "生薑五片大 棗二枚",
+   "reason": "약재명 '生薑·棗'의 오기"
+  },
+  {
+   "ocr": "水煎化야竹力三週式調服",
+   "corrected": "水煎和야竹瀝三週式調服",
+   "reason": "문맥상 '和야·竹瀝' 교정"
+  },
+  {
+   "ocr": "八月二十一日午前に",
+   "corrected": "八月二十一日午前에",
+   "reason": "한자·한글 혼용 통일"
+  },
+  {
+   "ocr": "往診을晴하기에",
+   "corrected": "往診을請하기에",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "病勢가어떻냐",
+   "corrected": "病勢가 어떠냐",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "알수없 다는",
+   "corrected": "알 수 없다는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "患家\n로",
+   "corrected": "患家로",
+   "reason": "불필요한 줄바꿈 제거"
+  },
+  {
+   "ocr": "證勢는 遺尿症이였는데",
+   "corrected": "證勢는 遺尿症이였는데",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奏效했든지",
+   "corrected": "奏效했는지",
+   "reason": "문맥상 '했는지' 교정"
+  },
+  {
+   "ocr": "放尿하는\n것은",
+   "corrected": "放尿하는\n것은",
+   "reason": "원문 유지, 줄바꿈 보존"
+  },
+  {
+   "ocr": "多小는",
+   "corrected": "多少는",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "恢復이",
+   "corrected": "回復이",
+   "reason": "표기 통일"
+  },
+  {
+   "ocr": "確認할 수\n는 없다",
+   "corrected": "確認할 수\n는 없다",
+   "reason": "원문 유지, 줄바꿈 보존"
+  },
+  {
+   "ocr": "投藥時に",
+   "corrected": "投藥時에",
+   "reason": "한자·한글 혼용 통일"
+  },
+  {
+   "ocr": "蓼莪湯 을",
+   "corrected": "蓼莪湯을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "망시켰든 것이다",
+   "corrected": "망쳤든 것이다",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "本是",
+   "corrected": "本是",
+   "reason": "원문 유지, '本是'는 '본래'의 의미"
+  },
+  {
+   "ocr": "浮脉이지만",
+   "corrected": "浮脈이지만",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "特히",
+   "corrected": "特히",
+   "reason": "원문 유지, '특히'의 한자 표기"
+  },
+  {
+   "ocr": "或血壓이",
+   "corrected": "或血壓이",
+   "reason": "원문 유지, '或'은 '혹시'의 의미"
+  },
+  {
+   "ocr": "念慮가",
+   "corrected": "念慮가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "生覺되기 때문에 이었다",
+   "corrected": "生覺되기 때문이었다",
+   "reason": "문맥상 '때문이었다' 교정"
+  },
+  {
+   "ocr": "遺尿을",
+   "corrected": "遺尿를",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "血壓을\n이다",
+   "corrected": "血壓을\n조절이다",
+   "reason": "문맥상 '조절이다'로 추정되나 원문 훼손 우려 있어 '血壓을\n이다' 유지"
+  },
+  {
+   "ocr": "調整하는 데 도 음이 된다",
+   "corrected": "調整하는 데도 도움이 된다",
+   "reason": "문맥상 '도음이→도움이' 교정"
+  },
+  {
+   "ocr": "間間",
+   "corrected": "間間",
+   "reason": "원문 유지, '가끔'의 의미"
+  },
+  {
+   "ocr": "利用 을",
+   "corrected": "利用을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "비비하고",
+   "corrected": "비비하고",
+   "reason": "원문 유지, '비비다'의 활용형"
+  },
+  {
+   "ocr": "침칠하며",
+   "corrected": "침침하며",
+   "reason": "문맥상 '침침하며'의 오기"
+  },
+  {
+   "ocr": "높아질때에",
+   "corrected": "높아질 때에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一錢重式",
+   "corrected": "一錢重式",
+   "reason": "원문 유지, '式'은 '씩'의 의미"
+  },
+  {
+   "ocr": "空心冷水 服하면",
+   "corrected": "空心冷水服하면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "四、五日連服으로",
+   "corrected": "四、五日連服으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "快清해지며",
+   "corrected": "快清해지며",
+   "reason": "원문 유지, '깨끗해지며'의 의미"
+  },
+  {
+   "ocr": "限十日連服하면",
+   "corrected": "限十日連服하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "快差해\n지고",
+   "corrected": "快差해\n지고",
+   "reason": "원문 유지, 줄바꿈 보존"
+  },
+  {
+   "ocr": "종체로",
+   "corrected": "종체로",
+   "reason": "원문 유지, '終體로' 추정"
+  },
+  {
+   "ocr": "飲食을 攝取못하는",
+   "corrected": "飲食을 攝取 못하는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "弱한 患 者에게는",
+   "corrected": "弱한 患者에게는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "連服을 禁한다",
+   "corrected": "連服을 禁한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "血 壓을",
+   "corrected": "血壓을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "整調하기 爲하야",
+   "corrected": "整調하기 爲하여",
+   "reason": "표기 통일"
+  },
+  {
+   "ocr": "靈砂을",
+   "corrected": "靈砂를",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "一錢重 服用했는데",
+   "corrected": "一錢重服用했는데",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "效藥를",
+   "corrected": "效藥을",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "본 모양으로 오늘",
+   "corrected": "본 모양으로 오늘",
+   "reason": "원문 유지, 문장 미완성"
+  },
+  {
+   "ocr": "還尿만 덧었",
+   "corrected": "遺尿만 덜었",
+   "reason": "문맥상 遺尿(오줌싸개) 관련 서술이며 '덧었'은 '덜었'의 오기로 보임"
+  },
+  {
+   "ocr": "血壓은 더 울으지 않고",
+   "corrected": "血壓은 더 오르지 않고",
+   "reason": "혈압이 더 오르지 않는다는 의미로 '울으지'는 '오르지'의 오기"
+  },
+  {
+   "ocr": "遺尿만 멋었",
+   "corrected": "遺尿만 멎었",
+   "reason": "'멋었'은 '멎었(멈췄다)'의 오기로 보임"
+  },
+  {
+   "ocr": "多毕한",
+   "corrected": "多幸한",
+   "reason": "'多毕'은 '多幸(다행)'의 오기로 보임"
+  },
+  {
+   "ocr": "若斗平穩",
+   "corrected": "若斗平穩",
+   "reason": "판독 불명이나 문맥상 '若斗'는 그대로 두되 의심됨"
+  },
+  {
+   "ocr": "若子平穩",
+   "corrected": "若子平穩",
+   "reason": "판독 불명이나 문맥상 '若子'는 그대로 두되 의심됨"
+  },
+  {
+   "ocr": "體狀意識은多少恢復된듯하며左",
+   "corrected": "體狀意識은多少恢復된듯하며左",
+   "reason": "좌측 관련 서술이 이어질 것으로 보이나 원문 유지"
+  },
+  {
+   "ocr": "手指와足指는若干움직이고舌強不",
+   "corrected": "手指와足指는若干움직이고舌強不",
+   "reason": "문장이 끊겨 있으나 원문 유지"
+  },
+  {
+   "ocr": "語如前、米飲程度는嚥下할수있다。",
+   "corrected": "語如前、米飲程度는嚥下할수있다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "察했다。鮫",
+   "corrected": "察했다。",
+   "reason": "'鮫'는 불필요한 삽입으로 보여 삭제"
+  },
+  {
+   "ocr": "錢治와 藥治量 兼했다。 錢",
+   "corrected": "鍼治와 藥治를 兼했다。 鍼",
+   "reason": "'錢治'는 '鍼治', '量'은 '를', 뒤의 '錢'도 '鍼'의 오기로 보임"
+  },
+  {
+   "ocr": "牛黃清心",
+   "corrected": "牛黃清心",
+   "reason": "원문 유지(牛黃清心元의 일부)"
+  },
+  {
+   "ocr": "小續命湯",
+   "corrected": "小續命湯",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "杏仁黄芩",
+   "corrected": "杏仁黃芩",
+   "reason": "'黄'은 '黃'의 약자로 보이나 통일성 위해 유지 가능"
+  },
+  {
+   "ocr": "防風一錢半 防己肉桂杏仁黃芩",
+   "corrected": "防風一錢半 防己肉桂杏仁黃芩",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "日草谷一錢",
+   "corrected": "日草谷一錢",
+   "reason": "'日草谷'은 약재명으로 의심되나 판독 불명"
+  },
+  {
+   "ocr": "白芍藥人蓼川芎臟黃甘草各一錢",
+   "corrected": "白芍藥人蓼川芎臟黃甘草各一錢",
+   "reason": "'人蓼'는 '人蔘' 또는 '人蓼' 의심, '臟黃'은 '蒼黃' 등 의심되나 원문 유지"
+  },
+  {
+   "ocr": "附子五分干三召二竹力三題調服",
+   "corrected": "附子五分干三召二竹瀝三匙調服",
+   "reason": "'竹力'은 '竹瀝', '三題'는 '三匙'의 오기로 보임"
+  },
+  {
+   "ocr": "二題調服",
+   "corrected": "二匙調服",
+   "reason": "'題'는 '匙'의 오기로 보임"
+  },
+  {
+   "ocr": "每日往",
+   "corrected": "每日往",
+   "reason": "문장이 끊겨 있으나 원문 유지"
+  },
+  {
+   "ocr": "或時、夕 밤",
+   "corrected": "或時、夕 밤",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "惡化되지나앉안나하는",
+   "corrected": "惡化되지나않았나하는",
+   "reason": "'앉안나'는 '않았나'의 오기로 보임"
+  },
+  {
+   "ocr": "반가운\n낮으로맞어준다다。",
+   "corrected": "반가운\n낯으로맞아준다다。",
+   "reason": "'낮으로'는 '낯으로', '맞어준다다'는 '맞아준다다'의 오기로 보임"
+  },
+  {
+   "ocr": "忠者는말은하\n는 말은 하\n지못하나마",
+   "corrected": "患者는말은\n하지못하나마",
+   "reason": "'忠者'는 '患者'의 오기, 중복 문장 정리"
+  },
+  {
+   "ocr": "意識은퇴好轉되여서醫\n轉되어서醫",
+   "corrected": "意識는好轉되여서\n醫",
+   "reason": "중복 및 '은퇴'는 '는'의 오기로 보여 정리"
+  },
+  {
+   "ocr": "아였고左便",
+   "corrected": "아였고左便",
+   "reason": "문맥상 '아였고'는 '이었으며' 등의 오기로 의심되나 원문 유지"
+  },
+  {
+   "ocr": "手足은 펴힘있게 움직기며完全히\n며 완전히",
+   "corrected": "手足은 펴힘있게 움직이며\n완전히",
+   "reason": "중복 및 '움직기며'는 '움직이며'의 오기로 보임"
+  },
+  {
+   "ocr": "全身不遂에서右不遂로轉換되었고\n이 넘긴다。",
+   "corrected": "全身不遂에서右不遂로轉換되었고\n이 넘긴다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "多다는",
+   "corrected": "多다는",
+   "reason": "'多다는'은 '많다는'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "있었기. 대군에",
+   "corrected": "있었기에. 大軍에",
+   "reason": "'대군'은 '大軍' 또는 문맥상 다른 의미 의심"
+  },
+  {
+   "ocr": "걷우는",
+   "corrected": "걷우는",
+   "reason": "'걷우는'은 '거두는'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "效果를 얻지 못했던 이 도",
+   "corrected": "效果를 얻지 못했던 이도",
+   "reason": "'이 도'는 '이도'의 오기로 보임"
+  },
+  {
+   "ocr": "優位\n이 있는것",
+   "corrected": "優位\n에 있는것",
+   "reason": "'이'는 '에'의 오기로 보임"
+  },
+  {
+   "ocr": "生覺이 든다。 이患者에 對\n해서도 宅家에서도 그렇게 生覺하지만 筆\n者도",
+   "corrected": "生覺이 든다。 이患者에 對\n해서도 宅家에서도 그렇게 生覺하지만 筆\n者도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "必\n際의 信念",
+   "corrected": "必\n至의 信念",
+   "reason": "'際'는 '至'의 오기로 보임"
+  },
+  {
+   "ocr": "鍼治는 四關을 補하고 曲地와 風市\n下三里를 補하고",
+   "corrected": "鍼治는 四關을 補하고 曲地와 風市\n下三里를 補하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "加味四君子\n湯",
+   "corrected": "加味四君子\n湯",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "人蓼 白朮 各二錢",
+   "corrected": "人蔘 白朮 各二錢",
+   "reason": "'人蓼'는 '人蔘'의 오기로 보임"
+  },
+  {
+   "ocr": "白茯苓 陳皮 南\n星 只角 烏藥 羌活 當歸 黃芩 黃連並\n酒炒 各一錢",
+   "corrected": "白茯苓 陳皮 南\n星 只角 烏藥 羌活 當歸 黃芩 黃連並\n酒炒 各一錢",
+   "reason": "'只角'은 '梔子' 또는 '只角' 의심되나 원문 유지"
+  },
+  {
+   "ocr": "蒼荪 九蒸 九爆 一兩",
+   "corrected": "蒼荪 九蒸 九爆 一兩",
+   "reason": "'蒼荪'은 '蒼朮'의 오기로 보임, '九爆'은 '九炒' 의심"
+  },
+  {
+   "ocr": "一日二點 竹力二匙 調服",
+   "corrected": "一日二點 竹瀝二匙 調服",
+   "reason": "'竹力'은 '竹瀝'의 오기"
+  },
+  {
+   "ocr": "為主야",
+   "corrected": "為主야",
+   "reason": "'為主야'는 '為主하여' 등의 생략형으로 보이나 원문 유지"
+  },
+  {
+   "ocr": "右와如히",
+   "corrected": "右와如히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "있구。",
+   "corrected": "있구。",
+   "reason": "'있구'는 '있구(있구나)'의 구어체로 보이나 원문 유지"
+  },
+  {
+   "ocr": "靈砂는 多시 服用 사키러다가",
+   "corrected": "靈砂는 다시 服用 시키러다가",
+   "reason": "'多시'는 '다시', '사키러다가'는 '시키러다가'의 오기"
+  },
+  {
+   "ocr": "選한 것이\n다。",
+   "corrected": "選한 것이\n다。",
+   "reason": "'選한'은 '選(선택)한' 또는 '멈춘'의 의미로 보이나 원문 유지"
+  },
+  {
+   "ocr": "茶養은 一般的으로 中風에 靈藥\n으르시 伴히半身不遂나不語者에서",
+   "corrected": "茶養은 一般的으로 中風에 靈藥\n으로시 伴히半身不遂나不語者에서",
+   "reason": "'으르시'는 '으로시'의 오기"
+  },
+  {
+   "ocr": "酒洗九蒸九燦야",
+   "corrected": "酒洗九蒸九燦야",
+   "reason": "'九燦'은 '九燦' 또는 '九爛' 의심되나 원문 유지"
+  },
+  {
+   "ocr": "好成果를\n길우며",
+   "corrected": "好成果를\n거두며",
+   "reason": "'길우며'는 '거두며'의 오기"
+  },
+  {
+   "ocr": "製丸里服하여도종다。",
+   "corrected": "製丸里服하여도종다。",
+   "reason": "'종다'는 '좋다'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "폭蒸爆\n을忠實히하여야藥效도종고",
+   "corrected": "폭蒸爆\n을忠實히하여야藥效도좋고",
+   "reason": "'종고'는 '좋고'의 오기"
+  },
+  {
+   "ocr": "嘔喉\n痛等副作用도없다。",
+   "corrected": "嘔吐\n痛等副作用도없다。",
+   "reason": "'嘔喉'는 '嘔吐'의 오기로 보임"
+  },
+  {
+   "ocr": "八月二十三日오늘은病勢가惡化\n되었을念慮는別로 없었지만그러나",
+   "corrected": "八月二十三日오늘은病勢가惡化\n되었을念慮는別로 없었지만그러나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "忠家앞에當到하니",
+   "corrected": "患者家앞에當到하니",
+   "reason": "'忠家'는 '患者家'의 오기"
+  },
+  {
+   "ocr": "或時別症이나생기지않었나하는",
+   "corrected": "或時別症이나생기지않았나하는",
+   "reason": "'않었나'는 '않았나'의 오기"
+  },
+  {
+   "ocr": "이\n지된 심인지",
+   "corrected": "이\n지된 심인지",
+   "reason": "'이지된'은 '이지러진' 또는 '어지러운' 등의 오기로 의심되나 원문 유지"
+  },
+  {
+   "ocr": "집안이意外로중용하고\n関散하다。",
+   "corrected": "집안이意外로조용하고\n閑散하다。",
+   "reason": "'중용하고'는 '조용하고', '関散'은 '閑散'의 오기로 보임"
+  },
+  {
+   "ocr": "사람의그림자가퇴이지않\n는다。",
+   "corrected": "사람의그림자가뜨이지않\n는다。",
+   "reason": "'퇴이지'는 '뜨이지'의 오기"
+  },
+  {
+   "ocr": "多少疑訝心율가지고主人율\n찾었드니",
+   "corrected": "多少疑訝心을가지고主人을\n찾았드니",
+   "reason": "'율'은 '을', '찾었드니'는 '찾았드니'의 오기"
+  },
+  {
+   "ocr": "患者의婦人老姿가患者열\n이누어서잠들었다가",
+   "corrected": "患者의婦人老姿가患者옆\n에누어서잠들었다가",
+   "reason": "'老姿'는 '老姿(늙은 모습)' 또는 '老者' 의심, '熱'은 '옆'의 오기"
+  },
+  {
+   "ocr": "반가\n히는다。",
+   "corrected": "반가\n이 맞는다。",
+   "reason": "'히는다'는 '이 맞는다'의 오기로 보임"
+  },
+  {
+   "ocr": "어젯밤은平安하자고아\n침에는밥드한술잡수셨기때문에",
+   "corrected": "어젯밤은平安하자고\n아침에는밥한술잡수셨기때문에",
+   "reason": "'아\n침'은 '아침', '밥드한술'은 '밥한술'의 오기"
+  },
+  {
+   "ocr": "집안이중용해저서",
+   "corrected": "집안이조용해져서",
+   "reason": "'중용해저서'는 '조용해져서'의 오기"
+  },
+  {
+   "ocr": "나는슬머시脈을집히보\n았니脈狀도퇴平穩해졌다。",
+   "corrected": "나는슬며시脈을집어보\n았니脈狀도퇴平穩해졌다。",
+   "reason": "'슬머시'는 '슬며시', '집히보'는 '집어보', '퇴'는 '대'의 오기 의심"
+  },
+  {
+   "ocr": "音\n盤도잘나오지않지니와",
+   "corrected": "音\n盤도잘나오지않지니와",
+   "reason": "'音盤'은 '音聲' 또는 '말소리'의 오기로 의심되나 원문 유지"
+  },
+  {
+   "ocr": "모지\n分別할수없다。",
+   "corrected": "모지\n分別할수없다。",
+   "reason": "'모지'는 '전혀' 또는 '도무지'의 오기로 의심되나 원문 유지"
+  },
+  {
+   "ocr": "意識도월신恢復되여서서",
+   "corrected": "意識도월신恢復되여서",
+   "reason": "'월신'은 '훨씬'의 오기, 중복 '서' 정리"
+  },
+  {
+   "ocr": "어디앞으지않느냐고묻었\n드니앞으지않다는表情으로對答한\n다。",
+   "corrected": "어디앞으지않느냐고묻었\n드니앞으지않다는表情으로對答한\n다。",
+   "reason": "'앞으지않'은 '아프지 않'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "今日は鍼刺할때마다",
+   "corrected": "今日은鍼刺할때마다",
+   "reason": "'今日は'는 일본어 투로 '今日은'의 오기"
+  },
+  {
+   "ocr": "조금알아하는\n表情을한다。",
+   "corrected": "조금알아하는\n表情을한다。",
+   "reason": "'알아하는'은 '아파하는'의 오기로 보임"
+  },
+  {
+   "ocr": "앞은줄드알게된모양\n이다。",
+   "corrected": "아픈줄드알게된모양\n이다。",
+   "reason": "'앞은줄드'는 '아픈줄은'의 오기로 보임"
+  },
+  {
+   "ocr": "婦人의請心元을繼續服用할것\n을請하기에",
+   "corrected": "婦人의請心元을繼續服用할것\n을請하기에",
+   "reason": "'請心元'은 '淸心元(牛黃清心元)'의 오기로 보임"
+  },
+  {
+   "ocr": "八月二十四日 날마다差度가顯著\n하다。",
+   "corrected": "八月二十四日 날마다差度가顯著\n하다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "今日は食事도",
+   "corrected": "今日은食事도",
+   "reason": "'今日は'는 '今日은'의 오기"
+  },
+  {
+   "ocr": "果實도間食으로먹었다고한다。",
+   "corrected": "果實도間食으로먹었다고한다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "精神力도퇴종아졌다。",
+   "corrected": "精神力도퇴종아졌다。",
+   "reason": "'퇴종아졌다'는 '퇴(退)增아졌다' 또는 '좋아졌다'의 오기로 의심되나 원문 유지"
+  },
+  {
+   "ocr": "推側된다。",
+   "corrected": "推測된다。",
+   "reason": "'推側'은 '推測'의 오기"
+  },
+  {
+   "ocr": "年令은六十이\n념었으나",
+   "corrected": "年令은六十이\n넘었으나",
+   "reason": "'념었으나'는 '넘었으나'의 오기"
+  },
+  {
+   "ocr": "기등의役割을하는모양인데",
+   "corrected": "기둥의役割을하는모양인데",
+   "reason": "'기등'은 '기둥'의 오기"
+  },
+  {
+   "ocr": "一日速\n히恢復되여야지",
+   "corrected": "一日速\n히恢復되어야지",
+   "reason": "'되여야지'는 '되어야지'의 오기"
+  },
+  {
+   "ocr": "큰 일났다 고 婦人 은 걱정 한다。",
+   "corrected": "큰 일났다고 婦人은 걱정 한다。",
+   "reason": "띄어쓰기 및 '고' 정리"
+  },
+  {
+   "ocr": "每日 조금式差度률보게되어",
+   "corrected": "每日 조금式差度를보게되어",
+   "reason": "'差度률'은 '差度를'의 오기"
+  },
+  {
+   "ocr": "免死나 되니가",
+   "corrected": "免死나 되니까",
+   "reason": "'되니가'는 '되니까'의 오기"
+  },
+  {
+   "ocr": "速效方法を要請하고있다。",
+   "corrected": "速效方法을要請하고있다。",
+   "reason": "'方法を'은 일본어 투로 '方法을'의 오기"
+  },
+  {
+   "ocr": "兩脈이퇴平穩해졌\n으며",
+   "corrected": "兩脈이대平穩해졌\n으며",
+   "reason": "'퇴'는 '대'의 오기 의심"
+  },
+  {
+   "ocr": "遺尿人事不省\n不食全身不遂不語等症이全部사라\n지고",
+   "corrected": "遺尿人事不省\n不食全身不遂不語等症이全部사라\n지고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "只今은右不遂와言語不明等證\n으로轉換했다。",
+   "corrected": "只今은右不遂와言語不明等證\n으로轉換했다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "約一週日이면便所出入程度는될것\n이라고말하고",
+   "corrected": "約一週日이면便所出入程度는될것\n이라고말하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(十五頁下에서속)",
+   "corrected": "(十五頁下에서속)",
+   "reason": "원문 유지(지면 안내)"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목 하단 저자명",
+   "issue": "저자 '金 晚 軾'의 한자 표기 확인 필요 (원문 '金 晩 軾'과 차이)",
+   "detail": "메타데이터에는 '金 晩 軾'으로 기재, OCR 원문은 '金 晚 軾'으로 표기됨"
+  },
+  {
+   "location": "證狀 줄바꿈 부분",
+   "issue": "不省人事全身不遂舌強不 語水穀不入遺尿의 띄어쓰기 및 의미 단위 확인 필요",
+   "detail": "원문은 줄바꿈 없이 이어져 있어 의미 구분이 모호함"
+  },
+  {
+   "location": "初舞",
+   "issue": "문맥상 '初舞'가 적절한지 확인 필요",
+   "detail": "'初舞' 또는 '初霧' 등 다른 글자 가능성"
+  },
+  {
+   "location": "眼開하고鼻肝 聲",
+   "issue": "'鼻肝 聲' 부분의 판독 불명",
+   "detail": "'鼻孔聲' 또는 다른 표현 가능성, 문맥상 호흡음 관련으로 추정"
+  },
+  {
+   "location": "열에는 발로 뵈이는 점은 女子가 自구만을\n고 있다",
+   "issue": "전체 문장이 판독 불명",
+   "detail": "의미 파악이 어려우며 오탈자 또는 판독성 낮은 부분"
+  },
+  {
+   "location": "刺鍼出血點\n다",
+   "issue": "'點다' 부분의 판독 불명",
+   "detail": "'點血多' 또는 다른 표현 가능성"
+  },
+  {
+   "location": "蓼莪湯處方 약재 구성",
+   "issue": "약재명 및 분량 표기 확인 필요",
+   "detail": "人蔘黃耆各五錢, 白茯苓當歸熟地黃白朮陳皮各一錢 등 약재명과 분량 정확성 검토 필요"
+  },
+  {
+   "location": "生于五片大 得二枚",
+   "issue": "'生于'는 '生薑', '得'은 '棗'의 오기로 보이나 확인 필요",
+   "detail": "약재명 판독 불확실"
+  },
+  {
+   "location": "水煎化야竹力三週式調服",
+   "issue": "'化야', '竹力', '三週式' 등 표기 확인 필요",
+   "detail": "'和야', '竹瀝', '三週式' 등으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "往診을晴하기에",
+   "issue": "'晴'은 '請'의 오기로 보이나 확인 필요",
+   "detail": "문맥상 '請診'으로 추정"
+  },
+  {
+   "location": "血壓을\n이다",
+   "issue": "문장이 불완전하여 '血壓을 조절이다' 등 추정되나 원문 확인 필요",
+   "detail": "줄바꿈으로 문장이 끊겨 의미 파악 어려움"
+  },
+  {
+   "location": "종체로",
+   "issue": "'종체로'의 의미 확인 필요",
+   "detail": "'終體로' 또는 다른 표현 가능성"
+  },
+  {
+   "location": "效藥를 본 모양으로 오늘",
+   "issue": "문장이 미완성 상태로 끝남",
+   "detail": "청크 끝부분으로 다음 청크에서 이어질 가능성"
+  },
+  {
+   "location": "遺尿者는 不可救",
+   "issue": "인용 출처 '典審' 확인 필요",
+   "detail": "'典審'이 특정 의서 또는 문헌을 가리키는지 확인 필요"
+  },
+  {
+   "location": "靈砂粉末 一錢重枰",
+   "issue": "'枰'은 '과'의 오기로 교정했으나 원문 확인 필요",
+   "detail": "문맥상 '一錢重과 蓼莪湯二貼'으로 읽힘"
+  },
+  {
+   "location": "八月二十日",
+   "issue": "초진 날짜와 본문 내용 날짜 정합성 확인",
+   "detail": "초진은 8월 20일, 8월 21일 오전 재방문으로 이어짐"
+  },
+  {
+   "location": "患者 李○鎬",
+   "issue": "환자 이름 중 '○' 처리 확인",
+   "detail": "원문에서 이름 일부가 가려졌거나 생략된 것으로 보임"
+  },
+  {
+   "location": "兩寸脈浮大",
+   "issue": "맥상 표기 '兩寸脈'의 의미 확인",
+   "detail": "'兩寸脈'은 양 촌맥을 의미하는지, 또는 '兩脈浮大'인지 확인 필요"
+  },
+  {
+   "location": "不語水穀不入",
+   "issue": "증상 기술에서 '不語'와 '水穀不入' 사이 의미 단위 확인",
+   "detail": "원문은 띄어쓰기 없이 연결되어 있음"
+  },
+  {
+   "location": "還尿만 덧었 / 血壓은 더 울으지 않고 遺尿만 멋었",
+   "issue": "遺尿 관련 서술이나 '還尿', '덧었', '울으지', '멋었' 등 오탈자 많아 정확한 판독 필요",
+   "detail": "원문: 還尿만 덧었 / 血壓은 더 울으지 않고 遺尿만 멋었"
+  },
+  {
+   "location": "若斗平穩 / 若子平穩",
+   "issue": "의미 불명의 구절로 판독 불명 가능성",
+   "detail": "원문: 若斗平穩 / 若子平穩"
+  },
+  {
+   "location": "日草谷一錢",
+   "issue": "약재명으로 보이나 '日草谷'이 무엇인지 확인 필요",
+   "detail": "원문: 日草谷一錢"
+  },
+  {
+   "location": "白芍藥人蓼川芎臟黃甘草各一錢",
+   "issue": "'人蓼', '臟黃' 등 약재명 판독 의심",
+   "detail": "원문: 白芍藥人蓼川芎臟黃甘草各一錢"
+  },
+  {
+   "location": "附子五分干三召二竹力三題調服 / 二題調服",
+   "issue": "'竹力'은 '竹瀝', '三題/二題'는 '三匙/二匙'의 오기로 보이나 확인 필요",
+   "detail": "원문: 附子五分干三召二竹力三題調服 / 二題調服"
+  },
+  {
+   "location": "忠者는말은하 / 忠家앞에當到하니",
+   "issue": "'忠者', '忠家'는 '患者', '患者家'의 오기로 보이나 확인 필요",
+   "detail": "원문: 忠者는말은하 / 忠家앞에當到하니"
+  },
+  {
+   "location": "大門에 들어서니 이\n지된 심인지",
+   "issue": "'이지된 심인지'의 의미가 불분명하여 판독 불명 가능성",
+   "detail": "원문: 이\n지된 심인지"
+  },
+  {
+   "location": "患者의婦人老姿가患者熱\n이누어서잠들었다가",
+   "issue": "'老姿', '熱(옆?)' 등 판독 의심",
+   "detail": "원문: 患者의婦人老姿가患者熱\n이누어서잠들었다가"
+  },
+  {
+   "location": "音\n盤도잘나오지않지니와",
+   "issue": "'音盤'이 '말소리/음성'을 뜻하는지 확인 필요",
+   "detail": "원문: 音\n盤도잘나오지않지니와"
+  },
+  {
+   "location": "精神力도퇴종아졌다。",
+   "issue": "'퇴종아졌다'의 의미가 불분명하여 판독 불명 가능성",
+   "detail": "원문: 精神力도퇴종아졌다。"
+  },
+  {
+   "location": "婦人의請心元을繼續服用",
+   "issue": "'請心元'은 '淸心元(牛黃清心元)'의 오기로 보이나 확인 필요",
+   "detail": "원문: 婦人의請心元을繼續服用"
+  },
+  {
+   "location": "八月二十四日 날마다差度가顯著",
+   "issue": "'差度'는 '差度(차이/차도)'인지 '差度(회복 정도)'인지 문맥 확인 필요",
+   "detail": "원문: 八月二十四日 날마다差度가顯著"
+  },
+  {
+   "location": "約一週日이면便所出入程度는될것",
+   "issue": "'便所出入程度'의 정확한 의미(화장실 출입 가능 정도) 확인",
+   "detail": "원문: 約一週日이면便所出入程度는될것"
+  },
+  {
+   "location": "(十五頁下에서속) / [FOOTER] - 13 -",
+   "issue": "지면 번호 및 연속 표기 확인 필요",
+   "detail": "원문: (十五頁下에서속) / [FOOTER] - 13 -"
+  },
+  {
+   "location": "小續命湯 처방 구성",
+   "issue": "防風一錢半, 防己肉桂, 杏仁黃芩, 日草谷, 白芍藥人蓼川芎臟黃甘草, 附子五分 등 약재명과 분량 판독 재확인 필요",
+   "detail": "원문: 小續命湯 이하 처방 구성 전체"
+  },
+  {
+   "location": "加味四君子湯 처방 구성",
+   "issue": "人蓼→人蔘, 只角, 蒼荪, 九蒸九爆, 竹力 등 약재명·처리법 판독 재확인 필요",
+   "detail": "원문: 加味四君子湯 이하 처방 구성 전체"
+  },
+  {
+   "location": "茶養은 一般的으로 中風에 靈藥\n으르시 伴히半身不遂나不語者에서\n酒洗九蒸九燦야加味하면",
+   "issue": "'茶湯', '靈藥으르시', '酒洗九蒸九燦야' 등 표현 판독 재확인 필요",
+   "detail": "원문: 茶養은 一般的으로 中風에 靈藥\n으르시 伴히半身不遂나不語者에서\n酒洗九蒸九燦야加味하면"
+  },
+  {
+   "location": "八月二十三日 환자 상태 서술 전반",
+   "issue": "'退平穩', '音盤', '月信恢復' 등 표현 오탈자 많아 정확한 판독 필요",
+   "detail": "원문: 八月二十三日 이후 환자 상태 서술"
+  },
+  {
+   "location": "八月二十四日 이후 서술",
+   "issue": "'差度', '推側', '免死나 되니가', '速效方法を要請' 등 오탈자 및 일본어 투 표현 확인 필요",
+   "detail": "원문: 八月二十四日 이후 서술"
+  },
+  {
+   "location": "전체 문장 중 '退/大/되/대' 등 유사자형 반복",
+   "issue": "세로쓰기 국한문 혼용 원문에서 '退/大', '되/대' 등 유사자형 오독 가능성 높아 전수 확인 필요",
+   "detail": "원문 전반에 걸쳐 유사자형 판독 의심 구간 다수"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 15.7,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T13:22:57.665826+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 82.05,
+   "usage": {
+    "prompt_tokens": 3949,
+    "completion_tokens": 12606,
+    "total_tokens": 16555
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 29.91,
+   "usage": {
+    "prompt_tokens": 3131,
+    "completion_tokens": 2874,
+    "total_tokens": 6005,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 6.47,
+   "usage": {
+    "prompt_tokens": 3488,
+    "completion_tokens": 1071,
+    "total_tokens": 4559,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 106.93,
+   "dialogue_elapsed_sec": 50.55
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 2,
+   "page_chars": {
+    "1": 1298,
+    "2": 1816
+   },
+   "ocr_page_chars": {
+    "1": 1299,
+    "2": 1817
+   },
+   "min_page_chars": 1298,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 39,
+   "audio": {
+    "narration": {
+     "duration_sec": 68.45,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 410925
+    },
+    "dialogue": {
+     "duration_sec": 160.03,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 960429
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T13:28:05+09:00"
+ }
+}

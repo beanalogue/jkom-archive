@@ -1,0 +1,4763 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T13:04:47+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_1_179",
+  "number": "179",
+  "year": 1964,
+  "volume": 2,
+  "issue": 1,
+  "issue_month": "Jan 1964",
+  "title": "轉?症의 治驗例",
+  "authors": "朴 永 德",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_1_8[1].pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_1_8[1].pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=179",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 296228,
+  "sha256": "f3e495b48487ac16c221596c0f100ef71ac16347a6b504566cf54e0a18e1e88f",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.085,
+      "y1": 0.495,
+      "n_columns": 47
+     },
+     {
+      "band": 1,
+      "y0": 0.523,
+      "y1": 0.715,
+      "n_columns": 31
+     },
+     {
+      "band": 2,
+      "y0": 0.742,
+      "y1": 0.935,
+      "n_columns": 25
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.37,
+     "row_neighbors_avg": 18.65,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 105,
+   "word_count": 933
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.092,
+      "y1": 0.281,
+      "n_columns": 17
+     },
+     {
+      "band": 1,
+      "y0": 0.307,
+      "y1": 0.498,
+      "n_columns": 19
+     },
+     {
+      "band": 2,
+      "y0": 0.523,
+      "y1": 0.716,
+      "n_columns": 33
+     },
+     {
+      "band": 3,
+      "y0": 0.741,
+      "y1": 0.93,
+      "n_columns": 30
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 33.61,
+     "row_neighbors_avg": 23.62,
+     "element_tall_ratio": 0.96
+    }
+   },
+   "element_count": 101,
+   "word_count": 1081
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.764,
+    0.054,
+    0.828,
+    0.069
+   ],
+   "word_count": 1,
+   "text": "1-266"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.085,
+    0.653,
+    0.277
+   ],
+   "word_count": 20,
+   "text": "그어는 날智性的인中年女人이來院하야往診을請하는것이다。患者"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.085,
+    0.6,
+    0.276
+   ],
+   "word_count": 11,
+   "text": "의所在를 물으니某病院에入院中의"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.085,
+    0.573,
+    0.276
+   ],
+   "word_count": 6,
+   "text": "患者라는 것이다。나는대품拒否했"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.085,
+    0.549,
+    0.276
+   ],
+   "word_count": 12,
+   "text": "다。나는洋醫院入院患者의往診要請"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.085,
+    0.519,
+    0.276
+   ],
+   "word_count": 7,
+   "text": "에는應하고실지않다。其理由로서는"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.085,
+    0.495,
+    0.276
+   ],
+   "word_count": 12,
+   "text": "患者自身自初至終을一貫하야全的"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.085,
+    0.47,
+    0.276
+   ],
+   "word_count": 7,
+   "text": "으로信頼코들어서지 아니하는限醫"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.423,
+    0.085,
+    0.444,
+    0.276
+   ],
+   "word_count": 8,
+   "text": "者로서威信이損傷되는까타이며또"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.398,
+    0.085,
+    0.419,
+    0.276
+   ],
+   "word_count": 12,
+   "text": "한洋醫爲尊하야入院治療를받는者"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.372,
+    0.085,
+    0.393,
+    0.276
+   ],
+   "word_count": 11,
+   "text": "大多數는往診은했다해도洋醫의補"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.085,
+    0.363,
+    0.276
+   ],
+   "word_count": 10,
+   "text": "助的役割이되거나參考程度로서"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.085,
+    0.337,
+    0.276
+   ],
+   "word_count": 11,
+   "text": "총더甚하면主治醫命令一下에모치"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.085,
+    0.312,
+    0.276
+   ],
+   "word_count": 1,
+   "text": "림내졌든마음도자라모가지가되는"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.085,
+    0.285,
+    0.276
+   ],
+   "word_count": 8,
+   "text": "格이普通인까타이다。往診要請의"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.085,
+    0.259,
+    0.276
+   ],
+   "word_count": 11,
+   "text": "拒否理由를 듣고난그女人一理있는"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.085,
+    0.233,
+    0.276
+   ],
+   "word_count": 9,
+   "text": "말씀인데自己만은絕對指示하시는"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.085,
+    0.207,
+    0.276
+   ],
+   "word_count": 10,
+   "text": "대르服從하겠노라는言約下에往診"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.085,
+    0.18,
+    0.276
+   ],
+   "word_count": 6,
+   "text": "을하기도따라나서니車로案内된곳"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.085,
+    0.154,
+    0.259
+   ],
+   "word_count": 13,
+   "text": "은某大附属病院一等入院室이다。"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.096,
+    0.124,
+    0.276
+   ],
+   "word_count": 9,
+   "text": "두터누이 있는患者寝臺周圍에는"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.085,
+    0.097,
+    0.276
+   ],
+   "word_count": 12,
+   "text": "五六人的親戚知己인지男女가들러"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.05,
+    0.085,
+    0.071,
+    0.276
+   ],
+   "word_count": 9,
+   "text": "있고寝臺머리말에는生花요果物이"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.523,
+    0.853,
+    0.715
+   ],
+   "word_count": 8,
+   "text": "來院하니直時陰塞으로『가메이렌』을"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.523,
+    0.824,
+    0.715
+   ],
+   "word_count": 12,
+   "text": "挿入排尿케하여甚大한苦痛은免하"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.776,
+    0.523,
+    0.798,
+    0.715
+   ],
+   "word_count": 11,
+   "text": "였으나其以後로乃乃小便不通이되"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.523,
+    0.774,
+    0.715
+   ],
+   "word_count": 10,
+   "text": "어苦痛스러울 때마다同一한方法으"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.726,
+    0.523,
+    0.748,
+    0.715
+   ],
+   "word_count": 7,
+   "text": "토排尿를시켜오면중小便불매마다"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.523,
+    0.722,
+    0.715
+   ],
+   "word_count": 6,
+   "text": "『가데이멜』만을使用케되는苦痛도"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.523,
+    0.699,
+    0.715
+   ],
+   "word_count": 10,
+   "text": "苦痛이려니와漸次浮腫이全身의으"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.523,
+    0.674,
+    0.715
+   ],
+   "word_count": 13,
+   "text": "로波及되야入院七日만에不得已手"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.523,
+    0.648,
+    0.715
+   ],
+   "word_count": 8,
+   "text": "術을받은結果이러한現實이노라하"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.523,
+    0.623,
+    0.715
+   ],
+   "word_count": 5,
+   "text": "며 그께서야 비로소 묘었든 이불을"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.523,
+    0.598,
+    0.715
+   ],
+   "word_count": 7,
+   "text": "제치는데이야말로像想外로氣가차"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.523,
+    0.571,
+    0.715
+   ],
+   "word_count": 10,
+   "text": "지아니한가、腓下와宗筋의中間丹"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.523,
+    0.545,
+    0.715
+   ],
+   "word_count": 10,
+   "text": "田部位를外部로부터穿孔을하야고"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.523,
+    0.519,
+    0.715
+   ],
+   "word_count": 7,
+   "text": "무관을連結固着시킨다음 고무관의"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.523,
+    0.493,
+    0.715
+   ],
+   "word_count": 9,
+   "text": "一端을寝臺下로내려멸구어一〇〇"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.523,
+    0.468,
+    0.715
+   ],
+   "word_count": 7,
+   "text": "〇〇〇 링켤瓶에 꽃아 놓고있지 아니"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.523,
+    0.442,
+    0.715
+   ],
+   "word_count": 11,
+   "text": "한가!即腎臟에서濾過된小便이輸"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.395,
+    0.523,
+    0.416,
+    0.715
+   ],
+   "word_count": 11,
+   "text": "尿管을通하야膀胱에收集되면미치"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.523,
+    0.39,
+    0.715
+   ],
+   "word_count": 8,
+   "text": "고일사이없이自然流出케된治療方"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.523,
+    0.363,
+    0.715
+   ],
+   "word_count": 9,
+   "text": "法인것이다링켈瓶이라容量이表示"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.523,
+    0.337,
+    0.715
+   ],
+   "word_count": 7,
+   "text": "되어있어今日は排尿및그람어제는"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.29,
+    0.523,
+    0.311,
+    0.715
+   ],
+   "word_count": 11,
+   "text": "몇그람하고小便의排尿量을每日看"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.523,
+    0.285,
+    0.715
+   ],
+   "word_count": 7,
+   "text": "護員이저어간다는것인데小便色은"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.523,
+    0.259,
+    0.715
+   ],
+   "word_count": 10,
+   "text": "尿赤하기그지없다。入院後二個月이"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.523,
+    0.233,
+    0.715
+   ],
+   "word_count": 9,
+   "text": "요手術을받은지五十餘日이나手術"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.523,
+    0.207,
+    0.715
+   ],
+   "word_count": 12,
+   "text": "前에比하여浮腫과膀胱浸滿痛感은"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.523,
+    0.18,
+    0.715
+   ],
+   "word_count": 10,
+   "text": "없어졌으나所期의目的인바尿道를"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.523,
+    0.154,
+    0.715
+   ],
+   "word_count": 8,
+   "text": "通한小便排泄이全然없을분아니라"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.523,
+    0.125,
+    0.715
+   ],
+   "word_count": 7,
+   "text": "特別한治法도 없었다는것이다。結"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.523,
+    0.097,
+    0.715
+   ],
+   "word_count": 4,
+   "text": "局어떻게한다는것이가、하고反間"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.05,
+    0.523,
+    0.071,
+    0.715
+   ],
+   "word_count": 8,
+   "text": "하니別途理없으니이대로退院하라"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.742,
+    0.853,
+    0.935
+   ],
+   "word_count": 7,
+   "text": "는것이요앞으로一生神経麻痺가"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.742,
+    0.824,
+    0.935
+   ],
+   "word_count": 7,
+   "text": "되어尿道로는小便을불수없은속"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.776,
+    0.742,
+    0.798,
+    0.935
+   ],
+   "word_count": 6,
+   "text": "어느레이거나 고무관을通하여自然"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.742,
+    0.774,
+    0.935
+   ],
+   "word_count": 11,
+   "text": "으로小便이外部로流出케 고무관"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.726,
+    0.742,
+    0.748,
+    0.935
+   ],
+   "word_count": 6,
+   "text": "을못고다닐것이며兼하여簡便히"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.7,
+    0.742,
+    0.722,
+    0.935
+   ],
+   "word_count": 4,
+   "text": "된『小便망크』가고무로된것이있"
+  },
+  {
+   "id": 63,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.742,
+    0.699,
+    0.935
+   ],
+   "word_count": 9,
+   "text": "어恒時 고무管 끝에 달고 다녀야 된"
+  },
+  {
+   "id": 64,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.742,
+    0.674,
+    0.935
+   ],
+   "word_count": 5,
+   "text": "다는것이다。『오중통을一平生달고"
+  },
+  {
+   "id": 65,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.742,
+    0.648,
+    0.935
+   ],
+   "word_count": 5,
+   "text": "다녀야 한다니 죽어야지 살아 무엇합"
+  },
+  {
+   "id": 66,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.753,
+    0.598,
+    0.935
+   ],
+   "word_count": 11,
+   "text": "『先生任 이런病도 고칠道理가 있"
+  },
+  {
+   "id": 67,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.753,
+    0.545,
+    0.935
+   ],
+   "word_count": 10,
+   "text": "患者는吸煙과 더불어長太息을하"
+  },
+  {
+   "id": 68,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.753,
+    0.493,
+    0.935
+   ],
+   "word_count": 3,
+   "text": "『누가!누가내病을고친대!누"
+  },
+  {
+   "id": 69,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.753,
+    0.442,
+    0.935
+   ],
+   "word_count": 8,
+   "text": "苦憫파 더부러獨白을 하는것이"
+  },
+  {
+   "id": 70,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.395,
+    0.742,
+    0.416,
+    0.935
+   ],
+   "word_count": 11,
+   "text": "完全히自暴自棄이며 따라서 두어女"
+  },
+  {
+   "id": 71,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.742,
+    0.39,
+    0.935
+   ],
+   "word_count": 2,
+   "text": "人온를격출격눈물을짓는소리가"
+  },
+  {
+   "id": 72,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.742,
+    0.363,
+    0.823
+   ],
+   "word_count": 1,
+   "text": "들리는것이다。"
+  },
+  {
+   "id": 73,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.753,
+    0.337,
+    0.935
+   ],
+   "word_count": 9,
+   "text": "이러한環境에處한나의立場亦"
+  },
+  {
+   "id": 74,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.29,
+    0.742,
+    0.311,
+    0.935
+   ],
+   "word_count": 11,
+   "text": "是漠然한道理밖에 없다。洋醫와 달"
+  },
+  {
+   "id": 75,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.742,
+    0.285,
+    0.935
+   ],
+   "word_count": 9,
+   "text": "라手術을能事로할수도없고藥物"
+  },
+  {
+   "id": 76,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.742,
+    0.259,
+    0.935
+   ],
+   "word_count": 8,
+   "text": "環法만을能으로삼는漢醫로서이야"
+  },
+  {
+   "id": 77,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.742,
+    0.233,
+    0.935
+   ],
+   "word_count": 4,
+   "text": "말트게치놓은그릇인양人爲的으르"
+  },
+  {
+   "id": 78,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.742,
+    0.207,
+    0.935
+   ],
+   "word_count": 10,
+   "text": "完全히病身を만들어놓은이患者를"
+  },
+  {
+   "id": 79,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.742,
+    0.18,
+    0.935
+   ],
+   "word_count": 6,
+   "text": "完全히恢復시켜놓을수가있을가"
+  },
+  {
+   "id": 80,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.742,
+    0.154,
+    0.935
+   ],
+   "word_count": 9,
+   "text": "疑問이 아닐수없는立場에處하게"
+  },
+  {
+   "id": 81,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.753,
+    0.097,
+    0.935
+   ],
+   "word_count": 8,
+   "text": "然이나最格的인切診을할수밖에"
+  },
+  {
+   "id": 82,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.417,
+    0.946,
+    0.501,
+    0.959
+   ],
+   "word_count": 4,
+   "text": "- 1 2 -"
+  },
+  {
+   "id": 140,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.79,
+    0.2906,
+    0.838,
+    0.3796
+   ],
+   "word_count": 3,
+   "text": "治験例"
+  },
+  {
+   "id": 141,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.2955,
+    0.756,
+    0.4514
+   ],
+   "word_count": 11,
+   "text": "照的인 漢洋方治法 朴 永 德"
+  },
+  {
+   "id": 142,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.3063,
+    0.655,
+    0.495
+   ],
+   "word_count": 9,
+   "text": "요餘他것 包裝조차 푸러보지 못한"
+  },
+  {
+   "id": 143,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.606,
+    0.3053,
+    0.628,
+    0.495
+   ],
+   "word_count": 10,
+   "text": "慰安品이 山積해 있는 것으로 보아"
+  },
+  {
+   "id": 144,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.3078,
+    0.601,
+    0.4948
+   ],
+   "word_count": 11,
+   "text": "一見勢道家임이 瞭然한대 患者염에"
+  },
+  {
+   "id": 145,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.3053,
+    0.574,
+    0.4948
+   ],
+   "word_count": 5,
+   "text": "농인 재터리에 가득찬 담배 풍초거나"
+  },
+  {
+   "id": 146,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.3039,
+    0.548,
+    0.4945
+   ],
+   "word_count": 12,
+   "text": "患者로서 初對面을 하는 醫者가 왔건"
+  },
+  {
+   "id": 147,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.3044,
+    0.52,
+    0.4945
+   ],
+   "word_count": 6,
+   "text": "마는 손새에 끼인 담배를 실새 없이"
+  },
+  {
+   "id": 148,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.3044,
+    0.495,
+    0.4945
+   ],
+   "word_count": 11,
+   "text": "발아제기는 様이 無限한 不安焦燥로"
+  },
+  {
+   "id": 149,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.445,
+    0.3044,
+    0.468,
+    0.4945
+   ],
+   "word_count": 9,
+   "text": "날을 보냄이 確然히 證明된다。 누어"
+  },
+  {
+   "id": 150,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.42,
+    0.3044,
+    0.443,
+    0.4945
+   ],
+   "word_count": 13,
+   "text": "있는 患者를 一瞥하니 年己四十四五"
+  },
+  {
+   "id": 151,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.3044,
+    0.415,
+    0.4945
+   ],
+   "word_count": 14,
+   "text": "歳内外요 若干 瘦瘓型으로 神經質的"
+  },
+  {
+   "id": 152,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.3044,
+    0.39,
+    0.4945
+   ],
+   "word_count": 12,
+   "text": "인 體軀를 가진 患者로서 顏面은 上"
+  },
+  {
+   "id": 153,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.3044,
+    0.364,
+    0.4945
+   ],
+   "word_count": 9,
+   "text": "氣된 얼굴이요 眼球는 充血되어 있는"
+  },
+  {
+   "id": 154,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.3044,
+    0.338,
+    0.4945
+   ],
+   "word_count": 11,
+   "text": "것으로 보아 火氣充滿한 患者임에 틀"
+  },
+  {
+   "id": 155,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.3044,
+    0.31,
+    0.4945
+   ],
+   "word_count": 8,
+   "text": "립 없어 보인다。 望診을 끝낸 다음切"
+  },
+  {
+   "id": 156,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.262,
+    0.3044,
+    0.284,
+    0.4945
+   ],
+   "word_count": 11,
+   "text": "診이 있기前 問診을 할 밖에 없어 病"
+  },
+  {
+   "id": 157,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.235,
+    0.3044,
+    0.257,
+    0.4663
+   ],
+   "word_count": 7,
+   "text": "歴을 물으니 大要 다음과 같다。"
+  },
+  {
+   "id": 158,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.3155,
+    0.227,
+    0.4945
+   ],
+   "word_count": 13,
+   "text": "患者 某社社長이요 當年 四十五歲"
+  },
+  {
+   "id": 159,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.3044,
+    0.201,
+    0.4945
+   ],
+   "word_count": 13,
+   "text": "이며 比較的 神經質에 屬하는 性寮인"
+  },
+  {
+   "id": 160,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.3044,
+    0.175,
+    0.4945
+   ],
+   "word_count": 11,
+   "text": "데 大小家 살림을 차려 놓고 平素交代"
+  },
+  {
+   "id": 161,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.3044,
+    0.149,
+    0.4945
+   ],
+   "word_count": 11,
+   "text": "式 家庭生活을 하여 왔다고 한다。 發病"
+  },
+  {
+   "id": 162,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.3044,
+    0.124,
+    0.4945
+   ],
+   "word_count": 13,
+   "text": "原因으로는 約二個月前 小室과 同伴"
+  },
+  {
+   "id": 163,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.078,
+    0.3044,
+    0.099,
+    0.4945
+   ],
+   "word_count": 15,
+   "text": "其宴席에 多席後 歸家同寝其翌朝卒然"
+  },
+  {
+   "id": 164,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.052,
+    0.3044,
+    0.074,
+    0.4945
+   ],
+   "word_count": 13,
+   "text": "小便不通이 되며 小腹痛이 極其하여"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.1,
+    0.056,
+    0.163,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "1-267"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.092,
+    0.136,
+    0.281
+   ],
+   "word_count": 15,
+   "text": "一日後例의 婦人來院하어 指示 데로退院을 하였으니治療에 禁手해"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.092,
+    0.191,
+    0.281
+   ],
+   "word_count": 18,
+   "text": "後나의 指導를 반겠다면 完治해 드 밀自身이 있노라 宣言하고 醫院했다。"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.197,
+    0.092,
+    0.244,
+    0.281
+   ],
+   "word_count": 17,
+   "text": "이 以上別途理없다하지던 退院을 하 십시요 絕對不治의 病은 아니니 退院"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.092,
+    0.29,
+    0.281
+   ],
+   "word_count": 20,
+   "text": "니와 生사람 메러장은 格이니 火桶도 티진 것이요、永久的不具라고病院에서"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.092,
+    0.344,
+    0.281
+   ],
+   "word_count": 21,
+   "text": "아시는 바 小便不痛症도 治療方法이 들리게 手術을 받아 地境이 되었거"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.103,
+    0.369,
+    0.281
+   ],
+   "word_count": 7,
+   "text": "이患者는 病이 두사지가 兼치있오"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.092,
+    0.401,
+    0.281
+   ],
+   "word_count": 1,
+   "text": "하였다。"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.092,
+    0.45,
+    0.281
+   ],
+   "word_count": 18,
+   "text": "것이다。不然去治療에自身이 否는 듯 싶다。나는一同去向해야 말을"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.092,
+    0.501,
+    0.281
+   ],
+   "word_count": 25,
+   "text": "漢方으로는 忍尿入房使水하야 小腸 氣逆으로 小便不通이 된 即轉脛證인"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.092,
+    0.566,
+    0.281
+   ],
+   "word_count": 18,
+   "text": "데二個月間이나膀胱 脾氣가 絕斷되었으니恢復이 될 것이냐?"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.092,
+    0.608,
+    0.281
+   ],
+   "word_count": 13,
+   "text": "형계 病身온 아니 되었을 것이다。이 제인을 治療가 아니될 것은 아니서는"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.092,
+    0.661,
+    0.281
+   ],
+   "word_count": 20,
+   "text": "있을 수 있는 脾氣虛弱으로 小便不通 이된 것을 바로 漢醫를 찾었던들 이"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.666,
+    0.092,
+    0.714,
+    0.281
+   ],
+   "word_count": 18,
+   "text": "中犯房後 小便마려움을 로르고 그대 로 잡이 들었을 것이다。犯房後 宜當"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.092,
+    0.766,
+    0.281
+   ],
+   "word_count": 9,
+   "text": "想을 하여본다。한참 나이에 拘碍될 것이 없이 好飲好色하였을것이다。醉"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.771,
+    0.092,
+    0.816,
+    0.281
+   ],
+   "word_count": 17,
+   "text": "하며 時時上氣되며 時時潮熱이 있다 는 것이다。나는 診察을 끝내이고"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.092,
+    0.868,
+    0.281
+   ],
+   "word_count": 22,
+   "text": "至가 아니라 一息六至나 된다。舌診 을하니 黃苔邊白舌이요口唇은 焦枯"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.872,
+    0.092,
+    0.892,
+    0.281
+   ],
+   "word_count": 10,
+   "text": "하고 疾하기 那지없이 脉膊으 一息四"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.307,
+    0.134,
+    0.498
+   ],
+   "word_count": 9,
+   "text": "게 아닌가!하는 生覺이다。나는 곧 指示했다。"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.307,
+    0.19,
+    0.498
+   ],
+   "word_count": 19,
+   "text": "通하여 세여나가는 小便을 막어 脾의 催尿作用이 誘發키 되도록 되어야 될"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.307,
+    0.234,
+    0.498
+   ],
+   "word_count": 17,
+   "text": "없다。然이나 卒然間 머리에 떠으르 는게 있다。膀胱에 結付된 고무管을"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.307,
+    0.29,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "될 것이니 安心을 하시오』 肝膽을 했것마는 疑問이 아닐 수"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.294,
+    0.318,
+    0.315,
+    0.498
+   ],
+   "word_count": 7,
+   "text": "『雜症이다 없어졌으니 次次治療"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.329,
+    0.307,
+    0.35,
+    0.498
+   ],
+   "word_count": 1,
+   "text": "니까!"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.354,
+    0.307,
+    0.392,
+    0.498
+   ],
+   "word_count": 14,
+   "text": "『그러나 先生任 뭐니 뭐니해도 小便 이 외여지도록 되어야 될 것이 아님"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.4,
+    0.307,
+    0.447,
+    0.498
+   ],
+   "word_count": 17,
+   "text": "고舌苔는 사라졌다。兼하여不安焦 燥興奮性이다 없어져 있는 것이다。"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.453,
+    0.307,
+    0.49,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "라가往診을 하니果然脉膊은低下되"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.494,
+    0.307,
+    0.525,
+    0.498
+   ],
+   "word_count": 6,
+   "text": "가아니하다는 것이다。兼하여往診"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.307,
+    0.551,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "며 心身도 安定되어 外觀上 病者갈지"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.307,
+    0.594,
+    0.498
+   ],
+   "word_count": 7,
+   "text": "이 다시 왔다。매우 病勢가 좋아졌으"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.307,
+    0.636,
+    0.498
+   ],
+   "word_count": 12,
+   "text": "야十貼을 投藥해 주었다。心火를 끼"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.639,
+    0.307,
+    0.686,
+    0.498
+   ],
+   "word_count": 25,
+   "text": "다는 것이다。第二次로 復脉湯에 加 生地黃 黃連 牧丹 山梔子 酸召仁 하"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.307,
+    0.73,
+    0.498
+   ],
+   "word_count": 15,
+   "text": "기던 다시 오라 일러 보냈다。二日後 다시은 그는 潮熱이 없어져 입맛도 든"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.734,
+    0.307,
+    0.782,
+    0.498
+   ],
+   "word_count": 26,
+   "text": "邊白舌을 除去키 爲하야 小柴胡湯五 貼을 投藥을 하며 爲先潮熱이 없어지"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.319,
+    0.81,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "나는 第一次로 潮熱을 除去고 黃苔"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.307,
+    0.868,
+    0.498
+   ],
+   "word_count": 9,
+   "text": "된『小便방크』를 차고 退院하였다는 것이다。"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.307,
+    0.89,
+    0.498
+   ],
+   "word_count": 9,
+   "text": "달라는 것이다。退院時 고무製品으로"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.524,
+    0.134,
+    0.714
+   ],
+   "word_count": 13,
+   "text": "나머니 前例없이 오층이 마법다기로 요강을 갖다 대였더니限半空器 치"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.533,
+    0.19,
+    0.714
+   ],
+   "word_count": 14,
+   "text": "지의 狂態에 가까울程度로 뛰어돌며 『참 고마우세요! 오늘 아침 자고"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.533,
+    0.234,
+    0.714
+   ],
+   "word_count": 12,
+   "text": "모른다。 그後三日제 되는날例의 그女人이"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.523,
+    0.29,
+    0.714
+   ],
+   "word_count": 16,
+   "text": "고 하며 둘러보내였다。實로 나亦是 奇蹟을 바라고 있으며 投藥했는지도"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.523,
+    0.344,
+    0.714
+   ],
+   "word_count": 20,
+   "text": "갈調節해 가면 그 어느날이고 小便 이 尿道를 通하여 排尿케 될 것이라"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.523,
+    0.392,
+    0.714
+   ],
+   "word_count": 24,
+   "text": "投藥을하며 此藥을 長期服用할 細音 치고藥을 服用하면서 例의 고무管을"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.523,
+    0.447,
+    0.714
+   ],
+   "word_count": 25,
+   "text": "加知母黃栢하여 一劑를調製하고 따 토히 蒲黃散二十回分調製하여 兼처"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.453,
+    0.533,
+    0.49,
+    0.714
+   ],
+   "word_count": 14,
+   "text": "六味地黃湯에 澤舍을 倍加한 外에"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.494,
+    0.523,
+    0.525,
+    0.714
+   ],
+   "word_count": 16,
+   "text": "이다。然이나藥을 長期間調服시켜 불心情下에"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.523,
+    0.551,
+    0.714
+   ],
+   "word_count": 9,
+   "text": "될 것 같지 아니하여 心慮가 되는 것"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.523,
+    0.586,
+    0.714
+   ],
+   "word_count": 9,
+   "text": "고무風船과 같으니 좀체로 얼른恢復"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.523,
+    0.636,
+    0.714
+   ],
+   "word_count": 16,
+   "text": "더욱 이膀胱에 구멍이 풀리어 小便이 가로새어 나가는以上 마치 구멍풀린"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.523,
+    0.686,
+    0.714
+   ],
+   "word_count": 21,
+   "text": "은 膀胱의 脾氣가 七十餘日이나 杜絕 되어 機能율 임고있을 분만 아니라"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.523,
+    0.73,
+    0.714
+   ],
+   "word_count": 11,
+   "text": "을 했다。師院後에도 掛念이 되는 것"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.734,
+    0.523,
+    0.782,
+    0.714
+   ],
+   "word_count": 20,
+   "text": "每四時間마다 고무管을 들어 一時 으로 排尿를 시키도록 하되 可及的"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.523,
+    0.81,
+    0.714
+   ],
+   "word_count": 12,
+   "text": "自然流出을 防止케하고 正則的으르"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.523,
+    0.868,
+    0.714
+   ],
+   "word_count": 20,
+   "text": "小便이 自然流出 되도록 放任해 볼것 이 아니라 고무管中間을 비트러매어"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.533,
+    0.89,
+    0.714
+   ],
+   "word_count": 10,
+   "text": "『앞으로는 膀胱에 結付된 고무管을"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.446,
+    0.942,
+    0.528,
+    0.955
+   ],
+   "word_count": 1,
+   "text": "-13-"
+  },
+  {
+   "id": 165,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.662,
+    0.102,
+    0.716
+   ],
+   "word_count": 4,
+   "text": "그女人이"
+  },
+  {
+   "id": 166,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.662,
+    0.13,
+    0.716
+   ],
+   "word_count": 1,
+   "text": "그럼다기로"
+  },
+  {
+   "id": 167,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.662,
+    0.168,
+    0.716
+   ],
+   "word_count": 2,
+   "text": "따침 자고"
+  },
+  {
+   "id": 168,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.189,
+    0.662,
+    0.205,
+    0.716
+   ],
+   "word_count": 1,
+   "text": "누空器 可"
+  },
+  {
+   "id": 169,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.662,
+    0.26,
+    0.716
+   ],
+   "word_count": 3,
+   "text": "그나亦是"
+  },
+  {
+   "id": 170,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.271,
+    0.662,
+    0.297,
+    0.716
+   ],
+   "word_count": 1,
+   "text": "필것이라"
+  },
+  {
+   "id": 171,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.662,
+    0.343,
+    0.716
+   ],
+   "word_count": 3,
+   "text": "고무管을"
+  },
+  {
+   "id": 174,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.662,
+    0.45,
+    0.716
+   ],
+   "word_count": 2,
+   "text": "製하교따"
+  },
+  {
+   "id": 178,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.662,
+    0.588,
+    0.716
+   ],
+   "word_count": 3,
+   "text": "열론恢復"
+  },
+  {
+   "id": 184,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.662,
+    0.735,
+    0.716
+   ],
+   "word_count": 3,
+   "text": "하고篩院"
+  },
+  {
+   "id": 186,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.771,
+    0.662,
+    0.787,
+    0.716
+   ],
+   "word_count": 3,
+   "text": "一時的"
+  },
+  {
+   "id": 187,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.662,
+    0.812,
+    0.716
+   ],
+   "word_count": 4,
+   "text": "正則的으토"
+  },
+  {
+   "id": 188,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.662,
+    0.839,
+    0.716
+   ],
+   "word_count": 1,
+   "text": "미트러매여"
+  },
+  {
+   "id": 189,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.662,
+    0.864,
+    0.716
+   ],
+   "word_count": 2,
+   "text": "任해물것"
+  },
+  {
+   "id": 190,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.873,
+    0.662,
+    0.889,
+    0.716
+   ],
+   "word_count": 3,
+   "text": "고무管율"
+  },
+  {
+   "id": 191,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.869,
+    0.7416,
+    0.892,
+    0.9296
+   ],
+   "word_count": 4,
+   "text": "小便을 보았세요 우리 집에서는"
+  },
+  {
+   "id": 192,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.7418,
+    0.866,
+    0.9082
+   ],
+   "word_count": 6,
+   "text": "庭事が 났다고 야단들이 합니다."
+  },
+  {
+   "id": 193,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.817,
+    0.7532,
+    0.839,
+    0.9298
+   ],
+   "word_count": 9,
+   "text": "이 말을 듣고 나 亦是 快哉를 아니"
+  },
+  {
+   "id": 194,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.743,
+    0.811,
+    0.9303
+   ],
+   "word_count": 5,
+   "text": "부를 수가없다。그렇게도 빨리恢復"
+  },
+  {
+   "id": 195,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.743,
+    0.784,
+    0.9296
+   ],
+   "word_count": 6,
+   "text": "이 될 수가 있었을가도 싶고 참으로"
+  },
+  {
+   "id": 196,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.737,
+    0.743,
+    0.759,
+    0.93
+   ],
+   "word_count": 10,
+   "text": "奇蹟이 고나 싶어 그걸로 患者의 진율"
+  },
+  {
+   "id": 197,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.712,
+    0.7418,
+    0.731,
+    0.7976
+   ],
+   "word_count": 2,
+   "text": "달리 갔다。"
+  },
+  {
+   "id": 198,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.7552,
+    0.708,
+    0.9296
+   ],
+   "word_count": 13,
+   "text": "그後 그 患者는 바로 小便順通이 되"
+  },
+  {
+   "id": 199,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.661,
+    0.743,
+    0.682,
+    0.9296
+   ],
+   "word_count": 10,
+   "text": "여 다시금 고무管을 통한 小便排泄이"
+  },
+  {
+   "id": 200,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.636,
+    0.743,
+    0.656,
+    0.93
+   ],
+   "word_count": 9,
+   "text": "없었고 그後 또다시 入院하여 고무管"
+  },
+  {
+   "id": 201,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.743,
+    0.63,
+    0.9296
+   ],
+   "word_count": 13,
+   "text": "을除去하고縫合手術을 받아完全成"
+  },
+  {
+   "id": 202,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.743,
+    0.602,
+    0.9296
+   ],
+   "word_count": 12,
+   "text": "人 이 되어 社會活動이 如一케 된것"
+  },
+  {
+   "id": 203,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.743,
+    0.576,
+    0.7695
+   ],
+   "word_count": 1,
+   "text": "이다。"
+  },
+  {
+   "id": 204,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.7538,
+    0.552,
+    0.9288
+   ],
+   "word_count": 10,
+   "text": "此患者의 例로 보아서는 洋方으로"
+  },
+  {
+   "id": 205,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.743,
+    0.526,
+    0.9296
+   ],
+   "word_count": 15,
+   "text": "는 神經痙痺로 因한 永久的 小便不通"
+  },
+  {
+   "id": 206,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.48,
+    0.743,
+    0.501,
+    0.9296
+   ],
+   "word_count": 13,
+   "text": "症으로 断定하고 救急的施術로 危急"
+  },
+  {
+   "id": 207,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.743,
+    0.475,
+    0.9296
+   ],
+   "word_count": 13,
+   "text": "은冒免했으나終身不具者的立場에"
+  },
+  {
+   "id": 208,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.428,
+    0.7422,
+    0.449,
+    0.9296
+   ],
+   "word_count": 9,
+   "text": "농일번한治法이었으나漢方的見解"
+  },
+  {
+   "id": 209,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.743,
+    0.423,
+    0.9296
+   ],
+   "word_count": 11,
+   "text": "로서는極히簡單視되는疾患으로治"
+  },
+  {
+   "id": 210,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.377,
+    0.7422,
+    0.398,
+    0.9296
+   ],
+   "word_count": 13,
+   "text": "法에 있어 八正散 五合散 蒲黄散 等"
+  },
+  {
+   "id": 211,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.7418,
+    0.373,
+    0.9296
+   ],
+   "word_count": 11,
+   "text": "은一二三貼에 發効가 된다는 것은"
+  },
+  {
+   "id": 212,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.7418,
+    0.347,
+    0.8625
+   ],
+   "word_count": 6,
+   "text": "漢醫라면 다 알고 있다。"
+  },
+  {
+   "id": 213,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.7526,
+    0.323,
+    0.9288
+   ],
+   "word_count": 9,
+   "text": "然이나 富裕하고 까다로운 此患者"
+  },
+  {
+   "id": 214,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.7418,
+    0.296,
+    0.9288
+   ],
+   "word_count": 12,
+   "text": "兩方一邊倒로 因하여 그리 큰 病이"
+  },
+  {
+   "id": 215,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.25,
+    0.7418,
+    0.27,
+    0.9288
+   ],
+   "word_count": 8,
+   "text": "아님에도 不顧하고 入院까지 하였으"
+  },
+  {
+   "id": 216,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.7418,
+    0.244,
+    0.9288
+   ],
+   "word_count": 11,
+   "text": "미 一平生不具者가 될번도 했던 것"
+  },
+  {
+   "id": 217,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.7409,
+    0.219,
+    0.8068
+   ],
+   "word_count": 4,
+   "text": "이 分明하다。"
+  },
+  {
+   "id": 218,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.7656,
+    0.176,
+    0.7732
+   ],
+   "word_count": 1,
+   "text": "×"
+  },
+  {
+   "id": 219,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.7984,
+    0.142,
+    0.8066
+   ],
+   "word_count": 1,
+   "text": "×"
+  },
+  {
+   "id": 220,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.8423,
+    0.108,
+    0.8503
+   ],
+   "word_count": 1,
+   "text": "×"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-266\n\n# 轉脛症의 治驗例\n\n## 對照的인 漢洋方治法\n\n**朴 永 德**\n\n그어는 날智性的인中年女人이來院하야往診을請하는것이다。患者\n\n의所在를 물으니某病院에入院中의\n\n患者라는 것이다。나는대품拒否했\n\n다。나는洋醫院入院患者의往診要請\n\n에는應하고실지않다。其理由로서는\n\n患者自身自初至終을一貫하야全的\n\n으로信頼코들어서지 아니하는限醫\n\n者로서威信이損傷되는까타이며또\n\n한洋醫爲尊하야入院治療를받는者\n\n大多數는往診은했다해도洋醫의補\n\n助的役割이되거나參考程度로서\n\n총더甚하면主治醫命令一下에모치\n\n림내졌든마음도자라모가지가되는\n\n格이普通인까타이다。往診要請의\n\n拒否理由를 듣고난그女人一理있는\n\n말씀인데自己만은絕對指示하시는\n\n대르服從하겠노라는言約下에往診\n\n을하기도따라나서니車로案内된곳\n\n은某大附属病院一等入院室이다。\n\n두터누이 있는患者寝臺周圍에는\n\n五六人的親戚知己인지男女가들러\n\n있고寝臺머리말에는生花요果物이\n\n來院하니直時陰塞으로『가메이렌』을\n\n挿入排尿케하여甚大한苦痛은免하\n\n였으나其以後로乃乃小便不通이되\n\n어苦痛스러울 때마다同一한方法으\n\n토排尿를시켜오면중小便불매마다\n\n『가데이멜』만을使用케되는苦痛도\n\n苦痛이려니와漸次浮腫이全身의으\n\n로波及되야入院七日만에不得已手\n\n術을받은結果이러한現實이노라하\n\n며 그께서야 비로소 묘었든 이불을\n\n제치는데이야말로像想外로氣가차\n\n지아니한가、腓下와宗筋의中間丹\n\n田部位를外部로부터穿孔을하야고\n\n무관을連結固着시킨다음 고무관의\n\n一端을寝臺下로내려멸구어一〇〇\n\n〇〇〇 링켤瓶에 꽃아 놓고있지 아니\n\n한가!即腎臟에서濾過된小便이輸\n\n尿管을通하야膀胱에收集되면미치\n\n고일사이없이自然流出케된治療方\n\n法인것이다링켈瓶이라容量이表示\n\n되어있어今日は排尿및그람어제는\n\n몇그람하고小便의排尿量을每日看\n\n護員이저어간다는것인데小便色은\n\n尿赤하기그지없다。入院後二個月이\n\n요手術을받은지五十餘日이나手術\n\n前에比하여浮腫과膀胱浸滿痛感은\n\n없어졌으나所期의目的인바尿道를\n\n通한小便排泄이全然없을분아니라\n\n特別한治法도 없었다는것이다。結\n\n局어떻게한다는것이가、하고反間\n\n하니別途理없으니이대로退院하라\n\n는것이요앞으로一生神経麻痺가\n\n되어尿道로는小便을불수없은속\n\n어느레이거나 고무관을通하여自然\n\n으로小便이外部로流出케 고무관\n\n을못고다닐것이며兼하여簡便히\n\n된『小便망크』가고무로된것이있\n\n어恒時 고무管 끝에 달고 다녀야 된\n\n다는것이다。『오중통을一平生달고\n\n다녀야 한다니 죽어야지 살아 무엇합\n\n『先生任 이런病도 고칠道理가 있\n\n患者는吸煙과 더불어長太息을하\n\n『누가!누가내病을고친대!누\n\n苦憫파 더부러獨白을 하는것이\n\n完全히自暴自棄이며 따라서 두어女\n\n人온를격출격눈물을짓는소리가\n\n들리는것이다。\n\n이러한環境에處한나의立場亦\n\n是漠然한道理밖에 없다。洋醫와 달\n\n라手術을能事로할수도없고藥物\n\n環法만을能으로삼는漢醫로서이야\n\n말트게치놓은그릇인양人爲的으르\n\n完全히病身を만들어놓은이患者를\n\n完全히恢復시켜놓을수가있을가\n\n疑問이 아닐수없는立場에處하게\n\n然이나最格的인切診을할수밖에\n\n- 1 2 -\n\n**1-267**\n\n一日後例의 婦人來院하어 指示 데로退院을 하였으니治療에 禁手해\n\n後나의 指導를 반겠다면 完治해 드 밀自身이 있노라 宣言하고 醫院했다。\n\n이 以上別途理없다하지던 退院을 하 십시요 絕對不治의 病은 아니니 退院\n\n니와 生사람 메러장은 格이니 火桶도 티진 것이요、永久的不具라고病院에서\n\n아시는 바 小便不痛症도 治療方法이 들리게 手術을 받아 地境이 되었거\n\n이患者는 病이 두사지가 兼치있오\n\n하였다。\n\n것이다。不然去治療에自身이 否는 듯 싶다。나는一同去向해야 말을\n\n漢方으로는 忍尿入房使水하야 小腸 氣逆으로 小便不通이 된 即轉脛證인\n\n데二個月間이나膀胱 脾氣가 絕斷되었으니恢復이 될 것이냐?\n\n형계 病身온 아니 되었을 것이다。이 제인을 治療가 아니될 것은 아니서는\n\n있을 수 있는 脾氣虛弱으로 小便不通 이된 것을 바로 漢醫를 찾었던들 이\n\n中犯房後 小便마려움을 로르고 그대 로 잡이 들었을 것이다。犯房後 宜當\n\n想을 하여본다。한참 나이에 拘碍될 것이 없이 好飲好色하였을것이다。醉\n\n하며 時時上氣되며 時時潮熱이 있다 는 것이다。나는 診察을 끝내이고\n\n至가 아니라 一息六至나 된다。舌診 을하니 黃苔邊白舌이요口唇은 焦枯\n\n하고 疾하기 那지없이 脉膊으 一息四\n\n게 아닌가!하는 生覺이다。나는 곧 指示했다。\n\n通하여 세여나가는 小便을 막어 脾의 催尿作用이 誘發키 되도록 되어야 될\n\n없다。然이나 卒然間 머리에 떠으르 는게 있다。膀胱에 結付된 고무管을\n\n될 것이니 安心을 하시오』 肝膽을 했것마는 疑問이 아닐 수\n\n『雜症이다 없어졌으니 次次治療\n\n니까!\n\n『그러나 先生任 뭐니 뭐니해도 小便 이 외여지도록 되어야 될 것이 아님\n\n고舌苔는 사라졌다。兼하여不安焦 燥興奮性이다 없어져 있는 것이다。\n\n라가往診을 하니果然脉膊은低下되\n\n가아니하다는 것이다。兼하여往診\n\n며 心身도 安定되어 外觀上 病者갈지\n\n이 다시 왔다。매우 病勢가 좋아졌으\n\n야十貼을 投藥해 주었다。心火를 끼\n\n다는 것이다。第二次로 復脉湯에 加 生地黃 黃連 牧丹 山梔子 酸召仁 하\n\n기던 다시 오라 일러 보냈다。二日後 다시은 그는 潮熱이 없어져 입맛도 든\n\n邊白舌을 除去키 爲하야 小柴胡湯五 貼을 投藥을 하며 爲先潮熱이 없어지\n\n나는 第一次로 潮熱을 除去고 黃苔\n\n된『小便방크』를 차고 退院하였다는 것이다。\n\n달라는 것이다。退院時 고무製品으로\n\n나머니 前例없이 오층이 마법다기로 요강을 갖다 대였더니限半空器 치\n\n지의 狂態에 가까울程度로 뛰어돌며 『참 고마우세요! 오늘 아침 자고\n\n모른다。 그後三日제 되는날例의 그女人이\n\n고 하며 둘러보내였다。實로 나亦是 奇蹟을 바라고 있으며 投藥했는지도\n\n갈調節해 가면 그 어느날이고 小便 이 尿道를 通하여 排尿케 될 것이라\n\n投藥을하며 此藥을 長期服用할 細音 치고藥을 服用하면서 例의 고무管을\n\n加知母黃栢하여 一劑를調製하고 따 토히 蒲黃散二十回分調製하여 兼처\n\n六味地黃湯에 澤舍을 倍加한 外에\n\n이다。然이나藥을 長期間調服시켜 불心情下에\n\n될 것 같지 아니하여 心慮가 되는 것\n\n고무風船과 같으니 좀체로 얼른恢復\n\n더욱 이膀胱에 구멍이 풀리어 小便이 가로새어 나가는以上 마치 구멍풀린\n\n은 膀胱의 脾氣가 七十餘日이나 杜絕 되어 機能율 임고있을 분만 아니라\n\n을 했다。師院後에도 掛念이 되는 것\n\n每四時間마다 고무管을 들어 一時 으로 排尿를 시키도록 하되 可及的\n\n自然流出을 防止케하고 正則的으르\n\n小便이 自然流出 되도록 放任해 볼것 이 아니라 고무管中間을 비트러매어\n\n『앞으로는 膀胱에 結付된 고무管을\n\n量 小便을 보았세요 우리 집에서는 庭事가 있다고 야단들이 탑니다\n\n-13-",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-266\n治験例\n照的인 漢洋方治法 朴 永 德\n요餘他것 包裝조차 푸러보지 못한\n그어는 날智性的인中年女人이來院하야往診을請하는것이다。患者\n慰安品이 山積해 있는 것으로 보아\n一見勢道家임이 瞭然한대 患者염에\n의所在를 물으니某病院에入院中의\n농인 재터리에 가득찬 담배 풍초거나\n患者라는 것이다。나는대품拒否했\n다。나는洋醫院入院患者의往診要請\n患者로서 初對面을 하는 醫者가 왔건\n마는 손새에 끼인 담배를 실새 없이\n에는應하고실지않다。其理由로서는\n患者自身自初至終을一貫하야全的\n발아제기는 様이 無限한 不安焦燥로\n으로信頼코들어서지 아니하는限醫\n날을 보냄이 確然히 證明된다。 누어\n者로서威信이損傷되는까타이며또\n있는 患者를 一瞥하니 年己四十四五\n한洋醫爲尊하야入院治療를받는者\n歳内外요 若干 瘦瘓型으로 神經質的\n大多數는往診은했다해도洋醫의補\n인 體軀를 가진 患者로서 顏面은 上\n氣된 얼굴이요 眼球는 充血되어 있는\n助的役割이되거나參考程度로서\n것으로 보아 火氣充滿한 患者임에 틀\n총더甚하면主治醫命令一下에모치\n림내졌든마음도자라모가지가되는\n립 없어 보인다。 望診을 끝낸 다음切\n格이普通인까타이다。往診要請의\n診이 있기前 問診을 할 밖에 없어 病\n拒否理由를 듣고난그女人一理있는\n歴을 물으니 大要 다음과 같다。\n말씀인데自己만은絕對指示하시는\n患者 某社社長이요 當年 四十五歲\n대르服從하겠노라는言約下에往診\n이며 比較的 神經質에 屬하는 性寮인\n을하기도따라나서니車로案内된곳\n데 大小家 살림을 차려 놓고 平素交代\n은某大附属病院一等入院室이다。\n式 家庭生活을 하여 왔다고 한다。 發病\n두터누이 있는患者寝臺周圍에는\n原因으로는 約二個月前 小室과 同伴\n其宴席에 多席後 歸家同寝其翌朝卒然\n五六人的親戚知己인지男女가들러\n小便不通이 되며 小腹痛이 極其하여\n있고寝臺머리말에는生花요果物이\n來院하니直時陰塞으로『가메이렌』을\n挿入排尿케하여甚大한苦痛은免하\n였으나其以後로乃乃小便不通이되\n어苦痛스러울 때마다同一한方法으\n토排尿를시켜오면중小便불매마다\n『가데이멜』만을使用케되는苦痛도\n苦痛이려니와漸次浮腫이全身의으\n로波及되야入院七日만에不得已手\n術을받은結果이러한現實이노라하\n며 그께서야 비로소 묘었든 이불을\n제치는데이야말로像想外로氣가차\n지아니한가、腓下와宗筋의中間丹\n田部位를外部로부터穿孔을하야고\n무관을連結固着시킨다음 고무관의\n一端을寝臺下로내려멸구어一〇〇\n〇〇〇 링켤瓶에 꽃아 놓고있지 아니\n한가!即腎臟에서濾過된小便이輸\n尿管을通하야膀胱에收集되면미치\n고일사이없이自然流出케된治療方\n法인것이다링켈瓶이라容量이表示\n되어있어今日は排尿및그람어제는\n몇그람하고小便의排尿量을每日看\n護員이저어간다는것인데小便色은\n尿赤하기그지없다。入院後二個月이\n요手術을받은지五十餘日이나手術\n前에比하여浮腫과膀胱浸滿痛感은\n없어졌으나所期의目的인바尿道를\n通한小便排泄이全然없을분아니라\n特別한治法도 없었다는것이다。結\n局어떻게한다는것이가、하고反間\n하니別途理없으니이대로退院하라\n는것이요앞으로一生神経麻痺가\n되어尿道로는小便을불수없은속\n어느레이거나 고무관을通하여自然\n으로小便이外部로流出케 고무관\n을못고다닐것이며兼하여簡便히\n된『小便망크』가고무로된것이있\n어恒時 고무管 끝에 달고 다녀야 된\n다는것이다。『오중통을一平生달고\n다녀야 한다니 죽어야지 살아 무엇합\n『先生任 이런病도 고칠道理가 있\n患者는吸煙과 더불어長太息을하\n『누가!누가내病을고친대!누\n苦憫파 더부러獨白을 하는것이\n完全히自暴自棄이며 따라서 두어女\n人온를격출격눈물을짓는소리가\n들리는것이다。\n이러한環境에處한나의立場亦\n是漠然한道理밖에 없다。洋醫와 달\n라手術을能事로할수도없고藥物\n環法만을能으로삼는漢醫로서이야\n말트게치놓은그릇인양人爲的으르\n完全히病身を만들어놓은이患者를\n完全히恢復시켜놓을수가있을가\n疑問이 아닐수없는立場에處하게\n然이나最格的인切診을할수밖에\n[FOOTER] - 1 2 -\n\n=== page 2 ===\n[HEADER] 1-267\n하고 疾하기 那지없이 脉膊으 一息四\n至가 아니라 一息六至나 된다。舌診 을하니 黃苔邊白舌이요口唇은 焦枯\n하며 時時上氣되며 時時潮熱이 있다 는 것이다。나는 診察을 끝내이고\n想을 하여본다。한참 나이에 拘碍될 것이 없이 好飲好色하였을것이다。醉\n中犯房後 小便마려움을 로르고 그대 로 잡이 들었을 것이다。犯房後 宜當\n있을 수 있는 脾氣虛弱으로 小便不通 이된 것을 바로 漢醫를 찾었던들 이\n형계 病身온 아니 되었을 것이다。이 제인을 治療가 아니될 것은 아니서는\n데二個月間이나膀胱 脾氣가 絕斷되었으니恢復이 될 것이냐?\n漢方으로는 忍尿入房使水하야 小腸 氣逆으로 小便不通이 된 即轉脛證인\n것이다。不然去治療에自身이 否는 듯 싶다。나는一同去向해야 말을\n하였다。\n이患者는 病이 두사지가 兼치있오\n아시는 바 小便不痛症도 治療方法이 들리게 手術을 받아 地境이 되었거\n니와 生사람 메러장은 格이니 火桶도 티진 것이요、永久的不具라고病院에서\n이 以上別途理없다하지던 退院을 하 십시요 絕對不治의 病은 아니니 退院\n後나의 指導를 반겠다면 完治해 드 밀自身이 있노라 宣言하고 醫院했다。\n一日後例의 婦人來院하어 指示 데로退院을 하였으니治療에 禁手해\n달라는 것이다。退院時 고무製品으로\n된『小便방크』를 차고 退院하였다는 것이다。\n나는 第一次로 潮熱을 除去고 黃苔\n邊白舌을 除去키 爲하야 小柴胡湯五 貼을 投藥을 하며 爲先潮熱이 없어지\n기던 다시 오라 일러 보냈다。二日後 다시은 그는 潮熱이 없어져 입맛도 든\n다는 것이다。第二次로 復脉湯에 加 生地黃 黃連 牧丹 山梔子 酸召仁 하\n야十貼을 投藥해 주었다。心火를 끼\n이 다시 왔다。매우 病勢가 좋아졌으\n며 心身도 安定되어 外觀上 病者갈지\n가아니하다는 것이다。兼하여往診\n라가往診을 하니果然脉膊은低下되\n고舌苔는 사라졌다。兼하여不安焦 燥興奮性이다 없어져 있는 것이다。\n『그러나 先生任 뭐니 뭐니해도 小便 이 외여지도록 되어야 될 것이 아님\n니까!\n『雜症이다 없어졌으니 次次治療\n될 것이니 安心을 하시오』 肝膽을 했것마는 疑問이 아닐 수\n없다。然이나 卒然間 머리에 떠으르 는게 있다。膀胱에 結付된 고무管을\n通하여 세여나가는 小便을 막어 脾의 催尿作用이 誘發키 되도록 되어야 될\n게 아닌가!하는 生覺이다。나는 곧 指示했다。\n『앞으로는 膀胱에 結付된 고무管을\n고무管율\n小便이 自然流出 되도록 放任해 볼것 이 아니라 고무管中間을 비트러매어\n任해물것\n미트러매여\n正則的으토\n自然流出을 防止케하고 正則的으르\n一時的\n每四時間마다 고무管을 들어 一時 으로 排尿를 시키도록 하되 可及的\n하고篩院\n을 했다。師院後에도 掛念이 되는 것\n은 膀胱의 脾氣가 七十餘日이나 杜絕 되어 機能율 임고있을 분만 아니라\n더욱 이膀胱에 구멍이 풀리어 小便이 가로새어 나가는以上 마치 구멍풀린\n열론恢復\n고무風船과 같으니 좀체로 얼른恢復\n될 것 같지 아니하여 心慮가 되는 것\n이다。然이나藥을 長期間調服시켜 불心情下에\n六味地黃湯에 澤舍을 倍加한 外에\n製하교따\n加知母黃栢하여 一劑를調製하고 따 토히 蒲黃散二十回分調製하여 兼처\n投藥을하며 此藥을 長期服用할 細音 치고藥을 服用하면서 例의 고무管을\n갈調節해 가면 그 어느날이고 小便 이 尿道를 通하여 排尿케 될 것이라\n고무管을\n필것이라\n고 하며 둘러보내였다。實로 나亦是 奇蹟을 바라고 있으며 投藥했는지도\n그나亦是\n모른다。 그後三日제 되는날例의 그女人이\n누空器 可\n지의 狂態에 가까울程度로 뛰어돌며 『참 고마우세요! 오늘 아침 자고\n따침 자고\n나머니 前例없이 오층이 마법다기로 요강을 갖다 대였더니限半空器 치\n그럼다기로\n그女人이\n小便을 보았세요 우리 집에서는\n庭事が 났다고 야단들이 합니다.\n이 말을 듣고 나 亦是 快哉를 아니\n부를 수가없다。그렇게도 빨리恢復\n이 될 수가 있었을가도 싶고 참으로\n奇蹟이 고나 싶어 그걸로 患者의 진율\n달리 갔다。\n그後 그 患者는 바로 小便順通이 되\n여 다시금 고무管을 통한 小便排泄이\n없었고 그後 또다시 入院하여 고무管\n을除去하고縫合手術을 받아完全成\n人 이 되어 社會活動이 如一케 된것\n이다。\n此患者의 例로 보아서는 洋方으로\n는 神經痙痺로 因한 永久的 小便不通\n症으로 断定하고 救急的施術로 危急\n은冒免했으나終身不具者的立場에\n농일번한治法이었으나漢方的見解\n로서는極히簡單視되는疾患으로治\n法에 있어 八正散 五合散 蒲黄散 等\n은一二三貼에 發効가 된다는 것은\n漢醫라면 다 알고 있다。\n然이나 富裕하고 까다로운 此患者\n兩方一邊倒로 因하여 그리 큰 病이\n아님에도 不顧하고 入院까지 하였으\n미 一平生不具者가 될번도 했던 것\n이 分明하다。\n×\n×\n×\n[FOOTER] -13-",
+  "restored_original": "治験例\n照的인 漢洋方治法 朴 永 德\n요餘他것 包裝조차 푸러보지 못한\n그어는 날智性的인中年女人이來院하야往診을請하는것이다。患者\n慰安品이 山積해 있는 것으로 보아\n一見勢道家임이 瞭然한대 患者염에\n의所在를 물으니某病院에入院中의\n농인 재터리에 가득찬 담배 풍초거나\n患者라는 것이다。나는대품拒否했\n다。나는洋醫院入院患者의往診要請\n患者로서 初對面을 하는 醫者가 왔건\n마는 손새에 끼인 담배를 실새 없이\n에는應하고실지않다。其理由로서는\n患者自身自初至終을一貫하야全的\n발아제기는 様이 無限한 不安焦燥로\n으로信頼코들어서지 아니하는限醫\n날을 보냄이 確然히 證明된다。 누어\n者로서威信이損傷되는까타이며또\n있는 患者를 一瞥하니 年己四十四五\n한洋醫爲尊하야入院治療를받는者\n歳内外요 若干 瘦瘓型으로 神經質的\n大多數는往診은했다해도洋醫의補\n인 體軀를 가진 患者로서 顏面은 上\n氣된 얼굴이요 眼球는 充血되어 있는\n助的役割이되거나參考程度로서\n것으로 보아 火氣充滿한 患者임에 틀\n총더甚하면主治醫命令一下에모치\n림내졌든마음도자라모가지가되는\n립 없어 보인다。 望診을 끝낸 다음切\n格이普通인까타이다。往診要請의\n診이 있기前 問診을 할 밖에 없어 病\n拒否理由를 듣고난그女人一理있는\n歴을 물으니 大要 다음과 같다。\n患者 某社社長이요 當年 四十五歲\n며 比較的 神經質에 屬하는 性寮인\n데 大小家 살림을 차려 놓고 平素交代\n式 家庭生活을 하여 왔다고 한다。 發病\n原因으로는 約二個月前 小室과 同伴\n五六人的親戚知己인지男女가들러\n있고寝臺머리말에는生花요果物이\n患者라는 것이다。나는대품拒否했\n다。나는洋醫院入院患者의往診要請\n患者로서 初對面을 하는 醫者가 왔건\n마는 손새에 끼인 담배를 실새 없이\n에는應하고실지않다。其理由로서는\n患者自身自初至終을一貫하야全的\n발아제기는 様이 無限한 不安焦燥로\n으로信頼코들어서지 아니하는限醫\n날을 보냄이 確然히 證明된다。 누어\n者로서威信이損傷되는까타이며또\n있는 患者를 一瞥하니 年己四十四五\n한洋醫爲尊하야入院治療를받는者\n大多數는往診은했다해도洋醫의補\n助的役割이되거나參考程度로서\n총더甚하면主治醫命令一下에모치\n립 없어 보인다。 望診을 끝낸 다음切\n格이普通인까타이다。往診要請의\n拒否理由를 듣고난그女人一理있는\n말씀인데自己만은絕對指示하시는\n대르服從하겠노라는言約下에往診\n을하기도따라나서니車로案内된곳\n은某大附属病院一等入院室이다。\n두터누이 있는患者寝臺周圍에는\n其宴席에 多席後 歸家同寝其翌朝卒然\n小便不通이 되며 小腹痛이 極其하여\n來院하니直時陰塞으로『가메이렌』을\n挿入排尿케하여甚大한苦痛은免하\n였으나其以後로乃乃小便不通이되\n어苦痛스러울 때마다同一한方法으\n토排尿를시켜오면중小便불매마다\n『가데이멜』만을使用케되는苦痛도\n苦痛이려니와漸次浮腫이全身의으\n로波及되야入院七日만에不得已手\n術을받은結果이러한現實이노라하\n며 그께서야 비로소 묘었든 이불을\n제치는데이야말로像想外로氣가차\n지아니한가、腓下와宗筋의中間丹\n田部位를外部로부터穿孔을하야고\n무관을連結固着시킨다음 고무관의\n一端을寝臺下로내려멸구어一〇〇\n〇〇〇 링켤瓶에 꽃아 놓고있지 아니\n한가!即腎臟에서濾過된小便이輸\n尿管을通하야膀胱에收集되면미치\n고일사이없이自然流出케된治療方\n法인것이다링켈瓶이라容量이表示\n되어있어今日は排尿및그람어제는\n몇그람하고小便의排尿量을每日看\n護員이저어간다는것인데小便色은\n尿赤하기그지없다。入院後二個月이\n요手術을받은지五十餘日이나手術\n前에比하여浮腫과膀胱浸滿痛感은\n없어졌으나所期의目的인바尿道를\n通한小便排泄이全然없을분아니라\n特別한治法도 없었다는것이다。結\n局어떻게한다는것이가、하고反間\n하니別途理없으니이대로退院하라\n는것이요앞으로一生神経麻痺가\n되어尿道로는小便을불수없은속\n어느레이거나 고무관을通하여自然\n으로小便이外部로流出케 고무관\n을못고다닐것이며兼하여簡便히\n된『小便망크』가고무로된것이있\n어恒時 고무管 끝에 달고 다녀야 된\n다는것이다。『오중통을一平生달고\n다녀야 한다니 죽어야지 살아 무엇합\n『先生任 이런病도 고칠道理가 있\n患者는吸煙과 더불어長太息을하\n『누가!누가내病을고친대!누\n苦憫파 더부러獨白을 하는것이\n完全히自暴自棄이며 따라서 두어女\n人온를격출격눈물을짓는소리가\n들리는것이다。\n이러한環境에處한나의立場亦\n是漠然한道理밖에 없다。洋醫와 달\n라手術을能事로할수도없고藥物\n環法만을能으로삼는漢醫로서이야\n말트게치놓은그릇인양人爲的으르\n完全히病身を만들어놓은이患者를\n完全히恢復시켜놓을수가있을가\n疑問이 아닐수없는立場에處하게\n然이나最格的인切診을할수밖에\n\n하고 疾하기 那지없이 脉膊으 一息四\n至가 아니라 一息六至나 된다。舌診 을하니 黃苔邊白舌이요口唇은 焦枯\n하며 時時上氣되며 時時潮熱이 있다 는 것이다。나는 診察을 끝내이고\n想을 하여본다。한참 나이에 拘碍될 것이 없이 好飲好色하였을것이다。醉\n中犯房後 小便마려움을 로르고 그대 로 잡이 들었을 것이다。犯房後 宜當\n있을 수 있는 脾氣虛弱으로 小便不通 이된 것을 바로 漢醫를 찾었던들 이\n형계 病身온 아니 되었을 것이다。이 제인을 治療가 아니될 것은 아니서는\n데二個月間이나膀胱 脾氣가 絕斷되었으니恢復이 될 것이냐?\n漢方으로는 忍尿入房使水하야 小腸 氣逆으로 小便不通이 된 即轉脛證인\n것이다。不然去治療에自身이 否는 듯 싶다。나는一同去向해야 말을\n하였다。\n이患者는 病이 두사지가 兼치있오\n아시는 바 小便不痛症도 治療方法이 들리게 手術을 받아 地境이 되었거\n니와 生사람 메러장은 格이니 火桶도 티진 것이요、永久的不具라고病院에서\n이 以上別途理없다하지던 退院을 하 십시요 絕對不治의 病은 아니니 退院\n後나의 指導를 반겠다면 完治해 드 밀自身이 있노라 宣言하고 醫院했다。\n一日後例의 婦人來院하어 指示 데로退院을 하였으니治療에 禁手해\n달라는 것이다。退院時 고무製品으로\n된『小便방크』를 차고 退院하였다는 것이다。\n나는 第一次로 潮熱을 除去고 黃苔\n邊白舌을 除去키 爲하야 小柴胡湯五 貼을 投藥을 하며 爲先潮熱이 없어지\n기던 다시 오라 일러 보냈다。二日後 다시은 그는 潮熱이 없어져 입맛도 든\n다는 것이다。第二次로 復脉湯에 加 生地黃 黃連 牧丹 山梔子 酸召仁 하\n야十貼을 投藥해 주었다。心火를 끼\n이 다시 왔다。매우 病勢가 좋아졌으\n며 心身도 安定되어 外觀上 病者갈지\n가아니하다는 것이다。兼하여往診\n라가往診을 하니果然脉膊은低下되\n고舌苔는 사라졌다。兼하여不安焦\n燥興奮性이다 없어져 있는 것이다。\n『그러나 先生任 뭐니 뭐니해도 小便 이 외여지도록 되어야 될 것이 아님\n니까!\n『雜症이다 없어졌으니 次次治療\n될 것이니 安心을 하시오』 肝膽을 했것마는 疑問이 아닐 수\n없다。然이나 卒然間 머리에 떠으르 는게 있다。膀胱에 結付된 고무管을\n通하여 세여나가는 小便을 막어 脾의 催尿作用이 誘發키 되도록 되어야 될\n게 아닌가!하는 生覺이다。나는 곧 指示했다。\n『앞으로는 膀胱에 結付된 고무管을\n고무管율\n小便이 自然流出 되도록 放任해 볼것 이 아니라 고무管中間을 비트러매어\n任해물것\n미트러매여\n正則的으토\n自然流出을 防止케하고 正則的으르\n一時的\n每四時間마다 고무管을 들어 一時 으로 排尿를 시키도록 하되 可及的\n하고篩院\n을 했다。師院後에도 掛念이 되는 것\n은 膀胱의 脾氣가 七十餘日이나 杜絕 되어 機能율 임고있을 분만 아니라\n더욱 이膀胱에 구멍이 풀리어 小便이 가로새어 나가는以上 마치 구멍풀린\n열론恢復\n고무風船과 같으니 좀체로 얼른恢復\n될 것 같지 아니하여 心慮가 되는 것\n이다。然이나藥을 長期間調服시켜 불心情下에\n六味地黃湯에 澤舍을 倍加한 外에\n製하교따\n加知母黃栢하여 一劑를調製하고 따 토히 蒲黃散二十回分調製하여 兼처\n投藥을하며 此藥을 長期服用할 細音 치고藥을 服用하면서 例의 고무管을\n갈調節해 가면 그 어느날이고 小便 이 尿道를 通하여 排尿케 될 것이라\n고무管을\n필것이라\n고 하며 둘러보내였다。實로 나亦是 奇蹟을 바라고 있으며 投藥했는지도\n그나亦是\n모른다。 그後三日제 되는날例의 그女人이\n누空器 可\n지의 狂態에 가까울程度로 뛰어돌며 『참 고마우세요! 오늘 아침 자고\n따침 자고\n나머니 前例없이 오층이 마법다기로 요강을 갖다 대였더니限半空器 치\n그럼다기로\n그女人이\n小便을 보았세요 우리 집에서는\n庭事情이 났다고 야단들이 합니다.\n이 말을 듣고 나 亦是 快哉를 아니\n부를 수가없다。그렇게도 빨리恢復\n이 될 수가 있었을가도 싶고 참으로\n奇蹟이 고나 싶어 그걸로 患者의 진율\n달리 갔다。\n그後 그 患者는 바로 小便順通이 되\n여 다시금 고무管을 통한 小便排泄이\n없었고 그後 또다시 入院하여 고무管\n을除去하고縫合手術을 받아完全成\n人 이 되어 社會活動이 如一케 된것\n이다。\n此患者의 例로 보아서는 洋方으로\n는 神經痙痺로 因한 永久的 小便不通\n症으로 断定하고 救急的施術로 危急\n은冒免했으나終身不具者的立場에\n농일번한治法이었으나漢方的見解\n로서는極히簡單視되는疾患으로治\n法에 있어 八正散 五合散 蒲黄散 等\n은一二三貼에 發効가 된다는 것은\n漢醫라면 다 알고 있다。\n然이나 富裕하고 까다로운 此患者\n兩方一邊倒로 因하여 그리 큰 病이\n아님에도 不顧하고 入院까지 하였으\n미 一平生不具者가 될번도 했던 것\n이 分明하다。\n×\n×\n×",
+  "modern_translation": "치료 경험례\n\n조적(照的)인 한·양방 치료법 - 박영덕\n\n요餘他것 포장조차 풀어보지 못한 그어는 날 지성적(智性的)인 중년 여인이 내원하여 왕진을 청하는 것이다. 환자 위안품이 산적해 있는 것으로 보아 일견 세도가(勢道家)임이 요연한데 환자 염에 의所在를 물으니 모 병원에 입원 중의 농인 재터리에 가득찬 담배 풍초거나 환자라는 것이다. 나는 대품 거부했다. 나는 양의원 입원 환자의 왕진 요청 환자로서 초대면을 하는 의자가 왔건마는 손새에 끼인 담배를 실새 없이 에는 응하고 실지않다. 그 이유로서는 환자 자신 자초지종을 일관하여 전적 신뢰코 들어서지 아니하는 한 의자로서 위신이 손상되는 까타이며 또 누어 있는 환자를 일별하니 년기 사십사오 세 내외요 약간 수탄형(瘦瘓型)으로 신경질적인 체구를 가진 환자로서 안면은 상기된 얼굴이요 안구(眼球)는 충혈되어 있는 것으로 보아 화기(火氣) 충만한 환자임에 틀림내졌든 마음도 자라 모가지가 되는 격이 보통인 까타이다. 왕진 요청 거부 이유를 듣고난 그 여인이 일리가 있는 말씀인데 자기만은 절대 지시하시는 대로 복종하겠노라는 언약 하에 왕진을 하기도 따라나서니 차로 안내된 곳은 모 대학 부속병원 일등 입원실이다.\n\n두터누이 있는 환자 침대 주위에는 그 연석(宴席)에 다석(多席) 후 귀가 동침(同寢) 그 익조(翌朝) 졸연(卒然) 소변불통이 되며 소복통(小腹痛)이 극기(極其)하여 내원한 것이다. 직시 음도(陰道)로 '가메이렌'을 삽입 배뇨케 하여 심대한 고통은 면하였으나 그 이후로乃乃 소변불통이 되어 고통스러울 때마다 동일한 방법으로 배뇨를 시켜오면중소변 불매마다 '가데이멜'만을 사용케 되는 고통도 고통이려니와 점차 부종(浮腫)이 전신으로 파급되어 입원 7일 만에 부득이 수술을 받은 결과 이러한 현실이 노라하며 그께서야 비로소 묘었든 이불을 제치는데 이야말로 상상외로 기가 차지 아니한가. 비하(腓下)와 종근(宗筋)의 중간 단전(丹田) 부위를 외부로부터 천공(穿孔)을 하여 고무관을 연결 고착시킨 다음 고무관의 일단을 침대 아래로 내려 멸구어 100000 링켈병에 꽂아 놓고 있지 아니한가. 즉 신장에서 여과된 소변이 수뇨관(輸尿管)을 통하여 방광에 수집되면 미치고 일사이없이 자연 유출케 된 치료 방법인 것이다. 링켈병이라 용량이 표시되어 있어 오늘은 배뇨 몇 그람 어제는 몇 그람 하고 소변의 배뇨량을 매일 간호원이 저어간다는 것인데 소변색은 요적(尿赤)하기 그지없다. 입원 후 2개월이요 수술을 받은 지 50여 일이나 수술 전에 비하여 부종과 방광 침만통감(浸滿痛感)은 없어졌으나 소기의 목적인 바 요도를 통한 소변 배설이 전연 없을 뿐 아니라 특별한 치법도 없었다는 것이다. 결국 어떻게 한다는 것인가 하고 반간(反間)하니 별도리 없으니 이대로 퇴원하라는 것이요 앞으로 일생 신경마비가 되어 요도로는 소변을 불수 없는 속 어느 때나 고무관을 통하여 자연으로 소변이 외부로 유출케 고무관을 못고 다닐 것이며 겸하여 간편히 된 '소변망크'가 고무로 된 것이 있어 항시 고무관 끝에 달고 다녀야 된다는 것이다. '오중통을 일평생 달고 다녀야 한다니 죽어야지 살아 무엇합' '선생임 이런 병도 고칠 도리가 있' 환자는 흡연과 더불어 장태식(長太息)을 하 '누가! 누가 내 병을 고친대! 누 고민파 더부러 독백(獨白)을 하는 것이 완전히 자포자기이며 따라서 두어 여인은 울컥 눈물을 짓는 소리가 들리는 것이다.\n\n이러한 환경에 처한 나의 입장 역시 막연한 도리밖에 없다. 양의와 달라 수술을 능사로 할 수도 없고 약물 환법만을 능으로 삼는 한의로서 이야말트게 치놓은 그릇인 양 인위적으로 완전히 병신을 만들어 놓은 이 환자를 완전히 회복시켜 놓을 수가 있을가 의문이 아닐 수 없는 입장에 처하게 되었다.然이나 최대한(最格的)인 절진(切診)을 할 수밖에 없고 질(疾)하기 나 지없이 맥박(脈膊)이 일식사지(一息四至)가 아니라 일식육지(一息六至)나 된다. 설진(舌診)을 하니 황태변백설(黃苔邊白舌)이요 구순(口唇)은 초고(焦枯)하며 시시상기(時時上氣)되며 시시조열(時時潮熱)이 있다는 것이다. 나는 진찰을 끝내이고 상(想)을 하여본다. 한참 나이에 구애될 것이 없이 호음호색(好飲好色)하였을 것이다. 취중범방(醉中犯房) 후 소변 마려움을 모르고 그대로 잡이 들었을 것이다. 범방 후 의당 있을 수 있는 비기허약(脾氣虛弱)으로 소변불통이 된 것을 바로 한의를 찾았던들 이 형계 병신은 아니 되었을 것이다. 이제인을 치료가 아니될 것은 아니서는 데 2개월 간이나 방광 비기가 단절(絕斷)되었으니 회복이 될 것이냐? 한방으로는 인뇨입방사수(忍尿入房使水)하여 소장기역(小腸氣逆)으로 소변불통이 된 즉 전신증(轉脛證)인 것이다. 불연거치료에 자신이 부는 듯 싶다. 나는 일동거향해야 말을 하였다.\n\n이 환자는 병이 두사지가 겸치있오 아시는 바 소변불통증도 치료방법이 들리게 수술을 받아 지경이 되었거니와 생사람 메러장은 격이니 화통도 티진 것이요, 영구적 불구라고 병원에서 이 이상 별도리 없다하지던 퇴원을 하십시오 절대 불치의 병은 아니니 퇴원 후 나의 지도를 받겠다면 완치해 드릴 자신이 있노라 선언하고 의원했다. 일 일 후 예의 부인이 내원하여 지시대로 퇴원을 하였으니 치료에 금수(禁手)해 달라는 것이다. 퇴원 시 고무제품으로 된 '소변방크'를 차고 퇴원하였다는 것이다.\n\n나는 제1차로 조열(潮熱)을 제거하고 황태변백설을 제거키 위하여 소시호탕(小柴胡湯) 5첩을 투약하며 위선 조열이 없어지기던 다시 오라 일러 보냈다. 2일 후 다시은 그는 조열이 없어져 입맛도 든다는 것이다. 제2차로 복맥탕(復脉湯)에 가 생지황(生地黃) 황련(黃連) 목단(牧丹) 산치자(山梔子) 산조인(酸召仁) 하여 10첩을 투약해 주었다. 심화를 끼 이 다시 왔다. 매우 병세가 좋아졌으며 심신(心身)도 안정되어 외관상 병자같지가 아니라는 것이다. 겸하여 왕진 가가 왕진을 하니 과연 맥박은 저하되고 설태는 사라졌다. 겸하여 불안조조흥분성(不安焦燥興奮性)이다 없어져 있는 것이다. '그러나 선생임 뭐니 뭐니해도 소변이 외여지도록 되어야 될 것이 아닙니까!' '잡증이 없어졌으니 차차 치료될 것이니 안심을 하시오' 간담(肝膽)을 했것마는 의문이 아닐 수 없다.然이나 졸연간 머리에 떠오르는 게 있다. 방광에 결부된 고무관을 통하여 세여나가는 소변을 막아 비(脾)의 최뇨작용(催尿作用)이 유발키 되도록 되어야 될 게 아닌가! 하는 생각이다. 나는 곧 지시했다.\n\n'앞으로는 방광에 결부된 고무관을 고무관율 소변이 자연 유출되도록 방임해 볼 것이 아니라 고무관 중간을 비트러매어 정칙적(正則的)으로 자연 유출을 방지케 하고 정칙적으로 일시적 매 4시간마다 고무관을 들어 일시적 하고 사원(師院) 후 후에도 괘념(掛念)이 되는 것은 방광의 비기가 70여 일이나 두절(杜絕)되어 기능을 임고있을 분만 아니라 더욱 이 방광에 구멍이 풀리어 소변이 가로새어 나가는 이상 마치 구멍풀린 고무풍선과 같으니 좀체로 얼른 회복 될 것 같지 아니하여 심려(心慮)가 되는 것이다.然이나 약을 장기간 조복(調服)시켜 불심정하(不心情下)에 육미지황탕(六味地黃湯)에 택사(澤舍)을 배가(倍加)한 외에 가지모황백(加知母黃栢)하여 1제를 조제하고 따 토히 포황산(蒲黃散) 20회분 조제하여 겸처 투약하며 이 약을 장기 복용할 세음 치고 약을 복용하면서 예의 고무관을 갈조절해 가면 그 어느날이고 소변이 요도를 통하여 배뇨케 될 것이라 고무관을 필것이라 고 하며 둘러보내였다. 실로 나 역시 기적을 바라고 있으며 투약했는지도 모른다. 그 후 3일 제 되는 날 예의 그 여인이 누공기(空器) 지의 광태(狂態)에 가까울 정도로 뛰어돌며 '참 고마우세요! 오늘 아침 자고 나머지 전례없이 오층이 마법다기로 요강을 갖다 대였더니 한 반공기 치 그럼다기로 그 여인이 소변을 보았세요 우리 집에서는 정사정(庭事情)이 났다고 야단들이 합니다.' 이 말을 듣고 나 역시 쾌재(快哉)를 아니 부를 수가 없다. 그렇게도 빨리 회복이 될 수가 있었을가도 싶고 참으로 기적이 고나 싶어 그걸로 환자의 진율 달리 갔다.\n\n그 후 그 환자는 바로 소변 순통(順通)이 되어 다시금 고무관을 통한 소변 배설이 없었고 그 후 또다시 입원하여 고무관을 제거하고 봉합수술(縫合手術)을 받아 완전 성인(完全成人)이 되어 사회활동이 여일(如一)케 된 것이다.\n\n이 환자의 예로 보아서는 양방으로는 신경경피(神経痙痺)로 인한 영구적 소변불통증으로 단정하고 구급적 시술(救急的施術)로 위급(危急)은 모면했으나 종신 불구자적 입장에 농일번한 치법이었으나 한방적 견해로서는 극히 간단시(簡單視)되는 질환으로 치법에 있어 팔정산(八正散) 오합산(五合散) 포황산(蒲黃散) 등은 1~3첩에 발효(發効)가 된다는 것은 한의라면 다 알고 있다.然이나 부유하고 까다로운 차 환자 양방 일변도(一邊倒)로 인하여 그리 큰 병이 아님에도 불구하고 입원까지 하였으니 일평생 불구자가 될 뻔도 했던 것이 분명하다.\n\n× × ×"
+ },
+ "summary": "1964년 박영덕이 발표한 전증(轉脛證) 치료 경험례로, 중년 여성 환자가 양방 병원에서 요도 협착으로 인한 소변불통으로 수술을 받았으나 고무관을 통한 지속적 배뇨에 의존하게 된 사례를 다룬다. 저자는 한의사로서 왕진을 거부하려 했으나 환자의 간청으로 왕진하여 진찰한 결과, 맥이 빠르고 설태가 황백색이며 조열과 불안 증상이 있는 전신증(轉脛證)으로 판단하였다. 소시호탕으로 조열을 제거한 후 복맥탕에 생지황·황련·목단·산치자·산조인을 가미하여 투약하고, 고무관을 4시간마다 일시적으로 열어 배뇨를 유도하는 방법을 지시하였다. 이후 육미지황탕에 택사를 배가하고 지모·황백을 가미하며 포황산을 장기 복용하도록 하였다. 3일 후 환자가 요강을 통해 자연 배뇨에 성공하였고, 이후 요도 순통이 이루어져 고무관 제거 및 봉합 수술로 완치되어 사회활동에 복귀하였다. 저자는 양방적 접근으로는 영구적 불구로 단정될 뻔한 사례였으나, 한방적 관점에서는 팔정산·오합산·포황산 등으로 1~3첩 만에 효과를 볼 수 있는 단순한 질환임을 강조하며, 양방 일변도의 치료가 불필요한 입원과 영구적 장애를 초래할 수 있음을 경고한다.",
+ "scripts": {
+  "podcast_title": "1964년 대한한의학회지 구논문 이야기",
+  "narration": "1964년 대한한의학회지에 실린 박영덕의 전증 치료 경험례를 소개합니다. 어느 날 지성적인 중년 여인이 왕진을 청했습니다. 환자는 모 대학 부속병원 일등 입원실에 누워 있었는데, 전날 밤 연석 후 귀가해 동침한 다음 날 갑자기 소변이 막히고 아랫배 통증이 극심해져 실려 온 상태였습니다. 즉시 음도로 도뇨관을 넣어 배뇨를 시켰지만, 그 뒤로도 소변 불통이 반복되어 같은 방법만 쓰다 보니 전신 부종이 퍼졌고, 입원 칠 일 만에 수술을 받았습니다. 수술 결과는 놀라웠습니다. 단전 부위 피부를 뚫어 고무관을 연결하고 침대 아래 링켈병에 꽂아, 신장에서 여과된 소변이 수뇨관과 방광을 거쳐 자연 유출되도록 한 것이었습니다. 입원 두 달, 수술 오십여 일이 지나도 요도를 통한 소변 배설은 전혀 없었고 특별한 치법도 없었습니다. 병원에서는 평생 신경마비로 요도 배뇨가 불가능하니 고무관을 차고 고무 소변망을 달고 다니라 했습니다. 환자는 죽고 싶다며 자포자기했고, 저자는 양의와 달리 수술 없이 약물로 회복시킬 수 있을지 막연했지만, 절진을 해보니 맥이 일식육지, 설태는 황백색, 입술은 마르고 조열과 시시상기가 있었습니다. 저자는 취중범방 후 비기허약으로 소변불통이 된 전증이라 판단하고, 환자에게 퇴원 후 완치할 자신이 있다고 선언했습니다. 제1차로 소시호탕 오 첩을 써 조열을 없애고, 제2차로 복맥탕에 생지황, 황련, 목단, 산치자, 산조인을 가미해 십 첩을 썼습니다. 환자는 심화가 가라앉고 심신이 안정되었습니다. 이후 저자는 방광 고무관을 사 시간마다 일시적으로 열어 배뇨를 유도하게 했고, 육미지황탕에 택사를 배가하고 지모, 황백을 가미하며 포황산도 장기 복용시켰습니다. 삼 일째 환자가 요강으로 자연 배뇨에 성공했고, 이후 요도가 순통되어 고무관을 제거하고 봉합 수술로 완치되어 사회활동에 복귀했습니다. 저자는 양방 일변도로 평생 불구가 될 뻔한 사례였으나, 한방에서는 팔정산, 오합산, 포황산 등으로 간단히 치료될 수 있음을 강조합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1964년 대한한의학회지에 실린 박영덕의 전증 치료 경험례를 함께 살펴봅니다. 전증이 무엇인지 먼저 설명해 주시겠어요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 전증은 소변이 갑자기 막히고 아랫배가 심하게 아픈 병증입니다. 이 사례에서는 중년 여성이 연석 후 귀가해 동침한 다음 날 소변불통과 소복통이 극심해져 대학 부속병원 일등실에 입원했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "병원에서는 어떤 조치를 했나요. 환자는 어떤 상태였습니까."
+   },
+   {
+    "speaker": "전문가",
+    "text": "즉시 음도로 도뇨관을 넣어 배뇨시켜 큰 고통은 면했지만, 이후에도 소변불통이 반복되어 같은 방법만 쓰다 전신 부종이 퍼졌습니다. 입원 칠 일 만에 수술을 받았고, 단전 부위 피부를 뚫어 고무관을 연결해 침대 아래 링켈병에 꽂아 소변이 자연 유출되게 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "수술 뒤에도 문제가 남았군요. 병원에서는 환자에게 뭐라고 했습니까."
+   },
+   {
+    "speaker": "전문가",
+    "text": "입원 두 달, 수술 오십여 일이 지나도 요도를 통한 소변 배설은 전혀 없었고 특별한 치법도 없었습니다. 병원에서는 평생 신경마비로 요도 배뇨가 불가능하니 고무관을 차고 고무 소변망을 달고 다니라 했고, 환자는 죽고 싶다며 자포자기했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그때 저자가 왕진을 갔군요. 진찰 결과는 어땠습니까."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 절진을 해보니 맥이 일식육지, 설태는 황백색, 입술은 마르고 조열과 시시상기가 있었습니다. 취중범방 후 비기허약으로 소변불통이 된 전증으로 판단했고, 퇴원 후 완치할 자신이 있다고 선언했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "치료는 어떻게 시작했나요. 조열부터 잡았다고요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 제1차로 소시호탕 오 첩을 써서 조열을 없애고 황태변백설을 제거했습니다. 이십 일 후 조열이 사라지고 입맛도 돌아왔다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그다음에는 어떤 약을 썼습니까. 맥과 설태는 어떻게 변했나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "제2차로 복맥탕에 생지황, 황련, 목단, 산치자, 산조인을 가미해 십 첩을 썼습니다. 이후 심화가 가라앉고 심신이 안정되어 외관상 병자 같지 않았고, 맥박은 저하되고 설태는 사라졌으며 불안과 조조흥분성도 없어졌습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그런데 환자는 소변 배설이 되어야 하지 않느냐고 물었겠군요. 저자는 어떤 방법을 썼습니까."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 저자는 방광에 연결된 고무관을 사 시간마다 일시적으로 열어 배뇨를 유도하게 했습니다. 동시에 육미지황탕에 택사를 배가하고 지모, 황백을 가미하며 포황산도 장기 복용시켰습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "결과는 어땠나요. 자연 배뇨가 정말 되었습니까."
+   },
+   {
+    "speaker": "전문가",
+    "text": "삼 일째 환자가 요강으로 자연 배뇨에 성공했습니다. 저자는 기적 같다고 했고, 이후 요도가 순통되어 고무관을 통한 배설이 사라졌습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "완전 회복까지 이어졌군요. 마지막 치료는 어떻게 끝났습니까."
+   },
+   {
+    "speaker": "전문가",
+    "text": "환자는 다시 입원해 고무관을 제거하고 봉합 수술을 받아 완전히 회복되어 사회활동에 복귀했습니다. 저자는 양방 일변도로 평생 불구가 될 뻔한 사례였으나, 한방에서는 팔정산, 오합산, 포황산 등으로 간단히 치료될 수 있음을 강조합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1964년 대한한의학회지에 실린 박영덕의 전증 치료 경험례를 함께 살펴봅니다. 전증이 무엇인지 먼저 설명해 주시겠어요.\n\n전문가: 네. 전증은 소변이 갑자기 막히고 아랫배가 심하게 아픈 병증입니다. 이 사례에서는 중년 여성이 연석 후 귀가해 동침한 다음 날 소변불통과 소복통이 극심해져 대학 부속병원 일등실에 입원했습니다.\n\n진행자: 병원에서는 어떤 조치를 했나요. 환자는 어떤 상태였습니까.\n\n전문가: 즉시 음도로 도뇨관을 넣어 배뇨시켜 큰 고통은 면했지만, 이후에도 소변불통이 반복되어 같은 방법만 쓰다 전신 부종이 퍼졌습니다. 입원 칠 일 만에 수술을 받았고, 단전 부위 피부를 뚫어 고무관을 연결해 침대 아래 링켈병에 꽂아 소변이 자연 유출되게 했습니다.\n\n진행자: 수술 뒤에도 문제가 남았군요. 병원에서는 환자에게 뭐라고 했습니까.\n\n전문가: 입원 두 달, 수술 오십여 일이 지나도 요도를 통한 소변 배설은 전혀 없었고 특별한 치법도 없었습니다. 병원에서는 평생 신경마비로 요도 배뇨가 불가능하니 고무관을 차고 고무 소변망을 달고 다니라 했고, 환자는 죽고 싶다며 자포자기했습니다.\n\n진행자: 그때 저자가 왕진을 갔군요. 진찰 결과는 어땠습니까.\n\n전문가: 저자는 절진을 해보니 맥이 일식육지, 설태는 황백색, 입술은 마르고 조열과 시시상기가 있었습니다. 취중범방 후 비기허약으로 소변불통이 된 전증으로 판단했고, 퇴원 후 완치할 자신이 있다고 선언했습니다.\n\n진행자: 치료는 어떻게 시작했나요. 조열부터 잡았다고요.\n\n전문가: 네. 제1차로 소시호탕 오 첩을 써서 조열을 없애고 황태변백설을 제거했습니다. 이십 일 후 조열이 사라지고 입맛도 돌아왔다고 합니다.\n\n진행자: 그다음에는 어떤 약을 썼습니까. 맥과 설태는 어떻게 변했나요.\n\n전문가: 제2차로 복맥탕에 생지황, 황련, 목단, 산치자, 산조인을 가미해 십 첩을 썼습니다. 이후 심화가 가라앉고 심신이 안정되어 외관상 병자 같지 않았고, 맥박은 저하되고 설태는 사라졌으며 불안과 조조흥분성도 없어졌습니다.\n\n진행자: 그런데 환자는 소변 배설이 되어야 하지 않느냐고 물었겠군요. 저자는 어떤 방법을 썼습니까.\n\n전문가: 네. 저자는 방광에 연결된 고무관을 사 시간마다 일시적으로 열어 배뇨를 유도하게 했습니다. 동시에 육미지황탕에 택사를 배가하고 지모, 황백을 가미하며 포황산도 장기 복용시켰습니다.\n\n진행자: 결과는 어땠나요. 자연 배뇨가 정말 되었습니까.\n\n전문가: 삼 일째 환자가 요강으로 자연 배뇨에 성공했습니다. 저자는 기적 같다고 했고, 이후 요도가 순통되어 고무관을 통한 배설이 사라졌습니다.\n\n진행자: 완전 회복까지 이어졌군요. 마지막 치료는 어떻게 끝났습니까.\n\n전문가: 환자는 다시 입원해 고무관을 제거하고 봉합 수술을 받아 완전히 회복되어 사회활동에 복귀했습니다. 저자는 양방 일변도로 평생 불구가 될 뻔한 사례였으나, 한방에서는 팔정산, 오합산, 포황산 등으로 간단히 치료될 수 있음을 강조합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_1_179_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 142.7,
+   "bytes": 856461,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_1_179_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 18,
+   "gap_sec": 0.35,
+   "duration_sec": 222.67,
+   "bytes": 1336269,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "照的인",
+   "corrected": "的인",
+   "reason": "문맥상 '的인'이 자연스러움, '照'는 오독 가능성"
+  },
+  {
+   "ocr": "요餘他것",
+   "corrected": "요餘他것",
+   "reason": "판독 불명이나 원문 유지, 교정 근거 약함"
+  },
+  {
+   "ocr": "그어는",
+   "corrected": "그어는",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "날智性的인",
+   "corrected": "날智性的인",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "患者염에",
+   "corrected": "患者의 말에",
+   "reason": "문맥상 '患者의 말에'로 교정 추정"
+  },
+  {
+   "ocr": "의所在를",
+   "corrected": "의所在를",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "농인",
+   "corrected": "農人",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "재터리에",
+   "corrected": "재털이에",
+   "reason": "문맥상 '재털이'로 교정"
+  },
+  {
+   "ocr": "풍초거나",
+   "corrected": "풍초거나",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "나는대품拒否했",
+   "corrected": "나는 대뜸 拒否했",
+   "reason": "문맥상 '대뜸'으로 교정"
+  },
+  {
+   "ocr": "손새에",
+   "corrected": "손새에",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "실새 없이",
+   "corrected": "쉴새 없이",
+   "reason": "관용구 '쉴새 없이'로 교정"
+  },
+  {
+   "ocr": "발아제기는",
+   "corrected": "발아제기는",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "날을 보냄이",
+   "corrected": "날을 보냄이",
+   "reason": "문맥상 의미 불명, 원문 유지"
+  },
+  {
+   "ocr": "누어",
+   "corrected": "누어",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "까타이며",
+   "corrected": "까닭이며",
+   "reason": "문맥상 '까닭이며'로 교정"
+  },
+  {
+   "ocr": "年己四十四五",
+   "corrected": "年己四十四五",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "瘦瘓型",
+   "corrected": "瘦瘦型",
+   "reason": "한의학 문맥상 '瘦瘦型' 추정"
+  },
+  {
+   "ocr": "총더甚하면",
+   "corrected": "總히 甚하면",
+   "reason": "문맥상 교정 추정"
+  },
+  {
+   "ocr": "모치",
+   "corrected": "모치",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "림내졌든마음도자라모가지가되는",
+   "corrected": "림내졌든 마음도 자라 모가지가 되는",
+   "reason": "띄어쓰기 및 문맥 교정"
+  },
+  {
+   "ocr": "切診이 있기前",
+   "corrected": "切診이 있기 前",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一理있는",
+   "corrected": "一理있는",
+   "reason": "문맥상 '一理 있는' 추정, 원문 유지"
+  },
+  {
+   "ocr": "大要 다음과 같다。",
+   "corrected": "大要 다음과 같다。",
+   "reason": "문맥상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "性寮인",
+   "corrected": "性癖인",
+   "reason": "문맥상 '性癖'으로 교정 추정"
+  },
+  {
+   "ocr": "交代式",
+   "corrected": "交代式",
+   "reason": "문맥상 의미 불명, 원문 유지"
+  },
+  {
+   "ocr": "小室과 同伴",
+   "corrected": "小室과 同伴",
+   "reason": "문맥상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "五六人的親戚知己인지男女가들러",
+   "corrected": "五六人的親戚知己인지男女가 들러",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "生花요果物이",
+   "corrected": "生花요 果物이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "陰塞으로",
+   "corrected": "陰塞으로",
+   "reason": "한의학 용어 가능성, 원문 유지"
+  },
+  {
+   "ocr": "『가메이렌』",
+   "corrected": "『가메이렌』",
+   "reason": "약재명 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "乃乃小便不通이되",
+   "corrected": "乃乃小便不通이 되",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "同一한方法으",
+   "corrected": "同一한 方法으",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "토排尿를시켜오면중",
+   "corrected": "토 排尿를 시켜오면 중",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "『가데이멜』",
+   "corrected": "『가데이멜』",
+   "reason": "약재명 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "全身의으",
+   "corrected": "全身의 으",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一〇〇〇〇〇",
+   "corrected": "一〇〇〇〇〇",
+   "reason": "숫자 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "링켤瓶",
+   "corrected": "링켈瓶",
+   "reason": "문맥상 '링켈병' 추정"
+  },
+  {
+   "ocr": "穿孔을하야",
+   "corrected": "穿孔을 하야",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "고무관을連結固着시킨다음",
+   "corrected": "고무관을 連結固着시킨 다음",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一端을寝臺下로내려멸구어",
+   "corrected": "一端을 寝臺下로 내려 멸구어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "今日は",
+   "corrected": "오늘은",
+   "reason": "일본어 혼입 추정, 문맥상 '오늘은'으로 교정"
+  },
+  {
+   "ocr": "그람어제는",
+   "corrected": "그램 어제는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "看護員이저어간다는것인데",
+   "corrected": "看護員이 저어 간다는 것인데",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "尿赤하기그지없다",
+   "corrected": "尿赤하기 그지없다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "五十餘日이나手術",
+   "corrected": "五十餘日이나 手術",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "所期의目的인바",
+   "corrected": "所期의 目的인 바",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "全然없을분아니라",
+   "corrected": "全然 없을 뿐 아니라",
+   "reason": "띄어쓰기 및 표기 교정"
+  },
+  {
+   "ocr": "別途理없으니",
+   "corrected": "別途理 없으니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一生神経麻痺가",
+   "corrected": "一生 神経麻痺가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不수없은속",
+   "corrected": "불수 없는 속",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "어느레이거나",
+   "corrected": "어느 레이거나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "고무관을通하여自然",
+   "corrected": "고무관을 通하여 自然",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "小便이外部로流出케",
+   "corrected": "小便이 外部로 流出케",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "고무관을못고다닐것이며",
+   "corrected": "고무관을 못고 다닐 것이며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "簡便히",
+   "corrected": "簡便히",
+   "reason": "문맥상 의미 불명, 원문 유지"
+  },
+  {
+   "ocr": "『小便망크』",
+   "corrected": "『小便망크』",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "恒時",
+   "corrected": "恒時",
+   "reason": "문맥상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "고무管",
+   "corrected": "고무管",
+   "reason": "한자 표기 유지"
+  },
+  {
+   "ocr": "『오중통을一平生달고', ",
+   "corrected": "『오중통을 一平生 달고'",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "무엇합",
+   "corrected": "무엇합",
+   "reason": "문맥상 '무엇하나' 등 추정, 원문 유지"
+  },
+  {
+   "ocr": "『先生任",
+   "corrected": "『先生任",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "吸煙과",
+   "corrected": "吸煙과",
+   "reason": "문맥상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "長太息을하",
+   "corrected": "長太息을 하",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "『누가!누가내病을고친대!누",
+   "corrected": "『누가! 누가 내 病을 고친대! 누",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "苦憫파",
+   "corrected": "苦憫파",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "더부러",
+   "corrected": "더부러",
+   "reason": "문맥상 '더불어' 추정, 원문 유지"
+  },
+  {
+   "ocr": "獨白을 하는것이",
+   "corrected": "獨白을 하는 것이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "自暴自棄이며",
+   "corrected": "自暴自棄이며",
+   "reason": "문맥상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "두어女人온를격출격눈물을짓는소리가",
+   "corrected": "두어 女人은 를 격출격 눈물을 짓는 소리가",
+   "reason": "문맥상 교정 추정, 판독 불명 다수"
+  },
+  {
+   "ocr": "들리는것이다。",
+   "corrected": "들리는 것이다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "나의立場亦",
+   "corrected": "나의 立場亦",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "是漠然한道理밖에",
+   "corrected": "是 漠然한 道理밖에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "手術을能事로할수도없고",
+   "corrected": "手術을 能事로 할 수도 없고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "藥物環法만을能으로삼는",
+   "corrected": "藥物 環法만을 能으로 삼는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "漢醫로서이야",
+   "corrected": "漢醫로서 이야",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "말트게치놓은그릇인양",
+   "corrected": "말 트게 치놓은 그릇인 양",
+   "reason": "문맥상 교정 추정"
+  },
+  {
+   "ocr": "人爲的으르",
+   "corrected": "人爲的으르",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "病身を만들어놓은이患者를",
+   "corrected": "病身을 만들어 놓은 이 患者를",
+   "reason": "일본어 혼입 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "完全히恢復시켜놓을수가있을가",
+   "corrected": "完全히 恢復시켜 놓을 수가 있을가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "疑問이 아닐수없는立場에處하게",
+   "corrected": "疑問이 아닐 수 없는 立場에 處하게",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "然이나最格的인切診을할수밖에",
+   "corrected": "然이나 最格的인 切診을 할 수밖에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "疾하기",
+   "corrected": "疾하기",
+   "reason": "원문 유지, 문맥상 '병들기'로 추정되나 교정 근거 약함"
+  },
+  {
+   "ocr": "那지없이",
+   "corrected": "那지없이",
+   "reason": "원문 유지, '나지도 없이' 가능성 있으나 판독 불명"
+  },
+  {
+   "ocr": "脉膊으",
+   "corrected": "脉膊이",
+   "reason": "조사 '이'의 오탈자로 추정"
+  },
+  {
+   "ocr": "一息四",
+   "corrected": "一息四",
+   "reason": "원문 유지, '一息四至'의 일부로 보임"
+  },
+  {
+   "ocr": "舌診 을하니",
+   "corrected": "舌診을 하니",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "黃苔邊白舌이요口唇은",
+   "corrected": "黃苔邊白舌이요 口唇은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "焦枯",
+   "corrected": "焦枯",
+   "reason": "원문 유지, '焦枯'는 한의학 용어로 적절"
+  },
+  {
+   "ocr": "上氣되며",
+   "corrected": "上氣되며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "潮熱이 있다 는 것이다",
+   "corrected": "潮熱이 있다는 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "診察을 끝내이고",
+   "corrected": "診察을 끝내고",
+   "reason": "'끝내이고'는 '끝내고'의 오기로 추정"
+  },
+  {
+   "ocr": "想을 하여본다",
+   "corrected": "想을 하여본다",
+   "reason": "원문 유지, '생각을 해본다'로 해석"
+  },
+  {
+   "ocr": "拘碍될",
+   "corrected": "拘碍될",
+   "reason": "원문 유지, '구속될'의 의미"
+  },
+  {
+   "ocr": "好飲好色하였을것이다",
+   "corrected": "好飲好色하였을 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "小便마려움을 로르고",
+   "corrected": "小便마려움을 모르고",
+   "reason": "'로르고'는 '모르고'의 오기로 추정"
+  },
+  {
+   "ocr": "그대 로",
+   "corrected": "그대로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "잡이 들었을",
+   "corrected": "잡들어 들었을",
+   "reason": "'잡이'는 '잠들어'의 오기로 추정되나 판독 불명"
+  },
+  {
+   "ocr": "宜當",
+   "corrected": "宜當",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "脾氣虛弱으로",
+   "corrected": "脾氣虛弱으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "小便不通 이된",
+   "corrected": "小便不通이 된",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "찾었던들",
+   "corrected": "찾았던들",
+   "reason": "'찾었던들'은 '찾았던들'의 오기로 추정"
+  },
+  {
+   "ocr": "이형계 病身온",
+   "corrected": "이형계 病身은",
+   "reason": "'온'은 '은'의 오기로 추정"
+  },
+  {
+   "ocr": "아니 되었을",
+   "corrected": "아니 되었을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이 제인을",
+   "corrected": "이 제인을",
+   "reason": "원문 유지, '이 사람을'의 의미로 추정"
+  },
+  {
+   "ocr": "아니될 것은 아니서는",
+   "corrected": "아니 될 것은 아니나서는",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "데二個月間이나",
+   "corrected": "데 二個月間이나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "膀胱 脾氣가",
+   "corrected": "膀胱 脾氣가",
+   "reason": "원문 유지, '방광 비기가'로 해석"
+  },
+  {
+   "ocr": "絕斷되었으니",
+   "corrected": "絕斷되었으니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "恢復이",
+   "corrected": "恢復이",
+   "reason": "원문 유지, '회복'의 한자 표기"
+  },
+  {
+   "ocr": "忍尿入房使水하야",
+   "corrected": "忍尿入房使水하야",
+   "reason": "원문 유지, 한의학 용어"
+  },
+  {
+   "ocr": "小腸 氣逆으로",
+   "corrected": "小腸氣逆으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "即轉脛證인",
+   "corrected": "即轉脛證인",
+   "reason": "원문 유지, '전경증'으로 추정"
+  },
+  {
+   "ocr": "不然去治療에",
+   "corrected": "不然去治療에",
+   "reason": "원문 유지, 문맥상 '그렇지 않으면 치료에도' 의미"
+  },
+  {
+   "ocr": "自身이 否는 듯",
+   "corrected": "自身이 否는 듯",
+   "reason": "'否'는 '아닌'의 의미로 추정, 판독 불명"
+  },
+  {
+   "ocr": "一同去向해야",
+   "corrected": "一同去向해야",
+   "reason": "원문 유지, '일동거향'으로 해석"
+  },
+  {
+   "ocr": "말을 하였다",
+   "corrected": "말을 하였다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "두사지가 兼치있오",
+   "corrected": "두사지가 兼치 있오",
+   "reason": "띄어쓰기 교정, '두 사지가 겸치 있오'로 해석"
+  },
+  {
+   "ocr": "아시는 바",
+   "corrected": "아시는 바",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "小便不痛症도",
+   "corrected": "小便不痛症도",
+   "reason": "원문 유지, '소변불통증'으로 해석"
+  },
+  {
+   "ocr": "治療方法이 들리게",
+   "corrected": "治療方法이 들리게",
+   "reason": "원문 유지, '들리게'는 '들리게'로 해석"
+  },
+  {
+   "ocr": "手術을 받아 地境이",
+   "corrected": "手術을 받아 地境이",
+   "reason": "원문 유지, '지경'은 '처지/상황'의 의미"
+  },
+  {
+   "ocr": "되었거",
+   "corrected": "되었거",
+   "reason": "원문 유지, '되었거니와'의 일부"
+  },
+  {
+   "ocr": "生사람 메러장은 格이니",
+   "corrected": "生사람 메러장은 格이니",
+   "reason": "원문 유지, 판독 불명 부분 포함"
+  },
+  {
+   "ocr": "火桶도 티진 것이요",
+   "corrected": "火桶도 티진 것이요",
+   "reason": "원문 유지, '화통도 터진 것이요'로 해석"
+  },
+  {
+   "ocr": "永久的不具라고病院에서",
+   "corrected": "永久的不具라고 病院에서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "別途理없다하지던",
+   "corrected": "別途理없다하지던",
+   "reason": "원문 유지, '별다른 이치 없다 하던'의 의미"
+  },
+  {
+   "ocr": "退院을 하 십시요",
+   "corrected": "退院을 하십시요",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "絕對不治의 病은 아니니",
+   "corrected": "絕對不治의 病은 아니니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "退院後나의",
+   "corrected": "退院後 나의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "指導를 반겠다면",
+   "corrected": "指導를 받겠다면",
+   "reason": "'반겠다면'은 '받겠다면'의 오기로 추정"
+  },
+  {
+   "ocr": "完治해 드 밀自身이",
+   "corrected": "完治해 드릴 自身이",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "있노라 宣言하고",
+   "corrected": "있노라 宣言하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "醫院했다",
+   "corrected": "醫院했다",
+   "reason": "원문 유지, '입원했다'의 의미"
+  },
+  {
+   "ocr": "一日後例의 婦人來院하어",
+   "corrected": "一日後 例의 婦人 來院하어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "指示 데로退院을",
+   "corrected": "指示 데로 退院을",
+   "reason": "띄어쓰기 교정, '데로'는 '대로'의 오기 가능성"
+  },
+  {
+   "ocr": "治療에 禁手해",
+   "corrected": "治療에 禁手해",
+   "reason": "원문 유지, '금수해'는 '금기/중단'의 의미"
+  },
+  {
+   "ocr": "달라는 것이다",
+   "corrected": "달라는 것이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "고무製品으로",
+   "corrected": "고무製品으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "『小便방크』를",
+   "corrected": "『小便방크』를",
+   "reason": "원문 유지, '소변뱅크'의 의미"
+  },
+  {
+   "ocr": "차고 退院하였다는",
+   "corrected": "차고 退院하였다는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "나는 第一次로",
+   "corrected": "나는 第一次로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "潮熱을 除去고",
+   "corrected": "潮熱을 除去하고",
+   "reason": "'除去고'는 '除去하고'의 오기로 추정"
+  },
+  {
+   "ocr": "黃苔邊白舌을 除去키",
+   "corrected": "黃苔邊白舌을 除去키",
+   "reason": "원문 유지, '제거키'는 '제거하기'의 의미"
+  },
+  {
+   "ocr": "爲하야 小柴胡湯五 貼을",
+   "corrected": "爲하야 小柴胡湯 五貼을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "投藥을 하며",
+   "corrected": "投藥을 하며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "爲先潮熱이 없어지",
+   "corrected": "爲先潮熱이 없어지",
+   "reason": "원문 유지, '우선 조열이 없어지'로 해석"
+  },
+  {
+   "ocr": "기던 다시 오라",
+   "corrected": "기던 다시 오라",
+   "reason": "원문 유지, '없어지기던'은 '없어지기 전에는'의 의미"
+  },
+  {
+   "ocr": "일러 보냈다",
+   "corrected": "일러 보냈다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二日後 다시은 그는",
+   "corrected": "二日後 다시 온 그는",
+   "reason": "'다시은'은 '다시 온'의 오기로 추정"
+  },
+  {
+   "ocr": "潮熱이 없어져 입맛도 든",
+   "corrected": "潮熱이 없어져 입맛도 든",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다는 것이다",
+   "corrected": "다는 것이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "第二次로 復脉湯에",
+   "corrected": "第二次로 復脉湯에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "加 生地黃 黃連 牧丹 山梔子 酸召仁",
+   "corrected": "加 生地黃 黃連 牧丹 山梔子 酸召仁",
+   "reason": "원문 유지, 약재명 나열"
+  },
+  {
+   "ocr": "하야十貼을",
+   "corrected": "하야 十貼을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "投藥해 주었다",
+   "corrected": "投藥해 주었다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心火를 끼",
+   "corrected": "心火를 끼",
+   "reason": "원문 유지, 문맥상 '심화를 꺼' 또는 '심화를'의 의미로 추정"
+  },
+  {
+   "ocr": "이 다시 왔다",
+   "corrected": "이 다시 왔다",
+   "reason": "원문 유지, 앞 문장과 연결"
+  },
+  {
+   "ocr": "매우 病勢가 좋아졌으",
+   "corrected": "매우 病勢가 좋아졌으",
+   "reason": "원문 유지, '좋아졌으며'의 일부"
+  },
+  {
+   "ocr": "며 心身도 安定되어",
+   "corrected": "며 心身도 安定되어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "外觀上 病者갈지",
+   "corrected": "外觀上 病者갈지",
+   "reason": "원문 유지, '병자 같지'의 의미"
+  },
+  {
+   "ocr": "가아니하다는 것이다",
+   "corrected": "가 아니라는 것이다",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "兼하여往診",
+   "corrected": "兼하여 往診",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "라가往診을 하니",
+   "corrected": "라가 往診을 하니",
+   "reason": "띄어쓰기 교정, '겸하여 왕진가 왕진을 하니'로 해석"
+  },
+  {
+   "ocr": "果然脉膊은低下되",
+   "corrected": "果然 脉膊은 低下되",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "고舌苔는 사라졌다",
+   "corrected": "고 舌苔는 사라졌다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "兼하여不安焦",
+   "corrected": "兼하여 不安焦",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "燥興奮性이다 없어져",
+   "corrected": "燥 興奮性이다 없어져",
+   "reason": "띄어쓰기 교정, '조 흥분성이다 없어져'로 해석"
+  },
+  {
+   "ocr": "있는 것이다",
+   "corrected": "있는 것이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "『그러나 先生任 뭐니 뭐니해도",
+   "corrected": "『그러나 先生任 뭐니 뭐니해도",
+   "reason": "원문 유지, '선생님'의 의미"
+  },
+  {
+   "ocr": "小便 이 외여지도록",
+   "corrected": "小便이 외여지도록",
+   "reason": "띄어쓰기 교정, '외여지도록'은 '나오도록'의 의미"
+  },
+  {
+   "ocr": "되어야 될 것이 아님",
+   "corrected": "되어야 될 것이 아님",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "니까!",
+   "corrected": "니까!",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "『雜症이다 없어졌으니",
+   "corrected": "『雜症이다 없어졌으니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "次次治療될 것이니",
+   "corrected": "次次治療될 것이니",
+   "reason": "원문 유지, '차차 치료될 것이니'로 해석"
+  },
+  {
+   "ocr": "安心을 하시오』",
+   "corrected": "安心을 하시오』",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "肝膽을 했것마는",
+   "corrected": "肝膽을 했것마는",
+   "reason": "원문 유지, '간담을 했것마는'은 '간담을 했건마는'의 의미"
+  },
+  {
+   "ocr": "疑問이 아닐 수",
+   "corrected": "疑問이 아닐 수",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "없다。然이나",
+   "corrected": "없다。然이나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "卒然間 머리에",
+   "corrected": "卒然間 머리에",
+   "reason": "원문 유지, '졸연간'은 '갑자기'의 의미"
+  },
+  {
+   "ocr": "떠으르 는게 있다",
+   "corrected": "떠으르는게 있다",
+   "reason": "띄어쓰기 교정, '떠오르는 게 있다'로 해석"
+  },
+  {
+   "ocr": "膀胱에 結付된 고무管을",
+   "corrected": "膀胱에 結付된 고무管을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "通하여 세여나가는",
+   "corrected": "通하여 세어나가는",
+   "reason": "'세여나가는'은 '새어나가는'의 오기로 추정"
+  },
+  {
+   "ocr": "小便을 막어",
+   "corrected": "小便을 막아",
+   "reason": "'막어'는 '막아'의 오기로 추정"
+  },
+  {
+   "ocr": "脾의 催尿作用이",
+   "corrected": "脾의 催尿作用이",
+   "reason": "원문 유지, '비의 최뇨작용'으로 해석"
+  },
+  {
+   "ocr": "誘發키 되도록",
+   "corrected": "誘發키 되도록",
+   "reason": "원문 유지, '유발키'는 '유발하기'의 의미"
+  },
+  {
+   "ocr": "되어야 될게 아닌가!",
+   "corrected": "되어야 될 게 아닌가!",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "하는 生覺이다",
+   "corrected": "하는 生覺이다",
+   "reason": "원문 유지, '생각이다'의 한자 표기"
+  },
+  {
+   "ocr": "나는 곧 指示했다",
+   "corrected": "나는 곧 指示했다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "『앞으로는 膀胱에 結付된 고무管을",
+   "corrected": "『앞으로는 膀胱에 結付된 고무管을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "고무管율",
+   "corrected": "고무管을",
+   "reason": "'율'은 '을'의 오기로 추정"
+  },
+  {
+   "ocr": "小便이 自然流出 되도록",
+   "corrected": "小便이 自然流出 되도록",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "放任해 볼것 이 아니라",
+   "corrected": "放任해 볼 것이 아니라",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "고무管中間을 비트러매어",
+   "corrected": "고무管中間을 비트러매어",
+   "reason": "원문 유지, '비트러매어'는 '비틀어매어'의 의미"
+  },
+  {
+   "ocr": "任해물것",
+   "corrected": "任해 볼 것",
+   "reason": "'任해물것'은 '任해 볼 것'의 오기로 추정"
+  },
+  {
+   "ocr": "미트러매여",
+   "corrected": "미틀어매여",
+   "reason": "'미트러매여'는 '미틀어매여'의 오기로 추정"
+  },
+  {
+   "ocr": "正則的으토",
+   "corrected": "正則的으로",
+   "reason": "'으토'는 '으로'의 오기로 추정"
+  },
+  {
+   "ocr": "自然流出을 防止케하고",
+   "corrected": "自然流出을 防止케 하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "正則的으르",
+   "corrected": "正則的으로",
+   "reason": "'으르'는 '으로'의 오기로 추정"
+  },
+  {
+   "ocr": "一時的",
+   "corrected": "一時的",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "每四時間마다 고무管을 들어",
+   "corrected": "每四時間마다 고무管을 들어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一時 으로 排尿를",
+   "corrected": "一時的으로 排尿를",
+   "reason": "앞 '一時的'과 연결하여 교정, '일시적으로'의 의미"
+  },
+  {
+   "ocr": "시키도록 하되 可及的",
+   "corrected": "시키도록 하되 可及的",
+   "reason": "원문 유지, '가급적'의 의미"
+  },
+  {
+   "ocr": "하고篩院",
+   "corrected": "하고 師院",
+   "reason": "'篩院'은 '師院'의 오기로 추정, '입원'의 의미"
+  },
+  {
+   "ocr": "을 했다",
+   "corrected": "을 했다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "師院後에도 掛念이 되는 것",
+   "corrected": "師院後에도 掛念이 되는 것",
+   "reason": "원문 유지, '입원 후에도 괘념이 되는 것'으로 해석"
+  },
+  {
+   "ocr": "은 膀胱의 脾氣가",
+   "corrected": "은 膀胱의 脾氣가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "七十餘日이나 杜絕 되어",
+   "corrected": "七十餘日이나 杜絕되어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "機能율 임고있을 분만 아니라",
+   "corrected": "機能을 임고 있을 분만 아니라",
+   "reason": "'기능율'은 '기능을'의 오기, '임고있을'은 '임고 있을'로 띄어쓰기 교정"
+  },
+  {
+   "ocr": "더욱 이膀胱에",
+   "corrected": "더욱 이 膀胱에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "구멍이 풀리어",
+   "corrected": "구멍이 풀리어",
+   "reason": "원문 유지, '풀리다'는 '터지다/열리다'의 의미"
+  },
+  {
+   "ocr": "小便이 가로새어 나가는以上",
+   "corrected": "小便이 가로새어 나가는 以上",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "마치 구멍풀린",
+   "corrected": "마치 구멍 풀린",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "열론恢復",
+   "corrected": "열론 恢復",
+   "reason": "띄어쓰기 교정, '열론'은 '열쇠/구멍'의 의미로 추정"
+  },
+  {
+   "ocr": "고무風船과 같으니",
+   "corrected": "고무風船과 같으니",
+   "reason": "원문 유지, '고무풍선과 같으니'로 해석"
+  },
+  {
+   "ocr": "좀체로 얼른恢復",
+   "corrected": "좀체로 얼른 恢復",
+   "reason": "띄어쓰기 교정, '좀체로'는 '좀처럼'의 의미"
+  },
+  {
+   "ocr": "될 것 같지 아니하여",
+   "corrected": "될 것 같지 아니하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心慮가 되는 것",
+   "corrected": "心慮가 되는 것",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이다。然이나藥을",
+   "corrected": "이다。然이나 藥을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "長期間調服시켜",
+   "corrected": "長期間 調服시켜",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "불心情下에",
+   "corrected": "불心情下에",
+   "reason": "원문 유지, '불심정하에'는 '불심정 하에'로 해석, 판독 불명"
+  },
+  {
+   "ocr": "六味地黃湯에 澤舍을",
+   "corrected": "六味地黃湯에 澤舍을",
+   "reason": "원문 유지, '택사'의 한자 표기 '澤舍'는 '澤瀉'의 오기 가능성"
+  },
+  {
+   "ocr": "倍加한 外에",
+   "corrected": "倍加한 外에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "加知母黃栢하여",
+   "corrected": "加知母黃栢하여",
+   "reason": "원문 유지, '지모 황백'을 가한다는 의미"
+  },
+  {
+   "ocr": "一劑를調製하고",
+   "corrected": "一劑를 調製하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "따 토히 蒲黃散二十回分調製하여",
+   "corrected": "따 토히 蒲黃散 二十回分 調製하여",
+   "reason": "띄어쓰기 교정, '따토히'는 '따로'의 의미로 추정"
+  },
+  {
+   "ocr": "兼처 投藥을하며",
+   "corrected": "兼처 投藥을 하며",
+   "reason": "띄어쓰기 교정, '겸처'는 '겸하여'의 의미"
+  },
+  {
+   "ocr": "此藥을 長期服用할 細音",
+   "corrected": "此藥을 長期服用할 細音",
+   "reason": "원문 유지, '세음'은 '셈/계획'의 의미로 추정"
+  },
+  {
+   "ocr": "치고藥을 服用하면서",
+   "corrected": "치고 藥을 服用하면서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "例의 고무管을",
+   "corrected": "例의 고무管을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "갈調節해 가면",
+   "corrected": "갈 調節해 가면",
+   "reason": "띄어쓰기 교정, '갈 조절해 가면'으로 해석"
+  },
+  {
+   "ocr": "그 어느날이고 小便 이",
+   "corrected": "그 어느날이고 小便이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "尿道를 通하여 排尿케 될 것이라",
+   "corrected": "尿道를 通하여 排尿케 될 것이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "고무管을",
+   "corrected": "고무管을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "필것이라",
+   "corrected": "필 것이라",
+   "reason": "띄어쓰기 교정, '필'은 '필연/반드시'의 의미로 추정"
+  },
+  {
+   "ocr": "고 하며 둘러보내였다",
+   "corrected": "고 하며 둘러보내였다",
+   "reason": "원문 유지, '둘러보내였다'는 '돌려보냈다'의 의미"
+  },
+  {
+   "ocr": "實로 나亦是 奇蹟을",
+   "corrected": "實로 나 亦是 奇蹟을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "바라고 있으며 投藥했는지도",
+   "corrected": "바라고 있으며 投藥했는지도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "모른다。 그後三日제 되는날",
+   "corrected": "모른다。 그後 三日째 되는 날",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "例의 그女人이",
+   "corrected": "例의 그 女人이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "누空器 可",
+   "corrected": "누空器 可",
+   "reason": "원문 유지, 판독 불명 부분"
+  },
+  {
+   "ocr": "지의 狂態에 가까울程度로",
+   "corrected": "지의 狂態에 가까울 程度로",
+   "reason": "띄어쓰기 교정, '누공기 지의'는 판독 불명"
+  },
+  {
+   "ocr": "뛰어돌며",
+   "corrected": "뛰어돌며",
+   "reason": "원문 유지, '뛰어다니며'의 의미"
+  },
+  {
+   "ocr": "『참 고마우세요!",
+   "corrected": "『참 고마우세요!",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "오늘 아침 자고",
+   "corrected": "오늘 아침 자고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "나머니 前例없이",
+   "corrected": "나머니 前例없이",
+   "reason": "원문 유지, '나머지'의 오기 가능성"
+  },
+  {
+   "ocr": "오층이 마법다기로",
+   "corrected": "오층이 마법다기로",
+   "reason": "원문 유지, 판독 불명, '오줌이 마렵다기로'의 의미로 추정"
+  },
+  {
+   "ocr": "요강을 갖다 대였더니",
+   "corrected": "요강을 갖다 대였더니",
+   "reason": "원문 유지, '대였더니'는 '대었더니/갖다 댔더니'의 의미"
+  },
+  {
+   "ocr": "限半空器 치",
+   "corrected": "限半空器 치",
+   "reason": "원문 유지, 판독 불명, '한 반 공기 치'의 의미로 추정"
+  },
+  {
+   "ocr": "그럼다기로",
+   "corrected": "그럼다기로",
+   "reason": "원문 유지, 판독 불명, '그랬다기로'의 의미로 추정"
+  },
+  {
+   "ocr": "그女人이",
+   "corrected": "그 女人이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "小便을 보았세요",
+   "corrected": "小便을 보았세요",
+   "reason": "원문 유지, '보았세요'는 '보셨어요'의 구어체"
+  },
+  {
+   "ocr": "우리 집에서는",
+   "corrected": "우리 집에서는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "庭事情이 났다고",
+   "corrected": "庭事情이 났다고",
+   "reason": "원문 유지, '정사'가 '집안 일/소동'의 의미로 추정"
+  },
+  {
+   "ocr": "야단들이 합니다",
+   "corrected": "야단들이 합니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이 말을 듣고 나 亦是",
+   "corrected": "이 말을 듣고 나 亦是",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "快哉를 아니",
+   "corrected": "快哉를 아니",
+   "reason": "원문 유지, '쾌재를 아니'의 의미"
+  },
+  {
+   "ocr": "부를 수가없다",
+   "corrected": "부를 수가 없다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그렇게도 빨리恢復",
+   "corrected": "그렇게도 빨리 恢復",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이 될 수가 있었을가도 싶고",
+   "corrected": "이 될 수가 있었을가도 싶고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "참으로奇蹟이 고나 싶어",
+   "corrected": "참으로 奇蹟이 고나 싶어",
+   "reason": "띄어쓰기 교정, '고나'는 '고나/그렇구나'의 의미"
+  },
+  {
+   "ocr": "그걸로 患者의 진율",
+   "corrected": "그걸로 患者의 진율",
+   "reason": "원문 유지, '진율'은 '진찰/진료'의 의미로 추정, 판독 불명"
+  },
+  {
+   "ocr": "달리 갔다",
+   "corrected": "달리 갔다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그後 그 患者는 바로",
+   "corrected": "그後 그 患者는 바로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "小便順通이 되",
+   "corrected": "小便順通이 되",
+   "reason": "원문 유지, '소변순통이 되'로 해석"
+  },
+  {
+   "ocr": "여 다시금 고무管을 통한",
+   "corrected": "여 다시금 고무管을 통한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "小便排泄이",
+   "corrected": "小便排泄이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "없었고 그後 또다시 入院하여",
+   "corrected": "없었고 그後 또다시 入院하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "고무管을除去하고",
+   "corrected": "고무管을 除去하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "縫合手術을 받아完全成",
+   "corrected": "縫合手術을 받아 完全成",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "人 이 되어 社會活動이",
+   "corrected": "人이 되어 社會活動이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "如一케 된것",
+   "corrected": "如一케 된 것",
+   "reason": "띄어쓰기 교정, '여일케'는 '여일하게'의 의미"
+  },
+  {
+   "ocr": "이다。\n此患者의 例로 보아서는",
+   "corrected": "이다。\n此患者의 例로 보아서는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "洋方으로는 神經痙痺로",
+   "corrected": "洋方으로는 神經痙痺로",
+   "reason": "원문 유지, '양방으로는 신경경피로'의 의미"
+  },
+  {
+   "ocr": "因한 永久的 小便不通",
+   "corrected": "因한 永久的 小便不通",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "症으로 断定하고",
+   "corrected": "症으로 断定하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "救急的施術로 危急",
+   "corrected": "救急的施術로 危急",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "은冒免했으나",
+   "corrected": "은 冒免했으나",
+   "reason": "띄어쓰기 교정, '모면했으나'의 의미"
+  },
+  {
+   "ocr": "終身不具者的立場에",
+   "corrected": "終身不具者的 立場에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "농일번한治法이었으나",
+   "corrected": "농일번한 治法이었으나",
+   "reason": "띄어쓰기 교정, '농일번한'은 판독 불명, '한 번 할 뻔한'의 의미로 추정"
+  },
+  {
+   "ocr": "漢方的見解",
+   "corrected": "漢方的見解",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "로서는極히簡單視되는",
+   "corrected": "로서는 極히 簡單視되는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "疾患으로治法에 있어",
+   "corrected": "疾患으로 治法에 있어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "八正散 五合散 蒲黄散 等",
+   "corrected": "八正散 五合散 蒲黄散 等",
+   "reason": "원문 유지, 약재명 나열"
+  },
+  {
+   "ocr": "은一二三貼에 發効가",
+   "corrected": "은 一二三貼에 發効가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "된다는 것은\n漢醫라면 다 알고 있다",
+   "corrected": "된다는 것은\n漢醫라면 다 알고 있다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "然이나 富裕하고",
+   "corrected": "然이나 富裕하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "까다로운 此患者",
+   "corrected": "까다로운 此患者",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "兩方一邊倒로 因하여",
+   "corrected": "兩方一邊倒로 因하여",
+   "reason": "원문 유지, '양방 일변도로 인하여'의 의미"
+  },
+  {
+   "ocr": "그리 큰 病이\n아님에도 不顧하고",
+   "corrected": "그리 큰 病이\n아님에도 不顧하고",
+   "reason": "원문 유지, '불고하고'는 '불고하고'의 의미"
+  },
+  {
+   "ocr": "入院까지 하였으",
+   "corrected": "入院까지 하였으",
+   "reason": "원문 유지, '하였으니'의 일부"
+  },
+  {
+   "ocr": "一平生不具者가 될번도",
+   "corrected": "一平生不具者가 될번도",
+   "reason": "원문 유지, '일평생 불구자가 될 뻔도'의 의미"
+  },
+  {
+   "ocr": "했던 것\n이 分明하다",
+   "corrected": "했던 것\n이 分明하다",
+   "reason": "원문 유지"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목 '轉?症'",
+   "issue": "한자 판독 불명, '轉症'인지 확인 필요",
+   "detail": "제목의 '?' 부분 판독 필요"
+  },
+  {
+   "location": "요餘他것",
+   "issue": "의미 불명, 오탈자 가능성",
+   "detail": "문맥상 의미 파악 어려움"
+  },
+  {
+   "location": "그어는 날智性的인",
+   "issue": "판독 불명",
+   "detail": "앞뒤 문맥과 연결 불명확"
+  },
+  {
+   "location": "患者염에 의所在를",
+   "issue": "조사 및 명사 판독 불명",
+   "detail": "'患者의 말에 의所在를' 추정되나 확인 필요"
+  },
+  {
+   "location": "농인 재터리에",
+   "issue": "한자 및 표기 교정 필요",
+   "detail": "'農人 재털이에' 추정"
+  },
+  {
+   "location": "풍초거나",
+   "issue": "의미 불명",
+   "detail": "담배 관련 어휘로 보이나 판독 불명"
+  },
+  {
+   "location": "손새에 끼인",
+   "issue": "의미 불명",
+   "detail": "'손에 끼인' 등 추정"
+  },
+  {
+   "location": "발아제기는 様이",
+   "issue": "의미 불명",
+   "detail": "문맥상 의미 파악 어려움"
+  },
+  {
+   "location": "날을 보냄이 確然히",
+   "issue": "의미 불명",
+   "detail": "문맥상 의미 파악 어려움"
+  },
+  {
+   "location": "年己四十四五",
+   "issue": "숫자 판독 불명",
+   "detail": "'四十四五歲' 추정되나 확인 필요"
+  },
+  {
+   "location": "瘦瘓型",
+   "issue": "한자 판독 불명",
+   "detail": "'瘦瘦型' 등 추정"
+  },
+  {
+   "location": "총더甚하면",
+   "issue": "의미 불명",
+   "detail": "문맥상 교정 필요"
+  },
+  {
+   "location": "모치",
+   "issue": "의미 불명",
+   "detail": "문맥상 의미 파악 어려움"
+  },
+  {
+   "location": "性寮인",
+   "issue": "한자 판독 불명",
+   "detail": "'性癖인' 등 추정"
+  },
+  {
+   "location": "交代式 家庭生活",
+   "issue": "의미 불명",
+   "detail": "문맥상 의미 파악 어려움"
+  },
+  {
+   "location": "『가메이렌』",
+   "issue": "약재명 판독 불명",
+   "detail": "음차 표기 추정, 원어 확인 필요"
+  },
+  {
+   "location": "『가데이멜』",
+   "issue": "약재명 판독 불명",
+   "detail": "음차 표기 추정, 원어 확인 필요"
+  },
+  {
+   "location": "一〇〇〇〇〇 링켤瓶",
+   "issue": "숫자 및 표기 판독 불명",
+   "detail": "용량 숫자 판독 필요"
+  },
+  {
+   "location": "今日は",
+   "issue": "일본어 혼입",
+   "detail": "원문 오기 또는 OCR 오류 가능성"
+  },
+  {
+   "location": "『小便망크』",
+   "issue": "의미 불명",
+   "detail": "'小便 망크' 추정, 표기 확인 필요"
+  },
+  {
+   "location": "『오중통을 一平生 달고",
+   "issue": "의미 불명",
+   "detail": "문맥상 의미 파악 어려움"
+  },
+  {
+   "location": "『先生任",
+   "issue": "호칭 판독 불명",
+   "detail": "'先生任'인지 확인 필요"
+  },
+  {
+   "location": "苦憫파 더부러",
+   "issue": "의미 불명",
+   "detail": "'苦憫과 더불어' 추정"
+  },
+  {
+   "location": "두어 女人은 를 격출격",
+   "issue": "의미 불명",
+   "detail": "문맥상 의미 파악 어려움"
+  },
+  {
+   "location": "病身を 만들어 놓은",
+   "issue": "일본어 혼입",
+   "detail": "원문 오기 또는 OCR 오류 가능성"
+  },
+  {
+   "location": "最格的인 切診",
+   "issue": "의미 불명",
+   "detail": "'最格的' 의미 파악 어려움"
+  },
+  {
+   "location": "FOOTER '- 1 2 -'",
+   "issue": "지면 번호 표기",
+   "detail": "원문 구조 표시, 본문 아님"
+  },
+  {
+   "location": "page 2 상단, '疾하기 那지없이'",
+   "issue": "판독 불명, '병들기 나지도 없이' 등으로 추정되나 확인 필요",
+   "detail": "원문 유지했으나 의미 불명확"
+  },
+  {
+   "location": "page 2, '脉膊으'",
+   "issue": "조사 '이'의 오탈자 가능성",
+   "detail": "'脉膊이'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2, '잡이 들었을'",
+   "issue": "'잠들어 들었을'의 오기로 추정되나 판독 불명",
+   "detail": "'잡들어'로 교정했으나 불확실"
+  },
+  {
+   "location": "page 2, '이 제인을'",
+   "issue": "'이 사람을'의 의미로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '自身이 否는 듯'",
+   "issue": "'否'의 의미 불명확, '아닌'의 의미인지 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '生사람 메러장은 格이니'",
+   "issue": "판독 불명, '생사람 ~은 격이니'로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '火桶도 티진 것이요'",
+   "issue": "'티진'은 '터진'의 오기로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '小便방크'",
+   "issue": "'소변뱅크'의 의미로 추정되나 용어 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '心火를 끼'",
+   "issue": "문맥상 '심화를 꺼' 또는 '심화를'의 의미로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '肝膽을 했것마는'",
+   "issue": "'간담을 했건마는'의 의미로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '세여나가는'",
+   "issue": "'새어나가는'의 오기로 추정되나 확인 필요",
+   "detail": "'세어나가는'으로 교정했으나 불확실"
+  },
+  {
+   "location": "page 2, '任해물것', '미트러매여'",
+   "issue": "판독 불명, '任해 볼 것', '미틀어매여'로 추정되나 확인 필요",
+   "detail": "교정했으나 불확실"
+  },
+  {
+   "location": "page 2, '正則的으토', '正則的으르'",
+   "issue": "'으로'의 오기로 추정되나 확인 필요",
+   "detail": "'으로'로 교정했으나 불확실"
+  },
+  {
+   "location": "page 2, '一時的 / 一時 으로'",
+   "issue": "앞뒤 문맥상 '一時的으로'로 통합 교정했으나 원문 확인 필요",
+   "detail": "교정했으나 불확실"
+  },
+  {
+   "location": "page 2, '功能율 임고있을'",
+   "issue": "'기능을 임고 있을'로 교정했으나 '임고'의 의미 불명확",
+   "detail": "확인 필요"
+  },
+  {
+   "location": "page 2, '열론恢復'",
+   "issue": "'열론'의 의미 불명확, '구멍/열쇠' 관련으로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '불心情下에'",
+   "issue": "판독 불명, '불심정 하에'로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '澤舍'",
+   "issue": "'澤瀉(택사)'의 오기 가능성, 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '누空器 可 / 지의 狂態'",
+   "issue": "판독 불명, '누공기'와 '지의'의 의미 불명확",
+   "detail": "원문 유지, 확인 필요"
+  },
+  {
+   "location": "page 2, '오층이 마법다기로'",
+   "issue": "판독 불명, '오줌이 마렵다기로'의 의미로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '限半空器 치 / 그럼다기로'",
+   "issue": "판독 불명, '한 반 공기 치', '그랬다기로'로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '患者의 진율'",
+   "issue": "'진율'의 의미 불명확, '진찰/진료'의 의미로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '농일번한 治法'",
+   "issue": "판독 불명, '한 번 할 뻔한'의 의미로 추정되나 확인 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '八正散 五合散 蒲黄散'",
+   "issue": "처방명 확인 필요, 한의학 처방으로 추정되나 원문 대조 필요",
+   "detail": "원문 유지"
+  },
+  {
+   "location": "page 2, '小便不痛症'",
+   "issue": "'小便不通症'의 오기 가능성, 확인 필요",
+   "detail": "원문 유지"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 14.65,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T08:12:36.675147+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 136.05,
+   "usage": {
+    "prompt_tokens": 3960,
+    "completion_tokens": 15731,
+    "total_tokens": 19691
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 29.48,
+   "usage": {
+    "prompt_tokens": 3368,
+    "completion_tokens": 2514,
+    "total_tokens": 5882,
+    "prompt_tokens_details": {
+     "cached_tokens": 2240,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 13.54,
+   "usage": {
+    "prompt_tokens": 3131,
+    "completion_tokens": 1324,
+    "total_tokens": 4455,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 241.91,
+   "dialogue_elapsed_sec": 63.87
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 2,
+   "page_chars": {
+    "1": 1644,
+    "2": 1821
+   },
+   "ocr_page_chars": {
+    "1": 1516,
+    "2": 1679
+   },
+   "min_page_chars": 1644,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 52,
+   "audio": {
+    "narration": {
+     "duration_sec": 142.7,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 856461
+    },
+    "dialogue": {
+     "duration_sec": 222.67,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1336269
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T13:04:47+09:00"
+ }
+}
