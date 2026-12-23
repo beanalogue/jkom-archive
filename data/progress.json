@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T05:19:23+09:00",
+ "updated_at_kst": "2026-12-24T06:08:21+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -201,7 +201,7 @@
    "issue": 1,
    "month": "Jan 1966",
    "status": "in_progress",
-   "articles_done": 11,
+   "articles_done": 13,
    "articles_total": 14
   },
   {
@@ -210,8 +210,8 @@
    "volume": 4,
    "issue": 2,
    "month": "Feb 1966",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 8,
    "articles_total": 12
   },
   {
@@ -9090,17 +9090,332 @@
    },
    "review_candidates_count": 65,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_1_371",
+   "year": 1966,
+   "volume": 4,
+   "issue": 1,
+   "number": "371",
+   "title": "체질침에 대한 소론",
+   "authors": "홍순용",
+   "kind": "article",
+   "pdf_filename": "ba66013.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66013.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T05:24:04+09:00",
+   "archive_json": "data/articles/1966_4_1_371.json",
+   "audio": {
+    "narration_sec": 89.66,
+    "dialogue_sec": 146.71
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_1_372",
+   "year": 1966,
+   "volume": 4,
+   "issue": 1,
+   "number": "372",
+   "title": "체계를 달리한 한약연구",
+   "authors": "김인중",
+   "kind": "article",
+   "pdf_filename": "ba66014.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66014.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T05:26:21+09:00",
+   "archive_json": "data/articles/1966_4_1_372.json",
+   "audio": {
+    "narration_sec": 86.23,
+    "dialogue_sec": 182.16
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_373",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "373",
+   "title": "황제내경(黃帝內經)의해(意解)(1)",
+   "authors": "안병국",
+   "kind": "article",
+   "pdf_filename": "ba66015.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66015.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T05:30:33+09:00",
+   "archive_json": "data/articles/1966_4_2_373.json",
+   "audio": {
+    "narration_sec": 102.98,
+    "dialogue_sec": 195.29
+   },
+   "review_candidates_count": 82,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_374",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "374",
+   "title": "향약구급방(鄕藥救急方)의 방중향약목(方中鄕藥目) 연구(2)",
+   "authors": "이덕봉",
+   "kind": "article",
+   "pdf_filename": "ba66016.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66016.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T05:39:16+09:00",
+   "archive_json": "data/articles/1966_4_2_374.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T05:39:16+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1966_4_2_375",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "375",
+   "title": "신씨본초학(2)",
+   "authors": "신길구",
+   "kind": "article",
+   "pdf_filename": "ba66017.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66017.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T05:44:20+09:00",
+   "archive_json": "data/articles/1966_4_2_375.json",
+   "audio": {
+    "narration_sec": 75.24,
+    "dialogue_sec": 177.58
+   },
+   "review_candidates_count": 100,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_376",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "376",
+   "title": "중경상한론(仲景傷寒論)해설(2)",
+   "authors": "김정수",
+   "kind": "article",
+   "pdf_filename": "ba66018.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66018.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T05:49:06+09:00",
+   "archive_json": "data/articles/1966_4_2_376.json",
+   "audio": {
+    "narration_sec": 107.35,
+    "dialogue_sec": 223.51
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_377",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "377",
+   "title": "황제내경(黃帝內經)강의(8)",
+   "authors": "한동석",
+   "kind": "article",
+   "pdf_filename": "ba66019.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66019.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T05:53:04+09:00",
+   "archive_json": "data/articles/1966_4_2_377.json",
+   "audio": {
+    "narration_sec": 107.26,
+    "dialogue_sec": 199.44
+   },
+   "review_candidates_count": 75,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_378",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "378",
+   "title": "동의수세보원(東醫壽世保元)강의(완)",
+   "authors": "허탁",
+   "kind": "article",
+   "pdf_filename": "ba66020.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66020.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T05:56:01+09:00",
+   "archive_json": "data/articles/1966_4_2_378.json",
+   "audio": {
+    "narration_sec": 108.41,
+    "dialogue_sec": 173.57
+   },
+   "review_candidates_count": 10,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_379",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "379",
+   "title": "Stress와 심장(3)",
+   "authors": "이수호",
+   "kind": "article",
+   "pdf_filename": "ba66021.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66021.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:00:25+09:00",
+   "archive_json": "data/articles/1966_4_2_379.json",
+   "audio": {
+    "narration_sec": 144.74,
+    "dialogue_sec": 210.46
+   },
+   "review_candidates_count": 73,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_380",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "380",
+   "title": "중풍론(완)",
+   "authors": "이병행",
+   "kind": "article",
+   "pdf_filename": "ba66022.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66022.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:05:36+09:00",
+   "archive_json": "data/articles/1966_4_2_380.json",
+   "audio": {
+    "narration_sec": 110.47,
+    "dialogue_sec": 185.23
+   },
+   "review_candidates_count": 70,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1966_4_2_381",
+   "year": 1966,
+   "volume": 4,
+   "issue": 2,
+   "number": "381",
+   "title": "조막손 치험례",
+   "authors": "이병행",
+   "kind": "article",
+   "pdf_filename": "ba66023.pdf",
+   "pdf_url": "https://www.jkom.org/upload/ba66023.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T06:08:21+09:00",
+   "archive_json": "data/articles/1966_4_2_381.json",
+   "audio": {
+    "narration_sec": 64.58,
+    "dialogue_sec": 210.48
+   },
+   "review_candidates_count": 62,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 5,
-  "issues_in_progress": 15,
-  "issues_todo": 181,
-  "articles_done": 230,
+  "issues_in_progress": 16,
+  "issues_todo": 180,
+  "articles_done": 240,
   "articles_text_only": 2,
-  "articles_in_progress": 12,
+  "articles_in_progress": 13,
   "articles_needs_check": 1,
-  "articles_total": 244
+  "articles_total": 255
  }
 }
