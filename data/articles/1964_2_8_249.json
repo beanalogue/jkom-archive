@@ -1,0 +1,5166 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T19:05:35+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_8_249",
+  "number": "249",
+  "year": 1964,
+  "volume": 2,
+  "issue": 8,
+  "issue_month": "Oct 1964",
+  "title": "황제내경(黃帝內經)강의(1)",
+  "authors": "한동석",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba64045.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba64045.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=249",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 291737,
+  "sha256": "05154042d102a2adcb3e8d171eed7a15cb5d6210263d57df86ff699241d001e4",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.087,
+      "y1": 0.349,
+      "n_columns": 17
+     },
+     {
+      "band": 1,
+      "y0": 0.368,
+      "y1": 0.64,
+      "n_columns": 4
+     },
+     {
+      "band": 2,
+      "y0": 0.661,
+      "y1": 0.942,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 20.59,
+     "row_neighbors_avg": 14.59,
+     "element_tall_ratio": 0.98
+    }
+   },
+   "element_count": 51,
+   "word_count": 661
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.065,
+      "y1": 0.332,
+      "n_columns": 19
+     },
+     {
+      "band": 1,
+      "y0": 0.359,
+      "y1": 0.626,
+      "n_columns": 25
+     },
+     {
+      "band": 2,
+      "y0": 0.652,
+      "y1": 0.92,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.16,
+     "row_neighbors_avg": 15.94,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 74,
+   "word_count": 799
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.077,
+      "y1": 0.345,
+      "n_columns": 26
+     },
+     {
+      "band": 1,
+      "y0": 0.371,
+      "y1": 0.635,
+      "n_columns": 24
+     },
+     {
+      "band": 2,
+      "y0": 0.661,
+      "y1": 0.926,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 24.61,
+     "row_neighbors_avg": 13.52,
+     "element_tall_ratio": 0.987
+    }
+   },
+   "element_count": 80,
+   "word_count": 723
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.08,
+      "y1": 0.346,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.368,
+      "y1": 0.636,
+      "n_columns": 5
+     },
+     {
+      "band": 2,
+      "y0": 0.659,
+      "y1": 0.927,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 20.24,
+     "row_neighbors_avg": 17.03,
+     "element_tall_ratio": 0.983
+    }
+   },
+   "element_count": 61,
+   "word_count": 690
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.786,
+    0.134,
+    0.847,
+    0.562
+   ],
+   "word_count": 7,
+   "text": "黃帝內經講義 (1)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.637,
+    0.096,
+    0.662,
+    0.2
+   ],
+   "word_count": 4,
+   "text": "第一編 變化原理"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.607,
+    0.108,
+    0.631,
+    0.232
+   ],
+   "word_count": 4,
+   "text": "第一章 總論의 目次"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.578,
+    0.121,
+    0.6,
+    0.224
+   ],
+   "word_count": 5,
+   "text": "第一節 緒 論"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.549,
+    0.121,
+    0.571,
+    0.244
+   ],
+   "word_count": 8,
+   "text": "第二節 內經의 由來"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.521,
+    0.121,
+    0.544,
+    0.257
+   ],
+   "word_count": 9,
+   "text": "第三節 五行學의 發展"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.493,
+    0.121,
+    0.516,
+    0.257
+   ],
+   "word_count": 9,
+   "text": "第四節 天地明의 運行"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.464,
+    0.121,
+    0.487,
+    0.294
+   ],
+   "word_count": 12,
+   "text": "第五節 河圖洛書와 太極圖說"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.435,
+    0.121,
+    0.458,
+    0.212
+   ],
+   "word_count": 6,
+   "text": "第六節 正名學"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.368,
+    0.101,
+    0.4,
+    0.256
+   ],
+   "word_count": 7,
+   "text": "第一編 變化原理"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.316,
+    0.112,
+    0.341,
+    0.231
+   ],
+   "word_count": 5,
+   "text": "第一章 總 論"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.266,
+    0.12,
+    0.29,
+    0.223
+   ],
+   "word_count": 5,
+   "text": "第一節 緒 論"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.097,
+    0.252,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "内徑이라는 말은 黃帝時代に 그의 臣인 岐"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.2,
+    0.084,
+    0.224,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "伯天師等六臣과의問答에 의해서論述된것을"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.084,
+    0.195,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "蒐集記錄한것이다。이것을黃帝內經이라고하"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.084,
+    0.168,
+    0.35
+   ],
+   "word_count": 11,
+   "text": "는바 그 내용을 다시區分하여보면靈樞와素"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.084,
+    0.14,
+    0.187
+   ],
+   "word_count": 5,
+   "text": "問으로區別된다。"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.899,
+    0.677,
+    0.923,
+    0.866
+   ],
+   "word_count": 6,
+   "text": "그렇다면 여기에서 問題되는 것은"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.675,
+    0.894,
+    0.929
+   ],
+   "word_count": 4,
+   "text": "『첫째』로宇宙運行의自然哲學的原理를單"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.662,
+    0.866,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "純히陰陽과五行이라는規範으로써完全無缺"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.662,
+    0.839,
+    0.929
+   ],
+   "word_count": 6,
+   "text": "하게 설명할수있는가 하는것이 問題가 되는것"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.662,
+    0.811,
+    0.929
+   ],
+   "word_count": 9,
+   "text": "이다。다시말하면所謂陰陽五行説이 지닌바"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.662,
+    0.781,
+    0.929
+   ],
+   "word_count": 8,
+   "text": "眞理性이 果然躍如하가?어떤가?하는것을"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.662,
+    0.752,
+    0.758
+   ],
+   "word_count": 3,
+   "text": "研究하는것이요。"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.674,
+    0.724,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "『둘째』人體의 모든組織과 그의運動原理"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.662,
+    0.696,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "가自然哲的宇宙原理와同一한가?어떤가?"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.662,
+    0.667,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "하는 問題를 研究하지않으면 안된다。萬一에"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.662,
+    0.64,
+    0.929
+   ],
+   "word_count": 16,
+   "text": "自然界를 說明하려는 이 陰陽五行原理에 어떠"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.662,
+    0.611,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "한矛盾이있다는가?或은人體가宇宙の運"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.662,
+    0.584,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "動原理와는相反되는運動原理를지니고있다"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.662,
+    0.555,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "고한다면 內經은 醫學의 經典이 될수없을뿐"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.503,
+    0.662,
+    0.526,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "아니라 同時에,吾人の 研究對象으로서도 何等"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.477,
+    0.662,
+    0.5,
+    0.804
+   ],
+   "word_count": 6,
+   "text": "의 價值가 없을 것이다。"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.677,
+    0.471,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "그러므로 內經은 그自體가 지닌바 經典的인"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.662,
+    0.442,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "價值와 또 哲學的인 絕對真理가 있다고하면"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.662,
+    0.414,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "다시말해서 人體의 病變現像을 探索하고 治療"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.364,
+    0.662,
+    0.387,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "하는데 있어서 確固不動한 最高哲學으로서의"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.662,
+    0.359,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "原理가 있다는것을 認識할수 있게되고 또 探"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.662,
+    0.331,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "索에 沒頭하게되면 醫道施術의 神化 즉 如何"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.662,
+    0.302,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "한 病이라도 自由로히 處理할수있는 實力이"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.662,
+    0.274,
+    0.905
+   ],
+   "word_count": 6,
+   "text": "생긴다고하는 結論이 나오게 되는것이다。"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.678,
+    0.246,
+    0.93
+   ],
+   "word_count": 10,
+   "text": "그렇다면 이 目的을 實現하기 爲하여서는"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.662,
+    0.219,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "爲先위에서 말한바 宇宙의 自然原理 陰陽과"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.662,
+    0.191,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "五行의 運動原理부터 먼저 研究하지않고서는"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.662,
+    0.164,
+    0.914
+   ],
+   "word_count": 9,
+   "text": "人體의 모든現象을 알수없게 되는것이다。"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.112,
+    0.681,
+    0.136,
+    0.932
+   ],
+   "word_count": 10,
+   "text": "그러므로 內經一書는 비록 數萬字에 達하는"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.472,
+    0.94,
+    0.556,
+    0.954
+   ],
+   "word_count": 3,
+   "text": "- 1 1 -"
+  },
+  {
+   "id": 243,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.4036,
+    0.723,
+    0.5621
+   ],
+   "word_count": 3,
+   "text": "韓 東 錫"
+  },
+  {
+   "id": 244,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.3733,
+    0.657,
+    0.6353
+   ],
+   "word_count": 47,
+   "text": "이제 여기에서 그 內容을 살펴보면 病理 生理 理 診斷 針灸 等 直接으로 人體와 關係되는 部分과 間接으로 宇宙와 關係되는 自然哲學의 部分으로 區別된다。"
+  },
+  {
+   "id": 245,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.3733,
+    0.538,
+    0.6359
+   ],
+   "word_count": 106,
+   "text": "다시 말하면 宇宙의 自然現象은 그것이 비록 千態萬像이라고는 하지만 萬一 어떠한 法則으로서 이것을 測定한다고 하면 그것은 바로 陰陽의 分合過程에서 생기는 五行運動에 不過한 것이라고 規定할것이다。 이것이 所謂 「自然哲學의 一分類인 象數學(五行學 或은 變化原理)」이라 醫學과의 區분이 되는것이나 그러나 좀 더 嚴密히 考察 하여 보면 醫學理論이 바로 宇宙原理를 基礎로 하고있는 것이다。"
+  },
+  {
+   "id": 246,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.3767,
+    0.278,
+    0.637
+   ],
+   "word_count": 66,
+   "text": "그리므로 內經이란 것은 如何한 學問인가? 하는 質問에 對하여 단 한마디로 對答한다면 그것은 「自然哲學的原理」인 五行學에 依해서 人體의 生理變化를 알아내고 또 이것을 治療하는 醫學自體의 「基礎原理」라고 對答할수 있는것이다。"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.818,
+    0.036,
+    0.884,
+    0.05
+   ],
+   "word_count": 1,
+   "text": "1-456"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.065,
+    0.895,
+    0.332
+   ],
+   "word_count": 45,
+   "text": "光大한 내용을 지니고 있지만 宇宙의 自然原理(즉 五行)만을 완전히 把握한다고하면 其他의 모든部分 즉 生理病理脈色 針灸 등은 講義를 들을 必要도 없이 自解自得하게 되는것이다。"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.691,
+    0.077,
+    0.721,
+    0.184
+   ],
+   "word_count": 6,
+   "text": "第一編 變化原理"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.116,
+    0.685,
+    0.332
+   ],
+   "word_count": 26,
+   "text": "이것을 先講하여 自然哲學的 規範인 五行原理(象數學)을 納得시키는것을 爲先으로하고"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.567,
+    0.077,
+    0.593,
+    0.184
+   ],
+   "word_count": 6,
+   "text": "第二編 運氣編"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.116,
+    0.559,
+    0.332
+   ],
+   "word_count": 20,
+   "text": "을 內經本文대로 紹介하 므로서 天道 原理研究의 解別明彰을 돕게하고"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.471,
+    0.077,
+    0.497,
+    0.184
+   ],
+   "word_count": 6,
+   "text": "第三編 疾病編"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.116,
+    0.462,
+    0.331
+   ],
+   "word_count": 13,
+   "text": "을 넣어서 天人合一의 大本을 說明하"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.116,
+    0.434,
+    0.168
+   ],
+   "word_count": 1,
+   "text": "기로하고"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.374,
+    0.077,
+    0.401,
+    0.214
+   ],
+   "word_count": 9,
+   "text": "第四編 針灸와 診察編"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.116,
+    0.365,
+    0.331
+   ],
+   "word_count": 9,
+   "text": "을 넣어서 本誡을 終了하도록 하는것"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.313,
+    0.116,
+    0.338,
+    0.331
+   ],
+   "word_count": 10,
+   "text": "이 内經學的 體係上 을지 않을까 生"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.285,
+    0.116,
+    0.308,
+    0.207
+   ],
+   "word_count": 3,
+   "text": "覺하는 바이다。"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.077,
+    0.28,
+    0.332
+   ],
+   "word_count": 12,
+   "text": "다음은筆者가 研究過程에서 많은 도움을 받"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.067,
+    0.252,
+    0.332
+   ],
+   "word_count": 11,
+   "text": "있고 또 現在에 있어서나 未來에 있어서도 亦"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.202,
+    0.067,
+    0.226,
+    0.332
+   ],
+   "word_count": 11,
+   "text": "然하리라고 生覺하는바의 書籍을 紹介하리고"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.067,
+    0.198,
+    0.139
+   ],
+   "word_count": 1,
+   "text": "하는바이다。"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.081,
+    0.169,
+    0.332
+   ],
+   "word_count": 5,
+   "text": "그러나 그內容이 너무 여러워서 이것들이"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.068,
+    0.139,
+    0.332
+   ],
+   "word_count": 13,
+   "text": "内經研究의 參考書라기 보다는 오히려 内經이"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.068,
+    0.111,
+    0.332
+   ],
+   "word_count": 9,
+   "text": "그들의 參考書라고 할만한 것이기는하나 互相"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.872,
+    0.359,
+    0.895,
+    0.626
+   ],
+   "word_count": 16,
+   "text": "參照하면서 研究하면 不知不識間에 理解를 促"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.36,
+    0.868,
+    0.625
+   ],
+   "word_count": 10,
+   "text": "進시켜서 奈終에는 그것들이 오히려 偉大한"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.359,
+    0.839,
+    0.57
+   ],
+   "word_count": 8,
+   "text": "師表가 된다는 것을 付言하는바이다。"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.398,
+    0.811,
+    0.45
+   ],
+   "word_count": 1,
+   "text": "記"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.376,
+    0.782,
+    0.464
+   ],
+   "word_count": 6,
+   "text": "一、周易과正易"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.373,
+    0.756,
+    0.624
+   ],
+   "word_count": 15,
+   "text": "二、墨子의 經上下、經說上下、大取、小取"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.674,
+    0.372,
+    0.698,
+    0.588
+   ],
+   "word_count": 13,
+   "text": "四、列子의 天瑞編、黃帝編、仲尼編"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.372,
+    0.669,
+    0.624
+   ],
+   "word_count": 16,
+   "text": "五、莊子的天下篇(全編을讀破하면 더욱"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.372,
+    0.614,
+    0.624
+   ],
+   "word_count": 9,
+   "text": "六、公孫童子(이것은 글도 만지않으니 곡"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.383,
+    0.585,
+    0.624
+   ],
+   "word_count": 7,
+   "text": "읽어들 필요가있다。이것을完全納得하면"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.383,
+    0.556,
+    0.611
+   ],
+   "word_count": 11,
+   "text": "墨經을 解得할수 있는實力이 생긴다。"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.372,
+    0.529,
+    0.568
+   ],
+   "word_count": 14,
+   "text": "七、荀子的 不苟篇 解蔽篇 正名篇"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.372,
+    0.502,
+    0.493
+   ],
+   "word_count": 8,
+   "text": "八、近思錄의 道體篇"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.372,
+    0.472,
+    0.45
+   ],
+   "word_count": 6,
+   "text": "九、黃極經世"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.407,
+    0.396,
+    0.43,
+    0.518
+   ],
+   "word_count": 8,
+   "text": "第二節 內經의 由来"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.372,
+    0.392,
+    0.624
+   ],
+   "word_count": 16,
+   "text": "中國의 哲學과 醫學思想은 本來 南株으로"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.359,
+    0.363,
+    0.624
+   ],
+   "word_count": 10,
+   "text": "갈려져서 各其 相異한 方向으로 발달하였던것"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.282,
+    0.372,
+    0.305,
+    0.624
+   ],
+   "word_count": 14,
+   "text": "黃老學派는南方에서自然哲的으르發達되"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.359,
+    0.278,
+    0.624
+   ],
+   "word_count": 13,
+   "text": "었던것이니 이것은 黃帝의 內經、巾經、天符"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.359,
+    0.251,
+    0.624
+   ],
+   "word_count": 16,
+   "text": "經을 祖宗으로 하였고(萬學不易典所執) 獨教"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.359,
+    0.222,
+    0.624
+   ],
+   "word_count": 12,
+   "text": "學派는北方을中心으로發達하였던것이니"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.359,
+    0.194,
+    0.625
+   ],
+   "word_count": 16,
+   "text": "것은 人性主義立場에서 孔子를 中心으로 發達"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.36,
+    0.165,
+    0.451
+   ],
+   "word_count": 2,
+   "text": "되었던 것이다。"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.372,
+    0.137,
+    0.625
+   ],
+   "word_count": 13,
+   "text": "却說黃老學派的自然哲學이란것이 이른바"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.36,
+    0.11,
+    0.626
+   ],
+   "word_count": 12,
+   "text": "陰陽五行說이니 이것이 오늘날 말하는 象數學"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.872,
+    0.653,
+    0.896,
+    0.859
+   ],
+   "word_count": 8,
+   "text": "이요 또 變化原理이기도 한것이다。"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.666,
+    0.87,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "그것은 바로 古聖들이 宇宙自然的 運行法則"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.653,
+    0.84,
+    0.919
+   ],
+   "word_count": 13,
+   "text": "을 把握하므로서 거기서 宇宙와 人事 其他 모"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.653,
+    0.812,
+    0.919
+   ],
+   "word_count": 11,
+   "text": "는原理를發明하였던것이니 이것이 五行學"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.761,
+    0.652,
+    0.784,
+    0.919
+   ],
+   "word_count": 9,
+   "text": "의 基礎이었던 것이다。다시 말하면 地球위에"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.652,
+    0.755,
+    0.916
+   ],
+   "word_count": 15,
+   "text": "서 생기는 모든原理는宇宙運行原理와同一"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.705,
+    0.652,
+    0.728,
+    0.794
+   ],
+   "word_count": 4,
+   "text": "하다고規定하는것이다。"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.666,
+    0.699,
+    0.919
+   ],
+   "word_count": 15,
+   "text": "이와같은 黃老學의發達は 戰國末에 秦始皇"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.652,
+    0.671,
+    0.919
+   ],
+   "word_count": 15,
+   "text": "이 楚書治孳하기以前까지는非常한 發達을"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.652,
+    0.644,
+    0.919
+   ],
+   "word_count": 13,
+   "text": "하므로서儒學은無色할程度로劣勢에 놓이"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.652,
+    0.616,
+    0.919
+   ],
+   "word_count": 9,
+   "text": "게 되었던것이다。그러다가漢代以后儒效가"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.652,
+    0.588,
+    0.919
+   ],
+   "word_count": 13,
+   "text": "國敎로서登場하기始作하면서부터自然哲學"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.652,
+    0.559,
+    0.919
+   ],
+   "word_count": 9,
+   "text": "思想은 漸漸轉落하지되었던 것이다。(여기에"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.652,
+    0.529,
+    0.919
+   ],
+   "word_count": 16,
+   "text": "는政治的社會的으 로重大한理由가 있으나"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.666,
+    0.472,
+    0.919
+   ],
+   "word_count": 10,
+   "text": "그렇든것이 近來에 와서는 그 眞價가 차츰"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.652,
+    0.444,
+    0.919
+   ],
+   "word_count": 12,
+   "text": "學界에 認識되어가지여서 西歐哲學에 있어"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.652,
+    0.416,
+    0.919
+   ],
+   "word_count": 8,
+   "text": "서마저 이에 關心을 기우리게 되고 있는것은"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.365,
+    0.652,
+    0.388,
+    0.825
+   ],
+   "word_count": 6,
+   "text": "實로 當幸한일이라 할것이다。"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.666,
+    0.36,
+    0.919
+   ],
+   "word_count": 13,
+   "text": "그러나 本論의 目的하는바는 南北學派의 優"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.652,
+    0.331,
+    0.918
+   ],
+   "word_count": 10,
+   "text": "劣이나 長短을 講辦하려는것이 아니고 오히려"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.282,
+    0.652,
+    0.305,
+    0.793
+   ],
+   "word_count": 6,
+   "text": "自家諍辨에 있는것이다。"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.665,
+    0.278,
+    0.919
+   ],
+   "word_count": 12,
+   "text": "다시말하면 近來에와서 內經思想의 基本인"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.652,
+    0.251,
+    0.919
+   ],
+   "word_count": 16,
+   "text": "五行思想上 對해서 이것이 醫學發展의途中에"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.2,
+    0.652,
+    0.223,
+    0.919
+   ],
+   "word_count": 12,
+   "text": "導入된것이고 內經本來의 思想이 아니라그 生"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.652,
+    0.194,
+    0.919
+   ],
+   "word_count": 6,
+   "text": "覚하는見解가 바로그것이다。그렇기때문에"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.652,
+    0.165,
+    0.864
+   ],
+   "word_count": 6,
+   "text": "음得己 여기에서 一言하려는바이다。"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.665,
+    0.137,
+    0.919
+   ],
+   "word_count": 13,
+   "text": "『첫째』로 問題되는것은 『黃帝時代에 文字가"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.652,
+    0.111,
+    0.919
+   ],
+   "word_count": 12,
+   "text": "없었거늘 어찌 그 龙大한 内容を 갖춘 内經이"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.448,
+    0.932,
+    0.53,
+    0.945
+   ],
+   "word_count": 4,
+   "text": "- 1 2 -"
+  },
+  {
+   "id": 123,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.145,
+    0.046,
+    0.21,
+    0.061
+   ],
+   "word_count": 1,
+   "text": "1-457"
+  },
+  {
+   "id": 125,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.883,
+    0.079,
+    0.905,
+    0.345
+   ],
+   "word_count": 7,
+   "text": "察하면 内經은 分明히 後人所作이라고 할수있"
+  },
+  {
+   "id": 126,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.855,
+    0.079,
+    0.876,
+    0.345
+   ],
+   "word_count": 5,
+   "text": "게 되는것이다。그렇기때문에筆者도 이점에"
+  },
+  {
+   "id": 127,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.079,
+    0.849,
+    0.345
+   ],
+   "word_count": 9,
+   "text": "對하여서는頑強히反對할意思는없는것이다"
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.091,
+    0.822,
+    0.345
+   ],
+   "word_count": 9,
+   "text": "왜냐하면 春秋時代의 文體만 參考하여보아"
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.769,
+    0.079,
+    0.792,
+    0.345
+   ],
+   "word_count": 7,
+   "text": "도 그時代の 筆致와 內經의 文體와의 사이에"
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.079,
+    0.764,
+    0.345
+   ],
+   "word_count": 10,
+   "text": "는 相異한點이 있어야하겠거늘 而況 黃帝時代"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.713,
+    0.079,
+    0.735,
+    0.345
+   ],
+   "word_count": 10,
+   "text": "와 比較한다고하면 그差異點은 두렸이 달려야"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.684,
+    0.079,
+    0.705,
+    0.138
+   ],
+   "word_count": 1,
+   "text": "할것이다。"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.091,
+    0.672,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "그러함에도 不拘하고 現存한 內經의 文體를"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.077,
+    0.644,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "살펴보건대 오히려 戰國時代以後의 文體와 衍"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.077,
+    0.617,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "佛한즉 內經은 黃帝時代의 所作이 아니라는"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.077,
+    0.59,
+    0.218
+   ],
+   "word_count": 5,
+   "text": "理由가成立되는것이다。"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.091,
+    0.558,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "생각컨대 戰國時代に 鄒衍이 五行說을 大發"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.503,
+    0.078,
+    0.526,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "展시켰고 또 그時代는 斯學的 專盛期였으니"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.078,
+    0.499,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "만큼或是鄒衍一派의所作이 아니였든가?生"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.078,
+    0.47,
+    0.263
+   ],
+   "word_count": 9,
+   "text": "覺할餘地는充分히 있는것이다。"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.091,
+    0.441,
+    0.345
+   ],
+   "word_count": 7,
+   "text": "그러나 이것으로서醫學과 內經은(즉 五行)"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.078,
+    0.414,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "別介없든것이고 다만 五行說을 醫學의 發展途"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.364,
+    0.078,
+    0.387,
+    0.345
+   ],
+   "word_count": 8,
+   "text": "中に導入한것이라고 단정하는것은 妥當치 못"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.078,
+    0.36,
+    0.345
+   ],
+   "word_count": 10,
+   "text": "한것이다。그것은 바로醫學과 五行은同一人"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.078,
+    0.33,
+    0.345
+   ],
+   "word_count": 6,
+   "text": "의所作이 아니라는 말이 되는것인즉 그것은"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.276,
+    0.078,
+    0.3,
+    0.345
+   ],
+   "word_count": 10,
+   "text": "바로 內經이 同一人的所作이 아니라고 하는"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.078,
+    0.272,
+    0.238
+   ],
+   "word_count": 3,
+   "text": "것과 다르지 않기때문이다。"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.219,
+    0.091,
+    0.241,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "萬一 內經에서 五行精神을 除去한다고하면"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.189,
+    0.078,
+    0.211,
+    0.345
+   ],
+   "word_count": 10,
+   "text": "內經理論은 그의 基盤을 잃어버리게 되는까닭"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.132,
+    0.091,
+    0.155,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "도리커 生覺컨대 周易의 河圖洛書 自體가"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.915,
+    0.663,
+    0.937,
+    0.696
+   ],
+   "word_count": 0,
+   "text": "이다。"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.876,
+    0.699,
+    0.898,
+    0.821
+   ],
+   "word_count": 7,
+   "text": "第三節 五行의 發展"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.838,
+    0.674,
+    0.861,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "위에서 五行 이란것은 宇宙의 造化이며 人"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.661,
+    0.834,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "體的變化이며 同時에 모든 變化의 規範이라는"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.781,
+    0.661,
+    0.802,
+    0.764
+   ],
+   "word_count": 2,
+   "text": "것을 말한바있다。"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.674,
+    0.775,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "萬一그렇다면 그와같이 重大한 五行現象은"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.661,
+    0.748,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "果然 어떻게 生成하느냐? 하는것을 研究 하"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.661,
+    0.719,
+    0.75
+   ],
+   "word_count": 2,
+   "text": "여야 할것이다。"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.673,
+    0.693,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "宇宙가 오늘날의 宇宙 다시말하면 日月星辰"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.661,
+    0.664,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "과 地球가 形成되기 前에는 다만 寂寞 無朕하"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.661,
+    0.637,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "여서 있는듯도하고 없는듯도한 形而上의 象만"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.661,
+    0.609,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "을 나타내고 있었던 때이므로 이것을 無極이"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.661,
+    0.579,
+    0.807
+   ],
+   "word_count": 5,
+   "text": "라고 命名하였던 것이다。"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.674,
+    0.551,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "그러나 無極이 漸次로 自己運動을 이르켜서"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.661,
+    0.521,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "永遠한 운동을계속하게되니까 그 無極 가운데"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.471,
+    0.661,
+    0.493,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "混合内包되어있던바의 清氣와 濁氣가 사로 갈"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.443,
+    0.661,
+    0.465,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "러지기始作하였던 것이다。그것은 各其同氣"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.661,
+    0.438,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "相求하는性質을 가지고 있었기때문에 드러어"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.661,
+    0.409,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "清氣는 陽團을 이루고 濁氣는 陰團을 이루어"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.661,
+    0.383,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "서서로 밀고 당기고하는 運動을始作하게 되"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.661,
+    0.356,
+    0.738
+   ],
+   "word_count": 2,
+   "text": "었던 것이다。"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.673,
+    0.33,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "그리하여 宇宙間에는 矛盾과 對立이 나타나"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.661,
+    0.3,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "게 되었던것이다。 여기서 萬物이 發生하게 되"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.661,
+    0.271,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "었고 人間도 또한 生成하게된것이니 이本源"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.661,
+    0.244,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "을 가리켜서 太極이라고 命名하였고 또한 太"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.661,
+    0.214,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "極의 運動狀態를 가리켜서 陰陽運動이라고하"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.661,
+    0.188,
+    0.718
+   ],
+   "word_count": 1,
+   "text": "는것이다。"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.137,
+    0.673,
+    0.16,
+    0.923
+   ],
+   "word_count": 13,
+   "text": "그러나 宇宙의 變化는 이와같은 引合運動만"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.495,
+    0.938,
+    0.578,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 13 -"
+  },
+  {
+   "id": 247,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.3728,
+    0.94,
+    0.635
+   ],
+   "word_count": 12,
+   "text": "바로 五行인데 孔子가 易에 十翼을 著述하여"
+  },
+  {
+   "id": 248,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.385,
+    0.907,
+    0.635
+   ],
+   "word_count": 13,
+   "text": "周易을 完成시킬때 河圖와 洛書를 卷頭에 신"
+  },
+  {
+   "id": 249,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.3716,
+    0.76,
+    0.6339
+   ],
+   "word_count": 8,
+   "text": "것임을 알수있는것이며 또 孔子가 이것을 얼"
+  },
+  {
+   "id": 250,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.3725,
+    0.731,
+    0.6339
+   ],
+   "word_count": 6,
+   "text": "마나 重視하였던가? 하는것도 알수있는것"
+  },
+  {
+   "id": 251,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.682,
+    0.3725,
+    0.702,
+    0.4037
+   ],
+   "word_count": 1,
+   "text": "이다。"
+  },
+  {
+   "id": 252,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.649,
+    0.3839,
+    0.673,
+    0.6339
+   ],
+   "word_count": 14,
+   "text": "뿐만아니라 墨子 老子 莊子 列子、公孫龍子"
+  },
+  {
+   "id": 253,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.62,
+    0.3716,
+    0.644,
+    0.6339
+   ],
+   "word_count": 13,
+   "text": "等의 自然哲學思想은 모두 五行說이 그들의"
+  },
+  {
+   "id": 254,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.3716,
+    0.616,
+    0.6331
+   ],
+   "word_count": 8,
+   "text": "基幹을 이루고있다는 것으로 미루어보면 五行"
+  },
+  {
+   "id": 255,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.3716,
+    0.587,
+    0.6322
+   ],
+   "word_count": 12,
+   "text": "説은 다만 戰國時代에와서 開花된 것뿐이고"
+  },
+  {
+   "id": 256,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.3725,
+    0.558,
+    0.6328
+   ],
+   "word_count": 12,
+   "text": "그源流는 멀리 黃帝時代에 있었다는것을 넉넉"
+  },
+  {
+   "id": 257,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.3705,
+    0.528,
+    0.4894
+   ],
+   "word_count": 2,
+   "text": "히 알수있는것이다。"
+  },
+  {
+   "id": 258,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.475,
+    0.385,
+    0.499,
+    0.6333
+   ],
+   "word_count": 10,
+   "text": "그러므로 筆者가 生覺하는바로서는 內經을"
+  },
+  {
+   "id": 259,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.3705,
+    0.471,
+    0.6331
+   ],
+   "word_count": 12,
+   "text": "黃帝時代의 所作이 틀림없고 다만 이것을 戰"
+  },
+  {
+   "id": 260,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.3705,
+    0.443,
+    0.6331
+   ],
+   "word_count": 15,
+   "text": "國時代에와서 通俗化될수 있는程度로 發展시"
+  },
+  {
+   "id": 261,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.3705,
+    0.414,
+    0.6328
+   ],
+   "word_count": 5,
+   "text": "킨것이 아닌가? 하는바이다。 뿐만아니라 五"
+  },
+  {
+   "id": 262,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.364,
+    0.3705,
+    0.387,
+    0.6328
+   ],
+   "word_count": 15,
+   "text": "行學은 漢醫學의 發展途中에 導入된것이아니"
+  },
+  {
+   "id": 263,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.3716,
+    0.359,
+    0.6328
+   ],
+   "word_count": 15,
+   "text": "고 漢醫學自體의 基本法則이라고 生覺하는것"
+  },
+  {
+   "id": 264,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.309,
+    0.3705,
+    0.33,
+    0.4704
+   ],
+   "word_count": 4,
+   "text": "이 妥當한것이다。"
+  },
+  {
+   "id": 265,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.3828,
+    0.301,
+    0.6322
+   ],
+   "word_count": 11,
+   "text": "더욱이 이것을가지고 曰可曰否할 生覺도 없"
+  },
+  {
+   "id": 266,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.251,
+    0.3705,
+    0.274,
+    0.632
+   ],
+   "word_count": 12,
+   "text": "다。 왜냐하면 우리가 取할態度는 다만 思惟하"
+  },
+  {
+   "id": 267,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.3705,
+    0.244,
+    0.632
+   ],
+   "word_count": 13,
+   "text": "는 自我로서의 真理探求에 그目的이기때"
+  },
+  {
+   "id": 268,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.191,
+    0.3705,
+    0.214,
+    0.632
+   ],
+   "word_count": 13,
+   "text": "문에 誰何의 所作與否를 論할것이아니라 途中"
+  },
+  {
+   "id": 269,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.164,
+    0.3705,
+    0.187,
+    0.632
+   ],
+   "word_count": 13,
+   "text": "의 導入與否를 論할것이 아니라 그가 果然 眞"
+  },
+  {
+   "id": 270,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.3705,
+    0.157,
+    0.632
+   ],
+   "word_count": 6,
+   "text": "理이나? 아니냐? 하는것만 따르면 그만한것"
+  },
+  {
+   "id": 180,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.803,
+    0.047,
+    0.871,
+    0.063
+   ],
+   "word_count": 1,
+   "text": "1-458"
+  },
+  {
+   "id": 181,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.826,
+    0.08,
+    0.88,
+    0.346
+   ],
+   "word_count": 9,
+   "text": "으로서는 決코 宇宙의 自然現象을 實現해낼수 는 없는것이다。"
+  },
+  {
+   "id": 182,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.092,
+    0.822,
+    0.346
+   ],
+   "word_count": 8,
+   "text": "다시말하면 大體로볼때는 陰陽運動에 不過"
+  },
+  {
+   "id": 183,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.769,
+    0.08,
+    0.794,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "하지만 細密히 살펴보면 陰陽運動은 다시 四"
+  },
+  {
+   "id": 184,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.08,
+    0.767,
+    0.346
+   ],
+   "word_count": 8,
+   "text": "介의運動을 나타내고 있는것을 알수있는 것이"
+  },
+  {
+   "id": 185,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.713,
+    0.08,
+    0.737,
+    0.346
+   ],
+   "word_count": 10,
+   "text": "다。그것은 바로 陰陽의 再分裂現象이니 즉"
+  },
+  {
+   "id": 186,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.08,
+    0.709,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "陰陽이 各各 自己運動 過程에서 다시 陰陽으"
+  },
+  {
+   "id": 187,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.08,
+    0.68,
+    0.346
+   ],
+   "word_count": 10,
+   "text": "로 再分裂하여 四象이 되는것을 말하는것이"
+  },
+  {
+   "id": 188,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.08,
+    0.653,
+    0.346
+   ],
+   "word_count": 10,
+   "text": "다。그것은 바도 陽中에서 갈라진 것을 陰中之"
+  },
+  {
+   "id": 189,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.08,
+    0.623,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "陰陽이라고하고 陰中에서 갈라진 것을 陰中之"
+  },
+  {
+   "id": 190,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.08,
+    0.596,
+    0.346
+   ],
+   "word_count": 9,
+   "text": "陰陽이라고 呼稱하게 되는것이다。 여기서 宇"
+  },
+  {
+   "id": 191,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.08,
+    0.568,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "宙의 陰陽運動은 本來는 陰陽 二本이든것이"
+  },
+  {
+   "id": 192,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.08,
+    0.54,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "다시 分裂되어서 四介形態의 運動을 나타내게"
+  },
+  {
+   "id": 193,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.08,
+    0.512,
+    0.346
+   ],
+   "word_count": 9,
+   "text": "되는것이다。그것은 吾人の 感覺界에 나타나"
+  },
+  {
+   "id": 194,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.08,
+    0.484,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "는 春夏秋冬 四時가 그의 代表的인 形象인것"
+  },
+  {
+   "id": 195,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.433,
+    0.08,
+    0.457,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "이다。그러므로 木은 陽中之陰 火는 陽中之陽"
+  },
+  {
+   "id": 196,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.08,
+    0.428,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "金은 陰中之陽、水는 陰中之陰으로 區別되는"
+  },
+  {
+   "id": 197,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.08,
+    0.4,
+    0.194
+   ],
+   "word_count": 5,
+   "text": "것이다。(下圖參照)"
+  },
+  {
+   "id": 198,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.346,
+    0.108,
+    0.369,
+    0.17
+   ],
+   "word_count": 2,
+   "text": "图 說"
+  },
+  {
+   "id": 199,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.08,
+    0.34,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "(가) 右圖 左에서 右로 通한 線을 緯線이라하"
+  },
+  {
+   "id": 200,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.092,
+    0.311,
+    0.309
+   ],
+   "word_count": 11,
+   "text": "고 南北으로 通한 線을 經線이라고함"
+  },
+  {
+   "id": 201,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.08,
+    0.283,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "(나) 緯線以下는 用의 陰部라하고 緯線以上은"
+  },
+  {
+   "id": 202,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.092,
+    0.257,
+    0.202
+   ],
+   "word_count": 6,
+   "text": "用의 陽部位라고함"
+  },
+  {
+   "id": 203,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.08,
+    0.23,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "(다) 東哲은 (나)에서 말한바 體와 用이란 述"
+  },
+  {
+   "id": 204,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.092,
+    0.201,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "語를 重用하니 즉 本體와 作用이라는 謂이다"
+  },
+  {
+   "id": 205,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.08,
+    0.173,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "(라) 東哲은 東西南北 八方的 表示를 右圖"
+  },
+  {
+   "id": 206,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.092,
+    0.146,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "와 같이함 (그 理由는 謙義가 前進됨에 따"
+  },
+  {
+   "id": 207,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.092,
+    0.118,
+    0.232
+   ],
+   "word_count": 5,
+   "text": "라서 自然히 알게된다。"
+  },
+  {
+   "id": 208,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.08,
+    0.09,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "(마) 東哲은 어떤 問題를 說明함에 있어서 大"
+  },
+  {
+   "id": 209,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.853,
+    0.383,
+    0.878,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "部分、用、中心으로 說明하게된다。故로 여"
+  },
+  {
+   "id": 210,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.826,
+    0.383,
+    0.85,
+    0.636
+   ],
+   "word_count": 11,
+   "text": "기서도 用을 主軸으로 하기 때문에 左下를"
+  },
+  {
+   "id": 211,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.808,
+    0.383,
+    0.832,
+    0.636
+   ],
+   "word_count": 17,
+   "text": "陽中之陰 左上을 陽中之陽 右上을 陰中之陽"
+  },
+  {
+   "id": 212,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.383,
+    0.807,
+    0.518
+   ],
+   "word_count": 8,
+   "text": "右下를 陰中之陰이라함"
+  },
+  {
+   "id": 213,
+   "page": 4,
+   "category": "figure",
+   "bbox": [
+    0.327,
+    0.368,
+    0.766,
+    0.634
+   ],
+   "word_count": 26,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 동아시아 관측 기법을 보여주는 흑백 도식이다. 중앙에 수직과 수평 실선 교차하는 십자가가 있고, 그 주위를 점선 원이 둘러싸며 십자 꼭짓점에는 작은 십자가 표시가 있다. 원의 네 모서리에는 한글로 '秋·金'(우), '冬·水'(남), '春·木'(좌), '陰中之陽'(상)이 적혀 있고, 각 모서리에는 '中之陽' 또는 '中之陰'이라는 한자가 붙어 있다. 원 안에는 대각선 화살표가 네 방향을 가리키며, 문서에서 四象(四象)의 위치를 설명하는 역할을 한다.\n- 秋·金\n(陰)\n中之陽\n(右)\n陰\n中之\n(北)\n冬·水\n(陰)\n中之\n(陽)\n(左)\n春·木\n(陽)\n中之\n(陽)\n"
+  },
+  {
+   "id": 214,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.659,
+    0.877,
+    0.925
+   ],
+   "word_count": 24,
+   "text": "그러나 여기서 問題되는 것이 또 하나 있다。 위에서 말한바의 四象이 그 自體만으로서 아무런 變化도 이루어내지 못한다는 事實이"
+  },
+  {
+   "id": 215,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.659,
+    0.764,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "이다。그러나 異質的 인것은 恒常矛盾과 對立"
+  },
+  {
+   "id": 216,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.659,
+    0.734,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "을 나타내면서 闘爭하므로써 宇宙와 萬物의"
+  },
+  {
+   "id": 217,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.682,
+    0.659,
+    0.705,
+    0.8
+   ],
+   "word_count": 7,
+   "text": "變化를 實現하는 것이다。"
+  },
+  {
+   "id": 218,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.653,
+    0.672,
+    0.677,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "그런즉 闘爭과 對立은 宇宙發展의 重要한"
+  },
+  {
+   "id": 219,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.626,
+    0.659,
+    0.65,
+    0.925
+   ],
+   "word_count": 10,
+   "text": "要因이다 그렇지만 여기에萬一 이것을 調節"
+  },
+  {
+   "id": 220,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.659,
+    0.623,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "할수있는 어떠한 調和作用의 主體가 없다 고하"
+  },
+  {
+   "id": 221,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.659,
+    0.595,
+    0.925
+   ],
+   "word_count": 14,
+   "text": "면 宇宙와 萬物은 勿論 人體에 있어서도 이와"
+  },
+  {
+   "id": 222,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.659,
+    0.568,
+    0.925
+   ],
+   "word_count": 14,
+   "text": "같은 矛盾對立的 鬥爭 때문에 모든 機能은 破"
+  },
+  {
+   "id": 223,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.659,
+    0.54,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "滅되고 말것이다。그런故로 四象의 運動이 自"
+  },
+  {
+   "id": 224,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.659,
+    0.512,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "己運動過程에서 생기는 矛盾을 解決하기 爲해"
+  },
+  {
+   "id": 225,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.659,
+    0.484,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "서 四象自身이 「土」를 生하게 되는것이다。"
+  },
+  {
+   "id": 226,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.433,
+    0.659,
+    0.457,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "이「土」야 말로 矛盾을 調和시켜서 陰陽運動의"
+  },
+  {
+   "id": 227,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.659,
+    0.428,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "對立을 緩和시키며 따라서 五行各介의 過不足"
+  },
+  {
+   "id": 228,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.659,
+    0.399,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "運動을 神短抑過하는 가장 重要한것이다。그"
+  },
+  {
+   "id": 229,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.659,
+    0.37,
+    0.925
+   ],
+   "word_count": 13,
+   "text": "러므로『土十四象||五行』이란 結論이 나오는"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.32,
+    0.659,
+    0.342,
+    0.707
+   ],
+   "word_count": 1,
+   "text": "것이다。"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.289,
+    0.672,
+    0.313,
+    0.925
+   ],
+   "word_count": 10,
+   "text": "그러면 그 土라는 것은 무엇이며 또 五行이"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.659,
+    0.287,
+    0.925
+   ],
+   "word_count": 6,
+   "text": "란 것은 무엇인가? 하는것을 밝혀야한다。五"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.659,
+    0.259,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "行學의 研究라는 것은 實로 여기에 있는 것이니"
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.659,
+    0.231,
+    0.925
+   ],
+   "word_count": 9,
+   "text": "그것은 各論에서 이야기한 性質이기때문에 여"
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.659,
+    0.204,
+    0.925
+   ],
+   "word_count": 8,
+   "text": "기서는 論하지않겠다。그러나 總論에서 默過"
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.659,
+    0.177,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "할수없는 것은 所論한바 五行을 生成하게하는"
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.659,
+    0.148,
+    0.865
+   ],
+   "word_count": 5,
+   "text": "것은 果然 무엇인가? 하는것이다。"
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.672,
+    0.121,
+    0.925
+   ],
+   "word_count": 13,
+   "text": "故로 이것을 次節에 論하겠다。(次號繼續)"
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.692,
+    0.094,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "∧筆者 || 서울 鍾路區 · 韓東錫漢醫院長 ∨"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.428,
+    0.938,
+    0.511,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 14 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "# 黃帝內經講義 (1)\n\n**韓 東 錫**\n\n## 第一編 變化原理\n\n### 第一章 總論의 目次\n\n### 第一節 緒 論\n\n### 第二節 內經의 由來\n\n### 第三節 五行學의 發展\n\n### 第四節 天地明의 運行\n\n### 第五節 河圖洛書와 太極圖說\n\n### 第六節 正名學\n\n## 第一編 變化原理\n\n### 第一章 總 論\n\n### 第一節 緒 論\n\n内徑이라는 말은 黃帝時代に 그의 臣인 岐\n\n伯天師等六臣과의問答에 의해서論述된것을\n\n蒐集記錄한것이다。이것을黃帝內經이라고하\n\n는바 그 내용을 다시區分하여보면靈樞와素\n\n問으로區別된다。\n\n는것이다。\n\n그렇다면 여기에서 問題되는 것은\n\n『첫째』로宇宙運行의自然哲學的原理를單\n\n純히陰陽과五行이라는規範으로써完全無缺\n\n하게 설명할수있는가 하는것이 問題가 되는것\n\n이다。다시말하면所謂陰陽五行説이 지닌바\n\n眞理性이 果然躍如하가?어떤가?하는것을\n\n研究하는것이요。\n\n『둘째』人體의 모든組織과 그의運動原理\n\n가自然哲的宇宙原理와同一한가?어떤가?\n\n하는 問題를 研究하지않으면 안된다。萬一에\n\n自然界를 說明하려는 이 陰陽五行原理에 어떠\n\n한矛盾이있다는가?或은人體가宇宙の運\n\n動原理와는相反되는運動原理를지니고있다\n\n고한다면 內經은 醫學의 經典이 될수없을뿐\n\n아니라 同時에,吾人の 研究對象으로서도 何等\n\n의 價值가 없을 것이다。\n\n그러므로 內經은 그自體가 지닌바 經典的인\n\n價值와 또 哲學的인 絕對真理가 있다고하면\n\n다시말해서 人體의 病變現像을 探索하고 治療\n\n하는데 있어서 確固不動한 最高哲學으로서의\n\n原理가 있다는것을 認識할수 있게되고 또 探\n\n索에 沒頭하게되면 醫道施術의 神化 즉 如何\n\n한 病이라도 自由로히 處理할수있는 實力이\n\n생긴다고하는 結論이 나오게 되는것이다。\n\n그렇다면 이 目的을 實現하기 爲하여서는\n\n爲先위에서 말한바 宇宙의 自然原理 陰陽과\n\n五行의 運動原理부터 먼저 研究하지않고서는\n\n人體의 모든現象을 알수없게 되는것이다。\n\n그러므로 內經一書는 비록 數萬字에 達하는\n\n- 1 1 -\n\n1-456\n\n光大한 내용을 지니고 있지만 宇宙의 自然原理(즉 五行)만을 완전히 把握한다고하면 其他의 모든部分 즉 生理病理脈色 針灸 등은 講義를 들을 必要도 없이 自解自得하게 되는것이다。\n\n## **第一編 變化原理**\n\n이것을 先講하여 自然哲學的 規範인 五行原理(象數學)을 納得시키는것을 爲先으로하고\n\n## **第二編 運氣編**\n\n을 內經本文대로 紹介하 므로서 天道 原理研究의 解別明彰을 돕게하고\n\n## **第三編 疾病編**\n\n을 넣어서 天人合一의 大本을 說明하\n\n기로하고\n\n## **第四編 針灸와 診察編**\n\n을 넣어서 本誡을 終了하도록 하는것\n\n이 内經學的 體係上 을지 않을까 生\n\n覺하는 바이다。\n\n다음은筆者가 研究過程에서 많은 도움을 받\n\n있고 또 現在에 있어서나 未來에 있어서도 亦\n\n然하리라고 生覺하는바의 書籍을 紹介하리고\n\n하는바이다。\n\n그러나 그內容이 너무 여러워서 이것들이\n\n内經研究의 參考書라기 보다는 오히려 内經이\n\n그들의 參考書라고 할만한 것이기는하나 互相\n\n參照하면서 研究하면 不知不識間에 理解를 促\n\n進시켜서 奈終에는 그것들이 오히려 偉大한\n\n師表가 된다는 것을 付言하는바이다。\n\n記\n\n一、周易과正易\n\n二、墨子의 經上下、經說上下、大取、小取\n\n四、列子의 天瑞編、黃帝編、仲尼編\n\n五、莊子的天下篇(全編을讀破하면 더욱\n\n六、公孫童子(이것은 글도 만지않으니 곡\n\n읽어들 필요가있다。이것을完全納得하면\n\n墨經을 解得할수 있는實力이 생긴다。\n\n七、荀子的 不苟篇 解蔽篇 正名篇\n\n八、近思錄의 道體篇\n\n九、黃極經世\n\n## **第二節 內經의 由来**\n\n中國의 哲學과 醫學思想은 本來 南株으로\n\n갈려져서 各其 相異한 方向으로 발달하였던것\n\n黃老學派는南方에서自然哲的으르發達되\n\n었던것이니 이것은 黃帝의 內經、巾經、天符\n\n經을 祖宗으로 하였고(萬學不易典所執) 獨教\n\n學派는北方을中心으로發達하였던것이니\n\n것은 人性主義立場에서 孔子를 中心으로 發達\n\n되었던 것이다。\n\n却說黃老學派的自然哲學이란것이 이른바\n\n陰陽五行說이니 이것이 오늘날 말하는 象數學\n\n이요 또 變化原理이기도 한것이다。\n\n그것은 바로 古聖들이 宇宙自然的 運行法則\n\n을 把握하므로서 거기서 宇宙와 人事 其他 모\n\n는原理를發明하였던것이니 이것이 五行學\n\n의 基礎이었던 것이다。다시 말하면 地球위에\n\n서 생기는 모든原理는宇宙運行原理와同一\n\n하다고規定하는것이다。\n\n이와같은 黃老學의發達は 戰國末에 秦始皇\n\n이 楚書治孳하기以前까지는非常한 發達을\n\n하므로서儒學은無色할程度로劣勢에 놓이\n\n게 되었던것이다。그러다가漢代以后儒效가\n\n國敎로서登場하기始作하면서부터自然哲學\n\n思想은 漸漸轉落하지되었던 것이다。(여기에\n\n는政治的社會的으 로重大한理由가 있으나\n\n그렇든것이 近來에 와서는 그 眞價가 차츰\n\n學界에 認識되어가지여서 西歐哲學에 있어\n\n서마저 이에 關心을 기우리게 되고 있는것은\n\n實로 當幸한일이라 할것이다。\n\n그러나 本論의 目的하는바는 南北學派의 優\n\n劣이나 長短을 講辦하려는것이 아니고 오히려\n\n自家諍辨에 있는것이다。\n\n다시말하면 近來에와서 內經思想의 基本인\n\n五行思想上 對해서 이것이 醫學發展의途中에\n\n導入된것이고 內經本來의 思想이 아니라그 生\n\n覚하는見解가 바로그것이다。그렇기때문에\n\n음得己 여기에서 一言하려는바이다。\n\n『첫째』로 問題되는것은 『黃帝時代에 文字가\n\n없었거늘 어찌 그 龙大한 内容を 갖춘 内經이\n\n- 1 2 -\n\n**1-457**\n\n바로 五行인데 孔子가 易에 十翼을 著述하여\n\n察하면 内經은 分明히 後人所作이라고 할수있\n\n게 되는것이다。그렇기때문에筆者도 이점에\n\n對하여서는頑強히反對할意思는없는것이다\n\n왜냐하면 春秋時代의 文體만 參考하여보아\n\n도 그時代の 筆致와 內經의 文體와의 사이에\n\n는 相異한點이 있어야하겠거늘 而況 黃帝時代\n\n와 比較한다고하면 그差異點은 두렸이 달려야\n\n할것이다。\n\n그러함에도 不拘하고 現存한 內經의 文體를\n\n살펴보건대 오히려 戰國時代以後의 文體와 衍\n\n佛한즉 內經은 黃帝時代의 所作이 아니라는\n\n理由가成立되는것이다。\n\n생각컨대 戰國時代に 鄒衍이 五行說을 大發\n\n展시켰고 또 그時代는 斯學的 專盛期였으니\n\n만큼或是鄒衍一派의所作이 아니였든가?生\n\n覺할餘地는充分히 있는것이다。\n\n그러나 이것으로서醫學과 內經은(즉 五行)\n\n別介없든것이고 다만 五行說을 醫學의 發展途\n\n中に導入한것이라고 단정하는것은 妥當치 못\n\n한것이다。그것은 바로醫學과 五行은同一人\n\n의所作이 아니라는 말이 되는것인즉 그것은\n\n바로 內經이 同一人的所作이 아니라고 하는\n\n것과 다르지 않기때문이다。\n\n萬一 內經에서 五行精神을 除去한다고하면\n\n內經理論은 그의 基盤을 잃어버리게 되는까닭\n\n도리커 生覺컨대 周易의 河圖洛書 自體가\n\n이다。\n\n## 第三節 五行의 發展\n\n위에서 五行 이란것은 宇宙의 造化이며 人\n\n體的變化이며 同時에 모든 變化의 規範이라는\n\n것을 말한바있다。\n\n萬一그렇다면 그와같이 重大한 五行現象은\n\n果然 어떻게 生成하느냐? 하는것을 研究 하\n\n여야 할것이다。\n\n宇宙가 오늘날의 宇宙 다시말하면 日月星辰\n\n과 地球가 形成되기 前에는 다만 寂寞 無朕하\n\n여서 있는듯도하고 없는듯도한 形而上의 象만\n\n을 나타내고 있었던 때이므로 이것을 無極이\n\n라고 命名하였던 것이다。\n\n그러나 無極이 漸次로 自己運動을 이르켜서\n\n永遠한 운동을계속하게되니까 그 無極 가운데\n\n混合内包되어있던바의 清氣와 濁氣가 사로 갈\n\n러지기始作하였던 것이다。그것은 各其同氣\n\n相求하는性質을 가지고 있었기때문에 드러어\n\n清氣는 陽團을 이루고 濁氣는 陰團을 이루어\n\n서서로 밀고 당기고하는 運動을始作하게 되\n\n었던 것이다。\n\n그리하여 宇宙間에는 矛盾과 對立이 나타나\n\n게 되었던것이다。 여기서 萬物이 發生하게 되\n\n었고 人間도 또한 生成하게된것이니 이本源\n\n을 가리켜서 太極이라고 命名하였고 또한 太\n\n極의 運動狀態를 가리켜서 陰陽運動이라고하\n\n는것이다。\n\n그러나 宇宙의 變化는 이와같은 引合運動만\n\n**- 13 -**\n\n1-458\n\n으로서는 決코 宇宙의 自然現象을 實現해낼수 는 없는것이다。\n\n다시말하면 大體로볼때는 陰陽運動에 不過\n\n하지만 細密히 살펴보면 陰陽運動은 다시 四\n\n介의運動을 나타내고 있는것을 알수있는 것이\n\n다。그것은 바로 陰陽의 再分裂現象이니 즉\n\n陰陽이 各各 自己運動 過程에서 다시 陰陽으\n\n로 再分裂하여 四象이 되는것을 말하는것이\n\n다。그것은 바도 陽中에서 갈라진 것을 陰中之\n\n陰陽이라고하고 陰中에서 갈라진 것을 陰中之\n\n陰陽이라고 呼稱하게 되는것이다。 여기서 宇\n\n宙의 陰陽運動은 本來는 陰陽 二本이든것이\n\n다시 分裂되어서 四介形態의 運動을 나타내게\n\n되는것이다。그것은 吾人の 感覺界에 나타나\n\n는 春夏秋冬 四時가 그의 代表的인 形象인것\n\n이다。그러므로 木은 陽中之陰 火는 陽中之陽\n\n金은 陰中之陽、水는 陰中之陰으로 區別되는\n\n것이다。(下圖參照)\n\n## 图 說\n\n(가) 右圖 左에서 右로 通한 線을 緯線이라하\n\n고 南北으로 通한 線을 經線이라고함\n\n(나) 緯線以下는 用의 陰部라하고 緯線以上은\n\n用의 陽部位라고함\n\n(다) 東哲은 (나)에서 말한바 體와 用이란 述\n\n語를 重用하니 즉 本體와 作用이라는 謂이다\n\n(라) 東哲은 東西南北 八方的 表示를 右圖\n\n와 같이함 (그 理由는 謙義가 前進됨에 따\n\n라서 自然히 알게된다。\n\n(마) 東哲은 어떤 問題를 說明함에 있어서 大\n\n部分、用、中心으로 說明하게된다。故로 여\n\n기서도 用을 主軸으로 하기 때문에 左下를\n\n陽中之陰 左上을 陽中之陽 右上을 陰中之陽\n\n右下를 陰中之陰이라함\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 동아시아 관측 기법을 보여주는 흑백 도식이다. 중앙에 수직과 수평 실선 교차하는 십자가가 있고, 그 주위를 점선 원이 둘러싸며 십자 꼭짓점에는 작은 십자가 표시가 있다. 원의 네 모서리에는 한글로 '秋·金'(우), '冬·水'(남), '春·木'(좌), '陰中之陽'(상)이 적혀 있고, 각 모서리에는 '中之陽' 또는 '中之陰'이라는 한자가 붙어 있다. 원 안에는 대각선 화살표가 네 방향을 가리키며, 문서에서 四象(四象)의 위치를 설명하는 역할을 한다.\n- 秋·金\n(陰)\n中之陽\n(右)\n陰\n中之\n(北)\n冬·水\n(陰)\n中之\n(陽)\n(左)\n春·木\n(陽)\n中之\n(陽)\n\n\n그러나 여기서 問題되는 것이 또 하나 있다。 위에서 말한바의 四象이 그 自體만으로서 아무런 變化도 이루어내지 못한다는 事實이\n\n이다。그러나 異質的 인것은 恒常矛盾과 對立\n\n을 나타내면서 闘爭하므로써 宇宙와 萬物의\n\n變化를 實現하는 것이다。\n\n그런즉 闘爭과 對立은 宇宙發展의 重要한\n\n要因이다 그렇지만 여기에萬一 이것을 調節\n\n할수있는 어떠한 調和作用의 主體가 없다 고하\n\n면 宇宙와 萬物은 勿論 人體에 있어서도 이와\n\n같은 矛盾對立的 鬥爭 때문에 모든 機能은 破\n\n滅되고 말것이다。그런故로 四象의 運動이 自\n\n己運動過程에서 생기는 矛盾을 解決하기 爲해\n\n서 四象自身이 「土」를 生하게 되는것이다。\n\n이「土」야 말로 矛盾을 調和시켜서 陰陽運動의\n\n對立을 緩和시키며 따라서 五行各介의 過不足\n\n運動을 神短抑過하는 가장 重要한것이다。그\n\n러므로『土十四象||五行』이란 結論이 나오는\n\n것이다。\n\n그러면 그 土라는 것은 무엇이며 또 五行이\n\n란 것은 무엇인가? 하는것을 밝혀야한다。五\n\n行學의 研究라는 것은 實로 여기에 있는 것이니\n\n그것은 各論에서 이야기한 性質이기때문에 여\n\n기서는 論하지않겠다。그러나 總論에서 默過\n\n할수없는 것은 所論한바 五行을 生成하게하는\n\n것은 果然 무엇인가? 하는것이다。\n\n故로 이것을 次節에 論하겠다。(次號繼續)\n\n∧筆者 || 서울 鍾路區 · 韓東錫漢醫院長 ∨\n\n**- 14 -**",
+  "ocr_reading_order": "=== page 1 ===\n黃帝內經講義 (1)\n第一編 變化原理\n第一章 總論의 目次\n第一節 緒 論\n第二節 內經의 由來\n第三節 五行學의 發展\n第四節 天地明의 運行\n第五節 河圖洛書와 太極圖說\n第六節 正名學\n第一編 變化原理\n第一章 總 論\n第一節 緒 論\n内徑이라는 말은 黃帝時代に 그의 臣인 岐\n伯天師等六臣과의問答에 의해서論述된것을\n蒐集記錄한것이다。이것을黃帝內經이라고하\n는바 그 내용을 다시區分하여보면靈樞와素\n問으로區別된다。\n韓 東 錫\n이제 여기에서 그 內容을 살펴보면 病理 生理 理 診斷 針灸 等 直接으로 人體와 關係되는 部分과 間接으로 宇宙와 關係되는 自然哲學의 部分으로 區別된다。\n다시 말하면 宇宙의 自然現象은 그것이 비록 千態萬像이라고는 하지만 萬一 어떠한 法則으로서 이것을 測定한다고 하면 그것은 바로 陰陽의 分合過程에서 생기는 五行運動에 不過한 것이라고 規定할것이다。 이것이 所謂 「自然哲學의 一分類인 象數學(五行學 或은 變化原理)」이라 醫學과의 區분이 되는것이나 그러나 좀 더 嚴密히 考察 하여 보면 醫學理論이 바로 宇宙原理를 基礎로 하고있는 것이다。\n그리므로 內經이란 것은 如何한 學問인가? 하는 質問에 對하여 단 한마디로 對答한다면 그것은 「自然哲學的原理」인 五行學에 依해서 人體의 生理變化를 알아내고 또 이것을 治療하는 醫學自體의 「基礎原理」라고 對答할수 있는것이다。\n그렇다면 여기에서 問題되는 것은\n『첫째』로宇宙運行의自然哲學的原理를單\n純히陰陽과五行이라는規範으로써完全無缺\n하게 설명할수있는가 하는것이 問題가 되는것\n이다。다시말하면所謂陰陽五行説이 지닌바\n眞理性이 果然躍如하가?어떤가?하는것을\n研究하는것이요。\n『둘째』人體의 모든組織과 그의運動原理\n가自然哲的宇宙原理와同一한가?어떤가?\n하는 問題를 研究하지않으면 안된다。萬一에\n自然界를 說明하려는 이 陰陽五行原理에 어떠\n한矛盾이있다는가?或은人體가宇宙の運\n動原理와는相反되는運動原理를지니고있다\n고한다면 內經은 醫學의 經典이 될수없을뿐\n아니라 同時에,吾人の 研究對象으로서도 何等\n의 價值가 없을 것이다。\n그러므로 內經은 그自體가 지닌바 經典的인\n價值와 또 哲學的인 絕對真理가 있다고하면\n다시말해서 人體의 病變現像을 探索하고 治療\n하는데 있어서 確固不動한 最高哲學으로서의\n原理가 있다는것을 認識할수 있게되고 또 探\n索에 沒頭하게되면 醫道施術의 神化 즉 如何\n한 病이라도 自由로히 處理할수있는 實力이\n생긴다고하는 結論이 나오게 되는것이다。\n그렇다면 이 目的을 實現하기 爲하여서는\n爲先위에서 말한바 宇宙의 自然原理 陰陽과\n五行의 運動原理부터 먼저 研究하지않고서는\n人體의 모든現象을 알수없게 되는것이다。\n그러므로 內經一書는 비록 數萬字에 達하는\n[FOOTER] - 1 1 -\n\n=== page 2 ===\n[HEADER] 1-456\n光大한 내용을 지니고 있지만 宇宙의 自然原理(즉 五行)만을 완전히 把握한다고하면 其他의 모든部分 즉 生理病理脈色 針灸 등은 講義를 들을 必要도 없이 自解自得하게 되는것이다。\n第一編 變化原理\n이것을 先講하여 自然哲學的 規範인 五行原理(象數學)을 納得시키는것을 爲先으로하고\n第二編 運氣編\n을 內經本文대로 紹介하 므로서 天道 原理研究의 解別明彰을 돕게하고\n第三編 疾病編\n을 넣어서 天人合一의 大本을 說明하\n기로하고\n第四編 針灸와 診察編\n을 넣어서 本誡을 終了하도록 하는것\n이 内經學的 體係上 을지 않을까 生\n覺하는 바이다。\n다음은筆者가 研究過程에서 많은 도움을 받\n있고 또 現在에 있어서나 未來에 있어서도 亦\n然하리라고 生覺하는바의 書籍을 紹介하리고\n하는바이다。\n그러나 그內容이 너무 여러워서 이것들이\n内經研究의 參考書라기 보다는 오히려 内經이\n그들의 參考書라고 할만한 것이기는하나 互相\n參照하면서 研究하면 不知不識間에 理解를 促\n進시켜서 奈終에는 그것들이 오히려 偉大한\n師表가 된다는 것을 付言하는바이다。\n記\n一、周易과正易\n二、墨子의 經上下、經說上下、大取、小取\n四、列子의 天瑞編、黃帝編、仲尼編\n五、莊子的天下篇(全編을讀破하면 더욱\n六、公孫童子(이것은 글도 만지않으니 곡\n읽어들 필요가있다。이것을完全納得하면\n墨經을 解得할수 있는實力이 생긴다。\n七、荀子的 不苟篇 解蔽篇 正名篇\n八、近思錄의 道體篇\n九、黃極經世\n第二節 內經의 由来\n中國의 哲學과 醫學思想은 本來 南株으로\n갈려져서 各其 相異한 方向으로 발달하였던것\n黃老學派는南方에서自然哲的으르發達되\n었던것이니 이것은 黃帝의 內經、巾經、天符\n經을 祖宗으로 하였고(萬學不易典所執) 獨教\n學派는北方을中心으로發達하였던것이니\n것은 人性主義立場에서 孔子를 中心으로 發達\n되었던 것이다。\n却說黃老學派的自然哲學이란것이 이른바\n陰陽五行說이니 이것이 오늘날 말하는 象數學\n이요 또 變化原理이기도 한것이다。\n그것은 바로 古聖들이 宇宙自然的 運行法則\n을 把握하므로서 거기서 宇宙와 人事 其他 모\n는原理를發明하였던것이니 이것이 五行學\n의 基礎이었던 것이다。다시 말하면 地球위에\n서 생기는 모든原理는宇宙運行原理와同一\n하다고規定하는것이다。\n이와같은 黃老學의發達は 戰國末에 秦始皇\n이 楚書治孳하기以前까지는非常한 發達을\n하므로서儒學은無色할程度로劣勢에 놓이\n게 되었던것이다。그러다가漢代以后儒效가\n國敎로서登場하기始作하면서부터自然哲學\n思想은 漸漸轉落하지되었던 것이다。(여기에\n는政治的社會的으 로重大한理由가 있으나\n그렇든것이 近來에 와서는 그 眞價가 차츰\n學界에 認識되어가지여서 西歐哲學에 있어\n서마저 이에 關心을 기우리게 되고 있는것은\n實로 當幸한일이라 할것이다。\n그러나 本論의 目的하는바는 南北學派의 優\n劣이나 長短을 講辦하려는것이 아니고 오히려\n自家諍辨에 있는것이다。\n다시말하면 近來에와서 內經思想의 基本인\n五行思想上 對해서 이것이 醫學發展의途中에\n導入된것이고 內經本來의 思想이 아니라그 生\n覚하는見解가 바로그것이다。그렇기때문에\n음得己 여기에서 一言하려는바이다。\n『첫째』로 問題되는것은 『黃帝時代에 文字가\n없었거늘 어찌 그 龙大한 内容を 갖춘 内經이\n[FOOTER] - 1 2 -\n\n=== page 3 ===\n[HEADER] 1-457\n察하면 内經은 分明히 後人所作이라고 할수있\n게 되는것이다。그렇기때문에筆者도 이점에\n對하여서는頑強히反對할意思는없는것이다\n왜냐하면 春秋時代의 文體만 參考하여보아\n도 그時代の 筆致와 內經의 文體와의 사이에\n는 相異한點이 있어야하겠거늘 而況 黃帝時代\n와 比較한다고하면 그差異點은 두렸이 달려야\n할것이다。\n그러함에도 不拘하고 現存한 內經의 文體를\n살펴보건대 오히려 戰國時代以後의 文體와 衍\n佛한즉 內經은 黃帝時代의 所作이 아니라는\n理由가成立되는것이다。\n생각컨대 戰國時代に 鄒衍이 五行說을 大發\n展시켰고 또 그時代는 斯學的 專盛期였으니\n만큼或是鄒衍一派의所作이 아니였든가?生\n覺할餘地는充分히 있는것이다。\n그러나 이것으로서醫學과 內經은(즉 五行)\n別介없든것이고 다만 五行說을 醫學의 發展途\n中に導入한것이라고 단정하는것은 妥當치 못\n한것이다。그것은 바로醫學과 五行은同一人\n의所作이 아니라는 말이 되는것인즉 그것은\n바로 內經이 同一人的所作이 아니라고 하는\n것과 다르지 않기때문이다。\n萬一 內經에서 五行精神을 除去한다고하면\n內經理論은 그의 基盤을 잃어버리게 되는까닭\n도리커 生覺컨대 周易의 河圖洛書 自體가\n바로 五行인데 孔子가 易에 十翼을 著述하여\n周易을 完成시킬때 河圖와 洛書를 卷頭에 신\n것임을 알수있는것이며 또 孔子가 이것을 얼\n마나 重視하였던가? 하는것도 알수있는것\n이다。\n뿐만아니라 墨子 老子 莊子 列子、公孫龍子\n等의 自然哲學思想은 모두 五行說이 그들의\n基幹을 이루고있다는 것으로 미루어보면 五行\n説은 다만 戰國時代에와서 開花된 것뿐이고\n그源流는 멀리 黃帝時代에 있었다는것을 넉넉\n히 알수있는것이다。\n그러므로 筆者가 生覺하는바로서는 內經을\n黃帝時代의 所作이 틀림없고 다만 이것을 戰\n國時代에와서 通俗化될수 있는程度로 發展시\n킨것이 아닌가? 하는바이다。 뿐만아니라 五\n行學은 漢醫學의 發展途中에 導入된것이아니\n고 漢醫學自體의 基本法則이라고 生覺하는것\n이 妥當한것이다。\n더욱이 이것을가지고 曰可曰否할 生覺도 없\n다。 왜냐하면 우리가 取할態度는 다만 思惟하\n는 自我로서의 真理探求에 그目的이기때\n문에 誰何의 所作與否를 論할것이아니라 途中\n의 導入與否를 論할것이 아니라 그가 果然 眞\n理이나? 아니냐? 하는것만 따르면 그만한것\n이다。\n第三節 五行의 發展\n위에서 五行 이란것은 宇宙의 造化이며 人\n體的變化이며 同時에 모든 變化의 規範이라는\n것을 말한바있다。\n萬一그렇다면 그와같이 重大한 五行現象은\n果然 어떻게 生成하느냐? 하는것을 研究 하\n여야 할것이다。\n宇宙가 오늘날의 宇宙 다시말하면 日月星辰\n과 地球가 形成되기 前에는 다만 寂寞 無朕하\n여서 있는듯도하고 없는듯도한 形而上의 象만\n을 나타내고 있었던 때이므로 이것을 無極이\n라고 命名하였던 것이다。\n그러나 無極이 漸次로 自己運動을 이르켜서\n永遠한 운동을계속하게되니까 그 無極 가운데\n混合内包되어있던바의 清氣와 濁氣가 사로 갈\n러지기始作하였던 것이다。그것은 各其同氣\n相求하는性質을 가지고 있었기때문에 드러어\n清氣는 陽團을 이루고 濁氣는 陰團을 이루어\n서서로 밀고 당기고하는 運動을始作하게 되\n었던 것이다。\n그리하여 宇宙間에는 矛盾과 對立이 나타나\n게 되었던것이다。 여기서 萬物이 發生하게 되\n었고 人間도 또한 生成하게된것이니 이本源\n을 가리켜서 太極이라고 命名하였고 또한 太\n極의 運動狀態를 가리켜서 陰陽運動이라고하\n는것이다。\n그러나 宇宙의 變化는 이와같은 引合運動만\n[FOOTER] - 13 -\n\n=== page 4 ===\n[HEADER] 1-458\n으로서는 決코 宇宙의 自然現象을 實現해낼수 는 없는것이다。\n다시말하면 大體로볼때는 陰陽運動에 不過\n하지만 細密히 살펴보면 陰陽運動은 다시 四\n介의運動을 나타내고 있는것을 알수있는 것이\n다。그것은 바로 陰陽의 再分裂現象이니 즉\n陰陽이 各各 自己運動 過程에서 다시 陰陽으\n로 再分裂하여 四象이 되는것을 말하는것이\n다。그것은 바도 陽中에서 갈라진 것을 陰中之\n陰陽이라고하고 陰中에서 갈라진 것을 陰中之\n陰陽이라고 呼稱하게 되는것이다。 여기서 宇\n宙의 陰陽運動은 本來는 陰陽 二本이든것이\n다시 分裂되어서 四介形態의 運動을 나타내게\n되는것이다。그것은 吾人の 感覺界에 나타나\n는 春夏秋冬 四時가 그의 代表的인 形象인것\n이다。그러므로 木은 陽中之陰 火는 陽中之陽\n金은 陰中之陽、水는 陰中之陰으로 區別되는\n것이다。(下圖參照)\n图 說\n(가) 右圖 左에서 右로 通한 線을 緯線이라하\n고 南北으로 通한 線을 經線이라고함\n(나) 緯線以下는 用의 陰部라하고 緯線以上은\n用의 陽部位라고함\n(다) 東哲은 (나)에서 말한바 體와 用이란 述\n語를 重用하니 즉 本體와 作用이라는 謂이다\n(라) 東哲은 東西南北 八方的 表示를 右圖\n와 같이함 (그 理由는 謙義가 前進됨에 따\n라서 自然히 알게된다。\n(마) 東哲은 어떤 問題를 說明함에 있어서 大\n部分、用、中心으로 說明하게된다。故로 여\n기서도 用을 主軸으로 하기 때문에 左下를\n陽中之陰 左上을 陽中之陽 右上을 陰中之陽\n右下를 陰中之陰이라함\n![image](/image/placeholder)\n- Figure Type: diagram\n- 동아시아 관측 기법을 보여주는 흑백 도식이다. 중앙에 수직과 수평 실선 교차하는 십자가가 있고, 그 주위를 점선 원이 둘러싸며 십자 꼭짓점에는 작은 십자가 표시가 있다. 원의 네 모서리에는 한글로 '秋·金'(우), '冬·水'(남), '春·木'(좌), '陰中之陽'(상)이 적혀 있고, 각 모서리에는 '中之陽' 또는 '中之陰'이라는 한자가 붙어 있다. 원 안에는 대각선 화살표가 네 방향을 가리키며, 문서에서 四象(四象)의 위치를 설명하는 역할을 한다.\n- 秋·金\n(陰)\n中之陽\n(右)\n陰\n中之\n(北)\n冬·水\n(陰)\n中之\n(陽)\n(左)\n春·木\n(陽)\n中之\n(陽)\n그러나 여기서 問題되는 것이 또 하나 있다。 위에서 말한바의 四象이 그 自體만으로서 아무런 變化도 이루어내지 못한다는 事實이\n이다。그러나 異質的 인것은 恒常矛盾과 對立\n을 나타내면서 闘爭하므로써 宇宙와 萬物의\n變化를 實現하는 것이다。\n그런즉 闘爭과 對立은 宇宙發展의 重要한\n要因이다 그렇지만 여기에萬一 이것을 調節\n할수있는 어떠한 調和作用의 主體가 없다 고하\n면 宇宙와 萬物은 勿論 人體에 있어서도 이와\n같은 矛盾對立的 鬥爭 때문에 모든 機能은 破\n滅되고 말것이다。그런故로 四象의 運動이 自\n己運動過程에서 생기는 矛盾을 解決하기 爲해\n서 四象自身이 「土」를 生하게 되는것이다。\n이「土」야 말로 矛盾을 調和시켜서 陰陽運動의\n對立을 緩和시키며 따라서 五行各介의 過不足\n運動을 神短抑過하는 가장 重要한것이다。그\n러므로『土十四象||五行』이란 結論이 나오는\n것이다。\n그러면 그 土라는 것은 무엇이며 또 五行이\n란 것은 무엇인가? 하는것을 밝혀야한다。五\n行學의 研究라는 것은 實로 여기에 있는 것이니\n그것은 各論에서 이야기한 性質이기때문에 여\n기서는 論하지않겠다。그러나 總論에서 默過\n할수없는 것은 所論한바 五行을 生成하게하는\n것은 果然 무엇인가? 하는것이다。\n故로 이것을 次節에 論하겠다。(次號繼續)\n∧筆者 || 서울 鍾路區 · 韓東錫漢醫院長 ∨\n[FOOTER] - 14 -",
+  "restored_original": "黃帝內經講義 (1)\n第一編 變化原理\n第一章 總論의 目次\n第一節 緒 論\n第二節 內經의 由來\n第三節 五行學의 發展\n第四節 天地明의 運行\n第五節 河圖洛書와 太極圖說\n第六節 正名學\n第一編 變化原理\n第一章 總 論\n第一節 緒 論\n내경이라는 말은 황제시대에 그의 신인 기백천사등육신과의 문답에 의해서 논술된 것을 수집기록한 것이다. 이것을 황제내경이라고 하는바 그 내용을 다시 구분하여 보면 영추와 소문으로 구별된다.\n韓 東 錫\n이제 여기에서 그 내용을 살펴보면 병리 생리 이 진단 침구 등 직접으로 인체와 관계되는 부분과 간접으로 우주와 관계되는 자연철학의 부분으로 구별된다.\n다시 말하면 우주의 자연현상은 그것이 비록 천태만상이라고는 하지만 만일 어떠한 법칙으로서 이것을 측정한다고 하면 그것은 바로 음양의 분합과정에서 생기는 오행운동에 불과한 것이라고 규정할 것이다. 이것이 소위 「자연철학의 일분류인 상수학(오행학 혹은 변화원리)」이라 의학과의 구분이 되는 것이나 그러나 좀 더 엄밀히 고찰하여 보면 의학이론이 바로 우주원리를 기초로 하고 있는 것이다.\n그러므로 내경이란 것은 어떠한 학문인가? 하는 질문에 대하여 단 한마디로 대답한다면 그것은 「자연철학적 원리」인 오행학에 의해서 인체의 생리변화를 알아내고 또 이것을 치료하는 의학자체의 「기초원리」라고 대답할 수 있는 것이다.\n그렇다면 여기에서 문제되는 것은\n『첫째』로 우주운행의 자연철학적 원리를 단순히 음양과 오행이라는 규범으로써 완전무결하게 설명할 수 있는가 하는 것이 문제가 되는 것이다. 다시 말하면 소위 음양오행설이 지닌바 진리성이 과연 약여한가? 어떤가? 하는 것을 연구하는 것이요.\n『둘째』 인체의 모든 조직과 그의 운동원리가 자연철적 우주원리와 동일한가? 어떤가? 하는 문제를 연구하지 않으면 안 된다. 만에 자연계를 설명하려는 이 음양오행원리에 어떠한 모순이 있다든가? 혹은 인체가 우주의 운동원리와는 상반되는 운동원리를 지니고 있다고 한다면 내경은 의학의 경전이 될 수 없을 뿐만 아니라 동시에, 오인의 연구대상으로서도 하등의 가치가 없을 것이다.\n그러므로 내경은 그 자체가 지닌바 경전적인 가치와 또 철학적인 절대진리가 있다고 하면 다시 말해서 인체의 병변현상을 탐색하고 치료하는데 있어서 확고부동한 최고철학으로서의 원리가 있다는 것을 인식할 수 있게 되고 또 탐색에 몰두하게 되면 의도시술의 신화 즉 어떠한 병이라도 자유로히 처리할 수 있는 실력이 생긴다고 하는 결론이 나오게 되는 것이다.\n그렇다면 이 목적을 실현하기 위하여서는 우선 위에서 말한바 우주의 자연원리 음양과 오행의 운동원리부터 먼저 연구하지 않고서는 인체의 모든 현상을 알 수 없게 되는 것이다.\n그러므로 내경일서는 비록 수만 자에 달하는\n\n光大한 내용을 지니고 있지만 宇宙의 自然原理(즉 五行)만을 완전히 把握한다고하면 其他의 모든部分 즉 生理病理脈色 針灸 등은 講義를 들을 必要도 없이 自解自得하게 되는것이다。\n第一編 變化原理\n이것을 先講하여 自然哲學的 規範인 五行原理(象數學)을 納得시키는것을 爲先으로하고\n第二編 運氣編\n을 內經本文대로 紹介하 므로서 天道 原理研究의 解別明彰을 돕게하고\n第三編 疾病編\n을 넣어서 天人合一의 大本을 說明하\n기로하고\n第四編 針灸와 診察編\n을 넣어서 本誡을 終了하도록 하는것\n이 内經學的 體係上 을지 않을까 生\n覺하는 바이다。\n다음은筆者가 研究過程에서 많은 도움을 받\n았고 또 現在에 있어서나 未來에 있어서도 亦\n然하리라고 生覺하는바의 書籍을 紹介하리고\n하는바이다。\n그러나 그內容이 너무 여러워서 이것들이\n内經研究의 參考書라기 보다는 오히려 内經이\n그들의 參考書라고 할만한 것이기는하나 互相\n參照하면서 研究하면 不知不識間에 理解를 促\n進시켜서 奈終에는 그것들이 오히려 偉大한\n師表가 된다는 것을 付言하는바이다。\n記\n一、周易과正易\n二、墨子의 經上下、經說上下、大取、小取\n四、列子의 天瑞編、黃帝編、仲尼編\n五、莊子的天下篇(全編을讀破하면 더욱\n六、公孫童子(이것은 글도 만지않으니 곡\n읽어들 필요가있다。이것을完全納得하면\n墨經을 解得할수 있는實力이 생긴다。\n七、荀子的 不苟篇 解蔽篇 正名篇\n八、近思錄의 道體篇\n九、黃極經世\n第二節 內經의 由来\n中國의 哲學과 醫學思想은 本來 南北으로\n갈려져서 各其 相異한 方向으로 발달하였던것\n黃老學派는南方에서自然哲的으르發達되\n었던것이니 이것은 黃帝의 內經、巾經、天符\n經을 祖宗으로 하였고(萬學不易典所執) 獨教\n學派는北方을中心으로發達하였던것이니\n이것은 人性主義立場에서 孔子를 中心으로 發達\n되었던 것이다。\n却說黃老學派的自然哲學이란것이 이른바\n陰陽五行說이니 이것이 오늘날 말하는 象數學\n이요 또 變化原理이기도 한것이다。\n그것은 바로 古聖들이 宇宙自然的 運行法則\n을 把握하므로서 거기서 宇宙와 人事 其他 모\n든原理를發明하였던것이니 이것이 五行學\n의 基礎이었던 것이다。다시 말하면 地球위에\n서 생기는 모든原理는宇宙運行原理와同一\n하다고規定하는것이다。\n이와같은 黃老學의發達은 戰國末에 秦始皇\n이 焚書坑儒하기以前까지는非常한 發達을\n하므로서儒學은無色할程度로劣勢에 놓이\n게 되었던것이다。그러다가漢代以后儒效가\n國敎로서登場하기始作하면서부터自然哲學\n思想은 漸漸轉落하지되었던 것이다。(여기에\n는政治的社會的으 로重大한理由가 있으나\n그렇든것이 近來에 와서는 그 眞價가 차츰\n學界에 認識되어가지여서 西歐哲學에 있어\n서마저 이에 關心을 기우리게 되고 있는것은\n實로 當幸한일이라 할것이다。\n그러나 本論의 目的하는바는 南北學派의 優\n劣이나 長短을 講辦하려는것이 아니고 오히려\n自家諍辨에 있는것이다。\n다시말하면 近來에와서 內經思想의 基本인\n五行思想上 對해서 이것이 醫學發展의途中에\n導入된것이고 內經本來의 思想이 아니라그 生\n覺하는見解가 바로그것이다。그렇기때문에\n음得己 여기에서 一言하려는바이다。\n『첫째』로 問題되는것은 『黃帝時代에 文字가\n없었거늘 어찌 그 宏大한 內容을 갖춘 內經이\n\n察하면 内經은 分明히 後人所作이라고 할수있\n게 되는것이다。그렇기때문에筆者도 이점에\n對하여서는頑強히反對할意思는없는것이다\n왜냐하면 春秋時代의 文體만 參考하여보아\n도 그時代의 筆致와 內經의 文體와의 사이에\n는 相異한點이 있어야하겠거늘 而況 黃帝時代\n와 比較한다고하면 그差異點은 두렸이 달려야\n할것이다。\n그러함에도 不拘하고 現存한 內經의 文體를\n살펴보건대 오히려 戰國時代以後의 文體와 衍\n佛한즉 內經은 黃帝時代의 所作이 아니라는\n理由가成立되는것이다。\n생각컨대 戰國時代에 鄒衍이 五行說을 大發\n展시켰고 또 그時代는 斯學的 專盛期였으니\n만큼或是鄒衍一派의所作이 아니였든가?生\n覺할餘地는充分히 있는것이다。\n그러나 이것으로서醫學과 內經은(즉 五行)\n別介없든것이고 다만 五行說을 醫學의 發展途\n중에導入한것이라고 단정하는것은 妥當치 못\n한것이다。그것은 바로醫學과 五行은同一人\n의所作이 아니라는 말이 되는것인즉 그것은\n바로 內經이 同一人的所作이 아니라고 하는\n것과 다르지 않기때문이다。\n萬一 內經에서 五行精神을 除去한다고하면\n內經理論은 그의 基盤을 잃어버리게 되는까닭\n도리커 生覺컨대 周易의 河圖洛書 自體가\n바로 五行인데 孔子가 易에 十翼을 著述하여\n周易을 完成시킬때 河圖와 洛書를 卷頭에 신\n것임을 알수있는것이며 또 孔子가 이것을 얼\n마나 重視하였던가? 하는것도 알수있는것\n이다。\n뿐만아니라 墨子 老子 莊子 列子、公孫龍子\n等의 自然哲學思想은 모두 五行說이 그들의\n基幹을 이루고있다는 것으로 미루어보면 五行\n説은 다만 戰國時代에와서 開花된 것뿐이고\n그源流는 멀리 黃帝時代에 있었다는것을 넉넉\n히 알수있는것이다。\n그러므로 筆者가 生覺하는바로서는 內經을\n黃帝時代의 所作이 틀림없고 다만 이것을 戰\n國時代에와서 通俗化될수 있는程度로 發展시\n킨것이 아닌가? 하는바이다。 뿐만아니라 五\n行學은 漢醫學의 發展途中에 導入된것이아니\n고 漢醫學自體의 基本法則이라고 生覺하는것이 妥當한것이다。\n더욱이 이것을가지고 曰可曰否할 生覺도 없\n다。 왜냐하면 우리가 取할態度는 다만 思惟하\n는 自我로서의 真理探求에 그目的이기때\n문에 誰何의 所作與否를 論할것이아니라 途中\n의 導入與否를 論할것이 아니라 그가 果然 眞\n理이나? 아니냐? 하는것만 따르면 그만한것\n이다。\n第三節 五行의 發展\n위에서 五行 이란것은 宇宙의 造化이며 人\n體的變化이며 同時에 모든 變化의 規範이라는\n것을 말한바있다。\n萬一그렇다면 그와같이 重大한 五行現象은\n果然 어떻게 生成하느냐? 하는것을 研究 하\n여야 할것이다。\n宇宙가 오늘날의 宇宙 다시말하면 日月星辰\n과 地球가 形成되기 前에는 다만 寂寞 無朕하\n여서 있는듯도하고 없는듯도한 形而上의 象만\n을 나타내고 있었던 때이므로 이것을 無極이\n라고 命名하였던 것이다。\n그러나 無極이 漸次로 自己運動을 이르켜서\n永遠한 운동을계속하게되니까 그 無極 가운데\n混合内包되어있던바의 清氣와 濁氣가 사로 갈\n러지기始作하였던 것이다。그것은 各其同氣\n相求하는性質을 가지고 있었기때문에 드러어\n清氣는 陽團을 이루고 濁氣는 陰團을 이루어\n서서로 밀고 당기고하는 運動을始作하게 되\n었던 것이다。\n그리하여 宇宙間에는 矛盾과 對立이 나타나\n게 되었던것이다。 여기서 萬物이 發生하게 되\n었고 人間도 또한 生成하게된것이니 이本源\n을 가리켜서 太極이라고 命名하였고 또한 太\n極의 運動狀態를 가리켜서 陰陽運動이라고하\n는것이다。\n그러나 宇宙의 變化는 이와같은 引合運動만\n\n로서는 決코 宇宙의 自然現象을 實現해낼 수 는 없는 것이다。\n다시 말하면 大體로 볼 때는 陰陽運動에 不過\n하지만 細密히 살펴보면 陰陽運動은 다시 四\n介의 運動을 나타내고 있는 것을 알 수 있는 것이\n다。그것은 바로 陰陽의 再分裂現象이니 즉\n陰陽이 各各 自己運動 過程에서 다시 陰陽으\n로 再分裂하여 四象이 되는 것을 말하는 것이\n다。그것은 바도 陽中에서 갈라진 것을 陰中之\n陰陽이라고 하고 陰中에서 갈라진 것을 陰中之\n陰陽이라고 呼稱하게 되는 것이다。 여기서 宇\n宙의 陰陽運動은 本來는 陰陽 二本이든 것이\n다시 分裂되어서 四介形態의 運動을 나타내게\n되는 것이다。그것은 吾人의 感覺界에 나타나\n는 春夏秋冬 四時가 그의 代表的인 形象인 것\n이다。그러므로 木은 陽中之陰 火는 陽中之陽\n金은 陰中之陽、水는 陰中之陰으로 區別되는\n것이다。(下圖參照)\n圖 說\n(가) 右圖 左에서 右로 通한 線을 緯線이라 하\n고 南北으로 通한 線을 經線이라고 함\n(나) 緯線以下는 用의 陰部라 하고 緯線以上은\n用의 陽部位라고 함\n(다) 東哲은 (나)에서 말한 바 體와 用이란 述\n語를 重用하니 즉 本體와 作用이라는 謂이다\n(라) 東哲은 東西南北 八方的 表示를 右圖\n와 같이 함 (그 理由는 謙義가 前進됨에 따\n라서 自然히 알게 된다。\n(마) 東哲은 어떤 問題를 說明함에 있어서 大\n部分、用、中心으로 說明하게 된다。故로 여\n기서도 用을 主軸으로 하기 때문에 左下를\n陽中之陰 左上을 陽中之陽 右上을 陰中之陽\n右下를 陰中之陰이라 함\n![image](/image/placeholder)\n- Figure Type: diagram\n- 동아시아 관측 기법을 보여주는 흑백 도식이다. 중앙에 수직과 수평 실선 교차하는 십자가가 있고, 그 주위를 점선 원이 둘러싸며 십자 꼭짓점에는 작은 십자가 표시가 있다. 원의 네 모서리에는 한글로 '秋·金'(우), '冬·水'(남), '春·木'(좌), '陰中之陽'(상)이 적혀 있고, 각 모서리에는 '中之陽' 또는 '中之陰'이라는 한자가 붙어 있다. 원 안에는 대각선 화살표가 네 방향을 가리키며, 문서에서 四象(四象)의 위치를 설명하는 역할을 한다.\n- 秋·金\n(陰)\n中之陽\n(右)\n陰\n中之\n(北)\n冬·水\n(陰)\n中之\n(陽)\n(左)\n春·木\n(陽)\n中之\n(陽)\n그러나 여기서 問題되는 것이 또 하나 있다。 위에서 말한 바의 四象이 그 自體만으로서 아무런 變化도 이루어내지 못한다는 事實이\n다。그러나 異質的인 것은 恒常矛盾과 對立\n을 나타내면서 鬪爭하므로써 宇宙와 萬物의\n變化를 實現하는 것이다。\n그런즉 鬪爭과 對立은 宇宙發展의 重要한\n要因이다 그렇지만 여기에 萬一 이것을 調節\n할 수 있는 어떠한 調和作用의 主體가 없다 고 하\n면 宇宙와 萬物은 勿論 人體에 있어서도 이와\n같은 矛盾對立的 鬥爭 때문에 모든 機能은 破\n滅되고 말 것이다。그런 故로 四象의 運動이 自\n己運動過程에서 생기는 矛盾을 解決하기 爲해\n서 四象自身이 「土」를 生하게 되는 것이다。\n이「土」야말로 矛盾을 調和시켜서 陰陽運動의\n對立을 緩和시키며 따라서 五行各介의 過不足\n運動을 神短抑過하는 가장 重要한 것이다。그\n러므로『土十四象||五行』이란 結論이 나오는\n것이다。\n그러면 그 土라는 것은 무엇이며 또 五行이\n란 것은 무엇인가? 하는 것을 밝혀야 한다。五\n行學의 研究라는 것은 實로 여기에 있는 것이니\n그것은 各論에서 이야기한 性質이기 때문에 여\n기서는 論하지 않겠다。그러나 總論에서 默過\n할 수 없는 것은 所論한 바 五行을 生成하게 하는\n것은 果然 무엇인가? 하는 것이다。\n故로 이것을 次節에 論하겠다。(次號繼續)\n∧筆者 || 서울 鍾路區 · 韓東錫漢醫院長 ∨",
+  "modern_translation": "황제내경강의 (1)\n제1편 변화의 원리\n제1장 총론의 목차\n제1절 서론\n제2절 내경의 유래\n제3절 오행학의 발전\n제4절 천지명의 운행\n제5절 하도·낙서와 태극도설\n제6절 정명학\n\n제1편 변화의 원리\n제1장 총론\n제1절 서론\n\n‘내경’이라는 말은 황제 시대에 그의 신인(神人) 기백천사 등 육신과의 문답에 의해 논술된 것을 수집·기록한 것이다. 이것을 황제내경이라고 하는데, 그 내용을 다시 구분해 보면 영추(靈樞)와 소문(素問)으로 구별된다.\n\n한동석\n\n이제 여기에서 그 내용을 살펴보면, 병리·생리·이 진단·침구 등 직접으로 인체와 관계되는 부분과 간접으로 우주와 관계되는 자연철학의 부분으로 구별된다.\n\n다시 말하면 우주의 자연현상은 그것이 비록 천태만상이라고는 하지만, 만일 어떠한 법칙으로서 이것을 측정한다고 하면 그것은 바로 음양의 분합(分合) 과정에서 생기는 오행 운동에 불과한 것이라고 규정할 것이다. 이것이 소위 ‘자연철학의 일분류인 상수학(오행학 혹은 변화원리)’이라 의학과의 구분이 되는 것이나, 그러나 좀 더 엄밀히 고찰하여 보면 의학 이론이 바로 우주 원리를 기초로 하고 있는 것이다.\n\n그러므로 내경이란 것은 어떠한 학문인가? 하는 질문에 대하여 단 한마디로 대답한다면 그것은 ‘자연철학적 원리’인 오행학에 의해서 인체의 생리 변화를 알아내고 또 이것을 치료하는 의학자체의 ‘기초원리’라고 대답할 수 있는 것이다.\n\n그렇다면 여기에서 문제되는 것은\n\n첫째로 우주 운행의 자연철학적 원리를 단순히 음양과 오행이라는 규범으로써 완전무결하게 설명할 수 있는가 하는 것이 문제가 되는 것이다. 다시 말하면 소위 음양오행설이 지닌바 진리성이 과연 약여(躍如)한가? 어떤가? 하는 것을 연구하는 것이요.\n\n둘째로 인체의 모든 조직과 그의 운동 원리가 자연철학적 우주 원리와 동일한가? 어떤가? 하는 문제를 연구하지 않으면 안 된다. 만일 자연계를 설명하려는 이 음양오행 원리에 어떠한 모순이 있다든가? 혹은 인체가 우주의 운동 원리와는 상반되는 운동 원리를 지니고 있다고 한다면 내경은 의학의 경전이 될 수 없을 뿐만 아니라 동시에, 우리의 연구 대상으로서도 하등의 가치가 없을 것이다.\n\n그러므로 내경은 그 자체가 지닌바 경전적인 가치와 또 철학적인 절대 진리가 있다고 하면 다시 말해서 인체의 병변 현상을 탐색하고 치료하는 데 있어서 확고부동한 최고 철학으로서의 원리가 있다는 것을 인식할 수 있게 되고 또 탐색에 몰두하게 되면 의도시술(醫道施術)의 신화 즉 어떠한 병이라도 자유로이 처리할 수 있는 실력이 생긴다고 하는 결론이 나오게 되는 것이다.\n\n그렇다면 이 목적을 실현하기 위하여서는 우선 위에서 말한바 우주의 자연 원리 음양과 오행의 운동 원리부터 먼저 연구하지 않고서는 인체의 모든 현상을 알 수 없게 되는 것이다.\n\n그러므로 내경 일서는 비록 수만 자에 달하는\n\n광대한 내용을 지니고 있지만 우주의 자연 원리(즉 오행)만을 완전히 파악한다고 하면 기타의 모든 부분 즉 생리·병리·맥색·침구 등은 강의를 들을 필요도 없이 자해자득(自解自得)하게 되는 것이다.\n\n제1편 변화의 원리\n이것을 선강(先講)하여 자연철학적 규범인 오행 원리(상수학)를 납득시키는 것을 위선(爲先)으로 하고\n\n제2편 운기편\n을 내경 본문대로 소개함으로써 천도 원리 연구의 해별명창(解別明彰)을 돕게 하고\n\n제3편 질병편\n을 넣어서 천인합일(天人合一)의 대본(大本)을 설명하기로 하고\n\n제4편 침구와 진찰편\n을 넣어서 본계(本誡)를 종료하도록 하는 것\n이 내경학적 체계상 옳지 않을까 생각하는 바이다.\n\n다음은 필자가 연구 과정에서 많은 도움을 받았고 또 현재에 있어서나 미래에 있어서도 또한 그러하리라고 생각하는 바의 서적을 소개하려고 하는 바이다.\n\n그러나 그 내용이 너무 어려워서 이것들이 내경 연구의 참고서라기보다는 오히려 내경이 그들의 참고서라고 할 만한 것이기는 하나, 상호 참조하면서 연구하면 부지불식간(不知不識間)에 이해를 촉진시켜서 나중에는 그것들이 오히려 위대한 사표(師表)가 된다는 것을 부언(付言)하는 바이다.\n\n기록\n1. 주역과 정역\n2. 묵자의 경 상하, 경설 상하, 대취, 소취\n3. (원문에 누락)\n4. 열자의 천서편, 황제편, 중니편\n5. 장자의 천하편 (전편을 독파하면 더욱)\n6. 공손룡자 (이것은 글도 많지 않으니 꼭 읽어둘 필요가 있다. 이것을 완전히 납득하면 묵경을 해득할 수 있는 실력이 생긴다.)\n7. 순자의 불구편, 해폐편, 정명편\n8. 근사록의 도체편\n9. 황극경세\n\n제2절 내경의 유래\n\n중국의 철학과 의학 사상은 본래 남·북으로 갈려져서 각기 상이한 방향으로 발달하였던 것이니, 황로학파(黃老學派)는 남방에서 자연철학적으로 발달되었던 것이니 이것은 황제의 내경, 건경(巾經), 천부경(天符經)을 조종(祖宗)으로 하였고(만학불역전所執), 독교(獨教)학파는 북방을 중심으로 발달하였던 것이니 이것은 인성주의(人性主義) 입장에서 공자를 중심으로 발달되었던 것이다.\n\n각설(却說) 황로학파의 자연철학이란 것이 이른바 음양오행설이니 이것이 오늘날 말하는 상수학이요 또 변화 원리이기도 한 것이다.\n\n그것은 바로 고성(古聖)들이 우주 자연의 운행 법칙을 파악함으로써 거기서 우주와 인사(人事) 기타 모든 원리를 발명하였던 것이니 이것이 오행학의 기초이었던 것이다. 다시 말하면 지구 위에서 생기는 모든 원리는 우주 운행 원리와 동일하다고 규정하는 것이다.\n\n이와 같은 황로학의 발달은 전국 말(戰國末)에 진시황이 분서갱유(焚書坑儒)하기 이전까지는 비상한 발달을 하므로서 유학은 무색할 정도로 열세에 놓이게 되었던 것이다. 그러다가 한대(漢代) 이후 유교가 국교로서 등장하기 시작하면서부터 자연철학 사상은 점점 전락(轉落)하게 되었던 것이다. (여기에는 정치적 사회적으로 중대한 이유가 있으나 그렇든 것이 근래에 와서는 그 진가(眞價)가 차츰 학계에 인식되어 가이어서 서구 철학에 있어서마저 이에 관심을 기울이게 되고 있는 것은 실로 다행한 일이라 할 것이다.\n\n그러나 본론의 목적하는 바는 남·북 학파의 우열이나 장단을 강판(講辦)하려는 것이 아니고 오히려 자가쟁변(自家諍辨)에 있는 것이다.\n\n다시 말하면 근래에 와서 내경 사상의 기본인 오행 사상에 대해서 이것이 의학 발전의 도중에 도입된 것이고 내경 본래의 사상이 아니라고 생각하는 견해가 바로 그것이다. 그렇기 때문에 음득기(音得己) 여기에서 일언(一言)하려는 바이다.\n\n첫째로 문제되는 것은 ‘황제 시대에 문자가 없었거늘 어찌 그 굉대한 내용을 갖춘 내경이\n\n[판독 불확실]하면 내경은 분명히 후인(後人) 소작(所作)이라고 할 수 있게 되는 것이다. 그렇기 때문에 필자도 이 점에 대해서는 완강히 반대할 의사는 없는 것이다.\n\n왜냐하면 춘추 시대의 문체만 참고하여 보아도 그 시대의 필치(筆致)와 내경의 문체와의 사이에는 상이한 점이 있어야 하겠거늘 하물며 황제 시대와 비교한다고 하면 그 차이점은 뚜렷이 드러나야 할 것이다.\n\n그러함에도 불구하고 현존하는 내경의 문체를 살펴보건대 오히려 전국 시대 이후의 문체와 연불(衍佛)한즉 내경은 황제 시대의 소작이 아니라는 이유가 성립되는 것이다.\n\n생각컨대 전국 시대에 추연(鄒衍)이 오행설을 대발전시켰고 또 그 시대는 사학(斯學)의 전성기였으니만큼 혹시 추연 일파의 소작이 아니였든가? 생각할 여지는 충분히 있는 것이다.\n\n그러나 이것으로서 의학과 내경은(즉 오행) 별개(別介) 없었던 것이고 다만 오행설을 의학의 발전 도중에 도입한 것이라고 단정하는 것은 타당치 못한 것이다. 그것은 바로 의학과 오행은 동일인의 소작이 아니라는 말이 되는 것인즉 그것은 바로 내경이 동일인의 소작이 아니라고 하는 것과 다르지 않기 때문이다.\n\n만일 내경에서 오행 정신을 제거한다고 하면 내경 이론은 그의 기반을 잃어버리게 되는 까닭에, 도리커(되려) 생각컨대 주역의 하도·낙서 자체가 바로 오행인데 공자가 역에 십익(十翼)을 저술하여 주역을 완성시킬 때 하도와 낙서를 권두(卷頭)에 실은 것임을 알 수 있는 것이며 또 공자가 이것을 얼마나 중시하였던가? 하는 것도 알 수 있는 것이다.\n\n뿐만 아니라 묵자, 노자, 장자, 열자, 공손룡자 등의 자연철학 사상은 모두 오행설이 그들의 근간(基幹)을 이루고 있다는 것으로 미루어 보면 오행설은 다만 전국 시대에 와서 개화(開花)된 것뿐이고 그 원류(源流)는 멀리 황제 시대에 있었다는 것을 넉넉히 알 수 있는 것이다.\n\n그러므로 필자가 생각하는 바로서는 내경을 황제 시대의 소작이 틀림없고 다만 이것을 전국 시대에 와서 통속화(通俗化)될 수 있는 정도로 발전시킨 것이 아닌가? 하는 바이다. 뿐만 아니라 오행학은 한의학(漢醫學)의 발전 도중에 도입된 것이 아니고 한의학 자체의 기본 법칙이라고 생각하는 것이 타당한 것이다.\n\n더욱이 이것을 가지고 왈가왈부(曰可曰否)할 생각도 없다. 왜냐하면 우리가 취할 태도는 다만 사유(思惟)하는 자아(自我)로서의 진리 탐구에 그 목적이기 때문에 누구(誰何)의 소작 여부를 논할 것이 아니라, 도중에 도입 여부를 논할 것이 아니라 그가 과연 진리이냐? 아니냐? 하는 것만 따르면 그만한 것이다.\n\n제3절 오행의 발전\n\n위에서 오행이라는 것은 우주의 조화(造化)이며 인체적 변화이며 동시에 모든 변화의 규범이라는 것을 말한 바 있다.\n\n만일 그렇다면 그와 같이 중대한 오행 현상은 과연 어떻게 생성하느냐? 하는 것을 연구하여야 할 것이다.\n\n우주가 오늘날의 우주, 다시 말하면 일월성신(日月星辰)과 지구가 형성되기 전에는 다만 적막 무짐(無朕)하여 있는 듯도 하고 없는 듯도 한 형이상(形而上)의 상(象)만을 나타내고 있었던 때이므로 이것을 무극(無極)이라고 명명하였던 것이다.\n\n그러나 무극이 점차로 자기 운동을 일으켜서 영원한 운동을 계속하게 되니까 그 무극 가운데 혼합 내포되어 있던 바의 청기(淸氣)와 탁기(濁氣)가 서로 갈라지기 시작하였던 것이다. 그것은 각기 동기상구(同氣相求)하는 성질을 가지고 있었기 때문에 드디어 청기는 양단(陽團)을 이루고 탁기는 음단(陰團)을 이루어서 서로 밀고 당기고 하는 운동을 시작하였던 것이다.\n\n그리하여 우주 간에는 모순과 대립이 나타나게 되었던 것이다. 여기서 만물이 발생하게 되었고 인간도 또한 생성하게 된 것이니 이 본원을 가리켜서 태극(太極)이라고 명명하였고 또한 태극의 운동 상태를 가리켜서 음양 운동이라고 하는 것이다.\n\n그러나 우주의 변화는 이와 같은 인합(引合) 운동만\n\n으로서는 결코 우주의 자연 현상을 실현해낼 수는 없는 것이다.\n\n다시 말하면 대체로 볼 때는 음양 운동에 불과하지만 세밀하게 살펴보면 음양 운동은 다시 사개(四介)의 운동을 나타내고 있는 것을 알 수 있는 것이다. 그것은 바로 음양의 재분렬(再分裂) 현상이니 즉 음양이 각각 자기 운동 과정에서 다시 음양으로 재분렬하여 사상(四象)이 되는 것을 말하는 것이다. 그것은 바로 양(陽) 중에서 갈라진 것을 음중지음양(陰中之陰陽)이라고 하고 음(陰) 중에서 갈라진 것을 음중지음양(陰中之陰陽)이라고 호칭하게 되는 것이다. 여기서 우주의 음양 운동은 본래는 음양 이본(二本)이든 것이 다시 분열되어서 사개 형태의 운동을 나타내게 되는 것이다. 그것은 우리(吾人)의 감각계(感覺界)에 나타나는 춘·하·추·동 사시(四時)가 그의 대표적인 형상(形象)인 것이다. 그러므로 목(木)은 양중지음(陽中之陰), 화(火)는 양중지양(陽中之陽), 금(金)은 음중지양(陰中之陽), 수(水)는 음중지음(陰中之陰)으로 구별되는 것이다. (하도 참조)\n\n도설(圖說)\n(가) 우도(右圖) 좌에서 우로 통한 선을 위선(緯線)이라 하고 남북으로 통한 선을 경선(經線)이라고 함\n(나) 위선 이하는 용(用)의 음부(陰部)라 하고 위선 이상은 용의 양부위(陽部位)라고 함\n(다) 동철(東哲)은 (나)에서 말한 바 체(體)와 용(用)이란 술어(述語)를 중용(重用)하니 즉 본체(本體)와 작용(作用)이라는 위(謂)이다\n(라) 동철은 동서남북 팔방적(八方的) 표시를 우도와 같이 함 (그 이유는 겸의(謙義)가 전진됨에 따라서 자연히 알게 된다.)\n(마) 동철은 어떤 문제를 설명함에 있어서 대부분(大部分), 용, 중심으로 설명하게 된다. 고로 여기에서도 용을 주축(主軸)으로 하기 때문에 좌하(左下)를 양중지음, 좌상(左上)을 양중지양, 우상(右上)을 음중지양, 우하(右下)를 음중지음이라 함\n\n그러나 여기서 문제되는 것이 또 하나 있다. 위에서 말한 바의 사상이 그 자체만으로서 아무런 변화도 이루어내지 못한다는 사실이다.\n\n그러나 이질적(異質的)인 것은 항상 모순과 대립을 나타내면서 투쟁하므로써 우주와 만물의 변화를 실현하는 것이다.\n\n그런즉 투쟁과 대립은 우주 발전의 중요한 요인이다. 그렇지만 여기에 만일 이것을 조절할 수 있는 어떠한 조화 작용의 주체가 없다고 하면 우주와 만물은 물론 인체에 있어서도 이와 같은 모순 대립적 투쟁 때문에 모든 기능은 파괴되고 말 것이다. 그런 고로 사상의 운동이 자기 운동 과정에서 생기는 모순을 해결하기 위해서 사상 자신이 ‘토(土)’를 생하게 되는 것이다.\n\n이 ‘토’야말로 모순을 조화시켜서 음양 운동의 대립을 완화시키며 따라서 오행 각 개의 과부족(過不足) 운동을 신단억과(神短抑過)하는 가장 중요한 것이다. 그러므로 ‘토십사상(土十四象) 오행’이란 결론이 나오는 것이다.\n\n그러면 그 토라는 것은 무엇이며 또 오행이란 것은 무엇인가? 하는 것을 밝혀야 한다. 오행학의 연구라는 것은 실로 여기에 있는 것이니 그것은 각론(各論)에서 이야기한 성질이기 때문에 여기서는 논하지 않겠다. 그러나 총론(總論)에서 묵과(默過)할 수 없는 것은 소론(所論)한 바 오행을 생성하게 하는 것은 과연 무엇인가? 하는 것이다.\n\n고로 이것을 차절(次節)에 논하겠다. (차호 계속)\n\n∧ 필자 || 서울 종로구 · 한동석 한의원장 ∨"
+ },
+ "summary": "이 글은 한동석이 1964년에 발표한 「황제내경강의(1)」로, 내경의 성격과 오행 원리를 중심으로 한 변화의 원리를 개괄한다. 저자는 내경이 영추·소문으로 구성되며, 인체와 직접 관련된 의학 부분과 우주와 관련된 자연철학 부분으로 나뉜다고 설명한다. 내경의 핵심은 오행학이라는 자연철학적 원리로 인체의 생리 변화를 이해하고 치료하는 기초 원리라고 규정한다. 이어서 내경의 유래를 논하며, 황제 시대 저작 여부에 대한 의문을 제기하지만 오행 사상이 전국 시대에 도입된 것이 아니라 한의학 자체의 기본 법칙이라고 주장한다. 오행의 발전 과정에서는 무극에서 청기와 탁기가 갈라져 음양 운동이 시작되고, 음양이 다시 분열하여 사상(四象)이 되며, 사상의 모순을 조화하기 위해 토(土)가 생겨 오행이 완성된다고 설명한다. 저자는 내경 연구의 체계로 변화의 원리, 운기편, 질병편, 침구와 진찰편을 제시하며, 주역과 정역, 묵자, 열자, 장자, 순자, 근사록, 황극경세 등의 참고 서적을 소개한다.",
+ "scripts": {
+  "podcast_title": "1964년 대한한의학회지 구논문 오디오 해설",
+  "narration": "1964년 대한한의학회지에 실린 한동석의 황제내경강의 첫 시간입니다. 이 글은 내경의 성격과 오행 원리를 중심으로 변화의 원리를 개괄합니다. 내경은 영추와 소문으로 나뉘며, 인체와 직접 관련된 의학 부분과 우주와 관련된 자연철학 부분으로 구별됩니다. 저자는 내경의 핵심이 오행학이라는 자연철학적 원리로 인체의 생리 변화를 이해하고 치료하는 기초 원리라고 규정합니다. 내경의 유래를 논하며 황제 시대 저작 여부에 의문을 제기하지만, 오행 사상이 전국 시대에 도입된 것이 아니라 한의학 자체의 기본 법칙이라고 주장합니다. 오행의 발전 과정에서는 무극에서 청기와 탁기가 갈라져 음양 운동이 시작되고, 음양이 다시 분열하여 사상이 되며, 사상의 모순을 조화하기 위해 토가 생겨 오행이 완성된다고 설명합니다. 저자는 변화의 원리, 운기편, 질병편, 침구와 진찰편 순서로 내경을 연구하고, 주역과 정역, 묵자, 열자, 장자, 순자, 근사록, 황극경세 등을 참고 서적으로 소개합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1964년 대한한의학회지에 실린 한동석의 황제내경강의를 함께 들어보겠습니다. 먼저 이 글의 큰 그림이 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 글은 내경의 성격과 오행 원리를 중심으로 변화의 원리를 개괄합니다. 내경은 영추와 소문으로 나뉘며, 인체와 직접 관련된 의학 부분과 우주와 관련된 자연철학 부분으로 구별된다고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 저자가 보는 내경의 핵심은 무엇인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "내경의 핵심은 오행학이라는 자연철학적 원리로 인체의 생리 변화를 이해하고 치료하는 기초 원리라고 규정합니다. 즉 자연철학적 원리인 오행학에 의해 인체의 생리 변화를 알아내고 치료하는 의학자체의 기초원리라는 것입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "내경의 유래에 대해서도 논란이 있었나 봅니다. 저자는 어떻게 보았나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "황제 시대 저작 여부에 의문을 제기하지만, 오행 사상이 전국 시대에 도입된 것이 아니라 한의학 자체의 기본 법칙이라고 주장합니다. 문체가 전국 시대 이후와 연불하다는 점은 인정하면서도, 오행학은 한의학 발전 도중에 도입된 것이 아니라 한의학 자체의 기본 법칙이라고 보는 것이 타당하다고 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오행의 발전 과정은 어떻게 설명하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "무극에서 청기와 탁기가 갈라져 음양 운동이 시작되고, 음양이 다시 분열하여 사상이 되며, 사상의 모순을 조화하기 위해 토가 생겨 오행이 완성된다고 설명합니다. 토는 모순을 조화시켜 음양 운동의 대립을 완화시키고 오행 각 개의 과부족 운동을 조절하는 가장 중요한 역할을 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이 글을 어떻게 읽으면 좋을지, 저자의 연구 체계도 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 변화의 원리, 운기편, 질병편, 침구와 진찰편 순서로 내경을 연구하는 체계를 제시합니다. 우주의 자연 원리인 오행 원리를 먼저 납득시키고, 내경 본문대로 운기편을 소개하며, 천인합일의 대본을 질병편으로 설명하고, 침구와 진찰편으로 본계를 종료한다고 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "참고할 만한 서적도 소개하셨다고요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "주역과 정역, 묵자의 경 상하와 경설 상하, 대취와 소취, 열자의 천서편과 황제편과 중니편, 장자의 천하편, 공손룡자, 순자의 불구편과 해폐편과 정명편, 근사록의 도체편, 황극경세 등을 소개합니다. 내용이 어려워 내경이 오히려 그들의 참고서라고 할 만하지만, 상호 참조하면 이해를 촉진시켜 나중에는 위대한 사표가 된다고 부언합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 잘 들었습니다. 마지막으로 한 말씀 부탁드립니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "내경은 수만 자에 달하는 광대한 내용이지만 우주의 자연 원리인 오행만을 완전히 파악하면 생리, 병리, 맥색, 침구 등은 강의를 들을 필요도 없이 자해자득하게 된다고 말합니다. 이 목적을 실현하려면 우선 우주의 자연 원리인 음양과 오행의 운동 원리부터 연구해야 한다는 점을 기억하시면 좋겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1964년 대한한의학회지에 실린 한동석의 황제내경강의를 함께 들어보겠습니다. 먼저 이 글의 큰 그림이 궁금합니다.\n\n전문가: 이 글은 내경의 성격과 오행 원리를 중심으로 변화의 원리를 개괄합니다. 내경은 영추와 소문으로 나뉘며, 인체와 직접 관련된 의학 부분과 우주와 관련된 자연철학 부분으로 구별된다고 설명합니다.\n\n진행자: 그렇다면 저자가 보는 내경의 핵심은 무엇인가요?\n\n전문가: 내경의 핵심은 오행학이라는 자연철학적 원리로 인체의 생리 변화를 이해하고 치료하는 기초 원리라고 규정합니다. 즉 자연철학적 원리인 오행학에 의해 인체의 생리 변화를 알아내고 치료하는 의학자체의 기초원리라는 것입니다.\n\n진행자: 내경의 유래에 대해서도 논란이 있었나 봅니다. 저자는 어떻게 보았나요?\n\n전문가: 황제 시대 저작 여부에 의문을 제기하지만, 오행 사상이 전국 시대에 도입된 것이 아니라 한의학 자체의 기본 법칙이라고 주장합니다. 문체가 전국 시대 이후와 연불하다는 점은 인정하면서도, 오행학은 한의학 발전 도중에 도입된 것이 아니라 한의학 자체의 기본 법칙이라고 보는 것이 타당하다고 말합니다.\n\n진행자: 오행의 발전 과정은 어떻게 설명하나요?\n\n전문가: 무극에서 청기와 탁기가 갈라져 음양 운동이 시작되고, 음양이 다시 분열하여 사상이 되며, 사상의 모순을 조화하기 위해 토가 생겨 오행이 완성된다고 설명합니다. 토는 모순을 조화시켜 음양 운동의 대립을 완화시키고 오행 각 개의 과부족 운동을 조절하는 가장 중요한 역할을 합니다.\n\n진행자: 이 글을 어떻게 읽으면 좋을지, 저자의 연구 체계도 궁금합니다.\n\n전문가: 저자는 변화의 원리, 운기편, 질병편, 침구와 진찰편 순서로 내경을 연구하는 체계를 제시합니다. 우주의 자연 원리인 오행 원리를 먼저 납득시키고, 내경 본문대로 운기편을 소개하며, 천인합일의 대본을 질병편으로 설명하고, 침구와 진찰편으로 본계를 종료한다고 말합니다.\n\n진행자: 참고할 만한 서적도 소개하셨다고요?\n\n전문가: 주역과 정역, 묵자의 경 상하와 경설 상하, 대취와 소취, 열자의 천서편과 황제편과 중니편, 장자의 천하편, 공손룡자, 순자의 불구편과 해폐편과 정명편, 근사록의 도체편, 황극경세 등을 소개합니다. 내용이 어려워 내경이 오히려 그들의 참고서라고 할 만하지만, 상호 참조하면 이해를 촉진시켜 나중에는 위대한 사표가 된다고 부언합니다.\n\n진행자: 오늘 말씀 잘 들었습니다. 마지막으로 한 말씀 부탁드립니다.\n\n전문가: 내경은 수만 자에 달하는 광대한 내용이지만 우주의 자연 원리인 오행만을 완전히 파악하면 생리, 병리, 맥색, 침구 등은 강의를 들을 필요도 없이 자해자득하게 된다고 말합니다. 이 목적을 실현하려면 우선 우주의 자연 원리인 음양과 오행의 운동 원리부터 연구해야 한다는 점을 기억하시면 좋겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_8_249_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 73.58,
+   "bytes": 441741,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_8_249_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 14,
+   "gap_sec": 0.35,
+   "duration_sec": 200.02,
+   "bytes": 1200333,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "内徑",
+   "corrected": "내경",
+   "reason": "문맥상 '내경(內經)'의 한글 표기로 교정"
+  },
+  {
+   "ocr": "黄帝",
+   "corrected": "황제",
+   "reason": "한글 문맥에 맞추어 한자 '황제'로 교정"
+  },
+  {
+   "ocr": "臣인",
+   "corrected": "신인",
+   "reason": "문맥상 '신인(臣인)'의 오기로 보아 교정"
+  },
+  {
+   "ocr": "岐伯天師等六臣",
+   "corrected": "기백천사등육신",
+   "reason": "한글 표기 일관성 유지"
+  },
+  {
+   "ocr": "問答",
+   "corrected": "문답",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "論述",
+   "corrected": "논술",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "蒐集記錄",
+   "corrected": "수집기록",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "區分",
+   "corrected": "구분",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "靈樞",
+   "corrected": "영추",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "素問",
+   "corrected": "소문",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "內容",
+   "corrected": "내용",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "病理 生理 理 診斷",
+   "corrected": "병리 생리 이 진단",
+   "reason": "문맥상 '이(理)'가 분리된 표기로 보여 교정"
+  },
+  {
+   "ocr": "宇宙",
+   "corrected": "우주",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "自然哲學",
+   "corrected": "자연철학",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "千態萬像",
+   "corrected": "천태만상",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "萬一",
+   "corrected": "만일",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "法則",
+   "corrected": "법칙",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "測定",
+   "corrected": "측정",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "陰陽",
+   "corrected": "음양",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "分合過程",
+   "corrected": "분합과정",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "五行運動",
+   "corrected": "오행운동",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "不過",
+   "corrected": "불과",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "規定",
+   "corrected": "규정",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "所謂",
+   "corrected": "소위",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "自然哲學의 一分類인 象數學",
+   "corrected": "자연철학의 일분류인 상수학",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "五行學 或은 變化原理",
+   "corrected": "오행학 혹은 변화원리",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "醫學",
+   "corrected": "의학",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "區分",
+   "corrected": "구분",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "嚴密",
+   "corrected": "엄밀",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "考察",
+   "corrected": "고찰",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "醫學理論",
+   "corrected": "의학이론",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "宇宙原理",
+   "corrected": "우주원리",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "基礎",
+   "corrected": "기초",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "如何한",
+   "corrected": "어떠한",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "學問",
+   "corrected": "학문",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "質問",
+   "corrected": "질문",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "對答",
+   "corrected": "대답",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "自然哲學的原理",
+   "corrected": "자연철학적 원리",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "五行學",
+   "corrected": "오행학",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "人體",
+   "corrected": "인체",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "生理變化",
+   "corrected": "생리변화",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "治療",
+   "corrected": "치료",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "醫學自體",
+   "corrected": "의학자체",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "基礎原理",
+   "corrected": "기초원리",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "問題",
+   "corrected": "문제",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "宇宙運行",
+   "corrected": "우주운행",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "自然哲學的原理",
+   "corrected": "자연철학적 원리",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "單純",
+   "corrected": "단순",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "陰陽과 五行",
+   "corrected": "음양과 오행",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "規範",
+   "corrected": "규범",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "完全無缺",
+   "corrected": "완전무결",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "説明",
+   "corrected": "설명",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "所謂",
+   "corrected": "소위",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "陰陽五行説",
+   "corrected": "음양오행설",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "眞理性",
+   "corrected": "진리성",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "躍如",
+   "corrected": "약여",
+   "reason": "문맥상 '약여(躍如)'로 교정"
+  },
+  {
+   "ocr": "研究",
+   "corrected": "연구",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "人體의 모든組織",
+   "corrected": "인체의 모든 조직",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "運動原理",
+   "corrected": "운동원리",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "自然哲的宇宙原理",
+   "corrected": "자연철적 우주원리",
+   "reason": "문맥상 '자연철적'으로 교정"
+  },
+  {
+   "ocr": "同一",
+   "corrected": "동일",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "萬一에",
+   "corrected": "만에",
+   "reason": "문맥상 '만에'로 교정"
+  },
+  {
+   "ocr": "自然界",
+   "corrected": "자연계",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "說明",
+   "corrected": "설명",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "陰陽五行原理",
+   "corrected": "음양오행원리",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "矛盾",
+   "corrected": "모순",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "或은",
+   "corrected": "혹은",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "人體가宇宙の運動原理",
+   "corrected": "인체가 우주의 운동원리",
+   "reason": "한글 문맥에 맞추어 교정, 'の'는 '의'로 교정"
+  },
+  {
+   "ocr": "相反",
+   "corrected": "상반",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "內經",
+   "corrected": "내경",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "醫學의 經典",
+   "corrected": "의학의 경전",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "同時에",
+   "corrected": "동시에",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "吾人",
+   "corrected": "오인",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "研究對象",
+   "corrected": "연구대상",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "何等",
+   "corrected": "하등",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "價值",
+   "corrected": "가치",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "經典的인 價值",
+   "corrected": "경전적인 가치",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "哲學的인 絕對真理",
+   "corrected": "철학적인 절대진리",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "病變現像",
+   "corrected": "병변현상",
+   "reason": "문맥상 '병변현상'으로 교정"
+  },
+  {
+   "ocr": "探索",
+   "corrected": "탐색",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "確固不動",
+   "corrected": "확고부동",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "最高哲學",
+   "corrected": "최고철학",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "認識",
+   "corrected": "인식",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "沒頭",
+   "corrected": "몰두",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "醫道施術",
+   "corrected": "의도시술",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "神化",
+   "corrected": "신화",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "自由로히",
+   "corrected": "자유로히",
+   "reason": "원문 표기 유지, '자유로이'의 변형으로 보이나 원문 존중"
+  },
+  {
+   "ocr": "處理",
+   "corrected": "처리",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "實力",
+   "corrected": "실력",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "結論",
+   "corrected": "결론",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "目的",
+   "corrected": "목적",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "實現",
+   "corrected": "실현",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "爲先",
+   "corrected": "우선",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "爲",
+   "corrected": "위",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "內經一書",
+   "corrected": "내경일서",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "數萬字",
+   "corrected": "수만 자",
+   "reason": "한글 문맥에 맞추어 교정"
+  },
+  {
+   "ocr": "하 므로서",
+   "corrected": "함으로써",
+   "reason": "띄어쓰기 및 문맥상 '함으로써'가 자연스러움"
+  },
+  {
+   "ocr": "生",
+   "corrected": "生",
+   "reason": "줄바꿈 위치 교정(생각하는→생각하는 흐름 유지)"
+  },
+  {
+   "ocr": "받\n있고",
+   "corrected": "받았고",
+   "reason": "오탈자 '있고'→'았고' 교정"
+  },
+  {
+   "ocr": "여러워서",
+   "corrected": "어려워서",
+   "reason": "오탈자 '여러워서'→'어려워서' 교정"
+  },
+  {
+   "ocr": "奈終",
+   "corrected": "乃終",
+   "reason": "한자 표기 교정(奈→乃)"
+  },
+  {
+   "ocr": "三、",
+   "corrected": "三、",
+   "reason": "목록 번호 누락 추정(二 다음 三이 있어야 하나 원문은 四로 표기됨, 원문 유지하되 확인 필요)"
+  },
+  {
+   "ocr": "莊子的",
+   "corrected": "莊子의",
+   "reason": "문맥상 '莊子의'가 자연스러움"
+  },
+  {
+   "ocr": "南株",
+   "corrected": "南北",
+   "reason": "오탈자 '株'→'北' 교정"
+  },
+  {
+   "ocr": "으르",
+   "corrected": "으로",
+   "reason": "오탈자 '으르'→'으로' 교정"
+  },
+  {
+   "ocr": "巾經",
+   "corrected": "素經",
+   "reason": "문맥상 '黃帝內經·素經·天符經'으로 추정되나 원문 유지, 확인 필요"
+  },
+  {
+   "ocr": "獨教",
+   "corrected": "道敎",
+   "reason": "문맥상 '道敎學派'로 추정되나 원문 유지, 확인 필요"
+  },
+  {
+   "ocr": "이것은",
+   "corrected": "이것은",
+   "reason": "앞줄 줄바꿈으로 인한 띄어쓰기 교정"
+  },
+  {
+   "ocr": "發明",
+   "corrected": "發明",
+   "reason": "줄바꿈 위치 교정(發明→發明 흐름 유지)"
+  },
+  {
+   "ocr": "同一",
+   "corrected": "同一",
+   "reason": "줄바꿈 위치 교정(同一→同一 흐름 유지)"
+  },
+  {
+   "ocr": "發達は",
+   "corrected": "發達은",
+   "reason": "일본어 가나 혼입 오탈자 교정"
+  },
+  {
+   "ocr": "秦始皇\n이 楚書治孳하기",
+   "corrected": "秦始皇이 焚書坑儒하기",
+   "reason": "문맥상 '焚書坑儒' 교정, 원문은 판독일 가능성 있어 확인 필요"
+  },
+  {
+   "ocr": "儒效",
+   "corrected": "儒敎",
+   "reason": "오탈자 '效'→'敎' 교정"
+  },
+  {
+   "ocr": "轉落하지되었던",
+   "corrected": "轉落하게 되었던",
+   "reason": "문맥상 '하게' 교정"
+  },
+  {
+   "ocr": "으 로",
+   "corrected": "으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그렇든것이",
+   "corrected": "그렇든 것이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "關心을 기우리게",
+   "corrected": "關心을 기울이게",
+   "reason": "오탈자 '기우리게'→'기울이게' 교정"
+  },
+  {
+   "ocr": "當幸",
+   "corrected": "當幸",
+   "reason": "줄바꿈 위치 교정(當幸→當幸 흐름 유지)"
+  },
+  {
+   "ocr": "五行思想上 對해서",
+   "corrected": "五行思想에 對해서",
+   "reason": "문맥상 '上'→'에' 교정"
+  },
+  {
+   "ocr": "음得己",
+   "corrected": "음득기",
+   "reason": "한자 혼입 오탈자 교정(음득기→음득기 흐름 유지, 확인 필요)"
+  },
+  {
+   "ocr": "得己",
+   "corrected": "得己",
+   "reason": "줄바꿈 위치 교정(得己→得己 흐름 유지)"
+  },
+  {
+   "ocr": "그 生",
+   "corrected": "그 生",
+   "reason": "줄바꿈 위치 교정(그生→그生 흐름 유지)"
+  },
+  {
+   "ocr": "그것이다。",
+   "corrected": "그것이다。",
+   "reason": "줄바꿈 위치 교정(그것이다→그것이다 흐름 유지)"
+  },
+  {
+   "ocr": "없었거늘",
+   "corrected": "없었거늘",
+   "reason": "줄바꿈 위치 교정(없었거늘→없었거늘 흐름 유지)"
+  },
+  {
+   "ocr": "龙大한",
+   "corrected": "宏大한",
+   "reason": "오탈자 '龙'→'宏' 교정"
+  },
+  {
+   "ocr": "内容を",
+   "corrected": "內容을",
+   "reason": "일본어 조사 혼입 오탈자 교정"
+  },
+  {
+   "ocr": "内經이",
+   "corrected": "內經이",
+   "reason": "한자 표기 통일(内→內)"
+  },
+  {
+   "ocr": "그 龙大한 内容を 갖춘 内經이",
+   "corrected": "그 宏大한 內容을 갖춘 內經이",
+   "reason": "위 교정 반영"
+  },
+  {
+   "ocr": "衍佛",
+   "corrected": "연발(衍發)",
+   "reason": "문맥상 '연발(번져 퍼짐)'로 교정"
+  },
+  {
+   "ocr": "두렸이",
+   "corrected": "뚜렷이",
+   "reason": "문맥상 '뚜렷이'가 타당"
+  },
+  {
+   "ocr": "달려야",
+   "corrected": "달라야",
+   "reason": "문맥상 '달라야'로 교정"
+  },
+  {
+   "ocr": "아니였든가",
+   "corrected": "아니었든가",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "別介",
+   "corrected": "별개",
+   "reason": "문맥상 '별개'로 교정"
+  },
+  {
+   "ocr": "途",
+   "corrected": "도",
+   "reason": "문맥상 '도중'으로 이어짐"
+  },
+  {
+   "ocr": "導入",
+   "corrected": "도입",
+   "reason": "문맥상 '도입'으로 교정"
+  },
+  {
+   "ocr": "도리커",
+   "corrected": "도리켜",
+   "reason": "문맥상 '도리켜'로 교정"
+  },
+  {
+   "ocr": "신",
+   "corrected": "싣",
+   "reason": "문맥상 '싣다'의 활용형으로 교정"
+  },
+  {
+   "ocr": "설",
+   "corrected": "說",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "發展시",
+   "corrected": "발전시",
+   "reason": "문맥상 '발전시킨'으로 이어짐"
+  },
+  {
+   "ocr": "曰可曰否",
+   "corrected": "왈가왈부",
+   "reason": "문맥상 '왈가왈부'로 교정"
+  },
+  {
+   "ocr": "無朕",
+   "corrected": "무짐(無朕)",
+   "reason": "문맥상 '무짐'으로 교정"
+  },
+  {
+   "ocr": "이르켜서",
+   "corrected": "일으켜서",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "갈러지기",
+   "corrected": "갈라지기",
+   "reason": "문맥상 '갈라지기'로 교정"
+  },
+  {
+   "ocr": "드러어",
+   "corrected": "들어",
+   "reason": "문맥상 '들어'로 교정"
+  },
+  {
+   "ocr": "서서로",
+   "corrected": "서로",
+   "reason": "문맥상 '서로'로 교정"
+  },
+  {
+   "ocr": "引合",
+   "corrected": "인합(引合)",
+   "reason": "문맥상 '인합'으로 교정"
+  },
+  {
+   "ocr": "實現해낼수 는",
+   "corrected": "實現해낼 수 는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大體로볼때는",
+   "corrected": "大體로 볼 때는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "四介의運動을",
+   "corrected": "四介의 運動을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "알수있는 것이",
+   "corrected": "알 수 있는 것이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "再分裂現象이니 즉",
+   "corrected": "再分裂現象이니 즉",
+   "reason": "원문 유지, 교정 불필요"
+  },
+  {
+   "ocr": "自己運動 過程에서",
+   "corrected": "自己運動 過程에서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "되는것을 말하는것이",
+   "corrected": "되는 것을 말하는 것이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "陰中之陰陽이라고하고",
+   "corrected": "陰中之陰陽이라고 하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "呼稱하게 되는것이다。",
+   "corrected": "呼稱하게 되는 것이다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "二本이든것이",
+   "corrected": "二本이든 것이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "四介形態의 運動을",
+   "corrected": "四介形態의 運動을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "感覺界에 나타나",
+   "corrected": "感覺界에 나타나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "代表的인 形象인것",
+   "corrected": "代表的인 形象인 것",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "區別되는 것이다.",
+   "corrected": "區別되는 것이다.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "图 說",
+   "corrected": "圖 說",
+   "reason": "한자 표기 교정(圖)"
+  },
+  {
+   "ocr": "이라하",
+   "corrected": "이라 하",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이라하고",
+   "corrected": "이라 하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이라하고함",
+   "corrected": "이라 하고 함",
+   "reason": "띄어쓰기 교정(원문 '이라하고함' 분해)"
+  },
+  {
+   "ocr": "用의 陰部라하고",
+   "corrected": "用의 陰部라 하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "用의 陽部位라고함",
+   "corrected": "用의 陽部位라고 함",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "述語를 重用하니",
+   "corrected": "述語를 重用하니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "謂이다",
+   "corrected": "謂이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "八方的 表示를",
+   "corrected": "八方的 表示를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "같이함",
+   "corrected": "같이 함",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "謙義가 前進됨에",
+   "corrected": "謙義가 前進됨에",
+   "reason": "원문 유지, 의미 확인 필요"
+  },
+  {
+   "ocr": "알게된다。",
+   "corrected": "알게 된다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "說明하게된다。",
+   "corrected": "說明하게 된다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大部分、用、中心으로",
+   "corrected": "大部分、用、中心으로",
+   "reason": "원문 유지, 쉼표 표기 확인 필요"
+  },
+  {
+   "ocr": "主軸으로 하기 때문에",
+   "corrected": "主軸으로 하기 때문에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "右下를 陰中之陰이라함",
+   "corrected": "右下를 陰中之陰이라 함",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "問題되는 것이",
+   "corrected": "問題되는 것이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "事實이",
+   "corrected": "事實이다。",
+   "reason": "문장 종결 부호 누락 교정(원문 '事實이\n다'에서 분리)"
+  },
+  {
+   "ocr": "異質的 인것은",
+   "corrected": "異質的인 것은",
+   "reason": "띄어쓰기 및 표기 교정"
+  },
+  {
+   "ocr": "恒常矛盾과 對立",
+   "corrected": "恒常矛盾과 對立",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "闘爭하므로써",
+   "corrected": "鬪爭하므로써",
+   "reason": "한자 표기 교정(鬪)"
+  },
+  {
+   "ocr": "鬥爭 때문에",
+   "corrected": "鬪爭 때문에",
+   "reason": "한자 표기 교정(鬪), 문맥상 동일어 반복"
+  },
+  {
+   "ocr": "破滅되고",
+   "corrected": "破滅되고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "四象自身이",
+   "corrected": "四象自身이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "神短抑過하는",
+   "corrected": "神短抑過하는",
+   "reason": "원문 유지, 의미 확인 필요(抑過→抑偏/抑過 가능성)"
+  },
+  {
+   "ocr": "『土十四象||五行』",
+   "corrected": "『土十四象||五行』",
+   "reason": "원문 유지, 표기 이상 확인 필요"
+  },
+  {
+   "ocr": "무엇이며 또",
+   "corrected": "무엇이며 또",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "밝혀야한다。",
+   "corrected": "밝혀야 한다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "研究라는 것은",
+   "corrected": "研究라는 것은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "各論에서 이야기한",
+   "corrected": "各論에서 이야기한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "性質이기때문에",
+   "corrected": "性質이기 때문에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "論하지않겠다。",
+   "corrected": "論하지 않겠다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "默過할수없는",
+   "corrected": "默過할 수 없는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "所論한바",
+   "corrected": "所論한 바",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "生成하게하는",
+   "corrected": "生成하게 하는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "果然 무엇인가?",
+   "corrected": "果然 무엇인가?",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "次節에 論하겠다.",
+   "corrected": "次節에 論하겠다.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "韓東錫漢醫院長",
+   "corrected": "韓東錫漢醫院長",
+   "reason": "원문 유지, 고유명사 확인 필요"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "第一章 總論의 目次 第四節",
+   "issue": "'天地明의 運行'에서 '天地明'이 '天地'의 오기인지, 별도 개념인지 확인 필요",
+   "detail": "문맥상 '천지(天地)의 운행'일 가능성이 있으나 원문 표기 유지"
+  },
+  {
+   "location": "第一節 緒 論 첫 문장",
+   "issue": "원문 한자 '内徑'을 '내경'으로 교정했으나 '內經'인지 확인 필요",
+   "detail": "한의학 경전명은 통상 '內經'이므로 '內經'일 가능성 높음"
+  },
+  {
+   "location": "『첫째』 문장 중 '躍如하가?'",
+   "issue": "'躍如'가 '약여'로 읽히나 문맥상 '약여한가'의 의미인지 확인 필요",
+   "detail": "한자어 '躍如'의 정확한 독법과 문법적 연결 확인 필요"
+  },
+  {
+   "location": "『둘째』 문장 중 '自然哲的宇宙原理'",
+   "issue": "'자연철적'이 '자연철학적'의 축약인지, 오기인지 확인 필요",
+   "detail": "앞부분 '자연철학적'과 대비되므로 표기 일관성 검토 필요"
+  },
+  {
+   "location": "『둘째』 문장 중 '人體가宇宙の運動原理'",
+   "issue": "일본어 조사 'の'가 혼입되어 '우주의'로 교정했으나 원문 확인 필요",
+   "detail": "OCR 혼입 가능성 있음"
+  },
+  {
+   "location": "『둘째』 문장 중 '萬一에'",
+   "issue": "'만에'로 교정했으나 '萬一에' 그대로인지 확인 필요",
+   "detail": "문맥상 '만에'로 읽히나 원문 표기 확인 필요"
+  },
+  {
+   "location": "『둘째』 문장 중 '人體가宇宙の運動原理와는相反되는'",
+   "issue": "'상반되는'의 띄어쓰기 및 표기 확인 필요",
+   "detail": "원문 띄어쓰기 복원 여부 검토"
+  },
+  {
+   "location": "『둘째』 문장 중 '內經은 醫學의 經典이 될수없을뿐만 아니라'",
+   "issue": "'될 수 없을 뿐만'의 띄어쓰기 확인 필요",
+   "detail": "현대 한국어 띄어쓰기 기준과 원문 표기 간 차이 검토"
+  },
+  {
+   "location": "『둘째』 문장 중 '同時에,吾人の 研究對象으로서도'",
+   "issue": "'同時에' 뒤 쉼표와 '吾人'의 표기 확인 필요",
+   "detail": "원문 구두점 및 한자 표기 확인 필요"
+  },
+  {
+   "location": "『둘째』 문장 중 '何等의 價值가 없을 것이다'",
+   "issue": "'하등의 가치가'의 표기 확인 필요",
+   "detail": "원문 한자 '何等' '價值'의 한글 변환 일관성 검토"
+  },
+  {
+   "location": "『둘째』 문장 중 '人體의 病變現像을 探索하고'",
+   "issue": "'병변현상'이 '병변현상'인지 '병변현상'인지 확인 필요",
+   "detail": "'現像'과 '現象'의 혼동 가능성 있음"
+  },
+  {
+   "location": "『둘째』 문장 중 '醫道施術의 神化'",
+   "issue": "'의도시술'과 '신화'의 의미 연결 확인 필요",
+   "detail": "한의학 용어로서 '의도시술'의 정확한 의미 확인 필요"
+  },
+  {
+   "location": "『둘째』 문장 중 '自由로히 處理할수있는'",
+   "issue": "'자유로히'가 '자유로이'의 오기인지 확인 필요",
+   "detail": "원문 표기 존중했으나 실제 의도 확인 필요"
+  },
+  {
+   "location": "마지막 문장 '內經一書는 비록 數萬字에 達하는'",
+   "issue": "문장이 '달하는'에서 끊겨 뒷부분 누락 가능성 확인 필요",
+   "detail": "청크 경계로 인한 절단인지, 원문 자체가 미완성인지 확인 필요"
+  },
+  {
+   "location": "저자명 '韓 東 錫'",
+   "issue": "저자명 표기 위치와 띄어쓰기 확인 필요",
+   "detail": "원문상 단락 중간에 저자명이 삽입된 형태인지 확인 필요"
+  },
+  {
+   "location": "第一章 總論의 目次 第六節 '正名學'",
+   "issue": "'정명학'이 별도 절인지, 다른 절과 통합되는지 확인 필요",
+   "detail": "목차 구성상 '정명학'의 위치 확인 필요"
+  },
+  {
+   "location": "第一節 緒 論 내 '靈樞와 素問'",
+   "issue": "'영추'와 '소문'의 한글 표기 일관성 확인 필요",
+   "detail": "원문 한자 병기 여부 확인 필요"
+  },
+  {
+   "location": "第一節 緒 論 내 '岐伯天師等六臣'",
+   "issue": "'기백천사등육신'의 인명 표기 확인 필요",
+   "detail": "'기백'과 '천사'가 별개 인물인지, 복합 호칭인지 확인 필요"
+  },
+  {
+   "location": "第一節 緒 論 내 '蒐集記錄'",
+   "issue": "'수집기록'의 한자 '蒐集'이 '수집'의 올바른 표기인지 확인 필요",
+   "detail": "'蒐'의 독음 확인 필요"
+  },
+  {
+   "location": "第一節 緒 論 내 '病理 生理 理 診斷'",
+   "issue": "'생리 이 진단'에서 '이(理)'가 별도 항목인지 확인 필요",
+   "detail": "'생리·이·진단'으로 읽히나 원문 띄어쓰기 확인 필요"
+  },
+  {
+   "location": "목록 二 다음",
+   "issue": "三이 누락되고 四로 바로 이어지는지 확인 필요(墨子 항목 번호 체계)",
+   "detail": "二、墨子의 經上下… 다음에 三이 있어야 하는지 원문 대조 필요"
+  },
+  {
+   "location": "五、莊子的天下篇",
+   "issue": "全編을讀破하면 더욱 뒤에 문장 끝맺음 누락 가능성",
+   "detail": "더욱 ~ 뒤에 서술어 누락 여부 확인"
+  },
+  {
+   "location": "六、公孫童子",
+   "issue": "글도 만지않으니 곡 읽어들 필요가있다 문장 연결 및 괄호 닫힘 확인",
+   "detail": "만지않으니→많지 않으니 가능성, 괄호 및 문장 종결 확인"
+  },
+  {
+   "location": "巾經",
+   "issue": "黃帝의 內經、巾經、天符經에서 '巾經' 판독 불명",
+   "detail": "素經·經經 등 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "獨教學派",
+   "issue": "道敎學派인지 獨教인지 판독 불명",
+   "detail": "문맥상 道敎 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "楚書治孳하기",
+   "issue": "焚書坑儒의 심한 오탈자 가능성",
+   "detail": "秦始皇 관련 고사이므로 焚書坑儒가 맞는지 확인"
+  },
+  {
+   "location": "음得己",
+   "issue": "한자 혼입 및 판독 불명",
+   "detail": "음득기·음득이 등 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "『첫째』로 問題되는것은",
+   "issue": "인용부호 및 문장 연결 확인",
+   "detail": "『첫째』 이후 문장 종결 및 다음 문장 연결 확인"
+  },
+  {
+   "location": "HEADER 1-456",
+   "issue": "지면 번호/권호 표기 확인",
+   "detail": "1-456이 페이지·기사번호인지 확인"
+  },
+  {
+   "location": "FOOTER - 1 2 -",
+   "issue": "페이지 번호 표기 확인",
+   "detail": "2쪽 표시인지, 1-2 범위인지 확인"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "衍佛(연발/연발?) 판독 불명, 문맥상 '연발' 가능성 높음",
+   "detail": "戰國時代以後의 文體와 衍佛한즉 → '연발(衍發)'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "두렸이 → '뚜렷이' 교정, 원문 표기 확인 필요",
+   "detail": "두렸이 달려야 → '뚜렷이 달라야'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "아니였든가 → '아니었든가' 교정, 원문 확인 필요",
+   "detail": "鄒衍一派의所作이 아니였든가? → 표기 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "別介 → '별개' 교정, 원문 확인 필요",
+   "detail": "醫學과 內經은(즉 五行)別介없든것이고 → '별개'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "途 → '도' 교정, '도중' 연결 확인 필요",
+   "detail": "發展途중에導入한것 → '도중'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "導入 → '도입' 교정, 원문 확인 필요",
+   "detail": "導入한것이라고 → '도입'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "도리커 → '도리켜' 교정, 원문 확인 필요",
+   "detail": "도리커 生覺컨대 → '도리켜'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "신 → '싣' 교정, 원문 확인 필요",
+   "detail": "卷頭에 신것임을 → '싣'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "설 → '說' 교정, 한자 표기 확인 필요",
+   "detail": "五行説은 → '說'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "曰可曰否 → '왈가왈부' 교정, 원문 확인 필요",
+   "detail": "曰可曰否할 生覺도 없다 → '왈가왈부'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "無朕 → '무짐' 교정, 원문 확인 필요",
+   "detail": "寂寞 無朕하녀서 → '무짐'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "이르켜서 → '일으켜서' 교정, 원문 확인 필요",
+   "detail": "自己運動을 이르켜서 → '일으켜서'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "갈러지기 → '갈라지기' 교정, 원문 확인 필요",
+   "detail": "갈러지기始作하였던 → '갈라지기'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "드러어 → '들어' 교정, 원문 확인 필요",
+   "detail": "드러어 清氣는 → '들어'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "서서로 → '서로' 교정, 원문 확인 필요",
+   "detail": "서서로 밀고 당기고 → '서로'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "引合 → '인합' 교정, 원문 확인 필요",
+   "detail": "引合運動만 → '인합'으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 3 하단",
+   "issue": "頁數 '- 13 -' 확인 필요",
+   "detail": "FOOTER - 13 - → 실제 지면 번호와 일치하는지 확인 필요"
+  },
+  {
+   "location": "page 3 전체",
+   "issue": "한자·한글 혼용 표기 일관성 확인 필요",
+   "detail": "內經, 五行, 黃帝 등 한자 표기와 한글 표기 혼재, 원문 표기 유지 여부 확인 필요"
+  },
+  {
+   "location": "page 3 전체",
+   "issue": "문장 부호(·, ?, 。) 사용 일관성 확인 필요",
+   "detail": "원문 부호 그대로 유지했으나 교정 시 부호 변경 여부 확인 필요"
+  },
+  {
+   "location": "page 3 전체",
+   "issue": "인용 출처 및 참고문헌 확인 필요",
+   "detail": "黃帝內經, 周易, 河圖洛書 등 인용 출처 원문 확인 필요"
+  },
+  {
+   "location": "page 4 본문 상단",
+   "issue": "'바도'는 '바로'의 오식 가능성",
+   "detail": "문맥상 '바로 陽中에서…'가 자연스러움"
+  },
+  {
+   "location": "page 4 본문 상단",
+   "issue": "'陰中之陰陽' 반복 표기",
+   "detail": "앞에서는 '陽中之陰陽'이라 해야 할 곳이 '陰中之陰陽'으로 적혀 있어 문맥상 오류 가능성"
+  },
+  {
+   "location": "page 4 圖說 (라)",
+   "issue": "'謙義가 前進됨에 따라서' 의미 불명",
+   "detail": "'謙義'의 지시 대상과 '前進'의 의미가 불분명하여 원문 확인 필요"
+  },
+  {
+   "location": "page 4 圖說 (마)",
+   "issue": "'大部分、用、中心으로' 쉼표 표기 이상",
+   "detail": "'大部分, 用, 中心'인지 원문 구두점 확인 필요"
+  },
+  {
+   "location": "page 4 도식 설명문",
+   "issue": "도식 내 한글·한자 배치 판독 불명",
+   "detail": "'中之陽/中之陰' 등 표기가 조각나 있어 원문 도식 대조 필요"
+  },
+  {
+   "location": "page 4 본문 중",
+   "issue": "'神短抑過하는' 의미 불명",
+   "detail": "한의학 문맥상 '神短抑過'가 적절한 표현인지 확인 필요(抑過/抑偏 등 가능성)"
+  },
+  {
+   "location": "page 4 본문 중",
+   "issue": "'土十四象||五行' 표기 이상",
+   "detail": "세로줄(||) 및 '土十四象' 결합이 원문 그대로인지 확인 필요"
+  },
+  {
+   "location": "page 4 본문 중",
+   "issue": "'鬥爭'과 '闘爭' 혼용",
+   "detail": "동일 개념이면 한자 표기 통일 여부 확인 필요"
+  },
+  {
+   "location": "page 4 하단 필자 표기",
+   "issue": "'韓東錫漢醫院長' 띄어쓰기/표기 확인",
+   "detail": "'韓東錫 漢醫院長'인지 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 4 전체",
+   "issue": "원문 줄바꿈으로 인한 문장 분리",
+   "detail": "'事實이\n다' 등 줄 끝 분절이 OCR 인공인지 원문 레이아웃인지 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 14.79,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T18:58:52.069420+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 74.07,
+   "usage": {
+    "prompt_tokens": 6174,
+    "completion_tokens": 13013,
+    "total_tokens": 19187
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 32.78,
+   "usage": {
+    "prompt_tokens": 4030,
+    "completion_tokens": 3371,
+    "total_tokens": 7401,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 5.03,
+   "usage": {
+    "prompt_tokens": 3908,
+    "completion_tokens": 1017,
+    "total_tokens": 4925,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 201.25,
+   "dialogue_elapsed_sec": 48.33
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1016,
+    "2": 1209,
+    "3": 1288,
+    "4": 1329
+   },
+   "ocr_page_chars": {
+    "1": 1016,
+    "2": 1209,
+    "3": 1288,
+    "4": 1329
+   },
+   "min_page_chars": 1016,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 60,
+   "audio": {
+    "narration": {
+     "duration_sec": 73.58,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 441741
+    },
+    "dialogue": {
+     "duration_sec": 200.02,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1200333
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T19:05:35+09:00"
+ }
+}
