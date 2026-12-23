@@ -1,0 +1,2052 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T08:25:53+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1966_4_7_417",
+  "number": "417",
+  "year": 1966,
+  "volume": 4,
+  "issue": 7,
+  "issue_month": "Sep 1966",
+  "title": "녹용(鹿茸)중의 Trace Element에 대하여",
+  "authors": "용재익",
+  "journal": "대한한의학회지",
+  "pdf_filename": "19660901.pdf",
+  "pdf_url": "https://www.jkom.org/upload/19660901.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=417",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/19660901.pdf",
+  "bytes": 127478,
+  "sha256": "3ef9dba5ea4fd331dd484f46eea6f14944bcc493d9395481a0dfdad1a0509461",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.12,
+      "y1": 0.136,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.155,
+      "y1": 0.176,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.202,
+      "y1": 0.22,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.253,
+      "y1": 0.928,
+      "n_columns": 33
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 17.94,
+     "row_neighbors_avg": 19.65,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 38,
+   "word_count": 738
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 8,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.121,
+      "y1": 0.246,
+      "n_columns": 9
+     },
+     {
+      "band": 1,
+      "y0": 0.27,
+      "y1": 0.281,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.298,
+      "y1": 0.331,
+      "n_columns": 0
+     },
+     {
+      "band": 3,
+      "y0": 0.343,
+      "y1": 0.538,
+      "n_columns": 1
+     },
+     {
+      "band": 4,
+      "y0": 0.552,
+      "y1": 0.565,
+      "n_columns": 1
+     },
+     {
+      "band": 5,
+      "y0": 0.593,
+      "y1": 0.623,
+      "n_columns": 1
+     },
+     {
+      "band": 6,
+      "y0": 0.638,
+      "y1": 0.902,
+      "n_columns": 1
+     },
+     {
+      "band": 7,
+      "y0": 0.917,
+      "y1": 0.93,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 9.39,
+     "row_neighbors_avg": 8.98,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 18,
+   "word_count": 308
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.113,
+      "y1": 0.39,
+      "n_columns": 9
+     },
+     {
+      "band": 1,
+      "y0": 0.463,
+      "y1": 0.475,
+      "n_columns": 0
+     },
+     {
+      "band": 2,
+      "y0": 0.489,
+      "y1": 0.856,
+      "n_columns": 8
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 10.51,
+     "row_neighbors_avg": 13.79,
+     "element_tall_ratio": 0.412
+    }
+   },
+   "element_count": 20,
+   "word_count": 352
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.1,
+    0.086,
+    0.169,
+    0.102
+   ],
+   "word_count": 1,
+   "text": "2-456"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.365,
+    0.12,
+    0.628,
+    0.136
+   ],
+   "word_count": 8,
+   "text": "鹿茸에 관한 研究(第2版)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.279,
+    0.155,
+    0.688,
+    0.176
+   ],
+   "word_count": 7,
+   "text": "鹿茸中의 Trace Element 에 대하여"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.202,
+    0.617,
+    0.22
+   ],
+   "word_count": 4,
+   "text": "龍 在 益*"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.143,
+    0.266,
+    0.269,
+    0.281
+   ],
+   "word_count": 3,
+   "text": "I. 緒 論"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.288,
+    0.482,
+    0.466
+   ],
+   "word_count": 125,
+   "text": "著者は 第1報 1) 에서 鹿茸水浸液中의 遊離 Amino acid 를 調査하여 4 種の Indispensable Amino acid 인 Leucine, Methionine, Threonine, Lysine, 및 Histidine, Aspartic acid 等 6 種の Amino acid 를 検出報告한바 있으며 本報에서는 鹿茸의 補藥的 價值 檢討의 續報로 鹿茸中의 Trace Element 2) 를 調査하고저 Ca, Mg, Fe, Cu, Co, Ni, Mn, Zn, Al, As 等に 對하여 Circular PAPER chromatography 에 依하여 検出確認 하고 一層 再確認하기 위하여 分光分析法을 併行하여 再検討한 結果를 報告하는 바이다."
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.14,
+    0.482,
+    0.355,
+    0.497
+   ],
+   "word_count": 10,
+   "text": "Ⅱ. 實驗材料 및 實驗方法"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.082,
+    0.508,
+    0.174,
+    0.522
+   ],
+   "word_count": 5,
+   "text": "1) 實驗材料"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.526,
+    0.48,
+    0.56
+   ],
+   "word_count": 19,
+   "text": "本實驗에서 使用된 鹿茸은 서울特別市内에서 購入 하였다."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.081,
+    0.564,
+    0.174,
+    0.578
+   ],
+   "word_count": 5,
+   "text": "2) 實驗方法"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.583,
+    0.48,
+    0.632
+   ],
+   "word_count": 38,
+   "text": "上帶 中帶 下帶別로 區別하여 檢體로 使用하였으며 Circular paper chromatography 에 依한 方法과 併行하여 分光分析法을 實施하였다."
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.098,
+    0.637,
+    0.468,
+    0.652
+   ],
+   "word_count": 9,
+   "text": "(1) Circular paper chromatography 에 依한 方法"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.655,
+    0.478,
+    0.688
+   ],
+   "word_count": 12,
+   "text": "K. W. Giri S. Balakrishnan $^{3)}$ 의 方法에 準하였다."
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.113,
+    0.692,
+    0.381,
+    0.707
+   ],
+   "word_count": 8,
+   "text": "a) Chromatography 用 檢液의 調製"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.71,
+    0.481,
+    0.909
+   ],
+   "word_count": 146,
+   "text": "前記 實驗材料를 上帶 中帶 下帶別로 各各 5g 식 取하여 粉末로 한다음 磁製 도가니에 넣고 電氣灰化爐內에서 溫度를 漸次 上昇시켜 500°C 近方에서 約 10時間 灰化하고 繼續 700~800°C 으로 上昇시켜 約 10時間에 完全灰化시킨다음 冷却後 王水を 少量씩 滴加하여 完全溶解시키고 蒸溜水を 加하여 稀釋한다음 水溶上에서 蒸發乾 澱시키고 다시 蒸溜水を 約 5ml 加하여 蒸發濃縮시켜 過剩의 酸의 除去를 數回反覆한다음 殘渣를 다시 蒸溜水 5ml 에 溶解시키여 이것을 Paper chromatography 用檢液으로 使用하였다."
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.545,
+    0.253,
+    0.876,
+    0.268
+   ],
+   "word_count": 7,
+   "text": "b) Circular paper chromatography 用 裝置"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.271,
+    0.911,
+    0.358
+   ],
+   "word_count": 64,
+   "text": "密閉한 小型 硝子容器內의 硝子製 三脚을 営고 그 위에 Chromatography 用 紙를 놓고 三脚밑에는 Beaker 內에 a.斗를 倒立시키고 그 안에 脫脂綿을 挿入하여 Beaker 內의 溶媒가 脫脂綿을 通하여 上昇한 후 二紙에 展開하도록하였다."
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.545,
+    0.363,
+    0.637,
+    0.377
+   ],
+   "word_count": 3,
+   "text": "c) 瀝 紙"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.381,
+    0.808,
+    0.396
+   ],
+   "word_count": 11,
+   "text": "東洋畫紙 No. 5 B. (經 11 cm)"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.545,
+    0.399,
+    0.637,
+    0.413
+   ],
+   "word_count": 5,
+   "text": "b) 展開溶媒"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.417,
+    0.889,
+    0.432
+   ],
+   "word_count": 8,
+   "text": "i) n-Butarol-Acetic acid-water (10 : 2 : i)"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.435,
+    0.776,
+    0.45
+   ],
+   "word_count": 5,
+   "text": "ii) Methanol-C-HCl (10 : 5)"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.545,
+    0.455,
+    0.637,
+    0.469
+   ],
+   "word_count": 5,
+   "text": "e) 呈色試藥"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.472,
+    0.856,
+    0.485
+   ],
+   "word_count": 4,
+   "text": "0.1% Dithizone chloroform solution."
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.49,
+    0.834,
+    0.504
+   ],
+   "word_count": 4,
+   "text": "Alzaria saturated alcohol solution"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.509,
+    0.814,
+    0.523
+   ],
+   "word_count": 4,
+   "text": "0.2% Alminon alcohol solution"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.527,
+    0.871,
+    0.542
+   ],
+   "word_count": 4,
+   "text": "1% Dimethylglyoxime alcohol solution"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.546,
+    0.843,
+    0.561
+   ],
+   "word_count": 4,
+   "text": "5% Potassium ferocyanide solution"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.565,
+    0.912,
+    0.598
+   ],
+   "word_count": 7,
+   "text": "0.05% Benzidine 10% Acetic acid solution: C-NH4OH"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.544,
+    0.602,
+    0.634,
+    0.616
+   ],
+   "word_count": 5,
+   "text": "f) 標準溶液"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.62,
+    0.908,
+    0.653
+   ],
+   "word_count": 23,
+   "text": "Merck 會社製 特級試藥을 使用하였으며 下記 藥品의 各 1%水溶液을 만들었다."
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.656,
+    0.911,
+    0.709
+   ],
+   "word_count": 14,
+   "text": "Ca(NO3)2, Mg(NO3)2, Fe(NO3)2, Co(NO3)2, N.(NO3)2, Mn(NO3)2, Z.(NO3)2, A.CI3, As2O3(As2O3 의 HCl溶液)"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.543,
+    0.714,
+    0.755,
+    0.729
+   ],
+   "word_count": 5,
+   "text": "g) Chromatography 의 操作"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.561,
+    0.732,
+    0.909,
+    0.877
+   ],
+   "word_count": 113,
+   "text": "濾紙 中心에 直徑 3cm 의 圓周上에 對立位置에 標準溶液과 檢液을 各各 0.5nm 기리로 吸收시키고 이를 乾燥하여 Chromatography 裝置內에서 展開後 室温에서 通風乾燥시킨다음 呈色試液을 噴霧하고 다시 NH3 캐스를 濾紙에 接觸시켜 同心圓上에 呈色하는 同一色帶로부터 検出確認하였으며 各元素마다 特히 呈色이 鋭敏하고 展開가 分明한 對照를 選擇하여 確認하였다."
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.528,
+    0.88,
+    0.736,
+    0.895
+   ],
+   "word_count": 11,
+   "text": "(2) 分光分析法에 依한 方法"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.898,
+    0.907,
+    0.928
+   ],
+   "word_count": 16,
+   "text": "Shimadzu Q. F. 6) Type Spectroscop e 을 使用하여 다음과 같이 實施하였다."
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.1,
+    0.914,
+    0.292,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "*淑明女子大學校 藥學大學"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.095,
+    0.938,
+    0.178,
+    0.954
+   ],
+   "word_count": 4,
+   "text": "2 ( 3 )"
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.853,
+    0.067,
+    0.921,
+    0.082
+   ],
+   "word_count": 1,
+   "text": "2-457"
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.407,
+    0.088,
+    0.625,
+    0.102
+   ],
+   "word_count": 11,
+   "text": "大韓漢医学会報:Vol. 1, No, 5"
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.127,
+    0.119,
+    0.292,
+    0.134
+   ],
+   "word_count": 9,
+   "text": "a) 被試驗檢體之調製"
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.16,
+    0.138,
+    0.495,
+    0.154
+   ],
+   "word_count": 8,
+   "text": "Circular paper chromatography 用 檢液調製"
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.157,
+    0.495,
+    0.172
+   ],
+   "word_count": 18,
+   "text": "時の 灰化操作과 同一한 方法으로 鹿茸의 上帯"
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.176,
+    0.453,
+    0.191
+   ],
+   "word_count": 15,
+   "text": "中帶 下帶別로 灰化한 檢體를 使用하였다."
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.129,
+    0.194,
+    0.286,
+    0.209
+   ],
+   "word_count": 8,
+   "text": "b) 摄影方法 및 確認"
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.213,
+    0.498,
+    0.247
+   ],
+   "word_count": 19,
+   "text": "灰화된 粉末鹿茸과 Standard metal을 Spectroscope pure carton bar 에 充填하고 arc me-"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.575,
+    0.121,
+    0.93,
+    0.154
+   ],
+   "word_count": 14,
+   "text": "thod 로 撮影한 Spectrum 5 에 依하여 確認하였 다."
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.586,
+    0.171,
+    0.712,
+    0.187
+   ],
+   "word_count": 5,
+   "text": "Ⅲ. 實驗結果"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.196,
+    0.931,
+    0.23
+   ],
+   "word_count": 18,
+   "text": "上記方法에 依하여 實驗한 結果는 Table I, Table II와 같다."
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "caption",
+   "bbox": [
+    0.248,
+    0.268,
+    0.774,
+    0.283
+   ],
+   "word_count": 10,
+   "text": "Table I. Table elements detected from various Parts of Deer-Horn"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.099,
+    0.289,
+    0.925,
+    0.546
+   ],
+   "word_count": 81,
+   "text": "| Element. | Upp. | Detection part Mid. | Low. | Develop* solvent. | Color-reagent | Co or |\n| --- | --- | --- | --- | --- | --- | --- |\n| Ca | ++++ | +++++ | +++++ | A | Alizarin-Saturated alcohol-NH3 | violet |\n| Mg | ++ | ++ | ++ | A | Alizarin-Saturated alcohol-NH3 | violet |\n| Fe | +++ | ++++ | ++++ | B | 5%-5-potassium ferocyanide. | Blue |\n| Cu | + | + | + | B | 5%-potassium Feroxciyanide. | Brown |\n| Co | ± | ± | ± | B | 0.1%-Dithizone-chloroform-NH3 | ± |\n| Ni | - | - | - | B | 1%-Dimethyl glyoxime-NH3 | Red |\n| Mn | + | + | + | A | Alizarin-Saturated alcohol-NH3 | violet |\n|  |  |  |  |  | 0.05%-Bendizine 10% acetic-acid NaOH | Blue |\n| Zn | ++ | ++ | ++ | A | 0.1%-Dithizone-chloroform-NH3 | Red |\n| Al | ++- | +++ | +++ | B | Almiron-alcohol-NH3 | Red |\n|  |  |  |  |  | Alizarin-Saturated alcohol-NH3 | Orange red |\n| As | + | + | + |  | 0.1%-Dithizone-chloroform-NH3 | Yellow |\n"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.14,
+    0.551,
+    0.637,
+    0.566
+   ],
+   "word_count": 9,
+   "text": "* A……Eutaro'-HC(10 : 2 : 1) B……Metharo'-HCl(10 : 3)"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "caption",
+   "bbox": [
+    0.321,
+    0.591,
+    0.696,
+    0.624
+   ],
+   "word_count": 15,
+   "text": "Table II. Wave length of the principal lines in the emission spectra of the elements"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.098,
+    0.628,
+    0.925,
+    0.912
+   ],
+   "word_count": 55,
+   "text": "| Element | Wave | length | Detection |\n| --- | --- | --- | --- |\n| Ca | 2922.67 | 4457.78 |  |\n| Ca | 3938.47 |  | + |\n| $Mg$ | 2802.71 | 2852.13 |  |\n| $Mg$ |  | 3823.33 | + |\n| Fe | 2714.42 | 2723.53 |  |\n| Fe | 2720.91 | 2720.9' | + |\n| Cu | 3247.55 | 3273.97 |  |\n| Cu | 3243.84 |  | + |\n| $Co^3$ | 3243.84 | 3283.45 |  |\n| $Co^3$ | 3247.70 | 3274.2) | - |\n| Ni | 3413.77 | 3524.54 |  |\n| Ni | 3492.96 | 3515.60 | - |\n| Mn | 3178.53 | 2576.12 |  |\n| Mn | 2593.73 | 2605.65 | + |\n| Zn | 3302.60 | 3345.00 | + |\n| Al | 3944.03 | 3961.54 | + |\n| As | 2238.14 | 2349.84 | + |\n"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.136,
+    0.915,
+    0.438,
+    0.93
+   ],
+   "word_count": 8,
+   "text": "* Co was only detected rom horn hair."
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.821,
+    0.943,
+    0.905,
+    0.957
+   ],
+   "word_count": 4,
+   "text": "( 4 ) 3"
+  },
+  {
+   "id": 56,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.082,
+    0.065,
+    0.151,
+    0.081
+   ],
+   "word_count": 1,
+   "text": "2-458"
+  },
+  {
+   "id": 57,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.347,
+    0.085,
+    0.642,
+    0.099
+   ],
+   "word_count": 8,
+   "text": "龍在益:鹿茸 中의 Trace Element에 대하여"
+  },
+  {
+   "id": 58,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.133,
+    0.13,
+    0.279,
+    0.147
+   ],
+   "word_count": 6,
+   "text": "IV. 結論與考察"
+  },
+  {
+   "id": 59,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.154,
+    0.477,
+    0.392
+   ],
+   "word_count": 180,
+   "text": "以上實驗成績에 依하여 鹿茸의 Trace Element 로 Ca, Mg, Fe, Cu, Zu, mn, A', As 를 檢出確認하였고 上帶 中帶 下帶別 成分上의 差는 없음을 알었으며 알려진 重要 Trace Element 의 大部分이 含有됨을 알 수 있다. 그러나 本報에서 實施한 條件下의 Paper chromatography 에 依한 鹿茸 및 鹿茸表毛中의 Co 의 存否의 判斷은 매우 困難하였으나 Spectrum 에 依하여 서는 鹿茸中에서 Co 의 存在를 確認치못하였고 鹿茸表毛에서만 鮮明한 Spectrum 을 確認하였음으로 本報의 條件과 같은 Paper chromatography 만으로 Co 의 檢出을 試圖時에는 格別히 留意하여야함을 指摘하는 바이다. 글으로 本研究에 있어서 指導와 助言을 하여주신 延世大理工大學長 李吉相教授님, 서울大學校 生藥"
+  },
+  {
+   "id": 60,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.115,
+    0.902,
+    0.169
+   ],
+   "word_count": 41,
+   "text": "研究所長 周鑒根教授님과 物心兩面으로 援助해주신 慶熙大學校 藥學大學 梁忠鎬教授任게 深深한 謝意를 드리하는바이다."
+  },
+  {
+   "id": 61,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.56,
+    0.184,
+    0.656,
+    0.2
+   ],
+   "word_count": 2,
+   "text": "文 献"
+  },
+  {
+   "id": 62,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.21,
+    0.699,
+    0.226
+   ],
+   "word_count": 8,
+   "text": "1) 龍在益:本志 (1950)"
+  },
+  {
+   "id": 63,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.228,
+    0.901,
+    0.262
+   ],
+   "word_count": 10,
+   "text": "2) West and Tode. 1. d, \"Text book of Biochemistry.\" 1198(1954)"
+  },
+  {
+   "id": 64,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.264,
+    0.898,
+    0.298
+   ],
+   "word_count": 10,
+   "text": "3) K.W. Giri and Baiakis hnan, Anal chem 27, 1178(1955)"
+  },
+  {
+   "id": 65,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.3,
+    0.9,
+    0.334
+   ],
+   "word_count": 6,
+   "text": "4) Shihata, \"practical paper chromatography\" 116~137)1947)"
+  },
+  {
+   "id": 66,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.507,
+    0.337,
+    0.903,
+    0.372
+   ],
+   "word_count": 11,
+   "text": "5) Hand Book of chemistry and physics 26 th Edition (1942~1943)"
+  },
+  {
+   "id": 67,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.157,
+    0.461,
+    0.183,
+    0.858
+   ],
+   "word_count": 19,
+   "text": "◇ 漢藥製粉製丸의 元祖·現代機械施設完備 ◇"
+  },
+  {
+   "id": 68,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.661,
+    0.362,
+    0.844
+   ],
+   "word_count": 8,
+   "text": "電話 ⑦三五八七番"
+  },
+  {
+   "id": 69,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.491,
+    0.512,
+    0.822
+   ],
+   "word_count": 5,
+   "text": "新興製粉所"
+  },
+  {
+   "id": 70,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.643,
+    0.588,
+    0.67,
+    0.843
+   ],
+   "word_count": 8,
+   "text": "代表 漢醫師 崔興善"
+  },
+  {
+   "id": 71,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.46,
+    0.818,
+    0.858
+   ],
+   "word_count": 17,
+   "text": "◇ 三十餘年の 先驅的 傳統과 信用을 자랑하는 ◇"
+  },
+  {
+   "id": 72,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.096,
+    0.94,
+    0.183,
+    0.956
+   ],
+   "word_count": 4,
+   "text": "4 ( 5 )"
+  },
+  {
+   "id": 76,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.521,
+    0.184,
+    0.6379
+   ],
+   "word_count": 5,
+   "text": "不製粉製丸의"
+  },
+  {
+   "id": 77,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.5903,
+    0.36,
+    0.6379
+   ],
+   "word_count": 1,
+   "text": "서울"
+  },
+  {
+   "id": 78,
+   "page": 3,
+   "category": "figure",
+   "bbox": [
+    0.47,
+    0.5687,
+    0.511,
+    0.5952
+   ],
+   "word_count": 2,
+   "text": "![image](/image/placeholder)\n- Figure Type: logo\n- 흰 배경에 검은색 붓글씨로 '興' 한자가 들어간 로고로, 문서에서 기관 표지로 쓰인다.\n- 興\n"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "2-456\n\n# 鹿茸에 관한 研究(第2版)\n\n## 鹿茸中의 Trace Element 에 대하여\n\n龍 在 益*\n\n### I. 緒 論\n\n著者は 第1報 <sup>1)</sup> 에서 鹿茸水浸液中의 遊離 Amino acid 를 調査하여 4 種の Indispensable Amino acid 인 Leucine, Methionine, Threonine, Lysine, 및 Histidine, Aspartic acid 等 6 種の Amino acid 를 検出報告한바 있으며 本報에서는 鹿茸의 補藥的 價值 檢討의 續報로 鹿茸中의 Trace Element <sup>2)</sup> 를 調査하고저 Ca, Mg, Fe, Cu, Co, Ni, Mn, Zn, Al, As 等に 對하여 Circular PAPER chromatography 에 依하여 検出確認 하고 一層 再確認하기 위하여 分光分析法을 併行하여 再検討한 結果를 報告하는 바이다.\n\n## Ⅱ. 實驗材料 및 實驗方法\n\n#### 1) 實驗材料\n\n本實驗에서 使用된 鹿茸은 서울特別市内에서 購入 하였다.\n\n#### 2) 實驗方法\n\n上帶 中帶 下帶別로 區別하여 檢體로 使用하였으며 Circular paper chromatography 에 依한 方法과 併行하여 分光分析法을 實施하였다.\n\n#### (1) Circular paper chromatography 에 依한 方法\n\nK. W. Giri S. Balakrishnan $^{3)}$ 의 方法에 準하였다.\n\n#### a) Chromatography 用 檢液의 調製\n\n前記 實驗材料를 上帶 中帶 下帶別로 各各 5g 식 取하여 粉末로 한다음 磁製 도가니에 넣고 電氣灰化爐內에서 溫度를 漸次 上昇시켜 500°C 近方에서 約 10時間 灰化하고 繼續 700~800°C 으로 上昇시켜 約 10時間에 完全灰化시킨다음 冷却後 王水を 少量씩 滴加하여 完全溶解시키고 蒸溜水を 加하여 稀釋한다음 水溶上에서 蒸發乾 澱시키고 다시 蒸溜水を 約 5ml 加하여 蒸發濃縮시켜 過剩의 酸의 除去를 數回反覆한다음 殘渣를 다시 蒸溜水 5ml 에 溶解시키여 이것을 Paper chromatography 用檢液으로 使用하였다.\n\n#### b) Circular paper chromatography 用 裝置\n\n密閉한 小型 硝子容器內의 硝子製 三脚을 営고 그 위에 Chromatography 用 紙를 놓고 三脚밑에는 Beaker 內에 a.斗를 倒立시키고 그 안에 脫脂綿을 挿入하여 Beaker 內의 溶媒가 脫脂綿을 通하여 上昇한 후 二紙에 展開하도록하였다.\n\n#### c) 瀝 紙\n\n東洋畫紙 No. 5 B. (經 11 cm)\n\n#### b) 展開溶媒\n\ni) n-Butarol-Acetic acid-water (10 : 2 : i)\n\nii) Methanol-C-HCl (10 : 5)\n\n#### e) 呈色試藥\n\n0.1% Dithizone chloroform solution.\n\nAlzaria saturated alcohol solution\n\n0.2% Alminon alcohol solution\n\n1% Dimethylglyoxime alcohol solution\n\n5% Potassium ferocyanide solution\n\n0.05% Benzidine 10% Acetic acid solution: C-NH4OH\n\n#### f) 標準溶液\n\nMerck 會社製 特級試藥을 使用하였으며 下記 藥品의 各 1%水溶液을 만들었다.\n\nCa(NO3)2, Mg(NO3)2, Fe(NO3)2, Co(NO3)2, N.(NO3)2, Mn(NO3)2, Z.(NO3)2, A.CI3, As2O3(As2O3 의 HCl溶液)\n\n#### g) Chromatography 의 操作\n\n濾紙 中心에 直徑 3cm 의 圓周上에 對立位置에 標準溶液과 檢液을 各各 0.5nm 기리로 吸收시키고 이를 乾燥하여 Chromatography 裝置內에서 展開後 室温에서 通風乾燥시킨다음 呈色試液을 噴霧하고 다시 NH3 캐스를 濾紙에 接觸시켜 同心圓上에 呈色하는 同一色帶로부터 検出確認하였으며 各元素마다 特히 呈色이 鋭敏하고 展開가 分明한 對照를 選擇하여 確認하였다.\n\n#### (2) 分光分析法에 依한 方法\n\nShimadzu Q. F. 6) Type Spectroscop e 을 使用하여 다음과 같이 實施하였다.\n\n*淑明女子大學校 藥學大學\n\n2 ( 3 )\n\n2-457\n\n大韓漢医学会報:Vol. 1, No, 5\n\n## a) 被試驗檢體之調製\n\nCircular paper chromatography 用 檢液調製\n\n時の 灰化操作과 同一한 方法으로 鹿茸의 上帯\n\n中帶 下帶別로 灰化한 檢體를 使用하였다.\n\n## b) 摄影方法 및 確認\n\n灰화된 粉末鹿茸과 Standard metal을 Spectroscope pure carton bar 에 充填하고 arc me-\n\nthod 로 撮影한 Spectrum <sup>5</sup> 에 依하여 確認하였 다.\n\n### Ⅲ. 實驗結果\n\n上記方法에 依하여 實驗한 結果는 Table I, Table II와 같다.\n\nTable I. Table elements detected from various Parts of Deer-Horn\n\n| Element. | Upp. | Detection part Mid. | Low. | Develop* solvent. | Color-reagent | Co or |\n| --- | --- | --- | --- | --- | --- | --- |\n| Ca | ++++ | +++++ | +++++ | A | Alizarin-Saturated alcohol-NH3 | violet |\n| Mg | ++ | ++ | ++ | A | Alizarin-Saturated alcohol-NH3 | violet |\n| Fe | +++ | ++++ | ++++ | B | 5%-5-potassium ferocyanide. | Blue |\n| Cu | + | + | + | B | 5%-potassium Feroxciyanide. | Brown |\n| Co | ± | ± | ± | B | 0.1%-Dithizone-chloroform-NH3 | ± |\n| Ni | - | - | - | B | 1%-Dimethyl glyoxime-NH3 | Red |\n| Mn | + | + | + | A | Alizarin-Saturated alcohol-NH3 | violet |\n|  |  |  |  |  | 0.05%-Bendizine 10% acetic-acid NaOH | Blue |\n| Zn | ++ | ++ | ++ | A | 0.1%-Dithizone-chloroform-NH3 | Red |\n| Al | ++- | +++ | +++ | B | Almiron-alcohol-NH3 | Red |\n|  |  |  |  |  | Alizarin-Saturated alcohol-NH3 | Orange red |\n| As | + | + | + |  | 0.1%-Dithizone-chloroform-NH3 | Yellow |\n\n\n* A……Eutaro'-HC(10 : 2 : 1) B……Metharo'-HCl(10 : 3)\n\nTable II. Wave length of the principal lines in the emission spectra of the elements\n\n| Element | Wave | length | Detection |\n| --- | --- | --- | --- |\n| Ca | 2922.67 | 4457.78 |  |\n| Ca | 3938.47 |  | + |\n| $Mg$ | 2802.71 | 2852.13 |  |\n| $Mg$ |  | 3823.33 | + |\n| Fe | 2714.42 | 2723.53 |  |\n| Fe | 2720.91 | 2720.9' | + |\n| Cu | 3247.55 | 3273.97 |  |\n| Cu | 3243.84 |  | + |\n| $Co^3$ | 3243.84 | 3283.45 |  |\n| $Co^3$ | 3247.70 | 3274.2) | - |\n| Ni | 3413.77 | 3524.54 |  |\n| Ni | 3492.96 | 3515.60 | - |\n| Mn | 3178.53 | 2576.12 |  |\n| Mn | 2593.73 | 2605.65 | + |\n| Zn | 3302.60 | 3345.00 | + |\n| Al | 3944.03 | 3961.54 | + |\n| As | 2238.14 | 2349.84 | + |\n\n\n* Co was only detected rom horn hair.\n\n( 4 ) 3\n\n**2-458**\n\n**龍在益:鹿茸 中의 Trace Element에 대하여**\n\n## IV. 結論與考察\n\n以上實驗成績에 依하여 鹿茸의 Trace Element 로 Ca, Mg, Fe, Cu, Zu, mn, A', As 를 檢出確認하였고 上帶 中帶 下帶別 成分上의 差는 없음을 알었으며 알려진 重要 Trace Element 의 大部分이 含有됨을 알 수 있다. 그러나 本報에서 實施한 條件下의 Paper chromatography 에 依한 鹿茸 및 鹿茸表毛中의 Co 의 存否의 判斷은 매우 困難하였으나 Spectrum 에 依하여 서는 鹿茸中에서 Co 의 存在를 確認치못하였고 鹿茸表毛에서만 鮮明한 Spectrum 을 確認하였음으로 本報의 條件과 같은 Paper chromatography 만으로 Co 의 檢出을 試圖時에는 格別히 留意하여야함을 指摘하는 바이다. 글으로 本研究에 있어서 指導와 助言을 하여주신 延世大理工大學長 李吉相教授님, 서울大學校 生藥\n\n研究所長 周鑒根教授님과 物心兩面으로 援助해주신 慶熙大學校 藥學大學 梁忠鎬教授任게 深深한 謝意를 드리하는바이다.\n\n### 文 献\n\n1) 龍在益:本志 (1950)\n\n2) West and Tode. 1. d, \"Text book of Biochemistry.\" 1198(1954)\n\n3) K.W. Giri and Baiakis hnan, Anal chem 27, 1178(1955)\n\n4) Shihata, \"practical paper chromatography\" 116~137)1947)\n\n5) Hand Book of chemistry and physics 26 th Edition (1942~1943)\n\n◇ 漢藥製粉製丸의 元祖·現代機械施設完備 ◇\n\n電話 ⑦三五八七番\n\n**新興製粉所**\n\n代表 漢醫師 崔興善\n\n◇ 三十餘年の 先驅的 傳統과 信用을 자랑하는 ◇\n\n4 ( 5 )",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 2-456\n鹿茸에 관한 研究(第2版)\n鹿茸中의 Trace Element 에 대하여\n龍 在 益*\nb) Circular paper chromatography 用 裝置\nI. 緒 論\n密閉한 小型 硝子容器內의 硝子製 三脚을 営고 그 위에 Chromatography 用 紙를 놓고 三脚밑에는 Beaker 內에 a.斗를 倒立시키고 그 안에 脫脂綿을 挿入하여 Beaker 內의 溶媒가 脫脂綿을 通하여 上昇한 후 二紙에 展開하도록하였다.\n著者は 第1報 1) 에서 鹿茸水浸液中의 遊離 Amino acid 를 調査하여 4 種の Indispensable Amino acid 인 Leucine, Methionine, Threonine, Lysine, 및 Histidine, Aspartic acid 等 6 種の Amino acid 를 検出報告한바 있으며 本報에서는 鹿茸의 補藥的 價值 檢討의 續報로 鹿茸中의 Trace Element 2) 를 調査하고저 Ca, Mg, Fe, Cu, Co, Ni, Mn, Zn, Al, As 等に 對하여 Circular PAPER chromatography 에 依하여 検出確認 하고 一層 再確認하기 위하여 分光分析法을 併行하여 再検討한 結果를 報告하는 바이다.\nc) 瀝 紙\n東洋畫紙 No. 5 B. (經 11 cm)\nb) 展開溶媒\ni) n-Butarol-Acetic acid-water (10 : 2 : i)\nii) Methanol-C-HCl (10 : 5)\ne) 呈色試藥\n0.1% Dithizone chloroform solution.\nⅡ. 實驗材料 및 實驗方法\nAlzaria saturated alcohol solution\n1) 實驗材料\n0.2% Alminon alcohol solution\n本實驗에서 使用된 鹿茸은 서울特別市内에서 購入 하였다.\n1% Dimethylglyoxime alcohol solution\n5% Potassium ferocyanide solution\n2) 實驗方法\n0.05% Benzidine 10% Acetic acid solution: C-NH4OH\n上帶 中帶 下帶別로 區別하여 檢體로 使用하였으며 Circular paper chromatography 에 依한 方法과 併行하여 分光分析法을 實施하였다.\nf) 標準溶液\nMerck 會社製 特級試藥을 使用하였으며 下記 藥品의 各 1%水溶液을 만들었다.\n(1) Circular paper chromatography 에 依한 方法\nK. W. Giri S. Balakrishnan $^{3)}$ 의 方法에 準하였다.\nCa(NO3)2, Mg(NO3)2, Fe(NO3)2, Co(NO3)2, N.(NO3)2, Mn(NO3)2, Z.(NO3)2, A.CI3, As2O3(As2O3 의 HCl溶液)\na) Chromatography 用 檢液의 調製\n前記 實驗材料를 上帶 中帶 下帶別로 各各 5g 식 取하여 粉末로 한다음 磁製 도가니에 넣고 電氣灰化爐內에서 溫度를 漸次 上昇시켜 500°C 近方에서 約 10時間 灰化하고 繼續 700~800°C 으로 上昇시켜 約 10時間에 完全灰化시킨다음 冷却後 王水を 少量씩 滴加하여 完全溶解시키고 蒸溜水を 加하여 稀釋한다음 水溶上에서 蒸發乾 澱시키고 다시 蒸溜水を 約 5ml 加하여 蒸發濃縮시켜 過剩의 酸의 除去를 數回反覆한다음 殘渣를 다시 蒸溜水 5ml 에 溶解시키여 이것을 Paper chromatography 用檢液으로 使用하였다.\ng) Chromatography 의 操作\n濾紙 中心에 直徑 3cm 의 圓周上에 對立位置에 標準溶液과 檢液을 各各 0.5nm 기리로 吸收시키고 이를 乾燥하여 Chromatography 裝置內에서 展開後 室温에서 通風乾燥시킨다음 呈色試液을 噴霧하고 다시 NH3 캐스를 濾紙에 接觸시켜 同心圓上에 呈色하는 同一色帶로부터 検出確認하였으며 各元素마다 特히 呈色이 鋭敏하고 展開가 分明한 對照를 選擇하여 確認하였다.\n(2) 分光分析法에 依한 方法\nShimadzu Q. F. 6) Type Spectroscop e 을 使用하여 다음과 같이 實施하였다.\n*淑明女子大學校 藥學大學\n[FOOTER] 2 ( 3 )\n\n=== page 2 ===\n[HEADER] 2-457\n[HEADER] 大韓漢医学会報:Vol. 1, No, 5\na) 被試驗檢體之調製\nthod 로 撮影한 Spectrum 5 에 依하여 確認하였 다.\nCircular paper chromatography 用 檢液調製\n時の 灰化操作과 同一한 方法으로 鹿茸의 上帯\nⅢ. 實驗結果\n中帶 下帶別로 灰化한 檢體를 使用하였다.\nb) 摄影方法 및 確認\n上記方法에 依하여 實驗한 結果는 Table I, Table II와 같다.\n灰화된 粉末鹿茸과 Standard metal을 Spectroscope pure carton bar 에 充填하고 arc me-\nTable I. Table elements detected from various Parts of Deer-Horn\n| Element. | Upp. | Detection part Mid. | Low. | Develop* solvent. | Color-reagent | Co or |\n| --- | --- | --- | --- | --- | --- | --- |\n| Ca | ++++ | +++++ | +++++ | A | Alizarin-Saturated alcohol-NH3 | violet |\n| Mg | ++ | ++ | ++ | A | Alizarin-Saturated alcohol-NH3 | violet |\n| Fe | +++ | ++++ | ++++ | B | 5%-5-potassium ferocyanide. | Blue |\n| Cu | + | + | + | B | 5%-potassium Feroxciyanide. | Brown |\n| Co | ± | ± | ± | B | 0.1%-Dithizone-chloroform-NH3 | ± |\n| Ni | - | - | - | B | 1%-Dimethyl glyoxime-NH3 | Red |\n| Mn | + | + | + | A | Alizarin-Saturated alcohol-NH3 | violet |\n|  |  |  |  |  | 0.05%-Bendizine 10% acetic-acid NaOH | Blue |\n| Zn | ++ | ++ | ++ | A | 0.1%-Dithizone-chloroform-NH3 | Red |\n| Al | ++- | +++ | +++ | B | Almiron-alcohol-NH3 | Red |\n|  |  |  |  |  | Alizarin-Saturated alcohol-NH3 | Orange red |\n| As | + | + | + |  | 0.1%-Dithizone-chloroform-NH3 | Yellow |\n* A……Eutaro'-HC(10 : 2 : 1) B……Metharo'-HCl(10 : 3)\nTable II. Wave length of the principal lines in the emission spectra of the elements\n| Element | Wave | length | Detection |\n| --- | --- | --- | --- |\n| Ca | 2922.67 | 4457.78 |  |\n| Ca | 3938.47 |  | + |\n| $Mg$ | 2802.71 | 2852.13 |  |\n| $Mg$ |  | 3823.33 | + |\n| Fe | 2714.42 | 2723.53 |  |\n| Fe | 2720.91 | 2720.9' | + |\n| Cu | 3247.55 | 3273.97 |  |\n| Cu | 3243.84 |  | + |\n| $Co^3$ | 3243.84 | 3283.45 |  |\n| $Co^3$ | 3247.70 | 3274.2) | - |\n| Ni | 3413.77 | 3524.54 |  |\n| Ni | 3492.96 | 3515.60 | - |\n| Mn | 3178.53 | 2576.12 |  |\n| Mn | 2593.73 | 2605.65 | + |\n| Zn | 3302.60 | 3345.00 | + |\n| Al | 3944.03 | 3961.54 | + |\n| As | 2238.14 | 2349.84 | + |\n* Co was only detected rom horn hair.\n[FOOTER] ( 4 ) 3\n\n=== page 3 ===\n[HEADER] 2-458\n[HEADER] 龍在益:鹿茸 中의 Trace Element에 대하여\n研究所長 周鑒根教授님과 物心兩面으로 援助해주신 慶熙大學校 藥學大學 梁忠鎬教授任게 深深한 謝意를 드리하는바이다.\nIV. 結論與考察\n以上實驗成績에 依하여 鹿茸의 Trace Element 로 Ca, Mg, Fe, Cu, Zu, mn, A', As 를 檢出確認하였고 上帶 中帶 下帶別 成分上의 差는 없음을 알었으며 알려진 重要 Trace Element 의 大部分이 含有됨을 알 수 있다. 그러나 本報에서 實施한 條件下의 Paper chromatography 에 依한 鹿茸 및 鹿茸表毛中의 Co 의 存否의 判斷은 매우 困難하였으나 Spectrum 에 依하여 서는 鹿茸中에서 Co 의 存在를 確認치못하였고 鹿茸表毛에서만 鮮明한 Spectrum 을 確認하였음으로 本報의 條件과 같은 Paper chromatography 만으로 Co 의 檢出을 試圖時에는 格別히 留意하여야함을 指摘하는 바이다. 글으로 本研究에 있어서 指導와 助言을 하여주신 延世大理工大學長 李吉相教授님, 서울大學校 生藥\n文 献\n1) 龍在益:本志 (1950)\n2) West and Tode. 1. d, \"Text book of Biochemistry.\" 1198(1954)\n3) K.W. Giri and Baiakis hnan, Anal chem 27, 1178(1955)\n4) Shihata, \"practical paper chromatography\" 116~137)1947)\n5) Hand Book of chemistry and physics 26 th Edition (1942~1943)\n◇ 三十餘年の 先驅的 傳統과 信用을 자랑하는 ◇\n◇ 漢藥製粉製丸의 元祖·現代機械施設完備 ◇\n新興製粉所\n不製粉製丸의\n![image](/image/placeholder)\n- Figure Type: logo\n- 흰 배경에 검은색 붓글씨로 '興' 한자가 들어간 로고로, 문서에서 기관 표지로 쓰인다.\n- 興\n代表 漢醫師 崔興善\n서울\n電話 ⑦三五八七番\n[FOOTER] 4 ( 5 )",
+  "restored_original": "鹿茸에 관한 研究(第2版)\n鹿茸中의 Trace Element 에 대하여\n龍 在 益*\nb) Circular paper chromatography 用 裝置\nI. 緒 論\n密閉한 小型 硝子容器內의 硝子製 三脚을 擔고 그 위에 Chromatography 用 紙를 놓고 三脚밑에는 Beaker 內에 a.斗를 倒立시키고 그 안에 脫脂綿을 挿入하여 Beaker 內의 溶媒가 脫脂綿을 通하여 上昇한 후 二紙에 展開하도록하였다.\n著者は 第1報 1) 에서 鹿茸水浸液中의 遊離 Amino acid 를 調査하여 4 種の Indispensable Amino acid 인 Leucine, Methionine, Threonine, Lysine, 및 Histidine, Aspartic acid 等 6 種の Amino acid 를 検出報告한바 있으며 本報에서는 鹿茸의 補藥的 價值 檢討의 續報로 鹿茸中의 Trace Element 2) 를 調査하고저 Ca, Mg, Fe, Cu, Co, Ni, Mn, Zn, Al, As 等に 對하여 Circular PAPER chromatography 에 依하여 検出確認 하고 一層 再確認하기 위하여 分光分析法을 併行하여 再検討한 結果를 報告하는 바이다.\nc) 瀝 紙\n東洋畫紙 No. 5 B. (經 11 cm)\nb) 展開溶媒\ni) n-Butarol-Acetic acid-water (10 : 2 : 1)\nii) Methanol-HCl (10 : 5)\ne) 呈色試藥\n0.1% Dithizone chloroform solution.\nⅡ. 實驗材料 및 實驗方法\n1) 實驗材料\n本實驗에서 使用된 鹿茸은 서울特別市内에서 購入 하였다.\n2) 實驗方法\n上帶 中帶 下帶別로 區別하여 檢體로 使用하였으며 Circular paper chromatography 에 依한 方法과 併行하여 分光分析法을 實施하였다.\nf) 標準溶液\nMerck 會社製 特級試藥을 使用하였으며 下記 藥品의 各 1%水溶液을 만들었다.\n(1) Circular paper chromatography 에 依한 方法\nK. W. Giri S. Balakrishnan 3) 의 方法에 準하였다.\nCa(NO3)2, Mg(NO3)2, Fe(NO3)2, Co(NO3)2, Ni(NO3)2, Mn(NO3)2, Zn(NO3)2, AlCl3, As2O3(As2O3 의 HCl溶液)\na) Chromatography 用 檢液의 調製\n前記 實驗材料를 上帶 中帶 下帶別로 各各 5g 씩 取하여 粉末로 한다음 磁製 도가니에 넣고 電氣灰化爐內에서 溫度를 漸次 上昇시켜 500°C 近方에서 約 10時間 灰化하고 繼續 700~800°C 으로 上昇시켜 約 10時間에 完全灰化시킨다음 冷却後 王水를 少量씩 滴加하여 完全溶解시키고 蒸溜水를 加하여 稀釋한다음 水溶上에서 蒸發乾 澱시키고 다시 蒸溜水를 約 5ml 加하여 蒸發濃縮시켜 過剩의 酸의 除去를 數回反覆한다음 殘渣를 다시 蒸溜水 5ml 에 溶解시키여 이것을 Paper chromatography 用檢液으로 使用하였다.\ng) Chromatography 의 操作\n濾紙 中心에 直徑 3cm 의 圓周上에 對立位置에 標準溶液과 檢液을 各各 0.5mm 기리로 吸收시키고 이를 乾燥하여 Chromatography 裝置內에서 展開後 室温에서 通風乾燥시킨다음 呈色試液을 噴霧하고 다시 NH3 가스를 濾紙에 接觸시켜 同心圓上에 呈色하는 同一色帶로부터 検出確認하였으며 各元素마다 特히 呈色이 鋭敏하고 展開가 分明한 對照를 選擇하여 確認하였다.\n(2) 分光分析法에 依한 方法\nShimadzu Q. F. 6) Type Spectroscope 을 使用하여 다음과 같이 實施하였다.\n*淑明女子大學校 藥學大學\n\na) 被試驗檢體之調製\nCircular paper chromatography 用 檢液調製\n時의 灰化操作과 同一한 方法으로 鹿茸의 上帶\n中帶 下帶別로 灰化한 檢體를 使用하였다.\nb) 摄影方法 및 確認\n上記方法에 依하여 實驗한 結果는 Table I, Table II와 같다.\n灰화된 粉末鹿茸과 Standard metal을 Spectroscope pure carton bar 에 充填하고 arc me-\nthod 로 撮影한 Spectrum 5 에 依하여 確認하였 다.\n\nTable I. Table elements detected from various Parts of Deer-Horn\n| Element. | Upp. | Detection part Mid. | Low. | Develop* solvent. | Color-reagent | Co or |\n| --- | --- | --- | --- | --- | --- | --- |\n| Ca | ++++ | +++++ | +++++ | A | Alizarin-Saturated alcohol-NH3 | violet |\n| Mg | ++ | ++ | ++ | A | Alizarin-Saturated alcohol-NH3 | violet |\n| Fe | +++ | ++++ | ++++ | B | 5%-5-potassium ferocyanide. | Blue |\n| Cu | + | + | + | B | 5%-potassium Feroxciyanide. | Brown |\n| Co | ± | ± | ± | B | 0.1%-Dithizone-chloroform-NH3 | ± |\n| Ni | - | - | - | B | 1%-Dimethyl glyoxime-NH3 | Red |\n| Mn | + | + | + | A | Alizarin-Saturated alcohol-NH3 | violet |\n|  |  |  |  |  | 0.05%-Bendizine 10% acetic-acid NaOH | Blue |\n| Zn | ++ | ++ | ++ | A | 0.1%-Dithizone-chloroform-NH3 | Red |\n| Al | ++- | +++ | +++ | B | Almiron-alcohol-NH3 | Red |\n|  |  |  |  |  | Alizarin-Saturated alcohol-NH3 | Orange red |\n| As | + | + | + |  | 0.1%-Dithizone-chloroform-NH3 | Yellow |\n* A……Eutaro'-HC(10 : 2 : 1) B……Metharo'-HCl(10 : 3)\n\nTable II. Wave length of the principal lines in the emission spectra of the elements\n| Element | Wave | length | Detection |\n| --- | --- | --- | --- |\n| Ca | 2922.67 | 4457.78 |  |\n| Ca | 3938.47 |  | + |\n| $Mg$ | 2802.71 | 2852.13 |  |\n| $Mg$ |  | 3823.33 | + |\n| Fe | 2714.42 | 2723.53 |  |\n| Fe | 2720.91 | 2720.9' | + |\n| Cu | 3247.55 | 3273.97 |  |\n| Cu | 3243.84 |  | + |\n| $Co^3$ | 3243.84 | 3283.45 |  |\n| $Co^3$ | 3247.70 | 3274.2) | - |\n| Ni | 3413.77 | 3524.54 |  |\n| Ni | 3492.96 | 3515.60 | - |\n| Mn | 3178.53 | 2576.12 |  |\n| Mn | 2593.73 | 2605.65 | + |\n| Zn | 3302.60 | 3345.00 | + |\n| Al | 3944.03 | 3961.54 | + |\n| As | 2238.14 | 2349.84 | + |\n* Co was only detected rom horn hair.\n\n研究所長 周鑒根教授님과 物心兩面으로 援助해주신 慶熙大學校 藥學大學 梁忠鎬教授仗게 深深한 謝意를 드리하는바이다.\nIV. 結論與考察\n以上實驗成績에 依하여 鹿茸의 Trace Element 로 Ca, Mg, Fe, Cu, Zn, Mn, Al, As 를 檢出確認하였고 上帶 中帶 下帶別 成分上의 差는 없음을 알었으며 알려진 重要 Trace Element 의 大部分이 含有됨을 알 수 있다. 그러나 本報에서 實施한 條件下의 Paper chromatography 에 依한 鹿茸 및 鹿茸表毛中의 Co 의 存否의 判斷은 매우 困難하였으나 Spectrum 에 依하여 서는 鹿茸中에서 Co 의 存在를 確認치못하였고 鹿茸表毛에서만 鮮明한 Spectrum 을 確認하였음으로 本報의 條件과 같은 Paper chromatography 만으로 Co 의 檢出을 試圖時에는 格別히 留意하여야함을 指摘하는 바이다. 끝으로 本研究에 있어서 指導와 助言을 하여주신 延世大理工大學長 李吉相教授님, 서울大學校 生藥\n文 獻\n1) 龍在益:本誌 (1950)\n2) West and Tode. 1. d, \"Text book of Biochemistry.\" 1198(1954)\n3) K.W. Giri and Bakiakis hnan, Anal chem 27, 1178(1955)\n4) Shihata, \"practical paper chromatography\" 116~137)1947)\n5) Hand Book of chemistry and physics 26 th Edition (1942~1943)\n◇ 三十餘年的 先驅的 傳統과 信用을 자랑하는 ◇\n◇ 漢藥製粉製丸의 元祖·現代機械施設完備 ◇\n新興製粉所\n不製粉製丸의\n![image](/placeholder)\n- Figure Type: logo\n- 흰 배경에 검은색 붓글씨로 '興' 한자가 들어간 로고로, 문서에서 기관 표지로 쓰인다.\n- 興\n代表 漢醫師 崔興善\n서울\n電話 ⑦三五八七番",
+  "modern_translation": "녹용에 관한 연구(제2판)\n녹용 중의 미량 원소에 대하여\n용재익*\n\nb) 원형 종이 크로마토그래피 장치\n\nI. 서론\n밀폐한 소형 유리 용기 안에 유리제 삼각대를 놓고 그 위에 크로마토그래피용 종이를 올려놓았으며, 삼각대 아래에는 비커 안에 용매를 거꾸로 세우고 그 안에 탈지면을 삽입하여 비커 안의 용매가 탈지면을 통해 상승한 뒤 종이에 전개되도록 하였다.\n저자는 제1보 1)에서 녹용 수침액 중의 유리 아미노산을 조사하여 4종의 필수 아미노산인 류신, 메티오닌, 트레오닌, 라이신 및 히스티딘, 아스파르트산 등 6종의 아미노산을 검출 보고하였으며, 본 보고에서는 녹용의 보약적 가치 검토의 속보로 녹용 중의 미량 원소 2)를 조사하고자 Ca, Mg, Fe, Cu, Co, Ni, Mn, Zn, Al, As 등에 대하여 원형 종이 크로마토그래피에 의하여 검출 확인하고 한층 재확인하기 위하여 분광 분석법을 병행하여 재검토한 결과를 보고하는 바이다.\n\nc) 여과지\n동양화지 No. 5 B. (폭 11 cm)\n\nb) 전개 용매\ni) n-부탄올-아세트산-물 (10 : 2 : 1)\nii) 메탄올-HCl (10 : 5)\n\ne) 발색 시약\n0.1% 디티존 클로로포름 용액.\n\nII. 실험 재료 및 실험 방법\n1) 실험 재료\n본 실험에서 사용된 녹용은 서울특별시 내에서 구입하였다.\n2) 실험 방법\n상대, 중대, 하대로 구별하여 검체로 사용하였으며 원형 종이 크로마토그래피에 의한 방법과 병행하여 분광 분석법을 실시하였다.\n\nf) 표준 용액\nMerck 회사제 특급 시약을 사용하였으며 아래 약품의 각 1% 수용액을 만들었다.\n\n(1) 원형 종이 크로마토그래피에 의한 방법\nK. W. Giri, S. Balakrishnan 3)의 방법에 준하였다.\nCa(NO3)2, Mg(NO3)2, Fe(NO3)2, Co(NO3)2, Ni(NO3)2, Mn(NO3)2, Zn(NO3)2, AlCl3, As2O3(As2O3의 HCl 용액)\n\na) 크로마토그래피용 검액의 조제\n상기 실험 재료를 상대, 중대, 하대별로 각각 5g씩 취하여 분말로 한 다음 자기제 도가니에 넣고 전기 회화로 내에서 온도를 점차 상승시켜 500°C 근방에서 약 10시간 회화하고 계속 700~800°C으로 상승시켜 약 10시간에 완전 회화한 다음 냉각 후 왕수를 소량씩 적가하여 완전 용해시키고 증류수를 가하여 희석한 다음 수욕 상에서 증발 건조시키고 다시 증류수를 약 5ml 가하여 증발 농축시켜 과잉 산의 제거를 수회 반복한 다음 잔사를 다시 증류수 5ml에 용해시켜 이것을 종이 크로마토그래피용 검액으로 사용하였다.\n\ng) 크로마토그래피의 조작\n여과지 중심에 직경 3cm의 원주상 대립 위치에 표준 용액과 검액을 각각 0.5mm 길이로 흡수시키고 이를 건조하여 크로마토그래피 장치 내에서 전개 후 실온에서 통풍 건조시킨 다음 발색 시액을 분무하고 다시 NH3 가스를 여과지에 접촉시켜 동심원상에 발색하는 동일 색대로부터 검출 확인하였으며 각 원소마다 특히 발색이 예민하고 전개가 분명한 대조를 선택하여 확인하였다.\n\n(2) 분광 분석법에 의한 방법\nShimadzu Q. F. 6)형 분광기를 사용하여 다음과 같이 실시하였다.\n*숙명여자대학교 약학대학\n\na) 피시험 검체의 조제\n원형 종이 크로마토그래피용 검액 조제 시의 회화 조작과 동일한 방법으로 녹용의 상대, 중대, 하대별로 회화한 검체를 사용하였다.\n\nb) 촬영 방법 및 확인\n상기 방법에 의하여 실험한 결과는 Table I, Table II와 같다.\n회화된 분말 녹용과 표준 금속을 분광기 순수 카본 봉에 충전하고 아크 방법으로 촬영한 스펙트럼 5에 의하여 확인하였다.\n\nTable I. 녹용 각 부위에서 검출된 원소\n| 원소 | 상대 | 검출 부위 중대 | 하대 | 전개 용매 | 발색 시약 | 색 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Ca | ++++ | +++++ | +++++ | A | 알리자린-포화 알코올-NH3 | 보라색 |\n| Mg | ++ | ++ | ++ | A | 알리자린-포화 알코올-NH3 | 보라색 |\n| Fe | +++ | ++++ | ++++ | B | 5%-칼륨 페로시안화물 | 청색 |\n| Cu | + | + | + | B | 5%-칼륨 페로시안화물 | 갈색 |\n| Co | ± | ± | ± | B | 0.1%-디티존-클로로포름-NH3 | ± |\n| Ni | - | - | - | B | 1%-디메틸글리옥심-NH3 | 적색 |\n| Mn | + | + | + | A | 알리자린-포화 알코올-NH3 | 보라색 |\n|  |  |  |  |  | 0.05%-벤지딘 10% 아세트산 NaOH | 청색 |\n| Zn | ++ | ++ | ++ | A | 0.1%-디티존-클로로포름-NH3 | 적색 |\n| Al | ++- | +++ | +++ | B | 알미론-알코올-NH3 | 적색 |\n|  |  |  |  |  | 알리자린-포화 알코올-NH3 | 주황색 |\n| As | + | + | + |  | 0.1%-디티존-클로로포름-NH3 | 황색 |\n* A……부탄올-HC(10 : 2 : 1) B……메탄올-HCl(10 : 3)\n\nTable II. 원소의 방출 스펙트럼 주요 선 파장\n| 원소 | 파장 |  | 검출 |\n| --- | --- | --- | --- |\n| Ca | 2922.67 | 4457.78 |  |\n| Ca | 3938.47 |  | + |\n| Mg | 2802.71 | 2852.13 |  |\n| Mg |  | 3823.33 | + |\n| Fe | 2714.42 | 2723.53 |  |\n| Fe | 2720.91 | 2720.9' | + |\n| Cu | 3247.55 | 3273.97 |  |\n| Cu | 3243.84 |  | + |\n| Co | 3243.84 | 3283.45 |  |\n| Co | 3247.70 | 3274.2) | - |\n| Ni | 3413.77 | 3524.54 |  |\n| Ni | 3492.96 | 3515.60 | - |\n| Mn | 3178.53 | 2576.12 |  |\n| Mn | 2593.73 | 2605.65 | + |\n| Zn | 3302.60 | 3345.00 | + |\n| Al | 3944.03 | 3961.54 | + |\n| As | 2238.14 | 2349.84 | + |\n* Co는 뿔 털에서만 검출되었다.\n\n연구소장 주감근 교수님과 물심양면으로 원조해 주신 경희대학교 약학대학 양충호 교수님께 깊은 사의를 드리는 바이다.\n\nIV. 결론 및 고찰\n이상 실험 성적에 의하여 녹용의 미량 원소로 Ca, Mg, Fe, Cu, Zn, Mn, Al, As를 검출 확인하였고 상대, 중대, 하대별 성분상의 차이는 없음을 알았으며 알려진 중요 미량 원소의 대부분이 함유됨을 알 수 있다. 그러나 본 보고에서 실시한 조건하의 종이 크로마토그래피에 의한 녹용 및 녹용 표모 중의 Co의 존부 판단은 매우 곤란하였으나 스펙트럼에 의하여서는 녹용 중에서 Co의 존재를 확인하지 못하였고 녹용 표모에서만 선명한 스펙트럼을 확인하였으므로 본 보고의 조건과 같은 종이 크로마토그래피만으로 Co의 검출을 시도할 때에는 각별히 유의하여야 함을 지적하는 바이다. 끝으로 본 연구에 있어서 지도와 조언을 하여주신 연세대학교 이공대 학장 이길상 교수님, 서울대학교 생약연구소 소장 주감근 교수님과 물심양면으로 원조해 주신 경희대학교 약학대학 양충호 교수님께 깊은 사의를 드리는 바이다.\n\n참고문헌\n1) 용재익: 본 잡지 (1950)\n2) West and Tode. 1. d, \"Text book of Biochemistry.\" 1198(1954)\n3) K.W. Giri and Balakrishnan, Anal chem 27, 1178(1955)\n4) Shihata, \"practical paper chromatography\" 116~137(1947)\n5) Hand Book of chemistry and physics 26th Edition (1942~1943)\n\n◇ 삼십여 년의 선구적 전통과 신용을 자랑하는 ◇\n◇ 한약 제분 제환의 원조·현대 기계 시설 완비 ◇\n신흥제분소\n불제분제환의\n대표 한의사 최흥선\n서울\n전화 ⑦삼오팔칠번"
+ },
+ "summary": "이 논문은 1966년 발표된 녹용의 미량 원소 분석 연구로, 저자는 제1보에서 녹용 수침액의 아미노산을 보고한 데 이어 본 보고에서 녹용의 보약적 가치를 검토하기 위해 미량 원소를 분석하였다. 실험 재료는 서울에서 구입한 녹용을 상대, 중대, 하대로 구분하여 사용하였으며, 원형 종이 크로마토그래피와 분광 분석법을 병행하여 Ca, Mg, Fe, Cu, Co, Ni, Mn, Zn, Al, As 등의 미량 원소를 검출하고자 하였다. 검액 조제를 위해 녹용을 500°C에서 10시간, 700~800°C에서 10시간 회화시킨 후 왕수로 용해하고 증류수로 희석·농축하여 사용하였다. 크로마토그래피 전개 용매로는 n-부탄올-아세트산-물(10:2:1)과 메탄올-HCl(10:5)을 사용하였고, 발색 시약으로는 디티존 클로로포름 용액 등을 사용하였다. 실험 결과 Ca, Mg, Fe, Cu, Zn, Mn, Al, As가 검출되었으며 상대, 중대, 하대 간 성분 차이는 없었다. Co는 종이 크로마토그래피로는 판단이 어려웠으나 분광 분석 결과 녹용 자체에서는 확인되지 않고 녹용 표모(털)에서만 선명한 스펙트럼이 확인되어, Co 검출 시 크로마토그래피 단독 사용에 주의가 필요함을 지적하였다. 저자는 지도와 원조를 해준 여러 교수들에게 감사의 뜻을 표하였다.",
+ "scripts": {
+  "podcast_title": "1966년 대한한의학회지 구논문 소개",
+  "narration": "1966년 대한한의학회지에 실린 녹용의 미량 원소 분석 연구를 소개합니다. 저자는 앞서 녹용 수침액에서 아미노산을 보고한 데 이어, 이번에는 녹용의 보약적 가치를 살피기 위해 미량 원소를 조사했습니다. 실험에는 서울에서 구입한 녹용을 머리 쪽 상대, 중간 중대, 꼬리 쪽 하대로 나누어 사용했습니다. 분석 방법으로 원형 종이 크로마토그래피와 분광 분석법을 함께 썼습니다. 검액을 만들 때는 녹용을 고온에서 태워 재로 만든 뒤 왕수로 녹이고 증류수로 여러 번 농축해 산을 제거했습니다. 전개 용매는 부탄올과 아세트산, 물 혼합액과 메탄올과 염산 혼합액을 썼고, 발색에는 디티존 클로로포름 용액 등을 사용했습니다. 그 결과 칼슘, 마그네슘, 철, 구리, 아연, 망간, 알루미늄, 비소가 검출되었고, 부위별 성분 차이는 나타나지 않았습니다. 다만 코발트는 종이 크로마토그래피만으로는 판단이 어려웠고, 분광 분석에서는 녹용 자체에서는 확인되지 않고 털에서만 선명한 신호가 나와, 코발트 검출 시 크로마토그래피만 쓰는 데는 주의가 필요하다고 지적했습니다. 저자는 지도와 도움을 준 여러 교수들에게 감사의 뜻을 전했습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1966년 대한한의학회지에 실린 녹용 연구 논문을 함께 살펴보려고 합니다. 이 논문은 녹용에 어떤 미량 원소가 들어 있는지 분석한 내용인데요, 먼저 이 연구를 왜 시작했는지부터 여쭤보고 싶습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 저자는 앞서 발표한 첫 번째 연구에서 녹용 수침액에 있는 아미노산을 조사했습니다. 류신과 메티오닌 같은 필수 아미노산 여섯 종류를 확인했다고 보고했고요. 이번 논문은 그 연장선으로, 녹용이 보약으로서 어떤 가치를 가지는지 살펴보기 위해 미량 원소를 분석한 것입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "실제 분석 결과는 어떻게 나왔나요? 어떤 원소들이 검출되었는지 말씀해 주시겠어요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "칼슘, 마그네슘, 철, 구리, 아연, 망간, 알루미늄, 비소가 검출되었습니다. 부위별로 보면 칼슘은 상대보다 중대와 하대에서 더 진하게 나타났고, 마그네슘과 아연, 망간은 세 부위에서 비슷하게 보였습니다. 철은 중대와 하대에서 더 강하게 검출되었고요. 구리와 알루미늄, 비소도 확인되었습니다. 다만 니켈은 검출되지 않았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 상대, 중대, 하대 사이에 성분 차이가 있었다고 볼 수 있을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "논문에서는 부위별 성분상의 차이는 없다고 결론 내렸습니다. 검출된 원소들이 세 부위에서 대체로 비슷하게 나타났기 때문입니다. 알려진 중요 미량 원소 대부분이 들어 있다는 점도 함께 언급하고 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "코발트 검출에 관해서는 논문에서 특별히 주의를 당부했다고 들었는데요, 어떤 내용인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "코발트는 종이 크로마토그래피만으로는 있는지 없는지 판단하기 매우 어려웠다고 합니다. 그런데 분광 분석으로 보니 녹용 자체에서는 코발트 존재를 확인하지 못했고, 녹용 표모, 즉 털에서만 선명한 스펙트럼이 나왔습니다. 그래서 코발트를 찾을 때 크로마토그래피만 단독으로 쓰는 경우에는 각별히 주의해야 한다고 지적했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "네, 오늘 함께 살펴본 1966년 녹용 미량 원소 연구, 과거의 분석 방법과 결과를 통해 녹용의 성분을 이해하려는 노력을 엿볼 수 있었습니다. 전문가님, 오늘 말씀 감사합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "감사합니다. 다음에도 유익한 논문 이야기로 찾아뵙겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1966년 대한한의학회지에 실린 녹용 연구 논문을 함께 살펴보려고 합니다. 이 논문은 녹용에 어떤 미량 원소가 들어 있는지 분석한 내용인데요, 먼저 이 연구를 왜 시작했는지부터 여쭤보고 싶습니다.\n\n전문가: 네. 저자는 앞서 발표한 첫 번째 연구에서 녹용 수침액에 있는 아미노산을 조사했습니다. 류신과 메티오닌 같은 필수 아미노산 여섯 종류를 확인했다고 보고했고요. 이번 논문은 그 연장선으로, 녹용이 보약으로서 어떤 가치를 가지는지 살펴보기 위해 미량 원소를 분석한 것입니다.\n\n진행자: 실제 분석 결과는 어떻게 나왔나요? 어떤 원소들이 검출되었는지 말씀해 주시겠어요?\n\n전문가: 칼슘, 마그네슘, 철, 구리, 아연, 망간, 알루미늄, 비소가 검출되었습니다. 부위별로 보면 칼슘은 상대보다 중대와 하대에서 더 진하게 나타났고, 마그네슘과 아연, 망간은 세 부위에서 비슷하게 보였습니다. 철은 중대와 하대에서 더 강하게 검출되었고요. 구리와 알루미늄, 비소도 확인되었습니다. 다만 니켈은 검출되지 않았습니다.\n\n진행자: 그렇다면 상대, 중대, 하대 사이에 성분 차이가 있었다고 볼 수 있을까요?\n\n전문가: 논문에서는 부위별 성분상의 차이는 없다고 결론 내렸습니다. 검출된 원소들이 세 부위에서 대체로 비슷하게 나타났기 때문입니다. 알려진 중요 미량 원소 대부분이 들어 있다는 점도 함께 언급하고 있습니다.\n\n진행자: 코발트 검출에 관해서는 논문에서 특별히 주의를 당부했다고 들었는데요, 어떤 내용인가요?\n\n전문가: 코발트는 종이 크로마토그래피만으로는 있는지 없는지 판단하기 매우 어려웠다고 합니다. 그런데 분광 분석으로 보니 녹용 자체에서는 코발트 존재를 확인하지 못했고, 녹용 표모, 즉 털에서만 선명한 스펙트럼이 나왔습니다. 그래서 코발트를 찾을 때 크로마토그래피만 단독으로 쓰는 경우에는 각별히 주의해야 한다고 지적했습니다.\n\n진행자: 네, 오늘 함께 살펴본 1966년 녹용 미량 원소 연구, 과거의 분석 방법과 결과를 통해 녹용의 성분을 이해하려는 노력을 엿볼 수 있었습니다. 전문가님, 오늘 말씀 감사합니다.\n\n전문가: 감사합니다. 다음에도 유익한 논문 이야기로 찾아뵙겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1966_4_7_417_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 84.31,
+   "bytes": 506109,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1966_4_7_417_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 10,
+   "gap_sec": 0.35,
+   "duration_sec": 165.94,
+   "bytes": 995853,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "営고",
+   "corrected": "擔고",
+   "reason": "문맥상 '擔고(받들고)'가 타당하며 '営'은 오독"
+  },
+  {
+   "ocr": "a.斗",
+   "corrected": "a.斗",
+   "reason": "원문 유지, 판독 불명 가능성 있으나 교정 근거 약함"
+  },
+  {
+   "ocr": "二紙",
+   "corrected": "二紙",
+   "reason": "원문 유지, '二紙' 표기 확인 필요"
+  },
+  {
+   "ocr": "i)",
+   "corrected": "1)",
+   "reason": "전개용매 항목 번호로 '1)'가 타당"
+  },
+  {
+   "ocr": "n-Butarol",
+   "corrected": "n-Butanol",
+   "reason": "용매명 오기로 'n-Butanol'이 일반적"
+  },
+  {
+   "ocr": "Methanol-C-HCl",
+   "corrected": "Methanol-HCl",
+   "reason": "표기 중복으로 'Methanol-HCl'로 정리"
+  },
+  {
+   "ocr": "Alzaria",
+   "corrected": "Alzaria",
+   "reason": "원문 유지, 시약명 판독 불명 가능"
+  },
+  {
+   "ocr": "Alminon",
+   "corrected": "Alminon",
+   "reason": "원문 유지, 시약명 판독 불명 가능"
+  },
+  {
+   "ocr": "N.(NO3)2",
+   "corrected": "Ni(NO3)2",
+   "reason": "원소 기호 오기로 'Ni'가 타당"
+  },
+  {
+   "ocr": "Z.(NO3)2",
+   "corrected": "Zn(NO3)2",
+   "reason": "원소 기호 오기로 'Zn'이 타당"
+  },
+  {
+   "ocr": "A.CI3",
+   "corrected": "AlCl3",
+   "reason": "원소 기호 및 화학식 오기로 'AlCl3'가 타당"
+  },
+  {
+   "ocr": "5g 식",
+   "corrected": "5g 씩",
+   "reason": "조사 오기로 '씩'이 타당"
+  },
+  {
+   "ocr": "王水を",
+   "corrected": "王水를",
+   "reason": "일본어 조사 혼입으로 '를'로 교정"
+  },
+  {
+   "ocr": "蒸溜水を",
+   "corrected": "蒸溜水를",
+   "reason": "일본어 조사 혼입으로 '를'로 교정"
+  },
+  {
+   "ocr": "0.5nm",
+   "corrected": "0.5mm",
+   "reason": "단위 오기로 'mm'가 타당"
+  },
+  {
+   "ocr": "기리로",
+   "corrected": "기리로",
+   "reason": "원문 유지, '기리로' 표기 확인 필요"
+  },
+  {
+   "ocr": "캐스",
+   "corrected": "가스",
+   "reason": "오기로 '가스'가 타당"
+  },
+  {
+   "ocr": "Spectroscop e",
+   "corrected": "Spectroscope",
+   "reason": "띄어쓰기 오기로 'Spectroscope'로 정리"
+  },
+  {
+   "ocr": "Alzaria saturated alcohol solution",
+   "corrected": "Alzaria saturated alcohol solution",
+   "reason": "원문 유지, 시약명 판독 불명 가능"
+  },
+  {
+   "ocr": "0.2% Alminon alcohol solution",
+   "corrected": "0.2% Alminon alcohol solution",
+   "reason": "원문 유지, 시약명 판독 불명 가능"
+  },
+  {
+   "ocr": "1% Dimethylglyoxime alcohol solution",
+   "corrected": "1% Dimethylglyoxime alcohol solution",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "5% Potassium ferocyanide solution",
+   "corrected": "5% Potassium ferrocyanide solution",
+   "reason": "철자 오기로 'ferrocyanide'가 일반적"
+  },
+  {
+   "ocr": "0.05% Benzidine 10% Acetic acid solution: C-NH4OH",
+   "corrected": "0.05% Benzidine 10% Acetic acid solution: C-NH4OH",
+   "reason": "원문 유지, 표기 확인 필요"
+  },
+  {
+   "ocr": "a.斗를 倒立시키고",
+   "corrected": "a.斗를 倒立시키고",
+   "reason": "원문 유지, 'a.斗' 판독 불명 가능"
+  },
+  {
+   "ocr": "二紙에 展開하도록하였다",
+   "corrected": "二紙에 展開하도록하였다",
+   "reason": "원문 유지, '二紙' 의미 확인 필요"
+  },
+  {
+   "ocr": "i) n-Butarol-Acetic acid-water (10 : 2 : i)",
+   "corrected": "i) n-Butanol-Acetic acid-water (10 : 2 : 1)",
+   "reason": "용매명 및 비율 오기 교정"
+  },
+  {
+   "ocr": "ii) Methanol-C-HCl (10 : 5)",
+   "corrected": "ii) Methanol-HCl (10 : 5)",
+   "reason": "중복 문자 정리"
+  },
+  {
+   "ocr": "N.(NO3)2, Mn(NO3)2, Z.(NO3)2, A.CI3",
+   "corrected": "Ni(NO3)2, Mn(NO3)2, Zn(NO3)2, AlCl3",
+   "reason": "원소 기호 및 화학식 오기 일괄 교정"
+  },
+  {
+   "ocr": "王水を 少量씩 滴加하여",
+   "corrected": "王水를 少量씩 滴加하여",
+   "reason": "일본어 조사 교정"
+  },
+  {
+   "ocr": "蒸溜水を 加하여",
+   "corrected": "蒸溜水를 加하여",
+   "reason": "일본어 조사 교정"
+  },
+  {
+   "ocr": "0.5nm 기리로",
+   "corrected": "0.5mm 기리로",
+   "reason": "단위 오기 교정"
+  },
+  {
+   "ocr": "NH3 캐스",
+   "corrected": "NH3 가스",
+   "reason": "오기 교정"
+  },
+  {
+   "ocr": "Spectroscop e",
+   "corrected": "Spectroscope",
+   "reason": "띄어쓰기 오기 교정"
+  },
+  {
+   "ocr": "5% Potassium ferocyanide",
+   "corrected": "5% Potassium ferrocyanide",
+   "reason": "철자 오기 교정"
+  },
+  {
+   "ocr": "Alzaria saturated alcohol solution",
+   "corrected": "Alzaria saturated alcohol solution",
+   "reason": "원문 유지, 시약명 확인 필요"
+  },
+  {
+   "ocr": "0.2% Alminon alcohol solution",
+   "corrected": "0.2% Alminon alcohol solution",
+   "reason": "원문 유지, 시약명 확인 필요"
+  },
+  {
+   "ocr": "a) Chromatography 用 檢液의 調製",
+   "corrected": "a) Chromatography 用 檢液의 調製",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "g) Chromatography 의 操作",
+   "corrected": "g) Chromatography 의 操作",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "Merck 會社製 特級試藥",
+   "corrected": "Merck 會社製 特級試藥",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "K. W. Giri S. Balakrishnan $^{3)}$",
+   "corrected": "K. W. Giri S. Balakrishnan 3)",
+   "reason": "인용 표기 정리"
+  },
+  {
+   "ocr": "Shimadzu Q. F. 6) Type Spectroscop e",
+   "corrected": "Shimadzu Q. F. 6) Type Spectroscope",
+   "reason": "기기명 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "0.1% Dithizone chloroform solution.",
+   "corrected": "0.1% Dithizone chloroform solution.",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "thod 로 撮影한 Spectrum 5 에 依하여 確認하였 다.",
+   "corrected": "method 로 撮影한 Spectrum 5 에 依하여 確認하였 다.",
+   "reason": "문맥상 'method'의 오탈자로 판단됨"
+  },
+  {
+   "ocr": "時의 灰化操作과",
+   "corrected": "時의 灰化操作과",
+   "reason": "원문 유지 (교정 불필요)"
+  },
+  {
+   "ocr": "5%-5-potassium ferocyanide.",
+   "corrected": "5%-potassium ferrocyanide.",
+   "reason": "화학 시약명 'ferrocyanide'의 오탈자로 판단됨"
+  },
+  {
+   "ocr": "5%-potassium Feroxciyanide.",
+   "corrected": "5%-potassium ferrocyanide.",
+   "reason": "화학 시약명 'ferrocyanide'의 오탈자로 판단됨"
+  },
+  {
+   "ocr": "0.05%-Bendizine 10% acetic-acid NaOH",
+   "corrected": "0.05%-Bendizine 10% acetic-acid NaOH",
+   "reason": "원문 유지 (교정 불확실, review_candidates 참조)"
+  },
+  {
+   "ocr": "Almiron-alcohol-NH3",
+   "corrected": "Alizarin-alcohol-NH3",
+   "reason": "문맥상 'Alizarin'의 오탈자로 추정됨"
+  },
+  {
+   "ocr": "Eutaro'-HC(10 : 2 : 1)",
+   "corrected": "Eutaro'-HC(10 : 2 : 1)",
+   "reason": "원문 유지 (교정 불확실, review_candidates 참조)"
+  },
+  {
+   "ocr": "Metharo'-HCl(10 : 3)",
+   "corrected": "Metharo'-HCl(10 : 3)",
+   "reason": "원문 유지 (교정 불확실, review_candidates 참조)"
+  },
+  {
+   "ocr": "2720.9'",
+   "corrected": "2720.91",
+   "reason": "숫자 '1'이 아포스트로피로 오독된 것으로 추정됨"
+  },
+  {
+   "ocr": "3274.2)",
+   "corrected": "3274.20",
+   "reason": "숫자 '0'이 괄호로 오독된 것으로 추정됨"
+  },
+  {
+   "ocr": "rom horn hair",
+   "corrected": "from horn hair",
+   "reason": "문맥상 'from'의 오탈자로 판단됨"
+  },
+  {
+   "ocr": "$Co^3$",
+   "corrected": "$Co^3$",
+   "reason": "원문 유지 (교정 불확실, review_candidates 참조)"
+  },
+  {
+   "ocr": "2576.12",
+   "corrected": "2576.12",
+   "reason": "원문 유지 (교정 불확실, review_candidates 참조)"
+  },
+  {
+   "ocr": "3944.03",
+   "corrected": "3944.03",
+   "reason": "원문 유지 (교정 불확실, review_candidates 참조)"
+  },
+  {
+   "ocr": "2238.14",
+   "corrected": "2238.14",
+   "reason": "원문 유지 (교정 불확실, review_candidates 참조)"
+  },
+  {
+   "ocr": "2349.84",
+   "corrected": "2349.84",
+   "reason": "원문 유지 (교정 불확실, review_candidates 참조)"
+  },
+  {
+   "ocr": "Zu",
+   "corrected": "Zn",
+   "reason": "Trace Element 문맥상 아연(Zn)으로 교정"
+  },
+  {
+   "ocr": "mn",
+   "corrected": "Mn",
+   "reason": "망간 원소 기호 대문자 표기"
+  },
+  {
+   "ocr": "A'",
+   "corrected": "Al",
+   "reason": "알루미늄 원소 기호로 판독"
+  },
+  {
+   "ocr": "仗게",
+   "corrected": "께",
+   "reason": "조사 '께'의 오독으로 교정"
+  },
+  {
+   "ocr": "드리하는바이다",
+   "corrected": "드리는 바이다",
+   "reason": "문맥상 자연스러운 표현으로 교정"
+  },
+  {
+   "ocr": "알었으며",
+   "corrected": "알았으며",
+   "reason": "원문 유지(판독 이상 없음)"
+  },
+  {
+   "ocr": "困難하였으나",
+   "corrected": "困難하였으나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "確認치못하였고",
+   "corrected": "確認치 못하였고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "確認하였음으로",
+   "corrected": "確認하였으므로",
+   "reason": "문맥상 '하였으므로'로 교정"
+  },
+  {
+   "ocr": "格別히",
+   "corrected": "格別히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "글으로",
+   "corrected": "끝으로",
+   "reason": "문맥상 '끝으로'의 오독으로 교정"
+  },
+  {
+   "ocr": "大理工大學長",
+   "corrected": "大理工大學長",
+   "reason": "원문 유지(연세대 이공대 학장 표기)"
+  },
+  {
+   "ocr": "生藥",
+   "corrected": "生藥",
+   "reason": "원문 유지(뒤 이어짐 추정)"
+  },
+  {
+   "ocr": "本志",
+   "corrected": "本誌",
+   "reason": "잡지·학술지 표기상 '本誌'로 교정"
+  },
+  {
+   "ocr": "1. d",
+   "corrected": "1. d",
+   "reason": "원문 유지(판독 불명, review_candidates 참조)"
+  },
+  {
+   "ocr": "1198(1954)",
+   "corrected": "1198(1954)",
+   "reason": "원문 유지(페이지 번호 가능성, review_candidates 참조)"
+  },
+  {
+   "ocr": "Bakiakis hnan",
+   "corrected": "Bakiakis hnan",
+   "reason": "원문 유지(인명 판독 불명, review_candidates 참조)"
+  },
+  {
+   "ocr": "116~137)1947)",
+   "corrected": "116~137)1947)",
+   "reason": "원문 유지(괄호 불균형, review_candidates 참조)"
+  },
+  {
+   "ocr": "26 th",
+   "corrected": "26th",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不製粉製丸의",
+   "corrected": "不製粉製丸의",
+   "reason": "원문 유지(문구 판독 불명, review_candidates 참조)"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "b) Circular paper chromatography 用 裝置",
+   "issue": "장치 설명의 항목 기호(b)가 앞선 제목 나열과 대응하는지 확인 필요",
+   "detail": "원문 구조상 a), b) 등 항목 기호의 대응 관계 검토"
+  },
+  {
+   "location": "a.斗를 倒立시키고",
+   "issue": "'a.斗' 판독 불명",
+   "detail": "용기 또는 장치 부품명일 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "二紙에 展開하도록하였다",
+   "issue": "'二紙' 의미 불명",
+   "detail": "전개지를 두 장 사용했다는 뜻인지 확인 필요"
+  },
+  {
+   "location": "i) n-Butarol-Acetic acid-water (10 : 2 : i)",
+   "issue": "용매명 및 비율 표기 오류 가능성",
+   "detail": "'n-Butanol'과 비율 '10:2:1'인지 원문 대조 필요"
+  },
+  {
+   "location": "ii) Methanol-C-HCl (10 : 5)",
+   "issue": "용매 표기 중복 가능성",
+   "detail": "'Methanol-HCl'인지 확인 필요"
+  },
+  {
+   "location": "Alzaria saturated alcohol solution / 0.2% Alminon alcohol solution",
+   "issue": "시약명 판독 불명",
+   "detail": "실제 시약명인지 원문 또는 참고문헌 대조 필요"
+  },
+  {
+   "location": "5% Potassium ferocyanide solution",
+   "issue": "철자 확인 필요",
+   "detail": "'ferrocyanide'인지 확인"
+  },
+  {
+   "location": "0.05% Benzidine 10% Acetic acid solution: C-NH4OH",
+   "issue": "표기 의미 불명",
+   "detail": "혼합 시약 표기 방식 확인 필요"
+  },
+  {
+   "location": "N.(NO3)2, Z.(NO3)2, A.CI3",
+   "issue": "원소 기호 및 화학식 오기",
+   "detail": "'Ni(NO3)2, Zn(NO3)2, AlCl3'로 읽히나 원문 대조 필요"
+  },
+  {
+   "location": "0.5nm 기리로",
+   "issue": "단위 및 표현 확인 필요",
+   "detail": "'0.5mm'인지, '기리로' 표현이 적절한지 확인"
+  },
+  {
+   "location": "NH3 캐스",
+   "issue": "표기 오기 가능성",
+   "detail": "'NH3 가스'인지 확인"
+  },
+  {
+   "location": "Spectroscop e",
+   "issue": "기기명 띄어쓰기 오류 가능성",
+   "detail": "'Spectroscope'인지 확인"
+  },
+  {
+   "location": "K. W. Giri S. Balakrishnan $^{3)}$",
+   "issue": "인용 출처 확인 필요",
+   "detail": "실제 문헌 존재 여부 및 표기 방식 확인"
+  },
+  {
+   "location": "Shimadzu Q. F. 6) Type Spectroscop e",
+   "issue": "기기명 및 인용 번호 확인 필요",
+   "detail": "모델명 표기 및 '6)' 인용 대응 확인"
+  },
+  {
+   "location": "*淑明女子大學校 藥學大學",
+   "issue": "소속 표기 확인",
+   "detail": "저자 소속 표기 방식 확인"
+  },
+  {
+   "location": "[FOOTER] 2 ( 3 )",
+   "issue": "지면 번호 표기 확인",
+   "detail": "쪽수 표기 방식 확인"
+  },
+  {
+   "location": "上帶 中帶 下帶別로 區別하여 檢體로 使用하였으며",
+   "issue": "검체 구분 표현 확인",
+   "detail": "鹿茸 부위 구분 용어인지 확인 필요"
+  },
+  {
+   "location": "500°C 近方에서 約 10時間 灰化하고 繼續 700~800°C 으로 上昇시켜 約 10時間에 完全灰化",
+   "issue": "회화로 조건 수치 확인",
+   "detail": "온도·시간 기재의 실제 실험 조건 여부 확인"
+  },
+  {
+   "location": "呈色試液을 噴霧하고 다시 NH3 캐스를 濾紙에 接觸시켜",
+   "issue": "실험 조작 표현 확인",
+   "detail": "'NH3 가스 접촉' 조작의 구체적 의미 확인"
+  },
+  {
+   "location": "Merck 會社製 特級試藥을 使用하였으며 下記 藥品의 各 1%水溶液을 만들었다.",
+   "issue": "시약 등급 및 농도 표기 확인",
+   "detail": "'特級試藥'과 '1%水溶液' 표기의 정확성 확인"
+  },
+  {
+   "location": "Table I, Mn 행 하단",
+   "issue": "0.05%-Bendizine 10% acetic-acid NaOH — 시약명 'Bendizine'의 정확한 표기 확인 필요 (Bendizine? Benzidine? 등)",
+   "detail": "원형 표기 유지, 화학 시약명 판독 불확실"
+  },
+  {
+   "location": "Table I, Al 행 하단",
+   "issue": "Almiron-alcohol-NH3 — 'Almiron'은 'Alizarin'의 오탈자 가능성 있음",
+   "detail": "교정 시도했으나 원문 확인 필요"
+  },
+  {
+   "location": "Table I, footnote *",
+   "issue": "Eutaro'-HC(10 : 2 : 1) 및 Metharo'-HCl(10 : 3) — 용매명 'Eutaro'', 'Metharo''의 정확한 표기 확인 필요",
+   "detail": "원형 표기 유지, 용매명 판독 불확실"
+  },
+  {
+   "location": "Table II, Co 행",
+   "issue": "$Co^3$ 표기 — 'Co^3'이 Co의 이온 상태를 의미하는지, 단순 오탈자인지 확인 필요",
+   "detail": "원문 그대로 유지"
+  },
+  {
+   "location": "Table II, Mn 행 첫 번째 파장",
+   "issue": "2576.12 — Mn의 주요 선 파장으로 2576.12가 적절한지 확인 필요 (일반적으로 Mn은 2576.12 Å 부근 선이 있음)",
+   "detail": "수치 자체는 존재할 수 있으나 문맥상 확인 권장"
+  },
+  {
+   "location": "Table II, Al 행",
+   "issue": "3944.03, 3961.54 — Al의 주요 선 파장으로 적절한지 확인 필요",
+   "detail": "수치 확인 권장"
+  },
+  {
+   "location": "Table II, As 행",
+   "issue": "2238.14, 2349.84 — As의 주요 선 파장으로 적절한지 확인 필요",
+   "detail": "수치 확인 권장"
+  },
+  {
+   "location": "Table II, footnote *",
+   "issue": "Co was only detected rom horn hair. — 'rom'은 'from'의 오탈자, 'horn hair'가 사슴뿔 털을 의미하는지 확인 필요",
+   "detail": "교정 시도함"
+  },
+  {
+   "location": "Table I, Ni 행",
+   "issue": "1%-Dimethyl glyoxime-NH3 — 시약명 표기 및 농도 표기 확인 필요",
+   "detail": "원형 유지"
+  },
+  {
+   "location": "Table I, Zn 행",
+   "issue": "0.1%-Dithizone-chloroform-NH3 — 시약명 및 농도 표기 확인 필요",
+   "detail": "원형 유지"
+  },
+  {
+   "location": "Table I, As 행",
+   "issue": "0.1%-Dithizone-chloroform-NH3 — 시약명 및 농도 표기 확인 필요",
+   "detail": "원형 유지"
+  },
+  {
+   "location": "Table I, Co 행",
+   "issue": "0.1%-Dithizone-chloroform-NH3 — 시약명 및 농도 표기 확인 필요",
+   "detail": "원형 유지"
+  },
+  {
+   "location": "Table I, header",
+   "issue": "Develop* solvent. — '*' 표기가 footnote와 연결되는지 확인 필요",
+   "detail": "원형 유지"
+  },
+  {
+   "location": "Table I, header",
+   "issue": "Co or — 'Co or'가 'Color or'의 약어인지 확인 필요",
+   "detail": "원형 유지"
+  },
+  {
+   "location": "Table II, header",
+   "issue": "Wave / length 열 분할 — 원문에서 'Wave'와 'length'가 별도 열로 나뉘어 있는지 확인 필요",
+   "detail": "OCR 구조상 분할된 것으로 보임"
+  },
+  {
+   "location": "Table II, Fe 행 두 번째",
+   "issue": "2720.9' — 아포스트로피가 숫자 '1'의 오독인지 확인 필요",
+   "detail": "교정 시도함"
+  },
+  {
+   "location": "Table II, Co 행 두 번째",
+   "issue": "3274.2) — 닫는 괄호가 숫자 '0'의 오독인지 확인 필요",
+   "detail": "교정 시도함"
+  },
+  {
+   "location": "본문, a) 항목",
+   "issue": "Circular paper chromatography 用 檢液調製 時의 灰化操作과 同一한 方法으로 鹿茸의 上帶 中帶 下帶別로 灰化한 檢體를 使用하였다. — 문장 중간에 줄바꿈이 있어 원문 레이아웃 확인 필요",
+   "detail": "의미 전달에는 문제 없으나 원문 배열 확인 권장"
+  },
+  {
+   "location": "본문, b) 항목",
+   "issue": "arc me- thod 로 撮影한 Spectrum 5 — 'Spectrum 5'의 '5'가 로마숫자 V인지 아라비아숫자 5인지 확인 필요",
+   "detail": "원형 유지"
+  },
+  {
+   "location": "FOOTER",
+   "issue": "( 4 ) 3 — 페이지 번호 또는 권호 표시로 보이나 정확한 의미 확인 필요",
+   "detail": "원형 유지"
+  },
+  {
+   "location": "謝辭 부분 '仗게'",
+   "issue": "조사 '께'의 오독 가능성, 원문 대조 필요",
+   "detail": "원문 인쇄 상태 확인 필요"
+  },
+  {
+   "location": "謝辭 끝 '드리하는바이다'",
+   "issue": "문장 종결 표현 자연스럽지 않음, 원문 확인 필요",
+   "detail": "원문 대조 권장"
+  },
+  {
+   "location": "Trace Element 목록 'A'",
+   "issue": "Al(알루미늄)인지 다른 원소인지 판독 불명",
+   "detail": "원문 및 문맥 확인 필요"
+  },
+  {
+   "location": "문헌 2) '1. d'",
+   "issue": "저자/서명 표기 오독 가능성",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "문헌 2) '1198(1954)'",
+   "issue": "페이지 번호인지 연도 표기인지 불명",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "문헌 3) 'Bakiakis hnan'",
+   "issue": "인명 판독 불명, 철자 오류 가능성",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "문헌 4) 괄호 '116~137)1947)'",
+   "issue": "괄호 불균형, 페이지/연도 표기 확인 필요",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "문헌 5) '(1942~1943)'",
+   "issue": "판 연도 범위 표기 확인 필요",
+   "detail": "원문 대조 필요"
+  },
+  {
+   "location": "본문 '生藥' 이후 절단",
+   "issue": "문장/목록이 이어지다 끊긴 것으로 보임",
+   "detail": "앞뒤 청크 연결 확인 필요"
+  },
+  {
+   "location": "광고문 '不製粉製丸의'",
+   "issue": "문구 판독 불명, 의미 파악 어려움",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "Figure caption '- Figure Type: logo'",
+   "issue": "OCR 구조 메타데이터가 본문에 섞여 있음",
+   "detail": "편집 시 제거 여부 확인"
+  },
+  {
+   "location": "FOOTER '4 ( 5 )'",
+   "issue": "쪽수/권호 표기 의미 불명",
+   "detail": "원문 레이아웃 확인 필요"
+  },
+  {
+   "location": "電話 '⑦三五八七番'",
+   "issue": "원형 숫자/기호 혼용, 실제 번호 확인 필요",
+   "detail": "원문 대조 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 11.65,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T08:22:38.391081+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 34.32,
+   "usage": {
+    "prompt_tokens": 4319,
+    "completion_tokens": 8212,
+    "total_tokens": 12531
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 12.27,
+   "usage": {
+    "prompt_tokens": 2829,
+    "completion_tokens": 2406,
+    "total_tokens": 5235,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 7.81,
+   "usage": {
+    "prompt_tokens": 2975,
+    "completion_tokens": 1491,
+    "total_tokens": 4466,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 88.23,
+   "dialogue_elapsed_sec": 27.94
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1966_4_7_417/document_parse_enhanced.json",
+  "layout_analysis": "working/1966_4_7_417/layout_analysis.json",
+  "ocr_reading_order": "working/1966_4_7_417/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1966_4_7_417/solar_restore_raw.json",
+  "solar_translate_raw": "working/1966_4_7_417/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1966_4_7_417/solar_scripts_raw.json",
+  "analysis": "working/1966_4_7_417/analysis.json",
+  "scripts": "working/1966_4_7_417/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1509,
+    "2": 1420,
+    "3": 727
+   },
+   "ocr_page_chars": {
+    "1": 1584,
+    "2": 1490,
+    "3": 763
+   },
+   "min_page_chars": 727,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 53,
+   "audio": {
+    "narration": {
+     "duration_sec": 84.31,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 506109
+    },
+    "dialogue": {
+     "duration_sec": 165.94,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 995853
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T08:25:53+09:00"
+ }
+}
