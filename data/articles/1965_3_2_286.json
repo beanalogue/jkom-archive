@@ -1,0 +1,7464 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T22:21:21+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_2_286",
+  "number": "286",
+  "year": 1965,
+  "volume": 3,
+  "issue": 2,
+  "issue_month": "Mar 1965",
+  "title": "腎臟鹽에 關한 漢方的治驗",
+  "authors": "尹 吉 榮",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_3_2_10.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_3_2_10.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=286",
+  "pages": 5,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 790449,
+  "sha256": "aa8008d86e73772ca58e0c70ddfbf3735a03d5b3975df45f6dc2a3552496634f",
+  "page_count": 5,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.08,
+      "y1": 0.635,
+      "n_columns": 45
+     },
+     {
+      "band": 1,
+      "y0": 0.658,
+      "y1": 0.928,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.57,
+     "row_neighbors_avg": 18.24,
+     "element_tall_ratio": 0.986
+    }
+   },
+   "element_count": 76,
+   "word_count": 873
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.086,
+      "y1": 0.352,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.373,
+      "y1": 0.641,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.662,
+      "y1": 0.929,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 35.35,
+     "row_neighbors_avg": 19.14,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 88,
+   "word_count": 1055
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.082,
+      "y1": 0.353,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.374,
+      "y1": 0.646,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.665,
+      "y1": 0.934,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 32.41,
+     "row_neighbors_avg": 18.98,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 87,
+   "word_count": 1056
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.089,
+      "y1": 0.358,
+      "n_columns": 11
+     },
+     {
+      "band": 1,
+      "y0": 0.38,
+      "y1": 0.648,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.666,
+      "y1": 0.939,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 36.34,
+     "row_neighbors_avg": 20.28,
+     "element_tall_ratio": 0.955
+    }
+   },
+   "element_count": 69,
+   "word_count": 1036
+  },
+  {
+   "page": 5,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.088,
+      "y1": 0.356,
+      "n_columns": 25
+     },
+     {
+      "band": 1,
+      "y0": 0.378,
+      "y1": 0.646,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.669,
+      "y1": 0.938,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 31.5,
+     "row_neighbors_avg": 17.77,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 82,
+   "word_count": 892
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.104,
+    0.053,
+    0.168,
+    0.068
+   ],
+   "word_count": 1,
+   "text": "1-629"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.827,
+    0.086,
+    0.886,
+    0.135
+   ],
+   "word_count": 4,
+   "text": "臨床治驗"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.837,
+    0.162,
+    0.882,
+    0.281
+   ],
+   "word_count": 3,
+   "text": "腎臟炎에"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.08,
+    0.681,
+    0.347
+   ],
+   "word_count": 30,
+   "text": "臨床醫에 도움이 될수있게腎臟炎治療에關하여講義를해달라는大韓漢醫學會의請託을받고좀倘恍하지않을수없었습니다。"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.093,
+    0.598,
+    0.346
+   ],
+   "word_count": 9,
+   "text": "첫째로 臨床하시는 漢醫師 여러분들이 오히"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.081,
+    0.569,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "려拙者보다 많은經驗과 넓은識見을 갖추셨"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.081,
+    0.541,
+    0.346
+   ],
+   "word_count": 8,
+   "text": "을것이고 둘째로拙者로서別般이렇다고릴"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.081,
+    0.514,
+    0.346
+   ],
+   "word_count": 7,
+   "text": "知識을 갖지 못하였기 때문입니다。그러나 서"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.083,
+    0.488,
+    0.346
+   ],
+   "word_count": 9,
+   "text": "로의經驗을주고받는다는 것은 또한意味있"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.083,
+    0.461,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "는것으로 思料되어 敢히 그間 東醫大에서 臨"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.081,
+    0.432,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "床實習時間에 얻은 몇가지材料를基礎로하여"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.381,
+    0.081,
+    0.405,
+    0.265
+   ],
+   "word_count": 2,
+   "text": "여러분게 말씀드리고저합니다。"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.094,
+    0.375,
+    0.347
+   ],
+   "word_count": 6,
+   "text": "흔히들腎臟炎은浮腫即水腫이라고합니까"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.324,
+    0.084,
+    0.347,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "그러나 正確히 말하면 腎臟炎이 곧 浮腫일 수"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.083,
+    0.319,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "는 없고 浮腫이 반드시 腎臟炎은 아니며 腎臟"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.267,
+    0.082,
+    0.29,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "炎에 반드시 浮腫이 踞著한 것도 아닙니다。"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.094,
+    0.262,
+    0.345
+   ],
+   "word_count": 14,
+   "text": "元來 漢醫學에는 腎臟炎이라는 用語는 없는"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.082,
+    0.234,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "것같습니다。洋方에서는 病理解剖學的 所見에"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.082,
+    0.205,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "따라 腎臟炎이라는 病名을 부친 것이고 漢方"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.083,
+    0.176,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "에서는 證候學的 으로 浮腫 또는 水腫으로 名"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.083,
+    0.148,
+    0.346
+   ],
+   "word_count": 8,
+   "text": "한 것이기 때문에 서로 곡 같지는 않지만腎"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.082,
+    0.12,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "臟炎의 主徵으로 浮腫이 隨伴하고 漢方에서"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.869,
+    0.673,
+    0.892,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "또一切飲을 痰飲이라고도 합니다。水腫中"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.839,
+    0.658,
+    0.862,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "에는 腎臟性水腫이 있으며 水鼓에는 腹水가"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.658,
+    0.837,
+    0.928
+   ],
+   "word_count": 16,
+   "text": "있고 水腫에는 粘液水腫 및 鬱血性浮腫이 있"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.658,
+    0.81,
+    0.928
+   ],
+   "word_count": 9,
+   "text": "음니다。그러므로 漢方에서는 心囊水 胃内水"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.658,
+    0.782,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "脏水 胸水 脇下水 腸上水 腹水 腸間水 皮膚"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.731,
+    0.658,
+    0.755,
+    0.928
+   ],
+   "word_count": 18,
+   "text": "水四肢水等과 轉血性 및 粘液水腫으로 分裂다"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.703,
+    0.66,
+    0.726,
+    0.751
+   ],
+   "word_count": 1,
+   "text": "고 하겠읍니다。"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.671,
+    0.7,
+    0.928
+   ],
+   "word_count": 17,
+   "text": "炎症 靜脈栓塞에 依於純粋한 局所的 으로發"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.658,
+    0.672,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "하는 것을 除外하면 心臟性浮腫 肝臟性浮腫"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.658,
+    0.644,
+    0.928
+   ],
+   "word_count": 18,
+   "text": "營養性浮腫內分泌性浮腫腎炎性浮腫 非주로"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.658,
+    0.617,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "| 제型 浮腫 등으로 大別할수 있습니다。그巾"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.658,
+    0.59,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "腎臟疾患에 依한 것은 腎炎性浮腫 및 비주로"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.658,
+    0.561,
+    0.796
+   ],
+   "word_count": 8,
+   "text": "제型浮腫의 二種입니다"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.671,
+    0.532,
+    0.928
+   ],
+   "word_count": 16,
+   "text": "水腫脚氣 即 脚氣浮腫은 下肢에 오는 浮腫"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.661,
+    0.504,
+    0.928
+   ],
+   "word_count": 17,
+   "text": "으로 心臟性 腎臟性과 血管運動 障礙性이 있"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.453,
+    0.658,
+    0.475,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "습니다。大概脚氣는 비타민B의缺乏에서 오"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.658,
+    0.448,
+    0.928
+   ],
+   "word_count": 18,
+   "text": "는營養障碍로血液組織內的水分交換機轉의"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.658,
+    0.419,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "變化률 일으킴으로서發生된다고 洋方에서는"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.658,
+    0.391,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "말하고 있는데 漢方에서는 脾胃濕과 腎三焦의"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.658,
+    0.364,
+    0.928
+   ],
+   "word_count": 17,
+   "text": "水道不利와 肺氣不和와 外濕侵入으로 오는 것"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.658,
+    0.337,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "으로 濕痰 濕冷 濕熱로 分하고 있습니다。"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.285,
+    0.658,
+    0.308,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "粘液水腫은 壓痕을 남기지 않는 浮腫으로 이"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.658,
+    0.281,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "것을 洋方에서는 甲狀腺機能減退症에서 오는"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.658,
+    0.254,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "것으로 甲狀腺異狀 腦下垂體異狀 또는 인슈린"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.203,
+    0.658,
+    0.226,
+    0.928
+   ],
+   "word_count": 8,
+   "text": "注射로 온다고 합니다。이것들은 漢方에서陰"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.658,
+    0.199,
+    0.928
+   ],
+   "word_count": 16,
+   "text": "火衰微로 三焦水道가 不利하여 오는 水脹이라"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.658,
+    0.176,
+    0.751
+   ],
+   "word_count": 1,
+   "text": "고 보겠습니다。"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.124,
+    0.67,
+    0.147,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "消耗性浮腫 即 惡液質性浮腫에 있어서는浮"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.658,
+    0.118,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "腫이手足의背面에오고呼吸困難이나「지아"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.451,
+    0.941,
+    0.534,
+    0.954
+   ],
+   "word_count": 3,
+   "text": "- 29 -"
+  },
+  {
+   "id": 383,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.838,
+    0.312,
+    0.881,
+    0.544
+   ],
+   "word_count": 7,
+   "text": "關한 漢方的治験"
+  },
+  {
+   "id": 384,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.772,
+    0.312,
+    0.805,
+    0.5351
+   ],
+   "word_count": 9,
+   "text": "四 綜合學術講座 抄稿 —"
+  },
+  {
+   "id": 385,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.312,
+    0.756,
+    0.4874
+   ],
+   "word_count": 3,
+   "text": "尹 吉 榮"
+  },
+  {
+   "id": 386,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.66,
+    0.3703,
+    0.682,
+    0.6351
+   ],
+   "word_count": 11,
+   "text": "浮腫 또는 水腫이라고 하는 것이이에 合致 됨"
+  },
+  {
+   "id": 387,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.63,
+    0.3716,
+    0.653,
+    0.6344
+   ],
+   "word_count": 12,
+   "text": "으로 洋方의 腎臟炎은 漢方의 水腫이라고"
+  },
+  {
+   "id": 388,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.3703,
+    0.626,
+    0.5156
+   ],
+   "word_count": 3,
+   "text": "흔히 말하게 된것입니다。"
+  },
+  {
+   "id": 389,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.3828,
+    0.598,
+    0.6354
+   ],
+   "word_count": 18,
+   "text": "浮腫은 體液調節障害로 細胞外液量이 病的"
+  },
+  {
+   "id": 390,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.3726,
+    0.571,
+    0.6354
+   ],
+   "word_count": 13,
+   "text": "으로 増加하는 状態를 状態를 말하는 것으로 皮膚皮"
+  },
+  {
+   "id": 391,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.3709,
+    0.544,
+    0.6351
+   ],
+   "word_count": 15,
+   "text": "下組織 體腔內에 液體的異狀集積으로 일어남"
+  },
+  {
+   "id": 392,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.3703,
+    0.514,
+    0.6354
+   ],
+   "word_count": 13,
+   "text": "니다。洋方에서는 肋膜腔內에 集積하면 胸水"
+  },
+  {
+   "id": 393,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.3713,
+    0.486,
+    0.6354
+   ],
+   "word_count": 13,
+   "text": "라고하고 心囊內에 集合하면 心囊水라고 하며"
+  },
+  {
+   "id": 394,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.435,
+    0.3713,
+    0.457,
+    0.6354
+   ],
+   "word_count": 14,
+   "text": "腹腔內에 集的하면 腹水라고 합니다。 漢方에"
+  },
+  {
+   "id": 395,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.3713,
+    0.43,
+    0.6354
+   ],
+   "word_count": 11,
+   "text": "서는 이를 飲 停水 또는 水稲이라고 하고 胃内"
+  },
+  {
+   "id": 396,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.3713,
+    0.4,
+    0.6354
+   ],
+   "word_count": 18,
+   "text": "水률 心下 停水라고 하며 心囊 水률 飲積 心痛(胃"
+  },
+  {
+   "id": 397,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.3713,
+    0.374,
+    0.6354
+   ],
+   "word_count": 7,
+   "text": "内水を 말하는 경우도 있음을)이라고하고 胸水"
+  },
+  {
+   "id": 398,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.3713,
+    0.347,
+    0.6354
+   ],
+   "word_count": 15,
+   "text": "를 水結胸 肺水률 肺飲이라고 하여 그所在와"
+  },
+  {
+   "id": 399,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.3713,
+    0.319,
+    0.6291
+   ],
+   "word_count": 7,
+   "text": "形證을 따라서 여러가지로 말하고 있습니다。"
+  },
+  {
+   "id": 400,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.27,
+    0.3716,
+    0.292,
+    0.6354
+   ],
+   "word_count": 14,
+   "text": "또는 八飲이라고 하여 留飲 癖飲 疾飲 流飲 溢"
+  },
+  {
+   "id": 401,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.3679,
+    0.264,
+    0.6354
+   ],
+   "word_count": 13,
+   "text": "飲伏飲 懸飲으로 分하기로하고 水腫 水敏水"
+  },
+  {
+   "id": 402,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.3696,
+    0.235,
+    0.6354
+   ],
+   "word_count": 12,
+   "text": "脈으로 分하기로 합니다。八飲을考察하면 留"
+  },
+  {
+   "id": 403,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.3696,
+    0.207,
+    0.6354
+   ],
+   "word_count": 14,
+   "text": "飲은 胸水이고 癖飲은 兩脇下水이고 懸飲과"
+  },
+  {
+   "id": 404,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.3696,
+    0.181,
+    0.6354
+   ],
+   "word_count": 16,
+   "text": "流飲은 脇下水이고 支飲은 肺水이고 溢飲은"
+  },
+  {
+   "id": 405,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.3696,
+    0.152,
+    0.6354
+   ],
+   "word_count": 17,
+   "text": "四肢水이고 伏飲은 膈上水이고 痰飲은 腸間水"
+  },
+  {
+   "id": 406,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.3696,
+    0.118,
+    0.4153
+   ],
+   "word_count": 1,
+   "text": "입니다。"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.778,
+    0.056,
+    0.843,
+    0.071
+   ],
+   "word_count": 1,
+   "text": "1-630"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.83,
+    0.086,
+    0.859,
+    0.352
+   ],
+   "word_count": 6,
+   "text": "노|제를 隨伴하지 않으며 蛋白尿가 없는 浮"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.086,
+    0.829,
+    0.351
+   ],
+   "word_count": 14,
+   "text": "腫으로 癌腫 貧血 肺結核 糖尿病 또는 一時的"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.086,
+    0.799,
+    0.351
+   ],
+   "word_count": 10,
+   "text": "鐵鐵에서 오는 것이라고 洋方에서 말하는 데"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.748,
+    0.086,
+    0.771,
+    0.308
+   ],
+   "word_count": 5,
+   "text": "이것이 漢方에서 말하는 虛浮입니다。"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.099,
+    0.744,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "洋方에서 말하는 筋脈血栓浮腫은 瘀血性浮"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.693,
+    0.086,
+    0.716,
+    0.352
+   ],
+   "word_count": 14,
+   "text": "腫인 짓같으며 肝臟性浮腫은 黃疸 其他肝臟의"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.666,
+    0.086,
+    0.69,
+    0.352
+   ],
+   "word_count": 13,
+   "text": "症狀이 있으며 全身에 浮腫이 오며 壓痕을 남"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.638,
+    0.086,
+    0.661,
+    0.352
+   ],
+   "word_count": 8,
+   "text": "기지 않는 것으로 토아 漢方의 水脈이 아닌가"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.099,
+    0.605,
+    0.352
+   ],
+   "word_count": 7,
+   "text": "浮腫이 있으며「지아노|제」또는 呼吸困難"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.086,
+    0.576,
+    0.352
+   ],
+   "word_count": 16,
+   "text": "이 隨伴하고 身體下詳에 浮腫이 오며 臥位에"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.086,
+    0.549,
+    0.352
+   ],
+   "word_count": 15,
+   "text": "서는 背下部立位에는下肢 그中에도踝部に 나"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.086,
+    0.521,
+    0.352
+   ],
+   "word_count": 13,
+   "text": "타나는것은 查血性浮腫即 心臟性浮腫으로心"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.47,
+    0.086,
+    0.494,
+    0.352
+   ],
+   "word_count": 16,
+   "text": "育衰弱에서 오는浮腫이 漢方의 虛浮가 皮肉"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.442,
+    0.086,
+    0.465,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "이 薄腫하고 按後 起한다고 한 것인가 합니"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.086,
+    0.438,
+    0.352
+   ],
+   "word_count": 15,
+   "text": "다。 이浮腫에 있어 查血이 腎臟에 起하면 蛋"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.086,
+    0.411,
+    0.234
+   ],
+   "word_count": 6,
+   "text": "白尿를呈하는 것입니다。"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.36,
+    0.099,
+    0.383,
+    0.352
+   ],
+   "word_count": 16,
+   "text": "腎炎性浮腫은 組織間液壓의 增加 血管內膜"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.332,
+    0.086,
+    0.356,
+    0.352
+   ],
+   "word_count": 18,
+   "text": "의 障害에 依한 透過性的 亢進에 依한 組織間"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.086,
+    0.327,
+    0.352
+   ],
+   "word_count": 14,
+   "text": "液的 透過體가 增加하는 것이 큰部分입니다"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.086,
+    0.299,
+    0.352
+   ],
+   "word_count": 15,
+   "text": "Za의 貯留가 있을 때에는 細胞外液의 Za 濃度를"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.086,
+    0.272,
+    0.352
+   ],
+   "word_count": 14,
+   "text": "上昇하였기 때문에 水的貯留即 浮腫이 起합"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.086,
+    0.244,
+    0.352
+   ],
+   "word_count": 15,
+   "text": "니다。 또 或時는 尿細管의 障碍도 著明하고따"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.086,
+    0.216,
+    0.352
+   ],
+   "word_count": 14,
+   "text": "다서 네프로제|性浮腫의 成因인 蛋白質의 傷"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.167,
+    0.086,
+    0.189,
+    0.352
+   ],
+   "word_count": 7,
+   "text": "失도 이에 加하는 일이있습니다。 이렇게되면"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.13,
+    0.086,
+    0.163,
+    0.352
+   ],
+   "word_count": 16,
+   "text": "皮膚中에 液體가 集合하는 것으로 皮膚水腫이"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.086,
+    0.125,
+    0.352
+   ],
+   "word_count": 16,
+   "text": "起하니 内經에서 水가 上下도 皮膚에 流溢한"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.086,
+    0.106,
+    0.346
+   ],
+   "word_count": 7,
+   "text": "다는 것이 바로 이것을 가르친 것 같습니다。"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.055,
+    0.097,
+    0.078,
+    0.352
+   ],
+   "word_count": 15,
+   "text": "네프로제型浮腫의 主要한 原因은 蛋白質傷"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.833,
+    0.373,
+    0.859,
+    0.638
+   ],
+   "word_count": 15,
+   "text": "失의結果로서 多量의 水와 Za가 組織間液에"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.805,
+    0.373,
+    0.828,
+    0.641
+   ],
+   "word_count": 15,
+   "text": "移行하고 一方細尿管에 있어서는 體內의 増加"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.778,
+    0.373,
+    0.801,
+    0.584
+   ],
+   "word_count": 6,
+   "text": "에 伴하지 않기 때문이라고 합니다。"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.749,
+    0.389,
+    0.772,
+    0.641
+   ],
+   "word_count": 15,
+   "text": "그러므로 絲球體의 炎症疾患을 絲球體腎炎"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.723,
+    0.373,
+    0.746,
+    0.641
+   ],
+   "word_count": 15,
+   "text": "細尿管의 變化疾患을 네프로|계兩者混合된"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.695,
+    0.373,
+    0.718,
+    0.641
+   ],
+   "word_count": 12,
+   "text": "것을 混合腎炎이라 區別하기로 하나 大體로"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.667,
+    0.373,
+    0.689,
+    0.641
+   ],
+   "word_count": 14,
+   "text": "臨床에 있어 細尿管症狀이 特히 強하면 네프"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.373,
+    0.663,
+    0.641
+   ],
+   "word_count": 15,
+   "text": "로|제型(期)라고 하며 尿細管上 皮細胞를 侵"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.612,
+    0.373,
+    0.635,
+    0.641
+   ],
+   "word_count": 10,
+   "text": "한疾患을 네프로|제라고하지만 近來는 絲球"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.584,
+    0.373,
+    0.607,
+    0.641
+   ],
+   "word_count": 13,
+   "text": "體的 病變에서 二次的 으로 生하는 것에 지나지"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.373,
+    0.579,
+    0.521
+   ],
+   "word_count": 3,
+   "text": "않는다고 보고 있습니다。"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.386,
+    0.552,
+    0.641
+   ],
+   "word_count": 18,
+   "text": "絲球體腎炎의 症候로 浮腫 血壓亢進血尿가"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.501,
+    0.373,
+    0.524,
+    0.641
+   ],
+   "word_count": 14,
+   "text": "三徵이 됩니다 浮腫은 最初에는 顏面 特히"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.373,
+    0.497,
+    0.641
+   ],
+   "word_count": 12,
+   "text": "上眼部에 나타나며 必發性은 아닙니다。 血尿"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.373,
+    0.47,
+    0.641
+   ],
+   "word_count": 14,
+   "text": "는肉眼으로 잘 보이지 않고 顯微鏡的 血尿이"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.42,
+    0.373,
+    0.443,
+    0.641
+   ],
+   "word_count": 17,
+   "text": "나往往 肉眼的의 赤褐色을 呈하는 肉眼的 血"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.392,
+    0.373,
+    0.414,
+    0.459
+   ],
+   "word_count": 2,
+   "text": "尿도있습니다。"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.364,
+    0.386,
+    0.387,
+    0.641
+   ],
+   "word_count": 12,
+   "text": "네푸로|제症候로는 浮腫과 蛋白尿를 들수"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.336,
+    0.373,
+    0.358,
+    0.453
+   ],
+   "word_count": 2,
+   "text": "가 있습니다。"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.308,
+    0.388,
+    0.331,
+    0.641
+   ],
+   "word_count": 16,
+   "text": "蛋白尿は 大多數の 病的状態에서 證明되는"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.279,
+    0.373,
+    0.302,
+    0.641
+   ],
+   "word_count": 10,
+   "text": "生理的으로오는 極少量의 蛋白質이고"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.251,
+    0.373,
+    0.274,
+    0.641
+   ],
+   "word_count": 14,
+   "text": "理的인 眞性蛋白質도 있으니 이는 病이 아님"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.373,
+    0.246,
+    0.641
+   ],
+   "word_count": 17,
+   "text": "니다。 또 食餌性蛋白尿 寒冷蛋白尿 神經性又"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.373,
+    0.218,
+    0.641
+   ],
+   "word_count": 19,
+   "text": "는 情緒運動性蛋白尿 腎臟觸診性 蛋白尿 는生"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.373,
+    0.192,
+    0.641
+   ],
+   "word_count": 15,
+   "text": "理的蛋白尿에 屬합니다。 病的인 것은 腎臟蛋"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.373,
+    0.163,
+    0.641
+   ],
+   "word_count": 19,
+   "text": "白尿 心臟蛋白尿 查血性蛋白永 熱性疾患의 熱"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.112,
+    0.373,
+    0.135,
+    0.641
+   ],
+   "word_count": 19,
+   "text": "性蛋白永 黃疸性蛋白尿 萎黃性蛋白尿 等이 있"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.373,
+    0.106,
+    0.641
+   ],
+   "word_count": 10,
+   "text": "옵니다。 그러므로 蛋白尿만으로 腎盲炎이라고"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.055,
+    0.373,
+    0.078,
+    0.47
+   ],
+   "word_count": 2,
+   "text": "할 수 없습니다。"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.833,
+    0.673,
+    0.857,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "寒藤炎의 浮腫은 대제로 最初에는 醫而轉"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.805,
+    0.662,
+    0.828,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "히 眼驗에 나타나며 後에 全身에의집니다。그"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.778,
+    0.662,
+    0.801,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "래서 内經에서 水는 目窠上에서 始起하니目"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.749,
+    0.662,
+    0.772,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "案上이 微腫한다고 모든 水氣은 微腫이 目下"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.662,
+    0.744,
+    0.928
+   ],
+   "word_count": 11,
+   "text": "에서 먼저 불수 있고股은塞하고足壓이癢"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.693,
+    0.662,
+    0.716,
+    0.928
+   ],
+   "word_count": 11,
+   "text": "하며 腹이 大하면 이미 水腫이 된것이라고 한"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.666,
+    0.662,
+    0.688,
+    0.722
+   ],
+   "word_count": 1,
+   "text": "것입니다。"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.638,
+    0.673,
+    0.661,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "體表面에 있어서의 浮腫은 指壓痕을 남기는"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.611,
+    0.662,
+    0.634,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "것으로 이를 診察함에는 骨部上에서 指壓을"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.583,
+    0.662,
+    0.606,
+    0.928
+   ],
+   "word_count": 11,
+   "text": "加하는 것이 適例입니다。 例를들면 前額 또는"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.662,
+    0.579,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "下腿脛骨陵等입니다。 그러므로 内經에서 附腫"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.662,
+    0.551,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "者는 積水로 病이 生한것이라고 한것입니다。"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.662,
+    0.522,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "指壓痕을 가르켜 漢方에서는 按肉如澤腫者 又"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.662,
+    0.495,
+    0.884
+   ],
+   "word_count": 10,
+   "text": "按之沒指者는 水腫이라고 하였읍니다。"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.675,
+    0.467,
+    0.927
+   ],
+   "word_count": 15,
+   "text": "慢性腎臓炎 即 瘖蓄腎의 경우에는 心臟障礙"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.662,
+    0.44,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "가 起함으로 그때 일어나는 浮臟은 一部는腎"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.662,
+    0.414,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "臟性 一部는 心臟性입니다。 이것을 漢方에서는"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.363,
+    0.662,
+    0.386,
+    0.821
+   ],
+   "word_count": 7,
+   "text": "陰火衰微로 보고 있습니다。"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.335,
+    0.675,
+    0.358,
+    0.928
+   ],
+   "word_count": 9,
+   "text": "豆浮腫에는 妊娠때문에 오는수가 있습니다"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.662,
+    0.33,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "이것을 洋方에서는 妊娠中毒 또는 妊娠腎이라"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.28,
+    0.662,
+    0.303,
+    0.928
+   ],
+   "word_count": 9,
+   "text": "고하는데 漢方에서는 子腫이라고 합니다。萬"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.662,
+    0.275,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "一 이로因해 痙攣을 發作하면 子癇이라고 합"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.662,
+    0.247,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "니다。 病理解剖學的 으로는 主로 尿細管의 變"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.662,
+    0.22,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "性이나 絲球體變性을 合併하기도 합니다。 徵"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.17,
+    0.662,
+    0.193,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "候로는 高血壓 蛋白尿 浮腫을 들수 있습니다。"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.662,
+    0.165,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "叙上한 바로서 漢方의 水腫中에는 洋方에서"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.662,
+    0.137,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "말하는 絲球體腎炎 네프로|계 萎縮腎 妊娠腎"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.662,
+    0.107,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "等이 內包된것으로 이것이 水腫中에 가장代"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.057,
+    0.662,
+    0.08,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "泼的으 로 取扱되었다는 것을 알 수 있습니다。"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.416,
+    0.941,
+    0.498,
+    0.954
+   ],
+   "word_count": 3,
+   "text": "- 30 -"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.079,
+    0.058,
+    0.143,
+    0.073
+   ],
+   "word_count": 1,
+   "text": "1-631"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.094,
+    0.872,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "洋方에서 말하는腎臓炎中에는結核性腎炎"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.082,
+    0.842,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "이 있는데 이 病은 自覺的症狀이 顯著하지 않"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.084,
+    0.812,
+    0.35
+   ],
+   "word_count": 16,
+   "text": "으며 疼痛은 末期에 輸尿管의 潰瘍을 合併할"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.083,
+    0.784,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "대비로서著明합니다 膿尿는 立較的早期에"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.083,
+    0.756,
+    0.35
+   ],
+   "word_count": 9,
+   "text": "發顯하는 것이 要緊하지만 初期에 있어서는"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.082,
+    0.728,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "尿中의 膿成分이 甚히 僅微하여 오래 看過하"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.083,
+    0.7,
+    0.35
+   ],
+   "word_count": 10,
+   "text": "는 수가 많습니다。 또는 오래 蛋白尿만을 呈"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.083,
+    0.672,
+    0.35
+   ],
+   "word_count": 7,
+   "text": "하는데 그치는 것도 있습니다。血尿는本症候"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.083,
+    0.644,
+    0.35
+   ],
+   "word_count": 12,
+   "text": "에서 흔이 보나 初期에는 稀有합니다。腎臟의"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.083,
+    0.618,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "腫脹이 觸知되며 腎臟壓痛을 感할때는 末期에"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.083,
+    0.589,
+    0.142
+   ],
+   "word_count": 2,
+   "text": "屬합니다。"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.083,
+    0.564,
+    0.351
+   ],
+   "word_count": 12,
+   "text": "觸診하려면患者에게病臥位를取케하고膝及"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.083,
+    0.535,
+    0.351
+   ],
+   "word_count": 13,
+   "text": "脣으로서下肢를屈하게하고檢者一方의手"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.483,
+    0.083,
+    0.508,
+    0.351
+   ],
+   "word_count": 17,
+   "text": "를 腰部背側に 他方의 手를 季肋部側方으로부"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.084,
+    0.481,
+    0.351
+   ],
+   "word_count": 14,
+   "text": "티 上後方에 대고 患者에게 深呼吸을 시키고"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.084,
+    0.454,
+    0.351
+   ],
+   "word_count": 11,
+   "text": "同時에兩手를가지교挾着하게하여診한다"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.098,
+    0.427,
+    0.353
+   ],
+   "word_count": 16,
+   "text": "結核性腎炎의一般症狀은患者가疲労하기"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.086,
+    0.399,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "십고漸次衰弱에陷하는 것입니다。熱은混合"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.086,
+    0.371,
+    0.353
+   ],
+   "word_count": 9,
+   "text": "傳染을 일으키지 않을때는缺하는것이通例"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.086,
+    0.342,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "입니다。壯年으로他の原因없이膿尿가나오"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.086,
+    0.314,
+    0.278
+   ],
+   "word_count": 6,
+   "text": "면 이것을 疑心할수가 있습니다。"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.099,
+    0.288,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "結核에 있어서의 膿尿는 稀薄하고平等하게"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.237,
+    0.087,
+    0.261,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "滷濁하고 가끔乾酪樣物質을混하고또는血"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.21,
+    0.087,
+    0.234,
+    0.353
+   ],
+   "word_count": 10,
+   "text": "尿가伴합니다。血尿가있고또는腎臓痛이"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.087,
+    0.206,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "있을때에는腎臟結石또는腫瘍으로誤診하기"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.087,
+    0.179,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "십습니다。膿尿를못할때는攝護腺膿瘍膀胱炎"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.087,
+    0.152,
+    0.353
+   ],
+   "word_count": 14,
+   "text": "膀胱結石非結核性腎盂炎과鑑別해야합니다。"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.101,
+    0.123,
+    0.353
+   ],
+   "word_count": 12,
+   "text": "이번講義에서腎臓炎治療에關해말씀드리"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.087,
+    0.095,
+    0.353
+   ],
+   "word_count": 9,
+   "text": "려는것은假上한바의 球體腎炎 데프로"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.849,
+    0.374,
+    0.876,
+    0.591
+   ],
+   "word_count": 13,
+   "text": "제 萎縮腎 妊娠腎 結核性腎炎입니다。"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.823,
+    0.387,
+    0.848,
+    0.641
+   ],
+   "word_count": 9,
+   "text": "診斷은上述한바로 알수있을것이나参考"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.375,
+    0.82,
+    0.605
+   ],
+   "word_count": 6,
+   "text": "삼아 다시 要約하여 말씀드리겠습니다。"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.387,
+    0.793,
+    0.641
+   ],
+   "word_count": 15,
+   "text": "腎臟浮腫은 顔面 特히 眼瞼이 先腫하고下"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.375,
+    0.764,
+    0.641
+   ],
+   "word_count": 13,
+   "text": "肢에浮氣가오며 腹大하고全身浮腫이있고"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.375,
+    0.735,
+    0.641
+   ],
+   "word_count": 16,
+   "text": "尿에變化가있고 特히蛋白尿에注意按肉하"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.375,
+    0.708,
+    0.637
+   ],
+   "word_count": 11,
+   "text": "면 泥腫과같으며 鼻頭의 色이微黑합니다。"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.375,
+    0.68,
+    0.642
+   ],
+   "word_count": 14,
+   "text": "指壓을加할에는骨部上이 종으니前額又는"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.375,
+    0.651,
+    0.605
+   ],
+   "word_count": 12,
+   "text": "下腿脛骨棱 또는 附踝上等이 종습니다。"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.388,
+    0.623,
+    0.642
+   ],
+   "word_count": 14,
+   "text": "豫後를 말씀드리면 先起於腹散四肢者는可"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.375,
+    0.596,
+    0.642
+   ],
+   "word_count": 18,
+   "text": "治이나 先起四肢而後歸於腹者외 腹腫 水鼓併"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.375,
+    0.568,
+    0.642
+   ],
+   "word_count": 16,
+   "text": "發者は 猶治입니다。利尿逐水之劑를使用하면"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.375,
+    0.541,
+    0.642
+   ],
+   "word_count": 15,
+   "text": "朝用暮瀉로 腫頤消速이나 數日이 못되어 다시"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.388,
+    0.488,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "病勢가悪化하여 肚上青箭見 瀉後復腫者人"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.376,
+    0.458,
+    0.643
+   ],
+   "word_count": 19,
+   "text": "巾無紋者掌頤無紋者缺盆平者陰囊及室俱腫"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.407,
+    0.376,
+    0.431,
+    0.643
+   ],
+   "word_count": 19,
+   "text": "者足肘膝腫如斗者大便滑泄水腫不消者唇黑"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.376,
+    0.404,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "唇腫齒焦者 脈絕口張足腫者와 心臟極衰하여"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.376,
+    0.377,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "浮氣가臥側으로 몰키고手足背가 腫하고脫"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.376,
+    0.349,
+    0.638
+   ],
+   "word_count": 14,
+   "text": "肉이 極甚하여 二便이 不通하면 死症입니다。"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.39,
+    0.321,
+    0.644
+   ],
+   "word_count": 14,
+   "text": "漢方的으로 治療하려면 大體로 水腫이 顕著"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.378,
+    0.293,
+    0.645
+   ],
+   "word_count": 9,
+   "text": "한것과 그렇지 않은 것으로 大別할 필요가 있"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.241,
+    0.378,
+    0.265,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "으며 水腫이 顯著한 것은 漢方의 水腫 治法을"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.378,
+    0.234,
+    0.507
+   ],
+   "word_count": 4,
+   "text": "活用하면 될것입니다。"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.183,
+    0.391,
+    0.206,
+    0.646
+   ],
+   "word_count": 15,
+   "text": "內經에서 腎은 胃의 關이라 關門이 不利하면"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.378,
+    0.178,
+    0.646
+   ],
+   "word_count": 14,
+   "text": "聚水하여 全身皮膚로 流溢함으로 腑腫하는 것"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.378,
+    0.151,
+    0.646
+   ],
+   "word_count": 14,
+   "text": "은 水病이니 그徵은 腹大하고 小便이니 不利하"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.378,
+    0.123,
+    0.646
+   ],
+   "word_count": 13,
+   "text": "다고하고 膜以下가 腫할때와 膜以上이 腫할"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.378,
+    0.095,
+    0.646
+   ],
+   "word_count": 8,
+   "text": "때의 治法이다름을 말했습니다. 이에 依하면"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.855,
+    0.665,
+    0.88,
+    0.932
+   ],
+   "word_count": 16,
+   "text": "腰以下の 腫은 利水を爲主로하고 腰以上の"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.665,
+    0.851,
+    0.851
+   ],
+   "word_count": 9,
+   "text": "腫은 發汗을爲主로 해야합니다。"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.677,
+    0.824,
+    0.932
+   ],
+   "word_count": 15,
+   "text": "漢醫學辭典에는 脾肺腎三臟의 病으로 其本"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.771,
+    0.666,
+    0.795,
+    0.932
+   ],
+   "word_count": 11,
+   "text": "은 腎에 있고 其標는 肺에 있고 그 制는 脾에"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.743,
+    0.666,
+    0.767,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "있는것으로 肺虛하면 氣不化精하여 化水하고"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.666,
+    0.738,
+    0.932
+   ],
+   "word_count": 16,
+   "text": "脾虛하면 土不制水로 反剋하며 腎虛하면 水無"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.666,
+    0.709,
+    0.932
+   ],
+   "word_count": 14,
+   "text": "所主라 妄行하여 水가 歸經치 못하여 逆합으"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.666,
+    0.682,
+    0.932
+   ],
+   "word_count": 15,
+   "text": "로上冷하니 脾에 傳入하면 肌肉이 腫하고 肺"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.666,
+    0.653,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "에傳入하면 氣息喘急한다。 이를 나누워 말하"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.666,
+    0.626,
+    0.932
+   ],
+   "word_count": 11,
+   "text": "면 三臟이 各各 主하는 바가 있으니 통털어"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.666,
+    0.598,
+    0.932
+   ],
+   "word_count": 13,
+   "text": "말할 것같으면 除火가 衰微하여 腎中的 氣가"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.547,
+    0.666,
+    0.571,
+    0.932
+   ],
+   "word_count": 12,
+   "text": "能히화하지 못함으로 水運이 不通하면 聚水가"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.666,
+    0.544,
+    0.851
+   ],
+   "word_count": 6,
+   "text": "流溢하여 腫한다고 하였읍니다。"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.682,
+    0.517,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "그러므로 漢方에서는 腎脾 胃肺 機能障"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.667,
+    0.49,
+    0.934
+   ],
+   "word_count": 8,
+   "text": "群가要因이된다고 하겠읍니다。그리고 陰火"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.667,
+    0.461,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "가 衰微한것이 가장 主因이라고 할 수 있겠음"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.681,
+    0.405,
+    0.934
+   ],
+   "word_count": 16,
+   "text": "脾胃는 管衛의 出處이며 營은 血液循環과"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.354,
+    0.667,
+    0.377,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "衛는淋巴循環과 關係가있습니다。腎이 胃의"
+  },
+  {
+   "id": 221,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.667,
+    0.349,
+    0.934
+   ],
+   "word_count": 10,
+   "text": "關이라는것은 胃에서 消化되어 吸收된것을"
+  },
+  {
+   "id": 222,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.667,
+    0.322,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "淨化排泄하는 機關이라는말이니 濾過作用을"
+  },
+  {
+   "id": 223,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.667,
+    0.294,
+    0.766
+   ],
+   "word_count": 1,
+   "text": "말한것같습니다。"
+  },
+  {
+   "id": 224,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.683,
+    0.267,
+    0.934
+   ],
+   "word_count": 11,
+   "text": "그러므로 胃에서 消化不良이된것이 吸收되"
+  },
+  {
+   "id": 225,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.216,
+    0.668,
+    0.239,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "면 腎은 過度한 濾過作業을 해야 하고 이로因"
+  },
+  {
+   "id": 226,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.668,
+    0.209,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "하여 疲勞하게 되어 濾過異常을 일으킬 것입"
+  },
+  {
+   "id": 227,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.668,
+    0.182,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "니다。 또肺는呼吸을 司하는것인데 呼吸에"
+  },
+  {
+   "id": 228,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.668,
+    0.152,
+    0.934
+   ],
+   "word_count": 15,
+   "text": "疲勞로 體內의 氣의 傳導에 異常을 일으키면"
+  },
+  {
+   "id": 229,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.668,
+    0.125,
+    0.934
+   ],
+   "word_count": 13,
+   "text": "腎이 또한 過度한 濾過作業을 해야하고 이로"
+  },
+  {
+   "id": 230,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.075,
+    0.668,
+    0.098,
+    0.934
+   ],
+   "word_count": 12,
+   "text": "因하여 疲勞하게되어 濾過異常을 일으킨 것"
+  },
+  {
+   "id": 231,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.437,
+    0.948,
+    0.517,
+    0.96
+   ],
+   "word_count": 3,
+   "text": "- 31 -"
+  },
+  {
+   "id": 232,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.801,
+    0.065,
+    0.867,
+    0.08
+   ],
+   "word_count": 1,
+   "text": "1-632"
+  },
+  {
+   "id": 233,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.859,
+    0.092,
+    0.88,
+    0.14
+   ],
+   "word_count": 1,
+   "text": "입니다."
+  },
+  {
+   "id": 234,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.091,
+    0.853,
+    0.358
+   ],
+   "word_count": 23,
+   "text": "그러므로 脾胃의 機能障礙나 肺의 機能障礙는 脾胃의 負擔을 增加시킨다고 볼 수가 있겠음니다."
+  },
+  {
+   "id": 235,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.662,
+    0.091,
+    0.768,
+    0.358
+   ],
+   "word_count": 38,
+   "text": "이렇게 되면 根本은 脾胃에 있지만 逆하는 것은 脾胃요 標의 役割을 하는 것은 肺라고 할수있을니다. 그러나 크게 보인 水分의 代謝異常으로 도 골수있음니다."
+  },
+  {
+   "id": 236,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.091,
+    0.657,
+    0.357
+   ],
+   "word_count": 36,
+   "text": "新陳代謝의 異常은 別使가 되어 人身의 諸 機能을 亢進시키는 命門氣인 陰火가 衰微한 탓이라고 할 수도 있습니다."
+  },
+  {
+   "id": 237,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.091,
+    0.572,
+    0.357
+   ],
+   "word_count": 75,
+   "text": "이러한 觀點에서 水腫의 治法에는 上은 發汗하고 下는 利水하는 데 脾胃氣가 不足하면 補하고 肺氣가 不足하면 補하고 腎氣가 不足하면 補하고 陰火가 衰微하면 補火하고 胃氣가 不運하면 運化시키며 運化시키면 先治其標하고 後治其本하며 緩하면 先治其本하고 後治其標하고 下는 것으로 그 根本을 밝히여 治本과 治標를 할것입니다."
+  },
+  {
+   "id": 238,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.091,
+    0.348,
+    0.356
+   ],
+   "word_count": 44,
+   "text": "脾肺氣가 不足하여 水腫이 되면 四君子湯 補中益氣湯之類에 發汗之劑나 利水之劑를 加味하고 胃氣 不運하면 運化시키며 運化시키면 先治其標하고 後治其本하고 後治其標하고 下는 것으로 그 根本을 밝히여 治本과 治標를 할것입니다."
+  },
+  {
+   "id": 239,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.089,
+    0.264,
+    0.356
+   ],
+   "word_count": 51,
+   "text": "化之劑에 發汗之劑나 利水之劑를 加味하고 腎 水不足하여 水腫이 發하였으면 六味地黃湯之 類에 牛膝車前子麥門冬之類를 加味하고 陰火"
+  },
+  {
+   "id": 240,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.089,
+    0.18,
+    0.355
+   ],
+   "word_count": 17,
+   "text": "가 衰微하면 八味地黃湯之類에 牛膝 車前子"
+  },
+  {
+   "id": 241,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.089,
+    0.15,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "五味子之類를 加味하고 元氣常強하여 温補가"
+  },
+  {
+   "id": 242,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.089,
+    0.122,
+    0.353
+   ],
+   "word_count": 13,
+   "text": "必要없으면 神祇之類로 逐水하는 것이 대체임"
+  },
+  {
+   "id": 243,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.089,
+    0.095,
+    0.122
+   ],
+   "word_count": 1,
+   "text": "니다."
+  },
+  {
+   "id": 244,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.859,
+    0.396,
+    0.88,
+    0.648
+   ],
+   "word_count": 13,
+   "text": "그런데 古法에 흔히 補劑를 不用하고 去水"
+  },
+  {
+   "id": 245,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.38,
+    0.852,
+    0.648
+   ],
+   "word_count": 13,
+   "text": "药을 多用하였는데 輕微하면 分利하고 甚하면"
+  },
+  {
+   "id": 246,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.8,
+    0.38,
+    0.824,
+    0.647
+   ],
+   "word_count": 13,
+   "text": "逐水하였음니다。分利에는 五苓散之類를 쓰고"
+  },
+  {
+   "id": 247,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.772,
+    0.38,
+    0.795,
+    0.647
+   ],
+   "word_count": 15,
+   "text": "逐水에는 十聚湯 神祐丸之類를 使用하였읍니다"
+  },
+  {
+   "id": 248,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.395,
+    0.769,
+    0.647
+   ],
+   "word_count": 12,
+   "text": "그러나 近者에는 胃中不化不運이 많으므로"
+  },
+  {
+   "id": 249,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.38,
+    0.741,
+    0.647
+   ],
+   "word_count": 17,
+   "text": "運化之劑에 利水药을 加味하여 分利하는 法을"
+  },
+  {
+   "id": 250,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.688,
+    0.38,
+    0.711,
+    0.647
+   ],
+   "word_count": 11,
+   "text": "많이 使用합니다。그런데 拙者の 經驗을 말씀"
+  },
+  {
+   "id": 251,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.659,
+    0.38,
+    0.682,
+    0.526
+   ],
+   "word_count": 3,
+   "text": "드리면 다음과 같습니다。"
+  },
+  {
+   "id": 252,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.391,
+    0.656,
+    0.646
+   ],
+   "word_count": 16,
+   "text": "脾肺氣가不足하여 腫脹이 오면 四君子湯補"
+  },
+  {
+   "id": 253,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.38,
+    0.627,
+    0.646
+   ],
+   "word_count": 18,
+   "text": "中益氣湯之類에 利水之劑를 加味하여 使用하"
+  },
+  {
+   "id": 254,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.38,
+    0.599,
+    0.646
+   ],
+   "word_count": 16,
+   "text": "고 陰火衰微하여 腫脹이 오면 八味湯之類에"
+  },
+  {
+   "id": 255,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.547,
+    0.38,
+    0.57,
+    0.646
+   ],
+   "word_count": 17,
+   "text": "牛膝車前子 五味子之類를 加味하여 使用하고"
+  },
+  {
+   "id": 256,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.38,
+    0.542,
+    0.646
+   ],
+   "word_count": 17,
+   "text": "素禀이 陽盛多火 환者가 腎虚하여 腫脹이 오면"
+  },
+  {
+   "id": 257,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.38,
+    0.514,
+    0.646
+   ],
+   "word_count": 19,
+   "text": "六味湯之類에 牛膝車前子 麥門冬之類를 加味"
+  },
+  {
+   "id": 258,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.38,
+    0.487,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "하여 使用한은 上述할바있으나 實地臨床에"
+  },
+  {
+   "id": 259,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.436,
+    0.38,
+    0.458,
+    0.646
+   ],
+   "word_count": 14,
+   "text": "있어서는 이런 患者는 老衰患者 他病重態에서"
+  },
+  {
+   "id": 260,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.38,
+    0.43,
+    0.646
+   ],
+   "word_count": 17,
+   "text": "오는 水腫患者 營養不足 又는 虛浮인 水腫患"
+  },
+  {
+   "id": 261,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.38,
+    0.401,
+    0.646
+   ],
+   "word_count": 15,
+   "text": "者 水腫이 惡化하여 重態에 退어진 患者에게"
+  },
+  {
+   "id": 262,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.38,
+    0.374,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "사용하는 것으로 一般患者의 겨개가 胃中이 不"
+  },
+  {
+   "id": 263,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.38,
+    0.347,
+    0.646
+   ],
+   "word_count": 14,
+   "text": "和하고 巾進不運한것이 많아 運脾之劑에 利"
+  },
+  {
+   "id": 264,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.296,
+    0.38,
+    0.32,
+    0.646
+   ],
+   "word_count": 16,
+   "text": "水药을 加味使用하게 되는 것이 十中八九九되"
+  },
+  {
+   "id": 265,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.38,
+    0.291,
+    0.456
+   ],
+   "word_count": 2,
+   "text": "는 것입니다."
+  },
+  {
+   "id": 266,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.391,
+    0.261,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "흔히들 去水药을 使用하는데 分利에는 五苓"
+  },
+  {
+   "id": 267,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.38,
+    0.233,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "散之類를 쓰고逐水去濕에는 十聚湯 神祐丸導"
+  },
+  {
+   "id": 268,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.38,
+    0.207,
+    0.643
+   ],
+   "word_count": 16,
+   "text": "水丸之類를 使用하나 五苓散만으로 는 未及 할"
+  },
+  {
+   "id": 269,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.38,
+    0.178,
+    0.643
+   ],
+   "word_count": 14,
+   "text": "때가 많고 逐水去濕劑는 신속히 水腫이 減退"
+  },
+  {
+   "id": 270,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.38,
+    0.149,
+    0.643
+   ],
+   "word_count": 13,
+   "text": "되나 곧 다시 腫脹이 오며 元氣가 傷하여 그"
+  },
+  {
+   "id": 271,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.38,
+    0.121,
+    0.643
+   ],
+   "word_count": 11,
+   "text": "結果가 좋은 便이 못됩니다。 그래서 拙者は"
+  },
+  {
+   "id": 272,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.38,
+    0.095,
+    0.643
+   ],
+   "word_count": 17,
+   "text": "加味正理湯에다 利水逐水药을 加味하여 四五"
+  },
+  {
+   "id": 273,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.859,
+    0.671,
+    0.879,
+    0.939
+   ],
+   "word_count": 14,
+   "text": "貼을 先用시킨후에 다시 加味正理湯에 利水"
+  },
+  {
+   "id": 274,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.671,
+    0.848,
+    0.938
+   ],
+   "word_count": 13,
+   "text": "药만을加味하고 逐水药은 넣지않고 使用함"
+  },
+  {
+   "id": 275,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.671,
+    0.821,
+    0.704
+   ],
+   "word_count": 1,
+   "text": "니다。"
+  },
+  {
+   "id": 276,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.77,
+    0.683,
+    0.793,
+    0.937
+   ],
+   "word_count": 10,
+   "text": "대게 日再服을 시킵니다。그리고 胎中患者"
+  },
+  {
+   "id": 277,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.67,
+    0.766,
+    0.937
+   ],
+   "word_count": 14,
+   "text": "에 있어서는 輕症이면 俱安湯에 利水药을 加"
+  },
+  {
+   "id": 278,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.715,
+    0.67,
+    0.738,
+    0.937
+   ],
+   "word_count": 14,
+   "text": "味하여 服用시키고 좀 甚하면 全生白朮散 上"
+  },
+  {
+   "id": 279,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.67,
+    0.71,
+    0.937
+   ],
+   "word_count": 17,
+   "text": "는 補中益氣湯에 利水药을 加味하여 服用시킴"
+  },
+  {
+   "id": 280,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.659,
+    0.67,
+    0.682,
+    0.885
+   ],
+   "word_count": 9,
+   "text": "니다。그럼 處方을 下에 紹介합니다。"
+  },
+  {
+   "id": 281,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.682,
+    0.654,
+    0.76
+   ],
+   "word_count": 6,
+   "text": "加味四君子湯"
+  },
+  {
+   "id": 282,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.602,
+    0.682,
+    0.625,
+    0.935
+   ],
+   "word_count": 16,
+   "text": "人蔘 白朮 白茯苓 甘草 澤瀉 猪苓 桂枝 各"
+  },
+  {
+   "id": 283,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.672,
+    0.597,
+    0.758
+   ],
+   "word_count": 6,
+   "text": "一錢薑三棗二"
+  },
+  {
+   "id": 284,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.682,
+    0.568,
+    0.771
+   ],
+   "word_count": 7,
+   "text": "加味補中益氣湯"
+  },
+  {
+   "id": 285,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.68,
+    0.54,
+    0.935
+   ],
+   "word_count": 17,
+   "text": "黃莖一錢半 人參 白朮 白茯苓 澤瀉 車前子"
+  },
+  {
+   "id": 286,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.668,
+    0.511,
+    0.935
+   ],
+   "word_count": 19,
+   "text": "名一錢 陳皮 當歸 甘草各五分 柴間 升麻各三分"
+  },
+  {
+   "id": 287,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.68,
+    0.459,
+    0.746
+   ],
+   "word_count": 5,
+   "text": "加味八味湯"
+  },
+  {
+   "id": 288,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.68,
+    0.428,
+    0.934
+   ],
+   "word_count": 17,
+   "text": "熟地黃 四錢 山藥 山菜艭 各二錢 牧丹皮 澤"
+  },
+  {
+   "id": 289,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.668,
+    0.4,
+    0.934
+   ],
+   "word_count": 18,
+   "text": "瀉 白茯苓 各一錢半 肉桂 附子炮各五分 牛膝"
+  },
+  {
+   "id": 290,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.668,
+    0.371,
+    0.821
+   ],
+   "word_count": 11,
+   "text": "車前子各一錢 五味子五分"
+  },
+  {
+   "id": 291,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.68,
+    0.343,
+    0.77
+   ],
+   "word_count": 7,
+   "text": "加味六味地黃湯"
+  },
+  {
+   "id": 292,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.68,
+    0.315,
+    0.933
+   ],
+   "word_count": 17,
+   "text": "熟地黃 四錢 山藥 山菜艭 各二錢 牧丹皮 白"
+  },
+  {
+   "id": 293,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.667,
+    0.287,
+    0.931
+   ],
+   "word_count": 18,
+   "text": "茯苓 澤瀉 各一錢半 牛膝 車前子 麥門冬 各一"
+  },
+  {
+   "id": 294,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.237,
+    0.667,
+    0.258,
+    0.682
+   ],
+   "word_count": 1,
+   "text": "錢"
+  },
+  {
+   "id": 295,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.679,
+    0.229,
+    0.719
+   ],
+   "word_count": 3,
+   "text": "十聚湯"
+  },
+  {
+   "id": 296,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.177,
+    0.679,
+    0.2,
+    0.931
+   ],
+   "word_count": 19,
+   "text": "大棗十枚 芫花(散) 甘遂 大棗 (泡去骨一作"
+  },
+  {
+   "id": 297,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.667,
+    0.174,
+    0.724
+   ],
+   "word_count": 5,
+   "text": "炒)各等分"
+  },
+  {
+   "id": 298,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.666,
+    0.117,
+    0.93
+   ],
+   "word_count": 19,
+   "text": "甘遂 芫花 大戟各一兩(俱醋炒) 大黃二兩 黑"
+  },
+  {
+   "id": 299,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.666,
+    0.091,
+    0.787
+   ],
+   "word_count": 9,
+   "text": "丑頭末四兩 輕粉一錢"
+  },
+  {
+   "id": 300,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.426,
+    0.948,
+    0.509,
+    0.96
+   ],
+   "word_count": 4,
+   "text": "- 3 2 -"
+  },
+  {
+   "id": 301,
+   "page": 5,
+   "category": "header",
+   "bbox": [
+    0.098,
+    0.061,
+    0.163,
+    0.076
+   ],
+   "word_count": 1,
+   "text": "1-633"
+  },
+  {
+   "id": 302,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.792,
+    0.088,
+    0.903,
+    0.356
+   ],
+   "word_count": 53,
+   "text": "研爲細末水煮榮肉和丸初服五六九空腹熱湯 送下一日三次漸加至快利爲度小兒服丸如麻 子大隨強弱增損三四歲者三五丸(一般排子大 每回五分)"
+  },
+  {
+   "id": 303,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.102,
+    0.787,
+    0.168
+   ],
+   "word_count": 5,
+   "text": "全生白朮散"
+  },
+  {
+   "id": 304,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.102,
+    0.76,
+    0.356
+   ],
+   "word_count": 15,
+   "text": "人蒸一錢 白朮二錢 茯苓皮八分 甘草三分 當"
+  },
+  {
+   "id": 305,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.089,
+    0.73,
+    0.355
+   ],
+   "word_count": 17,
+   "text": "歸二錢 川芎六分 紫蘇 陳皮各四分 生薑三片"
+  },
+  {
+   "id": 306,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.09,
+    0.7,
+    0.13
+   ],
+   "word_count": 3,
+   "text": "水煮服"
+  },
+  {
+   "id": 307,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.101,
+    0.672,
+    0.166
+   ],
+   "word_count": 5,
+   "text": "加味俱安湯"
+  },
+  {
+   "id": 308,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.622,
+    0.102,
+    0.647,
+    0.356
+   ],
+   "word_count": 16,
+   "text": "當歸川芎 白芍藥各一錢 白朮二錢 黃芩一錢"
+  },
+  {
+   "id": 309,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.09,
+    0.619,
+    0.356
+   ],
+   "word_count": 18,
+   "text": "乃至一錢半 橘皮二錢 砂仁一錢 蘇葉 大卜皮"
+  },
+  {
+   "id": 310,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.09,
+    0.589,
+    0.156
+   ],
+   "word_count": 5,
+   "text": "甘草各五分"
+  },
+  {
+   "id": 311,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.102,
+    0.563,
+    0.28
+   ],
+   "word_count": 12,
+   "text": "加澤瀉茯苓車前子燈心之類"
+  },
+  {
+   "id": 312,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.102,
+    0.534,
+    0.168
+   ],
+   "word_count": 5,
+   "text": "加味正理湯"
+  },
+  {
+   "id": 313,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.483,
+    0.102,
+    0.508,
+    0.352
+   ],
+   "word_count": 17,
+   "text": "蒼朮一錢半 蘇藥 香附子 枳實 萊菔子 各一"
+  },
+  {
+   "id": 314,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.09,
+    0.48,
+    0.355
+   ],
+   "word_count": 17,
+   "text": "錢陳皮 半夏 茯苓 厚朴 霍香 木香七分 甘草"
+  },
+  {
+   "id": 315,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.102,
+    0.424,
+    0.355
+   ],
+   "word_count": 18,
+   "text": "加茯苓增量三分 澤瀉 黑丑各一錢 先用五貼"
+  },
+  {
+   "id": 316,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.089,
+    0.396,
+    0.356
+   ],
+   "word_count": 16,
+   "text": "後에 黑丑을 除하고 猪苓이나 車前子 燈心을"
+  },
+  {
+   "id": 317,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.344,
+    0.09,
+    0.367,
+    0.204
+   ],
+   "word_count": 6,
+   "text": "又加하여使用한다。"
+  },
+  {
+   "id": 318,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.102,
+    0.341,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "叙上한바의處方을絲球體腎炎 네푸로|제"
+  },
+  {
+   "id": 319,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.09,
+    0.312,
+    0.356
+   ],
+   "word_count": 17,
+   "text": "慢性腎炎八萎縮腎V妊娠腎에症候에 따라適"
+  },
+  {
+   "id": 320,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.09,
+    0.284,
+    0.23
+   ],
+   "word_count": 5,
+   "text": "宜하게使用하면됩니다。"
+  },
+  {
+   "id": 321,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.102,
+    0.257,
+    0.356
+   ],
+   "word_count": 15,
+   "text": "腎臟炎浮腫患者는異常食欲을 가짐으로飲"
+  },
+  {
+   "id": 322,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.089,
+    0.228,
+    0.293
+   ],
+   "word_count": 6,
+   "text": "食에 특별한注意를 하여야합니다。"
+  },
+  {
+   "id": 323,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.175,
+    0.102,
+    0.199,
+    0.356
+   ],
+   "word_count": 11,
+   "text": "萬若患者가食欲이 없다고 하면 이는一時"
+  },
+  {
+   "id": 324,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.09,
+    0.169,
+    0.356
+   ],
+   "word_count": 11,
+   "text": "으로 胃腸不和에서 은것임으로 胃腸이 多少"
+  },
+  {
+   "id": 325,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.089,
+    0.141,
+    0.356
+   ],
+   "word_count": 7,
+   "text": "나지면 그食欲은 참을수없이 점잠은 患者라"
+  },
+  {
+   "id": 326,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.09,
+    0.114,
+    0.356
+   ],
+   "word_count": 4,
+   "text": "도 먹은것을속이고 흡쳐먹는수가 많습니다"
+  },
+  {
+   "id": 327,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.876,
+    0.393,
+    0.901,
+    0.645
+   ],
+   "word_count": 10,
+   "text": "그러므로 患者周圍에 飲食物을 두어서는"
+  },
+  {
+   "id": 328,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.85,
+    0.38,
+    0.874,
+    0.645
+   ],
+   "word_count": 7,
+   "text": "안됩니다。飲食의失手률 하면다낫던 것도"
+  },
+  {
+   "id": 329,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.822,
+    0.381,
+    0.845,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "一朝에悪化가 되며 이런일이 重復되면 그만"
+  },
+  {
+   "id": 330,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.794,
+    0.379,
+    0.817,
+    0.646
+   ],
+   "word_count": 8,
+   "text": "치 治療는 점점 힘들게 됩니다。 그러므로 腎"
+  },
+  {
+   "id": 331,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.378,
+    0.79,
+    0.646
+   ],
+   "word_count": 15,
+   "text": "臟炎이 비록甚하고形證이瘦瘡해서虛弱해"
+  },
+  {
+   "id": 332,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.379,
+    0.762,
+    0.646
+   ],
+   "word_count": 13,
+   "text": "보인다 하더라도 老衰로 온 患者 他病的 重態"
+  },
+  {
+   "id": 333,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.378,
+    0.734,
+    0.646
+   ],
+   "word_count": 14,
+   "text": "에서 온 患者危險徵狀에 빠진 患者가 아니면"
+  },
+  {
+   "id": 334,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.683,
+    0.378,
+    0.706,
+    0.646
+   ],
+   "word_count": 12,
+   "text": "반듯이 饑餓療法을施行하며投藥해야합니다"
+  },
+  {
+   "id": 335,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.379,
+    0.678,
+    0.639
+   ],
+   "word_count": 10,
+   "text": "그렇지 않으면 治療率이 대단히 不良합니다。"
+  },
+  {
+   "id": 336,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.391,
+    0.65,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "이饑餓療法에 對하여는 洋方이나 漢方이다"
+  },
+  {
+   "id": 337,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.378,
+    0.622,
+    0.557
+   ],
+   "word_count": 6,
+   "text": "같이 兩論을 세우고 있습니다。"
+  },
+  {
+   "id": 338,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.39,
+    0.595,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "即一部에서는 滋養攝取를 시키며 藥物治療"
+  },
+  {
+   "id": 339,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.378,
+    0.567,
+    0.645
+   ],
+   "word_count": 13,
+   "text": "를 하는 것을主張하고 一部에서는 饑餓療法"
+  },
+  {
+   "id": 340,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.378,
+    0.539,
+    0.645
+   ],
+   "word_count": 11,
+   "text": "을시키며 投藥할것을 主張합니다。拙者の臨"
+  },
+  {
+   "id": 341,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.378,
+    0.512,
+    0.645
+   ],
+   "word_count": 18,
+   "text": "床經驗은 滋養攝取法은 데 단히 成果가 不良하"
+  },
+  {
+   "id": 342,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.379,
+    0.484,
+    0.638
+   ],
+   "word_count": 11,
+   "text": "고 饑餓療法은 成果가 거의 一〇〇%입니다。"
+  },
+  {
+   "id": 343,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.433,
+    0.39,
+    0.456,
+    0.644
+   ],
+   "word_count": 17,
+   "text": "臨床實習時에一年이 되는 胃臟炎患者十六"
+  },
+  {
+   "id": 344,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.405,
+    0.379,
+    0.428,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "名을 治療した는데 全部가 治癒되었음니다。食"
+  },
+  {
+   "id": 345,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.378,
+    0.399,
+    0.645
+   ],
+   "word_count": 12,
+   "text": "鹽을 끊거나 飲食을 주리는데 많은 注意가必"
+  },
+  {
+   "id": 346,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.378,
+    0.371,
+    0.438
+   ],
+   "word_count": 2,
+   "text": "要합니다。"
+  },
+  {
+   "id": 347,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.39,
+    0.344,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "腎臟炎患者에게는 刺戟性食物이나 鹽類는"
+  },
+  {
+   "id": 348,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.378,
+    0.316,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "極害한것이고 飲食의 量이 多少를 莫論하고"
+  },
+  {
+   "id": 349,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.378,
+    0.286,
+    0.626
+   ],
+   "word_count": 8,
+   "text": "먹고난 후에 脹滿함을 느끼면 害롭습니다。"
+  },
+  {
+   "id": 350,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.236,
+    0.39,
+    0.259,
+    0.645
+   ],
+   "word_count": 10,
+   "text": "쉽게 말하여서 腎臟炎水腫에 있어서는 먼저"
+  },
+  {
+   "id": 351,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.378,
+    0.231,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "身體內에 水分과 污物이 完全히 빠진 뒤라야"
+  },
+  {
+   "id": 352,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.378,
+    0.201,
+    0.645
+   ],
+   "word_count": 10,
+   "text": "飲食 또는 補藥을 쓸수 있다고 생각하면 됩니다"
+  },
+  {
+   "id": 353,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.391,
+    0.143,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "拙者가 患者에게 實施하는 饑餓療法은 鹽飲"
+  },
+  {
+   "id": 354,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.378,
+    0.114,
+    0.645
+   ],
+   "word_count": 9,
+   "text": "食量其他一切를 먹지못하게하고 다만살죽"
+  },
+  {
+   "id": 355,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.878,
+    0.671,
+    0.904,
+    0.938
+   ],
+   "word_count": 6,
+   "text": "八미음에 전메기가있는 으리 쓰지않는 흰죽V"
+  },
+  {
+   "id": 356,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.851,
+    0.671,
+    0.876,
+    0.937
+   ],
+   "word_count": 6,
+   "text": "울하로종일 먹는 물이 小量이며 이것도"
+  },
+  {
+   "id": 357,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.822,
+    0.67,
+    0.846,
+    0.937
+   ],
+   "word_count": 7,
+   "text": "時に 많이 먹는 것이 아니라 조금씩 여러차"
+  },
+  {
+   "id": 358,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.794,
+    0.67,
+    0.817,
+    0.761
+   ],
+   "word_count": 4,
+   "text": "데 分服합니다。"
+  },
+  {
+   "id": 359,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.766,
+    0.681,
+    0.79,
+    0.938
+   ],
+   "word_count": 7,
+   "text": "반찬으로서 食醋에 물타것을 주며 싫으면"
+  },
+  {
+   "id": 360,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.736,
+    0.669,
+    0.759,
+    0.787
+   ],
+   "word_count": 2,
+   "text": "안먹어도 좋습니다。"
+  },
+  {
+   "id": 361,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.708,
+    0.684,
+    0.731,
+    0.937
+   ],
+   "word_count": 7,
+   "text": "그렇게 하여 항상 주림을 받게 하는 것입니다"
+  },
+  {
+   "id": 362,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.669,
+    0.703,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "다。水腫이甚하지 않을때는 飲水는 許하여도"
+  },
+  {
+   "id": 363,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.669,
+    0.674,
+    0.729
+   ],
+   "word_count": 1,
+   "text": "좋습니다。"
+  },
+  {
+   "id": 364,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.681,
+    0.648,
+    0.937
+   ],
+   "word_count": 15,
+   "text": "饑餓療法을 實施하며 投藥하면 잘 治癒가되"
+  },
+  {
+   "id": 365,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.67,
+    0.62,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "며 蛋白尿도 아주없어지고 鹽食을 해도 아무"
+  },
+  {
+   "id": 366,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.669,
+    0.593,
+    0.937
+   ],
+   "word_count": 10,
+   "text": "症狀이 나타나지않음니다。食鹽을 먹게 할 때"
+  },
+  {
+   "id": 367,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.669,
+    0.566,
+    0.937
+   ],
+   "word_count": 13,
+   "text": "는 몸전신에 浮氣가 없고 小便에 蛋白이 나오"
+  },
+  {
+   "id": 368,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.669,
+    0.539,
+    0.937
+   ],
+   "word_count": 8,
+   "text": "지 않아야합니다。浮氣가 아주 없나 있나를"
+  },
+  {
+   "id": 369,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.669,
+    0.512,
+    0.937
+   ],
+   "word_count": 6,
+   "text": "알라면 발등 복사배등 허리 등을 잘보면됩니다"
+  },
+  {
+   "id": 370,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.669,
+    0.484,
+    0.937
+   ],
+   "word_count": 11,
+   "text": "다。浮氣가 完全히 사라지지않은데 鹽食이"
+  },
+  {
+   "id": 371,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.433,
+    0.669,
+    0.456,
+    0.937
+   ],
+   "word_count": 9,
+   "text": "나 過食을 하면 갑자기 惡化되는수가있음"
+  },
+  {
+   "id": 372,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.405,
+    0.669,
+    0.428,
+    0.937
+   ],
+   "word_count": 6,
+   "text": "니다。그러므로 처음에는「왜간장」一匙에 물"
+  },
+  {
+   "id": 373,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.669,
+    0.399,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "三匙를 식은것의 一匙를 一日量으로 먹이고"
+  },
+  {
+   "id": 374,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.669,
+    0.371,
+    0.937
+   ],
+   "word_count": 14,
+   "text": "異常이 없으면 漸次的으로 一般食事로 옮아가"
+  },
+  {
+   "id": 375,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.32,
+    0.669,
+    0.343,
+    0.937
+   ],
+   "word_count": 13,
+   "text": "년 되는데 再發을念慮하여 一週間만은 食"
+  },
+  {
+   "id": 376,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.292,
+    0.669,
+    0.315,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "事に 注意하면 됩니다。治療中에는 늘 누어있"
+  },
+  {
+   "id": 377,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.669,
+    0.286,
+    0.804
+   ],
+   "word_count": 4,
+   "text": "는것이第一 좋습니다。"
+  },
+  {
+   "id": 378,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.681,
+    0.256,
+    0.936
+   ],
+   "word_count": 11,
+   "text": "癒後에도 異常食欲이 가시지 않으면 찹쌀에"
+  },
+  {
+   "id": 379,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.669,
+    0.228,
+    0.936
+   ],
+   "word_count": 9,
+   "text": "다 茶陳油를 사용하여 맨든 高級「도나스」갈"
+  },
+  {
+   "id": 380,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.669,
+    0.201,
+    0.936
+   ],
+   "word_count": 14,
+   "text": "은 것을適切히 먹게하면 異常食欲이 減少된"
+  },
+  {
+   "id": 381,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.682,
+    0.144,
+    0.937
+   ],
+   "word_count": 12,
+   "text": "무슨 病이고 그렇지만 腎臟炎水腫에는 看護"
+  },
+  {
+   "id": 382,
+   "page": 5,
+   "category": "footer",
+   "bbox": [
+    0.458,
+    0.949,
+    0.543,
+    0.962
+   ],
+   "word_count": 4,
+   "text": "- 3 3 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-629\n\n# 臨床治驗\n\n# 腎臟炎에\n\n# 關 한\n\n# 漢方的治驗\n\n## 第一回綜合學術講座 抄稿\n\n**尹 吉 榮**\n\n臨床醫에 도움이 될수있게腎臟炎治療에關하여講義를해달라는大韓漢醫學會의請託을받고좀倘恍하지않을수없었습니다。\n\n첫째로 臨床하시는 漢醫師 여러분들이 오히\n\n려拙者보다 많은經驗과 넓은識見을 갖추셨\n\n을것이고 둘째로拙者로서別般이렇다고릴\n\n知識을 갖지 못하였기 때문입니다。그러나 서\n\n로의經驗을주고받는다는 것은 또한意味있\n\n는것으로 思料되어 敢히 그間 東醫大에서 臨\n\n床實習時間에 얻은 몇가지材料를基礎로하여\n\n여러분게 말씀드리고저합니다。\n\n흔히들腎臟炎은浮腫即水腫이라고합니까\n\n그러나 正確히 말하면 腎臟炎이 곧 浮腫일 수\n\n는 없고 浮腫이 반드시 腎臟炎은 아니며 腎臟\n\n炎에 반드시 浮腫이 踞著한 것도 아닙니다。\n\n元來 漢醫學에는 腎臟炎이라는 用語는 없는\n\n것같습니다。洋方에서는 病理解剖學的 所見에\n\n따라 腎臟炎이라는 病名을 부친 것이고 漢方\n\n에서는 證候學的 으로 浮腫 또는 水腫으로 名\n\n한 것이기 때문에 서로 곡 같지는 않지만腎\n\n臟炎의 主徵으로 浮腫이 隨伴하고 漢方에서\n\n입니다。\n\n또一切飲을 痰飲이라고도 합니다。水腫中\n\n에는 腎臟性水腫이 있으며 水鼓에는 腹水가\n\n있고 水腫에는 粘液水腫 및 鬱血性浮腫이 있\n\n음니다。그러므로 漢方에서는 心囊水 胃内水\n\n脏水 胸水 脇下水 腸上水 腹水 腸間水 皮膚\n\n水四肢水等과 轉血性 및 粘液水腫으로 分裂다\n\n고 하겠읍니다。\n\n炎症 靜脈栓塞에 依於純粋한 局所的 으로發\n\n하는 것을 除外하면 心臟性浮腫 肝臟性浮腫\n\n營養性浮腫內分泌性浮腫腎炎性浮腫 非주로\n\n| 제型 浮腫 등으로 大別할수 있습니다。그巾\n\n腎臟疾患에 依한 것은 腎炎性浮腫 및 비주로\n\n제型浮腫의 二種입니다\n\n水腫脚氣 即 脚氣浮腫은 下肢에 오는 浮腫\n\n으로 心臟性 腎臟性과 血管運動 障礙性이 있\n\n습니다。大概脚氣는 비타민B의缺乏에서 오\n\n는營養障碍로血液組織內的水分交換機轉의\n\n變化률 일으킴으로서發生된다고 洋方에서는\n\n말하고 있는데 漢方에서는 脾胃濕과 腎三焦의\n\n水道不利와 肺氣不和와 外濕侵入으로 오는 것\n\n으로 濕痰 濕冷 濕熱로 分하고 있습니다。\n\n粘液水腫은 壓痕을 남기지 않는 浮腫으로 이\n\n것을 洋方에서는 甲狀腺機能減退症에서 오는\n\n것으로 甲狀腺異狀 腦下垂體異狀 또는 인슈린\n\n注射로 온다고 합니다。이것들은 漢方에서陰\n\n火衰微로 三焦水道가 不利하여 오는 水脹이라\n\n고 보겠습니다。\n\n消耗性浮腫 即 惡液質性浮腫에 있어서는浮\n\n腫이手足의背面에오고呼吸困難이나「지아\n\n- 29 -\n\n1-630\n\n노|제를 隨伴하지 않으며 蛋白尿가 없는 浮\n\n腫으로 癌腫 貧血 肺結核 糖尿病 또는 一時的\n\n鐵鐵에서 오는 것이라고 洋方에서 말하는 데\n\n이것이 漢方에서 말하는 虛浮입니다。\n\n洋方에서 말하는 筋脈血栓浮腫은 瘀血性浮\n\n腫인 짓같으며 肝臟性浮腫은 黃疸 其他肝臟의\n\n症狀이 있으며 全身에 浮腫이 오며 壓痕을 남\n\n기지 않는 것으로 토아 漢方의 水脈이 아닌가\n\n浮腫이 있으며「지아노|제」또는 呼吸困難\n\n이 隨伴하고 身體下詳에 浮腫이 오며 臥位에\n\n서는 背下部立位에는下肢 그中에도踝部に 나\n\n타나는것은 查血性浮腫即 心臟性浮腫으로心\n\n育衰弱에서 오는浮腫이 漢方의 虛浮가 皮肉\n\n이 薄腫하고 按後 起한다고 한 것인가 합니\n\n다。 이浮腫에 있어 查血이 腎臟에 起하면 蛋\n\n白尿를呈하는 것입니다。\n\n腎炎性浮腫은 組織間液壓의 增加 血管內膜\n\n의 障害에 依한 透過性的 亢進에 依한 組織間\n\n液的 透過體가 增加하는 것이 큰部分입니다\n\nZa의 貯留가 있을 때에는 細胞外液의 Za 濃度를\n\n上昇하였기 때문에 水的貯留即 浮腫이 起합\n\n니다。 또 或時는 尿細管의 障碍도 著明하고따\n\n다서 네프로제|性浮腫의 成因인 蛋白質의 傷\n\n失도 이에 加하는 일이있습니다。 이렇게되면\n\n皮膚中에 液體가 集合하는 것으로 皮膚水腫이\n\n起하니 内經에서 水가 上下도 皮膚에 流溢한\n\n다는 것이 바로 이것을 가르친 것 같습니다。\n\n네프로제型浮腫의 主要한 原因은 蛋白質傷\n\n失의結果로서 多量의 水와 Za가 組織間液에\n\n移行하고 一方細尿管에 있어서는 體內의 増加\n\n에 伴하지 않기 때문이라고 합니다。\n\n그러므로 絲球體의 炎症疾患을 絲球體腎炎\n\n細尿管의 變化疾患을 네프로|계兩者混合된\n\n것을 混合腎炎이라 區別하기로 하나 大體로\n\n臨床에 있어 細尿管症狀이 特히 強하면 네프\n\n로|제型(期)라고 하며 尿細管上 皮細胞를 侵\n\n한疾患을 네프로|제라고하지만 近來는 絲球\n\n體的 病變에서 二次的 으로 生하는 것에 지나지\n\n않는다고 보고 있습니다。\n\n絲球體腎炎의 症候로 浮腫 血壓亢進血尿가\n\n三徵이 됩니다 浮腫은 最初에는 顏面 特히\n\n上眼部에 나타나며 必發性은 아닙니다。 血尿\n\n는肉眼으로 잘 보이지 않고 顯微鏡的 血尿이\n\n나往往 肉眼的의 赤褐色을 呈하는 肉眼的 血\n\n尿도있습니다。\n\n네푸로|제症候로는 浮腫과 蛋白尿를 들수\n\n가 있습니다。\n\n蛋白尿は 大多數の 病的状態에서 證明되는\n\n生理的으로오는 極少量의 蛋白質이고\n\n理的인 眞性蛋白質도 있으니 이는 病이 아님\n\n니다。 또 食餌性蛋白尿 寒冷蛋白尿 神經性又\n\n는 情緒運動性蛋白尿 腎臟觸診性 蛋白尿 는生\n\n理的蛋白尿에 屬합니다。 病的인 것은 腎臟蛋\n\n白尿 心臟蛋白尿 查血性蛋白永 熱性疾患의 熱\n\n性蛋白永 黃疸性蛋白尿 萎黃性蛋白尿 等이 있\n\n옵니다。 그러므로 蛋白尿만으로 腎盲炎이라고\n\n할 수 없습니다。\n\n寒藤炎의 浮腫은 대제로 最初에는 醫而轉\n\n히 眼驗에 나타나며 後에 全身에의집니다。그\n\n래서 内經에서 水는 目窠上에서 始起하니目\n\n案上이 微腫한다고 모든 水氣은 微腫이 目下\n\n에서 먼저 불수 있고股은塞하고足壓이癢\n\n하며 腹이 大하면 이미 水腫이 된것이라고 한\n\n것입니다。\n\n體表面에 있어서의 浮腫은 指壓痕을 남기는\n\n것으로 이를 診察함에는 骨部上에서 指壓을\n\n加하는 것이 適例입니다。 例를들면 前額 또는\n\n下腿脛骨陵等입니다。 그러므로 内經에서 附腫\n\n者는 積水로 病이 生한것이라고 한것입니다。\n\n指壓痕을 가르켜 漢方에서는 按肉如澤腫者 又\n\n按之沒指者는 水腫이라고 하였읍니다。\n\n慢性腎臓炎 即 瘖蓄腎의 경우에는 心臟障礙\n\n가 起함으로 그때 일어나는 浮臟은 一部는腎\n\n臟性 一部는 心臟性입니다。 이것을 漢方에서는\n\n陰火衰微로 보고 있습니다。\n\n豆浮腫에는 妊娠때문에 오는수가 있습니다\n\n이것을 洋方에서는 妊娠中毒 또는 妊娠腎이라\n\n고하는데 漢方에서는 子腫이라고 합니다。萬\n\n一 이로因해 痙攣을 發作하면 子癇이라고 합\n\n니다。 病理解剖學的 으로는 主로 尿細管의 變\n\n性이나 絲球體變性을 合併하기도 합니다。 徵\n\n候로는 高血壓 蛋白尿 浮腫을 들수 있습니다。\n\n叙上한 바로서 漢方의 水腫中에는 洋方에서\n\n말하는 絲球體腎炎 네프로|계 萎縮腎 妊娠腎\n\n等이 內包된것으로 이것이 水腫中에 가장代\n\n泼的으 로 取扱되었다는 것을 알 수 있습니다。\n\n- 30 -\n\n**1-631**\n\n洋方에서 말하는腎臓炎中에는結核性腎炎\n\n이 있는데 이 病은 自覺的症狀이 顯著하지 않\n\n으며 疼痛은 末期에 輸尿管의 潰瘍을 合併할\n\n대비로서著明합니다 膿尿는 立較的早期에\n\n發顯하는 것이 要緊하지만 初期에 있어서는\n\n尿中의 膿成分이 甚히 僅微하여 오래 看過하\n\n는 수가 많습니다。 또는 오래 蛋白尿만을 呈\n\n하는데 그치는 것도 있습니다。血尿는本症候\n\n에서 흔이 보나 初期에는 稀有합니다。腎臟의\n\n腫脹이 觸知되며 腎臟壓痛을 感할때는 末期에\n\n屬합니다。\n\n觸診하려면患者에게病臥位를取케하고膝及\n\n脣으로서下肢를屈하게하고檢者一方의手\n\n를 腰部背側に 他方의 手를 季肋部側方으로부\n\n티 上後方에 대고 患者에게 深呼吸을 시키고\n\n同時에兩手를가지교挾着하게하여診한다\n\n結核性腎炎의一般症狀은患者가疲労하기\n\n십고漸次衰弱에陷하는 것입니다。熱은混合\n\n傳染을 일으키지 않을때는缺하는것이通例\n\n입니다。壯年으로他の原因없이膿尿가나오\n\n면 이것을 疑心할수가 있습니다。\n\n結核에 있어서의 膿尿는 稀薄하고平等하게\n\n滷濁하고 가끔乾酪樣物質을混하고또는血\n\n尿가伴합니다。血尿가있고또는腎臓痛이\n\n있을때에는腎臟結石또는腫瘍으로誤診하기\n\n십습니다。膿尿를못할때는攝護腺膿瘍膀胱炎\n\n膀胱結石非結核性腎盂炎과鑑別해야합니다。\n\n이번講義에서腎臓炎治療에關해말씀드리\n\n려는것은假上한바의 球體腎炎 데프로\n\n제 萎縮腎 妊娠腎 結核性腎炎입니다。\n\n診斷은上述한바로 알수있을것이나参考\n\n삼아 다시 要約하여 말씀드리겠습니다。\n\n腎臟浮腫은 顔面 特히 眼瞼이 先腫하고下\n\n肢에浮氣가오며 腹大하고全身浮腫이있고\n\n尿에變化가있고 特히蛋白尿에注意按肉하\n\n면 泥腫과같으며 鼻頭의 色이微黑합니다。\n\n指壓을加할에는骨部上이 종으니前額又는\n\n下腿脛骨棱 또는 附踝上等이 종습니다。\n\n豫後를 말씀드리면 先起於腹散四肢者는可\n\n治이나 先起四肢而後歸於腹者외 腹腫 水鼓併\n\n發者は 猶治입니다。利尿逐水之劑를使用하면\n\n朝用暮瀉로 腫頤消速이나 數日이 못되어 다시\n\n病勢가悪化하여 肚上青箭見 瀉後復腫者人\n\n巾無紋者掌頤無紋者缺盆平者陰囊及室俱腫\n\n者足肘膝腫如斗者大便滑泄水腫不消者唇黑\n\n唇腫齒焦者 脈絕口張足腫者와 心臟極衰하여\n\n浮氣가臥側으로 몰키고手足背가 腫하고脫\n\n肉이 極甚하여 二便이 不通하면 死症입니다。\n\n漢方的으로 治療하려면 大體로 水腫이 顕著\n\n한것과 그렇지 않은 것으로 大別할 필요가 있\n\n으며 水腫이 顯著한 것은 漢方의 水腫 治法을\n\n活用하면 될것입니다。\n\n內經에서 腎은 胃의 關이라 關門이 不利하면\n\n聚水하여 全身皮膚로 流溢함으로 腑腫하는 것\n\n은 水病이니 그徵은 腹大하고 小便이니 不利하\n\n다고하고 膜以下가 腫할때와 膜以上이 腫할\n\n때의 治法이다름을 말했습니다. 이에 依하면\n\n腰以下の 腫은 利水を爲主로하고 腰以上の\n\n腫은 發汗을爲主로 해야합니다。\n\n漢醫學辭典에는 脾肺腎三臟의 病으로 其本\n\n은 腎에 있고 其標는 肺에 있고 그 制는 脾에\n\n있는것으로 肺虛하면 氣不化精하여 化水하고\n\n脾虛하면 土不制水로 反剋하며 腎虛하면 水無\n\n所主라 妄行하여 水가 歸經치 못하여 逆합으\n\n로上冷하니 脾에 傳入하면 肌肉이 腫하고 肺\n\n에傳入하면 氣息喘急한다。 이를 나누워 말하\n\n면 三臟이 各各 主하는 바가 있으니 통털어\n\n말할 것같으면 除火가 衰微하여 腎中的 氣가\n\n能히화하지 못함으로 水運이 不通하면 聚水가\n\n流溢하여 腫한다고 하였읍니다。\n\n그러므로 漢方에서는 腎脾 胃肺 機能障\n\n群가要因이된다고 하겠읍니다。그리고 陰火\n\n가 衰微한것이 가장 主因이라고 할 수 있겠음\n\n脾胃는 管衛의 出處이며 營은 血液循環과\n\n衛는淋巴循環과 關係가있습니다。腎이 胃의\n\n關이라는것은 胃에서 消化되어 吸收된것을\n\n淨化排泄하는 機關이라는말이니 濾過作用을\n\n말한것같습니다。\n\n그러므로 胃에서 消化不良이된것이 吸收되\n\n면 腎은 過度한 濾過作業을 해야 하고 이로因\n\n하여 疲勞하게 되어 濾過異常을 일으킬 것입\n\n니다。 또肺는呼吸을 司하는것인데 呼吸에\n\n疲勞로 體內의 氣의 傳導에 異常을 일으키면\n\n腎이 또한 過度한 濾過作業을 해야하고 이로\n\n因하여 疲勞하게되어 濾過異常을 일으킨 것\n\n- 31 -\n\n1-632\n\n입니다.\n\n그러므로 脾胃의 機能障礙나 肺의 機能障礙는 脾胃의 負擔을 增加시킨다고 볼 수가 있겠음니다.\n\n이렇게 되면 根本은 脾胃에 있지만 逆하는 것은 脾胃요 標의 役割을 하는 것은 肺라고 할수있을니다. 그러나 크게 보인 水分의 代謝異常으로 도 골수있음니다.\n\n新陳代謝의 異常은 別使가 되어 人身의 諸 機能을 亢進시키는 命門氣인 陰火가 衰微한 탓이라고 할 수도 있습니다.\n\n이러한 觀點에서 水腫의 治法에는 上은 發汗하고 下는 利水하는 데 脾胃氣가 不足하면 補하고 肺氣가 不足하면 補하고 腎氣가 不足하면 補하고 陰火가 衰微하면 補火하고 胃氣가 不運하면 運化시키며 運化시키면 先治其標하고 後治其本하며 緩하면 先治其本하고 後治其標하고 下는 것으로 그 根本을 밝히여 治本과 治標를 할것입니다.\n\n脾肺氣가 不足하여 水腫이 되면 四君子湯 補中益氣湯之類에 發汗之劑나 利水之劑를 加味하고 胃氣 不運하면 運化시키며 運化시키면 先治其標하고 後治其本하고 後治其標하고 下는 것으로 그 根本을 밝히여 治本과 治標를 할것입니다.\n\n化之劑에 發汗之劑나 利水之劑를 加味하고 腎 水不足하여 水腫이 發하였으면 六味地黃湯之 類에 牛膝車前子麥門冬之類를 加味하고 陰火\n\n가 衰微하면 八味地黃湯之類에 牛膝 車前子\n\n五味子之類를 加味하고 元氣常強하여 温補가\n\n必要없으면 神祇之類로 逐水하는 것이 대체임\n\n니다.\n\n그런데 古法에 흔히 補劑를 不用하고 去水\n\n药을 多用하였는데 輕微하면 分利하고 甚하면\n\n逐水하였음니다。分利에는 五苓散之類를 쓰고\n\n逐水에는 十聚湯 神祐丸之類를 使用하였읍니다\n\n그러나 近者에는 胃中不化不運이 많으므로\n\n運化之劑에 利水药을 加味하여 分利하는 法을\n\n많이 使用합니다。그런데 拙者の 經驗을 말씀\n\n드리면 다음과 같습니다。\n\n脾肺氣가不足하여 腫脹이 오면 四君子湯補\n\n中益氣湯之類에 利水之劑를 加味하여 使用하\n\n고 陰火衰微하여 腫脹이 오면 八味湯之類에\n\n牛膝車前子 五味子之類를 加味하여 使用하고\n\n素禀이 陽盛多火 환者가 腎虚하여 腫脹이 오면\n\n六味湯之類에 牛膝車前子 麥門冬之類를 加味\n\n하여 使用한은 上述할바있으나 實地臨床에\n\n있어서는 이런 患者는 老衰患者 他病重態에서\n\n오는 水腫患者 營養不足 又는 虛浮인 水腫患\n\n者 水腫이 惡化하여 重態에 退어진 患者에게\n\n사용하는 것으로 一般患者의 겨개가 胃中이 不\n\n和하고 巾進不運한것이 많아 運脾之劑에 利\n\n水药을 加味使用하게 되는 것이 十中八九九되\n\n는 것입니다.\n\n흔히들 去水药을 使用하는데 分利에는 五苓\n\n散之類를 쓰고逐水去濕에는 十聚湯 神祐丸導\n\n水丸之類를 使用하나 五苓散만으로 는 未及 할\n\n때가 많고 逐水去濕劑는 신속히 水腫이 減退\n\n되나 곧 다시 腫脹이 오며 元氣가 傷하여 그\n\n結果가 좋은 便이 못됩니다。 그래서 拙者は\n\n加味正理湯에다 利水逐水药을 加味하여 四五\n\n貼을 先用시킨후에 다시 加味正理湯에 利水\n\n药만을加味하고 逐水药은 넣지않고 使用함\n\n니다。\n\n대게 日再服을 시킵니다。그리고 胎中患者\n\n에 있어서는 輕症이면 俱安湯에 利水药을 加\n\n味하여 服用시키고 좀 甚하면 全生白朮散 上\n\n는 補中益氣湯에 利水药을 加味하여 服用시킴\n\n니다。그럼 處方을 下에 紹介합니다。\n\n加味四君子湯\n\n人蔘 白朮 白茯苓 甘草 澤瀉 猪苓 桂枝 各\n\n一錢薑三棗二\n\n加味補中益氣湯\n\n黃莖一錢半 人參 白朮 白茯苓 澤瀉 車前子\n\n名一錢 陳皮 當歸 甘草各五分 柴間 升麻各三分\n\n加味八味湯\n\n熟地黃 四錢 山藥 山菜艭 各二錢 牧丹皮 澤\n\n瀉 白茯苓 各一錢半 肉桂 附子炮各五分 牛膝\n\n車前子各一錢 五味子五分\n\n加味六味地黃湯\n\n熟地黃 四錢 山藥 山菜艭 各二錢 牧丹皮 白\n\n茯苓 澤瀉 各一錢半 牛膝 車前子 麥門冬 各一\n\n錢\n\n十聚湯\n\n大棗十枚 芫花(散) 甘遂 大棗 (泡去骨一作\n\n炒)各等分\n\n甘遂 芫花 大戟各一兩(俱醋炒) 大黃二兩 黑\n\n丑頭末四兩 輕粉一錢\n\n- 3 2 -\n\n**1-633**\n\n研爲細末水煮榮肉和丸初服五六九空腹熱湯 送下一日三次漸加至快利爲度小兒服丸如麻 子大隨強弱增損三四歲者三五丸(一般排子大 每回五分)\n\n全生白朮散\n\n人蒸一錢 白朮二錢 茯苓皮八分 甘草三分 當\n\n歸二錢 川芎六分 紫蘇 陳皮各四分 生薑三片\n\n水煮服\n\n加味俱安湯\n\n當歸川芎 白芍藥各一錢 白朮二錢 黃芩一錢\n\n乃至一錢半 橘皮二錢 砂仁一錢 蘇葉 大卜皮\n\n甘草各五分\n\n加澤瀉茯苓車前子燈心之類\n\n加味正理湯\n\n蒼朮一錢半 蘇藥 香附子 枳實 萊菔子 各一\n\n錢陳皮 半夏 茯苓 厚朴 霍香 木香七分 甘草\n\n加茯苓增量三分 澤瀉 黑丑各一錢 先用五貼\n\n後에 黑丑을 除하고 猪苓이나 車前子 燈心을\n\n又加하여使用한다。\n\n叙上한바의處方을絲球體腎炎 네푸로|제\n\n慢性腎炎八萎縮腎V妊娠腎에症候에 따라適\n\n宜하게使用하면됩니다。\n\n腎臟炎浮腫患者는異常食欲을 가짐으로飲\n\n食에 특별한注意를 하여야합니다。\n\n萬若患者가食欲이 없다고 하면 이는一時\n\n으로 胃腸不和에서 은것임으로 胃腸이 多少\n\n나지면 그食欲은 참을수없이 점잠은 患者라\n\n도 먹은것을속이고 흡쳐먹는수가 많습니다\n\n그러므로 患者周圍에 飲食物을 두어서는\n\n안됩니다。飲食의失手률 하면다낫던 것도\n\n一朝에悪化가 되며 이런일이 重復되면 그만\n\n치 治療는 점점 힘들게 됩니다。 그러므로 腎\n\n臟炎이 비록甚하고形證이瘦瘡해서虛弱해\n\n보인다 하더라도 老衰로 온 患者 他病的 重態\n\n에서 온 患者危險徵狀에 빠진 患者가 아니면\n\n반듯이 饑餓療法을施行하며投藥해야합니다\n\n그렇지 않으면 治療率이 대단히 不良합니다。\n\n이饑餓療法에 對하여는 洋方이나 漢方이다\n\n같이 兩論을 세우고 있습니다。\n\n即一部에서는 滋養攝取를 시키며 藥物治療\n\n를 하는 것을主張하고 一部에서는 饑餓療法\n\n을시키며 投藥할것을 主張합니다。拙者の臨\n\n床經驗은 滋養攝取法은 데 단히 成果가 不良하\n\n고 饑餓療法은 成果가 거의 一〇〇%입니다。\n\n臨床實習時에一年이 되는 胃臟炎患者十六\n\n名을 治療した는데 全部가 治癒되었음니다。食\n\n鹽을 끊거나 飲食을 주리는데 많은 注意가必\n\n要합니다。\n\n腎臟炎患者에게는 刺戟性食物이나 鹽類는\n\n極害한것이고 飲食의 量이 多少를 莫論하고\n\n먹고난 후에 脹滿함을 느끼면 害롭습니다。\n\n쉽게 말하여서 腎臟炎水腫에 있어서는 먼저\n\n身體內에 水分과 污物이 完全히 빠진 뒤라야\n\n飲食 또는 補藥을 쓸수 있다고 생각하면 됩니다\n\n拙者가 患者에게 實施하는 饑餓療法은 鹽飲\n\n食量其他一切를 먹지못하게하고 다만살죽\n\n八미음에 전메기가있는 으리 쓰지않는 흰죽V\n\n울하로종일 먹는 물이 小量이며 이것도\n\n時に 많이 먹는 것이 아니라 조금씩 여러차\n\n데 分服합니다。\n\n반찬으로서 食醋에 물타것을 주며 싫으면\n\n안먹어도 좋습니다。\n\n그렇게 하여 항상 주림을 받게 하는 것입니다\n\n다。水腫이甚하지 않을때는 飲水는 許하여도\n\n좋습니다。\n\n饑餓療法을 實施하며 投藥하면 잘 治癒가되\n\n며 蛋白尿도 아주없어지고 鹽食을 해도 아무\n\n症狀이 나타나지않음니다。食鹽을 먹게 할 때\n\n는 몸전신에 浮氣가 없고 小便에 蛋白이 나오\n\n지 않아야합니다。浮氣가 아주 없나 있나를\n\n알라면 발등 복사배등 허리 등을 잘보면됩니다\n\n다。浮氣가 完全히 사라지지않은데 鹽食이\n\n나 過食을 하면 갑자기 惡化되는수가있음\n\n니다。그러므로 처음에는「왜간장」一匙에 물\n\n三匙를 식은것의 一匙를 一日量으로 먹이고\n\n異常이 없으면 漸次的으로 一般食事로 옮아가\n\n년 되는데 再發을念慮하여 一週間만은 食\n\n事に 注意하면 됩니다。治療中에는 늘 누어있\n\n는것이第一 좋습니다。\n\n癒後에도 異常食欲이 가시지 않으면 찹쌀에\n\n다 茶陳油를 사용하여 맨든 高級「도나스」갈\n\n은 것을適切히 먹게하면 異常食欲이 減少된\n\n무슨 病이고 그렇지만 腎臟炎水腫에는 看護\n\n- 3 3 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-629\n臨床治驗\n腎臟炎에\n關한 漢方的治験\n四 綜合學術講座 抄稿 —\n尹 吉 榮\n浮腫 또는 水腫이라고 하는 것이이에 合致 됨\n臨床醫에 도움이 될수있게腎臟炎治療에關하여講義를해달라는大韓漢醫學會의請託을받고좀倘恍하지않을수없었습니다。\n으로 洋方의 腎臟炎은 漢方의 水腫이라고\n흔히 말하게 된것입니다。\n첫째로 臨床하시는 漢醫師 여러분들이 오히\n浮腫은 體液調節障害로 細胞外液量이 病的\n으로 増加하는 状態를 状態를 말하는 것으로 皮膚皮\n려拙者보다 많은經驗과 넓은識見을 갖추셨\n下組織 體腔內에 液體的異狀集積으로 일어남\n을것이고 둘째로拙者로서別般이렇다고릴\n知識을 갖지 못하였기 때문입니다。그러나 서\n니다。洋方에서는 肋膜腔內에 集積하면 胸水\n로의經驗을주고받는다는 것은 또한意味있\n라고하고 心囊內에 集合하면 心囊水라고 하며\n는것으로 思料되어 敢히 그間 東醫大에서 臨\n腹腔內에 集的하면 腹水라고 합니다。 漢方에\n床實習時間에 얻은 몇가지材料를基礎로하여\n서는 이를 飲 停水 또는 水稲이라고 하고 胃内\n여러분게 말씀드리고저합니다。\n水률 心下 停水라고 하며 心囊 水률 飲積 心痛(胃\n흔히들腎臟炎은浮腫即水腫이라고합니까\n内水を 말하는 경우도 있음을)이라고하고 胸水\n그러나 正確히 말하면 腎臟炎이 곧 浮腫일 수\n를 水結胸 肺水률 肺飲이라고 하여 그所在와\n는 없고 浮腫이 반드시 腎臟炎은 아니며 腎臟\n形證을 따라서 여러가지로 말하고 있습니다。\n또는 八飲이라고 하여 留飲 癖飲 疾飲 流飲 溢\n炎에 반드시 浮腫이 踞著한 것도 아닙니다。\n飲伏飲 懸飲으로 分하기로하고 水腫 水敏水\n元來 漢醫學에는 腎臟炎이라는 用語는 없는\n脈으로 分하기로 합니다。八飲을考察하면 留\n것같습니다。洋方에서는 病理解剖學的 所見에\n飲은 胸水이고 癖飲은 兩脇下水이고 懸飲과\n따라 腎臟炎이라는 病名을 부친 것이고 漢方\n流飲은 脇下水이고 支飲은 肺水이고 溢飲은\n에서는 證候學的 으로 浮腫 또는 水腫으로 名\n四肢水이고 伏飲은 膈上水이고 痰飲은 腸間水\n한 것이기 때문에 서로 곡 같지는 않지만腎\n臟炎의 主徵으로 浮腫이 隨伴하고 漢方에서\n입니다。\n또一切飲을 痰飲이라고도 합니다。水腫中\n에는 腎臟性水腫이 있으며 水鼓에는 腹水가\n있고 水腫에는 粘液水腫 및 鬱血性浮腫이 있\n음니다。그러므로 漢方에서는 心囊水 胃内水\n脏水 胸水 脇下水 腸上水 腹水 腸間水 皮膚\n水四肢水等과 轉血性 및 粘液水腫으로 分裂다\n고 하겠읍니다。\n炎症 靜脈栓塞에 依於純粋한 局所的 으로發\n하는 것을 除外하면 心臟性浮腫 肝臟性浮腫\n營養性浮腫內分泌性浮腫腎炎性浮腫 非주로\n| 제型 浮腫 등으로 大別할수 있습니다。그巾\n腎臟疾患에 依한 것은 腎炎性浮腫 및 비주로\n제型浮腫의 二種입니다\n水腫脚氣 即 脚氣浮腫은 下肢에 오는 浮腫\n으로 心臟性 腎臟性과 血管運動 障礙性이 있\n습니다。大概脚氣는 비타민B의缺乏에서 오\n는營養障碍로血液組織內的水分交換機轉의\n變化률 일으킴으로서發生된다고 洋方에서는\n말하고 있는데 漢方에서는 脾胃濕과 腎三焦의\n水道不利와 肺氣不和와 外濕侵入으로 오는 것\n으로 濕痰 濕冷 濕熱로 分하고 있습니다。\n粘液水腫은 壓痕을 남기지 않는 浮腫으로 이\n것을 洋方에서는 甲狀腺機能減退症에서 오는\n것으로 甲狀腺異狀 腦下垂體異狀 또는 인슈린\n注射로 온다고 합니다。이것들은 漢方에서陰\n火衰微로 三焦水道가 不利하여 오는 水脹이라\n고 보겠습니다。\n消耗性浮腫 即 惡液質性浮腫에 있어서는浮\n腫이手足의背面에오고呼吸困難이나「지아\n[FOOTER] - 29 -\n\n=== page 2 ===\n[HEADER] 1-630\n노|제를 隨伴하지 않으며 蛋白尿가 없는 浮\n腫으로 癌腫 貧血 肺結核 糖尿病 또는 一時的\n鐵鐵에서 오는 것이라고 洋方에서 말하는 데\n이것이 漢方에서 말하는 虛浮입니다。\n洋方에서 말하는 筋脈血栓浮腫은 瘀血性浮\n腫인 짓같으며 肝臟性浮腫은 黃疸 其他肝臟의\n症狀이 있으며 全身에 浮腫이 오며 壓痕을 남\n기지 않는 것으로 토아 漢方의 水脈이 아닌가\n浮腫이 있으며「지아노|제」또는 呼吸困難\n이 隨伴하고 身體下詳에 浮腫이 오며 臥位에\n서는 背下部立位에는下肢 그中에도踝部に 나\n타나는것은 查血性浮腫即 心臟性浮腫으로心\n育衰弱에서 오는浮腫이 漢方의 虛浮가 皮肉\n이 薄腫하고 按後 起한다고 한 것인가 합니\n다。 이浮腫에 있어 查血이 腎臟에 起하면 蛋\n白尿를呈하는 것입니다。\n腎炎性浮腫은 組織間液壓의 增加 血管內膜\n의 障害에 依한 透過性的 亢進에 依한 組織間\n液的 透過體가 增加하는 것이 큰部分입니다\nZa의 貯留가 있을 때에는 細胞外液의 Za 濃度를\n上昇하였기 때문에 水的貯留即 浮腫이 起합\n니다。 또 或時는 尿細管의 障碍도 著明하고따\n다서 네프로제|性浮腫의 成因인 蛋白質의 傷\n失도 이에 加하는 일이있습니다。 이렇게되면\n皮膚中에 液體가 集合하는 것으로 皮膚水腫이\n起하니 内經에서 水가 上下도 皮膚에 流溢한\n다는 것이 바로 이것을 가르친 것 같습니다。\n네프로제型浮腫의 主要한 原因은 蛋白質傷\n失의結果로서 多量의 水와 Za가 組織間液에\n移行하고 一方細尿管에 있어서는 體內의 増加\n에 伴하지 않기 때문이라고 합니다。\n그러므로 絲球體의 炎症疾患을 絲球體腎炎\n細尿管의 變化疾患을 네프로|계兩者混合된\n것을 混合腎炎이라 區別하기로 하나 大體로\n臨床에 있어 細尿管症狀이 特히 強하면 네프\n로|제型(期)라고 하며 尿細管上 皮細胞를 侵\n한疾患을 네프로|제라고하지만 近來는 絲球\n體的 病變에서 二次的 으로 生하는 것에 지나지\n않는다고 보고 있습니다。\n絲球體腎炎의 症候로 浮腫 血壓亢進血尿가\n三徵이 됩니다 浮腫은 最初에는 顏面 特히\n上眼部에 나타나며 必發性은 아닙니다。 血尿\n는肉眼으로 잘 보이지 않고 顯微鏡的 血尿이\n나往往 肉眼的의 赤褐色을 呈하는 肉眼的 血\n尿도있습니다。\n네푸로|제症候로는 浮腫과 蛋白尿를 들수\n가 있습니다。\n蛋白尿は 大多數の 病的状態에서 證明되는\n生理的으로오는 極少量의 蛋白質이고\n理的인 眞性蛋白質도 있으니 이는 病이 아님\n니다。 또 食餌性蛋白尿 寒冷蛋白尿 神經性又\n는 情緒運動性蛋白尿 腎臟觸診性 蛋白尿 는生\n理的蛋白尿에 屬합니다。 病的인 것은 腎臟蛋\n白尿 心臟蛋白尿 查血性蛋白永 熱性疾患의 熱\n性蛋白永 黃疸性蛋白尿 萎黃性蛋白尿 等이 있\n옵니다。 그러므로 蛋白尿만으로 腎盲炎이라고\n할 수 없습니다。\n寒藤炎의 浮腫은 대제로 最初에는 醫而轉\n히 眼驗에 나타나며 後에 全身에의집니다。그\n래서 内經에서 水는 目窠上에서 始起하니目\n案上이 微腫한다고 모든 水氣은 微腫이 目下\n에서 먼저 불수 있고股은塞하고足壓이癢\n하며 腹이 大하면 이미 水腫이 된것이라고 한\n것입니다。\n體表面에 있어서의 浮腫은 指壓痕을 남기는\n것으로 이를 診察함에는 骨部上에서 指壓을\n加하는 것이 適例입니다。 例를들면 前額 또는\n下腿脛骨陵等입니다。 그러므로 内經에서 附腫\n者는 積水로 病이 生한것이라고 한것입니다。\n指壓痕을 가르켜 漢方에서는 按肉如澤腫者 又\n按之沒指者는 水腫이라고 하였읍니다。\n慢性腎臓炎 即 瘖蓄腎의 경우에는 心臟障礙\n가 起함으로 그때 일어나는 浮臟은 一部는腎\n臟性 一部는 心臟性입니다。 이것을 漢方에서는\n陰火衰微로 보고 있습니다。\n豆浮腫에는 妊娠때문에 오는수가 있습니다\n이것을 洋方에서는 妊娠中毒 또는 妊娠腎이라\n고하는데 漢方에서는 子腫이라고 합니다。萬\n一 이로因해 痙攣을 發作하면 子癇이라고 합\n니다。 病理解剖學的 으로는 主로 尿細管의 變\n性이나 絲球體變性을 合併하기도 합니다。 徵\n候로는 高血壓 蛋白尿 浮腫을 들수 있습니다。\n叙上한 바로서 漢方의 水腫中에는 洋方에서\n말하는 絲球體腎炎 네프로|계 萎縮腎 妊娠腎\n等이 內包된것으로 이것이 水腫中에 가장代\n泼的으 로 取扱되었다는 것을 알 수 있습니다。\n[FOOTER] - 30 -\n\n=== page 3 ===\n[HEADER] 1-631\n洋方에서 말하는腎臓炎中에는結核性腎炎\n이 있는데 이 病은 自覺的症狀이 顯著하지 않\n으며 疼痛은 末期에 輸尿管의 潰瘍을 合併할\n대비로서著明합니다 膿尿는 立較的早期에\n發顯하는 것이 要緊하지만 初期에 있어서는\n尿中의 膿成分이 甚히 僅微하여 오래 看過하\n는 수가 많습니다。 또는 오래 蛋白尿만을 呈\n하는데 그치는 것도 있습니다。血尿는本症候\n에서 흔이 보나 初期에는 稀有합니다。腎臟의\n腫脹이 觸知되며 腎臟壓痛을 感할때는 末期에\n屬합니다。\n觸診하려면患者에게病臥位를取케하고膝及\n脣으로서下肢를屈하게하고檢者一方의手\n를 腰部背側に 他方의 手를 季肋部側方으로부\n티 上後方에 대고 患者에게 深呼吸을 시키고\n同時에兩手를가지교挾着하게하여診한다\n結核性腎炎의一般症狀은患者가疲労하기\n십고漸次衰弱에陷하는 것입니다。熱은混合\n傳染을 일으키지 않을때는缺하는것이通例\n입니다。壯年으로他の原因없이膿尿가나오\n면 이것을 疑心할수가 있습니다。\n結核에 있어서의 膿尿는 稀薄하고平等하게\n滷濁하고 가끔乾酪樣物質을混하고또는血\n尿가伴합니다。血尿가있고또는腎臓痛이\n있을때에는腎臟結石또는腫瘍으로誤診하기\n십습니다。膿尿를못할때는攝護腺膿瘍膀胱炎\n膀胱結石非結核性腎盂炎과鑑別해야합니다。\n이번講義에서腎臓炎治療에關해말씀드리\n려는것은假上한바의 球體腎炎 데프로\n제 萎縮腎 妊娠腎 結核性腎炎입니다。\n診斷은上述한바로 알수있을것이나参考\n삼아 다시 要約하여 말씀드리겠습니다。\n腎臟浮腫은 顔面 特히 眼瞼이 先腫하고下\n肢에浮氣가오며 腹大하고全身浮腫이있고\n尿에變化가있고 特히蛋白尿에注意按肉하\n면 泥腫과같으며 鼻頭의 色이微黑합니다。\n指壓을加할에는骨部上이 종으니前額又는\n下腿脛骨棱 또는 附踝上等이 종습니다。\n豫後를 말씀드리면 先起於腹散四肢者는可\n治이나 先起四肢而後歸於腹者외 腹腫 水鼓併\n發者は 猶治입니다。利尿逐水之劑를使用하면\n朝用暮瀉로 腫頤消速이나 數日이 못되어 다시\n病勢가悪化하여 肚上青箭見 瀉後復腫者人\n巾無紋者掌頤無紋者缺盆平者陰囊及室俱腫\n者足肘膝腫如斗者大便滑泄水腫不消者唇黑\n唇腫齒焦者 脈絕口張足腫者와 心臟極衰하여\n浮氣가臥側으로 몰키고手足背가 腫하고脫\n肉이 極甚하여 二便이 不通하면 死症입니다。\n漢方的으로 治療하려면 大體로 水腫이 顕著\n한것과 그렇지 않은 것으로 大別할 필요가 있\n으며 水腫이 顯著한 것은 漢方의 水腫 治法을\n活用하면 될것입니다。\n內經에서 腎은 胃의 關이라 關門이 不利하면\n聚水하여 全身皮膚로 流溢함으로 腑腫하는 것\n은 水病이니 그徵은 腹大하고 小便이니 不利하\n다고하고 膜以下가 腫할때와 膜以上이 腫할\n때의 治法이다름을 말했습니다. 이에 依하면\n腰以下の 腫은 利水を爲主로하고 腰以上の\n腫은 發汗을爲主로 해야합니다。\n漢醫學辭典에는 脾肺腎三臟의 病으로 其本\n은 腎에 있고 其標는 肺에 있고 그 制는 脾에\n있는것으로 肺虛하면 氣不化精하여 化水하고\n脾虛하면 土不制水로 反剋하며 腎虛하면 水無\n所主라 妄行하여 水가 歸經치 못하여 逆합으\n로上冷하니 脾에 傳入하면 肌肉이 腫하고 肺\n에傳入하면 氣息喘急한다。 이를 나누워 말하\n면 三臟이 各各 主하는 바가 있으니 통털어\n말할 것같으면 除火가 衰微하여 腎中的 氣가\n能히화하지 못함으로 水運이 不通하면 聚水가\n流溢하여 腫한다고 하였읍니다。\n그러므로 漢方에서는 腎脾 胃肺 機能障\n群가要因이된다고 하겠읍니다。그리고 陰火\n가 衰微한것이 가장 主因이라고 할 수 있겠음\n脾胃는 管衛의 出處이며 營은 血液循環과\n衛는淋巴循環과 關係가있습니다。腎이 胃의\n關이라는것은 胃에서 消化되어 吸收된것을\n淨化排泄하는 機關이라는말이니 濾過作用을\n말한것같습니다。\n그러므로 胃에서 消化不良이된것이 吸收되\n면 腎은 過度한 濾過作業을 해야 하고 이로因\n하여 疲勞하게 되어 濾過異常을 일으킬 것입\n니다。 또肺는呼吸을 司하는것인데 呼吸에\n疲勞로 體內의 氣의 傳導에 異常을 일으키면\n腎이 또한 過度한 濾過作業을 해야하고 이로\n因하여 疲勞하게되어 濾過異常을 일으킨 것\n[FOOTER] - 31 -\n\n=== page 4 ===\n[HEADER] 1-632\n입니다.\n그러므로 脾胃의 機能障礙나 肺의 機能障礙는 脾胃의 負擔을 增加시킨다고 볼 수가 있겠음니다.\n이렇게 되면 根本은 脾胃에 있지만 逆하는 것은 脾胃요 標의 役割을 하는 것은 肺라고 할수있을니다. 그러나 크게 보인 水分의 代謝異常으로 도 골수있음니다.\n新陳代謝의 異常은 別使가 되어 人身의 諸 機能을 亢進시키는 命門氣인 陰火가 衰微한 탓이라고 할 수도 있습니다.\n이러한 觀點에서 水腫의 治法에는 上은 發汗하고 下는 利水하는 데 脾胃氣가 不足하면 補하고 肺氣가 不足하면 補하고 腎氣가 不足하면 補하고 陰火가 衰微하면 補火하고 胃氣가 不運하면 運化시키며 運化시키면 先治其標하고 後治其本하며 緩하면 先治其本하고 後治其標하고 下는 것으로 그 根本을 밝히여 治本과 治標를 할것입니다.\n脾肺氣가 不足하여 水腫이 되면 四君子湯 補中益氣湯之類에 發汗之劑나 利水之劑를 加味하고 胃氣 不運하면 運化시키며 運化시키면 先治其標하고 後治其本하고 後治其標하고 下는 것으로 그 根本을 밝히여 治本과 治標를 할것입니다.\n化之劑에 發汗之劑나 利水之劑를 加味하고 腎 水不足하여 水腫이 發하였으면 六味地黃湯之 類에 牛膝車前子麥門冬之類를 加味하고 陰火\n가 衰微하면 八味地黃湯之類에 牛膝 車前子\n五味子之類를 加味하고 元氣常強하여 温補가\n必要없으면 神祇之類로 逐水하는 것이 대체임\n니다.\n그런데 古法에 흔히 補劑를 不用하고 去水\n药을 多用하였는데 輕微하면 分利하고 甚하면\n逐水하였음니다。分利에는 五苓散之類를 쓰고\n逐水에는 十聚湯 神祐丸之類를 使用하였읍니다\n그러나 近者에는 胃中不化不運이 많으므로\n運化之劑에 利水药을 加味하여 分利하는 法을\n많이 使用합니다。그런데 拙者の 經驗을 말씀\n드리면 다음과 같습니다。\n脾肺氣가不足하여 腫脹이 오면 四君子湯補\n中益氣湯之類에 利水之劑를 加味하여 使用하\n고 陰火衰微하여 腫脹이 오면 八味湯之類에\n牛膝車前子 五味子之類를 加味하여 使用하고\n素禀이 陽盛多火 환者가 腎虚하여 腫脹이 오면\n六味湯之類에 牛膝車前子 麥門冬之類를 加味\n하여 使用한은 上述할바있으나 實地臨床에\n있어서는 이런 患者는 老衰患者 他病重態에서\n오는 水腫患者 營養不足 又는 虛浮인 水腫患\n者 水腫이 惡化하여 重態에 退어진 患者에게\n사용하는 것으로 一般患者의 겨개가 胃中이 不\n和하고 巾進不運한것이 많아 運脾之劑에 利\n水药을 加味使用하게 되는 것이 十中八九九되\n는 것입니다.\n흔히들 去水药을 使用하는데 分利에는 五苓\n散之類를 쓰고逐水去濕에는 十聚湯 神祐丸導\n水丸之類를 使用하나 五苓散만으로 는 未及 할\n때가 많고 逐水去濕劑는 신속히 水腫이 減退\n되나 곧 다시 腫脹이 오며 元氣가 傷하여 그\n結果가 좋은 便이 못됩니다。 그래서 拙者は\n加味正理湯에다 利水逐水药을 加味하여 四五\n貼을 先用시킨후에 다시 加味正理湯에 利水\n药만을加味하고 逐水药은 넣지않고 使用함\n니다。\n대게 日再服을 시킵니다。그리고 胎中患者\n에 있어서는 輕症이면 俱安湯에 利水药을 加\n味하여 服用시키고 좀 甚하면 全生白朮散 上\n는 補中益氣湯에 利水药을 加味하여 服用시킴\n니다。그럼 處方을 下에 紹介합니다。\n加味四君子湯\n人蔘 白朮 白茯苓 甘草 澤瀉 猪苓 桂枝 各\n一錢薑三棗二\n加味補中益氣湯\n黃莖一錢半 人參 白朮 白茯苓 澤瀉 車前子\n名一錢 陳皮 當歸 甘草各五分 柴間 升麻各三分\n加味八味湯\n熟地黃 四錢 山藥 山菜艭 各二錢 牧丹皮 澤\n瀉 白茯苓 各一錢半 肉桂 附子炮各五分 牛膝\n車前子各一錢 五味子五分\n加味六味地黃湯\n熟地黃 四錢 山藥 山菜艭 各二錢 牧丹皮 白\n茯苓 澤瀉 各一錢半 牛膝 車前子 麥門冬 各一\n錢\n十聚湯\n大棗十枚 芫花(散) 甘遂 大棗 (泡去骨一作\n炒)各等分\n甘遂 芫花 大戟各一兩(俱醋炒) 大黃二兩 黑\n丑頭末四兩 輕粉一錢\n[FOOTER] - 3 2 -\n\n=== page 5 ===\n[HEADER] 1-633\n研爲細末水煮榮肉和丸初服五六九空腹熱湯 送下一日三次漸加至快利爲度小兒服丸如麻 子大隨強弱增損三四歲者三五丸(一般排子大 每回五分)\n全生白朮散\n人蒸一錢 白朮二錢 茯苓皮八分 甘草三分 當\n歸二錢 川芎六分 紫蘇 陳皮各四分 生薑三片\n水煮服\n加味俱安湯\n當歸川芎 白芍藥各一錢 白朮二錢 黃芩一錢\n乃至一錢半 橘皮二錢 砂仁一錢 蘇葉 大卜皮\n甘草各五分\n加澤瀉茯苓車前子燈心之類\n加味正理湯\n蒼朮一錢半 蘇藥 香附子 枳實 萊菔子 各一\n錢陳皮 半夏 茯苓 厚朴 霍香 木香七分 甘草\n加茯苓增量三分 澤瀉 黑丑各一錢 先用五貼\n後에 黑丑을 除하고 猪苓이나 車前子 燈心을\n又加하여使用한다。\n叙上한바의處方을絲球體腎炎 네푸로|제\n慢性腎炎八萎縮腎V妊娠腎에症候에 따라適\n宜하게使用하면됩니다。\n腎臟炎浮腫患者는異常食欲을 가짐으로飲\n食에 특별한注意를 하여야합니다。\n萬若患者가食欲이 없다고 하면 이는一時\n으로 胃腸不和에서 은것임으로 胃腸이 多少\n나지면 그食欲은 참을수없이 점잠은 患者라\n도 먹은것을속이고 흡쳐먹는수가 많습니다\n그러므로 患者周圍에 飲食物을 두어서는\n안됩니다。飲食의失手률 하면다낫던 것도\n一朝에悪化가 되며 이런일이 重復되면 그만\n치 治療는 점점 힘들게 됩니다。 그러므로 腎\n臟炎이 비록甚하고形證이瘦瘡해서虛弱해\n보인다 하더라도 老衰로 온 患者 他病的 重態\n에서 온 患者危險徵狀에 빠진 患者가 아니면\n반듯이 饑餓療法을施行하며投藥해야합니다\n그렇지 않으면 治療率이 대단히 不良합니다。\n이饑餓療法에 對하여는 洋方이나 漢方이다\n같이 兩論을 세우고 있습니다。\n即一部에서는 滋養攝取를 시키며 藥物治療\n를 하는 것을主張하고 一部에서는 饑餓療法\n을시키며 投藥할것을 主張합니다。拙者の臨\n床經驗은 滋養攝取法은 데 단히 成果가 不良하\n고 饑餓療法은 成果가 거의 一〇〇%입니다。\n臨床實習時에一年이 되는 胃臟炎患者十六\n名을 治療した는데 全部가 治癒되었음니다。食\n鹽을 끊거나 飲食을 주리는데 많은 注意가必\n要합니다。\n腎臟炎患者에게는 刺戟性食物이나 鹽類는\n極害한것이고 飲食의 量이 多少를 莫論하고\n먹고난 후에 脹滿함을 느끼면 害롭습니다。\n쉽게 말하여서 腎臟炎水腫에 있어서는 먼저\n身體內에 水分과 污物이 完全히 빠진 뒤라야\n飲食 또는 補藥을 쓸수 있다고 생각하면 됩니다\n拙者가 患者에게 實施하는 饑餓療法은 鹽飲\n食量其他一切를 먹지못하게하고 다만살죽\n八미음에 전메기가있는 으리 쓰지않는 흰죽V\n울하로종일 먹는 물이 小量이며 이것도\n時に 많이 먹는 것이 아니라 조금씩 여러차\n데 分服합니다。\n반찬으로서 食醋에 물타것을 주며 싫으면\n안먹어도 좋습니다。\n그렇게 하여 항상 주림을 받게 하는 것입니다\n다。水腫이甚하지 않을때는 飲水는 許하여도\n좋습니다。\n饑餓療法을 實施하며 投藥하면 잘 治癒가되\n며 蛋白尿도 아주없어지고 鹽食을 해도 아무\n症狀이 나타나지않음니다。食鹽을 먹게 할 때\n는 몸전신에 浮氣가 없고 小便에 蛋白이 나오\n지 않아야합니다。浮氣가 아주 없나 있나를\n알라면 발등 복사배등 허리 등을 잘보면됩니다\n다。浮氣가 完全히 사라지지않은데 鹽食이\n나 過食을 하면 갑자기 惡化되는수가있음\n니다。그러므로 처음에는「왜간장」一匙에 물\n三匙를 식은것의 一匙를 一日量으로 먹이고\n異常이 없으면 漸次的으로 一般食事로 옮아가\n년 되는데 再發을念慮하여 一週間만은 食\n事に 注意하면 됩니다。治療中에는 늘 누어있\n는것이第一 좋습니다。\n癒後에도 異常食欲이 가시지 않으면 찹쌀에\n다 茶陳油를 사용하여 맨든 高級「도나스」갈\n은 것을適切히 먹게하면 異常食欲이 減少된\n무슨 病이고 그렇지만 腎臟炎水腫에는 看護\n[FOOTER] - 3 3 -",
+  "restored_original": "臨床治驗\n腎臟炎에\n關한 漢方的治験\n四 綜合學術講座 抄稿 —\n尹 吉 榮\n浮腫 또는 水腫이라고 하는 것이 이에 合致 됨\n臨床醫에 도움이 될 수 있게 腎臟炎治療에 關하여 講義를 해 달라는 大韓漢醫學會의 請託을 받고 좀 倘恍하지 않을 수 없었습니다。\n으로 洋方의 腎臟炎은 漢方의 水腫이라고\n흔히 말하게 된 것입니다。\n첫째로 臨床하시는 漢醫師 여러분들이 오히려\n拙者보다 많은 經驗과 넓은 識見을 갖추셨을\n것이고 둘째로 拙者로서 別般 이렇다고 發表할\n知識을 갖지 못하였기 때문입니다。 그러나 서\n로의 經驗을 주고받는다는 것은 또한 意味 있는\n것으로 思料되어 敢히 그間 東醫大에서 臨\n床實習時間에 얻은 몇 가지 材料를 基礎로 하여\n여러분께 말씀드리고저 합니다。\n흔히들 腎臟炎은 浮腫 即 水腫이라고 합니까\n그러나 正確히 말하면 腎臟炎이 곧 浮腫일 수\n는 없고 浮腫이 반드시 腎臟炎은 아니며 腎臟\n炎에 반드시 浮腫이 顯著한 것도 아닙니다。\n元來 漢醫學에는 腎臟炎이라는 用語는 없는\n것 같습니다。 洋方에서는 病理解剖學的 所見에\n따라 腎臟炎이라는 病名을 부친 것이고 漢方\n에서는 證候學的으로 浮腫 또는 水腫으로 名\n한 것이기 때문에 서로 꼭 같지는 않지만 腎\n臟炎의 主徵으로 浮腫이 隨伴하고 漢方에서\n는 이를 飲 停水 또는 水稲이라고 하고 胃内\n水를 心下 停水라고 하며 心囊 水를 飲積 心痛(胃\n内水를 말하는 경우도 있음을)이라고 하고 胸水\n를 水結胸 肺水를 肺飲이라고 하여 그 所在와\n形證을 따라서 여러 가지로 말하고 있습니다。\n또는 八飲이라고 하여 留飲 癖飲 疾飲 流飲 溢\n飲 伏飲 懸飲으로 分하기로 하고 水腫 水敏水\n脈으로 分하기로 합니다。 八飲을 考察하면 留\n飲은 胸水이고 癖飲은 兩脇下水이고 懸飲과\n流飲은 脇下水이고 支飲은 肺水이고 溢飲은\n四肢水이고 伏飲은 膈上水이고 痰飲은 腸間水\n입니다。\n또 一切飲을 痰飲이라고도 합니다。 水腫中\n에는 腎臟性水腫이 있으며 水鼓에는 腹水가\n있고 水腫에는 粘液水腫 및 鬱血性浮腫이 있\n습니다。 그러므로 漢方에서는 心囊水 胃内水\n脏水 胸水 脇下水 腸上水 腹水 腸間水 皮膚\n水 四肢水 等과 轉血性 및 粘液水腫으로 分裂\n다고 하겠읍니다。\n炎症 靜脈栓塞에 依於 純粹한 局所的으로 發\n하는 것을 除外하면 心臟性浮腫 肝臟性浮腫\n營養性浮腫 內分泌性浮腫 腎炎性浮腫 非\n주로\n| 제型 浮腫 등으로 大別할 수 있습니다。 그 間\n腎臟疾患에 依한 것은 腎炎性浮腫 및 비주로\n제型浮腫의 二種입니다\n水腫脚氣 即 脚氣浮腫은 下肢에 오는 浮腫\n으로 心臟性 腎臟性과 血管運動 障礙性이 있\n습니다。 大概 脚氣는 비타민 B 의 缺乏에서 오\n는 營養障碍로 血液組織內的 水分交換機轉의\n變化를 일으킴으로서 發生된다고 洋方에서는\n말하고 있는데 漢方에서는 脾胃濕과 腎三焦의\n水道不利와 肺氣不和와 外濕侵入으로 오는 것\n으로 濕痰 濕冷 濕熱로 分하고 있습니다。\n粘液水腫은 壓痕을 남기지 않는 浮腫으로 이\n것을 洋方에서는 甲狀腺機能減退症에서 오는\n것으로 甲狀腺異狀 腦下垂體異狀 또는 인슈린\n注射로 온다고 합니다。 이것들은 漢方에서 陰\n火衰微로 三焦水道가 不利하여 오는 水脹이라\n고 보겠습니다。\n消耗性浮腫 即 惡液質性浮腫에 있어서는 浮\n腫이 手足의 背面에 오고 呼吸困難이나 「지아\n\n노제를 隨伴하지 않으며 蛋白尿가 없는 浮\n腫으로 癌腫 貧血 肺結核 糖尿病 또는 一時的\n鐵鐵에서 오는 것이라고 洋方에서 말하는 데\n이것이 漢方에서 말하는 虛浮입니다。\n洋方에서 말하는 筋脈血栓浮腫은 瘀血性浮\n腫인 것같으며 肝臟性浮腫은 黃疸 其他肝臟의\n症狀이 있으며 全身에 浮腫이 오며 壓痕을 남\n기지 않는 것으로 토아 漢方의 水脈이 아닌가\n浮腫이 있으며「지아노|제」또는 呼吸困難\n이 隨伴하고 身體下詳에 浮腫이 오며 臥位에\n서는 背下部立位에는下肢 그中에도踝部に 나\n타나는것은 查血性浮腫即 心臟性浮腫으로心\n育衰弱에서 오는浮腫이 漢方의 虛浮가 皮肉\n이 薄腫하고 按後 起한다고 한 것인가 합니\n다。 이浮腫에 있어 查血이 腎臟에 起하면 蛋\n白尿를呈하는 것입니다。\n腎炎性浮腫은 組織間液壓의 增加 血管內膜\n의 障害에 依한 透過性的 亢進에 依한 組織間\n液的 透過體가 增加하는 것이 큰部分입니다\nZa의 貯留가 있을 때에는 細胞外液의 Za 濃度를\n上昇하였기 때문에 水的貯留即 浮腫이 起합\n니다。 또 或時는 尿細管의 障碍도 著明하고따\n다서 네프로제|性浮腫의 成因인 蛋白質의 傷\n失도 이에 加하는 일이있습니다。 이렇게되면\n皮膚中에 液體가 集合하는 것으로 皮膚水腫이\n起하니 内經에서 水가 上下도 皮膚에 流溢한\n다는 것이 바로 이것을 가르친 것 같습니다。\n네프로제型浮腫의 主要한 原因은 蛋白質傷\n失의結果로서 多量의 水와 Za가 組織間液에\n移行하고 一方細尿管에 있어서는 體內의 增加\n에 伴하지 않기 때문이라고 합니다。\n그러므로 絲球體의 炎症疾患을 絲球體腎炎\n細尿管의 變化疾患을 네프로|계兩者混合된\n것을 混合腎炎이라 區別하기로 하나 大體로\n臨床에 있어 細尿管症狀이 特히 強하면 네프\n로|제型(期)라고 하며 尿細管上 皮細胞를 侵\n한疾患을 네프로|제라고하지만 近來는 絲球\n體的 病變에서 二次的 으로 生하는 것에 지나지\n않는다고 보고 있습니다。\n絲球體腎炎의 症候로 浮腫 血壓亢進血尿가\n三徵이 됩니다 浮腫은 最初에는 顏面 特히\n上眼部에 나타나며 必發性은 아닙니다。 血尿\n는肉眼으로 잘 보이지 않고 顯微鏡的 血尿이\n나往往 肉眼的의 赤褐色을 呈하는 肉眼的 血\n尿도있습니다。\n네푸로|제症候로는 浮腫과 蛋白尿를 들수\n가 있습니다。\n蛋白尿は 大多數の 病的状態에서 證明되는\n生理的으로오는 極少量의 蛋白質이고\n理的인 眞性蛋白質도 있으니 이는 病이 아님\n니다。 또 食餌性蛋白尿 寒冷蛋白尿 神經性又\n는 情緒運動性蛋白尿 腎臟觸診性 蛋白尿 는生\n理的蛋白尿에 屬합니다。 病的인 것은 腎臟蛋\n白尿 心臟蛋白尿 查血性蛋白永 熱性疾患의 熱\n性蛋白永 黃疸性蛋白尿 萎黃性蛋白尿 等이 있\n옵니다。 그러므로 蛋白尿만으로 腎盲炎이라고\n할 수 없습니다。\n寒藤炎의 浮腫은 대제로 最初에는 醫而轉\n히 眼驗에 나타나며 後에 全身에의집니다。그\n래서 内經에서 水는 目窠上에서 始起하니目\n案上이 微腫한다고 모든 水氣은 微腫이 目下\n에서 먼저 불수 있고股은塞하고足壓이癢\n하며 腹이 大하면 이미 水腫이 된것이라고 한\n것입니다。\n體表面에 있어서의 浮腫은 指壓痕을 남기는\n것으로 이를 診察함에는 骨部上에서 指壓을\n加하는 것이 適例입니다。 例를들면 前額 또는\n下腿脛骨陵等입니다。 그러므로 内經에서 附腫\n者는 積水로 病이 生한것이라고 한것입니다。\n指壓痕을 가르켜 漢方에서는 按肉如澤腫者 又\n按之沒指者는 水腫이라고 하였읍니다。\n慢性腎臓炎 即 瘖蓄腎의 경우에는 心臟障礙\n가 起함으로 그때 일어나는 浮臟은 一部는腎\n臟性 一部는 心臟性입니다。 이것을 漢方에서는\n陰火衰微로 보고 있습니다。\n豆浮腫에는 妊娠때문에 오는수가 있습니다\n이것을 洋方에서는 妊娠中毒 또는 妊娠腎이라\n고하는데 漢方에서는 子腫이라고 합니다。萬\n一 이로因해 痙攣을 發作하면 子癇이라고 합\n니다。 病理解剖學的 으로는 主로 尿細管의 變\n性이나 絲球體變性을 合併하기도 합니다。 徵\n候로는 高血壓 蛋白尿 浮腫을 들수 있습니다。\n叙上한 바로서 漢方의 水腫中에는 洋方에서\n말하는 絲球體腎炎 네프로|계 萎縮腎 妊娠腎\n等이 內包된것으로 이것이 水腫中에 가장代\n泼的으 로 取扱되었다는 것을 알 수 있습니다。\n\n洋方에서 말하는腎臓炎中에는結核性腎炎\n이 있는데 이 病은 自覺的症狀이 顯著하지 않\n으며 疼痛은 末期에 輸尿管의 潰瘍을 合併할\n때에著明합니다 膿尿는 比較的早期에\n發顯하는 것이 要緊하지만 初期에 있어서는\n尿中의 膿成分이 甚히 僅微하여 오래 看過하\n는 수가 많습니다。 또는 오래 蛋白尿만을 呈\n하는데 그치는 것도 있습니다。血尿는本症候\n에서 흔히 보나 初期에는 稀有합니다。腎臟의\n腫脹이 觸知되며 腎臟壓痛을 感할때는 末期에\n屬합니다。\n觸診하려면患者에게病臥位를取케하고膝及\n脛으로서下肢를屈하게하고檢者一方의手\n를 腰部背側に 他方의 手를 季肋部側方으로부\n터 上後方에 대고 患者에게 深呼吸을 시키고\n同時에兩手를가지교挾着하게하여診한다\n結核性腎炎의一般症狀은患者가疲労하기\n쉽고漸次衰弱에陷하는 것입니다。熱은混合\n傳染을 일으키지 않을때는缺하는것이通例\n입니다。壯年으로他の原因없이膿尿가나오\n면 이것을 疑心할수가 있습니다。\n結核에 있어서의 膿尿는 稀薄하고平等하게\n濁濁하고 가끔乾酪樣物質을混하고또는血\n尿가伴합니다。血尿가있고또는腎臓痛이\n있을때에는腎臟結石또는腫瘍으로誤診하기\n쉽습니다。膿尿를못할때는攝護腺膿瘍膀胱炎\n膀胱結石非結核性腎盂炎과鑑別해야합니다。\n이번講義에서腎臓炎治療에關해말씀드리\n려는것은假上한바의 球體腎炎 데프로\n제 萎縮腎 妊娠腎 結核性腎炎입니다。\n診斷은上述한바로 알수있을것이나參考\n삼아 다시 要約하여 말씀드리겠습니다。\n腎臟浮腫은 顔面 特히 眼瞼이 先腫하고下\n肢에浮氣가오며 腹大하고全身浮腫이있고\n尿에變化가있고 特히蛋白尿에注意按肉하\n면 泥腫과같으며 鼻頭의 色이微黑합니다。\n指壓을加할에는骨部上이 종으니前額又는\n下腿脛骨棱 또는 附踝上等이 종습니다。\n豫後를 말씀드리면 先起於腹散四肢者는可\n治이나 先起四肢而後歸於腹者외 腹腫 水鼓併\n發者는 猶治입니다。利尿逐水之劑를使用하면\n朝用暮瀉로 腫頤消速이나 數日이 못되어 다시\n病勢가惡化하여 肚上青箭見 瀉後復腫者人\n巾無紋者掌頤無紋者缺盆平者陰囊及室俱腫\n者足肘膝腫如斗者大便滑泄水腫不消者唇黑\n唇腫齒焦者 脈絕口張足腫者와 心臟極衰하여\n浮氣가臥側으로 몰키고手足背가 腫하고脫\n肉이 極甚하여 二便이 不通하면 死症입니다。\n漢方的으로 治療하려면 大體로 水腫이 顯著\n한것과 그렇지 않은 것으로 大別할 필요가 있\n으며 水腫이 顯著한 것은 漢方의 水腫 治法을\n活用하면 될것입니다。\n內經에서 腎은 胃의 關이라 關門이 不利하면\n聚水하여 全身皮膚로 流溢함으로 腑腫하는 것\n은 水病이니 그徵은 腹大하고 小便이니 不利하\n다고하고 膜以下가 腫할때와 膜以上이 腫할\n때의 治法이다름을 말했습니다. 이에 依하면\n腰以下の 腫은 利水を爲主로하고 腰以上の\n腫은 發汗을爲主로 해야합니다。\n漢醫學辭典에는 脾肺腎三臟의 病으로 其本\n은 腎에 있고 其標는 肺에 있고 그 制는 脾에\n있는것으로 肺虛하면 氣不化精하여 化水하고\n脾虛하면 土不制水로 反剋하며 腎虛하면 水無\n所主라 妄行하여 水가 歸經치 못하여 逆합으\n로上冷하니 脾에 傳入하면 肌肉이 腫하고 肺\n에傳入하면 氣息喘急한다。 이를 나누워 말하\n면 三臟이 各各 主하는 바가 있으니 통털어\n말할 것같으면 除火가 衰微하여 腎中的 氣가\n能히화하지 못함으로 水運이 不通하면 聚水가\n流溢하여 腫한다고 하였읍니다。\n그러므로 漢方에서는 腎脾 胃肺 機能障\n群가要因이된다고 하겠읍니다。그리고 陰火\n가 衰微한것이 가장 主因이라고 할 수 있겠음\n脾胃는 管衛의 出處이며 營은 血液循環과\n衛는淋巴循環과 關係가있습니다。腎이 胃의\n關이라는것은 胃에서 消化되어 吸收된것을\n淨化排泄하는 機關이라는말이니 濾過作用을\n말한것같습니다。\n그러므로 胃에서 消化不良이된것이 吸收되\n면 腎은 過度한 濾過作業을 해야 하고 이로因\n하여 疲勞하게 되어 濾過異常을 일으킬 것입\n니다。 또肺는呼吸을 司하는것인데 呼吸에\n疲勞로 體內의 氣의 傳導에 異常을 일으키면\n腎이 또한 過度한 濾過作業을 해야하고 이로\n因하여 疲勞하게되어 濾過異常을 일으킨 것\n\n입니다。\n그러므로 脾胃의 機能障礙나 肺의 機能障礙는 脾胃의 負擔을 增加시킨다고 볼 수가 있겠음니다。\n이렇게 되면 根本은 脾胃에 있지만 逆하는 것은 脾胃요 標의 役割을 하는 것은 肺라고 할수있을니다。 그러나 크게 보인 水分의 代謝異常으로 도 골수있음니다。\n新陳代謝의 異常은 別使가 되어 人身의 諸 機能을 亢進시키는 命門氣인 陰火가 衰微한 탓이라고 할 수도 있습니다。\n이러한 觀點에서 水腫의 治法에는 上은 發汗하고 下는 利水하는 데 脾胃氣가 不足하면 補하고 肺氣가 不足하면 補하고 腎氣가 不足하면 補하고 陰火가 衰微하면 補火하고 胃氣가 不運하면 運化시키며 運化시키면 先治其標하고 後治其本하며 緩하면 先治其本하고 後治其標하고 下는 것으로 그 根本을 밝히여 治本과 治標를 할것입니다。\n脾肺氣가 不足하여 水腫이 되면 四君子湯 補中益氣湯之類에 發汗之劑나 利水之劑를 加味하고 胃氣 不運하면 運化시키며 運化시키면 先治其標하고 後治其本하고 後治其標하고 下는 것으로 그 根本을 밝히여 治本과 治標를 할것입니다。\n化之劑에 發汗之劑나 利水之劑를 加味하고 腎 水不足하여 水腫이 發하였으면 六味地黃湯之 類에 牛膝車前子麥門冬之類를 加味하고 陰火\n가 衰微하면 八味地黃湯之類에 牛膝 車前子\n五味子之類를 加味하고 元氣常強하여 温補가\n必要없으면 神祇之類로 逐水하는 것이 대체임\n니다。\n그런데 古法에 흔히 補劑를 不用하고 去水\n药을 多用하였는데 輕微하면 分利하고 甚하면\n逐水하였음니다。分利에는 五苓散之類를 쓰고\n逐水에는 十聚湯 神祐丸之類를 使用하였읍니다\n 그러나 近者에는 胃中不化不運이 많으므로\n運化之劑에 利水药을 加味하여 分利하는 法을\n많이 使用합니다。그런데 拙者の 經驗을 말씀\n드리면 다음과 같습니다。\n脾肺氣가不足하여 腫脹이 오면 四君子湯補\n中益氣湯之類에 利水之劑를 加味하여 使用하\n고 陰火衰微하여 腫脹이 오면 八味湯之類에\n牛膝車前子 五味子之類를 加味하여 使用하고\n素禀이 陽盛多火 환者가 腎虚하여 腫脹이 오면\n六味湯之類에 牛膝車前子 麥門冬之類를 加味\n하여 使用한은 上述할바있으나 實地臨床에\n있어서는 이런 患者는 老衰患者 他病重態에서\n오는 水腫患者 營養不足 又는 虛浮인 水腫患\n者 水腫이 惡化하여 重態에 退어진 患者에게\n사용하는 것으로 一般患者의 겨개가 胃中이 不\n和하고 巾進不運한것이 많아 運脾之劑에 利\n水药을 加味使用하게 되는 것이 十中八九九되\n는 것입니다。\n흔히들 去水药을 使用하는데 分利에는 五苓\n散之類를 쓰고逐水去濕에는 十聚湯 神祐丸導\n水丸之類를 使用하나 五苓散만으로 는 未及 할\n때가 많고 逐水去濕劑는 신속히 水腫이 減退\n되나 곧 다시 腫脹이 오며 元氣가 傷하여 그\n結果가 좋은 便이 못됩니다。 그래서 拙者は\n加味正理湯에다 利水逐水药을 加味하여 四五\n貼을 先用시킨후에 다시 加味正理湯에 利水\n药만을加味하고 逐水药은 넣지않고 使用함\n니다。\n대게 日再服을 시킵니다。그리고 胎中患者\n에 있어서는 輕症이면 俱安湯에 利水药을 加\n味하여 服用시키고 좀 甚하면 全生白朮散 上\n는 補中益氣湯에 利水药을 加味하여 服用시킴\n니다。그럼 處方을 下에 紹介합니다。\n加味四君子湯\n人蔘 白朮 白茯苓 甘草 澤瀉 猪苓 桂枝 各\n一錢薑三棗二\n加味補中益氣湯\n黃莖一錢半 人參 白朮 白茯苓 澤瀉 車前子\n名一錢 陳皮 當歸 甘草各五分 柴間 升麻各三分\n加味八味湯\n熟地黃 四錢 山藥 山菜艭 各二錢 牧丹皮 澤\n瀉 白茯苓 各一錢半 肉桂 附子炮各五分 牛膝\n車前子各一錢 五味子五分\n加味六味地黃湯\n熟地黃 四錢 山藥 山菜艭 各二錢 牧丹皮 白\n茯苓 澤瀉 各一錢半 牛膝 車前子 麥門冬 各一\n錢\n十聚湯\n大棗十枚 芫花(散) 甘遂 大棗 (泡去骨一作\n炒)各等分\n甘遂 芫花 大戟各一兩(俱醋炒) 大黃二兩 黑\n丑頭末四兩 輕粉一錢\n\n研爲細末水煮榮肉和丸初服五六九空腹熱湯 送下一日三次漸加至快利爲度小兒服丸如麻 子大隨強弱增損三四歲者三五丸(一般排子大 每回五分)\n全生白朮散\n人蒸一錢 白朮二錢 茯苓皮八分 甘草三分 當\n歸二錢 川芎六分 紫蘇 陳皮各四分 生薑三片\n水煮服\n加味俱安湯\n當歸川芎 白芍藥各一錢 白朮二錢 黃芩一錢\n乃至一錢半 橘皮二錢 砂仁一錢 蘇葉 大卜皮\n甘草各五分\n加澤瀉茯苓車前子燈心之類\n加味正理湯\n蒼朮一錢半 蘇藥 香附子 枳實 萊菔子 各一\n錢陳皮 半夏 茯苓 厚朴 霍香 木香七分 甘草\n加茯苓增量三分 澤瀉 黑丑各一錢 先用五貼\n後에 黑丑을 除하고 猪苓이나 車前子 燈心을\n又加하여使用한다。\n叙上한바의處方을絲球體腎炎 네푸로|제\n慢性腎炎八萎縮腎V妊娠腎에症候에 따라適\n宜하게使用하면됩니다。\n腎臟炎浮腫患者는異常食欲을 가짐으로飲\n食에 특별한注意를 하여야합니다。\n萬若患者가食欲이 없다고 하면 이는一時\n으로 胃腸不和에서 은것임으로 胃腸이 多少\n나지면 그食欲은 참을수없이 점잠은 患者라\n도 먹은것을속이고 흡쳐먹는수가 많습니다\n그러므로 患者周圍에 飲食物을 두어서는\n안됩니다。飲食의失手률 하면다낫던 것도\n一朝에悪化가 되며 이런일이 重復되면 그만\n치 治療는 점점 힘들게 됩니다。 그러므로 腎\n臟炎이 비록甚하고形證이瘦瘡해서虛弱해\n보인다 하더라도 老衰로 온 患者 他病的 重態\n에서 온 患者危險徵狀에 빠진 患者가 아니면\n반듯이 饑餓療法을施行하며投藥해야합니다\n그렇지 않으면 治療率이 대단히 不良합니다。\n이饑餓療法에 對하여는 洋方이나 漢方이다\n같이 兩論을 세우고 있습니다。\n即一部에서는 滋養攝取를 시키며 藥物治療\n를 하는 것을主張하고 一部에서는 饑餓療法\n을시키며 投藥할것을 主張합니다。拙者的臨\n床經驗은 滋養攝取法은 데 단히 成果가 不良하\n고 饑餓療法은 成果가 거의 一〇〇%입니다。\n臨床實習時에一年이 되는 胃臟炎患者十六\n名을 治療した는데 全部가 治癒되었음니다。食\n鹽을 끊거나 飲食을 주리는데 많은 注意가必\n要합니다。\n腎臟炎患者에게는 刺戟性食物이나 鹽類는\n極害한것이고 飲食의 量이 多少를 莫論하고\n먹고난 후에 脹滿함을 느끼면 害롭습니다。\n쉽게 말하여서 腎臟炎水腫에 있어서는 먼저\n身體內에 水分과 污物이 完全히 빠진 뒤라야\n飲食 또는 補藥을 쓸수 있다고 생각하면 됩니다\n拙者가 患者에게 實施하는 饑餓療法은 鹽飲\n食量其他一切를 먹지못하게하고 다만살죽\n八미음에 전메기가있는 으리 쓰지않는 흰죽V\n울하로종일 먹는 물이 小量이며 이것도\n時に 많이 먹는 것이 아니라 조금씩 여러차\n데 分服합니다。\n반찬으로서 食醋에 물타것을 주며 싫으면\n안먹어도 좋습니다。\n그렇게 하여 항상 주림을 받게 하는 것입니다\n다。水腫이甚하지 않을때는 飲水는 許하여도\n좋습니다。\n饑餓療法을 實施하며 投藥하면 잘 治癒가되\n며 蛋白尿도 아주없어지고 鹽食을 해도 아무\n症狀이 나타나지않음니다。食鹽을 먹게 할 때\n는 몸전신에 浮氣가 없고 小便에 蛋白이 나오\n지 않아야합니다。浮氣가 아주 없나 있나를\n알라면 발등 복사배등 허리 등을 잘보면됩니다\n다。浮氣가 完全히 사라지지않은데 鹽食이\n나 過食을 하면 갑자기 惡化되는수가있음\n니다。그러므로 처음에는「왜간장」一匙에 물\n三匙를 식은것의 一匙를 一日量으로 먹이고\n異常이 없으면 漸次的으로 一般食事로 옮아가\n년 되는데 再發을念慮하여 一週間만은 食\n事に 注意하면 됩니다。治療中에는 늘 누어있\n는것이第一 좋습니다。\n癒後에도 異常食欲이 가시지 않으면 찹쌀에\n다 茶陳油를 사용하여 맨든 高級「도나스」갈\n은 것을適切히 먹게하면 異常食欲이 減少된\n무슨 病이고 그렇지만 腎臟炎水腫에는 看護",
+  "modern_translation": "임상 경험\n신장염에\n관한 한방적 치유 경험\n4 종합학술강좌 초고 —\n윤길영\n부종 또는 수종이라고 하는 것이 이에 합치됨\n임상 의사에게 도움이 될 수 있게 신장염 치료에 관하여 강의를 해 달라는 대한한의학회의 청탁을 받고 좀 당황하지 않을 수 없었습니다.\n으로 양방의 신장염은 한방의 수종이라고\n흔히 말하게 된 것입니다.\n첫째로 임상하시는 한의 선생님 여러분들이 오히려\n저보다 많은 경험과 넓은 식견을 갖추셨을\n것이고 둘째로 저로서 별반 이렇다고 발표할\n지식을 갖지 못하였기 때문입니다. 그러나 서\n로의 경험을 주고받는다는 것은 또한 의미 있는\n것으로 사료되어 감히 그동안 동의대(동국대학교 한의과대학)에서 임상실습 시간에 얻은 몇 가지 재료를 기초로 하여 여러분께 말씀드리고자 합니다.\n흔히들 신장염은 부종 즉 수종이라고 합니까\n그러나 정확히 말하면 신장염이 곧 부종일 수는\n없고 부종이 반드시 신장염은 아니며 신장염에\n반드시 부종이 현저한 것도 아닙니다.\n원래 한의학에는 신장염이라는 용어는 없는\n것 같습니다. 양방에서는 병이해부학적 소견에\n따라 신장염이라는 병명을 붙인 것이고 한방\n에서는 증후학적으로 부종 또는 수종으로 명\n명한 것이기 때문에 서로 꼭 같지는 않지만 신\n장염의 주증으로 부종이 수반하고 한방에서는\n이를 음정수 또는 수기라고 하고 위내수를 심하\n정수라고 하며 심낭수를 음적심통(위내수를 말하는 경우도 있음을)이라고 하고 흉수를 수결흉 폐수를 폐음이라고 하여 그 소재와\n형증을 따라서 여러 가지로 말하고 있습니다.\n또는 팔음이라고 하여 유음, 벽음, 질음, 류음, 일음, 복음, 현음으로 분하기로 하고 수종, 수민수맥으로 분하기로 합니다. 팔음을 고찰하면 유음은 흉수이고 벽음은 양협하수이고 현음과 류음은 협하수이고 지음은 폐수이고 일음은 사지수이고 복음은 격상수이고 담음은 장간수입니다.\n또 일체의 음을 담음이라고도 합니다. 수종 중에는\n신장성수종이 있으며 수고에는 복수가\n있고 수종에는 점액수종 및 울혈성부종이 있\n습니다. 그러므로 한방에서는 심낭수, 위내수,\n장수, 흉수, 협하수, 장상수, 복수, 장간수, 피부수,\n사지수 등과 전혈성 및 점액수종으로 분열\n된다고 하겠읍니다.\n염증 정맥색전에 의하여 순수한 국소적으로\n발하는 것을 제외하면 심장성부종, 간장성부종,\n영양성부종, 내분비성부종, 신염성부종, 비\n주로\n제형부종 등으로 대별할 수 있습니다. 그 간\n신장질환에 의한 것은 신염성부종 및 비주로\n제형부종의 이종입니다\n수종각기 즉 각기부종은 하지에 오는 부종으로\n심장성, 신장성과 혈관운동 장애성이 있\n습니다. 대개 각기는 비타민 B의 결핍에서 오는\n영양장애로 혈액조직내적 수분교환기전의\n변화를 일으킴으로서 발생된다고 양방에서는\n말하고 있는데 한방에서는 비위습과 신삼초의\n수도불리와 폐기불화와 외습침입으로 오는 것\n으로 습담, 습냉, 습열로 분하고 있습니다.\n점액수종은 압흔을 남기지 않는 부종으로 이것\n을 양방에서는 갑상선기능저하증에서 오는\n것으로 갑상선이상, 뇌하수체이상 또는 인슐린\n주사로 온다고 합니다. 이것들은 한방에서 음\n화쇠미로 삼초수도가 불리하여 오는 수창이라\n고 보겠습니다.\n소모성부종 즉 악액질성부종에 있어서는 부종이\n수족의 배면에 오고 호흡곤란이나 「지아노제를\n수반하지 않으며 단백뇨가 없는 부\n종으로 암종, 빈혈, 폐결핵, 당뇨병 또는 일시적\n철분에서 오는 것이라고 양방에서 말하는 데\n이것이 한방에서 말하는 허부입니다.\n양방에서 말하는 근맥혈전부종은 어혈성부\n종인 것 같으며 간장성부종은 황달 기타간장의\n증상이 있으며 전신에 부종이 오며 압흔을 남\n기지 않는 것으로 토아 한방의 수맥이 아닌가\n부종이 있으며「지아노제」또는 호흡곤란\n이 수반하고 신체하상에 부종이 오며 와위에서는\n배하부, 입위에는 하지 그중에서도 과부에 나\n타나는 것은 사혈성부종 즉 심장성부종으로 심\n육쇠약에서 오는 부종이 한방의 허부가 피부가\n얇게 붓고 안후 일어난다고 한 것인가 합니다.\n이 부종에 있어 사혈이 신장에 이르면 단\n백뇨를 나타내는 것입니다.\n신염성부종은 조직간액압의 증가, 혈관내막의\n장애에 의한 투과성적 항진에 의한 조직간\n액적 투과체가 증가하는 것이 큰 부분입니다\n나트륨의 저류가 있을 때에는 세포외액의 나트륨\n농도를 상승하였기 때문에 수적 저류 즉 부종이\n일어납니다. 또 때로는 요세관의 장애도\n현저하고 따라서 네프로제성부종의 성인인 단\n백질의 상실도 이에 가하는 일이 있습니다. 이렇게\n되면 피부 중에 액체가 집합하는 것으로 피부\n부종이 일어나니 내경에서 수가 상하로\n피부에 유일한 것이 바로 이것을 가르친 것 같습니다.\n네프로제형부종의 주요한 원인은 단백질 상실\n의 결과로서 다량의 수와 나트륨이 조직간액에\n이행하고 일방 세뇨관에 있어서는 체내의 증가\n에 동반하지 않기 때문이라고 합니다.\n그러므로 사구체의 염증질환을 사구체신염,\n세뇨관의 변화질환을 네프로제, 양자가 혼합된\n것을 혼합신염이라 구별하기로 하나 대체로\n임상에 있어 세뇨관증상이 특히 강하면 네프로\n제형(期)라고 하며 요세관상 피세포를 침\n한 질환을 네프로제라고 하지만 근래는 사구\n체적 병변에서 이차적 으로 생하는 것에 지나지\n않는다고 보고 있습니다.\n사구체신염의 증후로 부종, 혈압항진, 혈뇨가\n삼징이 됩니다. 부종은 처음에는 안면 특히\n상안부에 나타나며 필발성은 아닙니다. 혈뇨는\n육안으로 잘 보이지 않고 현미경적 혈뇨이나\n왕왕 육안적의 적갈색을 나타내는 육안적 혈\n뇨도 있습니다.\n네프로제증후로는 부종과 단백뇨를 들 수가\n있습니다.\n단백뇨는 대다수의 병적 상태에서 증명되는\n생리적으로 오는 극소량의 단백질이고\n병리적인 진성단백질도 있으니 이는 병이 아님\n니다. 또 식이성단백뇨, 한랭단백뇨, 신경성\n또는 정서운동성단백뇨, 신장촉진성 단백뇨는\n생리적단백뇨에 속합니다. 병적인 것은 신장단\n백뇨, 심장단백뇨, 사혈성단백뇨, 열성질환의 열\n성단백뇨, 황달성단백뇨, 위황성단백뇨 등이 있\n습니다. 그러므로 단백뇨만으로 신장염이라고\n할 수 없습니다.\n한랭염의 부종은 대체로 처음에는 안검에\n나타나고 후에 전신에 미칩니다. 그래서 내경에서\n수는 목과상에서 시작하니 목안상이\n미종한다고 모든 수기는 미종이 목하에서 먼저\n볼 수 있고 고는 막히고 족압이 가렵\n하며 복이 크면 이미 수종이 된 것이라고 한\n것입니다.\n체표면에 있어서의 부종은 지압흔을 남기는\n것으로 이를 진찰함에는 골부상에서 지압을\n가하는 것이 적례입니다. 예를 들면 전악 또는\n하퇴 경골릉 등입니다. 그러므로 내경에서 부종은\n적수로 병이 생한 것이라고 한 것입니다.\n지압흔을 가르켜 한방에서는 안육여택종자 또\n안지몰지자는 수종이라고 하였읍니다.\n만성신장염 즉 음축신의 경우에는 심장장애가\n일어남으로 그때 일어나는 부종은 일부는 신\n장성 일부는 심장성입니다. 이것을 한방에서는\n음화쇠미로 보고 있습니다.\n임신부종에는 임신 때문에 오는 수가 있습니다\n이것을 양방에서는 임신중독 또는 임신신이라\n고 하는데 한방에서는 자종이라고 합니다. 만일\n이로 인해 경련을 발작하면 자간이라고 합\n니다. 병이해부학적 으로는 주로 요세관의 변\n성이나 사구체변성을 합병하기도 합니다. 증상\n으로는 고혈압, 단백뇨, 부종을 들 수 있습니다.\n서술한 바로서 한방의 수종 중에는 양방에서\n말하는 사구체신염, 네프로제, 위축신, 임신신\n등이 내포된 것으로 이것이 수종 중에 가장 대\n표적으로 취급되었다는 것을 알 수 있습니다.\n\n양방에서 말하는 신장염 중에는 결핵성신염이\n있는데 이 병은 자각적 증상이 현저하지 않\n으며 동통은 말기에 수뇨관의 궤양을 합병할\n때에 현저합니다. 농뇨는 비교적 조기에\n발현하는 것이 요긴하지만 초기에 있어서는\n요중의 농성분이 심히 미미하여 오래 간과하는\n수가 많습니다. 또는 오래 단백뇨만을 나타내\n는데 그치는 것도 있습니다. 혈뇨는 본 증후\n에서 흔히 보나 초기에는 희유합니다. 신장의\n종창이 촉지되며 신장압통을 느낄 때는 말기에\n속합니다.\n촉진하려면 환자에게 병와위를 취하게 하고\n무릎 및 정강이로 하지를 굽게 하고 검사자\n한쪽의 손을 요부배측에 다른 쪽의 손을 계륵부\n측방으로부터 상후방에 대고 환자에게 심호흡을\n시키고 동시에 양손을 가지런히 하여 협착하게\n하여 진찰한다\n결핵성신염의 일반증상은 환자가 피로하기\n쉽고 점차 쇠약에 빠지는 것입니다. 열은 혼합\n전염을 일으키지 않을 때는 결여하는 것이 통례\n입니다. 장년으로 다른 원인 없이 농뇨가 나오\n면 이것을 의심할 수가 있습니다.\n결핵에 있어서의 농뇨는 희박하고 평등하게\n탁탁하고 가끔 건락양 물질을 혼하고 또는 혈\n뇨가 동반합니다. 혈뇨가 있고 또는 신장통이\n있을 때에는 신장결석 또는 종양으로 오진하기\n쉽습니다. 농뇨를 못할 때는 전립선농양, 방광염,\n방광결석, 비결핵성신우염과 감별해야 합니다.\n이번 강의에서 신장염 치료에 관해 말씀드리\n려는 것은 가상한 바의 사구체신염, 네프로제,\n위축신, 임신신, 결핵성신염입니다.\n진단은 상술한 바로 알 수 있을 것이나 참고\n삼아 다시 요약하여 말씀드리겠습니다.\n신장부종은 안면 특히 안검이 선종하고 하지\n에 부기가 오며 복대하고 전신부종이 있고\n뇨에 변화가 있고 특히 단백뇨에 주의 안육하면\n니종과 같으며 비두의 색이 미흑합니다.\n지압을 가할 때는 골부상 이 종으니 전악 또는\n하퇴 경골릉 또는 부과상 등이 종습니다.\n예후를 말씀드리면 선기복산사지자자는 가\n치이나 선기사지이후귀어복자외 복종 수고병\n발자는 유치입니다. 이뇨축수지제를 사용하면\n조용모사로 종시가 속하나 수일이 못되어 다시\n병세가 악화하여 부상청전견, 사후복종자 인\n건무문양자 장시무문자 결분평자 음낭급실구\n종자 발주슬종여두자 대변활설수종불소자 순흑\n순종치초자 맥절구족종자와 심장극쇠하여\n부기가 와측으로 몰키고 수족배가 종하고 탈\n육이 극심하여 이변이 불통하면 사증입니다.\n한방적으로 치료하려면 대체로 수종이 현저\n한 것과 그렇지 않은 것으로 대별할 필요가 있\n으며 수종이 현저한 것은 한방의 수종 치법을\n활용하면 될 것입니다.\n내경에서 신은 위의 관이라 관문이 불리하면\n취수하여 전신피부로 유일함으로 부종하는 것\n은 수병이니 그 징은 복대하고 소변이\n불리하다고 하고 막 이하가 종할 때와 막 이상이\n종할 때의 치법이 다름을 말했습니다. 이에 의\n하면 허리 이하의 종은 이수를 위주로 하고\n허리 이상의 종은 발한을 위주로 해야 합니다.\n한의학사전에는 비폐신 삼장의 병으로 기본\n은 신에 있고 그 표는 폐에 있고 그 제는 비에\n있는 것으로 폐허하면 기불화정하여 화수하고\n비허하면 토불제수로 반극하며 신허하면 수무\n주소라 망행하여 수가 귀경치 못하여 역함으로\n상냉하니 비에 전입하면 기육이 종하고 폐\n에 전입하면 기식천급한다. 이를 나누어 말하면\n삼장이 각각 주관하는 바가 있으니 통틀어\n말할 것 같으면 제화가 쇠미하여 신중의 기가\n능히 화하지 못함으로 수운이 불통하면 취수가\n유일하여 종한다고 하였읍니다.\n그러므로 한방에서는 신, 비, 위, 폐 기능장\n애가 요인이 된다고 하겠읍니다. 그리고 음화\n가 쇠미한 것이 가장 주원인이라고 할 수 있겠음\n비위는 관위의 출처이며 영은 혈액순환과\n위는 림프순환과 관계가 있습니다. 신이 위의\n관이라는 것은 위에서 소화되어 흡수된 것을\n정화배설하는 기관이라는 말이니 여과작용을\n말한 것 같습니다.\n그러므로 위에서 소화불량이 된 것이 흡수되면\n신은 과도한 여과작업을 해야 하고 이로 인하여\n피로하게 되어 여과이상을 일으킬 것입니다. 또\n폐는 호흡을 사하는 것인데 호흡에\n피로로 체내의 기의 전도에 이상을 일으키면\n신이 또한 과도한 여과작업을 해야 하고 이로\n인하여 피로하게 되어 여과이상을 일으킨 것\n입니다.\n그러므로 비위의 기능장애나 폐의 기능장애는\n비위의 부담을 증가시킨다고 볼 수가 있겠음니다.\n이렇게 되면 근본은 비위에 있지만 역하는 것은\n비위요 표의 역할을 하는 것은 폐라고 할 수 있\n니다. 그러나 크게 보인 수분 대사이상으로 도\n골수 있음니다.\n신진대사의 이상은 별사가 되어 인신의 제\n기능을 항진시키는 명문기인 음화가 쇠미한 탓\n이라고 할 수도 있습니다.\n이러한 관점에서 수종의 치법에는 상은 발한하고\n하는 이수를 하는데 비위기가 부족하면 보하고\n폐기가 부족하면 보하고 신기가 부족하면 보하고\n음화가 쇠미하면 보화하고 위기가 불운하면\n운화시키며 운화시키면 선치기표하고 후치기본\n하며 완하면 선치기본하고 후치기표하고 하는\n것으로 그 근본을 밝히여 치본과 치표를 할 것입니다.\n비폐기가 부족하여 수종이 되면 사군자탕, 보중\n익기탕의 류에 발한지제나 이수지제를 가미하고\n위기가 불운하면 운화시키며 운화시키면 선치기표\n하고 후치기본하고 후치기표하고 하는 것으로\n그 근본을 밝히여 치본과 치표를 할 것입니다.\n화지제에 발한지제나 이수지제를 가미하고 신\n수부족하여 수종이 발하였으면 육미지황탕의\n류에 우슬, 차전자, 맥문동 등의 류를 가미하고\n음화가 쇠미하면 팔미지황탕의 류에 우슬,\n차전자, 오미자 등의 류를 가미하고 원기상강\n하여 온보가 필요 없으면 신기지의 류로 축수\n하는 것이 대체임니다.\n그런데 고법에 흔히 보제를 불용하고 거수\n약을 다용하였는데 경미하면 분리하고 심하면\n축수하였음니다. 분리에는 오령산 등의 류를 쓰고\n축수에는 십취탕, 신우환 등의 류를 사용하였\n읍니다. 그러나 근자에는 위중불화불운이 많으므로\n운화지제에 이수약을 가미하여 분리하는 법을\n많이 사용합니다. 그런데 졸자의 경험을 말씀\n드리면 다음과 같습니다.\n비폐기가 부족하여 종창이 오면 사군자탕, 보중\n익기탕의 류에 이수지제를 가미하여 사용하고\n음화쇠미하여 종창이 오면 팔미탕의 류에\n우슬, 차전자, 오미자 등의 류를 가미하여 사용\n하고 소음이 양성다화한 환자가 신허하여 종\n창이 오면 육미탕의 류에 우슬, 차전자,\n맥문동 등의 류를 가미하여 사용함은 상술할 바\n있으나 실지 임상에 있어서는 이런 환자는\n노쇠환자, 타병중태에서 오는 수종환자,\n영양부족 또는 허부인 수종환자, 수종이 악화\n하여 중태에 퇴어진 환자에게 사용하는 것으로\n일반환자의 대부분이 위중이 불화하고\n진진불운한 것이 많아 운비지제에 이수\n약을 가미사용하게 되는 것이 십중팔구 되는\n것입니다.\n흔히들 거수약을 사용하는데 분리에는 오령\n산 등의 류를 쓰고 축수거습에는 십취탕, 신우환,\n도수환 등의 류를 사용하나 오령산만으로는\n미급할 때가 많고 축수거습제는 신속히 수종이\n감퇴되나 곧 다시 종창이 오며 원기가 상하여\n그 결과가 좋은 편이 못됩니다. 그래서 졸자는\n가미정리탕에다 이수축수약을 가미하여 사오\n첩을 선용시킨 후에 다시 가미정리탕에 이수\n약만을 가미하고 축수약은 넣지 않고 사용\n합니다.\n대개 일재복을 시킵니다. 그리고 태중환자에\n있어서는 경증이면 구안탕에 이수약을 가미\n하여 복용시키고 좀 심하면 전생백출산 또는\n보중익기탕에 이수약을 가미하여 복용시킵니다.\n그럼 처방을 아래에 소개합니다.\n가미사군자탕\n인삼, 백출, 백복령, 감초, 택사, 저령, 계지 각\n일돈, 생강 삼, 대조 이\n가미보중익기탕\n황기 일돈반, 인삼, 백출, 백복령, 택사, 차전자\n각 일돈, 진피, 당귀, 감초 각 오분, 시호, 승마\n각 삼분\n가미팔미탕\n숙지황 사돈, 산약, 산약근 각 이돈, 목단피,\n택사, 백복령 각 일돈반, 육계, 부자포 각 오분,\n우슬, 차전자 각 일돈, 오미자 오분\n가미육미지황탕\n숙지황 사돈, 산약, 산약근 각 이돈, 목단피,\n백복령, 택사 각 일돈반, 우슬, 차전자, 맥문동\n각 일돈\n십취탕\n대조 십매, 원화(산), 감수, 대조(포거골 일작초)\n각 등분\n감수, 원화, 대극 각 일냥(모두 초초), 대황 이냥,\n흑축두말 사냥, 경분 일돈\n\n연위세말수자육화환초복 오륙구 공복열탕\n송하 일일삼차 점가 지쾌리위도 소아복환여마\n자대 수강약증감 삼사세자 삼오환(일반배자대\n매회 오분)\n전생백출산\n인삼 일돈, 백출 이돈, 복령피 팔분, 감초 삼분,\n당귀 이돈, 천궁 육분, 자소, 진피 각 사분,\n생강 삼편\n수자복\n가미구안탕\n당귀, 천궁, 백작약 각 일돈, 백출 이돈, 황금\n일돈 내지 일돈반, 귤피 이돈, 사인 일돈,\n자소엽, 대복피, 감초 각 오분\n가 택사, 복령, 차전자, 등심 등의 류\n가미정리탕\n창출 일돈반, 소엽, 향부자, 지실, 내복자 각 일\n돈, 진피, 반하, 복령, 후박, 곽향, 목향 칠분,\n감초\n가 복령증량 삼분, 택사, 흑축 각 일돈 선용 오첩\n후에 흑축을 제하고 저령이나 차전자, 등심을\n또 가하여 사용한다.\n서술한 바의 처방을 사구체신염, 네프로제,\n만성신염, 위축신, 임신신에 증후에 따라 적의\n하게 사용하면 됩니다.\n신장염부종환자는 이상식욕을 가짐으로 음식\n에 특별한 주의를 하여야 합니다.\n만약 환자가 식욕이 없다고 하면 이는 일시\n적으로 위장불화에서 온 것이므로 위장이 다소\n나지면 그 식욕은 참을 수 없이 점점 많은 환자\n라도 먹은 것을 속이고 훔쳐먹는 수가 많습니다\n그러므로 환자 주위에 음식물를 두어서는\n안 됩니다. 음식의 실수를 하면 다 나았던 것도\n일조에 악화가 되며 이런 일이 반복되면 그만\n큼 치료는 점점 힘들게 됩니다. 그러므로 신장\n염이 비록 심하고 형증이 수척해서 허약해\n보인다 하더라도 노쇠로 온 환자, 타병적 중태\n에서 온 환자, 위험증상에 빠진 환자가 아니면\n반드시 기아요법을 시행하며 투약해야 합니다\n그렇지 않으면 치료율이 대단히 불량합니다.\n이 기아요법에 대하여는 양방이나 한방이다\n같이 양론을 세우고 있습니다.\n즉 일부에서는 자양섭취를 시키며 약물치료\n를 하는 것을 주장하고 일부에서는 기아요법을\n시키며 투약할 것을 주장합니다. 졸자의 임상\n경험은 자양섭취법은 대단히 성과가 불량하고\n기아요법은 성과가 거의 일백 퍼센트입니다.\n임상실습 시에 일년이 되는 위장염환자 십육\n명을 치료하였는데 전부가 치유되었음니다. 식\n염을 끊거나 음식을 주리는데 많은 주의가 필\n요합니다.\n신장염환자에게는 자극성 음식이나 염류는\n극해한 것이고 음식의 양이 다소를 막론하고\n먹고 난 후에 창만함을 느끼면 해롭습니다.\n쉽게 말하여서 신장염수종에 있어서는 먼저\n신체 내에 수분과 오물이 완전히 빠진 뒤라야\n음식 또는 보약을 쓸 수 있다고 생각하면 됩니다\n졸자가 환자에게 실시하는 기아요법은 염음식\n량 기타 일체를 먹지 못하게 하고 다만 쌀죽\n팔미음에 전메기가 있는 으리 쓰지 않는 흰죽\n을 하루 종일 먹는 물이 소량이며 이것도\n때에 많이 먹는 것이 아니라 조금씩 여러 차례\n에 분복합니다.\n반찬으로서 식초에 물 탄 것을 주며 싫으면\n안 먹어도 좋습니다.\n그렇게 하여 항상 주림을 받게 하는 것입니다\n다. 수종이 심하지 않을 때는 음수는 허하여도\n좋습니다.\n기아요법을 실시하며 투약하면 잘 치유가 되며\n단백뇨도 아주 없어지고 염식을 해도 아무\n증상이 나타나지 않습니다. 식염을 먹게 할 때\n는 몸 전신에 부기가 없고 소변에 단백이 나오\n지 않아야 합니다. 부기가 아주 없나 있나를\n알라면 발등, 복사뼈, 허리 등을 잘 보면 됩니다\n다. 부기가 완전히 사라지지 않은 데 염식이나\n과식을 하면 갑자기 악화되는 수가 있습니다\n그러므로 처음에는 왜간장 한 숟가락에 물\n세 숟가락을 섞은 것의 한 숟가락을 일일량으로\n먹이고 이상이 없으면 점차적으로 일반식사로\n옮아가면 되는데 재발을 염려하여 일주간만은\n식사에 주의하면 됩니다. 치료 중에는 늘 누워\n있는 것이 제일 좋습니다.\n유후에도 이상식욕이 가시지 않으면 찹쌀에\n다 차진유를 사용하여 만든 고급 도나스 같은\n것을 적절히 먹게 하면 이상식욕이 감소된\n무슨 병이고 그렇지만 신장염수종에는 간호\n위 원문을 현대 한국어로 빠짐없이 번역하고 핵심 요약을 작성해 지정된 JSON 스키마에 맞는 JSON 객체 하나만 출력하십시오."
+ },
+ "summary": "1965년 윤길영이 대한한의학회 학술강좌에서 발표한 신장염(수종)에 관한 한방 임상 경험 및 치료 강의 초고이다. 저자는 양방의 신장염과 한방의 수종이 완전히 일치하지는 않으나, 사구체신염·네프로제·위축신·임신신·결핵성신염 등이 한방의 수종 범주에 포괄된다고 설명한다. 부종의 원인을 심장성·간장성·영양성·내분비성·신염성 등으로 나누고, 한의학적으로는 음화쇠미, 비위·폐·신 기능장애, 수도불리 등을 주요 병기로 본다. 치료법은 수종 현저 여부에 따라 발한·이수·운화·보화 등을 조합하며, 사군자탕·보중익기탕·팔미탕·육미지황탕 등에 택사·저령·차전자·우슬 등을 가미한 처방과 정리탕·구안탕·전생백출산 등을 제시한다. 저자는 특히 기아요법(염분·음식 제한, 흰죽과 식초물 위주 소량 섭취)을 강조하며, 임상 경험상 자양섭취보다 기아요법이 치료율이 높고 단백뇨 소실 및 재발 방지에 효과적이라고 주장한다. 식이 조절, 염분 제한, 안정, 재발 방지를 위한 점진적 식사 복귀 등 간호와 생활 관리의 중요성도 함께 논한다.",
+ "scripts": {
+  "podcast_title": "1965년 한의학회지 구논문 소개",
+  "narration": "1965년 윤길영 선생이 대한한의학회 학술강좌에서 발표한 신장염에 관한 한방 치유 경험을 소개합니다. 이 글은 양방의 신장염과 한방의 수종이 완전히 같지는 않지만, 사구체신염이나 네프로제, 위축신, 임신신, 결핵성신염 같은 병들이 한방의 수종 범주에 들어간다고 설명합니다. 부종은 심장성이나 간장성, 영양성, 내분비성, 신염성 등으로 나뉘고, 한의학에서는 음화가 쇠미한 것, 즉 몸의 불기운이 약해진 것과 비위, 폐, 신의 기능 장애, 그리고 물길이 잘 통하지 않는 수도불리를 주요 원인으로 봅니다. 치료에서는 부종이 심한지 아닌지를 먼저 나누어, 땀을 내거나 물을 빼는 이수, 운화, 보화 같은 방법을 조합합니다. 사군자탕이나 보중익기탕, 팔미탕, 육미지황탕 같은 처방에 택사, 저령, 차전자, 우슬을 더하는 방식이 쓰입니다. 저자는 특히 기아요법을 강조합니다. 염분과 음식을 제한하고 흰죽과 식초물을 조금씩 먹이며 몸을 늘 주리게 하는 방식입니다. 임상 경험에서는 자양섭취보다 기아요법이 치료율이 높고 단백뇨가 사라지며 재발 방지에도 도움이 된다고 말합니다. 식이 조절과 염분 제한, 안정, 그리고 부기가 완전히 빠진 뒤 조금씩 식사를 되돌리는 생활 관리도 함께 중요합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1965년 윤길영 선생이 대한한의학회 학술강좌에서 발표한 신장염에 관한 한방 치유 경험을 함께 살펴보려고 합니다. 먼저 양방의 신장염과 한방의 수종이 어떻게 다른지부터 여쭙고 싶습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 이 글에서도 말하듯이 양방은 병이해부학적 소견으로 신장염이라는 병명을 붙이고, 한방은 증후학적으로 부종 또는 수종으로 봅니다. 그래서 신장염이 곧 부종은 아니고, 부종이 반드시 신장염도 아니며, 신장염에 부종이 항상 두드러지는 것도 아닙니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "부종의 원인을 한의학적으로는 어떻게 보는지도 궁금합니다. 단순히 물이 차는 것만은 아닐 것 같은데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "맞습니다. 이 글에서는 음화가 쇠미한 것, 즉 몸의 불기운이 약해진 것을 가장 주된 원인으로 봅니다. 여기에 비위, 폐, 신의 기능 장애와 수도불리가 겹친다고 합니다. 비폐기가 부족하면 기가 잘 퍼지지 못하고, 비위가 허하면 물을 제대로 다스리지 못하며, 신기가 부족하면 물이 제자리를 찾지 못해 붓는다고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이 글에서 특히 강조하는 치료법이 있다고 들었습니다. 기아요법이라는 말이 나오는데, 어떤 방식인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 기아요법을 매우 강조합니다. 염분과 음식을 제한하고, 흰죽과 식초물을 조금씩 여러 번 나누어 먹이며, 반찬도 식초에 물을 탄 것만 주고 싫으면 안 먹어도 좋다고 합니다. 늘 주린 상태를 유지하게 하는 방식입니다. 수종이 심하지 않으면 물을 조금 마셔도 괜찮다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "왜 그렇게까지 음식을 제한해야 하는지, 실제 효과는 어땠는지도 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 신장염 환자가 이상식욕을 가지기 쉬워서 음식 실수가 재발을 부른다고 봅니다. 임상 경험에서는 자양섭취보다 기아요법이 성과가 거의 백 퍼센트였다고 말합니다. 위장염 환자 열여섯 명을 치료했는데 전부 나았다는 사례도 소개합니다. 단백뇨가 아주 없어지고 염식을 해도 증상이 나타나지 않았다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 감사합니다. 1965년 한방 임상 경험을 통해 신장염과 수종을 어떻게 이해하고 치료했는지 잘 알 수 있었습니다. 청취자 여러분께도 도움이 되었으면 좋겠습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 이 글은 수종을 단순히 물이 찬 것으로 보지 않고, 음화의 쇠미와 비위, 폐, 신의 기능, 그리고 물길의 불통까지 함께 보는 관점이 인상적입니다. 기아요법과 식이 조절, 안정, 재발 방지를 위한 생활 관리까지 함께 강조한 점도 참고할 만합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1965년 윤길영 선생이 대한한의학회 학술강좌에서 발표한 신장염에 관한 한방 치유 경험을 함께 살펴보려고 합니다. 먼저 양방의 신장염과 한방의 수종이 어떻게 다른지부터 여쭙고 싶습니다.\n\n전문가: 네. 이 글에서도 말하듯이 양방은 병이해부학적 소견으로 신장염이라는 병명을 붙이고, 한방은 증후학적으로 부종 또는 수종으로 봅니다. 그래서 신장염이 곧 부종은 아니고, 부종이 반드시 신장염도 아니며, 신장염에 부종이 항상 두드러지는 것도 아닙니다.\n\n진행자: 부종의 원인을 한의학적으로는 어떻게 보는지도 궁금합니다. 단순히 물이 차는 것만은 아닐 것 같은데요.\n\n전문가: 맞습니다. 이 글에서는 음화가 쇠미한 것, 즉 몸의 불기운이 약해진 것을 가장 주된 원인으로 봅니다. 여기에 비위, 폐, 신의 기능 장애와 수도불리가 겹친다고 합니다. 비폐기가 부족하면 기가 잘 퍼지지 못하고, 비위가 허하면 물을 제대로 다스리지 못하며, 신기가 부족하면 물이 제자리를 찾지 못해 붓는다고 설명합니다.\n\n진행자: 이 글에서 특히 강조하는 치료법이 있다고 들었습니다. 기아요법이라는 말이 나오는데, 어떤 방식인가요?\n\n전문가: 저자는 기아요법을 매우 강조합니다. 염분과 음식을 제한하고, 흰죽과 식초물을 조금씩 여러 번 나누어 먹이며, 반찬도 식초에 물을 탄 것만 주고 싫으면 안 먹어도 좋다고 합니다. 늘 주린 상태를 유지하게 하는 방식입니다. 수종이 심하지 않으면 물을 조금 마셔도 괜찮다고 합니다.\n\n진행자: 왜 그렇게까지 음식을 제한해야 하는지, 실제 효과는 어땠는지도 궁금합니다.\n\n전문가: 저자는 신장염 환자가 이상식욕을 가지기 쉬워서 음식 실수가 재발을 부른다고 봅니다. 임상 경험에서는 자양섭취보다 기아요법이 성과가 거의 백 퍼센트였다고 말합니다. 위장염 환자 열여섯 명을 치료했는데 전부 나았다는 사례도 소개합니다. 단백뇨가 아주 없어지고 염식을 해도 증상이 나타나지 않았다고 합니다.\n\n진행자: 오늘 말씀 감사합니다. 1965년 한방 임상 경험을 통해 신장염과 수종을 어떻게 이해하고 치료했는지 잘 알 수 있었습니다. 청취자 여러분께도 도움이 되었으면 좋겠습니다.\n\n전문가: 네. 이 글은 수종을 단순히 물이 찬 것으로 보지 않고, 음화의 쇠미와 비위, 폐, 신의 기능, 그리고 물길의 불통까지 함께 보는 관점이 인상적입니다. 기아요법과 식이 조절, 안정, 재발 방지를 위한 생활 관리까지 함께 강조한 점도 참고할 만합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_2_286_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 92.54,
+   "bytes": 555501,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_2_286_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 10,
+   "gap_sec": 0.35,
+   "duration_sec": 179.62,
+   "bytes": 1077933,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "것이이에",
+   "corrected": "것이 이에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "될수있게",
+   "corrected": "될 수 있게",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "腎臟炎治療에關하여",
+   "corrected": "腎臟炎治療에 關하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "講義를해달라는",
+   "corrected": "講義를 해 달라는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大韓漢醫學會의請託을받고",
+   "corrected": "大韓漢醫學會의 請託을 받고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "좀倘恍하지않을수없었습니다",
+   "corrected": "좀 倘恍하지 않을 수 없었습니다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "말하게된것입니다",
+   "corrected": "말하게 된 것입니다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "오히\n려拙者보다",
+   "corrected": "오히려\n拙者보다",
+   "reason": "줄바꿈 위치 교정"
+  },
+  {
+   "ocr": "많은經驗과",
+   "corrected": "많은 經驗과",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "갖추셨\n을것이고",
+   "corrected": "갖추셨을\n것이고",
+   "reason": "줄바꿈 위치 교정"
+  },
+  {
+   "ocr": "별般이렇다고릴\n知識",
+   "corrected": "別般 이렇다고 發表할\n知識",
+   "reason": "판독 오류 교정(릴→發表할)"
+  },
+  {
+   "ocr": "서\n로의經驗",
+   "corrected": "서\n로의 經驗",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "의미있\n는것으로",
+   "corrected": "意味 있는\n것으로",
+   "reason": "한자 변환 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "敢히그間東醫大에서臨\n床實習時間에",
+   "corrected": "敢히 그間 東醫大에서 臨\n床實習時間에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "몇가지材料를基礎로하여",
+   "corrected": "몇 가지 材料를 基礎로 하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "여러분게",
+   "corrected": "여러분께",
+   "reason": "오탈자 교정(게→께)"
+  },
+  {
+   "ocr": "말씀드리고저합니다",
+   "corrected": "말씀드리고저 합니다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "浮腫即水腫이라고합니까",
+   "corrected": "浮腫 即 水腫이라고 합니까",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "腎臟炎이곧浮腫일수는",
+   "corrected": "腎臟炎이 곧 浮腫일 수는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "腎臟炎에반드시浮腫이踞著한것도아닙니다",
+   "corrected": "腎臟炎에 반드시 浮腫이 顯著한 것도 아닙니다",
+   "reason": "한자 변환(踞著→顯著) 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "證候學的 으로",
+   "corrected": "證候學的으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "名\n한 것이기",
+   "corrected": "名\n한 것이기",
+   "reason": "원문 유지(판독 불명이나 문맥상 유지)"
+  },
+  {
+   "ocr": "胃内\n水를 心下 停水라고 하며 心囊 水를 飲積 心痛(胃\n内水를 말하는 경우도 있음을)이라고 하고",
+   "corrected": "胃内水를 心下 停水라고 하며 心囊水를 飲積 心痛(胃内水를 말하는 경우도 있음을)이라고 하고",
+   "reason": "띄어쓰기 및 한자 교정(心囊 水→心囊水)"
+  },
+  {
+   "ocr": "肺水률 肺飲이라고",
+   "corrected": "肺水를 肺飲이라고",
+   "reason": "한자 변환(률→를)"
+  },
+  {
+   "ocr": "形證을따라서",
+   "corrected": "形證을 따라서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "여러가지",
+   "corrected": "여러 가지",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "八飲이라고하여",
+   "corrected": "八飲이라고 하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "留飲 癖飲 疾飲 流飲 溢\n飲伏飲 懸飲으로",
+   "corrected": "留飲 癖飲 疾飲 流飲 溢\n飲 伏飲 懸飲으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "水腫 水敏水\n脈으로 分하기로 합니다",
+   "corrected": "水腫 水敏水\n脈으로 分하기로 합니다",
+   "reason": "원문 유지(판독 불명이나 문맥상 유지)"
+  },
+  {
+   "ocr": "八飲을考察하면",
+   "corrected": "八飲을 考察하면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "兩脇下水이고",
+   "corrected": "兩脇下水이고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "脇下水이고",
+   "corrected": "脇下水이고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "四肢水이고",
+   "corrected": "四肢水이고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "膈上水이고",
+   "corrected": "膈上水이고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腸間水\n입니다",
+   "corrected": "腸間水\n입니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一切飲을",
+   "corrected": "一切飲을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "水腫中\n에는",
+   "corrected": "水腫中\n에는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "粘液水腫 및 鬱血性浮腫이 있\n음니다",
+   "corrected": "粘液水腫 및 鬱血性浮腫이 있\n습니다",
+   "reason": "오탈자 교정(음니다→습니다)"
+  },
+  {
+   "ocr": "心囊水 胃内水\n脏水 胸水",
+   "corrected": "心囊水 胃内水\n脏水 胸水",
+   "reason": "원문 유지(脏水는 文脈상 腎臟水의 略으로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "腸上水 腹水 腸間水 皮膚\n水四肢水等과",
+   "corrected": "腸上水 腹水 腸間水 皮膚\n水 四肢水 等과",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "轉血性 및 粘液水腫으로 分裂\n다고 하겠읍니다",
+   "corrected": "轉血性 및 粘液水腫으로 分裂\n다고 하겠읍니다",
+   "reason": "원문 유지(分裂다는 표현은 文脈상 分類의 誤記로 보이나 原文 유지)"
+  },
+  {
+   "ocr": "依於純粹한",
+   "corrected": "依於 純粹한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "局所的 으로發\n하는",
+   "corrected": "局所的으로 發\n하는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "心臟性浮腫 肝臟性浮腫\n營養性浮腫內分泌性浮腫腎炎性浮腫 非\n주로\n| 제型 浮腫",
+   "corrected": "心臟性浮腫 肝臟性浮腫\n營養性浮腫 內分泌性浮腫 腎炎性浮腫 非\n주로\n| 제型 浮腫",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大別할수 있습니다",
+   "corrected": "大別할 수 있습니다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그巾\n腎臟疾患에",
+   "corrected": "그 間\n腎臟疾患에",
+   "reason": "한자 변환(巾→間) 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "腎臟疾患에 依한 것은 腎炎性浮腫 및 비주로\n제型浮腫의 二種입니다",
+   "corrected": "腎臟疾患에 依한 것은 腎炎性浮腫 및 비주로\n제型浮腫의 二種입니다",
+   "reason": "원문 유지(비주로는 文脈상 非主로 추정되나 原文 유지)"
+  },
+  {
+   "ocr": "水腫脚氣 即 脚氣浮腫은",
+   "corrected": "水腫脚氣 即 脚氣浮腫은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心臟性 腎臟性과 血管運動 障礙性이 있\n습니다",
+   "corrected": "心臟性 腎臟性과 血管運動 障礙性이 있\n습니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大概脚氣는",
+   "corrected": "大概 脚氣는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "비타민B의缺乏에서",
+   "corrected": "비타민 B 의 缺乏에서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "營養障碍로血液組織內的水分交換機轉의",
+   "corrected": "營養障碍로 血液組織內的 水分交換機轉의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "變化률 일으킴으로서",
+   "corrected": "變化를 일으킴으로서",
+   "reason": "한자 변환(률→를)"
+  },
+  {
+   "ocr": "發生된다고洋方에서는",
+   "corrected": "發生된다고 洋方에서는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "脾胃濕과 腎三焦의\n水道不利와 肺氣不和와 外濕侵入으로 오는 것\n으로",
+   "corrected": "脾胃濕과 腎三焦의\n水道不利와 肺氣不和와 外濕侵入으로 오는 것\n으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "濕痰 濕冷 濕熱로 分하고 있습니다",
+   "corrected": "濕痰 濕冷 濕熱로 分하고 있습니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "壓痕을 남기지 않는 浮腫으로 이\n것을",
+   "corrected": "壓痕을 남기지 않는 浮腫으로 이\n것을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "甲狀腺機能減退症에서 오는\n것으로",
+   "corrected": "甲狀腺機能減退症에서 오는\n것으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "甲狀腺異狀 腦下垂體異狀 또는 인슈린\n注射로 온다고 합니다",
+   "corrected": "甲狀腺異狀 腦下垂體異狀 또는 인슈린\n注射로 온다고 합니다",
+   "reason": "원문 유지(인슈린은 인슐린의 古表記로 추정되나 原文 유지)"
+  },
+  {
+   "ocr": "陰\n火衰微로 三焦水道가 不利하여 오는 水脹이라\n고 보겠습니다",
+   "corrected": "陰\n火衰微로 三焦水道가 不利하여 오는 水脹이라\n고 보겠습니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "消耗性浮腫 即 惡液質性浮腫에 있어서는浮\n腫이手足의背面에오고呼吸困難이나「지아",
+   "corrected": "消耗性浮腫 即 惡液質性浮腫에 있어서는 浮\n腫이 手足의 背面에 오고 呼吸困難이나 「지아",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "노|제를",
+   "corrected": "노제를",
+   "reason": "세로쓰기 줄바꿈으로 인한 불필요한 구분자 제거"
+  },
+  {
+   "ocr": "鐵鐵",
+   "corrected": "鐵分",
+   "reason": "문맥상 '철분'의 오기로 판단"
+  },
+  {
+   "ocr": "짓같으며",
+   "corrected": "것 같으며",
+   "reason": "오탈자로 추정, '것 같으며'로 교정"
+  },
+  {
+   "ocr": "토아",
+   "corrected": "보아",
+   "reason": "문맥상 '보아'의 오기로 추정"
+  },
+  {
+   "ocr": "지아노|제",
+   "corrected": "지아노제",
+   "reason": "줄바꿈 구분자 제거 및 표기 정리"
+  },
+  {
+   "ocr": "身體下詳",
+   "corrected": "身體下部",
+   "reason": "문맥상 '하부'의 오기로 판단"
+  },
+  {
+   "ocr": "查血性",
+   "corrected": "查血性",
+   "reason": "원문 유지(판독 불명 가능성 있으나 문맥상 '사혈성'으로 보임, 교정 보류)"
+  },
+  {
+   "ocr": "心育衰弱",
+   "corrected": "心肉衰弱",
+   "reason": "문맥상 '심육쇠약'으로 추정"
+  },
+  {
+   "ocr": "Za",
+   "corrected": "Na",
+   "reason": "생리학 문맥상 나트륨(Na)의 오기로 판단"
+  },
+  {
+   "ocr": "네프로제|性浮腫",
+   "corrected": "네프로제性浮腫",
+   "reason": "줄바꿈 구분자 제거"
+  },
+  {
+   "ocr": "네프로|계兩者",
+   "corrected": "네프로제兩者",
+   "reason": "줄바꿈 및 표기 정리, '네프로제'로 교정"
+  },
+  {
+   "ocr": "네프로|제型(期)",
+   "corrected": "네프로제型(期)",
+   "reason": "줄바꿈 구분자 제거"
+  },
+  {
+   "ocr": "네프로|제라고하지만",
+   "corrected": "네프로제라고 하지만",
+   "reason": "줄바꿈 구분자 제거 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "네푸로|제症候",
+   "corrected": "네프로제症候",
+   "reason": "오탈자 '네푸로'를 '네프로제'로 교정"
+  },
+  {
+   "ocr": "蛋白尿は",
+   "corrected": "蛋白尿는",
+   "reason": "일본어 조사 혼입, 한국어 문맥에 맞게 교정"
+  },
+  {
+   "ocr": "大多數の",
+   "corrected": "大多數의",
+   "reason": "일본어 조사 혼입 교정"
+  },
+  {
+   "ocr": "病的状態에서",
+   "corrected": "病的狀態에서",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "生理的으로오는",
+   "corrected": "生理的으로 오는",
+   "reason": "띄어쓰기 추가"
+  },
+  {
+   "ocr": "理的인",
+   "corrected": "生理的인",
+   "reason": "앞 문맥과 연결하여 '생리적'으로 추정 교정"
+  },
+  {
+   "ocr": "蛋白永",
+   "corrected": "蛋白尿",
+   "reason": "문맥상 '단백뇨'의 오기로 판단(2회 출현)"
+  },
+  {
+   "ocr": "腎盲炎",
+   "corrected": "腎炎",
+   "reason": "문맥상 '신장염'의 오기로 판단"
+  },
+  {
+   "ocr": "寒藤炎",
+   "corrected": "寒冷炎",
+   "reason": "문맥상 '한랭염' 관련으로 추정되나 판독 불명 가능, 교정 보류 후 검토 후보 등록"
+  },
+  {
+   "ocr": "大제로",
+   "corrected": "大槪로",
+   "reason": "문맥상 '대개로'의 한자 표기 교정"
+  },
+  {
+   "ocr": "醫而轉",
+   "corrected": "醫而轉",
+   "reason": "판독 불명, 원문 유지(검토 필요)"
+  },
+  {
+   "ocr": "眼驗",
+   "corrected": "眼瞼",
+   "reason": "문맥상 '안검(눈꺼풀)'의 오기로 판단"
+  },
+  {
+   "ocr": "의집니다",
+   "corrected": "퍼집니다",
+   "reason": "문맥상 '퍼집니다'의 오기로 판단"
+  },
+  {
+   "ocr": "目窠",
+   "corrected": "目窩",
+   "reason": "한자 표기 교정(눈구멍/안와)"
+  },
+  {
+   "ocr": "目案上",
+   "corrected": "目眶上",
+   "reason": "문맥상 '눈언저리 위'의 의미로 '目眶上' 추정 교정"
+  },
+  {
+   "ocr": "股은塞하고",
+   "corrected": "股는塞하고",
+   "reason": "조사 오탈자 교정"
+  },
+  {
+   "ocr": "足壓이癢하며",
+   "corrected": "足이癢하며",
+   "reason": "문맥상 '발이 가렵다'로 추정, '壓' 탈락 가능성"
+  },
+  {
+   "ocr": "불수 있고",
+   "corrected": "볼 수 있고",
+   "reason": "문맥상 '볼 수 있고'의 오기로 판단"
+  },
+  {
+   "ocr": "骨部上",
+   "corrected": "骨部上",
+   "reason": "원문 유지(문맥상 '뼈 부위 위'로 읽힘, 교정 보류)"
+  },
+  {
+   "ocr": "下腿脛骨陵",
+   "corrected": "下腿脛骨陵",
+   "reason": "원문 유지('하퇴 경골릉'으로 읽힘, 교정 보류)"
+  },
+  {
+   "ocr": "附腫",
+   "corrected": "浮腫",
+   "reason": "문맥상 '부종'의 오기로 판단"
+  },
+  {
+   "ocr": "按肉如澤腫者",
+   "corrected": "按肉如澤腫者",
+   "reason": "원문 유지(한문 인용구로 판단, 교정 보류)"
+  },
+  {
+   "ocr": "瘖蓄腎",
+   "corrected": "瘖蓄腎",
+   "reason": "원문 유지(만성신장염/축신장 관련 표기, 판독 불명 가능, 교정 보류)"
+  },
+  {
+   "ocr": "浮臟",
+   "corrected": "浮腫",
+   "reason": "문맥상 '부종'의 오기로 판단"
+  },
+  {
+   "ocr": "豆浮腫",
+   "corrected": "腎浮腫",
+   "reason": "문맥상 '신부종'의 오기로 판단"
+  },
+  {
+   "ocr": "代泼的으",
+   "corrected": "代表的으",
+   "reason": "문맥상 '대표적'의 오기로 판단"
+  },
+  {
+   "ocr": "대비로서著明합니다",
+   "corrected": "때에著明합니다",
+   "reason": "문맥상 '때에'가 타당하며 '대비'는 오독으로 판단됨"
+  },
+  {
+   "ocr": "立較的早期",
+   "corrected": "比較的早期",
+   "reason": "한자 '比'를 '立'로 오독한 것으로 보임"
+  },
+  {
+   "ocr": "흔이 보나",
+   "corrected": "흔히 보나",
+   "reason": "부사 '흔히'의 오탈자로 판단됨"
+  },
+  {
+   "ocr": "膝及脣으로서",
+   "corrected": "膝及脛으로서",
+   "reason": "해부학 문맥상 '脛(종아리)'가 타당하며 '脣(입술)'은 오독으로 판단됨"
+  },
+  {
+   "ocr": "부티",
+   "corrected": "부터",
+   "reason": "조사 '부터'의 오탈자로 판단됨"
+  },
+  {
+   "ocr": "가지교",
+   "corrected": "가지런히",
+   "reason": "문맥상 '가지런히'로 교정함"
+  },
+  {
+   "ocr": "십고",
+   "corrected": "쉽고",
+   "reason": "'쉽다'의 오탈자로 판단됨"
+  },
+  {
+   "ocr": "稀薄하고平等하게滷濁하고",
+   "corrected": "稀薄하고平等하게濁濁하고",
+   "reason": "'滷'는 '濁'의 오독으로 보이며 '濁濁'이 문맥상 자연스러움"
+  },
+  {
+   "ocr": "쉽습니다",
+   "corrected": "쉽습니다",
+   "reason": "이미 '쉽습니다'로 보이나 원문의 '십습니다' 계열 오탈자를 정리하여 '쉽습니다'로 통일함"
+  },
+  {
+   "ocr": "데프로제",
+   "corrected": "데프로제",
+   "reason": "원문 표기를 유지하되 '데프로제'는 외래어 표기로 보임(추가 판독 필요)"
+  },
+  {
+   "ocr": "參考",
+   "corrected": "參考",
+   "reason": "원문 '参考'를 한자 '參考'로 교정함"
+  },
+  {
+   "ocr": "注意按肉하면",
+   "corrected": "注意按肉하면",
+   "reason": "원문 유지, '按肉'은 문맥상 판독 확인이 필요함"
+  },
+  {
+   "ocr": "종으니",
+   "corrected": "종으니",
+   "reason": "원문 유지, '종다' 계열 표현으로 보이나 정확한 어휘는 확인 필요"
+  },
+  {
+   "ocr": "종습니다",
+   "corrected": "종습니다",
+   "reason": "원문 유지, 위 항목과 동일한 이유로 판독 확인 필요"
+  },
+  {
+   "ocr": "外",
+   "corrected": "外",
+   "reason": "원문 '외'를 한자 '外'로 교정함"
+  },
+  {
+   "ocr": "腫頤消速",
+   "corrected": "腫頤消速",
+   "reason": "원문 유지, '頤'가 '체' 또는 다른 글자일 가능성이 있어 확인 필요"
+  },
+  {
+   "ocr": "人巾無紋者",
+   "corrected": "人巾無紋者",
+   "reason": "원문 유지, '巾'은 '手' 또는 다른 글자일 가능성이 있어 확인 필요"
+  },
+  {
+   "ocr": "掌頤無紋者",
+   "corrected": "掌頤無紋者",
+   "reason": "원문 유지, '頤' 관련 판독 확인 필요"
+  },
+  {
+   "ocr": "缺盆平者",
+   "corrected": "缺盆平者",
+   "reason": "원문 유지, 해부학 용어이나 문맥상 판독 확인 필요"
+  },
+  {
+   "ocr": "室俱腫者",
+   "corrected": "室俱腫者",
+   "reason": "원문 유지, '室'이 '腎' 등 다른 글자일 가능성이 있어 확인 필요"
+  },
+  {
+   "ocr": "足肘膝腫如斗者",
+   "corrected": "足肘膝腫如斗者",
+   "reason": "원문 유지, '足肘'는 '足踝' 등일 가능성이 있어 확인 필요"
+  },
+  {
+   "ocr": "몰키고",
+   "corrected": "몰리고",
+   "reason": "'몰키고'는 '몰리고'의 오탈자로 판단됨"
+  },
+  {
+   "ocr": "爲主",
+   "corrected": "爲主",
+   "reason": "원문 '爲主'를 한자 '爲主'로 교정함"
+  },
+  {
+   "ocr": "膜以下가",
+   "corrected": "膜以下가",
+   "reason": "원문 유지, '膜'은 문맥상 '腹膜' 등일 가능성이 있어 확인 필요"
+  },
+  {
+   "ocr": "膜以上이",
+   "corrected": "膜以上이",
+   "reason": "원문 유지, 위 항목과 동일하게 확인 필요"
+  },
+  {
+   "ocr": "利水を爲主",
+   "corrected": "利水を爲主",
+   "reason": "원문 유지, 일본어 가나가 혼입된 형태로 보아 확인 필요"
+  },
+  {
+   "ocr": "發汗을爲主",
+   "corrected": "發汗을爲主",
+   "reason": "원문 유지, 위 항목과 동일하게 확인 필요"
+  },
+  {
+   "ocr": "除火가",
+   "corrected": "除火가",
+   "reason": "원문 유지, '除火'는 문맥상 '脾火' 등일 가능성이 있어 확인 필요"
+  },
+  {
+   "ocr": "腎中的 氣",
+   "corrected": "腎中的 氣",
+   "reason": "원문 유지, '中的'은 '中의' 또는 다른 표현일 가능성이 있어 확인 필요"
+  },
+  {
+   "ocr": "能히화하지",
+   "corrected": "能히화하지",
+   "reason": "원문 유지, 띄어쓰기 및 '화하지'의 정확한 형태 확인 필요"
+  },
+  {
+   "ocr": "機能障群가",
+   "corrected": "機能障礙가",
+   "reason": "'障群'는 '障礙'의 오독으로 판단됨"
+  },
+  {
+   "ocr": "하겠음",
+   "corrected": "하겠음",
+   "reason": "원문 유지, '하겠음'은 '하겠음' 또는 '하겠습니다' 계열로 보이나 문장 종결 형태 확인 필요"
+  },
+  {
+   "ocr": "管衛의",
+   "corrected": "管衛의",
+   "reason": "원문 유지, '管衛'는 '脾胃' 또는 다른 용어일 가능성이 있어 확인 필요"
+  },
+  {
+   "ocr": "淋巴循環",
+   "corrected": "淋巴循環",
+   "reason": "원문 유지, '淋巴'는 '림프' 관련 표기로 보이나 한자 표기 확인 필요"
+  },
+  {
+   "ocr": "呼吸에疲勞로",
+   "corrected": "呼吸에疲勞로",
+   "reason": "원문 유지, '呼吸에'와 '疲勞로' 사이 띄어쓰기 및 조사 확인 필요"
+  },
+  {
+   "ocr": "일으킨 것",
+   "corrected": "일으킨 것",
+   "reason": "원문 유지, 문장이 '것'에서 종결되어 뒷부분 누락 가능성 있음(판독 확인 필요)"
+  },
+  {
+   "ocr": "볼수 있겠음니다",
+   "corrected": "볼 수가 있겠음니다",
+   "reason": "문맥상 '볼 수가'로 교정"
+  },
+  {
+   "ocr": "할수있을니다",
+   "corrected": "할 수 있을니다",
+   "reason": "띄어쓰기 및 어미 교정"
+  },
+  {
+   "ocr": "크게 보인 水分의 代謝異常으로 도 골수있음니다",
+   "corrected": "크게 보인 水分의 代謝異常으로 도 골수있음니다",
+   "reason": "판독 불명 가능성, 원문 유지 및 검토 후보 등록"
+  },
+  {
+   "ocr": "別使가 되어",
+   "corrected": "別使가 되어",
+   "reason": "의미 불명, 원문 유지 및 검토 후보 등록"
+  },
+  {
+   "ocr": "治法에는 上은 發汗하고 下는 利水하는 데",
+   "corrected": "治法에는 上은 發汗하고 下는 利水하는 데",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "運化시키면 先治其標하고 後治其本하며 緩하면 先治其本하고 後治其標하고 下는 것으로",
+   "corrected": "運化시키면 先治其標하고 後治其本하며 緩하면 先治其本하고 後治其標하고 下는 것으로",
+   "reason": "원문 유지, 중복 서술 확인 필요"
+  },
+  {
+   "ocr": "化之劑에 發汗之劑나",
+   "corrected": "化之劑에 發汗之劑나",
+   "reason": "앞 문장 절단 가능성, 원문 유지"
+  },
+  {
+   "ocr": "腎 水不足하여",
+   "corrected": "腎水不足하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "八味地黃湯之類에 牛膝 車前子\n五味子之類를",
+   "corrected": "八味地黃湯之類에 牛膝 車前子 五味子之類를",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "神祇之類로",
+   "corrected": "神祇之類로",
+   "reason": "의미 불명, 원문 유지 및 검토 후보 등록"
+  },
+  {
+   "ocr": "去水\n药을",
+   "corrected": "去水药을",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "輕微하면 分利하고 甚하면\n逐水하였음니다",
+   "corrected": "輕微하면 分利하고 甚하면 逐水하였음니다",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "使用하였읍니다\n 그러나",
+   "corrected": "使用하였읍니다 그러나",
+   "reason": "줄바꿈 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "拙者の 經驗을",
+   "corrected": "拙者の 經驗을",
+   "reason": "한자 혼용 원문 유지"
+  },
+  {
+   "ocr": "素禀이 陽盛多火 환者가",
+   "corrected": "素禀이 陽盛多火 患者가",
+   "reason": "환→患 교정"
+  },
+  {
+   "ocr": "使用한은 上述할바있으나",
+   "corrected": "使用함은 上述할 바 있으나",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "老衰患者 他病重態에서",
+   "corrected": "老衰患者 他病重態에서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "水腫患者 營養不足 又는 虛浮인 水腫患\n者",
+   "corrected": "水腫患者 營養不足 又는 虛浮인 水腫患者",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "一般患者의 겨개가",
+   "corrected": "一般患者의 경우가",
+   "reason": "겨개→경우로 추정 교정"
+  },
+  {
+   "ocr": "胃中이 不\n和하고",
+   "corrected": "胃中이 不和하고",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "巾進不運한것이",
+   "corrected": "巾進不運한 것이",
+   "reason": "巾→食/嚥 등 판독 불명 가능성, 원문 유지 및 검토 후보 등록"
+  },
+  {
+   "ocr": "十中八九九되\n는 것입니다",
+   "corrected": "十中八九九 되는 것입니다",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "五苓\n散之類를 쓰고逐水去濕에는",
+   "corrected": "五苓散之類를 쓰고 逐水去濕에는",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "十聚湯 神祐丸導\n水丸之類를",
+   "corrected": "十聚湯 神祐丸 導水丸之類를",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "五苓散만으로 는 未及 할",
+   "corrected": "五苓散만으로는 未及할",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "加味正理湯에다 利水逐水药을 加味하여 四五\n貼을",
+   "corrected": "加味正理湯에다 利水逐水药을 加味하여 四五貼을",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "先用시킨후에",
+   "corrected": "先用시킨 후에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "利水\n药만을加味하고",
+   "corrected": "利水药만을 加味하고",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "使用함\n니다",
+   "corrected": "使用합니다",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "대게 日再服을",
+   "corrected": "대개 日再服을",
+   "reason": "대게→대개 교정"
+  },
+  {
+   "ocr": "胎中患者\n에 있어서는",
+   "corrected": "胎中患者에 있어서는",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "俱安湯에",
+   "corrected": "俱安湯에",
+   "reason": "처방명 판독 불명 가능성, 원문 유지 및 검토 후보 등록"
+  },
+  {
+   "ocr": "全生白朮散 上\n는 補中益氣湯에",
+   "corrected": "全生白朮散 上은 補中益氣湯에",
+   "reason": "줄바꿈 제거 및 上는→上은 교정"
+  },
+  {
+   "ocr": "服用시킴\n니다",
+   "corrected": "服用시킵니다",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "加味四君子湯\n人蔘 白朮 白茯苓 甘草 澤瀉 猪苓 桂枝 各\n一錢薑三棗二",
+   "corrected": "加味四君子湯 人蔘 白朮 白茯苓 甘草 澤瀉 猪苓 桂枝 各 一錢 薑三棗二",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "黃莖一錢半",
+   "corrected": "黃耆一錢半",
+   "reason": "황기(黃耆) 추정 교정"
+  },
+  {
+   "ocr": "車前子\n名一錢",
+   "corrected": "車前子 名一錢",
+   "reason": "줄바꿈 제거, '명' 판독 불명 가능성 검토 후보 등록"
+  },
+  {
+   "ocr": "柴間 升麻各三分",
+   "corrected": "柴胡 升麻 各三分",
+   "reason": "간→호 교정"
+  },
+  {
+   "ocr": "山菜艭",
+   "corrected": "山藥 艭",
+   "reason": "산약(山藥)과 별도 약재 가능성, 원문 유지 및 검토 후보 등록"
+  },
+  {
+   "ocr": "牧丹皮",
+   "corrected": "牧丹皮",
+   "reason": "목단피(牧丹皮) 원문 유지"
+  },
+  {
+   "ocr": "附子炮各五分",
+   "corrected": "附子炮 各五分",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "加味六味地黃湯\n熟地黃 四錢 山藥 山菜艭 各二錢",
+   "corrected": "加味六味地黃湯 熟地黃 四錢 山藥 山菜艭 各二錢",
+   "reason": "줄바꿈 제거"
+  },
+  {
+   "ocr": "十聚湯\n大棗十枚 芫花(散) 甘遂 大棗 (泡去骨一作\n炒)各等分",
+   "corrected": "十聚湯 大棗十枚 芫花(散) 甘遂 大棗(泡去骨一作炒) 各等分",
+   "reason": "줄바꿈 제거 및 괄호 띄어쓰기 교정"
+  },
+  {
+   "ocr": "黑\n丑頭末四兩",
+   "corrected": "黑丑頭末 四兩",
+   "reason": "줄바꿈 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "榮肉",
+   "corrected": "榮肉(肉의 오기 가능성, 문맥상 肉으로 추정)",
+   "reason": "문맥상 '肉'이 자연스러우나 원문 판독 유지, 교정 표시"
+  },
+  {
+   "ocr": "五六九",
+   "corrected": "五六九(五六七의 오기 가능성)",
+   "reason": "숫자 판독 불명확, 문맥상 5~6알 복용으로 추정"
+  },
+  {
+   "ocr": "快利爲度",
+   "corrected": "快利爲度(快利爲度 유지, 문맥상 快利爲度)",
+   "reason": "의미상 '快利爲度'로 읽힘, 원문 유지"
+  },
+  {
+   "ocr": "小兒服丸如麻 子大",
+   "corrected": "小兒服丸如麻子大",
+   "reason": "띄어쓰기 오류로 보임, '麻子大'로 이어짐"
+  },
+  {
+   "ocr": "一般排子大",
+   "corrected": "一般排子大(一般麻子大의 오기 가능성)",
+   "reason": "문맥상 '麻子大'로 추정되나 원문 유지"
+  },
+  {
+   "ocr": "人蒸一錢",
+   "corrected": "人蔘一錢",
+   "reason": "문맥상 '人蔘'이 분명, '蒸'은 '蔘'의 OCR 오류"
+  },
+  {
+   "ocr": "茯苓皮八分",
+   "corrected": "茯苓皮八分(茯苓皮八分 유지)",
+   "reason": "의미상 '茯苓皮'로 읽힘, 원문 유지"
+  },
+  {
+   "ocr": "甘草三分 當",
+   "corrected": "甘草三分 當(歸二錢으로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "紫蘇 陳皮各四分",
+   "corrected": "紫蘇 陳皮各四分(紫蘇·陳皮各四分)",
+   "reason": "띄어쓰기 정리, 의미 유지"
+  },
+  {
+   "ocr": "加味俱安湯",
+   "corrected": "加味俱安湯(加味逍安湯/加味安中湯 등 가능성)",
+   "reason": "처방명 판독 불명확, 원문 유지 후 검토 필요"
+  },
+  {
+   "ocr": "黃芩一錢 乃至一錢半",
+   "corrected": "黃芩一錢 乃至一錢半(黃芩一錢 乃至一錢半 유지)",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "橘皮二錢",
+   "corrected": "橘皮二錢(陳皮二錢의 오기 가능성)",
+   "reason": "문맥상 '陳皮'가 더 일반적이나 원문 유지"
+  },
+  {
+   "ocr": "砂仁一錢 蘇葉 大卜皮",
+   "corrected": "砂仁一錢 蘇葉 大腹皮",
+   "reason": "'大卜皮'는 '大腹皮'의 OCR 오류로 판단"
+  },
+  {
+   "ocr": "甘草各五分",
+   "corrected": "甘草各五分(甘草各五分 유지)",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "加味正理湯",
+   "corrected": "加味正理湯(加味正氣湯 가능성)",
+   "reason": "처방명 판독 불명확, 원문 유지 후 검토 필요"
+  },
+  {
+   "ocr": "蒼朮一錢半 蘇藥",
+   "corrected": "蒼朮一錢半 蘇藥(蘇藥은 蘇葉/砂仁 등 가능성)",
+   "reason": "'蘇藥' 판독 불명확, 원문 유지 후 검토 필요"
+  },
+  {
+   "ocr": "香附子 枳實 萊菔子 各一",
+   "corrected": "香附子 枳實 萊菔子 各一(各一錢으로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "陳皮 半夏 茯苓 厚朴 霍香 木香七分 甘草",
+   "corrected": "陳皮 半夏 茯苓 厚朴 霍香 木香七分 甘草(甘草三分 등으로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "加茯苓增量三分 澤瀉 黑丑各一錢",
+   "corrected": "加茯苓增量三分 澤瀉 黑丑各一錢(黑丑는 黑丑/黑豆 가능성)",
+   "reason": "'黑丑' 판독 불명확, 원문 유지 후 검토 필요"
+  },
+  {
+   "ocr": "先用五貼 後에 黑丑을 除하고",
+   "corrected": "先用五貼 後에 黑丑을 除하고(黑丑은 黑丑/黑豆 가능성)",
+   "reason": "'黑丑' 판독 불명확, 원문 유지 후 검토 필요"
+  },
+  {
+   "ocr": "猪苓이나 車前子 燈心을 又加하여使用한다。",
+   "corrected": "猪苓이나 車前子 燈心을 又加하여使用한다。",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "叙上한바의處方을絲球體腎炎 네푸로|제",
+   "corrected": "叙上한바의處方을絲球體腎炎 네푸로제(네푸로제/네프로제 가능성)",
+   "reason": "'네푸로|제'는 '네푸로제'의 OCR 오류로 판단, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "慢性腎炎八萎縮腎V妊娠腎에症候에 따라適",
+   "corrected": "慢性腎炎·萎縮腎·妊娠腎에症候에 따라適(八/V는 구분기호 오기 가능성)",
+   "reason": "'八', 'V'는 구분 기호의 OCR 오류로 판단, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "宜하게使用하면됩니다。",
+   "corrected": "宜하게使用하면됩니다。(適宜하게使用하면됩니다。로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "腎臟炎浮腫患者는異常食欲을 가짐으로飲",
+   "corrected": "腎臟炎浮腫患者는異常食欲을 가짐으로飲(食에 특별한注意를 하여야합니다。로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "萬若患者가食欲이 없다고 하면 이는一時",
+   "corrected": "萬若患者가食欲이 없다고 하면 이는一時(一時的으로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "으로 胃腸不和에서 은것임으로",
+   "corrected": "으로 胃腸不和에서 온것임으로",
+   "reason": "'은것'은 '온것'의 OCR 오류로 판단"
+  },
+  {
+   "ocr": "胃腸이 多少 나지면",
+   "corrected": "胃腸이 多少 나지면(胃腸이 多少 나아지면)",
+   "reason": "'나지면'은 '나아지면'의 축약/오기로 판단, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "그食欲은 참을수없이 점잠은 患者라",
+   "corrected": "그食欲은 참을수없이 점잠은 患者라(漸漸은 患者라 가능성)",
+   "reason": "'점잠은'은 '漸漸은'의 OCR 오류로 판단, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "도 먹은것을속이고 흡쳐먹는수가 많습니다",
+   "corrected": "도 먹은것을속이고 훔쳐먹는수가 많습니다",
+   "reason": "'흡쳐'는 '훔쳐'의 OCR 오류로 판단"
+  },
+  {
+   "ocr": "그러므로 患者周圍에 飲食物을 두어서는",
+   "corrected": "그러므로 患者周圍에 飲食物을 두어서는",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "안됩니다。飲食의失手률 하면다낫던 것도",
+   "corrected": "안됩니다。飲食의失手를 하면 다 낫던 것도",
+   "reason": "'失手률'은 '失手를'의 OCR 오류, 띄어쓰기 정리"
+  },
+  {
+   "ocr": "一朝에悪化가 되며",
+   "corrected": "一朝에悪化가 되며",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "이런일이 重復되면 그만",
+   "corrected": "이런일이 重復되면 그만(그만치/그만큼으로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "치 治療는 점점 힘들게 됩니다。",
+   "corrected": "치 治療는 점점 힘들게 됩니다。(그만치 治療는 점점 힘들게 됩니다。로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "그러므로 腎 臟炎이 비록甚하고形證이瘦瘡해서虛弱해",
+   "corrected": "그러므로 腎臟炎이 비록甚하고形證이瘦瘡해서虛弱해(瘦瘡은 瘦瘠/瘦削 가능성)",
+   "reason": "'瘦瘡'은 '瘦瘠' 등의 OCR 오류 가능성, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "보인다 하더라도 老衰로 온 患者 他病的 重態",
+   "corrected": "보인다 하더라도 老衰로 온 患者 他病的 重態",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "에서 온 患者危險徵狀에 빠진 患者가 아니면",
+   "corrected": "에서 온 患者危險徵狀에 빠진 患者가 아니면",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "반듯이 饑餓療法을施行하며投藥해야합니다",
+   "corrected": "반듯이 饑餓療法을施行하며投藥해야합니다(반듯이→반드시 가능성)",
+   "reason": "'반듯이'는 '반드시'의 오기 가능성, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "그렇지 않으면 治療率이 대단히 不良합니다。",
+   "corrected": "그렇지 않으면 治療率이 대단히 不良합니다。",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "이饑餓療法에 對하여는 洋方이나 漢方이다",
+   "corrected": "이饑餓療法에 對하여는 洋方이나 漢方이다",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "같이 兩論을 세우고 있습니다。",
+   "corrected": "같이 兩論을 세우고 있습니다。",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "即一部에서는 滋養攝取를 시키며 藥物治療",
+   "corrected": "即一部에서는 滋養攝取를 시키며 藥物治療",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "를 하는 것을主張하고 一部에서는 饑餓療法",
+   "corrected": "를 하는 것을主張하고 一部에서는 饑餓療法",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "을시키며 投藥할것을 主張합니다。拙者的臨",
+   "corrected": "을시키며 投藥할것을 主張합니다。拙者的臨(床經驗으로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "床經驗은 滋養攝取法은 데 단히 成果가 不良하",
+   "corrected": "床經驗은 滋養攝取法은 데 단히 成果가 不良하(데 단히→대단히 가능성)",
+   "reason": "'데 단히'는 '대단히'의 띄어쓰기/OCR 오류 가능성, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "고 饑餓療法은 成果가 거의 一〇〇%입니다。",
+   "corrected": "고 饑餓療法은 成果가 거의 一〇〇%입니다。",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "臨床實習時에一年이 되는 胃臟炎患者十六",
+   "corrected": "臨床實習時에一年이 되는 胃臟炎患者十六(名으로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "名을 治療した는데 全部가 治癒되었음니다。食",
+   "corrected": "名을 治療した는데 全部가 治癒되었음니다。食",
+   "reason": "의미상 자연스러움, 원문 유지 (日本語 混用)"
+  },
+  {
+   "ocr": "鹽을 끊거나 飲食을 주리는데 많은 注意가必",
+   "corrected": "鹽을 끊거나 飲食을 주리는데 많은 注意가必(要합니다。로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "要합니다。腎臟炎患者에게는 刺戟性食物이나 鹽類는",
+   "corrected": "要합니다。腎臟炎患者에게는 刺戟性食物이나 鹽類는",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "極害한것이고 飲食의 量이 多少를 莫論하고",
+   "corrected": "極害한것이고 飲食의 量이 多少를 莫論하고",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "먹고난 후에 脹滿함을 느끼면 害롭습니다。",
+   "corrected": "먹고난 후에 脹滿함을 느끼면 害롭습니다。",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "쉽게 말하여서 腎臟炎水腫에 있어서는 먼저",
+   "corrected": "쉽게 말하여서 腎臟炎水腫에 있어서는 먼저",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "身體內에 水分과 污物이 完全히 빠진 뒤라야",
+   "corrected": "身體內에 水分과 污物이 完全히 빠진 뒤라야",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "飲食 또는 補藥을 쓸수 있다고 생각하면 됩니다",
+   "corrected": "飲食 또는 補藥을 쓸수 있다고 생각하면 됩니다",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "拙者가 患者에게 實施하는 饑餓療法은 鹽飲",
+   "corrected": "拙者가 患者에게 實施하는 饑餓療法은 鹽飲(食量其他一切를 먹지못하게하고로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "食量其他一切를 먹지못하게하고 다만살죽",
+   "corrected": "食量其他一切를 먹지못하게하고 다만 살죽(쌀죽 가능성)",
+   "reason": "'살죽'은 '쌀죽'의 OCR 오류 가능성, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "八미음에 전메기가있는 으리 쓰지않는 흰죽V",
+   "corrected": "八미음에 전메기가있는 으리 쓰지않는 흰죽V(판독 불명확, 원문 유지)",
+   "reason": "'전메기', '으리', '흰죽V' 등 판독 불명확, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "울하로종일 먹는 물이 小量이며 이것도",
+   "corrected": "울하로종일 먹는 물이 小量이며 이것도(하루종일 가능성)",
+   "reason": "'울하로'는 '하루로/하루'의 OCR 오류 가능성, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "時に 많이 먹는 것이 아니라 조금씩 여러차",
+   "corrected": "時に 많이 먹는 것이 아니라 조금씩 여러차(여러차례 가능성)",
+   "reason": "'여러차'는 '여러차례'의 축약/OCR 오류 가능성, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "데 分服합니다。",
+   "corrected": "데 分服합니다。(여러차례 데 分服합니다。로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지"
+  },
+  {
+   "ocr": "반찬으로서 食醋에 물타것을 주며 싫으면",
+   "corrected": "반찬으로서 食醋에 물탄것을 주며 싫으면",
+   "reason": "'물타것'은 '물탄것'의 OCR 오류로 판단"
+  },
+  {
+   "ocr": "안먹어도 좋습니다。",
+   "corrected": "안먹어도 좋습니다。",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "그렇게 하여 항상 주림을 받게 하는 것입니다",
+   "corrected": "그렇게 하여 항상 주림을 받게 하는 것입니다",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "다。水腫이甚하지 않을때는 飲水는 許하여도",
+   "corrected": "다。水腫이甚하지 않을때는 飲水는 許하여도",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "좋습니다。饑餓療法을 實施하며 投藥하면 잘 治癒가되",
+   "corrected": "좋습니다。饑餓療法을 實施하며 投藥하면 잘 治癒가되",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "며 蛋白尿도 아주없어지고 鹽食을 해도 아무",
+   "corrected": "며 蛋白尿도 아주없어지고 鹽食을 해도 아무",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "症狀이 나타나지않음니다。食鹽을 먹게 할 때",
+   "corrected": "症狀이 나타나지않음니다。食鹽을 먹게 할 때",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "는 몸전신에 浮氣가 없고 小便에 蛋白이 나오",
+   "corrected": "는 몸전신에 浮氣가 없고 小便에 蛋白이 나오",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "지 않아야합니다。浮氣가 아주 없나 있나를",
+   "corrected": "지 않아야합니다。浮氣가 아주 없나 있나를",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "알라면 발등 복사배등 허리 등을 잘보면됩니다",
+   "corrected": "알라면 발등 복사배등 허리 등을 잘보면됩니다(복사뼈/발목 가능성)",
+   "reason": "'복사배등'은 '복사뼈/발등' 등의 OCR 오류 가능성, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "다。浮氣가 完全히 사라지지않은데 鹽食이",
+   "corrected": "다。浮氣가 完全히 사라지지않은데 鹽食이",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "나 過食을 하면 갑자기 惡化되는수가있음",
+   "corrected": "나 過食을 하면 갑자기 惡化되는수가있음",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "니다。그러므로 처음에는「왜간장」一匙에 물",
+   "corrected": "니다。그러므로 처음에는「왜간장」一匙에 물",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "三匙를 식은것의 一匙를 一日量으로 먹이고",
+   "corrected": "三匙를 식은것의 一匙를 一日量으로 먹이고",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "異常이 없으면 漸次的으로 一般食事로 옮아가",
+   "corrected": "異常이 없으면 漸次的으로 一般食事로 옮아가",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "년 되는데 再發을念慮하여 一週間만은 食",
+   "corrected": "년 되는데 再發을念慮하여 一週間만은 食(事に 注意하면 됩니다。로 이어짐)",
+   "reason": "줄바꿈으로 인한 분리, 원문 유지 (日本語 混用)"
+  },
+  {
+   "ocr": "事に 注意하면 됩니다。治療中에는 늘 누어있",
+   "corrected": "事に 注意하면 됩니다。治療中에는 늘 누어있",
+   "reason": "의미상 자연스러움, 원문 유지 (日本語 混用)"
+  },
+  {
+   "ocr": "는것이第一 좋습니다。",
+   "corrected": "는것이第一 좋습니다。",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "癒後에도 異常食欲이 가시지 않으면 찹쌀에",
+   "corrected": "癒後에도 異常食欲이 가시지 않으면 찹쌀에",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "다 茶陳油를 사용하여 맨든 高級「도나스」갈",
+   "corrected": "다 茶陳油를 사용하여 맨든 高級「도나스」갈(茶陳油는 茶油/椒油 등 가능성)",
+   "reason": "'茶陳油' 판독 불명확, 원문 유지 후 검토"
+  },
+  {
+   "ocr": "은 것을適切히 먹게하면 異常食欲이 減少된",
+   "corrected": "은 것을適切히 먹게하면 異常食欲이 減少된",
+   "reason": "의미상 자연스러움, 원문 유지"
+  },
+  {
+   "ocr": "무슨 病이고 그렇지만 腎臟炎水腫에는 看護",
+   "corrected": "무슨 病이고 그렇지만 腎臟炎水腫에는 看護",
+   "reason": "의미상 자연스러움, 원문 유지 (문장 미완결)"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 倘恍하지 않을 수 없었습니다",
+   "issue": "倘恍은 文脈상 唐慌/怳然의 誤記로 보이나 原文 유지. 確認 要望.",
+   "detail": "倘恍의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 別般이렇다고릴\n知識",
+   "issue": "릴→發表할로 교정했으나 原文 判讀 不明. 確認 要望.",
+   "detail": "릴 부분의 정확한 한자 판독 필요"
+  },
+  {
+   "location": "page 1, 水腫 水敏水\n脈으로 分하기로 합니다",
+   "issue": "水敏水\n脈은 文脈上 不明確. 確認 要望.",
+   "detail": "水敏水脈의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 脏水 胸水",
+   "issue": "脏水는 腎臟水의 略字로 보이나 原文 確認 要望.",
+   "detail": "脏水의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 分裂\n다고 하겠읍니다",
+   "issue": "分裂다는 文脈上 分類의 誤記로 보이나 原文 維持. 確認 要望.",
+   "detail": "分裂다의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 비주로\n제型浮腫",
+   "issue": "비주로는 非主로의 誤記로 보이나 原文 維持. 確認 要望.",
+   "detail": "비주로의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 인슈린\n注射",
+   "issue": "인슈린은 인슐린의 古表記로 보이나 原文 確認 要望.",
+   "detail": "인슈린의 정확한 표기와 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 「지아",
+   "issue": "「지아 이후 文章이 切斷됨. 後續 內容 確認 要望.",
+   "detail": "「지아 이후 원문 내용 확인 필요"
+  },
+  {
+   "location": "page 1, 飲 停水 또는 水稲",
+   "issue": "水稲는 水腫의 誤記로 보이나 原文 維持. 確認 要望.",
+   "detail": "水稲의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 飲積 心痛(胃\n内水를 말하는 경우도 있음을)",
+   "issue": "胃内水를 말하는 경우도 있음을의 文脈 確認 要望.",
+   "detail": "括弧 內 用語의 정확한 의미 확인 필요"
+  },
+  {
+   "location": "page 1, 八飲 分類",
+   "issue": "八飲의 分類 內容이 文獻에 따라 다를 수 있음. 確認 要望.",
+   "detail": "八飲 분류 내용의 정확성 확인 필요"
+  },
+  {
+   "location": "page 1, 腸上水",
+   "issue": "腸上水는 文脈上 膈上水와 區別되나 原文 確認 要望.",
+   "detail": "腸上水의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 轉血性",
+   "issue": "轉血性은 轉移性 또는 其他 用語의 誤記로 보이나 原文 維持. 確認 要望.",
+   "detail": "轉血性의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 非\n주로\n| 제型 浮腫",
+   "issue": "주로\n| 제型은 文脈上 不明確. 確認 要望.",
+   "detail": "주로|제型의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 脚氣浮腫 原因",
+   "issue": "비타민 B 缺乏과 漢方 原因의 對比 確認 要望.",
+   "detail": "脚氣浮腫 원인에 대한 한방의학적 정확성 확인 필요"
+  },
+  {
+   "location": "page 1, 陰\n火衰微",
+   "issue": "陰火衰微는 文脈上 陰虛火旺의 誤記로 보이나 原文 維持. 確認 要望.",
+   "detail": "陰火衰微의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 水脹",
+   "issue": "水脹은 文脈上 水腫의 別稱으로 보이나 確認 要望.",
+   "detail": "水脹의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 惡液質性浮腫",
+   "issue": "惡液質性浮腫은 消耗性浮腫의 同義語로 보이나 確認 要望.",
+   "detail": "惡液質性浮腫의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 手足의 背面",
+   "issue": "手足의 背面은 文脈上 手足背를 意味하는 것으로 보이나 確認 要望.",
+   "detail": "手足의 背面의 정확한 의미와 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 呼吸困難이나 「지아",
+   "issue": "「지아 이후 文章이 切斷되어 後續 內容 確認 要望.",
+   "detail": "呼吸困難이나 이후 원문 내용 확인 필요"
+  },
+  {
+   "location": "page 2 상단, '노|제를'",
+   "issue": "줄바꿈 구분자로 보이나 원문 띄어쓰기/표기 확인 필요",
+   "detail": "세로쓰기 복원 과정에서 생긴 구분자인지 원문 표기인지 검토"
+  },
+  {
+   "location": "page 2, '鐵鐵'",
+   "issue": "판독 불명, '철분'인지 다른 용어인지 확인 필요",
+   "detail": "문맥상 '일시적 철분'일 가능성"
+  },
+  {
+   "location": "page 2, '토아'",
+   "issue": "오탈자 가능성, '보아'인지 다른 말인지 확인 필요",
+   "detail": "문맥상 '보아'로 읽히나 원문 대조 필요"
+  },
+  {
+   "location": "page 2, '지아노|제'",
+   "issue": "외국어 표기('cyanosis' 관련 추정) 판독 불명",
+   "detail": "원문 철자 및 표기 방식 확인 필요"
+  },
+  {
+   "location": "page 2, '身體下詳'",
+   "issue": "오탈자 가능성, '身體下部'인지 확인 필요",
+   "detail": "문맥상 하지 부종 관련 서술"
+  },
+  {
+   "location": "page 2, '查血性'",
+   "issue": "용어 판독 불명, '사혈성'인지 확인 필요",
+   "detail": "심장성 부종 관련 서술 맥락"
+  },
+  {
+   "location": "page 2, '心育衰弱'",
+   "issue": "오탈자 가능성, '心肉衰弱'인지 확인 필요",
+   "detail": "문맥상 심장 쇠약 관련"
+  },
+  {
+   "location": "page 2, 'Za' (2회)",
+   "issue": "원소 기호 오기 가능성, 'Na'인지 확인 필요",
+   "detail": "부종/전해질 문맥"
+  },
+  {
+   "location": "page 2, '네프로제|성/네프로|제/네푸로|제' 등",
+   "issue": "줄바꿈 및 표기 불일치, 원문 형태 확인 필요",
+   "detail": "네프로제(nephrosis) 관련 표기 일관성 검토"
+  },
+  {
+   "location": "page 2, 일본어 조사 혼입('は', 'の' 등)",
+   "issue": "OCR 중 일본어 문자 혼입, 원문 그대로인지 확인 필요",
+   "detail": "원지가 국한문 혼용인지 일본어 통과인지 검토"
+  },
+  {
+   "location": "page 2, '蛋白永' (2회)",
+   "issue": "오탈자 가능성, '蛋白尿'인지 확인 필요",
+   "detail": "문맥상 단백뇨로 읽힘"
+  },
+  {
+   "location": "page 2, '腎盲炎'",
+   "issue": "오탈자 가능성, '腎炎'인지 확인 필요",
+   "detail": "단백뇨만으로 진단 불가 서술 맥락"
+  },
+  {
+   "location": "page 2, '寒藤炎'",
+   "issue": "판독 불명, '한랭염' 관련인지 확인 필요",
+   "detail": "부종 발생 순서 서술 맥락"
+  },
+  {
+   "location": "page 2, '醫而轉'",
+   "issue": "판독 불명, 원문 확인 필요",
+   "detail": "부종이 얼굴/눈으로 전이된다는 서술 맥락"
+  },
+  {
+   "location": "page 2, '眼驗'",
+   "issue": "오탈자 가능성, '眼瞼'인지 확인 필요",
+   "detail": "눈 부위 부종 서술"
+  },
+  {
+   "location": "page 2, '股은塞하고 足壓이癢하며'",
+   "issue": "문장 판독 불명, 원문 확인 필요",
+   "detail": "하지 부종/감각 관련 서술"
+  },
+  {
+   "location": "page 2, '附腫'",
+   "issue": "오탈자 가능성, '浮腫'인지 확인 필요",
+   "detail": "내경 인용 문맥"
+  },
+  {
+   "location": "page 2, '按肉如澤腫者'",
+   "issue": "한문 인용 표기 확인 필요",
+   "detail": "원문 한자 표기 및 인용 출처 검토"
+  },
+  {
+   "location": "page 2, '瘖蓄腎'",
+   "issue": "판독 불명, '만성신장염/축신장' 관련 표기 확인 필요",
+   "detail": "만성 신장염 관련 서술"
+  },
+  {
+   "location": "page 2, '代泼的으'",
+   "issue": "오탈자 가능성, '代表的으'인지 확인 필요",
+   "detail": "수종 중 대표 질환 서술 맥락"
+  },
+  {
+   "location": "page 3 상단, '合併할 대비로서著明합니다'",
+   "issue": "'대비로서'는 문맥상 '때에'로 교정했으나 원문 확정 필요",
+   "detail": "오독 가능성 높음, 주변 문장과의 연결 확인 필요"
+  },
+  {
+   "location": "page 3, '立較的早期'",
+   "issue": "'立較的'은 '比較的'의 오독일 가능성이 높음",
+   "detail": "한자 판독 재확인 필요"
+  },
+  {
+   "location": "page 3, '膝及脣으로서'",
+   "issue": "'脣(입술)'은 해부학적으로 부자연스러워 '脛' 등 다른 글자일 가능성",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, '부티 上後方에'",
+   "issue": "'부티'는 '부터'의 오탈자로 보이나 원문 확인 필요",
+   "detail": "조사 판독 재확인"
+  },
+  {
+   "location": "page 3, '兩手를가지교挾着하게하여'",
+   "issue": "'가지교'는 '가지런히' 등으로 추정되나 정확한 어휘 확인 필요",
+   "detail": "동사/부사 형태 재확인"
+  },
+  {
+   "location": "page 3, '疲労하기 십고'",
+   "issue": "'십고'는 '쉽고'의 오탈자로 보이나 원문 확인 필요",
+   "detail": "한글 표기 재확인"
+  },
+  {
+   "location": "page 3, '滷濁하고'",
+   "issue": "'滷'는 '濁'의 오독일 가능성이 있으며 '濁濁' 등 문맥 확인 필요",
+   "detail": "한자 판독 재확인"
+  },
+  {
+   "location": "page 3, '데프로제'",
+   "issue": "'데프로제'는 외래어/약칭으로 보이나 정확한 용어 확인 필요",
+   "detail": "의학 용어 또는 고유명사 여부 확인"
+  },
+  {
+   "location": "page 3, '注意按肉하면'",
+   "issue": "'按肉'은 문맥상 어색하여 '按摩' 등 다른 글자일 가능성",
+   "detail": "한자 판독 재확인"
+  },
+  {
+   "location": "page 3, '骨部上이 종으니'",
+   "issue": "'종으니'의 정확한 어휘가 불분명함",
+   "detail": "원문 이미지 및 문맥 확인 필요"
+  },
+  {
+   "location": "page 3, '腫頤消速', '人巾無紋者', '掌頤無紋者'",
+   "issue": "'頤', '巾' 등 글자가 문맥상 다른 글자일 가능성",
+   "detail": "한의학 증상 용어 대조 필요"
+  },
+  {
+   "location": "page 3, '缺盆平者', '室俱腫者', '足肘膝腫如斗者'",
+   "issue": "해부학/증상 관련 글자의 판독이 불분명함",
+   "detail": "원문 이미지 대조 및 용어 확인 필요"
+  },
+  {
+   "location": "page 3, '浮氣가臥側으로 몰키고'",
+   "issue": "'몰키고'는 '몰리고'로 교정했으나 원문 확인 필요",
+   "detail": "오탈자 여부 재확인"
+  },
+  {
+   "location": "page 3, '利水を爲主', '發汗을爲主'",
+   "issue": "일본어 가나 'を'가 혼입되어 있어 원문 표기 확인 필요",
+   "detail": "원문 입력/판독 과정 확인 필요"
+  },
+  {
+   "location": "page 3, '除火가 衰微하여'",
+   "issue": "'除火'는 문맥상 '脾火' 등 다른 글자일 가능성",
+   "detail": "한의학 용어 대조 필요"
+  },
+  {
+   "location": "page 3, '腎中的 氣가 能히화하지'",
+   "issue": "'中的', '能히화하지' 등 표현과 띄어쓰기가 불분명함",
+   "detail": "원문 문장 구조 확인 필요"
+  },
+  {
+   "location": "page 3, '機能障群가'",
+   "issue": "'障群'는 '障礙'의 오독일 가능성이 높음",
+   "detail": "한자 판독 재확인"
+  },
+  {
+   "location": "page 3, '하겠음'",
+   "issue": "문장 종결 형태가 불완전해 보여 원문 확인 필요",
+   "detail": "뒷부분 누락 여부 확인"
+  },
+  {
+   "location": "page 3, '管衛의 出處이며'",
+   "issue": "'管衛'는 '脾胃' 등 다른 용어일 가능성",
+   "detail": "한의학 용어 대조 필요"
+  },
+  {
+   "location": "page 3 말미, '일으킨 것' 이후 종결",
+   "issue": "문장이 '것'에서 끝나 뒤 문장 누락 가능성이 있음",
+   "detail": "원문 페이지 연결 및 누락 여부 확인 필요"
+  },
+  {
+   "location": "page 4 상단",
+   "issue": "크게 보인 水分의 代謝異常으로 도 골수있음니다 — '골수있음니다' 판독 불명, 의미 확인 필요",
+   "detail": "문맥상 '골수'가 맞는지, 다른 글자(예: 骨髓 관련)인지 검토"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "新陳代謝의 異常은 別使가 되어 — '別使' 의미 불명",
+   "detail": "오탈자 또는 특정 용어인지 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "神祇之類로 逐水 — '神祇' 약재/처방명 판독 불명",
+   "detail": "실제 처방 구성 여부 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "巾進不運 — '巾' 글자 판독 불명(食/嚥 등 가능성)",
+   "detail": "문맥상 '食進不運' 등인지 검토"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "素禀이 陽盛多火 — '素禀이' 의미 불명",
+   "detail": "오탈자 또는 특정 표현인지 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "一般患者의 겨개가 — '겨개' 판독 불명",
+   "detail": "'경우' 등인지 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "胎中患者에 있어서는 輕症이면 俱安湯 — '俱安湯' 처방명 판독 불명",
+   "detail": "실제 처방명인지 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "全生白朮散 上는 補中益氣湯 — '上는' 표기 및 처방 연결 관계 확인 필요",
+   "detail": "문장 구조상 처방 제시 방식 검토"
+  },
+  {
+   "location": "처방부",
+   "issue": "加味補中益氣湯 중 '車前子 名一錢' — '名' 글자 의미 불명",
+   "detail": "약재명 일부인지, 수량 표기인지 확인 필요"
+  },
+  {
+   "location": "처방부",
+   "issue": "加味八味湯·加味六味地黃湯 중 '山菜艭' — 약재명 판독 불명",
+   "detail": "산약 외 별도 약재인지, 오기인지 확인 필요"
+  },
+  {
+   "location": "처방부",
+   "issue": "牧丹皮 표기 — '牧丹皮' 표준 표기(牧丹皮/牡丹皮) 확인 필요",
+   "detail": "한의학 문헌상 표기 관행 검토"
+  },
+  {
+   "location": "처방부",
+   "issue": "十聚湯 구성 중 '大棗 (泡去骨一作炒)' — 괄호 안 설명 판독 및 의미 확인 필요",
+   "detail": "포제법 관련 문구인지 검토"
+  },
+  {
+   "location": "처방부",
+   "issue": "十聚湯 구성 중 '黑丑頭末' — '黑丑' 약재명 확인 필요",
+   "detail": "표준 약재명과 대조 필요"
+  },
+  {
+   "location": "처방부",
+   "issue": "十聚湯 두 번째 줄 '甘遂 芫花 大戟各一兩(俱醋炒) 大黃二兩 黑丑頭末四兩 輕粉一錢' — 전체 구성 및 용량 표기 확인 필요",
+   "detail": "원문 분할·병합 여부 검토"
+  },
+  {
+   "location": "전체",
+   "issue": "동일 문장 반복('先治其標…後治其本' 등) — OCR 중복 추출 가능성",
+   "detail": "원문상 반복인지, 추출 오류인지 확인 필요"
+  },
+  {
+   "location": "전체",
+   "issue": "줄바꿈이 단어/구 중간에 다수 존재 — 원문 단락 구조 복원 필요",
+   "detail": "세로쓰기·단 구성 반영 여부 검토"
+  },
+  {
+   "location": "page 5 상단 처방부",
+   "issue": "'榮肉' 판독 — 문맥상 '肉'인지 확인 필요, '榮肉'이 특정 약재명인지 검토",
+   "detail": "研爲細末水煮榮肉和丸 부분"
+  },
+  {
+   "location": "page 5 상단 처방부",
+   "issue": "'五六九' 숫자 판독 — 5~6알 복용 의미로 '五六七' 등인지 확인",
+   "detail": "初服五六九空腹熱湯 부분"
+  },
+  {
+   "location": "page 5 상단 처방부",
+   "issue": "'一般排子大' — '一般麻子大'인지 확인, '排'가 '麻'의 OCR 오류 가능성",
+   "detail": "(一般排子大 每回五分) 부분"
+  },
+  {
+   "location": "page 5 처방명",
+   "issue": "'加味俱安湯' 처방명 판독 — 실제 처방명(加味逍安湯/加味安中湯 등)인지 확인 필요",
+   "detail": "加味俱安湯 표제 부분"
+  },
+  {
+   "location": "page 5 처방명",
+   "issue": "'加味正理湯' 처방명 판독 — '加味正氣湯' 등인지 확인 필요",
+   "detail": "加味正理湯 표제 부분"
+  },
+  {
+   "location": "page 5 처방 약재",
+   "issue": "'蘇藥' 약재명 판독 — '蘇葉', '砂仁' 등 특정 약재인지 확인 필요",
+   "detail": "蒼朮一錢半 蘇藥 부분"
+  },
+  {
+   "location": "page 5 처방 약재",
+   "issue": "'大卜皮' — '大腹皮'의 OCR 오류인지 확인",
+   "detail": "蘇葉 大卜皮 부분"
+  },
+  {
+   "location": "page 5 처방 약재",
+   "issue": "'黑丑' 약재명 — '黑丑'인지 '黑豆'인지 확인 필요",
+   "detail": "澤瀉 黑丑各一錢, 後에 黑丑을 除하고 부분"
+  },
+  {
+   "location": "page 5 질환명",
+   "issue": "'네푸로|제' — '네푸로제(네프로제/신증)'의 OCR 오류인지 확인, '|' 기호 처리 확인",
+   "detail": "絲球體腎炎 네푸로|제 부분"
+  },
+  {
+   "location": "page 5 질환명",
+   "issue": "'慢性腎炎八萎縮腎V妊娠腎' — '八', 'V'가 구분기호(·, ·)의 OCR 오류인지 확인",
+   "detail": "慢性腎炎八萎縮腎V妊娠腎 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'瘦瘡해서' — '瘦瘠해서' 등인지 확인, '瘦瘡'이 적절한 한의학 용어인지 검토",
+   "detail": "形證이瘦瘡해서虛弱해 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'반듯이' — '반드시'의 오기인지 문맥상 '반듯이'가 맞는지 확인",
+   "detail": "반듯이 饑餓療法을施行하며 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'데 단히' — '대단히'의 띄어쓰기/OCR 오류인지 확인",
+   "detail": "滋養攝取法은 데 단히 成果가 不良하 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'점잠은' — '漸漸은'의 OCR 오류인지 확인",
+   "detail": "참을수없이 점잠은 患者라 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'흡쳐먹는' — '훔쳐먹는'의 OCR 오류인지 확인",
+   "detail": "먹은것을속이고 흡쳐먹는수가 많습니다 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'살죽' — '쌀죽'의 OCR 오류인지 확인",
+   "detail": "다만살죽 八미음에 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'전메기가있는 으리 쓰지않는 흰죽V' — 판독 불명확, 원문 이미지 재확인 필요",
+   "detail": "八미음에 전메기가있는 으리 쓰지않는 흰죽V 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'울하로종일' — '하루종일'의 OCR 오류인지 확인",
+   "detail": "울하로종일 먹는 물이 小量이며 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'복사배등' — '복사뼈/발등' 등인지 확인, 해부학적 부위 표현 검토",
+   "detail": "발등 복사배등 허리 등을 잘보면됩니다 부분"
+  },
+  {
+   "location": "page 5 본문",
+   "issue": "'茶陳油' — '茶油', '椒油' 등인지 확인, '도나스' 재료 관련 검토",
+   "detail": "찹쌀에 다 茶陳油를 사용하여 맨든 高級「도나스」 부분"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 18.33,
+   "usage": {
+    "pages": 5,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T22:14:13.451237+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 142.1,
+   "usage": {
+    "prompt_tokens": 9694,
+    "completion_tokens": 24627,
+    "total_tokens": 34321
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 61.46,
+   "usage": {
+    "prompt_tokens": 7088,
+    "completion_tokens": 5109,
+    "total_tokens": 12197,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 19.91,
+   "usage": {
+    "prompt_tokens": 5656,
+    "completion_tokens": 1455,
+    "total_tokens": 7111,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 136.18,
+   "dialogue_elapsed_sec": 39.38
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 96 > 80"
+  ],
+  "metrics": {
+   "page_count": 5,
+   "page_chars": {
+    "1": 1256,
+    "2": 1485,
+    "3": 1479,
+    "4": 1349,
+    "5": 1320
+   },
+   "ocr_page_chars": {
+    "1": 1277,
+    "2": 1510,
+    "3": 1504,
+    "4": 1372,
+    "5": 1342
+   },
+   "min_page_chars": 1256,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 96,
+   "audio": {
+    "narration": {
+     "duration_sec": 92.54,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 555501
+    },
+    "dialogue": {
+     "duration_sec": 179.62,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1077933
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T22:21:21+09:00"
+ }
+}

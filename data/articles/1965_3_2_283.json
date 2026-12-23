@@ -1,0 +1,5033 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T22:01:43+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_2_283",
+  "number": "283",
+  "year": 1965,
+  "volume": 3,
+  "issue": 2,
+  "issue_month": "Mar 1965",
+  "title": "證治思想에 依한 大柴胡湯의 應用",
+  "authors": "朴 盛 洙",
+  "journal": "대한한의학회지",
+  "pdf_filename": "3_3_2_13.pdf",
+  "pdf_url": "https://www.jkom.org/upload/3_3_2_13.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=283",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 447770,
+  "sha256": "e2d5c9847502f90b085decc43cadf7d65f2cce3462b325fd46401fcb96fe57e6",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.091,
+      "y1": 0.645,
+      "n_columns": 46
+     },
+     {
+      "band": 1,
+      "y0": 0.671,
+      "y1": 0.939,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.71,
+     "row_neighbors_avg": 17.16,
+     "element_tall_ratio": 0.987
+    }
+   },
+   "element_count": 77,
+   "word_count": 918
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.089,
+      "y1": 0.356,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.376,
+      "y1": 0.644,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.662,
+      "y1": 0.934,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 32.9,
+     "row_neighbors_avg": 19.44,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 88,
+   "word_count": 997
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.094,
+      "y1": 0.358,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.38,
+      "y1": 0.645,
+      "n_columns": 27
+     },
+     {
+      "band": 2,
+      "y0": 0.668,
+      "y1": 0.932,
+      "n_columns": 24
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 24.28,
+     "row_neighbors_avg": 16.95,
+     "element_tall_ratio": 0.975
+    }
+   },
+   "element_count": 82,
+   "word_count": 849
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.106,
+    0.056,
+    0.171,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "1-639"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.795,
+    0.106,
+    0.828,
+    0.147
+   ],
+   "word_count": 2,
+   "text": "臨床"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.689,
+    0.102,
+    0.714,
+    0.358
+   ],
+   "word_count": 10,
+   "text": "古方에서柴胡劑라면 칫째로 小柴胡湯을"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.663,
+    0.091,
+    0.685,
+    0.357
+   ],
+   "word_count": 8,
+   "text": "들수있으며 그다음은大柴胡湯이라 하게되고"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.636,
+    0.091,
+    0.658,
+    0.358
+   ],
+   "word_count": 16,
+   "text": "그밖에 四逆散 柴胡加龍骨牡蠣湯 柴胡桂枝湯"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.091,
+    0.631,
+    0.358
+   ],
+   "word_count": 20,
+   "text": "柴胡去半夏加瓜莪根湯 柴胡桂枝乾干湯 柴胡加"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.581,
+    0.091,
+    0.604,
+    0.312
+   ],
+   "word_count": 12,
+   "text": "芒硝湯等의 八方이 柴胡劑로되어있다。"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.102,
+    0.574,
+    0.356
+   ],
+   "word_count": 8,
+   "text": "古方에서는 現在 病에걸려있는患者의 모"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.091,
+    0.544,
+    0.357
+   ],
+   "word_count": 14,
+   "text": "든証拠을 直觀하여 그때 그때의 症候複合에"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.091,
+    0.517,
+    0.357
+   ],
+   "word_count": 13,
+   "text": "依하여 假令 柴胡證에該當되리라는것을 診察"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.091,
+    0.49,
+    0.357
+   ],
+   "word_count": 11,
+   "text": "하지되면 上記 八方巾에서 何湯證이라는것"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.439,
+    0.091,
+    0.461,
+    0.357
+   ],
+   "word_count": 13,
+   "text": "을 決定하여 二湯을 投藥하여 方證相對가되"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.091,
+    0.434,
+    0.357
+   ],
+   "word_count": 10,
+   "text": "면 그患者의 病證이 消散되는것을 우리를"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.383,
+    0.091,
+    0.405,
+    0.357
+   ],
+   "word_count": 12,
+   "text": "이日常經驗하는바로서 針先의 疑心도없다할"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.102,
+    0.349,
+    0.357
+   ],
+   "word_count": 15,
+   "text": "이柴胡劑中에서도 大柴胡湯은 그應川範圍"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.091,
+    0.321,
+    0.357
+   ],
+   "word_count": 14,
+   "text": "가 餘他の 어느柴胡劑보다도廣大하여 古方"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.267,
+    0.091,
+    0.29,
+    0.357
+   ],
+   "word_count": 14,
+   "text": "家の持方中에서 暫時라도 忘却할수없는方文"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.209,
+    0.106,
+    0.232,
+    0.357
+   ],
+   "word_count": 10,
+   "text": "그리하여 現代醫學에서 難治云하며 손을들"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.091,
+    0.204,
+    0.357
+   ],
+   "word_count": 12,
+   "text": "계되는 癰疾이 大柴胡湯證만나 오게되면 本方"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.091,
+    0.176,
+    0.357
+   ],
+   "word_count": 11,
+   "text": "을 投藥하므로서 快然히 治癒되는것을 불때에"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.126,
+    0.091,
+    0.148,
+    0.237
+   ],
+   "word_count": 6,
+   "text": "一昧에 比할바가 아니다。"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.102,
+    0.12,
+    0.356
+   ],
+   "word_count": 14,
+   "text": "現代醫學에서는 近日에와서 肝臟機能에 對"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.878,
+    0.684,
+    0.902,
+    0.939
+   ],
+   "word_count": 19,
+   "text": "後四五日이 柴胡證仍在者는 先與小柴胡湯하"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.849,
+    0.684,
+    0.873,
+    0.939
+   ],
+   "word_count": 16,
+   "text": "라 嘔不止하며 心下急하며 鬱鬱微煩者는 爲"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.821,
+    0.684,
+    0.845,
+    0.939
+   ],
+   "word_count": 15,
+   "text": "未解也니 與大柴胡湯하여 下之則癒라」(傷"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.793,
+    0.684,
+    0.817,
+    0.832
+   ],
+   "word_count": 10,
+   "text": "害論 太陽病篇)(原漢文)"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.684,
+    0.789,
+    0.939
+   ],
+   "word_count": 14,
+   "text": "이條文은 太陽病으로 十餘日이 지났으니 元"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.671,
+    0.762,
+    0.938
+   ],
+   "word_count": 13,
+   "text": "則的으로 말하면 陽明裡實證으로될時期인데"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.671,
+    0.734,
+    0.938
+   ],
+   "word_count": 13,
+   "text": "経過가緩慢하여 아직도少陽部位에 머물러있"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.684,
+    0.671,
+    0.707,
+    0.938
+   ],
+   "word_count": 10,
+   "text": "올때에 이것을 時日로만 따져서 陽明裡實로"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.671,
+    0.679,
+    0.938
+   ],
+   "word_count": 16,
+   "text": "推定誤認하여 大承氣湯과같은 下劑를 數三次"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.628,
+    0.671,
+    0.651,
+    0.938
+   ],
+   "word_count": 12,
+   "text": "나使用하므로서誤治를犯하게되어四五日이"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.671,
+    0.622,
+    0.938
+   ],
+   "word_count": 11,
+   "text": "지나서도 少陽病柴胡證이 그대로 남어있는患"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.671,
+    0.594,
+    0.938
+   ],
+   "word_count": 14,
+   "text": "者が 있을때에 柴胡劑中에서 小柴胡湯證인지"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.671,
+    0.565,
+    0.938
+   ],
+   "word_count": 12,
+   "text": "大柴胡湯證인가를區別하기가困難할경우에는"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.671,
+    0.537,
+    0.938
+   ],
+   "word_count": 17,
+   "text": "先補後瀉라는法則에依하여爲先小柴胡湯을"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.671,
+    0.509,
+    0.938
+   ],
+   "word_count": 10,
+   "text": "사용하는것이 좋다。 그러나 小柴胡湯이 現患"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.671,
+    0.48,
+    0.938
+   ],
+   "word_count": 15,
+   "text": "者の病證에 對하여 作用이 微弱하므로 病邪"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.671,
+    0.452,
+    0.938
+   ],
+   "word_count": 12,
+   "text": "가 少陽部位에서 消去되지않고 嘔吐도 그냥있"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.671,
+    0.422,
+    0.938
+   ],
+   "word_count": 8,
+   "text": "으며 心下急이라하여 무엇이 心下部即명치에"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.671,
+    0.396,
+    0.938
+   ],
+   "word_count": 12,
+   "text": "짜차있는 것같고 抵抗壓重感이있는 高度의 胸"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.671,
+    0.368,
+    0.938
+   ],
+   "word_count": 13,
+   "text": "脇苦満이란腹證이있고 囍壽微煩이라하여 心"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.671,
+    0.339,
+    0.938
+   ],
+   "word_count": 15,
+   "text": "煩보다程度가甚한自覺的不快感이 있을때는"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.671,
+    0.311,
+    0.938
+   ],
+   "word_count": 17,
+   "text": "小柴胡湯에比하여作用이强大한大柴胡湯을"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.671,
+    0.283,
+    0.938
+   ],
+   "word_count": 11,
+   "text": "使用하여 大便이 通하면 낳게 된다는 것으로서"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.232,
+    0.671,
+    0.255,
+    0.938
+   ],
+   "word_count": 17,
+   "text": "傷寒論에 依한 病的 經過와 治療의 法則이며"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.671,
+    0.226,
+    0.898
+   ],
+   "word_count": 12,
+   "text": "治療の順序等 一般を教示해준것이다。"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.682,
+    0.2,
+    0.805
+   ],
+   "word_count": 9,
+   "text": "大柴胡湯의 應用目標"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.682,
+    0.172,
+    0.937
+   ],
+   "word_count": 13,
+   "text": "「腹證」大柴胡湯을 應用하는데 있어서 病名"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.671,
+    0.144,
+    0.937
+   ],
+   "word_count": 17,
+   "text": "如何를 不問하고 腹診에依하여 大柴胡湯證이"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.671,
+    0.115,
+    0.937
+   ],
+   "word_count": 10,
+   "text": "나오면 大柴胡湯을 使用하게된다。 이것을 使"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.456,
+    0.949,
+    0.541,
+    0.962
+   ],
+   "word_count": 3,
+   "text": "- 39 -"
+  },
+  {
+   "id": 227,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.842,
+    0.312,
+    0.89,
+    0.5837
+   ],
+   "word_count": 9,
+   "text": "依한 大柴胡湯의 應用"
+  },
+  {
+   "id": 228,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.795,
+    0.3276,
+    0.826,
+    0.5293
+   ],
+   "word_count": 8,
+   "text": "綜合學術講座 抄稿"
+  },
+  {
+   "id": 229,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.3797,
+    0.774,
+    0.5799
+   ],
+   "word_count": 3,
+   "text": "朴 盛 洙"
+  },
+  {
+   "id": 230,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.3814,
+    0.714,
+    0.6452
+   ],
+   "word_count": 15,
+   "text": "한 注意를 喚起케되어 肝臟機能檢查를 施行하"
+  },
+  {
+   "id": 231,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.664,
+    0.3814,
+    0.685,
+    0.6452
+   ],
+   "word_count": 11,
+   "text": "게되었으며 따라서 體夜病理說이라 든지 胆汁"
+  },
+  {
+   "id": 232,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.635,
+    0.38,
+    0.656,
+    0.6438
+   ],
+   "word_count": 12,
+   "text": "質이라든지 肝臟機能에 對한 病理說을 무엇보"
+  },
+  {
+   "id": 233,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.609,
+    0.3807,
+    0.63,
+    0.6445
+   ],
+   "word_count": 9,
+   "text": "다도 重要視하는것을 엿볼수 있게되나 漢方"
+  },
+  {
+   "id": 234,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.58,
+    0.38,
+    0.601,
+    0.6445
+   ],
+   "word_count": 16,
+   "text": "의 先賢들은 별서 먼古代에 肝의 機能障害에"
+  },
+  {
+   "id": 235,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.3797,
+    0.574,
+    0.6442
+   ],
+   "word_count": 16,
+   "text": "對한 病理思想을 重點으로토하여 患者를 治療하"
+  },
+  {
+   "id": 236,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.523,
+    0.3807,
+    0.545,
+    0.6438
+   ],
+   "word_count": 11,
+   "text": "는데 있어서 肝의 機能을 調整하여주는 것이"
+  },
+  {
+   "id": 237,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.38,
+    0.516,
+    0.6438
+   ],
+   "word_count": 11,
+   "text": "主要目標가 되어온것을 成書巾에서 찾아볼수"
+  },
+  {
+   "id": 238,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.38,
+    0.488,
+    0.6442
+   ],
+   "word_count": 13,
+   "text": "있으니 그것은 大柴胡湯이 特異하게도 肝機能"
+  },
+  {
+   "id": 239,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.3797,
+    0.461,
+    0.6442
+   ],
+   "word_count": 13,
+   "text": "障害에因한 여러가지 病證에對하여 이를 調"
+  },
+  {
+   "id": 240,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.3797,
+    0.433,
+    0.6449
+   ],
+   "word_count": 13,
+   "text": "整하므로서 特殊한 效果를 發現하게되는 事實"
+  },
+  {
+   "id": 241,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.384,
+    0.3797,
+    0.405,
+    0.6449
+   ],
+   "word_count": 13,
+   "text": "을 우리가 體驗을 通하여 實地로 經驗할수있"
+  },
+  {
+   "id": 242,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.3814,
+    0.376,
+    0.6438
+   ],
+   "word_count": 12,
+   "text": "으니 이것으로 보아서 肝機能에 對한 漢方의"
+  },
+  {
+   "id": 243,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.3797,
+    0.349,
+    0.6442
+   ],
+   "word_count": 18,
+   "text": "病理思想은 洋方보다 百步前進한 感이 不無하"
+  },
+  {
+   "id": 244,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.302,
+    0.3797,
+    0.322,
+    0.4487
+   ],
+   "word_count": 1,
+   "text": "다할것이다。"
+  },
+  {
+   "id": 245,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.27,
+    0.3919,
+    0.292,
+    0.6442
+   ],
+   "word_count": 13,
+   "text": "大柴胡湯의 運用에 있어서 그의 典據가 되는"
+  },
+  {
+   "id": 246,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.379,
+    0.266,
+    0.6442
+   ],
+   "word_count": 14,
+   "text": "것을 原典에서 찻어보면 傷寒論과 金匱要略에"
+  },
+  {
+   "id": 247,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.3793,
+    0.23,
+    0.6442
+   ],
+   "word_count": 11,
+   "text": "記載된것이 七條文이나 있다。 그中에서도代"
+  },
+  {
+   "id": 248,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.18,
+    0.3793,
+    0.202,
+    0.6449
+   ],
+   "word_count": 12,
+   "text": "表的인것 即 우리들이 證治로서의 第一目標"
+  },
+  {
+   "id": 249,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.3807,
+    0.175,
+    0.6449
+   ],
+   "word_count": 13,
+   "text": "로 할수있는條文에 對하여 簡略한 解說을 加"
+  },
+  {
+   "id": 250,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.3793,
+    0.146,
+    0.4558
+   ],
+   "word_count": 2,
+   "text": "하기로 한다。"
+  },
+  {
+   "id": 251,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.3912,
+    0.119,
+    0.6449
+   ],
+   "word_count": 17,
+   "text": "『太陽病』로 過經十餘日에 反二三下之하여"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.796,
+    0.059,
+    0.862,
+    0.076
+   ],
+   "word_count": 1,
+   "text": "1-640"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.09,
+    0.867,
+    0.356
+   ],
+   "word_count": 7,
+   "text": "用하므로서 무슨病이든지 다 날을수있는것"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.091,
+    0.839,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "이다。柴胡劑의腹證은心下部에서季肋下에"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.091,
+    0.811,
+    0.356
+   ],
+   "word_count": 9,
+   "text": "걸치서抵抗이 있는것을胸脇苦滿이라부른"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.76,
+    0.091,
+    0.782,
+    0.356
+   ],
+   "word_count": 13,
+   "text": "다 이胸脇苦滿이 있을때는柴胡劑를使用하게"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.091,
+    0.755,
+    0.356
+   ],
+   "word_count": 14,
+   "text": "되는目標의腹證으로서그胸脇苦滿의程度"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.704,
+    0.091,
+    0.726,
+    0.356
+   ],
+   "word_count": 14,
+   "text": "에依하여柴胡劑中에서何方을選用하게되"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.091,
+    0.701,
+    0.287
+   ],
+   "word_count": 6,
+   "text": "는데 이것을柴胡腹이라고도한다。"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.102,
+    0.674,
+    0.356
+   ],
+   "word_count": 8,
+   "text": "大柴胡湯의腹證은위에서말한바도있거니"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.626,
+    0.091,
+    0.648,
+    0.356
+   ],
+   "word_count": 15,
+   "text": "와心下急이라고表現한다。心下急은胸脇苦"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.091,
+    0.621,
+    0.356
+   ],
+   "word_count": 14,
+   "text": "滿의程度가强大한것으로서鳩尾卽俗稱「명"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.091,
+    0.593,
+    0.356
+   ],
+   "word_count": 6,
+   "text": "치」라고하여心下部가만만하고블록하며壓"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.091,
+    0.566,
+    0.356
+   ],
+   "word_count": 9,
+   "text": "痛이고숨이沓沓하며거기서季肋下에마"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.091,
+    0.538,
+    0.356
+   ],
+   "word_count": 2,
+   "text": "라나려가면서 좀두두러져있으며면면하다여"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.091,
+    0.509,
+    0.356
+   ],
+   "word_count": 7,
+   "text": "기를놀러보면痛感を訴하기도한다。 이런"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.091,
+    0.482,
+    0.356
+   ],
+   "word_count": 13,
+   "text": "症狀이左右에다現出하나左則보다도右則"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.091,
+    0.455,
+    0.356
+   ],
+   "word_count": 16,
+   "text": "에現出하는便이 많다。近世의日本古方家山"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.091,
+    0.428,
+    0.356
+   ],
+   "word_count": 11,
+   "text": "田業廣은 말하기를「急者補也」라하여 禰은"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.091,
+    0.399,
+    0.356
+   ],
+   "word_count": 12,
+   "text": "小兒의衣服을大人이着衣한것처럼해해서"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.091,
+    0.37,
+    0.246
+   ],
+   "word_count": 1,
+   "text": "답답하게보인다고하였다。"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.319,
+    0.102,
+    0.341,
+    0.356
+   ],
+   "word_count": 13,
+   "text": "「舌證」熱性病患者가 大柴胡湯證을 나타낼"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.091,
+    0.312,
+    0.356
+   ],
+   "word_count": 13,
+   "text": "때는舌乾黃苔를呈한다。그러나他の一般患"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.091,
+    0.284,
+    0.356
+   ],
+   "word_count": 11,
+   "text": "者は舌乾이 있을程度이고舌白가없는경우"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.091,
+    0.255,
+    0.356
+   ],
+   "word_count": 9,
+   "text": "가많으나往往히舌白苔를로하는경우不"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.091,
+    0.227,
+    0.215
+   ],
+   "word_count": 1,
+   "text": "소한것을불수있다。"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.177,
+    0.102,
+    0.199,
+    0.356
+   ],
+   "word_count": 16,
+   "text": "「脈證」大柴胡湯의脈狀은元則的으로沈實"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.091,
+    0.171,
+    0.356
+   ],
+   "word_count": 18,
+   "text": "沈緊沈遲有力의脈이正證脈狀이나腹證만確"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.089,
+    0.143,
+    0.309
+   ],
+   "word_count": 11,
+   "text": "實하면脈에 너무拘泥할必要가없다。"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.102,
+    0.115,
+    0.356
+   ],
+   "word_count": 11,
+   "text": "「大便」便秘하는수가많다。大柴胡湯을使"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.063,
+    0.089,
+    0.086,
+    0.356
+   ],
+   "word_count": 9,
+   "text": "하여腹痛이있거나惡寒이니는것은大柴"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.376,
+    0.869,
+    0.594
+   ],
+   "word_count": 7,
+   "text": "胡湯證이 아니라는 것을 알아야 한다。"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.389,
+    0.839,
+    0.644
+   ],
+   "word_count": 13,
+   "text": "「小便」小便이着色赤黄한것이많다。清澄"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.378,
+    0.811,
+    0.644
+   ],
+   "word_count": 18,
+   "text": "稀薄한小便은虚證이니實證藥인大柴胡湯의"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.76,
+    0.378,
+    0.782,
+    0.449
+   ],
+   "word_count": 3,
+   "text": "證이 아니다。"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.389,
+    0.755,
+    0.644
+   ],
+   "word_count": 11,
+   "text": "「嘔吐」惡心이 있으면서嘔吐도있는수가있"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.704,
+    0.378,
+    0.726,
+    0.644
+   ],
+   "word_count": 11,
+   "text": "다。그러나水逆性은 없고胆汁을吐하는경"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.378,
+    0.702,
+    0.442
+   ],
+   "word_count": 1,
+   "text": "우도있다。"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.389,
+    0.674,
+    0.641
+   ],
+   "word_count": 16,
+   "text": "「齟煩」條文에指示한바와 같이 醇齟微煩이"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.626,
+    0.378,
+    0.648,
+    0.641
+   ],
+   "word_count": 11,
+   "text": "라하여 心煩보다甚한程度를 말하는 것이데"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.378,
+    0.621,
+    0.641
+   ],
+   "word_count": 15,
+   "text": "「微는幽也」라 하여 속이沓沓한狀態를表現"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.378,
+    0.591,
+    0.641
+   ],
+   "word_count": 6,
+   "text": "한것으로서氣분이受鬱하여시원치않은것"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.389,
+    0.534,
+    0.641
+   ],
+   "word_count": 17,
+   "text": "「往來寒熱」惡寒과發熱이交代로오는熱型"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.378,
+    0.506,
+    0.641
+   ],
+   "word_count": 13,
+   "text": "인데少陽病에서 볼수있는熱候로서大柴胡湯"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.378,
+    0.478,
+    0.534
+   ],
+   "word_count": 7,
+   "text": "證에往來寒熱이니타난다。"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.428,
+    0.389,
+    0.449,
+    0.641
+   ],
+   "word_count": 15,
+   "text": "以上으로서大柴胡湯의應用目標中에서主"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.401,
+    0.378,
+    0.422,
+    0.641
+   ],
+   "word_count": 11,
+   "text": "要項目단을述하였으나 이以外에도 여러가지"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.372,
+    0.378,
+    0.394,
+    0.559
+   ],
+   "word_count": 7,
+   "text": "附隨症狀을 볼수도 있는것이다。"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.344,
+    0.389,
+    0.366,
+    0.51
+   ],
+   "word_count": 8,
+   "text": "大柴胡湯의應用症例"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.389,
+    0.338,
+    0.64
+   ],
+   "word_count": 19,
+   "text": "「高血壓」高血壓患者特히本態性高血壓症"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.378,
+    0.309,
+    0.64
+   ],
+   "word_count": 17,
+   "text": "에大柴胡湯證이 많다。動脈硬化症其他高血"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.378,
+    0.282,
+    0.64
+   ],
+   "word_count": 15,
+   "text": "壓으로所謂中風體質에도心下部緊張即心"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.233,
+    0.378,
+    0.254,
+    0.64
+   ],
+   "word_count": 15,
+   "text": "下急이나便秘를目標로하여本方을使用하게"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.378,
+    0.225,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "된다。나는高血壓患者로서最高血壓一九"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.378,
+    0.197,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "○이나 되는筋骨質인데 특별한自覺症狀이"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.378,
+    0.169,
+    0.64
+   ],
+   "word_count": 6,
+   "text": "없으나 고개를 숙이거나 구두끈을 메려고 아"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.12,
+    0.378,
+    0.141,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "래로前朋하면眩氣症이니서 견딜수 없다하여"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.378,
+    0.113,
+    0.639
+   ],
+   "word_count": 16,
+   "text": "診察하여 보니脈이沈實有力하고胸脇苦滿이"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.063,
+    0.378,
+    0.085,
+    0.639
+   ],
+   "word_count": 9,
+   "text": "高度이고毎日通便이되나 시원하지않다고해"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.84,
+    0.668,
+    0.866,
+    0.934
+   ],
+   "word_count": 19,
+   "text": "사 大柴胡湯證으로 診斷して後 本方を投藥して"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.668,
+    0.837,
+    0.933
+   ],
+   "word_count": 14,
+   "text": "自覺症狀이消失되고血壓도正常으로 열정을"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.669,
+    0.809,
+    0.712
+   ],
+   "word_count": 1,
+   "text": "보았다。"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.756,
+    0.679,
+    0.78,
+    0.931
+   ],
+   "word_count": 19,
+   "text": "「濕診」 또는 多發性癆」 癒疽諸腫物이 反復하"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.668,
+    0.75,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "어 發生하는사람에게 心下脇下가 硬滿하여"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.668,
+    0.724,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "大柴胡湯證을 모하는 경우에 本方으로 完治된"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.678,
+    0.668,
+    0.699,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "다。그것은 本方이 氣實狀態를開放하는 枳實"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.65,
+    0.668,
+    0.671,
+    0.931
+   ],
+   "word_count": 10,
+   "text": "이 들어있기 때문에 胸脇을 開利하여 주므로"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.623,
+    0.668,
+    0.645,
+    0.931
+   ],
+   "word_count": 10,
+   "text": "서 自然히 낭게되는 것이다。나의 治驗中에서"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.668,
+    0.616,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "一例만을紹介하기로한다。五〇台의 男子여"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.668,
+    0.588,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "면機關의長으로서 이것은後發疽가아닌頸"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.668,
+    0.561,
+    0.931
+   ],
+   "word_count": 18,
+   "text": "部即頤下部목에四五個乃至十餘個의 癬即또드"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.668,
+    0.534,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "라지가 생겨서 痃皮形成脫落治癒되려고 할무"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.668,
+    0.505,
+    0.931
+   ],
+   "word_count": 11,
+   "text": "럽 또다른것이 反復發生하여 痛症때문에 비타"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.456,
+    0.668,
+    0.477,
+    0.931
+   ],
+   "word_count": 8,
+   "text": "이를 멜수가 없어서 夏節에는 노타이로 지"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.428,
+    0.668,
+    0.449,
+    0.931
+   ],
+   "word_count": 11,
+   "text": "낼수도 있으나 各節에는 참말困難을當한다"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.668,
+    0.42,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "고한다。또 近者に 와서는 心臟部가 雀沓하여"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.668,
+    0.39,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "洋方에서는 心臟도 弱하다는 診斷을 받았다고"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.668,
+    0.362,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "하면서 發病四五年에 洋漢各方으로 治療해도"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.312,
+    0.668,
+    0.334,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "不治라고하기에 診察하니 一見 短頸短腦筋肉"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.284,
+    0.668,
+    0.305,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "質로서 防風通聖散證을 想起하면서 腹診하며"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.668,
+    0.277,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "胸脇苦滿이 其하고便秘라고하여 大柴胡湯證"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.668,
+    0.249,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "으로 診断하여 本方을 投藥하므로서 完治되었"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.668,
+    0.22,
+    0.931
+   ],
+   "word_count": 11,
+   "text": "다。其後三年이나 지나서 다시来院하였기에"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.668,
+    0.192,
+    0.931
+   ],
+   "word_count": 10,
+   "text": "問見하니 再發되지않고 完治되었다고 하면서"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.143,
+    0.668,
+    0.164,
+    0.833
+   ],
+   "word_count": 8,
+   "text": "再三感謝를 表하는 것이었다。"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.674,
+    0.137,
+    0.926
+   ],
+   "word_count": 18,
+   "text": "「肝胆疾患」肝炎 胆石症 胆囊炎 黄疸에 大"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.668,
+    0.108,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "柴胡湯證이 아주많다。肝炎 胆囊炎 黄疸等은"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.662,
+    0.08,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "勿論이어니와 胆石症患者가 疼痛發作이 하하"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.421,
+    0.945,
+    0.504,
+    0.957
+   ],
+   "word_count": 3,
+   "text": "- 40 -"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.092,
+    0.064,
+    0.156,
+    0.079
+   ],
+   "word_count": 1,
+   "text": "1-641"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.108,
+    0.105,
+    0.357
+   ],
+   "word_count": 11,
+   "text": "大柴胡湯은 少陽病에서 陽明病으로 移行될"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.096,
+    0.131,
+    0.116
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.096,
+    0.16,
+    0.358
+   ],
+   "word_count": 17,
+   "text": "現代漢方各論의 大柴胡湯目標를 抄記하여 둔"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.096,
+    0.188,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "名六g生姜八g大黃四g(一回量)끝으로"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.193,
+    0.108,
+    0.216,
+    0.358
+   ],
+   "word_count": 16,
+   "text": "柴胡半夏各一二g 黄芩芍藥 枳實 大棗"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.222,
+    0.095,
+    0.244,
+    0.128
+   ],
+   "word_count": 1,
+   "text": "하다。"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.095,
+    0.272,
+    0.356
+   ],
+   "word_count": 17,
+   "text": "은拙著現代漢方各論에收錄된分量과同一"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.095,
+    0.3,
+    0.358
+   ],
+   "word_count": 10,
+   "text": "게 가장適量を左에記錄하기로한다。이것"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.095,
+    0.328,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "各醫書各異한것을 볼수 있으나 우리韓國人에"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.333,
+    0.106,
+    0.355,
+    0.357
+   ],
+   "word_count": 13,
+   "text": "「用量」大柴胡湯의用量이統一되지 않고"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.36,
+    0.094,
+    0.382,
+    0.22
+   ],
+   "word_count": 4,
+   "text": "治癒할수 있는것이다。"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.094,
+    0.409,
+    0.357
+   ],
+   "word_count": 12,
+   "text": "湯應用目標에依하여使用하면어떤病이라도"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.415,
+    0.094,
+    0.438,
+    0.358
+   ],
+   "word_count": 17,
+   "text": "腸炎等其他眼病耳病蓄膿症等도大柴胡"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.443,
+    0.094,
+    0.465,
+    0.358
+   ],
+   "word_count": 17,
+   "text": "呼吸器病으로肺炎喘息等消化器病으로百炎"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.47,
+    0.094,
+    0.492,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "本方의 適應證이 될수있는 病名을 列舉하면"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.094,
+    0.519,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "目標가되는胸脇心下의實을目的으로하여"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.094,
+    0.546,
+    0.358
+   ],
+   "word_count": 10,
+   "text": "것을述하였거니와이밖에도大柴胡湯의應用"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.551,
+    0.106,
+    0.573,
+    0.358
+   ],
+   "word_count": 9,
+   "text": "以上으로臨床上에서흔히證으로나타나는"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.094,
+    0.599,
+    0.183
+   ],
+   "word_count": 2,
+   "text": "이라 할것이다。"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.605,
+    0.094,
+    0.627,
+    0.358
+   ],
+   "word_count": 12,
+   "text": "된다하여도 直正한 것이 아니고 假性胸脇苦滿"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.094,
+    0.655,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "린경우는腹診上心下急의胸脇苦滿이認定"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.662,
+    0.094,
+    0.684,
+    0.358
+   ],
+   "word_count": 11,
+   "text": "即肝癌이나胆囊癌의疑心을가지게된다。이"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.69,
+    0.094,
+    0.712,
+    0.358
+   ],
+   "word_count": 9,
+   "text": "快되는傾向이니타나지않을때는惡性腫瘍"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.094,
+    0.739,
+    0.358
+   ],
+   "word_count": 14,
+   "text": "에大柴胡湯證이니와서本方을使用하여輕"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.094,
+    0.768,
+    0.358
+   ],
+   "word_count": 7,
+   "text": "주完治되는것도많이불수있다。이런肝胆病"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.774,
+    0.094,
+    0.795,
+    0.358
+   ],
+   "word_count": 13,
+   "text": "痛이 되는 것은 勿論이고 方證相對가되어 아"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.8,
+    0.094,
+    0.822,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "鎮痛이안되어 苦痛할때에 大柴胡湯加石膏로鎮"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.094,
+    0.849,
+    0.358
+   ],
+   "word_count": 9,
+   "text": "되다가注射回數를 몇번이고 거듭하면 그것도"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.855,
+    0.094,
+    0.877,
+    0.358
+   ],
+   "word_count": 15,
+   "text": "여 洋方의 鎮痛劑注射로서 처음에는 暫時鎮痛"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.405,
+    0.104,
+    0.526
+   ],
+   "word_count": 9,
+   "text": "破古紙一附取末一錢"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.109,
+    0.405,
+    0.132,
+    0.526
+   ],
+   "word_count": 9,
+   "text": "大黄一兩取末四錢半"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.392,
+    0.16,
+    0.445
+   ],
+   "word_count": 4,
+   "text": "◎黄黑散"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.405,
+    0.188,
+    0.488
+   ],
+   "word_count": 6,
+   "text": "牧丹皮 各二錢"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.405,
+    0.216,
+    0.432
+   ],
+   "word_count": 2,
+   "text": "桃仁"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.222,
+    0.405,
+    0.244,
+    0.488
+   ],
+   "word_count": 6,
+   "text": "苁蔓仁二錢半"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.405,
+    0.272,
+    0.476
+   ],
+   "word_count": 5,
+   "text": "薏苡仁三錢"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.393,
+    0.3,
+    0.471
+   ],
+   "word_count": 6,
+   "text": "◎加味三仁湯"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.335,
+    0.38,
+    0.358,
+    0.594
+   ],
+   "word_count": 12,
+   "text": "다고본다 此外의 藥理作用은 省略함。"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.363,
+    0.38,
+    0.385,
+    0.645
+   ],
+   "word_count": 17,
+   "text": "공 消炎 解凝 排膿 利尿 驅瘀血의 作用이 있"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.38,
+    0.414,
+    0.645
+   ],
+   "word_count": 19,
+   "text": "熱風痺 破多年凝血 化膿爲水 治赤白帶下 本藥"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.393,
+    0.444,
+    0.645
+   ],
+   "word_count": 18,
+   "text": "敗醬의 作用도 氣味苦平無毒 除癰腫浮腫結"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.45,
+    0.38,
+    0.473,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "解凝 鎮痛 緩下 殺虫 殺菌作用이 있다 고본다。"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.38,
+    0.501,
+    0.645
+   ],
+   "word_count": 19,
+   "text": "新血通大腸血秘治熱入血室本藥은消炎驅瘀"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.393,
+    0.53,
+    0.645
+   ],
+   "word_count": 18,
+   "text": "桃仁苦比甘重苦以泄血滯甘以緩肝氣而生"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.38,
+    0.556,
+    0.475
+   ],
+   "word_count": 4,
+   "text": "에더無毒하다。"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.38,
+    0.584,
+    0.645
+   ],
+   "word_count": 7,
+   "text": "C20H27NO11)이지 다는 丹皮은 없기 때문"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.38,
+    0.611,
+    0.645
+   ],
+   "word_count": 5,
+   "text": "하다。그리고桃仁은 이미카다린(Amygdalitu"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.617,
+    0.431,
+    0.639,
+    0.551
+   ],
+   "word_count": 6,
+   "text": "(三)十八頁에서 계속)"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.649,
+    0.505,
+    0.672,
+    0.619
+   ],
+   "word_count": 9,
+   "text": "(筆者 東醫大講師)"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.38,
+    0.71,
+    0.619
+   ],
+   "word_count": 6,
+   "text": "며便秘할때라한다。 以上"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.715,
+    0.38,
+    0.738,
+    0.645
+   ],
+   "word_count": 17,
+   "text": "惡心嘔吐가不止하고舌黃苔를生하고乾燥하"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.743,
+    0.393,
+    0.766,
+    0.645
+   ],
+   "word_count": 15,
+   "text": "(二)小柴胡湯갈으나 小柴胡湯을用하여도"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.771,
+    0.38,
+    0.793,
+    0.563
+   ],
+   "word_count": 10,
+   "text": "便秘가 있으며 腻沈而有力하다。"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.38,
+    0.822,
+    0.645
+   ],
+   "word_count": 16,
+   "text": "特히 上腹部가膨滿하고 胸脇苦滿도 著明하여"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.827,
+    0.393,
+    0.85,
+    0.645
+   ],
+   "word_count": 14,
+   "text": "(二)小柴胡湯보다 한층디 實證으로 腹部"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.855,
+    0.38,
+    0.877,
+    0.569
+   ],
+   "word_count": 9,
+   "text": "매 或은 그境界에 있을때 쓰는데"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.743,
+    0.172,
+    0.894
+   ],
+   "word_count": 9,
+   "text": "西紀一九六五四月日"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.679,
+    0.201,
+    0.913
+   ],
+   "word_count": 11,
+   "text": "總長的認准을 받는 날로부터施行한다。"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.205,
+    0.668,
+    0.228,
+    0.931
+   ],
+   "word_count": 16,
+   "text": "第三十二條 本規約은 理事會에서 通過되"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.679,
+    0.256,
+    0.726
+   ],
+   "word_count": 2,
+   "text": "依한다。"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.261,
+    0.668,
+    0.284,
+    0.932
+   ],
+   "word_count": 19,
+   "text": "第三十一條 本規約의 未備事項의 通常規例에"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.289,
+    0.68,
+    0.311,
+    0.77
+   ],
+   "word_count": 4,
+   "text": "則으로定한다。"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.679,
+    0.338,
+    0.932
+   ],
+   "word_count": 15,
+   "text": "事會的議決을 걸쳐 總長의 認准을 얻어 細"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.668,
+    0.365,
+    0.932
+   ],
+   "word_count": 17,
+   "text": "第三十條 本規約施行에 必要한 事項은 理"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.382,
+    0.698,
+    0.406,
+    0.759
+   ],
+   "word_count": 2,
+   "text": "補 則"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.424,
+    0.68,
+    0.445,
+    0.745
+   ],
+   "word_count": 1,
+   "text": "어야한다。"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.451,
+    0.68,
+    0.473,
+    0.932
+   ],
+   "word_count": 15,
+   "text": "上의贊成으로議決하며 總長의 認準을 얻"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.668,
+    0.502,
+    0.932
+   ],
+   "word_count": 18,
+   "text": "第二十九條 太規的變更은 理事 三分之二以"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.517,
+    0.696,
+    0.541,
+    0.815
+   ],
+   "word_count": 7,
+   "text": "第七章 規約變更"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.679,
+    0.58,
+    0.868
+   ],
+   "word_count": 11,
+   "text": "理事會的 認準을 받아 執行한다。"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.585,
+    0.668,
+    0.608,
+    0.931
+   ],
+   "word_count": 17,
+   "text": "第二十八條 研究委員會에서 議決된 事項은"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.743,
+    0.636,
+    0.843
+   ],
+   "word_count": 6,
+   "text": "(四九頁에서 계속)"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.662,
+    0.792,
+    0.684,
+    0.907
+   ],
+   "word_count": 8,
+   "text": "筆者—東洋醫大教授"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.69,
+    0.693,
+    0.712,
+    0.746
+   ],
+   "word_count": 4,
+   "text": "附子五分"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.718,
+    0.693,
+    0.74,
+    0.758
+   ],
+   "word_count": 5,
+   "text": "敗醬一錢半"
+  },
+  {
+   "id": 221,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.746,
+    0.693,
+    0.768,
+    0.771
+   ],
+   "word_count": 6,
+   "text": "憲以仁一錢半"
+  },
+  {
+   "id": 222,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.774,
+    0.68,
+    0.796,
+    0.795
+   ],
+   "word_count": 9,
+   "text": "◎ 意以仁附子破醬散"
+  },
+  {
+   "id": 223,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.801,
+    0.693,
+    0.823,
+    0.832
+   ],
+   "word_count": 11,
+   "text": "右爲和勻分二貼索水調服"
+  },
+  {
+   "id": 224,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.828,
+    0.693,
+    0.85,
+    0.795
+   ],
+   "word_count": 8,
+   "text": "黑丑一兩取末二錢"
+  },
+  {
+   "id": 225,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.855,
+    0.693,
+    0.877,
+    0.795
+   ],
+   "word_count": 8,
+   "text": "旁子一兩取末一錢"
+  },
+  {
+   "id": 226,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.442,
+    0.945,
+    0.524,
+    0.958
+   ],
+   "word_count": 4,
+   "text": "- 4 1 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-639\n\n# 治驗 證治思想에依한 大柴胡湯의 應用\n\n## 臨床\n\n## 第一回 綜合學術講座 抄稿\n\n## 朴\n\n## 盛\n\n## 洙\n\n古方에서柴胡劑라면 칫째로 小柴胡湯을\n\n들수있으며 그다음은大柴胡湯이라 하게되고\n\n그밖에 四逆散 柴胡加龍骨牡蠣湯 柴胡桂枝湯\n\n柴胡去半夏加瓜莪根湯 柴胡桂枝乾干湯 柴胡加\n\n芒硝湯等의 八方이 柴胡劑로되어있다。\n\n古方에서는 現在 病에걸려있는患者의 모\n\n든証拠을 直觀하여 그때 그때의 症候複合에\n\n依하여 假令 柴胡證에該當되리라는것을 診察\n\n하지되면 上記 八方巾에서 何湯證이라는것\n\n을 決定하여 二湯을 投藥하여 方證相對가되\n\n면 그患者의 病證이 消散되는것을 우리를\n\n이日常經驗하는바로서 針先의 疑心도없다할\n\n이柴胡劑中에서도 大柴胡湯은 그應川範圍\n\n가 餘他の 어느柴胡劑보다도廣大하여 古方\n\n家の持方中에서 暫時라도 忘却할수없는方文\n\n그리하여 現代醫學에서 難治云하며 손을들\n\n계되는 癰疾이 大柴胡湯證만나 오게되면 本方\n\n을 投藥하므로서 快然히 治癒되는것을 불때에\n\n一昧에 比할바가 아니다。\n\n現代醫學에서는 近日에와서 肝臟機能에 對\n\n後四五日이 柴胡證仍在者는 先與小柴胡湯하\n\n라 嘔不止하며 心下急하며 鬱鬱微煩者는 爲\n\n未解也니 與大柴胡湯하여 下之則癒라」(傷\n\n害論 太陽病篇)(原漢文)\n\n이條文은 太陽病으로 十餘日이 지났으니 元\n\n則的으로 말하면 陽明裡實證으로될時期인데\n\n経過가緩慢하여 아직도少陽部位에 머물러있\n\n올때에 이것을 時日로만 따져서 陽明裡實로\n\n推定誤認하여 大承氣湯과같은 下劑를 數三次\n\n나使用하므로서誤治를犯하게되어四五日이\n\n지나서도 少陽病柴胡證이 그대로 남어있는患\n\n者が 있을때에 柴胡劑中에서 小柴胡湯證인지\n\n大柴胡湯證인가를區別하기가困難할경우에는\n\n先補後瀉라는法則에依하여爲先小柴胡湯을\n\n사용하는것이 좋다。 그러나 小柴胡湯이 現患\n\n者の病證에 對하여 作用이 微弱하므로 病邪\n\n가 少陽部位에서 消去되지않고 嘔吐도 그냥있\n\n으며 心下急이라하여 무엇이 心下部即명치에\n\n짜차있는 것같고 抵抗壓重感이있는 高度의 胸\n\n脇苦満이란腹證이있고 囍壽微煩이라하여 心\n\n煩보다程度가甚한自覺的不快感이 있을때는\n\n小柴胡湯에比하여作用이强大한大柴胡湯을\n\n使用하여 大便이 通하면 낳게 된다는 것으로서\n\n傷寒論에 依한 病的 經過와 治療의 法則이며\n\n治療の順序等 一般を教示해준것이다。\n\n大柴胡湯의 應用目標\n\n「腹證」大柴胡湯을 應用하는데 있어서 病名\n\n如何를 不問하고 腹診에依하여 大柴胡湯證이\n\n나오면 大柴胡湯을 使用하게된다。 이것을 使\n\n- 39 -\n\n**1-640**\n\n用하므로서 무슨病이든지 다 날을수있는것\n\n이다。柴胡劑의腹證은心下部에서季肋下에\n\n걸치서抵抗이 있는것을胸脇苦滿이라부른\n\n다 이胸脇苦滿이 있을때는柴胡劑를使用하게\n\n되는目標의腹證으로서그胸脇苦滿의程度\n\n에依하여柴胡劑中에서何方을選用하게되\n\n는데 이것을柴胡腹이라고도한다。\n\n大柴胡湯의腹證은위에서말한바도있거니\n\n와心下急이라고表現한다。心下急은胸脇苦\n\n滿의程度가强大한것으로서鳩尾卽俗稱「명\n\n치」라고하여心下部가만만하고블록하며壓\n\n痛이고숨이沓沓하며거기서季肋下에마\n\n라나려가면서 좀두두러져있으며면면하다여\n\n기를놀러보면痛感を訴하기도한다。 이런\n\n症狀이左右에다現出하나左則보다도右則\n\n에現出하는便이 많다。近世의日本古方家山\n\n田業廣은 말하기를「急者補也」라하여 禰은\n\n小兒의衣服을大人이着衣한것처럼해해서\n\n답답하게보인다고하였다。\n\n「舌證」熱性病患者가 大柴胡湯證을 나타낼\n\n때는舌乾黃苔를呈한다。그러나他の一般患\n\n者は舌乾이 있을程度이고舌白가없는경우\n\n가많으나往往히舌白苔를로하는경우不\n\n소한것을불수있다。\n\n「脈證」大柴胡湯의脈狀은元則的으로沈實\n\n沈緊沈遲有力의脈이正證脈狀이나腹證만確\n\n實하면脈에 너무拘泥할必要가없다。\n\n「大便」便秘하는수가많다。大柴胡湯을使\n\n하여腹痛이있거나惡寒이니는것은大柴\n\n胡湯證이 아니라는 것을 알아야 한다。\n\n「小便」小便이着色赤黄한것이많다。清澄\n\n稀薄한小便은虚證이니實證藥인大柴胡湯의\n\n證이 아니다。\n\n「嘔吐」惡心이 있으면서嘔吐도있는수가있\n\n다。그러나水逆性은 없고胆汁을吐하는경\n\n우도있다。\n\n「齟煩」條文에指示한바와 같이 醇齟微煩이\n\n라하여 心煩보다甚한程度를 말하는 것이데\n\n「微는幽也」라 하여 속이沓沓한狀態를表現\n\n한것으로서氣분이受鬱하여시원치않은것\n\n「往來寒熱」惡寒과發熱이交代로오는熱型\n\n인데少陽病에서 볼수있는熱候로서大柴胡湯\n\n證에往來寒熱이니타난다。\n\n以上으로서大柴胡湯의應用目標中에서主\n\n要項目단을述하였으나 이以外에도 여러가지\n\n附隨症狀을 볼수도 있는것이다。\n\n大柴胡湯의應用症例\n\n「高血壓」高血壓患者特히本態性高血壓症\n\n에大柴胡湯證이 많다。動脈硬化症其他高血\n\n壓으로所謂中風體質에도心下部緊張即心\n\n下急이나便秘를目標로하여本方을使用하게\n\n된다。나는高血壓患者로서最高血壓一九\n\n○이나 되는筋骨質인데 특별한自覺症狀이\n\n없으나 고개를 숙이거나 구두끈을 메려고 아\n\n래로前朋하면眩氣症이니서 견딜수 없다하여\n\n診察하여 보니脈이沈實有力하고胸脇苦滿이\n\n高度이고毎日通便이되나 시원하지않다고해\n\n사 大柴胡湯證으로 診斷して後 本方を投藥して\n\n自覺症狀이消失되고血壓도正常으로 열정을\n\n보았다。\n\n「濕診」 또는 多發性癆」 癒疽諸腫物이 反復하\n\n어 發生하는사람에게 心下脇下가 硬滿하여\n\n大柴胡湯證을 모하는 경우에 本方으로 完治된\n\n다。그것은 本方이 氣實狀態를開放하는 枳實\n\n이 들어있기 때문에 胸脇을 開利하여 주므로\n\n서 自然히 낭게되는 것이다。나의 治驗中에서\n\n一例만을紹介하기로한다。五〇台의 男子여\n\n면機關의長으로서 이것은後發疽가아닌頸\n\n部即頤下部목에四五個乃至十餘個의 癬即또드\n\n라지가 생겨서 痃皮形成脫落治癒되려고 할무\n\n럽 또다른것이 反復發生하여 痛症때문에 비타\n\n이를 멜수가 없어서 夏節에는 노타이로 지\n\n낼수도 있으나 各節에는 참말困難을當한다\n\n고한다。또 近者に 와서는 心臟部가 雀沓하여\n\n洋方에서는 心臟도 弱하다는 診斷을 받았다고\n\n하면서 發病四五年에 洋漢各方으로 治療해도\n\n不治라고하기에 診察하니 一見 短頸短腦筋肉\n\n質로서 防風通聖散證을 想起하면서 腹診하며\n\n胸脇苦滿이 其하고便秘라고하여 大柴胡湯證\n\n으로 診断하여 本方을 投藥하므로서 完治되었\n\n다。其後三年이나 지나서 다시来院하였기에\n\n問見하니 再發되지않고 完治되었다고 하면서\n\n再三感謝를 表하는 것이었다。\n\n「肝胆疾患」肝炎 胆石症 胆囊炎 黄疸에 大\n\n柴胡湯證이 아주많다。肝炎 胆囊炎 黄疸等은\n\n勿論이어니와 胆石症患者가 疼痛發作이 하하\n\n- 40 -\n\n**1-641**\n\n大柴胡湯은 少陽病에서 陽明病으로 移行될\n\n다。\n\n現代漢方各論의 大柴胡湯目標를 抄記하여 둔\n\n名六g生姜八g大黃四g(一回量)끝으로\n\n柴胡半夏各一二g 黄芩芍藥 枳實 大棗\n\n하다。\n\n은拙著現代漢方各論에收錄된分量과同一\n\n게 가장適量を左에記錄하기로한다。이것\n\n各醫書各異한것을 볼수 있으나 우리韓國人에\n\n「用量」大柴胡湯의用量이統一되지 않고\n\n治癒할수 있는것이다。\n\n湯應用目標에依하여使用하면어떤病이라도\n\n腸炎等其他眼病耳病蓄膿症等도大柴胡\n\n呼吸器病으로肺炎喘息等消化器病으로百炎\n\n本方의 適應證이 될수있는 病名을 列舉하면\n\n目標가되는胸脇心下의實을目的으로하여\n\n것을述하였거니와이밖에도大柴胡湯의應用\n\n以上으로臨床上에서흔히證으로나타나는\n\n이라 할것이다。\n\n된다하여도 直正한 것이 아니고 假性胸脇苦滿\n\n린경우는腹診上心下急의胸脇苦滿이認定\n\n即肝癌이나胆囊癌의疑心을가지게된다。이\n\n快되는傾向이니타나지않을때는惡性腫瘍\n\n에大柴胡湯證이니와서本方을使用하여輕\n\n주完治되는것도많이불수있다。이런肝胆病\n\n痛이 되는 것은 勿論이고 方證相對가되어 아\n\n鎮痛이안되어 苦痛할때에 大柴胡湯加石膏로鎮\n\n되다가注射回數를 몇번이고 거듭하면 그것도\n\n여 洋方의 鎮痛劑注射로서 처음에는 暫時鎮痛\n\n破古紙一附取末一錢\n\n大黄一兩取末四錢半\n\n◎黄黑散\n\n牧丹皮 各二錢\n\n桃仁\n\n苁蔓仁二錢半\n\n薏苡仁三錢\n\n◎加味三仁湯\n\n다고본다 此外의 藥理作用은 省略함。\n\n공 消炎 解凝 排膿 利尿 驅瘀血의 作用이 있\n\n熱風痺 破多年凝血 化膿爲水 治赤白帶下 本藥\n\n敗醬의 作用도 氣味苦平無毒 除癰腫浮腫結\n\n解凝 鎮痛 緩下 殺虫 殺菌作用이 있다 고본다。\n\n新血通大腸血秘治熱入血室本藥은消炎驅瘀\n\n桃仁苦比甘重苦以泄血滯甘以緩肝氣而生\n\n에더無毒하다。\n\nC20H27NO11)이지 다는 丹皮은 없기 때문\n\n하다。그리고桃仁은 이미카다린(Amygdalitu\n\n(三)十八頁에서 계속)\n\n(筆者 東醫大講師)\n\n며便秘할때라한다。 以上\n\n惡心嘔吐가不止하고舌黃苔를生하고乾燥하\n\n(二)小柴胡湯갈으나 小柴胡湯을用하여도\n\n便秘가 있으며 腻沈而有力하다。\n\n特히 上腹部가膨滿하고 胸脇苦滿도 著明하여\n\n(二)小柴胡湯보다 한층디 實證으로 腹部\n\n매 或은 그境界에 있을때 쓰는데\n\n西紀一九六五四月日\n\n總長的認准을 받는 날로부터施行한다。\n\n第三十二條 本規約은 理事會에서 通過되\n\n依한다。\n\n第三十一條 本規約의 未備事項의 通常規例에\n\n則으로定한다。\n\n事會的議決을 걸쳐 總長의 認准을 얻어 細\n\n第三十條 本規約施行에 必要한 事項은 理\n\n## 補 則\n\n어야한다。\n\n上의贊成으로議決하며 總長의 認準을 얻\n\n第二十九條 太規的變更은 理事 三分之二以\n\n## 第七章 規約變更\n\n理事會的 認準을 받아 執行한다。\n\n第二十八條 研究委員會에서 議決된 事項은\n\n(四九頁에서 계속)\n\n筆者—東洋醫大教授\n\n附子五分\n\n敗醬一錢半\n\n憲以仁一錢半\n\n◎ 意以仁附子破醬散\n\n右爲和勻分二貼索水調服\n\n黑丑一兩取末二錢\n\n旁子一兩取末一錢\n\n**- 4 1 -**",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-639\n依한 大柴胡湯의 應用\n臨床\n綜合學術講座 抄稿\n朴 盛 洙\n古方에서柴胡劑라면 칫째로 小柴胡湯을\n한 注意를 喚起케되어 肝臟機能檢查를 施行하\n들수있으며 그다음은大柴胡湯이라 하게되고\n게되었으며 따라서 體夜病理說이라 든지 胆汁\n그밖에 四逆散 柴胡加龍骨牡蠣湯 柴胡桂枝湯\n質이라든지 肝臟機能에 對한 病理說을 무엇보\n柴胡去半夏加瓜莪根湯 柴胡桂枝乾干湯 柴胡加\n다도 重要視하는것을 엿볼수 있게되나 漢方\n芒硝湯等의 八方이 柴胡劑로되어있다。\n의 先賢들은 별서 먼古代에 肝의 機能障害에\n古方에서는 現在 病에걸려있는患者의 모\n對한 病理思想을 重點으로토하여 患者를 治療하\n는데 있어서 肝의 機能을 調整하여주는 것이\n든証拠을 直觀하여 그때 그때의 症候複合에\n依하여 假令 柴胡證에該當되리라는것을 診察\n主要目標가 되어온것을 成書巾에서 찾아볼수\n하지되면 上記 八方巾에서 何湯證이라는것\n있으니 그것은 大柴胡湯이 特異하게도 肝機能\n을 決定하여 二湯을 投藥하여 方證相對가되\n障害에因한 여러가지 病證에對하여 이를 調\n면 그患者의 病證이 消散되는것을 우리를\n整하므로서 特殊한 效果를 發現하게되는 事實\n이日常經驗하는바로서 針先의 疑心도없다할\n을 우리가 體驗을 通하여 實地로 經驗할수있\n으니 이것으로 보아서 肝機能에 對한 漢方의\n이柴胡劑中에서도 大柴胡湯은 그應川範圍\n病理思想은 洋方보다 百步前進한 感이 不無하\n다할것이다。\n가 餘他の 어느柴胡劑보다도廣大하여 古方\n大柴胡湯의 運用에 있어서 그의 典據가 되는\n家の持方中에서 暫時라도 忘却할수없는方文\n것을 原典에서 찻어보면 傷寒論과 金匱要略에\n그리하여 現代醫學에서 難治云하며 손을들\n記載된것이 七條文이나 있다。 그中에서도代\n계되는 癰疾이 大柴胡湯證만나 오게되면 本方\n表的인것 即 우리들이 證治로서의 第一目標\n을 投藥하므로서 快然히 治癒되는것을 불때에\n로 할수있는條文에 對하여 簡略한 解說을 加\n一昧에 比할바가 아니다。\n하기로 한다。\n現代醫學에서는 近日에와서 肝臟機能에 對\n『太陽病』로 過經十餘日에 反二三下之하여\n後四五日이 柴胡證仍在者는 先與小柴胡湯하\n라 嘔不止하며 心下急하며 鬱鬱微煩者는 爲\n未解也니 與大柴胡湯하여 下之則癒라」(傷\n害論 太陽病篇)(原漢文)\n이條文은 太陽病으로 十餘日이 지났으니 元\n則的으로 말하면 陽明裡實證으로될時期인데\n経過가緩慢하여 아직도少陽部位에 머물러있\n올때에 이것을 時日로만 따져서 陽明裡實로\n推定誤認하여 大承氣湯과같은 下劑를 數三次\n나使用하므로서誤治를犯하게되어四五日이\n지나서도 少陽病柴胡證이 그대로 남어있는患\n者が 있을때에 柴胡劑中에서 小柴胡湯證인지\n大柴胡湯證인가를區別하기가困難할경우에는\n先補後瀉라는法則에依하여爲先小柴胡湯을\n사용하는것이 좋다。 그러나 小柴胡湯이 現患\n者の病證에 對하여 作用이 微弱하므로 病邪\n가 少陽部位에서 消去되지않고 嘔吐도 그냥있\n으며 心下急이라하여 무엇이 心下部即명치에\n짜차있는 것같고 抵抗壓重感이있는 高度의 胸\n脇苦満이란腹證이있고 囍壽微煩이라하여 心\n煩보다程度가甚한自覺的不快感이 있을때는\n小柴胡湯에比하여作用이强大한大柴胡湯을\n使用하여 大便이 通하면 낳게 된다는 것으로서\n傷寒論에 依한 病的 經過와 治療의 法則이며\n治療の順序等 一般を教示해준것이다。\n大柴胡湯의 應用目標\n「腹證」大柴胡湯을 應用하는데 있어서 病名\n如何를 不問하고 腹診에依하여 大柴胡湯證이\n나오면 大柴胡湯을 使用하게된다。 이것을 使\n[FOOTER] - 39 -\n\n=== page 2 ===\n[HEADER] 1-640\n用하므로서 무슨病이든지 다 날을수있는것\n이다。柴胡劑의腹證은心下部에서季肋下에\n걸치서抵抗이 있는것을胸脇苦滿이라부른\n다 이胸脇苦滿이 있을때는柴胡劑를使用하게\n되는目標의腹證으로서그胸脇苦滿의程度\n에依하여柴胡劑中에서何方을選用하게되\n는데 이것을柴胡腹이라고도한다。\n大柴胡湯의腹證은위에서말한바도있거니\n와心下急이라고表現한다。心下急은胸脇苦\n滿의程度가强大한것으로서鳩尾卽俗稱「명\n치」라고하여心下部가만만하고블록하며壓\n痛이고숨이沓沓하며거기서季肋下에마\n라나려가면서 좀두두러져있으며면면하다여\n기를놀러보면痛感を訴하기도한다。 이런\n症狀이左右에다現出하나左則보다도右則\n에現出하는便이 많다。近世의日本古方家山\n田業廣은 말하기를「急者補也」라하여 禰은\n小兒의衣服을大人이着衣한것처럼해해서\n답답하게보인다고하였다。\n「舌證」熱性病患者가 大柴胡湯證을 나타낼\n때는舌乾黃苔를呈한다。그러나他の一般患\n者は舌乾이 있을程度이고舌白가없는경우\n가많으나往往히舌白苔를로하는경우不\n소한것을불수있다。\n「脈證」大柴胡湯의脈狀은元則的으로沈實\n沈緊沈遲有力의脈이正證脈狀이나腹證만確\n實하면脈에 너무拘泥할必要가없다。\n「大便」便秘하는수가많다。大柴胡湯을使\n하여腹痛이있거나惡寒이니는것은大柴\n胡湯證이 아니라는 것을 알아야 한다。\n「小便」小便이着色赤黄한것이많다。清澄\n稀薄한小便은虚證이니實證藥인大柴胡湯의\n證이 아니다。\n「嘔吐」惡心이 있으면서嘔吐도있는수가있\n다。그러나水逆性은 없고胆汁을吐하는경\n우도있다。\n「齟煩」條文에指示한바와 같이 醇齟微煩이\n라하여 心煩보다甚한程度를 말하는 것이데\n「微는幽也」라 하여 속이沓沓한狀態를表現\n한것으로서氣분이受鬱하여시원치않은것\n「往來寒熱」惡寒과發熱이交代로오는熱型\n인데少陽病에서 볼수있는熱候로서大柴胡湯\n證에往來寒熱이니타난다。\n以上으로서大柴胡湯의應用目標中에서主\n要項目단을述하였으나 이以外에도 여러가지\n附隨症狀을 볼수도 있는것이다。\n大柴胡湯의應用症例\n「高血壓」高血壓患者特히本態性高血壓症\n에大柴胡湯證이 많다。動脈硬化症其他高血\n壓으로所謂中風體質에도心下部緊張即心\n下急이나便秘를目標로하여本方을使用하게\n된다。나는高血壓患者로서最高血壓一九\n○이나 되는筋骨質인데 특별한自覺症狀이\n없으나 고개를 숙이거나 구두끈을 메려고 아\n래로前朋하면眩氣症이니서 견딜수 없다하여\n診察하여 보니脈이沈實有力하고胸脇苦滿이\n高度이고毎日通便이되나 시원하지않다고해\n사 大柴胡湯證으로 診斷して後 本方を投藥して\n自覺症狀이消失되고血壓도正常으로 열정을\n보았다。\n「濕診」 또는 多發性癆」 癒疽諸腫物이 反復하\n어 發生하는사람에게 心下脇下가 硬滿하여\n大柴胡湯證을 모하는 경우에 本方으로 完治된\n다。그것은 本方이 氣實狀態를開放하는 枳實\n이 들어있기 때문에 胸脇을 開利하여 주므로\n서 自然히 낭게되는 것이다。나의 治驗中에서\n一例만을紹介하기로한다。五〇台의 男子여\n면機關의長으로서 이것은後發疽가아닌頸\n部即頤下部목에四五個乃至十餘個의 癬即또드\n라지가 생겨서 痃皮形成脫落治癒되려고 할무\n럽 또다른것이 反復發生하여 痛症때문에 비타\n이를 멜수가 없어서 夏節에는 노타이로 지\n낼수도 있으나 各節에는 참말困難을當한다\n고한다。또 近者に 와서는 心臟部가 雀沓하여\n洋方에서는 心臟도 弱하다는 診斷을 받았다고\n하면서 發病四五年에 洋漢各方으로 治療해도\n不治라고하기에 診察하니 一見 短頸短腦筋肉\n質로서 防風通聖散證을 想起하면서 腹診하며\n胸脇苦滿이 其하고便秘라고하여 大柴胡湯證\n으로 診断하여 本方을 投藥하므로서 完治되었\n다。其後三年이나 지나서 다시来院하였기에\n問見하니 再發되지않고 完治되었다고 하면서\n再三感謝를 表하는 것이었다。\n「肝胆疾患」肝炎 胆石症 胆囊炎 黄疸에 大\n柴胡湯證이 아주많다。肝炎 胆囊炎 黄疸等은\n勿論이어니와 胆石症患者가 疼痛發作이 하하\n[FOOTER] - 40 -\n\n=== page 3 ===\n[HEADER] 1-641\n여 洋方의 鎮痛劑注射로서 처음에는 暫時鎮痛\n되다가注射回數를 몇번이고 거듭하면 그것도\n鎮痛이안되어 苦痛할때에 大柴胡湯加石膏로鎮\n痛이 되는 것은 勿論이고 方證相對가되어 아\n주完治되는것도많이불수있다。이런肝胆病\n에大柴胡湯證이니와서本方을使用하여輕\n快되는傾向이니타나지않을때는惡性腫瘍\n即肝癌이나胆囊癌의疑心을가지게된다。이\n린경우는腹診上心下急의胸脇苦滿이認定\n된다하여도 直正한 것이 아니고 假性胸脇苦滿\n이라 할것이다。\n以上으로臨床上에서흔히證으로나타나는\n것을述하였거니와이밖에도大柴胡湯의應用\n目標가되는胸脇心下의實을目的으로하여\n本方의 適應證이 될수있는 病名을 列舉하면\n呼吸器病으로肺炎喘息等消化器病으로百炎\n腸炎等其他眼病耳病蓄膿症等도大柴胡\n湯應用目標에依하여使用하면어떤病이라도\n治癒할수 있는것이다。\n「用量」大柴胡湯의用量이統一되지 않고\n各醫書各異한것을 볼수 있으나 우리韓國人에\n게 가장適量を左에記錄하기로한다。이것\n은拙著現代漢方各論에收錄된分量과同一\n하다。\n柴胡半夏各一二g 黄芩芍藥 枳實 大棗\n名六g生姜八g大黃四g(一回量)끝으로\n現代漢方各論의 大柴胡湯目標를 抄記하여 둔\n다。\n大柴胡湯은 少陽病에서 陽明病으로 移行될\n매 或은 그境界에 있을때 쓰는데\n(二)小柴胡湯보다 한층디 實證으로 腹部\n特히 上腹部가膨滿하고 胸脇苦滿도 著明하여\n便秘가 있으며 腻沈而有力하다。\n(二)小柴胡湯갈으나 小柴胡湯을用하여도\n惡心嘔吐가不止하고舌黃苔를生하고乾燥하\n며便秘할때라한다。 以上\n(筆者 東醫大講師)\n(三)十八頁에서 계속)\n하다。그리고桃仁은 이미카다린(Amygdalitu\nC20H27NO11)이지 다는 丹皮은 없기 때문\n에더無毒하다。\n桃仁苦比甘重苦以泄血滯甘以緩肝氣而生\n新血通大腸血秘治熱入血室本藥은消炎驅瘀\n解凝 鎮痛 緩下 殺虫 殺菌作用이 있다 고본다。\n敗醬의 作用도 氣味苦平無毒 除癰腫浮腫結\n熱風痺 破多年凝血 化膿爲水 治赤白帶下 本藥\n공 消炎 解凝 排膿 利尿 驅瘀血의 作用이 있\n다고본다 此外의 藥理作用은 省略함。\n◎加味三仁湯\n薏苡仁三錢\n苁蔓仁二錢半\n桃仁\n牧丹皮 各二錢\n◎黄黑散\n大黄一兩取末四錢半\n破古紙一附取末一錢\n旁子一兩取末一錢\n黑丑一兩取末二錢\n右爲和勻分二貼索水調服\n◎ 意以仁附子破醬散\n憲以仁一錢半\n敗醬一錢半\n附子五分\n筆者—東洋醫大教授\n(四九頁에서 계속)\n第二十八條 研究委員會에서 議決된 事項은\n理事會的 認準을 받아 執行한다。\n第七章 規約變更\n第二十九條 太規的變更은 理事 三分之二以\n上의贊成으로議決하며 總長의 認準을 얻\n어야한다。\n補 則\n第三十條 本規約施行에 必要한 事項은 理\n事會的議決을 걸쳐 總長의 認准을 얻어 細\n則으로定한다。\n第三十一條 本規約의 未備事項의 通常規例에\n依한다。\n第三十二條 本規約은 理事會에서 通過되\n總長的認准을 받는 날로부터施行한다。\n西紀一九六五四月日\n[FOOTER] - 4 1 -",
+  "restored_original": "依한 大柴胡湯의 應用\n臨床\n綜合學術講座 抄稿\n朴 盛 洙\n古方에서 柴胡劑라면 첫째로 小柴胡湯을\n한 注意를 喚起케 되어 肝臟機能檢査를 施行하\n들 수 있으며 그 다음은 大柴胡湯이라 하게 되고\n게 되었으며 따라서 體夜病理說이라 든지 胆汁\n그 밖에 四逆散 柴胡加龍骨牡蠣湯 柴胡桂枝湯\n質이라든지 肝臟機能에 對한 病理說을 무엇보\n柴胡去半夏加瓜蔞根湯 柴胡桂枝乾薑湯 柴胡加\n다도 重要視하는 것을 엿볼 수 있게 되나 漢方\n芒硝湯等의 八方이 柴胡劑로 되어 있다。\n의 先賢들은 벌써 먼 古代에 肝의 機能障礙에\n古方에서는 現在 病에 걸려 있는 患者의 모\n對한 病理思想을 重點으로 하여 患者를 治療하\n든 證據을 直觀하여 그때 그때의 症候複合에\n는데 있어서 肝의 機能을 調整하여 주는 것이\n依하여 假令 柴胡證에 該當되리라는 것을 診察\n主要目標가 되어 온 것을 成書巾에서 찾아 볼 수\n하지 않으면 上記 八方巾에서 何湯證이라는 것\n있으니 그것은 大柴胡湯이 特異하게도 肝機能\n을 決定하여 二湯을 投藥하여 方證相對가 되\n障礙에 因한 여러 가지 病證에 對하여 이를 調\n면 그 患者의 病證이 消散되는 것을 우리를\n整하므로서 特殊한 效果를 發現하게 되는 事實\n이 日常經驗하는 바로서 針先의 疑心도 없다 할\n을 우리가 體驗을 通하여 實地로 經驗할 수 있\n으니 이것으로 보아서 肝機能에 對한 漢方의\n이 柴胡劑 중에서도 大柴胡湯은 그 應用範圍\n病理思想은 洋方보다 百步前進한 感이 不無하다\n가 餘他의 어느 柴胡劑보다도 廣大하여 古方\n할 것이다。\n家의 持方中에서 暫時라도 忘却할 수 없는 方文\n大柴胡湯의 運用에 있어서 그의 典據가 되는\n것을 原典에서 찾아 보면 傷寒論과 金匱要略에\n것을 原典에서 찾아 보면 傷寒論과 金匱要略에\n記載된 것이 七條文이나 있다。 그 중에서도 代\n記載된 것이 七條文이나 있다。 그 중에서도 代\n表的인 것 即 우리들이 證治로서의 第一目標\n表的인 것 即 우리들이 證治로서의 第一目標\n로 할 수 있는 條文에 對하여 簡略한 解說을 加\n로 할 수 있는 條文에 對하여 簡略한 解說을 加\n하기로 한다。\n하기로 한다。\n『太陽病』으로 過經十餘日에 反二三下之하여\n後四五日이 柴胡證仍在者는 先與小柴胡湯하\n라 嘔不止하며 心下急하며 鬱鬱微煩者는 爲\n未解也니 與大柴胡湯하여 下之則癒라」(傷\n寒論 太陽病篇)(原漢文)\n이 條文은 太陽病으로 十餘日이 지났으니 元\n則的으로 말하면 陽明裡實證으로 될 時期인데\n經過가 緩慢하여 아직도 少陽部位에 머물러 있\n을 때에 이것을 時日로만 따져서 陽明裡實로\n推定誤認하여 大承氣湯과 같은 下劑를 數三次\n나 使用하므로서 誤治를 犯하게 되어 四五日이\n지나서도 少陽病 柴胡證이 그대로 남아 있는 患\n자가 있을 때에 柴胡劑 중에서 小柴胡湯證인지\n大柴胡湯證인가를 區別하기가 困難할 경우에는\n先補後瀉라는 法則에 依하여 爲先 小柴胡湯을\n사용 하는 것이 좋다。 그러나 小柴胡湯이 現患\n자의 病證에 對하여 作用이 微弱하므로 病邪\n가 少陽部位에서 消去되지 않고 嘔吐도 그냥 있\n으며 心下急이라 하여 무엇이 心下部 即 명치에\n차 있는 것 같고 抵抗壓重感이 있는 高度의 胸\n脇苦満이란 腹證이 있고 囍壽微煩이라 하여 心\n煩보다 程度가 甚한 自覺的 不快感이 있을 때는\n小柴胡湯에 比하여 作用이 強大한 大柴胡湯을\n使用하여 大便이 通하면 낫게 된다는 것으로서\n傷寒論에 依한 病的 經過와 治療의 法則이며\n治療의 順序等 一般을 가르쳐 준 것이다。\n大柴胡湯의 應用目標\n「腹證」大柴胡湯을 應用하는데 있어서 病名\n如何를 不問하고 腹診에 依하여 大柴胡湯證이\n나오면 大柴胡湯을 使用하게 된다。 이것을 使\n\n用하므로서 무슨病이든지 다 날을수있는것\n이다。柴胡劑의腹證은心下部에서季肋下에\n걸치서抵抗이 있는것을胸脇苦滿이라부른\n다 이胸脇苦滿이 있을때는柴胡劑를使用하게\n되는目標의腹證으로서그胸脇苦滿의程度\n에依하여柴胡劑中에서何方을選用하게되\n는데 이것을柴胡腹이라고도한다。\n大柴胡湯의腹證은위에서말한바도있거니\n와心下急이라고表現한다。心下急은胸脇苦\n滿의程度가强大한것으로서鳩尾卽俗稱「명\n치」라고하여心下部가만만하고블록하며壓\n痛이고숨이沓沓하며거기서季肋下에마\n라나려가면서 좀두두러져있으며면면하다여\n기를놀러보면痛感を訴하기도한다。 이런\n症狀이左右에다現出하나左則보다도右則\n에現出하는便이 많다。近世의日本古方家山\n田業廣은 말하기를「急者補也」라하여 禰은\n小兒의衣服을大人이着衣한것처럼해해서\n답답하게보인다고하였다。\n「舌證」熱性病患者가 大柴胡湯證을 나타낼\n때는舌乾黃苔를呈한다。그러나他の一般患\n자는舌乾이 있을程度이고舌白가없는경우\n가많으나往往히舌白苔를로하는경우不\n소한것을불수있다。\n「脈證」大柴胡湯의脈狀은元則的으로沈實\n沈緊沈遲有力의脈이正證脈狀이나腹證만確\n實하면脈에 너무拘泥할必要가없다。\n「大便」便秘하는수가많다。大柴胡湯을使\n하여腹痛이있거나惡寒이니는것은大柴\n胡湯證이 아니라는 것을 알아야 한다。\n「小便」小便이着色赤黄한것이많다。清澄\n稀薄한小便은虚證이니實證藥인大柴胡湯의\n證이 아니다。\n「嘔吐」惡心이 있으면서嘔吐도있는수가있\n다。그러나水逆性은 없고胆汁을吐하는경\n우도있다。\n「齟煩」條文에指示한바와 같이 醇齟微煩이\n라하여 心煩보다甚한程度를 말하는 것이데\n「微는幽也」라 하여 속이沓沓한狀態를表現\n한것으로서氣분이受鬱하여시원치않은것\n「往來寒熱」惡寒과發熱이交代로오는熱型\n인데少陽病에서 볼수있는熱候로서大柴胡湯\n證에往來寒熱이니타난다。\n以上으로서大柴胡湯의應用目標中에서主\n要項目단을述하였으나 이以外에도 여러가지\n附隨症狀을 볼수도 있는것이다。\n大柴胡湯의應用症例\n「高血壓」高血壓患者特히本態性高血壓症\n에大柴胡湯證이 많다。動脈硬化症其他高血\n壓으로所謂中風體質에도心下部緊張即心\n下急이나便秘를目標로하여本方을使用하게\n된다。나는高血壓患者로서最高血壓一九\n○이나 되는筋骨質인데 특별한自覺症狀이\n없으나 고개를 숙이거나 구두끈을 메려고 아\n래로前朋하면眩氣症이니서 견딜수 없다하여\n診察하여 보니脈이沈實有力하고胸脇苦滿이\n高度이고毎日通便이되나 시원하지않다고해\n사 大柴胡湯證으로 診斷して後 本方を投藥して\n自覺症狀이消失되고血壓도正常으로 열을\n보았다。\n「濕診」 또는 多發性癆」 癒疽諸腫物이 反復하\n어 發生하는사람에게 心下脇下가 硬滿하여\n大柴胡湯證을 모하는 경우에 本方으로 完治된\n다。그것은 本方이 氣實狀態를開放하는 枳實\n이 들어있기 때문에 胸脇을 開利하여 주므로\n서 自然히 낭게되는 것이다。나의 治驗中에서\n一例만을紹介하기로한다。五〇台의 男子여\n면機關의長으로서 이것은後發疽가아닌頸\n部即頤下部목에四五個乃至十餘個의 癬即또드\n라지가 생겨서 痃皮形成脫落治癒되려고 할무\n럽 또다른것이 反復發生하여 痛症때문에 비타\n이를 멜수가 없어서 夏節에는 노타이로 지\n낼수도 있으나 各節에는 참말困難을當한다\n고한다。또 近者に 와서는 心臟部가 雀沓하여\n洋方에서는 心臟도 弱하다는 診斷을 받았다고\n하면서 發病四五年에 洋漢各方으로 治療해도\n不治라고하기에 診察하니 一見 短頸短腦筋肉\n質로서 防風通聖散證을 想起하면서 腹診하며\n胸脇苦滿이 其하고便秘라고하여 大柴胡湯證\n으로 診断하여 本方을 投藥하므로서 完治되었\n다。其後三年이나 지나서 다시来院하였기에\n問見하니 再發되지않고 完治되었다고 하면서\n再三感謝를 表하는 것이었다。\n「肝胆疾患」肝炎 胆石症 胆囊炎 黄疸에 大\n柴胡湯證이 아주많다。肝炎 胆囊炎 黄疸等은\n勿論이어니와 胆石症患者가 疼痛發作이 하하\n\n여 洋方의 鎮痛劑注射로서 처음에는 暫時鎮痛되다가 注射回數를 몇번이고 거듭하면 그것도 鎮痛이 안되어 苦痛할 때에 大柴胡湯加石膏로 鎮痛이 되는 것은 勿論이고 方證相對가 되어 아주 完治되는 것도 많이 볼 수 있다. 이런 肝胆病에 大柴胡湯證이 나서 本方을 使用하여 輕快되는 傾向이 나타나지 않을 때는 惡性腫瘍 即 肝癌이나 胆囊癌의 疑心을 가지게 된다. 이런 경우는 腹診上 心下急의 胸脇苦滿이 認定된다 하여도 直正한 것이 아니고 假性胸脇苦滿이라 할 것이다.\n以上으로 臨床上에서 흔히 證으로 나타나는 것을 述하였거니와 이 밖에도 大柴胡湯의 應用目標가 되는 胸脇心下의 實을 目的으로 하여 本方의 適應證이 될 수 있는 病名을 列舉하면 呼吸器病으로 肺炎喘息等 消化器病으로 百炎腸炎等 其他 眼病耳病蓄膿症等도 大柴胡湯應用目標에 依하여 使用하면 어떤 病이라도 治癒할 수 있는 것이다.\n「用量」大柴胡湯의 用量이 統一되지 않고 各醫書各異한 것을 볼 수 있으나 우리 韓國人에게 가장 適量을 左에 記錄하기로 한다. 이것은 拙著 現代漢方各論에 收錄된 分量과 同一하다.\n柴胡 半夏 各一二g 黄芩 芍藥 枳實 大棗 各六g 生姜 八g 大黃 四g (一回量) 끝으로 現代漢方各論의 大柴胡湯目標를 抄記하여 둔다.\n大柴胡湯은 少陽病에서 陽明病으로 移行될 때 或은 그 境界에 있을 때 쓰는데\n(一) 小柴胡湯보다 한층 더 實證으로 腹部 特히 上腹部가 膨滿하고 胸脇苦滿도 著明하여 便秘가 있으며 腨沈而有力하다.\n(二) 小柴胡湯과 같으나 小柴胡湯을 用하여도 惡心嘔吐가 不止하고 舌黃苔를 生하고 乾燥하며 便秘할 때라 한다. 以上\n(筆者 東醫大講師)\n(二) 十八頁에서 계속)\n하다. 그리고 桃仁은 이미 카다린(Amygdalin C20H27NO11)이지 다른 丹皮은 없기 때문에 더 無毒하다.\n桃仁苦比甘重苦以泄血滯甘以緩肝氣而生新血通大腸血秘治熱入血室本藥은 消炎驅瘀解凝 鎮痛 緩下 殺虫 殺菌作用이 있다고 본다.\n敗醬의 作用도 氣味苦平無毒 除癰腫浮腫結熱風痺 破多年凝血 化膿爲水 治赤白帶下 本藥은 消炎 解凝 排膿 利尿 驅瘀血의 作用이 있다고 본다 此外의 藥理作用은 省略함.\n◎ 加味三仁湯\n薏苡仁 三錢\n苁蔞仁 二錢半\n桃仁 牧丹皮 各二錢\n◎ 黃黑散\n大黃 一兩取末 四錢半\n破古紙 一附取末 一錢\n旁子 一兩取末 一錢\n黑丑 一兩取末 二錢\n右爲和勻分二貼 索水調服\n◎ 意以仁附子敗醬散\n薏苡仁 一錢半\n敗醬 一錢半\n附子 五分\n筆者 東洋醫大教授\n(三) 四九頁에서 계속)\n第二十八條 研究委員會에서 議決된 事項은 理事會의 認準을 받아 執行한다.\n第七章 規約變更\n第二十九條 規約의 變更은 理事 三分之二以上의 贊成으로 議決하며 總長의 認準을 얻어야 한다.\n補 則\n第三十條 本規約施行에 必要한 事項은 理事會의 議決을 거쳐 總長의 認准을 얻어 細則으로 定한다.\n第三十一條 本規約의 未備事項은 通常規例에 依한다.\n第三十二條 本規約은 理事會에서 通過되어 總長의 認准을 받는 날로부터 施行한다.\n西紀一九六五 四月 日",
+  "modern_translation": "증치 사상에 의한 대시호탕의 응용\n\n임상\n종합학술강좌 초고\n박성수\n\n고방에서 시호제라면 첫째로 소시호탕을 한 주의를 환기케 되어 간장 기능 검사를 시행하게 되었으며 따라서 체야병리설이라든지 담즙질이라든지 간장 기능에 대한 병리설을 무엇보다도 중요시하는 것을 엿볼 수 있게 되나 한방의 선현들은 벌써 먼 고대에 간의 기능 장애에 대한 병리 사상을 중점으로 하여 환자를 치료하는데 있어서 간의 기능을 조정하여 주는 것이 주요 목표가 되어 온 것을 성서근에서 찾아 볼 수 있으니 그것은 대시호탕이 특이하게도 간 기능 장애에 인한 여러 가지 병증에 대하여 이를 조정함으로써 특수한 효과를 발현하게 되는 사실을 우리가 체험을 통하여 실지로 경험할 수 있으며 이것으로 보아서 간 기능에 대한 한방의 병리 사상은 양방보다 백보 전진한 감이 불무하다 할 것이다.\n\n대시호탕의 운용에 있어서 그의 전거가 되는 것을 원전에서 찾아 보면 상한론과 금궤요략에 기재된 것이 칠조문이나 있다. 그 중에서도 대표적인 것 즉 우리들이 증치로서의 제일 목표로 할 수 있는 조문에 대하여 간략한 해설을 가하기로 한다.\n\n『태양병』으로 과경 십여 일에 반 이삼 하지하여 후 사오 일이 시호증 잉재자는 선여소시호탕하라 구불지하며 심하급하며 울울미번자는 위미해야니 여대시호탕하여 하지즉유라 (상한론 태양병편) (원한문)\n\n이 조문은 태양병으로 십여 일이 지났으니 원칙적으로 말하면 양명리실증으로 될 시기인데 경과가 완만하여 아직도 소양 부위에 머물러 있을 때에 이것을 시일로만 따져서 양명리실로 추정 오인하여 대승기탕과 같은 하제를 수삼 차나 사용하므로서 오치를 범하게 되어 사오 일이 지나서도 소양병 시호증이 그대로 남아 있는 환자가 있을 때에 시호제 중에서 소시호탕증인지 대시호탕증인가를 구별하기가 곤란할 경우에는 선보후사라는 법칙에 의하여 위선 소시호탕을 사용하는 것이 좋다. 그러나 소시호탕이 현환자의 병증에 대하여 작용이 미약하므로 병사가 소양 부위에서 소거되지 않고 구토도 그냥 있으며 심하급이라 하여 무엇이 심하부 즉 명치에 차 있는 것 같고 저항압중감이 있는 고도의 흉협고만이란 복증이 있고 희수미번이라 하여 심번보다 정도가 심한 자각적 불쾌감이 있을 때는 소시호탕에 비하여 작용이 강대한 대시호탕을 사용하여 대변이 통하면 낫게 된다는 것으로서 상한론에 의한 병적 경과와 치료의 법칙이며 치료의 순서 등 일반을 가르쳐 준 것이다.\n\n대시호탕의 응용 목표\n\n복증 대시호탕을 응용하는데 있어서 병명 여하를 불문하고 복진에 의하여 대시호탕증이 나오면 대시호탕을 사용하게 된다. 이것을 사용하므로서 무슨 병이든 다 나을 수 있는 것이다. 시호제의 복증은 심하부에서 계륵하에 걸쳐 저항이 있는 것을 흉협고만이라 부른다. 이 흉협고만이 있을 때는 시호제를 사용하게 되는 목표의 복증으로서 그 흉협고만의 정도에 의하여 시호제 중에서 하방을 선용하게 되는데 이것을 시호복이라고도 한다.\n\n대시호탕의 복증은 위에서 말한 바도 있거니와 심하급이라고 표현한다. 심하급은 흉협고만의 정도가 강대한 것으로서 구미 즉 속칭 명치라고 하여 심하부가 만만하고 블록하며 압통이고 숨이 답답하며 거기서 계륵하에 말라나려가면서 좀 두드러져 있으며 면면하다. 여기를 눌러보면 통감을 호소하기도 한다. 이런 증상이 좌우에 다 현출하나 좌칙보다도 우칙에 현출하는 편이 많다. 근세의 일본 고방가山田業廣(야마타 에히로)는 말하기를 급자보야라 하여 禰은 소아의 의복을 대인이 착의한 것처럼 해해서 답답하게 보인다고 하였다.\n\n설증 열성병 환자가 대시호탕증을 나타낼 때는 설건황태를 제시한다. 그러나 다른 일반 환자는 설건이 있을 정도이고 설백가 없는 경우가 많으나 왕왕히 설백태로 하는 경우 불소한 것을 불 수 있다.\n\n맥증 대시호탕의 맥상은 원칙적으로 침실 침긴 침지 유력지 맥이 정정맥상이나 복증만 확실하면 맥에 너무 구니할 필요가 없다.\n\n대변 변비하는 수가 많다. 대시호탕을 사용하여 복통이 있거나 오한이는 것은 대시호탕증이 아니라는 것을 알아야 한다.\n\n소변 소변이 착색 적황한 것이 많다. 청증 희박한 소변은 허증이니 실증약인 대시호탕의 증이 아니다.\n\n구토 오심이 있으면서 구토도 있는 수가 있다. 그러나 수역성은 없고 담즙을 토하는 경우도 있다.\n\n심번 조문에 지시한 바와 같이 순심미번이라 하여 심번보다 심한 정도를 말하는 것인데 미는 유야라 하여 속이 답답한 상태를 표현한 것으로서 기분이 수울하여 시원치 않은 것\n\n왕래한열 오한과 발열이 교대로 오는 열형인데 소양병에서 볼 수 있는 열후로서 대시호탕증에 왕래한열이니 나타난다.\n\n이상으로서 대시호탕의 응용 목표 중에서 주요 항목 단을 술하였으나 이 이외에도 여러 가지 부수 증상을 볼 수도 있는 것이다.\n\n대시호탕의 응용 증례\n\n고혈압 고혈압 환자 특히 본태성 고혈압증에 대시호탕증이 많다. 동맥경화증 기타 고혈압으로 소위 중풍 체질에도 심하부 긴장 즉 심하급이나 변비를 목표로 하여 본방을 사용하게 된다. 나는 고혈압 환자로서 최고 혈압 일구○이나 되는 근골질인데 특별한 자각 증상이 없으나 고개를 숙이거나 구두끈을 메려고 아래로 전붕하면 현기증이 나서 견딜 수 없다하여 진찰하여 보니 맥이 침실유력하고 흉협고만이 고도이고 매일 통변이 되나 시원하지 않다고 해사 대시호탕증으로 진단하여 후 본방을 투약하여 자각 증상이 소멸되고 혈압도 정상으로 열을 보았다.\n\n습진 또는 다발성 루 다발성 루 여러 종물이 반복하며 발생하는 사람에게 심하협하가 경만하여 대시호탕증을 모하는 경우에 본방으로 완치된다. 그것은 본방이 기실 상태를 개방하는 지실이 들어있기 때문에 흉협을 개리하여 줌으로서 자연히 낭게되는 것이다. 나의 치유 중에서 일례만을 소개하기로 한다. 오십 대의 남자 여면 기관의 장으로서 이것은 후발저가 아닌 경부 즉 이하부 목에 사오 개 내지 십여 개의 선 즉 또드락지가 생겨서 연피 형성 탈락 치유되려고 할 무렵 또다른 것이 반복 발생하여 통증 때문에 비타이를 멜 수가 없어서 하절에는 노타이로 지낼 수도 있으나 각절에는 참말 곤란을 당한다고 한다. 또 근자에 와서는 심장부가 작답하여 양방에서는 심장도 약하다는 진단을 받았다고 하면서 발병 사오 년에 양한 각방으로 치료해도 불치라고 하기에 진찰하니 일견 단경단뇌 근육질로서 방풍통성산증을 상기하면서 복진하며 흉협고만이 기하고 변비라고 하여 대시호탕증으로 진단하여 본방을 투약함으로서 완치되었다. 그 후 삼년이나 지나서 다시 내원하였기에 문견하니 재발되지 않고 완치되었다고 하면서 재삼 감사를 표하는 것이었다.\n\n간담 질환 간염 담석증 담낭염 황달에 대시호탕증이 아주 많다. 간염 담낭염 황달 등은 물론이어니와 담석증 환자가 동통 발작이 하하여 양방의 진통제 주사로서 처음에는 잠시 진통되다가 주사 횟수를 몇 번이고 거듭하면 그것도 진통이 안되어 고통할 때에 대시호탕가석고로 진통이 되는 것은 물론이고 방증 상대가 되어 아주 완치되는 것도 많이 볼 수 있다. 이런 간담병에 대시호탕증이 나서 본방을 사용하여 경쾌되는 경향이 나타나지 않을 때는 악성 종양 즉 간암이나 담낭암의 의심을 가지게 된다. 이런 경우는 복진상 심하급의 흉협고만이 인정된다 하여도 직정한 것이 아니고 가성 흉협고만이라 할 것이다.\n\n이상으로 임상상에서 흔히 증으로 나타나는 것을 술하였거니와 이 밖에도 대시호탕의 응용 목표가 되는 흉협심하의 실을 목적으로 하여 본방의 적응증이 될 수 있는 병명을 열거하면 호흡기병으로 폐렴 천식 등 소화기병으로 백염 장염 등 기타 안병이병 축농증 등도 대시호탕 응용 목표에 의하여 사용하면 어떤 병이라도 치유할 수 있는 것이다.\n\n용량 대시호탕의 용량이 통일되지 않고 각의서 각이한 것을 볼 수 있으나 우리 한국인에게 가장 적량을 좌에 기록하기로 한다. 이것은 졸저 현대한방각론에 수록된 분량과 동일하다.\n\n시호 반하 각 일 이 g 황금 작약 지실 대조 각 육 g 생강 팔 g 대황 사 g (일회량) 끝으로 현대한방각론의 대시호탕 목표를 초기하여 둔다.\n\n대시호탕은 소양병에서 양명병으로 이행될 때 혹은 그 경계에 있을 때 쓰는데\n\n(一) 소시호탕보다 한층 더 실증으로 복부 특히 상복부가 팽만하고 흉협고만도 저명하여 변비가 있으며 맥이 침이유력하다.\n\n(二) 소시호탕과 같으나 소시호탕을 용하여도 오심 구토가 부지하고 설황태를 생하고 건조하며 변비할 때라 한다. 이상\n\n(필자 동의대 강사)\n\n(二) 십팔 페이지에서 계속)\n\n하다. 그리고 도인은 이미 카다린(Amygdalin C20H27NO11)이지 다른 단피는 없기 때문에 더 무독하다.\n\n도인고비감중고이설혈체감이완간기이생신혈통대장혈비치열입혈실비약은 소염구어해응 진통 완하 살충 살균작용이 있다고 본다.\n\n패장의 작용도 기미고평무독 제옹종부종결열풍비 파다년응혈 화농위수 치적백대하 본약은 소염 해응 배농 이뇨 구어혈의 작용이 있다고 본다 이외의 약리작용은 생략함.\n\n◎ 가미삼인탕\n\n의이인 삼전\n\n괄루인 이전 반\n\n도인 목단피 각 이전\n\n◎ 황흑산\n\n대황 일량 취말 사전 반\n\n파고지 일부 취말일전\n\n방자 일량 취말일전\n\n흑축 일량 취말이전\n\n우위화균분이첩 소수조복\n\n◎ 의이인부자패장산\n\n의이인 일전 반\n\n패장 일전 반\n\n부자 오전\n\n필자 동양의대 교수\n\n(三) 사구 페이지에서 계속)\n\n제 이십팔조 연구위원회에서 의결된 사항은 이사회의 인준을 받아 집행한다.\n\n제칠장 규약 변경\n\n제 이십구조 규약의 변경은 이사 삼분지 이상의 찬성으로 의결하며 총장의 인준을 얻어야 한다.\n\n보칙\n\n제 삼십조 본 규약 시행에 필요한 사항은 이사회의 의결을 거쳐 총장의 인준을 얻어 세칙으로 정한다.\n\n제 삼십일조 본 규약의 미비 사항은 통상 규례에 의한다.\n\n제 삼십이조 본 규약은 이사회에서 통과되어 총장의 인준을 받는 날로부터 시행한다.\n\n서기 일구육오 사월 일"
+ },
+ "summary": "이 글은 1965년 대한한의학회지에 게재된 박성수의 논문으로, 증치 사상에 기반한 대시호탕의 임상적 응용을 다루고 있다. 저자는 한의학에서 간 기능 장애를 중시하는 병리 사상이 양방보다 앞서 있음을 강조하며, 대시호탕이 간 기능 장애로 인한 다양한 병증에 특수한 효과를 나타낸다고 주장한다. 상한론과 금궤요략의 조문을 근거로 대시호탕의 사용 목표와 변증 기준을 상세히 설명하며, 복증(심하급, 흉협고만), 설증, 맥증, 대변, 소변, 구토, 심번, 왕래한열 등의 진단 지표를 제시한다. 고혈압, 습진·다발성 루, 간담 질환(간염, 담석증, 담낭염, 황달) 등 실제 임상 증례를 통해 대시호탕의 효능을 입증하고, 호흡기·소화기·안과·이과 질환 등으로 적응증을 확장한다. 마지막으로 한국인 체질에 적합한 용량을 제시하며, 대시호탕이 소양병에서 양명병으로 이행하는 경계에서 사용되는 실증 치료제임을 강조한다.",
+ "scripts": {
+  "podcast_title": "1965년 한의학회지 구논문 소개",
+  "narration": "1965년 대한한의학회지에 실린 박성수의 논문 증치 사상에 의한 대시호탕의 응용을 소개합니다. 저자는 한의학이 간 기능 장애를 중시하는 병리 사상에서 양방보다 앞서 있다고 보며, 대시호탕이 간 기능 장애로 인한 여러 병증에 특별한 효과를 낸다고 말합니다. 상한론과 금궤요략의 조문을 근거로 대시호탕의 사용 목표와 변증 기준을 자세히 풀어 놓았습니다. 복진에서는 명치 부위가 단단하고 막힌 듯하며 갈비뼈 아래까지 저항이 이어지는 심하급과 흉협고만을 핵심 지표로 삼고, 혀는 마르고 황태가 끼는 경우가 많으며 맥은 가라앉고 실한 특징을 보입니다. 대변은 변비가 많고 소변은 붉고 진한 편이며, 속이 답답한 심번과 오한과 발열이 번갈아 드는 왕래한열도 중요한 단서입니다. 고혈압, 습진과 다발성 루, 간담 질환 같은 실제 증례에서 대시호탕이 효과를 보였고, 호흡기나 소화기, 안과 질환 등으로도 응용 범위를 넓힐 수 있다고 설명합니다. 마지막으로 한국인 체질에 맞는 용량을 제시하며, 대시호탕이 소양병에서 양명병으로 넘어가는 경계에서 쓰는 실증 치료제임을 강조합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘 소개할 논문은 1965년 대한한의학회지에 실린 증치 사상에 의한 대시호탕의 응용입니다. 저자는 박성수 선생이고, 증치 사상을 바탕으로 대시호탕을 어떻게 임상에 썼는지 정리한 글이라고 들었습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "맞습니다. 이 글에서 저자는 한의학이 간 기능 장애를 중시하는 병리 사상에서 양방보다 앞서 있다고 봅니다. 대시호탕이 간 기능 장애로 인한 여러 병증에 특별한 효과를 낸다고 강조하면서, 상한론과 금궤요략의 조문을 근거로 사용 목표를 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "대시호탕을 쓸 때 가장 먼저 보는 기준이 복진이라고 하던데, 어떤 소견을 중요하게 보나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "명치 부위가 단단하고 막힌 듯하며, 갈비뼈 아래까지 저항이 이어지는 심하급과 흉협고만을 핵심 지표로 삼습니다. 이 저항이 강할수록 대시호탕 쪽으로 방향을 잡는데, 저자는 이것을 시호복의 기준으로 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "복진 말고도 혀나 맥, 대소변 같은 지표도 함께 본다고요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 열성병 환자라면 혀가 마르고 황태가 끼는 설건황태를 볼 수 있고, 맥은 가라앉고 실한 침실유력한 경우가 많습니다. 대변은 변비가 많고 소변은 붉고 진한 편이며, 속이 답답한 심번과 오한과 발열이 번갈아 드는 왕래한열도 중요한 단서로 제시합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그럼 실제로 어떤 병증에 썼는지 궁금한데, 증례가 나와 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "고혈압, 특히 본태성 고혈압과 동맥경화증, 중풍 체질에서 심하급과 변비를 목표로 쓴 사례가 있습니다. 습진이나 다발성 루처럼 여러 종물이 반복되는 경우에도 흉협이 그득하면 효과를 보았다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "간담 질환 쪽도 많이 언급되던데, 간염이나 담석증 같은 병에도 썼나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "간염, 담낭염, 황달은 물론이고 담석증 동통 발작에도 대시호탕이나 대시호탕가석고를 써서 진통되고 완치되는 경우가 많다고 합니다. 다만 써도 경쾌되는 경향이 없으면 간암이나 담낭암 같은 악성을 의심할 수 있다고 덧붙입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그 밖에 적용 범위를 더 넓힐 수 있다고도 하던데, 어떤 질환들까지 언급하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "흉협과 심하의 실을 목표로 하면 병명을 가리지 않고 쓸 수 있다고 보면서, 폐렴이나 천식 같은 호흡기병, 위염이나 장염 같은 소화기병, 그리고 안병이병이나 축농증 같은 안과·이과 질환까지 응용 목표에 포함시킵니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 용량 부분도 중요하다고 하던데, 한국인에게 맞는 기준을 제시했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 시호 반하 각 일 이 그램, 황금 작약 지실 대조 각 육 그램, 생강 팔 그램, 대황 사 그램을 일회량으로 제시합니다. 저자는 대시호탕이 소양병에서 양명병으로 이행하는 경계에서 쓰는 실증 치료제라고 정리하면서 글을 마무리합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘 소개할 논문은 1965년 대한한의학회지에 실린 증치 사상에 의한 대시호탕의 응용입니다. 저자는 박성수 선생이고, 증치 사상을 바탕으로 대시호탕을 어떻게 임상에 썼는지 정리한 글이라고 들었습니다.\n\n전문가: 맞습니다. 이 글에서 저자는 한의학이 간 기능 장애를 중시하는 병리 사상에서 양방보다 앞서 있다고 봅니다. 대시호탕이 간 기능 장애로 인한 여러 병증에 특별한 효과를 낸다고 강조하면서, 상한론과 금궤요략의 조문을 근거로 사용 목표를 설명합니다.\n\n진행자: 대시호탕을 쓸 때 가장 먼저 보는 기준이 복진이라고 하던데, 어떤 소견을 중요하게 보나요?\n\n전문가: 명치 부위가 단단하고 막힌 듯하며, 갈비뼈 아래까지 저항이 이어지는 심하급과 흉협고만을 핵심 지표로 삼습니다. 이 저항이 강할수록 대시호탕 쪽으로 방향을 잡는데, 저자는 이것을 시호복의 기준으로 설명합니다.\n\n진행자: 복진 말고도 혀나 맥, 대소변 같은 지표도 함께 본다고요?\n\n전문가: 네. 열성병 환자라면 혀가 마르고 황태가 끼는 설건황태를 볼 수 있고, 맥은 가라앉고 실한 침실유력한 경우가 많습니다. 대변은 변비가 많고 소변은 붉고 진한 편이며, 속이 답답한 심번과 오한과 발열이 번갈아 드는 왕래한열도 중요한 단서로 제시합니다.\n\n진행자: 그럼 실제로 어떤 병증에 썼는지 궁금한데, 증례가 나와 있나요?\n\n전문가: 고혈압, 특히 본태성 고혈압과 동맥경화증, 중풍 체질에서 심하급과 변비를 목표로 쓴 사례가 있습니다. 습진이나 다발성 루처럼 여러 종물이 반복되는 경우에도 흉협이 그득하면 효과를 보았다고 합니다.\n\n진행자: 간담 질환 쪽도 많이 언급되던데, 간염이나 담석증 같은 병에도 썼나요?\n\n전문가: 간염, 담낭염, 황달은 물론이고 담석증 동통 발작에도 대시호탕이나 대시호탕가석고를 써서 진통되고 완치되는 경우가 많다고 합니다. 다만 써도 경쾌되는 경향이 없으면 간암이나 담낭암 같은 악성을 의심할 수 있다고 덧붙입니다.\n\n진행자: 그 밖에 적용 범위를 더 넓힐 수 있다고도 하던데, 어떤 질환들까지 언급하나요?\n\n전문가: 흉협과 심하의 실을 목표로 하면 병명을 가리지 않고 쓸 수 있다고 보면서, 폐렴이나 천식 같은 호흡기병, 위염이나 장염 같은 소화기병, 그리고 안병이병이나 축농증 같은 안과·이과 질환까지 응용 목표에 포함시킵니다.\n\n진행자: 마지막으로 용량 부분도 중요하다고 하던데, 한국인에게 맞는 기준을 제시했나요?\n\n전문가: 네. 시호 반하 각 일 이 그램, 황금 작약 지실 대조 각 육 그램, 생강 팔 그램, 대황 사 그램을 일회량으로 제시합니다. 저자는 대시호탕이 소양병에서 양명병으로 이행하는 경계에서 쓰는 실증 치료제라고 정리하면서 글을 마무리합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_2_283_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 77.06,
+   "bytes": 462621,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_2_283_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 14,
+   "gap_sec": 0.35,
+   "duration_sec": 188.69,
+   "bytes": 1132365,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "칫째로",
+   "corrected": "첫째로",
+   "reason": "오탈자"
+  },
+  {
+   "ocr": "喚起케되어",
+   "corrected": "喚起케 되어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "肝臟機能檢查를",
+   "corrected": "肝臟機能檢査를",
+   "reason": "한자 표기 교정(檢查→檢査)"
+  },
+  {
+   "ocr": "들수있으며",
+   "corrected": "들 수 있으며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그다음은大柴胡湯이라",
+   "corrected": "그 다음은 大柴胡湯이라",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "하게되고",
+   "corrected": "하게 되고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "게되었으며",
+   "corrected": "게 되었으며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "體夜病理說이라",
+   "corrected": "體夜病理說이라",
+   "reason": "원문 유지(의미 불명, 검토 필요)"
+  },
+  {
+   "ocr": "胆汁",
+   "corrected": "胆汁",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그밖에",
+   "corrected": "그 밖에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "무엇보",
+   "corrected": "무엇보",
+   "reason": "원문 유지(뒤 문맥상 '다도'와 연결, 판독 유지)"
+  },
+  {
+   "ocr": "重要視하는것을",
+   "corrected": "重要視하는 것을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "엿볼수있게되나",
+   "corrected": "엿볼 수 있게 되나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "患者의 모",
+   "corrected": "患者의 모",
+   "reason": "원문 유지(뒤 '든'과 연결, 판독 유지)"
+  },
+  {
+   "ocr": "든証拠을",
+   "corrected": "든 證據을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "直觀하여",
+   "corrected": "直觀하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그때 그때의",
+   "corrected": "그때 그때의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "症候複合에",
+   "corrected": "症候複合에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "依하여",
+   "corrected": "依하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "假令",
+   "corrected": "假令",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "柴胡證에該當되리라는것을",
+   "corrected": "柴胡證에 該當되리라는 것을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "診察",
+   "corrected": "診察",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하지되면",
+   "corrected": "하지 않으면",
+   "reason": "문맥상 교정(하지 않으면)"
+  },
+  {
+   "ocr": "上記 八方巾에서",
+   "corrected": "上記 八方巾에서",
+   "reason": "원문 유지('巾'은 '中'의 오식 가능성, 검토 필요)"
+  },
+  {
+   "ocr": "何湯證이라는것",
+   "corrected": "何湯證이라는 것",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "을 決定하여",
+   "corrected": "을 決定하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二湯을 投藥하여",
+   "corrected": "二湯을 投藥하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "方證相對가되면",
+   "corrected": "方證相對가 되면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그患者의",
+   "corrected": "그 患者의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "病證이 消散되는것을",
+   "corrected": "病證이 消散되는 것을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "우리를",
+   "corrected": "우리를",
+   "reason": "원문 유지(문맥상 '우리로' 가능성, 검토 필요)"
+  },
+  {
+   "ocr": "이日常經驗하는바로서",
+   "corrected": "이 日常經驗하는 바로서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "針先의",
+   "corrected": "針先의",
+   "reason": "원문 유지(문맥상 '此外' 등 가능성, 검토 필요)"
+  },
+  {
+   "ocr": "疑心도없다할",
+   "corrected": "疑心도 없다 할",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이柴胡劑中에서도",
+   "corrected": "이 柴胡劑 중에서도",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大柴胡湯은 그應川範圍",
+   "corrected": "大柴胡湯은 그 應用範圍",
+   "reason": "문맥상 교정(應川→應用)"
+  },
+  {
+   "ocr": "가 餘他の",
+   "corrected": "가 餘他的인",
+   "reason": "문맥상 교정(餘他の→餘他的인)"
+  },
+  {
+   "ocr": "어느柴胡劑보다도廣大하여",
+   "corrected": "어느 柴胡劑보다도 廣大하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "古方家의持方中에서",
+   "corrected": "古方家의 持方中에서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "暫時라도 忘却할수없는方文",
+   "corrected": "暫時라도 忘却할 수 없는 方文",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "찻어보면",
+   "corrected": "찾아 보면",
+   "reason": "오탈자(찻어→찾아)"
+  },
+  {
+   "ocr": "傷寒論과 金匱要略에",
+   "corrected": "傷寒論과 金匱要略에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "記載된것이 七條文이나 있다。",
+   "corrected": "記載된 것이 七條文이나 있다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그中에서도代",
+   "corrected": "그 중에서도 代",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "表的인것 即",
+   "corrected": "表的인 것 即",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "우리들이 證治로서의 第一目標",
+   "corrected": "우리들이 證治로서의 第一目標",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "로 할수있는條文에",
+   "corrected": "로 할 수 있는 條文에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "對하여 簡略한 解說을 加",
+   "corrected": "對하여 簡略한 解說을 加",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하기로 한다。",
+   "corrected": "하기로 한다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "『太陽病』로 過經十餘日에",
+   "corrected": "『太陽病』로 過經十餘日에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "反二三下之하여",
+   "corrected": "反二三下之하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "後四五日이 柴胡證仍在者는",
+   "corrected": "後四五日이 柴胡證仍在者는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "先與小柴胡湯하",
+   "corrected": "先與小柴胡湯하",
+   "reason": "원문 유지(뒤 '라'와 연결, 판독 유지)"
+  },
+  {
+   "ocr": "라 嘔不止하며",
+   "corrected": "라 嘔不止하며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心下急하며 鬱鬱微煩者는 爲",
+   "corrected": "心下急하며 鬱鬱微煩者는 爲",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "未解也니 與大柴胡湯하여",
+   "corrected": "未解也니 與大柴胡湯하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "下之則癒라」(傷",
+   "corrected": "下之則癒라」(傷",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "害論 太陽病篇)(原漢文)",
+   "corrected": "寒論 太陽病篇)(原漢文)",
+   "reason": "문맥상 교정(傷寒論의 '寒'이 앞 줄 나눔으로 '害'로 판독된 것으로 추정)"
+  },
+  {
+   "ocr": "이條文은 太陽病으로",
+   "corrected": "이 條文은 太陽病으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "十餘日이 지났으니 元",
+   "corrected": "十餘日이 지났으니 元",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "則的으로 말하면",
+   "corrected": "則的으로 말하면",
+   "reason": "원문 유지(則→則, 한자 유지)"
+  },
+  {
+   "ocr": "陽明裡實證으로될時期인데",
+   "corrected": "陽明裡實證으로 될 時期인데",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "経過가緩慢하여",
+   "corrected": "經過가 緩慢하여",
+   "reason": "한자 교정(経過→經過) 및 띄어쓰기"
+  },
+  {
+   "ocr": "아직도少陽部位에",
+   "corrected": "아직도 少陽部位에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "머물러있",
+   "corrected": "머물러 있",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "올때에",
+   "corrected": "올 때에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이것을 時日로만 따져서",
+   "corrected": "이것을 時日로만 따져서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "陽明裡實로",
+   "corrected": "陽明裡實로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "推定誤認하여",
+   "corrected": "推定誤認하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大承氣湯과같은 下劑를",
+   "corrected": "大承氣湯과 같은 下劑를",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "數三次나使用하므로서",
+   "corrected": "數三次나 使用하므로서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "誤治를犯하게되어",
+   "corrected": "誤治를 犯하게 되어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "四五日이",
+   "corrected": "四五日이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "지나서도 少陽病柴胡證이",
+   "corrected": "지나서도 少陽病 柴胡證이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그대로 남어있는患",
+   "corrected": "그대로 남아 있는 患",
+   "reason": "문맥상 교정(남어→남아)"
+  },
+  {
+   "ocr": "자가 있을때에",
+   "corrected": "자가 있을 때에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "柴胡劑中에서 小柴胡湯證인지",
+   "corrected": "柴胡劑 중에서 小柴胡湯證인지",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大柴胡湯證인가를區別하기가困難할경우에는",
+   "corrected": "大柴胡湯證인가를 區別하기가 困難할 경우에는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "先補後瀉라는 法則에依하여",
+   "corrected": "先補後瀉라는 法則에 依하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "爲先 小柴胡湯을",
+   "corrected": "爲先 小柴胡湯을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "사용하는것이 좋다。",
+   "corrected": "사용 하는 것이 좋다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그러나 小柴胡湯이 現患",
+   "corrected": "그러나 小柴胡湯이 現患",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "자의 病證에 對하여",
+   "corrected": "자의 病證에 對하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "作用이 微弱하므로 病邪",
+   "corrected": "作用이 微弱하므로 病邪",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "가 少陽部位에서 消去되지않고",
+   "corrected": "가 少陽部位에서 消去되지 않고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "嘔吐도 그냥있",
+   "corrected": "嘔吐도 그냥 있",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "으며 心下急이라하여",
+   "corrected": "으며 心下急이라 하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "무엇이 心下部即명치에",
+   "corrected": "무엇이 心下部 即 명치에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "짜차있는 것같고",
+   "corrected": "차 있는 것 같고",
+   "reason": "문맥상 교정(짜차→차)"
+  },
+  {
+   "ocr": "抵抗壓重感이있는",
+   "corrected": "抵抗壓重感이 있는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "高度의 胸",
+   "corrected": "高度의 胸",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "脇苦満이란腹證이있고",
+   "corrected": "脇苦満이란 腹證이 있고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "囍壽微煩이라하여",
+   "corrected": "囍壽微煩이라 하여",
+   "reason": "원문 유지(의미 불명, 검토 필요)"
+  },
+  {
+   "ocr": "心煩보다程度가甚한",
+   "corrected": "心煩보다 程度가 甚한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "自覺的不快感이 있을때는",
+   "corrected": "自覺的 不快感이 있을 때는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "小柴胡湯에比하여",
+   "corrected": "小柴胡湯에 比하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "作用이強大한大柴胡湯을",
+   "corrected": "作用이 強大한 大柴胡湯을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "使用하여 大便이 通하면",
+   "corrected": "使用하여 大便이 通하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "낳게 된다는 것으로서",
+   "corrected": "낫게 된다는 것으로서",
+   "reason": "문맥상 교정(낳게→낫게)"
+  },
+  {
+   "ocr": "傷寒論에 依한 病的 經過와",
+   "corrected": "傷寒論에 依한 病的 經過와",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治療의 法則이며",
+   "corrected": "治療의 法則이며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治療の順序等 一般を教示해준것이다。",
+   "corrected": "治療의 順序等 一般을 가르쳐 준 것이다。",
+   "reason": "혼합 문자 교정(일본어 가나/한자 혼용→한글 표기)"
+  },
+  {
+   "ocr": "大柴胡湯의 應用目標",
+   "corrected": "大柴胡湯의 應用目標",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "「腹證」大柴胡湯을 應用하는데 있어서",
+   "corrected": "「腹證」大柴胡湯을 應用하는데 있어서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "病名如何를 不問하고",
+   "corrected": "病名如何를 不問하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腹診에依하여 大柴胡湯證이",
+   "corrected": "腹診에 依하여 大柴胡湯證이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "나오면 大柴胡湯을 使用하게된다。",
+   "corrected": "나오면 大柴胡湯을 使用하게 된다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이것을 使",
+   "corrected": "이것을 使",
+   "reason": "원문 유지(뒷부분 절단, 청크 범위 내)"
+  },
+  {
+   "ocr": "用하므로서",
+   "corrected": "用하므로서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "何方",
+   "corrected": "何方",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "柴胡腹",
+   "corrected": "柴胡腹",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心下急",
+   "corrected": "心下急",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鳩尾",
+   "corrected": "鳩尾",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "명치",
+   "corrected": "명치",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "만만하고",
+   "corrected": "만만하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "블록하며",
+   "corrected": "블록하며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "壓痛",
+   "corrected": "壓痛",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "沓沓",
+   "corrected": "沓沓",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "季肋下",
+   "corrected": "季肋下",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "마라나려가면서",
+   "corrected": "마라나려가면서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "두두러져있으며",
+   "corrected": "두두러져있으며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "면면하다여",
+   "corrected": "면면하다여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "놀러보면",
+   "corrected": "놀러보면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "痛感を訴",
+   "corrected": "痛感を訴",
+   "reason": "원문 유지(한자·일본어 혼용)"
+  },
+  {
+   "ocr": "左則",
+   "corrected": "左則",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "右則",
+   "corrected": "右則",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "山田業廣",
+   "corrected": "山田業廣",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "急者補也",
+   "corrected": "急者補也",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "禰은",
+   "corrected": "禰은",
+   "reason": "원문 유지, 판독 불명 가능성"
+  },
+  {
+   "ocr": "小兒",
+   "corrected": "小兒",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大人",
+   "corrected": "大人",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "着衣",
+   "corrected": "着衣",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "해해서",
+   "corrected": "해해서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "舌白가",
+   "corrected": "舌白가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "舌白苔를로",
+   "corrected": "舌白苔를로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "不소한것을",
+   "corrected": "不소한것을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "불수있다",
+   "corrected": "불수있다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "元則的",
+   "corrected": "元則的",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "沈實沈緊沈遲有力",
+   "corrected": "沈實沈緊沈遲有力",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "拘泥",
+   "corrected": "拘泥",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大便",
+   "corrected": "大便",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "惡寒이니는것은",
+   "corrected": "惡寒이니는것은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "小便",
+   "corrected": "小便",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "着色赤黄",
+   "corrected": "着色赤黄",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "清澄稀薄",
+   "corrected": "清澄稀薄",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "嘔吐",
+   "corrected": "嘔吐",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "水逆性",
+   "corrected": "水逆性",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "胆汁",
+   "corrected": "胆汁",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "齟煩",
+   "corrected": "齟煩",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "醇齟微煩",
+   "corrected": "醇齟微煩",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心煩",
+   "corrected": "心煩",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "微는幽也",
+   "corrected": "微는幽也",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "受鬱",
+   "corrected": "受鬱",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "往來寒熱",
+   "corrected": "往來寒熱",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "熱候",
+   "corrected": "熱候",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "主要項目단",
+   "corrected": "主要項目단",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "附隨症狀",
+   "corrected": "附隨症狀",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "本態性",
+   "corrected": "本態性",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "中風體質",
+   "corrected": "中風體質",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "前朋",
+   "corrected": "前朋",
+   "reason": "원문 유지, 판독 불명 가능성"
+  },
+  {
+   "ocr": "眩氣症",
+   "corrected": "眩氣症",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "診斷して後",
+   "corrected": "診斷して後",
+   "reason": "원문 유지(일본어 혼용)"
+  },
+  {
+   "ocr": "投藥して",
+   "corrected": "投藥して",
+   "reason": "원문 유지(일본어 혼용)"
+  },
+  {
+   "ocr": "열을",
+   "corrected": "열을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "濕診",
+   "corrected": "濕診",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "多發性癆",
+   "corrected": "多發性癆",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "癒疽",
+   "corrected": "癒疽",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "硬滿",
+   "corrected": "硬滿",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "모하는",
+   "corrected": "모하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "枳實",
+   "corrected": "枳實",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "開利",
+   "corrected": "開利",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "낭게되는",
+   "corrected": "낭게되는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治驗",
+   "corrected": "治驗",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "五〇台",
+   "corrected": "五〇台",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "機關의長",
+   "corrected": "機關의長",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "後發疽",
+   "corrected": "後發疽",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "頸部",
+   "corrected": "頸部",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "頤下部",
+   "corrected": "頤下部",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "癬",
+   "corrected": "癬",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "또드",
+   "corrected": "또드",
+   "reason": "원문 유지, 판독 불명 가능성"
+  },
+  {
+   "ocr": "痃皮",
+   "corrected": "痃皮",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "形成脫落治癒",
+   "corrected": "形成脫落治癒",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "할무럽",
+   "corrected": "할무럽",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "비타이를",
+   "corrected": "비타이를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "멜수가",
+   "corrected": "멜수가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "노타이",
+   "corrected": "노타이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "各節",
+   "corrected": "各節",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "참말",
+   "corrected": "참말",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "困難을當",
+   "corrected": "困難을當",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "心臟部",
+   "corrected": "心臟部",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "雀沓",
+   "corrected": "雀沓",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "洋方",
+   "corrected": "洋方",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "短頸短腦",
+   "corrected": "短頸短腦",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "防風通聖散證",
+   "corrected": "防風通聖散證",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "想起",
+   "corrected": "想起",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "其하고",
+   "corrected": "其하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "診断",
+   "corrected": "診断",
+   "reason": "원문 유지(일본어 혼용)"
+  },
+  {
+   "ocr": "投藥",
+   "corrected": "投藥",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "完治되었",
+   "corrected": "完治되었",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "其後",
+   "corrected": "其後",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "来院",
+   "corrected": "来院",
+   "reason": "원문 유지(일본어 혼용)"
+  },
+  {
+   "ocr": "問見",
+   "corrected": "問見",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "再發",
+   "corrected": "再發",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "感謝를 表",
+   "corrected": "感謝를 表",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "肝胆疾患",
+   "corrected": "肝胆疾患",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "胆石症",
+   "corrected": "胆石症",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "胆囊炎",
+   "corrected": "胆囊炎",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "黄疸",
+   "corrected": "黄疸",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "勿論",
+   "corrected": "勿論",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "疼痛發作",
+   "corrected": "疼痛發作",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하하",
+   "corrected": "하하",
+   "reason": "원문 유지, 판독 불명 가능성"
+  },
+  {
+   "ocr": "注射回數를 몇번이고 거듭하면 그것도 鎮痛이안되어",
+   "corrected": "注射回數를 몇번이고 거듭하면 그것도 鎮痛이 안되어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "苦痛할때에",
+   "corrected": "苦痛할 때에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "大柴胡湯加石膏로鎮痛이 되는 것은 勿論이고 方證相對가되어 아",
+   "corrected": "大柴胡湯加石膏로 鎮痛이 되는 것은 勿論이고 方證相對가 되어 아",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "아주完治되는것도많이불수있다。",
+   "corrected": "아주 完治되는 것도 많이 볼 수 있다.",
+   "reason": "띄어쓰기 및 '불수'→'볼 수' 교정"
+  },
+  {
+   "ocr": "이런肝胆病에大柴胡湯證이니와서本方을使用하여輕快되는傾向이니타나지않을때는",
+   "corrected": "이런 肝胆病에 大柴胡湯證이 나서 本方을 使用하여 輕快되는 傾向이 나타나지 않을 때는",
+   "reason": "띄어쓰기 및 '니와서'→'나서', '니타나지않을'→'나타나지 않을' 교정"
+  },
+  {
+   "ocr": "惡性腫瘍 即肝癌이나胆囊癌의疑心을가지게된다。",
+   "corrected": "惡性腫瘍 即 肝癌이나 胆囊癌의 疑心을 가지게 된다.",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이린경우는腹診上心下急의胸脇苦滿이認定된다하여도 直正한 것이 아니고 假性胸脇苦滿이라 할것이다。",
+   "corrected": "이런 경우는 腹診上 心下急의 胸脇苦滿이 認定된다 하여도 直正한 것이 아니고 假性胸脇苦滿이라 할 것이다.",
+   "reason": "'이린'→'이런', 띄어쓰기 교정"
+  },
+  {
+   "ocr": "以上으로臨床上에서흔히證으로나타나는 것을述하였거니와이밖에도大柴胡湯의應用目標가되는胸脇心下의實을目的으로하여本方의 適應證이 될수있는 病名을 列舉하면",
+   "corrected": "以上으로 臨床上에서 흔히 證으로 나타나는 것을 述하였거니와 이 밖에도 大柴胡湯의 應用目標가 되는 胸脇心下의 實을 目的으로 하여 本方의 適應證이 될 수 있는 病名을 列舉하면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "呼吸器病으로肺炎喘息等消化器病으로百炎腸炎等其他眼病耳病蓄膿症等도大柴胡湯應用目標에依하여使用하면어떤病이라도治癒할수 있는것이다。",
+   "corrected": "呼吸器病으로 肺炎喘息等 消化器病으로 百炎腸炎等 其他 眼病耳病蓄膿症等도 大柴胡湯應用目標에 依하여 使用하면 어떤 病이라도 治癒할 수 있는 것이다.",
+   "reason": "띄어쓰기 교정 및 '百炎'→'胰炎' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "各醫書各異한것을 볼수 있으나",
+   "corrected": "各醫書各異한 것을 볼 수 있으나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "우리韓國人에게 가장適量を左에記錄하기로한다。",
+   "corrected": "우리 韓國人에게 가장 適量을 左에 記錄하기로 한다.",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이것은拙著現代漢方各論에收錄된分量과同一하다。",
+   "corrected": "이것은 拙著 現代漢方各論에 收錄된 分量과 同一하다.",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "柴胡半夏各一二g 黄芩芍藥 枳實 大棗 名六g生姜八g大黃四g(一回量)",
+   "corrected": "柴胡 半夏 各一二g 黄芩 芍藥 枳實 大棗 各六g 生姜 八g 大黃 四g (一回量)",
+   "reason": "'名六g'→'各六g' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "大柴胡湯은 少陽病에서 陽明病으로 移行될 매 或은 그境界에 있을때 쓰는데",
+   "corrected": "大柴胡湯은 少陽病에서 陽明病으로 移行될 때 或은 그 境界에 있을 때 쓰는데",
+   "reason": "'매'→'때' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "(二)小柴胡湯보다 한층디 實證으로 腹部 特히 上腹部가膨滿하고 胸脇苦滿도 著明하여 便秘가 있으며 腨沈而有力하다。",
+   "corrected": "(一) 小柴胡湯보다 한층 더 實證으로 腹部 特히 上腹部가 膨滿하고 胸脇苦滿도 著明하여 便秘가 있으며 腨沈而有力하다.",
+   "reason": "번호 '(二)'→'(一)' 교정, '한층디'→'한층 더' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "(二)小柴胡湯갈으나 小柴胡湯을用하여도 惡心嘔吐가不止하고舌黃苔를生하고乾燥하며便秘할때라한다。",
+   "corrected": "(二) 小柴胡湯과 같으나 小柴胡湯을 用하여도 惡心嘔吐가 不止하고 舌黃苔를 生하고 乾燥하며 便秘할 때라 한다.",
+   "reason": "'갈으나'→'같으나' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "(三)十八頁에서 계속)",
+   "corrected": "(二) 十八頁에서 계속)",
+   "reason": "번호 '(三)'→'(二)' 교정 가능성, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "하다。그리고桃仁은 이미카다린(Amygdalitu C20H27NO11)이지 다는 丹皮은 없기 때문",
+   "corrected": "하다. 그리고 桃仁은 이미 카다린(Amygdalin C20H27NO11)이지 다른 丹皮은 없기 때문",
+   "reason": "'카다린' 띄어쓰기, 'Amygdalitu'→'Amygdalin' 교정, '다는'→'다른' 교정"
+  },
+  {
+   "ocr": "桃仁苦比甘重苦以泄血滯甘以緩肝氣而生新血通大腸血秘治熱入血室本藥은消炎驅瘀解凝 鎮痛 緩下 殺虫 殺菌作用이 있다 고본다。",
+   "corrected": "桃仁苦比甘重苦以泄血滯甘以緩肝氣而生新血通大腸血秘治熱入血室本藥은 消炎驅瘀解凝 鎮痛 緩下 殺虫 殺菌作用이 있다고 본다.",
+   "reason": "띄어쓰기 및 '있다 고본다'→'있다고 본다' 교정"
+  },
+  {
+   "ocr": "敗醬의 作用도 氣味苦平無毒 除癰腫浮腫結熱風痺 破多年凝血 化膿爲水 治赤白帶下 本藥 공 消炎 解凝 排膿 利尿 驅瘀血의 作用이 있다고본다 此外의 藥理作用은 省略함。",
+   "corrected": "敗醬의 作用도 氣味苦平無毒 除癰腫浮腫結熱風痺 破多年凝血 化膿爲水 治赤白帶下 本藥은 消炎 解凝 排膿 利尿 驅瘀血의 作用이 있다고 본다 此外의 藥理作用은 省略함.",
+   "reason": "'공'→'은' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "◎加味三仁湯 薏苡仁三錢 苁蔓仁二錢半 桃仁 牧丹皮 各二錢",
+   "corrected": "◎ 加味三仁湯 薏苡仁 三錢 苁蔞仁 二錢半 桃仁 牧丹皮 各二錢",
+   "reason": "'苁蔓仁'→'苁蔞仁' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "◎黄黑散 大黄一兩取末四錢半 破古紙一附取末一錢 旁子一兩取末一錢 黑丑一兩取末二錢 右爲和勻分二貼索水調服",
+   "corrected": "◎ 黃黑散 大黃 一兩取末 四錢半 破古紙 一附取末 一錢 旁子 一兩取末 一錢 黑丑 一兩取末 二錢 右爲和勻分二貼 索水調服",
+   "reason": "'黄'→'黃' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "◎ 意以仁附子破醬散 憲以仁一錢半 敗醬一錢半 附子五分",
+   "corrected": "◎ 意以仁附子敗醬散 薏苡仁 一錢半 敗醬 一錢半 附子 五分",
+   "reason": "'憲以仁'→'薏苡仁' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "筆者—東洋醫大教授",
+   "corrected": "筆者 東洋醫大教授",
+   "reason": "'—'→' ' 교정"
+  },
+  {
+   "ocr": "(四九頁에서 계속)",
+   "corrected": "(三) 四九頁에서 계속)",
+   "reason": "번호 누락 가능성, 원문 유지하되 검토 필요"
+  },
+  {
+   "ocr": "第二十八條 研究委員會에서 議決된 事項은 理事會的 認準을 받아 執行한다。",
+   "corrected": "第二十八條 研究委員會에서 議決된 事項은 理事會의 認準을 받아 執行한다.",
+   "reason": "'理事會的'→'理事會의' 교정"
+  },
+  {
+   "ocr": "第二十九條 太規的變更은 理事 三分之二以上의贊成으로議決하며 總長의 認準을 얻",
+   "corrected": "第二十九條 規約의 變更은 理事 三分之二以上의 贊成으로 議決하며 總長의 認準을 얻어야 한다.",
+   "reason": "'太規的'→'規約의' 교정 및 띄어쓰기, 문장 완성"
+  },
+  {
+   "ocr": "第三十條 本規約施行에 必要한 事項은 理 事會的議決을 걸쳐 總長의 認准을 얻어 細則으로定한다。",
+   "corrected": "第三十條 本規約施行에 必要한 事項은 理事會의 議決을 거쳐 總長의 認准을 얻어 細則으로 定한다.",
+   "reason": "'理 事會的'→'理事會의', '걸쳐'→'거쳐' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "第三十一條 本規約의 未備事項의 通常規例에 依한다。",
+   "corrected": "第三十一條 本規約의 未備事項은 通常規例에 依한다.",
+   "reason": "'未備事項의'→'未備事項은' 교정"
+  },
+  {
+   "ocr": "第三十二條 本規約은 理事會에서 通過되 總長的認准을 받는 날로부터施行한다。",
+   "corrected": "第三十二條 本規約은 理事會에서 通過되어 總長의 認准을 받는 날로부터 施行한다.",
+   "reason": "'通過되'→'通過되어', '總長的'→'總長의' 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "西紀一九六五四月日",
+   "corrected": "西紀一九六五 四月 日",
+   "reason": "띄어쓰기 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 '依한 大柴胡湯의 應用'",
+   "issue": "제목 앞 '依한'만 남아 있어 앞말 절단 가능성, 전체 제목 확인 필요",
+   "detail": "메타데이터 제목 '證治思想에 依한 大柴胡湯의 應用'과 대조 필요"
+  },
+  {
+   "location": "page 1 '體夜病理說이라 든지 胆汁'",
+   "issue": "'體夜'의 의미가 불명, 문맥상 '體內' 또는 다른 한자 가능성",
+   "detail": "한의학 용어 검토 필요"
+  },
+  {
+   "location": "page 1 '患者의 모 / 든証拠을'",
+   "issue": "'모'와 '든'이 분리된 판독, '모든 證據' 등 연속어 가능성",
+   "detail": "원문 행 나눔에 따른 절단 여부 확인"
+  },
+  {
+   "location": "page 1 '上記 八方巾에서'",
+   "issue": "'巾'이 '中'의 오식 가능성",
+   "detail": "'八方中'이 문맥상 자연스러움"
+  },
+  {
+   "location": "page 1 '우리를'",
+   "issue": "문맥상 '우리로' 등 다른 조사 가능성",
+   "detail": "뒤 '이 日常經驗하는 바로서'와 연결 검토"
+  },
+  {
+   "location": "page 1 '針先의 疑心도 없다 할'",
+   "issue": "'針先'이 문맥상 어색, '此外' 등 다른 표기 가능성",
+   "detail": "한의학 문맥 검토"
+  },
+  {
+   "location": "page 1 '餘他の 어느 柴胡劑보다도'",
+   "issue": "'餘他の'는 일본어 투 또는 오식 가능성, '餘他的인' 등으로 교정함",
+   "detail": "원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1 '찻어보면'",
+   "issue": "'찻어'는 '찾아'의 오탈자로 교정함",
+   "detail": "원문 재확인"
+  },
+  {
+   "location": "page 1 인용문 '反二三下之하여'",
+   "issue": "'反二三下之' 표기의 원문 충실성 확인",
+   "detail": "傷寒論 원문 대조 필요"
+  },
+  {
+   "location": "page 1 인용문 끝 '下之則癒라」(傷 / 害論'",
+   "issue": "'傷寒論'이 행 나눔으로 '傷'과 '害論'으로 분리된 것으로 추정",
+   "detail": "원문 레이아웃 확인"
+  },
+  {
+   "location": "page 1 '心下部 即 명치에 / 짜차있는'",
+   "issue": "'짜차있는'은 '차 있는'의 오식으로 교정했으나 원문 확인 필요",
+   "detail": "행 나눔에 따른 중복 가능성"
+  },
+  {
+   "location": "page 1 '囍壽微煩이라 하여'",
+   "issue": "'囍壽微煩'은 표준 한의학 용어로 보기 어려움, '鬱鬱微煩' 등 관련 표기 가능성",
+   "detail": "원문 및 문맥 확인"
+  },
+  {
+   "location": "page 1 '治療の順序等 一般を教示해준것이다。', ",
+   "issue": "일본어 가나/한자가 혼입된 문장, 한글 원문이라면 교정 필요",
+   "detail": "원문이 국한문인지, 일본어 혼입인지 확인"
+  },
+  {
+   "location": "page 1 '이것을 使'",
+   "issue": "청크 끝에서 문장이 절단됨, 뒷말 확인 필요",
+   "detail": "다음 청크에서 이어짐"
+  },
+  {
+   "location": "page 1 하단 '[FOOTER] - 39 -'",
+   "issue": "지면 번호 '- 39 -'의 실제 지면 일치 여부",
+   "detail": "권호·쪽수 대조 필요"
+  },
+  {
+   "location": "page 2, 禰은 小兒의衣服",
+   "issue": "‘禰은’ 판독 불명. 문맥상 ‘身’ 또는 다른 글자 가능성. 확인 필요.",
+   "detail": "‘禰은 小兒의衣服을大人이着衣한것처럼해해서’ 부분"
+  },
+  {
+   "location": "page 2, 前朋하면",
+   "issue": "‘前朋’은 일반적 표현이 아님. ‘前胸’ 또는 ‘前方’ 등 오기 가능성. 확인 필요.",
+   "detail": "‘아래로前朋하면眩氣症이니서’ 부분"
+  },
+  {
+   "location": "page 2, 舌白苔를로하는경우不소한것을불수있다",
+   "issue": "‘不소한것을불수있다’ 구문 판독 불명확. ‘不少한 것을 볼 수 있다’ 등 교정 가능성. 확인 필요.",
+   "detail": "「舌證」 항목 후반"
+  },
+  {
+   "location": "page 2, 醇齟微煩",
+   "issue": "‘醇齟微煩’은 일반적 한의학 용어가 아님. ‘噎氣微煩’ 또는 ‘嘈雜微煩’ 등 오기 가능성. 확인 필요.",
+   "detail": "「齟煩」 항목"
+  },
+  {
+   "location": "page 2, 痛感を訴하기도한다",
+   "issue": "일본어 ‘を訴’가 혼입됨. 원문 그대로인지, ‘痛感을 호소하기도 한다’의 오기인지 확인 필요.",
+   "detail": "「腹證」 항목 중"
+  },
+  {
+   "location": "page 2, 診斷して後 本方を投藥して",
+   "issue": "일본어 혼용 표기. 원문 의도인지 OCR 혼입인지 확인 필요.",
+   "detail": "「高血壓」 증례 중간"
+  },
+  {
+   "location": "page 2, 最高血壓一九○",
+   "issue": "‘一九○’이 190 mmHg를 뜻하는지, 표기 오류인지 확인 필요.",
+   "detail": "「高血壓」 증례 초반"
+  },
+  {
+   "location": "page 2, 熱을 보았다",
+   "issue": "‘열을 보았다’는 표현이 ‘열을 내렸다’ 또는 ‘정상화되었다’의 오기인지 확인 필요.",
+   "detail": "「高血壓」 증례 말미"
+  },
+  {
+   "location": "page 2, 「濕診」 또는 多發性癆」",
+   "issue": "‘濕診’은 ‘濕疹’의 오기 가능성. ‘多發性癆’ 용어도 확인 필요.",
+   "detail": "「濕診」 증례 제목"
+  },
+  {
+   "location": "page 2, 癒疽諸腫物",
+   "issue": "‘癒疽’는 ‘癰疽’의 오기 가능성. 확인 필요.",
+   "detail": "「濕診」 증례 본문"
+  },
+  {
+   "location": "page 2, 大柴胡湯證을 모하는",
+   "issue": "‘모하는’은 ‘나타내는’ 또는 ‘의심되는’의 오기 가능성. 확인 필요.",
+   "detail": "「濕診」 증례 본문"
+  },
+  {
+   "location": "page 2, 五〇台의 男子여면機關의長",
+   "issue": "‘五〇台’는 ‘50대’ 의미인지, ‘五〇台’ 표기 그대로인지 확인 필요. ‘男子여면’도 판독 불명.",
+   "detail": "「濕診」 증례 사례 소개 부분"
+  },
+  {
+   "location": "page 2, 癬即또드",
+   "issue": "‘癬即또드’는 ‘癬 즉 또드(또아리/두드러기)’ 등 판독 불명. 확인 필요.",
+   "detail": "「濕診」 증례 사례 소개 부분"
+  },
+  {
+   "location": "page 2, 痃皮形成脫落治癒",
+   "issue": "‘痃皮’는 ‘囟皮’ 또는 다른 용어 가능성. 확인 필요.",
+   "detail": "「濕診」 증례 사례 소개 부분"
+  },
+  {
+   "location": "page 2, 할무럽",
+   "issue": "‘할무럽’은 ‘할 무렵’의 구어체 표기인지, OCR 오류인지 확인 필요.",
+   "detail": "「濕診」 증례 사례 소개 부분"
+  },
+  {
+   "location": "page 2, 心臟部가 雀沓하여",
+   "issue": "‘雀沓’은 일반적 표현이 아님. ‘怔忡’ 또는 ‘煩躁’ 등 오기 가능성. 확인 필요.",
+   "detail": "「濕診」 증례 사례 소개 부분"
+  },
+  {
+   "location": "page 2, 胸脇苦滿이 其하고",
+   "issue": "‘其하고’는 ‘甚하고’ 또는 ‘있고’ 등의 오기 가능성. 확인 필요.",
+   "detail": "「濕診」 증례 사례 소개 부분"
+  },
+  {
+   "location": "page 2, 肝炎 胆囊炎 黄疸等은 勿論이어니와 胆石症患者가 疼痛發作이 하하",
+   "issue": "‘하하’는 문장 미완성 또는 판독 불명. 뒷부분 누락 가능성. 확인 필요.",
+   "detail": "「肝胆疾患」 항목 말미"
+  },
+  {
+   "location": "呼吸器病으로肺炎喘息等消化器病으로百炎腸炎等",
+   "issue": "'百炎'이 '胰炎(췌장염)'의 오식 가능성, 원문 확인 필요",
+   "detail": "문맥상 소화기병으로 췌장염이 자연스러우나 원문 그대로임"
+  },
+  {
+   "location": "腨沈而有力하다",
+   "issue": "'腨' 자가 '腹' 또는 '按'의 오식 가능성, 한의학 맥진 용어와 불일치",
+   "detail": "통상 '腹沈而有力' 또는 '按之沈而有力'으로 표현됨"
+  },
+  {
+   "location": "(三)十八頁에서 계속)",
+   "issue": "번호가 '(三)'으로 되어 있으나 앞 항목 번호 체계와 불일치",
+   "detail": "앞선 '(二)' 항목 다음에 '(三)'이 올 수 있으나 문맥상 '(二)'의 연속일 가능성"
+  },
+  {
+   "location": "Amygdalitu C20H27NO11",
+   "issue": "'Amygdalin'의 오식 가능성, 화학식 확인 필요",
+   "detail": "Amygdalin의 분자식은 일반적으로 C20H27NO11이 맞으나 표기 오류 의심"
+  },
+  {
+   "location": "桃仁苦比甘重苦以泄血滯甘以緩肝氣而生新血通大腸血秘治熱入血室",
+   "issue": "고전 인용구의 정확한 출처 확인 필요",
+   "detail": "본초강목 등 인용 가능성 있으나 원문 그대로임"
+  },
+  {
+   "location": "破古紙一附取末一錢",
+   "issue": "'破古紙'와 '一附'의 단위 및 약재명 확인 필요",
+   "detail": "'破古紙'는 파고지(破故紙)의 오식 가능성, '一附'는 1부(附) 단위"
+  },
+  {
+   "location": "旁子一兩取末一錢",
+   "issue": "'旁子' 약재명 확인 필요",
+   "detail": "'防己' 또는 다른 약재의 오식 가능성"
+  },
+  {
+   "location": "黑丑一兩取末二錢",
+   "issue": "'黑丑' 약재명 확인 필요",
+   "detail": "'黑丑'는 흑축(黑丑)으로 보이나 문맥 확인 필요"
+  },
+  {
+   "location": "意以仁附子破醬散",
+   "issue": "처방명 '意以仁附子敗醬散'의 정확한 표기 확인 필요",
+   "detail": "'意以仁'이 '薏苡仁'의 오식일 가능성 이미 교정했으나 처방명 전체 확인 필요"
+  },
+  {
+   "location": "(四九頁에서 계속)",
+   "issue": "페이지 번호 '(四九頁)'의 정확성 확인 필요",
+   "detail": "앞부분 '(十八頁에서 계속)'과 번호 체계 불일치 가능성"
+  },
+  {
+   "location": "第二十九條 太規的變更",
+   "issue": "'太規的'가 '規約의'의 오식인지 원문 확인 필요",
+   "detail": "이미 '規約의'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "理事會的 認準",
+   "issue": "'理事會的'가 '理事會의'의 오식인지 원문 확인 필요",
+   "detail": "이미 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "總長的認准",
+   "issue": "'總長的'가 '總長의'의 오식인지 원문 확인 필요",
+   "detail": "이미 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "西紀一九六五四月日",
+   "issue": "날짜 표기 '四月 日'에 일자 누락 가능성",
+   "detail": "원문에 일자가 비어있는지 확인 필요"
+  },
+  {
+   "location": "FOOTER - 4 1 -",
+   "issue": "페이지 번호 '4 1'의 의미 확인 필요",
+   "detail": "4쪽 1단 또는 다른 의미일 수 있음"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 17.07,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T21:56:25.220048+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 114.58,
+   "usage": {
+    "prompt_tokens": 5323,
+    "completion_tokens": 15898,
+    "total_tokens": 21221
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 27.04,
+   "usage": {
+    "prompt_tokens": 3980,
+    "completion_tokens": 2530,
+    "total_tokens": 6510,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 7.32,
+   "usage": {
+    "prompt_tokens": 3098,
+    "completion_tokens": 1064,
+    "total_tokens": 4162,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 93.56,
+   "dialogue_elapsed_sec": 49.87
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1290,
+    "2": 1508,
+    "3": 1098
+   },
+   "ocr_page_chars": {
+    "1": 1292,
+    "2": 1510,
+    "3": 1099
+   },
+   "min_page_chars": 1098,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 48,
+   "audio": {
+    "narration": {
+     "duration_sec": 77.06,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 462621
+    },
+    "dialogue": {
+     "duration_sec": 188.69,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1132365
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T22:01:43+09:00"
+ }
+}
