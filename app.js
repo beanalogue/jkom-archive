@@ -246,7 +246,10 @@
     parts.push(dot(title));
     parts.push(journal + " [인터넷].");
     if (loc) parts.push(loc);
-    parts.push("Available from: " + articleShareUrl(a.id || state.articleId || ""));
+    // 인용 URL 은 공식 학회지(jkom.org) 원고 페이지 우선 → 없으면 원문 PDF → 둘 다 없을 때만 이 아카이브 주소
+    var url = String(a.article_url || "").trim() || String(a.pdf_url || "").trim() ||
+      articleShareUrl(a.id || state.articleId || "");
+    parts.push("Available from: " + url);
     return parts.join(" ");
   }
 
