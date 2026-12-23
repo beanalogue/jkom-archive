@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-23T23:06:29+09:00",
+ "updated_at_kst": "2026-12-24T00:17:03+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -151,7 +151,7 @@
    "issue": 2,
    "month": "Mar 1965",
    "status": "in_progress",
-   "articles_done": 20,
+   "articles_done": 21,
    "articles_total": 26
   },
   {
@@ -160,8 +160,8 @@
    "volume": 3,
    "issue": 3,
    "month": "Aug 1965",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 9,
    "articles_total": 24
   },
   {
@@ -7155,17 +7155,335 @@
    },
    "review_candidates_count": 42,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_2_294",
+   "year": 1965,
+   "volume": 3,
+   "issue": 2,
+   "number": "294",
+   "title": "프론티어의 辯",
+   "authors": "文 濬 典",
+   "kind": "article",
+   "pdf_filename": "3_3_2_2.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_2_2.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T23:11:24+09:00",
+   "archive_json": "data/articles/1965_3_2_294.json",
+   "audio": {
+    "narration_sec": 76.15,
+    "dialogue_sec": 121.99
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_3_298",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "298",
+   "title": "學會의 學術講演을 듣고",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "3_3_21.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_21.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T23:17:12+09:00",
+   "archive_json": "data/articles/1965_3_3_298.json",
+   "audio": {
+    "narration_sec": 89.16,
+    "dialogue_sec": 192.05
+   },
+   "review_candidates_count": 17,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_3_299",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "299",
+   "title": "傷寒論과 金?要略",
+   "authors": "金 東 明",
+   "kind": "article",
+   "pdf_filename": "3_3_20.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_20.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T23:28:49+09:00",
+   "archive_json": "data/articles/1965_3_3_299.json",
+   "audio": {
+    "narration_sec": 154.39,
+    "dialogue_sec": 222.86
+   },
+   "review_candidates_count": 168,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_3_300",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "300",
+   "title": "醫方類聚의 重刊에 즈음하여",
+   "authors": "又歸亭學人",
+   "kind": "article",
+   "pdf_filename": "3_3_19.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_19.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T23:35:56+09:00",
+   "archive_json": "data/articles/1965_3_3_300.json",
+   "audio": {
+    "narration_sec": 91.22,
+    "dialogue_sec": 195.34
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_3_301",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "301",
+   "title": "中風의 治法에 대하여",
+   "authors": "李 昌 彬",
+   "kind": "article",
+   "pdf_filename": "3_3_18.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_18.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T23:41:28+09:00",
+   "archive_json": "data/articles/1965_3_3_301.json",
+   "audio": {
+    "narration_sec": 89.18,
+    "dialogue_sec": 184.82
+   },
+   "review_candidates_count": 32,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_3_302",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "302",
+   "title": "診療錄에서",
+   "authors": "李 基 榮",
+   "kind": "article",
+   "pdf_filename": "3_3_17.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_17.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done"
+   },
+   "updated_at_kst": "2026-12-23T23:45:41+09:00",
+   "archive_json": "data/articles/1965_3_3_302.json",
+   "batch_failure": {
+    "phase": "tts",
+    "returncode": 1,
+    "ts": "2026-12-23T23:45:41+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1965_3_3_303",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "303",
+   "title": "針灸治?",
+   "authors": "安 貞 ?",
+   "kind": "article",
+   "pdf_filename": "3_3_16.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_16.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-23T23:53:39+09:00",
+   "archive_json": "data/articles/1965_3_3_303.json",
+   "audio": {
+    "narration_sec": 120.55,
+    "dialogue_sec": 202.18
+   },
+   "review_candidates_count": 37,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_3_305",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "305",
+   "title": "四象醫學的 治驗例",
+   "authors": "朴 ? 彦",
+   "kind": "article",
+   "pdf_filename": "3_3_14.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_14.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T00:00:25+09:00",
+   "archive_json": "data/articles/1965_3_3_305.json",
+   "audio": {
+    "narration_sec": 105.94,
+    "dialogue_sec": 199.61
+   },
+   "review_candidates_count": 15,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_3_306",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "306",
+   "title": "臨床治驗例 몇가지",
+   "authors": "王 熙 弼",
+   "kind": "article",
+   "pdf_filename": "3_3_13.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_13.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T00:06:56+09:00",
+   "archive_json": "data/articles/1965_3_3_306.json",
+   "audio": {
+    "narration_sec": 104.69,
+    "dialogue_sec": 160.56
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_3_307",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "307",
+   "title": "肝癰에 對한 治驗例",
+   "authors": "尹 ? 九",
+   "kind": "article",
+   "pdf_filename": "3_3_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_12.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T00:12:30+09:00",
+   "archive_json": "data/articles/1965_3_3_307.json",
+   "audio": {
+    "narration_sec": 132.43,
+    "dialogue_sec": 198.5
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1965_3_3_308",
+   "year": 1965,
+   "volume": 3,
+   "issue": 3,
+   "number": "308",
+   "title": "氣管枝喘息(喘哮證)",
+   "authors": "李 基 淳",
+   "kind": "article",
+   "pdf_filename": "3_3_11.pdf",
+   "pdf_url": "https://www.jkom.org/upload/3_3_11.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T00:17:03+09:00",
+   "archive_json": "data/articles/1965_3_3_308.json",
+   "audio": {
+    "narration_sec": 91.73,
+    "dialogue_sec": 233.71
+   },
+   "review_candidates_count": 39,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 5,
-  "issues_in_progress": 10,
-  "issues_todo": 186,
-  "articles_done": 170,
+  "issues_in_progress": 11,
+  "issues_todo": 185,
+  "articles_done": 180,
   "articles_text_only": 2,
-  "articles_in_progress": 6,
+  "articles_in_progress": 7,
   "articles_needs_check": 0,
-  "articles_total": 178
+  "articles_total": 189
  }
 }
