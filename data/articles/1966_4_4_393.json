@@ -1,0 +1,4209 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T06:54:08+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1966_4_4_393",
+  "number": "393",
+  "year": 1966,
+  "volume": 4,
+  "issue": 4,
+  "issue_month": "Jun 1966",
+  "title": "향약구급방(鄕藥救急方)의 방중향약목(方中鄕藥目) 연구(4)",
+  "authors": "이덕봉",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba66035.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba66035.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=393",
+  "pages": 5,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 393994,
+  "sha256": "b941dc9dacc09a8e1bdfbe0cf983155d486d2e67b57e60c3d5462a01592b5346",
+  "page_count": 5,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.115,
+      "y1": 0.14,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.161,
+      "y1": 0.179,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.2,
+      "y1": 0.924,
+      "n_columns": 31
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 20.56,
+     "row_neighbors_avg": 18.39,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 35,
+   "word_count": 791
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.106,
+      "y1": 0.921,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 23.94,
+     "row_neighbors_avg": 17.81,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 32,
+   "word_count": 932
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.104,
+      "y1": 0.926,
+      "n_columns": 30
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.19,
+     "row_neighbors_avg": 20.89,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 33,
+   "word_count": 948
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.11,
+      "y1": 0.927,
+      "n_columns": 32
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 23.33,
+     "row_neighbors_avg": 16.79,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 35,
+   "word_count": 935
+  },
+  {
+   "page": 5,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.11,
+      "y1": 0.929,
+      "n_columns": 25
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 27.93,
+     "row_neighbors_avg": 22.05,
+     "element_tall_ratio": 0.04
+    }
+   },
+   "element_count": 28,
+   "word_count": 1143
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.856,
+    0.052,
+    0.923,
+    0.068
+   ],
+   "word_count": 1,
+   "text": "2-299"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.318,
+    0.115,
+    0.734,
+    0.14
+   ],
+   "word_count": 14,
+   "text": "鄕藥 救急方의 方中鄕藥目 研究 (4)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.397,
+    0.161,
+    0.638,
+    0.179
+   ],
+   "word_count": 4,
+   "text": "李 德 鳳*"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.141,
+    0.2,
+    0.404,
+    0.215
+   ],
+   "word_count": 7,
+   "text": "90. 栗 Castanea crenata S. et Z."
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.112,
+    0.223,
+    0.511,
+    0.372
+   ],
+   "word_count": 89,
+   "text": "魏書 韓條에 「出大栗大如梨」 (53) 라고 한 것을 보면, 數千年前 三韓時代에 이미 大形栗이 產出되었음을 알 수 있다. 그러나 中國에는 韓土에 나는 Castanea crenata는 나지않고 C. Bungeana 약밤을 비롯해서 數種이 있는데 그中 C. Bungeana 가 韓土에 渡來되었고, 本種을 中國 栗의 原種으로 보는이도 있다 (54) . 약골의 渡來에 對해서 약간 考察해 보고자 한다."
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.376,
+    0.512,
+    0.624
+   ],
+   "word_count": 167,
+   "text": "약밤은 咸從栗이라고도 하는데 尹國炳氏は 本種이 高句麗의 首都였던 平壤을 中心으로 한 地域에서 栽培되고 있는 것으로 보아 적어도 高句麗時代에 移入되었다고 推定할 수 있겠고, 本種이 北方 國境地帶에서는 栽培되지 않고 主로 江西·咸從·龍岡·成川·順安等 平壤 周邊地帶에 栽培되고 있다는 點으로 미루어 보아 本種이 中國 山東地方으로부터 海上貿易에 依하여 海岸地帶인 咸從方面에 들어와서 漸次 上記 各 地域에 퍼진 것으로 推測되며 咸從栗이란 名稱도 그 起原 즉 最初의 出發地點인 咸從을 記念하는 意味에서 부르게 된 것으로 볼 수 있을 것이라고 하였다 (55) ."
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.14,
+    0.632,
+    0.432,
+    0.646
+   ],
+   "word_count": 6,
+   "text": "91. 栀子 Gardenia jasminoides Ellis"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.654,
+    0.508,
+    0.727
+   ],
+   "word_count": 57,
+   "text": "常綠潤葉 灌木인데, 高麗史 奧服條에 「服梔黃衣」云云 (56) 의 記錄으로 보아 栀子는 藥用보다 染料로 더 많이 利用되었을 것으로 짐작되며, 그 渡來가 高麗 以前인 與否는 不明이다."
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.139,
+    0.737,
+    0.478,
+    0.771
+   ],
+   "word_count": 10,
+   "text": "92. 淡竹(솜대) Phyllostachys nigra Munro var. Henonis Stapf."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.778,
+    0.507,
+    0.794
+   ],
+   "word_count": 16,
+   "text": "大形의 常綠竹으로 中國原産이다 (57) . 그 渡"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.11,
+    0.806,
+    0.357,
+    0.836
+   ],
+   "word_count": 22,
+   "text": "(53) 三國志 魏書 東夷傳 韓條\n後韓書列傳 第75 東夷 韓條"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.837,
+    0.309,
+    0.85
+   ],
+   "word_count": 9,
+   "text": "(54) 牧野植物圖鑑 p. 660"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.112,
+    0.852,
+    0.325,
+    0.866
+   ],
+   "word_count": 10,
+   "text": "(55) 尹國炳 特用樹種 p. 24"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.112,
+    0.867,
+    0.419,
+    0.881
+   ],
+   "word_count": 15,
+   "text": "(56) 高麗史 志卷 第25 與服 視朝之 服條"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.112,
+    0.882,
+    0.309,
+    0.896
+   ],
+   "word_count": 9,
+   "text": "(57) 牧野植物圖鑑 p. 881"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.127,
+    0.906,
+    0.306,
+    0.921
+   ],
+   "word_count": 11,
+   "text": "* 理博・中央大理工大學"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.203,
+    0.841,
+    0.221
+   ],
+   "word_count": 13,
+   "text": "來가 高麗 以前인 與否는 未詳하다."
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.575,
+    0.23,
+    0.662,
+    0.245
+   ],
+   "word_count": 3,
+   "text": "93. 枳 實"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.259,
+    0.945,
+    0.357
+   ],
+   "word_count": 62,
+   "text": "랭자(Poncirus trifoliata Rafin)는 真正한 枳가 아니요. 代用品이라고 보는 學者도 있으나 (58) , 本種이 韓國, 日本, 中國에서 枳實. 枳殼으로 使用되고 있다. 랭자는 中國 原産으로 渡來年代가 高麗 以前인 與否는 알 수 없다."
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.574,
+    0.364,
+    0.879,
+    0.381
+   ],
+   "word_count": 9,
+   "text": "95. 山茱萸 Cornus officinalis S. et Z."
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.389,
+    0.946,
+    0.47
+   ],
+   "word_count": 51,
+   "text": "佐藤氏は 山茱萸를 朝鮮 中部原産이라 하였고 (59) 京畿道 光陵에 自生狀態가 되어 있는 곳도 있으나 이것만으로 韓國 原産으로 보기는 어렵다. 아마도 中國原産의 것이 渡來되었을 것이다."
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.574,
+    0.478,
+    0.892,
+    0.495
+   ],
+   "word_count": 7,
+   "text": "98. 無患子 Sapindus Mukorossi Gaetner"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.504,
+    0.941,
+    0.541
+   ],
+   "word_count": 30,
+   "text": "無患子は 東亞 原産의 落葉木인데 (60) 渡來年代가 高麗 以前인 與否는 未詳하다."
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.574,
+    0.55,
+    0.668,
+    0.565
+   ],
+   "word_count": 3,
+   "text": "101. 皂莢"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.577,
+    0.941,
+    0.67
+   ],
+   "word_count": 52,
+   "text": "皂莢의 2種이 韓土에 自生하고, Gleditschja sinensis Lamarck 조각자나무가 慶州에 植栽되고 있는데 (61) , 本種은 中國 原産으로서 아마도 唐과의 通交가 頻繁하던 新羅時代에 輸入된 것이 아닌가 한다."
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.574,
+    0.681,
+    0.667,
+    0.696
+   ],
+   "word_count": 4,
+   "text": "104. 吳茱萸"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.707,
+    0.939,
+    0.783
+   ],
+   "word_count": 43,
+   "text": "吳茱萸에 數種이 있는데, 그中 中國 原産인 Evodia officinalis Dode 오수유가 慶州에 植栽되고 있다 (62) 아마도 新羅時代에 中國에서 渡來된 것으로 推測된다."
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.573,
+    0.793,
+    0.634,
+    0.807
+   ],
+   "word_count": 2,
+   "text": "105. 柳"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.562,
+    0.818,
+    0.938,
+    0.836
+   ],
+   "word_count": 8,
+   "text": "柳에는 種類가 많으나, 대개 수양버들(Salix"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.541,
+    0.849,
+    0.743,
+    0.864
+   ],
+   "word_count": 9,
+   "text": "(58) 牧野植物圖鑑 p. 388"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.542,
+    0.865,
+    0.756,
+    0.879
+   ],
+   "word_count": 10,
+   "text": "(59) 有用植物分類學 p. 334"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.542,
+    0.88,
+    0.757,
+    0.894
+   ],
+   "word_count": 10,
+   "text": "(60) 有用植物分類學 p. 289"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.542,
+    0.895,
+    0.772,
+    0.909
+   ],
+   "word_count": 12,
+   "text": "(61) 韓國植物圖鑑(上) p. 239"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.541,
+    0.91,
+    0.773,
+    0.924
+   ],
+   "word_count": 12,
+   "text": "(62) 韓國植物圖鑑(上) p. 236"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.824,
+    0.935,
+    0.924,
+    0.95
+   ],
+   "word_count": 4,
+   "text": "( 1 ) 25"
+  },
+  {
+   "id": 35,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.08,
+    0.047,
+    0.15,
+    0.062
+   ],
+   "word_count": 1,
+   "text": "2-300"
+  },
+  {
+   "id": 36,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.313,
+    0.073,
+    0.619,
+    0.089
+   ],
+   "word_count": 18,
+   "text": "李德鳳:鄉藥救急方의 方中鄉藥目研究(4)"
+  },
+  {
+   "id": 37,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.062,
+    0.106,
+    0.459,
+    0.161
+   ],
+   "word_count": 30,
+   "text": "babylonica L)을 柳의 原植物로 보고 있다 $^{(63)}$ . 本種은 北部 中國 原産으로 그 渡來年代는 未詳하다."
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.093,
+    0.172,
+    0.437,
+    0.187
+   ],
+   "word_count": 7,
+   "text": "106. 乾藥(蓮根) Nelumbo nucifera Gaertner"
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.063,
+    0.2,
+    0.462,
+    0.314
+   ],
+   "word_count": 67,
+   "text": "蓮은 多年生 水草로 印度·中國·필시아·오스트라리아에 分布되어 있다 (64) . 蓮은 佛教와 緣이 깊어서 寺院에는 依例히 못을 파고 蓮을 栽培하는 것으로 보아 韓土에의 渡來는 적어도 三國時代의 佛教傳來와 함께 輸入되었을 것으로 推測된다."
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.093,
+    0.324,
+    0.459,
+    0.358
+   ],
+   "word_count": 9,
+   "text": "107. 大棗 Zizyphus Jujuba Mill. var. inermis Rehd."
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.063,
+    0.368,
+    0.462,
+    0.602
+   ],
+   "word_count": 146,
+   "text": "大棗는 村落 部近에 野生化하여 自生하는 수도 있으나, 많이 栽培한다. 유럽南部, 아시아 南部, 東部原産 (65) 으로 韓土에서는 眞正한 野生狀態를 찾아볼 수 없기 때문에 渡來植物로 여겨진다. 高麗圖經에 「高麗其果實亦有來禽青李瓜桃梨棗, 味薄而形小」 (66) 라고 한것과 高麗 明宗年間(1171—97)에 季節에 따라 桑苗를 심게하고 또 漆, 栗, 栢, 梨, 棗等의 葉木도 심게하여 農家의 副業을 獎勵 (67) 한 것과 大棗가 本 鄉藥救急方에 收錄된 것으로 보아 高麗時代에 많이 栽培된 것을 알 수 있으나 그 渡來가 高麗 以前인 與否는 不明하다."
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.094,
+    0.612,
+    0.444,
+    0.627
+   ],
+   "word_count": 8,
+   "text": "108. 胡桃 Juglans regia var. orientis Kitam"
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.638,
+    0.468,
+    0.774
+   ],
+   "word_count": 73,
+   "text": "宋의 蘇頌은 圖經本草(1062)에서 胡桃는 漢의 張驤이 西域에서 種子를 얻어왔다고(BC. 140~126年頃) (68) 하였으나, 이것은 하나의 傳說로서 이 이야기는 張華(232~300)가 쓴 博物誌中에 비로서 나온다 (69) . 그리고 藥材로서의 胡桃는 宋의 開資本草(968~976)에 처음으로 보이므로 韓土에의 渡來가 그보다 이르지는 못했을것이다."
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.067,
+    0.787,
+    0.269,
+    0.801
+   ],
+   "word_count": 9,
+   "text": "(63) 牧野植物圖鑑 p. 673"
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.068,
+    0.803,
+    0.354,
+    0.832
+   ],
+   "word_count": 26,
+   "text": "(64) 大井次三郎 日本植物誌 p. 509\n佐藤正己 有用植物分類學 p. 179"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.068,
+    0.833,
+    0.335,
+    0.861
+   ],
+   "word_count": 21,
+   "text": "(65) 牧野植物圖鑑 p. 345\n栽培楊物의 起源 p. 349 參照."
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.068,
+    0.862,
+    0.417,
+    0.876
+   ],
+   "word_count": 18,
+   "text": "(66) 宋의 徐莼 高麗圖經 第23卷 雜俗2 土産條"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.068,
+    0.877,
+    0.347,
+    0.891
+   ],
+   "word_count": 14,
+   "text": "(67) 高麗史 志卷 第33 食貸2 農柔條"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.068,
+    0.892,
+    0.291,
+    0.905
+   ],
+   "word_count": 11,
+   "text": "(68) 本草綱目 第30卷 果之二"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.068,
+    0.906,
+    0.293,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "(69) 栽培植物의 起源 p. 785"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.523,
+    0.112,
+    0.893,
+    0.127
+   ],
+   "word_count": 9,
+   "text": "109. 芋(現稱토란) Colocasia Antiquorum Schott"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.494,
+    0.136,
+    0.891,
+    0.251
+   ],
+   "word_count": 61,
+   "text": "토란은 熱帶 아시아 原産인데 (70) , 韓國에서 널리 栽培되기는 1950年 以後 日本 移民에 依해서이다. 開城에서 토란을 特히 秋夕에 국에 넣어 愛用하는 것은 高麗 以來의 遺風이라고 생각되며, 토란의 渡來는 高麗 以前으로 보기는 어렵지 않을가 한다."
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.525,
+    0.261,
+    0.771,
+    0.275
+   ],
+   "word_count": 5,
+   "text": "110. 桃 Prunus persica Batsch"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.494,
+    0.286,
+    0.894,
+    0.461
+   ],
+   "word_count": 118,
+   "text": "中國原産 (71) 으로 가장 오랜 時代부터 栽培되었고 (72) , 日本서도 이미 石器時代에 桃가 있었던 것은 東京 市内에서 發掘된 同時代의 遺跡 중에 桃核이 存在한 것으로 알 수 있다고 한다 (73) . 그렇다면 中國은 日本의 中間地帶인 韓土에서도 桃는 매우 오랜 時代에 渡來하여 栽培되었다그 불 수 있을가 한다. 海東繹史에는 「新羅桃子可食性熱」이란 徐光啓(?~1633)의 農政全書를 引用하고 있다 (74) ."
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.525,
+    0.472,
+    0.776,
+    0.486
+   ],
+   "word_count": 6,
+   "text": "111. 胡麻 Sesamum indicum L."
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.498,
+    0.894,
+    0.653
+   ],
+   "word_count": 102,
+   "text": "胡麻(참깨)는 本草 綱目에 依하면 西紀前 2世紀에 漢使 張驤이 大宛에서 中國으로 가져왔다고 하나 (75) , 이는 하나의 傳說에 지나지 않는 것으로 그 確證은 없다. 藥材로서의 胡麻는 陶宏景(452~536)의 名醫別錄에 처음으로 收錄되었고 (76) , 北魏(386~534)의 賈思勰이 쓴 商民要術에도 胡麻의 이름이 보이므로 (77) 中國에서 胡麻가 5.6世紀에 栽培된 것은 確實하다."
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.657,
+    0.893,
+    0.714
+   ],
+   "word_count": 35,
+   "text": "Alphonse de Candolle(1805~93)은 胡麻의 原產地와 栽培起原에 對하여 說往 說來한 뒤에 「要컨대 胡麻가 Java에서 自生하고 있는 것과"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.498,
+    0.726,
+    0.722,
+    0.756
+   ],
+   "word_count": 19,
+   "text": "(70) 栽培植物의 起源 p. 124\n有用植物分類學 p. 95"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.499,
+    0.757,
+    0.895,
+    0.816
+   ],
+   "word_count": 48,
+   "text": "(71) 牧野植物圖鑑 p. 435\n佐藤氏は 桃가 北支甘肅, 陝西省省에 걸친 黃河上流의 高原地帶 原産이라고 하였다(有用植物 分類學 p. 230)"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.5,
+    0.817,
+    0.724,
+    0.831
+   ],
+   "word_count": 10,
+   "text": "(72) 栽培植物의 起源 p. 406"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.832,
+    0.636,
+    0.845
+   ],
+   "word_count": 5,
+   "text": "(73) 同書 p. 407"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.847,
+    0.778,
+    0.86
+   ],
+   "word_count": 14,
+   "text": "(74) 海東繹史卷 第26 物產志一 果類"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.862,
+    0.778,
+    0.875
+   ],
+   "word_count": 14,
+   "text": "(75) 本草綱目 第22卷 穀之一 胡麻條"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.877,
+    0.581,
+    0.89
+   ],
+   "word_count": 3,
+   "text": "(76) 同上"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.892,
+    0.895,
+    0.92
+   ],
+   "word_count": 10,
+   "text": "(77) E. Bretschneider Botanicon Sinicum Vol. I, p. 78. 1882."
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.08,
+    0.933,
+    0.185,
+    0.948
+   ],
+   "word_count": 5,
+   "text": "2 6 ( 2 )"
+  },
+  {
+   "id": 67,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.867,
+    0.05,
+    0.934,
+    0.066
+   ],
+   "word_count": 1,
+   "text": "2-301"
+  },
+  {
+   "id": 68,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.416,
+    0.074,
+    0.672,
+    0.089
+   ],
+   "word_count": 12,
+   "text": "大韓漢醫學會報 : VOL. 1. NO. 2."
+  },
+  {
+   "id": 69,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.104,
+    0.514,
+    0.34
+   ],
+   "word_count": 139,
+   "text": "아울러 歷史上 및 言語學上의 論證에 依하면 胡麻는 슨다列島(Sunda Is.)의 原產物이라고 생각된다」(78)고 結論하였다. 이에 對하여 B. Laufer 는 de Candolle의 슨다列島 起原說은 다만 言語學的 立場에서 본 說로서 支持할 수 없다고 하였다. 그리고 그는 胡麻屬의 故鄉을 植物學的 見地로부터 熱帶 아푸리카로 보고 있다. 즉 그곳에는 胡麻屬의 12種이 있고, 한편 印度에는 2種밖에 없다고 하였다(79). 그러나 E. Schiemann 은 印度를 胡麻의 原産地로 보고 있다(80). 日本의 牧野氏는 印度 및 埃及 原産으로 (81) 佐藤氏는 印度 原産(82)으로 보고 있다."
+  },
+  {
+   "id": 70,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.343,
+    0.512,
+    0.422
+   ],
+   "word_count": 44,
+   "text": "韓土에는 中國을 거쳐 渡來되었을 것으로 짐작되며, 渡來 年代는 中國에서의 胡麻의 記錄이 보이기 시작한 5.6世紀 以後가 될터이므로 빨랐으면 三國時代에 渡來되었지도 모른다."
+  },
+  {
+   "id": 71,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.145,
+    0.434,
+    0.456,
+    0.451
+   ],
+   "word_count": 7,
+   "text": "112. 赤小豆 Phaseolus angularis Wight"
+  },
+  {
+   "id": 72,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.112,
+    0.464,
+    0.512,
+    0.718
+   ],
+   "word_count": 176,
+   "text": "中國 또는 日本 原産이라고 보는 一年生 草本이다(83). 三國志 弁辰條에 「土地肥美」宜種五穀及稻(84)라 하였고, 周書 百濟條에 「五穀雜果蔬菜……之屬多同於內地」라고 하였는데, 五穀이란 果然 植物學上 어느 種類의 植物을 指稱하는 것인지 古來로 諸說이 粉粉하나 대개 麥·黍·稷·麻·菽을 五穀으로 보고 있다(85), 또 詩傳에는 黍·稷·稻·梁·禾·麻·菽·麥을 八穀이라 하였다(86). 이 五穀 또는 八穀中의 하나가 되어 있는 菽에 對하여 董仲舒는 「菽是大豆, 有兩種, 小豆名荃, 有三四種」(87)이라 하여 菽은 즉 大豆라고 보았으나 一般 玉篇等에는 菽은 衆豆 總稱이라 하였다. 菽을 衆豆의 總稱으로 본"
+  },
+  {
+   "id": 73,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.728,
+    0.336,
+    0.743
+   ],
+   "word_count": 10,
+   "text": "(78) 栽培植物의 起源 p. 775"
+  },
+  {
+   "id": 74,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.745,
+    0.399,
+    0.759
+   ],
+   "word_count": 5,
+   "text": "(79) B. Laufer·sinon-Iranica p. 290"
+  },
+  {
+   "id": 75,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.76,
+    0.508,
+    0.788
+   ],
+   "word_count": 14,
+   "text": "(80) E. Schiemann Entstehung der kulturpflanzen (最後附錄表) 1932."
+  },
+  {
+   "id": 76,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.789,
+    0.312,
+    0.803
+   ],
+   "word_count": 9,
+   "text": "(81) 牧野植物圖鑑 p. 132"
+  },
+  {
+   "id": 77,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.805,
+    0.326,
+    0.818
+   ],
+   "word_count": 10,
+   "text": "(82) 有用植物分類學 p. 373"
+  },
+  {
+   "id": 78,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.819,
+    0.326,
+    0.833
+   ],
+   "word_count": 10,
+   "text": "(83) 有用植物分類學 p. 235"
+  },
+  {
+   "id": 79,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.834,
+    0.506,
+    0.864
+   ],
+   "word_count": 27,
+   "text": "(附註) 牧野氏는 往昔에 中國에서 日本에 傳來되었다고 하였다(牧野植物圖鑑 p. 404)"
+  },
+  {
+   "id": 80,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.865,
+    0.357,
+    0.879
+   ],
+   "word_count": 12,
+   "text": "(84) 三國志 魏書 東夷傳 辯辰條"
+  },
+  {
+   "id": 81,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.88,
+    0.388,
+    0.894
+   ],
+   "word_count": 14,
+   "text": "(85) 林園經濟志 卷七 本利志 穀名致"
+  },
+  {
+   "id": 82,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.895,
+    0.395,
+    0.909
+   ],
+   "word_count": 14,
+   "text": "(86) 本草綱目 第24卷 穀之3 走小豆條"
+  },
+  {
+   "id": 83,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.111,
+    0.909,
+    0.19,
+    0.922
+   ],
+   "word_count": 3,
+   "text": "(87) 同上"
+  },
+  {
+   "id": 84,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.107,
+    0.945,
+    0.242
+   ],
+   "word_count": 84,
+   "text": "다면 五穀의 하나인 菽中에는 小豆(赤小豆도 包含한)도 包含되어 있었을 것이오. 따라서 上記 百濟時代에 小豆類가 栽培되었음은 勿論이 오.. 3 韓의 弁辰時代에도 小豆類가 栽培되었었다고 推斷할 수 있을 것이다. 그러나 小豆類 그 中에도 赤小豆가 어느 徑路로 좇아 渡來되었는지는 알 길이 없다."
+  },
+  {
+   "id": 85,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.575,
+    0.256,
+    0.826,
+    0.272
+   ],
+   "word_count": 6,
+   "text": "114. 大豆 Glycine Max Merrill"
+  },
+  {
+   "id": 86,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.282,
+    0.945,
+    0.497
+   ],
+   "word_count": 126,
+   "text": "A. de Candolle는 大豆가 舊世界에서 4000年以前부터 栽培된 植物의 하나로서 交趾支那·日本·자바等の 原産으로 推定하였다(88). 牧野氏は 大豆가 大개 中國 原産일 것이라고 하였고 (89), 大井氏は 大豆가 돌콩(Glycine Soja Sieb. et Zucc.)의 改良品이라고 想像되고 있다고 하였으며(90), 佐藤氏は 大豆가 東亞에 野生하는 「돌콩」으로부터 由來되었다고 생각되는 오랜 作物로서 日本에의 渡來時期는 不明이라 하였다(91). 韓土에는 小豆와 함께 或은 小豆보다 일찌기 渡來되었을 것으로 짐작된다(92)."
+  },
+  {
+   "id": 87,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.575,
+    0.51,
+    0.942,
+    0.527
+   ],
+   "word_count": 8,
+   "text": "115. 菽豆 Phaselus radiatus L(P. aureus Roxb)"
+  },
+  {
+   "id": 88,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.537,
+    0.941,
+    0.635
+   ],
+   "word_count": 49,
+   "text": "녹두(綠豆)는 印度 原産의 一年草로서(98) 藥用보다도 穀物로, 또는 숙수나물용으로 많이 利用되고 있는데, 그 이름이 宋 開寶本草에 보이고 있는 것으로 미루어 高麗 以前에 渡來되었다고 보기는 어렵지 않을가 한다."
+  },
+  {
+   "id": 89,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.573,
+    0.648,
+    0.825,
+    0.664
+   ],
+   "word_count": 6,
+   "text": "116. 小麥 Triticum aestivum L."
+  },
+  {
+   "id": 90,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.678,
+    0.938,
+    0.794
+   ],
+   "word_count": 67,
+   "text": "小麥은 考古學的으로 人類最初的 農作物의 하나이며 1萬年 以前부터 栽培되었다고 본다(94). A, de. Candolle은 舊世界에서 4000年 以前부터 栽培되는 植物로서 유크라데스江 流域 原産으로 보고 있다(95). T. dicoccoides Koern과 Aegilops squarrosa와의 交配에 依하여 생긴 것"
+  },
+  {
+   "id": 91,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.54,
+    0.806,
+    0.828,
+    0.821
+   ],
+   "word_count": 11,
+   "text": "(88) 栽培植物의 起源 p. 601~2, 811"
+  },
+  {
+   "id": 92,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.541,
+    0.822,
+    0.742,
+    0.835
+   ],
+   "word_count": 9,
+   "text": "(89) 牧野植物圖鑑 p, 407"
+  },
+  {
+   "id": 93,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.541,
+    0.837,
+    0.726,
+    0.851
+   ],
+   "word_count": 8,
+   "text": "(90) 日本植物誌 p. 693"
+  },
+  {
+   "id": 94,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.541,
+    0.853,
+    0.758,
+    0.867
+   ],
+   "word_count": 10,
+   "text": "(91) 有用植物分類學 p. 257"
+  },
+  {
+   "id": 95,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.541,
+    0.868,
+    0.871,
+    0.882
+   ],
+   "word_count": 16,
+   "text": "(92) 本章 112. 走小豆條의 本文及 註 參照."
+  },
+  {
+   "id": 96,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.541,
+    0.883,
+    0.758,
+    0.896
+   ],
+   "word_count": 10,
+   "text": "(93) 有用植物分類學 p. 253"
+  },
+  {
+   "id": 97,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.541,
+    0.898,
+    0.912,
+    0.912
+   ],
+   "word_count": 17,
+   "text": "(94) 農學大事典 p. 368, 養賢堂 日本 東京, 1961"
+  },
+  {
+   "id": 98,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.541,
+    0.913,
+    0.765,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "(95) 栽培植物의 起源 p. 812"
+  },
+  {
+   "id": 99,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.832,
+    0.938,
+    0.923,
+    0.952
+   ],
+   "word_count": 4,
+   "text": "( 3 ) 27"
+  },
+  {
+   "id": 100,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.074,
+    0.053,
+    0.143,
+    0.069
+   ],
+   "word_count": 1,
+   "text": "2-302"
+  },
+  {
+   "id": 101,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.33,
+    0.078,
+    0.636,
+    0.093
+   ],
+   "word_count": 18,
+   "text": "李德鳳: 鄉藥救急方의 方中鄉藥目研究(4)"
+  },
+  {
+   "id": 102,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.11,
+    0.469,
+    0.206
+   ],
+   "word_count": 62,
+   "text": "이라고推定되는 1年生 또는 越年生의 草本이다 (96) 麥(大小麥)은 所謂 五穀 (87) 의 一로서 三國志 弁辰條에 「土地肥美, 宜種五穀及稻」 (88) 라고 한것으로 보아 적어도 三韓時代에 小麥이 栽培되었다고 推定할 수 있다."
+  },
+  {
+   "id": 103,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.102,
+    0.22,
+    0.363,
+    0.235
+   ],
+   "word_count": 6,
+   "text": "117. 黍米 Panicum miliaceum L."
+  },
+  {
+   "id": 104,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.245,
+    0.47,
+    0.436
+   ],
+   "word_count": 119,
+   "text": "黍는 舊世界에서 4000年以前부터 栽培되는 植物로서 A. de Candolle는 에질트, 아라비아 原産으로 보았고 (90) , 牧野氏は 아마도 印度의 原産일 것이라고 하였다 (100) . 黍가 本 郷藥救急方에 收錄되었고, 高麗國經에 「其地宜黃梁, 黑黍, 寒栗, 胡麻, 二麥」이라 하였으니, 黍가 高麗時代에 栽培되었음은 勿論이오, 黍는 亦是 五穀의 一이므로 前述한 菽·麥類와 함께 적어도 三韓時代에 이미 栽培되어 있었다고 (101) 推斷할 수 있다."
+  },
+  {
+   "id": 105,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.101,
+    0.45,
+    0.435,
+    0.484
+   ],
+   "word_count": 8,
+   "text": "118. 大麥 Hordeum vulgare L(H. sativum Jessen)"
+  },
+  {
+   "id": 106,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.499,
+    0.469,
+    0.692
+   ],
+   "word_count": 115,
+   "text": "大麥은 自生狀態로는 찾아볼 수 없고, 그 栽培는 先史時代에 시작되었다 (102) . 裸麥은 일찌기 自生하고 있었으나, 歷史時代 以來 消滅된 種이라고 한다 (103) . A. de candolle은 温帶西部亞細亞原産으로 보고 있는 H. distichon L. (矢羽大麥)을 原基로 하여 보리와 쌀보리가 由來된 것이 아닌가 하고 疑問視하고 있다 (104) . 麥類는 黍·稷·麻·菽等 五穀의 으뜸으로 亦是 三韓時代에 이미 栽培되고 있었다고 推斷할 수 있을 것이다 (105) ."
+  },
+  {
+   "id": 107,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.099,
+    0.707,
+    0.435,
+    0.722
+   ],
+   "word_count": 6,
+   "text": "119. 蒿麥 Fogopyrum esculentum Moench."
+  },
+  {
+   "id": 108,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.734,
+    0.466,
+    0.75
+   ],
+   "word_count": 7,
+   "text": "Maximowicz는 아물江岸 (106) 에, Ledebour는"
+  },
+  {
+   "id": 109,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.078,
+    0.765,
+    0.285,
+    0.779
+   ],
+   "word_count": 10,
+   "text": "(96) 有用植物分類學 p. 71"
+  },
+  {
+   "id": 110,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.078,
+    0.78,
+    0.466,
+    0.794
+   ],
+   "word_count": 18,
+   "text": "(97) 五穀에 對하여는 112走小豆條의 本文及 註 參照"
+  },
+  {
+   "id": 111,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.079,
+    0.795,
+    0.325,
+    0.808
+   ],
+   "word_count": 12,
+   "text": "(98) 三國志 魏書 東夷傳 弁辰條"
+  },
+  {
+   "id": 112,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.079,
+    0.81,
+    0.301,
+    0.823
+   ],
+   "word_count": 10,
+   "text": "(99) 栽培植物의 起源 p. 812"
+  },
+  {
+   "id": 113,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.072,
+    0.825,
+    0.278,
+    0.838
+   ],
+   "word_count": 9,
+   "text": "(100) 牧野植物圖鑑 p. 834"
+  },
+  {
+   "id": 114,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.072,
+    0.839,
+    0.372,
+    0.852
+   ],
+   "word_count": 14,
+   "text": "(101) 本章 112走小豆와 116小麥條 參照"
+  },
+  {
+   "id": 115,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.072,
+    0.853,
+    0.302,
+    0.866
+   ],
+   "word_count": 10,
+   "text": "(102) 栽培植物의 起源 p. 678"
+  },
+  {
+   "id": 116,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.072,
+    0.867,
+    0.216,
+    0.88
+   ],
+   "word_count": 5,
+   "text": "(103) 同上 p. 679"
+  },
+  {
+   "id": 117,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.072,
+    0.882,
+    0.216,
+    0.895
+   ],
+   "word_count": 5,
+   "text": "(104) 同上 p. 812"
+  },
+  {
+   "id": 118,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.072,
+    0.897,
+    0.42,
+    0.911
+   ],
+   "word_count": 16,
+   "text": "(105) 本章 112走小豆, 116小麥, 117黍條 參照"
+  },
+  {
+   "id": 119,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.071,
+    0.912,
+    0.468,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "(106) Maximowicz Primitiae fl. Amur. p.236, 1859"
+  },
+  {
+   "id": 120,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.503,
+    0.11,
+    0.903,
+    0.325
+   ],
+   "word_count": 119,
+   "text": "다후리아 및 바이칼湖附近 (107) 에 蒿麥이 自然히 生育한다고 하였고, Meissner는 中國에도 北部印度의 山地에도 自生한다고 하였다 (108) . 그러나 A. de Candolle은 이들 地方에서의 本植物의 野生의 性質이 確實치 않다고 하였다 (109) . 그러나 그는 原產地를 表示하는 植物種의 總目錄에서는 滿洲와 中央시베리아를 原産地로 보았고 (110) , 日本學者들은 中央 아시아 原産으로 보고 있다. 그러나 Bretschneider는 中國에서 本種이 自生한다는 것은 疑心스럽다고 하였다 (111) ."
+  },
+  {
+   "id": 121,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.332,
+    0.902,
+    0.41
+   ],
+   "word_count": 44,
+   "text": "그런데 中國에서 藥草로서의 蒿麥이 宋의 嘉祐本草에 (1057~1061) 처음으로 나타나는 것으로 보아 (112) 本種의 韓土에의 移入도 高麗時代 以前으로 遡及하기는 어렵지 않을가 한다."
+  },
+  {
+   "id": 122,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.532,
+    0.422,
+    0.863,
+    0.453
+   ],
+   "word_count": 9,
+   "text": "120. 糯米 Oryza Sativa L. var. glutinosa Matsnm."
+  },
+  {
+   "id": 123,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.501,
+    0.47,
+    0.9,
+    0.765
+   ],
+   "word_count": 198,
+   "text": "벼 Oriza sativa L는 熱帶아시아 原産으로 보고 있는 오랜 栽培植物로서 (113) A. de Candolle에 依하면, 舊大陸에서 4000年 以前부터 栽培되고 있다고 한다 (114) . 金海貝塚에서 炭化된 쌀덩이가 發見된 것으로 보아 南韓地帶에서 적어도 貝塚時代에 稻作이 行하여졌던 것을 알 수 있다. 더우기 시루라고 생각되는 土器의 破片이 發掘되어 그 當時에 쌀 및 其他 穀物を 蒸食한 것이 아닌가 推察된다. 그런데 이 貝塚에서 漢代 王莽의 貨泉이 發見된 것으로 보아 그 年代는 第一世紀頃이라고 집작되며 (115) , 이는 三國史記 百濟 多婁王 6年(A.D 33)에 「二月 下令國南州郡 始作稻田」 (116) 한 年代와 잘 一致된다. 그런데, 中國의 奏末漢初(B.C 210~200年頃)에 中國 全土에 大動亂이 일어나 奏·燕·齊·趙의"
+  },
+  {
+   "id": 124,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.5,
+    0.777,
+    0.81,
+    0.792
+   ],
+   "word_count": 7,
+   "text": "(107) Ledebour. Fl. Rossica, 3, p. 517"
+  },
+  {
+   "id": 125,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.793,
+    0.765,
+    0.807
+   ],
+   "word_count": 6,
+   "text": "(108) Meissner Prodr, 14, p. 143"
+  },
+  {
+   "id": 126,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.809,
+    0.732,
+    0.822
+   ],
+   "word_count": 10,
+   "text": "(109) 栽培植物의 起源 p. 653"
+  },
+  {
+   "id": 127,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.824,
+    0.646,
+    0.837
+   ],
+   "word_count": 5,
+   "text": "(110) 同書 p. 182"
+  },
+  {
+   "id": 128,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.839,
+    0.825,
+    0.853
+   ],
+   "word_count": 7,
+   "text": "(111) Bretschneider. On Study, etc, p. 9"
+  },
+  {
+   "id": 129,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.854,
+    0.771,
+    0.867
+   ],
+   "word_count": 13,
+   "text": "(112) 本草綱目 卷22 穀之部 蕎麥條"
+  },
+  {
+   "id": 130,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.868,
+    0.725,
+    0.882
+   ],
+   "word_count": 10,
+   "text": "(113) 有用植物分類學 pp. 67"
+  },
+  {
+   "id": 131,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.883,
+    0.773,
+    0.896
+   ],
+   "word_count": 11,
+   "text": "(114) 栽培植物의 起源 p. 708, 813"
+  },
+  {
+   "id": 132,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.898,
+    0.84,
+    0.912
+   ],
+   "word_count": 16,
+   "text": "(115) 金海貝塚發掘調查報告 pp. 2 5. 38, 45."
+  },
+  {
+   "id": 133,
+   "page": 4,
+   "category": "footnote",
+   "bbox": [
+    0.501,
+    0.913,
+    0.829,
+    0.927
+   ],
+   "word_count": 18,
+   "text": "(116) 三國史記 百濟本紀 第1 多婁王 6年條."
+  },
+  {
+   "id": 134,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.084,
+    0.938,
+    0.175,
+    0.951
+   ],
+   "word_count": 4,
+   "text": "28 ( 4 )"
+  },
+  {
+   "id": 135,
+   "page": 5,
+   "category": "header",
+   "bbox": [
+    0.836,
+    0.05,
+    0.903,
+    0.066
+   ],
+   "word_count": 1,
+   "text": "2-303"
+  },
+  {
+   "id": 136,
+   "page": 5,
+   "category": "header",
+   "bbox": [
+    0.386,
+    0.078,
+    0.64,
+    0.093
+   ],
+   "word_count": 11,
+   "text": "大韓漢醫學會報 : VOL. 1. NO. 2."
+  },
+  {
+   "id": 137,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.11,
+    0.479,
+    0.204
+   ],
+   "word_count": 59,
+   "text": "民戶 數萬口가 朝鮮으로 來投하였으므로 (117), 稻作이 이매에 傳來될 機會가 있었는지도 모르겠고, 또는 三國志 辨辰條에 「土地肥美, 宜種五穀及稻」(118)에 依하면 金海貝塚時代보다도 이른 時期에 稻作이 既存되었다고 볼수도 있다."
+  },
+  {
+   "id": 138,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.207,
+    0.476,
+    0.618
+   ],
+   "word_count": 130,
+   "text": "다음에 稻作이 어레로부터 傳來되었느냐에 對하여도 諸說이 區區하다. 濱田秀男 博士는 稻作이 北支에서 朝鮮에 傳來되고, 朝鮮에서 日本에 傳去되었다고 보았고 (119), 安藤廣太郎博士는 「日本의 稻作은 南地方에서 稻作을 營爲하고 稻를 常食으로 하는 南方 民族이 我 北九州 及 南鮮에 移入해 와서 稻作을 傳한데서 시작되었다고 생각되며(中略), 我國의 稻作은 南鮮地方과 거의 同時代에 雙方에서 시작되어, 我國과 南鮮과의 사이에는 어대로부터 어데에 傳해졌다고는 생각되지 않는다」(120)고 하였다. 以上兩說에 對하여 鑄方貞亮氏は 異見을 提起하였다."
+  },
+  {
+   "id": 139,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.622,
+    0.301,
+    0.659
+   ],
+   "word_count": 17,
+   "text": "먼저 濱田氏의 說에 對하여는 그 自身이 그 誤謬임을"
+  },
+  {
+   "id": 140,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.078,
+    0.674,
+    0.301,
+    0.806
+   ],
+   "word_count": 92,
+   "text": "(117) 三國志 魏書 30 東夷傳 瀛條에 「陳勝等起, 天下叛, 秦·燕·齊·趙民, 避地朝鮮, 數萬口」三國史記 新羅本紀 第1 始祖 朴氏 38年條에 「前此, 中國之人, 苦秦乳, 東來者衆多, 處馬韓東, 與辰韓雜居, 至是寢盛」"
+  },
+  {
+   "id": 141,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.078,
+    0.807,
+    0.301,
+    0.834
+   ],
+   "word_count": 15,
+   "text": "(118) 三國志 魏書 東夷傳 ◇ 辰條, 同韓條"
+  },
+  {
+   "id": 142,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.078,
+    0.835,
+    0.471,
+    0.865
+   ],
+   "word_count": 29,
+   "text": "(119) 濱田秀男 稻의 出來並分布이 對하여 「農業 及 園藝」 第10卷 7號, 8號"
+  },
+  {
+   "id": 143,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.078,
+    0.866,
+    0.471,
+    0.881
+   ],
+   "word_count": 21,
+   "text": "(120) 安藤廣太郎 日本古代稻作史雜考 1. 稻의 傳來1951"
+  },
+  {
+   "id": 144,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.078,
+    0.882,
+    0.471,
+    0.909
+   ],
+   "word_count": 24,
+   "text": "(121) 鑄方貞亮 朝鮮에서의 稻栽培의 起源 朝鮮學報 第18輯 p. 2 (1961)"
+  },
+  {
+   "id": 145,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.078,
+    0.911,
+    0.347,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "(122) 前漢書 地理志 第 8下 楚地條"
+  },
+  {
+   "id": 146,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.111,
+    0.911,
+    0.228
+   ],
+   "word_count": 90,
+   "text": "自認하였다고 하였고 $^{(121)}$ , 다음 安藤氏の 説에 對하여 는 漢書地理 志楚地條의 「江南地廣, 或火耕水轉, 民食魚稻, 以漁獵山伐爲業」 $^{(122)}$ 을引用하여 「經濟的으르 불매 자못 自然的 好條件을 갖춘 地帶라고 보지않으면 아니된다. 그런데何故로 그들은 北九州 或은 南朝鮮에 移住하지"
+  },
+  {
+   "id": 147,
+   "page": 5,
+   "category": "heading1",
+   "bbox": [
+    0.351,
+    0.246,
+    0.655,
+    0.268
+   ],
+   "word_count": 9,
+   "text": "女漢醫師의 辯 韓 熙 淑"
+  },
+  {
+   "id": 148,
+   "page": 5,
+   "category": "figure",
+   "bbox": [
+    0.314,
+    0.285,
+    0.439,
+    0.379
+   ],
+   "word_count": 0,
+   "text": "![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 원형 초상. 짧은 머리의 여성이 정면을 바라보고, 저자 김호숙의 인물 사진.\n"
+  },
+  {
+   "id": 149,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.44,
+    0.283,
+    0.664,
+    0.349
+   ],
+   "word_count": 29,
+   "text": "우리 女漢医師에도 긍지와 自資가 없을수 없으나 막상 原稿 청탁을 받고 보니 원래 글 쓰는 소질이 없는 나로서 걱정이 앞 서지 않을 수 없습니다."
+  },
+  {
+   "id": 150,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.351,
+    0.663,
+    0.459
+   ],
+   "word_count": 65,
+   "text": "漢医師라 하면 나이가 지긋한 老人들 만으로 연상하는 우리 社会의 認識이 아직도 남아 있어 간혹 우리 医院에 찾아오는 患者中에서 医師 선생님 계시느냐고 묻기가 일수입니다. 그때마다 입장이 난처해 질수 밖에 없으며 보람 없는 自己를 내 세우게됩니다. 女子도 漢医師가 있느냐는 의아심을 가지며 언제 漢文 工夫를하여서 漢医師가 되었냐는 것입니다."
+  },
+  {
+   "id": 151,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.324,
+    0.46,
+    0.662,
+    0.578
+   ],
+   "word_count": 96,
+   "text": "서울만도 수십명의 女漢医師가 開業을 하고 있으니 이런 경우는 비단 내게탄 있는일이 아닐줄 압니다 그러니 우리의 地位와 權威를 為해서라도 하루 속히 女漢医師들의 결속이 必要하다고 봅니다. 그래서 우리들이 다 할라 国民保健은 勿論, 學術과 臨床의 發展을 가져와야 할 것입니다 오늘의 漢医学이 世界医学으로 뻗어가고 있는 이 다당에 우리 女性들도 國內的인 認識과 國際舞臺에 進出을 為하여 더욱 前進해야 할 것입니다."
+  },
+  {
+   "id": 152,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.579,
+    0.662,
+    0.809
+   ],
+   "word_count": 164,
+   "text": "끝으로 女漢医師로서 반드시 알아야할 助産의 措置方法을 平素 경험한 臨床을 発表합니다. 이는 後産을 못할때에 태줄을 꼭 매고 産母에게 한 냉수 한 컵 마시게 하고, 찬 수건을 배꼽 밑에 대고 産母左便에 앉아서 바른 손바닥으로 살을 원형으로 늘어주면 子宮이 수축되어 만탄하고, 둥그렇게 둥쳐 진다 이때에 여덟 손가락 골을 子宮底에 대고 下向으로 밀면 胎가 나온다, 엄지 손꾸락 둘은 腹部에가 만이 대게 되며 万若 이렇게 하여도 안나오면 또 배 률 가만가단 문질러서 둥칠때에 밀어야 합니다 또는 右側 손으로는 태줄을 쥐고 右手로는 子宮底를 下向 하여 밀며 줄을 움직이면서 잡아 다리면됩니다 반드시 주의 할것은 ①뒷줄 끝을 꼭 랩것 ②子宮이 둥칠 때에 실행할것 ③출해서 덤비지 달것 ④産母를 반드시 뒤여서 할것 ⑤뒷줄을 左右로 움직이면서 잡아 당질것 ⑥冷水を 먹일것 ⑦腹部가 물렁물렁하면 內診하여야 할것 등이다,"
+  },
+  {
+   "id": 153,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.356,
+    0.813,
+    0.621,
+    0.829
+   ],
+   "word_count": 9,
+   "text": "※ 李淵淳先生에게 바통을 넘깁니다"
+  },
+  {
+   "id": 154,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.232,
+    0.91,
+    0.287
+   ],
+   "word_count": 9,
+   "text": "않으면 아니되었겠는가, 나는 諒解하기 困難하다」 (123)고 하였다."
+  },
+  {
+   "id": 155,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.682,
+    0.29,
+    0.909,
+    0.839
+   ],
+   "word_count": 206,
+   "text": "또 國分直一氏は 「内地 型稻作의 故郷으로서는 安藤廣太郎 博士等 農學者에 依한 江南說을 重視하나, 傳來經路로서는 東南沿岸地方——特히 山東半島沿岸의 調查는重要하다고 생각한다——으로부터 西南鮮에 미치고 南下하여 北九州에 미친것이라」고 하였는데 (124) 이 說에 對하여 鑄方 氏は 說往說來에 「中國 東南沿岸을 北上한 稻作民에 依하여, 西鮮의 稻作이 傳來되었다고 하는 國分氏의 所論에 對하여도 贊意를 表할수는 없다.」(125)고 하였다. 鑄方氏は 繼續하여 그러면 朝鮮에 있어서의 稻作의 起源은 어데서 求할 것인가 말하면서, 支那의 文獻을 例舉하여 北支那에 關한 限 稻는 貴族的 穀物이었다고 생각된다고 하였고 (126), 그는 다시 三國史記 百齊本紀의 記錄을 引用하여, 朝鮮에 있어서도 稻가(127) 貴族的 食糧이었다고 생각된다고 하였다."
+  },
+  {
+   "id": 156,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.507,
+    0.845,
+    0.701,
+    0.86
+   ],
+   "word_count": 8,
+   "text": "(123) 前揭 朝鮮學報 p.4"
+  },
+  {
+   "id": 157,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.507,
+    0.861,
+    0.828,
+    0.875
+   ],
+   "word_count": 16,
+   "text": "(124) 國分直一 我國古代稱作의 系統 p. 48"
+  },
+  {
+   "id": 158,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.507,
+    0.876,
+    0.724,
+    0.89
+   ],
+   "word_count": 10,
+   "text": "(125) 朝鮮學報 第18輯 p. 16"
+  },
+  {
+   "id": 159,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.507,
+    0.891,
+    0.654,
+    0.904
+   ],
+   "word_count": 5,
+   "text": "(126) 上揭書 p.18"
+  },
+  {
+   "id": 160,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.507,
+    0.904,
+    0.654,
+    0.916
+   ],
+   "word_count": 5,
+   "text": "(127) 上揭書 p.20"
+  },
+  {
+   "id": 161,
+   "page": 5,
+   "category": "footnote",
+   "bbox": [
+    0.507,
+    0.916,
+    0.654,
+    0.929
+   ],
+   "word_count": 5,
+   "text": "(128) 上揭書 p.23"
+  },
+  {
+   "id": 162,
+   "page": 5,
+   "category": "footer",
+   "bbox": [
+    0.793,
+    0.941,
+    0.893,
+    0.956
+   ],
+   "word_count": 5,
+   "text": "( 5 ) 2 9"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "2-299\n\n# 鄕藥 救急方의 方中鄕藥目 研究 (4)\n\n李 德 鳳*\n\n## 90. 栗 Castanea crenata S. et Z.\n\n魏書 韓條에 「出大栗大如梨」 <sup>(53)</sup> 라고 한 것을 보면, 數千年前 三韓時代에 이미 大形栗이 產出되었음을 알 수 있다. 그러나 中國에는 韓土에 나는 Castanea crenata는 나지않고 C. Bungeana 약밤을 비롯해서 數種이 있는데 그中 C. Bungeana 가 韓土에 渡來되었고, 本種을 中國 栗의 原種으로 보는이도 있다 <sup>(54)</sup> . 약골의 渡來에 對해서 약간 考察해 보고자 한다.\n\n약밤은 咸從栗이라고도 하는데 尹國炳氏は 本種이 高句麗의 首都였던 平壤을 中心으로 한 地域에서 栽培되고 있는 것으로 보아 적어도 高句麗時代에 移入되었다고 推定할 수 있겠고, 本種이 北方 國境地帶에서는 栽培되지 않고 主로 江西·咸從·龍岡·成川·順安等 平壤 周邊地帶에 栽培되고 있다는 點으로 미루어 보아 本種이 中國 山東地方으로부터 海上貿易에 依하여 海岸地帶인 咸從方面에 들어와서 漸次 上記 各 地域에 퍼진 것으로 推測되며 咸從栗이란 名稱도 그 起原 즉 最初의 出發地點인 咸從을 記念하는 意味에서 부르게 된 것으로 볼 수 있을 것이라고 하였다 <sup>(55)</sup> .\n\n## 91. 栀子 Gardenia jasminoides Ellis\n\n常綠潤葉 灌木인데, 高麗史 奧服條에 「服梔黃衣」云云 <sup>(56)</sup> 의 記錄으로 보아 栀子는 藥用보다 染料로 더 많이 利用되었을 것으로 짐작되며, 그 渡來가 高麗 以前인 與否는 不明이다.\n\n## 92. 淡竹(솜대) Phyllostachys nigra Munro var. Henonis Stapf.\n\n大形의 常綠竹으로 中國原産이다 <sup>(57)</sup> . 그 渡\n\n<sup>(53)</sup> 三國志 魏書 東夷傳 韓條\n後韓書列傳 第75 東夷 韓條\n\n<sup>(54)</sup> 牧野植物圖鑑 p. 660\n\n<sup>(55)</sup> 尹國炳 特用樹種 p. 24\n\n<sup>(56)</sup> 高麗史 志卷 第25 與服 視朝之 服條\n\n<sup>(57)</sup> 牧野植物圖鑑 p. 881\n\n* 理博・中央大理工大學\n\n來가 高麗 以前인 與否는 未詳하다.\n\n## 93. 枳 實\n\n랭자(Poncirus trifoliata Rafin)는 真正한 枳가 아니요. 代用品이라고 보는 學者도 있으나 <sup>(58)</sup> , 本種이 韓國, 日本, 中國에서 枳實. 枳殼으로 使用되고 있다. 랭자는 中國 原産으로 渡來年代가 高麗 以前인 與否는 알 수 없다.\n\n## 95. 山茱萸 Cornus officinalis S. et Z.\n\n佐藤氏は 山茱萸를 朝鮮 中部原産이라 하였고 <sup>(59)</sup> 京畿道 光陵에 自生狀態가 되어 있는 곳도 있으나 이것만으로 韓國 原産으로 보기는 어렵다. 아마도 中國原産의 것이 渡來되었을 것이다.\n\n## 98. 無患子 Sapindus Mukorossi Gaetner\n\n無患子は 東亞 原産의 落葉木인데 <sup>(60)</sup> 渡來年代가 高麗 以前인 與否는 未詳하다.\n\n## 101. 皂莢\n\n皂莢의 2種이 韓土에 自生하고, Gleditschja sinensis Lamarck 조각자나무가 慶州에 植栽되고 있는데 <sup>(61)</sup> , 本種은 中國 原産으로서 아마도 唐과의 通交가 頻繁하던 新羅時代에 輸入된 것이 아닌가 한다.\n\n## 104. 吳茱萸\n\n吳茱萸에 數種이 있는데, 그中 中國 原産인 Evodia officinalis Dode 오수유가 慶州에 植栽되고 있다 <sup>(62)</sup> 아마도 新羅時代에 中國에서 渡來된 것으로 推測된다.\n\n## 105. 柳\n\n柳에는 種類가 많으나, 대개 수양버들(Salix\n\n<sup>(58)</sup> 牧野植物圖鑑 p. 388\n\n<sup>(59)</sup> 有用植物分類學 p. 334\n\n<sup>(60)</sup> 有用植物分類學 p. 289\n\n<sup>(61)</sup> 韓國植物圖鑑(上) p. 239\n\n<sup>(62)</sup> 韓國植物圖鑑(上) p. 236\n\n( 1 ) 25\n\n2-300\n\n**李德鳳:鄉藥救急方의 方中鄉藥目研究(4)**\n\nbabylonica L)을 柳의 原植物로 보고 있다 $^{(63)}$ . 本種은 北部 中國 原産으로 그 渡來年代는 未詳하다.\n\n### 106. 乾藥(蓮根) Nelumbo nucifera Gaertner\n\n蓮은 多年生 水草로 印度·中國·필시아·오스트라리아에 分布되어 있다 <sup>(64)</sup> . 蓮은 佛教와 緣이 깊어서 寺院에는 依例히 못을 파고 蓮을 栽培하는 것으로 보아 韓土에의 渡來는 적어도 三國時代의 佛教傳來와 함께 輸入되었을 것으로 推測된다.\n\n### 107. 大棗 Zizyphus Jujuba Mill. var. inermis Rehd.\n\n大棗는 村落 部近에 野生化하여 自生하는 수도 있으나, 많이 栽培한다. 유럽南部, 아시아 南部, 東部原産 <sup>(65)</sup> 으로 韓土에서는 眞正한 野生狀態를 찾아볼 수 없기 때문에 渡來植物로 여겨진다. 高麗圖經에 「高麗其果實亦有來禽青李瓜桃梨棗, 味薄而形小」 <sup>(66)</sup> 라고 한것과 高麗 明宗年間(1171—97)에 季節에 따라 桑苗를 심게하고 또 漆, 栗, 栢, 梨, 棗等의 葉木도 심게하여 農家의 副業을 獎勵 <sup>(67)</sup> 한 것과 大棗가 本 鄉藥救急方에 收錄된 것으로 보아 高麗時代에 많이 栽培된 것을 알 수 있으나 그 渡來가 高麗 以前인 與否는 不明하다.\n\n### 108. 胡桃 Juglans regia var. orientis Kitam\n\n宋의 蘇頌은 圖經本草(1062)에서 胡桃는 漢의 張驤이 西域에서 種子를 얻어왔다고(BC. 140~126年頃) <sup>(68)</sup> 하였으나, 이것은 하나의 傳說로서 이 이야기는 張華(232~300)가 쓴 博物誌中에 비로서 나온다 <sup>(69)</sup> . 그리고 藥材로서의 胡桃는 宋의 開資本草(968~976)에 처음으로 보이므로 韓土에의 渡來가 그보다 이르지는 못했을것이다.\n\n(63) 牧野植物圖鑑 p. 673\n\n(64) 大井次三郎 日本植物誌 p. 509\n佐藤正己 有用植物分類學 p. 179\n\n(65) 牧野植物圖鑑 p. 345\n栽培楊物의 起源 p. 349 參照.\n\n(66) 宋의 徐莼 高麗圖經 第23卷 雜俗2 土産條\n\n(67) 高麗史 志卷 第33 食貸2 農柔條\n\n(68) 本草綱目 第30卷 果之二\n\n(69) 栽培植物의 起源 p. 785\n\n### 109. 芋(現稱토란) Colocasia Antiquorum Schott\n\n토란은 熱帶 아시아 原産인데 <sup>(70)</sup> , 韓國에서 널리 栽培되기는 1950年 以後 日本 移民에 依해서이다. 開城에서 토란을 特히 秋夕에 국에 넣어 愛用하는 것은 高麗 以來의 遺風이라고 생각되며, 토란의 渡來는 高麗 以前으로 보기는 어렵지 않을가 한다.\n\n### 110. 桃 Prunus persica Batsch\n\n中國原産 <sup>(71)</sup> 으로 가장 오랜 時代부터 栽培되었고 <sup>(72)</sup> , 日本서도 이미 石器時代에 桃가 있었던 것은 東京 市内에서 發掘된 同時代의 遺跡 중에 桃核이 存在한 것으로 알 수 있다고 한다 <sup>(73)</sup> . 그렇다면 中國은 日本의 中間地帶인 韓土에서도 桃는 매우 오랜 時代에 渡來하여 栽培되었다그 불 수 있을가 한다. 海東繹史에는 「新羅桃子可食性熱」이란 徐光啓(?~1633)의 農政全書를 引用하고 있다 <sup>(74)</sup> .\n\n### 111. 胡麻 Sesamum indicum L.\n\n胡麻(참깨)는 本草 綱目에 依하면 西紀前 2世紀에 漢使 張驤이 大宛에서 中國으로 가져왔다고 하나 <sup>(75)</sup> , 이는 하나의 傳說에 지나지 않는 것으로 그 確證은 없다. 藥材로서의 胡麻는 陶宏景(452~536)의 名醫別錄에 처음으로 收錄되었고 <sup>(76)</sup> , 北魏(386~534)의 賈思勰이 쓴 商民要術에도 胡麻의 이름이 보이므로 <sup>(77)</sup> 中國에서 胡麻가 5.6世紀에 栽培된 것은 確實하다.\n\nAlphonse de Candolle(1805~93)은 胡麻의 原產地와 栽培起原에 對하여 說往 說來한 뒤에 「要컨대 胡麻가 Java에서 自生하고 있는 것과\n\n(70) 栽培植物의 起源 p. 124\n有用植物分類學 p. 95\n\n(71) 牧野植物圖鑑 p. 435\n佐藤氏は 桃가 北支甘肅, 陝西省省에 걸친 黃河上流의 高原地帶 原産이라고 하였다(有用植物 分類學 p. 230)\n\n(72) 栽培植物의 起源 p. 406\n\n(73) 同書 p. 407\n\n(74) 海東繹史卷 第26 物產志一 果類\n\n(75) 本草綱目 第22卷 穀之一 胡麻條\n\n(76) 同上\n\n(77) E. Bretschneider Botanicon Sinicum Vol. I, p. 78. 1882.\n\n**2 6 ( 2 )**\n\n2-301\n\n大韓漢醫學會報 : VOL. 1. NO. 2.\n\n아울러 歷史上 및 言語學上의 論證에 依하면 胡麻는 슨다列島(Sunda Is.)의 原產物이라고 생각된다」(78)고 結論하였다. 이에 對하여 B. Laufer 는 de Candolle의 슨다列島 起原說은 다만 言語學的 立場에서 본 說로서 支持할 수 없다고 하였다. 그리고 그는 胡麻屬의 故鄉을 植物學的 見地로부터 熱帶 아푸리카로 보고 있다. 즉 그곳에는 胡麻屬의 12種이 있고, 한편 印度에는 2種밖에 없다고 하였다(79). 그러나 E. Schiemann 은 印度를 胡麻의 原産地로 보고 있다(80). 日本의 牧野氏는 印度 및 埃及 原産으로 (81) 佐藤氏는 印度 原産(82)으로 보고 있다.\n\n韓土에는 中國을 거쳐 渡來되었을 것으로 짐작되며, 渡來 年代는 中國에서의 胡麻의 記錄이 보이기 시작한 5.6世紀 以後가 될터이므로 빨랐으면 三國時代에 渡來되었지도 모른다.\n\n### 112. 赤小豆 Phaseolus angularis Wight\n\n中國 또는 日本 原産이라고 보는 一年生 草本이다(83). 三國志 弁辰條에 「土地肥美」宜種五穀及稻(84)라 하였고, 周書 百濟條에 「五穀雜果蔬菜……之屬多同於內地」라고 하였는데, 五穀이란 果然 植物學上 어느 種類의 植物을 指稱하는 것인지 古來로 諸說이 粉粉하나 대개 麥·黍·稷·麻·菽을 五穀으로 보고 있다(85), 또 詩傳에는 黍·稷·稻·梁·禾·麻·菽·麥을 八穀이라 하였다(86). 이 五穀 또는 八穀中의 하나가 되어 있는 菽에 對하여 董仲舒는 「菽是大豆, 有兩種, 小豆名荃, 有三四種」(87)이라 하여 菽은 즉 大豆라고 보았으나 一般 玉篇等에는 菽은 衆豆 總稱이라 하였다. 菽을 衆豆의 總稱으로 본\n\n(78) 栽培植物의 起源 p. 775\n\n(79) B. Laufer·sinon-Iranica p. 290\n\n(80) E. Schiemann Entstehung der kulturpflanzen (最後附錄表) 1932.\n\n(81) 牧野植物圖鑑 p. 132\n\n(82) 有用植物分類學 p. 373\n\n(83) 有用植物分類學 p. 235\n\n(附註) 牧野氏는 往昔에 中國에서 日本에 傳來되었다고 하였다(牧野植物圖鑑 p. 404)\n\n(84) 三國志 魏書 東夷傳 辯辰條\n\n(85) 林園經濟志 卷七 本利志 穀名致\n\n(86) 本草綱目 第24卷 穀之3 走小豆條\n\n(87) 同上\n\n다면 五穀의 하나인 菽中에는 小豆(赤小豆도 包含한)도 包含되어 있었을 것이오. 따라서 上記 百濟時代에 小豆類가 栽培되었음은 勿論이 오.. 3 韓의 弁辰時代에도 小豆類가 栽培되었었다고 推斷할 수 있을 것이다. 그러나 小豆類 그 中에도 赤小豆가 어느 徑路로 좇아 渡來되었는지는 알 길이 없다.\n\n### 114. 大豆 Glycine Max Merrill\n\nA. de Candolle는 大豆가 舊世界에서 4000年以前부터 栽培된 植物의 하나로서 交趾支那·日本·자바等の 原産으로 推定하였다(88). 牧野氏は 大豆가 大개 中國 原産일 것이라고 하였고 (89), 大井氏は 大豆가 돌콩(Glycine Soja Sieb. et Zucc.)의 改良品이라고 想像되고 있다고 하였으며(90), 佐藤氏は 大豆가 東亞에 野生하는 「돌콩」으로부터 由來되었다고 생각되는 오랜 作物로서 日本에의 渡來時期는 不明이라 하였다(91). 韓土에는 小豆와 함께 或은 小豆보다 일찌기 渡來되었을 것으로 짐작된다(92).\n\n### 115. 菽豆 Phaselus radiatus L(P. aureus Roxb)\n\n녹두(綠豆)는 印度 原産의 一年草로서(98) 藥用보다도 穀物로, 또는 숙수나물용으로 많이 利用되고 있는데, 그 이름이 宋 開寶本草에 보이고 있는 것으로 미루어 高麗 以前에 渡來되었다고 보기는 어렵지 않을가 한다.\n\n### 116. 小麥 Triticum aestivum L.\n\n小麥은 考古學的으로 人類最初的 農作物의 하나이며 1萬年 以前부터 栽培되었다고 본다(94). A, de. Candolle은 舊世界에서 4000年 以前부터 栽培되는 植物로서 유크라데스江 流域 原産으로 보고 있다(95). T. dicoccoides Koern과 Aegilops squarrosa와의 交配에 依하여 생긴 것\n\n(88) 栽培植物의 起源 p. 601~2, 811\n\n(89) 牧野植物圖鑑 p, 407\n\n(90) 日本植物誌 p. 693\n\n(91) 有用植物分類學 p. 257\n\n(92) 本章 112. 走小豆條의 本文及 註 參照.\n\n(93) 有用植物分類學 p. 253\n\n(94) 農學大事典 p. 368, 養賢堂 日本 東京, 1961\n\n(95) 栽培植物의 起源 p. 812\n\n**( 3 ) 27**\n\n**2-302**\n\n**李德鳳: 鄉藥救急方의 方中鄉藥目研究(4)**\n\n이라고推定되는 1年生 또는 越年生의 草本이다 <sup>(96)</sup> 麥(大小麥)은 所謂 五穀 <sup>(87)</sup> 의 一로서 三國志 弁辰條에 「土地肥美, 宜種五穀及稻」 <sup>(88)</sup> 라고 한것으로 보아 적어도 三韓時代에 小麥이 栽培되었다고 推定할 수 있다.\n\n### 117. 黍米 Panicum miliaceum L.\n\n黍는 舊世界에서 4000年以前부터 栽培되는 植物로서 A. de Candolle는 에질트, 아라비아 原産으로 보았고 <sup>(90)</sup> , 牧野氏は 아마도 印度의 原産일 것이라고 하였다 <sup>(100)</sup> . 黍가 本 郷藥救急方에 收錄되었고, 高麗國經에 「其地宜黃梁, 黑黍, 寒栗, 胡麻, 二麥」이라 하였으니, 黍가 高麗時代에 栽培되었음은 勿論이오, 黍는 亦是 五穀의 一이므로 前述한 菽·麥類와 함께 적어도 三韓時代에 이미 栽培되어 있었다고 <sup>(101)</sup> 推斷할 수 있다.\n\n### 118. 大麥 Hordeum vulgare L(H. sativum Jessen)\n\n大麥은 自生狀態로는 찾아볼 수 없고, 그 栽培는 先史時代에 시작되었다 <sup>(102)</sup> . 裸麥은 일찌기 自生하고 있었으나, 歷史時代 以來 消滅된 種이라고 한다 <sup>(103)</sup> . A. de candolle은 温帶西部亞細亞原産으로 보고 있는 H. distichon L. (矢羽大麥)을 原基로 하여 보리와 쌀보리가 由來된 것이 아닌가 하고 疑問視하고 있다 <sup>(104)</sup> . 麥類는 黍·稷·麻·菽等 五穀의 으뜸으로 亦是 三韓時代에 이미 栽培되고 있었다고 推斷할 수 있을 것이다 <sup>(105)</sup> .\n\n### 119. 蒿麥 Fogopyrum esculentum Moench.\n\nMaximowicz는 아물江岸 <sup>(106)</sup> 에, Ledebour는\n\n(96) 有用植物分類學 p. 71\n\n(97) 五穀에 對하여는 112走小豆條의 本文及 註 參照\n\n(98) 三國志 魏書 東夷傳 弁辰條\n\n(99) 栽培植物의 起源 p. 812\n\n(100) 牧野植物圖鑑 p. 834\n\n(101) 本章 112走小豆와 116小麥條 參照\n\n(102) 栽培植物의 起源 p. 678\n\n(103) 同上 p. 679\n\n(104) 同上 p. 812\n\n(105) 本章 112走小豆, 116小麥, 117黍條 參照\n\n(106) Maximowicz Primitiae fl. Amur. p.236, 1859\n\n다후리아 및 바이칼湖附近 <sup>(107)</sup> 에 蒿麥이 自然히 生育한다고 하였고, Meissner는 中國에도 北部印度의 山地에도 自生한다고 하였다 <sup>(108)</sup> . 그러나 A. de Candolle은 이들 地方에서의 本植物의 野生의 性質이 確實치 않다고 하였다 <sup>(109)</sup> . 그러나 그는 原產地를 表示하는 植物種의 總目錄에서는 滿洲와 中央시베리아를 原産地로 보았고 <sup>(110)</sup> , 日本學者들은 中央 아시아 原産으로 보고 있다. 그러나 Bretschneider는 中國에서 本種이 自生한다는 것은 疑心스럽다고 하였다 <sup>(111)</sup> .\n\n그런데 中國에서 藥草로서의 蒿麥이 宋의 嘉祐本草에 (1057~1061) 처음으로 나타나는 것으로 보아 <sup>(112)</sup> 本種의 韓土에의 移入도 高麗時代 以前으로 遡及하기는 어렵지 않을가 한다.\n\n### 120. 糯米 Oryza Sativa L. var. glutinosa Matsnm.\n\n벼 Oriza sativa L는 熱帶아시아 原産으로 보고 있는 오랜 栽培植物로서 <sup>(113)</sup> A. de Candolle에 依하면, 舊大陸에서 4000年 以前부터 栽培되고 있다고 한다 <sup>(114)</sup> . 金海貝塚에서 炭化된 쌀덩이가 發見된 것으로 보아 南韓地帶에서 적어도 貝塚時代에 稻作이 行하여졌던 것을 알 수 있다. 더우기 시루라고 생각되는 土器의 破片이 發掘되어 그 當時에 쌀 및 其他 穀物を 蒸食한 것이 아닌가 推察된다. 그런데 이 貝塚에서 漢代 王莽의 貨泉이 發見된 것으로 보아 그 年代는 第一世紀頃이라고 집작되며 <sup>(115)</sup> , 이는 三國史記 百濟 多婁王 6年(A.D 33)에 「二月 下令國南州郡 始作稻田」 <sup>(116)</sup> 한 年代와 잘 一致된다. 그런데, 中國의 奏末漢初(B.C 210~200年頃)에 中國 全土에 大動亂이 일어나 奏·燕·齊·趙의\n\n(107) Ledebour. Fl. Rossica, 3, p. 517\n\n(108) Meissner Prodr, 14, p. 143\n\n(109) 栽培植物의 起源 p. 653\n\n(110) 同書 p. 182\n\n(111) Bretschneider. On Study, etc, p. 9\n\n(112) 本草綱目 卷22 穀之部 蕎麥條\n\n(113) 有用植物分類學 pp. 67\n\n(114) 栽培植物의 起源 p. 708, 813\n\n(115) 金海貝塚發掘調查報告 pp. 2 5. 38, 45.\n\n(116) 三國史記 百濟本紀 第1 多婁王 6年條.\n\n**28 ( 4 )**\n\n2-303\n\n**大韓漢醫學會報 : VOL. 1. NO. 2.**\n\n民戶 數萬口가 朝鮮으로 來投하였으므로 (117), 稻作이 이매에 傳來될 機會가 있었는지도 모르겠고, 또는 三國志 辨辰條에 「土地肥美, 宜種五穀及稻」(118)에 依하면 金海貝塚時代보다도 이른 時期에 稻作이 既存되었다고 볼수도 있다.\n\n다음에 稻作이 어레로부터 傳來되었느냐에 對하여도 諸說이 區區하다. 濱田秀男 博士는 稻作이 北支에서 朝鮮에 傳來되고, 朝鮮에서 日本에 傳去되었다고 보았고 (119), 安藤廣太郎博士는 「日本의 稻作은 南地方에서 稻作을 營爲하고 稻를 常食으로 하는 南方 民族이 我 北九州 及 南鮮에 移入해 와서 稻作을 傳한데서 시작되었다고 생각되며(中略), 我國의 稻作은 南鮮地方과 거의 同時代에 雙方에서 시작되어, 我國과 南鮮과의 사이에는 어대로부터 어데에 傳해졌다고는 생각되지 않는다」(120)고 하였다. 以上兩說에 對하여 鑄方貞亮氏は 異見을 提起하였다.\n\n먼저 濱田氏의 說에 對하여는 그 自身이 그 誤謬임을\n\n**(117)** 三國志 魏書 30 東夷傳 瀛條에 「陳勝等起, 天下叛, 秦·燕·齊·趙民, 避地朝鮮, 數萬口」三國史記 新羅本紀 第1 始祖 朴氏 38年條에 「前此, 中國之人, 苦秦乳, 東來者衆多, 處馬韓東, 與辰韓雜居, 至是寢盛」\n\n**(118)** 三國志 魏書 東夷傳 ◇ 辰條, 同韓條\n\n**(119)** 濱田秀男 稻의 出來並分布이 對하여 「農業 及 園藝」 第10卷 7號, 8號\n\n**(120)** 安藤廣太郎 日本古代稻作史雜考 1. 稻의 傳來1951\n\n**(121)** 鑄方貞亮 朝鮮에서의 稻栽培의 起源 朝鮮學報 第18輯 p. 2 (1961)\n\n**(122)** 前漢書 地理志 第 8下 楚地條\n\n自認하였다고 하였고 $^{(121)}$ , 다음 安藤氏の 説에 對하여 는 漢書地理 志楚地條의 「江南地廣, 或火耕水轉, 民食魚稻, 以漁獵山伐爲業」 $^{(122)}$ 을引用하여 「經濟的으르 불매 자못 自然的 好條件을 갖춘 地帶라고 보지않으면 아니된다. 그런데何故로 그들은 北九州 或은 南朝鮮에 移住하지\n\n## 女漢醫師의 辯 韓 熙 淑\n\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 원형 초상. 짧은 머리의 여성이 정면을 바라보고, 저자 김호숙의 인물 사진.\n\n\n우리 女漢医師에도 긍지와 自資가 없을수 없으나 막상 原稿 청탁을 받고 보니 원래 글 쓰는 소질이 없는 나로서 걱정이 앞 서지 않을 수 없습니다.\n\n漢医師라 하면 나이가 지긋한 老人들 만으로 연상하는 우리 社会의 認識이 아직도 남아 있어 간혹 우리 医院에 찾아오는 患者中에서 医師 선생님 계시느냐고 묻기가 일수입니다. 그때마다 입장이 난처해 질수 밖에 없으며 보람 없는 自己를 내 세우게됩니다. 女子도 漢医師가 있느냐는 의아심을 가지며 언제 漢文 工夫를하여서 漢医師가 되었냐는 것입니다.\n\n서울만도 수십명의 女漢医師가 開業을 하고 있으니 이런 경우는 비단 내게탄 있는일이 아닐줄 압니다 그러니 우리의 地位와 權威를 為해서라도 하루 속히 女漢医師들의 결속이 必要하다고 봅니다. 그래서 우리들이 다 할라 国民保健은 勿論, 學術과 臨床의 發展을 가져와야 할 것입니다 오늘의 漢医学이 世界医学으로 뻗어가고 있는 이 다당에 우리 女性들도 國內的인 認識과 國際舞臺에 進出을 為하여 더욱 前進해야 할 것입니다.\n\n끝으로 女漢医師로서 반드시 알아야할 助産의 措置方法을 平素 경험한 臨床을 発表합니다. 이는 後産을 못할때에 태줄을 꼭 매고 産母에게 한 냉수 한 컵 마시게 하고, 찬 수건을 배꼽 밑에 대고 産母左便에 앉아서 바른 손바닥으로 살을 원형으로 늘어주면 子宮이 수축되어 만탄하고, 둥그렇게 둥쳐 진다 이때에 여덟 손가락 골을 子宮底에 대고 下向으로 밀면 胎가 나온다, 엄지 손꾸락 둘은 腹部에가 만이 대게 되며 万若 이렇게 하여도 안나오면 또 배 률 가만가단 문질러서 둥칠때에 밀어야 합니다 또는 右側 손으로는 태줄을 쥐고 右手로는 子宮底를 下向 하여 밀며 줄을 움직이면서 잡아 다리면됩니다 반드시 주의 할것은 ①뒷줄 끝을 꼭 랩것 ②子宮이 둥칠 때에 실행할것 ③출해서 덤비지 달것 ④産母를 반드시 뒤여서 할것 ⑤뒷줄을 左右로 움직이면서 잡아 당질것 ⑥冷水を 먹일것 ⑦腹部가 물렁물렁하면 內診하여야 할것 등이다,\n\n**※ 李淵淳先生에게 바통을 넘깁니다**\n\n않으면 아니되었겠는가, 나는 諒解하기 困難하다」 (123)고 하였다.\n\n또 國分直一氏は 「内地 型稻作의 故郷으로서는 安藤廣太郎 博士等 農學者에 依한 江南說을 重視하나, 傳來經路로서는 東南沿岸地方——特히 山東半島沿岸의 調查는重要하다고 생각한다——으로부터 西南鮮에 미치고 南下하여 北九州에 미친것이라」고 하였는데 (124) 이 說에 對하여 鑄方 氏は 說往說來에 「中國 東南沿岸을 北上한 稻作民에 依하여, 西鮮의 稻作이 傳來되었다고 하는 國分氏의 所論에 對하여도 贊意를 表할수는 없다.」(125)고 하였다. 鑄方氏は 繼續하여 그러면 朝鮮에 있어서의 稻作의 起源은 어데서 求할 것인가 말하면서, 支那의 文獻을 例舉하여 北支那에 關한 限 稻는 貴族的 穀物이었다고 생각된다고 하였고 (126), 그는 다시 三國史記 百齊本紀의 記錄을 引用하여, 朝鮮에 있어서도 稻가(127) 貴族的 食糧이었다고 생각된다고 하였다.\n\n(123) 前揭 朝鮮學報 p.4\n\n(124) 國分直一 我國古代稱作의 系統 p. 48\n\n(125) 朝鮮學報 第18輯 p. 16\n\n(126) 上揭書 p.18\n\n(127) 上揭書 p.20\n\n(128) 上揭書 p.23\n\n( 5 ) 2 9",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 2-299\n鄕藥 救急方의 方中鄕藥目 研究 (4)\n李 德 鳳*\n90. 栗 Castanea crenata S. et Z.\n來가 高麗 以前인 與否는 未詳하다.\n魏書 韓條에 「出大栗大如梨」 (53) 라고 한 것을 보면, 數千年前 三韓時代에 이미 大形栗이 產出되었음을 알 수 있다. 그러나 中國에는 韓土에 나는 Castanea crenata는 나지않고 C. Bungeana 약밤을 비롯해서 數種이 있는데 그中 C. Bungeana 가 韓土에 渡來되었고, 本種을 中國 栗의 原種으로 보는이도 있다 (54) . 약골의 渡來에 對해서 약간 考察해 보고자 한다.\n93. 枳 實\n랭자(Poncirus trifoliata Rafin)는 真正한 枳가 아니요. 代用品이라고 보는 學者도 있으나 (58) , 本種이 韓國, 日本, 中國에서 枳實. 枳殼으로 使用되고 있다. 랭자는 中國 原産으로 渡來年代가 高麗 以前인 與否는 알 수 없다.\n95. 山茱萸 Cornus officinalis S. et Z.\n약밤은 咸從栗이라고도 하는데 尹國炳氏は 本種이 高句麗의 首都였던 平壤을 中心으로 한 地域에서 栽培되고 있는 것으로 보아 적어도 高句麗時代에 移入되었다고 推定할 수 있겠고, 本種이 北方 國境地帶에서는 栽培되지 않고 主로 江西·咸從·龍岡·成川·順安等 平壤 周邊地帶에 栽培되고 있다는 點으로 미루어 보아 本種이 中國 山東地方으로부터 海上貿易에 依하여 海岸地帶인 咸從方面에 들어와서 漸次 上記 各 地域에 퍼진 것으로 推測되며 咸從栗이란 名稱도 그 起原 즉 最初의 出發地點인 咸從을 記念하는 意味에서 부르게 된 것으로 볼 수 있을 것이라고 하였다 (55) .\n佐藤氏は 山茱萸를 朝鮮 中部原産이라 하였고 (59) 京畿道 光陵에 自生狀態가 되어 있는 곳도 있으나 이것만으로 韓國 原産으로 보기는 어렵다. 아마도 中國原産의 것이 渡來되었을 것이다.\n98. 無患子 Sapindus Mukorossi Gaetner\n無患子は 東亞 原産의 落葉木인데 (60) 渡來年代가 高麗 以前인 與否는 未詳하다.\n101. 皂莢\n皂莢의 2種이 韓土에 自生하고, Gleditschja sinensis Lamarck 조각자나무가 慶州에 植栽되고 있는데 (61) , 本種은 中國 原産으로서 아마도 唐과의 通交가 頻繁하던 新羅時代에 輸入된 것이 아닌가 한다.\n91. 栀子 Gardenia jasminoides Ellis\n常綠潤葉 灌木인데, 高麗史 奧服條에 「服梔黃衣」云云 (56) 의 記錄으로 보아 栀子는 藥用보다 染料로 더 많이 利用되었을 것으로 짐작되며, 그 渡來가 高麗 以前인 與否는 不明이다.\n104. 吳茱萸\n吳茱萸에 數種이 있는데, 그中 中國 原産인 Evodia officinalis Dode 오수유가 慶州에 植栽되고 있다 (62) 아마도 新羅時代에 中國에서 渡來된 것으로 推測된다.\n92. 淡竹(솜대) Phyllostachys nigra Munro var. Henonis Stapf.\n大形의 常綠竹으로 中國原産이다 (57) . 그 渡\n105. 柳\n(53) 三國志 魏書 東夷傳 韓條\n後韓書列傳 第75 東夷 韓條\n柳에는 種類가 많으나, 대개 수양버들(Salix\n(54) 牧野植物圖鑑 p. 660\n(58) 牧野植物圖鑑 p. 388\n(55) 尹國炳 特用樹種 p. 24\n(59) 有用植物分類學 p. 334\n(56) 高麗史 志卷 第25 與服 視朝之 服條\n(60) 有用植物分類學 p. 289\n(57) 牧野植物圖鑑 p. 881\n(61) 韓國植物圖鑑(上) p. 239\n* 理博・中央大理工大學\n(62) 韓國植物圖鑑(上) p. 236\n[FOOTER] ( 1 ) 25\n\n=== page 2 ===\n[HEADER] 2-300\n[HEADER] 李德鳳:鄉藥救急方의 方中鄉藥目研究(4)\nbabylonica L)을 柳의 原植物로 보고 있다 $^{(63)}$ . 本種은 北部 中國 原産으로 그 渡來年代는 未詳하다.\n109. 芋(現稱토란) Colocasia Antiquorum Schott\n토란은 熱帶 아시아 原産인데 (70) , 韓國에서 널리 栽培되기는 1950年 以後 日本 移民에 依해서이다. 開城에서 토란을 特히 秋夕에 국에 넣어 愛用하는 것은 高麗 以來의 遺風이라고 생각되며, 토란의 渡來는 高麗 以前으로 보기는 어렵지 않을가 한다.\n106. 乾藥(蓮根) Nelumbo nucifera Gaertner\n蓮은 多年生 水草로 印度·中國·필시아·오스트라리아에 分布되어 있다 (64) . 蓮은 佛教와 緣이 깊어서 寺院에는 依例히 못을 파고 蓮을 栽培하는 것으로 보아 韓土에의 渡來는 적어도 三國時代의 佛教傳來와 함께 輸入되었을 것으로 推測된다.\n110. 桃 Prunus persica Batsch\n中國原産 (71) 으로 가장 오랜 時代부터 栽培되었고 (72) , 日本서도 이미 石器時代에 桃가 있었던 것은 東京 市内에서 發掘된 同時代의 遺跡 중에 桃核이 存在한 것으로 알 수 있다고 한다 (73) . 그렇다면 中國은 日本의 中間地帶인 韓土에서도 桃는 매우 오랜 時代에 渡來하여 栽培되었다그 불 수 있을가 한다. 海東繹史에는 「新羅桃子可食性熱」이란 徐光啓(?~1633)의 農政全書를 引用하고 있다 (74) .\n107. 大棗 Zizyphus Jujuba Mill. var. inermis Rehd.\n大棗는 村落 部近에 野生化하여 自生하는 수도 있으나, 많이 栽培한다. 유럽南部, 아시아 南部, 東部原産 (65) 으로 韓土에서는 眞正한 野生狀態를 찾아볼 수 없기 때문에 渡來植物로 여겨진다. 高麗圖經에 「高麗其果實亦有來禽青李瓜桃梨棗, 味薄而形小」 (66) 라고 한것과 高麗 明宗年間(1171—97)에 季節에 따라 桑苗를 심게하고 또 漆, 栗, 栢, 梨, 棗等의 葉木도 심게하여 農家의 副業을 獎勵 (67) 한 것과 大棗가 本 鄉藥救急方에 收錄된 것으로 보아 高麗時代에 많이 栽培된 것을 알 수 있으나 그 渡來가 高麗 以前인 與否는 不明하다.\n111. 胡麻 Sesamum indicum L.\n胡麻(참깨)는 本草 綱目에 依하면 西紀前 2世紀에 漢使 張驤이 大宛에서 中國으로 가져왔다고 하나 (75) , 이는 하나의 傳說에 지나지 않는 것으로 그 確證은 없다. 藥材로서의 胡麻는 陶宏景(452~536)의 名醫別錄에 처음으로 收錄되었고 (76) , 北魏(386~534)의 賈思勰이 쓴 商民要術에도 胡麻의 이름이 보이므로 (77) 中國에서 胡麻가 5.6世紀에 栽培된 것은 確實하다.\n108. 胡桃 Juglans regia var. orientis Kitam\n宋의 蘇頌은 圖經本草(1062)에서 胡桃는 漢의 張驤이 西域에서 種子를 얻어왔다고(BC. 140~126年頃) (68) 하였으나, 이것은 하나의 傳說로서 이 이야기는 張華(232~300)가 쓴 博物誌中에 비로서 나온다 (69) . 그리고 藥材로서의 胡桃는 宋의 開資本草(968~976)에 처음으로 보이므로 韓土에의 渡來가 그보다 이르지는 못했을것이다.\nAlphonse de Candolle(1805~93)은 胡麻의 原產地와 栽培起原에 對하여 說往 說來한 뒤에 「要컨대 胡麻가 Java에서 自生하고 있는 것과\n(70) 栽培植物의 起源 p. 124\n有用植物分類學 p. 95\n(71) 牧野植物圖鑑 p. 435\n佐藤氏は 桃가 北支甘肅, 陝西省省에 걸친 黃河上流의 高原地帶 原産이라고 하였다(有用植物 分類學 p. 230)\n(63) 牧野植物圖鑑 p. 673\n(64) 大井次三郎 日本植物誌 p. 509\n佐藤正己 有用植物分類學 p. 179\n(72) 栽培植物의 起源 p. 406\n(73) 同書 p. 407\n(65) 牧野植物圖鑑 p. 345\n栽培楊物의 起源 p. 349 參照.\n(74) 海東繹史卷 第26 物產志一 果類\n(66) 宋의 徐莼 高麗圖經 第23卷 雜俗2 土産條\n(75) 本草綱目 第22卷 穀之一 胡麻條\n(67) 高麗史 志卷 第33 食貸2 農柔條\n(76) 同上\n(68) 本草綱目 第30卷 果之二\n(77) E. Bretschneider Botanicon Sinicum Vol. I, p. 78. 1882.\n(69) 栽培植物의 起源 p. 785\n[FOOTER] 2 6 ( 2 )\n\n=== page 3 ===\n[HEADER] 2-301\n[HEADER] 大韓漢醫學會報 : VOL. 1. NO. 2.\n아울러 歷史上 및 言語學上의 論證에 依하면 胡麻는 슨다列島(Sunda Is.)의 原產物이라고 생각된다」(78)고 結論하였다. 이에 對하여 B. Laufer 는 de Candolle의 슨다列島 起原說은 다만 言語學的 立場에서 본 說로서 支持할 수 없다고 하였다. 그리고 그는 胡麻屬의 故鄉을 植物學的 見地로부터 熱帶 아푸리카로 보고 있다. 즉 그곳에는 胡麻屬의 12種이 있고, 한편 印度에는 2種밖에 없다고 하였다(79). 그러나 E. Schiemann 은 印度를 胡麻의 原産地로 보고 있다(80). 日本의 牧野氏는 印度 및 埃及 原産으로 (81) 佐藤氏는 印度 原産(82)으로 보고 있다.\n다면 五穀의 하나인 菽中에는 小豆(赤小豆도 包含한)도 包含되어 있었을 것이오. 따라서 上記 百濟時代에 小豆類가 栽培되었음은 勿論이 오.. 3 韓의 弁辰時代에도 小豆類가 栽培되었었다고 推斷할 수 있을 것이다. 그러나 小豆類 그 中에도 赤小豆가 어느 徑路로 좇아 渡來되었는지는 알 길이 없다.\n114. 大豆 Glycine Max Merrill\nA. de Candolle는 大豆가 舊世界에서 4000年以前부터 栽培된 植物의 하나로서 交趾支那·日本·자바等の 原産으로 推定하였다(88). 牧野氏は 大豆가 大개 中國 原産일 것이라고 하였고 (89), 大井氏は 大豆가 돌콩(Glycine Soja Sieb. et Zucc.)의 改良品이라고 想像되고 있다고 하였으며(90), 佐藤氏は 大豆가 東亞에 野生하는 「돌콩」으로부터 由來되었다고 생각되는 오랜 作物로서 日本에의 渡來時期는 不明이라 하였다(91). 韓土에는 小豆와 함께 或은 小豆보다 일찌기 渡來되었을 것으로 짐작된다(92).\n韓土에는 中國을 거쳐 渡來되었을 것으로 짐작되며, 渡來 年代는 中國에서의 胡麻의 記錄이 보이기 시작한 5.6世紀 以後가 될터이므로 빨랐으면 三國時代에 渡來되었지도 모른다.\n112. 赤小豆 Phaseolus angularis Wight\n中國 또는 日本 原産이라고 보는 一年生 草本이다(83). 三國志 弁辰條에 「土地肥美」宜種五穀及稻(84)라 하였고, 周書 百濟條에 「五穀雜果蔬菜……之屬多同於內地」라고 하였는데, 五穀이란 果然 植物學上 어느 種類의 植物을 指稱하는 것인지 古來로 諸說이 粉粉하나 대개 麥·黍·稷·麻·菽을 五穀으로 보고 있다(85), 또 詩傳에는 黍·稷·稻·梁·禾·麻·菽·麥을 八穀이라 하였다(86). 이 五穀 또는 八穀中의 하나가 되어 있는 菽에 對하여 董仲舒는 「菽是大豆, 有兩種, 小豆名荃, 有三四種」(87)이라 하여 菽은 즉 大豆라고 보았으나 一般 玉篇等에는 菽은 衆豆 總稱이라 하였다. 菽을 衆豆의 總稱으로 본\n115. 菽豆 Phaselus radiatus L(P. aureus Roxb)\n녹두(綠豆)는 印度 原産의 一年草로서(98) 藥用보다도 穀物로, 또는 숙수나물용으로 많이 利用되고 있는데, 그 이름이 宋 開寶本草에 보이고 있는 것으로 미루어 高麗 以前에 渡來되었다고 보기는 어렵지 않을가 한다.\n116. 小麥 Triticum aestivum L.\n小麥은 考古學的으로 人類最初的 農作物의 하나이며 1萬年 以前부터 栽培되었다고 본다(94). A, de. Candolle은 舊世界에서 4000年 以前부터 栽培되는 植物로서 유크라데스江 流域 原産으로 보고 있다(95). T. dicoccoides Koern과 Aegilops squarrosa와의 交配에 依하여 생긴 것\n(78) 栽培植物의 起源 p. 775\n(79) B. Laufer·sinon-Iranica p. 290\n(80) E. Schiemann Entstehung der kulturpflanzen (最後附錄表) 1932.\n(81) 牧野植物圖鑑 p. 132\n(82) 有用植物分類學 p. 373\n(88) 栽培植物의 起源 p. 601~2, 811\n(83) 有用植物分類學 p. 235\n(89) 牧野植物圖鑑 p, 407\n(附註) 牧野氏는 往昔에 中國에서 日本에 傳來되었다고 하였다(牧野植物圖鑑 p. 404)\n(90) 日本植物誌 p. 693\n(91) 有用植物分類學 p. 257\n(84) 三國志 魏書 東夷傳 辯辰條\n(92) 本章 112. 走小豆條의 本文及 註 參照.\n(85) 林園經濟志 卷七 本利志 穀名致\n(93) 有用植物分類學 p. 253\n(86) 本草綱目 第24卷 穀之3 走小豆條\n(94) 農學大事典 p. 368, 養賢堂 日本 東京, 1961\n(87) 同上\n(95) 栽培植物의 起源 p. 812\n[FOOTER] ( 3 ) 27\n\n=== page 4 ===\n[HEADER] 2-302\n[HEADER] 李德鳳: 鄉藥救急方의 方中鄉藥目研究(4)\n이라고推定되는 1年生 또는 越年生의 草本이다 (96) 麥(大小麥)은 所謂 五穀 (87) 의 一로서 三國志 弁辰條에 「土地肥美, 宜種五穀及稻」 (88) 라고 한것으로 보아 적어도 三韓時代에 小麥이 栽培되었다고 推定할 수 있다.\n다후리아 및 바이칼湖附近 (107) 에 蒿麥이 自然히 生育한다고 하였고, Meissner는 中國에도 北部印度의 山地에도 自生한다고 하였다 (108) . 그러나 A. de Candolle은 이들 地方에서의 本植物의 野生의 性質이 確實치 않다고 하였다 (109) . 그러나 그는 原產地를 表示하는 植物種의 總目錄에서는 滿洲와 中央시베리아를 原産地로 보았고 (110) , 日本學者들은 中央 아시아 原産으로 보고 있다. 그러나 Bretschneider는 中國에서 本種이 自生한다는 것은 疑心스럽다고 하였다 (111) .\n117. 黍米 Panicum miliaceum L.\n黍는 舊世界에서 4000年以前부터 栽培되는 植物로서 A. de Candolle는 에질트, 아라비아 原産으로 보았고 (90) , 牧野氏は 아마도 印度의 原産일 것이라고 하였다 (100) . 黍가 本 郷藥救急方에 收錄되었고, 高麗國經에 「其地宜黃梁, 黑黍, 寒栗, 胡麻, 二麥」이라 하였으니, 黍가 高麗時代에 栽培되었음은 勿論이오, 黍는 亦是 五穀의 一이므로 前述한 菽·麥類와 함께 적어도 三韓時代에 이미 栽培되어 있었다고 (101) 推斷할 수 있다.\n그런데 中國에서 藥草로서의 蒿麥이 宋의 嘉祐本草에 (1057~1061) 처음으로 나타나는 것으로 보아 (112) 本種의 韓土에의 移入도 高麗時代 以前으로 遡及하기는 어렵지 않을가 한다.\n120. 糯米 Oryza Sativa L. var. glutinosa Matsnm.\n118. 大麥 Hordeum vulgare L(H. sativum Jessen)\n벼 Oriza sativa L는 熱帶아시아 原産으로 보고 있는 오랜 栽培植物로서 (113) A. de Candolle에 依하면, 舊大陸에서 4000年 以前부터 栽培되고 있다고 한다 (114) . 金海貝塚에서 炭化된 쌀덩이가 發見된 것으로 보아 南韓地帶에서 적어도 貝塚時代에 稻作이 行하여졌던 것을 알 수 있다. 더우기 시루라고 생각되는 土器의 破片이 發掘되어 그 當時에 쌀 및 其他 穀物を 蒸食한 것이 아닌가 推察된다. 그런데 이 貝塚에서 漢代 王莽의 貨泉이 發見된 것으로 보아 그 年代는 第一世紀頃이라고 집작되며 (115) , 이는 三國史記 百濟 多婁王 6年(A.D 33)에 「二月 下令國南州郡 始作稻田」 (116) 한 年代와 잘 一致된다. 그런데, 中國의 奏末漢初(B.C 210~200年頃)에 中國 全土에 大動亂이 일어나 奏·燕·齊·趙의\n大麥은 自生狀態로는 찾아볼 수 없고, 그 栽培는 先史時代에 시작되었다 (102) . 裸麥은 일찌기 自生하고 있었으나, 歷史時代 以來 消滅된 種이라고 한다 (103) . A. de candolle은 温帶西部亞細亞原産으로 보고 있는 H. distichon L. (矢羽大麥)을 原基로 하여 보리와 쌀보리가 由來된 것이 아닌가 하고 疑問視하고 있다 (104) . 麥類는 黍·稷·麻·菽等 五穀의 으뜸으로 亦是 三韓時代에 이미 栽培되고 있었다고 推斷할 수 있을 것이다 (105) .\n119. 蒿麥 Fogopyrum esculentum Moench.\nMaximowicz는 아물江岸 (106) 에, Ledebour는\n(96) 有用植物分類學 p. 71\n(107) Ledebour. Fl. Rossica, 3, p. 517\n(97) 五穀에 對하여는 112走小豆條의 本文及 註 參照\n(108) Meissner Prodr, 14, p. 143\n(98) 三國志 魏書 東夷傳 弁辰條\n(109) 栽培植物의 起源 p. 653\n(99) 栽培植物의 起源 p. 812\n(110) 同書 p. 182\n(100) 牧野植物圖鑑 p. 834\n(101) 本章 112走小豆와 116小麥條 參照\n(111) Bretschneider. On Study, etc, p. 9\n(102) 栽培植物의 起源 p. 678\n(112) 本草綱目 卷22 穀之部 蕎麥條\n(103) 同上 p. 679\n(113) 有用植物分類學 pp. 67\n(104) 同上 p. 812\n(114) 栽培植物의 起源 p. 708, 813\n(105) 本章 112走小豆, 116小麥, 117黍條 參照\n(115) 金海貝塚發掘調查報告 pp. 2 5. 38, 45.\n(106) Maximowicz Primitiae fl. Amur. p.236, 1859\n(116) 三國史記 百濟本紀 第1 多婁王 6年條.\n[FOOTER] 28 ( 4 )\n\n=== page 5 ===\n[HEADER] 2-303\n[HEADER] 大韓漢醫學會報 : VOL. 1. NO. 2.\n民戶 數萬口가 朝鮮으로 來投하였으므로 (117), 稻作이 이매에 傳來될 機會가 있었는지도 모르겠고, 또는 三國志 辨辰條에 「土地肥美, 宜種五穀及稻」(118)에 依하면 金海貝塚時代보다도 이른 時期에 稻作이 既存되었다고 볼수도 있다.\n自認하였다고 하였고 $^{(121)}$ , 다음 安藤氏の 説에 對하여 는 漢書地理 志楚地條의 「江南地廣, 或火耕水轉, 民食魚稻, 以漁獵山伐爲業」 $^{(122)}$ 을引用하여 「經濟的으르 불매 자못 自然的 好條件을 갖춘 地帶라고 보지않으면 아니된다. 그런데何故로 그들은 北九州 或은 南朝鮮에 移住하지\n다음에 稻作이 어레로부터 傳來되었느냐에 對하여도 諸說이 區區하다. 濱田秀男 博士는 稻作이 北支에서 朝鮮에 傳來되고, 朝鮮에서 日本에 傳去되었다고 보았고 (119), 安藤廣太郎博士는 「日本의 稻作은 南地方에서 稻作을 營爲하고 稻를 常食으로 하는 南方 民族이 我 北九州 及 南鮮에 移入해 와서 稻作을 傳한데서 시작되었다고 생각되며(中略), 我國의 稻作은 南鮮地方과 거의 同時代에 雙方에서 시작되어, 我國과 南鮮과의 사이에는 어대로부터 어데에 傳해졌다고는 생각되지 않는다」(120)고 하였다. 以上兩說에 對하여 鑄方貞亮氏は 異見을 提起하였다.\n않으면 아니되었겠는가, 나는 諒解하기 困難하다」 (123)고 하였다.\n女漢醫師의 辯 韓 熙 淑\n우리 女漢医師에도 긍지와 自資가 없을수 없으나 막상 原稿 청탁을 받고 보니 원래 글 쓰는 소질이 없는 나로서 걱정이 앞 서지 않을 수 없습니다.\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 원형 초상. 짧은 머리의 여성이 정면을 바라보고, 저자 김호숙의 인물 사진.\n또 國分直一氏は 「内地 型稻作의 故郷으로서는 安藤廣太郎 博士等 農學者에 依한 江南說을 重視하나, 傳來經路로서는 東南沿岸地方——特히 山東半島沿岸의 調查는重要하다고 생각한다——으로부터 西南鮮에 미치고 南下하여 北九州에 미친것이라」고 하였는데 (124) 이 說에 對하여 鑄方 氏は 說往說來에 「中國 東南沿岸을 北上한 稻作民에 依하여, 西鮮의 稻作이 傳來되었다고 하는 國分氏의 所論에 對하여도 贊意를 表할수는 없다.」(125)고 하였다. 鑄方氏は 繼續하여 그러면 朝鮮에 있어서의 稻作의 起源은 어데서 求할 것인가 말하면서, 支那의 文獻을 例舉하여 北支那에 關한 限 稻는 貴族的 穀物이었다고 생각된다고 하였고 (126), 그는 다시 三國史記 百齊本紀의 記錄을 引用하여, 朝鮮에 있어서도 稻가(127) 貴族的 食糧이었다고 생각된다고 하였다.\n漢医師라 하면 나이가 지긋한 老人들 만으로 연상하는 우리 社会의 認識이 아직도 남아 있어 간혹 우리 医院에 찾아오는 患者中에서 医師 선생님 계시느냐고 묻기가 일수입니다. 그때마다 입장이 난처해 질수 밖에 없으며 보람 없는 自己를 내 세우게됩니다. 女子도 漢医師가 있느냐는 의아심을 가지며 언제 漢文 工夫를하여서 漢医師가 되었냐는 것입니다.\n서울만도 수십명의 女漢医師가 開業을 하고 있으니 이런 경우는 비단 내게탄 있는일이 아닐줄 압니다 그러니 우리의 地位와 權威를 為해서라도 하루 속히 女漢医師들의 결속이 必要하다고 봅니다. 그래서 우리들이 다 할라 国民保健은 勿論, 學術과 臨床의 發展을 가져와야 할 것입니다 오늘의 漢医学이 世界医学으로 뻗어가고 있는 이 다당에 우리 女性들도 國內的인 認識과 國際舞臺에 進出을 為하여 더욱 前進해야 할 것입니다.\n끝으로 女漢医師로서 반드시 알아야할 助産의 措置方法을 平素 경험한 臨床을 発表합니다. 이는 後産을 못할때에 태줄을 꼭 매고 産母에게 한 냉수 한 컵 마시게 하고, 찬 수건을 배꼽 밑에 대고 産母左便에 앉아서 바른 손바닥으로 살을 원형으로 늘어주면 子宮이 수축되어 만탄하고, 둥그렇게 둥쳐 진다 이때에 여덟 손가락 골을 子宮底에 대고 下向으로 밀면 胎가 나온다, 엄지 손꾸락 둘은 腹部에가 만이 대게 되며 万若 이렇게 하여도 안나오면 또 배 률 가만가단 문질러서 둥칠때에 밀어야 합니다 또는 右側 손으로는 태줄을 쥐고 右手로는 子宮底를 下向 하여 밀며 줄을 움직이면서 잡아 다리면됩니다 반드시 주의 할것은 ①뒷줄 끝을 꼭 랩것 ②子宮이 둥칠 때에 실행할것 ③출해서 덤비지 달것 ④産母를 반드시 뒤여서 할것 ⑤뒷줄을 左右로 움직이면서 잡아 당질것 ⑥冷水を 먹일것 ⑦腹部가 물렁물렁하면 內診하여야 할것 등이다,\n먼저 濱田氏의 說에 對하여는 그 自身이 그 誤謬임을\n(117) 三國志 魏書 30 東夷傳 瀛條에 「陳勝等起, 天下叛, 秦·燕·齊·趙民, 避地朝鮮, 數萬口」三國史記 新羅本紀 第1 始祖 朴氏 38年條에 「前此, 中國之人, 苦秦乳, 東來者衆多, 處馬韓東, 與辰韓雜居, 至是寢盛」\n(118) 三國志 魏書 東夷傳 ◇ 辰條, 同韓條\n※ 李淵淳先生에게 바통을 넘깁니다\n(119) 濱田秀男 稻의 出來並分布이 對하여 「農業 及 園藝」 第10卷 7號, 8號\n(123) 前揭 朝鮮學報 p.4\n(124) 國分直一 我國古代稱作의 系統 p. 48\n(120) 安藤廣太郎 日本古代稻作史雜考 1. 稻의 傳來1951\n(125) 朝鮮學報 第18輯 p. 16\n(121) 鑄方貞亮 朝鮮에서의 稻栽培의 起源 朝鮮學報 第18輯 p. 2 (1961)\n(126) 上揭書 p.18\n(127) 上揭書 p.20\n(122) 前漢書 地理志 第 8下 楚地條\n(128) 上揭書 p.23\n[FOOTER] ( 5 ) 2 9",
+  "restored_original": "鄕藥 救急方의 方中鄕藥目 研究 (4)\n李 德 鳳*\n90. 栗 Castanea crenata S. et Z.\n來가 高麗 以前인 與否는 未詳하다.\n魏書 韓條에 「出大栗大如梨」 (53) 라고 한 것을 보면, 數千年前 三韓時代에 이미 大形栗이 產出되었음을 알 수 있다. 그러나 中國에는 韓土에 나는 Castanea crenata는 나지않고 C. Bungeana 약밤을 비롯해서 數種이 있는데 그中 C. Bungeana 가 韓土에 渡來되었고, 本種을 中國 栗의 原種으로 보는이도 있다 (54) . 약골의 渡來에 對해서 약간 考察해 보고자 한다.\n93. 枳 實\n랭자(Poncirus trifoliata Rafin)는 真正한 枳가 아니요. 代用品이라고 보는 學者도 있으나 (58) , 本種이 韓國, 日本, 中國에서 枳實. 枳殼으로 使用되고 있다. 랭자는 中國 原産으로 渡來年代가 高麗 以前인 與否는 알 수 없다.\n95. 山茱萸 Cornus officinalis S. et Z.\n약밤은 咸從栗이라고도 하는데 尹國炳氏は 本種이 高句麗의 首都였던 平壤을 中心으로 한 地域에서 栽培되고 있는 것으로 보아 적어도 高句麗時代에 移入되었다고 推定할 수 있겠고, 本種이 北方 國境地帶에서는 栽培되지 않고 主로 江西·咸從·龍岡·成川·順安等 平壤 周邊地帶에 栽培되고 있다는 點으로 미루어 보아 本種이 中國 山東地方으로부터 海上貿易에 依하여 海岸地帶인 咸從方面에 들어와서 漸次 上記 各 地域에 퍼진 것으로 推測되며 咸從栗이란 名稱도 그 起原 즉 最初의 出發地點인 咸從을 記念하는 意味에서 부르게 된 것으로 볼 수 있을 것이라고 하였다 (55) .\n佐藤氏は 山茱萸를 朝鮮 中部原産이라 하였고 (59) 京畿道 光陵에 自生狀態가 되어 있는 곳도 있으나 이것만으로 韓國 原産으로 보기는 어렵다. 아마도 中國原産의 것이 渡來되었을 것이다.\n98. 無患子 Sapindus Mukorossi Gaetner\n無患子は 東亞 原産의 落葉木인데 (60) 渡來年代가 高麗 以前인 與否는 未詳하다.\n101. 皂莢\n皂莢의 2種이 韓土에 自生하고, Gleditschja sinensis Lamarck 조각자나무가 慶州에 植栽되고 있는데 (61) , 本種은 中國 原産으로서 아마도 唐과의 通交가 頻繁하던 新羅時代에 輸入된 것이 아닌가 한다.\n91. 栀子 Gardenia jasminoides Ellis\n常綠潤葉 灌木인데, 高麗史 奧服條에 「服梔黃衣」云云 (56) 의 記錄으로 보아 栀子는 藥用보다 染料로 더 많이 利用되었을 것으로 짐작되며, 그 渡來가 高麗 以前인 與否는 不明이다.\n104. 吳茱萸\n吳茱萸에 數種이 있는데, 그中 中國 原産인 Evodia officinalis Dode 오수유가 慶州에 植栽되고 있다 (62) 아마도 新羅時代에 中國에서 渡來된 것으로 推測된다.\n92. 淡竹(솜대) Phyllostachys nigra Munro var. Henonis Stapf.\n大形의 常綠竹으로 中國原産이다 (57) . 그 渡\n105. 柳\n(53) 三國志 魏書 東夷傳 韓條\n後韓書列傳 第75 東夷 韓條\n柳에는 種類가 많으나, 대개 수양버들(Salix\n(54) 牧野植物圖鑑 p. 660\n(58) 牧野植物圖鑑 p. 388\n(55) 尹國炳 特用樹種 p. 24\n(59) 有用植物分類學 p. 334\n(56) 高麗史 志卷 第25 與服 視朝之 服條\n(60) 有用植物分類學 p. 289\n(57) 牧野植物圖鑑 p. 881\n(61) 韓國植物圖鑑(上) p. 239\n* 理博・中央大理工大學\n(62) 韓國植物圖鑑(上) p. 236\n\nbabylonica L)을 柳의 原植物로 보고 있다 $^{(63)}$ . 本種은 北部 中國 原産으로 그 渡來年代는 未詳하다.\n109. 芋(現稱토란) Colocasia Antiquorum Schott\n토란은 熱帶 아시아 原産인데 (70) , 韓國에서 널리 栽培되기는 1950年 以後 日本 移民에 依해서이다. 開城에서 토란을 特히 秋夕에 국에 넣어 愛用하는 것은 高麗 以來의 遺風이라고 생각되며, 토란의 渡來는 高麗 以前으로 보기는 어렵지 않을가 한다.\n106. 乾藥(蓮根) Nelumbo nucifera Gaertner\n蓮은 多年生 水草로 印度·中國·필시아·오스트라리아에 分布되어 있다 (64) . 蓮은 佛教와 緣이 깊어서 寺院에는 依例히 못을 파고 蓮을 栽培하는 것으로 보아 韓土에의 渡來는 적어도 三國時代의 佛教傳來와 함께 輸入되었을 것으로 推測된다.\n110. 桃 Prunus persica Batsch\n中國原産 (71) 으로 가장 오랜 時代부터 栽培되었고 (72) , 日本서도 이미 石器時代에 桃가 있었던 것은 東京 市内에서 發掘된 同時代의 遺跡 중에 桃核이 存在한 것으로 알 수 있다고 한다 (73) . 그렇다면 中國은 日本의 中間地帶인 韓土에서도 桃는 매우 오랜 時代에 渡來하여 栽培되었다그 불 수 있을가 한다. 海東繹史에는 「新羅桃子可食性熱」이란 徐光啓(?~1633)의 農政全書를 引用하고 있다 (74) .\n107. 大棗 Zizyphus Jujuba Mill. var. inermis Rehd.\n大棗는 村落 部近에 野生化하여 自生하는 수도 있으나, 많이 栽培한다. 유럽南部, 아시아 南部, 東部原産 (65) 으로 韓土에서는 眞正한 野生狀態를 찾아볼 수 없기 때문에 渡來植物로 여겨진다. 高麗圖經에 「高麗其果實亦有來禽青李瓜桃梨棗, 味薄而形小」 (66) 라고 한것과 高麗 明宗年間(1171—97)에 季節에 따라 桑苗를 심게하고 또 漆, 栗, 栢, 梨, 棗等의 葉木도 심게하여 農家의 副業을 獎勵 (67) 한 것과 大棗가 本 鄉藥救急方에 收錄된 것으로 보아 高麗時代에 많이 栽培된 것을 알 수 있으나 그 渡來가 高麗 以前인 與否는 不明하다.\n111. 胡麻 Sesamum indicum L.\n胡麻(참깨)는 本草 綱目에 依하면 西紀前 2世紀에 漢使 張驤이 大宛에서 中國으로 가져왔다고 하나 (75) , 이는 하나의 傳說에 지나지 않는 것으로 그 確證은 없다. 藥材로서의 胡麻는 陶宏景(452~536)의 名醫別錄에 처음으로 收錄되었고 (76) , 北魏(386~534)의 賈思勰이 쓴 商民要術에도 胡麻의 이름이 보이므로 (77) 中國에서 胡麻가 5.6世紀에 栽培된 것은 確實하다.\n108. 胡桃 Juglans regia var. orientis Kitam\n宋의 蘇頌은 圖經本草(1062)에서 胡桃는 漢의 張驤이 西域에서 種子를 얻어왔다고(BC. 140~126年頃) (68) 하였으나, 이것은 하나의 傳說로서 이 이야기는 張華(232~300)가 쓴 博物誌中에 비로서 나온다 (69) . 그리고 藥材로서의 胡桃는 宋의 開資本草(968~976)에 처음으로 보이므로 韓土에의 渡來가 그보다 이르지는 못했을것이다.\nAlphonse de Candolle(1805~93)은 胡麻의 原產地와 栽培起原에 對하여 說往 說來한 뒤에 「要컨대 胡麻가 Java에서 自生하고 있는 것과\n(70) 栽培植物의 起源 p. 124\n有用植物分類學 p. 95\n(71) 牧野植物圖鑑 p. 435\n佐藤氏は 桃가 北支甘肅, 陝西省省에 걸친 黃河上流의 高原地帶 原産이라고 하였다(有用植物 分類學 p. 230)\n(63) 牧野植物圖鑑 p. 673\n(64) 大井次三郎 日本植物誌 p. 509\n佐藤正己 有用植物分類學 p. 179\n(72) 栽培植物의 起源 p. 406\n(73) 同書 p. 407\n(65) 牧野植物圖鑑 p. 345\n栽培楊物의 起源 p. 349 參照.\n(74) 海東繹史卷 第26 物產志一 果類\n(66) 宋의 徐莼 高麗圖經 第23卷 雜俗2 土産條\n(75) 本草綱目 第22卷 穀之一 胡麻條\n(67) 高麗史 志卷 第33 食貸2 農柔條\n(76) 同上\n(68) 本草綱目 第30卷 果之二\n(77) E. Bretschneider Botanicon Sinicum Vol. I, p. 78. 1882.\n(69) 栽培植物의 起源 p. 785\n\n아울러 歷史上 및 言語學上의 論證에 依하면 胡麻는 슨다列島(Sunda Is.)의 原產物이라고 생각된다」(78)고 結論하였다. 이에 對하여 B. Laufer 는 de Candolle의 슨다列島 起原說은 다만 言語學的 立場에서 본 說로서 支持할 수 없다고 하였다. 그리고 그는 胡麻屬의 故鄉을 植物學的 見地로부터 熱帶 아푸리카로 보고 있다. 즉 그곳에는 胡麻屬의 12種이 있고, 한편 印度에는 2種밖에 없다고 하였다(79). 그러나 E. Schiemann 은 印度를 胡麻의 原産地로 보고 있다(80). 日本의 牧野氏는 印度 및 埃及 原産으로 (81) 佐藤氏는 印度 原産(82)으로 보고 있다.\n\n다면 五穀의 하나인 菽中에는 小豆(赤小豆도 包含한)도 包含되어 있었을 것이오. 따라서 上記 百濟時代에 小豆類가 栽培되었음은 勿論이 오.. 3 韓의 弁辰時代에도 小豆類가 栽培되었었다고 推斷할 수 있을 것이다. 그러나 小豆類 그 中에도 赤小豆가 어느 徑路로 좇아 渡來되었는지는 알 길이 없다.\n\n114. 大豆 Glycine Max Merrill\nA. de Candolle는 大豆가 舊世界에서 4000年以前부터 栽培된 植物의 하나로서 交趾支那·日本·자바等の 原産으로 推定하였다(88). 牧野氏は 大豆가 大개 中國 原産일 것이라고 하였고 (89), 大井氏は 大豆가 돌콩(Glycine Soja Sieb. et Zucc.)의 改良品이라고 想像되고 있다고 하였으며(90), 佐藤氏は 大豆가 東亞에 野生하는 「돌콩」으로부터 由來되었다고 생각되는 오랜 作物로서 日本에의 渡來時期는 不明이라 하였다(91). 韓土에는 小豆와 함께 或은 小豆보다 일찌기 渡來되었을 것으로 짐작된다(92).\n\n韓土에는 中國을 거쳐 渡來되었을 것으로 짐작되며, 渡來 年代는 中國에서의 胡麻의 記錄이 보이기 시작한 5.6世紀 以後가 될터이므로 빨랐으면 三國時代에 渡來되었지도 모른다.\n\n112. 赤小豆 Phaseolus angularis Wight\n中國 또는 日本 原産이라고 보는 一年生 草本이다(83). 三國志 弁辰條에 「土地肥美」宜種五穀及稻(84)라 하였고, 周書 百濟條에 「五穀雜果蔬菜……之屬多同於內地」라고 하였는데, 五穀이란 果然 植物學上 어느 種類의 植物을 指稱하는 것인지 古來로 諸說이 粉粉하나 대개 麥·黍·稷·麻·菽을 五穀으로 보고 있다(85), 또 詩傳에는 黍·稷·稻·梁·禾·麻·菽·麥을 八穀이라 하였다(86). 이 五穀 또는 八穀中의 하나가 되어 있는 菽에 對하여 董仲舒는 「菽是大豆, 有兩種, 小豆名荃, 有三四種」(87)이라 하여 菽은 즉 大豆라고 보았으나 一般 玉篇等에는 菽은 衆豆 總稱이라 하였다. 菽을 衆豆의 總稱으로 본\n\n115. 菽豆 Phaselus radiatus L(P. aureus Roxb)\n녹두(綠豆)는 印度 原産의 一年草로서(98) 藥用보다도 穀物로, 또는 숙수나물용으로 많이 利用되고 있는데, 그 이름이 宋 開寶本草에 보이고 있는 것으로 미루어 高麗 以前에 渡來되었다고 보기는 어렵지 않을가 한다.\n\n116. 小麥 Triticum aestivum L.\n小麥은 考古學的으로 人類最初的 農作物의 하나이며 1萬年 以前부터 栽培되었다고 본다(94). A, de. Candolle은 舊世界에서 4000年 以前부터 栽培되는 植物로서 유크라데스江 流域 原産으로 보고 있다(95). T. dicoccoides Koern과 Aegilops squarrosa와의 交配에 依하여 생긴 것\n\n(78) 栽培植物의 起源 p. 775\n(79) B. Laufer·sinon-Iranica p. 290\n(80) E. Schiemann Entstehung der kulturpflanzen (最後附錄表) 1932.\n(81) 牧野植物圖鑑 p. 132\n(82) 有用植物分類學 p. 373\n(88) 栽培植物의 起源 p. 601~2, 811\n(83) 有用植物分類學 p. 235\n(89) 牧野植物圖鑑 p, 407\n(附註) 牧野氏는 往昔에 中國에서 日本에 傳來되었다고 하였다(牧野植物圖鑑 p. 404)\n(90) 日本植物誌 p. 693\n(91) 有用植物分類學 p. 257\n(84) 三國志 魏書 東夷傳 辯辰條\n(92) 本章 112. 走小豆條의 本文及 註 參照.\n(85) 林園經濟志 卷七 本利志 穀名致\n(93) 有用植物分類學 p. 253\n(86) 本草綱目 第24卷 穀之3 走小豆條\n(94) 農學大事典 p. 368, 養賢堂 日本 東京, 1961\n(87) 同上\n(95) 栽培植物의 起源 p. 812\n\n이라고推定되는 1年生 또는 越年生의 草本이다 (96) 麥(大小麥)은 所謂 五穀 (87) 의 一로서 三國志 弁辰條에 「土地肥美, 宜種五穀及稻」 (88) 라고 한것으로 보아 적어도 三韓時代에 小麥이 栽培되었다고 推定할 수 있다.\n다후리아 및 바이칼湖附近 (107) 에 蒿麥이 自然히 生育한다고 하였고, Meissner는 中國에도 北部印度의 山地에도 自生한다고 하였다 (108) . 그러나 A. de Candolle은 이들 地方에서의 本植物의 野生의 性質이 確實치 않다고 하였다 (109) . 그러나 그는 原產地를 表示하는 植物種의 總目錄에서는 滿洲와 中央시베리아를 原産地로 보았고 (110) , 日本學者들은 中央 아시아 原産으로 보고 있다. 그러나 Bretschneider는 中國에서 本種이 自生한다는 것은 疑心스럽다고 하였다 (111) .\n117. 黍米 Panicum miliaceum L.\n黍는 舊世界에서 4000年以前부터 栽培되는 植物로서 A. de Candolle는 에질트, 아라비아 原産으로 보았고 (90) , 牧野氏は 아마도 印度의 原産일 것이라고 하였다 (100) . 黍가 本 郷藥救急方에 收錄되었고, 高麗國經에 「其地宜黃梁, 黑黍, 寒栗, 胡麻, 二麥」이라 하였으니, 黍가 高麗時代에 栽培되었음은 勿論이오, 黍는 亦是 五穀의 一이므로 前述한 菽·麥類와 함께 적어도 三韓時代에 이미 栽培되어 있었다고 (101) 推斷할 수 있다.\n그런데 中國에서 藥草로서의 蒿麥이 宋의 嘉祐本草에 (1057~1061) 처음으로 나타나는 것으로 보아 (112) 本種의 韓土에의 移入도 高麗時代 以前으로 遡及하기는 어렵지 않을가 한다.\n120. 糯米 Oryza Sativa L. var. glutinosa Matsnm.\n118. 大麥 Hordeum vulgare L(H. sativum Jessen)\n벼 Oriza sativa L는 熱帶아시아 原産으로 보고 있는 오랜 栽培植物로서 (113) A. de Candolle에 依하면, 舊大陸에서 4000年 以前부터 栽培되고 있다고 한다 (114) . 金海貝塚에서 炭化된 쌀덩이가 發見된 것으로 보아 南韓地帶에서 적어도 貝塚時代에 稻作이 行하여졌던 것을 알 수 있다. 더우기 시루라고 생각되는 土器의 破片이 發掘되어 그 當時에 쌀 및 其他 穀物を 蒸食한 것이 아닌가 推察된다. 그런데 이 貝塚에서 漢代 王莽의 貨泉이 發見된 것으로 보아 그 年代는 第一世紀頃이라고 집작되며 (115) , 이는 三國史記 百濟 多婁王 6年(A.D 33)에 「二月 下令國南州郡 始作稻田」 (116) 한 年代와 잘 一致된다. 그런데, 中國의 奏末漢初(B.C 210~200年頃)에 中國 全土에 大動亂이 일어나 奏·燕·齊·趙의\n大麥은 自生狀態로는 찾아볼 수 없고, 그 栽培는 先史時代에 시작되었다 (102) . 裸麥은 일찌기 自生하고 있었으나, 歷史時代 以來 消滅된 種이라고 한다 (103) . A. de candolle은 温帶西部亞細亞原産으로 보고 있는 H. distichon L. (矢羽大麥)을 原基로 하여 보리와 쌀보리가 由來된 것이 아닌가 하고 疑問視하고 있다 (104) . 麥類는 黍·稷·麻·菽等 五穀의 으뜸으로 亦是 三韓時代에 이미 栽培되고 있었다고 推斷할 수 있을 것이다 (105) .\n119. 蒿麥 Fogopyrum esculentum Moench.\nMaximowicz는 아물江岸 (106) 에, Ledebour는\n(96) 有用植物分類學 p. 71\n(107) Ledebour. Fl. Rossica, 3, p. 517\n(97) 五穀에 對하여는 112走小豆條의 本文及 註 參照\n(108) Meissner Prodr, 14, p. 143\n(98) 三國志 魏書 東夷傳 弁辰條\n(109) 栽培植物의 起源 p. 653\n(99) 栽培植物의 起源 p. 812\n(110) 同書 p. 182\n(100) 牧野植物圖鑑 p. 834\n(101) 本章 112走小豆와 116小麥條 參照\n(111) Bretschneider. On Study, etc, p. 9\n(102) 栽培植物의 起源 p. 678\n(112) 本草綱目 卷22 穀之部 蕎麥條\n(103) 同上 p. 679\n(113) 有用植物分類學 pp. 67\n(104) 同上 p. 812\n(114) 栽培植物의 起源 p. 708, 813\n(105) 本章 112走小豆, 116小麥, 117黍條 參照\n(115) 金海貝塚發掘調查報告 pp. 2 5. 38, 45.\n(106) Maximowicz Primitiae fl. Amur. p.236, 1859\n(116) 三國史記 百濟本紀 第1 多婁王 6年條.\n\n民戶 數萬口가 朝鮮으로 來投하였으므로 (117), 稻作이 이매에 傳來될 機會가 있었는지도 모르겠고, 또는 三國志 辨辰條에 「土地肥美, 宜種五穀及稻」(118)에 依하면 金海貝塚時代보다도 이른 時期에 稻作이 既存되었다고 볼수도 있다.\n自認하였다고 하였고 $^{(121)}$ , 다음 安藤氏の 説에 對하여 는 漢書地理 志楚地條의 「江南地廣, 或火耕水轉, 民食魚稻, 以漁獵山伐爲業」 $^{(122)}$ 을引用하여 「經濟的으르 불매 자못 自然的 好條件을 갖춘 地帶라고 보지않으면 아니된다. 그런데何故로 그들은 北九州 或은 南朝鮮에 移住하지\n않으면 아니되었겠는가, 나는 諒解하기 困難하다」 (123)고 하였다.\n女漢醫師의 辯 韓 熙 淑\n우리 女漢医師에도 긍지와 自資가 없을수 없으나 막상 原稿 청탁을 받고 보니 원래 글 쓰는 소질이 없는 나로서 걱정이 앞 서지 않을 수 없습니다.\n또 國分直一氏は 「内地 型稻作의 故郷으로서는 安藤廣太郎 博士等 農學者에 依한 江南說을 重視하나, 傳來經路로서는 東南沿岸地方——特히 山東半島沿岸의 調查는重要하다고 생각한다——으로부터 西南鮮에 미치고 南下하여 北九州에 미친것이라」고 하였는데 (124) 이 說에 對하여 鑄方 氏は 說往說來에 「中國 東南沿岸을 北上한 稻作民에 依하여, 西鮮의 稻作이 傳來되었다고 하는 國分氏의 所論에 對하여도 贊意를 表할수는 없다.」(125)고 하였다. 鑄方氏は 繼續하여 그러면 朝鮮에 있어서의 稻作의 起源은 어데서 求할 것인가 말하면서, 支那의 文獻을 例舉하여 北支那에 關한 限 稻는 貴族的 穀物이었다고 생각된다고 하였고 (126), 그는 다시 三國史記 百齊本紀의 記錄을 引用하여, 朝鮮에 있어서도 稻가(127) 貴族的 食糧이었다고 생각된다고 하였다.\n漢医師라 하면 나이가 지긋한 老人들 만으로 연상하는 우리 社会의 認識이 아직도 남아 있어 간혹 우리 医院에 찾아오는 患者中에서 医師 선생님 계시느냐고 묻기가 일수입니다. 그때마다 입장이 난처해 질수 밖에 없으며 보람 없는 自己를 내 세우게됩니다. 女子도 漢医師가 있느냐는 의아심을 가지며 언제 漢文 工夫를하여서 漢医師가 되었냐는 것입니다.\n서울만도 수십명의 女漢医師가 開業을 하고 있으니 이런 경우는 비단 내게탄 있는일이 아닐줄 압니다 그러니 우리의 地位와 權威를 為해서라도 하루 속히 女漢医師들의 결속이 必要하다고 봅니다. 그래서 우리들이 다 할라 国民保健은 勿論, 學術과 臨床의 發展을 가져와야 할 것입니다 오늘의 漢医学이 世界医学으로 뻗어가고 있는 이 다당에 우리 女性들도 國內的인 認識과 國際舞臺에 進出을 為하여 더욱 前進해야 할 것입니다.\n끝으로 女漢医師로서 반드시 알아야할 助産의 措置方法을 平素 경험한 臨床을 発表합니다. 이는 後産을 못할때에 태줄을 꼭 매고 産母에게 한 냉수 한 컵 마시게 하고, 찬 수건을 배꼽 밑에 대고 産母左便에 앉아서 바른 손바닥으로 살을 원형으로 늘어주면 子宮이 수축되어 만탄하고, 둥그렇게 둥쳐 진다 이때에 여덟 손가락 골을 子宮底에 대고 下向으로 밀면 胎가 나온다, 엄지 손꾸락 둘은 腹部에가 만이 대게 되며 万若 이렇게 하여도 안나오면 또 배 률 가만가단 문질러서 둥칠때에 밀어야 합니다 또는 右側 손으로는 태줄을 쥐고 右手로는 子宮底를 下向 하여 밀며 줄을 움직이면서 잡아 다리면됩니다 반드시 주의 할것은 ①뒷줄 끝을 꼭 랩것 ②子宮이 둥칠 때에 실행할것 ③출해서 덤비지 달것 ④産母를 반드시 뒤여서 할것 ⑤뒷줄을 左右로 움직이면서 잡아 당질것 ⑥冷水を 먹일것 ⑦腹部가 물렁물렁하면 內診하여야 할것 등이다,\n먼저 濱田氏의 說에 對하여는 그 自身이 그 誤謬임을\n(117) 三國志 魏書 30 東夷傳 瀛條에 「陳勝等起, 天下叛, 秦·燕·齊·趙民, 避地朝鮮, 數萬口」三國史記 新羅本紀 第1 始祖 朴氏 38年條에 「前此, 中國之人, 苦秦乳, 東來者衆多, 處馬韓東, 與辰韓雜居, 至是寢盛」\n(118) 三國志 魏書 東夷傳 ◇ 辰條, 同韓條\n※ 李淵淳先生에게 바통을 넘깁니다\n\n(119) 濱田秀男 稻의 出來並分布이 對하여 「農業 及 園藝」 第10卷 7號, 8號\n(123) 前揭 朝鮮學報 p.4\n(124) 國分直一 我國古代稱作의 系統 p. 48\n(120) 安藤廣太郎 日本古代稻作史雜考 1. 稻의 傳來1951\n(125) 朝鮮學報 第18輯 p. 16\n(121) 鑄方貞亮 朝鮮에서의 稻栽培의 起源 朝鮮學報 第18輯 p. 2 (1961)\n(126) 上揭書 p.18\n(127) 上揭書 p.20\n(122) 前漢書 地理志 第 8下 楚地條\n(128) 上揭書 p.23",
+  "modern_translation": "향약구급방의 방중향약목 연구 (4)\n이덕봉*\n\n90. 율(栗) Castanea crenata S. et Z.\n율(栗)이 고려 이전인지 여부는 미상이다.\n『위서(魏書)』 한전(韓條)에 \"큰 율이 나와 배만큼 크다(出大栗大如梨)\"(53)라고 한 것을 보면, 수천 년 전 삼한시대에 이미 대형 율이 산출되었음을 알 수 있다. 그러나 중국에는 한국 땅에 나는 Castanea crenata는 나지 않고 C. Bungeana 약밤을 비롯하여 여러 종이 있는데, 그중 C. Bungeana가 한국 땅에 도래되었고, 이 종을 중국 율의 원종으로 보는 이도 있다(54). 약밤의 도래에 대하여 약간 고찰해 보고자 한다.\n\n93. 지실(枳實)\n탱자(Poncirus trifoliata Rafin)는 진정한 지가 아니고 대용품이라고 보는 학자도 있으나(58), 본종이 한국, 일본, 중국에서 지실, 지각으로 사용되고 있다. 탱자는 중국 원산이며 도래 연대가 고려 이전인지 여부는 알 수 없다.\n\n95. 산수유(山茱萸) Cornus officinalis S. et Z.\n약밤은 함종율(咸從栗)이라고도 하는데, 윤국병(尹國炳) 씨는 본종이 고구려의 수도였던 평양을 중심으로 한 지역에서 재배되고 있는 것으로 보아 적어도 고구려시대에 이입되었다고 추정할 수 있겠고, 본종이 북방 국경지대에서는 재배되지 않고 주로 강서·함종·용강·성천·순안 등 평양 주변 지대에 재배되고 있다는 점으로 미루어 보아 본종이 중국 산동지방으로부터 해상 무역에 의하여 해안지대인 함종 방면에 들어와서 점차 상기 각 지역에 퍼진 것으로 추측되며, 함종율이란 명칭도 그 기원 즉 최초의 출발 지점인 함종을 기념하는 의미에서 부르게 된 것으로 볼 수 있을 것이라고 하였다(55).\n\n98. 무환자(無患子) Sapindus Mukorossi Gaetner\n무환자는 동아 원산의 낙엽목인데(60) 도래 연대가 고려 이전인지 여부는 미상이다.\n\n101. 조협(皂莢)\n조협의 2종이 한국 땅에 자생하고, 조각자나무(Gleditschja sinensis Lamarck)가 경주에 식재되고 있는데(61), 본종은 중국 원산으로서 아마도 당과의 통교가 빈번하던 신라시대에 수입된 것이 아닌가 한다.\n\n91. 치자(栀子) Gardenia jasminoides Ellis\n상록 윤엽 관목인데, 『고려사』 오복조(奧服條)에 \"치황의(梔黃衣)를 입었다(服梔黃衣)\" 운운(56)의 기록으로 보아 치자는 약용보다 염료로 더 많이 이용되었을 것으로 짐작되며, 그 도래가 고려 이전인지 여부는 불명이다.\n\n104. 오수유(吳茱萸)\n오수유에는 여러 종이 있는데, 그중 중국 원산의 Evodia officinalis Dode 오수유가 경주에 식재되고 있다(62). 아마도 신라시대에 중국에서 도래된 것으로 추측된다.\n\n92. 담죽(淡竹, 솜대) Phyllostachys nigra Munro var. Henonis Stapf.\n대형 상록죽으로 중국 원산이다(57). 그 도래\n\n105. 유(柳)\n유에는 종류가 많으나, 대개 수양버들(Salix\n\n(53) 『삼국지』 위서 동이전 한전\n『후한서』 열전 제75 동이 한전\n(54) 목야식물도감 p. 660\n(55) 윤국병 특용수종 p. 24\n(56) 『고려사』 지권 제25 여복 시조지 복조\n(57) 목야식물도감 p. 881\n* 이학박사·중앙대 이공대\n\n(58) 목야식물도감 p. 388\n(59) 유용식물분류학 p. 334\n(60) 유용식물분류학 p. 289\n(61) 한국식물도감(상) p. 239\n(62) 한국식물도감(상) p. 236\n\nbabylonica L)을 유의 원식물로 보고 있다(63). 본종은 북부 중국 원산으로 그 도래 연대는 미상하다.\n\n109. 우(芋, 현칭 토란) Colocasia Antiquorum Schott\n토란은 열대 아시아 원산인데(70), 한국에서 널리 재배되기는 1950년 이후 일본 이민에 의한 것이다. 개성에서 토란을 특히 추석에 국에 넣어 애용하는 것은 고려 이래의 유풍이라고 생각되며, 토란의 도래는 고려 이전으로 보기는 어렵지 않을까 한다.\n\n106. 건약(乾藥, 연근) Nelumbo nucifera Gaertner\n연은 다년생 수초로 인도·중국·페르시아·오스트레일리아에 분포되어 있다(64). 연은 불교와 인연이 깊어서 사원에는 의례히 못을 파고 연을 재배하는 것으로 보아 한국 땅에의 도래는 적어도 삼국시대의 불교 전래와 함께 수입되었을 것으로 추측된다.\n\n110. 도(桃) Prunus persica Batsch\n중국 원산(71)으로 가장 오랜 시대부터 재배되었고(72), 일본에서도 이미 석기시대에 도가 있었던 것은 도쿄 시내에서 발굴된 동시대의 유적 중에 도핵이 존재한 것으로 알 수 있다고 한다(73). 그렇다면 중국은 일본의 중간지대인 한국 땅에서도 도는 매우 오랜 시대에 도래하여 재배되었다고 볼 수 있지 않을까 한다. 『해동역사』에는 \"신라 도자는 먹을 수 있고 성질이 뜨겁다(新羅桃子可食性熱)\"라는 서광계(?~1633)의 『농정전서』를 인용하고 있다(74).\n\n111. 대조(大棗) Zizyphus Jujuba Mill. var. inermis Rehd.\n대조는 촌락 부근에 야생화하여 자생하는 수도 있으나, 많이 재배한다. 유럽 남부, 아시아 남부, 동부 원산(65)으로 한국 땅에서는 진정한 야생 상태를 찾아볼 수 없기 때문에 도래 식물로 여겨진다. 『고려도경』에 \"고려 그 과실은 또한 래금·청이·과·도·이·조가 있다, 맛이 엷고 모양이 작다(高麗其果實亦有來禽青李瓜桃梨棗, 味薄而形小)\"(66)라고 한 것과 고려 명종 연간(1171—97)에 계절에 따라 상묘를 심게 하고 또 칠·율·백·이·조 등의 잎과 나무도 심게 하여 농가의 부업을 장려(67)한 것과 대조가 본 『향약구급방』에 수록된 것으로 보아 고려시대에 많이 재배된 것을 알 수 있으나 그 도래가 고려 이전인지 여부는 불명이다.\n\n112. 적소두(赤小豆) Phaseolus angularis Wight\n중국 또는 일본 원산이라고 보는 일년생 초본이다(83). 『삼국지』 변진조에 \"토지가 비옥하고 아름다워 오곡과 벼를 심기에 적합하다(土地肥美, 宜種五穀及稻)\"(84)라 하였고, 『주서』 백제조에 \"오곡·잡과·채소……의 종류가 내지(중국)와 같은 것이 많다(五穀雜果蔬菜……之屬多同於內地)\"라고 하였는데, 오곡이란 과연 식물학상 어느 종류의 식물을 지칭하는 것인지 예로부터 여러 설이 분분하나 대개 맥·서·직·마·숙을 오곡으로 보고 있다(85), 또 『시전』에는 서·직·도·양·화·마·숙·맥을 팔곡이라 하였다(86). 이 오곡 또는 팔곡 중의 하나가 되어 있는 숙(菽)에 대하여 동중서는 \"숙은 대두이다, 두 종류가 있으니 소두를 전(荃)이라 하고 서너 종류가 있다(菽是大豆, 有兩種, 小豆名荃, 有三四種)\"(87)라 하여 숙은 즉 대두라고 보았으나 일반 『옥편』 등에는 숙은 여러 콩의 총칭이라 하였다. 숙을 여러 콩의 총칭으로 본다면 오곡의 하나인 숙 중에는 소두(적소두도 포함한)도 포함되어 있었을 것이오. 따라서 상기 백제시대에 소두류가 재배되었음은 물론이오, 삼한의 변진시대에도 소두류가 재배되었었다고 추단할 수 있을 것이다. 그러나 소두류 그 중에도 적소두가 어느 경로로 따라 도래되었는지는 알 길이 없다.\n\n114. 대두(大豆) Glycine Max Merrill\nA. de Candolle은 대두가 구세계에서 4000년 이전부터 재배된 식물의 하나로서 교지지나·일본·자바 등의 원산으로 추정하였다(88). 목야씨는 대두가 대개 중국 원산일 것이라고 하였고(89), 대이씨는 대두가 돌콩(Glycine Soja Sieb. et Zucc.)의 개량품이라고 상상되고 있다고 하였으며(90), 사토씨는 대두가 동아에 야생하는 \"돌콩\"으로부터 유래되었다고 생각되는 오랜 작물로서 일본에의 도래 시기는 불명이라 하였다(91). 한국 땅에는 소두와 함께 혹은 소두보다 일찍이 도래되었을 것으로 짐작된다(92).\n\n115. 숙두(菽豆) Phaselus radiatus L(P. aureus Roxb)\n녹두(綠豆)는 인도 원산의 일년초로서(98) 약용보다도 곡물로, 또는 숙주나물용으로 많이 이용되고 있는데, 그 이름이 송 『개보본초』에 보이고 있는 것으로 미루어 고려 이전에 도래되었다고 보기는 어렵지 않을까 한다.\n\n116. 소맥(小麥) Triticum aestivum L.\n소맥은 고고학적으로 인류 최초의 농작물 중 하나이며 1만 년 이전부터 재배되었다고 본다(94). A. de Candolle은 구세계에서 4000년 이전부터 재배되는 식물로서 유프라테스강 유역 원산으로 보고 있다(95). T. dicoccoides Koern과 Aegilops squarrosa와의 교배에 의하여 생긴 것\n\n(70) 재배식물의 기원 p. 124\n(71) 목야식물도감 p. 435\n(72) 재배식물의 기원 p. 406\n(73) 동책 p. 407\n(74) 『해동역사』 권 제26 물산지일 과류\n(63) 목야식물도감 p. 673\n(64) 대이차삼랑 일본식물지 p. 509\n(65) 목야식물도감 p. 345\n(66) 송의 서긍 『고려도경』 제23권 잡속2 토산조\n(67) 『고려사』 지권 제33 식화2 농조\n(75) 『본초강목』 제22권 곡지일 호마조\n(76) 동상\n(77) E. Bretschneider Botanicon Sinicum Vol. I, p. 78. 1882.\n(78) 재배식물의 기원 p. 775\n(79) B. Laufer·Sino-Iranica p. 290\n(80) E. Schiemann Entstehung der kulturpflanzen (최후부록표) 1932.\n(81) 목야식물도감 p. 132\n(82) 유용식물분류학 p. 373\n(83) 유용식물분류학 p. 235\n(84) 『삼국지』 위서 동이전 변진조\n(85) 『임원경제지』 권칠 본리지 곡명치\n(86) 『본초강목』 제24권 곡지3 적소두조\n(87) 동상\n(88) 재배식물의 기원 p. 601~2, 811\n(89) 목야식물도감 p. 407\n(부주) 목야씨는 왕석에 중국에서 일본에 전래되었다고 하였다(목야식물도감 p. 404)\n(90) 일본식물지 p. 693\n(91) 유용식물분류학 p. 257\n(92) 본장 112. 적소두조의 본문 및 주 참조.\n(93) 유용식물분류학 p. 253\n(94) 농학대사전 p. 368, 양현당 일본 도쿄, 1961\n(95) 재배식물의 기원 p. 812\n\n이라고 추정되는 일년생 또는 월년생의 초본이다(96). 맥(대소맥)은 소위 오곡(87)의 하나로서 『삼국지』 변진조에 \"토지가 비옥하고 아름다워 오곡과 벼를 심기에 적합하다(土地肥美, 宜種五穀及稻)\"(88)라고 한 것으로 보아 적어도 삼한시대에 소맥이 재배되었다고 추정할 수 있다.\n\n117. 서미(黍米) Panicum miliaceum L.\n서는 구세계에서 4000년 이전부터 재배되는 식물로서 A. de Candolle은 에집트, 아라비아 원산으로 보았고(90), 목야씨는 아마도 인도의 원산일 것이라고 하였다(100). 서가 본 『향약구급방』에 수록되었고, 『고려도경』에 \"그 땅은 황량·흑서·한율·호마가 적합하다(其地宜黃梁, 黑黍, 寒栗, 胡麻, 二麥)\"라 하였으니, 서가 고려시대에 재배되었음은 물론이오, 서는 역시 오곡의 하나이므로 전술한 숙·맥류와 함께 적어도 삼한시대에 이미 재배되어 있었다고(101) 추단할 수 있다.\n\n118. 대맥(大麥) Hordeum vulgare L(H. sativum Jessen)\n대맥은 자생 상태로는 찾아볼 수 없고, 그 재배는 선사시대에 시작되었다(102). 나맥은 일찍이 자생하고 있었으나, 역사시대 이래 소멸된 종이라고 한다(103). A. de Candolle은 온대서부아시아 원산으로 보고 있는 H. distichon L.(이삭대맥)을 원기로 하여 보리와 쌀보리가 유래된 것이 아닌가 하고 의문시하고 있다(104). 맥류는 서·직·마·숙 등 오곡의 으뜸으로 역시 삼한시대에 이미 재배되고 있었다고 추단할 수 있을 것이다(105).\n\n119. 호맥(蒿麥) Fogopyrum esculentum Moench.\nMaximowicz는 아무르강안(106)에, Ledebour는\n\n(96) 유용식물분류학 p. 71\n(97) 오곡에 대하여는 112 적소두조의 본문 및 주 참조\n(98) 『삼국지』 위서 동이전 변진조\n(99) 재배식물의 기원 p. 812\n(100) 목야식물도감 p. 834\n(101) 본장 112 적소두와 116 소맥조 참조\n(102) 재배식물의 기원 p. 678\n(103) 동상 p. 679\n(104) 동상 p. 812\n(105) 본장 112 적소두, 116 소맥, 117 서조 참조\n(106) Maximowicz Primitiae fl. Amur. p.236, 1859\n(107) Ledebour. Fl. Rossica, 3, p. 517\n(108) Meissner Prodr, 14, p. 143\n(109) 재배식물의 기원 p. 653\n(110) 동상 p. 182\n(111) Bretschneider. On Study, etc, p. 9\n(112) 『본초강목』 권22 곡지부 교맥조\n\n다후리아 및 바이칼호 부근(107)에 호맥이 자연히 생육한다고 하였고, Meissner는 중국에도 북부 인도의 산지에도 자생한다고 하였다(108). 그러나 A. de Candolle은 이들 지방에서의 본 식물의 야생 성질이 확실치 않다고 하였다(109). 그러나 그는 원산지를 표시하는 식물종 총목록에서는 만주와 중앙시베리아를 원산지로 보았고(110), 일본 학자들은 중앙 아시아 원산으로 보고 있다. 그러나 Bretschneider는 중국에서 본 종이 자생한다는 것은 의심스럽다고 하였다(111).\n그런데 중국에서 약초로서의 호맥이 송의 『가우본초』(1057~1061)에 처음으로 나타나는 것으로 보아(112) 본 종의 한국 땅에의 이입도 고려시대 이전으로 소급하기는 어렵지 않을까 한다.\n\n120. 나미(糯米) Oryza Sativa L. var. glutinosa Matsum.\n벼(Oriza sativa L)는 열대 아시아 원산으로 보고 있는 오랜 재배식물로서(113) A. de Candolle에 의하면, 구대륙에서 4000년 이전부터 재배되고 있다고 한다(114). 김해 패총에서 탄화된 쌀덩이가 발견된 것으로 보아 남한 지대에서 적어도 패총시대에 도작이 행하여졌던 것을 알 수 있다. 더욱이 시루라고 생각되는 토기의 파편이 발굴되어 그 당시에 쌀 및 기타 곡물을 증식한 것이 아닌가 추찰된다. 그런데 이 패총에서 한대 왕망의 화천(貨泉)이 발견된 것으로 보아 그 연대는 제1세기경이라고 짐작되며(115), 이는 『삼국사기』 백제 다루왕 6년(A.D 33)에 \"2월, 나라 남쪽 주군에 명령하여 비로소 논을 만들었다(二月 下令國南州郡 始作稻田)\"(116)한 연대와 잘 일치된다. 그런데, 중국의 진말한초(B.C 210~200년경)에 중국 전토에 대동이 일어나 진·연·제·조의\n\n(113) 유용식물분류학 pp. 67\n(114) 재배식물의 기원 p. 708, 813\n(115) 김해패총발굴조사보고 pp. 25, 38, 45.\n(116) 『삼국사기』 백제본기 제1 다류왕 6년조.\n\n민호 수만 구가 조선으로 내투하였으므로(117), 도작이 이 때에 전래될 기회가 있었는지도 모르겠고, 또는 『삼국지』 변진조에 \"토지가 비옥하고 아름다워 오곡과 벼를 심기에 적합하다(土地肥美, 宜種五穀及稻)\"(118)에 의하면 김해 패총 시대보다도 이른 시기에 도작이 기존되었다고 볼 수도 있다.\n\n먼저 하마다씨(濱田氏)의 설에 대하여는 그 자신이 그 오류임을\n\n(117) 『삼국지』 위서 30 동이전 한조에 \"진승 등이 일어나 천하가 반하니 진·연·제·조민이 피하여 조선으로 왔는데 수만호였다(陳勝等起, 天下叛, 秦·燕·齊·趙民, 避地朝鮮, 數萬口)\", 『삼국사기』 신라본기 제1 시조 박씨 38년조에 \"이에 앞서 중국인이 진의 고통을 견디지 못하여 동쪽으로 온 자가 많아 마한 동쪽에 살면서 진한과 섞여 살았는데 이에 이르러 점점 번성하였다(前此, 中國之人, 苦秦乳, 東來者衆多, 處馬韓東, 與辰韓雜居, 至是寢盛)\"\n(118) 『삼국지』 위서 동이전 변진조, 동 한전\n※ 이연순 선생에게 바통을 넘깁니다\n\n(119) 하마다 히데오(濱田秀男) 『벼의 출현과 분포에 대하여』 『농업 및 원예』 제10권 7호, 8호\n(120) 안도 히로타로(安藤廣太郎) 『일본 고대 도작사 잡고 1. 벼의 전래』 1951\n(121) 주조방정량(鑄方貞亮) 『조선에서의 도재배의 기원』 『조선학보』 제18집 p. 2 (1961)\n(122) 『전한서』 지리지 제8하 초지조\n(123) 전게 『조선학보』 p.4\n(124) 구분직일(國分直一) 『우리 나라 고대 도작의 계통』 p. 48\n(125) 『조선학보』 제18집 p. 16\n(126) 상게서 p.18\n(127) 상게서 p.20\n(128) 상게서 p.23\n\n자인하였다고 하였고(121), 다음 안도씨의 설에 대하여는 주조방씨가 설왕설래에 『한서』 지리지 초지조의 \"강남은 땅이 넓고 혹은 화경수전하여 백성이 물고기와 벼를 먹고, 어로와 사냥, 산벌로 업을 삼는다(江南地廣, 或火耕水轉, 民食魚稻, 以漁獵山伐爲業)\"(122)를 인용하여 \"경제적으로 볼 때 자못 자연적 호조건을 갖춘 지대라고 보지 않으면 안 된다. 그런데 어째서 그들은 북규슈 혹은 남조선에 이주하지 않으면 아니 되었겠는가, 나는 양해하기 곤란하다(123)\"고 하였다.\n\n구분직일씨는 \"내지형 도작의 고향으로서는 안도광태랑 박사 등 농학자에 의한 강남설을 중시하나, 전래 경로로서는 동남 연안 지방——특히 산동반도 연안의 조사는 중요하다고 생각한다——으로부터 서남선에 미치고 남하하여 북규슈에 미친 것이라\"고 하였는데(124) 이 설에 대하여 주조방씨는 설왕설래에 \"중국 동남 연안을 북상한 도작민에 의하여, 서선의 도작이 전래되었다고 하는 구분씨의 소론에 대하여도 찬의를 표할 수는 없다.\"(125)고 하였다. 주조방씨는 계속하여 그러면 조선에 있어서의 도작의 기원은 어디서 구할 것인가 말하면서, 지나의 문헌을 예거하여 북지나에 관한 한 도는 귀족적 곡물이었다고 생각된다고 하였고(126), 그는 다시 『삼국사기』 백제본기의 기록을 인용하여, 조선에 있어서도 도가(127) 귀족적 식량이었다고 생각된다고 하였다.\n\n여한의사(女漢醫師)의 변(辯) 한희숙(韓熙淑)\n우리 여한의사에도 긍지와 자부가 없을 수 없으나 막상 원고 청탁을 받고 보니 원래 글 쓰는 소질이 없는 나로서 걱정이 앞서지 않을 수 없습니다.\n\n서울만도 수십 명의 여한의사가 개업을 하고 있으니 이런 경우는 비단 내게만 있는 일이 아닐 줄 압니다. 그러니 우리의 지위와 권위를 위해서라도 하루 속히 여한의사들의 결속이 필요하다고 봅니다. 그래서 우리들이 다 함께 국민 보건은 물론, 학술과 임상의 발전을 가져와야 할 것입니다. 오늘의 한의학이 세계 의학으로 뻗어가고 있는 이 마당에 우리 여성들도 국내적인 인식과 국제 무대에 진출을 위하여 더욱 전진해야 할 것입니다.\n\n끝으로 여한의사로서 반드시 알아야 할 조산의 조치 방법을 평소 경험한 임상을 발표합니다. 이는 후산을 못할 때에 태줄을 꼭 매고 산모에게 냉수 한 컵 마시게 하고, 찬 수건을 배꼽 밑에 대고 산모 왼쪽에 앉아서 바른 손바닥으로 살을 원형으로 눌러주면 자궁이 수축되어 만탄하고, 둥그렇게 둥쳐진다. 이때에 여덟 손가락 끝을 자궁저에 대고 하향으로 밀면 태가 나온다. 엄지손가락 둘은 복부에 많이 대게 되며 만약 이렇게 하여도 안 나오면 또 배를 가만히 문질러서 둥칠 때에 밀어야 합니다. 또는 오른쪽 손으로는 태줄을 쥐고 오른손으로는 자궁저를 하향하여 밀며 줄을 움직이면서 잡아 당기면 됩니다. 반드시 주의할 것은 ①뒷줄 끝을 꼭 맬 것 ②자궁이 둥칠 때에 실행할 것 ③서둘러서 덤비지 말 것 ④산모를 반드시 눕혀서 할 것 ⑤뒷줄을 좌우로 움직이면서 잡아 당길 것 ⑥냉수를 먹일 것 ⑦복부가 물렁물렁하면 내진하여야 할 것 등이다.\n\n먼저 하마다씨의 설에 대하여는 그 자신이 그 오류임을 자인하였다고 하였고(121), 다음 안도씨의 설에 대하여는 주조방씨가 설왕설래에 『한서』 지리지 초지조의 \"강남은 땅이 넓고 혹은 화경수전하여 백성이 물고기와 벼를 먹고, 어로와 사냥, 산벌로 업을 삼는다(江南地廣, 或火耕水轉, 民食魚稻, 以漁獵山伐爲業)\"(122)를 인용하여 \"경제적으로 볼 때 자못 자연적 호조건을 갖춘 지대라고 보지 않으면 안 된다. 그런데 어째서 그들은 북규슈 혹은 남조선에 이주하지 않으면 아니 되었겠는가, 나는 양해하기 곤란하다(123)\"고 하였다.\n\n구분직일씨는 \"내지형 도작의 고향으로서는 안도광태랑 박사 등 농학자에 의한 강남설을 중시하나, 전래 경로로서는 동남 연안 지방——특히 산동반도 연안의 조사는 중요하다고 생각한다——으로부터 서남선에 미치고 남하하여 북규슈에 미친 것이라\"고 하였는데(124) 이 설에 대하여 주조방씨는 설왕설래에 \"중국 동남 연안을 북상한 도작민에 의하여, 서선의 도작이 전래되었다고 하는 구분씨의 소론에 대하여도 찬의를 표할 수는 없다.\"(125)고 하였다. 주조방씨는 계속하여 그러면 조선에 있어서의 도작의 기원은 어디서 구할 것인가 말하면서, 지나의 문헌을 예거하여 북지나에 관한 한 도는 귀족적 곡물이었다고 생각된다고 하였고(126), 그는 다시 『삼국사기』 백제본기의 기록을 인용하여, 조선에 있어서도 도가(127) 귀족적 식량이었다고 생각된다고 하였다.\n\n여한의사(女漢醫師)의 변(辯) 한희숙(韓熙淑)\n우리 여한의사에도 긍지와 자부가 없을 수 없으나 막상 원고 청탁을 받고 보니 원래 글 쓰는 소질이 없는 나로서 걱정이 앞서지 않을 수 없습니다.\n\n서울만도 수십 명의 여한의사가 개업을 하고 있으니 이런 경우는 비단 내게만 있는 일이 아닐 줄 압니다. 그러니 우리의 지위와 권위를 위해서라도 하루 속히 여한의사들의 결속이 필요하다고 봅니다. 그래서 우리들이 다 함께 국민 보건은 물론, 학술과 임상의 발전을 가져와야 할 것입니다. 오늘의 한의학이 세계 의학으로 뻗어가고 있는 이 마당에 우리 여성들도 국내적인 인식과 국제 무대에 진출을 위하여 더욱 전진해야 할 것입니다.\n\n끝으로 여한의사로서 반드시 알아야 할 조산의 조치 방법을 평소 경험한 임상을 발표합니다. 이는 후산을 못할 때에 태줄을 꼭 매고 산모에게 냉수 한 컵 마시게 하고, 찬 수건을 배꼽 밑에 대고 산모 왼쪽에 앉아서 바른 손바닥으로 살을 원형으로 눌러주면 자궁이 수축되어 만탄하고, 둥그렇게 둥쳐진다. 이때에 여덟 손가락 끝을 자궁저에 대고 하향으로 밀면 태가 나온다. 엄지손가락 둘은 복부에 많이 대게 되며 만약 이렇게 하여도 안 나오면 또 배를 가만히 문질러서 둥칠 때에 밀어야 합니다. 또는 오른쪽 손으로는 태줄을 쥐고 오른손으로는 자궁저를 하향하여 밀며 줄을 움직이면서 잡아 당기면 됩니다. 반드시 주의할 것은 ①뒷줄 끝을 꼭 맬 것 ②자궁이 둥칠 때에 실행할 것 ③서둘러서 덤비지 말 것 ④산모를 반드시 눕혀서 할 것 ⑤뒷줄을 좌우로 움직이면서 잡아 당길 것 ⑥냉수를 먹일 것 ⑦복부가 물렁물렁하면 내진하여야 할 것 등이다.\n\n먼저 하마다씨의 설에 대하여는 그 자신이 그 오류임을 자인하였다고 하였고(121), 다음 안도씨의 설에 대하여는 주조방씨가 설왕설래에 『한서』 지리지 초지조의 \"강남은 땅이 넓고 혹은 화경수전하여 백성이 물고기와 벼를 먹고, 어로와 사냥, 산벌로 업을 삼는다(江南地廣, 或火耕水轉, 民食魚稻, 以漁獵山伐爲業)\"(122)를 인용하여 \"경제적으로 볼 때 자못 자연적 호조건을 갖춘 지대라고 보지 않으면 안 된다. 그런데 어째서 그들은 북규슈 혹은 남조선에 이주하지 않으면 아니 되었겠는가, 나는 양해하기 곤란하다(123)\"고 하였다.\n\n구분직일씨는 \"내지형 도작의 고향으로서는 안도광태랑 박사 등 농학자에 의한 강남설을 중시하나, 전래 경로로서는 동남 연안 지방——특히 산동반도 연안의 조사는 중요하다고 생각한다——으로부터 서남선에 미치고 남하하여 북규슈에 미친 것이라\"고 하였는데(124) 이 설에 대하여 주조방씨는 설왕설래에 \"중국 동남 연안을 북상한 도작민에 의하여, 서선의 도작이 전래되었다고 하는 구분씨의 소론에 대하여도 찬의를 표할 수는 없다.\"(125)고 하였다. 주조방씨는 계속하여 그러면 조선에 있어서의 도작의 기원은 어디서 구할 것인가 말하면서, 지나의 문헌을 예거하여 북지나에 관한 한 도는 귀족적 곡물이었다고 생각된다고 하였고(126), 그는 다시 『삼국사기』 백제본기의 기록을 인용하여, 조선에 있어서도 도가(127) 귀족적 식량이었다고 생각된다고 하였다.\n\n여한의사(女漢醫師)의 변(辯) 한희숙(韓熙淑)\n우리 여한의사에도 긍지와 자부가 없을 수 없으나 막상 원고 청탁을 받고 보니 원래 글 쓰는 소질이 없는 나로서 걱정이 앞서지 않을 수 없습니다.\n\n서울만도 수십 명의 여한의사가 개업을 하고 있으니 이런 경우는 비단 내게만 있는 일이 아닐 줄 압니다. 그러니 우리의 지위와 권위를 위해서라도 하루 속히 여한의사들의 결속이 필요하다고 봅니다. 그래서 우리들이 다 함께 국민 보건은 물론, 학술과 임상의 발전을 가져와야 할 것입니다. 오늘의 한의학이 세계 의학으로 뻗어가고 있는 이 마당에 우리 여성들도 국내적인 인식과 국제 무대에 진출을 위하여 더욱 전진해야 할 것입니다.\n\n끝으로 여한의사로서 반드시 알아야 할 조산의 조치 방법을 평소 경험한 임상을 발표합니다. 이는 후산을 못할 때에 태줄을 꼭 매고 산모에게 냉수 한 컵 마시게 하고, 찬 수건을 배꼽 밑에 대고 산모 왼쪽에 앉아서 바른 손바닥으로 살을 원형으로 눌러주면 자궁이 수축되어 만탄하고, 둥그렇게 둥쳐진다. 이때에 여덟 손가락 끝을 자궁저에 대고 하향으로 밀면 태가 나온다. 엄지손가락 둘은 복부에 많이 대게 되며 만약 이렇게 하여도 안 나오면 또 배를 가만히 문질러서 둥칠 때에 밀어야 합니다. 또는 오른쪽 손으로는 태줄을 쥐고 오른손으로는 자궁저를 하향하여 밀며 줄을 움직이면서 잡아 당기면 됩니다. 반드시 주의할 것은 ①뒷줄 끝을 꼭 맬 것 ②자궁이 둥칠 때에 실행할 것 ③서둘러서 덤비지 말 것 ④산모를 반드시 눕혀서 할 것 ⑤뒷줄을 좌우로 움직이면서 잡아 당길 것 ⑥냉수를 먹일 것 ⑦복부가 물렁물렁하면 내진하여야 할 것 등이다."
+ },
+ "summary": "이 글은 1966년 대한한의학회지에 게재된 이덕봉의 「향약구급방의 방중향약목 연구(4)」로, 향약구급방에 수록된 약재들의 식물학적 기원과 한국 도래 시기를 고찰한 논문이다. 율(밤), 약밤(함종율), 탱자, 산수유, 무환자, 조협, 치자, 오수유, 담죽, 버들, 토란, 연근, 복숭아, 대조(대추), 적소두, 대두, 녹두, 소맥, 서, 대맥, 호맥, 찹쌀, 벼 등 20여 종의 약재·작물에 대해 중국·일본 원산 여부, 삼국시대·고려시대 이전 도래 가능성, 문헌 기록(삼국지, 고려사, 해동역사 등)과 고고학적 증거(김해 패총 등)를 근거로 유입 경로를 추정하였다. 특히 벼(도작)의 전래 경로에 대해서는 일본 학자들의 강남설·동남연안설 등을 소개하며 논쟁을 정리하였고, 말미에는 여한의사 한희숙이 여한의사들의 결속과 지위 향상을 촉구하는 글과 조산(助産) 경험담을 덧붙였다.",
+ "scripts": {
+  "podcast_title": "향약구급방 약재 기원 탐구",
+  "narration": "1966년 대한한의학회지에 실린 이덕봉의 논문 향약구급방의 방중향약목 연구 네 번째 편입니다. 이 글은 향약구급방에 실린 약재들이 어디에서 왔고 언제 우리 땅에 들어왔는지 식물학적으로 살핍니다. 밤과 약밤은 삼한시대부터 큰 열매가 났다는 기록이 있고, 약밤은 평양 주변에서 자라 고구려 때 들어왔을 가능성이 있습니다. 탱자와 산수유, 치자, 오수유는 중국 원산으로 신라나 고려 이전에 들어왔을 것으로 봅니다. 토란은 열대 아시아 원산으로 널리 재배된 것은 비교적 늦지만, 개성에서 추석에 국에 넣어 먹는 풍습은 오래된 유풍으로 여깁니다. 연근은 불교 전래와 함께 삼국시대에 들어왔을 것으로 추측합니다. 복숭아와 대추는 중국에서 오래전부터 재배되었고 우리 땅에서도 이른 시기부터 길러졌을 가능성이 큽니다. 적소두와 대두, 녹두, 보리, 조, 찹쌀, 벼 같은 곡물은 삼국지 같은 옛 문헌과 김해 패총의 탄화 쌀 같은 고고학 자료를 바탕으로 삼한시대부터 재배되었을 것으로 봅니다. 특히 벼의 전래 경로는 일본 학자들의 강남설과 동남연안설을 소개하며 논쟁을 정리합니다. 말미에는 여한의사 한희숙이 여한의사들의 결속과 지위 향상을 촉구하며 조산 경험담을 전합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1966년 대한한의학회지에 실린 이덕봉의 논문을 함께 살펴보려고 합니다. 향약구급방에 실린 약재들이 어디에서 왔고 언제 우리 땅에 들어왔는지 식물학적으로 살핀 글이라고 들었습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 이 논문은 향약구급방에 수록된 약재와 작물 스무 가지 남짓을 하나씩 짚으며 원산지와 도래 시기를 따져 봅니다. 밤과 약밤, 탱자, 산수유, 치자, 오수유, 토란, 연근, 복숭아, 대추, 여러 곡물이 등장합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "탱자나 치자 같은 약재는 어떨까요. 중국 원산이 우리 땅에 들어온 시기가 궁금해집니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "탱자는 중국 원산으로 고려 이전인지 여부는 알 수 없다고 했습니다. 치자는 고려사 기록에 치황의라는 옷을 입었다는 구절이 있어서 약용보다 염료로 더 많이 쓰였을 것으로 보며, 도래 시기는 불명입니다. 오수유는 경주에 심겨 있어 신라시대에 중국에서 들어왔을 것으로 추측합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "복숭아와 대추는 아주 익숙한 과일인데, 우리 땅에서는 얼마나 오래전부터 재배되었을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "복숭아는 중국 원산으로 가장 오랜 시대부터 재배되었고 일본 석기시대 유적에서도 복숭아 씨앗이 나옵니다. 우리 땅에서도 매우 오랜 시대에 들어와 재배되었을 것으로 봅니다. 대추는 고려도경에 여러 과실이 있다는 기록과 고려 명종 때 나무를 심게 한 사실로 보아 고려시대에 많이 재배되었음을 알 수 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "곡물은 어때요. 적소두, 대두, 보리, 조, 벼 같은 작물은 언제부터 우리 땅에 있었을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "삼국지 변진조에 토지가 비옥해 오곡과 벼를 심기에 적합하다는 기록이 있습니다. 오곡의 하나인 숙에 여러 콩이 포함된다고 보면 백제시대는 물론 삼한시대에도 소두류가 재배되었을 것으로 추단합니다. 대두는 돌콩에서 유래한 오랜 작물로 소두와 함께 혹은 더 일찍이 들어왔을 것으로 봅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "벼의 전래 경로는 논쟁이 있었다고 들었습니다. 논문에서는 어떤 학설들을 소개하나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "김해 패총에서 탄화된 쌀덩이와 시루로 보이는 토기 조각이 나와 패총시대에 이미 도작이 있었음을 알 수 있습니다. 일본 학자들은 강남설과 동남연안설을 내놓았는데, 논문에서는 이 설들을 소개하며 서로 다른 견해를 정리합니다. 특히 중국 동남 연안을 거쳐 전래되었다는 견해에 대해서도 찬동하기 어렵다는 반론이 실려 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기 잘 들었습니다. 1966년 논문을 통해 약재와 곡물의 기원, 그리고 당시 한의학계의 고민까지 함께 살펴볼 수 있었네요. 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1966년 대한한의학회지에 실린 이덕봉의 논문을 함께 살펴보려고 합니다. 향약구급방에 실린 약재들이 어디에서 왔고 언제 우리 땅에 들어왔는지 식물학적으로 살핀 글이라고 들었습니다.\n\n전문가: 네. 이 논문은 향약구급방에 수록된 약재와 작물 스무 가지 남짓을 하나씩 짚으며 원산지와 도래 시기를 따져 봅니다. 밤과 약밤, 탱자, 산수유, 치자, 오수유, 토란, 연근, 복숭아, 대추, 여러 곡물이 등장합니다.\n\n진행자: 탱자나 치자 같은 약재는 어떨까요. 중국 원산이 우리 땅에 들어온 시기가 궁금해집니다.\n\n전문가: 탱자는 중국 원산으로 고려 이전인지 여부는 알 수 없다고 했습니다. 치자는 고려사 기록에 치황의라는 옷을 입었다는 구절이 있어서 약용보다 염료로 더 많이 쓰였을 것으로 보며, 도래 시기는 불명입니다. 오수유는 경주에 심겨 있어 신라시대에 중국에서 들어왔을 것으로 추측합니다.\n\n진행자: 복숭아와 대추는 아주 익숙한 과일인데, 우리 땅에서는 얼마나 오래전부터 재배되었을까요?\n\n전문가: 복숭아는 중국 원산으로 가장 오랜 시대부터 재배되었고 일본 석기시대 유적에서도 복숭아 씨앗이 나옵니다. 우리 땅에서도 매우 오랜 시대에 들어와 재배되었을 것으로 봅니다. 대추는 고려도경에 여러 과실이 있다는 기록과 고려 명종 때 나무를 심게 한 사실로 보아 고려시대에 많이 재배되었음을 알 수 있습니다.\n\n진행자: 곡물은 어때요. 적소두, 대두, 보리, 조, 벼 같은 작물은 언제부터 우리 땅에 있었을까요?\n\n전문가: 삼국지 변진조에 토지가 비옥해 오곡과 벼를 심기에 적합하다는 기록이 있습니다. 오곡의 하나인 숙에 여러 콩이 포함된다고 보면 백제시대는 물론 삼한시대에도 소두류가 재배되었을 것으로 추단합니다. 대두는 돌콩에서 유래한 오랜 작물로 소두와 함께 혹은 더 일찍이 들어왔을 것으로 봅니다.\n\n진행자: 벼의 전래 경로는 논쟁이 있었다고 들었습니다. 논문에서는 어떤 학설들을 소개하나요?\n\n전문가: 김해 패총에서 탄화된 쌀덩이와 시루로 보이는 토기 조각이 나와 패총시대에 이미 도작이 있었음을 알 수 있습니다. 일본 학자들은 강남설과 동남연안설을 내놓았는데, 논문에서는 이 설들을 소개하며 서로 다른 견해를 정리합니다. 특히 중국 동남 연안을 거쳐 전래되었다는 견해에 대해서도 찬동하기 어렵다는 반론이 실려 있습니다.\n\n진행자: 오늘 이야기 잘 들었습니다. 1966년 논문을 통해 약재와 곡물의 기원, 그리고 당시 한의학계의 고민까지 함께 살펴볼 수 있었네요. 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1966_4_4_393_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 89.02,
+   "bytes": 534333,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1966_4_4_393_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 11,
+   "gap_sec": 0.35,
+   "duration_sec": 184.1,
+   "bytes": 1104861,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "來가",
+   "corrected": "來가",
+   "reason": "원문 유지, 문맥상 '來(도래)'로 판단"
+  },
+  {
+   "ocr": "魏書 韓條",
+   "corrected": "魏書 韓條",
+   "reason": "원문 유지, 인용 출처 표기"
+  },
+  {
+   "ocr": "出大栗大如梨",
+   "corrected": "出大栗大如梨",
+   "reason": "원문 유지, 인용문"
+  },
+  {
+   "ocr": "大形栗",
+   "corrected": "大形栗",
+   "reason": "원문 유지, '큰 밤' 의미"
+  },
+  {
+   "ocr": "C. Bungeana 약밤",
+   "corrected": "C. Bungeana 약밤",
+   "reason": "원문 유지, 학명 표기"
+  },
+  {
+   "ocr": "약골",
+   "corrected": "약골",
+   "reason": "원문 유지, '약밤'의 오기로 보이나 원문 표기 유지"
+  },
+  {
+   "ocr": "랭자",
+   "corrected": "랭자",
+   "reason": "원문 유지, '탱자'의 방언/오기 가능성 있으나 원문 표기 유지"
+  },
+  {
+   "ocr": "Poncirus trifoliata Rafin",
+   "corrected": "Poncirus trifoliata Rafin",
+   "reason": "원문 유지, 학명 표기"
+  },
+  {
+   "ocr": "真正한",
+   "corrected": "真正한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "枳實. 枳殼",
+   "corrected": "枳實. 枳殼",
+   "reason": "원문 유지, 마침표 표기 유지"
+  },
+  {
+   "ocr": "山茱萸",
+   "corrected": "山茱萸",
+   "reason": "원문 유지, 약재명"
+  },
+  {
+   "ocr": "Cornus officinalis S. et Z.",
+   "corrected": "Cornus officinalis S. et Z.",
+   "reason": "원문 유지, 학명 표기"
+  },
+  {
+   "ocr": "咸從栗",
+   "corrected": "咸從栗",
+   "reason": "원문 유지, 지명+약재명"
+  },
+  {
+   "ocr": "尹國炳氏",
+   "corrected": "尹國炳氏",
+   "reason": "원문 유지, 인명 표기"
+  },
+  {
+   "ocr": "高句麗",
+   "corrected": "高句麗",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "平壤",
+   "corrected": "平壤",
+   "reason": "원문 유지, 지명"
+  },
+  {
+   "ocr": "江西·咸從·龍岡·成川·順安等",
+   "corrected": "江西·咸從·龍岡·成川·順安等",
+   "reason": "원문 유지, 지명 나열"
+  },
+  {
+   "ocr": "海上貿易",
+   "corrected": "海上貿易",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "佐藤氏",
+   "corrected": "佐藤氏",
+   "reason": "원문 유지, 인명 표기"
+  },
+  {
+   "ocr": "光陵",
+   "corrected": "光陵",
+   "reason": "원문 유지, 지명"
+  },
+  {
+   "ocr": "無患子",
+   "corrected": "無患子",
+   "reason": "원문 유지, 약재명"
+  },
+  {
+   "ocr": "Sapindus Mukorossi Gaetner",
+   "corrected": "Sapindus Mukorossi Gaetner",
+   "reason": "원문 유지, 학명 표기"
+  },
+  {
+   "ocr": "皂莢",
+   "corrected": "皂莢",
+   "reason": "원문 유지, 약재명"
+  },
+  {
+   "ocr": "Gleditschja sinensis Lamarck",
+   "corrected": "Gleditschja sinensis Lamarck",
+   "reason": "원문 유지, 학명 표기(오탈자 가능성 있으나 원문 유지)"
+  },
+  {
+   "ocr": "조각자나무",
+   "corrected": "조각자나무",
+   "reason": "원문 유지, 식물명"
+  },
+  {
+   "ocr": "栀子",
+   "corrected": "栀子",
+   "reason": "원문 유지, 약재명"
+  },
+  {
+   "ocr": "Gardenia jasminoides Ellis",
+   "corrected": "Gardenia jasminoides Ellis",
+   "reason": "원문 유지, 학명 표기"
+  },
+  {
+   "ocr": "常綠潤葉",
+   "corrected": "常綠潤葉",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "高麗史 奧服條",
+   "corrected": "高麗史 奧服條",
+   "reason": "원문 유지, 인용 출처"
+  },
+  {
+   "ocr": "服梔黃衣",
+   "corrected": "服梔黃衣",
+   "reason": "원문 유지, 인용문"
+  },
+  {
+   "ocr": "吳茱萸",
+   "corrected": "吳茱萸",
+   "reason": "원문 유지, 약재명"
+  },
+  {
+   "ocr": "Evodia officinalis Dode",
+   "corrected": "Evodia officinalis Dode",
+   "reason": "원문 유지, 학명 표기"
+  },
+  {
+   "ocr": "오수유",
+   "corrected": "오수유",
+   "reason": "원문 유지, 약재명 한글 표기"
+  },
+  {
+   "ocr": "淡竹(솜대)",
+   "corrected": "淡竹(솜대)",
+   "reason": "원문 유지, 약재명+한글명"
+  },
+  {
+   "ocr": "Phyllostachys nigra Munro var. Henonis Stapf.",
+   "corrected": "Phyllostachys nigra Munro var. Henonis Stapf.",
+   "reason": "원문 유지, 학명 표기"
+  },
+  {
+   "ocr": "柳",
+   "corrected": "柳",
+   "reason": "원문 유지, 약재명"
+  },
+  {
+   "ocr": "三國志 魏書 東夷傳 韓條",
+   "corrected": "三國志 魏書 東夷傳 韓條",
+   "reason": "원문 유지, 인용 출처"
+  },
+  {
+   "ocr": "後韓書列傳 第75 東夷 韓條",
+   "corrected": "後韓書列傳 第75 東夷 韓條",
+   "reason": "원문 유지, 인용 출처('後漢書'의 오기로 보이나 원문 유지)"
+  },
+  {
+   "ocr": "수양버들(Salix",
+   "corrected": "수양버들(Salix",
+   "reason": "원문 유지, 학명 미완성 상태 그대로"
+  },
+  {
+   "ocr": "理博・中央大理工大學",
+   "corrected": "理博・中央大理工大學",
+   "reason": "원문 유지, 저자 소속 표기"
+  },
+  {
+   "ocr": "babylonica L)을",
+   "corrected": "babylonica L)을",
+   "reason": "앞 페이지 연결구로 보이며 원문 유지"
+  },
+  {
+   "ocr": "109. 芋(現稱토란)",
+   "corrected": "109. 芋(現稱토란)",
+   "reason": "번호 순서상 108 다음 109로 보이나 원문 표기 유지, 검토 필요"
+  },
+  {
+   "ocr": "106. 乾藥(蓮根)",
+   "corrected": "106. 乾藥(蓮根)",
+   "reason": "번호 순서상 109 다음 106은 비정상, 검토 필요"
+  },
+  {
+   "ocr": "필시아",
+   "corrected": "필리핀",
+   "reason": "오스트로레일리아와 병렬된 지명으로 필리핀(Philippines) 추정"
+  },
+  {
+   "ocr": "오스트라리아",
+   "corrected": "오스트레일리",
+   "reason": "오스트레일리아(Australia)의 표기 오류 추정"
+  },
+  {
+   "ocr": "依例히",
+   "corrected": "依例히",
+   "reason": "문맥상 '으레'의 한자식 표현으로 보이나 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "日本서도",
+   "corrected": "日本서도",
+   "reason": "'日本서도'는 '日本서도'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "栽培되었다그",
+   "corrected": "栽培되었다그",
+   "reason": "'栽培되었다. 그' 또는 '栽培되었다. 그'의 누락 가능성, 원문 유지"
+  },
+  {
+   "ocr": "不 수 있을가",
+   "corrected": "불 수 있을가",
+   "reason": "앞 문장과 붙어 있으나 '불 수 있을가'로 분리 판독, 원문 유지"
+  },
+  {
+   "ocr": "徐光啓(?~1633)",
+   "corrected": "徐光啓(?~1633)",
+   "reason": "인명·생몰년 표기 유지, 검토 필요"
+  },
+  {
+   "ocr": "村落 部近",
+   "corrected": "村落 部近",
+   "reason": "'마을 부근'의 한자식 표현으로 보이나 원문 유지"
+  },
+  {
+   "ocr": "來禽",
+   "corrected": "來禽",
+   "reason": "원문 유지, '來禽'은 '來禽'으로 보이나 검토 필요"
+  },
+  {
+   "ocr": "1171—97",
+   "corrected": "1171—97",
+   "reason": "범위 표기 유지, 검토 필요"
+  },
+  {
+   "ocr": "葉木",
+   "corrected": "葉木",
+   "reason": "원문 유지, '잎나무' 의미로 보임"
+  },
+  {
+   "ocr": "商民要術",
+   "corrected": "齊民要術",
+   "reason": "賈思勰의 저서는 『齊民要術』이 정설, 원문은 '商民要術'로 판독됨"
+  },
+  {
+   "ocr": "5.6世紀",
+   "corrected": "5.6世紀",
+   "reason": "'5~6세기' 의미로 보이나 원문 유지"
+  },
+  {
+   "ocr": "비로서",
+   "corrected": "비로소",
+   "reason": "'비로소'의 오기로 보임"
+  },
+  {
+   "ocr": "開資本草",
+   "corrected": "開寶本草",
+   "reason": "宋代 의서는 『開寶本草』가 정설, 원문은 '開資本草'로 판독됨"
+  },
+  {
+   "ocr": "說往 說來",
+   "corrected": "說往 說來",
+   "reason": "'說往說來'의 띄어쓰기 오류로 보이나 원문 유지"
+  },
+  {
+   "ocr": "栽培楊物",
+   "corrected": "栽培楊物",
+   "reason": "'栽培植物'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "徐莼",
+   "corrected": "徐莼",
+   "reason": "『高麗圖經』 저자는 徐兢, 원문은 '徐莼'으로 판독됨"
+  },
+  {
+   "ocr": "食貸2 農柔條",
+   "corrected": "食貸2 農柔條",
+   "reason": "'食貨2 農桑條' 등의 가능성, 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "有用植物分類學 p. 95",
+   "corrected": "有用植物分類學 p. 95",
+   "reason": "각주 번호 없이 인용된 것으로 보이나 원문 유지"
+  },
+  {
+   "ocr": "栽培楊物의 起源 p. 349 參照.",
+   "corrected": "栽培楊物의 起源 p. 349 參照.",
+   "reason": "'栽培植物의 起源' 오기 가능성, 원문 유지"
+  },
+  {
+   "ocr": "海東繹史卷",
+   "corrected": "海東繹史卷",
+   "reason": "'海東繹史 卷'의 띄어쓰기 누락 가능성, 원문 유지"
+  },
+  {
+   "ocr": "物產志一",
+   "corrected": "物產志一",
+   "reason": "원문 유지, '物產志 一' 가능성"
+  },
+  {
+   "ocr": "穀之一",
+   "corrected": "穀之一",
+   "reason": "원문 유지, '穀之 一' 가능성"
+  },
+  {
+   "ocr": "果之二",
+   "corrected": "果之二",
+   "reason": "원문 유지, '果之 二' 가능성"
+  },
+  {
+   "ocr": "Botanicon Sinicum Vol. I, p. 78. 1882.",
+   "corrected": "Botanicon Sinicum Vol. I, p. 78. 1882.",
+   "reason": "원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "2 6 ( 2 )",
+   "corrected": "2 6 ( 2 )",
+   "reason": "지면 번호 표기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "아푸리카",
+   "corrected": "아프리카",
+   "reason": "열대 아프리카의 오기"
+  },
+  {
+   "ocr": "埃及",
+   "corrected": "埃及(이집트)",
+   "reason": "원문 표기 유지, 한자 확인"
+  },
+  {
+   "ocr": "勿論이 오.. 3",
+   "corrected": "勿論이오. 3",
+   "reason": "오탈자 및 불필요한 숫자 제거 추정"
+  },
+  {
+   "ocr": "徑路",
+   "corrected": "徑路(경로)",
+   "reason": "한자 표기 확인, 문맥상 경로"
+  },
+  {
+   "ocr": "좇아",
+   "corrected": "좇아",
+   "reason": "원문 유지, '따라'의 옛 표현 가능성"
+  },
+  {
+   "ocr": "大개",
+   "corrected": "大槪",
+   "reason": "문맥상 '大槪(대개)'의 오기로 추정"
+  },
+  {
+   "ocr": "자바等",
+   "corrected": "자바等",
+   "reason": "원문 유지, '等' 표기 확인"
+  },
+  {
+   "ocr": "或은",
+   "corrected": "或은",
+   "reason": "원문 유지, '혹은'의 약어 가능성"
+  },
+  {
+   "ocr": "일찌기",
+   "corrected": "일찌기",
+   "reason": "원문 유지, '일찍이'의 옛 표기 가능성"
+  },
+  {
+   "ocr": "Phaseolus angularis",
+   "corrected": "Phaseolus angularis",
+   "reason": "학명 표기 확인"
+  },
+  {
+   "ocr": "Phaselus radiatus",
+   "corrected": "Phaseolus radiatus",
+   "reason": "속명 철자 오류 추정(Phaselus→Phaseolus)"
+  },
+  {
+   "ocr": "P. aureus Roxb",
+   "corrected": "P. aureus Roxb.",
+   "reason": "약어 표기 보완"
+  },
+  {
+   "ocr": "숙수나물",
+   "corrected": "숙수나물",
+   "reason": "원문 유지, 용어 확인 필요"
+  },
+  {
+   "ocr": "유크라데스江",
+   "corrected": "유프라테스江",
+   "reason": "문맥상 유프라테스강의 오기로 추정"
+  },
+  {
+   "ocr": "A, de. Candolle",
+   "corrected": "A. de Candolle",
+   "reason": "쉼표 및 마침표 위치 교정"
+  },
+  {
+   "ocr": "sinon-Iranica",
+   "corrected": "Sino-Iranica",
+   "reason": "서명 표기 오류 추정"
+  },
+  {
+   "ocr": "p, 407",
+   "corrected": "p. 407",
+   "reason": "구두점 교정"
+  },
+  {
+   "ocr": "辯辰條",
+   "corrected": "弁辰條",
+   "reason": "앞부분 弁辰과 통일, 오기 추정"
+  },
+  {
+   "ocr": "走小豆條",
+   "corrected": "赤小豆條",
+   "reason": "문맥상 112번 赤小豆 관련 주석이므로 추정"
+  },
+  {
+   "ocr": "穀名致",
+   "corrected": "穀名致",
+   "reason": "원문 유지, 서명 확인 필요"
+  },
+  {
+   "ocr": "라고推定되는",
+   "corrected": "라고 推定되는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "한것으로",
+   "corrected": "한 것으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "다후리아",
+   "corrected": "다후리아",
+   "reason": "원문 유지(표기 확인 필요)"
+  },
+  {
+   "ocr": "바이칼湖",
+   "corrected": "바이칼湖",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自然히",
+   "corrected": "自然히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "北部印度",
+   "corrected": "北部印度",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "確實치",
+   "corrected": "確實치",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "原產地",
+   "corrected": "原產地",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "總目錄",
+   "corrected": "總目錄",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "中央시베리아",
+   "corrected": "中央시베리아",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "日本學者",
+   "corrected": "日本學者",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "中央 아시아",
+   "corrected": "中央 아시아",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "疑心스럽다고",
+   "corrected": "疑心스럽다고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "에질트",
+   "corrected": "에질트",
+   "reason": "원문 유지(이집트 표기 확인 필요)"
+  },
+  {
+   "ocr": "牧野氏",
+   "corrected": "牧野氏",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "高麗國經",
+   "corrected": "高麗國經",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "其地宜黃梁",
+   "corrected": "其地宜黃梁",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "黑黍",
+   "corrected": "黑黍",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "寒栗",
+   "corrected": "寒栗",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "胡麻",
+   "corrected": "胡麻",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二麥",
+   "corrected": "二麥",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "勿論이오",
+   "corrected": "勿論이오",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "亦是",
+   "corrected": "亦是",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "前述한",
+   "corrected": "前述한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "推斷할",
+   "corrected": "推斷할",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "藥草로서의",
+   "corrected": "藥草로서의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "嘉祐本草",
+   "corrected": "嘉祐本草",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "1057~1061",
+   "corrected": "1057~1061",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "遡及하기는",
+   "corrected": "遡及하기는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "어렵지 않을가",
+   "corrected": "어렵지 않을가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "Oryza Sativa",
+   "corrected": "Oryza Sativa",
+   "reason": "원문 유지(표기 확인 필요)"
+  },
+  {
+   "ocr": "Matsnm",
+   "corrected": "Matsnm",
+   "reason": "원문 유지(오탈자 가능성, Matsumura 등 확인 필요)"
+  },
+  {
+   "ocr": "Oriza sativa",
+   "corrected": "Oriza sativa",
+   "reason": "원문 유지(Oryza sativa 오기 가능성)"
+  },
+  {
+   "ocr": "熱帶아시아",
+   "corrected": "熱帶아시아",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "炭化된",
+   "corrected": "炭化된",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "쌀덩이",
+   "corrected": "쌀덩이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "南韓地帶",
+   "corrected": "南韓地帶",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "稻作이",
+   "corrected": "稻作이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "行하여졌던",
+   "corrected": "行하여졌던",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "더우기",
+   "corrected": "더우기",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "시루",
+   "corrected": "시루",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "土器의",
+   "corrected": "土器의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "破片이",
+   "corrected": "破片이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "當時에",
+   "corrected": "當時에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "其他",
+   "corrected": "其他",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "穀物を",
+   "corrected": "穀物を",
+   "reason": "원문 유지(일본어 혼용)"
+  },
+  {
+   "ocr": "蒸食한",
+   "corrected": "蒸食한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "推察된다",
+   "corrected": "推察된다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "漢代",
+   "corrected": "漢代",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "王莽",
+   "corrected": "王莽",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "貨泉",
+   "corrected": "貨泉",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "第一世紀頃",
+   "corrected": "第一世紀頃",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "집작되며",
+   "corrected": "짐작되며",
+   "reason": "문맥상 '짐작되며'로 교정"
+  },
+  {
+   "ocr": "三國史記",
+   "corrected": "三國史記",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "百濟",
+   "corrected": "百濟",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "多婁王",
+   "corrected": "多婁王",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二月",
+   "corrected": "二月",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "下令國南州郡",
+   "corrected": "下令國南州郡",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "始作稻田",
+   "corrected": "始作稻田",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一致된다",
+   "corrected": "一致된다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奏末漢初",
+   "corrected": "奏末漢初",
+   "reason": "원문 유지(秦末漢初 오기 가능성 확인 필요)"
+  },
+  {
+   "ocr": "B.C 210~200年頃",
+   "corrected": "B.C 210~200年頃",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大動亂",
+   "corrected": "大動亂",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奏·燕·齊·趙",
+   "corrected": "秦·燕·齊·趙",
+   "reason": "문맥상 '秦'으로 교정(진나라 표기)"
+  },
+  {
+   "ocr": "自生狀態",
+   "corrected": "自生狀態",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "先史時代",
+   "corrected": "先史時代",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "裸麥",
+   "corrected": "裸麥",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "歷史時代",
+   "corrected": "歷史時代",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "消滅된",
+   "corrected": "消滅된",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "温帶西部亞細亞",
+   "corrected": "温帶西部亞細亞",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "H. distichon",
+   "corrected": "H. distichon",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "矢羽大麥",
+   "corrected": "矢羽大麥",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "由來된",
+   "corrected": "由來된",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "疑問視하고",
+   "corrected": "疑問視하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "黍·稷·麻·菽等",
+   "corrected": "黍·稷·麻·菽等",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "Fogopyrum",
+   "corrected": "Fagopyrum",
+   "reason": "학명 오기 교정(Fagopyrum esculentum)"
+  },
+  {
+   "ocr": "Moench",
+   "corrected": "Moench",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "아물江岸",
+   "corrected": "아물江岸",
+   "reason": "원문 유지(아무르강 표기 확인 필요)"
+  },
+  {
+   "ocr": "Maximowicz",
+   "corrected": "Maximowicz",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "Ledebour",
+   "corrected": "Ledebour",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "Fl. Rossica",
+   "corrected": "Fl. Rossica",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "Meissner Prodr",
+   "corrected": "Meissner Prodr",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "Bretschneider. On Study, etc",
+   "corrected": "Bretschneider. On Study, etc",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "本草綱目",
+   "corrected": "本草綱目",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "蕎麥條",
+   "corrected": "蕎麥條",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "金海貝塚發掘調查報告",
+   "corrected": "金海貝塚發掘調查報告",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "pp. 2 5. 38, 45.",
+   "corrected": "pp. 25, 38, 45.",
+   "reason": "페이지 번호 표기 교정"
+  },
+  {
+   "ocr": "Primitiae fl. Amur.",
+   "corrected": "Primitiae fl. Amur.",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "三國史記 百濟本紀",
+   "corrected": "三國史記 百濟本紀",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自認하였다고 하였고",
+   "corrected": "自認하였다고 하였고",
+   "reason": "문맥상 '自認'은 '自認'으로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "經濟的으르",
+   "corrected": "經濟的으로",
+   "reason": "오탈자로 판단, '으르'는 '으로'의 오기"
+  },
+  {
+   "ocr": "불매",
+   "corrected": "불매",
+   "reason": "문맥상 '불매'는 '不賣' 또는 '不梅' 등으로 추정되나 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "어레",
+   "corrected": "어디",
+   "reason": "문맥상 '어디'의 오기로 판단"
+  },
+  {
+   "ocr": "鑄方",
+   "corrected": "鍋方",
+   "reason": "인명 '鍋方貞亮'으로 추정, '鑄'는 '鍋'의 오기 가능성"
+  },
+  {
+   "ocr": "說往說來",
+   "corrected": "說往說來",
+   "reason": "문맥상 '說往說來'는 '說往說來'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "百齊本紀",
+   "corrected": "百濟本紀",
+   "reason": "인명/서명 '百濟本紀'의 오기로 판단"
+  },
+  {
+   "ocr": "내게탄",
+   "corrected": "내게만",
+   "reason": "문맥상 '내게만'의 오기로 판단"
+  },
+  {
+   "ocr": "다 할라",
+   "corrected": "다 할라",
+   "reason": "문맥상 '다 할라'는 '다 할라'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "다당에",
+   "corrected": "다당에",
+   "reason": "문맥상 '다당에'는 '다당에'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "태줄",
+   "corrected": "탯줄",
+   "reason": "표준어 '탯줄'의 오기로 판단"
+  },
+  {
+   "ocr": "만탄하고",
+   "corrected": "만탄하고",
+   "reason": "문맥상 '만탄하고'는 '만탄하고'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "둥쳐",
+   "corrected": "둥쳐",
+   "reason": "문맥상 '둥쳐'는 '둥쳐'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "손가락 골",
+   "corrected": "손가락 골",
+   "reason": "문맥상 '손가락 골'은 '손가락 골'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "손꾸락",
+   "corrected": "손꾸락",
+   "reason": "문맥상 '손꾸락'은 '손꾸락'으로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "만이 대게",
+   "corrected": "만이 대게",
+   "reason": "문맥상 '만이 대게'는 '만이 대게'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "万若",
+   "corrected": "萬若",
+   "reason": "한자 '萬若'의 오기로 판단"
+  },
+  {
+   "ocr": "배 률",
+   "corrected": "배 률",
+   "reason": "문맥상 '배 률'은 '배 률'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "가만가단",
+   "corrected": "가만가단",
+   "reason": "문맥상 '가만가단'은 '가만가단'으로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "랩것",
+   "corrected": "랩것",
+   "reason": "문맥상 '랩것'은 '랩것'으로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "출해서",
+   "corrected": "출해서",
+   "reason": "문맥상 '출해서'는 '출해서'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "덤비지",
+   "corrected": "덤비지",
+   "reason": "문맥상 '덤비지'는 '덤비지'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "뒤여서",
+   "corrected": "뒤여서",
+   "reason": "문맥상 '뒤여서'는 '뒤여서'로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "당질것",
+   "corrected": "당질것",
+   "reason": "문맥상 '당질것'은 '당질것'으로 보이나 판독 불명 가능, 원문 유지"
+  },
+  {
+   "ocr": "冷水を",
+   "corrected": "冷水를",
+   "reason": "일본어 조사 'を'가 혼입된 오기로 판단, '를'로 교정"
+  },
+  {
+   "ocr": "내게탄",
+   "corrected": "내게만",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "다 할라",
+   "corrected": "다 할라",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "다당에",
+   "corrected": "다당에",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "만탄하고",
+   "corrected": "만탄하고",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "둥쳐",
+   "corrected": "둥쳐",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "손가락 골",
+   "corrected": "손가락 골",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "손꾸락",
+   "corrected": "손꾸락",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "만이 대게",
+   "corrected": "만이 대게",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "배 률",
+   "corrected": "배 률",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "가만가단",
+   "corrected": "가만가단",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "랩것",
+   "corrected": "랩것",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "출해서",
+   "corrected": "출해서",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "덤비지",
+   "corrected": "덤비지",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "뒤여서",
+   "corrected": "뒤여서",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "당질것",
+   "corrected": "당질것",
+   "reason": "중복 교정 방지, 이미 위에서 교정됨"
+  },
+  {
+   "ocr": "出來並分布이 對하여",
+   "corrected": "出來並分布에 對하여",
+   "reason": "문맥상 '에'가 자연스러움"
+  },
+  {
+   "ocr": "稱作의",
+   "corrected": "稱作의",
+   "reason": "원문 유지, 판독 확인 필요"
+  },
+  {
+   "ocr": "鑄方貞亮",
+   "corrected": "鍾方貞亮",
+   "reason": "인명 '鍾方'의 오기로 추정"
+  },
+  {
+   "ocr": "前漢書",
+   "corrected": "漢書",
+   "reason": "전한서는 보통 '漢書'로 표기, 문맥상 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "90. 栗 항목",
+   "issue": "'약골'은 '약밤'의 오기로 의심됨, 원문 표기 확인 필요",
+   "detail": "문맥상 '약밤'이 맞으나 OCR 원문에 '약골'로 표기됨"
+  },
+  {
+   "location": "93. 枳實 항목",
+   "issue": "'랭자'는 '탱자'의 오기/방언 가능성, 원문 표기 확인 필요",
+   "detail": "Poncirus trifoliata는 일반적으로 '탱자'로 표기됨"
+  },
+  {
+   "location": "95. 山茱萸 항목",
+   "issue": "인용 출처 (55) 윤국병 '特用樹種' p.24의 실제 존재 여부 확인 필요",
+   "detail": "참고문헌 정확성 검토 필요"
+  },
+  {
+   "location": "98. 無患子 항목",
+   "issue": "학명 'Sapindus Mukorossi Gaetner' 표기 정확성 확인 필요",
+   "detail": "표준 학명은 Sapindus mukorossi Gaertn.일 가능성"
+  },
+  {
+   "location": "101. 皂莢 항목",
+   "issue": "학명 'Gleditschja sinensis Lamarck' 표기 정확성 확인 필요",
+   "detail": "표준 학명은 Gleditsia sinensis Lam.일 가능성, '조각자나무' 명칭도 확인 필요"
+  },
+  {
+   "location": "91. 栀子 항목",
+   "issue": "인용 출처 (56) '高麗史 志卷 第25 與服 視朝之 服條' 표기 정확성 확인 필요",
+   "detail": "'與服'은 '輿服'의 오기로 의심됨"
+  },
+  {
+   "location": "104. 吳茱萸 항목",
+   "issue": "학명 'Evodia officinalis Dode' 표기 정확성 확인 필요",
+   "detail": "표준 학명 확인 필요"
+  },
+  {
+   "location": "105. 柳 항목",
+   "issue": "학명 'Salix' 이후 내용 누락, 원문 절단 여부 확인 필요",
+   "detail": "학명이 완성되지 않고 중단됨, 다음 청크에서 이어지는지 확인 필요"
+  },
+  {
+   "location": "각주 (53)",
+   "issue": "'後韓書列傳'은 '後漢書列傳'의 오기로 의심됨",
+   "detail": "정사 '後漢書' 표기 확인 필요"
+  },
+  {
+   "location": "각주 (56)",
+   "issue": "'與服'은 '輿服'의 오기로 의심됨",
+   "detail": "高麗史 輿服志 관련 표기 확인 필요"
+  },
+  {
+   "location": "본문 92. 淡竹 항목",
+   "issue": "'그 渡'에서 문장이 중단됨, 원문 절단 여부 확인 필요",
+   "detail": "다음 페이지로 이어지는지 확인 필요"
+  },
+  {
+   "location": "저자 표기",
+   "issue": "'理博・中央大理工大學' 표기의 의미 확인 필요",
+   "detail": "'理博'이 '理學博士'의 약어인지 등 확인 필요"
+  },
+  {
+   "location": "90. 栗 항목",
+   "issue": "'來가 高麗 以前인 與否는 未詳하다' 문장의 주어 불명확",
+   "detail": "앞 항목과의 연결 관계 확인 필요"
+  },
+  {
+   "location": "95. 山茱萸 항목",
+   "issue": "약재명 '山茱萸'와 '약밤' 설명이 혼재됨, 항목 구분 확인 필요",
+   "detail": "95번 항목이 山茱萸인지 약밤(栗) 관련인지 혼동 가능성"
+  },
+  {
+   "location": "전체 지면",
+   "issue": "번호 체계(90, 93, 95, 98, 101, 91, 104, 92, 105)가 순차적이지 않음",
+   "detail": "원문 번호 체계 확인 필요, 편집상 오류 가능성"
+  },
+  {
+   "location": "page 2 상단 babylonica L)",
+   "issue": "앞 페이지(청크1)에서 이어진 문장으로 보이며, 'babylonica L'을 柳의 원식물로 보는 인용(63)의 맥락 확인 필요. 청크 단독으로는 완결된 문장인지 불분명.",
+   "detail": "앞 청크와 연결하여 'Salix babylonica L' 등 정확한 학명 및 인용 출처 확인 요망."
+  },
+  {
+   "location": "109. 芋 항목",
+   "issue": "번호가 109로 시작하나 바로 앞(청크1 추정)에서 108까지 진행되었는지 불분명. 번호 순서 검토 필요.",
+   "detail": "전체 목차와 대조하여 芋의 실제 번호 확인."
+  },
+  {
+   "location": "106. 乾藥(蓮根) 항목",
+   "issue": "109 다음에 106이 와서 번호 순서가 역전됨. 원문의 번호 오류인지 OCR 순서 오류인지 검토 필요.",
+   "detail": "원문 지면 순서 및 번호 체계 확인."
+  },
+  {
+   "location": "필시아·오스트라리아",
+   "issue": "필리핀과 오스트레일리아 표기로 보이나 정확한 원문 표기 확인 필요.",
+   "detail": "원문 이미지 대조하여 '필시아'가 '필리핀'인지, '오스트라리아'가 '오스트레일리'인지 확인."
+  },
+  {
+   "location": "依例히",
+   "issue": "'으레'의 한자식 표현인지, 다른 표기인지 확인 필요.",
+   "detail": "문맥상 '依例히'가 자연스러운지 검토."
+  },
+  {
+   "location": "日本서도",
+   "issue": "'日本서도'의 '서'가 '서'인지 '셔'인지, 오타인지 확인 필요.",
+   "detail": "원문 이미지 대조."
+  },
+  {
+   "location": "栽培되었다그 불 수 있을가",
+   "issue": "'栽培되었다. 그 불 수 있을가' 또는 '栽培되었다. 불 수 있을가' 등 문장 분절 확인 필요.",
+   "detail": "원문 구두점 및 띄어쓰기 확인."
+  },
+  {
+   "location": "徐光啓(?~1633)",
+   "issue": "徐光啓의 생몰년 표기와 『農政全書』 인용 관계의 정확성 확인 필요.",
+   "detail": "『海東繹史』 인용 구절과 대조."
+  },
+  {
+   "location": "高麗圖經 인용문 '來禽'",
+   "issue": "'來禽'이 '來禽'인지, '來禽'의 오기인지, 또는 다른 글자(예: 來禽→來禽 등)인지 확인 필요.",
+   "detail": "『高麗圖經』 원문 대조."
+  },
+  {
+   "location": "高麗 明宗年間(1171—97)",
+   "issue": "明宗 재위 연간의 연도 범위 표기 정확성 확인 필요.",
+   "detail": "『高麗史』 등과 대조."
+  },
+  {
+   "location": "商民要術",
+   "issue": "賈思勰의 저서는 일반적으로 『齊民要術』로 알려져 있어 '商民要術'이 오기인지 확인 필요.",
+   "detail": "원문 이미지 및 인용 문헌 확인."
+  },
+  {
+   "location": "5.6世紀",
+   "issue": "'5.6세기'가 '5~6세기'의 의미인지, 다른 표기인지 확인 필요.",
+   "detail": "원문 표기 확인."
+  },
+  {
+   "location": "비로서",
+   "issue": "'비로소'의 오기 가능성.",
+   "detail": "원문 이미지 대조."
+  },
+  {
+   "location": "開資本草",
+   "issue": "『開寶本草』(968~976)의 오기 가능성.",
+   "detail": "宋代 의서 명칭 확인."
+  },
+  {
+   "location": "說往 說來",
+   "issue": "'說往說來'의 띄어쓰기 오류 가능성.",
+   "detail": "원문 띄어쓰기 확인."
+  },
+  {
+   "location": "栽培楊物",
+   "issue": "'栽培植物'의 오기 가능성.",
+   "detail": "원문 이미지 대조."
+  },
+  {
+   "location": "徐莼",
+   "issue": "『高麗圖經』 저자는 徐兢으로 알려져 있어 '徐莼'이 오기인지 확인 필요.",
+   "detail": "원문 및 인용 문헌 확인."
+  },
+  {
+   "location": "食貸2 農柔條",
+   "issue": "'食貸2 農柔條'가 '食貨2 農桑條' 등의 오기인지 확인 필요.",
+   "detail": "『高麗史』 志卷 체계 확인."
+  },
+  {
+   "location": "각주 (70)~(77) 배열",
+   "issue": "각주 번호가 본문 인용 순서(63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77)와 일부 어긋나 보이며, (70)~(77)의 지면 배치 및 번호 부여 방식 확인 필요.",
+   "detail": "원문 각주 전체 배열 확인."
+  },
+  {
+   "location": "footer '2 6 ( 2 )'",
+   "issue": "지면 번호 표기 방식(예: 2-6, 2/6 등) 확인 필요.",
+   "detail": "원문 하단 표기 확인."
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "「(78)」 인용부호 닫힘 위치 및 앞 문장 연결 확인 필요",
+   "detail": "원문에 열린 인용부호 없이 닫힌 부호만 보임"
+  },
+  {
+   "location": "page 3, 胡麻 단락",
+   "issue": " Schultz列島(Sunda Is.) 표기 확인",
+   "detail": "슨다列島의 원어 표기 및 괄호 안 영문 표기 일치 여부"
+  },
+  {
+   "location": "page 3, 胡麻 단락",
+   "issue": "B. Laufer·sinon-Iranica 서명 정확성",
+   "detail": "Sino-Iranica 여부 및 페이지 290 확인"
+  },
+  {
+   "location": "page 3, 五穀 단락",
+   "issue": "「勿論이 오.. 3」 부분 판독 불명",
+   "detail": "오탈자 및 숫자 3의 의미 확인 필요"
+  },
+  {
+   "location": "page 3, 小豆 단락",
+   "issue": "「徑路로 좇아」 표현 의미 확인",
+   "detail": "경로·전래 경로 표현의 정확한 판독 여부"
+  },
+  {
+   "location": "page 3, 大豆 단락",
+   "issue": "「大개 中國」 판독 확인",
+   "detail": "大槪인지 다른 글자인지 확인"
+  },
+  {
+   "location": "page 3, 大豆 단락",
+   "issue": "Glycine Soja Sieb. et Zucc. 학명 표기 확인",
+   "detail": "돌콩 학명 정확성 및 약자 표기"
+  },
+  {
+   "location": "page 3, 赤小豆 단락",
+   "issue": "三國志 弁辰條 인용문 「土地肥美」宜種五穀及稻 확인",
+   "detail": "원문 인용 정확성 및 판본 확인"
+  },
+  {
+   "location": "page 3, 五穀 단락",
+   "issue": "「諸說이 粉粉하나」 표현 확인",
+   "detail": "粉粉의 의미 및 표기 적절성"
+  },
+  {
+   "location": "page 3, 菽 단락",
+   "issue": "董仲舒 인용 「菽是大豆, 有兩種, 小豆名荃, 有三四種」 출처 확인",
+   "detail": "인용 문헌 및 내용 정확성"
+  },
+  {
+   "location": "page 3, 菽豆 단락",
+   "issue": "Phaselus radiatus 학명 철자 확인",
+   "detail": "Phaseolus radiatus 여부 및 P. aureus Roxb. 표기"
+  },
+  {
+   "location": "page 3, 菽豆 단락",
+   "issue": "「숙수나물」 용어 확인",
+   "detail": "녹두 이용 관련 용어 정확성"
+  },
+  {
+   "location": "page 3, 小麥 단락",
+   "issue": "「유크라데스江」 지명 확인",
+   "detail": "유프라테스강인지 다른 강인지 확인"
+  },
+  {
+   "location": "page 3, 小麥 단락",
+   "issue": "T. dicoccoides Koern과 Aegilops squarrosa 학명 확인",
+   "detail": "학명 철자 및 명명자 표기 정확성"
+  },
+  {
+   "location": "page 3, 주석 (89)",
+   "issue": "「牧野植物圖鑑 p, 407」 구두점 확인",
+   "detail": "p, 인지 p. 인지 확인"
+  },
+  {
+   "location": "page 3, 주석 (附註)",
+   "issue": "牧野氏 관련 주석 위치 및 본문 연결 확인",
+   "detail": "주석이 어느 본문에 붙는지 확인"
+  },
+  {
+   "location": "page 3, 주석 (84)",
+   "issue": "「三國志 魏書 東夷傳 辯辰條」 표기 확인",
+   "detail": "辯辰條인지 弁辰條인지 통일 필요"
+  },
+  {
+   "location": "page 3, 주석 (92)",
+   "issue": "「本章 112. 走小豆條」 표기 확인",
+   "detail": "走小豆가 赤小豆의 오기인지 확인"
+  },
+  {
+   "location": "page 3, 주석 (85)",
+   "issue": "「林園經濟志 卷七 本利志 穀名致」 서명 및 편목 확인",
+   "detail": "穀名致의 정확한 편목명 확인"
+  },
+  {
+   "location": "page 3, 주석 (86)",
+   "issue": "「本草綱目 第24卷 穀之3 走小豆條」 표기 확인",
+   "detail": "走小豆條가 赤小豆條인지 확인"
+  },
+  {
+   "location": "page 4 본문 상단",
+   "issue": "「다후리아」 표기가 정확한지 확인 필요(달후리아/다후리아 등)",
+   "detail": "원문 표기를 유지했으나 지역명 표기 확인 필요"
+  },
+  {
+   "location": "page 4 본문 117번 항목",
+   "issue": "「에질트」가 이집트(Egypt) 표기인지 확인 필요",
+   "detail": "A. de Candolle의 원산지 기술과 관련하여 이집트 표기 확인"
+  },
+  {
+   "location": "page 4 본문 120번 항목",
+   "issue": "「Matsnm」이 Matsumura 등의 오기인지 확인 필요",
+   "detail": "벼 변종의 학명 표기에서 저자명 확인 필요"
+  },
+  {
+   "location": "page 4 본문 118번 항목 하단",
+   "issue": "「Oriza sativa」가 Oryza sativa의 오기인지 확인 필요",
+   "detail": "속명 철자 확인 필요"
+  },
+  {
+   "location": "page 4 본문 중간",
+   "issue": "「奏末漢初」의 '奏'가 '秦'의 오기인지 확인 필요",
+   "detail": "중국 진말한초(秦末漢初) 시기 관련 문맥"
+  },
+  {
+   "location": "page 4 본문 중간",
+   "issue": "「奏·燕·齊·趙」의 '奏'가 '秦'의 오기인지 확인 필요",
+   "detail": "전국시대/진나라 관련 국가명 확인"
+  },
+  {
+   "location": "page 4 본문 119번 항목",
+   "issue": "「Fogopyrum」이 Fagopyrum의 오기인지 확인 필요",
+   "detail": "메밀 속명 학명 확인"
+  },
+  {
+   "location": "page 4 본문 119번 항목",
+   "issue": "「아물江岸」이 아무르강(Amur) 표기인지 확인 필요",
+   "detail": "Maximowicz의 채집지 관련 표기 확인"
+  },
+  {
+   "location": "page 4 주석 (115)",
+   "issue": "「pp. 2 5. 38, 45.」 페이지 번호 표기 확인 필요",
+   "detail": "pp. 25, 38, 45 등으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 4 본문 117번 항목",
+   "issue": "「高麗國經」의 정확한 문헌명 확인 필요",
+   "detail": "고려 관련 경전/문헌 명칭 확인"
+  },
+  {
+   "location": "page 4 본문 117번 항목",
+   "issue": "「其地宜黃梁, 黑黍, 寒栗, 胡麻, 二麥」 인용문 출처 확인 필요",
+   "detail": "고려국경 인용문의 정확한 출처와 내용 확인"
+  },
+  {
+   "location": "page 4 본문 118번 항목",
+   "issue": "「嘉祐本草 (1057~1061)」 연도 표기 확인 필요",
+   "detail": "송 가우본초 간행 시기 확인"
+  },
+  {
+   "location": "page 4 주석 (112)",
+   "issue": "「本草綱目 卷22 穀之部 蕎麥條」 인용 정확성 확인 필요",
+   "detail": "본초강목과 가우본초 인용 관계 확인"
+  },
+  {
+   "location": "page 4 본문 118번 항목",
+   "issue": "「H. sativum Jessen」 학명 표기 확인 필요",
+   "detail": "대맥 학명의 정확한 표기 확인"
+  },
+  {
+   "location": "page 4 본문 119번 항목",
+   "issue": "「117. 黍米」와 「118. 大麥」, 「119. 蒿麥」, 「120. 糯米」 번호 순서 확인 필요",
+   "detail": "원문 번호 매김 순서가 117-120-118-119로 되어 있어 확인 필요"
+  },
+  {
+   "location": "page 4 본문 하단",
+   "issue": "「그런데, 中國의 奏末漢初... 奏·燕·齊·趙의」 문장 절단 확인 필요",
+   "detail": "문장이 다음 줄로 이어져 완성되는지 확인 필요"
+  },
+  {
+   "location": "page 4 주석 (106)",
+   "issue": "「Maximowicz Primitiae fl. Amur. p.236, 1859」 표기 확인 필요",
+   "detail": "문헌명과 연도 표기 확인"
+  },
+  {
+   "location": "page 4 주석 (115)",
+   "issue": "「金海貝塚發掘調查報告」 문헌명 확인 필요",
+   "detail": "김해패총 발굴조사보고서 정확한 제목 확인"
+  },
+  {
+   "location": "page 4 주석 (116)",
+   "issue": "「三國史記 百濟本紀 第1 多婁王 6年條」 표기 확인 필요",
+   "detail": "삼국사기 백제본기 인용 정확성 확인"
+  },
+  {
+   "location": "page 4 전체",
+   "issue": "원문의 세로쓰기 구조가 가로쓰기로 변환되면서 문장 순서가 뒤섞인 부분 확인 필요",
+   "detail": "120번 항목이 118번 항목보다 먼저 나오는 등 배열 확인 필요"
+  },
+  {
+   "location": "page 5, 첫 문단",
+   "issue": "인용문 (117)의 출처 표기 '三國志 魏書 30 東夷傳 瀛條'에서 '瀛條'가 정확한 조목명인지 확인 필요 (일반적으로 '濊條'로 알려짐)",
+   "detail": "원문에는 '瀛條'로 표기되어 있으나, 삼국유사가 아닌 삼국지 동이전에서는 '濊條'가 일반적임. OCR 오류 또는 원문 자체의 표기 오류 가능성."
+  },
+  {
+   "location": "page 5, 첫 문단",
+   "issue": "인용문 (118)의 출처 표기 '三國志 魏書 東夷傳 ◇ 辰條, 同韓條'에서 '◇' 기호의 의미 확인 필요",
+   "detail": "원문에 '◇' 기호가 있으나, 이는 OCR 오류 또는 원문 편집상의 기호일 수 있음. 정확한 조목명 확인 필요."
+  },
+  {
+   "location": "page 5, 두 번째 문단",
+   "issue": "인용문 (121)의 출처가 명시되지 않음. '自認하였다고 하였고' 앞의 인용 출처 확인 필요",
+   "detail": "원문에는 (121) 표기만 있고 출처가 생략되어 있음. 이전 문단 또는 각주 확인 필요."
+  },
+  {
+   "location": "page 5, 두 번째 문단",
+   "issue": "인용문 (122)의 출처 '漢書地理 志楚地條'에서 '地理 志' 사이 공백 및 '志楚地條' 표기 확인 필요",
+   "detail": "원문에는 '漢書地理 志楚地條'로 표기되어 있으나, 일반적으로 '漢書 地理志 楚地條'로 표기함. OCR 오류 또는 원문 표기 확인 필요."
+  },
+  {
+   "location": "page 5, 두 번째 문단",
+   "issue": "인용문 내 '經濟的으르 불매'에서 '으르'와 '불매'의 판독 불명",
+   "detail": "문맥상 '經濟的으로 불매'로 추정되나, '불매'의 정확한 의미(不賣, 不梅 등) 확인 필요."
+  },
+  {
+   "location": "page 5, 세 번째 문단",
+   "issue": "인용문 (123)의 출처가 명시되지 않음. '않으면 아니되었겠는가, 나는 諒解하기 困難하다」 (123)' 앞의 인용 출처 확인 필요",
+   "detail": "원문에는 (123) 표기만 있고 출처가 생략되어 있음. 이전 문단 또는 각주 확인 필요."
+  },
+  {
+   "location": "page 5, 네 번째 문단",
+   "issue": "인용문 (124)의 출처가 명시되지 않음. '또 國分直一氏は ... (124)' 앞의 인용 출처 확인 필요",
+   "detail": "원문에는 (124) 표기만 있고 출처가 생략되어 있음. 이전 문단 또는 각주 확인 필요."
+  },
+  {
+   "location": "page 5, 네 번째 문단",
+   "issue": "인용문 (125)의 출처가 명시되지 않음. '鑄方 氏は 說往說來에 ... (125)' 앞의 인용 출처 확인 필요",
+   "detail": "원문에는 (125) 표기만 있고 출처가 생략되어 있음. 이전 문단 또는 각주 확인 필요."
+  },
+  {
+   "location": "page 5, 네 번째 문단",
+   "issue": "인용문 (126)의 출처가 명시되지 않음. '支那의 文獻을 例舉하여 ... (126)' 앞의 인용 출처 확인 필요",
+   "detail": "원문에는 (126) 표기만 있고 출처가 생략되어 있음. 이전 문단 또는 각주 확인 필요."
+  },
+  {
+   "location": "page 5, 네 번째 문단",
+   "issue": "인용문 (127)의 출처가 명시되지 않음. '三國史記 百齊本紀의 記錄을 引用하여, 朝鮮에 있어서도 稻가(127)' 앞의 인용 출처 확인 필요",
+   "detail": "원문에는 (127) 표기만 있고 출처가 생략되어 있음. 이전 문단 또는 각주 확인 필요."
+  },
+  {
+   "location": "page 5, 네 번째 문단",
+   "issue": "인용문 '百齊本紀'의 표기 확인 필요",
+   "detail": "원문에는 '百齊本紀'로 표기되어 있으나, 일반적으로 '百濟本紀'로 표기함. OCR 오류 또는 원문 표기 확인 필요."
+  },
+  {
+   "location": "page 5, 다섯 번째 문단 (女漢醫師의 辯)",
+   "issue": "저자명 '韓 熙 淑'과 사진 캡션의 '김호숙' 불일치 확인 필요",
+   "detail": "원문에는 저자명이 '韓熙淑'으로 표기되어 있으나, 사진 캡션에는 '저자 김호숙의 인물 사진'으로 표기되어 있음. OCR 오류 또는 원문 표기 확인 필요."
+  },
+  {
+   "location": "page 5, 다섯 번째 문단 (女漢醫師의 辯)",
+   "issue": "문장 '우리 女漢医師에도 긍지와 自資가 없을수 없으나'에서 '自資'의 의미 확인 필요",
+   "detail": "문맥상 '自資'는 '自負' 또는 '自矜' 등의 오기로 추정되나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 다섯 번째 문단 (女漢醫師의 辯)",
+   "issue": "문장 '서울만도 수십명의 女漢医師가 開業을 하고 있으니'에서 '서울만도'의 의미 확인 필요",
+   "detail": "문맥상 '서울만도'는 '서울만도'로 보이나, '서울만도'가 '서울에만도'의 줄임말인지 확인 필요."
+  },
+  {
+   "location": "page 5, 다섯 번째 문단 (女漢醫師의 辯)",
+   "issue": "문장 '우리들이 다 할라 国民保健은 勿論'에서 '다 할라'의 의미 확인 필요",
+   "detail": "문맥상 '다 할라'는 '다 할라'로 보이나, '다 할라'가 '다 할라'의 오기인지 또는 다른 의미인지 확인 필요."
+  },
+  {
+   "location": "page 5, 다섯 번째 문단 (女漢醫師의 辯)",
+   "issue": "문장 '오늘의 漢医学이 世界医学으로 뻗어가고 있는 이 다당에'에서 '다당에'의 의미 확인 필요",
+   "detail": "문맥상 '다당에'는 '다당에'로 보이나, '다당에'가 '다당에'의 오기인지 또는 다른 의미인지 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '태줄을 꼭 매고'에서 '태줄'의 표기 확인 필요",
+   "detail": "문맥상 '태줄'은 '탯줄'의 오기로 판단되나, 원문 표기 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '만탄하고, 둥그렇게 둥쳐 진다'에서 '만탄하고'와 '둥쳐'의 의미 확인 필요",
+   "detail": "문맥상 '만탄하고'는 '만탄하고'로 보이나, 정확한 의미 확인 필요. '둥쳐'는 '둥쳐'로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '여덟 손가락 골을 子宮底에 대고'에서 '손가락 골'의 의미 확인 필요",
+   "detail": "문맥상 '손가락 골'은 '손가락 골'로 보이나, '골'이 '골'의 오기인지 또는 다른 의미인지 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '엄지 손꾸락 둘은 腹部에가 만이 대게 되며'에서 '손꾸락'과 '만이 대게'의 의미 확인 필요",
+   "detail": "문맥상 '손꾸락'은 '손꾸락'으로 보이나, 정확한 의미 확인 필요. '만이 대게'는 '만이 대게'로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '万若 이렇게 하여도 안나오면 또 배 률 가만가단 문질러서'에서 '万若', '배 률', '가만가단'의 의미 확인 필요",
+   "detail": "문맥상 '万若'은 '萬若'의 오기로 판단되나, 정확한 의미 확인 필요. '배 률'은 '배 률'로 보이나, 정확한 의미 확인 필요. '가만가단'은 '가만가단'으로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '둥칠때에 밀어야 합니다'에서 '둥칠때에'의 의미 확인 필요",
+   "detail": "문맥상 '둥칠때에'는 '둥칠때에'로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '①뒷줄 끝을 꼭 랩것'에서 '랩것'의 의미 확인 필요",
+   "detail": "문맥상 '랩것'은 '랩것'으로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '③출해서 덤비지 달것'에서 '출해서'와 '덤비지'의 의미 확인 필요",
+   "detail": "문맥상 '출해서'는 '출해서'로 보이나, 정확한 의미 확인 필요. '덤비지'는 '덤비지'로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '④産母를 반드시 뒤여서 할것'에서 '뒤여서'의 의미 확인 필요",
+   "detail": "문맥상 '뒤여서'는 '뒤여서'로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '⑤뒷줄을 左右로 움직이면서 잡아 당질것'에서 '당질것'의 의미 확인 필요",
+   "detail": "문맥상 '당질것'은 '당질것'으로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '⑥冷水を 먹일것'에서 '冷水を'의 표기 확인 필요",
+   "detail": "문맥상 '冷水を'는 일본어 조사 'を'가 혼입된 오기로 판단되나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 여섯 번째 문단 (助産의 措置方法)",
+   "issue": "문장 '⑦腹部가 물렁물렁하면 內診하여야 할것'에서 '물렁물렁하면'의 의미 확인 필요",
+   "detail": "문맥상 '물렁물렁하면'은 '물렁물렁하면'으로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "page 5, 마지막 문단",
+   "issue": "문장 '먼저 濱田氏의 說에 對하여는 그 自身이 그 誤謬임을'에서 문장이 완결되지 않음",
+   "detail": "원문에는 문장이 완결되지 않고 끝나 있음. 다음 페이지 또는 각주 확인 필요."
+  },
+  {
+   "location": "page 5, 마지막 문단",
+   "issue": "인용문 (117)의 출처 표기 '三國史記 新羅本紀 第1 始祖 朴氏 38年條'에서 '朴氏'의 표기 확인 필요",
+   "detail": "문맥상 '朴氏'는 '朴氏'로 보이나, 정확한 표기 확인 필요."
+  },
+  {
+   "location": "page 5, 마지막 문단",
+   "issue": "인용문 (117)의 출처 표기 '三國史記 新羅本紀 第1 始祖 朴氏 38年條'에서 '38年條'의 표기 확인 필요",
+   "detail": "문맥상 '38年條'는 '38年條'로 보이나, 정확한 표기 확인 필요."
+  },
+  {
+   "location": "page 5, 마지막 문단",
+   "issue": "인용문 (118)의 출처 표기 '三國志 魏書 東夷傳 ◇ 辰條, 同韓條'에서 '◇' 기호의 의미 확인 필요",
+   "detail": "원문에는 '◇' 기호가 있으나, 이는 OCR 오류 또는 원문 편집상의 기호일 수 있음. 정확한 조목명 확인 필요."
+  },
+  {
+   "location": "page 5, 마지막 문단",
+   "issue": "마지막 문장 '※ 李淵淳先生에게 바통을 넘깁니다'의 의미 확인 필요",
+   "detail": "문맥상 '바통을 넘깁니다'는 '바통을 넘깁니다'로 보이나, 정확한 의미 확인 필요."
+  },
+  {
+   "location": "p.5 (119)",
+   "issue": "'出來並分布이'의 '이'가 조사 '에'의 오기인지 확인 필요",
+   "detail": "문맥상 '에'가 적절하나 원문 확인 요망"
+  },
+  {
+   "location": "p.5 (124)",
+   "issue": "'稱作의' 판독 불명",
+   "detail": "한자 '稱作'의 정확한 판독 여부 확인"
+  },
+  {
+   "location": "p.5 (121)",
+   "issue": "'鑄方貞亮' 인명 판독 오류 가능성",
+   "detail": "'鍾方貞亮' 등 다른 한자 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "p.5 (122)",
+   "issue": "'前漢書' 표기 확인",
+   "detail": "일반적으로 '漢書'로 표기되며 '前' 자의 존재 여부 확인"
+  },
+  {
+   "location": "p.5 (120)",
+   "issue": "'1951' 연도 표기 위치",
+   "detail": "'傳來1951' 사이 공백 여부 및 연도 표기 방식 확인"
+  },
+  {
+   "location": "p.5 (123)",
+   "issue": "번호 순서 불일치",
+   "detail": "(119) 다음 (123)으로 건너뛰어 (120)~(122)가 뒤에 배열된 순서 확인 필요"
+  },
+  {
+   "location": "p.5 [FOOTER]",
+   "issue": "'( 5 ) 2 9' 의미 불명",
+   "detail": "쪽수·발행번호 등인지 원문 레이아웃 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 14.08,
+   "usage": {
+    "pages": 5,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T06:50:35.583830+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 73.09,
+   "usage": {
+    "prompt_tokens": 10676,
+    "completion_tokens": 21856,
+    "total_tokens": 32532
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 34.12,
+   "usage": {
+    "prompt_tokens": 7233,
+    "completion_tokens": 6998,
+    "total_tokens": 14231,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 10.31,
+   "usage": {
+    "prompt_tokens": 7518,
+    "completion_tokens": 1327,
+    "total_tokens": 8845,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 44.75,
+   "dialogue_elapsed_sec": 31.91
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 115 > 80"
+  ],
+  "metrics": {
+   "page_count": 5,
+   "page_chars": {
+    "1": 1287,
+    "2": 1568,
+    "3": 1653,
+    "4": 1680,
+    "5": 1934
+   },
+   "ocr_page_chars": {
+    "1": 1338,
+    "2": 1630,
+    "3": 1718,
+    "4": 1746,
+    "5": 2010
+   },
+   "min_page_chars": 1287,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 115,
+   "audio": {
+    "narration": {
+     "duration_sec": 89.02,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 534333
+    },
+    "dialogue": {
+     "duration_sec": 184.1,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1104861
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T06:54:08+09:00"
+ }
+}
