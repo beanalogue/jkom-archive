@@ -1,0 +1,4941 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T19:38:40+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_8_254",
+  "number": "254",
+  "year": 1964,
+  "volume": 2,
+  "issue": 8,
+  "issue_month": "Oct 1964",
+  "title": "사상의학에서 본 고혈압",
+  "authors": "홍순용",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba64050.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba64050.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=254",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba64050.pdf",
+  "bytes": 255391,
+  "sha256": "dbfdb5f6661406df92f61be6a29dca0af66559313ff5bbeeb8e0bef41c356f01",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.079,
+      "y1": 0.64,
+      "n_columns": 43
+     },
+     {
+      "band": 1,
+      "y0": 0.66,
+      "y1": 0.93,
+      "n_columns": 29
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 32.45,
+     "row_neighbors_avg": 16.47,
+     "element_tall_ratio": 0.972
+    }
+   },
+   "element_count": 74,
+   "word_count": 840
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.071,
+      "y1": 0.343,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.366,
+      "y1": 0.631,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.655,
+      "y1": 0.921,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 33.4,
+     "row_neighbors_avg": 21.13,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 86,
+   "word_count": 1042
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.079,
+      "y1": 0.349,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.368,
+      "y1": 0.636,
+      "n_columns": 33
+     },
+     {
+      "band": 2,
+      "y0": 0.656,
+      "y1": 0.923,
+      "n_columns": 33
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 30.44,
+     "row_neighbors_avg": 21.63,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 95,
+   "word_count": 1134
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.106,
+    0.052,
+    0.171,
+    0.068
+   ],
+   "word_count": 1,
+   "text": "1-471"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.878,
+    0.15,
+    0.904,
+    0.25
+   ],
+   "word_count": 3,
+   "text": "特 輯◇"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.805,
+    0.159,
+    0.85,
+    0.38
+   ],
+   "word_count": 6,
+   "text": "四象醫學에서 본"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.079,
+    0.626,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "四象醫學이라 함은 現代的으로 말하여 體質"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.079,
+    0.598,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "醫學이라고 함이 妥當할 것이다。 四象은 陰陽"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.079,
+    0.571,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "思想에서나 온 것으로 人體의 臟腑와 結符하여"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.079,
+    0.544,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "醫學의 體系를 確立한 것으로 臟腑의 大小 虛"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.487,
+    0.079,
+    0.514,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "實이 天賦의 으로 規定되어 있음이니 이를 太"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.079,
+    0.486,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "陽人 少陽人 太陰人 少陰人 少陰人이라 고"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.43,
+    0.079,
+    0.458,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "하여 모든 疾病을 體質에 依하여 그 治療方法"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.402,
+    0.08,
+    0.428,
+    0.346
+   ],
+   "word_count": 10,
+   "text": "이 달라지는 것이다。 이와 같이 分類된 體質"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.374,
+    0.08,
+    0.401,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "은 生涯를 通하여 本質이 變할 수 없는 宿命"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.345,
+    0.08,
+    0.372,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "의 인 것이 오 사람이 後天的으로 가지는 宗教"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.317,
+    0.08,
+    0.344,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "道德 知識 修養과 같은 精神的인 데서 오는 人"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.289,
+    0.08,
+    0.316,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "格改造니 體質改善과 같은 것과 先天的으로"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.262,
+    0.08,
+    0.289,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "四象體質이 固定되어 있다는 것과는 本質의 으"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.08,
+    0.261,
+    0.23
+   ],
+   "word_count": 6,
+   "text": "로 意味가 같지 아니하다。"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.206,
+    0.094,
+    0.234,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "漢醫學은 그 原理가 陰陽과 虛實이 要諦가"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.083,
+    0.206,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "되어 있음으로 病症 變理의 相對的區分은 勿"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.083,
+    0.179,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "論이어니와 人 體質을 陰陽 四象의 判斷"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.124,
+    0.083,
+    0.151,
+    0.35
+   ],
+   "word_count": 14,
+   "text": "은 從來의 漢醫學에서 一大飛躍이라 아니할"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.083,
+    0.119,
+    0.137
+   ],
+   "word_count": 2,
+   "text": "누 없다。"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.88,
+    0.66,
+    0.905,
+    0.796
+   ],
+   "word_count": 5,
+   "text": "體質이 있다고도 한다。"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.852,
+    0.671,
+    0.877,
+    0.926
+   ],
+   "word_count": 8,
+   "text": "初症에는 血壓이 上昇하여 있을지라도 心臟"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.824,
+    0.66,
+    0.849,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "과 腎臓에 아무 症狀이 없어 自身도 모르고"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.796,
+    0.66,
+    0.822,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "있는 사이에 漸次로 病이 惡化되면 心臟과 腎"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.769,
+    0.66,
+    0.794,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "臓의 變化를 갖추어음으로 自覺症을 가지게 된"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.742,
+    0.66,
+    0.767,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "다。 上氣 頭重 眩暈 悸動 胸悶 項強 不眠의"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.66,
+    0.74,
+    0.926
+   ],
+   "word_count": 10,
+   "text": "症狀이 온다。 高血壓은 現代에 노이로제와 함"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.66,
+    0.712,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "계 所謂文明病이라 해서 그 數가 많음을 볼수"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.66,
+    0.684,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "가 있으며 症狀의 原因을 규명 하지 못함으로"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.66,
+    0.657,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "根本治療는 하지 못하고 對證療法으로 一時的"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.603,
+    0.66,
+    0.629,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "血壓降下를 為主하고 있다。 高血壓은 恒常에"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.66,
+    0.602,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "필기 均衡을 喪失하고 있어 脈診上 沈脈이 充"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.66,
+    0.574,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "實하여 있음으로 陰의 過剰임을 알 수 있으"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.66,
+    0.547,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "니 이는 陰人에 있어 陰實證으로 證明할 수"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.66,
+    0.514,
+    0.695
+   ],
+   "word_count": 1,
+   "text": "있다。"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.671,
+    0.489,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "陰人은 元來가 冷濕으로 病이 생기고 陽人"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.435,
+    0.66,
+    0.459,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "은 火熱로 病이 생기는 것이니 옛 醫書에 말한"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.66,
+    0.432,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "頭無冷痛이요、 腹無熱痛이라고 한것을 四象醫"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.66,
+    0.404,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "學的으로 不當한 말이다。 少陰人은 元來가 冷"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.66,
+    0.376,
+    0.92
+   ],
+   "word_count": 11,
+   "text": "이 많음으로 頭痛도 熱痛이아니요 冷痛이며、"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.66,
+    0.348,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "少陽人은 元來가 熱이 많음으로 腹痛도 冷痛"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.66,
+    0.32,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "이 아니오 熱痛인 것이다。 그러나 古人이 말"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.267,
+    0.66,
+    0.292,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "한 汗多亡陽이요、 不多亡陰이란 말은 合理的"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.239,
+    0.66,
+    0.264,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "인 것이다。 왜 그러나 하면 少陰人은 冷勝則"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.66,
+    0.237,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "陰盛格陽하여 陽氣가 밖으로 敗하여 噎기기"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.184,
+    0.66,
+    0.21,
+    0.93
+   ],
+   "word_count": 11,
+   "text": "때문에 煩熱이나고 咽이 쏟아지며 少陽人은"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.66,
+    0.182,
+    0.93
+   ],
+   "word_count": 15,
+   "text": "元來가 熱이 勝하여 있어 陽盛核陰하여 陰이"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.66,
+    0.154,
+    0.93
+   ],
+   "word_count": 11,
+   "text": "쫓기어 泄瀉로 빠진다。 그러므로 少陰人의 亡"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.66,
+    0.125,
+    0.93
+   ],
+   "word_count": 13,
+   "text": "陽과 少陽人의 亡陰症은 다같이 重症인것이"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.461,
+    0.941,
+    0.543,
+    0.953
+   ],
+   "word_count": 3,
+   "text": "- 27 -"
+  },
+  {
+   "id": 235,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.3673,
+    0.775,
+    0.3934
+   ],
+   "word_count": 1,
+   "text": "血"
+  },
+  {
+   "id": 236,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.73,
+    0.4416,
+    0.774,
+    0.4715
+   ],
+   "word_count": 1,
+   "text": "壓"
+  },
+  {
+   "id": 237,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.655,
+    0.3418,
+    0.688,
+    0.5422
+   ],
+   "word_count": 3,
+   "text": "洪淳用"
+  },
+  {
+   "id": 238,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.3844,
+    0.627,
+    0.6346
+   ],
+   "word_count": 12,
+   "text": "그러면 이와 같은 四象醫學的見地에서 高血"
+  },
+  {
+   "id": 239,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.3723,
+    0.6,
+    0.6286
+   ],
+   "word_count": 9,
+   "text": "壓의 病理原因이 무엇이냐를 갈하고자 한다。"
+  },
+  {
+   "id": 240,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.3713,
+    0.571,
+    0.6353
+   ],
+   "word_count": 14,
+   "text": "高血壓이란 病名이 아니요 症狀이다。 東西醫"
+  },
+  {
+   "id": 241,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.3716,
+    0.544,
+    0.6353
+   ],
+   "word_count": 14,
+   "text": "學이 아직까지 高血壓의 原因을 明確히 把握"
+  },
+  {
+   "id": 242,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.372,
+    0.514,
+    0.6356
+   ],
+   "word_count": 12,
+   "text": "하지 못하고 있으며 血壓이 一八〇度를 上昇"
+  },
+  {
+   "id": 243,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.3723,
+    0.486,
+    0.6356
+   ],
+   "word_count": 12,
+   "text": "하는 경우를 普通高血壓이라고 하는데 一時的"
+  },
+  {
+   "id": 244,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.3723,
+    0.459,
+    0.6356
+   ],
+   "word_count": 14,
+   "text": "衝擊에 依하여 突發的으로 上昇하는 때도 있"
+  },
+  {
+   "id": 245,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.373,
+    0.431,
+    0.6356
+   ],
+   "word_count": 10,
+   "text": "으나 다른 여러가지 成因으로 持續性인 것이"
+  },
+  {
+   "id": 246,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.373,
+    0.404,
+    0.5241
+   ],
+   "word_count": 6,
+   "text": "問題가 되고 있는 것이다。"
+  },
+  {
+   "id": 247,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.385,
+    0.375,
+    0.6296
+   ],
+   "word_count": 13,
+   "text": "高血壓은 循環器의 障礙임은 틀림이 없다。"
+  },
+  {
+   "id": 248,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.375,
+    0.348,
+    0.6363
+   ],
+   "word_count": 13,
+   "text": "그러나 單純히 心臟自體의 病이라고만 할 수"
+  },
+  {
+   "id": 249,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.3743,
+    0.318,
+    0.6366
+   ],
+   "word_count": 14,
+   "text": "없으며 또한 血液増加와 粘稠度에 依하여 腎"
+  },
+  {
+   "id": 250,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.3743,
+    0.29,
+    0.6366
+   ],
+   "word_count": 11,
+   "text": "臟에서 體液排泄이 고르지 못하여 생긴것 이"
+  },
+  {
+   "id": 251,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.3743,
+    0.264,
+    0.6373
+   ],
+   "word_count": 10,
+   "text": "라고도 할수 있으나 반드시 腎臟自體만의 原"
+  },
+  {
+   "id": 252,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.375,
+    0.234,
+    0.4939
+   ],
+   "word_count": 4,
+   "text": "因으로 불수도 없다。"
+  },
+  {
+   "id": 253,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.185,
+    0.388,
+    0.209,
+    0.6383
+   ],
+   "word_count": 16,
+   "text": "現代醫學에서는 高血壓을 心臟血管性 神經"
+  },
+  {
+   "id": 254,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.3763,
+    0.18,
+    0.6383
+   ],
+   "word_count": 14,
+   "text": "性 腎臟性 體液及内分泌性에서 온다고 보는"
+  },
+  {
+   "id": 255,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.3763,
+    0.152,
+    0.6393
+   ],
+   "word_count": 15,
+   "text": "學說이 있으나 그러나 原因不明의 本態性高血"
+  },
+  {
+   "id": 256,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.3783,
+    0.123,
+    0.6403
+   ],
+   "word_count": 15,
+   "text": "壓이 支配的인 것이다。或은 血統的으로 遺傳"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.814,
+    0.042,
+    0.879,
+    0.057
+   ],
+   "word_count": 1,
+   "text": "1-472"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.868,
+    0.071,
+    0.895,
+    0.339
+   ],
+   "word_count": 13,
+   "text": "다。高血壓은陰人에있어서陰實症으로陰盛"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.839,
+    0.072,
+    0.866,
+    0.339
+   ],
+   "word_count": 15,
+   "text": "格陽이되어恒常交感神經緊張症과結合하여"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.81,
+    0.072,
+    0.836,
+    0.341
+   ],
+   "word_count": 11,
+   "text": "陽症과 같은證候가 나타남으로 陽人의 陽實"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.074,
+    0.808,
+    0.216
+   ],
+   "word_count": 7,
+   "text": "證으로誤認할 수 있다。"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.09,
+    0.778,
+    0.342
+   ],
+   "word_count": 8,
+   "text": "太陽인은人數가 적기 때문에經驗을 갖지"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.724,
+    0.077,
+    0.749,
+    0.342
+   ],
+   "word_count": 5,
+   "text": "못하였고少陽인의病은火熱로생기므로初"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.696,
+    0.077,
+    0.722,
+    0.343
+   ],
+   "word_count": 11,
+   "text": "症에 있어變動이 뺐르며恒常陽症만을保持"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.077,
+    0.694,
+    0.337
+   ],
+   "word_count": 7,
+   "text": "하고 있다。陰證은全혀없다고한수있다。"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.076,
+    0.666,
+    0.342
+   ],
+   "word_count": 11,
+   "text": "傷寒之經病에少陽症은少陽인의病이며太陽"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.613,
+    0.076,
+    0.638,
+    0.342
+   ],
+   "word_count": 16,
+   "text": "陽明症이間或있으나亡陰病은少陰人애限하"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.077,
+    0.611,
+    0.342
+   ],
+   "word_count": 9,
+   "text": "여 있음을明確하게 알 수 있는 것이다。그리"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.078,
+    0.584,
+    0.342
+   ],
+   "word_count": 13,
+   "text": "므로傷寒病症단 아니라 모든病이 같은原理"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.077,
+    0.556,
+    0.342
+   ],
+   "word_count": 12,
+   "text": "에서 이루어지고 있다。少陽人論泛論에略干"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.077,
+    0.528,
+    0.342
+   ],
+   "word_count": 12,
+   "text": "中風에對한말이記載되어있다。中風이高"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.077,
+    0.503,
+    0.342
+   ],
+   "word_count": 7,
+   "text": "血壓을前驅로서만오는것이아니고腦軟化"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.077,
+    0.476,
+    0.342
+   ],
+   "word_count": 13,
+   "text": "血栓栓塞等の要因도있다。그러나高血壓에"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.423,
+    0.077,
+    0.447,
+    0.342
+   ],
+   "word_count": 10,
+   "text": "서 가장類가많다고하겠다。少陽人의胃受"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.077,
+    0.421,
+    0.342
+   ],
+   "word_count": 17,
+   "text": "熱裡熱症에、中風、吐血、嘔吐、腹痛、食滯病"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.077,
+    0.393,
+    0.334
+   ],
+   "word_count": 7,
+   "text": "滿은病이다를지라도原因은같은것이고、"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.077,
+    0.364,
+    0.334
+   ],
+   "word_count": 15,
+   "text": "少陽인이急激한衝擊에서熱火가上昇하면、"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.312,
+    0.077,
+    0.336,
+    0.342
+   ],
+   "word_count": 13,
+   "text": "以上の病狀이 될수있음이니少陽人의中風은"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.284,
+    0.077,
+    0.308,
+    0.324
+   ],
+   "word_count": 8,
+   "text": "高血壓の後遺症이라고불수없는것이다。"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.089,
+    0.28,
+    0.342
+   ],
+   "word_count": 12,
+   "text": "太陰人은肺小肝大、少陰人은腎大脾小라하"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.077,
+    0.252,
+    0.342
+   ],
+   "word_count": 15,
+   "text": "는太陰人的肝少陰人的腎機能이以上的過"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.077,
+    0.223,
+    0.342
+   ],
+   "word_count": 10,
+   "text": "剩이면 이를陰實이라고하는데解毒濾過"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.077,
+    0.195,
+    0.342
+   ],
+   "word_count": 17,
+   "text": "排泄作用이不潤하여連鎖相應하여心臟血管"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.077,
+    0.168,
+    0.342
+   ],
+   "word_count": 15,
+   "text": "性障碍者招來하게된다。従来の漢方療法에"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.076,
+    0.139,
+    0.341
+   ],
+   "word_count": 17,
+   "text": "서肝腎의機能을調節하기爲하여大榮明、小"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.075,
+    0.111,
+    0.34
+   ],
+   "word_count": 14,
+   "text": "柴胡、八味湯을主藥으로한것은 이런經驗에"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.868,
+    0.366,
+    0.893,
+    0.517
+   ],
+   "word_count": 3,
+   "text": "서 나온것이라 생각한다。"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.377,
+    0.866,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "四象醫學은脈法、經絡五行같은것을重視"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.815,
+    0.366,
+    0.839,
+    0.63
+   ],
+   "word_count": 10,
+   "text": "하지않고있지만은肝腎은五行으로相生母"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.366,
+    0.812,
+    0.63
+   ],
+   "word_count": 18,
+   "text": "子關係는陰臟中애陰臟으로高血壓이陰人에게"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.366,
+    0.782,
+    0.63
+   ],
+   "word_count": 12,
+   "text": "있어서肝腎의要因이라고함은四象醫學上"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.366,
+    0.754,
+    0.63
+   ],
+   "word_count": 12,
+   "text": "不 중요한觀察이라 하겠다。太陰인은藥性が促"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.701,
+    0.366,
+    0.726,
+    0.63
+   ],
+   "word_count": 12,
+   "text": "急한性格을갖어恒常居處를좋아하는藥性"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.366,
+    0.695,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "의氣가下降함으로腎臟的機能이充實하며"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.644,
+    0.366,
+    0.668,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "少陰인은喜情이促急한性格이있어恒常黨"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.366,
+    0.64,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "與를 즐기는喜心의氣가放降하여肝機能이"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.366,
+    0.612,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "充實하기 때문에太陰少陰人 이巾下焦下焦"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.366,
+    0.583,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "가實하여있다。陰臟이면上上部에位置하고"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.366,
+    0.556,
+    0.63
+   ],
+   "word_count": 14,
+   "text": "있는肺脾의氣는陽이면、下部에位置하고"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.366,
+    0.528,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "있는肝腎의氣는陰이니이는四象醫學에서"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.366,
+    0.498,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "보는臓腑觀이며肝腎의機能變調로太陰人"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.445,
+    0.366,
+    0.469,
+    0.626
+   ],
+   "word_count": 13,
+   "text": "少陰人의高血壓的主要原因이라생각한다。"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.366,
+    0.441,
+    0.624
+   ],
+   "word_count": 16,
+   "text": "高血壓은陰人の陰症이니太陰人은肝受熱、"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.366,
+    0.414,
+    0.629
+   ],
+   "word_count": 16,
+   "text": "裡熱病少陰人온腎受熱表熱病애屬한것이"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.366,
+    0.393,
+    0.512
+   ],
+   "word_count": 4,
+   "text": "라생각하여可解것이다。"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.341,
+    0.378,
+    0.365,
+    0.631
+   ],
+   "word_count": 17,
+   "text": "太陰人의肝受熱裡熱病에는面色이青白을"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.313,
+    0.366,
+    0.337,
+    0.631
+   ],
+   "word_count": 10,
+   "text": "呈하고 따라서黄、赤、黑色이나타날때에는"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.285,
+    0.366,
+    0.308,
+    0.629
+   ],
+   "word_count": 14,
+   "text": "肝熱症에肺燥症に兼有한것이니太陰人病으"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.366,
+    0.279,
+    0.63
+   ],
+   "word_count": 10,
+   "text": "로는重症인것이다。이는飲食이如常하고"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.366,
+    0.251,
+    0.63
+   ],
+   "word_count": 15,
+   "text": "起居가依舊하지만은痰涎壅盛하고煩熱、頭"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.366,
+    0.223,
+    0.63
+   ],
+   "word_count": 18,
+   "text": "痛、身疼、項強、胝疼、舌苔、眼赤、噴嚏、增"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.366,
+    0.195,
+    0.631
+   ],
+   "word_count": 13,
+   "text": "寒壯熱等の症候가나타난다。甚하면卒中風"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.366,
+    0.168,
+    0.631
+   ],
+   "word_count": 8,
+   "text": "을이르키게된다。그리므로太陰人의高血壓"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.366,
+    0.139,
+    0.631
+   ],
+   "word_count": 15,
+   "text": "은四象醫學的으로말한肺燥肝熱症의別症"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.366,
+    0.109,
+    0.425
+   ],
+   "word_count": 1,
+   "text": "인것이다。"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.868,
+    0.666,
+    0.892,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "少陰人은腎大脾小라하니腎大에는有形無"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.834,
+    0.655,
+    0.858,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "形の症狀이많으니一般治療로서는事實上"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.803,
+    0.655,
+    0.826,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "困難한點이 많다。한가지例로는腦後疽(後"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.655,
+    0.792,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "髮際)는大概가少陰人의腎受熱로오는것인"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.736,
+    0.655,
+    0.76,
+    0.921
+   ],
+   "word_count": 15,
+   "text": "데 다른體質에比하여八〇%以上이少陰人"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.708,
+    0.655,
+    0.731,
+    0.795
+   ],
+   "word_count": 4,
+   "text": "에게 볼수 있는 것이다。"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.667,
+    0.699,
+    0.92
+   ],
+   "word_count": 15,
+   "text": "少陰人히脾胃가虚하고腎膀胱이實하다고"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.655,
+    0.67,
+    0.92
+   ],
+   "word_count": 10,
+   "text": "하면恒常虛한部位에서病이날것이아니냐고"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.618,
+    0.655,
+    0.642,
+    0.921
+   ],
+   "word_count": 10,
+   "text": "할것이나。事實에있어서는虚나實이體質上"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.655,
+    0.612,
+    0.921
+   ],
+   "word_count": 12,
+   "text": "마찬가지다。少陰人히脾胃가虚함으로消化"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.559,
+    0.655,
+    0.583,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "器의病도많거니와腎臟의陰實은冷을吸收"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.655,
+    0.556,
+    0.921
+   ],
+   "word_count": 13,
+   "text": "하는作用이많아下焦에있는腸間膜、腹筋、"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.655,
+    0.521,
+    0.921
+   ],
+   "word_count": 18,
+   "text": "胃靜脈에血行障礙를招來하여比較的少陰人"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.655,
+    0.489,
+    0.921
+   ],
+   "word_count": 12,
+   "text": "이所謂瘀血症이 많음을 볼수가 있다。下焦"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.655,
+    0.461,
+    0.921
+   ],
+   "word_count": 16,
+   "text": "에靜脈血이鬱血이되면自然内分泌不調로"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.655,
+    0.43,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "陽氣는萎縮되는것이다。少陰人의腎受熱裡"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.655,
+    0.401,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "熱病은非但、傷寒外感만을意味하는것이아"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.655,
+    0.373,
+    0.921
+   ],
+   "word_count": 16,
+   "text": "니오、腎受熱에서 오는誘發症은頭痛、眩暈、"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.319,
+    0.655,
+    0.342,
+    0.921
+   ],
+   "word_count": 17,
+   "text": "身疼、項强、一切神經疾患、腦脊髄疾患까지"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.655,
+    0.311,
+    0.921
+   ],
+   "word_count": 11,
+   "text": "미치고있다。腎受熱은陰虛熱이기 때문에少"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.655,
+    0.282,
+    0.921
+   ],
+   "word_count": 12,
+   "text": "陰人히實證이보이더라도温補하는藥을爲"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.229,
+    0.655,
+    0.252,
+    0.921
+   ],
+   "word_count": 8,
+   "text": "主합이原則으로되어있다。그리므로少陰人"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.199,
+    0.655,
+    0.222,
+    0.921
+   ],
+   "word_count": 12,
+   "text": "은脾胃가虚하여消化器가충지못하고腎臟"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.169,
+    0.655,
+    0.192,
+    0.921
+   ],
+   "word_count": 11,
+   "text": "陰實로因한新陳代謝가충지못함으로四象"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.655,
+    0.162,
+    0.921
+   ],
+   "word_count": 8,
+   "text": "人中에 가장病이 많은것이다。다시 말하여"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.109,
+    0.655,
+    0.132,
+    0.921
+   ],
+   "word_count": 14,
+   "text": "高血壓은陰人에게陰實證으로나타난症狀임"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.449,
+    0.935,
+    0.532,
+    0.947
+   ],
+   "word_count": 3,
+   "text": "- 28 -"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.142,
+    0.051,
+    0.209,
+    0.067
+   ],
+   "word_count": 1,
+   "text": "1-473"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.902,
+    0.092,
+    0.93,
+    0.206
+   ],
+   "word_count": 4,
+   "text": "太陰人의 治療法"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.861,
+    0.091,
+    0.887,
+    0.347
+   ],
+   "word_count": 14,
+   "text": "太陰人可及的으潤燥、通裡、解毒을"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.833,
+    0.079,
+    0.859,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "爲主하니補肺元湯清心蓮子湯以鹿角을加하"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.805,
+    0.079,
+    0.831,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "여 종고熱多寒少湯에加大黃葛根承氣湯裡"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.779,
+    0.079,
+    0.804,
+    0.346
+   ],
+   "word_count": 10,
+   "text": "粟이 많을 때는 皂角大黃湯 葛根浮萍湯같은"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.079,
+    0.777,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "짓을使用한다。鹿角은陰血을運行하고蹻蟬"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.079,
+    0.749,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "는去惡血攻血結하다。皂角(猪牙皂角)은開"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.079,
+    0.724,
+    0.346
+   ],
+   "word_count": 17,
+   "text": "關竅發肌表하고大黃은渴諸熱、通裡하여浮"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.672,
+    0.079,
+    0.696,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "萍은利尿、解熱、解毒作用이었다。太陰人諸"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.079,
+    0.666,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "病에通用할수있는牛黃清心丸은아무리惡"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.079,
+    0.639,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "性高血壓일지라도特効가있으니牛黃射香"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.582,
+    0.08,
+    0.607,
+    0.346
+   ],
+   "word_count": 17,
+   "text": "은解熱、消心、安神、利痰、開竅等の非常한"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.08,
+    0.577,
+    0.346
+   ],
+   "word_count": 10,
+   "text": "作用을하는것이다。그러나牛黃清心丸은眞"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.08,
+    0.549,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "貴品인故로服用하기어렵고代用할수있는"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.08,
+    0.52,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "짓은牛胆丸인데此藥은牛胆汁과蘿卜子的"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.08,
+    0.492,
+    0.346
+   ],
+   "word_count": 18,
+   "text": "單二味單으로牛胆은鎮肝熱、心腹熱、渴症、"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.44,
+    0.08,
+    0.464,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "黄疸、口燥、殺虫의効가있고蘿卜子は破氣"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.08,
+    0.437,
+    0.346
+   ],
+   "word_count": 18,
+   "text": "化痰、消息、下氣、除脹、風痰、止痛等に効"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.08,
+    0.408,
+    0.134
+   ],
+   "word_count": 1,
+   "text": "가있다。"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.356,
+    0.095,
+    0.38,
+    0.346
+   ],
+   "word_count": 10,
+   "text": "牛胆汁을급여水分을얼마쯤蒸發시킨後"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.328,
+    0.08,
+    0.352,
+    0.346
+   ],
+   "word_count": 17,
+   "text": "乃卜子末을混合하여梧子大르一日二回四、"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.08,
+    0.324,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "五十丸服用하되泄渴의有無를참작하여隨力"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.08,
+    0.296,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "加減할것이니太陰人高血壓에좋은藥이다。"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.225,
+    0.098,
+    0.252,
+    0.189
+   ],
+   "word_count": 6,
+   "text": "少陰人治療法"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.095,
+    0.214,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "高血壓에一時的上昇에는順氣하면되는脾"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.161,
+    0.083,
+    0.185,
+    0.349
+   ],
+   "word_count": 13,
+   "text": "胃가虚甚되면補中할것이요。腎實하면命門"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.083,
+    0.158,
+    0.349
+   ],
+   "word_count": 16,
+   "text": "瀉火하고新陳代謝作用을促進시킨다。權寧植"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.911,
+    0.368,
+    0.941,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "先生は少陰人の惡性高血壓を先生の特殊金"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.894,
+    0.368,
+    0.917,
+    0.634
+   ],
+   "word_count": 18,
+   "text": "針注入과同時에芎歸葱蘇理中湯으로治療하"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.87,
+    0.368,
+    0.894,
+    0.634
+   ],
+   "word_count": 7,
+   "text": "여現在좋은経過를나타내고있음을보았다。"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.849,
+    0.368,
+    0.873,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "壽世保元に少陰人半身不遂患者에게鐵液水"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.368,
+    0.849,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "를服用하여났다는治驗例가있다。鐵液水는"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.368,
+    0.826,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "半身不遂뿐만 아니라少陰人的高血壓心臟病"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.779,
+    0.368,
+    0.802,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "에 가장 좋은藥이다。鐵液은雜鐵이 섞이지"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.368,
+    0.779,
+    0.634
+   ],
+   "word_count": 13,
+   "text": "않은純무쇠(古鐵豆無妨한)를細碎하여適"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.368,
+    0.757,
+    0.634
+   ],
+   "word_count": 5,
+   "text": "當한그릇에담고清水를그릇에차도록부어"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.368,
+    0.734,
+    0.634
+   ],
+   "word_count": 9,
+   "text": "두면 물우에 기름과 같은鐵液이 든다。이를随"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.368,
+    0.712,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "時로飲服하는것인데恒時먹은分量대로生"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.666,
+    0.368,
+    0.689,
+    0.634
+   ],
+   "word_count": 9,
+   "text": "水を부어두면夏節에도물이變하지않고長"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.368,
+    0.666,
+    0.634
+   ],
+   "word_count": 5,
+   "text": "久히服用할수있으며한번단만들어놓으면"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.368,
+    0.643,
+    0.634
+   ],
+   "word_count": 11,
+   "text": "無盡藏으로鐵液이나오게된다。鐵液에는安"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.368,
+    0.62,
+    0.634
+   ],
+   "word_count": 20,
+   "text": "心、抑肝、化痰、鎮驚、強壯、利水、鎮靜、鎮"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.368,
+    0.596,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "痙的作用이있어 가장効能이있다。日本사람"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.368,
+    0.574,
+    0.634
+   ],
+   "word_count": 18,
+   "text": "原南陽의鍼砂湯이란處方은傷寒方苓桂桂甘"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.368,
+    0.552,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "湯에鍼砂、牡蠣、人蔘을加한것으로主로心"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.368,
+    0.528,
+    0.634
+   ],
+   "word_count": 19,
+   "text": "悸亢進眩暈、呼吸促進、高血壓、動脈硬化"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.368,
+    0.504,
+    0.634
+   ],
+   "word_count": 9,
+   "text": "症에適應한다고하였다。이處方은白茯苓을"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.368,
+    0.482,
+    0.634
+   ],
+   "word_count": 15,
+   "text": "除하고는全部少陰人의藥이다。鍼砂는鐵針"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.368,
+    0.458,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "砂、卽鐵粉이니鐵液의効능과같이종은處"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.368,
+    0.437,
+    0.634
+   ],
+   "word_count": 12,
+   "text": "方이라고생각한다。少陰人의高血壓에適用"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.368,
+    0.414,
+    0.634
+   ],
+   "word_count": 14,
+   "text": "藥으로赤白何烏寬中湯木香順氣散藿香正氣"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.368,
+    0.392,
+    0.634
+   ],
+   "word_count": 16,
+   "text": "散補中益氣湯芎歸葱蘇理中湯같은處方으로"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.344,
+    0.368,
+    0.368,
+    0.548
+   ],
+   "word_count": 8,
+   "text": "隨症加減하여應用할수있다。"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.289,
+    0.386,
+    0.315,
+    0.463
+   ],
+   "word_count": 5,
+   "text": "太陰人要藥"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.371,
+    0.272,
+    0.462
+   ],
+   "word_count": 5,
+   "text": "◎ 清心蓮子湯"
+  },
+  {
+   "id": 195,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.226,
+    0.384,
+    0.251,
+    0.636
+   ],
+   "word_count": 12,
+   "text": "山藥蓮子肉各二錢麥門冬天門冬遠志石"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.384,
+    0.228,
+    0.636
+   ],
+   "word_count": 16,
+   "text": "昌浦黄芩乃卜子龍眼肉山棗仁栢子仁各"
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.388,
+    0.204,
+    0.475
+   ],
+   "word_count": 3,
+   "text": "一錢甘菊三分"
+  },
+  {
+   "id": 198,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.372,
+    0.182,
+    0.456
+   ],
+   "word_count": 5,
+   "text": "◎ 熱多寒少湯"
+  },
+  {
+   "id": 199,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.135,
+    0.378,
+    0.16,
+    0.636
+   ],
+   "word_count": 13,
+   "text": "葛根四錢黃芩古本各二錢乃卜子吉更升"
+  },
+  {
+   "id": 200,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.895,
+    0.656,
+    0.941,
+    0.765
+   ],
+   "word_count": 10,
+   "text": "麻白芷各一錢 ◎ 皂角大黃湯"
+  },
+  {
+   "id": 201,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.872,
+    0.669,
+    0.896,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "升麻葛根各二錢猪牙皂角大黃各一錢"
+  },
+  {
+   "id": 202,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.849,
+    0.656,
+    0.872,
+    0.74
+   ],
+   "word_count": 6,
+   "text": "◎ 葛根浮萍湯"
+  },
+  {
+   "id": 203,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.668,
+    0.85,
+    0.922
+   ],
+   "word_count": 17,
+   "text": "葛根三錢乃卜子黄芩各二錢紫背浮萍大"
+  },
+  {
+   "id": 204,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.668,
+    0.826,
+    0.734
+   ],
+   "word_count": 4,
+   "text": "黄各一錢"
+  },
+  {
+   "id": 205,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.779,
+    0.656,
+    0.802,
+    0.74
+   ],
+   "word_count": 6,
+   "text": "◎ 牛黄清心丸"
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.669,
+    0.78,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "山藥七錢蒲黃二錢五分犀角二錢大豆黃"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.669,
+    0.757,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "卷物一錢七分麥門冬黃芩各一錢五分吉"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.71,
+    0.669,
+    0.734,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "更杏仁各一錢三分牛黃一錢二分羚羊角"
+  },
+  {
+   "id": 209,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.687,
+    0.669,
+    0.712,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "龍腦射香各一錢白欽七分金箔七十箔內"
+  },
+  {
+   "id": 210,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.662,
+    0.669,
+    0.686,
+    0.923
+   ],
+   "word_count": 18,
+   "text": "二十箔爲衣烏梅二十枚蒸取肉研爲膏右爲"
+  },
+  {
+   "id": 211,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.669,
+    0.666,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "末烏梅膏和勻兩作二十丸金箔爲衣每取"
+  },
+  {
+   "id": 212,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.619,
+    0.672,
+    0.642,
+    0.748
+   ],
+   "word_count": 6,
+   "text": "一丸溫水和服"
+  },
+  {
+   "id": 213,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.576,
+    0.672,
+    0.601,
+    0.749
+   ],
+   "word_count": 5,
+   "text": "少陰人要藥"
+  },
+  {
+   "id": 214,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.658,
+    0.571,
+    0.768
+   ],
+   "word_count": 8,
+   "text": "◎ 赤白何烏寬中湯"
+  },
+  {
+   "id": 215,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.669,
+    0.549,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "白何首鳥赤何首鳥良干乾干青皮陳皮香"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.669,
+    0.526,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "付子益智仁各一錢加厚朴木香只實大卜"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.669,
+    0.501,
+    0.729
+   ],
+   "word_count": 4,
+   "text": "皮各五分"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.658,
+    0.479,
+    0.743
+   ],
+   "word_count": 6,
+   "text": "◎ 補中益氣湯"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.671,
+    0.458,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "人蔘黃芩各三錢白朮當歸陳皮甘草各"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.671,
+    0.434,
+    0.867
+   ],
+   "word_count": 13,
+   "text": "一錢蘆香蘇葉各五分薑三棗二"
+  },
+  {
+   "id": 221,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.658,
+    0.411,
+    0.742
+   ],
+   "word_count": 5,
+   "text": "◎ 木香順氣散"
+  },
+  {
+   "id": 222,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.671,
+    0.39,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "烏藥 南星 香付子 青皮 厚朴 只殼 半夏 各"
+  },
+  {
+   "id": 223,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.671,
+    0.366,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "一錢木香砂仁各五分桂皮乾干甘草各"
+  },
+  {
+   "id": 224,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.32,
+    0.671,
+    0.342,
+    0.76
+   ],
+   "word_count": 6,
+   "text": "三分薑三棗二"
+  },
+  {
+   "id": 225,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.658,
+    0.319,
+    0.742
+   ],
+   "word_count": 6,
+   "text": "◎ 蘆香正氣散"
+  },
+  {
+   "id": 226,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.671,
+    0.296,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "蘆香一錢五分蘇葉一錢蒼朮白朮半夏"
+  },
+  {
+   "id": 227,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.671,
+    0.272,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "乾干陳皮青皮大卜皮益智仁甘草等各"
+  },
+  {
+   "id": 228,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.226,
+    0.671,
+    0.249,
+    0.761
+   ],
+   "word_count": 6,
+   "text": "五分薑三棗二"
+  },
+  {
+   "id": 229,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.658,
+    0.228,
+    0.768
+   ],
+   "word_count": 8,
+   "text": "◎ 芎歸葱蘇理中湯"
+  },
+  {
+   "id": 230,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.181,
+    0.671,
+    0.205,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "人蔘白芍藥白朮乾干各二錢灸甘草附子"
+  },
+  {
+   "id": 231,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.161,
+    0.671,
+    0.185,
+    0.906
+   ],
+   "word_count": 16,
+   "text": "川芎當歸桂枝紫蘇葉各一錢葱白三莖"
+  },
+  {
+   "id": 232,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.137,
+    0.766,
+    0.161,
+    0.9
+   ],
+   "word_count": 9,
+   "text": "八大韓漢醫學會理事"
+  },
+  {
+   "id": 233,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.498,
+    0.938,
+    0.581,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 29 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-471\n\n## 特 輯◇\n\n# 四象醫學에서 본\n\n## 洪淳用\n\n四象醫學이라 함은 現代的으로 말하여 體質\n\n醫學이라고 함이 妥當할 것이다。 四象은 陰陽\n\n思想에서나 온 것으로 人體의 臟腑와 結符하여\n\n醫學의 體系를 確立한 것으로 臟腑의 大小 虛\n\n實이 天賦의 으로 規定되어 있음이니 이를 太\n\n陽人 少陽人 太陰人 少陰人 少陰人이라 고\n\n하여 모든 疾病을 體質에 依하여 그 治療方法\n\n이 달라지는 것이다。 이와 같이 分類된 體質\n\n은 生涯를 通하여 本質이 變할 수 없는 宿命\n\n의 인 것이 오 사람이 後天的으로 가지는 宗教\n\n道德 知識 修養과 같은 精神的인 데서 오는 人\n\n格改造니 體質改善과 같은 것과 先天的으로\n\n四象體質이 固定되어 있다는 것과는 本質의 으\n\n로 意味가 같지 아니하다。\n\n漢醫學은 그 原理가 陰陽과 虛實이 要諦가\n\n되어 있음으로 病症 變理의 相對的區分은 勿\n\n論이어니와 人 體質을 陰陽 四象의 判斷\n\n은 從來의 漢醫學에서 一大飛躍이라 아니할\n\n누 없다。\n\n體質이 있다고도 한다。\n\n初症에는 血壓이 上昇하여 있을지라도 心臟\n\n과 腎臓에 아무 症狀이 없어 自身도 모르고\n\n있는 사이에 漸次로 病이 惡化되면 心臟과 腎\n\n臓의 變化를 갖추어음으로 自覺症을 가지게 된\n\n다。 上氣 頭重 眩暈 悸動 胸悶 項強 不眠의\n\n症狀이 온다。 高血壓은 現代에 노이로제와 함\n\n계 所謂文明病이라 해서 그 數가 많음을 볼수\n\n가 있으며 症狀의 原因을 규명 하지 못함으로\n\n根本治療는 하지 못하고 對證療法으로 一時的\n\n血壓降下를 為主하고 있다。 高血壓은 恒常에\n\n필기 均衡을 喪失하고 있어 脈診上 沈脈이 充\n\n實하여 있음으로 陰의 過剰임을 알 수 있으\n\n니 이는 陰人에 있어 陰實證으로 證明할 수\n\n있다。\n\n陰人은 元來가 冷濕으로 病이 생기고 陽人\n\n은 火熱로 病이 생기는 것이니 옛 醫書에 말한\n\n頭無冷痛이요、 腹無熱痛이라고 한것을 四象醫\n\n學的으로 不當한 말이다。 少陰人은 元來가 冷\n\n이 많음으로 頭痛도 熱痛이아니요 冷痛이며、\n\n少陽人은 元來가 熱이 많음으로 腹痛도 冷痛\n\n이 아니오 熱痛인 것이다。 그러나 古人이 말\n\n한 汗多亡陽이요、 不多亡陰이란 말은 合理的\n\n인 것이다。 왜 그러나 하면 少陰人은 冷勝則\n\n陰盛格陽하여 陽氣가 밖으로 敗하여 噎기기\n\n때문에 煩熱이나고 咽이 쏟아지며 少陽人은\n\n元來가 熱이 勝하여 있어 陽盛核陰하여 陰이\n\n쫓기어 泄瀉로 빠진다。 그러므로 少陰人의 亡\n\n陽과 少陽人의 亡陰症은 다같이 重症인것이\n\n- 27 -\n\n1-472\n\n다。高血壓은陰人에있어서陰實症으로陰盛\n\n格陽이되어恒常交感神經緊張症과結合하여\n\n陽症과 같은證候가 나타남으로 陽人의 陽實\n\n證으로誤認할 수 있다。\n\n太陽인은人數가 적기 때문에經驗을 갖지\n\n못하였고少陽인의病은火熱로생기므로初\n\n症에 있어變動이 뺐르며恒常陽症만을保持\n\n하고 있다。陰證은全혀없다고한수있다。\n\n傷寒之經病에少陽症은少陽인의病이며太陽\n\n陽明症이間或있으나亡陰病은少陰人애限하\n\n여 있음을明確하게 알 수 있는 것이다。그리\n\n므로傷寒病症단 아니라 모든病이 같은原理\n\n에서 이루어지고 있다。少陽人論泛論에略干\n\n中風에對한말이記載되어있다。中風이高\n\n血壓을前驅로서만오는것이아니고腦軟化\n\n血栓栓塞等の要因도있다。그러나高血壓에\n\n서 가장類가많다고하겠다。少陽人의胃受\n\n熱裡熱症에、中風、吐血、嘔吐、腹痛、食滯病\n\n滿은病이다를지라도原因은같은것이고、\n\n少陽인이急激한衝擊에서熱火가上昇하면、\n\n以上の病狀이 될수있음이니少陽人의中風은\n\n高血壓の後遺症이라고불수없는것이다。\n\n太陰人은肺小肝大、少陰人은腎大脾小라하\n\n는太陰人的肝少陰人的腎機能이以上的過\n\n剩이면 이를陰實이라고하는데解毒濾過\n\n排泄作用이不潤하여連鎖相應하여心臟血管\n\n性障碍者招來하게된다。従来の漢方療法에\n\n서肝腎의機能을調節하기爲하여大榮明、小\n\n柴胡、八味湯을主藥으로한것은 이런經驗에\n\n서 나온것이라 생각한다。\n\n四象醫學은脈法、經絡五行같은것을重視\n\n하지않고있지만은肝腎은五行으로相生母\n\n子關係는陰臟中애陰臟으로高血壓이陰人에게\n\n있어서肝腎의要因이라고함은四象醫學上\n\n不 중요한觀察이라 하겠다。太陰인은藥性が促\n\n急한性格을갖어恒常居處를좋아하는藥性\n\n의氣가下降함으로腎臟的機能이充實하며\n\n少陰인은喜情이促急한性格이있어恒常黨\n\n與를 즐기는喜心의氣가放降하여肝機能이\n\n充實하기 때문에太陰少陰人 이巾下焦下焦\n\n가實하여있다。陰臟이면上上部에位置하고\n\n있는肺脾의氣는陽이면、下部에位置하고\n\n있는肝腎의氣는陰이니이는四象醫學에서\n\n보는臓腑觀이며肝腎의機能變調로太陰人\n\n少陰人의高血壓的主要原因이라생각한다。\n\n高血壓은陰人の陰症이니太陰人은肝受熱、\n\n裡熱病少陰人온腎受熱表熱病애屬한것이\n\n라생각하여可解것이다。\n\n太陰人의肝受熱裡熱病에는面色이青白을\n\n呈하고 따라서黄、赤、黑色이나타날때에는\n\n肝熱症에肺燥症に兼有한것이니太陰人病으\n\n로는重症인것이다。이는飲食이如常하고\n\n起居가依舊하지만은痰涎壅盛하고煩熱、頭\n\n痛、身疼、項強、胝疼、舌苔、眼赤、噴嚏、增\n\n寒壯熱等の症候가나타난다。甚하면卒中風\n\n을이르키게된다。그리므로太陰人의高血壓\n\n은四象醫學的으로말한肺燥肝熱症의別症\n\n인것이다。\n\n少陰人은腎大脾小라하니腎大에는有形無\n\n形の症狀이많으니一般治療로서는事實上\n\n困難한點이 많다。한가지例로는腦後疽(後\n\n髮際)는大概가少陰人의腎受熱로오는것인\n\n데 다른體質에比하여八〇%以上이少陰人\n\n에게 볼수 있는 것이다。\n\n少陰人히脾胃가虚하고腎膀胱이實하다고\n\n하면恒常虛한部位에서病이날것이아니냐고\n\n할것이나。事實에있어서는虚나實이體質上\n\n마찬가지다。少陰人히脾胃가虚함으로消化\n\n器의病도많거니와腎臟의陰實은冷을吸收\n\n하는作用이많아下焦에있는腸間膜、腹筋、\n\n胃靜脈에血行障礙를招來하여比較的少陰人\n\n이所謂瘀血症이 많음을 볼수가 있다。下焦\n\n에靜脈血이鬱血이되면自然内分泌不調로\n\n陽氣는萎縮되는것이다。少陰人의腎受熱裡\n\n熱病은非但、傷寒外感만을意味하는것이아\n\n니오、腎受熱에서 오는誘發症은頭痛、眩暈、\n\n身疼、項强、一切神經疾患、腦脊髄疾患까지\n\n미치고있다。腎受熱은陰虛熱이기 때문에少\n\n陰人히實證이보이더라도温補하는藥을爲\n\n主합이原則으로되어있다。그리므로少陰人\n\n은脾胃가虚하여消化器가충지못하고腎臟\n\n陰實로因한新陳代謝가충지못함으로四象\n\n人中에 가장病이 많은것이다。다시 말하여\n\n高血壓은陰人에게陰實證으로나타난症狀임\n\n**- 28 -**\n\n1-473\n\n# 太陰人의 治療法\n\n太陰人可及的으潤燥、通裡、解毒을\n\n爲主하니補肺元湯清心蓮子湯以鹿角을加하\n\n여 종고熱多寒少湯에加大黃葛根承氣湯裡\n\n粟이 많을 때는 皂角大黃湯 葛根浮萍湯같은\n\n짓을使用한다。鹿角은陰血을運行하고蹻蟬\n\n는去惡血攻血結하다。皂角(猪牙皂角)은開\n\n關竅發肌表하고大黃은渴諸熱、通裡하여浮\n\n萍은利尿、解熱、解毒作用이었다。太陰人諸\n\n病에通用할수있는牛黃清心丸은아무리惡\n\n性高血壓일지라도特効가있으니牛黃射香\n\n은解熱、消心、安神、利痰、開竅等の非常한\n\n作用을하는것이다。그러나牛黃清心丸은眞\n\n貴品인故로服用하기어렵고代用할수있는\n\n짓은牛胆丸인데此藥은牛胆汁과蘿卜子的\n\n單二味單으로牛胆은鎮肝熱、心腹熱、渴症、\n\n黄疸、口燥、殺虫의効가있고蘿卜子は破氣\n\n化痰、消息、下氣、除脹、風痰、止痛等に効\n\n가있다。\n\n牛胆汁을급여水分을얼마쯤蒸發시킨後\n\n乃卜子末을混合하여梧子大르一日二回四、\n\n五十丸服用하되泄渴의有無를참작하여隨力\n\n加減할것이니太陰人高血壓에좋은藥이다。\n\n## 少陰人治療法\n\n高血壓에一時的上昇에는順氣하면되는脾\n\n胃가虚甚되면補中할것이요。腎實하면命門\n\n瀉火하고新陳代謝作用을促進시킨다。權寧植\n\n先生は少陰人の惡性高血壓を先生の特殊金\n\n針注入과同時에芎歸葱蘇理中湯으로治療하\n\n여現在좋은経過를나타내고있음을보았다。\n\n壽世保元に少陰人半身不遂患者에게鐵液水\n\n를服用하여났다는治驗例가있다。鐵液水는\n\n半身不遂뿐만 아니라少陰人的高血壓心臟病\n\n에 가장 좋은藥이다。鐵液은雜鐵이 섞이지\n\n않은純무쇠(古鐵豆無妨한)를細碎하여適\n\n當한그릇에담고清水를그릇에차도록부어\n\n두면 물우에 기름과 같은鐵液이 든다。이를随\n\n時로飲服하는것인데恒時먹은分量대로生\n\n水を부어두면夏節에도물이變하지않고長\n\n久히服用할수있으며한번단만들어놓으면\n\n無盡藏으로鐵液이나오게된다。鐵液에는安\n\n心、抑肝、化痰、鎮驚、強壯、利水、鎮靜、鎮\n\n痙的作用이있어 가장効能이있다。日本사람\n\n原南陽의鍼砂湯이란處方은傷寒方苓桂桂甘\n\n湯에鍼砂、牡蠣、人蔘을加한것으로主로心\n\n悸亢進眩暈、呼吸促進、高血壓、動脈硬化\n\n症에適應한다고하였다。이處方은白茯苓을\n\n除하고는全部少陰人의藥이다。鍼砂는鐵針\n\n砂、卽鐵粉이니鐵液의効능과같이종은處\n\n方이라고생각한다。少陰人의高血壓에適用\n\n藥으로赤白何烏寬中湯木香順氣散藿香正氣\n\n散補中益氣湯芎歸葱蘇理中湯같은處方으로\n\n隨症加減하여應用할수있다。\n\n## 太陰人要藥\n\n◎ 清心蓮子湯\n\n山藥蓮子肉各二錢麥門冬天門冬遠志石\n\n昌浦黄芩乃卜子龍眼肉山棗仁栢子仁各\n\n一錢甘菊三分\n\n◎ 熱多寒少湯\n\n葛根四錢黃芩古本各二錢乃卜子吉更升\n\n麻白芷各一錢 ◎ 皂角大黃湯\n\n升麻葛根各二錢猪牙皂角大黃各一錢\n\n◎ 葛根浮萍湯\n\n葛根三錢乃卜子黄芩各二錢紫背浮萍大\n\n黄各一錢\n\n◎ 牛黄清心丸\n\n山藥七錢蒲黃二錢五分犀角二錢大豆黃\n\n卷物一錢七分麥門冬黃芩各一錢五分吉\n\n更杏仁各一錢三分牛黃一錢二分羚羊角\n\n龍腦射香各一錢白欽七分金箔七十箔內\n\n二十箔爲衣烏梅二十枚蒸取肉研爲膏右爲\n\n末烏梅膏和勻兩作二十丸金箔爲衣每取\n\n一丸溫水和服\n\n## 少陰人要藥\n\n◎ 赤白何烏寬中湯\n\n白何首鳥赤何首鳥良干乾干青皮陳皮香\n\n付子益智仁各一錢加厚朴木香只實大卜\n\n皮各五分\n\n◎ 補中益氣湯\n\n人蔘黃芩各三錢白朮當歸陳皮甘草各\n\n一錢蘆香蘇葉各五分薑三棗二\n\n◎ 木香順氣散\n\n烏藥 南星 香付子 青皮 厚朴 只殼 半夏 各\n\n一錢木香砂仁各五分桂皮乾干甘草各\n\n三分薑三棗二\n\n◎ 蘆香正氣散\n\n蘆香一錢五分蘇葉一錢蒼朮白朮半夏\n\n乾干陳皮青皮大卜皮益智仁甘草等各\n\n五分薑三棗二\n\n◎ 芎歸葱蘇理中湯\n\n人蔘白芍藥白朮乾干各二錢灸甘草附子\n\n川芎當歸桂枝紫蘇葉各一錢葱白三莖\n\n八大韓漢醫學會理事\n\n- 29 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-471\n特 輯◇\n四象醫學에서 본\n血\n壓\n洪淳用\n그러면 이와 같은 四象醫學的見地에서 高血\n四象醫學이라 함은 現代的으로 말하여 體質\n壓의 病理原因이 무엇이냐를 갈하고자 한다。\n醫學이라고 함이 妥當할 것이다。 四象은 陰陽\n思想에서나 온 것으로 人體의 臟腑와 結符하여\n高血壓이란 病名이 아니요 症狀이다。 東西醫\n醫學의 體系를 確立한 것으로 臟腑의 大小 虛\n學이 아직까지 高血壓의 原因을 明確히 把握\n實이 天賦의 으로 規定되어 있음이니 이를 太\n하지 못하고 있으며 血壓이 一八〇度를 上昇\n陽人 少陽人 太陰人 少陰人 少陰人이라 고\n하는 경우를 普通高血壓이라고 하는데 一時的\n衝擊에 依하여 突發的으로 上昇하는 때도 있\n하여 모든 疾病을 體質에 依하여 그 治療方法\n으나 다른 여러가지 成因으로 持續性인 것이\n이 달라지는 것이다。 이와 같이 分類된 體質\n問題가 되고 있는 것이다。\n은 生涯를 通하여 本質이 變할 수 없는 宿命\n高血壓은 循環器의 障礙임은 틀림이 없다。\n의 인 것이 오 사람이 後天的으로 가지는 宗教\n그러나 單純히 心臟自體의 病이라고만 할 수\n道德 知識 修養과 같은 精神的인 데서 오는 人\n없으며 또한 血液増加와 粘稠度에 依하여 腎\n格改造니 體質改善과 같은 것과 先天的으로\n臟에서 體液排泄이 고르지 못하여 생긴것 이\n四象體質이 固定되어 있다는 것과는 本質의 으\n라고도 할수 있으나 반드시 腎臟自體만의 原\n로 意味가 같지 아니하다。\n漢醫學은 그 原理가 陰陽과 虛實이 要諦가\n因으로 불수도 없다。\n現代醫學에서는 高血壓을 心臟血管性 神經\n되어 있음으로 病症 變理의 相對的區分은 勿\n性 腎臟性 體液及内分泌性에서 온다고 보는\n論이어니와 人 體質을 陰陽 四象의 判斷\n學說이 있으나 그러나 原因不明의 本態性高血\n은 從來의 漢醫學에서 一大飛躍이라 아니할\n壓이 支配的인 것이다。或은 血統的으로 遺傳\n누 없다。\n體質이 있다고도 한다。\n初症에는 血壓이 上昇하여 있을지라도 心臟\n과 腎臓에 아무 症狀이 없어 自身도 모르고\n있는 사이에 漸次로 病이 惡化되면 心臟과 腎\n臓의 變化를 갖추어음으로 自覺症을 가지게 된\n다。 上氣 頭重 眩暈 悸動 胸悶 項強 不眠의\n症狀이 온다。 高血壓은 現代에 노이로제와 함\n계 所謂文明病이라 해서 그 數가 많음을 볼수\n가 있으며 症狀의 原因을 규명 하지 못함으로\n根本治療는 하지 못하고 對證療法으로 一時的\n血壓降下를 為主하고 있다。 高血壓은 恒常에\n필기 均衡을 喪失하고 있어 脈診上 沈脈이 充\n實하여 있음으로 陰의 過剰임을 알 수 있으\n니 이는 陰人에 있어 陰實證으로 證明할 수\n있다。\n陰人은 元來가 冷濕으로 病이 생기고 陽人\n은 火熱로 病이 생기는 것이니 옛 醫書에 말한\n頭無冷痛이요、 腹無熱痛이라고 한것을 四象醫\n學的으로 不當한 말이다。 少陰人은 元來가 冷\n이 많음으로 頭痛도 熱痛이아니요 冷痛이며、\n少陽人은 元來가 熱이 많음으로 腹痛도 冷痛\n이 아니오 熱痛인 것이다。 그러나 古人이 말\n한 汗多亡陽이요、 不多亡陰이란 말은 合理的\n인 것이다。 왜 그러나 하면 少陰人은 冷勝則\n陰盛格陽하여 陽氣가 밖으로 敗하여 噎기기\n때문에 煩熱이나고 咽이 쏟아지며 少陽人은\n元來가 熱이 勝하여 있어 陽盛核陰하여 陰이\n쫓기어 泄瀉로 빠진다。 그러므로 少陰人의 亡\n陽과 少陽人의 亡陰症은 다같이 重症인것이\n[FOOTER] - 27 -\n\n=== page 2 ===\n[HEADER] 1-472\n다。高血壓은陰人에있어서陰實症으로陰盛\n格陽이되어恒常交感神經緊張症과結合하여\n陽症과 같은證候가 나타남으로 陽人의 陽實\n證으로誤認할 수 있다。\n太陽인은人數가 적기 때문에經驗을 갖지\n못하였고少陽인의病은火熱로생기므로初\n症에 있어變動이 뺐르며恒常陽症만을保持\n하고 있다。陰證은全혀없다고한수있다。\n傷寒之經病에少陽症은少陽인의病이며太陽\n陽明症이間或있으나亡陰病은少陰人애限하\n여 있음을明確하게 알 수 있는 것이다。그리\n므로傷寒病症단 아니라 모든病이 같은原理\n에서 이루어지고 있다。少陽人論泛論에略干\n中風에對한말이記載되어있다。中風이高\n血壓을前驅로서만오는것이아니고腦軟化\n血栓栓塞等の要因도있다。그러나高血壓에\n서 가장類가많다고하겠다。少陽人의胃受\n熱裡熱症에、中風、吐血、嘔吐、腹痛、食滯病\n滿은病이다를지라도原因은같은것이고、\n少陽인이急激한衝擊에서熱火가上昇하면、\n以上の病狀이 될수있음이니少陽人의中風은\n高血壓の後遺症이라고불수없는것이다。\n太陰人은肺小肝大、少陰人은腎大脾小라하\n는太陰人的肝少陰人的腎機能이以上的過\n剩이면 이를陰實이라고하는데解毒濾過\n排泄作用이不潤하여連鎖相應하여心臟血管\n性障碍者招來하게된다。従来の漢方療法에\n서肝腎의機能을調節하기爲하여大榮明、小\n柴胡、八味湯을主藥으로한것은 이런經驗에\n서 나온것이라 생각한다。\n四象醫學은脈法、經絡五行같은것을重視\n하지않고있지만은肝腎은五行으로相生母\n子關係는陰臟中애陰臟으로高血壓이陰人에게\n있어서肝腎의要因이라고함은四象醫學上\n不 중요한觀察이라 하겠다。太陰인은藥性が促\n急한性格을갖어恒常居處를좋아하는藥性\n의氣가下降함으로腎臟的機能이充實하며\n少陰인은喜情이促急한性格이있어恒常黨\n與를 즐기는喜心의氣가放降하여肝機能이\n充實하기 때문에太陰少陰人 이巾下焦下焦\n가實하여있다。陰臟이면上上部에位置하고\n있는肺脾의氣는陽이면、下部에位置하고\n있는肝腎의氣는陰이니이는四象醫學에서\n보는臓腑觀이며肝腎의機能變調로太陰人\n少陰人의高血壓的主要原因이라생각한다。\n高血壓은陰人の陰症이니太陰人은肝受熱、\n裡熱病少陰人온腎受熱表熱病애屬한것이\n라생각하여可解것이다。\n太陰人의肝受熱裡熱病에는面色이青白을\n呈하고 따라서黄、赤、黑色이나타날때에는\n肝熱症에肺燥症に兼有한것이니太陰人病으\n로는重症인것이다。이는飲食이如常하고\n起居가依舊하지만은痰涎壅盛하고煩熱、頭\n痛、身疼、項強、胝疼、舌苔、眼赤、噴嚏、增\n寒壯熱等の症候가나타난다。甚하면卒中風\n을이르키게된다。그리므로太陰人의高血壓\n은四象醫學的으로말한肺燥肝熱症의別症\n인것이다。\n少陰人은腎大脾小라하니腎大에는有形無\n形の症狀이많으니一般治療로서는事實上\n困難한點이 많다。한가지例로는腦後疽(後\n髮際)는大概가少陰人의腎受熱로오는것인\n데 다른體質에比하여八〇%以上이少陰人\n에게 볼수 있는 것이다。\n少陰人히脾胃가虚하고腎膀胱이實하다고\n하면恒常虛한部位에서病이날것이아니냐고\n할것이나。事實에있어서는虚나實이體質上\n마찬가지다。少陰人히脾胃가虚함으로消化\n器의病도많거니와腎臟의陰實은冷을吸收\n하는作用이많아下焦에있는腸間膜、腹筋、\n胃靜脈에血行障礙를招來하여比較的少陰人\n이所謂瘀血症이 많음을 볼수가 있다。下焦\n에靜脈血이鬱血이되면自然内分泌不調로\n陽氣는萎縮되는것이다。少陰人의腎受熱裡\n熱病은非但、傷寒外感만을意味하는것이아\n니오、腎受熱에서 오는誘發症은頭痛、眩暈、\n身疼、項强、一切神經疾患、腦脊髄疾患까지\n미치고있다。腎受熱은陰虛熱이기 때문에少\n陰人히實證이보이더라도温補하는藥을爲\n主합이原則으로되어있다。그리므로少陰人\n은脾胃가虚하여消化器가충지못하고腎臟\n陰實로因한新陳代謝가충지못함으로四象\n人中에 가장病이 많은것이다。다시 말하여\n高血壓은陰人에게陰實證으로나타난症狀임\n[FOOTER] - 28 -\n\n=== page 3 ===\n[HEADER] 1-473\n太陰人의 治療法\n太陰人可及的으潤燥、通裡、解毒을\n爲主하니補肺元湯清心蓮子湯以鹿角을加하\n여 종고熱多寒少湯에加大黃葛根承氣湯裡\n粟이 많을 때는 皂角大黃湯 葛根浮萍湯같은\n짓을使用한다。鹿角은陰血을運行하고蹻蟬\n는去惡血攻血結하다。皂角(猪牙皂角)은開\n關竅發肌表하고大黃은渴諸熱、通裡하여浮\n萍은利尿、解熱、解毒作用이었다。太陰人諸\n病에通用할수있는牛黃清心丸은아무리惡\n性高血壓일지라도特効가있으니牛黃射香\n은解熱、消心、安神、利痰、開竅等の非常한\n作用을하는것이다。그러나牛黃清心丸은眞\n貴品인故로服用하기어렵고代用할수있는\n짓은牛胆丸인데此藥은牛胆汁과蘿卜子的\n單二味單으로牛胆은鎮肝熱、心腹熱、渴症、\n黄疸、口燥、殺虫의効가있고蘿卜子は破氣\n化痰、消息、下氣、除脹、風痰、止痛等に効\n가있다。\n牛胆汁을급여水分을얼마쯤蒸發시킨後\n乃卜子末을混合하여梧子大르一日二回四、\n五十丸服用하되泄渴의有無를참작하여隨力\n加減할것이니太陰人高血壓에좋은藥이다。\n少陰人治療法\n高血壓에一時的上昇에는順氣하면되는脾\n胃가虚甚되면補中할것이요。腎實하면命門\n瀉火하고新陳代謝作用을促進시킨다。權寧植\n先生は少陰人の惡性高血壓を先生の特殊金\n針注入과同時에芎歸葱蘇理中湯으로治療하\n여現在좋은経過를나타내고있음을보았다。\n壽世保元に少陰人半身不遂患者에게鐵液水\n를服用하여났다는治驗例가있다。鐵液水는\n半身不遂뿐만 아니라少陰人的高血壓心臟病\n에 가장 좋은藥이다。鐵液은雜鐵이 섞이지\n않은純무쇠(古鐵豆無妨한)를細碎하여適\n當한그릇에담고清水를그릇에차도록부어\n두면 물우에 기름과 같은鐵液이 든다。이를随\n時로飲服하는것인데恒時먹은分量대로生\n水を부어두면夏節에도물이變하지않고長\n久히服用할수있으며한번단만들어놓으면\n無盡藏으로鐵液이나오게된다。鐵液에는安\n心、抑肝、化痰、鎮驚、強壯、利水、鎮靜、鎮\n痙的作用이있어 가장効能이있다。日本사람\n原南陽의鍼砂湯이란處方은傷寒方苓桂桂甘\n湯에鍼砂、牡蠣、人蔘을加한것으로主로心\n悸亢進眩暈、呼吸促進、高血壓、動脈硬化\n症에適應한다고하였다。이處方은白茯苓을\n除하고는全部少陰人의藥이다。鍼砂는鐵針\n砂、卽鐵粉이니鐵液의効능과같이종은處\n方이라고생각한다。少陰人의高血壓에適用\n藥으로赤白何烏寬中湯木香順氣散藿香正氣\n散補中益氣湯芎歸葱蘇理中湯같은處方으로\n隨症加減하여應用할수있다。\n太陰人要藥\n◎ 清心蓮子湯\n山藥蓮子肉各二錢麥門冬天門冬遠志石\n昌浦黄芩乃卜子龍眼肉山棗仁栢子仁各\n一錢甘菊三分\n◎ 熱多寒少湯\n葛根四錢黃芩古本各二錢乃卜子吉更升\n麻白芷各一錢 ◎ 皂角大黃湯\n升麻葛根各二錢猪牙皂角大黃各一錢\n◎ 葛根浮萍湯\n葛根三錢乃卜子黄芩各二錢紫背浮萍大\n黄各一錢\n◎ 牛黄清心丸\n山藥七錢蒲黃二錢五分犀角二錢大豆黃\n卷物一錢七分麥門冬黃芩各一錢五分吉\n更杏仁各一錢三分牛黃一錢二分羚羊角\n龍腦射香各一錢白欽七分金箔七十箔內\n二十箔爲衣烏梅二十枚蒸取肉研爲膏右爲\n末烏梅膏和勻兩作二十丸金箔爲衣每取\n一丸溫水和服\n少陰人要藥\n◎ 赤白何烏寬中湯\n白何首鳥赤何首鳥良干乾干青皮陳皮香\n付子益智仁各一錢加厚朴木香只實大卜\n皮各五分\n◎ 補中益氣湯\n人蔘黃芩各三錢白朮當歸陳皮甘草各\n一錢蘆香蘇葉各五分薑三棗二\n◎ 木香順氣散\n烏藥 南星 香付子 青皮 厚朴 只殼 半夏 各\n一錢木香砂仁各五分桂皮乾干甘草各\n三分薑三棗二\n◎ 蘆香正氣散\n蘆香一錢五分蘇葉一錢蒼朮白朮半夏\n乾干陳皮青皮大卜皮益智仁甘草等各\n五分薑三棗二\n◎ 芎歸葱蘇理中湯\n人蔘白芍藥白朮乾干各二錢灸甘草附子\n川芎當歸桂枝紫蘇葉各一錢葱白三莖\n八大韓漢醫學會理事\n[FOOTER] - 29 -",
+  "restored_original": "그러면 이와 같은 四象醫學的見地에서 高血壓의 病理原因이 무엇이냐를 擧하고자 한다。\n四象醫學이라 함은 現代的으로 말하여 體質醫學이라고 함이 妥當할 것이다。 四象은 陰陽思想에서나 온 것으로 人體의 臟腑와 結符하여 醫學의 體系를 確立한 것으로 臟腑의 大小 虛實이 天賦의 으로 規定되어 있음이니 이를 太陽人 少陽人 太陰人 少陰人이라 고 하여 모든 疾病을 體質에 依하여 그 治療方法이 달라지는 것이다。 이와 같이 分類된 體質은 生涯를 通하여 本質이 變할 수 없는 宿命의 인 것이 오 사람이 後天的으로 가지는 宗敎道德 知識 修養과 같은 精神的인 데서 오는 人間改造니 體質改善과 같은 것과 先天的으로 四象體質이 固定되어 있다는 것과는 本質의 으로 意味가 같지 아니하다。\n漢醫學은 그 原理가 陰陽과 虛實이 要諦가 되어 있음으로 病症 變理의 相對的區分은 勿論이어니와 人體質을 陰陽 四象의 判斷은 從來의 漢醫學에서 一大飛躍이라 아니할 수 없다。\n高血壓이란 病名이 아니요 症狀이다。 東西醫學이 아직까지 高血壓의 原因을 明確히 把握하지 못하고 있으며 血壓이 一八〇度를 上昇하는 경우를 普通高血壓이라고 하는데 一時的 衝擊에 依하여 突發的으로 上昇하는 때도 있으나 다른 여러가지 成因으로 持續性인 것이 問題가 되고 있는 것이다。\n高血壓은 循環器의 障礙임은 틀림이 없다。 그러나 單純히 心臟自體의 病이라고만 할 수 없으며 또한 血液增加와 粘稠度에 依하여 腎臟에서 體液排泄이 고르지 못하여 생긴것 이라고도 할수 있으나 반드시 腎臟自體만의 原因으로 불수도 없다。\n現代醫學에서는 高血壓을 心臟血管性 神經性 腎臟性 體液及内分泌性에서 온다고 보는 學說이 있으나 그러나 原因不明의 本態性高血壓이 支配的인 것이다。 或은 血統的으로 遺傳體質이 있다고도 한다。\n初症에는 血壓이 上昇하여 있을지라도 心臟과 腎臓에 아무 症狀이 없어 自身도 모르고 있는 사이에 漸次로 病이 惡化되면 心臟과 腎臓의 變化를 갖추어음으로 自覺症을 가지게 된다。 上氣 頭重 眩暈 悸動 胸悶 項強 不眠의 症狀이 온다。 高血壓은 現代에 노이로제와 함께 所謂文明病이라 해서 그 數가 많음을 볼수가 있으며 症狀의 原因을 규명하지 못함으로 根本治療는 하지 못하고 對證療法으로 一時的 血壓降下를 為主하고 있다。 高血壓은 恒常에 恒常 均衡을 喪失하고 있어 脈診上 沈脈이 充實하여 있음으로 陰의 過剰임을 알 수 있으니 이는 陰人에 있어 陰實證으로 證明할 수 있다。\n陰人은 元來가 冷濕으로 病이 생기고 陽人은 火熱로 病이 생기는 것이니 옛 醫書에 말한 頭無冷痛이요、 腹無熱痛이라고 한것을 四象醫學的으로 不當한 말이다。 少陰人은 元來가 冷이 많음으로 頭痛도 熱痛이 아니요 冷痛이며、 少陽人은 元來가 熱이 많음으로 腹痛도 冷痛이 아니오 熱痛인 것이다。 그러나 古人이 말한 汗多亡陽이요、 不多亡陰이란 말은 合理的인 것이다。 왜 그러나 하면 少陰人은 冷勝則陰盛格陽하여 陽氣가 밖으로 敗하여 噎氣기 때문에 煩熱이 나고 咽이 쏟아지며 少陽人은 元來가 熱이 勝하여 있어 陽盛格陰하여 陰이 쫓기어 泄瀉로 빠진다。 그러므로 少陰人의 亡陽과 少陽人의 亡陰症은 다같이 重症인것이다。\n\n다。高血壓은陰人에있어서陰實症으로陰盛格陽이되어恒常交感神經緊張症과結合하여陽症과 같은證候가 나타남으로 陽人의 陽實證으로誤認할 수 있다。\n太陽인은人數가 적기 때문에經驗을 갖지 못하였고少陽인의病은火熱로생기므로初症에 있어變動이 빠르며恒常陽症만을保持하고 있다。陰證은全혀없다고할수있다。\n傷寒之經病에少陽症은少陽인의病이며太陽陽明症이間或있으나亡陰病은少陰人에限하여 있음을明確하게 알 수 있는 것이다。그러므로傷寒病症뿐만 아니라 모든病이 같은原理에서 이루어지고 있다。少陽人論泛論에略干中風에對한말이記載되어있다。中風이高血壓을前驅로서만오는것이아니고腦軟化、血栓栓塞等의要因도있다。그러나高血壓에서 가장類가많다고하겠다。少陽人의胃受熱裡熱症에、中風、吐血、嘔吐、腹痛、食滯病은病이다를지라도原因은같은것이고、少陽人이急激한衝擊에서熱火가上昇하면、以上의病狀이 될수있음이니少陽人의中風은高血壓의後遺症이라고불수없는것이다。\n太陰人은肺小肝大、少陰人은腎大脾小라하는太陰人的肝、少陰人的腎機能이以上의過剩이면 이를陰實이라고하는데解毒、濾過、排泄作用이不潤하여連鎖相應하여心臟血管性障碍를招來하게된다。從來의漢方療法에서肝腎의機能을調節하기爲하여大榮明、小柴胡、八味湯을主藥으로한것은 이런經驗에서 나온것이라 생각한다。\n四象醫學은脈法、經絡、五行같은것을重視하지않고있지만肝腎은五行으로相生、母子關係는陰臟中에陰臟으로高血壓이陰人에게있어서肝腎의要因이라고함은四象醫學上不중요한觀察이라 하겠다。太陰人은藥性이促急한性格을갖어恒常居處를좋아하는藥性의氣가下降함으로腎臟的機能이充實하며少陰人은喜情이促急한性格이있어恒常黨與를 즐기는喜心의氣가放降하여肝機能이充實하기 때문에太陰、少陰人이下焦、下焦가實하여있다。陰臟이면上部에位置하고 있는肺、脾의氣는陽이면、下部에位置하고 있는肝、腎의氣는陰이니이는四象醫學에서보는臓腑觀이며肝腎의機能變調로太陰人、少陰人의高血壓의主要原因이라생각한다。\n高血壓은陰人의陰症이니太陰人은肝受熱、裡熱病、少陰人은腎受熱、表熱病에屬한것이라생각하여可解할것이다。\n太陰人의肝受熱裡熱病에는面色이青白을呈하고 따라서黄、赤、黑色이나타날때에는肝熱症에肺燥症을兼有한것이니太陰人病으로는重症인것이다。이는飲食이如常하고起居가依舊하지만은痰涎壅盛하고煩熱、頭痛、身疼、項強、胝疼、舌苔、眼赤、噴嚏、增寒壯熱等의症候가나타난다。甚하면卒中風을이르키게된다。그러므로太陰人의高血壓은四象醫學的으로말한肺燥肝熱症의別症인것이다。\n少陰人은腎大脾小라하니腎大에는有形無形의症狀이많으니一般治療로서는事實上困難한點이 많다。한가지例로는腦後疽(後髮際)는大概가少陰人의腎受熱로오는것인데 다른體質에比하여八〇%以上이少陰人에게 볼수 있는 것이다。\n少陰人이脾胃가虛하고腎膀胱이實하다고하면恒常虛한部位에서病이날것이아니냐고할것이나。事實에있어서는虛나實이體質上마찬가지다。少陰人이脾胃가虛함으로消化器의病도많거니와腎臟의陰實은冷을吸收하는作用이많아下焦에있는腸間膜、腹筋、胃靜脈에血行障礙를招來하여比較的少陰人이所謂瘀血症이 많음을 볼수가 있다。下焦에靜脈血이鬱血이되면自然內分泌不調로陽氣는萎縮되는것이다。少陰人의腎受熱裡熱病은非但、傷寒外感만을意味하는것이아니오、腎受熱에서 오는誘發症은頭痛、眩暈、身疼、項強、一切神經疾患、腦脊髓疾患까지미치고있다。腎受熱은陰虛熱이기 때문에少陰人이實證이보이더라도溫補하는藥을爲主함이原則으로되어있다。그러므로少陰人은脾胃가虛하여消化器가充지못하고腎臟陰實로因한新陳代謝가充지못함으로四象人中에 가장病이 많은것이다。다시 말하여高血壓은陰人에게陰實證으로나타난症狀임\n\n太陰人의 治療法\n太陰人可及的으潤燥、通裡、解毒을\n爲主하니補肺元湯清心蓮子湯以鹿角을加하\n여 종고熱多寒少湯에加大黃葛根承氣湯裡\n粟이 많을 때는 皂角大黃湯 葛根浮萍湯같은\n짓을使用한다。鹿角은陰血을運行하고蹻蟬\n는去惡血攻血結하다。皂角(猪牙皂角)은開\n關竅發肌表하고大黃은渴諸熱、通裡하여浮\n萍은利尿、解熱、解毒作用이었다。太陰人諸\n病에通用할수있는牛黃清心丸은아무리惡\n性高血壓일지라도特効가있으니牛黃射香\n은解熱、消心、安神、利痰、開竅等の非常한\n作用을하는것이다。그러나牛黃清心丸은眞\n貴品인故로服用하기어렵고代用할수있는\n짓은牛胆丸인데此藥은牛胆汁과蘿卜子的\n單二味單으로牛胆은鎮肝熱、心腹熱、渴症、\n黄疸、口燥、殺虫의効가있고蘿卜子は破氣\n化痰、消息、下氣、除脹、風痰、止痛等に効\n가있다。\n牛胆汁을급여水分을얼마쯤蒸發시킨後\n乃卜子末을混合하여梧子大르一日二回四、\n五十丸服用하되泄渴의有無를참작하여隨力\n加減할것이니太陰人高血壓에좋은藥이다。\n少陰人治療法\n高血壓에一時的上昇에는順氣하면되는脾\n胃가虚甚되면補中할것이요。腎實하면命門\n瀉火하고新陳代謝作用을促進시킨다。權寧植\n先生は少陰人の惡性高血壓を先生の特殊金\n針注入과同時에芎歸葱蘇理中湯으로治療하\n여現在좋은經過를나타내고있음을보았다。\n壽世保元に少陰人半身不遂患者에게鐵液水\n를服用하여났다는治驗例가있다。鐵液水는\n半身不遂뿐만 아니라少陰人的高血壓心臟病\n에 가장 좋은藥이다。鐵液은雜鐵이 섞이지\n않은純무쇠(古鐵豆無妨한)를細碎하여適\n當한그릇에담고清水를그릇에차도록부어\n두면 물우에 기름과 같은鐵液이 든다。이를随\n時로飲服하는것인데恒時먹은分量대로生\n水を부어두면夏節에도물이變하지않고長\n久히服用할수있으며한번단만들어놓으면\n無盡藏으로鐵液이나오게된다。鐵液에는安\n心、抑肝、化痰、鎮驚、強壯、利水、鎮靜、鎮\n痙的作用이있어 가장効能이있다。日本사람\n原南陽의鍼砂湯이란處方은傷寒方苓桂桂甘\n湯에鍼砂、牡蠣、人蔘을加한것으로主로心\n悸亢進眩暈、呼吸促進、高血壓、動脈硬化\n症에適應한다고하였다。이處方은白茯苓을\n除하고는全部少陰人의藥이다。鍼砂는鐵針\n砂、卽鐵粉이니鐵液의効능과같이종은處\n方이라고생각한다。少陰人의高血壓에適用\n藥으로赤白何烏寬中湯木香順氣散藿香正氣\n散補中益氣湯芎歸葱蘇理中湯같은處方으로\n隨症加減하여應用할수있다。\n太陰人要藥\n◎ 清心蓮子湯\n山藥蓮子肉各二錢麥門冬天門冬遠志石\n昌浦黄芩乃卜子龍眼肉山棗仁栢子仁各\n一錢甘菊三分\n◎ 熱多寒少湯\n葛根四錢黃芩古本各二錢乃卜子吉更升\n麻白芷各一錢 ◎ 皂角大黃湯\n升麻葛根各二錢猪牙皂角大黃各一錢\n◎ 葛根浮萍湯\n葛根三錢乃卜子黄芩各二錢紫背浮萍大\n黄各一錢\n◎ 牛黄清心丸\n山藥七錢蒲黃二錢五分犀角二錢大豆黃\n卷物一錢七分麥門冬黃芩各一錢五分吉\n更杏仁各一錢三分牛黃一錢二分羚羊角\n龍腦射香各一錢白欽七分金箔七十箔內\n二十箔爲衣烏梅二十枚蒸取肉研爲膏右爲\n末烏梅膏和勻兩作二十丸金箔爲衣每取\n一丸溫水和服\n少陰人要藥\n◎ 赤白何烏寬中湯\n白何首鳥赤何首鳥良干乾干青皮陳皮香\n付子益智仁各一錢加厚朴木香只實大卜\n皮各五分\n◎ 補中益氣湯\n人蔘黃芩各三錢白朮當歸陳皮甘草各\n一錢蘆香蘇葉各五分薑三棗二\n◎ 木香順氣散\n烏藥 南星 香付子 青皮 厚朴 只殼 半夏 各\n一錢木香砂仁各五分桂皮乾干甘草各\n三分薑三棗二\n◎ 蘆香正氣散\n蘆香一錢五分蘇葉一錢蒼朮白朮半夏\n乾干陳皮青皮大卜皮益智仁甘草等各\n五分薑三棗二\n◎ 芎歸葱蘇理中湯\n人蔘白芍藥白朮乾干各二錢灸甘草附子\n川芎當歸桂枝紫蘇葉各一錢葱白三莖\n八大韓漢醫學會理事",
+  "modern_translation": "그러면 이와 같은 사상의학적 견지에서 고혈압의 병리 원인이 무엇이냐를 들고자 한다.\n사상의학이라 함은 현대적으로 말하여 체질의학이라고 함이 타당할 것이다. 사상은 음양 사상에서 나온 것으로 인체의 장부와 결합하여 의학의 체계를 확립한 것으로 장부의 대소 허실이 천부의 소질로 규정되어 있음이니 이를 태양인, 소양인, 태음인, 소음인이라 고 하여 모든 질병을 체질에 의하여 그 치료 방법이 달라지는 것이다. 이와 같이 분류된 체질은 생애를 통하여 본질이 변할 수 없는 숙명의 소질인 것이오, 사람이 후천적으로 가지는 종교, 도덕, 지식, 수양과 같은 정신적인 데서 오는 인간 개조니 체질 개선과 같은 것과 선천적으로 사상 체질이 고정되어 있다는 것과는 본질의 소질로 의미가 같지 아니하다.\n한의학은 그 원리가 음양과 허실이 요체가 되어 있음으로 병증 변리의 상대적 구분은 물론이어니와 인체질을 음양 사상의 판단은 종래의 한의학에서 일대 비약이라 아니할 수 없다.\n고혈압이란 병명이 아니요 증상이다. 동서 의학이 아직까지 고혈압의 원인을 명확히 파악하지 못하고 있으며 혈압이 180도(180mmHg)를 상승하는 경우를 보통 고혈압이라고 하는데 일시적 충격에 의하여 돌발적으로 상승하는 때도 있으나 다른 여러 가지 성인으로 지속성인 것이 문제가 되고 있는 것이다.\n고혈압은 순환기의 장애임은 틀림이 없다. 그러나 단순히 심장 자체의 병이라고만 할 수 없으며 또한 혈액 증가와 점조도에 의하여 신장에서 체액 배설이 고르지 못하여 생긴 것이라고도 할 수 있으나 반드시 신장 자체만의 원인으로 볼 수도 없다.\n현대 의학에서는 고혈압을 심장 혈관성, 신경성, 신장성, 체액 및 내분비성에서 온다고 보는 학설이 있으나 그러나 원인 불명의 본태성 고혈압이 지배적인 것이다. 혹은 혈통적으로 유전 체질이 있다고도 한다.\n초증에는 혈압이 상승하여 있을지라도 심장과 신장에 아무 증상이 없어 자신도 모르고 있는 사이에 점차로 병이 악화되면 심장과 신장의 변화를 갖추음으로 자각증을 가지게 된다. 상기, 두중, 현훈,계동, 흉민, 항강, 불면의 증상이 온다. 고혈압은 현대에 노이로제와 함께 소위 문명병이라 해서 그 수가 많음을 볼 수가 있으며 증상의 원인을 규명하지 못함으로 근본 치료는 하지 못하고 대증 요법으로 일시적 혈압 강하를 위주로 하고 있다. 고혈압은 항성에 항성 균형을 상실하고 있어 맥진 상 침맥이 충실하여 있음으로 음의 과잉임을 알 수 있으니 이는 음인에 있어 음실증으로 증명할 수 있다.\n음인은 원래가 냉습으로 병이 생기고 양인은 화열로 병이 생기는 것이니 옛 의서에 말한 두무냉통이요, 복무열통이라고 한 것을 사상의학적으로는 부당한 말이다. 소음인은 원래가 냉이 많음으로 두통도 열통이 아니요 냉통이며, 소양인은 원래가 열이 많음으로 복통도 냉통이 아니오 열통인 것이다. 그러나 고인이 말한 한다망양이요, 불다망음이란 말은 합리적인 것이다. 왜 그러나 하면 소음인은 냉승즉음성격양하여 양기가 밖으로 패하여 열기가 때문에 번열이 나고 인이 쏟아지며 소양인은 원래가 열이 승하여 있어 양성격음하여 음이 쫓기어 설사로 빠진다. 그러므로 소음인의 망양과 소양인의 망음증은 다같이 중증인 것이다.\n고혈압은 음인에 있어서 음실증으로 음성격양이 되어 항상 교감 신경 긴장증과 결합하여 양증과 같은 증후가 나타남으로 양인의 양실증으로 오인할 수 있다.\n태양인은 인원이 적기 때문에 경험을 갖지 못하였고 소양인의 병은 화열로 생기므로 초증에 있어 변동이 빠르며 항상 양증만을 보유하고 있다. 음증은 전혀 없다고 할 수 있다.\n상한지경병에 소양증은 소양인의 병이며 태양양명증이 간혹 있으나 망음병은 소음인에 한하여 있음을 명확하게 알 수 있는 것이다. 그러므로 상한병증뿐만 아니라 모든 병이 같은 원리에서 이루어지고 있다. 소양인론범론에 약간의 중풍에 대한 말이 기재되어 있다. 중풍이 고혈압을 전구로 서만 오는 것이 아니고 뇌연화, 혈전색전 등의 요인도 있다. 그러나 고혈압에서 가장 류가 많다고 하겠다. 소양인의 위수열리열증에 중풍, 토혈, 구토, 복통, 식체병은 병이다를지라도 원인은 같은 것이고, 소양인이 급격한 충격에서 열화가 상승하면 이상의 병상이 될 수 있음이니 소양인의 중풍은 고혈압의 후유증이라고 볼 수 없는 것이다.\n태음인은 폐소간대, 소음인은 신대비소라 하는 태음인적 간, 소음인적 신 기능이 이상의 과잉이면 이를 음실이라고 하는데 해독, 여과, 배설 작용이 불윤하여 연쇄상응하여 심장 혈관성 장애를 초래하게 된다. 종래의 한방 요법에서 간신의 기능을 조절하기 위하여 대영전, 소시호, 팔미탕을 주약으로 한 것은 이런 경험에서 나온 것이라 생각한다.\n사상의학은 맥법, 경락, 오행 같은 것을 중시하지 않고 있지만 간신은 오행으로 상생, 모자 관계는 음장 중에 음장으로 고혈압이 음인에게 있어서 간신의 요인이라고 함은 사상의학상 불중요한 관찰이라 하겠다. 태음인은 약성이 촉급한 성격을 갖어 항상 거처를 좋아하는 약성의 기가 하강함으로 신장의 기능이 충실하며 소음인은 희정이 촉급한 성격이 있어 항상 당여를 즐기는 희심의 기가 방강하여 간 기능이 충실하기 때문에 태음, 소음인이 하초, 하초가 실하여 있다. 음장이면 상부에 위치하고 있는 폐, 비의 기는 양이면, 하부에 위치하고 있는 간, 신의 기는 음이니 이는 사상의학에서 보는 장부관이며 간신의 기능 변조로 태음인, 소음인의 고혈압의 주요 원인이라 생각한다.\n고혈압은 음인의 음증이니 태음인은 간수열, 리열병, 소음인은 신수열, 표열병에 속한 것이라 생각하여 가히 알 수 있을 것이다.\n태음인의 간수열리열병에는 면색이 청백을呈하고 따라서 황, 적, 흑색이 나타날 때에는 간열증에 폐조증을 겸유한 것이니 태음인병으로는 중증인 것이다. 이는 음식이 여상하고 기거가 의구하지만은 담연옹성하고 번열, 두통, 신동, 항강, 지동, 설태, 안적, 분체, 증한장열 등의 증후나 나타난다. 심하면 졸중풍을 일으키게 된다. 그러므로 태음인의 고혈압은 사상의학적으로 말한 폐조간열증의 별증인 것이다.\n소음인은 신대비소라 하니 신대에는 유형 무형의 증상이 많으니 일반 치료로서는 사실상 곤란한 점이 많다. 한 가지 예로는 뇌후저(후발제)는 대개가 소음인의 신수열로 오는 것인데 다른 체질에 비하여 80% 이상이 소음인에게 볼 수 있는 것이다.\n소음인이 비위허하고 신방광이 실하다고 하면 항상 허한 부위에서 병이 날 것이 아니냐고 할 것이나. 사실에 있어서는 허나 실이 체질상 마찬가지다. 소음인이 비위허함으로 소화기의 병도 많거니와 신장의 음실은 냉을 흡수하는 작용이 많아 하초에 있는 장간막, 복근, 위정맥에 혈행 장애를 초래하여 비교적 소음인이 소위 어혈증이 많음을 볼 수가 있다. 하초에 정맥혈이 울혈이 되면 자연 내분비 불조로 양기는 위축되는 것이다. 소음인의 신수열리열병은 비단, 상한외감만을 의미하는 것이 아니오, 신수열에서 오는 유발증은 두통, 현훈, 신동, 항강, 일체 신경 질환, 뇌척수 질환까지 미치고 있다. 신수열은 음허열이기 때문에 소음인이 실증이 보이더라도 온보하는 약을 위주함이 원칙으로 되어 있다. 그러므로 소음인은 비위가 허하여 소화기가 충하지 못하고 신장 음실로 인한 신진대사가 충하지 못함으로 사상인 중에 가장 병이 많은 것이다. 다시 말하여 고혈압은 음인에게 음실증으로 나타난 증상임\n\n태음인의 치료법\n태음인 가급적으로 윤조, 통리, 해독을\n위주하니 보폐원탕, 청심련자탕에 녹각을\n더하여 종고 열다한소탕에 더 대황갈근승기탕\n이 좁쌀이 많을 때는 조각대황탕, 갈근부평탕 같은\n짓을 사용한다. 녹각은 음혈을 운행하고\n교충은 거악혈공혈결하다. 조각(저아조각)은\n개관규발기표하고 대황은 갈제열, 통리하여\n부평은 이뇨, 해열, 해독 작용이었다. 태음인 제\n병에 통용할 수 있는 우황청심환은 아무리\n악성 고혈압일지라도 특효가 있으니 우황사향은\n해열, 소심, 안신, 이담, 개규 등의 비상한\n작용을 하는 것이다. 그러나 우황청심환은 진\n귀품인 고로 복용하기 어렵고 대용할 수 있는\n짓은 우담환인데 이 약은 우담즙과 나복자의\n단 두 가지 단미로 우담은 진간열, 심복열, 갈증,\n황달, 구조, 살충의 효가 있고 나복자는 파기\n화담, 소식, 하기, 제창, 풍담, 지통 등에 효가\n있다.\n우담즙을 급여 수분을 얼마쯤 증발시킨 후\n나복자말을 혼합하여 오자대 크기로 하루 두 번\n사, 오십 환 복용하되 설갈의 유무를 참작하여\n힘에 따라 가감할 것이니 태음인 고혈압에 좋은\n약이다.\n소음인 치료법\n고혈압에 일시적 상승에는 순기하면 되는\n비위가 허심되면 보중할 것이요. 신실하면 명\n문사화하고 신진대사 작용을 촉진시킨다. 권녕식\n선생은 소음인의 악성 고혈압을 선생의 특수\n금침 주입과 동시에 궁귀총소이중탕으로 치료\n하여 현재 좋은 경과를 나타내고 있음을 보았다.\n수세보원에 소음인 반신불수 환자에게 철액수를\n복용하여 나았다는 치험례가 있다. 철액수는\n반신불수뿐만 아니라 소음인적 고혈압 심장병\n에 가장 좋은 약이다. 철액은 잡철이 섞이지\n않은 순무쇠(고리쇠도 무방한)를 세세히 부수어\n적당한 그릇에 담고 청수를 그릇에 차도록 부어\n두면 물 위에 기름과 같은 철액이 든다. 이를 수시로\n복용하는 것인데 항상 먹은 분량대로 생\n수를 부어두면 여름에도 물이 변하지 않고\n오래도록 복용할 수 있으며 한 번 만들어 놓으면\n무진한 철액이 나오게 된다. 철액에는 안\n심, 억간, 화담, 진경, 강장, 이수, 진정, 진경적\n작용이 있어 가장 효능이 있다. 일본 사람\n원남양의 침사탕이란 처방은 상한방 영계계감\n탕에 침사, 모려, 인삼을 가한 것으로 주로 심\n계항진 현훈, 호흡 촉진, 고혈압, 동맥경화증\n에 적응한다고 하였다. 이 처방은 백복령을\n제외하고는 전부 소음인의 약이다. 침사는 철\n침사, 즉 철분니니 철액의 효능과 같이 좋은\n처방이라고 생각한다. 소음인의 고혈압에 적용\n약으로 적백하오관중탕, 목향순기산, 곽향정기\n산, 보중익기탕, 궁귀총소이중탕 같은 처방으로\n증에 따라 가감하여 응용할 수 있다.\n태음인 요약\n◎ 청심련자탕\n산약, 연자육 각 2전, 맥문동, 천문동, 원지, 석\n창포, 황금, 나복자, 용안육, 산조인, 백자인 각\n1전, 감국 3분\n◎ 열다한소탕\n갈근 4전, 황금, 고본 각 2전, 나복자, 길경, 승\n마, 백지 각 1전\n◎ 조각대황탕\n승마, 갈근 각 2전, 저아조각, 대황 각 1전\n◎ 갈근부평탕\n갈근 3전, 나복자, 황금 각 2전, 자배부평, 대황 각 1전\n◎ 우황청심환\n산약 7전, 포황 2전 5분, 서각 2전, 대두황권물 1전 7분, 맥문동, 황금 각 1전 5분, 길경, 행인 각 1전 3분, 우황 1전 2분, 영양각, 용뇌, 사향 각 1전, 백침 7분, 금박 70박 중 20박으로 옷 입힘, 오매 20매 찐 후 살 갈아 고 만들어 오른쪽 가루와 오매고 고루 섞어 20환 만들어 금박으로 옷 입힘, 매번 1환 온수에 타서 복용\n소음인 요약\n◎ 적백하오관중탕\n백하수오, 적하수오, 양강, 건강, 청피, 진피, 향부자, 익지인 각 1전, 더하기 후박, 목향, 지실, 대복피 각 5분\n◎ 보중익기탕\n인삼, 황금 각 3전, 백출, 당귀, 진피, 감초 각 1전, 노향, 소엽 각 5분, 생강 3, 대추 2\n◎ 목향순기산\n오약, 남성, 향부자, 청피, 후박, 지각, 반하 각 1전, 목향, 사인 각 5분, 계피, 건강, 감초 각 3분, 생강 3, 대추 2\n◎ 노향정기산\n노향 1전 5분, 소엽 1전, 창출, 백출, 반하, 건강, 진피, 청피, 대복피, 익지인, 감초 등 각 5분, 생강 3, 대추 2\n◎ 궁귀총소이중탕\n인삼, 백작약, 백출, 건강 각 2전, 구감초, 부자, 천궁, 당귀, 계지, 자소엽 각 1전, 총백 3경\n\n8대 대한 한의학회 이사"
+ },
+ "summary": "이 글은 1964년 홍순용이 대한한의학회지에 발표한 사상의학적 관점의 고혈압 고찰이다. 저자는 고혈압을 단순한 병명이 아닌 증상으로 보며, 현대 의학이 원인을 명확히 파악하지 못해 대증 요법에 머무르고 있음을 지적한다. 사상의학에서는 고혈압을 음인(태음인·소음인)의 음실증, 즉 음성격양으로 인한 교감신경 긴장과 결합한 상태로 해석한다. 태음인은 간수열리열병(폐조간열증)으로, 소음인은 신수열표열병으로 고혈압이 나타나며, 각각 간·신 기능의 과잉이 순환기 장애를 초래한다고 본다. 치료법으로는 태음인에게 청심련자탕·열다한소탕·우황청심환(또는 우담환) 등을, 소음인에게 철액수·침사탕·궁귀총소이중탕·보중익기탕 등을 체질과 증상에 따라 적용할 것을 제시한다. 저자는 고혈압이 문명병의 하나로 증가하며, 체질에 따른 근본 치료의 필요성을 강조한다.",
+ "scripts": {
+  "podcast_title": "1964년 한의학회지 구논문: 사상의학에서 본 고혈압",
+  "narration": "1964년 대한한의학회지에 실린 홍순용의 사상의학적 고혈압 고찰을 차분히 들려드립니다. 저자는 고혈압을 단순한 병명이 아니라 증상으로 바라봅니다. 현대 의학이 아직 원인을 명확히 파악하지 못해 일시적 혈압 강하에 머무른다고 지적합니다. 사상의학에서는 고혈압을 음인, 즉 태음인과 소음인의 음실증으로 봅니다. 음기가 지나쳐 양이 밖으로 밀려나는 음성격양 상태가 교감신경 긴장과 결합한다는 설명입니다. 태음인은 간수열리열병, 소음인은 신수열표열병으로 고혈압이 나타나며, 간과 신 기능의 과잉이 순환기 장애를 부른다고 봅니다. 치료법으로는 태음인에게 청심련자탕, 열다한소탕, 우황청심환이나 우담환을, 소음인에게 철액수, 침사탕, 궁귀총소이중탕, 보중익기탕 등을 체질과 증상에 따라 쓰도록 권합니다. 고혈압이 문명병의 하나로 늘어나는 만큼 체질에 따른 근본 치료가 필요하다고 강조합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1964년 대한한의학회지에 실린 홍순용 선생의 사상의학적 고혈압 고찰을 함께 살펴보려 합니다. 선생은 고혈압을 어떻게 바라보셨나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "선생은 고혈압을 단순한 병명이 아니라 증상으로 보았습니다. 현대 의학이 아직 원인을 명확히 파악하지 못해 일시적 혈압 강하에 머무른다고 지적했어요."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 사상의학에서는 고혈압의 원인을 어떻게 설명하나요? 체질과 관련이 있을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "사상의학에서는 고혈압을 음인, 즉 태음인과 소음인의 음실증으로 봅니다. 음기가 지나쳐 양이 밖으로 밀려나는 음성격양 상태가 교감신경 긴장과 결합한다는 설명이에요."
+   },
+   {
+    "speaker": "진행자",
+    "text": "음인이라고 하셨는데, 태음인과 소음인은 각각 어떤 병증으로 고혈압이 나타난다고 했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "태음인은 간수열리열병, 소음인은 신수열표열병으로 고혈압이 나타난다고 봅니다. 간과 신 기능의 과잉이 순환기 장애를 부른다는 관점이에요."
+   },
+   {
+    "speaker": "진행자",
+    "text": "태음인의 치료법으로는 어떤 처방을 제시했나요? 구체적으로 알고 싶습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "태음인에게는 청심련자탕, 열다한소탕, 우황청심환이나 우담환을 권합니다. 우황청심환은 악성 고혈압에도 특효가 있다고 보았고, 우담환은 우담즙과 나복자로 만든 대용약이에요."
+   },
+   {
+    "speaker": "진행자",
+    "text": "소음인의 치료법은 어떻게 다르나요? 소음인에게 특히 좋은 약도 언급되었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "소음인에게는 철액수, 침사탕, 궁귀총소이중탕, 보중익기탕 등을 체질과 증상에 따라 쓰도록 권합니다. 철액수는 순무쇠를 물에 우려 만든 것으로, 소음인의 고혈압 심장병에 좋은 약이라고 했어요."
+   },
+   {
+    "speaker": "진행자",
+    "text": "철액수 만드는 법이 궁금한데, 실제로 어떻게 준비하나요? 오래 두고 먹을 수 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "잡철이 섞이지 않은 순무쇠를 잘게 부수어 그릇에 담고 맑은 물을 부으면 물 위에 기름 같은 철액이 듭니다. 수시로 복용하고, 먹은 만큼 생수를 보충하면 여름에도 물이 변하지 않고 오래 쓸 수 있다고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "선생은 고혈압을 문명병과 연결 지어 말씀하셨다고요. 어떤 뜻인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "고혈압은 현대에 노이로제와 함께 문명병으로 불리며 수가 많다고 보았습니다. 증상의 원인을 규명하지 못해 근본 치료보다 대증 요법에 머무르는 현실을 안타까워했어요."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀을 들으니 체질에 따른 접근이 참 중요해 보입니다. 마지막으로 한 말씀 부탁드립니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "고혈압은 음인에게 음실증으로 나타나는 증상이니, 체질과 증상을 함께 살펴 근본 치료를 도모해야 한다는 것이 선생의 핵심 메시지입니다. 체질에 맞는 처방이 중요하다는 점을 기억하시면 좋겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1964년 대한한의학회지에 실린 홍순용 선생의 사상의학적 고혈압 고찰을 함께 살펴보려 합니다. 선생은 고혈압을 어떻게 바라보셨나요?\n\n전문가: 선생은 고혈압을 단순한 병명이 아니라 증상으로 보았습니다. 현대 의학이 아직 원인을 명확히 파악하지 못해 일시적 혈압 강하에 머무른다고 지적했어요.\n\n진행자: 그렇다면 사상의학에서는 고혈압의 원인을 어떻게 설명하나요? 체질과 관련이 있을까요?\n\n전문가: 사상의학에서는 고혈압을 음인, 즉 태음인과 소음인의 음실증으로 봅니다. 음기가 지나쳐 양이 밖으로 밀려나는 음성격양 상태가 교감신경 긴장과 결합한다는 설명이에요.\n\n진행자: 음인이라고 하셨는데, 태음인과 소음인은 각각 어떤 병증으로 고혈압이 나타난다고 했나요?\n\n전문가: 태음인은 간수열리열병, 소음인은 신수열표열병으로 고혈압이 나타난다고 봅니다. 간과 신 기능의 과잉이 순환기 장애를 부른다는 관점이에요.\n\n진행자: 태음인의 치료법으로는 어떤 처방을 제시했나요? 구체적으로 알고 싶습니다.\n\n전문가: 태음인에게는 청심련자탕, 열다한소탕, 우황청심환이나 우담환을 권합니다. 우황청심환은 악성 고혈압에도 특효가 있다고 보았고, 우담환은 우담즙과 나복자로 만든 대용약이에요.\n\n진행자: 소음인의 치료법은 어떻게 다르나요? 소음인에게 특히 좋은 약도 언급되었나요?\n\n전문가: 소음인에게는 철액수, 침사탕, 궁귀총소이중탕, 보중익기탕 등을 체질과 증상에 따라 쓰도록 권합니다. 철액수는 순무쇠를 물에 우려 만든 것으로, 소음인의 고혈압 심장병에 좋은 약이라고 했어요.\n\n진행자: 철액수 만드는 법이 궁금한데, 실제로 어떻게 준비하나요? 오래 두고 먹을 수 있나요?\n\n전문가: 잡철이 섞이지 않은 순무쇠를 잘게 부수어 그릇에 담고 맑은 물을 부으면 물 위에 기름 같은 철액이 듭니다. 수시로 복용하고, 먹은 만큼 생수를 보충하면 여름에도 물이 변하지 않고 오래 쓸 수 있다고 했습니다.\n\n진행자: 선생은 고혈압을 문명병과 연결 지어 말씀하셨다고요. 어떤 뜻인가요?\n\n전문가: 고혈압은 현대에 노이로제와 함께 문명병으로 불리며 수가 많다고 보았습니다. 증상의 원인을 규명하지 못해 근본 치료보다 대증 요법에 머무르는 현실을 안타까워했어요.\n\n진행자: 오늘 말씀을 들으니 체질에 따른 접근이 참 중요해 보입니다. 마지막으로 한 말씀 부탁드립니다.\n\n전문가: 고혈압은 음인에게 음실증으로 나타나는 증상이니, 체질과 증상을 함께 살펴 근본 치료를 도모해야 한다는 것이 선생의 핵심 메시지입니다. 체질에 맞는 처방이 중요하다는 점을 기억하시면 좋겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_8_254_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 68.95,
+   "bytes": 413949,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_8_254_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 16,
+   "gap_sec": 0.35,
+   "duration_sec": 190.73,
+   "bytes": 1144605,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "갈하고자",
+   "corrected": "擧하고자",
+   "reason": "문맥상 '들다/논하다'의 의미로 '擧'가 타당"
+  },
+  {
+   "ocr": "思想에서나",
+   "corrected": "思想에서나",
+   "reason": "원문 유지, 띄어쓰기 교정 불필요"
+  },
+  {
+   "ocr": "으로 規定되어",
+   "corrected": "으로 規定되어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "太陽人 少陽人 太陰人 少陰人 少陰人이라 고",
+   "corrected": "太陽人 少陽人 太陰人 少陰人이라 고",
+   "reason": "중복된 '少陰人' 삭제"
+  },
+  {
+   "ocr": "宿命의 인 것이 오",
+   "corrected": "宿命의 인 것이 오",
+   "reason": "원문 유지, '인'은 '것'의 의미로 추정"
+  },
+  {
+   "ocr": "宗敎道德",
+   "corrected": "宗敎道德",
+   "reason": "원문 유지, '종교도덕'으로 판독"
+  },
+  {
+   "ocr": "人間改造니",
+   "corrected": "人間改造니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "本質의 으로",
+   "corrected": "本質의 으로",
+   "reason": "원문 유지, 조사 누락 가능성 있으나 교정 보류"
+  },
+  {
+   "ocr": "勿論이어니와",
+   "corrected": "勿論이어니와",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "人 體質을",
+   "corrected": "人體質을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一大飛躍이라",
+   "corrected": "一大飛躍이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "아니요 症狀이다",
+   "corrected": "아니요 症狀이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "東西醫學이",
+   "corrected": "東西醫學이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "明確히 把握하지",
+   "corrected": "明確히 把握하지",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一八〇度",
+   "corrected": "一八〇度",
+   "reason": "원문 유지, 혈압 단위 표기"
+  },
+  {
+   "ocr": "普通高血壓이라고",
+   "corrected": "普通高血壓이라고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "問題가 되고",
+   "corrected": "問題가 되고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "틀림이 없다",
+   "corrected": "틀림이 없다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "血液增加와",
+   "corrected": "血液增加와",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腎臟에서",
+   "corrected": "腎臟에서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "고르지 못하여",
+   "corrected": "고르지 못하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "생긴것 이라고도",
+   "corrected": "생긴것 이라고도",
+   "reason": "원문 유지, 띄어쓰기 교정 불필요"
+  },
+  {
+   "ocr": "불수도 없다",
+   "corrected": "볼수도 없다",
+   "reason": "문맥상 '보다'의 부정형으로 '볼수도'가 타당"
+  },
+  {
+   "ocr": "心臟血管性 神經性",
+   "corrected": "心臟血管性 神經性",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腎臟性 體液及内分泌性",
+   "corrected": "腎臟性 體液及内分泌性",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "本態性高血壓이",
+   "corrected": "本態性高血壓이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "或은 血統的으로",
+   "corrected": "或은 血統的으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "遺傳體質이",
+   "corrected": "遺傳體質이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "갖추어음으로",
+   "corrected": "갖추어음으로",
+   "reason": "원문 유지, '갖추어'로 추정되나 교정 보류"
+  },
+  {
+   "ocr": "自覺症을",
+   "corrected": "自覺症을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "眩暈",
+   "corrected": "眩暈",
+   "reason": "원문 유지, '현훈' 의미"
+  },
+  {
+   "ocr": "悸動",
+   "corrected": "悸動",
+   "reason": "원문 유지, '계동' 의미"
+  },
+  {
+   "ocr": "胸悶",
+   "corrected": "胸悶",
+   "reason": "원문 유지, '흉민' 의미"
+  },
+  {
+   "ocr": "項強",
+   "corrected": "項強",
+   "reason": "원문 유지, '항강' 의미"
+  },
+  {
+   "ocr": "노이로제",
+   "corrected": "노이로제",
+   "reason": "원문 유지, '신경증' 의미"
+  },
+  {
+   "ocr": "文明病이라",
+   "corrected": "文明病이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "볼수가 있으며",
+   "corrected": "볼수가 있으며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "규명 하지",
+   "corrected": "규명하지",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "對證療法으로",
+   "corrected": "對證療法으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "血壓降下를 為主하고",
+   "corrected": "血壓降下를 為主하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "恒常에 恒常 均衡을",
+   "corrected": "恒常에 恒常 均衡을",
+   "reason": "원문 유지, 중복 표현이나 교정 보류"
+  },
+  {
+   "ocr": "沈脈이 充實하여",
+   "corrected": "沈脈이 充實하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "陰의 過剰임을",
+   "corrected": "陰의 過剰임을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "陰實證으로",
+   "corrected": "陰實證으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "冷濕으로",
+   "corrected": "冷濕으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "火熱로",
+   "corrected": "火熱로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "頭無冷痛이요、 腹無熱痛이라고",
+   "corrected": "頭無冷痛이요、 腹無熱痛이라고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "四象醫學的으로",
+   "corrected": "四象醫學的으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "不當한 말이다",
+   "corrected": "不當한 말이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "冷이 많음으로",
+   "corrected": "冷이 많음으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "熱痛이아니요",
+   "corrected": "熱痛이 아니요",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "冷痛이며、",
+   "corrected": "冷痛이며、",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "熱이 많음으로",
+   "corrected": "熱이 많음으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "冷痛이 아니오",
+   "corrected": "冷痛이 아니오",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "熱痛인 것이다",
+   "corrected": "熱痛인 것이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "汗多亡陽이요、 不多亡陰이란",
+   "corrected": "汗多亡陽이요、 不多亡陰이란",
+   "reason": "원문 유지, '不多'는 '多하지 않음'으로 추정"
+  },
+  {
+   "ocr": "合理的인 것이다",
+   "corrected": "合理的인 것이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "왜 그러나 하면",
+   "corrected": "왜 그러나 하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "冷勝則陰盛格陽하여",
+   "corrected": "冷勝則陰盛格陽하여",
+   "reason": "원문 유지, 사상의학 용어"
+  },
+  {
+   "ocr": "陽氣가 밖으로 敗하여",
+   "corrected": "陽氣가 밖으로 敗하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "噎기기 때문에",
+   "corrected": "噎氣기 때문에",
+   "reason": "문맥상 '噎氣(열기)'로 교정"
+  },
+  {
+   "ocr": "煩熱이나고",
+   "corrected": "煩熱이 나고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "咽이 쏟아지며",
+   "corrected": "咽이 쏟아지며",
+   "reason": "원문 유지, '인후' 관련 표현으로 추정"
+  },
+  {
+   "ocr": "熱이 勝하여",
+   "corrected": "熱이 勝하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "陽盛核陰하여",
+   "corrected": "陽盛格陰하여",
+   "reason": "사상의학 용어상 '格陰'이 타당, '核'은 오탈자로 판단"
+  },
+  {
+   "ocr": "陰이 쫓기어",
+   "corrected": "陰이 쫓기어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "泄瀉로 빠진다",
+   "corrected": "泄瀉로 빠진다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "亡陽과 少陽人의 亡陰症은",
+   "corrected": "亡陽과 少陽人의 亡陰症은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다같이 重症인것이다",
+   "corrected": "다같이 重症인것이다",
+   "reason": "원문 유지, 띄어쓰기 교정 불필요"
+  },
+  {
+   "ocr": "뺐르며",
+   "corrected": "빠르며",
+   "reason": "문맥상 '빠르다'의 오독"
+  },
+  {
+   "ocr": "少陰人애",
+   "corrected": "少陰人에",
+   "reason": "조사 '에'의 오독"
+  },
+  {
+   "ocr": "腦軟化血栓栓塞",
+   "corrected": "腦軟化、血栓栓塞",
+   "reason": "병기 구분을 위한 쉼표 누락 교정"
+  },
+  {
+   "ocr": "等의要因",
+   "corrected": "等의要因",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "病이다를지라도",
+   "corrected": "病이다를지라도",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "以上의病狀",
+   "corrected": "以上의病狀",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "太陰人的肝少陰人的腎",
+   "corrected": "太陰人的肝、少陰人的腎",
+   "reason": "병기 구분을 위한 쉼표 추가"
+  },
+  {
+   "ocr": "以上的過剩",
+   "corrected": "以上의過剩",
+   "reason": "'的'을 '의'로 교정"
+  },
+  {
+   "ocr": "心臟血管性障碍者招來",
+   "corrected": "心臟血管性障碍를招來",
+   "reason": "'者'를 '를'로 교정"
+  },
+  {
+   "ocr": "大榮明",
+   "corrected": "大榮明",
+   "reason": "처방명 원문 유지(확인 필요)"
+  },
+  {
+   "ocr": "脈法、經絡五行",
+   "corrected": "脈法、經絡、五行",
+   "reason": "병기 구분을 위한 쉼표 추가"
+  },
+  {
+   "ocr": "相生母子關係",
+   "corrected": "相生、母子關係",
+   "reason": "병기 구분을 위한 쉼표 추가"
+  },
+  {
+   "ocr": "陰臟中애",
+   "corrected": "陰臟中에",
+   "reason": "조사 '에'의 오독"
+  },
+  {
+   "ocr": "藥性이促急",
+   "corrected": "藥性이促急",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "居處를좋아하는",
+   "corrected": "居處를좋아하는",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "喜情이促急",
+   "corrected": "喜情이促急",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "黨與를",
+   "corrected": "黨與를",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "太陰少陰人 이巾下焦下焦",
+   "corrected": "太陰、少陰人이下焦、下焦",
+   "reason": "'巾'은 '이'의 오독, 중복 '下焦' 구분을 위한 쉼표 추가"
+  },
+  {
+   "ocr": "上上部",
+   "corrected": "上部",
+   "reason": "중복 글자 교정"
+  },
+  {
+   "ocr": "肺脾의氣는陽이면",
+   "corrected": "肺、脾의氣는陽이면",
+   "reason": "병기 구분을 위한 쉼표 추가"
+  },
+  {
+   "ocr": "肝腎의氣는陰이니이는",
+   "corrected": "肝、腎의氣는陰이니 이는",
+   "reason": "병기 구분 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "太陰人少陰人의高血壓的主要原因",
+   "corrected": "太陰人、少陰人의高血壓의主要原因",
+   "reason": "병기 구분 및 조사 교정"
+  },
+  {
+   "ocr": "太陰人은肝受熱、裡熱病少陰人온腎受熱表熱病애屬한",
+   "corrected": "太陰人은肝受熱、裡熱病、少陰人은腎受熱、表熱病에屬한",
+   "reason": "병기 구분 및 조사 교정"
+  },
+  {
+   "ocr": "可解것이다",
+   "corrected": "可解할것이다",
+   "reason": "문맥상 서술어 보완"
+  },
+  {
+   "ocr": "面色이青白을呈하고",
+   "corrected": "面色이青白을呈하고",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "肺燥症に兼有한",
+   "corrected": "肺燥症을兼有한",
+   "reason": "'に'를 '을'로 교정"
+  },
+  {
+   "ocr": "增寒壯熱",
+   "corrected": "增寒壯熱",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "卒中風을이르키게된다",
+   "corrected": "卒中風을이르키게된다",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "少陰人히",
+   "corrected": "少陰人이",
+   "reason": "'히'를 '이'로 교정"
+  },
+  {
+   "ocr": "脾胃가虚하고",
+   "corrected": "脾胃가虛하고",
+   "reason": "'虚'를 '虛'로 교정"
+  },
+  {
+   "ocr": "虚나實이",
+   "corrected": "虛나實이",
+   "reason": "'虚'를 '虛'로 교정"
+  },
+  {
+   "ocr": "少陰人히脾胃가虚함으로",
+   "corrected": "少陰人이脾胃가虛함으로",
+   "reason": "'히'를 '이'로, '虚'를 '虛'로 교정"
+  },
+  {
+   "ocr": "胃靜脈에血行障礙를",
+   "corrected": "胃靜脈에血行障礙를",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "靜脈血이鬱血이되면",
+   "corrected": "靜脈血이鬱血이되면",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "內分泌不調로",
+   "corrected": "內分泌不調로",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "少陰人의腎受熱裡熱病은非但、傷寒外感만을意味하는것이아ニオ",
+   "corrected": "少陰人의腎受熱裡熱病은非但、傷寒外感만을意味하는것이아니오",
+   "reason": "'アニオ'를 '아니오'로 교정"
+  },
+  {
+   "ocr": "一切神經疾患",
+   "corrected": "一切神經疾患",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "腦脊髓疾患까지",
+   "corrected": "腦脊髓疾患까지",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "少陰人히實證이보이더라도",
+   "corrected": "少陰人이實證이보이더라도",
+   "reason": "'히'를 '이'로 교정"
+  },
+  {
+   "ocr": "溫補하는藥을爲主합이原則",
+   "corrected": "溫補하는藥을爲主함이原則",
+   "reason": "'合'을 '함'으로 교정"
+  },
+  {
+   "ocr": "消化器가충지못하고",
+   "corrected": "消化器가充지못하고",
+   "reason": "'충'을 '充'으로 교정"
+  },
+  {
+   "ocr": "新陳代謝가충지못함으로",
+   "corrected": "新陳代謝가充지못함으로",
+   "reason": "'충'을 '充'으로 교정"
+  },
+  {
+   "ocr": "可及的으潤燥",
+   "corrected": "可及的으로潤燥",
+   "reason": "부사형 어미 누락 교정"
+  },
+  {
+   "ocr": "以鹿角을加하",
+   "corrected": "에鹿角을加하",
+   "reason": "조사 '에'로 교정"
+  },
+  {
+   "ocr": "종고熱多寒少湯",
+   "corrected": "그리고熱多寒少湯",
+   "reason": "문맥상 접속어 교정"
+  },
+  {
+   "ocr": "裡粟이 많을 때는",
+   "corrected": "裏粟이 많을 때는",
+   "reason": "한의학 용어 '裏粟'으로 교정"
+  },
+  {
+   "ocr": "蹻蟬는",
+   "corrected": "蹻蟬은",
+   "reason": "조사 '은'으로 교정"
+  },
+  {
+   "ocr": "渴諸熱",
+   "corrected": "渴諸熱",
+   "reason": "원문 유지(판독 불명 가능성 있음)"
+  },
+  {
+   "ocr": "牛黃射香은",
+   "corrected": "牛黃射香은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "單二味單으로",
+   "corrected": "單二味로",
+   "reason": "중복 문자 교정"
+  },
+  {
+   "ocr": "乃卜子末을",
+   "corrected": "蘿卜子末을",
+   "reason": "앞 문맥과 일치하는 약재명으로 교정"
+  },
+  {
+   "ocr": "梧子大르",
+   "corrected": "梧子大로",
+   "reason": "조사 '로'로 교정"
+  },
+  {
+   "ocr": "泄渴의有無",
+   "corrected": "渴症의有無",
+   "reason": "문맥상 '渴症'으로 교정"
+  },
+  {
+   "ocr": "權寧植先生は",
+   "corrected": "權寧植先生은",
+   "reason": "일본어 조사 'は'를 한국어 조사로 교정"
+  },
+  {
+   "ocr": "少陰人の惡性高血壓を",
+   "corrected": "少陰人의惡性高血壓을",
+   "reason": "일본어 조사 교정"
+  },
+  {
+   "ocr": "先生の特殊金",
+   "corrected": "先生의特殊金",
+   "reason": "일본어 조사 교정"
+  },
+  {
+   "ocr": "現在좋은經過를",
+   "corrected": "現在좋은經過를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "壽世保元に",
+   "corrected": "壽世保元에",
+   "reason": "일본어 조사 'に'를 한국어 조사로 교정"
+  },
+  {
+   "ocr": "服用하여났다는",
+   "corrected": "服用하였다는",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "少陰人的高血壓心臟病",
+   "corrected": "少陰人的高血壓心臟病",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "純무쇠(古鐵豆無妨한)",
+   "corrected": "純무쇠(古鐵豆無妨한)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "生水を부어두면",
+   "corrected": "生水를부어두면",
+   "reason": "일본어 조사 'を'를 한국어 조사로 교정"
+  },
+  {
+   "ocr": "日本사람",
+   "corrected": "日本사람",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "原南陽의鍼砂湯",
+   "corrected": "原南陽의鍼砂湯",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "傷寒方苓桂桂甘湯",
+   "corrected": "傷寒方苓桂甘甘湯",
+   "reason": "처방명 '苓桂甘甘湯'으로 교정"
+  },
+  {
+   "ocr": "鍼砂、牡蠣、人蔘",
+   "corrected": "鍼砂、牡蠣、人蔘",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "主로心",
+   "corrected": "主로心",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "適應한다고하였다",
+   "corrected": "適應한다고하였다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "白茯苓을",
+   "corrected": "白茯苓을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "全部少陰人의藥이다",
+   "corrected": "全部少陰人의藥이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鍼砂는鐵針",
+   "corrected": "鍼砂는鐵針",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "卽鐵粉이니",
+   "corrected": "卽鐵粉이니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鐵液의効능과같이종은處",
+   "corrected": "鐵液의效能과같이좋은處",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "赤白何烏寬中湯木香順氣散",
+   "corrected": "赤白何烏寬中湯、木香順氣散",
+   "reason": "처방명 사이 구분자 추가"
+  },
+  {
+   "ocr": "藿香正氣",
+   "corrected": "藿香正氣",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "散補中益氣湯",
+   "corrected": "散、補中益氣湯",
+   "reason": "처방명 사이 구분자 추가"
+  },
+  {
+   "ocr": "芎歸葱蘇理中湯같은處方으로",
+   "corrected": "芎歸葱蘇理中湯같은處方으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "石昌浦黄芩",
+   "corrected": "石昌浦、黃芩",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "乃卜子龍眼肉",
+   "corrected": "蘿卜子、龍眼肉",
+   "reason": "약재명 사이 구분자 추가 및 약재명 교정"
+  },
+  {
+   "ocr": "栢子仁各",
+   "corrected": "栢子仁各",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "甘菊三分",
+   "corrected": "甘菊三分",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "黃芩古本各二錢",
+   "corrected": "黃芩、古本各二錢",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "乃卜子吉更升",
+   "corrected": "蘿卜子、吉更、升",
+   "reason": "약재명 사이 구분자 추가 및 약재명 교정"
+  },
+  {
+   "ocr": "麻白芷各一錢",
+   "corrected": "麻、白芷各一錢",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "猪牙皂角大黃各一錢",
+   "corrected": "猪牙皂角、大黃各一錢",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "紫背浮萍大",
+   "corrected": "紫背浮萍、大",
+   "reason": "약재명 분리 교정"
+  },
+  {
+   "ocr": "黄各一錢",
+   "corrected": "黃各一錢",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大豆黃",
+   "corrected": "大豆黃",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "卷物一錢七分",
+   "corrected": "卷物一錢七分",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "麥門冬黃芩各一錢五分",
+   "corrected": "麥門冬、黃芩各一錢五分",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "吉",
+   "corrected": "吉更",
+   "reason": "약재명 보완"
+  },
+  {
+   "ocr": "更杏仁各一錢三分",
+   "corrected": "杏仁各一錢三分",
+   "reason": "중복 문자 제거"
+  },
+  {
+   "ocr": "牛黃一錢二分羚羊角",
+   "corrected": "牛黃一錢二分、羚羊角",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "龍腦射香各一錢白欽七分",
+   "corrected": "龍腦、射香各一錢、白欽七分",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "金箔七十箔內",
+   "corrected": "金箔七十箔內",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二十箔爲衣烏梅二十枚",
+   "corrected": "二十箔爲衣、烏梅二十枚",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "蒸取肉研爲膏右爲",
+   "corrected": "蒸取肉研爲膏、右爲",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "末烏梅膏和勻兩作二十丸",
+   "corrected": "末、烏梅膏和勻兩作二十丸",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "金箔爲衣每取",
+   "corrected": "金箔爲衣、每取",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "一丸溫水和服",
+   "corrected": "一丸、溫水和服",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "白何首鳥赤何首鳥良干乾干青皮陳皮香",
+   "corrected": "白何首鳥、赤何首鳥、良干、乾干、青皮、陳皮、香",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "付子益智仁各一錢加厚朴木香只實大卜",
+   "corrected": "付子、益智仁各一錢、加厚朴、木香、只實、大卜",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "皮各五分",
+   "corrected": "皮各五分",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "人蔘黃芩各三錢白朮當歸陳皮甘草各",
+   "corrected": "人蔘、黃芩各三錢、白朮、当歸、陳皮、甘草各",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "一錢蘆香蘇葉各五分薑三棗二",
+   "corrected": "一錢、蘆香、蘇葉各五分、薑三、棗二",
+   "reason": "약재명 및 용법 사이 구분자 추가"
+  },
+  {
+   "ocr": "烏藥 南星 香付子 青皮 厚朴 只殼 半夏 各",
+   "corrected": "烏藥、南星、香付子、青皮、厚朴、只殼、半夏各",
+   "reason": "구분자 정리"
+  },
+  {
+   "ocr": "一錢木香砂仁各五分桂皮乾干甘草各",
+   "corrected": "一錢、木香、砂仁各五分、桂皮、乾干、甘草各",
+   "reason": "약재명 및 용법 사이 구분자 추가"
+  },
+  {
+   "ocr": "三分薑三棗二",
+   "corrected": "三分、薑三、棗二",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "蘆香一錢五分蘇葉一錢蒼朮白朮半夏",
+   "corrected": "蘆香一錢五分、蘇葉一錢、蒼朮、白朮、半夏",
+   "reason": "약재명 및 용법 사이 구분자 추가"
+  },
+  {
+   "ocr": "乾干陳皮青皮大卜皮益智仁甘草等各",
+   "corrected": "乾干、陳皮、青皮、大卜皮、益智仁、甘草等各",
+   "reason": "약재명 사이 구분자 추가"
+  },
+  {
+   "ocr": "五分薑三棗二",
+   "corrected": "五分、薑三、棗二",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "人蔘白芍藥白朮乾干各二錢灸甘草附子",
+   "corrected": "人蔘、白芍藥、白朮、乾干各二錢、灸甘草、附子",
+   "reason": "약재명 및 용법 사이 구분자 추가"
+  },
+  {
+   "ocr": "川芎當歸桂枝紫蘇葉各一錢葱白三莖",
+   "corrected": "川芎、当歸、桂枝、紫蘇葉各一錢、葱白三莖",
+   "reason": "약재명 및 용법 사이 구분자 추가"
+  },
+  {
+   "ocr": "八大韓漢醫學會理事",
+   "corrected": "八、大韓漢醫學會理事",
+   "reason": "구분자 추가"
+  },
+  {
+   "ocr": "[FOOTER] - 29 -",
+   "corrected": "[FOOTER] - 29 -",
+   "reason": "원문 유지(구조 표시)"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 3단락",
+   "issue": "'天賦의 으로' 조사 누락 가능성, '天賦의 性질/特性' 등 보완 필요 여부 확인",
+   "detail": "원문 판독상 '으로'만 남아 의미 불명"
+  },
+  {
+   "location": "page 1, 3단락",
+   "issue": "'宿命의 인 것이 오' 표현, '인'의 의미 및 '오' 조사 확인",
+   "detail": "원문 그대로 유지했으나 문맥상 의미 파악 필요"
+  },
+  {
+   "location": "page 1, 3단락",
+   "issue": "'本質의 으로' 조사 누락, '本質이 다르다' 등 교정 여부 확인",
+   "detail": "원문 유지, 의미 전달 불명확"
+  },
+  {
+   "location": "page 1, 4단락",
+   "issue": "'人 體質을' 띄어쓰기, '人體質' 합성어 여부 확인",
+   "detail": "교정했으나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 5단락",
+   "issue": "'갈하고자' 판독, '擧' 외 '究/考' 등 다른 한자 가능성",
+   "detail": "문맥상 '擧'로 교정했으나 원문 재확인 필요"
+  },
+  {
+   "location": "page 1, 5단락",
+   "issue": "'一八〇度' 혈압 단위 표기, 'mmHg' 등 현대 표기와 차이 확인",
+   "detail": "원문 그대로 유지, 당시 표기 관행 확인 필요"
+  },
+  {
+   "location": "page 1, 6단락",
+   "issue": "'血液增加와 粘稠度' 표현, '增加' 외 '增多' 등 용어 확인",
+   "detail": "원문 유지, 의학 용어 정확성 검토 필요"
+  },
+  {
+   "location": "page 1, 6단락",
+   "issue": "'腎臟에서 體液排泄이 고르지 못하여' 문장 구조, '腎臟에서' 접속 확인",
+   "detail": "원문 유지, 문장 의미 파악 필요"
+  },
+  {
+   "location": "page 1, 6단락",
+   "issue": "'불수도 없다' 판독, '볼수도' 교정 타당성 재확인",
+   "detail": "문맥상 '볼수도'로 교정했으나 원문 재확인 필요"
+  },
+  {
+   "location": "page 1, 7단락",
+   "issue": "'心臟血管性 神經性 腎臟性 體液及内分泌性' 분류, 원문 용어 정확성 확인",
+   "detail": "원문 유지, 현대 의학 분류와 비교 검토 필요"
+  },
+  {
+   "location": "page 1, 7단락",
+   "issue": "'本態性高血壓' 용어, 당시 사용 여부 및 표기 확인",
+   "detail": "원문 유지, 용어사적 검토 필요"
+  },
+  {
+   "location": "page 1, 8단락",
+   "issue": "'갖추어음으로' 판독, '갖추어' 또는 '갖추어서' 등 교정 여부 확인",
+   "detail": "원문 유지, 의미 파악 어려움"
+  },
+  {
+   "location": "page 1, 8단락",
+   "issue": "'自覺症' 용어, '自覺症狀' 등 보완 여부 확인",
+   "detail": "원문 유지, 용어 정확성 검토 필요"
+  },
+  {
+   "location": "page 1, 8단락",
+   "issue": "'恒常에 恒常 均衡을' 중복 표현, 원문 오류 여부 확인",
+   "detail": "원문 유지, 교정 보류"
+  },
+  {
+   "location": "page 1, 9단락",
+   "issue": "'頭無冷痛 腹無熱痛' 인용 출처, 원문 출전 확인",
+   "detail": "원문 유지, 인용 문헌 확인 필요"
+  },
+  {
+   "location": "page 1, 9단락",
+   "issue": "'不多亡陰' 표현, '多하지 않아 亡陰' 의미인지 확인",
+   "detail": "원문 유지, 사상의학 문헌 비교 필요"
+  },
+  {
+   "location": "page 1, 9단락",
+   "issue": "'噎氣기 때문에' 판독, '噎氣' 용어 및 '기' 중복 확인",
+   "detail": "'噎氣'로 교정했으나 원문 재확인 필요"
+  },
+  {
+   "location": "page 1, 9단락",
+   "issue": "'咽이 쏟아지며' 표현, '咽喉' 또는 '咽痰' 등 정확한 용어 확인",
+   "detail": "원문 유지, 의미 파악 필요"
+  },
+  {
+   "location": "page 1, 9단락",
+   "issue": "'陽盛核陰' 판독, '格陰' 교정 타당성 및 원문 재확인",
+   "detail": "'陽盛格陰'으로 교정했으나 원문 확인 필수"
+  },
+  {
+   "location": "page 1, 9단락",
+   "issue": "끝부분 '重症인것이다' 띄어쓰기 및 문장 종결 확인",
+   "detail": "원문 유지, 교정 보류"
+  },
+  {
+   "location": "page 2 상단, 大榮明",
+   "issue": "처방명 '大榮明'의 정확한 표기 확인 필요(대시호탕·팔미탕 등과 병용 언급)",
+   "detail": "원문 그대로이나 처방명 판독 재확인 권장"
+  },
+  {
+   "location": "page 2 중반, 少陽人論泛論에略干中風",
+   "issue": "'略干'이 '약간'의 의미인지, 특정 용어인지 확인",
+   "detail": "문맥상 '약간'으로 읽히나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 腦軟化、血栓栓塞等의要因",
+   "issue": "'腦軟化'와 '血栓栓塞' 사이 쉼표 삽입이 원문 의도인지 확인",
+   "detail": "OCR 구조상 병기 구분을 위해 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 2 중반, 太陰人的肝少陰人的腎機能",
+   "issue": "'太陰人的肝'과 '少陰人的腎' 사이 구분 표기 확인",
+   "detail": "쉼표 추가 교정했으나 원문 띄어쓰기/구두점 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 以上的過剩",
+   "issue": "'以上的過剩'에서 '的'을 '의'로 교정한 것의 적절성",
+   "detail": "한문 투 표현으로 '以上의過剩'이 자연스러우나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 心臟血管性障碍者招來",
+   "issue": "'者'를 '를'로 교정한 것의 적절성",
+   "detail": "문맥상 '障碍를招來'가 타당하나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 陰臟中애陰臟으로",
+   "issue": "'中애'를 '中에'로 교정한 것 확인",
+   "detail": "조사 '에'의 오독으로 판단했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 太陰少陰人 이巾下焦下焦",
+   "issue": "'巾'이 '이'의 오독인지, 다른 글자(예: 乾 등)인지 확인",
+   "detail": "문맥상 '太陰、少陰人이下焦、下焦'로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 2 중반, 上上部",
+   "issue": "'上上部'가 '上部'의 중복인지, '上部'만 맞는지 확인",
+   "detail": "중복 제거로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 肺燥症に兼有한",
+   "issue": "'に'를 '을'로 교정한 것의 적절성",
+   "detail": "일본어 조사 혼입 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 少陰人히(두 차례)",
+   "issue": "'少陰人히'가 '少陰人이'의 오독인지 확인",
+   "detail": "두 곳에서 '히'로 표기, '이'로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 중반, 脾胃가虚하고/虚나實이/脾胃가虚함으로",
+   "issue": "'虚'와 '虛'의 혼용 여부 확인",
+   "detail": "문맥상 '虛'로 통일 교정했으나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 非但、傷寒外感만을意味하는것이아ニオ",
+   "issue": "'アニオ'가 '아니오'의 가타카나 표기인지 확인",
+   "detail": "원문 확인 필요, '아니오'로 교정함"
+  },
+  {
+   "location": "page 2 하단, 溫補하는藥을爲主합이原則",
+   "issue": "'爲主합'을 '爲主함'으로 교정한 것 확인",
+   "detail": "'合'을 '함'으로 보았으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 消化器가충지못하고/新陳代謝가충지못함으로",
+   "issue": "'충'을 '充'으로 교정한 것 확인",
+   "detail": "문맥상 '充'으로 보았으나 원문 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 增寒壯熱",
+   "issue": "'增寒壯熱'의 정확한 용어 여부 확인",
+   "detail": "한의학 용어로 보이나 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 八〇%以上",
+   "issue": "'八〇%'가 '80%'의 한자 표기인지 확인",
+   "detail": "원문 그대로이나 수치 표기 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 腦後疽(後髮際)",
+   "issue": "'腦後疽'와 '後髮際'의 대응 관계 및 표기 확인",
+   "detail": "원문 괄호 표기 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 所謂瘀血症",
+   "issue": "'瘀血症'의 정확한 용어 여부 확인",
+   "detail": "원문 그대로이나 용어 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 症狀임(끝부분)",
+   "issue": "청크 끝부분이 '症狀임'에서 중단되어 뒷말 확인 필요",
+   "detail": "다음 청크에서 이어지는지 확인 필요"
+  },
+  {
+   "location": "page 3, 太陰人治療法 문단",
+   "issue": "'蹻蟬'는 원문 그대로이나 한약재명인지 확인 필요. '蹻蟬'이 맞는지, 다른 약재명인지 검토.",
+   "detail": "원문 '蹻蟬는去惡血攻血結하다'로 표기됨. 한약재명으로 '蹻蟬'이 존재하는지 확인 요망."
+  },
+  {
+   "location": "page 3, 太陰人治療法 문단",
+   "issue": "'渴諸熱'의 판독 불명 가능성.",
+   "detail": "大黃의 효능으로 '渴諸熱'이라 표기되었으나 '渴'이 맞는지, '潔' 또는 다른 글자일 가능성 검토."
+  },
+  {
+   "location": "page 3, 少陰人治療法 문단",
+   "issue": "일본어 조사 혼입('は', 'を', 'に')이 여러 곳에 나타남.",
+   "detail": "權寧植先生は, 少陰人の, 高血壓を, 先生の, 壽世保元に, 生水を 등. 원문 입력 과정의 오류인지, 원문에 실제로 일본어 표기가 있었는지 확인 필요."
+  },
+  {
+   "location": "page 3, 少陰人治療法 문단",
+   "issue": "'傷寒方苓桂桂甘湯' 처방명 확인.",
+   "detail": "원문은 '苓桂桂甘湯'이나, 일반적으로 '苓桂甘甘湯' 또는 '苓桂朮甘湯' 등이 있음. 정확한 처방명 확인 필요."
+  },
+  {
+   "location": "page 3, 少陰人治療法 문단",
+   "issue": "'原南陽의鍼砂湯' 처방 출처 및 구성 확인.",
+   "detail": "일본 사람 原南陽의 처방이라 하였으나, 실제 문헌상 존재 여부 및 구성 약재 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 清心蓮子湯",
+   "issue": "'石昌浦' 약재명 확인.",
+   "detail": "山藥, 蓮子肉, 麥門冬, 天門冬, 遠志, 石昌浦, 黃芩, 乃卜子, 龍眼肉, 山棗仁, 栢子仁, 甘菊 순으로 기재됨. '石昌浦'가 정확한 약재명인지 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 清心蓮子湯",
+   "issue": "'乃卜子' 약재명 확인.",
+   "detail": "앞 문단에서는 '蘿卜子'로 표기되었으나 여기서는 '乃卜子'로 표기됨. 동일 약재(蘿卜子)인지, 다른 약재인지 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 熱多寒少湯",
+   "issue": "'黃芩古本'의 의미 확인.",
+   "detail": "'黃芩古本各二錢'이라 표기됨. '古本'이 약재명의 일부인지, '黃芩, 古本'으로 분리해야 하는지 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 熱多寒少湯",
+   "issue": "'乃卜子吉更升麻白芷'의 약재명 구분 확인.",
+   "detail": "'乃卜子, 吉更, 升麻, 白芷'로 분리하였으나 원문 띄어쓰기 및 구두점이 없어 정확한 구분 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 葛根浮萍湯",
+   "issue": "'紫背浮萍大黄'의 약재명 구분 확인.",
+   "detail": "'紫背浮萍, 大黃'으로 분리하였으나 원문상 '紫背浮萍大黄'으로 붙어 있어 정확한 구분 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 牛黄清心丸",
+   "issue": "'大豆黃卷物'의 약재명 확인.",
+   "detail": "'大豆黃卷物一錢七分'이라 표기됨. '大豆黃卷'과 '物'로 분리해야 하는지, 또는 '大豆黃卷物'이 하나의 약재명인지 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 牛黄清心丸",
+   "issue": "'吉更杏仁'의 약재명 구분 확인.",
+   "detail": "'吉更杏仁各一錢三分'이라 표기됨. '吉更, 杏仁'으로 분리하였으나 원문상 붙어 있어 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 牛黄清心丸",
+   "issue": "'白欽'의 약재명 확인.",
+   "detail": "'白欽七分'이라 표기됨. '白欽'이 '白芍藥' 또는 다른 약재의 오독인지 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 牛黄清心丸",
+   "issue": "'金箔七十箔內二十箔爲衣' 용법 확인.",
+   "detail": "금박 70매 중 20매로 옷을 입힌다는 의미로 보이나, 정확한 용법 및 표기 확인 필요."
+  },
+  {
+   "location": "page 3, 太陰人要藥 牛黄清心丸",
+   "issue": "'兩作二十丸' 용법 확인.",
+   "detail": "'兩作二十丸'이라 표기됨. '兩'이 약재 분량인지, '兩作'이 '두 번에 걸쳐' 또는 '두 가지'로 만든다는 의미인지 확인 필요."
+  },
+  {
+   "location": "page 3, 少陰人要藥 赤白何烏寬中湯",
+   "issue": "'白何首鳥赤何首鳥良干乾干'의 약재명 확인.",
+   "detail": "'白何首鳥, 赤何首鳥, 良干, 乾干'으로 분리하였으나 '何首鳥'가 '何首烏'의 오독인지 확인 필요. '良干'도 '良薑' 등 다른 표기 가능성 검토."
+  },
+  {
+   "location": "page 3, 少陰人要藥 赤白何烏寬中湯",
+   "issue": "'只實大卜皮'의 약재명 확인.",
+   "detail": "'只實, 大卜皮'로 분리하였으나 '只實'이 '只實'(산사 등)인지, '大卜皮'가 '大腹皮'(대복피)인지 확인 필요."
+  },
+  {
+   "location": "page 3, 少陰人要藥 木香順氣散",
+   "issue": "'只殼'의 약재명 확인.",
+   "detail": "'只殼'이라 표기됨. '只殼'이 '只殼'(또는 다른 약재)인지, '只殼'이 '只殼'의 오독인지 확인 필요."
+  },
+  {
+   "location": "page 3, 少陰人要藥 木香順氣散",
+   "issue": "'桂皮乾干甘草各三分'의 약재명 및 분량 확인.",
+   "detail": "'桂皮, 乾干, 甘草各三分'으로 분리하였으나 원문상 붙어 있어 확인 필요."
+  },
+  {
+   "location": "page 3, 少陰人要藥 蘆香正氣散",
+   "issue": "'大卜皮'의 약재명 확인.",
+   "detail": "'大卜皮'라 표기됨. '大腹皮'의 오독 가능성 검토."
+  },
+  {
+   "location": "page 3, 少陰人要藥 芎歸葱蘇理中湯",
+   "issue": "'葱白三莖八大韓漢醫學會理事'의 구분 확인.",
+   "detail": "'葱白三莖' 뒤에 '八'과 '大韓漢醫學會理事'가 붙어 있음. '八'이 처방 구성 일부인지, 지면 번호 또는 다른 표시인지 확인 필요."
+  },
+  {
+   "location": "page 3, 하단",
+   "issue": "'八大韓漢醫學會理事'의 의미 확인.",
+   "detail": "처방 말미에 '八大韓漢醫學會理事'가 붙어 있음. '八'이 수량인지, '大韓漢醫學會理事'가 저자 또는 발행처 표시인지 확인 필요."
+  },
+  {
+   "location": "page 3, 전체",
+   "issue": "원문의 세로쓰기·국한문 혼용 특성상 띄어쓰기 및 구두점 부재로 인한 약재명·처방명 구분의 불확실성.",
+   "detail": "본 교정은 문맥과 한의학 상식에 기초하여 구분자를 추가하였으나, 원문의 정확한 띄어쓰기 및 구두점 위치를 확인할 수 없어 일부 구분은 추정에 의존함. 원문 대조 검토 필요."
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 16.97,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T19:33:35.234456+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 74.14,
+   "usage": {
+    "prompt_tokens": 5630,
+    "completion_tokens": 14871,
+    "total_tokens": 20501
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 20.5,
+   "usage": {
+    "prompt_tokens": 4137,
+    "completion_tokens": 3123,
+    "total_tokens": 7260,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 6.43,
+   "usage": {
+    "prompt_tokens": 3733,
+    "completion_tokens": 1011,
+    "total_tokens": 4744,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 120.38,
+   "dialogue_elapsed_sec": 57.09
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1964_2_8_254/document_parse_enhanced.json",
+  "layout_analysis": "working/1964_2_8_254/layout_analysis.json",
+  "ocr_reading_order": "working/1964_2_8_254/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1964_2_8_254/solar_restore_raw.json",
+  "solar_translate_raw": "working/1964_2_8_254/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1964_2_8_254/solar_scripts_raw.json",
+  "analysis": "working/1964_2_8_254/analysis.json",
+  "scripts": "working/1964_2_8_254/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1168,
+    "2": 1512,
+    "3": 1417
+   },
+   "ocr_page_chars": {
+    "1": 1169,
+    "2": 1514,
+    "3": 1419
+   },
+   "min_page_chars": 1168,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 63,
+   "audio": {
+    "narration": {
+     "duration_sec": 68.95,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 413949
+    },
+    "dialogue": {
+     "duration_sec": 190.73,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1144605
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T19:38:40+09:00"
+ }
+}
