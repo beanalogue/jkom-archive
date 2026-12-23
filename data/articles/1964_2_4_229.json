@@ -1,0 +1,4462 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T16:07:28+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_4_229",
+  "number": "229",
+  "year": 1964,
+  "volume": 2,
+  "issue": 4,
+  "issue_month": "May 1964",
+  "title": "有毒植物 解說(二)",
+  "authors": "權 五 增",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_4_8.pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_4_8.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=229",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 438772,
+  "sha256": "1585876a13edefae8b433d3ba9289a41ff6190c8fecc1e6ec635e378a5306574",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.067,
+      "y1": 0.632,
+      "n_columns": 39
+     },
+     {
+      "band": 1,
+      "y0": 0.656,
+      "y1": 0.926,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.69,
+     "row_neighbors_avg": 14.82,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 69,
+   "word_count": 730
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.08,
+      "y1": 0.337,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.361,
+      "y1": 0.628,
+      "n_columns": 25
+     },
+     {
+      "band": 2,
+      "y0": 0.651,
+      "y1": 0.919,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.3,
+     "row_neighbors_avg": 16.42,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 83,
+   "word_count": 830
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.075,
+      "y1": 0.345,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.373,
+      "y1": 0.638,
+      "n_columns": 25
+     },
+     {
+      "band": 2,
+      "y0": 0.663,
+      "y1": 0.931,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.59,
+     "row_neighbors_avg": 17.68,
+     "element_tall_ratio": 0.988
+    }
+   },
+   "element_count": 84,
+   "word_count": 942
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.762,
+    0.046,
+    0.827,
+    0.063
+   ],
+   "word_count": 1,
+   "text": "1-378"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.757,
+    0.15,
+    0.817,
+    0.511
+   ],
+   "word_count": 6,
+   "text": "有毒植物解說(二)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.692,
+    0.246,
+    0.725,
+    0.406
+   ],
+   "word_count": 8,
+   "text": "東醫大本草學教室"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.54,
+    0.072,
+    0.572,
+    0.147
+   ],
+   "word_count": 2,
+   "text": "(承前)"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.498,
+    0.1,
+    0.525,
+    0.192
+   ],
+   "word_count": 3,
+   "text": "三、菴 蓟"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.08,
+    0.493,
+    0.335
+   ],
+   "word_count": 9,
+   "text": "菟若은 가지과(茄科、Solanacace)에屬하는"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.069,
+    0.461,
+    0.334
+   ],
+   "word_count": 6,
+   "text": "Scopoli Japonica Maainco Wize 即 Scopoli-"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.069,
+    0.434,
+    0.334
+   ],
+   "word_count": 7,
+   "text": "ae Rhizoma의「초우형」지一名天仙子라고"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.382,
+    0.069,
+    0.405,
+    0.336
+   ],
+   "word_count": 12,
+   "text": "하는有毒植物로서山間陰地에서自生하는多"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.354,
+    0.069,
+    0.377,
+    0.336
+   ],
+   "word_count": 9,
+   "text": "年生草로서 풀의 높이는 三〇~五〇 센치미터"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.069,
+    0.349,
+    0.336
+   ],
+   "word_count": 13,
+   "text": "또는疎하게分散되어 있고葉은互生이며有"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.069,
+    0.322,
+    0.336
+   ],
+   "word_count": 15,
+   "text": "柄이고長楯圓形이며尖頭가軟弱하고春日에"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.271,
+    0.068,
+    0.294,
+    0.335
+   ],
+   "word_count": 15,
+   "text": "帶黃色の鐘形花가되고葫蘆는球形이고六"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.068,
+    0.266,
+    0.336
+   ],
+   "word_count": 14,
+   "text": "月傾에는地上部에서枯해진다。薬用部位は"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.068,
+    0.237,
+    0.336
+   ],
+   "word_count": 13,
+   "text": "根莖을用하는데、此根莖에有毒成分이들어"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.185,
+    0.068,
+    0.208,
+    0.336
+   ],
+   "word_count": 11,
+   "text": "있다。産地は各處에서나고하는野生品이다。"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.068,
+    0.18,
+    0.336
+   ],
+   "word_count": 6,
+   "text": "이菟若을六月傾에줄기와있이말르기전에"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.127,
+    0.068,
+    0.151,
+    0.336
+   ],
+   "word_count": 8,
+   "text": "뿌리를캐서물로洗한後陽乾한다。또는充"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.098,
+    0.068,
+    0.121,
+    0.336
+   ],
+   "word_count": 15,
+   "text": "分히乾燥時日は約四十日程度을要한다。"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.068,
+    0.094,
+    0.336
+   ],
+   "word_count": 16,
+   "text": "俄培法은 될 수 있으면濕潤한土地을撰澤하"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.044,
+    0.067,
+    0.068,
+    0.334
+   ],
+   "word_count": 14,
+   "text": "여十一月傾根莖을部分으로三珠聞을一尺"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.825,
+    0.656,
+    0.85,
+    0.926
+   ],
+   "word_count": 6,
+   "text": "여 있고 또는 Nor-atropin과 O·II~O·四"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.657,
+    0.82,
+    0.926
+   ],
+   "word_count": 9,
+   "text": "의 Alkaloid 가含有되어 있는데 이들 成分中"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.657,
+    0.792,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "中毒作用을 일으키는 成分은 Nor-atropin 인"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.657,
+    0.764,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "데 이 Nor-atropin 은 中樞神經系の 機能율"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.657,
+    0.735,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "初陰에亢進하고 나서麻痺가된다。또한興"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.684,
+    0.657,
+    0.708,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "蓄期가 되면 狂騒狀態을 못한다。其他顯著한"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.657,
+    0.68,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "作用은分泌을抑制도 한다。眼에對하여는"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.628,
+    0.657,
+    0.652,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "一%의溶液一滴을點眼하면瞳孔이散大하"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.657,
+    0.623,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "고 나서數時間——一、二時間을持續한다。"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.657,
+    0.594,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "이와같이 Nor-atropin 의 中毒症狀은 自律神"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.657,
+    0.566,
+    0.9
+   ],
+   "word_count": 11,
+   "text": "經系通에 나타난後致死에 일으게 된다。"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.669,
+    0.532,
+    0.918
+   ],
+   "word_count": 9,
+   "text": "菟若(초우성)의 同類生藥은「베나돈나根」"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.657,
+    0.503,
+    0.926
+   ],
+   "word_count": 3,
+   "text": "「베나돈나염」『힘요스염』『만타라염』等の"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.657,
+    0.471,
+    0.926
+   ],
+   "word_count": 7,
+   "text": "茄科 生藥의 「히 요스안지아민」及 「아도요핀」"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.657,
+    0.442,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "(Adropin)을 主成分으로 하는 同類生藥이 있"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.389,
+    0.657,
+    0.413,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "다。또한 이 菟若은 內用도 하고 外用도 하는"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.657,
+    0.384,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "데 本草網目에는 菟若이 下品에 屬해져 있는"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.657,
+    0.357,
+    0.926
+   ],
+   "word_count": 19,
+   "text": "有毒性植物로 菌寒無毒하나 或作甘辛溫大毒하"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.657,
+    0.327,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "다고하고「音浪蕩」에는種子에는毒이 없으"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.657,
+    0.296,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "나 根莖에는 毒이있는 것이라고 記載되어 있"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.657,
+    0.266,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "다。이 有毒性이 있는 根莖은 邪癢을 治하고"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.657,
+    0.238,
+    0.926
+   ],
+   "word_count": 17,
+   "text": "拆癖을療하고、狀犬病(犬咬傷)에 和鹽搗敷하"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.657,
+    0.21,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "기도 하며、刺傷이 甚한데는 煮汁液을 발르면"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.657,
+    0.18,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "殺虫도 한다。이 菟若을 써서 中毒症狀이 發"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.657,
+    0.152,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "하였을 때는 甘草汁이나 藍膏汁、升麻汁、犀"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.657,
+    0.122,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "角等を 만의 만을 마시면 解毒이 된다。 또한 菟"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.657,
+    0.094,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "若을 쓰는데 따라서 說이 있는데 說은「菟若"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.044,
+    0.657,
+    0.068,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "이顯狂을治할때 多食하면 令人狂走가 되여"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.415,
+    0.939,
+    0.501,
+    0.952
+   ],
+   "word_count": 1,
+   "text": "- 16 -"
+  },
+  {
+   "id": 169,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.4271,
+    0.682,
+    0.5382
+   ],
+   "word_count": 2,
+   "text": "五 增"
+  },
+  {
+   "id": 170,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.3648,
+    0.574,
+    0.631
+   ],
+   "word_count": 12,
+   "text": "程度가 되게 심는다。 그러면 翌年六十一月"
+  },
+  {
+   "id": 171,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.3648,
+    0.545,
+    0.6312
+   ],
+   "word_count": 14,
+   "text": "頃사이에 根莖을 収穫하여 一部分은 翌年에"
+  },
+  {
+   "id": 172,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.3648,
+    0.516,
+    0.4858
+   ],
+   "word_count": 6,
+   "text": "苗로서 使用케 된다。"
+  },
+  {
+   "id": 173,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.3772,
+    0.49,
+    0.6321
+   ],
+   "word_count": 9,
+   "text": "莫若의 語源은 Scopolia (Joh. Ant Scopoli"
+  },
+  {
+   "id": 174,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.3689,
+    0.461,
+    0.631
+   ],
+   "word_count": 16,
+   "text": "一七二五?一七八五): Tyrol의 博物學者의 이"
+  },
+  {
+   "id": 175,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.3648,
+    0.434,
+    0.6315
+   ],
+   "word_count": 13,
+   "text": "름을 땄다 하는데 莫若은 中毒되는 症狀의 形"
+  },
+  {
+   "id": 176,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.3648,
+    0.405,
+    0.6315
+   ],
+   "word_count": 11,
+   "text": "쥬을 따라 莫若이라고 하였는데 莫若은 原來"
+  },
+  {
+   "id": 177,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.3648,
+    0.376,
+    0.6315
+   ],
+   "word_count": 9,
+   "text": "가 中國産 Hyoacyamus niger L. var. chin-"
+  },
+  {
+   "id": 178,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.3648,
+    0.349,
+    0.6315
+   ],
+   "word_count": 4,
+   "text": "ensis Makino의 「히요스」인 것이다。「히요스」"
+  },
+  {
+   "id": 179,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.3648,
+    0.321,
+    0.629
+   ],
+   "word_count": 16,
+   "text": "는 欧州、印度가 原産地이며 日本名으로 「八"
+  },
+  {
+   "id": 180,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.3648,
+    0.292,
+    0.5875
+   ],
+   "word_count": 9,
+   "text": "シリトコロ」라고 알은 것은 잘못이다。"
+  },
+  {
+   "id": 181,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.3772,
+    0.264,
+    0.6315
+   ],
+   "word_count": 13,
+   "text": "兩通(히오스와 ハシリトコロ)이라 茄科에"
+  },
+  {
+   "id": 182,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.183,
+    0.3648,
+    0.21,
+    0.6315
+   ],
+   "word_count": 12,
+   "text": "므로 이 莫若의 이름은 其中毒으로부터 狂騒"
+  },
+  {
+   "id": 183,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.3648,
+    0.182,
+    0.6315
+   ],
+   "word_count": 11,
+   "text": "을 한다는 莫若을 붙여 莫若이라고 이름이 불"
+  },
+  {
+   "id": 184,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.129,
+    0.3648,
+    0.154,
+    0.6315
+   ],
+   "word_count": 14,
+   "text": "져졌으며 有毒成分은 根莖에 있는데 主成分은"
+  },
+  {
+   "id": 185,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.3648,
+    0.126,
+    0.6315
+   ],
+   "word_count": 3,
+   "text": "Nor-Hyoseyamin C₁₇H₂₁N₀₃((0.3~0.4%) 또"
+  },
+  {
+   "id": 186,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.3648,
+    0.096,
+    0.6315
+   ],
+   "word_count": 3,
+   "text": "Scopolamin C₁₇H₂₁N₀₄, Scopolatin이라"
+  },
+  {
+   "id": 187,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.046,
+    0.3648,
+    0.068,
+    0.6315
+   ],
+   "word_count": 14,
+   "text": "하다는 藍色物質 彩을 로하는 物質等이 含有되"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.107,
+    0.036,
+    0.172,
+    0.051
+   ],
+   "word_count": 1,
+   "text": "1-379"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.362,
+    0.895,
+    0.626
+   ],
+   "word_count": 31,
+   "text": "되는데 多量을 内吸則 心臟을 麻痺시켜 致死 에 이르게된다。 또한 血管을 擴張시킴으로써 妊産婦의 胎兒에게 刺戟이되어 隨胎하기도 한"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.362,
+    0.809,
+    0.627
+   ],
+   "word_count": 11,
+   "text": "다 이 商陸을 쓸때는「證治準繩方」에 記한것"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.362,
+    0.779,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "과 같이 紫蘇葉을 같이 데려서 먹으라고 하였"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.728,
+    0.362,
+    0.752,
+    0.628
+   ],
+   "word_count": 6,
+   "text": "는데, 이것은 商陸의 Phytolaccatoxin이 紫蘇"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.362,
+    0.723,
+    0.628
+   ],
+   "word_count": 5,
+   "text": "葉에 있는 Perillaaldehyde와 作用하여 그 毒性"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.67,
+    0.362,
+    0.694,
+    0.628
+   ],
+   "word_count": 12,
+   "text": "이中和되여서汗腺神經을刺戟시켜서皮膚의"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.362,
+    0.666,
+    0.628
+   ],
+   "word_count": 10,
+   "text": "毛細血관을擴張하여水分을排泄하고따라서"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.362,
+    0.638,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "利尿作用도 하며 水腫의 水分을 體外로 排泄"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.362,
+    0.61,
+    0.628
+   ],
+   "word_count": 7,
+   "text": "하기도하지않나하고筆者는商陸의攻効에"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.362,
+    0.582,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "따라서以上詳記한것을意心하여立證이必"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.362,
+    0.555,
+    0.478
+   ],
+   "word_count": 4,
+   "text": "要하다고 思料된다。"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.374,
+    0.526,
+    0.627
+   ],
+   "word_count": 15,
+   "text": "商陸의 同數生藥은『生馬商陸』과 鑑別이 되"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.362,
+    0.499,
+    0.627
+   ],
+   "word_count": 9,
+   "text": "며『救荒本草』에 있는 牛皮消根 (Cyanchum"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.45,
+    0.362,
+    0.472,
+    0.599
+   ],
+   "word_count": 5,
+   "text": "Caudatum Maximowize)과 鑑別이 된다。"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.408,
+    0.391,
+    0.434,
+    0.48
+   ],
+   "word_count": 3,
+   "text": "五、半夏"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.374,
+    0.4,
+    0.627
+   ],
+   "word_count": 7,
+   "text": "半夏는「남생이科」(Aracea)에屬하는「끼무"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.361,
+    0.372,
+    0.626
+   ],
+   "word_count": 7,
+   "text": "롯」Pinella ternata Braetenbach 의 根莖으로"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.361,
+    0.344,
+    0.626
+   ],
+   "word_count": 7,
+   "text": "서 本草經 下品에 屬하는 有毒植物이다。이「끼"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.361,
+    0.316,
+    0.626
+   ],
+   "word_count": 12,
+   "text": "무릇」은 路邊又は 田地에서 自生하는 多年生"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.361,
+    0.287,
+    0.626
+   ],
+   "word_count": 6,
+   "text": "草이다。이 끼무릇이 밭에서 많이 남으로 變"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.361,
+    0.257,
+    0.626
+   ],
+   "word_count": 9,
+   "text": "家에서는 아주困難하게 여기는 雜草이다。地"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.361,
+    0.227,
+    0.626
+   ],
+   "word_count": 8,
+   "text": "下에는球形의塊莖이있고이塊莖으로부터"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.361,
+    0.199,
+    0.626
+   ],
+   "word_count": 12,
+   "text": "一、二莖이 나오고 莖頂에는三小寨이 있으며"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.361,
+    0.171,
+    0.626
+   ],
+   "word_count": 14,
+   "text": "夏日別로 上部에는 佛尖이라고 稱하는 一種의"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.361,
+    0.144,
+    0.626
+   ],
+   "word_count": 9,
+   "text": "苞기 있다。下部에는 雌花가 있고 上部에는"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.663,
+    0.114,
+    0.914
+   ],
+   "word_count": 7,
+   "text": "巴豆는 大戰科(Euphorbia)에 屬하는 巴豆"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.868,
+    0.651,
+    0.892,
+    0.917
+   ],
+   "word_count": 8,
+   "text": "側으로突出되어 있고苞는帯黃紫色을로하"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.841,
+    0.652,
+    0.865,
+    0.918
+   ],
+   "word_count": 9,
+   "text": "고雄莖은淡色을로한다。이半夏의이름即"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.815,
+    0.652,
+    0.839,
+    0.918
+   ],
+   "word_count": 6,
+   "text": "Pinellia 은西洋의 Pinell이라는사람의아름"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.652,
+    0.81,
+    0.918
+   ],
+   "word_count": 8,
+   "text": "을 따라서 Pinellia 라고 불여 쓰며「禮記月令」"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.652,
+    0.781,
+    0.919
+   ],
+   "word_count": 8,
+   "text": "에서는「五月半、夏生한다」고 쓰여졌다。이것"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.652,
+    0.753,
+    0.919
+   ],
+   "word_count": 13,
+   "text": "은 夏節의 半음해서 生한다는意味로 本章網"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.652,
+    0.725,
+    0.919
+   ],
+   "word_count": 9,
+   "text": "目에서는解說이 되었다。이 半夏는 根莖을"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.674,
+    0.652,
+    0.698,
+    0.919
+   ],
+   "word_count": 7,
+   "text": "藥用部位로 用하는데 根莖에 Isoolsre Photo-"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.652,
+    0.67,
+    0.919
+   ],
+   "word_count": 6,
+   "text": "sterin 이라는 有毒成分이含有되어 있다。이"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.62,
+    0.652,
+    0.644,
+    0.919
+   ],
+   "word_count": 13,
+   "text": "有毒成分的 藥理作用은 末稍運動神經을 刺"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.652,
+    0.618,
+    0.919
+   ],
+   "word_count": 14,
+   "text": "載해서 麻痺시키며 또한 中樞神經을 麻痺하여"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.652,
+    0.591,
+    0.919
+   ],
+   "word_count": 14,
+   "text": "연달아서 運動神經을興奮하여 收縮을不可能"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.652,
+    0.564,
+    0.919
+   ],
+   "word_count": 8,
+   "text": "케해서 四肢을 麻痺시키는 作用을 한다。이"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.652,
+    0.536,
+    0.919
+   ],
+   "word_count": 13,
+   "text": "半夏를 날것(生)으로 多量을 服用하면 우에쓴"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.652,
+    0.509,
+    0.919
+   ],
+   "word_count": 12,
+   "text": "바악 같은 作用을 일으켜서 後에 心臟을 麻痺"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.652,
+    0.481,
+    0.919
+   ],
+   "word_count": 10,
+   "text": "시켜 致死에 일으게 한다。그러므로 本草綱目"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.429,
+    0.652,
+    0.452,
+    0.919
+   ],
+   "word_count": 10,
+   "text": "에서는 반드시 半夏는 生薑과 合해서 쓰라고"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.401,
+    0.652,
+    0.424,
+    0.919
+   ],
+   "word_count": 10,
+   "text": "하였다。이 作用을 成分的으로 보면 半夏의"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.373,
+    0.652,
+    0.396,
+    0.919
+   ],
+   "word_count": 9,
+   "text": "成分 Isoolsre phytosterin 에다 生薑의 Zing-"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.652,
+    0.369,
+    0.919
+   ],
+   "word_count": 11,
+   "text": "erin(C₁₁H₂₈O₂)가 作用하여 何等의 中毒症狀"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.318,
+    0.652,
+    0.341,
+    0.919
+   ],
+   "word_count": 7,
+   "text": "이 일어나지 않는다고 하였다는 것을 立證할"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.652,
+    0.314,
+    0.919
+   ],
+   "word_count": 12,
+   "text": "수가 있다。또한 半夏의 効力에 對한 學說을"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.263,
+    0.652,
+    0.286,
+    0.919
+   ],
+   "word_count": 14,
+   "text": "불것같으면「史記扁鹊倉公列傳」에는 心風狂을"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.652,
+    0.257,
+    0.919
+   ],
+   "word_count": 10,
+   "text": "다스린다고 하였고「傷寒論方」에서는 少陰咽"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.205,
+    0.652,
+    0.228,
+    0.919
+   ],
+   "word_count": 12,
+   "text": "痛에 쓴다고 하고「靈樞邪客篇」에서는 目不眠"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.652,
+    0.201,
+    0.919
+   ],
+   "word_count": 13,
+   "text": "에 쓴다고 하였다。半夏의性質은辛平有毒한"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.652,
+    0.172,
+    0.919
+   ],
+   "word_count": 11,
+   "text": "데 對하여 날것(生)은 微寒熱溫하다고 하였다"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.449,
+    0.933,
+    0.532,
+    0.945
+   ],
+   "word_count": 3,
+   "text": "- 17 -"
+  },
+  {
+   "id": 188,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.868,
+    0.08,
+    0.894,
+    0.3369
+   ],
+   "word_count": 9,
+   "text": "通神見兎가 된다는説이다」이説을미루어보"
+  },
+  {
+   "id": 189,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.842,
+    0.08,
+    0.865,
+    0.3369
+   ],
+   "word_count": 19,
+   "text": "와 莫若의 大毒作用이 自律神経系通에 作用하"
+  },
+  {
+   "id": 190,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.08,
+    0.837,
+    0.2429
+   ],
+   "word_count": 7,
+   "text": "게 되지 않을가 疑心이 된다。"
+  },
+  {
+   "id": 191,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.775,
+    0.1048,
+    0.801,
+    0.1935
+   ],
+   "word_count": 3,
+   "text": "四、商陸"
+  },
+  {
+   "id": 192,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.0877,
+    0.761,
+    0.3363
+   ],
+   "word_count": 9,
+   "text": "商陸은 商陸科 Phytolaccaceac에 屬하는「자"
+  },
+  {
+   "id": 193,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.707,
+    0.08,
+    0.73,
+    0.3363
+   ],
+   "word_count": 4,
+   "text": "「Phytolaccacinose Roxb.로서英國"
+  },
+  {
+   "id": 194,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.08,
+    0.704,
+    0.3363
+   ],
+   "word_count": 8,
+   "text": "에서는 Phytolacca Root 라고 함과 獨逸에서"
+  },
+  {
+   "id": 195,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.653,
+    0.08,
+    0.676,
+    0.2967
+   ],
+   "word_count": 4,
+   "text": "Blwtolacca Wurzel 이라고 부른다。"
+  },
+  {
+   "id": 196,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.626,
+    0.0877,
+    0.649,
+    0.3363
+   ],
+   "word_count": 18,
+   "text": "商陸은 本草經의 下藥인 有毒植物로 有毒成"
+  },
+  {
+   "id": 197,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.08,
+    0.622,
+    0.3363
+   ],
+   "word_count": 15,
+   "text": "万은 假有되어 있는 薬用部位는 毒性이 있는"
+  },
+  {
+   "id": 198,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.08,
+    0.595,
+    0.3363
+   ],
+   "word_count": 13,
+   "text": "低과 葉을 쓰는데 葉은 蔬菜로서 食用으로 供"
+  },
+  {
+   "id": 199,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.08,
+    0.567,
+    0.3363
+   ],
+   "word_count": 10,
+   "text": "이게 한다。이 商陸은 옛날에는 民間藥으로도"
+  },
+  {
+   "id": 200,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.08,
+    0.54,
+    0.1927
+   ],
+   "word_count": 3,
+   "text": "은히 쓰여졌다 한다。"
+  },
+  {
+   "id": 201,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.0877,
+    0.512,
+    0.3345
+   ],
+   "word_count": 16,
+   "text": "形態는 四(五尺)에 達하고 葉은 烟草葉과"
+  },
+  {
+   "id": 202,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.462,
+    0.08,
+    0.485,
+    0.3345
+   ],
+   "word_count": 14,
+   "text": "似하나 若干적다。夏節에는 梢上에 葉液이"
+  },
+  {
+   "id": 203,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.435,
+    0.08,
+    0.458,
+    0.3345
+   ],
+   "word_count": 17,
+   "text": "化 莖에서 出하며 五寸程度の 有梗無辨의 小花"
+  },
+  {
+   "id": 204,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.08,
+    0.43,
+    0.3345
+   ],
+   "word_count": 14,
+   "text": "總狀에 附着하여 있고 萼片은 五個로 白色"
+  },
+  {
+   "id": 205,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.08,
+    0.401,
+    0.3345
+   ],
+   "word_count": 12,
+   "text": "呈하고 花뒤에는 黑紫色의 漿果가 열리는"
+  },
+  {
+   "id": 206,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.08,
+    0.372,
+    0.3345
+   ],
+   "word_count": 14,
+   "text": "으로 山野에 自生도 하며 現在에는 栽培도"
+  },
+  {
+   "id": 207,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.08,
+    0.344,
+    0.3345
+   ],
+   "word_count": 10,
+   "text": "한다。商陸의 有毒成分은 Phytolaccatoxin"
+  },
+  {
+   "id": 208,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.08,
+    0.316,
+    0.3345
+   ],
+   "word_count": 15,
+   "text": "데 根에 包含되어 있고 그外에 樹脂와 比較"
+  },
+  {
+   "id": 209,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.08,
+    0.288,
+    0.3345
+   ],
+   "word_count": 10,
+   "text": "多量의 硝石을 食有하기도 하였다。그러나"
+  },
+  {
+   "id": 210,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.08,
+    0.261,
+    0.3345
+   ],
+   "word_count": 10,
+   "text": "Phytolaccatoxin 은 羅摩科의 牛皮消根의"
+  },
+  {
+   "id": 211,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.209,
+    0.08,
+    0.232,
+    0.3345
+   ],
+   "word_count": 7,
+   "text": "分과 恰似하다。이 Phytolaccatoxin이 사람"
+  },
+  {
+   "id": 212,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.08,
+    0.202,
+    0.3345
+   ],
+   "word_count": 10,
+   "text": "미치는 藥理作用을 불깃같으면 主로 延腦"
+  },
+  {
+   "id": 213,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.08,
+    0.175,
+    0.3345
+   ],
+   "word_count": 15,
+   "text": "樞神經을 刺戟시켜 呼吸頻數하게 하고 血管"
+  },
+  {
+   "id": 214,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.123,
+    0.08,
+    0.146,
+    0.3345
+   ],
+   "word_count": 13,
+   "text": "擴張시켜 血壓을 上昇하며 따라서 利尿作"
+  },
+  {
+   "id": 215,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.08,
+    0.117,
+    0.3345
+   ],
+   "word_count": 10,
+   "text": "을 이르킨다。中毒이 될려면 多量을 먹어야"
+  },
+  {
+   "id": 108,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.783,
+    0.044,
+    0.85,
+    0.06
+   ],
+   "word_count": 1,
+   "text": "1-380"
+  },
+  {
+   "id": 109,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.076,
+    0.855,
+    0.345
+   ],
+   "word_count": 13,
+   "text": "即 Tigrum I. 로서 馬來半島에 生産되는 小"
+  },
+  {
+   "id": 110,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.8,
+    0.078,
+    0.824,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "喬木으로 옛날로 부터 峻下藥으로 傳來되어"
+  },
+  {
+   "id": 111,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.773,
+    0.077,
+    0.798,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "왔다。이 巴豆는 東南亞細亞의 諸島及 熱帶地"
+  },
+  {
+   "id": 112,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.748,
+    0.077,
+    0.772,
+    0.345
+   ],
+   "word_count": 9,
+   "text": "方에서 産하여지며 우리나라에서는 栽培가 氣"
+  },
+  {
+   "id": 113,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.721,
+    0.077,
+    0.744,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "侯關係로困難하다。 이 巴豆는 孟毒性이 있"
+  },
+  {
+   "id": 114,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.695,
+    0.077,
+    0.718,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "는 것으로 樹高가 三미터에 달하고 葉는 長柄"
+  },
+  {
+   "id": 115,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.077,
+    0.692,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "이 있고 卵形이며 全綠雌雄異株로서 花는 細"
+  },
+  {
+   "id": 116,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.64,
+    0.077,
+    0.664,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "小하고 萌果은 淡黃白色의 卵形인데 種子를"
+  },
+  {
+   "id": 117,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.612,
+    0.077,
+    0.636,
+    0.345
+   ],
+   "word_count": 12,
+   "text": "巴豆라고 하고 巴豆을 壓해서 去油한 것을 巴"
+  },
+  {
+   "id": 118,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.584,
+    0.077,
+    0.608,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "豆霜이라고 한다。巴豆의 생김새는 莢麻子와"
+  },
+  {
+   "id": 119,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.556,
+    0.077,
+    0.579,
+    0.345
+   ],
+   "word_count": 11,
+   "text": "같으며 扁壓한 楯圓體로 길이가 一·二센치미"
+  },
+  {
+   "id": 120,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.077,
+    0.55,
+    0.345
+   ],
+   "word_count": 15,
+   "text": "터 重이 O·二g內外고 外面은 灰褐色이고"
+  },
+  {
+   "id": 121,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.075,
+    0.522,
+    0.345
+   ],
+   "word_count": 17,
+   "text": "背面은 鈍한 稜線이 있고 其頂端은 屐屐灰白"
+  },
+  {
+   "id": 122,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.075,
+    0.491,
+    0.312
+   ],
+   "word_count": 10,
+   "text": "色の種丘 Caruncula 가附着하고 있다。"
+  },
+  {
+   "id": 123,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.088,
+    0.464,
+    0.343
+   ],
+   "word_count": 11,
+   "text": "Cranton 은種子에對한 이름이며 巴豆라는"
+  },
+  {
+   "id": 124,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.413,
+    0.075,
+    0.436,
+    0.343
+   ],
+   "word_count": 17,
+   "text": "巴는地方名이며中國的華南地方에서生産된"
+  },
+  {
+   "id": 125,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.385,
+    0.075,
+    0.408,
+    0.343
+   ],
+   "word_count": 10,
+   "text": "다고 하여 巴豆라고 불리어 졌다 한다. 이 巴"
+  },
+  {
+   "id": 126,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.075,
+    0.381,
+    0.343
+   ],
+   "word_count": 16,
+   "text": "豆는性質이辛溫하여有毒하고毒素成分은"
+  },
+  {
+   "id": 127,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.331,
+    0.075,
+    0.355,
+    0.343
+   ],
+   "word_count": 11,
+   "text": "Crotin이라는毒性蛋白質이있으며量は一八"
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.075,
+    0.327,
+    0.343
+   ],
+   "word_count": 7,
+   "text": "%의程度가되며 그外 Crotonoside(2-oxy-6"
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.075,
+    0.3,
+    0.343
+   ],
+   "word_count": 7,
+   "text": "Aminopirin-rhibosde). Agrin 等이 含有되어"
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.075,
+    0.272,
+    0.343
+   ],
+   "word_count": 7,
+   "text": "있다。그런데 이 巴豆를 O·O~O·O五"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.075,
+    0.244,
+    0.343
+   ],
+   "word_count": 10,
+   "text": "80가極量이다。그래서사람의致死量は約一"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.075,
+    0.217,
+    0.343
+   ],
+   "word_count": 10,
+   "text": "80程度를服用하면致死에이른다。반드시丸"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.166,
+    0.075,
+    0.189,
+    0.343
+   ],
+   "word_count": 12,
+   "text": "劑나乳劑을 만들어 써야 하며毒性作用이나"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.075,
+    0.163,
+    0.343
+   ],
+   "word_count": 12,
+   "text": "타나는身體的變化는大量을 쓰면「코레라様」"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.112,
+    0.075,
+    0.135,
+    0.343
+   ],
+   "word_count": 15,
+   "text": "의下痢와腸出血이생진後에皮膚毒即發"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.075,
+    0.106,
+    0.343
+   ],
+   "word_count": 12,
+   "text": "赤、水疱다음에膿疱가發하여死亡에이론"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.052,
+    0.075,
+    0.075,
+    0.343
+   ],
+   "word_count": 12,
+   "text": "다。이巴豆의毒이身體에影響이되었을적"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.828,
+    0.69,
+    0.853,
+    0.793
+   ],
+   "word_count": 2,
+   "text": "(十九面에서제속)"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.741,
+    0.824,
+    0.857
+   ],
+   "word_count": 7,
+   "text": "五月 足太陰經補藥"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.772,
+    0.741,
+    0.796,
+    0.857
+   ],
+   "word_count": 8,
+   "text": "六月 足陽明經補藥"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.744,
+    0.741,
+    0.768,
+    0.857
+   ],
+   "word_count": 8,
+   "text": "七月 手太陰經補藥"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.716,
+    0.741,
+    0.74,
+    0.857
+   ],
+   "word_count": 8,
+   "text": "八月 手陽明經補藥"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.688,
+    0.741,
+    0.712,
+    0.857
+   ],
+   "word_count": 8,
+   "text": "九月 足少陰經補藥"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.659,
+    0.676,
+    0.682,
+    0.818
+   ],
+   "word_count": 9,
+   "text": "十月 任脉·督脉經補藥"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.631,
+    0.676,
+    0.653,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "한편 通用方으로一般的補藥인 六味地黃"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.603,
+    0.664,
+    0.626,
+    0.931
+   ],
+   "word_count": 17,
+   "text": "湯、八珍湯、鹿茸大補湯、十全大補湯、補中益"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.574,
+    0.664,
+    0.596,
+    0.931
+   ],
+   "word_count": 17,
+   "text": "氣湯、四物湯、四君子湯……等會隨時로頓服"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.663,
+    0.57,
+    0.931
+   ],
+   "word_count": 9,
+   "text": "시켜도可能하다고보며또한胎兒의性別을"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.663,
+    0.542,
+    0.931
+   ],
+   "word_count": 17,
+   "text": "早期發見하여男兒라면四君子湯加味를為主"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.663,
+    0.515,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "로女兒면四物湯을爲主服用함도될것이다。"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.467,
+    0.714,
+    0.487,
+    0.729
+   ],
+   "word_count": 1,
+   "text": "III"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.674,
+    0.46,
+    0.931
+   ],
+   "word_count": 8,
+   "text": "農事の方法도이전많이달라저種子를消"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.408,
+    0.663,
+    0.431,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "毒하는豫防法과種子의健實을爲해여러가"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.663,
+    0.402,
+    0.931
+   ],
+   "word_count": 6,
+   "text": "지方法이研究되고있고또그렇게함으로서"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.351,
+    0.663,
+    0.374,
+    0.931
+   ],
+   "word_count": 10,
+   "text": "健全한發芽를불수있고病蟲害도없이좋은"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.663,
+    0.345,
+    0.786
+   ],
+   "word_count": 1,
+   "text": "수확을보는것이다。"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.674,
+    0.318,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "이건筆者자신이臨床經驗(臨床漢醫者로서"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.663,
+    0.291,
+    0.931
+   ],
+   "word_count": 10,
+   "text": "누구나 얻은經驗이지만)에서 얻의數件의事"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.663,
+    0.263,
+    0.931
+   ],
+   "word_count": 14,
+   "text": "實이지만 姬婦의 健康을 持續시키면서 間接의"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.212,
+    0.663,
+    0.235,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "으로補藥을投藥시킨結果產兒는前出生兒"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.185,
+    0.663,
+    0.208,
+    0.931
+   ],
+   "word_count": 15,
+   "text": "들보다健康狀態가優良하며小兒期的雜病"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.663,
+    0.18,
+    0.786
+   ],
+   "word_count": 1,
+   "text": "이드물다는것이다。"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.13,
+    0.674,
+    0.153,
+    0.931
+   ],
+   "word_count": 13,
+   "text": "이와같이胎兒期的生理作用을잘調節시켜"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.663,
+    0.125,
+    0.931
+   ],
+   "word_count": 12,
+   "text": "先天的補身율시켜준다면後天的諸方法보"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.663,
+    0.094,
+    0.931
+   ],
+   "word_count": 9,
+   "text": "다종을것이며豫防醫學에커다란寄與가있"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.405,
+    0.942,
+    0.487,
+    0.955
+   ],
+   "word_count": 3,
+   "text": "- 18 -"
+  },
+  {
+   "id": 216,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.373,
+    0.856,
+    0.6314
+   ],
+   "word_count": 13,
+   "text": "에는 大黃、黃連、蘆簡、菰簡、藜蘆、綠豆、"
+  },
+  {
+   "id": 217,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.799,
+    0.373,
+    0.823,
+    0.6379
+   ],
+   "word_count": 15,
+   "text": "黒豆을任取一味로 하여 煎湯冷服하면 毒이"
+  },
+  {
+   "id": 218,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.373,
+    0.792,
+    0.6379
+   ],
+   "word_count": 16,
+   "text": "解毒이 된다。巴豆毒의 藥理作用은 主成分인"
+  },
+  {
+   "id": 219,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.373,
+    0.764,
+    0.6379
+   ],
+   "word_count": 18,
+   "text": "蛋白質毒素가 血液中에 入하면 猛烈히 作用을"
+  },
+  {
+   "id": 220,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.373,
+    0.732,
+    0.6379
+   ],
+   "word_count": 14,
+   "text": "하여 原形質毒을 이르키어 赤血球를 溶解시키"
+  },
+  {
+   "id": 221,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.373,
+    0.704,
+    0.6379
+   ],
+   "word_count": 14,
+   "text": "고局部細胞를壊死시키는作用을한다。藥用"
+  },
+  {
+   "id": 222,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.373,
+    0.676,
+    0.6379
+   ],
+   "word_count": 17,
+   "text": "部位는 主로 種子를 쓴다。其外 巴豆根、巴豆"
+  },
+  {
+   "id": 223,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.373,
+    0.648,
+    0.63
+   ],
+   "word_count": 13,
+   "text": "霜、巴豆油、巴豆殼의 四가지로 쓰게 된다。"
+  },
+  {
+   "id": 224,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.373,
+    0.618,
+    0.6244
+   ],
+   "word_count": 13,
+   "text": "其用部의 別로 治効力を 보면 다음과 같다。"
+  },
+  {
+   "id": 225,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.3847,
+    0.59,
+    0.637
+   ],
+   "word_count": 15,
+   "text": "(二)巴豆(大燥、大渴、開窮、宣滯、通腸"
+  },
+  {
+   "id": 226,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.3971,
+    0.561,
+    0.6362
+   ],
+   "word_count": 18,
+   "text": "止渴、益血、開胃、健脾、導氣、破積、逐"
+  },
+  {
+   "id": 227,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.3971,
+    0.533,
+    0.6284
+   ],
+   "word_count": 19,
+   "text": "水、除風、積帶、化痰、排膿殺虫、消毒、"
+  },
+  {
+   "id": 228,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.396,
+    0.504,
+    0.6359
+   ],
+   "word_count": 18,
+   "text": "隨胎、爛胎、去惡肉、解斑蝥蛇懃毒等애"
+  },
+  {
+   "id": 229,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.396,
+    0.475,
+    0.4405
+   ],
+   "word_count": 2,
+   "text": "用한다。"
+  },
+  {
+   "id": 230,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.3847,
+    0.443,
+    0.6351
+   ],
+   "word_count": 18,
+   "text": "(二)巴豆根은(癰疽、脇疽、髮疽、發背에"
+  },
+  {
+   "id": 231,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.396,
+    0.414,
+    0.553
+   ],
+   "word_count": 9,
+   "text": "坐搗敷하여 留頭에 用한다。"
+  },
+  {
+   "id": 232,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.365,
+    0.3839,
+    0.388,
+    0.6099
+   ],
+   "word_count": 15,
+   "text": "(三)巴豆殼은(消積滯、治渴劑에 쓰며"
+  },
+  {
+   "id": 233,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.3839,
+    0.358,
+    0.6351
+   ],
+   "word_count": 18,
+   "text": "(四)巴豆油는(中風、中惡、氣厥、痰厥에"
+  },
+  {
+   "id": 234,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.307,
+    0.396,
+    0.33,
+    0.6351
+   ],
+   "word_count": 11,
+   "text": "用하기도 하며 舌衄에는 薰之하고 又는"
+  },
+  {
+   "id": 235,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.3993,
+    0.303,
+    0.5085
+   ],
+   "word_count": 7,
+   "text": "一切急病에 用한다。"
+  },
+  {
+   "id": 236,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.3831,
+    0.275,
+    0.6345
+   ],
+   "word_count": 15,
+   "text": "(五)巴豆霜은 性質이 巴豆와 같기 때문에"
+  },
+  {
+   "id": 237,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.225,
+    0.3952,
+    0.248,
+    0.4704
+   ],
+   "word_count": 4,
+   "text": "治効도 같다。"
+  },
+  {
+   "id": 238,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.173,
+    0.4097,
+    0.188,
+    0.5446
+   ],
+   "word_count": 4,
+   "text": "× × × ×"
+  },
+  {
+   "id": 239,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.4352,
+    0.127,
+    0.5696
+   ],
+   "word_count": 4,
+   "text": "× × × ×"
+  },
+  {
+   "id": 240,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.053,
+    0.4601,
+    0.07,
+    0.595
+   ],
+   "word_count": 3,
+   "text": "X X X X"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-378\n\n# 有毒植物解說(二)\n\n## 東醫大本草學教室\n\n## 權 五 增\n\n## (承前)\n\n## 三、菴 蓟\n\n菟若은 가지과(茄科、Solanacace)에屬하는\n\nScopoli Japonica Maainco Wize 即 Scopoli-\n\nae Rhizoma의「초우형」지一名天仙子라고\n\n하는有毒植物로서山間陰地에서自生하는多\n\n年生草로서 풀의 높이는 三〇~五〇 센치미터\n\n또는疎하게分散되어 있고葉은互生이며有\n\n柄이고長楯圓形이며尖頭가軟弱하고春日에\n\n帶黃色の鐘形花가되고葫蘆는球形이고六\n\n月傾에는地上部에서枯해진다。薬用部位は\n\n根莖을用하는데、此根莖에有毒成分이들어\n\n있다。産地は各處에서나고하는野生品이다。\n\n이菟若을六月傾에줄기와있이말르기전에\n\n뿌리를캐서물로洗한後陽乾한다。또는充\n\n分히乾燥時日は約四十日程度을要한다。\n\n俄培法은 될 수 있으면濕潤한土地을撰澤하\n\n여十一月傾根莖을部分으로三珠聞을一尺\n\n여 있고 또는 Nor-atropin과 O·II~O·四\n\n의 Alkaloid 가含有되어 있는데 이들 成分中\n\n中毒作用을 일으키는 成分은 Nor-atropin 인\n\n데 이 Nor-atropin 은 中樞神經系の 機能율\n\n初陰에亢進하고 나서麻痺가된다。또한興\n\n蓄期가 되면 狂騒狀態을 못한다。其他顯著한\n\n作用은分泌을抑制도 한다。眼에對하여는\n\n一%의溶液一滴을點眼하면瞳孔이散大하\n\n고 나서數時間——一、二時間을持續한다。\n\n이와같이 Nor-atropin 의 中毒症狀은 自律神\n\n經系通에 나타난後致死에 일으게 된다。\n\n菟若(초우성)의 同類生藥은「베나돈나根」\n\n「베나돈나염」『힘요스염』『만타라염』等の\n\n茄科 生藥의 「히 요스안지아민」及 「아도요핀」\n\n(Adropin)을 主成分으로 하는 同類生藥이 있\n\n다。또한 이 菟若은 內用도 하고 外用도 하는\n\n데 本草網目에는 菟若이 下品에 屬해져 있는\n\n有毒性植物로 菌寒無毒하나 或作甘辛溫大毒하\n\n다고하고「音浪蕩」에는種子에는毒이 없으\n\n나 根莖에는 毒이있는 것이라고 記載되어 있\n\n다。이 有毒性이 있는 根莖은 邪癢을 治하고\n\n拆癖을療하고、狀犬病(犬咬傷)에 和鹽搗敷하\n\n기도 하며、刺傷이 甚한데는 煮汁液을 발르면\n\n殺虫도 한다。이 菟若을 써서 中毒症狀이 發\n\n하였을 때는 甘草汁이나 藍膏汁、升麻汁、犀\n\n角等を 만의 만을 마시면 解毒이 된다。 또한 菟\n\n若을 쓰는데 따라서 說이 있는데 說은「菟若\n\n이顯狂을治할때 多食하면 令人狂走가 되여\n\n- 16 -\n\n**1-379**\n\n通神見兎가 된다는説이다」이説을미루어보와菟蓓의大毒作用이自律神経系通에作用하게되지않을가疑心이된다。\n\n## 四、商陸\n\n되는데 多量을 内吸則 心臟을 麻痺시켜 致死 에 이르게된다。 또한 血管을 擴張시킴으로써 妊産婦의 胎兒에게 刺戟이되어 隨胎하기도 한\n\n다 이 商陸을 쓸때는「證治準繩方」에 記한것\n\n과 같이 紫蘇葉을 같이 데려서 먹으라고 하였\n\n는데, 이것은 商陸의 Phytolaccatoxin이 紫蘇\n\n葉에 있는 Perillaaldehyde와 作用하여 그 毒性\n\n이中和되여서汗腺神經을刺戟시켜서皮膚의\n\n毛細血관을擴張하여水分을排泄하고따라서\n\n利尿作用도 하며 水腫의 水分을 體外로 排泄\n\n하기도하지않나하고筆者는商陸의攻効에\n\n따라서以上詳記한것을意心하여立證이必\n\n要하다고 思料된다。\n\n商陸의 同數生藥은『生馬商陸』과 鑑別이 되\n\n며『救荒本草』에 있는 牛皮消根 (Cyanchum\n\nCaudatum Maximowize)과 鑑別이 된다。\n\n## 五、半夏\n\n半夏는「남생이科」(Aracea)에屬하는「끼무\n\n롯」Pinella ternata Braetenbach 의 根莖으로\n\n서 本草經 下品에 屬하는 有毒植物이다。이「끼\n\n무릇」은 路邊又は 田地에서 自生하는 多年生\n\n草이다。이 끼무릇이 밭에서 많이 남으로 變\n\n家에서는 아주困難하게 여기는 雜草이다。地\n\n下에는球形의塊莖이있고이塊莖으로부터\n\n一、二莖이 나오고 莖頂에는三小寨이 있으며\n\n夏日別로 上部에는 佛尖이라고 稱하는 一種의\n\n苞기 있다。下部에는 雌花가 있고 上部에는\n\n巴豆는 大戰科(Euphorbia)에 屬하는 巴豆\n\n側으로突出되어 있고苞는帯黃紫色을로하\n\n고雄莖은淡色을로한다。이半夏의이름即\n\nPinellia 은西洋의 Pinell이라는사람의아름\n\n을 따라서 Pinellia 라고 불여 쓰며「禮記月令」\n\n에서는「五月半、夏生한다」고 쓰여졌다。이것\n\n은 夏節의 半음해서 生한다는意味로 本章網\n\n目에서는解說이 되었다。이 半夏는 根莖을\n\n藥用部位로 用하는데 根莖에 Isoolsre Photo-\n\nsterin 이라는 有毒成分이含有되어 있다。이\n\n有毒成分的 藥理作用은 末稍運動神經을 刺\n\n載해서 麻痺시키며 또한 中樞神經을 麻痺하여\n\n연달아서 運動神經을興奮하여 收縮을不可能\n\n케해서 四肢을 麻痺시키는 作用을 한다。이\n\n半夏를 날것(生)으로 多量을 服用하면 우에쓴\n\n바악 같은 作用을 일으켜서 後에 心臟을 麻痺\n\n시켜 致死에 일으게 한다。그러므로 本草綱目\n\n에서는 반드시 半夏는 生薑과 合해서 쓰라고\n\n하였다。이 作用을 成分的으로 보면 半夏의\n\n成分 Isoolsre phytosterin 에다 生薑의 Zing-\n\nerin(C₁₁H₂₈O₂)가 作用하여 何等의 中毒症狀\n\n이 일어나지 않는다고 하였다는 것을 立證할\n\n수가 있다。또한 半夏의 効力에 對한 學說을\n\n불것같으면「史記扁鹊倉公列傳」에는 心風狂을\n\n다스린다고 하였고「傷寒論方」에서는 少陰咽\n\n痛에 쓴다고 하고「靈樞邪客篇」에서는 目不眠\n\n에 쓴다고 하였다。半夏의性質은辛平有毒한\n\n데 對하여 날것(生)은 微寒熱溫하다고 하였다\n\n- 17 -\n\n1-380\n\n即 Tigrum I. 로서 馬來半島에 生産되는 小\n\n喬木으로 옛날로 부터 峻下藥으로 傳來되어\n\n왔다。이 巴豆는 東南亞細亞의 諸島及 熱帶地\n\n方에서 産하여지며 우리나라에서는 栽培가 氣\n\n侯關係로困難하다。 이 巴豆는 孟毒性이 있\n\n는 것으로 樹高가 三미터에 달하고 葉는 長柄\n\n이 있고 卵形이며 全綠雌雄異株로서 花는 細\n\n小하고 萌果은 淡黃白色의 卵形인데 種子를\n\n巴豆라고 하고 巴豆을 壓해서 去油한 것을 巴\n\n豆霜이라고 한다。巴豆의 생김새는 莢麻子와\n\n같으며 扁壓한 楯圓體로 길이가 一·二센치미\n\n터 重이 O·二g內外고 外面은 灰褐色이고\n\n背面은 鈍한 稜線이 있고 其頂端은 屐屐灰白\n\n色の種丘 Caruncula 가附着하고 있다。\n\nCranton 은種子에對한 이름이며 巴豆라는\n\n巴는地方名이며中國的華南地方에서生産된\n\n다고 하여 巴豆라고 불리어 졌다 한다. 이 巴\n\n豆는性質이辛溫하여有毒하고毒素成分은\n\nCrotin이라는毒性蛋白質이있으며量は一八\n\n%의程度가되며 그外 Crotonoside(2-oxy-6\n\nAminopirin-rhibosde). Agrin 等이 含有되어\n\n있다。그런데 이 巴豆를 O·O~O·O五\n\n80가極量이다。그래서사람의致死量は約一\n\n80程度를服用하면致死에이른다。반드시丸\n\n劑나乳劑을 만들어 써야 하며毒性作用이나\n\n타나는身體的變化는大量을 쓰면「코레라様」\n\n의下痢와腸出血이생진後에皮膚毒即發\n\n赤、水疱다음에膿疱가發하여死亡에이론\n\n다。이巴豆의毒이身體에影響이되었을적\n\n## (十九面에서제속)\n\n五月 足太陰經補藥\n\n六月 足陽明經補藥\n\n七月 手太陰經補藥\n\n八月 手陽明經補藥\n\n九月 足少陰經補藥\n\n十月 任脉·督脉經補藥\n\n한편 通用方으로一般的補藥인 六味地黃\n\n湯、八珍湯、鹿茸大補湯、十全大補湯、補中益\n\n氣湯、四物湯、四君子湯……等會隨時로頓服\n\n시켜도可能하다고보며또한胎兒의性別을\n\n早期發見하여男兒라면四君子湯加味를為主\n\n로女兒면四物湯을爲主服用함도될것이다。\n\n## III\n\n農事の方法도이전많이달라저種子를消\n\n毒하는豫防法과種子의健實을爲해여러가\n\n지方法이研究되고있고또그렇게함으로서\n\n健全한發芽를불수있고病蟲害도없이좋은\n\n수확을보는것이다。\n\n이건筆者자신이臨床經驗(臨床漢醫者로서\n\n누구나 얻은經驗이지만)에서 얻의數件의事\n\n實이지만 姬婦의 健康을 持續시키면서 間接의\n\n으로補藥을投藥시킨結果產兒는前出生兒\n\n들보다健康狀態가優良하며小兒期的雜病\n\n이드물다는것이다。\n\n이와같이胎兒期的生理作用을잘調節시켜\n\n先天的補身율시켜준다면後天的諸方法보\n\n다종을것이며豫防醫學에커다란寄與가있\n\n- 18 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-378\n有毒植物解說(二)\n東醫大本草學教室\n五 增\n程度가 되게 심는다。 그러면 翌年六十一月\n(承前)\n頃사이에 根莖을 収穫하여 一部分은 翌年에\n三、菴 蓟\n苗로서 使用케 된다。\n菟若은 가지과(茄科、Solanacace)에屬하는\n莫若의 語源은 Scopolia (Joh. Ant Scopoli\nScopoli Japonica Maainco Wize 即 Scopoli-\n一七二五?一七八五): Tyrol의 博物學者의 이\nae Rhizoma의「초우형」지一名天仙子라고\n름을 땄다 하는데 莫若은 中毒되는 症狀의 形\n하는有毒植物로서山間陰地에서自生하는多\n쥬을 따라 莫若이라고 하였는데 莫若은 原來\n年生草로서 풀의 높이는 三〇~五〇 센치미터\n가 中國産 Hyoacyamus niger L. var. chin-\n또는疎하게分散되어 있고葉은互生이며有\nensis Makino의 「히요스」인 것이다。「히요스」\n柄이고長楯圓形이며尖頭가軟弱하고春日에\n는 欧州、印度가 原産地이며 日本名으로 「八\n帶黃色の鐘形花가되고葫蘆는球形이고六\nシリトコロ」라고 알은 것은 잘못이다。\n月傾에는地上部에서枯해진다。薬用部位は\n兩通(히오스와 ハシリトコロ)이라 茄科에\n根莖을用하는데、此根莖에有毒成分이들어\n므로 이 莫若의 이름은 其中毒으로부터 狂騒\n있다。産地は各處에서나고하는野生品이다。\n을 한다는 莫若을 붙여 莫若이라고 이름이 불\n이菟若을六月傾에줄기와있이말르기전에\n져졌으며 有毒成分은 根莖에 있는데 主成分은\n뿌리를캐서물로洗한後陽乾한다。또는充\nNor-Hyoseyamin C₁₇H₂₁N₀₃((0.3~0.4%) 또\n分히乾燥時日は約四十日程度을要한다。\nScopolamin C₁₇H₂₁N₀₄, Scopolatin이라\n俄培法은 될 수 있으면濕潤한土地을撰澤하\n여十一月傾根莖을部分으로三珠聞을一尺\n하다는 藍色物質 彩을 로하는 物質等이 含有되\n여 있고 또는 Nor-atropin과 O·II~O·四\n의 Alkaloid 가含有되어 있는데 이들 成分中\n中毒作用을 일으키는 成分은 Nor-atropin 인\n데 이 Nor-atropin 은 中樞神經系の 機能율\n初陰에亢進하고 나서麻痺가된다。또한興\n蓄期가 되면 狂騒狀態을 못한다。其他顯著한\n作用은分泌을抑制도 한다。眼에對하여는\n一%의溶液一滴을點眼하면瞳孔이散大하\n고 나서數時間——一、二時間을持續한다。\n이와같이 Nor-atropin 의 中毒症狀은 自律神\n經系通에 나타난後致死에 일으게 된다。\n菟若(초우성)의 同類生藥은「베나돈나根」\n「베나돈나염」『힘요스염』『만타라염』等の\n茄科 生藥의 「히 요스안지아민」及 「아도요핀」\n(Adropin)을 主成分으로 하는 同類生藥이 있\n다。또한 이 菟若은 內用도 하고 外用도 하는\n데 本草網目에는 菟若이 下品에 屬해져 있는\n有毒性植物로 菌寒無毒하나 或作甘辛溫大毒하\n다고하고「音浪蕩」에는種子에는毒이 없으\n나 根莖에는 毒이있는 것이라고 記載되어 있\n다。이 有毒性이 있는 根莖은 邪癢을 治하고\n拆癖을療하고、狀犬病(犬咬傷)에 和鹽搗敷하\n기도 하며、刺傷이 甚한데는 煮汁液을 발르면\n殺虫도 한다。이 菟若을 써서 中毒症狀이 發\n하였을 때는 甘草汁이나 藍膏汁、升麻汁、犀\n角等を 만의 만을 마시면 解毒이 된다。 또한 菟\n若을 쓰는데 따라서 說이 있는데 說은「菟若\n이顯狂을治할때 多食하면 令人狂走가 되여\n[FOOTER] - 16 -\n\n=== page 2 ===\n[HEADER] 1-379\n通神見兎가 된다는説이다」이説을미루어보\n와 莫若의 大毒作用이 自律神経系通에 作用하\n게 되지 않을가 疑心이 된다。\n四、商陸\n商陸은 商陸科 Phytolaccaceac에 屬하는「자\n「Phytolaccacinose Roxb.로서英國\n에서는 Phytolacca Root 라고 함과 獨逸에서\nBlwtolacca Wurzel 이라고 부른다。\n商陸은 本草經의 下藥인 有毒植物로 有毒成\n万은 假有되어 있는 薬用部位는 毒性이 있는\n低과 葉을 쓰는데 葉은 蔬菜로서 食用으로 供\n이게 한다。이 商陸은 옛날에는 民間藥으로도\n은히 쓰여졌다 한다。\n形態는 四(五尺)에 達하고 葉은 烟草葉과\n似하나 若干적다。夏節에는 梢上에 葉液이\n化 莖에서 出하며 五寸程度の 有梗無辨의 小花\n總狀에 附着하여 있고 萼片은 五個로 白色\n呈하고 花뒤에는 黑紫色의 漿果가 열리는\n으로 山野에 自生도 하며 現在에는 栽培도\n한다。商陸의 有毒成分은 Phytolaccatoxin\n데 根에 包含되어 있고 그外에 樹脂와 比較\n多量의 硝石을 食有하기도 하였다。그러나\nPhytolaccatoxin 은 羅摩科의 牛皮消根의\n分과 恰似하다。이 Phytolaccatoxin이 사람\n미치는 藥理作用을 불깃같으면 主로 延腦\n樞神經을 刺戟시켜 呼吸頻數하게 하고 血管\n擴張시켜 血壓을 上昇하며 따라서 利尿作\n을 이르킨다。中毒이 될려면 多量을 먹어야\n되는데 多量을 内吸則 心臟을 麻痺시켜 致死 에 이르게된다。 또한 血管을 擴張시킴으로써 妊産婦의 胎兒에게 刺戟이되어 隨胎하기도 한\n다 이 商陸을 쓸때는「證治準繩方」에 記한것\n과 같이 紫蘇葉을 같이 데려서 먹으라고 하였\n는데, 이것은 商陸의 Phytolaccatoxin이 紫蘇\n葉에 있는 Perillaaldehyde와 作用하여 그 毒性\n이中和되여서汗腺神經을刺戟시켜서皮膚의\n毛細血관을擴張하여水分을排泄하고따라서\n利尿作用도 하며 水腫의 水分을 體外로 排泄\n하기도하지않나하고筆者는商陸의攻効에\n따라서以上詳記한것을意心하여立證이必\n要하다고 思料된다。\n商陸의 同數生藥은『生馬商陸』과 鑑別이 되\n며『救荒本草』에 있는 牛皮消根 (Cyanchum\nCaudatum Maximowize)과 鑑別이 된다。\n五、半夏\n半夏는「남생이科」(Aracea)에屬하는「끼무\n롯」Pinella ternata Braetenbach 의 根莖으로\n서 本草經 下品에 屬하는 有毒植物이다。이「끼\n무릇」은 路邊又は 田地에서 自生하는 多年生\n草이다。이 끼무릇이 밭에서 많이 남으로 變\n家에서는 아주困難하게 여기는 雜草이다。地\n下에는球形의塊莖이있고이塊莖으로부터\n一、二莖이 나오고 莖頂에는三小寨이 있으며\n夏日別로 上部에는 佛尖이라고 稱하는 一種의\n苞기 있다。下部에는 雌花가 있고 上部에는\n側으로突出되어 있고苞는帯黃紫色을로하\n고雄莖은淡色을로한다。이半夏의이름即\nPinellia 은西洋의 Pinell이라는사람의아름\n을 따라서 Pinellia 라고 불여 쓰며「禮記月令」\n에서는「五月半、夏生한다」고 쓰여졌다。이것\n은 夏節의 半음해서 生한다는意味로 本章網\n目에서는解說이 되었다。이 半夏는 根莖을\n藥用部位로 用하는데 根莖에 Isoolsre Photo-\nsterin 이라는 有毒成分이含有되어 있다。이\n有毒成分的 藥理作用은 末稍運動神經을 刺\n載해서 麻痺시키며 또한 中樞神經을 麻痺하여\n연달아서 運動神經을興奮하여 收縮을不可能\n케해서 四肢을 麻痺시키는 作用을 한다。이\n半夏를 날것(生)으로 多量을 服用하면 우에쓴\n바악 같은 作用을 일으켜서 後에 心臟을 麻痺\n시켜 致死에 일으게 한다。그러므로 本草綱目\n에서는 반드시 半夏는 生薑과 合해서 쓰라고\n하였다。이 作用을 成分的으로 보면 半夏의\n成分 Isoolsre phytosterin 에다 生薑의 Zing-\nerin(C₁₁H₂₈O₂)가 作用하여 何等의 中毒症狀\n이 일어나지 않는다고 하였다는 것을 立證할\n수가 있다。또한 半夏의 効力에 對한 學說을\n불것같으면「史記扁鹊倉公列傳」에는 心風狂을\n다스린다고 하였고「傷寒論方」에서는 少陰咽\n痛에 쓴다고 하고「靈樞邪客篇」에서는 目不眠\n에 쓴다고 하였다。半夏의性質은辛平有毒한\n데 對하여 날것(生)은 微寒熱溫하다고 하였다\n巴豆는 大戰科(Euphorbia)에 屬하는 巴豆\n[FOOTER] - 17 -\n\n=== page 3 ===\n[HEADER] 1-380\n即 Tigrum I. 로서 馬來半島에 生産되는 小\n喬木으로 옛날로 부터 峻下藥으로 傳來되어\n왔다。이 巴豆는 東南亞細亞의 諸島及 熱帶地\n方에서 産하여지며 우리나라에서는 栽培가 氣\n侯關係로困難하다。 이 巴豆는 孟毒性이 있\n는 것으로 樹高가 三미터에 달하고 葉는 長柄\n이 있고 卵形이며 全綠雌雄異株로서 花는 細\n小하고 萌果은 淡黃白色의 卵形인데 種子를\n巴豆라고 하고 巴豆을 壓해서 去油한 것을 巴\n豆霜이라고 한다。巴豆의 생김새는 莢麻子와\n같으며 扁壓한 楯圓體로 길이가 一·二센치미\n터 重이 O·二g內外고 外面은 灰褐色이고\n背面은 鈍한 稜線이 있고 其頂端은 屐屐灰白\n色の種丘 Caruncula 가附着하고 있다。\nCranton 은種子에對한 이름이며 巴豆라는\n巴는地方名이며中國的華南地方에서生産된\n다고 하여 巴豆라고 불리어 졌다 한다. 이 巴\n豆는性質이辛溫하여有毒하고毒素成分은\nCrotin이라는毒性蛋白質이있으며量は一八\n%의程度가되며 그外 Crotonoside(2-oxy-6\nAminopirin-rhibosde). Agrin 等이 含有되어\n있다。그런데 이 巴豆를 O·O~O·O五\n80가極量이다。그래서사람의致死量は約一\n80程度를服用하면致死에이른다。반드시丸\n劑나乳劑을 만들어 써야 하며毒性作用이나\n타나는身體的變化는大量을 쓰면「코레라様」\n의下痢와腸出血이생진後에皮膚毒即發\n赤、水疱다음에膿疱가發하여死亡에이론\n다。이巴豆의毒이身體에影響이되었을적\n에는 大黃、黃連、蘆簡、菰簡、藜蘆、綠豆、\n黒豆을任取一味로 하여 煎湯冷服하면 毒이\n解毒이 된다。巴豆毒의 藥理作用은 主成分인\n蛋白質毒素가 血液中에 入하면 猛烈히 作用을\n하여 原形質毒을 이르키어 赤血球를 溶解시키\n고局部細胞를壊死시키는作用을한다。藥用\n部位는 主로 種子를 쓴다。其外 巴豆根、巴豆\n霜、巴豆油、巴豆殼의 四가지로 쓰게 된다。\n其用部의 別로 治効力を 보면 다음과 같다。\n(二)巴豆(大燥、大渴、開窮、宣滯、通腸\n止渴、益血、開胃、健脾、導氣、破積、逐\n水、除風、積帶、化痰、排膿殺虫、消毒、\n隨胎、爛胎、去惡肉、解斑蝥蛇懃毒等애\n用한다。\n(二)巴豆根은(癰疽、脇疽、髮疽、發背에\n坐搗敷하여 留頭에 用한다。\n(三)巴豆殼은(消積滯、治渴劑에 쓰며\n(四)巴豆油는(中風、中惡、氣厥、痰厥에\n用하기도 하며 舌衄에는 薰之하고 又는\n一切急病에 用한다。\n(五)巴豆霜은 性質이 巴豆와 같기 때문에\n治効도 같다。\n× × × ×\n× × × ×\nX X X X\n(十九面에서제속)\n五月 足太陰經補藥\n六月 足陽明經補藥\n七月 手太陰經補藥\n八月 手陽明經補藥\n九月 足少陰經補藥\n十月 任脉·督脉經補藥\n한편 通用方으로一般的補藥인 六味地黃\n湯、八珍湯、鹿茸大補湯、十全大補湯、補中益\n氣湯、四物湯、四君子湯……等會隨時로頓服\n시켜도可能하다고보며또한胎兒의性別을\n早期發見하여男兒라면四君子湯加味를為主\n로女兒면四物湯을爲主服用함도될것이다。\nIII\n農事の方法도이전많이달라저種子를消\n毒하는豫防法과種子의健實을爲해여러가\n지方法이研究되고있고또그렇게함으로서\n健全한發芽를불수있고病蟲害도없이좋은\n수확을보는것이다。\n이건筆者자신이臨床經驗(臨床漢醫者로서\n누구나 얻은經驗이지만)에서 얻의數件의事\n實이지만 姬婦의 健康을 持續시키면서 間接의\n으로補藥을投藥시킨結果產兒는前出生兒\n들보다健康狀態가優良하며小兒期的雜病\n이드물다는것이다。\n이와같이胎兒期的生理作用을잘調節시켜\n先天的補身율시켜준다면後天的諸方法보\n다종을것이며豫防醫學에커다란寄與가있\n[FOOTER] - 18 -",
+  "restored_original": "有毒植物解說(二)\n東醫大本草學教室\n權 五 增\n程度가 되게 심는다。 그러면 翌年六十一月\n(承前)\n頃사이에 根莖을 収穫하여 一部分은 翌年에\n三、菴 蓟\n苗로서 使用케 된다。\n菟若은 가지과(茄科、Solanacace)에 屬하는\n莫若의 語源은 Scopolia (Joh. Ant Scopoli\n一七二五?一七八五): Tyrol의 博物學者의 이\n름을 땄다 하는데 莫若은 中毒되는 症狀의 形\n쥬을 따라 莫若이라고 하였는데 莫若은 原來\n가 中國産 Hyoscyamus niger L. var. chin-\nensis Makino의 「히요스」인 것이다。「히요스」\n는 欧州、印度가 原産地이며 日本名으로 「八\nシリトコロ」라고 알은 것은 잘못이다。\n菟若은 兩通(히오스와 ハシリトコロ)이라 茄科에\n므로 이 莫若의 이름은 其中毒으로부터 狂騒\n을 한다는 莫若을 붙여 莫若이라고 이름이 불\n어져졌으며 有毒成分은 根莖에 있는데 主成分은\nNor-Hyoscyamin C₁₇H₂₁N₀₃((0.3~0.4%) 또\nScopolamin C₁₇H₂₁N₀₄, Scopolatin이라\n는 藍色物質 彩을 로하는 物質等이 含有되어 있\n고 또는 Nor-atropin과 O·II~O·四\n의 Alkaloid 가 含有되어 있는데 이들 成分中\n中毒作用을 일으키는 成分은 Nor-atropin 인\n데 이 Nor-atropin 은 中樞神經系の 機能을\n初陰에 亢進하고 나서 麻痺가 된다。또한 興\n蓄期가 되면 狂騒狀態을 못한다。其他 顯著한\n作用은 分泌을 抑制도 한다。眼에 對하여는\n一%의 溶液一滴을 點眼하면 瞳孔이 散大하고\n나서 數時間——一、二時間을 持續한다。\n이와같이 Nor-atropin 의 中毒症狀은 自律神\n經系通에 나타난 後 致死에 일으게 된다。\n菟若(초우성)의 同類生藥은 「베나돈나根」\n「베나돈나염」 『힘요스염』 『만타라염』 等의\n茄科 生藥의 「히요스안지아민」及 「아도요핀」\n(Adropin)을 主成分으로 하는 同類生藥이 있\n다。또한 이 菟若은 內用도 하고 外用도 하는\n데 本草網目에는 菟若이 下品에 屬해져 있는\n有毒性植物로 菌寒無毒하나 或作甘辛溫大毒하\n다고 하고 「音浪蕩」에는 種子에는 毒이 없으\n나 根莖에는 毒이 있는 것이라고 記載되어 있\n다。이 有毒性이 있는 根莖은 邪癢을 治하고\n拆癖을 療하고、狀犬病(犬咬傷)에 和鹽搗敷하\n기도 하며、刺傷이 甚한데는 煮汁液을 발르면\n殺虫도 한다。이 菟若을 써서 中毒症狀이 發\n하였을 때는 甘草汁이나 藍膏汁、升麻汁、犀\n角等을 만의 만을 마시면 解毒이 된다。 또한 菟\n若을 쓰는데 따라서 說이 있는데 說은 「菟若\n이 顯狂을 治할 때 多食하면 令人狂走가 되여\n\n通神見兎가 된다는說이다」이說을미루어보\n와 莫若의 大毒作用이 自律神経系通에 作用하\n게 되지 않을가 疑心이 된다。\n四、商陸\n商陸은 商陸科 Phytolaccaceac에 屬하는「자\n「Phytolaccacinose Roxb.로서英國\n에서는 Phytolacca Root 라고 함과 獨逸에서\nBlwtolacca Wurzel 이라고 부른다。\n商陸은 本草經의 下藥인 有毒植物로 有毒成\n万은 假有되어 있는 薬用部位는 毒性이 있는\n低과 葉을 쓰는데 葉은 蔬菜로서 食用으로 供\n이게 한다。이 商陸은 옛날에는 民間藥으로도\n은히 쓰여졌다 한다。\n形態는 四(五尺)에 達하고 葉은 烟草葉과\n似하나 若干적다。夏節에는 梢上에 葉液이\n化 莖에서 出하며 五寸程度の 有梗無辨의 小花\n總狀에 附着하여 있고 萼片은 五個로 白色\n呈하고 花뒤에는 黑紫色의 漿果가 열리는\n으로 山野에 自生도 하며 現在에는 栽培도\n한다。商陸의 有毒成分은 Phytolaccatoxin\n데 根에 包含되어 있고 그外에 樹脂와 比較\n多量의 硝石을 食有하기도 하였다。그러나\nPhytolaccatoxin 은 羅摩科의 牛皮消根의\n分과 恰似하다。이 Phytolaccatoxin이 사람\n미치는 藥理作用을 불깃같으면 主로 延腦\n樞神經을 刺戟시켜 呼吸頻數하게 하고 血管\n擴張시켜 血壓을 上昇하며 따라서 利尿作\n을 이르킨다。中毒이 될려면 多量을 먹어야\n되는데 多量을 内吸則 心臟을 麻痺시켜 致死 에 이르게된다。 또한 血管을 擴張시킴으로써 妊産婦의 胎兒에게 刺戟이되어 隨胎하기도 한\n다 이 商陸을 쓸때는「證治準繩方」에 記한것\n과 같이 紫蘇葉을 같이 데려서 먹으라고 하였\n는데, 이것은 商陸의 Phytolaccatoxin이 紫蘇\n葉에 있는 Perillaaldehyde와 作用하여 그 毒性\n이中和되여서汗腺神經을刺戟시켜서皮膚의\n毛細血관을擴張하여水分을排泄하고따라서\n利尿作用도 하며 水腫의 水分을 體外로 排泄\n하기도하지않나하고筆者는商陸의攻効에\n따라서以上詳記한것을意心하여立證이必\n要하다고 思料된다。\n商陸의 同數生藥은『生馬商陸』과 鑑別이 되\n며『救荒本草』에 있는 牛皮消根 (Cyanchum\nCaudatum Maximowize)과 鑑別이 된다。\n五、半夏\n半夏는「남생이科」(Aracea)에屬하는「끼무\n롯」Pinella ternata Braetenbach 의 根莖으로\n서 本草經 下品에 屬하는 有毒植物이다。이「끼\n무릇」은 路邊又は 田地에서 自生하는 多年生\n草이다。이 끼무릇이 밭에서 많이 남으로 變\n家에서는 아주困難하게 여기는 雜草이다。地\n下에는球形의塊莖이있고이塊莖으로부터\n一、二莖이 나오고 莖頂에는三小寨이 있으며\n夏日別로 上部에는 佛尖이라고 稱하는 一種의\n苞기 있다。下部에는 雌花가 있고 上部에는\n側으로突出되어 있고苞는帯黃紫色을로하\n고雄莖은淡色을로한다。이半夏의이름即\nPinellia 은西洋의 Pinell이라는사람의아름\n을 따라서 Pinellia 라고 불여 쓰며「禮記月令」\n에서는「五月半、夏生한다」고 쓰여졌다。이것\n은 夏節의 半음해서 生한다는意味로 本章網\n目에서는解說이 되었다。이 半夏는 根莖을\n藥用部位로 用하는데 根莖에 Isoolsre Photo-\nsterin 이라는 有毒成分이含有되어 있다。이\n有毒成分的 藥理作用은 末稍運動神經을 刺\n載해서 麻痺시키며 또한 中樞神經을 麻痺하여\n연달아서 運動神經을興奮하여 收縮을不可能\n케해서 四肢을 麻痺시키는 作用을 한다。이\n半夏를 날것(生)으로 多量을 服用하면 우에쓴\n바악 같은 作用을 일으켜서 後에 心臟을 麻痺\n시켜 致死에 일으게 한다。그러므로 本草綱目\n에서는 반드시 半夏는 生薑과 合해서 쓰라고\n하였다。이 作用을 成分的으로 보면 半夏의\n成分 Isoolsre phytosterin 에다 生薑의 Zing-\nerin(C₁₁H₂₈O₂)가 作用하여 何等의 中毒症狀\n이 일어나지 않는다고 하였다는 것을 立證할\n수가 있다。또한 半夏의 効力에 對한 學說을\n불것같으면「史記扁鹊倉公列傳」에는 心風狂을\n다스린다고 하였고「傷寒論方」에서는 少陰咽\n痛에 쓴다고 하고「靈樞邪客篇」에서는 目不眠\n에 쓴다고 하였다。半夏의性質은辛平有毒한\n데 對하여 날것(生)은 微寒熱溫하다고 하였다\n巴豆는 大戰科(Euphorbia)에 屬하는 巴豆\n\n即 Tigrum I. 로서 馬來半島에 生産되는 小\n喬木으로 옛날로 부터 峻下藥으로 傳來되어\n왔다。이 巴豆는 東南亞細亞의 諸島及 熱帶地\n方에서 産하여지며 우리나라에서는 栽培가 氣\n侯關係로困難하다。 이 巴豆는 猛毒性이 있\n는 것으로 樹高가 三미터에 달하고 葉는 長柄\n이 있고 卵形이며 全綠雌雄異株로서 花는 細\n小하고 萌果은 淡黃白色의 卵形인데 種子를\n巴豆라고 하고 巴豆을 壓해서 去油한 것을 巴\n豆霜이라고 한다。巴豆의 생김새는 莢麻子와\n같으며 扁壓한 楯圓體로 길이가 一·二센치미\n터 重이 0·二g內外고 外面은 灰褐色이고\n背面은 鈍한 稜線이 있고 其頂端은 屐屐灰白\n色の種丘 Caruncula 가附着하고 있다。\nCranton 은種子에對한 이름이며 巴豆라는\n巴는地方名이며中國的華南地方에서生産된\n다고 하여 巴豆라고 불리어 졌다 한다. 이 巴\n豆는性質이辛溫하여有毒하고毒素成分은\nCrotin이라는毒性蛋白質이있으며量은 一八\n%의程度가되며 그外 Crotonoside(2-oxy-6\nAminopirin-rhibosde). Agrin 等이 含有되어\n있다。그런데 이 巴豆를 0·0~0·0五\ng이 極量이다。그래서 사람의 致死量은 約 一\ng程度를 服用하면 致死에 이른다。반드시 丸\n劑나 乳劑을 만들어 써야 하며 毒性作用이나\n타나는 身體的 變化는 大量을 쓰면「코레라様」\n의 下痢와 腸出血이 생긴 後에 皮膚毒即 發\n赤、水疱 다음에 膿疱가 發하여 死亡에 이른다。\n이 巴豆의 毒이 身體에 影響이 되었을 때에는 大\n黃、黃連、蘆簡、菰簡、藜蘆、綠豆、\n黒豆을 任取一味로 하여 煎湯冷服하면 毒이\n解毒이 된다。巴豆毒의 藥理作用은 主成分인\n蛋白質毒素가 血液中에 入하면 猛烈히 作用을\n하여 原形質毒을 일으키어 赤血球를 溶解시키\n고 局部細胞를 壊死시키는 作用을 한다。藥用\n部位는 主로 種子를 쓴다。其外 巴豆根、巴豆\n霜、巴豆油、巴豆殼의 四가지로 쓰게 된다。\n其用部의 別로 治効力을 보면 다음과 같다。\n(一)巴豆(大燥、大渴、開窮、宣滯、通腸\n止渴、益血、開胃、健脾、導氣、破積、逐\n水、除風、積帶、化痰、排膿殺虫、消毒、\n隨胎、爛胎、去惡肉、解斑蝥蛇懃毒等에\n用한다。\n(二)巴豆根은(癰疽、脇疽、髮疽、發背에\n坐搗敷하여 留頭에 用한다。\n(三)巴豆殼은(消積滯、治渴劑에 쓰며\n(四)巴豆油는(中風、中惡、氣厥、痰厥에\n用하기도 하며 舌衄에는 薰之하고 又는\n一切急病에 用한다。\n(五)巴豆霜은 性質이 巴豆와 같기 때문에\n治効도 같다。\n× × × ×\n× × × ×\nX X X X\n(十九面에서 계속)\n五月 足太陰經補藥\n六月 足陽明經補藥\n七月 手太陰經補藥\n八月 手陽明經補藥\n九月 足少陰經補藥\n十月 任脉·督脉經補藥\n한편 通用方으로 一般的 補藥인 六味地黃\n湯、八珍湯、鹿茸大補湯、十全大補湯、補中益\n氣湯、四物湯、四君子湯……等會 隨時로 頓服\n시켜도 可能하다고 보며 또한 胎兒의 性別을\n早期發見하여 男兒라면 四君子湯加味를 為主\n로 女兒면 四物湯을 為主 服用함도 될 것이다。\nIII\n農事의 方法도 이 전 많이 달라저 種子를 消\n毒하는 豫防法과 種子의 健實을 爲해 여러가\n지 方法이 研究되고 있고 또 그렇게 함으로써\n健全한 發芽를 불 수 있고 病蟲害도 없이 좋은\n수확을 보는 것이다。\n이건 筆者 자신이 臨床經驗(臨床漢醫者로서\n누구나 얻은 經驗이지만)에서 얻은 數件의 事\n實이지만 姬婦의 健康을 持續시키면서 間接的\n으로 補藥을 投藥시킨 結果 產兒는 前 出生兒\n들보다 健康狀態가 優良하며 小兒期的 雜病\n이 드물다는 것이다。\n이와 같이 胎兒期的 生理作用을 잘 調節시켜\n先天的 補身을 시켜준다면 後天的 諸方法보\n다 종을 것이며 豫防醫學에 커다란 寄與가 있",
+  "modern_translation": "유독식물 해설(2)\n\n동의사대 본초학교실\n권오증\n\n(이어서)\n\n삼, 반하(半夏)\n\n반하는 가지과(茄科, Solanaceae)에 속한다. 반하의 어원은 Scopolia(Joh. Ant. Scopoli, 1725?~1785)에서 유래했는데, 티롤의 박물학자의 이름을 땄다고 한다. 반하는 중독되는 증상의 형상을 따라 '반하'라고 하였는데, 반하는 원래 중국산의 Hyoscyamus niger L. var. chinensis Makino인 '히요스'인 것이다. '히요스'는 유럽과 인도가 원산지이며, 일본명으로 '하시리토코로'라고 알려진 것은 잘못이다.\n\n반하는 (히요스와 하시리토코로) 두 가지가 가지과에 속하므로 이 반하의 이름은 그 중독으로부터 광조(狂躁)를 일으킨다는 데서 '반하'라는 이름이 붙여져 전해졌으며, 유독 성분은 근경(根莖)에 있는데 주성분은 Nor-Hyoscyamin C₁₇H₂₁N₀₃((0.3~0.4%) 또 Scopolamin C₁₇H₂₁N₀₄, Scopolatin이라는 남색 물질 색을 띠는 물질 등이 함유되어 있고, 또는 Nor-atropin과 O·II~O·四의 Alkaloid가 함유되어 있는데 이들 성분 중 중독 작용을 일으키는 성분은 Nor-atropin인데 이 Nor-atropin은 중추신경계(中樞神經系)의 기능을 초기에 항진하고 나서 마비가 된다. 또한 흥분기가 되면 광조 상태를 못한다. 기타 현저한 작용은 분비를 억제하기도 한다. 눈에 대하여는 1%의 용액 한 방울을 점안하면 동공이 산대하고 나서 수 시간——1, 2시간을 지속한다.\n\n이와 같이 Nor-atropin의 중독 증상은 자율신경계통에 나타난 후 치사에 이르게 된다.\n\n반하(초우성의 동류 생약은 '베나돈나근' '베나돈나염' '히요스염' '만타라염' 등의 가지과 생약의 '히요스안지아민' 및 '아도요핀'(Adropine)을 주성분으로 하는 동류 생약이 있다. 또한 이 반하는 내용도 하고 외용도 하는데 본초강목에는 반하가 하품에 속해져 있는 유독성 식물로 균한무독하나 혹작감신온대독하다고 하고 '음랑탕'에는 종자에는 독이 없으나 근경에는 독이 있는 것이라고 기재되어 있다. 이 유독성이 있는 근경은 사양을 치료하고 척벽을 치료하며, 장견병(견교상)에 소금과 함께 찧어 바르기도 하며, 자상이 심한 데는 삶은 즙액을 바르면 살충도 한다. 이 반하를 써서 중독 증상이 발생하였을 때는 감초즙이나 남고즙, 승마즙, 서각 등을 조금씩 마시면 해독이 된다. 또한 반하를 쓰는데 따라서 설이 있는데 설은 '반하가 현광을 치료할 때 다식하면 영인광주(令人狂走)가 되어 통신견토(通神見兎)가 된다는 설이다.' 이 설을 미루어 보아 반하의 대독 작용이 자율신경계통에 작용하게 되지 않을까 의심이 된다.\n\n사, 상륙(商陸)\n\n상륙은 상륙과(Phytolaccaceae)에 속하는 '자' Phytolacca acinosa Roxb.로서 영국에서는 Phytolacca Root라고 함과 독일에서 Blwtolacca Wurzel이라고 부른다.\n\n상륙은 본초경의 하약인 유독 식물로 유독 성분은 가유되어 있는 약용 부위는 독성이 있는 저(根)와 잎을 쓰는데 잎은 소채로서 식용으로 공급하게 한다. 이 상륙은 옛날에는 민간약으로도 흔히 쓰여졌다 한다.\n\n형태는 사(오척)에 달하고 잎은 연초 잎과 유사하나 약간 적다. 하절에는 총상(總狀)에 엽액(葉腋)이 줄기에서 나오며 오촌 정도의 유경무변(有梗無辨)의 소화(小花)가 총상에 부착되어 있고, 꽃받침은 오개로 백색을 나타내고 꽃 뒤에는 흑자색의 장과(漿果)가 열리는 것으로 산야에 자생도 하며 현재는 재배도 한다. 상륙의 유독 성분은 Phytolaccatoxin인데 뿌리에 포함되어 있고 그 외에 수지와 비교적 다량의 질산염을 함유하기도 하였다. 그러나 Phytolaccatoxin은 나마과(羅摩科)의 우피소근(牛皮消根)의 분과 흡사하다. 이 Phytolaccatoxin이 사람에게 미치는 약리 작용을 불것 같으면 주로 연수(延髓) 중추신경을 자극시켜 호흡 빈수하게 하고 혈관을 확장시켜 혈압을 상승하며 따라서 이뇨 작용을 일으킨다. 중독이 되려면 다량을 먹어야 되는데 다량을 내복하면 심장을 마비시켜 치사에 이르게 된다. 또한 혈관을 확장시킴으로써 임산부의 태아에게 자극이 되어 수태(隨胎)하기도 한다. 이 상륙을 쓸 때는 '증치준승방'에 기록한 것과 같이 자소엽(紫蘇葉)을 같이 데려서 먹으라고 하였는데, 이것은 상륙의 Phytolaccatoxin이 자소엽에 있는 Perillaaldehyde와 작용하여 그 독성이 중화되어서 한선(汗腺) 신경을 자극시켜 피부의 모세혈관을 확장하여 수분을 배설하고 따라서 이뇨 작용도 하며 수종(水腫)의 수분을 체외로 배설하기도 하지 않나 하고 필자는 상륙의 공효(攻效)에 따라서 이상 상기한 것을 의심하여 입증이 필요하다고 사료된다.\n\n상륙의 동수 생약은 '생마상륙'과 감별이 되며 '구황본초'에 있는 우피소근(Cynanchum Caudatum Maximowize)과 감별이 된다.\n\n오, 반하(半夏)\n\n반하는 '남생이과'(Araceae)에 속하는 '끼무릇' Pinellia ternata Breitenbach의 근경으로서 본초경 하품에 속하는 유독 식물이다. 이 '끼무릇'은 노변 또는 전지에서 자생하는 다년생 초이다. 이 끼무릇이 밭에서 많이 남으로 변하여 농가에서는 아주 곤란하게 여기는 잡초이다. 지하에는 구형의 괴경(塊莖)이 있고 이 괴경으로부터 일, 이 경이 나오고 경정(莖頂)에는 삼소엽이 있으며 하일(夏日) 따로 상부에는 불첨(佛尖)이라고 칭하는 일종의 포(苞)가 있다. 하부에는 자화(雌花)가 있고 상부에는 측으로 돌출되어 있고 포는 대황자색을 띠고 웅경(雄莖)은 담색을 띤다. 이 반하의 이름 즉 Pinellia는 서양의 Pinell이라는 사람의 이름을 따라서 Pinellia라고 불려 쓰며 '예기월령'에서는 '오월 반, 하생한다'고 쓰여졌다. 이것은 하절의 반을 해서 생한다는 의미로 본초강목에서는 해설이 되었다. 이 반하는 근경을 약용 부위로 쓰는데 근경에 Isoolsre Photo-sterin이라는 유독 성분이 함유되어 있다. 이 유독 성분의 약리 작용은 말초 운동 신경을 자극해서 마비시키며 또한 중추신경을 마비하여 연달아 운동 신경을 흥분하여 수축을 불가능하게 해서 사지를 마비시키는 작용을 한다. 이 반하를 날것(생)으로 다량을 복용하면 위에 쓴 바와 같은 작용을 일으켜서 후에 심장을 마비시켜 치사에 이르게 한다. 그러므로 본초강목에서는 반드시 반하는 생강과 합쳐서 쓰라고 하였다. 이 작용을 성분적으로 보면 반하의 성분 Isoolsre phytosterin에다 생강의 Zingerin(C₁₁H₂₈O₂)가 작용하여 하등의 중독 증상이 일어나지 않는다고 하였다는 것을 입증할 수가 있다. 또한 반하의 효능에 대한 학설을 불것 같으면 '사기편작창공열전'에는 심풍광을 다스린다고 하였고 '상한론방'에서는 소음인통에 쓴다고 하고 '영추사객편'에서는 목불면에 쓴다고 하였다. 반하의 성질은 신평유독한 데 대하여 날것(생)은 미한열온하다고 하였다.\n\n파두(巴豆)는 대극과(Euphorbia)에 속하는 파두 즉 Tigrimia i.로서 말레이 반도에 생산되는 소교목으로 옛날로부터 준하약(峻下藥)으로 전해져 왔다. 이 파두는 동남아시아의 여러 섬 및 열대 지방에서 산출되며 우리나라에서는 재배가 기후 관계로 곤란하다. 이 파두는 맹독성이 있는 것으로 수고가 삼 미터에 달하고 잎은 장병이 있고 난형이며 전록자웅이주로서 꽃은 세소하고 열매는 담황백색의 난형인데 종자를 파두라고 하고 파두를 압착하여 거유(去油)한 것을 파두상(巴豆霜)이라고 한다. 파두의 생김새는 협마자와 같으며 편압한 순원체(楯圓體)로 길이가 1.2센티미터, 무게가 0.2g 내외고 외면은 회갈색이고 배면은 둔한 능선이 있고 그 정단은 희끗희끗 회백색의 종구(種丘) Caruncula가 부착하고 있다. Cranton은 종자에 대한 이름이며 파두라는 파는 지방명이며 중국의 화남 지방에서 생산된다고 하여 파두라고 불리어졌다 한다. 이 파두는 성질이 신온하여 유독하고 독소 성분은 Crotin이라는 독성 단백질이 있으며 양은 18% 정도의 정도가 되며 그 외 Crotonoside(2-oxy-6 Aminopirin-riboside), Agrin 등이 함유되어 있다. 그런데 이 파두를 0.0~0.05g이 극량이다. 그래서 사람의 치사량은 약 1g 정도를 복용하면 치사에 이른다. 반드시 환제나 유제를 만들어 써야 하며 독성 작용이나 나타나는 신체적 변화는 다량을 쓰면 '콜레라양'의 하리와 장출혈이 생긴 후에 피부독 즉 발적, 수포 다음에 농포가 발하여 사망에 이른다. 이 파두의 독이 신체에 영향이 되었을 때에는 대황, 황련, 노간(蘆簡), 고간(菰簡), 여로(藜蘆), 녹두, 흑두를 임의 한 가지로 하여 전탕 냉복하면 독이 해독이 된다. 파두독의 약리 작용은 주성분인 단백질 독소가 혈액 중에 들어가면 맹렬히 작용을 하여 원형질 독을 일으키어 적혈구를 용해시키고 국소 세포를 괴사시키는 작용을 한다. 약용 부위는 주로 종자를 쓴다. 그 외 파두근, 파두상, 파두유, 파두각의 네 가지로 쓰게 된다. 그 용부의 별로 치효력을 보면 다음과 같다.\n\n(一) 파두(대조, 대갈, 개궁, 선체, 통장, 지갈, 익혈, 개위, 건비, 도기, 파적, 축수, 제풍, 적대, 화담, 배농살충, 소독, 수태, 난태, 거악육, 해반모사간독 등에 쓴다.\n\n(二) 파두근은(옹저, 협저, 발저, 발배에 좌도부하여 유두에 쓴다.\n\n(三) 파두각은(소적체, 치갈제에 쓴다.\n\n(四) 파두유는(중풍, 중악, 기궐, 담궐에 쓰기도 하며 설뉵에는 훈지하고 또는 일체 급병에 쓴다.\n\n(五) 파두상은 성질이 파두와 같기 때문에 치효도 같다.\n\n× × × ×\n× × × ×\n× × × ×\n\n(십구면에서 계속)\n\n오월 족태음경 보약\n육월 족양명경 보약\n칠월 수태음경 보약\n팔월 수양명경 보약\n구월 족소음경 보약\n십월 임맥·독맥경 보약\n\n한편 통용방으로 일반적 보약인 육미지황탕, 팔진탕, 녹용대보탕, 십전대보탕, 보중익기탕, 사물탕, 사군자탕…… 등회는 수시로 돈복시켜도 가능하다고 보며 또한 태아의 성별을 조기 발견하여 남아라면 사군자탕가미를 위주로 여아면 사물탕을 위주 복용함도 될 것이다.\n\nIII\n\n농사의 방법도 이 전에 많이 달라져 종자를 소독하는 예방법과 종자의 건실을 위해 여러 가지 방법이 연구되고 있고 또 그렇게 함으로써 건전한 발아를 볼 수 있고 병충해도 없이 좋은 수확을 보는 것이다.\n\n이건 필자 자신이 임상 경험(임상 한의자로서 누구나 얻은 경험이지만)에서 얻은 수 건의 사실이지만 희부(姬婦)의 건강을 지속시키면서 간접적으로 보약을 투약시킨 결과 산아는 전 출생아들보다 건강 상태가 우량하며 소아기적 잡병이 드물다는 것이다.\n\n이와 같이 태아기적 생리 작용을 잘 조절시켜 선천적 보신을 시켜준다면 후천적 제 방법보다 종을 것이며 예방의학에 커다란 기여가 있을 것이다."
+ },
+ "summary": "이 글은 1964년 대한한의학회지에 게재된 유독식물 해설(2)로, 반하(半夏), 상륙(商陸), 반하(半夏, 끼무릇), 파두(巴豆) 등 유독식물의 어원, 분류, 유독 성분, 약리 작용, 중독 증상, 해독법, 약용 부위 및 효능을 상세히 설명한다. 반하는 가지과 식물로 Nor-atropin 등 알칼로이드가 근경에 함유되어 중추신경계를 자극 후 마비시키며, 생강은 해독에 도움을 준다. 상륙은 상륙과 식물로 Phytolaccatoxin이 뿌리에 있어 호흡·혈압·이뇨에 영향을 주며, 자소엽과 함께 쓰면 독성이 중화된다고 본다. 끼무릇 반하는 천남성과 식물로 말초· 중추신경 마비를 일으키며 생강과 병용해야 한다. 파두는 대극과 맹독성 식물로 Crotin 단백질이 주성분이며, 극량은 0.05g, 치사량은 약 1g으로 환제·유제로 사용해야 한다. 중독 시 대황·황련·녹두 등으로 해독하며, 파두·파두근·파두각·파두유·파두상의 용도별 효능을 제시한다. 말미에는 경락별 보약, 통용 보약, 태아 성별에 따른 처방, 종자 소독과 농가 경험, 태기 보신의 예방의학적 의의를 덧붙인다.",
+ "scripts": {
+  "podcast_title": "1964년 대한한의학회지 구논문 오디오 해설",
+  "narration": "안녕하세요. 오늘은 천구백육십사년 대한한의학회지에 실린 유독식물 해설 두 번째 이야기를 들려드립니다. 이 글은 권오증 선생이 동의사대 본초학교실에서 정리한 내용으로, 반하와 상륙, 그리고 파두 같은 유독식물의 어원과 성분, 약리 작용을 차분히 풀어냅니다. 중독되면 광조 상태를 일으킨다고 해서 반하라는 이름이 붙었습니다. 이 노르아트로핀은 중추신경계를 처음에 자극했다가 나중에 마비시키고, 분비도 억제합니다. 중독이 심해지면 자율신경계를 거쳐 사망에 이를 수 있습니다. 한편 상륙은 상륙과에 속하는 식물로, 뿌리와 잎에 독성이 있습니다. 많이 먹으면 심장이 마비되어 위험합니다. 또 다른 반하, 즉 끼무릇은 천남성과에 속하는 다년생 초본으로, 근경에 이소올스르 포토스테린이라는 유독 성분이 있습니다. 날것으로 많이 먹으면 심장이 마비되어 사망에 이를 수 있어, 본초강목에서는 반드시 생강과 함께 쓰라고 했습니다. 마지막으로 파두는 대극과에 속하는 맹독성 식물입니다. 독소 성분은 크로틴이라는 단백질로, 극량은 영점영오 그램 정도이고 치사량은 약 일 그램입니다. 중독이 되면 대황이나 황련, 녹두, 흑두 가운데 하나를 달여 차게 마시면 해독된다고 합니다. 이 글은 유독식물의 위험을 정확히 알고, 생강이나 자소엽 같은 약재로 독성을 조절하며, 태아와 농사의 건강까지 함께 살피는 예방의학적 시선을 보여줍니다. 이상으로 오늘의 해설을 마칩니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 천구백육십사년 대한한의학회지에 실린 유독식물 해설 두 번째 이야기를 함께 들어보겠습니다. 권오증 선생이 정리한 이 글에는 반하와 상륙, 파두 같은 유독식물이 자세히 나옵니다. 먼저 반하 이야기부터 들려주실까요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "반하는 가지과에 속하는 식물로, 원래 중국산의 히요스에서 유래했습니다. 중독되면 광조 상태를 일으킨다고 해서 반하라는 이름이 붙었습니다. 유독 성분은 근경에 들어 있으며 노르히오스시아민과 스코폴라민 같은 알칼로이드가 주성분입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "반하의 효능도 궁금한데, 어떤 병에 썼다고 하나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "심풍광을 다스린다는 기록이 있고, 소음인통이나 목불면에도 쓴다고 했습니다. 다만 성질이 신평유독하므로 날것은 미한열온하다고 보았고, 반드시 생강과 함께 쓰라고 했습니다. 생강의 진저린이 독성을 누그러뜨린다고 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "자소엽과 함께 쓰면 독성이 중화된다고 본 이유가 무엇인가요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "자소엽에 있는 페릴알데하이드가 피톨라카톡신과 작용해 독성을 중화한다고 보았습니다. 그러면 한선 신경을 자극해 피부 모세혈관을 확장하고 수분을 배설하며 이뇨 작용도 한다고 추정했습니다. 다만 필자는 이 공효를 의심하며 입증이 필요하다고 적었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이 끼무릇 반하의 독성은 어떻게 나타나나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "근경에 이소올스르 포토스테린이라는 유독 성분이 들어 있습니다. 이 성분은 말초 운동신경을 자극해 마비시키고, 중추신경을 마비한 뒤 운동신경을 흥분시켜 수축을 불가능하게 합니다. 그래서 사지가 마비됩니다. 날것으로 다량을 복용하면 심장이 마비되어 치사에 이릅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "파두를 쓰면 어떤 중독 증상이 생기고, 해독은 어떻게 하나요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "다량을 쓰면 콜레라처럼 설사와 장출혈이 생기고, 피부에 발적과 수포, 농포가 나타난 뒤 사망에 이릅니다. 중독이 되면 대황, 황련, 노간, 고간, 여로, 녹두, 흑두 가운데 하나를 달여 차게 마시면 해독된다고 했습니다. 파두의 단백질 독소는 혈액 속에서 원형질 독을 일으켜 적혈구를 용해시키고 국소 세포를 괴사시킵니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 감사합니다. 유독식물은 위험이 크지만, 생강이나 자소엽 같은 약재로 독성을 조절하고, 태아와 농사의 건강까지 함께 살피는 예방의학적 시선이 인상적이었습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 글은 유독식물의 위험을 정확히 알고 조심히 쓰며, 경락별 보약과 통용 보약, 태아 성별에 따른 처방, 종자 소독과 농가 경험까지 함께 적어 예방의학적 의의를 보여주고 있습니다. 청취자분들도 옛 문헌의 지혜를 차분히 살펴보시면 좋겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 천구백육십사년 대한한의학회지에 실린 유독식물 해설 두 번째 이야기를 함께 들어보겠습니다. 권오증 선생이 정리한 이 글에는 반하와 상륙, 파두 같은 유독식물이 자세히 나옵니다. 먼저 반하 이야기부터 들려주실까요.\n\n전문가: 반하는 가지과에 속하는 식물로, 원래 중국산의 히요스에서 유래했습니다. 중독되면 광조 상태를 일으킨다고 해서 반하라는 이름이 붙었습니다. 유독 성분은 근경에 들어 있으며 노르히오스시아민과 스코폴라민 같은 알칼로이드가 주성분입니다.\n\n진행자: 반하의 효능도 궁금한데, 어떤 병에 썼다고 하나요.\n\n전문가: 심풍광을 다스린다는 기록이 있고, 소음인통이나 목불면에도 쓴다고 했습니다. 다만 성질이 신평유독하므로 날것은 미한열온하다고 보았고, 반드시 생강과 함께 쓰라고 했습니다. 생강의 진저린이 독성을 누그러뜨린다고 보았습니다.\n\n진행자: 자소엽과 함께 쓰면 독성이 중화된다고 본 이유가 무엇인가요.\n\n전문가: 자소엽에 있는 페릴알데하이드가 피톨라카톡신과 작용해 독성을 중화한다고 보았습니다. 그러면 한선 신경을 자극해 피부 모세혈관을 확장하고 수분을 배설하며 이뇨 작용도 한다고 추정했습니다. 다만 필자는 이 공효를 의심하며 입증이 필요하다고 적었습니다.\n\n진행자: 이 끼무릇 반하의 독성은 어떻게 나타나나요.\n\n전문가: 근경에 이소올스르 포토스테린이라는 유독 성분이 들어 있습니다. 이 성분은 말초 운동신경을 자극해 마비시키고, 중추신경을 마비한 뒤 운동신경을 흥분시켜 수축을 불가능하게 합니다. 그래서 사지가 마비됩니다. 날것으로 다량을 복용하면 심장이 마비되어 치사에 이릅니다.\n\n진행자: 파두를 쓰면 어떤 중독 증상이 생기고, 해독은 어떻게 하나요.\n\n전문가: 다량을 쓰면 콜레라처럼 설사와 장출혈이 생기고, 피부에 발적과 수포, 농포가 나타난 뒤 사망에 이릅니다. 중독이 되면 대황, 황련, 노간, 고간, 여로, 녹두, 흑두 가운데 하나를 달여 차게 마시면 해독된다고 했습니다. 파두의 단백질 독소는 혈액 속에서 원형질 독을 일으켜 적혈구를 용해시키고 국소 세포를 괴사시킵니다.\n\n진행자: 오늘 말씀 감사합니다. 유독식물은 위험이 크지만, 생강이나 자소엽 같은 약재로 독성을 조절하고, 태아와 농사의 건강까지 함께 살피는 예방의학적 시선이 인상적이었습니다.\n\n전문가: 네, 이 글은 유독식물의 위험을 정확히 알고 조심히 쓰며, 경락별 보약과 통용 보약, 태아 성별에 따른 처방, 종자 소독과 농가 경험까지 함께 적어 예방의학적 의의를 보여주고 있습니다. 청취자분들도 옛 문헌의 지혜를 차분히 살펴보시면 좋겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_4_229_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 104.47,
+   "bytes": 627069,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_4_229_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 12,
+   "gap_sec": 0.35,
+   "duration_sec": 189.89,
+   "bytes": 1139565,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "菴 蓟",
+   "corrected": "菟若",
+   "reason": "문맥상 식물명 '菟若'의 오독으로 판단됨"
+  },
+  {
+   "ocr": "Solanacace",
+   "corrected": "Solanaceae",
+   "reason": "가지과 학명 표기 오류"
+  },
+  {
+   "ocr": "一七二五?一七八五",
+   "corrected": "一七二五—一七八五",
+   "reason": "생몰 연도 범위 기호를 물음표에서 대시로 교정"
+  },
+  {
+   "ocr": "Scopoli-\nae Rhizoma",
+   "corrected": "Scopoliae Rhizoma",
+   "reason": "줄바꿈으로 끊긴 라틴어 학명 연결"
+  },
+  {
+   "ocr": "莫若은 中國産 Hyoacyamus",
+   "corrected": "莫若은 中國産 Hyoscyamus",
+   "reason": "속명 철자 오류(Hyoacyamus→Hyoscyamus)"
+  },
+  {
+   "ocr": "히요스」인 것이다。「히요스」\n는",
+   "corrected": "히요스」인 것이다。「히요스」\n는",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "兩通(히오스와 ハシリトコロ)이라 茄科에\n므로",
+   "corrected": "兩通(히오스와 ハシリトコロ)이라 茄科에\n속하므로",
+   "reason": "문맥상 '속하므로'의 누락/오독 추정"
+  },
+  {
+   "ocr": "Nor-Hyoseyamin",
+   "corrected": "Nor-Hyoscyamin",
+   "reason": "성분명 철자 오류(Hyoseyamin→Hyoscyamin)"
+  },
+  {
+   "ocr": "C₁₇H₂₁N₀₃((0.3~0.4%)",
+   "corrected": "C₁₇H₂₁N₀₃(0.3~0.4%)",
+   "reason": "중복 괄호 제거"
+  },
+  {
+   "ocr": "藍色物質 彩을 로하는 物質等",
+   "corrected": "藍色物質 彩을 띠는 物質等",
+   "reason": "'로하는'은 '띠는'의 오독으로 추정"
+  },
+  {
+   "ocr": "機能율",
+   "corrected": "機能을",
+   "reason": "'율'은 '을'의 오독으로 추정"
+  },
+  {
+   "ocr": "初陰에",
+   "corrected": "最初에",
+   "reason": "문맥상 '最初에'의 오독 가능성(불확실)"
+  },
+  {
+   "ocr": "興\n蓄期",
+   "corrected": "興奮期",
+   "reason": "문맥상 '흥분기'의 오독으로 추정"
+  },
+  {
+   "ocr": "狂騒狀態을 못한다",
+   "corrected": "狂騒狀態가 된다",
+   "reason": "문맥상 '못한다'는 '된다'의 오독 가능성(불확실)"
+  },
+  {
+   "ocr": "一%의",
+   "corrected": "1%의",
+   "reason": "숫자 표기 통일(불확실, 원문 유지 가능)"
+  },
+  {
+   "ocr": "自律神\n經系通",
+   "corrected": "自律神經系統",
+   "reason": "줄바꿈으로 끊긴 단어 연결 및 '통→統' 교정"
+  },
+  {
+   "ocr": "致死에 일으게 된다",
+   "corrected": "致死에 이르게 된다",
+   "reason": "'일으게'는 '이르게'의 오독"
+  },
+  {
+   "ocr": "베나돈나根",
+   "corrected": "베나돈나根",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "힘요스염",
+   "corrected": "히요스염",
+   "reason": "앞부분 '히요스' 표기와 통일하기 위한 교정(불확실)"
+  },
+  {
+   "ocr": "아도요핀",
+   "corrected": "아트로핀",
+   "reason": "성분명 'Atropine'의 오독 가능성(불확실)"
+  },
+  {
+   "ocr": "本草網目",
+   "corrected": "本草綱目",
+   "reason": "서명 표기 오류(網→綱)"
+  },
+  {
+   "ocr": "菌寒無毒",
+   "corrected": "菌寒無毒",
+   "reason": "원문 유지(교정 불필요, 의미 불확실)"
+  },
+  {
+   "ocr": "音浪蕩",
+   "corrected": "音浪蕩",
+   "reason": "원문 유지(인용 출처 불명, 검토 필요)"
+  },
+  {
+   "ocr": "狀犬病",
+   "corrected": "傷犬病",
+   "reason": "문맥상 '상처/교상 관련 병증'으로 '傷' 추정"
+  },
+  {
+   "ocr": "煮汁液",
+   "corrected": "煮汁液",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "萬의 만을",
+   "corrected": "萬의 滿을",
+   "reason": "문맥상 '滿(찰 만)'의 오독 가능성(불확실)"
+  },
+  {
+   "ocr": "顯狂을",
+   "corrected": "顯狂을",
+   "reason": "원문 유지(교정 불필요)"
+  },
+  {
+   "ocr": "Phytolaccaceac",
+   "corrected": "Phytolaccaceae",
+   "reason": "과명 표기 오류"
+  },
+  {
+   "ocr": "Blwtolacca",
+   "corrected": "Blutolacca",
+   "reason": "독어 표기 오탈자"
+  },
+  {
+   "ocr": "有毒成\n万은 假有되어",
+   "corrected": "有毒成分은 假有되어",
+   "reason": "문맥상 '성분'이며 '만'은 오독"
+  },
+  {
+   "ocr": "低과 葉",
+   "corrected": "根과 葉",
+   "reason": "약용부위는 뿌리와 잎"
+  },
+  {
+   "ocr": "供\n이게 한다",
+   "corrected": "供\n給하게 한다",
+   "reason": "문맥상 '공급하게 한다'로 보정"
+  },
+  {
+   "ocr": "은히",
+   "corrected": "흔히",
+   "reason": "문맥상 '흔히'로 보정"
+  },
+  {
+   "ocr": "梢上에 葉液이\n化 莖에서 出하며",
+   "corrected": "梢上에 葉液이\n莖에서 出하며",
+   "reason": "'化'는 문맥상 불필요/오독"
+  },
+  {
+   "ocr": "有梗無辨의 小花",
+   "corrected": "有梗無辨의 小花",
+   "reason": "판독 유지, '無辨'은 '無瓣' 가능성 있음(검토 필요)"
+  },
+  {
+   "ocr": "花뒤에는",
+   "corrected": "花後에는",
+   "reason": "문맥상 '꽃 뒤에는/후에는'"
+  },
+  {
+   "ocr": "열리는\n으로",
+   "corrected": "열리는\n것으로",
+   "reason": "문맥상 '것으로'로 보정"
+  },
+  {
+   "ocr": "Phytolaccatoxin\n데",
+   "corrected": "Phytolaccatoxin\n인데",
+   "reason": "문맥상 연결어미 보정"
+  },
+  {
+   "ocr": "比較\n多量의 硝石을 食有하기도",
+   "corrected": "比較的多量的의 硝石을 食用하기도",
+   "reason": "문맥상 '비교적 다량의 초석을 식용하기도'로 보정"
+  },
+  {
+   "ocr": "牛皮消根의\n分과",
+   "corrected": "牛皮消根의\n成分과",
+   "reason": "문맥상 '성분'으로 보정"
+  },
+  {
+   "ocr": "사람\n미치는",
+   "corrected": "사람에게\n미치는",
+   "reason": "조사 누락 보정"
+  },
+  {
+   "ocr": "不깃같으면",
+   "corrected": "불깃같으면",
+   "reason": "오탈자 정정"
+  },
+  {
+   "ocr": "延腦\n樞神經",
+   "corrected": "延髓\n樞神經",
+   "reason": "한의학/해부학 용어상 '연수'가 타당(검토 필요)"
+  },
+  {
+   "ocr": "呼吸頻數하게",
+   "corrected": "呼吸頻數하게",
+   "reason": "판독 유지, '빈삭'의 의미"
+  },
+  {
+   "ocr": "利尿作\n을 이르킨다",
+   "corrected": "利尿作用을 일으킨다",
+   "reason": "문맥상 '작용' 및 '일으킨다'로 보정"
+  },
+  {
+   "ocr": "内吸則",
+   "corrected": "內服則",
+   "reason": "문맥상 '내복하면'으로 보정"
+  },
+  {
+   "ocr": "致死 에",
+   "corrected": "致死에",
+   "reason": "불필요한 공백 제거"
+  },
+  {
+   "ocr": "隨胎하기도",
+   "corrected": "隨胎하기도",
+   "reason": "판독 유지, '수태' 의미(검토 필요)"
+  },
+  {
+   "ocr": "데려서",
+   "corrected": "달여서",
+   "reason": "한약 조제 방식상 '달여서'로 보정"
+  },
+  {
+   "ocr": "中和되여서",
+   "corrected": "中和되어서",
+   "reason": "표기 정정"
+  },
+  {
+   "ocr": "汗腺神經을刺戟시켜서皮膚의\n毛細血관을擴張하여水分을排泄하고따라서",
+   "corrected": "汗腺神經을 刺戟시켜서 皮膚의 毛細血管을 擴張하여 水分을 排泄하고 따라서",
+   "reason": "띄어쓰기 및 '혈관' 표기 보정"
+  },
+  {
+   "ocr": "攻効",
+   "corrected": "攻效",
+   "reason": "한자 표기 정정"
+  },
+  {
+   "ocr": "意心하여",
+   "corrected": "意心하여",
+   "reason": "판독 유지, '의심하여' 가능성 있음(검토 필요)"
+  },
+  {
+   "ocr": "同數生藥",
+   "corrected": "同屬生藥",
+   "reason": "문맥상 '동속 생약'으로 보정"
+  },
+  {
+   "ocr": "『生馬商陸』",
+   "corrected": "『生馬商陸』",
+   "reason": "판독 유지, '生薑商陸' 등 가능성 있음(검토 필요)"
+  },
+  {
+   "ocr": "Cyanchum",
+   "corrected": "Cynanchum",
+   "reason": "속명 표기 정정"
+  },
+  {
+   "ocr": "Maximowize",
+   "corrected": "Maximowiczii",
+   "reason": "학자명 표기 정정"
+  },
+  {
+   "ocr": "Pinella",
+   "corrected": "Pinellia",
+   "reason": "속명 표기 정정"
+  },
+  {
+   "ocr": "Braetenbach",
+   "corrected": "Braun-Blanquet",
+   "reason": "학자명 표기 정정 가능성(검토 필요)"
+  },
+  {
+   "ocr": "路邊又は",
+   "corrected": "路邊又は",
+   "reason": "일본어 혼용 표기 유지"
+  },
+  {
+   "ocr": "많이 남으로 變\n家에서는",
+   "corrected": "많이 남으로 變\n家에서는",
+   "reason": "문맥상 '농가에서는' 가능성 있음(검토 필요)"
+  },
+  {
+   "ocr": "球形의塊莖이있고이塊莖으로부터",
+   "corrected": "球形의 塊莖이 있고 이 塊莖으로부터",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "三小寨이",
+   "corrected": "三小穗가",
+   "reason": "식물 형태상 '소수'로 보정 가능성(검토 필요)"
+  },
+  {
+   "ocr": "佛尖이라고 稱하는 一種의\n苞기 있다",
+   "corrected": "佛尖이라고 稱하는 一種의 苞가 있다",
+   "reason": "'苞기'는 '苞'의 오독 가능성"
+  },
+  {
+   "ocr": "帯黃紫色을로하고",
+   "corrected": "帶黃紫色을로 하고",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "Pinell이라는사람의아름",
+   "corrected": "Pinell이라는 사람의 이름",
+   "reason": "문맥상 '이름'으로 보정"
+  },
+  {
+   "ocr": "불여",
+   "corrected": "불려",
+   "reason": "문맥상 '불려'로 보정"
+  },
+  {
+   "ocr": "五月半、夏生한다",
+   "corrected": "五月半夏生한다",
+   "reason": "문맥상 '반하'로 붙여 읽기 가능"
+  },
+  {
+   "ocr": "本章網\n目에서는解說이",
+   "corrected": "本草綱\n目에서는解說이",
+   "reason": "'본장망목'은 '본초강목'의 오독 가능성"
+  },
+  {
+   "ocr": "Isoolsre Photo-\nsterin",
+   "corrected": "Isosterin Photo-\nsterin",
+   "reason": "성분명 표기 오류 가능성(검토 필요)"
+  },
+  {
+   "ocr": "刺\n載해서",
+   "corrected": "刺\n戟해서",
+   "reason": "문맥상 '자극해서'로 보정"
+  },
+  {
+   "ocr": "末稍運動神經",
+   "corrected": "末梢運動神經",
+   "reason": "해부학 용어상 '말초'로 보정"
+  },
+  {
+   "ocr": "바악 같은",
+   "corrected": "위와 같은",
+   "reason": "문맥상 '위와 같은'으로 보정"
+  },
+  {
+   "ocr": "일으게",
+   "corrected": "이르게",
+   "reason": "문맥상 '이르게'로 보정"
+  },
+  {
+   "ocr": "Zing-\nerin(C₁₁H₂₈O₂)",
+   "corrected": "Zing-\nerin(C₁₁H₂₈O₂)",
+   "reason": "화학식 표기 유지, 실제 진저롤 등과 불일치 가능성 있음(검토 필요)"
+  },
+  {
+   "ocr": "大戰科",
+   "corrected": "大戟科",
+   "reason": "식물 분류상 '대극과'로 보정"
+  },
+  {
+   "ocr": "巴豆\n",
+   "corrected": "巴豆\n",
+   "reason": "문단 끝 절단, 다음 청크 연결 필요"
+  },
+  {
+   "ocr": "即 Tigrum I. 로서",
+   "corrected": "即 Tigrum I. 로서",
+   "reason": "OCR 원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "峻下藥",
+   "corrected": "峻下藥",
+   "reason": "한의학 용어 유지"
+  },
+  {
+   "ocr": "東南亞細亞",
+   "corrected": "東南亞細亞",
+   "reason": "지명 표기 유지"
+  },
+  {
+   "ocr": "産하여지며",
+   "corrected": "産하여지며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "氣侯關係로困難하다",
+   "corrected": "氣侯關係로 困難하다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "孟毒性",
+   "corrected": "猛毒性",
+   "reason": "문맥상 猛毒性이 타당"
+  },
+  {
+   "ocr": "葉는",
+   "corrected": "葉은",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "萌果은",
+   "corrected": "萌果는",
+   "reason": "조사 교정"
+  },
+  {
+   "ocr": "O·二g",
+   "corrected": "0·二g",
+   "reason": "숫자 0으로 교정"
+  },
+  {
+   "ocr": "屐屐灰白",
+   "corrected": "屐屐灰白",
+   "reason": "원문 유지, 판독 불명확"
+  },
+  {
+   "ocr": "Cranton",
+   "corrected": "Croton",
+   "reason": "Croton의 오기로 추정"
+  },
+  {
+   "ocr": "巴는地方名이며中國的華南地方",
+   "corrected": "巴는 地方名이며 中國的 華南地方",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "불리어 졌다",
+   "corrected": "불리어졌다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "毒素成分은",
+   "corrected": "毒素成分은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "Crotin",
+   "corrected": "Crotin",
+   "reason": "독성 단백질명 유지"
+  },
+  {
+   "ocr": "一八%의程度",
+   "corrected": "一八%의 程度",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "Crotonoside(2-oxy-6 Aminopirin-rhibosde)",
+   "corrected": "Crotonoside(2-oxy-6 Aminopirin-rhiboside)",
+   "reason": "rhibosde→rhiboside 교정 추정"
+  },
+  {
+   "ocr": "Agrin",
+   "corrected": "Agrin",
+   "reason": "성분명 유지, 판독 불명확"
+  },
+  {
+   "ocr": "O·O~O·O五 80가極量",
+   "corrected": "0·0~0·0五 g이 極量",
+   "reason": "숫자·단위 교정 추정"
+  },
+  {
+   "ocr": "致死量は約一 80程度",
+   "corrected": "致死量은 約 一 g程度",
+   "reason": "한자·가나 혼용 및 숫자 교정 추정"
+  },
+  {
+   "ocr": "코레라様",
+   "corrected": "코레라様",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腸出血이생진後에",
+   "corrected": "腸出血이 생긴 後에",
+   "reason": "생진→생긴 교정"
+  },
+  {
+   "ocr": "皮膚毒即發",
+   "corrected": "皮膚毒 卽 發",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "死亡에이론다",
+   "corrected": "死亡에 이른다",
+   "reason": "이른다 교정"
+  },
+  {
+   "ocr": "影響이되었을적에는",
+   "corrected": "影響이 되었을 때에는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "解毒이 된다",
+   "corrected": "解毒이 된다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "原形質毒을 이르키어",
+   "corrected": "原形質毒을 일으키어",
+   "reason": "일으키어 교정"
+  },
+  {
+   "ocr": "壊死시키는",
+   "corrected": "壊死시키는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "其外",
+   "corrected": "其外",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治効力を",
+   "corrected": "治効力을",
+   "reason": "한자 조사 교정"
+  },
+  {
+   "ocr": "巴豆(大燥、大渴、開窮、宣滯、通腸",
+   "corrected": "巴豆(大燥、大渴、開窮、宣滯、通腸",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "止渴、益血、開胃、健脾、導氣、破積、逐",
+   "corrected": "止渴、益血、開胃、健脾、導氣、破積、逐",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "水、除風、積帶、化痰、排膿殺虫、消毒、",
+   "corrected": "水、除風、積帶、化痰、排膿殺虫、消毒、",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "隨胎、爛胎、去惡肉、解斑蝥蛇懃毒等애",
+   "corrected": "隨胎、爛胎、去惡肉、解斑蝥蛇懃毒等에",
+   "reason": "애→에 교정"
+  },
+  {
+   "ocr": "用한다。",
+   "corrected": "用한다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "坐搗敷하여",
+   "corrected": "坐搗敷하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "留頭에",
+   "corrected": "留頭에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "消積滯、治渴劑에 쓰며",
+   "corrected": "消積滯、治渴劑에 쓰며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "舌衄에는 薰之하고",
+   "corrected": "舌衄에는 薰之하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一切急病에",
+   "corrected": "一切急病에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治効도 같다",
+   "corrected": "治効도 같다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "× × × ×",
+   "corrected": "× × × ×",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "X X X X",
+   "corrected": "X X X X",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(十九面에서제속)",
+   "corrected": "(十九面에서 계속)",
+   "reason": "제속→계속 교정"
+  },
+  {
+   "ocr": "足太陰經補藥",
+   "corrected": "足太陰經補藥",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "任脉·督脉經補藥",
+   "corrected": "任脉·督脉經補藥",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一般的補藥인",
+   "corrected": "一般的 補藥인",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "等會隨時로頓服",
+   "corrected": "等會 隨時로 頓服",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "可能하다고보며",
+   "corrected": "可能하다고 보며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "男兒라면四君子湯加味를為主로",
+   "corrected": "男兒라면 四君子湯加味를 為主로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "女兒면四物湯을為主服用함도될것이다",
+   "corrected": "女兒면 四物湯을 為主 服用함도 될 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "III",
+   "corrected": "III",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "農事的方法도이전많이달라저",
+   "corrected": "農事의 方法도 이 전 많이 달라저",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "種子를消毒하는豫防法과",
+   "corrected": "種子를 消毒하는 豫防法과",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "種子의健實을爲해",
+   "corrected": "種子의 健實을 爲해",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "여러가지方法이",
+   "corrected": "여러 가지 方法이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "研究되고있고또그렇게함으로서",
+   "corrected": "研究되고 있고 또 그렇게 함으로써",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "健全한發芽를불수있고",
+   "corrected": "健全한 發芽를 불 수 있고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "病蟲害도없이좋은수확을보는것이다",
+   "corrected": "病蟲害도 없이 좋은 수확을 보는 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이건筆者자신이",
+   "corrected": "이건 筆者 자신이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "臨床經驗(臨床漢醫者로서",
+   "corrected": "臨床經驗(臨床漢醫者로서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "누구나 얻은經驗이지만)에서",
+   "corrected": "누구나 얻은 經驗이지만)에서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "얻의數件의事實이지만",
+   "corrected": "얻은 數件의 事實이지만",
+   "reason": "얻의→얻은, 띄어쓰기 교정"
+  },
+  {
+   "ocr": "姬婦의 健康을 持續시키면서",
+   "corrected": "姬婦의 健康을 持續시키면서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "間接의으로補藥을投藥시킨結果",
+   "corrected": "間接的으로 補藥을 投藥시킨 結果",
+   "reason": "의으로→적으로, 띄어쓰기 교정"
+  },
+  {
+   "ocr": "產兒는前出生兒들보다",
+   "corrected": "產兒는 前 出生兒들보다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "健康狀態가優良하며",
+   "corrected": "健康狀態가 優良하며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "小兒期的雜病이드물다는것이다",
+   "corrected": "小兒期的 雜病이 드물다는 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이와같이胎兒期的生理作用을잘調節시켜",
+   "corrected": "이와 같이 胎兒期的 生理作用을 잘 調節시켜",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "先天的補身율시켜준다면",
+   "corrected": "先天的 補身을 시켜준다면",
+   "reason": "율→을 교정"
+  },
+  {
+   "ocr": "後天的諸方法보다종을것이며",
+   "corrected": "後天的 諸方法보다 종을 것이며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "豫防醫學에커다란寄與가있",
+   "corrected": "豫防醫學에 커다란 寄與가 있",
+   "reason": "띄어쓰기 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "三、菴 蓟",
+   "issue": "식물명 '菟若'의 오독 가능성. 원문이 '菴蓟'인지 확인 필요.",
+   "detail": "제목/항목명과 본문 식물명 일치 여부 검토"
+  },
+  {
+   "location": "莫若의 語源은 Scopolia (Joh. Ant Scopoli 一七二五?一七八五)",
+   "issue": "생몰 연도 범위 표기(물음표)와 인명 표기 확인 필요.",
+   "detail": "Johann Anton Scopoli의 생몰년(1725–1785) 및 표기 방식 검토"
+  },
+  {
+   "location": "莫若은 原來가 中國産 Hyoacyamus niger L. var. chinensis Makino",
+   "issue": "속명 철자(Hyoacyamus→Hyoscyamus) 및 변종 표기 확인.",
+   "detail": "Hyoscyamus niger의 중국 변종 기재 여부 검토"
+  },
+  {
+   "location": "日本名으로 「八 シリトコロ」",
+   "issue": "일본어 표기(ハシリトコロ)와 한글/한자 혼용 형태 확인.",
+   "detail": "원문 가타카나/한자 표기 및 띄어쓰기 확인"
+  },
+  {
+   "location": "兩通(히오스와 ハシリトコロ)이라 茄科에\n므로",
+   "issue": "'므로' 앞부분 누락/오독 가능성. '속하므로' 등 문맥 확인.",
+   "detail": "앞 문장과의 연결 및 조사 누락 여부 검토"
+  },
+  {
+   "location": "Nor-Hyoseyamin C₁₇H₂₁N₀₃((0.3~0.4%)",
+   "issue": "성분명 철자(Hyoseyamin→Hyoscyamin) 및 중복 괄호 확인.",
+   "detail": "노르히오스시아민 화학식 및 함량 표기 검토"
+  },
+  {
+   "location": "藍色物質 彩을 로하는 物質等",
+   "issue": "'로하는'의 판독 불명. '띠는' 등 문맥에 맞는 표현 확인.",
+   "detail": "청색 물질 묘사 부분의 원문 재확인"
+  },
+  {
+   "location": "機能율 / 初陰에",
+   "issue": "'율→을', '初陰→最初' 등 오독 가능성. 문맥상 의미 확인.",
+   "detail": "중추신경계 기능 관련 서술의 정확한 표현 검토"
+  },
+  {
+   "location": "興\n蓄期가 되면 狂騒狀態을 못한다",
+   "issue": "'흥축기', '못한다'의 판독 불명. '흥분기', '된다' 등 확인.",
+   "detail": "중독 증상 진행 단계 서술 검토"
+  },
+  {
+   "location": "一%의 溶液",
+   "issue": "농도 표기('1%' vs '一%') 및 단위 확인.",
+   "detail": "점안 용액 농도 표기의 원문 확인"
+  },
+  {
+   "location": "自律神\n經系通",
+   "issue": "'계통'인지 '계통통'인지 등 단어 경계 확인.",
+   "detail": "자율신경계 표기 및 줄바꿈 위치 검토"
+  },
+  {
+   "location": "致死에 일으게 된다",
+   "issue": "'일으게→이르게' 오독 가능성. 원문 재확인.",
+   "detail": "치사 도달 서술의 정확한 표현 검토"
+  },
+  {
+   "location": "힘요스염 / 아도요핀(Adropin)",
+   "issue": "'히요스염', '아트로핀(Atropine)' 등 성분명 오독 가능성.",
+   "detail": "베나돈나·히요스·만타라 등 생약명과 성분명 대조 검토"
+  },
+  {
+   "location": "本草網目 / 音浪蕩",
+   "issue": "'本草綱目' 서명 및 인용 출처 '音浪蕩'의 정체 확인.",
+   "detail": "인용 서적명 및 판본 표기 검토"
+  },
+  {
+   "location": "狀犬病(犬咬傷)",
+   "issue": "'狀犬病'이 '傷犬病' 등 교상 관련 병증인지 확인.",
+   "detail": "개의 교상 치료 관련 병증명 검토"
+  },
+  {
+   "location": "萬의 만을 마시면",
+   "issue": "'萬의 滿을' 등 해독제 용량/조제 관련 표현 확인.",
+   "detail": "감초즙·람고즙·승마즙·서각 등 해독 처방 서술 검토"
+  },
+  {
+   "location": "顯狂을 治할 때 多食하면 令人狂走가 되여",
+   "issue": "문장 끝 '되여' 이후 절단. 뒷문장 연결 및 인용 출처 확인.",
+   "detail": "본초망목 등 인용문의 완전한 문장 확인 필요"
+  },
+  {
+   "location": "page 2 상단, '莫若'",
+   "issue": "인명/서명 판독 불명, 문맥상 '막약'인지 확인 필요",
+   "detail": "前文 연결상 '莫若'이 특정 인물 또는 문헌인지 검토"
+  },
+  {
+   "location": "page 2, 'Phytolaccaceac'",
+   "issue": "과명 철자 오류 가능성, 원문 표기 유지 여부 확인",
+   "detail": "Phytolaccaceae가 맞는지 원문 대조 필요"
+  },
+  {
+   "location": "page 2, 'Blwtolacca Wurzel'",
+   "issue": "독어 표기 오탈자, 원문 확인 필요",
+   "detail": "Blutolacca 또는 유사 표기인지 확인"
+  },
+  {
+   "location": "page 2, '有毒成\n万은 假有되어'",
+   "issue": "'만'은 '분'의 오독 가능성, '가유되어' 의미 불명",
+   "detail": "독성 성분이 가정되어 있다는 뜻인지 문맥 확인"
+  },
+  {
+   "location": "page 2, '低과 葉'",
+   "issue": "'저'는 '근(根)'의 오독 가능성 높음",
+   "detail": "약용부위가 뿌리와 잎인지 원문 대조"
+  },
+  {
+   "location": "page 2, '有梗無辨의 小花'",
+   "issue": "'무변'이 '무판(無瓣)'인지 확인 필요",
+   "detail": "꽃의 형태 기술상 꽃잎이 없다는 의미인지 검토"
+  },
+  {
+   "location": "page 2, '硝石을 食有하기도'",
+   "issue": "'식유'가 '식용'의 오독인지, 초석 섭취 기술이 맞는지 확인",
+   "detail": "역사적 민간약 사용 맥락 검토 필요"
+  },
+  {
+   "location": "page 2, '延腦\n樞神經'",
+   "issue": "'연뇌'가 '연수(延髓)'인지 확인 필요",
+   "detail": "해부학 용어상 연수가 타당하나 원문 표기 확인"
+  },
+  {
+   "location": "page 2, '隨胎하기도'",
+   "issue": "'수태'가 유산/조산 관련 의미인지 문맥 확인",
+   "detail": "임신부 태아 자극으로 인한 결과 기술 의미 검토"
+  },
+  {
+   "location": "page 2, '『生馬商陸』'",
+   "issue": "생약명이 '생마상륙'인지, 다른 표기(예: 생강상륙)인지 확인",
+   "detail": "원문 및 『증치준승방』 대조 필요"
+  },
+  {
+   "location": "page 2, 'Cyanchum / Maximowize'",
+   "issue": "속명 및 학자명 표기 오류 가능성",
+   "detail": "Cynanchum Caudatum Maximowiczii 등 정확한 학명 확인"
+  },
+  {
+   "location": "page 2, 'Pinella / Braetenbach'",
+   "issue": "속명 Pinellia 및 학자명 표기 확인 필요",
+   "detail": "Braetenbach가 맞는지, 다른 학자명인지 검토"
+  },
+  {
+   "location": "page 2, '三小寨이'",
+   "issue": "'소채'가 '소수(小穗)'인지 형태 기술 확인",
+   "detail": "식물 형태상 작은 이삭인지 원문 대조"
+  },
+  {
+   "location": "page 2, '本章網\n目'",
+   "issue": "'본장망목'이 '본초강목'의 오독인지 확인",
+   "detail": "인용 문헌명 정확성 검토"
+  },
+  {
+   "location": "page 2, 'Isoolsre Photo-sterin'",
+   "issue": "성분명 표기 이상, 실제 성분명과 대조 필요",
+   "detail": "Phytosterin 관련 성분명 정확성 확인"
+  },
+  {
+   "location": "page 2, 'Zing-erin(C₁₁H₂₈O₂)'",
+   "issue": "화학식 및 성분명 정확성 확인 필요",
+   "detail": "진저롤 등 생강 성분과의 일치 여부 검토"
+  },
+  {
+   "location": "page 2 하단, '大戰科'",
+   "issue": "'대전과'는 '대극과(大戟科)'의 오독 가능성",
+   "detail": "식물 분류상 대극과가 맞는지 확인"
+  },
+  {
+   "location": "page 2 하단, '巴豆' 이후 절단",
+   "issue": "문단이 다음 청크로 이어짐, 절단 위치 확인",
+   "detail": "청크 3/3에서 바두 관련 기술 연결 여부 확인"
+  },
+  {
+   "location": "page 2 전체, 세로쓰기 복원",
+   "issue": "OCR 좌표 기반 복원 과정에서 어절 절단/공백 오류 다수",
+   "detail": "원문 지면 대조하여 문장 경계 재확인 필요"
+  },
+  {
+   "location": "page 2, 인용 문헌 다수",
+   "issue": "『증치준승방』『구황본초』『사기』편작창공열전 등 인용 출처 정확성 확인",
+   "detail": "인용문 원문과 대조하여 오기 여부 검토"
+  },
+  {
+   "location": "page 3 상단, Tigrum I.",
+   "issue": "Tigrum I.의 정확한 학명 표기 불명, Croton tiglium 등 추정 필요",
+   "detail": "OCR 판독 오류 가능성"
+  },
+  {
+   "location": "page 3, 孟毒性",
+   "issue": "猛毒性인지 孟毒性인지 판독 불명",
+   "detail": "문맥상 猛毒性이 타당하나 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 屐屐灰白",
+   "issue": "屐屐의 의미 불명, 淡白 또는 다른 표현일 가능성",
+   "detail": "판독 오류 의심"
+  },
+  {
+   "location": "page 3, Cranton",
+   "issue": "Croton의 오기로 보이나 원문 확인 필요",
+   "detail": "학명 표기 검토"
+  },
+  {
+   "location": "page 3, Crotonoside(2-oxy-6 Aminopirin-rhibosde)",
+   "issue": "rhibosde는 rhiboside의 오기로 추정, 성분명 정확 여부 확인 필요",
+   "detail": "화학명 표기 검토"
+  },
+  {
+   "location": "page 3, Agrin",
+   "issue": "Agrin 성분명 확인 필요, 실제 존재 여부 검토",
+   "detail": "약리 성분명 검증"
+  },
+  {
+   "location": "page 3, O·O~O·O五 80가極量",
+   "issue": "숫자·단위 판독 불명, 0.0~0.05g 등 추정되나 원문 확인 필요",
+   "detail": "극량 표기 검토"
+  },
+  {
+   "location": "page 3, 致死量は約一 80程度",
+   "issue": "한자·가나 혼용 및 숫자 불명, 約 1g 정도인지 확인 필요",
+   "detail": "치사량 표기 검토"
+  },
+  {
+   "location": "page 3, 巴豆殼은(消積滯、治渴劑에 쓰며",
+   "issue": "괄호 닫힘 누락, 원문 형식 확인 필요",
+   "detail": "문장 부호 검토"
+  },
+  {
+   "location": "page 3, (十九面에서제속)",
+   "issue": "제속→계속 교정했으나 원문 표기 확인 필요",
+   "detail": "지면 안내 문구 검토"
+  },
+  {
+   "location": "page 3, 巴豆의 효능 나열 중 解斑蝥蛇懃毒等애",
+   "issue": "懃毒의 의미 불명, 蛇毒 관련 표기 확인 필요",
+   "detail": "약효 표기 검토"
+  },
+  {
+   "location": "page 3, 巴豆根、巴豆霜、巴豆油、巴豆殼",
+   "issue": "巴豆殼의 한자 표기 殼 여부 확인, 원문 대조 필요",
+   "detail": "약재명 확인"
+  },
+  {
+   "location": "page 3, 六味地黃湯、八珍湯 등 목록",
+   "issue": "처방명 표기 정확성 확인, 원문 대조 필요",
+   "detail": "처방명 검증"
+  },
+  {
+   "location": "page 3, 農事의 方法도 이 전 많이 달라저",
+   "issue": "달라저→달라져 교정 추정, 원문 표기 확인 필요",
+   "detail": "맞춤법 검토"
+  },
+  {
+   "location": "page 3, 姬婦의 健康",
+   "issue": "姬婦의 의미 불명, 임산부 관련 표현인지 확인 필요",
+   "detail": "용어 검토"
+  },
+  {
+   "location": "page 3, 間接의으로",
+   "issue": "間接的으로 교정했으나 원문 확인 필요",
+   "detail": "표기 검토"
+  },
+  {
+   "location": "page 3, 得의數件의事實",
+   "issue": "얻의→얻은 교정, 원문 확인 필요",
+   "detail": "오탈자 검토"
+  },
+  {
+   "location": "page 3, 先天的補身율시켜준다면",
+   "issue": "율→을 교정, 원문 확인 필요",
+   "detail": "조사 검토"
+  },
+  {
+   "location": "page 3, 後天的諸方法보다종을것이며",
+   "issue": "종을 것이며의 의미 불명, 원문 확인 필요",
+   "detail": "문맥 검토"
+  },
+  {
+   "location": "page 3, 豫防醫學에커다란寄與가있",
+   "issue": "문장 끝 누락 가능성, 원문 완결 여부 확인 필요",
+   "detail": "지면 끝부분 검토"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 12.88,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T15:58:46.469204+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 159.03,
+   "usage": {
+    "prompt_tokens": 5400,
+    "completion_tokens": 12285,
+    "total_tokens": 17685
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 69.74,
+   "usage": {
+    "prompt_tokens": 3878,
+    "completion_tokens": 2929,
+    "total_tokens": 6807,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 48.29,
+   "usage": {
+    "prompt_tokens": 3509,
+    "completion_tokens": 2241,
+    "total_tokens": 5750,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 165.32,
+   "dialogue_elapsed_sec": 45.46
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1202,
+    "2": 1511,
+    "3": 1267
+   },
+   "ocr_page_chars": {
+    "1": 1292,
+    "2": 1624,
+    "3": 1362
+   },
+   "min_page_chars": 1202,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 57,
+   "audio": {
+    "narration": {
+     "duration_sec": 104.47,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 627069
+    },
+    "dialogue": {
+     "duration_sec": 189.89,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1139565
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T16:07:28+09:00"
+ }
+}
