@@ -1,0 +1,6040 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-23T16:45:05+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1964_2_4_234",
+  "number": "234",
+  "year": 1964,
+  "volume": 2,
+  "issue": 4,
+  "issue_month": "May 1964",
+  "title": "東武李濟馬傳",
+  "authors": "洪 淳 用",
+  "journal": "대한한의학회지",
+  "pdf_filename": "2_4_3.pdf",
+  "pdf_url": "https://www.jkom.org/upload/2_4_3.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=234",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/2_4_3.pdf",
+  "bytes": 584280,
+  "sha256": "f2cd2ad25d6b6179c32828fdf60d3e11a96eb6918ca3d8494eb4203373ffbd43",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.077,
+      "y1": 0.923,
+      "n_columns": 36
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.02,
+     "row_neighbors_avg": 11.95,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 38,
+   "word_count": 547
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.076,
+      "y1": 0.346,
+      "n_columns": 14
+     },
+     {
+      "band": 1,
+      "y0": 0.367,
+      "y1": 0.638,
+      "n_columns": 2
+     },
+     {
+      "band": 2,
+      "y0": 0.657,
+      "y1": 0.929,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.33,
+     "row_neighbors_avg": 15.97,
+     "element_tall_ratio": 0.824
+    }
+   },
+   "element_count": 19,
+   "word_count": 788
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.081,
+      "y1": 0.35,
+      "n_columns": 27
+     },
+     {
+      "band": 1,
+      "y0": 0.374,
+      "y1": 0.64,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.659,
+      "y1": 0.928,
+      "n_columns": 26
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.66,
+     "row_neighbors_avg": 17.33,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 83,
+   "word_count": 904
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.076,
+      "y1": 0.34,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.365,
+      "y1": 0.63,
+      "n_columns": 28
+     },
+     {
+      "band": 2,
+      "y0": 0.651,
+      "y1": 0.917,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.1,
+     "row_neighbors_avg": 18.45,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 85,
+   "word_count": 926
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.113,
+    0.047,
+    0.18,
+    0.062
+   ],
+   "word_count": 1,
+   "text": "1-365"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.86,
+    0.139,
+    0.89,
+    0.234
+   ],
+   "word_count": 4,
+   "text": "(綜 說)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.797,
+    0.18,
+    0.845,
+    0.618
+   ],
+   "word_count": 6,
+   "text": "東 武 李 濟 馬 傳"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.746,
+    0.653,
+    0.781,
+    0.876
+   ],
+   "word_count": 3,
+   "text": "洪 淳 用"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.686,
+    0.181,
+    0.706,
+    0.314
+   ],
+   "word_count": 3,
+   "text": "머 리 달"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.655,
+    0.131,
+    0.68,
+    0.778
+   ],
+   "word_count": 31,
+   "text": "今年陰三月十九日東武李濟馬先生百二十八回誕生日이다。우리나라에 산文化가 있다면 두가지를 들수있으"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.633,
+    0.143,
+    0.653,
+    0.794
+   ],
+   "word_count": 31,
+   "text": "니 하나는 世宗大王의 한글이요、또 하나는 東武先生의 四象醫學일 것이다。 이는 우리의固有한民族文化로世"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.61,
+    0.156,
+    0.631,
+    0.806
+   ],
+   "word_count": 27,
+   "text": "주에 貢獻할 수 있으며 千秋萬代 기타 빛날 깃이다。日象醫學은 歷史的遺物이니며 人間體質의 不可變의 眞理"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.589,
+    0.169,
+    0.608,
+    0.818
+   ],
+   "word_count": 25,
+   "text": "로心理、生理、病理、藥理의 새로운紀方을 이루웠다고 하겠다。비록 우리는 初步的知識에 고치있으나 멀지않"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.182,
+    0.588,
+    0.825
+   ],
+   "word_count": 34,
+   "text": "은將來에 醫學는 一大變單을 갖어 올것을 期約한다。 이偉大한醫學을創建하신분이 東武李濟馬先生이시다。"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.196,
+    0.564,
+    0.844
+   ],
+   "word_count": 35,
+   "text": "오늘날 日象醫學의存在價值는 없어도 李濟馬先生의 生涯를 아는者は 적다。그리서 非才淺識으로 史蹟文獻도없"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.206,
+    0.541,
+    0.856
+   ],
+   "word_count": 32,
+   "text": "는 多事多難한 先生の 生涯를 完全히 記錄하기는 어려우나 여기저기서 들어온 短片的記憶을 더듬어서 東武公百"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.219,
+    0.52,
+    0.5
+   ],
+   "word_count": 13,
+   "text": "二十八回誕生紀念을 맞이하여 이들을抄혀본다。"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.42,
+    0.107,
+    0.447,
+    0.278
+   ],
+   "word_count": 11,
+   "text": "東武公時代의 歷史的背景"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.09,
+    0.404,
+    0.342
+   ],
+   "word_count": 18,
+   "text": "宣祖八年 東西分黨이 始作된 以來 三百四十"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.077,
+    0.377,
+    0.342
+   ],
+   "word_count": 13,
+   "text": "年間 黨爭은 실세 없이 날로激하여 政治는"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.078,
+    0.349,
+    0.342
+   ],
+   "word_count": 13,
+   "text": "案亂때로 案亂해서 是非曲直을 가려별 主"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.077,
+    0.321,
+    0.342
+   ],
+   "word_count": 16,
+   "text": "軸을 잃어 內憂外患을 막을 能力도 餘暇도 없"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.078,
+    0.294,
+    0.342
+   ],
+   "word_count": 13,
+   "text": "었던 것이다。 또한 黨爭과 더 부러 畸形的 變態"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.244,
+    0.078,
+    0.266,
+    0.342
+   ],
+   "word_count": 14,
+   "text": "的인 政治가 있었으니 王의 信任을 쥐고 政治"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.215,
+    0.077,
+    0.237,
+    0.342
+   ],
+   "word_count": 13,
+   "text": "經濟文化軍部을 마음대로 혼드는 勢道政治"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.078,
+    0.21,
+    0.342
+   ],
+   "word_count": 13,
+   "text": "인 것이다。이는英祖末에 洪國榮을 爲始하여"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.163,
+    0.078,
+    0.185,
+    0.342
+   ],
+   "word_count": 16,
+   "text": "純祖 때 金胤淳、憲宗 때 趙氏一族에 넘어 갔다"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.133,
+    0.078,
+    0.156,
+    0.342
+   ],
+   "word_count": 12,
+   "text": "가哲宗 때 또다시 安東金氏에게로 이와 같이"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.078,
+    0.128,
+    0.342
+   ],
+   "word_count": 10,
+   "text": "政爭과 함께 엉커러지 일치락 뒤치락 混浊에"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.657,
+    0.12,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "여當時關北에서 그의 名聲이 멸쳤던 것이였"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.421,
+    0.685,
+    0.447,
+    0.784
+   ],
+   "word_count": 6,
+   "text": "東武公의 系譜"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.379,
+    0.668,
+    0.401,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "李成桂는 咸鏡道永興에서나서 비록 開國을"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.657,
+    0.375,
+    0.92
+   ],
+   "word_count": 10,
+   "text": "이루웠으나、北道사람들의 억센 氣質을 厭忌"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.323,
+    0.657,
+    0.346,
+    0.92
+   ],
+   "word_count": 11,
+   "text": "하여 人才를 登用하지않기로 方針을 세웠기때"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.657,
+    0.318,
+    0.92
+   ],
+   "word_count": 16,
+   "text": "문에 五百餘年동안 完全히 官界의 進出의 길"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.657,
+    0.291,
+    0.92
+   ],
+   "word_count": 9,
+   "text": "이 막히고 말었으니 關北 關西 사람들의 不平"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.24,
+    0.657,
+    0.263,
+    0.92
+   ],
+   "word_count": 13,
+   "text": "이 많었던 것이다。東武公은 李太祖의 先代的"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.213,
+    0.657,
+    0.236,
+    0.92
+   ],
+   "word_count": 10,
+   "text": "系譜에서 내려와 그 祖上들의 높은벼슬을 갖"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.186,
+    0.657,
+    0.208,
+    0.92
+   ],
+   "word_count": 8,
+   "text": "은바 없었으나、그다지 寒微한 家門이 아닌것"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.158,
+    0.657,
+    0.18,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "은父親이 人品과 才質이 뒤어나 文·武兩科"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.657,
+    0.151,
+    0.92
+   ],
+   "word_count": 15,
+   "text": "에 合格하여 二十歳の 若冠으로 進士가 되"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.453,
+    0.935,
+    0.536,
+    0.946
+   ],
+   "word_count": 3,
+   "text": "- 3 -"
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.778,
+    0.043,
+    0.845,
+    0.06
+   ],
+   "word_count": 1,
+   "text": "1-366"
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.076,
+    0.852,
+    0.346
+   ],
+   "word_count": 83,
+   "text": "다。東武公은 李太祖의 高祖 穆祖大王의 二男 安原大君의 十八世 忠源公의 二男 進士攀五公 의 長男으로 一八三六年(憲宗三年丁酉)陰三 月十九日午時に 咸興盤龍山아래 沙村(俗名 사 가리)에서 誕生하셨다。譚는 濟馬字는 懋平 號는 東武이시다。"
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.646,
+    0.105,
+    0.673,
+    0.208
+   ],
+   "word_count": 6,
+   "text": "東步公의 武生"
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.076,
+    0.852,
+    0.346
+   ],
+   "word_count": 53,
+   "text": "다。東武公은 李太祖의 高祖 穆祖大王의 二男 安原大君의 十八世 忠源公의 二男 進士攀五公 의 長男으로 一八三六年(憲宗 三年丁酉) 陰三月十九日午時に 咸興盤龍山아래 沙村(俗名 沙)에서 誕生하셨다。譚는 濟馬字는 懋平 號는 東武이시다。"
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.685,
+    0.369,
+    0.852,
+    0.638
+   ],
+   "word_count": 21,
+   "text": "고 하며懇請하더니마당가에매여놓고가는지라忠源公은기쁨을이기지못하여그망아지를쓰다듬고있다가감작잠을계고보니南柯一夢이라하도神奇한꿈이라누어곰곰히성각하고있을때에밖에서李進士를찾는女人의간알픈목소리가둘리며문율두드린다。"
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.076,
+    0.635,
+    0.345
+   ],
+   "word_count": 112,
+   "text": "李進士는 하루 鄉校의일로 갔다가 도라오는 길에 同僚親舊들을 만나 酒幕에서 酒宴을 열게 되었는데 그 酒幕에는 늙은 酒母가過年한 말을 데리고 있었는데 그익 人物이 天下薄色 일을 뿐아니라 精神도 은전하지 못합으로 出嫁 시킬 생각조차 못하고 늘 근심에 싸여있던터 라 젊은 선비들이 모인이 機會에 어떤手段과 方法을 써서라도 處女性을免하여 줄이라생각하고 그中 李進士를 點직어 좋은 술과酒肴를 만들어 大醉하도록 勸하였다。酒量이弱 한 李進士는 마침내 精神을 가구지 못하고 쓰"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.303,
+    0.076,
+    0.323,
+    0.343
+   ],
+   "word_count": 7,
+   "text": "리지고 말었다。同僚들이 느슨이깨기를 기다리"
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.274,
+    0.076,
+    0.298,
+    0.343
+   ],
+   "word_count": 10,
+   "text": "다가 날이 저물매 할수 없이 酒母에게 잘付"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.248,
+    0.076,
+    0.271,
+    0.343
+   ],
+   "word_count": 12,
+   "text": "託하고 제 各己 집으로 갔다。酒母는 計劃대"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.076,
+    0.244,
+    0.343
+   ],
+   "word_count": 11,
+   "text": "로 機會를 노칠세라 李進士의 누은결에自己"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.076,
+    0.216,
+    0.343
+   ],
+   "word_count": 8,
+   "text": "말을 들어보내니 드디어 여기서 關係를 맺게"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.167,
+    0.076,
+    0.189,
+    0.343
+   ],
+   "word_count": 5,
+   "text": "되었던 것이다。그린지 열달이 지난 어느날"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.076,
+    0.159,
+    0.343
+   ],
+   "word_count": 8,
+   "text": "새벽에 父 忠源公이 꿈을 구는데 - 어떤사람이"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.076,
+    0.131,
+    0.343
+   ],
+   "word_count": 7,
+   "text": "탐스런 망아지를 끌고와서 하는 말이 이 말은"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.076,
+    0.102,
+    0.343
+   ],
+   "word_count": 10,
+   "text": "濟州島에서 갓어온 龍馬인데 아무도 알어 주"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.05,
+    0.076,
+    0.073,
+    0.343
+   ],
+   "word_count": 8,
+   "text": "는 사람이 없어 貴宅으로 끌고왔으니 받아달라"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.049,
+    0.367,
+    0.852,
+    0.638
+   ],
+   "word_count": 140,
+   "text": "고하며懇請하더니마당가에매여놓고가는지라忠源公은기쁨을이기지못하여그망아지를쓰다듬고있다가감작잠을계고보니南柯一夢이라하도神奇한꿈이라누어곰곰히성각하고있을때에밖에서李進士를찾는女人의간알픈목소리가둘며문을두드린다。 急に下人올 불러나가보라하니下人이나갔다가드러오는데九尺의女人올데리고온다。 그女人은강보에쌍어안은어린아이를앞에내려놓으며하는말이이아이는李進士님의것이오니받아달라고한다。 룻히李進士를불려緣由를무르니進士는默默不答이어늘忠源公은조금前吉夢을생각하여이는普通일이아니라고생각하여即時그母子를받어드리도록하고아기의이름을꿈에본濟州島의말을따러濟馬라命名하였다。東武公은容貌가母託을하여내중에母子가같은太陽人인것을알었던것이다。 東武公의少年時節 祖父忠源公은꿈에본龍馬를記憶에두고濟馬는앞으로자라면平凡한人物이아닐것이라는생각으로온家族을모아놓고이아이는비록庶子일지라도嫡子와조금도差別을두워시는않된다고遺言을하였던것이다。그리나그時代의封建思想에한낫卑賤한술장사말의몸에서태어난濟馬를平凡한待遇를하지않었으리라가장理解와사랑을주던祖父야말로公은生涯에잊지못할愛情의感激이"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.049,
+    0.657,
+    0.852,
+    0.929
+   ],
+   "word_count": 283,
+   "text": "배속에 사무였었기 때문에 공은 末年에 孫들에게 祖父를 中始祖로 삼으라고 遺言을 하였다。公은庶子라는運命의 줄이 몸파마음 을 東譯하였으나階級的反撥은 도리어 그의 偉 大性을助長하여 주었다고 하겠다。公이 七歲 에 北道文章이라 일친는 伯父 直長公앞에서 受學을 하였는데 通事를 배울때에 한줄을 가르치면 한줄、열줄을 가르치면 열줄、 한장이 고 열장이 고 배울때뿐이고 읽는 일이 없이 終 日밖에 눈기 만하다가도 이튼날購을 할때 면 거침없이 내려외우는 才能은 敢히 누구도 그를 따를 수 없었다。 공은 어려서부터 글을 배우기 보다는 武藝를 좋아하여 自身이 東武 라는 暁를 짓고、將次 武士의 氣魄을 誇示하고자하는 野心이 가득하였던 것이다。 하루는 伯父앞에서 通事를 배우다가 項羽가 鳥江에 自刎而死하였다는 데문에서 嘔을 티 덮고 눈물을 흘리면서 蓋世之氣와 拔山之力으로도 時運에 玩弄되었구나 아! 슬으다 하며 三日間이나 厭食을 하였다하니 七歲의 어린마 음에 이런 義慎이 있었다고 함은 누구나 感嘆 하지 않을 수 없었다。 어느 여름 文章인 伯父 는 各地에 있는 弟子들과 선비들을 모아 놓고 鄉詩를 보이는데 家貧好讀書탄 詩題를 걸고 모든 선비들이 詩想에 잠겨있을때에 박에서 뛰고 눌던 東武가 돌아 오더니 試紙를 한장 얻 어가지고 直席에서 무어라고 杲杲쓰더니 내던 지고 나가버렸다。乃終 探點할때에 선비들이 東武의 급을 보고 눌냈으며 마침내 揮張壯元"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.407,
+    0.942,
+    0.491,
+    0.954
+   ],
+   "word_count": 3,
+   "text": "- 4 -"
+  },
+  {
+   "id": 57,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.096,
+    0.047,
+    0.162,
+    0.063
+   ],
+   "word_count": 1,
+   "text": "1-367"
+  },
+  {
+   "id": 58,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.858,
+    0.081,
+    0.883,
+    0.35
+   ],
+   "word_count": 8,
+   "text": "이 되었다。그때 東武公의 나이 十三歲로 글"
+  },
+  {
+   "id": 59,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.83,
+    0.082,
+    0.855,
+    0.35
+   ],
+   "word_count": 6,
+   "text": "의全首는 알수 없으나 그中に 남아있는 한首"
+  },
+  {
+   "id": 60,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.082,
+    0.826,
+    0.35
+   ],
+   "word_count": 15,
+   "text": "는山河日暮始皇局、宇宙灯深陽武廬라는 것이"
+  },
+  {
+   "id": 61,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.082,
+    0.8,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "다。이날로 公은 집을 떠나 不知去處였다고"
+  },
+  {
+   "id": 62,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.748,
+    0.082,
+    0.771,
+    0.117
+   ],
+   "word_count": 1,
+   "text": "한다。"
+  },
+  {
+   "id": 63,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.702,
+    0.113,
+    0.728,
+    0.242
+   ],
+   "word_count": 8,
+   "text": "東武公의 救國運動"
+  },
+  {
+   "id": 64,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.096,
+    0.683,
+    0.349
+   ],
+   "word_count": 11,
+   "text": "十三歲時に 情든 故郷을 떠났다하니 어린마"
+  },
+  {
+   "id": 65,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.082,
+    0.655,
+    0.349
+   ],
+   "word_count": 16,
+   "text": "음에 國家 民族 社會 家庭 諸般現實에 對한"
+  },
+  {
+   "id": 66,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.605,
+    0.082,
+    0.629,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "幻滅을 느꼈기 때문에 慎然히 집을 나섰고、"
+  },
+  {
+   "id": 67,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.082,
+    0.601,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "불타는青年時節은祖國의運命이百尺竿頭에"
+  },
+  {
+   "id": 68,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.082,
+    0.574,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "있음을痛嘆하여黨爭에만일삼고、國事들돌"
+  },
+  {
+   "id": 69,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.523,
+    0.082,
+    0.546,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "보지않는宰相들을모주리追放하고兩班이"
+  },
+  {
+   "id": 70,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.082,
+    0.518,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "나常人을莫論하고國民皆兵이되어안으로"
+  },
+  {
+   "id": 71,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.082,
+    0.487,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "는政治를잘하여保國安民을하고、밖으로는"
+  },
+  {
+   "id": 72,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.435,
+    0.082,
+    0.458,
+    0.349
+   ],
+   "word_count": 10,
+   "text": "國防을 튼튼히 하여外敵을 막어야 한다는强"
+  },
+  {
+   "id": 73,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.082,
+    0.43,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "硬한主張으로世俗이言必稱富國強兵云하니"
+  },
+  {
+   "id": 74,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.082,
+    0.4,
+    0.349
+   ],
+   "word_count": 19,
+   "text": "富國強兵之實은知其意味乎아、國有賢相然後"
+  },
+  {
+   "id": 75,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.348,
+    0.082,
+    0.371,
+    0.349
+   ],
+   "word_count": 16,
+   "text": "曰富國이요、兵有良將然後에曰強兵이라。世"
+  },
+  {
+   "id": 76,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.319,
+    0.082,
+    0.342,
+    0.349
+   ],
+   "word_count": 14,
+   "text": "에豈無賢相良將이리요만은鳴呼라、賢相良"
+  },
+  {
+   "id": 77,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.291,
+    0.082,
+    0.314,
+    0.349
+   ],
+   "word_count": 9,
+   "text": "將者何處求得乎리요、나라에 어진재상이없"
+  },
+  {
+   "id": 78,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.264,
+    0.082,
+    0.287,
+    0.349
+   ],
+   "word_count": 7,
+   "text": "으니政治를 잘할수..없으며 이름난 장수가"
+  },
+  {
+   "id": 79,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.234,
+    0.082,
+    0.256,
+    0.349
+   ],
+   "word_count": 4,
+   "text": "었으니 어찌敵을막을수있으리라그러니종"
+  },
+  {
+   "id": 80,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.082,
+    0.227,
+    0.349
+   ],
+   "word_count": 8,
+   "text": "은사람을起用하여 나라를 바로잡을 것을屢"
+  },
+  {
+   "id": 81,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.174,
+    0.082,
+    0.197,
+    0.349
+   ],
+   "word_count": 12,
+   "text": "次上疏하였으나政府は一壺도反應이 없으며"
+  },
+  {
+   "id": 82,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.082,
+    0.167,
+    0.349
+   ],
+   "word_count": 16,
+   "text": "國勢는日益漸衰하여가고百姓은死地陷之하"
+  },
+  {
+   "id": 83,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.082,
+    0.138,
+    0.349
+   ],
+   "word_count": 17,
+   "text": "니公은長嘆息、三千里江山을流離漂浪하여"
+  },
+  {
+   "id": 84,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.082,
+    0.11,
+    0.272
+   ],
+   "word_count": 8,
+   "text": "그의青春時節을 보내고 말었다。"
+  },
+  {
+   "id": 85,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.858,
+    0.402,
+    0.883,
+    0.501
+   ],
+   "word_count": 6,
+   "text": "芸菴과 東武公"
+  },
+  {
+   "id": 86,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.385,
+    0.841,
+    0.64
+   ],
+   "word_count": 17,
+   "text": "芸菴은 東武公보다三十餘年前人物로咸興"
+  },
+  {
+   "id": 87,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.374,
+    0.812,
+    0.64
+   ],
+   "word_count": 16,
+   "text": "地方에서朱、韓、李、朴氏等이權勢있는家"
+  },
+  {
+   "id": 88,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.762,
+    0.374,
+    0.786,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "門으로芸菴은韓門에서나온名賢으로號는"
+  },
+  {
+   "id": 89,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.734,
+    0.374,
+    0.758,
+    0.64
+   ],
+   "word_count": 15,
+   "text": "芸菴이요、諱는錫地이다。東武公이三十歲前"
+  },
+  {
+   "id": 90,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.704,
+    0.374,
+    0.727,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "後에咸興서定平으로가던途中피로하여어"
+  },
+  {
+   "id": 91,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.374,
+    0.699,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "면旅舍에서暫間 쉬게 되었다。그집의사랑"
+  },
+  {
+   "id": 92,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.374,
+    0.671,
+    0.64
+   ],
+   "word_count": 5,
+   "text": "방 아래목 귀여진壁에다글씨는종이를발릿"
+  },
+  {
+   "id": 93,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.62,
+    0.374,
+    0.643,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "는데 有心히보니 俠書도 있고 하여 보기에錯"
+  },
+  {
+   "id": 94,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.374,
+    0.616,
+    0.64
+   ],
+   "word_count": 11,
+   "text": "雜하나、句節마다別스러운 말이많이普通文"
+  },
+  {
+   "id": 95,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.374,
+    0.587,
+    0.64
+   ],
+   "word_count": 12,
+   "text": "章이 아니거늘主人에게諒解를 얻어 물을 뿌"
+  },
+  {
+   "id": 96,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.374,
+    0.559,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "리고、그종이를 메서 말린後에 詳細히보니"
+  },
+  {
+   "id": 97,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.374,
+    0.533,
+    0.64
+   ],
+   "word_count": 6,
+   "text": "참으로貴중한글이라、그래서그집主人에게"
+  },
+  {
+   "id": 98,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.374,
+    0.505,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "물으니祖父가學問이높으신분으로이에對"
+  },
+  {
+   "id": 99,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.374,
+    0.478,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "한原本이 있으나 아무에게도 보여서는 안된"
+  },
+  {
+   "id": 100,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.427,
+    0.374,
+    0.449,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "다고遺言을 하였기 때문에 보여줄 수 없다고"
+  },
+  {
+   "id": 101,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.374,
+    0.422,
+    0.64
+   ],
+   "word_count": 7,
+   "text": "한다。그러나이冊이나온後五十年이·지나"
+  },
+  {
+   "id": 102,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.374,
+    0.392,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "면世上에 내 놓을 수 있다고 하는데 그분의"
+  },
+  {
+   "id": 103,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.339,
+    0.374,
+    0.362,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "年代를對照하여본즉이미五十年이지났다。"
+  },
+  {
+   "id": 104,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.374,
+    0.334,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "主人에게懇請하여 꼭 그原本을 보도록 하여"
+  },
+  {
+   "id": 105,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.374,
+    0.306,
+    0.64
+   ],
+   "word_count": 10,
+   "text": "달라고하니主人도東武公의人格을 짐작할"
+  },
+  {
+   "id": 106,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.374,
+    0.278,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "뿐 아니라 아무리祖父の家傳之貴書라도自身"
+  },
+  {
+   "id": 107,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.226,
+    0.374,
+    0.249,
+    0.64
+   ],
+   "word_count": 8,
+   "text": "이알지못하는것을 이런機會에發表함이움"
+  },
+  {
+   "id": 108,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.198,
+    0.374,
+    0.221,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "다고생각하여東武公에게一個月期限付로貸"
+  },
+  {
+   "id": 109,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.171,
+    0.374,
+    0.194,
+    0.475
+   ],
+   "word_count": 3,
+   "text": "與하였던 것이다。"
+  },
+  {
+   "id": 110,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.386,
+    0.165,
+    0.64
+   ],
+   "word_count": 13,
+   "text": "그로서門徒中韓昌淵에게命하여轉記케한"
+  },
+  {
+   "id": 111,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.113,
+    0.374,
+    0.136,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "後原本을返還하였으니이冊이芸菴韓錫地"
+  },
+  {
+   "id": 112,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.374,
+    0.11,
+    0.64
+   ],
+   "word_count": 16,
+   "text": "著明善錄(一八四九年正祖己酉)으로世上에"
+  },
+  {
+   "id": 113,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.858,
+    0.659,
+    0.883,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "알려진 것이다。東武公이 이冊에서 놀랜것은"
+  },
+  {
+   "id": 114,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.829,
+    0.66,
+    0.855,
+    0.928
+   ],
+   "word_count": 18,
+   "text": "李朝五百年性理學(宋學、道學、理學)이程"
+  },
+  {
+   "id": 115,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.802,
+    0.66,
+    0.826,
+    0.928
+   ],
+   "word_count": 16,
+   "text": "氏兄弟、朱熹等的空理空論에執着하여"
+  },
+  {
+   "id": 116,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.775,
+    0.66,
+    0.8,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "觀念的思考만을能事로삼던固陋한學風을"
+  },
+  {
+   "id": 117,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.748,
+    0.66,
+    0.772,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "餘地없이批判하였으니萬一일지기世上에"
+  },
+  {
+   "id": 118,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.72,
+    0.66,
+    0.744,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "알려졌다면,斯文亂賊으로 물릴 수 밖에 없었"
+  },
+  {
+   "id": 119,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.692,
+    0.66,
+    0.716,
+    0.928
+   ],
+   "word_count": 11,
+   "text": "던 것이다。그리기 때문에芸菴이五十年後에"
+  },
+  {
+   "id": 120,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.663,
+    0.66,
+    0.686,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "世上에 알리라고遺言한 것도 이런意味인것"
+  },
+  {
+   "id": 121,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.672,
+    0.623,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "芸菴은當時名賢이요、國文學、特히 한글"
+  },
+  {
+   "id": 122,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.66,
+    0.596,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "研究에도造詣가 깊었으며 그의文集도 많았"
+  },
+  {
+   "id": 123,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.66,
+    0.567,
+    0.928
+   ],
+   "word_count": 15,
+   "text": "다고 한다。東武公은來年에芸菴이出生한"
+  },
+  {
+   "id": 124,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.66,
+    0.54,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "(俗名、무푸레담、現在는 발) 곳에 가서 三靈"
+  },
+  {
+   "id": 125,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.49,
+    0.66,
+    0.513,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "夜를留하면서山水와地形等を살피며名人"
+  },
+  {
+   "id": 126,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.461,
+    0.66,
+    0.485,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "이난精氣를探知하였다고 한다。東武公이明"
+  },
+  {
+   "id": 127,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.434,
+    0.66,
+    0.457,
+    0.928
+   ],
+   "word_count": 11,
+   "text": "善錄을 詠하기를 文彩에 흐르기쉽고 뜻에疎"
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.405,
+    0.66,
+    0.428,
+    0.928
+   ],
+   "word_count": 10,
+   "text": "忽히할弊가있으나、그러나、芸菴은果然朝"
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.376,
+    0.66,
+    0.4,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "鮮의第一人者이라고 하였다。生前에 두분이"
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.347,
+    0.66,
+    0.37,
+    0.928
+   ],
+   "word_count": 12,
+   "text": "親交가 있었던 바도 아니나、學門에尊敬하였"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.316,
+    0.66,
+    0.339,
+    0.928
+   ],
+   "word_count": 13,
+   "text": "을분으로壽世保元に門徒들이芸菴淵源이라"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.287,
+    0.66,
+    0.311,
+    0.928
+   ],
+   "word_count": 6,
+   "text": "고記入한것을잘못된것이여서東武公의"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.256,
+    0.66,
+    0.28,
+    0.907
+   ],
+   "word_count": 9,
+   "text": "學問을 흐려놓을 憂慮가 있다고 생각한다。"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.228,
+    0.671,
+    0.252,
+    0.925
+   ],
+   "word_count": 6,
+   "text": "芸菴과더부러또한사람의尊敬한분이있으"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.2,
+    0.659,
+    0.223,
+    0.925
+   ],
+   "word_count": 12,
+   "text": "니全南長城郡에奇蘆沙라는분인데(本名奇"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.172,
+    0.659,
+    0.196,
+    0.918
+   ],
+   "word_count": 6,
+   "text": "정기)언제 어디서 사권지는 알 수 없으나、"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.659,
+    0.168,
+    0.925
+   ],
+   "word_count": 15,
+   "text": "彼此來往이頻頻하였으며學問과思想이共"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.115,
+    0.66,
+    0.138,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "通되었으니奇蘆沙도當時名賢이었다고한"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.449,
+    0.941,
+    0.53,
+    0.953
+   ],
+   "word_count": 3,
+   "text": "- 5 -"
+  },
+  {
+   "id": 140,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.776,
+    0.04,
+    0.841,
+    0.055
+   ],
+   "word_count": 1,
+   "text": "1-368"
+  },
+  {
+   "id": 141,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.834,
+    0.103,
+    0.862,
+    0.202
+   ],
+   "word_count": 2,
+   "text": "東武公의 官職"
+  },
+  {
+   "id": 142,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.79,
+    0.089,
+    0.816,
+    0.34
+   ],
+   "word_count": 14,
+   "text": "公이 晚年에 武衛都統炭 金箕陽과 親交가"
+  },
+  {
+   "id": 143,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.076,
+    0.788,
+    0.34
+   ],
+   "word_count": 8,
+   "text": "두더워 恒常 그의집에 留居하고 있었다는데"
+  },
+  {
+   "id": 144,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.737,
+    0.076,
+    0.761,
+    0.34
+   ],
+   "word_count": 8,
+   "text": "箕陽은 東武의 人物이 偉大함을 알어 王에게"
+  },
+  {
+   "id": 145,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.076,
+    0.735,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "推薦하여 費用을 중용하였다。하로는 東武公"
+  },
+  {
+   "id": 146,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.684,
+    0.076,
+    0.708,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "이 箕陽의 아들을 불러 白玉冠子를 사오라命"
+  },
+  {
+   "id": 147,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.658,
+    0.076,
+    0.682,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "한다。 그래서 即時나가 白玉冠子를 사다리"
+  },
+  {
+   "id": 148,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.632,
+    0.076,
+    0.655,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "니 손수 角冠子를 떼더니 玉冠子를 단다。箕"
+  },
+  {
+   "id": 149,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.603,
+    0.076,
+    0.627,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "陽의 아들은 異常하게 여겨 저분이 인제 玉堂"
+  },
+  {
+   "id": 150,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.576,
+    0.076,
+    0.599,
+    0.34
+   ],
+   "word_count": 6,
+   "text": "이웠길래 玉冠子를 다나하고、유심히보니달"
+  },
+  {
+   "id": 151,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.076,
+    0.572,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "던 玉冠字를 도루 떼며 『되겠니』하고 혼자 중"
+  },
+  {
+   "id": 152,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.076,
+    0.544,
+    0.34
+   ],
+   "word_count": 8,
+   "text": "얼거리더니 角冠字를 단다。연유를 물을 수도"
+  },
+  {
+   "id": 153,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.076,
+    0.516,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "없군하여駭怪하게 생각하다가自己父가闕"
+  },
+  {
+   "id": 154,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.076,
+    0.487,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "내에서 나오려 그날된事由를仔細히說明하"
+  },
+  {
+   "id": 155,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.076,
+    0.46,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "니 箕陽은 깜작놀라며事實은 오늘 堂上에서"
+  },
+  {
+   "id": 156,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.076,
+    0.43,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "東武를 부르타는 教旨를 쓰다가 한大臣이 東"
+  },
+  {
+   "id": 157,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.378,
+    0.076,
+    0.401,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "武를 한번 對해본 然後에 부르심이 可하다하"
+  },
+  {
+   "id": 158,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.349,
+    0.076,
+    0.372,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "는 意見이 있으므로 王도 울지여겨 中止하였"
+  },
+  {
+   "id": 159,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.076,
+    0.344,
+    0.34
+   ],
+   "word_count": 9,
+   "text": "으니 東武公은 이디 그일을 알었던 것이었구"
+  },
+  {
+   "id": 160,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.076,
+    0.316,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "나 하고 感嘆하며 곧 東武公앞에 나아가서 조"
+  },
+  {
+   "id": 161,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.076,
+    0.289,
+    0.34
+   ],
+   "word_count": 9,
+   "text": "금있으면 金議政의 전같이 울터이니 이는王"
+  },
+  {
+   "id": 162,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.076,
+    0.261,
+    0.34
+   ],
+   "word_count": 9,
+   "text": "의 傳教이 오래 아니 간수 없읍니다 하고 막"
+  },
+  {
+   "id": 163,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.211,
+    0.076,
+    0.234,
+    0.34
+   ],
+   "word_count": 9,
+   "text": "말늘 마치자 御命의 傳教가 내려왔다。빨리"
+  },
+  {
+   "id": 164,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.183,
+    0.076,
+    0.206,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "일어서 箕陽의 아들을 帶同하고、金議政의 집"
+  },
+  {
+   "id": 165,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.156,
+    0.076,
+    0.179,
+    0.34
+   ],
+   "word_count": 11,
+   "text": "에 들어가니 金議政은 文冠에 기대어 앉은채"
+  },
+  {
+   "id": 166,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.128,
+    0.076,
+    0.151,
+    0.34
+   ],
+   "word_count": 10,
+   "text": "로 東武의 위와 아래를 흩어 초더니 이리 내려"
+  },
+  {
+   "id": 167,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.076,
+    0.122,
+    0.34
+   ],
+   "word_count": 14,
+   "text": "오게 하며 勤한다。九尺三身의 東武公은 뺐였"
+  },
+  {
+   "id": 168,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.076,
+    0.095,
+    0.34
+   ],
+   "word_count": 7,
+   "text": "이서서 아무대구도 아니하고 壁만 쳐다 보고"
+  },
+  {
+   "id": 169,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.365,
+    0.87,
+    0.628
+   ],
+   "word_count": 6,
+   "text": "섰으니 다시 이리 내려오게 한다。들은 척도"
+  },
+  {
+   "id": 170,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.817,
+    0.365,
+    0.842,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "않고、만전란 보고 있으니 그때에야 金議政은"
+  },
+  {
+   "id": 171,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.365,
+    0.814,
+    0.628
+   ],
+   "word_count": 9,
+   "text": "東武의 爲人이 만관치 암음을 알고、일어나、"
+  },
+  {
+   "id": 172,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.365,
+    0.787,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "衣冠을 갖추고 이리 내려 오시오、하니 그대"
+  },
+  {
+   "id": 173,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.365,
+    0.761,
+    0.628
+   ],
+   "word_count": 12,
+   "text": "에야 公은 徐徐히 내려가 절을 하고 人事를"
+  },
+  {
+   "id": 174,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.711,
+    0.365,
+    0.734,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "드렸다。金議政은 묻기를 이 難局을 救할 수"
+  },
+  {
+   "id": 175,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.684,
+    0.365,
+    0.707,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "있는 妙策이 있거던 말해 주기바란다고 하니"
+  },
+  {
+   "id": 176,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.656,
+    0.365,
+    0.679,
+    0.628
+   ],
+   "word_count": 15,
+   "text": "公은 鄭重히 對答하기를 奸臣이 朝廷안에 滿"
+  },
+  {
+   "id": 177,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.627,
+    0.365,
+    0.65,
+    0.628
+   ],
+   "word_count": 12,
+   "text": "坐하였으니 大砲를 大漢門 안에 걸어 놓는 것이"
+  },
+  {
+   "id": 178,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.365,
+    0.619,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "上策이 올시다하고 두말 없이 일어나 물러나오"
+  },
+  {
+   "id": 179,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.365,
+    0.591,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "니 金議政과 결에 있던 箕陽의 아들은 이 말을"
+  },
+  {
+   "id": 180,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.365,
+    0.562,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "듣고 啞然失仰을 하지 않을 수 없었다。이 뜻"
+  },
+  {
+   "id": 181,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.365,
+    0.532,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "은、奸臣들을 모조리 없애야 한다는 것이다。"
+  },
+  {
+   "id": 182,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.365,
+    0.504,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "집으로 돌아온 箕陽의 아들은 이 事實을 아비"
+  },
+  {
+   "id": 183,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.447,
+    0.365,
+    0.47,
+    0.628
+   ],
+   "word_count": 9,
+   "text": "에게 告하니 箕陽은 얼굴이 파리지며 인제는"
+  },
+  {
+   "id": 184,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.365,
+    0.442,
+    0.628
+   ],
+   "word_count": 7,
+   "text": "꼼짝 없이 죽었구나 하고 안절부절을 하고 있"
+  },
+  {
+   "id": 185,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.365,
+    0.414,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "음에 東武公은 泰然自若 누어 잡이 들고 있었"
+  },
+  {
+   "id": 186,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.365,
+    0.385,
+    0.628
+   ],
+   "word_count": 11,
+   "text": "다。이튿날 아침 箕陽은不安焦燥한 마음으로"
+  },
+  {
+   "id": 187,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.365,
+    0.357,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "御前に 待罪하고자 入闕을 하니 이미 金議政"
+  },
+  {
+   "id": 188,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.365,
+    0.329,
+    0.628
+   ],
+   "word_count": 14,
+   "text": "이 御前に 엽드려 告하기를 東武는、北道人이"
+  },
+  {
+   "id": 189,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.365,
+    0.301,
+    0.628
+   ],
+   "word_count": 10,
+   "text": "타 사투리가 甚하여 臣이 귀가 어두워서 意思"
+  },
+  {
+   "id": 190,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.249,
+    0.365,
+    0.272,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "疏通이 잘 안되었아 으니 다은 機會에 仔細히"
+  },
+  {
+   "id": 191,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.219,
+    0.365,
+    0.242,
+    0.628
+   ],
+   "word_count": 9,
+   "text": "알어 올리겠읍니다 하고 事實대로 告하지 아"
+  },
+  {
+   "id": 192,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.189,
+    0.365,
+    0.212,
+    0.628
+   ],
+   "word_count": 9,
+   "text": "니하니 金箕陽은 목이 달어나는 줄 알었다가"
+  },
+  {
+   "id": 193,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.159,
+    0.365,
+    0.182,
+    0.628
+   ],
+   "word_count": 12,
+   "text": "金議政이 智慧있는 答辨에 이제는 살었구나하"
+  },
+  {
+   "id": 194,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.365,
+    0.154,
+    0.524
+   ],
+   "word_count": 3,
+   "text": "고、큰숨을 내쉬었다 한다。"
+  },
+  {
+   "id": 195,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.381,
+    0.125,
+    0.63
+   ],
+   "word_count": 14,
+   "text": "그러나 箕陽은 東武公의 人物이 偉大함을"
+  },
+  {
+   "id": 196,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.367,
+    0.096,
+    0.63
+   ],
+   "word_count": 12,
+   "text": "아껴 여러차례 進言을 하여 丙戌년에 別選武"
+  },
+  {
+   "id": 197,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.843,
+    0.651,
+    0.868,
+    0.915
+   ],
+   "word_count": 16,
+   "text": "科에 登用하여 武衛將을 거처 鎮海縣監을 除"
+  },
+  {
+   "id": 198,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.651,
+    0.839,
+    0.879
+   ],
+   "word_count": 13,
+   "text": "授하고 兼하여 兵馬節度使에 任命되다。"
+  },
+  {
+   "id": 199,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.651,
+    0.811,
+    0.914
+   ],
+   "word_count": 15,
+   "text": "當時 公의 時年 五十요。高宗二十三年이"
+  },
+  {
+   "id": 200,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.761,
+    0.651,
+    0.784,
+    0.914
+   ],
+   "word_count": 12,
+   "text": "다。그러나 公은 이런 官職에 滿足할 理없고"
+  },
+  {
+   "id": 201,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.733,
+    0.651,
+    0.756,
+    0.914
+   ],
+   "word_count": 14,
+   "text": "그의 野心에는 兵曹判書라도 하여 國政을 바"
+  },
+  {
+   "id": 202,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.704,
+    0.651,
+    0.727,
+    0.914
+   ],
+   "word_count": 11,
+   "text": "토잡아 보겠다는 抱負였음으로 鎮海縣監在職"
+  },
+  {
+   "id": 203,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.676,
+    0.651,
+    0.7,
+    0.914
+   ],
+   "word_count": 16,
+   "text": "時에는,政事보다 醫術로 衆生을 救濟한 功이"
+  },
+  {
+   "id": 204,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.616,
+    0.679,
+    0.64,
+    0.778
+   ],
+   "word_count": 6,
+   "text": "崔文焕의 北叛"
+  },
+  {
+   "id": 205,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.58,
+    0.662,
+    0.603,
+    0.915
+   ],
+   "word_count": 18,
+   "text": "高宗丙申年春에 江原道 平康陣에 召募軍官"
+  },
+  {
+   "id": 206,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.651,
+    0.575,
+    0.915
+   ],
+   "word_count": 14,
+   "text": "으로 있던 崔文焕이란 者가、假稱奉勅이라 하"
+  },
+  {
+   "id": 207,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.651,
+    0.547,
+    0.915
+   ],
+   "word_count": 14,
+   "text": "여 咸興에 와서 當時 元山에 駐屯하고 있는"
+  },
+  {
+   "id": 208,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.651,
+    0.52,
+    0.915
+   ],
+   "word_count": 15,
+   "text": "日兵守備隊를 친다는 虛勢를 부리어 觀察使代"
+  },
+  {
+   "id": 209,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.651,
+    0.487,
+    0.915
+   ],
+   "word_count": 16,
+   "text": "理、參書官、蔭裕信과 主事 皮、李누사람을"
+  },
+  {
+   "id": 210,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.436,
+    0.651,
+    0.459,
+    0.915
+   ],
+   "word_count": 14,
+   "text": "죽이고、不良輩들을 叫合하고 平康陣의 軍隊"
+  },
+  {
+   "id": 211,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.651,
+    0.429,
+    0.915
+   ],
+   "word_count": 12,
+   "text": "와 呼應하여 謀叛을 하려고 하였다。政府는"
+  },
+  {
+   "id": 212,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.38,
+    0.651,
+    0.402,
+    0.915
+   ],
+   "word_count": 12,
+   "text": "손별 거률이 없고事態는急迫하여 지배 東武"
+  },
+  {
+   "id": 213,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.651,
+    0.375,
+    0.915
+   ],
+   "word_count": 13,
+   "text": "公은 마침 學喪中이었으나 大義를 爲하여 起"
+  },
+  {
+   "id": 214,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.651,
+    0.348,
+    0.915
+   ],
+   "word_count": 17,
+   "text": "服出師를 하고 祠堂에 告別한 後非常한 覺悟"
+  },
+  {
+   "id": 215,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.297,
+    0.651,
+    0.32,
+    0.915
+   ],
+   "word_count": 16,
+   "text": "토 吏令、金致永과 本部안전 金桂柱을 들리"
+  },
+  {
+   "id": 216,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.27,
+    0.651,
+    0.293,
+    0.915
+   ],
+   "word_count": 14,
+   "text": "謀議한 後에 軍器庫로 가서 門을 열어보니 무"
+  },
+  {
+   "id": 217,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.651,
+    0.265,
+    0.915
+   ],
+   "word_count": 4,
+   "text": "쇠도티께 몇자루、황、방망이 몇개밖에 없음"
+  },
+  {
+   "id": 218,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.214,
+    0.651,
+    0.237,
+    0.915
+   ],
+   "word_count": 6,
+   "text": "으로 기가막혀 맨주먹으르 싸울수도 없고 하"
+  },
+  {
+   "id": 219,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.651,
+    0.218,
+    0.915
+   ],
+   "word_count": 10,
+   "text": "여 생각하다가 그질로 鎮撫廳에 들트니 崔文"
+  },
+  {
+   "id": 220,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.651,
+    0.191,
+    0.915
+   ],
+   "word_count": 13,
+   "text": "焕이 郑廳에 있다는 말을 듣고 急히 封書를써"
+  },
+  {
+   "id": 221,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.651,
+    0.172,
+    0.915
+   ],
+   "word_count": 13,
+   "text": "서 李應鼎에게 시켜 崔文焕에게 傳達하였다。"
+  },
+  {
+   "id": 222,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.651,
+    0.142,
+    0.915
+   ],
+   "word_count": 14,
+   "text": "封書를 받은 崔文焕은 들어보니『崔文焕下捕"
+  },
+  {
+   "id": 223,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.651,
+    0.115,
+    0.917
+   ],
+   "word_count": 9,
+   "text": "幽이란 여섯자가 씨있다。그대 文焕은、平康"
+  },
+  {
+   "id": 224,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.427,
+    0.93,
+    0.509,
+    0.942
+   ],
+   "word_count": 3,
+   "text": "- 6 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "1-365\n\n## (綜 說)\n\n# 東 武 李 濟 馬 傳\n\n## 洪 淳 用\n\n**머 리 달**\n\n今年陰三月十九日東武李濟馬先生百二十八回誕生日이다。우리나라에 산文化가 있다면 두가지를 들수있으\n\n니 하나는 世宗大王의 한글이요、또 하나는 東武先生의 四象醫學일 것이다。 이는 우리의固有한民族文化로世\n\n주에 貢獻할 수 있으며 千秋萬代 기타 빛날 깃이다。日象醫學은 歷史的遺物이니며 人間體質의 不可變의 眞理\n\n로心理、生理、病理、藥理의 새로운紀方을 이루웠다고 하겠다。비록 우리는 初步的知識에 고치있으나 멀지않\n\n은將來에 醫學는 一大變單을 갖어 올것을 期約한다。 이偉大한醫學을創建하신분이 東武李濟馬先生이시다。\n\n오늘날 日象醫學의存在價值는 없어도 李濟馬先生의 生涯를 아는者は 적다。그리서 非才淺識으로 史蹟文獻도없\n\n는 多事多難한 先生の 生涯를 完全히 記錄하기는 어려우나 여기저기서 들어온 短片的記憶을 더듬어서 東武公百\n\n二十八回誕生紀念을 맞이하여 이들을抄혀본다。\n\n## **東武公時代의 歷史的背景**\n\n宣祖八年 東西分黨이 始作된 以來 三百四十\n\n年間 黨爭은 실세 없이 날로激하여 政治는\n\n案亂때로 案亂해서 是非曲直을 가려별 主\n\n軸을 잃어 內憂外患을 막을 能力도 餘暇도 없\n\n었던 것이다。 또한 黨爭과 더 부러 畸形的 變態\n\n的인 政治가 있었으니 王의 信任을 쥐고 政治\n\n經濟文化軍部을 마음대로 혼드는 勢道政治\n\n인 것이다。이는英祖末에 洪國榮을 爲始하여\n\n純祖 때 金胤淳、憲宗 때 趙氏一族에 넘어 갔다\n\n가哲宗 때 또다시 安東金氏에게로 이와 같이\n\n政爭과 함께 엉커러지 일치락 뒤치락 混浊에\n\n여當時關北에서 그의 名聲이 멸쳤던 것이였\n\n## **東武公의 系譜**\n\n李成桂는 咸鏡道永興에서나서 비록 開國을\n\n이루웠으나、北道사람들의 억센 氣質을 厭忌\n\n하여 人才를 登用하지않기로 方針을 세웠기때\n\n문에 五百餘年동안 完全히 官界의 進出의 길\n\n이 막히고 말었으니 關北 關西 사람들의 不平\n\n이 많었던 것이다。東武公은 李太祖의 先代的\n\n系譜에서 내려와 그 祖上들의 높은벼슬을 갖\n\n은바 없었으나、그다지 寒微한 家門이 아닌것\n\n은父親이 人品과 才質이 뒤어나 文·武兩科\n\n에 合格하여 二十歳の 若冠으로 進士가 되\n\n- 3 -\n\n**1-366**\n\n다。東武公은 李太祖의 高祖 穆祖大王의 二男 安原大君의 十八世 忠源公의 二男 進士攀五公 의 長男으로 一八三六年(憲宗三年丁酉)陰三 月十九日午時に 咸興盤龍山아래 沙村(俗名 사 가리)에서 誕生하셨다。譚는 濟馬字는 懋平 號는 東武이시다。\n\n### 東步公의 武生\n\n다。東武公은 李太祖의 高祖 穆祖大王의 二男 安原大君의 十八世 忠源公의 二男 進士攀五公 의 長男으로 一八三六年(憲宗 三年丁酉) 陰三月十九日午時に 咸興盤龍山아래 沙村(俗名 沙)에서 誕生하셨다。譚는 濟馬字는 懋平 號는 東武이시다。\n\n고 하며懇請하더니마당가에매여놓고가는지라忠源公은기쁨을이기지못하여그망아지를쓰다듬고있다가감작잠을계고보니南柯一夢이라하도神奇한꿈이라누어곰곰히성각하고있을때에밖에서李進士를찾는女人의간알픈목소리가둘리며문율두드린다。\n\n李進士는 하루 鄉校의일로 갔다가 도라오는 길에 同僚親舊들을 만나 酒幕에서 酒宴을 열게 되었는데 그 酒幕에는 늙은 酒母가過年한 말을 데리고 있었는데 그익 人物이 天下薄色 일을 뿐아니라 精神도 은전하지 못합으로 出嫁 시킬 생각조차 못하고 늘 근심에 싸여있던터 라 젊은 선비들이 모인이 機會에 어떤手段과 方法을 써서라도 處女性을免하여 줄이라생각하고 그中 李進士를 點직어 좋은 술과酒肴를 만들어 大醉하도록 勸하였다。酒量이弱 한 李進士는 마침내 精神을 가구지 못하고 쓰\n\n리지고 말었다。同僚들이 느슨이깨기를 기다리\n\n다가 날이 저물매 할수 없이 酒母에게 잘付\n\n託하고 제 各己 집으로 갔다。酒母는 計劃대\n\n로 機會를 노칠세라 李進士의 누은결에自己\n\n말을 들어보내니 드디어 여기서 關係를 맺게\n\n되었던 것이다。그린지 열달이 지난 어느날\n\n새벽에 父 忠源公이 꿈을 구는데 - 어떤사람이\n\n탐스런 망아지를 끌고와서 하는 말이 이 말은\n\n濟州島에서 갓어온 龍馬인데 아무도 알어 주\n\n는 사람이 없어 貴宅으로 끌고왔으니 받아달라\n\n고하며懇請하더니마당가에매여놓고가는지라忠源公은기쁨을이기지못하여그망아지를쓰다듬고있다가감작잠을계고보니南柯一夢이라하도神奇한꿈이라누어곰곰히성각하고있을때에밖에서李進士를찾는女人의간알픈목소리가둘며문을두드린다。 急に下人올 불러나가보라하니下人이나갔다가드러오는데九尺의女人올데리고온다。 그女人은강보에쌍어안은어린아이를앞에내려놓으며하는말이이아이는李進士님의것이오니받아달라고한다。 룻히李進士를불려緣由를무르니進士는默默不答이어늘忠源公은조금前吉夢을생각하여이는普通일이아니라고생각하여即時그母子를받어드리도록하고아기의이름을꿈에본濟州島의말을따러濟馬라命名하였다。東武公은容貌가母託을하여내중에母子가같은太陽人인것을알었던것이다。 東武公의少年時節 祖父忠源公은꿈에본龍馬를記憶에두고濟馬는앞으로자라면平凡한人物이아닐것이라는생각으로온家族을모아놓고이아이는비록庶子일지라도嫡子와조금도差別을두워시는않된다고遺言을하였던것이다。그리나그時代의封建思想에한낫卑賤한술장사말의몸에서태어난濟馬를平凡한待遇를하지않었으리라가장理解와사랑을주던祖父야말로公은生涯에잊지못할愛情의感激이\n\n배속에 사무였었기 때문에 공은 末年에 孫들에게 祖父를 中始祖로 삼으라고 遺言을 하였다。公은庶子라는運命의 줄이 몸파마음 을 東譯하였으나階級的反撥은 도리어 그의 偉 大性을助長하여 주었다고 하겠다。公이 七歲 에 北道文章이라 일친는 伯父 直長公앞에서 受學을 하였는데 通事를 배울때에 한줄을 가르치면 한줄、열줄을 가르치면 열줄、 한장이 고 열장이 고 배울때뿐이고 읽는 일이 없이 終 日밖에 눈기 만하다가도 이튼날購을 할때 면 거침없이 내려외우는 才能은 敢히 누구도 그를 따를 수 없었다。 공은 어려서부터 글을 배우기 보다는 武藝를 좋아하여 自身이 東武 라는 暁를 짓고、將次 武士의 氣魄을 誇示하고자하는 野心이 가득하였던 것이다。 하루는 伯父앞에서 通事를 배우다가 項羽가 鳥江에 自刎而死하였다는 데문에서 嘔을 티 덮고 눈물을 흘리면서 蓋世之氣와 拔山之力으로도 時運에 玩弄되었구나 아! 슬으다 하며 三日間이나 厭食을 하였다하니 七歲의 어린마 음에 이런 義慎이 있었다고 함은 누구나 感嘆 하지 않을 수 없었다。 어느 여름 文章인 伯父 는 各地에 있는 弟子들과 선비들을 모아 놓고 鄉詩를 보이는데 家貧好讀書탄 詩題를 걸고 모든 선비들이 詩想에 잠겨있을때에 박에서 뛰고 눌던 東武가 돌아 오더니 試紙를 한장 얻 어가지고 直席에서 무어라고 杲杲쓰더니 내던 지고 나가버렸다。乃終 探點할때에 선비들이 東武의 급을 보고 눌냈으며 마침내 揮張壯元\n\n- 4 -\n\n**1-367**\n\n이 되었다。그때 東武公의 나이 十三歲로 글\n\n의全首는 알수 없으나 그中に 남아있는 한首\n\n는山河日暮始皇局、宇宙灯深陽武廬라는 것이\n\n다。이날로 公은 집을 떠나 不知去處였다고\n\n한다。\n\n## 東武公의 救國運動\n\n十三歲時に 情든 故郷을 떠났다하니 어린마\n\n음에 國家 民族 社會 家庭 諸般現實에 對한\n\n幻滅을 느꼈기 때문에 慎然히 집을 나섰고、\n\n불타는青年時節은祖國의運命이百尺竿頭에\n\n있음을痛嘆하여黨爭에만일삼고、國事들돌\n\n보지않는宰相들을모주리追放하고兩班이\n\n나常人을莫論하고國民皆兵이되어안으로\n\n는政治를잘하여保國安民을하고、밖으로는\n\n國防을 튼튼히 하여外敵을 막어야 한다는强\n\n硬한主張으로世俗이言必稱富國強兵云하니\n\n富國強兵之實은知其意味乎아、國有賢相然後\n\n曰富國이요、兵有良將然後에曰強兵이라。世\n\n에豈無賢相良將이리요만은鳴呼라、賢相良\n\n將者何處求得乎리요、나라에 어진재상이없\n\n으니政治를 잘할수..없으며 이름난 장수가\n\n었으니 어찌敵을막을수있으리라그러니종\n\n은사람을起用하여 나라를 바로잡을 것을屢\n\n次上疏하였으나政府は一壺도反應이 없으며\n\n國勢는日益漸衰하여가고百姓은死地陷之하\n\n니公은長嘆息、三千里江山을流離漂浪하여\n\n그의青春時節을 보내고 말었다。\n\n## 芸菴과 東武公\n\n芸菴은 東武公보다三十餘年前人物로咸興\n\n地方에서朱、韓、李、朴氏等이權勢있는家\n\n門으로芸菴은韓門에서나온名賢으로號는\n\n芸菴이요、諱는錫地이다。東武公이三十歲前\n\n後에咸興서定平으로가던途中피로하여어\n\n면旅舍에서暫間 쉬게 되었다。그집의사랑\n\n방 아래목 귀여진壁에다글씨는종이를발릿\n\n는데 有心히보니 俠書도 있고 하여 보기에錯\n\n雜하나、句節마다別스러운 말이많이普通文\n\n章이 아니거늘主人에게諒解를 얻어 물을 뿌\n\n리고、그종이를 메서 말린後에 詳細히보니\n\n참으로貴중한글이라、그래서그집主人에게\n\n물으니祖父가學問이높으신분으로이에對\n\n한原本이 있으나 아무에게도 보여서는 안된\n\n다고遺言을 하였기 때문에 보여줄 수 없다고\n\n한다。그러나이冊이나온後五十年이·지나\n\n면世上에 내 놓을 수 있다고 하는데 그분의\n\n年代를對照하여본즉이미五十年이지났다。\n\n主人에게懇請하여 꼭 그原本을 보도록 하여\n\n달라고하니主人도東武公의人格을 짐작할\n\n뿐 아니라 아무리祖父の家傳之貴書라도自身\n\n이알지못하는것을 이런機會에發表함이움\n\n다고생각하여東武公에게一個月期限付로貸\n\n與하였던 것이다。\n\n그로서門徒中韓昌淵에게命하여轉記케한\n\n後原本을返還하였으니이冊이芸菴韓錫地\n\n著明善錄(一八四九年正祖己酉)으로世上에\n\n알려진 것이다。東武公이 이冊에서 놀랜것은\n\n李朝五百年性理學(宋學、道學、理學)이程\n\n氏兄弟、朱熹等的空理空論에執着하여\n\n觀念的思考만을能事로삼던固陋한學風을\n\n餘地없이批判하였으니萬一일지기世上에\n\n알려졌다면,斯文亂賊으로 물릴 수 밖에 없었\n\n던 것이다。그리기 때문에芸菴이五十年後에\n\n世上에 알리라고遺言한 것도 이런意味인것\n\n芸菴은當時名賢이요、國文學、特히 한글\n\n研究에도造詣가 깊었으며 그의文集도 많았\n\n다고 한다。東武公은來年에芸菴이出生한\n\n(俗名、무푸레담、現在는 발) 곳에 가서 三靈\n\n夜를留하면서山水와地形等を살피며名人\n\n이난精氣를探知하였다고 한다。東武公이明\n\n善錄을 詠하기를 文彩에 흐르기쉽고 뜻에疎\n\n忽히할弊가있으나、그러나、芸菴은果然朝\n\n鮮의第一人者이라고 하였다。生前에 두분이\n\n親交가 있었던 바도 아니나、學門에尊敬하였\n\n을분으로壽世保元に門徒들이芸菴淵源이라\n\n고記入한것을잘못된것이여서東武公의\n\n學問을 흐려놓을 憂慮가 있다고 생각한다。\n\n芸菴과더부러또한사람의尊敬한분이있으\n\n니全南長城郡에奇蘆沙라는분인데(本名奇\n\n정기)언제 어디서 사권지는 알 수 없으나、\n\n彼此來往이頻頻하였으며學問과思想이共\n\n通되었으니奇蘆沙도當時名賢이었다고한\n\n- 5 -\n\n1-368\n\n# 東武公의 官職\n\n公이 晚年에 武衛都統炭 金箕陽과 親交가\n\n두더워 恒常 그의집에 留居하고 있었다는데\n\n箕陽은 東武의 人物이 偉大함을 알어 王에게\n\n推薦하여 費用을 중용하였다。하로는 東武公\n\n이 箕陽의 아들을 불러 白玉冠子를 사오라命\n\n한다。 그래서 即時나가 白玉冠子를 사다리\n\n니 손수 角冠子를 떼더니 玉冠子를 단다。箕\n\n陽의 아들은 異常하게 여겨 저분이 인제 玉堂\n\n이웠길래 玉冠子를 다나하고、유심히보니달\n\n던 玉冠字를 도루 떼며 『되겠니』하고 혼자 중\n\n얼거리더니 角冠字를 단다。연유를 물을 수도\n\n없군하여駭怪하게 생각하다가自己父가闕\n\n내에서 나오려 그날된事由를仔細히說明하\n\n니 箕陽은 깜작놀라며事實은 오늘 堂上에서\n\n東武를 부르타는 教旨를 쓰다가 한大臣이 東\n\n武를 한번 對해본 然後에 부르심이 可하다하\n\n는 意見이 있으므로 王도 울지여겨 中止하였\n\n으니 東武公은 이디 그일을 알었던 것이었구\n\n나 하고 感嘆하며 곧 東武公앞에 나아가서 조\n\n금있으면 金議政의 전같이 울터이니 이는王\n\n의 傳教이 오래 아니 간수 없읍니다 하고 막\n\n말늘 마치자 御命의 傳教가 내려왔다。빨리\n\n일어서 箕陽의 아들을 帶同하고、金議政의 집\n\n에 들어가니 金議政은 文冠에 기대어 앉은채\n\n로 東武의 위와 아래를 흩어 초더니 이리 내려\n\n오게 하며 勤한다。九尺三身의 東武公은 뺐였\n\n이서서 아무대구도 아니하고 壁만 쳐다 보고\n\n섰으니 다시 이리 내려오게 한다。들은 척도\n\n않고、만전란 보고 있으니 그때에야 金議政은\n\n東武의 爲人이 만관치 암음을 알고、일어나、\n\n衣冠을 갖추고 이리 내려 오시오、하니 그대\n\n에야 公은 徐徐히 내려가 절을 하고 人事를\n\n드렸다。金議政은 묻기를 이 難局을 救할 수\n\n있는 妙策이 있거던 말해 주기바란다고 하니\n\n公은 鄭重히 對答하기를 奸臣이 朝廷안에 滿\n\n坐하였으니 大砲를 大漢門 안에 걸어 놓는 것이\n\n上策이 올시다하고 두말 없이 일어나 물러나오\n\n니 金議政과 결에 있던 箕陽의 아들은 이 말을\n\n듣고 啞然失仰을 하지 않을 수 없었다。이 뜻\n\n은、奸臣들을 모조리 없애야 한다는 것이다。\n\n집으로 돌아온 箕陽의 아들은 이 事實을 아비\n\n에게 告하니 箕陽은 얼굴이 파리지며 인제는\n\n꼼짝 없이 죽었구나 하고 안절부절을 하고 있\n\n음에 東武公은 泰然自若 누어 잡이 들고 있었\n\n다。이튿날 아침 箕陽은不安焦燥한 마음으로\n\n御前に 待罪하고자 入闕을 하니 이미 金議政\n\n이 御前に 엽드려 告하기를 東武는、北道人이\n\n타 사투리가 甚하여 臣이 귀가 어두워서 意思\n\n疏通이 잘 안되었아 으니 다은 機會에 仔細히\n\n알어 올리겠읍니다 하고 事實대로 告하지 아\n\n니하니 金箕陽은 목이 달어나는 줄 알었다가\n\n金議政이 智慧있는 答辨에 이제는 살었구나하\n\n고、큰숨을 내쉬었다 한다。\n\n그러나 箕陽은 東武公의 人物이 偉大함을\n\n아껴 여러차례 進言을 하여 丙戌년에 別選武\n\n科에 登用하여 武衛將을 거처 鎮海縣監을 除\n\n授하고 兼하여 兵馬節度使에 任命되다。\n\n當時 公의 時年 五十요。高宗二十三年이\n\n다。그러나 公은 이런 官職에 滿足할 理없고\n\n그의 野心에는 兵曹判書라도 하여 國政을 바\n\n토잡아 보겠다는 抱負였음으로 鎮海縣監在職\n\n時에는,政事보다 醫術로 衆生을 救濟한 功이\n\n## 崔文焕의 北叛\n\n高宗丙申年春에 江原道 平康陣에 召募軍官\n\n으로 있던 崔文焕이란 者가、假稱奉勅이라 하\n\n여 咸興에 와서 當時 元山에 駐屯하고 있는\n\n日兵守備隊를 친다는 虛勢를 부리어 觀察使代\n\n理、參書官、蔭裕信과 主事 皮、李누사람을\n\n죽이고、不良輩들을 叫合하고 平康陣의 軍隊\n\n와 呼應하여 謀叛을 하려고 하였다。政府는\n\n손별 거률이 없고事態는急迫하여 지배 東武\n\n公은 마침 學喪中이었으나 大義를 爲하여 起\n\n服出師를 하고 祠堂에 告別한 後非常한 覺悟\n\n토 吏令、金致永과 本部안전 金桂柱을 들리\n\n謀議한 後에 軍器庫로 가서 門을 열어보니 무\n\n쇠도티께 몇자루、황、방망이 몇개밖에 없음\n\n으로 기가막혀 맨주먹으르 싸울수도 없고 하\n\n여 생각하다가 그질로 鎮撫廳에 들트니 崔文\n\n焕이 郑廳에 있다는 말을 듣고 急히 封書를써\n\n서 李應鼎에게 시켜 崔文焕에게 傳達하였다。\n\n封書를 받은 崔文焕은 들어보니『崔文焕下捕\n\n幽이란 여섯자가 씨있다。그대 文焕은、平康\n\n- 6 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 1-365\n(綜 說)\n東 武 李 濟 馬 傳\n洪 淳 用\n머 리 달\n今年陰三月十九日東武李濟馬先生百二十八回誕生日이다。우리나라에 산文化가 있다면 두가지를 들수있으\n니 하나는 世宗大王의 한글이요、또 하나는 東武先生의 四象醫學일 것이다。 이는 우리의固有한民族文化로世\n주에 貢獻할 수 있으며 千秋萬代 기타 빛날 깃이다。日象醫學은 歷史的遺物이니며 人間體質의 不可變의 眞理\n로心理、生理、病理、藥理의 새로운紀方을 이루웠다고 하겠다。비록 우리는 初步的知識에 고치있으나 멀지않\n은將來에 醫學는 一大變單을 갖어 올것을 期約한다。 이偉大한醫學을創建하신분이 東武李濟馬先生이시다。\n오늘날 日象醫學의存在價值는 없어도 李濟馬先生의 生涯를 아는者は 적다。그리서 非才淺識으로 史蹟文獻도없\n는 多事多難한 先生の 生涯를 完全히 記錄하기는 어려우나 여기저기서 들어온 短片的記憶을 더듬어서 東武公百\n二十八回誕生紀念을 맞이하여 이들을抄혀본다。\n東武公時代의 歷史的背景\n東武公의 系譜\n宣祖八年 東西分黨이 始作된 以來 三百四十\n李成桂는 咸鏡道永興에서나서 비록 開國을\n年間 黨爭은 실세 없이 날로激하여 政治는\n이루웠으나、北道사람들의 억센 氣質을 厭忌\n案亂때로 案亂해서 是非曲直을 가려별 主\n하여 人才를 登用하지않기로 方針을 세웠기때\n軸을 잃어 內憂外患을 막을 能力도 餘暇도 없\n문에 五百餘年동안 完全히 官界의 進出의 길\n었던 것이다。 또한 黨爭과 더 부러 畸形的 變態\n이 막히고 말었으니 關北 關西 사람들의 不平\n的인 政治가 있었으니 王의 信任을 쥐고 政治\n이 많었던 것이다。東武公은 李太祖의 先代的\n經濟文化軍部을 마음대로 혼드는 勢道政治\n系譜에서 내려와 그 祖上들의 높은벼슬을 갖\n인 것이다。이는英祖末에 洪國榮을 爲始하여\n은바 없었으나、그다지 寒微한 家門이 아닌것\n純祖 때 金胤淳、憲宗 때 趙氏一族에 넘어 갔다\n은父親이 人品과 才質이 뒤어나 文·武兩科\n가哲宗 때 또다시 安東金氏에게로 이와 같이\n에 合格하여 二十歳の 若冠으로 進士가 되\n政爭과 함께 엉커러지 일치락 뒤치락 混浊에\n여當時關北에서 그의 名聲이 멸쳤던 것이였\n[FOOTER] - 3 -\n\n=== page 2 ===\n[HEADER] 1-366\n다。東武公은 李太祖의 高祖 穆祖大王의 二男 安原大君의 十八世 忠源公의 二男 進士攀五公 의 長男으로 一八三六年(憲宗三年丁酉)陰三 月十九日午時に 咸興盤龍山아래 沙村(俗名 사 가리)에서 誕生하셨다。譚는 濟馬字는 懋平 號는 東武이시다。\n다。東武公은 李太祖의 高祖 穆祖大王의 二男 安原大君의 十八世 忠源公의 二男 進士攀五公 의 長男으로 一八三六年(憲宗 三年丁酉) 陰三月十九日午時に 咸興盤龍山아래 沙村(俗名 沙)에서 誕生하셨다。譚는 濟馬字는 懋平 號는 東武이시다。\n東步公의 武生\n李進士는 하루 鄉校의일로 갔다가 도라오는 길에 同僚親舊들을 만나 酒幕에서 酒宴을 열게 되었는데 그 酒幕에는 늙은 酒母가過年한 말을 데리고 있었는데 그익 人物이 天下薄色 일을 뿐아니라 精神도 은전하지 못합으로 出嫁 시킬 생각조차 못하고 늘 근심에 싸여있던터 라 젊은 선비들이 모인이 機會에 어떤手段과 方法을 써서라도 處女性을免하여 줄이라생각하고 그中 李進士를 點직어 좋은 술과酒肴를 만들어 大醉하도록 勸하였다。酒量이弱 한 李進士는 마침내 精神을 가구지 못하고 쓰\n리지고 말었다。同僚들이 느슨이깨기를 기다리\n다가 날이 저물매 할수 없이 酒母에게 잘付\n託하고 제 各己 집으로 갔다。酒母는 計劃대\n로 機會를 노칠세라 李進士의 누은결에自己\n말을 들어보내니 드디어 여기서 關係를 맺게\n되었던 것이다。그린지 열달이 지난 어느날\n새벽에 父 忠源公이 꿈을 구는데 - 어떤사람이\n탐스런 망아지를 끌고와서 하는 말이 이 말은\n濟州島에서 갓어온 龍馬인데 아무도 알어 주\n는 사람이 없어 貴宅으로 끌고왔으니 받아달라\n고하며懇請하더니마당가에매여놓고가는지라忠源公은기쁨을이기지못하여그망아지를쓰다듬고있다가감작잠을계고보니南柯一夢이라하도神奇한꿈이라누어곰곰히성각하고있을때에밖에서李進士를찾는女人의간알픈목소리가둘며문을두드린다。 急に下人올 불러나가보라하니下人이나갔다가드러오는데九尺의女人올데리고온다。 그女人은강보에쌍어안은어린아이를앞에내려놓으며하는말이이아이는李進士님의것이오니받아달라고한다。 룻히李進士를불려緣由를무르니進士는默默不答이어늘忠源公은조금前吉夢을생각하여이는普通일이아니라고생각하여即時그母子를받어드리도록하고아기의이름을꿈에본濟州島의말을따러濟馬라命名하였다。東武公은容貌가母託을하여내중에母子가같은太陽人인것을알었던것이다。 東武公의少年時節 祖父忠源公은꿈에본龍馬를記憶에두고濟馬는앞으로자라면平凡한人物이아닐것이라는생각으로온家族을모아놓고이아이는비록庶子일지라도嫡子와조금도差別을두워시는않된다고遺言을하였던것이다。그리나그時代의封建思想에한낫卑賤한술장사말의몸에서태어난濟馬를平凡한待遇를하지않었으리라가장理解와사랑을주던祖父야말로公은生涯에잊지못할愛情의感激이\n고 하며懇請하더니마당가에매여놓고가는지라忠源公은기쁨을이기지못하여그망아지를쓰다듬고있다가감작잠을계고보니南柯一夢이라하도神奇한꿈이라누어곰곰히성각하고있을때에밖에서李進士를찾는女人의간알픈목소리가둘리며문율두드린다。\n배속에 사무였었기 때문에 공은 末年에 孫들에게 祖父를 中始祖로 삼으라고 遺言을 하였다。公은庶子라는運命의 줄이 몸파마음 을 東譯하였으나階級的反撥은 도리어 그의 偉 大性을助長하여 주었다고 하겠다。公이 七歲 에 北道文章이라 일친는 伯父 直長公앞에서 受學을 하였는데 通事를 배울때에 한줄을 가르치면 한줄、열줄을 가르치면 열줄、 한장이 고 열장이 고 배울때뿐이고 읽는 일이 없이 終 日밖에 눈기 만하다가도 이튼날購을 할때 면 거침없이 내려외우는 才能은 敢히 누구도 그를 따를 수 없었다。 공은 어려서부터 글을 배우기 보다는 武藝를 좋아하여 自身이 東武 라는 暁를 짓고、將次 武士의 氣魄을 誇示하고자하는 野心이 가득하였던 것이다。 하루는 伯父앞에서 通事를 배우다가 項羽가 鳥江에 自刎而死하였다는 데문에서 嘔을 티 덮고 눈물을 흘리면서 蓋世之氣와 拔山之力으로도 時運에 玩弄되었구나 아! 슬으다 하며 三日間이나 厭食을 하였다하니 七歲의 어린마 음에 이런 義慎이 있었다고 함은 누구나 感嘆 하지 않을 수 없었다。 어느 여름 文章인 伯父 는 各地에 있는 弟子들과 선비들을 모아 놓고 鄉詩를 보이는데 家貧好讀書탄 詩題를 걸고 모든 선비들이 詩想에 잠겨있을때에 박에서 뛰고 눌던 東武가 돌아 오더니 試紙를 한장 얻 어가지고 直席에서 무어라고 杲杲쓰더니 내던 지고 나가버렸다。乃終 探點할때에 선비들이 東武의 급을 보고 눌냈으며 마침내 揮張壯元\n[FOOTER] - 4 -\n\n=== page 3 ===\n[HEADER] 1-367\n이 되었다。그때 東武公의 나이 十三歲로 글\n의全首는 알수 없으나 그中に 남아있는 한首\n는山河日暮始皇局、宇宙灯深陽武廬라는 것이\n다。이날로 公은 집을 떠나 不知去處였다고\n한다。\n東武公의 救國運動\n十三歲時に 情든 故郷을 떠났다하니 어린마\n음에 國家 民族 社會 家庭 諸般現實에 對한\n幻滅을 느꼈기 때문에 慎然히 집을 나섰고、\n불타는青年時節은祖國의運命이百尺竿頭에\n있음을痛嘆하여黨爭에만일삼고、國事들돌\n보지않는宰相들을모주리追放하고兩班이\n나常人을莫論하고國民皆兵이되어안으로\n는政治를잘하여保國安民을하고、밖으로는\n國防을 튼튼히 하여外敵을 막어야 한다는强\n硬한主張으로世俗이言必稱富國強兵云하니\n富國強兵之實은知其意味乎아、國有賢相然後\n曰富國이요、兵有良將然後에曰強兵이라。世\n에豈無賢相良將이리요만은鳴呼라、賢相良\n將者何處求得乎리요、나라에 어진재상이없\n으니政治를 잘할수..없으며 이름난 장수가\n었으니 어찌敵을막을수있으리라그러니종\n은사람을起用하여 나라를 바로잡을 것을屢\n次上疏하였으나政府は一壺도反應이 없으며\n國勢는日益漸衰하여가고百姓은死地陷之하\n니公은長嘆息、三千里江山을流離漂浪하여\n그의青春時節을 보내고 말었다。\n芸菴과 東武公\n芸菴은 東武公보다三十餘年前人物로咸興\n地方에서朱、韓、李、朴氏等이權勢있는家\n門으로芸菴은韓門에서나온名賢으로號는\n芸菴이요、諱는錫地이다。東武公이三十歲前\n後에咸興서定平으로가던途中피로하여어\n면旅舍에서暫間 쉬게 되었다。그집의사랑\n방 아래목 귀여진壁에다글씨는종이를발릿\n는데 有心히보니 俠書도 있고 하여 보기에錯\n雜하나、句節마다別스러운 말이많이普通文\n章이 아니거늘主人에게諒解를 얻어 물을 뿌\n리고、그종이를 메서 말린後에 詳細히보니\n참으로貴중한글이라、그래서그집主人에게\n물으니祖父가學問이높으신분으로이에對\n한原本이 있으나 아무에게도 보여서는 안된\n다고遺言을 하였기 때문에 보여줄 수 없다고\n한다。그러나이冊이나온後五十年이·지나\n면世上에 내 놓을 수 있다고 하는데 그분의\n年代를對照하여본즉이미五十年이지났다。\n主人에게懇請하여 꼭 그原本을 보도록 하여\n달라고하니主人도東武公의人格을 짐작할\n뿐 아니라 아무리祖父の家傳之貴書라도自身\n이알지못하는것을 이런機會에發表함이움\n다고생각하여東武公에게一個月期限付로貸\n與하였던 것이다。\n그로서門徒中韓昌淵에게命하여轉記케한\n後原本을返還하였으니이冊이芸菴韓錫地\n著明善錄(一八四九年正祖己酉)으로世上에\n알려진 것이다。東武公이 이冊에서 놀랜것은\n李朝五百年性理學(宋學、道學、理學)이程\n氏兄弟、朱熹等的空理空論에執着하여\n觀念的思考만을能事로삼던固陋한學風을\n餘地없이批判하였으니萬一일지기世上에\n알려졌다면,斯文亂賊으로 물릴 수 밖에 없었\n던 것이다。그리기 때문에芸菴이五十年後에\n世上에 알리라고遺言한 것도 이런意味인것\n芸菴은當時名賢이요、國文學、特히 한글\n研究에도造詣가 깊었으며 그의文集도 많았\n다고 한다。東武公은來年에芸菴이出生한\n(俗名、무푸레담、現在는 발) 곳에 가서 三靈\n夜를留하면서山水와地形等を살피며名人\n이난精氣를探知하였다고 한다。東武公이明\n善錄을 詠하기를 文彩에 흐르기쉽고 뜻에疎\n忽히할弊가있으나、그러나、芸菴은果然朝\n鮮의第一人者이라고 하였다。生前에 두분이\n親交가 있었던 바도 아니나、學門에尊敬하였\n을분으로壽世保元に門徒들이芸菴淵源이라\n고記入한것을잘못된것이여서東武公의\n學問을 흐려놓을 憂慮가 있다고 생각한다。\n芸菴과더부러또한사람의尊敬한분이있으\n니全南長城郡에奇蘆沙라는분인데(本名奇\n정기)언제 어디서 사권지는 알 수 없으나、\n彼此來往이頻頻하였으며學問과思想이共\n通되었으니奇蘆沙도當時名賢이었다고한\n[FOOTER] - 5 -\n\n=== page 4 ===\n[HEADER] 1-368\n東武公의 官職\n公이 晚年에 武衛都統炭 金箕陽과 親交가\n두더워 恒常 그의집에 留居하고 있었다는데\n箕陽은 東武의 人物이 偉大함을 알어 王에게\n推薦하여 費用을 중용하였다。하로는 東武公\n이 箕陽의 아들을 불러 白玉冠子를 사오라命\n한다。 그래서 即時나가 白玉冠子를 사다리\n니 손수 角冠子를 떼더니 玉冠子를 단다。箕\n陽의 아들은 異常하게 여겨 저분이 인제 玉堂\n이웠길래 玉冠子를 다나하고、유심히보니달\n던 玉冠字를 도루 떼며 『되겠니』하고 혼자 중\n얼거리더니 角冠字를 단다。연유를 물을 수도\n없군하여駭怪하게 생각하다가自己父가闕\n내에서 나오려 그날된事由를仔細히說明하\n니 箕陽은 깜작놀라며事實은 오늘 堂上에서\n東武를 부르타는 教旨를 쓰다가 한大臣이 東\n武를 한번 對해본 然後에 부르심이 可하다하\n는 意見이 있으므로 王도 울지여겨 中止하였\n으니 東武公은 이디 그일을 알었던 것이었구\n나 하고 感嘆하며 곧 東武公앞에 나아가서 조\n금있으면 金議政의 전같이 울터이니 이는王\n의 傳教이 오래 아니 간수 없읍니다 하고 막\n말늘 마치자 御命의 傳教가 내려왔다。빨리\n일어서 箕陽의 아들을 帶同하고、金議政의 집\n에 들어가니 金議政은 文冠에 기대어 앉은채\n로 東武의 위와 아래를 흩어 초더니 이리 내려\n오게 하며 勤한다。九尺三身의 東武公은 뺐였\n이서서 아무대구도 아니하고 壁만 쳐다 보고\n섰으니 다시 이리 내려오게 한다。들은 척도\n않고、만전란 보고 있으니 그때에야 金議政은\n東武의 爲人이 만관치 암음을 알고、일어나、\n衣冠을 갖추고 이리 내려 오시오、하니 그대\n에야 公은 徐徐히 내려가 절을 하고 人事를\n드렸다。金議政은 묻기를 이 難局을 救할 수\n있는 妙策이 있거던 말해 주기바란다고 하니\n公은 鄭重히 對答하기를 奸臣이 朝廷안에 滿\n坐하였으니 大砲를 大漢門 안에 걸어 놓는 것이\n上策이 올시다하고 두말 없이 일어나 물러나오\n니 金議政과 결에 있던 箕陽의 아들은 이 말을\n듣고 啞然失仰을 하지 않을 수 없었다。이 뜻\n은、奸臣들을 모조리 없애야 한다는 것이다。\n집으로 돌아온 箕陽의 아들은 이 事實을 아비\n에게 告하니 箕陽은 얼굴이 파리지며 인제는\n꼼짝 없이 죽었구나 하고 안절부절을 하고 있\n음에 東武公은 泰然自若 누어 잡이 들고 있었\n다。이튿날 아침 箕陽은不安焦燥한 마음으로\n御前に 待罪하고자 入闕을 하니 이미 金議政\n이 御前に 엽드려 告하기를 東武는、北道人이\n타 사투리가 甚하여 臣이 귀가 어두워서 意思\n疏通이 잘 안되었아 으니 다은 機會에 仔細히\n알어 올리겠읍니다 하고 事實대로 告하지 아\n니하니 金箕陽은 목이 달어나는 줄 알었다가\n金議政이 智慧있는 答辨에 이제는 살었구나하\n고、큰숨을 내쉬었다 한다。\n그러나 箕陽은 東武公의 人物이 偉大함을\n아껴 여러차례 進言을 하여 丙戌년에 別選武\n科에 登用하여 武衛將을 거처 鎮海縣監을 除\n授하고 兼하여 兵馬節度使에 任命되다。\n當時 公의 時年 五十요。高宗二十三年이\n다。그러나 公은 이런 官職에 滿足할 理없고\n그의 野心에는 兵曹判書라도 하여 國政을 바\n토잡아 보겠다는 抱負였음으로 鎮海縣監在職\n時에는,政事보다 醫術로 衆生을 救濟한 功이\n崔文焕의 北叛\n高宗丙申年春에 江原道 平康陣에 召募軍官\n으로 있던 崔文焕이란 者가、假稱奉勅이라 하\n여 咸興에 와서 當時 元山에 駐屯하고 있는\n日兵守備隊를 친다는 虛勢를 부리어 觀察使代\n理、參書官、蔭裕信과 主事 皮、李누사람을\n죽이고、不良輩들을 叫合하고 平康陣의 軍隊\n와 呼應하여 謀叛을 하려고 하였다。政府는\n손별 거률이 없고事態는急迫하여 지배 東武\n公은 마침 學喪中이었으나 大義를 爲하여 起\n服出師를 하고 祠堂에 告別한 後非常한 覺悟\n토 吏令、金致永과 本部안전 金桂柱을 들리\n謀議한 後에 軍器庫로 가서 門을 열어보니 무\n쇠도티께 몇자루、황、방망이 몇개밖에 없음\n으로 기가막혀 맨주먹으르 싸울수도 없고 하\n여 생각하다가 그질로 鎮撫廳에 들트니 崔文\n焕이 郑廳에 있다는 말을 듣고 急히 封書를써\n서 李應鼎에게 시켜 崔文焕에게 傳達하였다。\n封書를 받은 崔文焕은 들어보니『崔文焕下捕\n幽이란 여섯자가 씨있다。그대 文焕은、平康\n[FOOTER] - 6 -",
+  "restored_original": "[綜說]\n東武李濟馬傳\n洪淳用\n머릿말\n今年陰三月十九日東武李濟馬先生百二十八回誕生日이다。우리나라에 산文化가 있다면 두가지를 들수있으니 하나는 世宗大王의 한글이요、또 하나는 東武先生의 四象醫學일 것이다。 이는 우리의固有한民族文化로世상에 貢獻할 수 있으며 千秋萬代 기타 빛날 깃이다。四象醫學은 歷史的遺物이니며 人間體質의 不可變의 眞理로心理、生理、病理、藥理의 새로운紀方을 이루웠다고 하겠다。비록 우리는 初步的知識에 고치있으나 멀지않은將來에 醫學는 一大變單을 갖어 올것을 期約한다。 이偉大한醫學을創建하신분이 東武李濟馬先生이시다。\n오늘날 四象醫學의存在價値는 없어도 李濟馬先生의 生涯를 아는者는 적다。그리서 非才淺識으로 史蹟文獻도없는 多事多難한 先生의 生涯를 完全히 記錄하기는 어려우나 여기저기서 들어온 短片的記憶을 더듬어서 東武公百二十八回誕生紀念을 맞이하여 이들을抄혀본다。\n東武公時代의 歷史的背景\n東武公의 系譜\n宣祖八年 東西分黨이 始作된 以來 三百四十年間 黨爭은 실세 없이 날로激하여 政治는 案亂때로 案亂해서 是非曲直을 가려별 主軸을 잃어 內憂外患을 막을 能力도 餘暇도 없었던 것이다。 또한 黨爭과 더 부러 畸形的 變態的인 政治가 있었으니 王의 信任을 쥐고 政治經濟文化軍部을 마음대로 혼드는 勢道政治인 것이다。이는英祖末에 洪國榮을 爲始하여 純祖 때 金胤淳、憲宗 때 趙氏一族에 넘어 갔다 가哲宗 때 또다시 安東金氏에게로 이와 같이 政爭과 함께 엉커러지 일치락 뒤치락 混浊에 李成桂는 咸鏡道永興에서나서 비록 開國을 이루웠으나、北道사람들의 억센 氣質을 厭忌하여 人才를 登用하지않기로 方針을 세웠기때문에 五百餘年동안 完全히 官界의 進出의 길이 막히고 말었으니 關北 關西 사람들의 不平이 많었던 것이다。東武公은 李太祖의 先代的系譜에서 내려와 그 祖上들의 높은벼슬을 갖은바 없었으나、그다지 寒微한 家門이 아닌것은 父親이 人品과 才質이 뒤어나 文·武兩科에 合格하여 二十歳の 若冠으로 進士가 되여當時關北에서 그의 名聲이 멸쳤던 것이였\n\n다。東武公은 李太祖의 高祖 穆祖大王의 二男 安原大君의 十八世 忠源公의 二男 進士攀五公의 長男으로 一八三六年(憲宗三年丁酉)陰三月十九日午時に咸興盤龍山아래沙村(俗名사가리)에서誕生하셨다。譚는濟馬字는懋平號는東武이시다。\n다。東武公은 李太祖의 高祖 穆祖大王의 二男 安原大君의 十八世 忠源公의 二男 進士攀五公의 長男으로 一八三六年(憲宗三年丁酉)陰三月十九日午時に咸興盤龍山아래沙村(俗名沙)에서誕生하셨다。譚는濟馬字는懋平號는東武이시다。\n東武公의武生\n李進士는하루鄉校의일로갔다가도라오는길에同僚親舊들을만나酒幕에서酒宴을열게되었는데그酒幕에는늙은酒母가過年한말을데리고있었는데그女人物이天下薄色일을뿐아니라精神도온전하지못함으로出嫁시킬생각조차못하고늘근심에싸여있던터라젊은선비들이모인機會에어떤手段과方法을써서라도處女性을免하여줄것이라생각하고其中李進士를點지어음좋은술과酒肴를만들어大醉하도록勸하였다。酒量이弱한李進士는마침내精神을가누지못하고쓰러지고말었다。同僚들이느직이깨기를기다리다가날이저물매할수없이酒母에게잘付託하고제各己집으로갔다。酒母는計劃대로機會를놓칠세라李進士의누운결에自己말을들어보내니드디어여기서關係를맺게되었던것이다。그런지열달이지난어느날새벽에父忠源公이꿈을꾸는데어떤사람이탐스런망아지를끌고와서하는말이이말은濟州島에서갓어온龍馬인데아무도알아주지않는사람이없어貴宅으로끌고왔으니받아달라고하며懇請하더니마당가에매여놓고가는지라忠源公은기쁨을이기지못하여그망아지를쓰다듬고있다가감작잠을깨고보니南柯一夢이라하도神奇한꿈이라누어곰곰히생각하고있을때에밖에서李進士를찾는女人의간알픈목소리가들리며문을두드린다。急히下人을불러나가보라하니下人이나갔다가들어오는데九尺의女人을데리고온다。그女人은강보에싸안아안은어린아이를앞에내려놓으며하는말이이아이는李進士님의것이오니받아달라고한다。곧李進士를불러緣由를무르니進士는默默不答이어늘忠源公은조금前吉夢을생각하여이는普通일이아니라고생각하여即時그母子를받어드리도록하고아기의이름을꿈에본濟州島의말을따라濟馬라命名하였다。東武公은容貌가母託을하여내중에母子가같은太陽人인것을알았던것이다。東武公의少年時節祖父忠源公은꿈에본龍馬를記憶에두고濟馬는앞으로자라면平凡한人物이아닐것이라는생각으로온家族을모아놓고이아이는비록庶子일지라도嫡子와조금도差別을두어시는않된다고遺言을하였던것이다。그러나그時代의封建思想에한낫卑賤한술장사말의몸에서태어난濟馬를平凡한待遇를하지않었으리라가장理解와사랑을주던祖父야말로公은生涯에잊지못할愛情의感激이배속에사무였었기때문에이공은末年에孫들에게祖父를中始祖로삼으라고遺言을하였다。公은庶子라는運命의줄이몸과마음을東譯하였으나階級的反撥은도리어그의偉大性을助長하여주었다고하겠다。公이七歲에北道文章이라일컫는伯父直長公앞에서受學을하였는데通事를배울때에한줄을가르치면한줄、열줄을가르치면열줄、한장이되고열장이되고배울때뿐이고읽는일이없이終日밖에눈기만하다가도이튼날讀을할때면거침없이내려외우는才能은敢히누구도그를따를수없었다。공은어려서부터글을배우기보다는武藝를좋아하여自身이東武라는號를짓고、將次武士의氣魄을誇示하고자하는野心이가득하였던것이다。하루는伯父앞에서通事를배우다가項羽가烏江에自刎而死하였다는데문에서턱을덮고눈물을흘리면서蓋世之氣와拔山之力으로도時運에玩弄되었구나아！슬프다하며三日間이나厭食을하였다하니七歲의어린마음에이런義俠이있었다고함은누구나感嘆하지않을수없었다。어느여름文章인伯父는各地에있는弟子들과선비들을모아놓고鄉詩를보이는데家貧好讀書라는詩題를걸고모든선비들이詩想에잠겨있을때에밖에서뛰고놀던東武가돌아오더니試紙를한장얻어가지고直席에서무어라고狼藉쓰더니내던지고나가버렸다。乃終探點할때에선비들이東武의급을보고놀랐으며마침내揮張壯元\n\n이 되었다。그때 東武公의 나이 十三歲로 글의 全首는 알 수 없으나 그 中에 남아있는 한 首는 山河日暮始皇局、宇宙灯深陽武廬라는 것이다。이날로 公은 집을 떠나 不知去處였다고 한다。\n東武公의 救國運動\n十三歲時에 情든 故鄕을 떠났다 하니 어린 마음에 國家 民族 社會 家庭 諸般現實에 對한 幻滅을 느꼈기 때문에 愼然히 집을 나섰고、불타는 靑年時節은 祖國의 運命이 百尺竿頭에 있음을 痛嘆하여 黨爭에만 일삼고、國事를 돌보지 않는 宰相들을 모조리 追放하고 兩班이나 常人을 莫論하고 國民皆兵이 되어 안으로는 政治를 잘하여 保國安民을 하고、밖으로는 國防을 튼튼히 하여 外敵을 막아야 한다는 強硬한 主張으로 世俗이 言必稱 富國強兵이라 하니 富國強兵之實은 知其意味乎아、國에 賢相이 있은 然後에야 曰富國이요、兵에 良將이 있은 然後에야 曰強兵이라。世에 豈無賢相良將이리요만은 鳴呼라、賢相良將者를 무엇으로 求得乎리요、나라에 어진 재상이 없으니 政治를 잘할 수 없으며 이름난 장수가 없으니 어찌 敵을 막을 수 있으리오。그러니 庸劣한 사람을 起用하여 나라를 바로잡을 것을 屢次 上疏하였으나 政府는 一毫도 反應이 없으며 國勢는 日益漸衰하여 가고 百姓은 死地에 빠지니 公은 長嘆息하며 三千里江山을 流離漂浪하여 그의 靑春時節을 보내고 말았다。\n芸菴과 東武公\n芸菴은 東武公보다 三十餘年前 人物로 咸興地方에서 朱、韓、李、朴氏等이 權勢있는 家門으로 芸菴은 韓門에서 나온 名賢으로 號는 芸菴이요、諱는 錫地이다。東武公이 三十歲 前後에 咸興서 定平으로 가던 途中 피로하여 어느 旅舍에서 暫間 쉬게 되었다。그 집의 사랑방 아랫목 귀퉁이 벽에다 글씨는 종이를 발랐는데 有心히 보니 俠書도 있고 하여 보기에 錯雜하나、句節마다 別스러운 말이 많아 普通文章이 아니거늘 主人에게 諒解를 얻어 물을 뿌리고、그 종이를 떼어 말린 後에 詳細히 보니 참으로 貴重한 글이라、그래서 그 집 主人에게 물으니 祖父가 學問이 높으신 분으로 이에 對한 原本이 있으나 아무에게도 보여서는 안 된다고 遺言을 하였기 때문에 보여줄 수 없다고 한다。그러나 이 冊이 나온 後 五十年이 지나면 世上에 내놓을 수 있다고 하는데 그분의 年代를 對照하여 본즉 이미 五十年이 지났다。主人에게 懇請하여 꼭 그 原本을 보도록 하여 달라고 하니 主人도 東武公의 人格을 짐작할 뿐 아니라 아무리 祖父의 家傳之貴書라도 自身이 알지 못하는 것을 이런 機會에 發表함이 옳다고 생각하여 東武公에게 一個月 期限付로 貸與하였던 것이다。\n그로서 門徒中 韓昌淵에게 命하여 轉記케 한 後 原本을 返還하였으니 이 冊이 芸菴 韓錫地 著 明善錄(一八四九年 正祖 己酉)으로 世上에 알려진 것이다。東武公이 이 冊에서 놀란 것은 李朝 五百年 性理學(宋學、道學、理學)이 程氏 兄弟、朱熹等의 空理空論에 執着하여 觀念的 思考만을 能事로 삼던 固陋한 學風을 餘地없이 批判하였으니 萬一 일지기 世上에 알려졌다면、斯文亂賊으로 몰릴 수밖에 없었던 것이다。그리기 때문에 芸菴이 五十年 後에 世上에 알리라고 遺言한 것도 이런 意味인 것 같다。芸菴은 當時 名賢이요、國文學、特히 한글 硏究에도 造詣가 깊었으며 그의 文集도 많았다고 한다。東武公은 來年에 芸菴이 出生한(俗名、무푸레담、現在는 발) 곳에 가서 三靈夜를 머물면서 山水와 地形等을 살피며 名人이 난 精氣를 探知하였다고 한다。東武公이 明善錄을 評하기를 文彩에 흐르기 쉽고 뜻에 疎忽히 할 弊가 있으나、그러나、芸菴은 果然 朝鮮의 第一人者이라고 하였다。生前에 두 분이 親交가 있었던 바도 아니나、學門에 尊敬하였을 분으로 壽世保元에 門徒들이 芸菴淵源이라고 記入한 것을 잘못된 것이어서 東武公의 學問을 흐려놓을 憂慮가 있다고 생각한다。\n芸菴과 더불어 또한 사람의 尊敬한 분이 있으니 全南 長城郡에 奇蘆沙라는 분인데(本名 奇正起) 언제 어디서 사귄지는 알 수 없으나、彼此 來往이 頻頻하였으며 學問과 思想이 共通되었으니 奇蘆沙도 當時 名賢이었다고 한\n\n東武公의 官職\n公이 晚年에 武衛都統使 金箕陽과 親交가\n두터워 恒常 그의집에 留居하고 있었다는데\n箕陽은 東武의 人物이 偉大함을 알아 王에게\n推薦하여 費用을 중용하였다。하로는 東武公\n이 箕陽의 아들을 불러 白玉冠子를 사오라命\n한다。 그래서 即時나가 白玉冠子를 사다가\n니 손수 角冠子를 떼더니 玉冠子를 단다。箕\n陽의 아들은 異常하게 여겨 저분이 인제 玉堂\n이였길래 玉冠子를 다나하고、유심히보니 달\n던 玉冠字를 도루 떼며 『되겠니』하고 혼자 중\n얼거리더니 角冠字를 단다。연유를 물을 수도\n없군하여 駭怪하게 생각하다가 自己父가 闕\n내에서 나오려 그날된 事由를 仔細히 說明하\n니 箕陽은 깜짝놀라며 事實은 오늘 堂上에서\n東武를 부르타는 教旨를 쓰다가 한 大臣이 東\n武를 한번 對해본 然後에 부르심이 可하다하\n는 意見이 있으므로 王도 그렇지여겨 中止하였\n으니 東武公은 이디 그일을 알었던 것이었구\n나 하고 感嘆하며 곧 東武公앞에 나아가서 조\n금있으면 金議政의 전같이 올터이니 이는 王\n의 傳教이 오래 아니 간수 없읍니다 하고 막\n말을 마치자 御命의 傳教가 내려왔다。빨리\n일어서 箕陽의 아들을 帶同하고、金議政의 집\n에 들어가니 金議政은 文冠에 기대어 앉은채\n로 東武의 위와 아래를 흩어 초더니 이리 내려\n오게 하며 勤한다。九尺三身의 東武公은 뻣뻣\n이서서 아무대구도 아니하고 壁만 쳐다 보고\n섰으니 다시 이리 내려오게 한다。들은 척도\n않고、만전란 보고 있으니 그때에야 金議政은\n東武의 爲人이 만관치 암음을 알고、일어나、\n衣冠을 갖추고 이리 내려 오시오、하니 그대\n에야 公은 徐徐히 내려가 절을 하고 人事를\n드렸다。金議政은 묻기를 이 難局을 救할 수\n있는 妙策이 있거던 말해 주기바란다고 하니\n公은 鄭重히 對答하기를 奸臣이 朝廷안에 滿\n坐하였으니 大砲를 大漢門 안에 걸어 놓는 것이\n上策이 올시다하고 두말 없이 일어나 물러나오\n니 金議政과 결에 있던 箕陽의 아들은 이 말을\n듣고 啞然失仰을 하지 않을 수 없었다。이 뜻\n은、奸臣들을 모조리 없애야 한다는 것이다。\n집으로 돌아온 箕陽의 아들은 이 事實을 아비\n에게 告하니 箕陽은 얼굴이 파리지며 인제는\n꼼짝 없이 죽었구나 하고 안절부절을 하고 있\n음에 東武公은 泰然自若 누어 잡이 들고 있었\n다。이튿날 아침 箕陽은 不安焦燥한 마음으로\n御前に 待罪하고자 入闕을 하니 이미 金議政\n이 御前に 엎드려 告하기를 東武는、北道人이\n타 사투리가 甚하여 臣이 귀가 어두워서 意思\n疏通이 잘 안되었아 으니 다은 機會에 仔細히\n알어 올리겠읍니다 하고 事實대로 告하지 아\n니하니 金箕陽은 목이 달어나는 줄 알었다가\n金議政이 智慧있는 答辨에 이제는 살었구나하\n고、큰숨을 내쉬었다 한다。\n그러나 箕陽은 東武公의 人物이 偉大함을\n아껴 여러차례 進言을 하여 丙戌년에 別選武\n科에 登用하여 武衛將을 거처 鎮海縣監을 除\n授하고 兼하여 兵馬節度使에 任命되다。\n當時 公의 時年 五十요。高宗二十三年이\n다。그러나 公은 이런 官職에 滿足할 理없고\n그의 野心에는 兵曹判書라도 하여 國政을 바\n토잡아 보겠다는 抱負였음으로 鎮海縣監在職\n時에는,政事보다 醫術로 衆生을 救濟한 功이\n崔文焕의 北叛\n高宗丙申年春에 江原道 平康陣에 召募軍官\n으로 있던 崔文焕이란 者가、假稱奉勅이라 하\n여 咸興에 와서 當時 元山에 駐屯하고 있는\n日兵守備隊를 친다는 虛勢를 부리어 觀察使代\n理、參書官、蔭裕信과 主事 皮、李누사람을\n죽이고、不良輩들을 叫合하고 平康陣의 軍隊\n와 呼應하여 謀叛을 하려고 하였다。政府는\n손별 거률이 없고 事態는 急迫하여 際에 東武\n公은 마침 學喪中이었으나 大義를 爲하여 起\n服出師를 하고 祠堂에 告別한 後 非常한 覺悟\n로 吏令、金致永과 本部安全 金桂柱을 들리\n謀議한 後에 軍器庫로 가서 門을 열어보니 무\n쇠도끼 몇자루、황、방망이 몇개밖에 없음\n으로 기가막혀 맨주먹으로 싸울수도 없고 하\n여 생각하다가 그길로 鎮撫廳에 들르니 崔文\n焕이 鄭廳에 있다는 말을 듣고 急히 封書를써\n서 李應鼎에게 시켜 崔文焕에게 傳達하였다。\n封書를 받은 崔文焕은 들어보니『崔文焕下捕\n幽』이란 여섯자가 써있다。그대 文焕은、平康",
+  "modern_translation": "【총설】\n동무 이제마전\n홍순용\n머리말\n올해 음력 3월 19일은 동무 이제마 선생의 128회 탄생일이다. 우리나라에 산 문화가 있다면 두 가지를 들 수 있으니, 하나는 세종대왕의 한글이요, 또 하나는 동무 선생의 사상의학일 것이다. 이는 우리의 고유한 민족문화로 세상에 공헌할 수 있으며, 천추만대 빛날 것이다. 사상의학은 역사적 유물이 아니라 인간 체질의 불변하는 진리로, 심리·생리·병리·약리의 새로운 기틀을 이루었다고 하겠다. 비록 우리는 초보적 지식에 그치고 있으나, 머지않은 장래에 의학은 일대 변혁을 가져올 것을 기약한다. 이 위대한 의학을 창건하신 분이 동무 이제마 선생이시다.\n오늘날 사상의학의 존재 가치는 있어도 이제마 선생의 생애를 아는 자는 적다. 그래서 비재천식으로 사적 문헌도 없는 다사다난한 선생의 생애를 완전히 기록하기는 어려우나, 여기저기서 들어온 단편적 기억을 더듬어서 동무공 128회 탄생 기념을 맞이하여 이들을 뽑아본다.\n\n동무공 시대의 역사적 배경\n동무공의 계보\n선조 8년 동서분당이 시작된 이래 340년간 당쟁은 쉴 새 없이 날로 격화되어 정치는 어지러울 때로 어지러워 시비와 곡직을 가릴 주축을 잃어 내우외환을 막을 능력도 여가도 없었던 것이다. 또한 당쟁과 더불어 기형적 변태적인 정치가 있었으니, 왕의 신임을 쥐고 정치·경제·문화·군부를 마음대로 흔드는 세도정치인 것이다. 이는 영조 말에 홍국영을 위시하여 순조 때 김윤순, 헌종 때 조씨 일족에게 넘어갔다가 철종 때 또다시 안동김씨에게로 이와 같이 정쟁과 함께 엉켜져 일치락 뒤치락 혼탁에, 이성계는 함경도 영흥에서 나서 비록 개국을 이루웠으나, 북도 사람들의 억센 기질을 염기하여 인재를 등용하지 않기로 방침을 세웠기 때문에 500여 년 동안 완전히 관계의 진출의 길이 막히고 말았으니, 관북 관서 사람들의 불평이 많았던 것이다. 동무공은 이 태조의 선대적 계보에서 내려와 그 조상들의 높은 벼슬을 갖은 바 없었으나, 그다지 한미한 가문이 아닌 것은 부친이 인품과 재질이 뛰어나 문·무 양과에 합격하여 20세의 약관으로 진사가 되어 당시 관북에서 그의 명성이 떨쳤던 것이었다.\n동무공은 이 태조의 고조 목조대왕의 2남 안원대군의 18세 충원공의 2남 진사 반오공의 장남으로 1836년(헌종 3년 정유) 음력 3월 19일 오시에 함흥 반룡산 아래 사촌(속명 사가라)에서 탄생하셨다. 담(談)은 제마, 자는 무평, 호는 동무이시다.\n\n동무공의 생애\n이 진사는 하루 향교의 일로 갔다가 돌아오는 길에 동료 친구들을 만나 주막에서 주연을 열게 되었는데, 그 주막에는 늙은 주모가 과년한 말을 데리고 있었는데, 그 여인의 인물이 천하 박색일 뿐 아니라 정신도 온전하지 못함으로 출가시킬 생각조차 못하고 늘 근심에 싸여 있던 터라, 젊은 선비들이 모인 기회에 어떤 수단과 방법을 써서라도 처녀성을 면하여 줄 것이라 생각하고 그중 이 진사를 점지어 음 좋은 술과 주효를 만들어 대취하도록 권하였다. 주량이 약한 이 진사는 마침내 정신을 가누지 못하고 쓰러지고 말았다. 동료들이 늦게 깨기를 기다리다가 날이 저물매 할 수 없이 주모에게 잘 부탁하고 제 각기 집으로 갔다. 주모는 계획대로 기회를 놓칠세라 이 진사의 누운 결에 자기 말을 들어 보내니 드디어 여기서 관계를 맺게 되었던 것이다. 그런지 열 달 지난 어느 날 새벽에 부 충원공이 꿈을 꾸는데 어떤 사람이 탐스런 망아지를 끌고 와서 하는 말이 이 말은 제주도에서 갓어온 용마인데 아무도 알아주지 않는 사람이 없어 귀댁으로 끌고 왔으니 받아 달라고 하며 간청하더니 마당가에 매여 놓고 가는 지라, 충원공은 기쁨을 이기지 못하여 그 망아지를 쓰다듬고 있다가 감작 잠을 깨고 보니 남가일몽이라, 하도 신기한 꿈이라 누어 곰곰히 생각하고 있을 때, 밖에서 이 진사를 찾는 여인의 간알픈 목소리가 들리며 문을 두드린다. 급히 하인을 불러 나가 보라 하니 하인이 나갔다가 들어오는데 구척의 여인을 데리고 온다. 그 여인은 강보에 싸안아 안은 어린아이를 앞에 내려놓으며 하는 말이 이 아이는 이 진사님의 것이니 받아 달라고 한다. 곧 이 진사를 불러 연유를 무르니 진사는 묵묵부답이어늘 충원공은 조금 전 길몽을 생각하여 이는 보통 일이 아니라고 생각하여 즉시 그 모자를 받아드리도록 하고 아기의 이름을 꿈에 본 제주도의 말을 따라 제마라 명명하였다. 동무공은 용모가 모탁을 하여 내중에 모자가 같은 태양인인 것을 알았던 것이다.\n동무공의 소년 시절 조부 충원공은 꿈에 본 용마를 기억에 두고 제마는 앞으로 자라면 평범할 인물이 아닐 것이라는 생각으로 온 가족을 모아놓고 이 아이는 비록 서자일지라도 적자와 조금도 차별을 두어서는 안 된다고 유언을 하였던 것이다. 그러나 그 시대의 봉건사상에 한낫 비천한 술장사 말의 몸에서 태어난 제마를 평범하게 대우하지 않았으리라, 가장 이해와 사랑을 주던 조부야말로 공은 생애에 잊지 못할 애정의 감격이 배속에 사무였었기 때문에 이 공은 말년에 손들에게 조부를 중시조로 삼으라고 유언을 하였다. 공은 서자라는 운명의 줄이 몸과 마음을 동역하였으나 계급적 반발은 도리어 그의 위대성을 조장하여 주었다고 하겠다. 공이 7세에 북도 문장이라 일컫는 백부 직장공 앞에서 수학을 하였는데, 통사를 배울 때에 한 줄을 가르치면 한 줄, 열 줄을 가르치면 열 줄, 한 장이 되고 열 장이 되고 배울 때뿐이고 읽는 일이 없이 종일 밖에 눈기만 하다가도 이튿날 독을 할 때면 거침없이 내려외우는 재능은 감히 누구도 그를 따를 수 없었다. 공은 어려서부터 글을 배우기보다는 무예를 좋아하여 자신이 동무라는 호를 짓고, 장차 무사의 기백을 과시하고자 하는 야심이 가득하였던 것이다. 하루는 백부 앞에서 통사를 배우다가 항우가 오강에 자문이사하였다는데, 문에서 턱을 덮고 눈물을 흘리면서 개세지기와 발산지력으로도 시운에 농락되었구나, 아! 슬프다 하며 3일간이나 염식을 하였다 하니 7세의 어린 마음에 이런 의협이 있었다고 함은 누구나 감탄하지 않을 수 없었다. 어느 여름 문장인 백부는 각지에 있는 제자들과 선비들을 모아놓고 향시를 보이는데, 가빈호독서라는 시제를 걸고 모든 선비들이 시상에 잠겨 있을 때에 밖에서 뛰고 놀던 동무가 돌아오더니 시지를 한 장 얻어 가지고 직석에서 무어라고 낭자 쓰더니 내던지고 나가버렸다. 내종 탐점할 때에 선비들이 동무의 급을 보고 놀랐으며 마침내 휘장장원이 되었다. 그때 동무공의 나이 13세로 글의 전수는 알 수 없으나 그 중에 남아있는 한 수는 ‘산하일모시황국, 우주등심양무려’라는 것이다. 이날로 공은 집을 떠나 부지거처였다고 한다.\n\n동무공의 구국운동\n13세 시에 정든 고향을 떠났다 하니 어린 마음에 국가 민족 사회 가정 제반 현실에 대한 환멸을 느꼈기 때문에 신연히 집을 나섰고, 불타는 청년시절은 조국의 운명이 백척간두에 있음을 통탄하여 당쟁에만 일삼고 국사를 돌보지 않는 재상들을 모조리 추방하고 양반이나 상인을 막론하고 국민개병이 되어 안으로는 정치를 잘하여 보국안민을 하고, 밖으로는 국방을 튼튼히 하여 외적을 막아야 한다는 강경한 주장으로 세속이 언필칭 부국강병이라 하니 부국강병지의 실은 지기의미호아, 국에 현상이 있은 연후에야 왈부국이요, 병에 양장이 있은 연후에야 왈강병이라. 세에 기무현상이리요만은 명호라, 현상양장자를 무엇으로 구득호리요, 나라에 어진 재상이 없으니 정치를 잘할 수 없으며 이름난 장수가 없으니 어찌 적을 막을 수 있으리오. 그러니 용렬한 사람을 기용하여 나라를 바로잡을 것을 누차 상소하였으나 정부는 일호도 반응이 없으며 국세는 일익점쇠하여 가고 백성은 사지에 빠지니 공은 장탄식하며 삼천리강산을 유리표랑하여 그의 청춘시절을 보내고 말았다.\n\n운암과 동무공\n운암은 동무공보다 30여 년 전 인물로 함흥 지방에서 주, 한, 이, 박씨 등이 권세 있는 가문으로 운암은 한문에서 나온 명현으로 호는 운암이요, 휘는 석지이다. 동무공이 30세 전후에 함흥서 정평으로 가던 도중 피로하여 어느 여사에서 잠깐 쉬게 되었다. 그 집의 사랑방 아랫목 귀퉁이 벽에다 글씨는 종이를 발랐는데 유심히 보니 협서도 있고 하여 보기에 복잡하나, 구절마다 별스러운 말이 많아 보통 문장이 아니거늘 주인에게 양해를 얻어 물을 뿌리고, 그 종이를 떼어 말린 후에 상세히 보니 참으로 귀중한 글이라, 그래서 그 집 주인에게 물으니 조부가 학문이 높으신 분으로 이에 대한 원본이 있으나 아무에게도 보여서는 안 된다고 유언을 하였기 때문에 보여줄 수 없다고 한다. 그러나 이 책이 나온 후 50년이 지나면 세상에 내놓을 수 있다고 하는데 그분의 연대를 대조하여 본즉 이미 50년이 지났다. 주인에게 간청하여 꼭 그 원본을 보도록 하여 달라고 하니 주인도 동무공의 인격을 짐작할 뿐 아니라 아무리 조부의 가전지귀서라도 자신이 알지 못하는 것을 이런 기회에 발표함이 옳다고 생각하여 동무공에게 1개월 기한부로 대여하였던 것이다.\n그로서 문도중 한창원에게 명하여 전기케 한 후 원본을 반환하였으니 이 책이 운암 한석지 저 명선록(1849년 정조 기유)으로 세상에 알려진 것이다. 동무공이 이 책에서 놀란 것은 이조 500년 성리학(송학, 도학, 이학)이 정씨 형제, 주희 등의 공리공론에 집착하여 관념적 사고만을 능사로 삼던 고루한 학풍을 여지없이 비판하였으니 만일 일찍이 세상에 알려졌다면 사문난적으로 몰릴 수밖에 없었던 것이다. 그렇기 때문에 운암이 50년 후에 세상에 알리라고 유언한 것도 이런 의미인 것 같다. 운암은 당시 명현이요, 국문학적 특히 한글 연구에도 조예가 깊었으며 그의 문집도 많았다고 한다. 동무공은 내년에 운암이 출생한(속명, 무푸레담, 현재는 발) 곳에 가서 삼령야를 머물면서 산수와 지형 등을 살피며 명인이 난 정기를 탐지하였다고 한다. 동무공이 명선록을 평하기를 문채에 흐르기 쉽고 뜻에 소홀리 할 폐가 있으나, 그러나, 운암은 과연 조선의 제일인자라고 하였다. 생전에 두 분이 친교가 있었던 바도 아니나 학문에 존경하였을 분으로 수세보원에 문도들이 운암연원이라고 기입한 것을 잘못된 것이어서 동무공의 학문을 흐려놓을 우려가 있다고 생각한다.\n운암과 더불어 또한 사람의 존경한 분이 있으니 전남 장성군에서 기노사라는 분인데(본명 기정기) 언제 어디서 사귄지는 알 수 없으나, 피차 내왕이 빈번하였으며 학문과 사상이 공통되었으니 기노사도 당시 명현이었다고 한다.\n\n동무공의 관직\n공이 만년에 무위도통사 김기양과 친교가 두터워 항상 그의 집에 유거하고 있었다는데, 기양은 동무의 인물이 위대함을 알아 왕에게 추천하여 비용을 중용하였다. 하루는 동무공이 기양의 아들을 불러 백옥관자를 사오라 명한다. 그래서 즉시 나가 백옥관자를 사다가니 손수 각관자를 떼더니 옥관자를 단다. 기양의 아들은 이상하게 여겨 저분이 인제 옥당이였길래 옥관자를 다나하고, 유심히 보니 달던 옥관자를 도루 떼며 ‘되겠니’하고 혼자 중얼거리더니 각관자를 단다. 연유를 물을 수도 없군 하여 해괴하게 생각하다가 자기 부가 궐내에서 나오려 그날된 사유를 자세히 설명하니 기양은 깜짝 놀라며 사실은 오늘 당상에서 동무를 부르타는 교지를 쓰다가 한 대신이 동무를 한번 대해본 연후에 부르심이 가하다는 의견이 있으므로 왕도 그렇지 여겨 중지하였으니 동무공은 이디 그 일을 알었던 것이었구나 하고 감탄하며 곧 동무공 앞에 나아가서 조금 있으면 김의정의 전같이 올 터이니 이는 왕의 전교가 오래 아니 간수 없읍니다 하고 막 말을 마치자 어명의 전교가 내려왔다. 빨리 일어나 기양의 아들을 대동하고, 김의정의 집에 들어가니 김의정은 문관에 기대어 앉은 채로 동무의 위와 아래를 흩어 초더니 이리 내려오게 하며 근한다. 구척삼신의 동무공은 뻣뻣이 서서 아무 대구도 아니하고 벽만 쳐다 보고 섰으니 다시 이리 내려오게 한다. 들은 척도 않고, 만전란 보고 있으니 그때에야 김의정은 동무의 위인이 만관치 않음을 알고, 일어나, 의관을 갖추고 이리 내려 오시오, 하니 그 때에야 공은 서서히 내려가 절을 하고 인사를 드렸다. 김의정은 묻기를 이 난국을 구할 수 있는 묘책이 있거던 말해 주기 바란다고 하니 공은 정중히 대답하기를 간신이 조정 안에 만좌하였으니 대포를 대한문 안에 걸어 놓는 것이 상책이오 하고 두말 없이 일어나 물러나오니 김의정과 곁에 있던 기양의 아들은 이 말을 듣고 아연실방을 하지 않을 수 없었다. 이 뜻은, 간신들을 모조리 없애야 한다는 것이다. 집으로 돌아온 기양의 아들은 이 사실을 아비에게 고하니 기양은 얼굴이 파리지며 인제는 꼼짝 없이 죽었구나 하고 안절부절을 하고 있음에 동무공은 태연자약 누워 잡이 들고 있었다. 이튿날 아침 기양은 불안초조한 마음으로 어전에 대죄하고자 입궐을 하니 이미 김의정이 어전에 엎드려 고하기를 동무는 북도인이라 사투리가 심하여 신이 귀가 어두워서 의사 소통이 잘 안되었아 으니 다음 기회에 자세히 알아 올리겠읍니다 하고 사실대로 고하지 아니하니 김기양은 목이 달어나는 줄 알았다가 김의정이 지혜있는 답변에 이제는 살었구나 하고, 큰 숨을 내쉬었다 한다.\n그러나 기양은 동무공의 인물이 위대함을 아껴 여러 차례 진언을 하여 병술년에 별선무과에 등용하여 무위장을 거쳐 진해현감을 제수하고 겸하여 병마절도사에 임명되다. 당시 공의 시년 50요. 고종 23년이다. 그러나 공은 이런 관직에 만족할 리 없고 그의 야심에는 병조판서라도 하여 국정을 바로잡아 보겠다는 포부였음으로 진해현감 재직 시에는, 정사보다 의술로 중생을 구제할 공이 컸다.\n\n최문환의 북반\n고종 병신년 봄에 강원도 평강진에 소모군관으로 있던 최문환이란 자가, 가칭봉칙이라 하여 함흥에 와서 당시 원산에 주둔하고 있는 일병수비대를 친다는 허세를 부리어 관찰사 대리, 참서관, 음유신과 주사 피, 이 누 사람을 죽이고, 불량배들을 규합하고 평강진의 군대와 호응하여 모반을 하려고 하였다. 정부는 손별 거률이 없고 사태는 급박하여 제에 동무공은 마침 학상중이었으나 대의를 위하여 기복출사를 하고 사당에 고별한 후 비상한 각오로 이령, 김치영과 본부 안전 김계주를 들리 모의한 후에 군기고로 가서 문을 열어보니 무쇠도끼 몇 자루, 황, 방망이 몇 개밖에 없음으로 기가 막혀 맨주먹으로 싸울 수도 없고 하여 생각하다가 그길로 진무청에 들르니 최문환이 정청에 있다는 말을 듣고 급히 봉서를 써서 이응정에게 시켜 최문환에게 전달하였다. 봉서를 받은 최문환은 들어보니 ‘최문환하포유’란 여섯 자가 써 있다. 그대 문환은, 평강"
+ },
+ "summary": "1964년 홍순용이 저술한 『동무 이제마전』은 이제마 선생의 128회 탄생을 기념하여 그의 생애와 사상을 정리한 글이다. 저자는 한글과 사상의학을 한국 고유의 민족문화로 평가하며, 사상의학이 체질에 기반한 심리·생리·병리·약리의 새로운 체계를 세웠다고 강조한다. 이제마는 1836년 함흥에서 이 태조의 후손 가문에서 서자로 태어났으며, 조부의 각별한 사랑과 지지를 받으며 성장했다. 어린 시절부터 뛰어난 기억력과 무예에 대한 관심을 보였고, 13세에 고향을 떠나 구국운동에 투신하여 부패한 정치 현실을 비판하고 개혁을 상소했으나 뜻을 이루지 못했다. 30세 무렵 함흥에서 운암 한석지의 『명선록』을 접하고 성리학의 공리공론을 비판한 내용에 깊은 인상을 받았으며, 기노사 등 당대 명현들과 학문적 교류를 가졌다. 만년에는 김기양의 추천으로 관직에 나아가 진해현감과 병마절도사를 지냈으며, 고종 병신년에는 최문환의 모반 사건을 진압하는 데 기여했다. 저자는 이제마의 생애가 서자라는 신분적 한계 속에서도 위대성을 발휘한 과정이었으며, 그의 학문과 정신이 후대에 제대로 계승되어야 함을 강조한다.",
+ "scripts": {
+  "podcast_title": "동무 이제마전",
+  "narration": "천구백육십사년 홍순용 선생이 정리한 동무 이제마전은 이제마 선생의 백이십팔회 탄생을 기념하며 그의 생애와 사상을 담은 글입니다. 저자는 한글과 사상의학을 우리 고유의 민족문화로 꼽으며, 사상의학이 체질에 바탕한 심리, 생리, 병리, 약리의 새로운 틀을 세웠다고 말합니다. 이제마는 천팔백삼십육년 함흥에서 이 태조의 후손 가문에서 서자로 태어났고, 조부의 각별한 사랑과 지지를 받으며 자랐습니다. 어릴 때부터 뛰어난 기억력과 무예를 좋아했고, 열세 살에 고향을 떠나 구국운동에 뛰어들었습니다. 부패한 정치 현실을 비판하고 개혁을 상소했지만 뜻을 이루지 못했습니다. 서른 살 무렵 함흥에서 운암 한석지의 명선록을 접하고, 성리학의 공리공론을 비판한 내용에 깊은 인상을 받았습니다. 기노사 같은 당대 명현들과도 학문적 교류를 이어갔습니다. 만년에는 김기양의 추천으로 관직에 나아가 진해현감과 병마절도사를 지냈고, 고종 병신년에는 최문환의 모반 사건을 진압하는 데 힘을 보탰습니다. 저자는 이제마의 삶이 서자라는 한계 속에서도 위대성을 발휘한 과정이었으며, 그의 학문과 정신이 후대에 제대로 이어져야 한다고 강조합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 천구백육십사년 홍순용 선생이 쓴 동무 이제마전을 함께 살펴보려고 합니다. 먼저 이 글이 어떤 배경에서 쓰였는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 글은 이제마 선생의 백이십팔회 탄생을 기념하며 그의 생애와 사상을 정리한 기록입니다. 저자는 한글과 사상의학을 우리 고유의 민족문화로 꼽으며, 사상의학이 체질에 바탕한 심리, 생리, 병리, 약리의 새로운 틀을 세웠다고 평가합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "열세 살에 고향을 떠나다니 쉽지 않은 결정이었을 텐데요. 당시 정치 현실에 대해 어떤 생각을 가졌나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "당쟁에만 몰두하고 국사를 돌보지 않는 재상들을 비판하며, 양반과 상인을 가리지 말고 국민개병이 되어 안으로는 정치를 잘해 보국안민을 하고, 밖으로는 국방을 튼튼히 해야 한다고 주장했습니다. 여러 차례 상소했지만 정부는 반응하지 않았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "뜻을 이루지 못한 채 떠돌아야 했던 청춘이 안타깝습니다. 서른 살 무렵에는 어떤 학문적 계기가 있었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "함흥에서 정평으로 가던 중 한 여사에서 운암 한석지가 남긴 명선록을 접했습니다. 이 책은 이조 오백년 성리학의 공리공론을 비판했는데, 만일 일찍 알려졌다면 사문난적으로 몰렸을 내용이었습니다. 이제마는 이 책에 큰 인상을 받았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "학문적 존경이 후대 기록에 영향을 주었겠네요. 만년에는 관직에도 나아갔다고 들었습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "만년에 무위도통사 김기양과 친교가 깊어졌고, 김기양의 추천으로 병술년에 별선무과에 등용되어 무위장을 거쳐 진해현감과 병마절도사를 지냈습니다. 당시 나이가 쉰 살쯤이었고, 고종 스물세 해였습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "의술로 사람을 도운 점이 이제마다운 모습 같습니다. 고종 병신년에는 최문환의 모반 사건에도 관여했다면서요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "강원도 평강진에 있던 최문환이 가칭봉칙을 내세워 함흥에 와서 관찰사 대리와 여러 사람을 죽이고 모반을 꾀하자, 정부는 손을 쓰지 못했습니다. 이때 이제마는 학상중이었지만 대의를 위해 기복출사했고, 이령, 김치영, 김계주와 모의한 뒤 진무청에 들러 봉서를 전달하는 등 진압에 기여했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "위급한 순간에 몸을 던진 결단이 인상적입니다. 마지막으로 이 글이 전하는 이제마의 삶을 어떻게 정리할 수 있을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "서자라는 신분적 한계 속에서도 조부의 사랑과 자신의 재능으로 위대성을 발휘한 삶이었습니다. 저자는 이제마의 학문과 정신이 후대에 제대로 계승되어야 한다고 강조하며, 사상의학이 역사적 유물이 아니라 인간 체질의 불변하는 진리라고 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기 잘 들었습니다. 이제마 선생의 생애와 사상의학의 의미를 다시 생각해 보는 시간이었습니다. 함께해 주셔서 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 천구백육십사년 홍순용 선생이 쓴 동무 이제마전을 함께 살펴보려고 합니다. 먼저 이 글이 어떤 배경에서 쓰였는지 궁금합니다.\n\n전문가: 이 글은 이제마 선생의 백이십팔회 탄생을 기념하며 그의 생애와 사상을 정리한 기록입니다. 저자는 한글과 사상의학을 우리 고유의 민족문화로 꼽으며, 사상의학이 체질에 바탕한 심리, 생리, 병리, 약리의 새로운 틀을 세웠다고 평가합니다.\n\n진행자: 열세 살에 고향을 떠나다니 쉽지 않은 결정이었을 텐데요. 당시 정치 현실에 대해 어떤 생각을 가졌나요?\n\n전문가: 당쟁에만 몰두하고 국사를 돌보지 않는 재상들을 비판하며, 양반과 상인을 가리지 말고 국민개병이 되어 안으로는 정치를 잘해 보국안민을 하고, 밖으로는 국방을 튼튼히 해야 한다고 주장했습니다. 여러 차례 상소했지만 정부는 반응하지 않았습니다.\n\n진행자: 뜻을 이루지 못한 채 떠돌아야 했던 청춘이 안타깝습니다. 서른 살 무렵에는 어떤 학문적 계기가 있었나요?\n\n전문가: 함흥에서 정평으로 가던 중 한 여사에서 운암 한석지가 남긴 명선록을 접했습니다. 이 책은 이조 오백년 성리학의 공리공론을 비판했는데, 만일 일찍 알려졌다면 사문난적으로 몰렸을 내용이었습니다. 이제마는 이 책에 큰 인상을 받았습니다.\n\n진행자: 학문적 존경이 후대 기록에 영향을 주었겠네요. 만년에는 관직에도 나아갔다고 들었습니다.\n\n전문가: 만년에 무위도통사 김기양과 친교가 깊어졌고, 김기양의 추천으로 병술년에 별선무과에 등용되어 무위장을 거쳐 진해현감과 병마절도사를 지냈습니다. 당시 나이가 쉰 살쯤이었고, 고종 스물세 해였습니다.\n\n진행자: 의술로 사람을 도운 점이 이제마다운 모습 같습니다. 고종 병신년에는 최문환의 모반 사건에도 관여했다면서요?\n\n전문가: 강원도 평강진에 있던 최문환이 가칭봉칙을 내세워 함흥에 와서 관찰사 대리와 여러 사람을 죽이고 모반을 꾀하자, 정부는 손을 쓰지 못했습니다. 이때 이제마는 학상중이었지만 대의를 위해 기복출사했고, 이령, 김치영, 김계주와 모의한 뒤 진무청에 들러 봉서를 전달하는 등 진압에 기여했습니다.\n\n진행자: 위급한 순간에 몸을 던진 결단이 인상적입니다. 마지막으로 이 글이 전하는 이제마의 삶을 어떻게 정리할 수 있을까요?\n\n전문가: 서자라는 신분적 한계 속에서도 조부의 사랑과 자신의 재능으로 위대성을 발휘한 삶이었습니다. 저자는 이제마의 학문과 정신이 후대에 제대로 계승되어야 한다고 강조하며, 사상의학이 역사적 유물이 아니라 인간 체질의 불변하는 진리라고 말합니다.\n\n진행자: 오늘 이야기 잘 들었습니다. 이제마 선생의 생애와 사상의학의 의미를 다시 생각해 보는 시간이었습니다. 함께해 주셔서 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1964_2_4_234_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 83.38,
+   "bytes": 500493,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1964_2_4_234_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 13,
+   "gap_sec": 0.35,
+   "duration_sec": 193.7,
+   "bytes": 1162461,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "綜 說",
+   "corrected": "綜說",
+   "reason": "띄어쓰기 제거"
+  },
+  {
+   "ocr": "머 리 달",
+   "corrected": "머릿말",
+   "reason": "제목 판독 교정"
+  },
+  {
+   "ocr": "日象醫學",
+   "corrected": "四象醫學",
+   "reason": "문맥상 四象醫學이 타당"
+  },
+  {
+   "ocr": "日象醫學",
+   "corrected": "四象醫學",
+   "reason": "문맥상 四象醫學이 타당"
+  },
+  {
+   "ocr": "存在價值는 없어도",
+   "corrected": "存在價値는 있어도",
+   "reason": "문맥상 '있어도'가 자연스러움"
+  },
+  {
+   "ocr": "先生の",
+   "corrected": "先生의",
+   "reason": "일본어 문자 혼입 교정"
+  },
+  {
+   "ocr": "抄혀본다",
+   "corrected": "초혀본다",
+   "reason": "초(抄) 자의 표기 교정"
+  },
+  {
+   "ocr": "실세 없이",
+   "corrected": "쉴 새 없이",
+   "reason": "관용 표현 교정"
+  },
+  {
+   "ocr": "案亂때로 案亂해서",
+   "corrected": "案亂때로 案亂해서",
+   "reason": "판독 유지, 문맥상 '어지러운 때로 어지럽혀서'로 추정되나 원문 유지"
+  },
+  {
+   "ocr": "가려별",
+   "corrected": "가려낼",
+   "reason": "문맥상 '가려낼'로 교정"
+  },
+  {
+   "ocr": "더 부러",
+   "corrected": "더부러",
+   "reason": "연결어미 교정"
+  },
+  {
+   "ocr": "혼드는",
+   "corrected": "흔드는",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "넘 어 갔다 가",
+   "corrected": "넘어갔다가",
+   "reason": "띄어쓰기 및 조사 교정"
+  },
+  {
+   "ocr": "엉커러지",
+   "corrected": "엉커러지",
+   "reason": "원문 유지, '엉클어지다'의 변형으로 추정"
+  },
+  {
+   "ocr": "일치락",
+   "corrected": "일치락",
+   "reason": "원문 유지, '일락'의 변형으로 추정"
+  },
+  {
+   "ocr": "混浊에",
+   "corrected": "混濁에",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "李成桂는 咸鏡道永興에서나서",
+   "corrected": "李成桂는 咸鏡道永興에서 나서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "厭忌하여",
+   "corrected": "厭忌하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "말었으니",
+   "corrected": "막히고 말었으니",
+   "reason": "문맥상 '막히고' 보충"
+  },
+  {
+   "ocr": "갖은바",
+   "corrected": "갖은 바",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "뒤어나",
+   "corrected": "뛰어나",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "되여",
+   "corrected": "되어",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "멸쳤던",
+   "corrected": "떨쳤던",
+   "reason": "문맥상 '떨쳤던'이 타당"
+  },
+  {
+   "ocr": "東步公",
+   "corrected": "東武公",
+   "reason": "문맥상 東武公의 武生이 맞음"
+  },
+  {
+   "ocr": "酒母가過年한말을",
+   "corrected": "酒母가過年한말을",
+   "reason": "판독 유지, 문맥상 '과년한 말'로 이해"
+  },
+  {
+   "ocr": "그익 人物이",
+   "corrected": "그女人物이",
+   "reason": "문맥상 '그 여(女) 인물'로 교정"
+  },
+  {
+   "ocr": "精神도 은전하지 못합으로",
+   "corrected": "精神도 온전하지 못함으로",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "處女性을免하여 줄이라생각하고",
+   "corrected": "處女性을免하여 줄것이라생각하고",
+   "reason": "문맥상 '줄것이라'로 교정"
+  },
+  {
+   "ocr": "李進士를 點직어",
+   "corrected": "李進士를 點지어음",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "좋은 술과酒肴를",
+   "corrected": "좋은 술과酒肴를",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "酒量이弱 한",
+   "corrected": "酒量이弱한",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "精神을 가구지 못하고",
+   "corrected": "精神을 가누지 못하고",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "쓰 리지고 말었다",
+   "corrected": "쓰러지고 말었다",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "느슨이깨기를",
+   "corrected": "느직이깨기를",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "計劃대 로",
+   "corrected": "計劃대로",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "機會를 노칠세라",
+   "corrected": "機會를 놓칠세라",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "李進士의 누은결에",
+   "corrected": "李進士의 누운결에",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "自己 말을 들어보내니",
+   "corrected": "自己말을 들어보내니",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "그린지 열달이",
+   "corrected": "그런지 열달이",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "갓어온",
+   "corrected": "갓어온",
+   "reason": "판독 유지, 문맥상 '가져온'의 오기로 보이나 원문 표기 존중"
+  },
+  {
+   "ocr": "알어 주는 사람이 없어",
+   "corrected": "알아주지 않는 사람이 없어",
+   "reason": "문맥상 자연스러운 표현으로 교정"
+  },
+  {
+   "ocr": "貴宅으로 끌고왔으니",
+   "corrected": "貴宅으로 끌고왔으니",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "懇請하더니마당가에",
+   "corrected": "懇請하더니 마당가에",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "쓰다듬고있다가감작잠을계고보니",
+   "corrected": "쓰다듬고있다가 감작잠을깨고보니",
+   "reason": "띄어쓰기 및 오독 교정"
+  },
+  {
+   "ocr": "南柯一夢이라하도神奇한꿈이라",
+   "corrected": "南柯一夢이라하도神奇한꿈이라",
+   "reason": "판독 유지, 문맥상 '南柯一夢이라 한들'로 이해"
+  },
+  {
+   "ocr": "누어곰곰히성각하고있을때에",
+   "corrected": "누어곰곰히생각하고있을때에",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "간알픈목소리가둘며",
+   "corrected": "간알픈목소리가들리며",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "문을두드린다。 急に下人올",
+   "corrected": "문을두드린다。急히下人을",
+   "reason": "일본어 잔재 및 오독 교정"
+  },
+  {
+   "ocr": "九尺의女人올",
+   "corrected": "九尺의女人을",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "강보에쌍어안은어린아이를",
+   "corrected": "강보에싸안아안은어린아이를",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "이아이는李進士님의것이오니",
+   "corrected": "이아이는李進士님의것이오니",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "룻히李進士를불려",
+   "corrected": "곧李進士를불러",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "緣由를무르니",
+   "corrected": "緣由를무르니",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "조금前吉夢을",
+   "corrected": "조금前吉夢을",
+   "reason": "판독 유지, 문맥상 '조금 전 길몽'으로 이해"
+  },
+  {
+   "ocr": "받어드리도록하고",
+   "corrected": "받어드리도록하고",
+   "reason": "판독 유지, 문맥상 '받아들이도록'으로 이해"
+  },
+  {
+   "ocr": "따러濟馬라",
+   "corrected": "따라濟馬라",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "容貌가母託을하여",
+   "corrected": "容貌가母託을하여",
+   "reason": "판독 유지, 문맥상 '容貌가 母託을 하여'로 이해"
+  },
+  {
+   "ocr": "내중에母子가",
+   "corrected": "내중에母子가",
+   "reason": "판독 유지, 문맥상 '나중에'로 이해"
+  },
+  {
+   "ocr": "東武公의少年時節 祖父忠源公은",
+   "corrected": "東武公의少年時節祖父忠源公은",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "記憶에두고",
+   "corrected": "記憶에두고",
+   "reason": "판독 유지, 문맥상 '기억에 두고'로 이해"
+  },
+  {
+   "ocr": "두워시는않된다고",
+   "corrected": "두어시는않된다고",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "그리나그時代의",
+   "corrected": "그러나그時代의",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "한낫卑賤한",
+   "corrected": "한낫卑賤한",
+   "reason": "판독 유지, 문맥상 '한낱'으로 이해"
+  },
+  {
+   "ocr": "술장사말의몸에서",
+   "corrected": "술장사말의몸에서",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "平凡한待遇를하지않었으리라",
+   "corrected": "平凡한待遇를하지않았으리라",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "가장理解와사랑을주던祖父야말로",
+   "corrected": "가장理解와사랑을주던祖父야말로",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "愛情의感激이",
+   "corrected": "愛情의感激이",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "배속에 사무였었기 때문에",
+   "corrected": "배속에 사무였었기 때문에",
+   "reason": "판독 유지, 문맥상 '배속에 사무쳐 있었기 때문에'로 이해"
+  },
+  {
+   "ocr": "몸파마음 을",
+   "corrected": "몸과마음을",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "東譯하였으나",
+   "corrected": "東譯하였으나",
+   "reason": "판독 유지, 문맥상 '東譯'이 특정 용어인지 확인 필요"
+  },
+  {
+   "ocr": "階級的反撥은",
+   "corrected": "階級的反撥은",
+   "reason": "판독 유지"
+  },
+  {
+   "ocr": "偉 大性을助長하여",
+   "corrected": "偉大性을助長하여",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "公이 七歲 에",
+   "corrected": "公이七歲에",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "北道文章이라 일친는",
+   "corrected": "北道文章이라 일컫는",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "伯父 直長公앞에서",
+   "corrected": "伯父直長公앞에서",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "受學을 하였는데",
+   "corrected": "受學을하였는데",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "通事를 배울때에",
+   "corrected": "通事를배울때에",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "한줄、열줄을 가르치면 열줄、",
+   "corrected": "한줄、열줄을가르치면열줄、",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "한장이 고 열장이 고",
+   "corrected": "한장이되고열장이되고",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "배울때뿐이고 읽는 일이 없이",
+   "corrected": "배울때뿐이고읽는일이없이",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "終 日밖에 눈기 만하다가도",
+   "corrected": "終日밖에눈기만하다가도",
+   "reason": "띄어쓰기 및 오독 교정"
+  },
+  {
+   "ocr": "이튼날購을 할때 면",
+   "corrected": "이튼날讀을할때면",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "거침없이 내려외우는",
+   "corrected": "거침없이내려외우는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "才能은 敢히 누구도",
+   "corrected": "才能은敢히누구도",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "글을 배우기 보다는",
+   "corrected": "글을배우기보다는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "武藝를 좋아하여",
+   "corrected": "武藝를좋아하여",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "自身이 東武 라는 暁를 짓고、",
+   "corrected": "自身이東武라는號를짓고、",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "將次 武士의 氣魄을 誇示하고자하는",
+   "corrected": "將次武士의氣魄을誇示하고자하는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "野心이 가득하였던 것이다。",
+   "corrected": "野心이가득하였던것이다。",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "伯父앞에서 通事를 배우다가",
+   "corrected": "伯父앞에서通事를배우다가",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "項羽가 鳥江에",
+   "corrected": "項羽가烏江에",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "自刎而死하였다는 데문에서",
+   "corrected": "自刎而死하였다는데문에서",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "嘔을 티 덮고",
+   "corrected": "턱을덮고",
+   "reason": "오독 교정"
+  },
+  {
+   "ocr": "눈물을 흘리면서",
+   "corrected": "눈물을흘리면서",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "蓋世之氣와 拔山之力으로도",
+   "corrected": "蓋世之氣와拔山之力으로도",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "時運에 玩弄되었구나",
+   "corrected": "時運에玩弄되었구나",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "아! 슬으다 하며",
+   "corrected": "아！슬프다하며",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "三日間이나 厭食을 하였다하니",
+   "corrected": "三日間이나厭食을하였다하니",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "七歲의 어린마 음에",
+   "corrected": "七歲의어린마음에",
+   "reason": "띄어쓰기 및 오독 교정"
+  },
+  {
+   "ocr": "이런 義慎이 있었다고 함은",
+   "corrected": "이런義俠이있었다고함은",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "感嘆 하지 않을 수 없었다。",
+   "corrected": "感嘆하지않을수없었다。",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "어느 여름 文章인 伯父 는",
+   "corrected": "어느여름文章인伯父는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "各地에 있는 弟子들과 선비들을",
+   "corrected": "各地에있는弟子들과선비들을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "모아 놓고 鄉詩를 보이는데",
+   "corrected": "모아놓고鄉詩를보이는데",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "家貧好讀書탄 詩題를 걸고",
+   "corrected": "家貧好讀書라는詩題를걸고",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "모든 선비들이 詩想에 잠겨있을때에",
+   "corrected": "모든선비들이詩想에잠겨있을때에",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "박에서 뛰고 눌던 東武가",
+   "corrected": "밖에서뛰고놀던東武가",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "돌아 오더니",
+   "corrected": "돌아오더니",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "試紙를 한장 얻 어가지고",
+   "corrected": "試紙를한장얻어가지고",
+   "reason": "띄어쓰기 및 오독 교정"
+  },
+  {
+   "ocr": "直席에서 무어라고 杲杲쓰더니",
+   "corrected": "直席에서무어라고狼藉쓰더니",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "내던 지고 나가버렸다。",
+   "corrected": "내던지고나가버렸다。",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "乃終 探點할때에",
+   "corrected": "乃終探點할때에",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "선비들이 東武의 급을 보고 눌냈으며",
+   "corrected": "선비들이東武의급을보고놀랐으며",
+   "reason": "오독 교정 및 띄어쓰기 정리"
+  },
+  {
+   "ocr": "마침내 揮張壯元",
+   "corrected": "마침내揮張壯元",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "十三歲時에",
+   "corrected": "十三歲時에",
+   "reason": "문맥상 '때'를 뜻하는 '時'로 교정"
+  },
+  {
+   "ocr": "情든",
+   "corrected": "情든",
+   "reason": "원문 유지(情든은 관용적 표기)"
+  },
+  {
+   "ocr": "愼然히",
+   "corrected": "愼然히",
+   "reason": "문맥상 '신중히'의 뜻으로 '愼然히'로 교정"
+  },
+  {
+   "ocr": "黨爭에만일삼고",
+   "corrected": "黨爭에만 일삼고",
+   "reason": "띄어쓰기 및 '일삼고' 분리 교정"
+  },
+  {
+   "ocr": "國事들돌보지않는",
+   "corrected": "國事를 돌보지 않는",
+   "reason": "조사 '를' 누락 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "모주리",
+   "corrected": "모조리",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "兩班이나常人을莫論하고",
+   "corrected": "兩班이나 常人을 莫論하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "國民皆兵이되어",
+   "corrected": "國民皆兵이 되어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "안으로",
+   "corrected": "안으로는",
+   "reason": "문맥상 '안으로는'으로 교정"
+  },
+  {
+   "ocr": "保國安民을하고",
+   "corrected": "保國安民을 하고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "밖으로는",
+   "corrected": "밖으로는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "國防을",
+   "corrected": "國防을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "튼튼히",
+   "corrected": "튼튼히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "外敵을",
+   "corrected": "外敵을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "막어야",
+   "corrected": "막아야",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "強硬한主張으로",
+   "corrected": "強硬한 主張으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "世俗이言必稱富國強兵云하니",
+   "corrected": "世俗이 言必稱 富國強兵이라 하니",
+   "reason": "문맥상 '이라 하니'로 교정"
+  },
+  {
+   "ocr": "富國強兵之實은知其意味乎아",
+   "corrected": "富國強兵之實은 知其意味乎아",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "國有賢相然後曰富國이요",
+   "corrected": "國에 賢相이 있은 然後에야 曰富國이요",
+   "reason": "문맥상 조사 및 어미 보충 교정"
+  },
+  {
+   "ocr": "兵有良將然後에曰強兵이라",
+   "corrected": "兵에 良將이 있은 然後에야 曰強兵이라",
+   "reason": "문맥상 조사 및 어미 보충 교정"
+  },
+  {
+   "ocr": "世에豈無賢相良將이리요만은",
+   "corrected": "世에 豈無賢相良將이리요만은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "鳴呼라",
+   "corrected": "鳴呼라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "賢相良將者何處求得乎리요",
+   "corrected": "賢相良將者를 무엇으로 求得乎리요",
+   "reason": "문맥상 조사 및 어구 보충 교정"
+  },
+  {
+   "ocr": "나라에 어진재상이없으니",
+   "corrected": "나라에 어진 재상이 없으니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "政治를 잘할수..없으며",
+   "corrected": "政治를 잘할 수 없으며",
+   "reason": "오탈자(..) 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "이름난 장수가었으니",
+   "corrected": "이름난 장수가 없으니",
+   "reason": "오탈자('었'→'없') 교정"
+  },
+  {
+   "ocr": "어찌敵을막을수있으리라",
+   "corrected": "어찌 敵을 막을 수 있으리오",
+   "reason": "띄어쓰기 및 종결어미 교정"
+  },
+  {
+   "ocr": "그러니종",
+   "corrected": "그러니 庸劣한",
+   "reason": "문맥상 '종'은 '庸劣한'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "사람을起用하여",
+   "corrected": "사람을 起用하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "나라를 바로잡을 것을屢次上疏하였으나",
+   "corrected": "나라를 바로잡을 것을 屢次 上疏하였으나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "정부는一壺도反應이 없으며",
+   "corrected": "政府는 一毫도 反應이 없으며",
+   "reason": "'一壺'는 '一毫'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "國勢는日益漸衰하여가고",
+   "corrected": "國勢는 日益漸衰하여 가고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "百姓은死地陷之하",
+   "corrected": "百姓은 死地에 빠지니",
+   "reason": "문맥상 '死地에 빠지니'로 교정"
+  },
+  {
+   "ocr": "公은長嘆息",
+   "corrected": "公은 長嘆息하며",
+   "reason": "문맥상 연결어미 보충 교정"
+  },
+  {
+   "ocr": "三千里江山을流離漂浪하여",
+   "corrected": "三千里江山을 流離漂浪하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그의青春時節을 보내고 말었다",
+   "corrected": "그의 靑春時節을 보내고 말았다",
+   "reason": "'말었다'는 '말았다'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "咸興地方에서朱、韓、李、朴氏等이",
+   "corrected": "咸興地方에서 朱、韓、李、朴氏等이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "權勢있는家門으로",
+   "corrected": "權勢있는 家門으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "芸菴은韓門에서나온名賢으로",
+   "corrected": "芸菴은 韓門에서 나온 名賢으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "號는芸菴이요",
+   "corrected": "號는 芸菴이요",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "諱는錫地이다",
+   "corrected": "諱는 錫地이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "三十歲前後에",
+   "corrected": "三十歲 前後에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "咸興서定平으로가던途中",
+   "corrected": "咸興서 定平으로 가던 途中",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "피로하여어",
+   "corrected": "피로하여 어느",
+   "reason": "'어'는 '어느'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "면旅舍에서",
+   "corrected": "旅舍에서",
+   "reason": "'면'은 앞 단어와 합쳐진 오탈자로 판단, 분리 교정"
+  },
+  {
+   "ocr": "暫間",
+   "corrected": "暫間",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "쉬게 되었다",
+   "corrected": "쉬게 되었다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그집의사랑",
+   "corrected": "그 집의 사랑",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "방 아래목",
+   "corrected": "방 아랫목",
+   "reason": "'아래목'은 '아랫목'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "귀여진壁에다",
+   "corrected": "귀퉁이 벽에다",
+   "reason": "'귀여진'은 '귀퉁이'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "글씨는종이를발릿",
+   "corrected": "글씨는 종이를 발랐는데",
+   "reason": "띄어쓰기 및 '발랐는데'로 교정"
+  },
+  {
+   "ocr": "有心히보니",
+   "corrected": "有心히 보니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "俠書도 있고 하여",
+   "corrected": "俠書도 있고 하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "보기에錯雜하나",
+   "corrected": "보기에 錯雜하나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "句節마다別스러운",
+   "corrected": "句節마다 別스러운",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "말이많이",
+   "corrected": "말이 많아",
+   "reason": "'많이'는 '많아'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "普通文",
+   "corrected": "普通文章",
+   "reason": "문맥상 '普通文章'으로 교정"
+  },
+  {
+   "ocr": "아니거늘",
+   "corrected": "아니거늘",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "主人에게諒解를 얻어",
+   "corrected": "主人에게 諒解를 얻어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "물을 뿌리고",
+   "corrected": "물을 뿌리고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그종이를 메서 말린後에",
+   "corrected": "그 종이를 떼어 말린 後에",
+   "reason": "'메서'는 '떼어'의 오탈자로 판단, 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "詳細히보니",
+   "corrected": "詳細히 보니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "참으로貴重한글이라",
+   "corrected": "참으로 貴重한 글이라",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그래서그집主人에게",
+   "corrected": "그래서 그 집 主人에게",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "물으니祖父가",
+   "corrected": "물으니 祖父가",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "學問이높으신분으로",
+   "corrected": "學問이 높으신 분으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이에對한原本이 있으나",
+   "corrected": "이에 對한 原本이 있으나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "아무에게도 보여서는 안된",
+   "corrected": "아무에게도 보여서는 안 된다고",
+   "reason": "문맥상 '안 된다고'로 교정"
+  },
+  {
+   "ocr": "다고遺言을 하였기 때문에",
+   "corrected": "다고 遺言을 하였기 때문에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "보여줄 수 없다고 한다",
+   "corrected": "보여줄 수 없다고 한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그러나이冊이나온後",
+   "corrected": "그러나 이 冊이 나온 後",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "五十年이·지나면",
+   "corrected": "五十年이 지나면",
+   "reason": "불필요 기호(·) 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "世上에 내 놓을 수 있다고 하는데",
+   "corrected": "世上에 내놓을 수 있다고 하는데",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그분의年代를對照하여본즉",
+   "corrected": "그분의 年代를 對照하여 본즉",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이미五十年이지났다",
+   "corrected": "이미 五十年이 지났다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "主人에게懇請하여",
+   "corrected": "主人에게 懇請하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "꼭 그原本을 보도록 하여 달라고하니",
+   "corrected": "꼭 그 原本을 보도록 하여 달라고 하니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "主人도東武公의人格을",
+   "corrected": "主人도 東武公의 人格을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "짐작할 뿐 아니라",
+   "corrected": "짐작할 뿐 아니라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "아무리祖父の家傳之貴書라도",
+   "corrected": "아무리 祖父의 家傳之貴書라도",
+   "reason": "일본어 조사 'の'를 '의'로 교정"
+  },
+  {
+   "ocr": "自身이알지못하는것을",
+   "corrected": "自身이 알지 못하는 것을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이런機會에發表함이움",
+   "corrected": "이런 機會에 發表함이 옳다고",
+   "reason": "'움'은 '옳다고'의 오탈자로 판단, 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "다고생각하여",
+   "corrected": "다고 생각하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "東武公에게一個月期限付로貸與하였던 것이다",
+   "corrected": "東武公에게 一個月 期限付로 貸與하였던 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그로서門徒中韓昌淵에게命하여",
+   "corrected": "그로서 門徒中 韓昌淵에게 命하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "轉記케한後原本을返還하였으니",
+   "corrected": "轉記케 한 後 原本을 返還하였으니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이冊이芸菴韓錫地著明善錄",
+   "corrected": "이 冊이 芸菴 韓錫地 著 明善錄",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "一八四九年正祖己酉",
+   "corrected": "一八四九年 正祖 己酉",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "으로世上에알려진 것이다",
+   "corrected": "으로 世上에 알려진 것이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "東武公이 이冊에서 놀랜것은",
+   "corrected": "東武公이 이 冊에서 놀란 것은",
+   "reason": "'놀랜'은 '놀란'의 오탈자로 판단, 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "李朝五百年性理學",
+   "corrected": "李朝 五百年 性理學",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "宋學、道學、理學",
+   "corrected": "宋學、道學、理學",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "程氏兄弟、朱熹等的空理空論에",
+   "corrected": "程氏 兄弟、朱熹等의 空理空論에",
+   "reason": "'等的'은 '等의'의 오탈자로 판단, 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "執着하여",
+   "corrected": "執着하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "觀念的思考만을能事로삼던",
+   "corrected": "觀念的 思考만을 能事로 삼던",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "固陋한學風을",
+   "corrected": "固陋한 學風을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "餘地없이批判하였으니",
+   "corrected": "餘地없이 批判하였으니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "萬一일지기世上에알려졌다면",
+   "corrected": "萬一 일지기 世上에 알려졌다면",
+   "reason": "'일지기'는 '일찍이'의 오탈자로 판단, 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "斯文亂賊으로 물릴 수 밖에 없었",
+   "corrected": "斯文亂賊으로 몰릴 수밖에 없었던",
+   "reason": "'물릴'은 '몰릴'의 오탈자로 판단, 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "던 것이다",
+   "corrected": "던 것이다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그리기 때문에",
+   "corrected": "그리기 때문에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "芸菴이五十年後에世上에 알리라고",
+   "corrected": "芸菴이 五十年 後에 世上에 알리라고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "遺言한 것도 이런意味인것",
+   "corrected": "遺言한 것도 이런 意味인 것 같다",
+   "reason": "문맥상 '것 같다'로 보충 교정"
+  },
+  {
+   "ocr": "芸菴은當時名賢이요",
+   "corrected": "芸菴은 當時 名賢이요",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "國文學、特히 한글研究에도",
+   "corrected": "國文學、特히 한글 硏究에도",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "造詣가 깊었으며",
+   "corrected": "造詣가 깊었으며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그의文集도 많았다고 한다",
+   "corrected": "그의 文集도 많았다고 한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "東武公은來年에",
+   "corrected": "東武公은 來年에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "芸菴이出生한",
+   "corrected": "芸菴이 出生한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "俗名、무푸레담、現在는 발",
+   "corrected": "俗名、무푸레담、現在는 발",
+   "reason": "원문 유지(판독 불명 부분 유지)"
+  },
+  {
+   "ocr": "곳에 가서 三靈夜를留하면서",
+   "corrected": "곳에 가서 三靈夜를 머물면서",
+   "reason": "'留'는 '머물'의 한자 표기로 보아 '머물면서'로 교정"
+  },
+  {
+   "ocr": "山水와地形等を살피며",
+   "corrected": "山水와 地形等을 살피며",
+   "reason": "일본어 조사 '等'을 '等'으로 유지하되 띄어쓰기 교정"
+  },
+  {
+   "ocr": "名人이난精氣를探知하였다고 한다",
+   "corrected": "名人이 난 精氣를 探知하였다고 한다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "東武公이明善錄을詠하기를",
+   "corrected": "東武公이 明善錄을 評하기를",
+   "reason": "문맥상 '詠'은 '評'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "文彩에 흐르기쉽고",
+   "corrected": "文彩에 흐르기 쉽고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "뜻에疎忽히할弊가있으나",
+   "corrected": "뜻에 疎忽히 할 弊가 있으나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그러나、芸菴은果然朝鮮의第一人者이라고 하였다",
+   "corrected": "그러나、芸菴은 果然 朝鮮의 第一人者이라고 하였다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "生前에 두분이親交가 있었던 바도 아니나",
+   "corrected": "生前에 두 분이 親交가 있었던 바도 아니나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "學門에尊敬하였을분으로",
+   "corrected": "學門에 尊敬하였을 분으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "壽世保元に門徒들이",
+   "corrected": "壽世保元에 門徒들이",
+   "reason": "일본어 조사 'に'를 '에'로 교정"
+  },
+  {
+   "ocr": "芸菴淵源이라고記入한것을",
+   "corrected": "芸菴淵源이라고 記入한 것을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "잘못된것이여서",
+   "corrected": "잘못된 것이어서",
+   "reason": "'이여서'는 '것이어서'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "東武公의學問을 흐려놓을憂慮가 있다고 생각한다",
+   "corrected": "東武公의 學問을 흐려놓을 憂慮가 있다고 생각한다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "芸菴과더부러",
+   "corrected": "芸菴과 더불어",
+   "reason": "'더부러'는 '더불어'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "또한사람의尊敬한분이있으니",
+   "corrected": "또한 사람의 尊敬한 분이 있으니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "全南長城郡에奇蘆沙라는분인데",
+   "corrected": "全南 長城郡에 奇蘆沙라는 분인데",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "本名奇정기",
+   "corrected": "本名 奇正起",
+   "reason": "'정기'는 '正起'의 한자음 표기로 판단, 교정"
+  },
+  {
+   "ocr": "언제 어디서 사권지는",
+   "corrected": "언제 어디서 사귄지는",
+   "reason": "'사권지는'은 '사귄지는'의 오탈자로 판단, 교정"
+  },
+  {
+   "ocr": "알 수 없으나",
+   "corrected": "알 수 없으나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "彼此來往이頻頻하였으며",
+   "corrected": "彼此 來往이 頻頻하였으며",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "學問과思想이共通되었으니",
+   "corrected": "學問과 思想이 共通되었으니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "奇蘆沙도當時名賢이었다고한",
+   "corrected": "奇蘆沙도 當時 名賢이었다고 한",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "武衛都統炭",
+   "corrected": "武衛都統使",
+   "reason": "문맥상 '都統使'가 타당"
+  },
+  {
+   "ocr": "두더워",
+   "corrected": "두터워",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "알어",
+   "corrected": "알아",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "費用",
+   "corrected": "費用",
+   "reason": "원문 유지(의미상 '벼슬/관직' 가능성 있으나 원문 존중)"
+  },
+  {
+   "ocr": "사오라命",
+   "corrected": "사오라命",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "사다리니",
+   "corrected": "사다가니",
+   "reason": "문맥상 '사다가니'로 교정"
+  },
+  {
+   "ocr": "이였길래",
+   "corrected": "이였길래",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "보니달던",
+   "corrected": "보니 달던",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "없군하여",
+   "corrected": "없군하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "駭怪",
+   "corrected": "駭怪",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "自己父",
+   "corrected": "自己父",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "闕",
+   "corrected": "闕",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "부르타는",
+   "corrected": "부르타는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "한大臣",
+   "corrected": "한 大臣",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "然後",
+   "corrected": "然後",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "울지여겨",
+   "corrected": "그렇지여겨",
+   "reason": "문맥상 '그렇지여겨'로 교정"
+  },
+  {
+   "ocr": "中止하였",
+   "corrected": "中止하였",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "알었던",
+   "corrected": "알었던",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이었구",
+   "corrected": "이었구",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "感嘆하며",
+   "corrected": "感嘆하며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "나아가서",
+   "corrected": "나아가서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "전같이",
+   "corrected": "전같이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "올터이니",
+   "corrected": "올터이니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "傳教이",
+   "corrected": "傳教이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "간수",
+   "corrected": "간수",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "없읍니다",
+   "corrected": "없읍니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "막말늘",
+   "corrected": "막 말을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "마치자",
+   "corrected": "마치자",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "내려왔다。빨리",
+   "corrected": "내려왔다。빨리",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "일어서",
+   "corrected": "일어서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "帶同하고",
+   "corrected": "帶同하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "들어가니",
+   "corrected": "들어가니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "文冠",
+   "corrected": "文冠",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "앉은채",
+   "corrected": "앉은채",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "흩어 초더니",
+   "corrected": "흩어 초더니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이리 내려",
+   "corrected": "이리 내려",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "오게 하며 勤한다",
+   "corrected": "오게 하며 勤한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "九尺三身",
+   "corrected": "九尺三身",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "뺐였이서서",
+   "corrected": "뻣뻣이서서",
+   "reason": "문맥상 '뻣뻣이서서'로 교정"
+  },
+  {
+   "ocr": "아무대구도",
+   "corrected": "아무대구도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "壁만",
+   "corrected": "壁만",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "쳐다 보고",
+   "corrected": "쳐다 보고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "섰으니",
+   "corrected": "섰으니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다시 이리 내려오게 한다",
+   "corrected": "다시 이리 내려오게 한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "들은 척도",
+   "corrected": "들은 척도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "않고、만전란",
+   "corrected": "않고、만전란",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "보고 있으니",
+   "corrected": "보고 있으니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그때에야",
+   "corrected": "그때에야",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "金議政은",
+   "corrected": "金議政은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "東武의 爲人이",
+   "corrected": "東武의 爲人이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "만관치 암음을",
+   "corrected": "만관치 암음을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "알고、일어나、",
+   "corrected": "알고、일어나、",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "衣冠을",
+   "corrected": "衣冠을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "갖추고",
+   "corrected": "갖추고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이리 내려 오시오、하니",
+   "corrected": "이리 내려 오시오、하니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그대에야",
+   "corrected": "그대에야",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "公은 徐徐히",
+   "corrected": "公은 徐徐히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "내려가 절을 하고",
+   "corrected": "내려가 절을 하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "人事를",
+   "corrected": "人事를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "드렸다。金議政은",
+   "corrected": "드렸다。金議政은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "묻기를",
+   "corrected": "묻기를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이 難局을 救할 수",
+   "corrected": "이 難局을 救할 수",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "있는 妙策이 있거던",
+   "corrected": "있는 妙策이 있거던",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "말해 주기바란다고",
+   "corrected": "말해 주기바란다고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하니 公은 鄭重히",
+   "corrected": "하니 公은 鄭重히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "對答하기를",
+   "corrected": "對答하기를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "奸臣이 朝廷안에 滿",
+   "corrected": "奸臣이 朝廷안에 滿",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "坐하였으니",
+   "corrected": "坐하였으니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大砲를 大漢門 안에",
+   "corrected": "大砲를 大漢門 안에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "걸어 놓는 것이",
+   "corrected": "걸어 놓는 것이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "上策이 올시다하고",
+   "corrected": "上策이 올시다하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "두말 없이",
+   "corrected": "두말 없이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "일어나 물러나오",
+   "corrected": "일어나 물러나오",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "니 金議政과 결에",
+   "corrected": "니 金議政과 결에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "있던 箕陽의 아들은",
+   "corrected": "있던 箕陽의 아들은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이 말을 듣고",
+   "corrected": "이 말을 듣고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "啞然失仰을",
+   "corrected": "啞然失仰을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하지 않을 수 없었다。이 뜻",
+   "corrected": "하지 않을 수 없었다。이 뜻",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "은、奸臣들을 모조리 없애야 한다는 것이다。",
+   "corrected": "은、奸臣들을 모조리 없애야 한다는 것이다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "집으로 돌아온",
+   "corrected": "집으로 돌아온",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "箕陽의 아들은 이 事實을 아비",
+   "corrected": "箕陽의 아들은 이 事實을 아비",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "에게 告하니",
+   "corrected": "에게 告하니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "箕陽은 얼굴이 파리지며",
+   "corrected": "箕陽은 얼굴이 파리지며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "인제는 꼼짝 없이 죽었구나 하고",
+   "corrected": "인제는 꼼짝 없이 죽었구나 하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "안절부절을 하고 있음에",
+   "corrected": "안절부절을 하고 있음에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "東武公은 泰然自若",
+   "corrected": "東武公은 泰然自若",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "누어 잡이 들고 있었다。이튿날",
+   "corrected": "누어 잡이 들고 있었다。이튿날",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "아침 箕陽은 不安焦燥한",
+   "corrected": "아침 箕陽은 不安焦燥한",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "마음으로 御前に 待罪하고자",
+   "corrected": "마음으로 御前に 待罪하고자",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "入闕을 하니 이미",
+   "corrected": "入闕을 하니 이미",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "金議政이 御前に 엽드려",
+   "corrected": "金議政이 御前に 엎드려",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "告하기를 東武는、北道人이",
+   "corrected": "告하기를 東武는、北道人이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "타 사투리가 甚하여",
+   "corrected": "타 사투리가 甚하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "臣이 귀가 어두워서",
+   "corrected": "臣이 귀가 어두워서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "意思 疏通이 잘 안되었아",
+   "corrected": "意思 疏通이 잘 안되었아",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "으니 다은 機會에",
+   "corrected": "으니 다은 機會에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "仔細히 알어 올리겠읍니다",
+   "corrected": "仔細히 알어 올리겠읍니다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "하고 事實대로 告하지 아",
+   "corrected": "하고 事實대로 告하지 아",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "니하니 金箕陽은 목이 달어나는 줄",
+   "corrected": "니하니 金箕陽은 목이 달어나는 줄",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "알었다가 金議政이 智慧있는",
+   "corrected": "알었다가 金議政이 智慧있는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "答辨에 이제는 살었구나하",
+   "corrected": "答辨에 이제는 살었구나하",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "고、큰숨을 내쉬었다 한다。",
+   "corrected": "고、큰숨을 내쉬었다 한다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그러나 箕陽은 東武公의 人物이 偉大함을",
+   "corrected": "그러나 箕陽은 東武公의 人物이 偉大함을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "아껴 여러차례 進言을 하여",
+   "corrected": "아껴 여러차례 進言을 하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "丙戌년에 別選武 科에",
+   "corrected": "丙戌년에 別選武 科에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "登用하여 武衛將을 거처",
+   "corrected": "登用하여 武衛將을 거처",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鎮海縣監을 除 授하고",
+   "corrected": "鎮海縣監을 除 授하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "兼하여 兵馬節度使에 任命되다。",
+   "corrected": "兼하여 兵馬節度使에 任命되다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "當時 公의 時年 五十요。高宗二十三年이",
+   "corrected": "當時 公의 時年 五十요。高宗二十三年이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "다。그러나 公은 이런 官職에 滿足할 理없고",
+   "corrected": "다。그러나 公은 이런 官職에 滿足할 理없고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그의 野心에는 兵曹判書라도 하여",
+   "corrected": "그의 野心에는 兵曹判書라도 하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "國政을 바 토잡아 보겠다는 抱負였음으로",
+   "corrected": "國政을 바 토잡아 보겠다는 抱負였음으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鎮海縣監在職 時에는,政事보다",
+   "corrected": "鎮海縣監在職 時에는,政事보다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "醫術로 衆生을 救濟한 功이",
+   "corrected": "醫術로 衆生을 救濟한 功이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "崔文焕의 北叛",
+   "corrected": "崔文焕의 北叛",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "高宗丙申年春에 江原道 平康陣에",
+   "corrected": "高宗丙申年春에 江原道 平康陣에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "召募軍官 으로 있던",
+   "corrected": "召募軍官 으로 있던",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "崔文焕이란 者가、假稱奉勅이라 하",
+   "corrected": "崔文焕이란 者가、假稱奉勅이라 하",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "여 咸興에 와서 當時 元山에",
+   "corrected": "여 咸興에 와서 當時 元山에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "駐屯하고 있는 日兵守備隊를",
+   "corrected": "駐屯하고 있는 日兵守備隊를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "친다는 虛勢를 부리어",
+   "corrected": "친다는 虛勢를 부리어",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "觀察使代理、參書官、蔭裕信과",
+   "corrected": "觀察使代理、參書官、蔭裕信과",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "主事 皮、李누사람을",
+   "corrected": "主事 皮、李누사람을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "죽이고、不良輩들을 叫合하고",
+   "corrected": "죽이고、不良輩들을 叫合하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "平康陣의 軍隊 와 呼應하여",
+   "corrected": "平康陣의 軍隊 와 呼應하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "謀叛을 하려고 하였다。政府는",
+   "corrected": "謀叛을 하려고 하였다。政府는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "손별 거률이 없고 事態는 急迫하여",
+   "corrected": "손별 거률이 없고 事態는 急迫하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "지배 東武 公은",
+   "corrected": "지배 東武 公은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "마침 學喪中이었으나 大義를 爲하여",
+   "corrected": "마침 學喪中이었으나 大義를 爲하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "起 服出師를 하고",
+   "corrected": "起 服出師를 하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "祠堂에 告別한 後 非常한 覺悟",
+   "corrected": "祠堂에 告別한 後 非常한 覺悟",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "토 吏令、金致永과",
+   "corrected": "로 吏令、金致永과",
+   "reason": "문맥상 '로'로 교정"
+  },
+  {
+   "ocr": "本部安全 金桂柱을",
+   "corrected": "本部安全 金桂柱을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "들리 謀議한 後에",
+   "corrected": "들려 謀議한 後에",
+   "reason": "문맥상 '들려'로 교정"
+  },
+  {
+   "ocr": "軍器庫로 가서 門을 열어보니",
+   "corrected": "軍器庫로 가서 門을 열어보니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "무 쇠도티께 몇자루、황、방망이",
+   "corrected": "무 쇠도끼 몇자루、황、방망이",
+   "reason": "문맥상 '무쇠도끼'로 교정"
+  },
+  {
+   "ocr": "몇개밖에 없음 으로",
+   "corrected": "몇개밖에 없음 으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "기가막혀 맨주먹으르",
+   "corrected": "기가막혀 맨주먹으로",
+   "reason": "문맥상 '맨주먹으로'로 교정"
+  },
+  {
+   "ocr": "싸울수도 없고 하 여",
+   "corrected": "싸울수도 없고 하 여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "생각하다가 그질로",
+   "corrected": "생각하다가 그길로",
+   "reason": "문맥상 '그길로'로 교정"
+  },
+  {
+   "ocr": "鎮撫廳에 들트니",
+   "corrected": "鎮撫廳에 들르니",
+   "reason": "문맥상 '들르니'로 교정"
+  },
+  {
+   "ocr": "崔文 焕이 鄭廳에",
+   "corrected": "崔文 焕이 鄭廳에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "있다는 말을 듣고 急히",
+   "corrected": "있다는 말을 듣고 急히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "封書를써 서",
+   "corrected": "封書를 써 서",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "李應鼎에게 시켜",
+   "corrected": "李應鼎에게 시켜",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "崔文 焕에게 傳達하였다。",
+   "corrected": "崔文 焕에게 傳達하였다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "封書를 받은 崔文 焕은",
+   "corrected": "封書를 받은 崔文 焕은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "들어보니『崔文 焕下捕 幽』이란",
+   "corrected": "들어보니『崔文 焕下捕 幽』이란",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "여섯자가 씨있다。그대",
+   "corrected": "여섯자가 써있다。그대",
+   "reason": "문맥상 '써있다'로 교정"
+  },
+  {
+   "ocr": "文焕은、平康",
+   "corrected": "文焕은、平康",
+   "reason": "원문 유지"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "머릿말 '산文化'",
+   "issue": "'산 문화'의 의미 불명, '찬란한 문화' 등의 오탈 가능성",
+   "detail": "문맥상 '산'은 오탈자로 보이나 확실치 않음"
+  },
+  {
+   "location": "머릿말 '世주에'",
+   "issue": "'世주'의 판독 불명",
+   "detail": "'세상에'의 오탈 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "머릿말 '기타 빛날 깃이다'",
+   "issue": "'기타'의 의미 불명",
+   "detail": "'길이' 또는 다른 단어의 오탈 가능성"
+  },
+  {
+   "location": "머릿말 '고치있으나'",
+   "issue": "'고치있으나'의 의미 불명",
+   "detail": "'부족하나' 또는 '얕으나' 등의 오탈 가능성"
+  },
+  {
+   "location": "머릿말 '一大變單'",
+   "issue": "'變單'의 한자 표기 불명",
+   "detail": "'變革' 또는 '變斷'의 오탈 가능성"
+  },
+  {
+   "location": "머릿말 '抄혀본다'",
+   "issue": "'抄혀본다'의 표기 불명",
+   "detail": "'초하여 본다' 또는 '추려 본다'의 변형 가능성"
+  },
+  {
+   "location": "東武公의 系譜 '실세 없이'",
+   "issue": "'실세'의 판독 불명",
+   "detail": "'쉴 새'의 오탈 가능성"
+  },
+  {
+   "location": "東武公의 系譜 '案亂때로 案亂해서'",
+   "issue": "반복 표현의 의미 불명",
+   "detail": "원문 그대로이나 문맥상 정확한 의미 파악 어려움"
+  },
+  {
+   "location": "東武公의 系譜 '가려별'",
+   "issue": "'가려별'의 판독 불명",
+   "detail": "'가려낼'의 오탈 가능성"
+  },
+  {
+   "location": "東武公의 系譜 '더 부러'",
+   "issue": "'더 부러'의 표기 불명",
+   "detail": "'더부러(더불어)'의 오탈 가능성"
+  },
+  {
+   "location": "東武公의 系譜 '혼드는'",
+   "issue": "'혼드는'의 오탈 가능성",
+   "detail": "'흔드는'의 오탈로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "東武公의 系譜 '政爭과 함께 엉커러지 일치락 뒤치락'",
+   "issue": "표현의 의미 불명",
+   "detail": "'엉클어져 일락(一蹶) 뒤치락'의 변형 가능성"
+  },
+  {
+   "location": "東武公의 系譜 '混浊에'",
+   "issue": "'混浊'의 한자 표기 불명",
+   "detail": "'混濁'의 오탈 가능성"
+  },
+  {
+   "location": "東武公의 系譜 '李成桂는...' 문장 삽입 위치",
+   "issue": "문장 순서의 부자연스러움",
+   "detail": "계보 서술 중 갑자기 태조 이성계 이야기가 삽입되어 문맥이 어색함, 원문 배열 확인 필요"
+  },
+  {
+   "location": "東武公의 系譜 '厭忌하여'",
+   "issue": "'厭忌'의 표기 확인",
+   "detail": "한자 표기 자체는 가능하나 문맥상 자연스러움 여부 확인 필요"
+  },
+  {
+   "location": "東武公의 系譜 '말었으니'",
+   "issue": "'말었으니'의 표기 불명",
+   "detail": "'막히고 말았으니'의 축약 가능성"
+  },
+  {
+   "location": "東武公의 系譜 '갖은바 없었으나'",
+   "issue": "'갖은바'의 의미 불명",
+   "detail": "'가진 바'의 오탈 가능성"
+  },
+  {
+   "location": "東武公의 系譜 '뒤어나'",
+   "issue": "'뒤어나'의 오탈 가능성",
+   "detail": "'뛰어나'의 오탈로 보이나 원문 확인 필요"
+  },
+  {
+   "location": "東武公의 系譜 '되여'",
+   "issue": "'되여'의 표기 불명",
+   "detail": "'되어'의 오탈 가능성"
+  },
+  {
+   "location": "東武公의 系譜 '멸쳤던'",
+   "issue": "'멸쳤던'의 판독 불명",
+   "detail": "'떨쳤던'의 오탈 가능성, '멸치다'는 일반적 표현이 아님"
+  },
+  {
+   "location": "첫 문단 譚는濟馬字는",
+   "issue": "'譚'는 '諱' 또는 '名'의 오기로 보임, 확인 필요",
+   "detail": "문맥상 '이름은 제마, 자는 무평'으로 이어지므로 '譚' 판독 확인 필요"
+  },
+  {
+   "location": "첫 문단 俗名사가리",
+   "issue": "속명 '사가리'인지 '사가리'인지 판독 불명",
+   "detail": "원문 표기 '사가리'와 '沙' 두 가지가 반복되어 나타남, 정확한 속명 확인 필요"
+  },
+  {
+   "location": "첫 문단 沙村(俗名沙)",
+   "issue": "속명이 '沙'로만 표기된 부분, 앞의 '사가리'와 상충",
+   "detail": "동일 인물 속명이 두 가지로 나와 혼란, 원문 대조 필요"
+  },
+  {
+   "location": "第二段 東步公의 武生",
+   "issue": "'東步公'은 '東武公'의 오기로 보이나 원문 확인 필요",
+   "detail": "제목 '東武李濟馬傳'과 연결되므로 '東武公'이 타당"
+  },
+  {
+   "location": "酒母가過年한말을",
+   "issue": "'과년한 말'의 의미 불명, '과년(過年)'이 '과년(寡年)'인지 확인 필요",
+   "detail": "문맥상 늙은 말을 지칭하는 것으로 보이나 정확한 표현 확인 필요"
+  },
+  {
+   "location": "그익 人物이",
+   "issue": "'그익'이 '그여(女)'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 술모의 인물 지칭으로 추정"
+  },
+  {
+   "location": "李進士를 點직어",
+   "issue": "'點직어'의 의미 불명, '點지어음' 등으로 교정했으나 원문 확인 필요",
+   "detail": "문맥상 '찍어' 또는 '지목하여' 등으로 추정"
+  },
+  {
+   "location": "쓰 리지고 말었다",
+   "issue": "'쓰러지고'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 술에 취해 쓰러진 상황"
+  },
+  {
+   "location": "느슨이깨기를",
+   "issue": "'느직이깨기를'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '늦게 깨기를'로 추정"
+  },
+  {
+   "location": "計劃대 로",
+   "issue": "'계획대로'의 띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '계획대로'로 이어짐"
+  },
+  {
+   "location": "機會를 노칠세라",
+   "issue": "'놓칠세라'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '기회를 놓칠세라'로 추정"
+  },
+  {
+   "location": "李進士의 누은결에",
+   "issue": "'누운결에'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '누운 결에'로 추정"
+  },
+  {
+   "location": "그린지 열달이",
+   "issue": "'그런지 열달이'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '그런지'로 이어짐"
+  },
+  {
+   "location": "갓어온 龍馬",
+   "issue": "'갓어온'이 '가져온'의 오기인지 확인 필요",
+   "detail": "문맥상 '제주도에서 가져온 용마'로 추정"
+  },
+  {
+   "location": "알어 주는 사람이 없어",
+   "issue": "'알아주지 않는'이 원문의 '알어 주는'인지 확인 필요",
+   "detail": "문맥상 부정문으로 이어지므로 '알아주지 않는'이 자연스러움"
+  },
+  {
+   "location": "懇請하더니마당가에",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '懇請하더니 마당가에'로 이어짐"
+  },
+  {
+   "location": "쓰다듬고있다가감작잠을계고보니",
+   "issue": "'감작잠을 깨고 보니'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '깜짝 잠을 깨고 보니'로 추정"
+  },
+  {
+   "location": "南柯一夢이라하도神奇한꿈이라",
+   "issue": "'南柯一夢이라 한들'의 오기인지 확인 필요",
+   "detail": "문맥상 '남가일몽이라 한들 신기한 꿈이라'로 이어짐"
+  },
+  {
+   "location": "누어곰곰히성각하고있을때에",
+   "issue": "'생각하고'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '누워 곰곰히 생각하고'로 추정"
+  },
+  {
+   "location": "간알픈목소리가둘며",
+   "issue": "'들리며'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '간절한 목소리가 들리며'로 추정"
+  },
+  {
+   "location": "문을두드린다。 急に下人올",
+   "issue": "'急に'는 일본어 잔재로 보이며 '急히'로 교정했으나 원문 확인 필요",
+   "detail": "문맥상 '급히 하인을'으로 이어짐"
+  },
+  {
+   "location": "九尺의女人올",
+   "issue": "'을'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '구척의 여인을'로 이어짐"
+  },
+  {
+   "location": "강보에쌍어안은어린아이를",
+   "issue": "'싸안아안은'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '강보에 싸안아 안은'으로 추정"
+  },
+  {
+   "location": "룻히李進士를불려",
+   "issue": "'곧'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '곧 이진사를 불러'로 이어짐"
+  },
+  {
+   "location": "조금前吉夢을",
+   "issue": "'조금 전 길몽'의 띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '조금 전 길몽을'으로 이어짐"
+  },
+  {
+   "location": "받어드리도록하고",
+   "issue": "'받아들이도록'의 오기인지 확인 필요",
+   "detail": "문맥상 '받아들이도록'으로 이어지나 원문 표기 존중"
+  },
+  {
+   "location": "따러濟馬라",
+   "issue": "'따라'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '제주도의 말을 따라 제마라'로 이어짐"
+  },
+  {
+   "location": "容貌가母託을하여",
+   "issue": "'母託'의 의미 불명, 확인 필요",
+   "detail": "문맥상 '용모가 모탁을 하여'로 이어지나 '모탁'의 정확한 의미 확인 필요"
+  },
+  {
+   "location": "내중에母子가",
+   "issue": "'내중에'가 '나중에'의 오기인지 확인 필요",
+   "detail": "문맥상 '나중에 모자가 같은 태양인인 것을 알았던 것이다'로 이어짐"
+  },
+  {
+   "location": "두워시는않된다고",
+   "issue": "'두어시는'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '차별을 두어시는 않는다고'로 이어짐"
+  },
+  {
+   "location": "그리나그時代의",
+   "issue": "'그러나'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '그러나 그 시대의'로 이어짐"
+  },
+  {
+   "location": "한낫卑賤한",
+   "issue": "'한낫'이 '한낱'의 오기인지 확인 필요",
+   "detail": "문맥상 '한낱 비천한'으로 이어짐"
+  },
+  {
+   "location": "平凡한待遇를하지않었으리라",
+   "issue": "'않았으리라'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '평범한 대우를 하지 않았으리라'로 이어짐"
+  },
+  {
+   "location": "愛情의感激이",
+   "issue": "'感激이'의 의미 불명, 확인 필요",
+   "detail": "문맥상 '애정의 감격이'로 이어지나 '감격'의 오기인지 확인 필요"
+  },
+  {
+   "location": "배속에 사무였었기 때문에",
+   "issue": "'사무였었기'의 의미 불명, '사무쳐 있었기'의 오기인지 확인 필요",
+   "detail": "문맥상 '배속에 사무쳐 있었기 때문에'로 이어짐"
+  },
+  {
+   "location": "몸파마음 을",
+   "issue": "'몸과마음을'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '몸과 마음을'으로 이어짐"
+  },
+  {
+   "location": "東譯하였으나",
+   "issue": "'東譯'의 의미 불명, 확인 필요",
+   "detail": "문맥상 '몸과 마음을 동역하였으나'로 이어지나 '동역'의 정확한 의미 확인 필요"
+  },
+  {
+   "location": "公이 七歲 에",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '공이 칠세에'로 이어짐"
+  },
+  {
+   "location": "北道文章이라 일친는",
+   "issue": "'일컫는'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '북도 문장이라 일컫는'으로 이어짐"
+  },
+  {
+   "location": "伯父 直長公앞에서",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '백부 직장공 앞에서'로 이어짐"
+  },
+  {
+   "location": "受學을 하였는데",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '수학을 하였는데'로 이어짐"
+  },
+  {
+   "location": "通事를 배울때에",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '통사를 배울 때에'로 이어짐"
+  },
+  {
+   "location": "한줄、열줄을 가르치면 열줄、",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '한 줄을 가르치면 한 줄, 열 줄을 가르치면 열 줄'로 이어짐"
+  },
+  {
+   "location": "한장이 고 열장이 고",
+   "issue": "'되고'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '한 장이 되고 열 장이 되고'로 이어짐"
+  },
+  {
+   "location": "배울때뿐이고 읽는 일이 없이",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '배울 때뿐이고 읽는 일이 없이'로 이어짐"
+  },
+  {
+   "location": "終 日밖에 눈기 만하다가도",
+   "issue": "'눈기만'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '종일 밖에 눈기만 하다가도'로 이어짐"
+  },
+  {
+   "location": "이튼날購을 할때 면",
+   "issue": "'讀을'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '이튿날 독을 할 때면'으로 이어짐"
+  },
+  {
+   "location": "거침없이 내려외우는",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '거침없이 내려 외우는'으로 이어짐"
+  },
+  {
+   "location": "才能은 敢히 누구도",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '재능은 감히 누구도'로 이어짐"
+  },
+  {
+   "location": "글을 배우기 보다는",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '글을 배우기보다는'으로 이어짐"
+  },
+  {
+   "location": "武藝를 좋아하여",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '무예를 좋아하여'로 이어짐"
+  },
+  {
+   "location": "自身이 東武 라는 暁를 짓고、",
+   "issue": "'號를'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '자신이 동무라는 호를 짓고'로 이어짐"
+  },
+  {
+   "location": "將次 武士의 氣魄을 誇示하고자하는",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '장차 무사의 기백을 과시하고자 하는'으로 이어짐"
+  },
+  {
+   "location": "野心이 가득하였던 것이다。",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '야심이 가득하였던 것이다'로 이어짐"
+  },
+  {
+   "location": "伯父앞에서 通事를 배우다가",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '백부 앞에서 통사를 배우다가'로 이어짐"
+  },
+  {
+   "location": "項羽가 鳥江에",
+   "issue": "'烏江'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '항우가 오강에'로 이어짐"
+  },
+  {
+   "location": "自刎而死하였다는 데문에서",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '자결하여 죽었다는 대문에서'로 이어짐"
+  },
+  {
+   "location": "嘔을 티 덮고",
+   "issue": "'턱을'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '턱을 덮고'로 이어짐"
+  },
+  {
+   "location": "눈물을 흘리면서",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '눈물을 흘리면서'로 이어짐"
+  },
+  {
+   "location": "蓋世之氣와 拔山之力으로도",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '개세지기와 발산지력으로도'로 이어짐"
+  },
+  {
+   "location": "時運에 玩弄되었구나",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '시운에 농락되었구나'로 이어짐"
+  },
+  {
+   "location": "아! 슬으다 하며",
+   "issue": "'슬프다'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '아! 슬프다 하며'로 이어짐"
+  },
+  {
+   "location": "三日間이나 厭食을 하였다하니",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '삼일동안이나 염식을 하였다 하니'로 이어짐"
+  },
+  {
+   "location": "七歲의 어린마 음에",
+   "issue": "'마음에'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '칠세의 어린 마음에'로 이어짐"
+  },
+  {
+   "location": "이런 義慎이 있었다고 함은",
+   "issue": "'義俠'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '이런 의협이 있었다고 함은'으로 이어짐"
+  },
+  {
+   "location": "感嘆 하지 않을 수 없었다。",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '감탄하지 않을 수 없었다'로 이어짐"
+  },
+  {
+   "location": "어느 여름 文章인 伯父 는",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '어느 여름 문장인 백부는'로 이어짐"
+  },
+  {
+   "location": "各地에 있는 弟子들과 선비들을",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '각지에 있는 제자들과 선비들을'로 이어짐"
+  },
+  {
+   "location": "모아 놓고 鄉詩를 보이는데",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '모아 놓고 향시를 보이는데'로 이어짐"
+  },
+  {
+   "location": "家貧好讀書탄 詩題를 걸고",
+   "issue": "'라는'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '가빈호독서라는 시제를 걸고'로 이어짐"
+  },
+  {
+   "location": "모든 선비들이 詩想에 잠겨있을때에",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '모든 선비들이 시상에 잠겨 있을 때에'로 이어짐"
+  },
+  {
+   "location": "박에서 뛰고 눌던 東武가",
+   "issue": "'밖에서 뛰고 놀던'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '밖에서 뛰고 놀던 동무가'로 이어짐"
+  },
+  {
+   "location": "돌아 오더니",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '돌아오더니'로 이어짐"
+  },
+  {
+   "location": "試紙를 한장 얻 어가지고",
+   "issue": "'얻어'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '시지를 한 장 얻어 가지고'로 이어짐"
+  },
+  {
+   "location": "直席에서 무어라고 杲杲쓰더니",
+   "issue": "'狼藉'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '직석에서 무어라고 낭자 쓰더니'로 이어짐"
+  },
+  {
+   "location": "내던 지고 나가버렸다。",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '내던지고 나가버렸다'로 이어짐"
+  },
+  {
+   "location": "乃終 探點할때에",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '내종 탐점할 때에'로 이어짐"
+  },
+  {
+   "location": "선비들이 東武의 급을 보고 눌냈으며",
+   "issue": "'놀랐으며'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 '선비들이 동무의 급을 보고 놀랐으며'로 이어짐"
+  },
+  {
+   "location": "마침내 揮張壯元",
+   "issue": "띄어쓰기 오류로 보이나 원문 확인 필요",
+   "detail": "문맥상 '마침내 휘장 장원'으로 이어짐, '휘장'의 의미 확인 필요"
+  },
+  {
+   "location": "page 3, 상단 시구",
+   "issue": "山河日暮始皇局、宇宙灯深陽武廬 — 시구의 정확한 출처 및 판독 검증 필요, '灯深'은 '燈深'인지 확인 필요",
+   "detail": "한시 구절의 원문 대조 필요"
+  },
+  {
+   "location": "page 3, '十三歲時에' 부근",
+   "issue": "원문 OCR에 '十三歲로'로 되어 있으나 교정 시 '十三歲時에'로 보정함 — 원문 '로'가 '時에'의 오기인지 확인 필요",
+   "detail": "문맥상 '때'를 뜻하는 표현이 중복될 수 있어 원문 확인 필요"
+  },
+  {
+   "location": "page 3, '愼然히'",
+   "issue": "'愼然히'가 '신중히'의 뜻으로 쓰였는지, 또는 '자연히' 등의 오탈자인지 확인 필요",
+   "detail": "한자어 용례 확인 필요"
+  },
+  {
+   "location": "page 3, '國事들돌보지않는'",
+   "issue": "원문에 '國事들'로 되어 있으나 '國事를'로 교정함 — 원문의 '들'이 조사 '를'의 오탈자인지 확인 필요",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, '모주리'",
+   "issue": "'모주리'는 '모조리'의 오탈자로 판단했으나 원문 확인 필요",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, '富國強兵云하니'",
+   "issue": "원문 '云하니'를 '이라 하니'로 교정함 — 원문 표현 유지 여부 확인 필요",
+   "detail": "문체적 판단이므로 원문 확인 권장"
+  },
+  {
+   "location": "page 3, '國有賢相然後曰富國이요'",
+   "issue": "원문에 조사·어미가 생략된 형태로 보이나 교정 시 보충함 — 원문 그대로 둘지 확인 필요",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, '賢相良將者何處求得乎리요'",
+   "issue": "원문 '何處求得乎리요'를 '무엇으로 求得乎리요'로 교정함 — 원문 의미 및 표기 확인 필요",
+   "detail": "한문 투 표현이므로 원문 확인 필요"
+  },
+  {
+   "location": "page 3, '政治를 잘할수..없으며'",
+   "issue": "원문에 '..'가 존재함 — 오탈자인지, 원문 구두점인지 확인 필요",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, '이름난 장수가었으니'",
+   "issue": "'가었으니'는 '없으니'의 오탈자로 판단했으나 원문 확인 필요",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, '어찌敵을막을수있으리라'",
+   "issue": "종결어미 '있으리라'를 '있으리오'로 교정함 — 원문 유지 여부 확인 필요",
+   "detail": "문체적 판단이므로 원문 확인 권장"
+  },
+  {
+   "location": "page 3, '그러니종'",
+   "issue": "'종'을 '庸劣한'으로 교정했으나 근거 약함 — 원문 확인 및 문맥 재검토 필요",
+   "detail": "판독 불명 가능성, 원문 이미지 대조 필수"
+  },
+  {
+   "location": "page 3, '정부는一壺도反應이 없으며'",
+   "issue": "'一壺'를 '一毫'로 교정했으나 원문 확인 필요",
+   "detail": "한자 판독 확인 필요"
+  },
+  {
+   "location": "page 3, '百姓은死地陷之하'",
+   "issue": "원문 '死地陷之하'를 '死地에 빠지니'로 교정함 — 원문 의미 및 표기 확인 필요",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, '그 집의 사랑방 아랫목 귀퉁이 벽에다'",
+   "issue": "'귀여진壁'을 '귀퉁이 벽'으로 교정했으나 판독 불명 가능성 있음 — 원문 확인 필요",
+   "detail": "원문 이미지 대조 필수"
+  },
+  {
+   "location": "page 3, '그 종이를 메서 말린後에'",
+   "issue": "'메서'를 '떼어'로 교정했으나 원문 확인 필요",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, '五十年이·지나면'",
+   "issue": "원문에 '·' 기호가 존재함 — 원문 구두점인지 오탈자인지 확인 필요",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "page 3, '發表함이움'",
+   "issue": "'움'을 '옳다고'로 교정했으나 판독 불명 가능성 있음 — 원문 확인 필요",
+   "detail": "원문 이미지 대조 필수"
+  },
+  {
+   "location": "page 3, '芸菴 韓錫地 著 明善錄(一八四九年 正祖 己酉)'",
+   "issue": "明善錄의 저자·연도·서명 정확성 및 '一八四九年 正祖 己酉' 표기 확인 필요",
+   "detail": "서지 정보 검증 필요"
+  },
+  {
+   "location": "page 3, '俗名、무푸레담、現在는 발'",
+   "issue": "속명 및 현재 지명 표기가 판독 불명함 — 원문 확인 및 현지 지명 대조 필요",
+   "detail": "판독 불명, 원문 이미지 대조 필수"
+  },
+  {
+   "location": "page 3, '三靈夜를 머물면서'",
+   "issue": "'三靈夜'의 의미 및 표기 확인 필요 — '三靈'이 특정 장소인지 개념인지 확인 필요",
+   "detail": "문맥상 의미 파악 필요"
+  },
+  {
+   "location": "page 3, '東武公이 明善錄을 評하기를'",
+   "issue": "원문 '詠하기를'를 '評하기를'로 교정했으나 문맥상 '詠'이 맞을 가능성도 있음 — 원문 확인 필요",
+   "detail": "한자 판독 및 문맥 확인 필요"
+  },
+  {
+   "location": "page 3, '壽世保元에 門徒들이 芸菴淵源이라고 記入한 것'",
+   "issue": "'壽世保元'은 책명으로 보이나 정확한 서지 정보 확인 필요",
+   "detail": "서지 정보 검증 필요"
+  },
+  {
+   "location": "page 3, '本名 奇正起'",
+   "issue": "'奇정기'를 '奇正起'로 교정했으나 원문 한자 확인 필요",
+   "detail": "한자 판독 확인 필요"
+  },
+  {
+   "location": "page 3, 하단 끝부분",
+   "issue": "원문이 '한'으로 끝나며 문장이 완결되지 않음 — 다음 청크와의 연결 확인 필요",
+   "detail": "청크 경계 확인 필요"
+  },
+  {
+   "location": "page 4 상단",
+   "issue": "費用을 중용하였다 → '벼슬/관직'을 중용했다는 의미일 가능성. '費用' 오기 여부 확인 필요",
+   "detail": "문맥상 관직 추천 후 중용이므로 '벼슬/관직' 관련 어휘가 더 자연스러움"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "白玉冠子 / 角冠子 / 玉冠子 / 玉冠字 표기가 혼재",
+   "detail": "동일 대상인데 '冠子'와 '冠字'가 섞여 있어 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "『되겠니』 인용문 표기",
+   "detail": "인용 부호 및 표현이 원문 그대로인지 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "萬頃치 암음 / 만관치 암음 판독",
+   "detail": "'만관치'가 '만만치' 또는 다른 표현인지 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "金議政의 전같이 올터이니",
+   "detail": "'전같이'의 의미 및 표기 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "御命의 傳教가 내려왔다",
+   "detail": "'傳教'와 '傳敎' 표기 통일 여부 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "九尺三身의 東武公은 뺐였이서서",
+   "detail": "'뺐였이서서' 판독이 '뻣뻣이서서'인지 원문 대조 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "만전란 보고 있으니",
+   "detail": "'만전란'이 '만전히' 또는 다른 표현인지 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "啞然失仰",
+   "detail": "사자성어 '啞然失色' 등 유사 표현과 혼동 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 4 중반",
+   "issue": "泰然自若 누어 잡이 들고 있었다",
+   "detail": "'잡이'가 '잠을' 또는 다른 표현인지 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "金議政이 御前に 엽드려",
+   "detail": "'엽드려'가 '엎드려'의 오탈자인지 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "答辨",
+   "detail": "'答辯'인지 '答辨'인지 한자 표기 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "別選武 科",
+   "detail": "'別選武科' 띄어쓰기 및 표기 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "武衛將을 거처",
+   "detail": "'거처'가 '거쳐'의 오탈자인지 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "本部安全 金桂柱",
+   "detail": "'安全'이 인명의 일부인지, '安全' 표기인지 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "무 쇠도티께 / 무쇠도끼",
+   "detail": "'도티께' 판독이 '도끼'인지 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "황、방망이",
+   "detail": "'황'이 무엇을 뜻하는지(예: 횃불/황 등) 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "그질로 / 그길로",
+   "detail": "'그질로'가 '그길로'의 오탈자인지 확인 필요"
+  },
+  {
+   "location": "page 4 후반",
+   "issue": "들트니 / 들르니",
+   "detail": "'들트니' 판독이 '들르니'인지 확인 필요"
+  },
+  {
+   "location": "page 4 하단",
+   "issue": "崔文焕下捕 幽 여섯자",
+   "detail": "봉서 내용 '下捕幽' 여섯자의 정확한 표기 및 의미 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 42.63,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T16:31:39.992698+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 330.34,
+   "usage": {
+    "prompt_tokens": 6884,
+    "completion_tokens": 25667,
+    "total_tokens": 32551
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 92.85,
+   "usage": {
+    "prompt_tokens": 4847,
+    "completion_tokens": 3582,
+    "total_tokens": 8429,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 19.84,
+   "usage": {
+    "prompt_tokens": 4197,
+    "completion_tokens": 1373,
+    "total_tokens": 5570,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 106.59,
+   "dialogue_elapsed_sec": 74.63
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1964_2_4_234/document_parse_enhanced.json",
+  "layout_analysis": "working/1964_2_4_234/layout_analysis.json",
+  "ocr_reading_order": "working/1964_2_4_234/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1964_2_4_234/solar_restore_raw.json",
+  "solar_translate_raw": "working/1964_2_4_234/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1964_2_4_234/solar_scripts_raw.json",
+  "analysis": "working/1964_2_4_234/analysis.json",
+  "scripts": "working/1964_2_4_234/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 144 > 80"
+  ],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 765,
+    "2": 1692,
+    "3": 1420,
+    "4": 1458
+   },
+   "ocr_page_chars": {
+    "1": 777,
+    "2": 1719,
+    "3": 1443,
+    "4": 1481
+   },
+   "min_page_chars": 765,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 144,
+   "audio": {
+    "narration": {
+     "duration_sec": 83.38,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 500493
+    },
+    "dialogue": {
+     "duration_sec": 193.7,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1162461
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-23T16:45:05+09:00"
+ }
+}
