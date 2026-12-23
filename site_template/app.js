@@ -714,7 +714,7 @@
         '<div class="filters">' +
           '<label class="field">연도 <select id="filter-year" aria-label="연도 필터">' + yearOptions + '</select></label>' +
           '<label class="field">권·호 <select id="filter-issue" aria-label="권호 필터" disabled><option value="">연도 선택 후</option></select></label>' +
-          '<label class="field search"><input id="filter-q" type="search" placeholder="제목·지은이·요약·게재번호 검색 (예: 甘草, 1963)" aria-label="제목·지은이·요약·게재번호 검색" autocomplete="off" enterkeyhint="search"></label>' +
+          '<label class="field search"><input id="filter-q" type="search" placeholder="제목·지은이·요약 검색 (예: 甘草)" aria-label="제목·지은이·요약·게재번호 검색" autocomplete="off" enterkeyhint="search"></label>' +
           '<label class="field">정렬 <select id="filter-sort" aria-label="정렬 기준">' +
             '<option value="relevance">관련도순</option>' +
             '<option value="year_asc">연도 오래된순</option>' +
