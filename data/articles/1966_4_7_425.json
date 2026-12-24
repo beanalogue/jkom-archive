@@ -1,0 +1,1167 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T08:59:14+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1966_4_7_425",
+  "number": "425",
+  "year": 1966,
+  "volume": 4,
+  "issue": 7,
+  "issue_month": "Sep 1966",
+  "title": "우주자연과 생명체(2)",
+  "authors": "이수호",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba66067.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba66067.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=425",
+  "pages": 2,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba66067.pdf",
+  "bytes": 198340,
+  "sha256": "783439bde8eed20f860ec0db49f43aaa25cdfebbc8dd4a1f764a839428c066cd",
+  "page_count": 2,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.131,
+      "y1": 0.153,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.193,
+      "y1": 0.211,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.24,
+      "y1": 0.921,
+      "n_columns": 6
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 21.62,
+     "row_neighbors_avg": 17.68,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 10,
+   "word_count": 869
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.111,
+      "y1": 0.926,
+      "n_columns": 10
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.0,
+     "row_neighbors_avg": 22.28,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 13,
+   "word_count": 1028
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.836,
+    0.085,
+    0.901,
+    0.1
+   ],
+   "word_count": 1,
+   "text": "2-485"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.329,
+    0.131,
+    0.67,
+    0.153
+   ],
+   "word_count": 9,
+   "text": "宇宙自然과 生命體 (2)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.394,
+    0.193,
+    0.626,
+    0.211
+   ],
+   "word_count": 4,
+   "text": "李 秀 鎬*"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.24,
+    0.491,
+    0.327
+   ],
+   "word_count": 56,
+   "text": "우리 人體는 外部 環境의 影響을 받고 있으며 또는 感情(七情)의 問題가 介在해 있어서 正常的 生理 現象을 維持못할때 即 「陰陽」이 이그러질때 우리는 이것을 疾病이라고 하여 平衡狀態가 均衡을 維持하지 못할 때를 말한다."
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.153,
+    0.339,
+    0.322,
+    0.354
+   ],
+   "word_count": 8,
+   "text": "<疾病의 새로운 觀察>"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.365,
+    0.497,
+    0.894
+   ],
+   "word_count": 347,
+   "text": "歷史의 記錄을 通해서 人間疾病의 本質을 생각컨데 外部反對力(ontside hostile force)과 그 自身에 關한 責任에 있어서 희미하게나마 알 수가 있다. 100年 前 Pastenr의 業蹟은 外部力(ontside force)에 贊成하여 決定的으로 確定된 問題가 나타났고 그리고 Pastenr가 지도 French Academy內에 導入시킨다. 그의 反對인 Pidonx는 “疾病은 雜多한 外部와 內部 原因들에 여러 變化에 一般 結果이고 이것은 여러 類에 依한 한 器管 破壞에 對해서 誘發되고 衛生學者와 醫師는 그것을 防止하지 않으면 안된다고” 力說했다. 오늘날 Rene Dnbos는 우리가 우리들 自身을 爲한 새로운 疾病을 創造하는 것 같이 速히 우리는 그 옛것의 하나를 征服시키는 것을 覺悟하여야 한다. 새로운 疾病系統은 우리가 사는 우리들 環境의 方向으로 부터 實際 社會와 그 方向은 變해진 環境에 우리들이 作用하는 것이다. 이러한 觀察은 Christ가 誕生前 世紀동안 發展되 ①道教에 古代 中國哲學(ancient chinese philosophy of Taoism) 속에 包含되어 있다. 疾病은 그의 環境(bnvironment)과 같이 人間均衡의 이그러진 結果이다 ②治療(Cnre)는 陰[yin……陰的 宇宙力(the negative cosmic force)]과 陽[yang……陽的(the positive)] 사이에 調節하는 比率에 依存한다. 이런 形式化된 式은 數年동안 支配해 왔었다. 그러나 最終 世紀가 바뀌기 前에 더 일찌기 그 빛을 잃게 되었다. 그러나 오늘 그것은 한 새로운 要望을 取하게 되었다 한 새로운 觀察이 아니고 그것은 原始時代(Prinstine) 或은 本來 意味에 새로운 것이다. 우리는 種種 複合均衡(complex balame)內에 대한 한 因子(factor)를 알았다. 糖尿病인 境遇 例를 들면 Insnlin에 供給이 不充分했을때 (2.3倍의 健康한 사"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.24,
+    0.911,
+    0.349
+   ],
+   "word_count": 70,
+   "text": "람브라 더 량이 血液內의 Insulin을 가졌을때) 患者가 苦痛을 빌는 것을 알 수가 있다. 難題點은 拮抗作用(antagonist)은 한 더 큰 變化를 堅固케 한다. 또한 megaloblastic anemia(大血球性 貧血)에 境遇에 있어 此 것은 어떤 患者가 內部要因(Intrinsic factor)에 多量을 分泌하는데서 나타나기 始作한다."
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.522,
+    0.352,
+    0.919,
+    0.921
+   ],
+   "word_count": 356,
+   "text": "氣腫(qmphysema)인 患者에게는 實際로 增加하고 血液內 qrythropoietin에 總量이 減少하지 않는 그들의 缺乏酸素를 爲하여 多血球血症(polycythema)를 補償하지 못한다. 더욱 더 出血性貧血(Hemolytic anemia)인 患者는 破壞되어지는 Red cell이 아니라는 事實과 다르다. 纖維形成均衡과는 아다 結局 모든것을 자아낸다. 凝固의 刺戟하기 前까지 血液는 自然的 代身에 凝固와 凝固溶解하는 鬥爭은 우리가 每日 일에 對해서 進行하는것 같이 每時間 進行하는 것이다. 管能的 系統(dynamis system)에 大部分은 우리들 身體의 均衡 (bodys qquilibriun)이 한 週期的 리듬(Cyclical Rhythm)을 進行하는데 調節하고 있다. 우리는 이들 리듬에 對해서 알기 始作했다. ③ 이들은 種種 宇宙 變化 (cosmic quent)에 連絡되고 그리므로 해가 바뀌고 月, 日이 바뀌게 된다. 다른 週期(Cycle Period)는 더 짧다. 健康人에게 鹽分과 水分에 排泄 研究에 있어서 Mock와 그의 研究者들은 利尿에 依해 따르는 더칠 동안에 尿閉(Retention)로 公평하게 두렷한 振動內에 排泄과 呼吸에 平衡을 觀察했다. 有力한 利尿劑(potnt diuretic)는 그의 그 週期的 利尿劑급에 各者에 주었을 때 그것은 尿閉에 後期 處理된때 보다 影響은 더 적다. 種似하게 胃原動力(gastric motor activity)은 每 3時間 或은 每 20分에 對해서 오는 Unfed Human內 한 週期에 進行을 發現했다. Cholinergic drug는 萬苔 活動에 한 自發的인 事件週期에 끝에 준다면 收縮을 이르키는 無効에 關係라는 것을 알게 되었다. 이런 藥에 感應은 다른 것보다 매로는 더 偉大하다. 그것은 또는 우리들의 趨勢(Tendency)가 病에 對抗하는 것은 다른 것보다 時間에 있어서 더욱 重要하다. Halberg는 鼠에 力量이 光線과 暗黑에 Circaian Cycle로 大腸菌(Escherichia coli) 變化로 依해 나타난 한 毒素에 抗拒하는 것"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.123,
+    0.906,
+    0.356,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "*慶熙大學校 医科大学 鍼灸学 教室"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.814,
+    0.929,
+    0.903,
+    0.944
+   ],
+   "word_count": 4,
+   "text": "( 5 ) 31"
+  },
+  {
+   "id": 10,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.095,
+    0.063,
+    0.164,
+    0.078
+   ],
+   "word_count": 1,
+   "text": "2-486"
+  },
+  {
+   "id": 11,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.398,
+    0.08,
+    0.614,
+    0.095
+   ],
+   "word_count": 11,
+   "text": "大韓漢医学会報 : Vol. 1. No.5"
+  },
+  {
+   "id": 12,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.114,
+    0.489,
+    0.149
+   ],
+   "word_count": 23,
+   "text": "을発見했다. 一回用量은 正午에 鼠 85%를 죽이지면 밤中には 鼠를 5% 직지 죽인다."
+  },
+  {
+   "id": 13,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.152,
+    0.493,
+    0.646
+   ],
+   "word_count": 312,
+   "text": "神經生理 學者들은 身體에 無數한 調節 進行中에서 腦에 基本的 重要性에 證據를 蒐集하기에 急했다. 100年前에 Claude Bernard는 腦에서 바늘針에 依하여 olycosuria를 生產한다. 後에 Harvey Chushin은 腦損傷(Brain lesions) 胃潰瘍(peptio ulcer)을 誘發한다는 것을 觀察했다. Gunn과 그의 研究者들은 hypothalamus 內에 어떤 部分에 刺戟에 依한 한 不整脈(Arrhythmia)를 나타냈고 이것을 硬腦構下血腫(Subdural hematoma)와 다른 腦損傷으로 人類主題內에 同一視했던 것이다. 다른 発見들은 Gunn의 業績으로 부터 血脂質(Blood lipid)內에 多量向上에 證明과 腦에 局所的 刺戟後에 大動脈弱狀腫(aortic atheroma)에 強力한 力說을 包含하고 있다. 中樞神經系統(Central Nervous system)은 肥滿性肺骨關節症(hypertrophic pulmonary ostraarthropathy)과 또한 肝에 Chloroform poisoning과 같이 다른 病原的 過程에 關係한다. 이것으로 부터 過剩이나 或은 規則的인 活動에 缺乏으로 推理되거나 組織損傷으로 되어진다. 過剩免疫에 活動은 疾病에 明示를 나타내는 紅斑性痕瘡(lupus Erythematosus)같은 이러한 疾病內에 증거를 갖게 된다. 過度의 熱心(over-zealous), 網狀內皮系統(Reticuloendothelial)은 Corticotropin 或은 Corticosteroids에 依한 抑壓을 받게 되고 患者는 增進과 回復하게 된다. 아마 Corticotropin과 cortison은 抑壓과 緩和의 正常的 그들의 能力에서 가장 큰 位置를 나타낸다. 그러나 過度하게 Inflammation gamma globin生產과 fibrosis와 같은 身體防衛를 浪費하게 된다."
+  },
+  {
+   "id": 14,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.649,
+    0.495,
+    0.926
+   ],
+   "word_count": 169,
+   "text": "1世紀 前에 最終的으로 Pasteur's Theory가 受諾을 얻었을때 그것은 一般的으로 疾病은 Microbes에 依한 한 侵入(Invasion)에 依한 結果라고 되었다. 죽음을 身體에 依한 防衛에 缺乏이고 回復은 한 成功的 防衛이다. 最近 報道된 實驗은 觀察에 한 다른 點을 補強하는데 도읍게 되었다. 氣가 어떤 Neurotrophic Virus로 感染되었을 때 모두 罹患되고 乃終에 全部 속었다. 이들 鼠의 Leukocyte Response는 生存時 X-Ray治療에 依하여 禁止되었다. 이런 事實에서 Virus일지라도 感染된 動物로 부터 幾日 後에 回復될 수까지 있었다. 거기에 는 무엇이든 疾病에 아무 證據가 없었다. Philadelphia 動物園에 Penrose Research Laboratory에 Ratcliff는 그의 원숭이 장속에 pathogenic parasites를 말했다. 그러나 그들로 부터 다만 거기에 어떤 環境的 스트레스(Environment stress)가 먼저 罹患된다. 하나로 부"
+  },
+  {
+   "id": 15,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.111,
+    0.923,
+    0.353
+   ],
+   "word_count": 151,
+   "text": "티 다른 것으로 옮기게 된다. 아마 人間 實驗은 疱疹(Herpes)에 單純한 Virus로 比較할 수 있는 狀態로 되게 된다. 이런 発見은 健康과 疾病狀態는 刺戟에 相互作用(Interplay of Excitatory) 或 抑制刺戟(Inhibitory Impulse)에 依하여 決定짓게 된다. 陰(yin)이런지 方(yang)이든지 間에 外部(External) 或은 內部環境(Internal milieu)도 種種 變化에 定期的 發作(Varying periodicity)에 週期内에 交叉로부터 feedback에 依한 作用을 가져오게 한다. 여기에 믿을 수 있는 어떤 理由는 즉 器管障礙(organ disturbances)는 陽이 交叉(alternation of positive)나 陰的인 힘(negative force)이 不充分할때에 많이 잃어버리고 이때에 系統은 變化하거나 或은 큰 部分이 密接하게 變化한다."
+  },
+  {
+   "id": 16,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.356,
+    0.923,
+    0.7
+   ],
+   "word_count": 241,
+   "text": "Harold Wolff는 數年前에 萬若 1日에 一時的 動脈脈 臍에서 얻은 記錄을 보여주었다. 이들 사람은 偏頭痛(migraine)에 主題가 現在 頭痛이 아닌때에 認識할 수가 있었다. 이런 事實에 依하여 每日로부터 一時的 動脈脈臍(temperal artery pulsations)內에 考慮할만한 價值가 있다고 했다. 이것은 一般實驗이고 糖尿病인 患者에게는 最後 生涯에 일찌기 低血糖症(hypoglycemia)에 複雜性를 갖는 것으로 發展된다. 많은 疾病에 反應은 單純히 正常的 適應反應에 本質的으로 너무 적거나 너무 많기 때문이고 이들 作用에 調節은 種種 homeostatic system內에 thru cyclic variation을 成就하기 되고 한 週期内이 넓은 振動은 疾病이나 그리고 이와 같은 證據를 構成하게 되고 健康과 疾病間에 平衡點(point of Equilibrium)에 이들 넓은 波動內 修正은 中樞神經組織이 높은 中央으로 부터 調節的 進行 뒤로 影響을 通해서 이루워지는데 이 平衡點은 다시 말해서 陰的 勢力과 陽的 勢力의 差가 없이 均衡을 이루었을 때는 健康이고 여기에 이그러질 때는 疾病이 오게 되는 것이다."
+  },
+  {
+   "id": 17,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.703,
+    0.922,
+    0.757
+   ],
+   "word_count": 29,
+   "text": "우리 生命體는 바로 大宇宙와의 關係에 있어서 宇宙 變化(Cosmic Event)에 連絡되어 있고 恒常 影響을 받고 있는 것이다."
+  },
+  {
+   "id": 18,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.758,
+    0.922,
+    0.848
+   ],
+   "word_count": 61,
+   "text": "治療는 이그럭진 陽的 勢力과 陰的 勢力을 調節하는 것이다. 이 兩勢力의 均衡化가 바로 健康인데 이것은 生理的 復原力의 依해서 平衡狀態를 이루려는 自然 治癒力이 있기 때문이고 이 힘을 도와주는 것이 治療가 되는 것이다."
+  },
+  {
+   "id": 19,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.85,
+    0.921,
+    0.884
+   ],
+   "word_count": 16,
+   "text": "① The Journal of the American Medical Association Vol 184 No. 2 April 13. 1963(p. 129)"
+  },
+  {
+   "id": 20,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.888,
+    0.889,
+    0.903
+   ],
+   "word_count": 5,
+   "text": "② 上同 (p. 129)"
+  },
+  {
+   "id": 21,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.906,
+    0.889,
+    0.921
+   ],
+   "word_count": 5,
+   "text": "③ 上同 (p. 129)"
+  },
+  {
+   "id": 22,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.114,
+    0.936,
+    0.206,
+    0.95
+   ],
+   "word_count": 4,
+   "text": "32 ( 8 )"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "2-485\n\n# 宇宙自然과 生命體 (2)\n\n李 秀 鎬*\n\n우리 人體는 外部 環境의 影響을 받고 있으며 또는 感情(七情)의 問題가 介在해 있어서 正常的 生理 現象을 維持못할때 即 「陰陽」이 이그러질때 우리는 이것을 疾病이라고 하여 平衡狀態가 均衡을 維持하지 못할 때를 말한다.\n\n## <疾病의 새로운 觀察>\n\n歷史의 記錄을 通해서 人間疾病의 本質을 생각컨데 外部反對力(ontside hostile force)과 그 自身에 關한 責任에 있어서 희미하게나마 알 수가 있다. 100年 前 Pastenr의 業蹟은 外部力(ontside force)에 贊成하여 決定的으로 確定된 問題가 나타났고 그리고 Pastenr가 지도 French Academy內에 導入시킨다. 그의 反對인 Pidonx는 “疾病은 雜多한 外部와 內部 原因들에 여러 變化에 一般 結果이고 이것은 여러 類에 依한 한 器管 破壞에 對해서 誘發되고 衛生學者와 醫師는 그것을 防止하지 않으면 안된다고” 力說했다. 오늘날 Rene Dnbos는 우리가 우리들 自身을 爲한 새로운 疾病을 創造하는 것 같이 速히 우리는 그 옛것의 하나를 征服시키는 것을 覺悟하여야 한다. 새로운 疾病系統은 우리가 사는 우리들 環境의 方向으로 부터 實際 社會와 그 方向은 變해진 環境에 우리들이 作用하는 것이다. 이러한 觀察은 Christ가 誕生前 世紀동안 發展되 ①道教에 古代 中國哲學(ancient chinese philosophy of Taoism) 속에 包含되어 있다. 疾病은 그의 環境(bnvironment)과 같이 人間均衡의 이그러진 結果이다 ②治療(Cnre)는 陰[yin……陰的 宇宙力(the negative cosmic force)]과 陽[yang……陽的(the positive)] 사이에 調節하는 比率에 依存한다. 이런 形式化된 式은 數年동안 支配해 왔었다. 그러나 最終 世紀가 바뀌기 前에 더 일찌기 그 빛을 잃게 되었다. 그러나 오늘 그것은 한 새로운 要望을 取하게 되었다 한 새로운 觀察이 아니고 그것은 原始時代(Prinstine) 或은 本來 意味에 새로운 것이다. 우리는 種種 複合均衡(complex balame)內에 대한 한 因子(factor)를 알았다. 糖尿病인 境遇 例를 들면 Insnlin에 供給이 不充分했을때 (2.3倍의 健康한 사\n\n람브라 더 량이 血液內의 Insulin을 가졌을때) 患者가 苦痛을 빌는 것을 알 수가 있다. 難題點은 拮抗作用(antagonist)은 한 더 큰 變化를 堅固케 한다. 또한 megaloblastic anemia(大血球性 貧血)에 境遇에 있어 此 것은 어떤 患者가 內部要因(Intrinsic factor)에 多量을 分泌하는데서 나타나기 始作한다.\n\n氣腫(qmphysema)인 患者에게는 實際로 增加하고 血液內 qrythropoietin에 總量이 減少하지 않는 그들의 缺乏酸素를 爲하여 多血球血症(polycythema)를 補償하지 못한다. 더욱 더 出血性貧血(Hemolytic anemia)인 患者는 破壞되어지는 Red cell이 아니라는 事實과 다르다. 纖維形成均衡과는 아다 結局 모든것을 자아낸다. 凝固의 刺戟하기 前까지 血液는 自然的 代身에 凝固와 凝固溶解하는 鬥爭은 우리가 每日 일에 對해서 進行하는것 같이 每時間 進行하는 것이다. 管能的 系統(dynamis system)에 大部分은 우리들 身體의 均衡 (bodys qquilibriun)이 한 週期的 리듬(Cyclical Rhythm)을 進行하는데 調節하고 있다. 우리는 이들 리듬에 對해서 알기 始作했다. ③ 이들은 種種 宇宙 變化 (cosmic quent)에 連絡되고 그리므로 해가 바뀌고 月, 日이 바뀌게 된다. 다른 週期(Cycle Period)는 더 짧다. 健康人에게 鹽分과 水分에 排泄 研究에 있어서 Mock와 그의 研究者들은 利尿에 依해 따르는 더칠 동안에 尿閉(Retention)로 公평하게 두렷한 振動內에 排泄과 呼吸에 平衡을 觀察했다. 有力한 利尿劑(potnt diuretic)는 그의 그 週期的 利尿劑급에 各者에 주었을 때 그것은 尿閉에 後期 處理된때 보다 影響은 더 적다. 種似하게 胃原動力(gastric motor activity)은 每 3時間 或은 每 20分에 對해서 오는 Unfed Human內 한 週期에 進行을 發現했다. Cholinergic drug는 萬苔 活動에 한 自發的인 事件週期에 끝에 준다면 收縮을 이르키는 無効에 關係라는 것을 알게 되었다. 이런 藥에 感應은 다른 것보다 매로는 더 偉大하다. 그것은 또는 우리들의 趨勢(Tendency)가 病에 對抗하는 것은 다른 것보다 時間에 있어서 더욱 重要하다. Halberg는 鼠에 力量이 光線과 暗黑에 Circaian Cycle로 大腸菌(Escherichia coli) 變化로 依해 나타난 한 毒素에 抗拒하는 것\n\n*慶熙大學校 医科大学 鍼灸学 教室\n\n( 5 ) 31\n\n**2-486**\n\n大韓漢医学会報 : Vol. 1. No.5\n\n을発見했다. 一回用量은 正午에 鼠 85%를 죽이지면 밤中には 鼠를 5% 직지 죽인다.\n\n神經生理 學者들은 身體에 無數한 調節 進行中에서 腦에 基本的 重要性에 證據를 蒐集하기에 急했다. 100年前에 Claude Bernard는 腦에서 바늘針에 依하여 *olycosuria*를 生產한다. 後에 Harvey Chushin은 腦損傷(Brain lesions) 胃潰瘍(peptio ulcer)을 誘發한다는 것을 觀察했다. Gunn과 그의 研究者들은 hypothalamus 內에 어떤 部分에 刺戟에 依한 한 不整脈(Arrhythmia)를 나타냈고 이것을 硬腦構下血腫(Subdural hematoma)와 다른 腦損傷으로 人類主題內에 同一視했던 것이다. 다른 発見들은 Gunn의 業績으로 부터 血脂質(Blood lipid)內에 多量向上에 證明과 腦에 局所的 刺戟後에 大動脈弱狀腫(aortic atheroma)에 強力한 力說을 包含하고 있다. 中樞神經系統(Central Nervous system)은 肥滿性肺骨關節症(hypertrophic pulmonary ostraarthropathy)과 또한 肝에 Chloroform poisoning과 같이 다른 病原的 過程에 關係한다. 이것으로 부터 過剩이나 或은 規則的인 活動에 缺乏으로 推理되거나 組織損傷으로 되어진다. 過剩免疫에 活動은 疾病에 明示를 나타내는 紅斑性痕瘡(lupus Erythematosus)같은 이러한 疾病內에 증거를 갖게 된다. 過度의 熱心(over-zealous), 網狀內皮系統(Reticuloendothelial)은 Corticotropin 或은 Corticosteroids에 依한 抑壓을 받게 되고 患者는 增進과 回復하게 된다. 아마 Corticotropin과 cortison은 抑壓과 緩和의 正常的 그들의 能力에서 가장 큰 位置를 나타낸다. 그러나 過度하게 Inflammation gamma globin生產과 fibrosis와 같은 身體防衛를 浪費하게 된다.\n\n1世紀 前에 最終的으로 Pasteur's Theory가 受諾을 얻었을때 그것은 一般的으로 疾病은 Microbes에 依한 한 侵入(Invasion)에 依한 結果라고 되었다. 죽음을 身體에 依한 防衛에 缺乏이고 回復은 한 成功的 防衛이다. 最近 報道된 實驗은 觀察에 한 다른 點을 補強하는데 도읍게 되었다. 氣가 어떤 Neurotrophic Virus로 感染되었을 때 모두 罹患되고 乃終에 全部 속었다. 이들 鼠의 Leukocyte Response는 生存時 X-Ray治療에 依하여 禁止되었다. 이런 事實에서 Virus일지라도 感染된 動物로 부터 幾日 後에 回復될 수까지 있었다. 거기에 는 무엇이든 疾病에 아무 證據가 없었다. Philadelphia 動物園에 Penrose Research Laboratory에 Ratcliff는 그의 원숭이 장속에 pathogenic parasites를 말했다. 그러나 그들로 부터 다만 거기에 어떤 環境的 스트레스(Environment stress)가 먼저 罹患된다. 하나로 부\n\n티 다른 것으로 옮기게 된다. 아마 人間 實驗은 疱疹(Herpes)에 單純한 Virus로 比較할 수 있는 狀態로 되게 된다. 이런 発見은 健康과 疾病狀態는 刺戟에 相互作用(Interplay of Excitatory) 或 抑制刺戟(Inhibitory Impulse)에 依하여 決定짓게 된다. 陰(yin)이런지 方(yang)이든지 間에 外部(External) 或은 內部環境(Internal milieu)도 種種 變化에 定期的 發作(Varying periodicity)에 週期内에 交叉로부터 feedback에 依한 作用을 가져오게 한다. 여기에 믿을 수 있는 어떤 理由는 즉 器管障礙(organ disturbances)는 陽이 交叉(alternation of positive)나 陰的인 힘(negative force)이 不充分할때에 많이 잃어버리고 이때에 系統은 變化하거나 或은 큰 部分이 密接하게 變化한다.\n\nHarold Wolff는 數年前에 萬若 1日에 一時的 動脈脈 臍에서 얻은 記錄을 보여주었다. 이들 사람은 偏頭痛(migraine)에 主題가 現在 頭痛이 아닌때에 認識할 수가 있었다. 이런 事實에 依하여 每日로부터 一時的 動脈脈臍(temperal artery pulsations)內에 考慮할만한 價值가 있다고 했다. 이것은 一般實驗이고 糖尿病인 患者에게는 最後 生涯에 일찌기 低血糖症(hypoglycemia)에 複雜性를 갖는 것으로 發展된다. 많은 疾病에 反應은 單純히 正常的 適應反應에 本質的으로 너무 적거나 너무 많기 때문이고 이들 作用에 調節은 種種 homeostatic system內에 thru cyclic variation을 成就하기 되고 한 週期内이 넓은 振動은 疾病이나 그리고 이와 같은 證據를 構成하게 되고 健康과 疾病間에 平衡點(point of Equilibrium)에 이들 넓은 波動內 修正은 中樞神經組織이 높은 中央으로 부터 調節的 進行 뒤로 影響을 通해서 이루워지는데 이 平衡點은 다시 말해서 陰的 勢力과 陽的 勢力의 差가 없이 均衡을 이루었을 때는 健康이고 여기에 이그러질 때는 疾病이 오게 되는 것이다.\n\n우리 生命體는 바로 大宇宙와의 關係에 있어서 宇宙 變化(Cosmic Event)에 連絡되어 있고 恒常 影響을 받고 있는 것이다.\n\n治療는 이그럭진 陽的 勢力과 陰的 勢力을 調節하는 것이다. 이 兩勢力의 均衡化가 바로 健康인데 이것은 生理的 復原力의 依해서 平衡狀態를 이루려는 自然 治癒力이 있기 때문이고 이 힘을 도와주는 것이 治療가 되는 것이다.\n\n① The Journal of the American Medical Association Vol 184 No. 2 April 13. 1963(p. 129)\n\n② 上同 (p. 129)\n\n③ 上同 (p. 129)\n\n**32 ( 8 )**",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 2-485\n宇宙自然과 生命體 (2)\n李 秀 鎬*\n우리 人體는 外部 環境의 影響을 받고 있으며 또는 感情(七情)의 問題가 介在해 있어서 正常的 生理 現象을 維持못할때 即 「陰陽」이 이그러질때 우리는 이것을 疾病이라고 하여 平衡狀態가 均衡을 維持하지 못할 때를 말한다.\n람브라 더 량이 血液內의 Insulin을 가졌을때) 患者가 苦痛을 빌는 것을 알 수가 있다. 難題點은 拮抗作用(antagonist)은 한 더 큰 變化를 堅固케 한다. 또한 megaloblastic anemia(大血球性 貧血)에 境遇에 있어 此 것은 어떤 患者가 內部要因(Intrinsic factor)에 多量을 分泌하는데서 나타나기 始作한다.\n<疾病의 새로운 觀察>\n氣腫(qmphysema)인 患者에게는 實際로 增加하고 血液內 qrythropoietin에 總量이 減少하지 않는 그들의 缺乏酸素를 爲하여 多血球血症(polycythema)를 補償하지 못한다. 더욱 더 出血性貧血(Hemolytic anemia)인 患者는 破壞되어지는 Red cell이 아니라는 事實과 다르다. 纖維形成均衡과는 아다 結局 모든것을 자아낸다. 凝固의 刺戟하기 前까지 血液는 自然的 代身에 凝固와 凝固溶解하는 鬥爭은 우리가 每日 일에 對해서 進行하는것 같이 每時間 進行하는 것이다. 管能的 系統(dynamis system)에 大部分은 우리들 身體의 均衡 (bodys qquilibriun)이 한 週期的 리듬(Cyclical Rhythm)을 進行하는데 調節하고 있다. 우리는 이들 리듬에 對해서 알기 始作했다. ③ 이들은 種種 宇宙 變化 (cosmic quent)에 連絡되고 그리므로 해가 바뀌고 月, 日이 바뀌게 된다. 다른 週期(Cycle Period)는 더 짧다. 健康人에게 鹽分과 水分에 排泄 研究에 있어서 Mock와 그의 研究者들은 利尿에 依해 따르는 더칠 동안에 尿閉(Retention)로 公평하게 두렷한 振動內에 排泄과 呼吸에 平衡을 觀察했다. 有力한 利尿劑(potnt diuretic)는 그의 그 週期的 利尿劑급에 各者에 주었을 때 그것은 尿閉에 後期 處理된때 보다 影響은 더 적다. 種似하게 胃原動力(gastric motor activity)은 每 3時間 或은 每 20分에 對해서 오는 Unfed Human內 한 週期에 進行을 發現했다. Cholinergic drug는 萬苔 活動에 한 自發的인 事件週期에 끝에 준다면 收縮을 이르키는 無効에 關係라는 것을 알게 되었다. 이런 藥에 感應은 다른 것보다 매로는 더 偉大하다. 그것은 또는 우리들의 趨勢(Tendency)가 病에 對抗하는 것은 다른 것보다 時間에 있어서 더욱 重要하다. Halberg는 鼠에 力量이 光線과 暗黑에 Circaian Cycle로 大腸菌(Escherichia coli) 變化로 依해 나타난 한 毒素에 抗拒하는 것\n歷史의 記錄을 通해서 人間疾病의 本質을 생각컨데 外部反對力(ontside hostile force)과 그 自身에 關한 責任에 있어서 희미하게나마 알 수가 있다. 100年 前 Pastenr의 業蹟은 外部力(ontside force)에 贊成하여 決定的으로 確定된 問題가 나타났고 그리고 Pastenr가 지도 French Academy內에 導入시킨다. 그의 反對인 Pidonx는 “疾病은 雜多한 外部와 內部 原因들에 여러 變化에 一般 結果이고 이것은 여러 類에 依한 한 器管 破壞에 對해서 誘發되고 衛生學者와 醫師는 그것을 防止하지 않으면 안된다고” 力說했다. 오늘날 Rene Dnbos는 우리가 우리들 自身을 爲한 새로운 疾病을 創造하는 것 같이 速히 우리는 그 옛것의 하나를 征服시키는 것을 覺悟하여야 한다. 새로운 疾病系統은 우리가 사는 우리들 環境의 方向으로 부터 實際 社會와 그 方向은 變해진 環境에 우리들이 作用하는 것이다. 이러한 觀察은 Christ가 誕生前 世紀동안 發展되 ①道教에 古代 中國哲學(ancient chinese philosophy of Taoism) 속에 包含되어 있다. 疾病은 그의 環境(bnvironment)과 같이 人間均衡의 이그러진 結果이다 ②治療(Cnre)는 陰[yin……陰的 宇宙力(the negative cosmic force)]과 陽[yang……陽的(the positive)] 사이에 調節하는 比率에 依存한다. 이런 形式化된 式은 數年동안 支配해 왔었다. 그러나 最終 世紀가 바뀌기 前에 더 일찌기 그 빛을 잃게 되었다. 그러나 오늘 그것은 한 새로운 要望을 取하게 되었다 한 새로운 觀察이 아니고 그것은 原始時代(Prinstine) 或은 本來 意味에 새로운 것이다. 우리는 種種 複合均衡(complex balame)內에 대한 한 因子(factor)를 알았다. 糖尿病인 境遇 例를 들면 Insnlin에 供給이 不充分했을때 (2.3倍의 健康한 사\n*慶熙大學校 医科大学 鍼灸学 教室\n[FOOTER] ( 5 ) 31\n\n=== page 2 ===\n[HEADER] 2-486\n[HEADER] 大韓漢医学会報 : Vol. 1. No.5\n티 다른 것으로 옮기게 된다. 아마 人間 實驗은 疱疹(Herpes)에 單純한 Virus로 比較할 수 있는 狀態로 되게 된다. 이런 発見은 健康과 疾病狀態는 刺戟에 相互作用(Interplay of Excitatory) 或 抑制刺戟(Inhibitory Impulse)에 依하여 決定짓게 된다. 陰(yin)이런지 方(yang)이든지 間에 外部(External) 或은 內部環境(Internal milieu)도 種種 變化에 定期的 發作(Varying periodicity)에 週期内에 交叉로부터 feedback에 依한 作用을 가져오게 한다. 여기에 믿을 수 있는 어떤 理由는 즉 器管障礙(organ disturbances)는 陽이 交叉(alternation of positive)나 陰的인 힘(negative force)이 不充分할때에 많이 잃어버리고 이때에 系統은 變化하거나 或은 큰 部分이 密接하게 變化한다.\n을発見했다. 一回用量은 正午에 鼠 85%를 죽이지면 밤中には 鼠를 5% 직지 죽인다.\n神經生理 學者들은 身體에 無數한 調節 進行中에서 腦에 基本的 重要性에 證據를 蒐集하기에 急했다. 100年前에 Claude Bernard는 腦에서 바늘針에 依하여 olycosuria를 生產한다. 後에 Harvey Chushin은 腦損傷(Brain lesions) 胃潰瘍(peptio ulcer)을 誘發한다는 것을 觀察했다. Gunn과 그의 研究者들은 hypothalamus 內에 어떤 部分에 刺戟에 依한 한 不整脈(Arrhythmia)를 나타냈고 이것을 硬腦構下血腫(Subdural hematoma)와 다른 腦損傷으로 人類主題內에 同一視했던 것이다. 다른 発見들은 Gunn의 業績으로 부터 血脂質(Blood lipid)內에 多量向上에 證明과 腦에 局所的 刺戟後에 大動脈弱狀腫(aortic atheroma)에 強力한 力說을 包含하고 있다. 中樞神經系統(Central Nervous system)은 肥滿性肺骨關節症(hypertrophic pulmonary ostraarthropathy)과 또한 肝에 Chloroform poisoning과 같이 다른 病原的 過程에 關係한다. 이것으로 부터 過剩이나 或은 規則的인 活動에 缺乏으로 推理되거나 組織損傷으로 되어진다. 過剩免疫에 活動은 疾病에 明示를 나타내는 紅斑性痕瘡(lupus Erythematosus)같은 이러한 疾病內에 증거를 갖게 된다. 過度의 熱心(over-zealous), 網狀內皮系統(Reticuloendothelial)은 Corticotropin 或은 Corticosteroids에 依한 抑壓을 받게 되고 患者는 增進과 回復하게 된다. 아마 Corticotropin과 cortison은 抑壓과 緩和의 正常的 그들의 能力에서 가장 큰 位置를 나타낸다. 그러나 過度하게 Inflammation gamma globin生產과 fibrosis와 같은 身體防衛를 浪費하게 된다.\nHarold Wolff는 數年前에 萬若 1日에 一時的 動脈脈 臍에서 얻은 記錄을 보여주었다. 이들 사람은 偏頭痛(migraine)에 主題가 現在 頭痛이 아닌때에 認識할 수가 있었다. 이런 事實에 依하여 每日로부터 一時的 動脈脈臍(temperal artery pulsations)內에 考慮할만한 價值가 있다고 했다. 이것은 一般實驗이고 糖尿病인 患者에게는 最後 生涯에 일찌기 低血糖症(hypoglycemia)에 複雜性를 갖는 것으로 發展된다. 많은 疾病에 反應은 單純히 正常的 適應反應에 本質的으로 너무 적거나 너무 많기 때문이고 이들 作用에 調節은 種種 homeostatic system內에 thru cyclic variation을 成就하기 되고 한 週期内이 넓은 振動은 疾病이나 그리고 이와 같은 證據를 構成하게 되고 健康과 疾病間에 平衡點(point of Equilibrium)에 이들 넓은 波動內 修正은 中樞神經組織이 높은 中央으로 부터 調節的 進行 뒤로 影響을 通해서 이루워지는데 이 平衡點은 다시 말해서 陰的 勢力과 陽的 勢力의 差가 없이 均衡을 이루었을 때는 健康이고 여기에 이그러질 때는 疾病이 오게 되는 것이다.\n1世紀 前에 最終的으로 Pasteur's Theory가 受諾을 얻었을때 그것은 一般的으로 疾病은 Microbes에 依한 한 侵入(Invasion)에 依한 結果라고 되었다. 죽음을 身體에 依한 防衛에 缺乏이고 回復은 한 成功的 防衛이다. 最近 報道된 實驗은 觀察에 한 다른 點을 補強하는데 도읍게 되었다. 氣가 어떤 Neurotrophic Virus로 感染되었을 때 모두 罹患되고 乃終에 全部 속었다. 이들 鼠의 Leukocyte Response는 生存時 X-Ray治療에 依하여 禁止되었다. 이런 事實에서 Virus일지라도 感染된 動物로 부터 幾日 後에 回復될 수까지 있었다. 거기에 는 무엇이든 疾病에 아무 證據가 없었다. Philadelphia 動物園에 Penrose Research Laboratory에 Ratcliff는 그의 원숭이 장속에 pathogenic parasites를 말했다. 그러나 그들로 부터 다만 거기에 어떤 環境的 스트레스(Environment stress)가 먼저 罹患된다. 하나로 부\n우리 生命體는 바로 大宇宙와의 關係에 있어서 宇宙 變化(Cosmic Event)에 連絡되어 있고 恒常 影響을 받고 있는 것이다.\n治療는 이그럭진 陽的 勢力과 陰的 勢力을 調節하는 것이다. 이 兩勢力의 均衡化가 바로 健康인데 이것은 生理的 復原力의 依해서 平衡狀態를 이루려는 自然 治癒力이 있기 때문이고 이 힘을 도와주는 것이 治療가 되는 것이다.\n① The Journal of the American Medical Association Vol 184 No. 2 April 13. 1963(p. 129)\n② 上同 (p. 129)\n③ 上同 (p. 129)\n[FOOTER] 32 ( 8 )",
+  "restored_original": "宇宙自然과 生命體 (2)\n李 秀 鎬*\n우리 人體는 外部 環境의 影響을 받고 있으며 또는 感情(七情)의 問題가 介在해 있어서 正常的 生理 現象을 維持못할때 即 「陰陽」이 이그러질때 우리는 이것을 疾病이라고 하여 平衡狀態가 均衡을 維持하지 못할 때를 말한다.\n람브라 더 량이 血液內의 Insulin을 가졌을때) 患者가 苦痛을 빌는 것을 알 수가 있다. 難題點은 拮抗作用(antagonist)은 한 더 큰 變化를 堅固케 한다. 또한 megaloblastic anemia(大血球性 貧血)에 境遇에 있어 此 것은 어떤 患者가 內部要因(Intrinsic factor)에 多量을 分泌하는데서 나타나기 始作한다.\n<疾病의 새로운 觀察>\n氣腫(qmphysema)인 患者에게는 實際로 增加하고 血液內 qrythropoietin에 總量이 減少하지 않는 그들의 缺乏酸素를 爲하여 多血球血症(polycythema)를 補償하지 못한다. 더욱 더 出血性貧血(Hemolytic anemia)인 患者는 破壞되어지는 Red cell이 아니라는 事實과 다르다. 纖維形成均衡과는 아다 結局 모든것을 자아낸다. 凝固의 刺戟하기 前까지 血液는 自然的 代身에 凝固와 凝固溶解하는 鬥爭은 우리가 每日 일에 對해서 進行하는것 같이 每時間 進行하는 것이다. 管能的 系統(dynamis system)에 大部分은 우리들 身體의 均衡 (bodys qquilibriun)이 한 週期的 리듬(Cyclical Rhythm)을 進行하는데 調節하고 있다. 우리는 이들 리듬에 對해서 알기 始作했다. ③ 이들은 種種 宇宙 變化 (cosmic quent)에 連絡되고 그리므로 해가 바뀌고 月, 日이 바뀌게 된다. 다른 週期(Cycle Period)는 더 짧다. 健康人에게 鹽分과 水分에 排泄 研究에 있어서 Mock와 그의 研究者들은 利尿에 依해 따르는 더칠 동안에 尿閉(Retention)로 公평하게 두렷한 振動內에 排泄과 呼吸에 平衡을 觀察했다. 有力한 利尿劑(potnt diuretic)는 그의 그 週期的 利尿劑급에 各者에 주었을 때 그것은 尿閉에 後期 處理된때 보다 影響은 더 적다. 種似하게 胃原動力(gastric motor activity)은 每 3時間 或은 每 20分에 對해서 오는 Unfed Human內 한 週期에 進行을 發現했다. Cholinergic drug는 萬苔 活動에 한 自發的인 事件週期에 끝에 준다면 收縮을 이르키는 無効에 關係라는 것을 알게 되었다. 이런 藥에 感應은 다른 것보다 매로는 더 偉大하다. 그것은 또는 우리들의 趨勢(Tendency)가 病에 對抗하는 것은 다른 것보다 時間에 있어서 더욱 重要하다. Halberg는 鼠에 力量이 光線과 暗黑에 Circaian Cycle로 大腸菌(Escherichia coli) 變化로 依해 나타난 한 毒素에 抗拒하는 것\n歷史의 記錄을 通해서 人間疾病의 本質을 생각컨데 外部反對力(ontside hostile force)과 그 自身에 關한 責任에 있어서 희미하게나마 알 수가 있다. 100年 前 Pastenr의 業蹟은 外部力(ontside force)에 贊成하여 決定的으로 確定된 問題가 나타났고 그리고 Pastenr가 지도 French Academy內에 導入시킨다. 그의 反對인 Pidonx는 “疾病은 雜多한 外部와 內部 原因들에 여러 變化에 一般 結果이고 이것은 여러 類에 依한 한 器管 破壞에 對해서 誘發되고 衛生學者와 醫師는 그것을 防止하지 않으면 안된다고” 力說했다. 오늘날 Rene Dnbos는 우리가 우리들 自身을 爲한 새로운 疾病을 創造하는 것 같이 速히 우리는 그 옛것의 하나를 征服시키는 것을 覺悟하여야 한다. 새로운 疾病系統은 우리가 사는 우리들 環境의 方向으로 부터 實際 社會와 그 方向은 變해진 環境에 우리들이 作用하는 것이다. 이러한 觀察은 Christ가 誕生前 世紀동안 發展되 ①道教에 古代 中國哲學(ancient chinese philosophy of Taoism) 속에 包含되어 있다. 疾病은 그의 環境(bnvironment)과 같이 人間均衡의 이그러진 結果이다 ②治療(Cnre)는 陰[yin……陰的 宇宙力(the negative cosmic force)]과 陽[yang……陽的(the positive)] 사이에 調節하는 比率에 依存한다. 이런 形式化된 式은 數年동안 支配해 왔었다. 그러나 最終 世紀가 바뀌기 前에 더 일찌기 그 빛을 잃게 되었다. 그러나 오늘 그것은 한 새로운 要望을 取하게 되었다 한 새로운 觀察이 아니고 그것은 原始時代(Prinstine) 或은 本來 意味에 새로운 것이다. 우리는 種種 複合均衡(complex balame)內에 대한 한 因子(factor)를 알았다. 糖尿病인 境遇 例를 들면 Insnlin에 供給이 不充分했을때 (2.3倍의 健康한 사\n*慶熙大學校 医科大学 鍼灸学 教室\n\n티 다른 것으로 옮기게 된다. 아마 人間 實驗은 疱疹(Herpes)에 單純한 Virus로 比較할 수 있는 狀態로 되게 된다. 이런 発見은 健康과 疾病狀態는 刺戟에 相互作用(Interplay of Excitatory) 或 抑制刺戟(Inhibitory Impulse)에 依하여 決定짓게 된다. 陰(yin)이런지 方(yang)이든지 間에 外部(External) 或은 內部環境(Internal milieu)도 種種 變化에 定期的 發作(Varying periodicity)에 週期内에 交叉로부터 feedback에 依한 作用을 가져오게 한다. 여기에 믿을 수 있는 어떤 理由는 즉 器管障礙(organ disturbances)는 陽이 交叉(alternation of positive)나 陰的인 힘(negative force)이 不充分할때에 많이 잃어버리고 이때에 系統은 變化하거나 或은 큰 部分이 密接하게 變化한다.\n을 發見했다. 一回用量은 正午에 鼠 85%를 죽이지만 밤中에는 鼠를 5% 밖에 죽이지 않는다.\n神經生理 學者들은 身體에 無數한 調節 進行中에서 腦에 基本的 重要性에 證據를 蒐集하기에 急했다. 100年前에 Claude Bernard는 腦에서 바늘針에 依하여 olycosuria를 生產한다. 後에 Harvey Cushing은 腦損傷(Brain lesions) 胃潰瘍(peptic ulcer)을 誘發한다는 것을 觀察했다. Gunn과 그의 研究者들은 hypothalamus 內에 어떤 部分에 刺戟에 依한 한 不整脈(Arrhythmia)를 나타냈고 이것을 硬腦膜下血腫(Subdural hematoma)와 다른 腦損傷으로 人類主題內에 同一視했던 것이다. 다른 發見들은 Gunn의 業績으로 부터 血脂質(Blood lipid)內에 多量向上에 證明과 腦에 局所的 刺戟後에 大動脈粥狀腫(aortic atheroma)에 強力한 力說을 包含하고 있다. 中樞神經系統(Central Nervous system)은 肥滿性肺骨關節症(hypertrophic pulmonary ostraarthropathy)과 또한 肝에 Chloroform poisoning과 같이 다른 病原的 過程에 關係한다. 이것으로 부터 過剩이나 或은 規則的인 活動에 缺乏으로 推理되거나 組織損傷으로 되어진다. 過剩免疫에 活動은 疾病에 明示를 나타내는 紅斑性狼瘡(lupus Erythematosus)같은 이러한 疾病內에 증거를 갖게 된다. 過度의 熱心(over-zealous), 網狀內皮系統(Reticuloendothelial)은 Corticotropin 或은 Corticosteroids에 依한 抑壓을 받게 되고 患者는 增進과 回復하게 된다. 아마 Corticotropin과 cortison은 抑壓과 緩和의 正常的 그들의 能力에서 가장 큰 位置를 나타낸다. 그러나 過度하게 Inflammation gamma globin生產과 fibrosis와 같은 身體防衛를 浪費하게 된다.\nHarold Wolff는 數年前에 萬若 1日에 一時的 動脈脈 臍에서 얻은 記錄을 보여주었다. 이들 사람은 偏頭痛(migraine)에 主題가 現在 頭痛이 아닌때에 認識할 수가 있었다. 이런 事實에 依하여 每日로부터 一時的 動脈脈臍(temperal artery pulsations)內에 考慮할만한 價值가 있다고 했다. 이것은 一般實驗이고 糖尿病인 患者에게는 最後 生涯에 일찌기 低血糖症(hypoglycemia)에 複雜性를 갖는 것으로 發展된다. 많은 疾病에 反應은 單純히 正常的 適應反應에 本質的으로 너무 적거나 너무 많기 때문이고 이들 作用에 調節은 種種 homeostatic system內에 thru cyclic variation을 成就하기 되고 한 週期内이 넓은 振動은 疾病이나 그리고 이와 같은 證據를 構成하게 되고 健康과 疾病間에 平衡點(point of Equilibrium)에 이들 넓은 波動內 修正은 中樞神經組織이 높은 中央으로 부터 調節的 進行 뒤로 影響을 通해서 이루워지는데 이 平衡點은 다시 말해서 陰的 勢力과 陽的 勢力의 差가 없이 均衡을 이루었을 때는 健康이고 여기에 이그러질 때는 疾病이 오게 되는 것이다.\n\n1世紀 前에 最終的으로 Pasteur's Theory가 受諾을 얻었을때 그것은 一般的으로 疾病은 Microbes에 依한 한 侵入(Invasion)에 依한 結果라고 되었다. 죽음을 身體에 依한 防衛에 缺乏이고 回復은 한 成功的 防衛이다. 最近 報道된 實驗은 觀察에 한 다른 點을 補強하는데 도읍게 되었다. 氣가 어떤 Neurotrophic Virus로 感染되었을 때 모두 罹患되고 乃終에 全部 속었다. 이들 鼠의 Leukocyte Response는 生存時 X-Ray治療에 依하여 禁止되었다. 이런 事實에서 Virus일지라도 感染된 動物로 부터 幾日 後에 回復될 수까지 있었다. 거기에 는 무엇이든 疾病에 아무 證據가 없었다. Philadelphia 動物園에 Penrose Research Laboratory에 Ratcliff는 그의 원숭이 장속에 pathogenic parasites를 말했다. 그러나 그들로 부터 다만 거기에 어떤 環境的 스트레스(Environment stress)가 먼저 罹患된다. 하나로 부\n우리 生命體는 바로 大宇宙와의 關係에 있어서 宇宙 變化(Cosmic Event)에 連絡되어 있고 恒常 影響을 받고 있는 것이다.\n治療는 이그럭진 陽的 勢力과 陰的 勢力을 調節하는 것이다. 이 兩勢力의 均衡化가 바로 健康인데 이것은 生理的 復原力의 依해서 平衡狀態를 이루려는 自然 治癒力이 있기 때문이고 이 힘을 도와주는 것이 治療가 되는 것이다.\n① The Journal of the American Medical Association Vol 184 No. 2 April 13. 1963(p. 129)\n② 上同 (p. 129)\n③ 上同 (p. 129)",
+  "modern_translation": "우주자연과 생명체 (2)\n이수호*\n우리 인체는 외부 환경의 영향을 받고 있으며, 또한 감정(칠정)의 문제가 개입되어 정상적인 생리 현상을 유지하지 못할 때, 즉 ‘음양’이 어그러질 때 우리는 이것을 질병이라고 하여 균형 상태가 균형을 유지하지 못할 때를 말한다.\n람브라 더 량이 혈액 내 인슐린(Insulin)을 가졌을 때 환자가 고통을 호소하는 것을 알 수가 있다. 난제점은 길항작용(antagonist)은 한 더 큰 변화를 견고케 한다. 또한 거대적아구성 빈혈(megaloblastic anemia)의 경우에 있어 이것은 어떤 환자가 내부요인(Intrinsic factor)을 다량으로 분비하는 데서 나타나기 시작한다.\n<질병의 새로운 관찰>\n폐기종(emphysema)인 환자에게는 실제로 증가하고 혈액 내 에리트로포이에틴(erythropoietin)의 총량이 감소하지 않는 그들의 결핍된 산소를 위하여 다혈구혈증(polycythemia)을 보상하지 못한다. 더욱 더 용혈성 빈혈(Hemolytic anemia)인 환자는 파괴되어지는 적혈구(Red cell)가 아니라는 사실과 다르다. 섬유형성 균형과는 아다 결국 모든 것을 자아낸다. 응고의 자극하기 전까지 혈액은 자연적 대신에 응고와 응고용해하는 투쟁은 우리가 매일 일에 대해서 진행하는 것 같이 매시간 진행하는 것이다. 관능적 계통(dynamis system)에 대부분은 우리들 신체의 균형(bodys equilibrium)이 한 주기적 리듬(Cyclical Rhythm)을 진행하는데 조절하고 있다. 우리는 이들 리듬에 대해서 알기 시작했다. ③ 이들은 종종 우주 변화(cosmic event)에 연락되고 그러므로 해가 바뀌고 월, 일이 바뀌게 된다. 다른 주기(Cycle Period)는 더 짧다. 건강인에게 염분과 수분의 배설 연구에 있어서 Mock와 그의 연구자들은 이뇨에 의해 따르는 더칠 동안에 요폐(Retention)로 공평하게 뚜렷한 진동 내에 배설과 호흡에 균형을 관찰했다. 유력한 이뇨제(potent diuretic)는 그의 그 주기적 이뇨제급에 각자에 주었을 때 그것은 요폐에 후기 처리된 때 보다 영향은 더 적다. 유사하게 위원동력(gastric motor activity)은 매 3시간 혹은 매 20분에 대해서 오는 공복 인간(Unfed Human) 내 한 주기에 진행을 발견했다. 콜린성 약물(Cholinergic drug)은 만태 활동에 한 자발적인 사건 주기에 끝에 준다면 수축을 일으키는 무효에 관계라는 것을 알게 되었다. 이런 약에 감응은 다른 것보다 매로는 더 위대하다. 그것은 또는 우리들의 추세(Tendency)가 병에 대항하는 것은 다른 것보다 시간에 있어서 더욱 중요하다. 할버그(Halberg)는 쥐에 역량이 광선과 암흑에 일주기(Circadian Cycle)로 대장균(Escherichia coli) 변화로 인해 나타난 한 독소에 항거하는 것\n역사의 기록을 통해서 인간 질병의 본질을 생각컨대 외부 반대력(outside hostile force)과 그 자신에 관한 책임에 있어서 희미하게나마 알 수가 있다. 100년 전 파스퇴르(Pasteur)의 업적은 외부력(outside force)에 찬성하여 결정적으로 확정된 문제가 나타났고 그리고 파스퇴르가 지도 프랑스 아카데미(French Academy) 내에 도입시킨다. 그의 반대인 피돈(Pidonx)은 “질병은 잡다한 외부와 내부 원인들에 여러 변화에 일반 결과이고 이것은 여러 유에 의한 한 기관 파괴에 대해서 유발되고 위생학자와 의사는 그것을 방지하지 않으면 안된다고” 역설했다. 오늘날 르네 뒤보스(Rene Dubos)는 우리가 우리들 자신을 위한 새로운 질병을 창조하는 것 같이 속히 우리는 그 옛것의 하나를 정복시키는 것을 각오하여야 한다. 새로운 질병 계통은 우리가 사는 우리들 환경의 방향으로부터 실제 사회와 그 방향은 변해진 환경에 우리들이 작용하는 것이다. 이러한 관찰은 그리스도 탄생 전 세기 동안 발전된 ① 도교(道敎)에 고대 중국 철학(ancient chinese philosophy of Taoism) 속에 포함되어 있다. 질병은 그의 환경(environment)과 같이 인간 균형의 어그러진 결과이다 ② 치료(Care)는 음[yin……음적 우주력(the negative cosmic force)]과 양[yang……양적(the positive)] 사이에 조절하는 비율에 의존한다. 이런 형식화된 식은 수년 동안 지배해 왔었다. 그러나 최종 세기가 바뀌기 전에 더 일찍이 그 빛을 잃게 되었다. 그러나 오늘 그것은 한 새로운 요망을 취하게 되었다 한 새로운 관찰이 아니고 그것은 원시시대(Pristine) 혹은 본래 의미에 새로운 것이다. 우리는 종종 복합 균형(complex balance) 내에 대한 한 인자(factor)를 알았다. 당뇨병인 경우 예를 들면 인슐린(Insulin)에 공급이 불충분했을 때 (2.3배의 건강한 사\n*경희대학교 의과대학 침구학 교실\n\n티 다른 것으로 옮기게 된다. 아마 인간 실험은 헤르페스(Herpes)에 단순한 바이러스(Virus)로 비교할 수 있는 상태로 되게 된다. 이런 발견은 건강과 질병 상태는 자극에 상호작용(Interplay of Excitatory) 혹은 억제 자극(Inhibitory Impulse)에 의하여 결정짓게 된다. 음(yin)이런지 양(yang)이든지 간에 외부(External) 혹은 내부 환경(Internal milieu)도 종종 변화에 정기적 발작(Varying periodicity)에 주기 내에 교차로부터 피드백(feedback)에 의한 작용을 가져오게 한다. 여기에 믿을 수 있는 어떤 이유는 즉 기관 장애(organ disturbances)는 양이 교차(alternation of positive)나 음적 힘(negative force)이 불충분할 때에 많이 잃어버리고 이때에 계통은 변화하거나 혹은 큰 부분이 밀접하게 변화한다.\n을 발견했다. 일회 용량은 정오에 쥐 85%를 죽이지만 밤중에는 쥐를 5% 밖에 죽이지 않는다.\n신경생리학자들은 신체에 무수한 조절 진행 중에서 뇌에 기본적 중요성에 증거를 수집하기에 급했다. 100년 전에 클로드 베르나르(Claude Bernard)는 뇌에서 바늘에 의하여 당뇨(glycosuria)를 생산한다. 후에 하비 쿠싱(Harvey Cushing)은 뇌 손상(Brain lesions)이 위궤양(peptic ulcer)을 유발한다는 것을 관찰했다. 건(Gunn)과 그의 연구자들은 시상하부(hypothalamus) 내 어떤 부분에 자극에 의한 부정맥(Arrhythmia)를 나타냈고 이것을 경막하혈종(Subdural hematoma)와 다른 뇌 손상으로 인류 주제 내에 동일시했던 것이다. 다른 발견들은 건의 업적으로부터 혈중 지질(Blood lipid) 내에 다량 향상에 증명과 뇌에 국소적 자극 후에 대동맥 죽상종(aortic atheroma)에 강력한 역설을 포함하고 있다. 중추신경계(Central Nervous system)는 비대성 폐성 골관절증(hypertrophic pulmonary osteoarthropathy)과 또한 간에 클로로포름 중독(Chloroform poisoning)과 같이 다른 병인적 과정에 관계한다. 이것으로 부터 과잉이나 혹은 규칙적 활동에 결핍으로 추리되거나 조직 손상으로 되어진다. 과잉 면역에 활동은 질병에 명시를 나타내는 홍반성 루푸스(lupus Erythematosus) 같은 이러한 질병 내에 증거를 갖게 된다. 과도한 열심(over-zealous), 망상내피계(Reticuloendothelial)는 부신피질자극호르몬(Corticotropin) 혹은 부신피질호르몬(Corticosteroids)에 의한 억압을 받게 되고 환자는 증진과 회복하게 된다. 아마 부신피질자극호르몬과 코르티손(cortison)은 억압과 완화의 정상적 그들의 능력에서 가장 큰 위치를 나타낸다. 그러나 과도하게 염증 감마 글로불린 생산과 섬유화와 같은 신체 방어를 낭비하게 된다.\n해럴드 울프(Harold Wolff)는 수년 전에 만약 1일에 일시적 동맥 맥박에서 얻은 기록을 보여주었다. 이들 사람은 편두통(migraine)에 주제가 현재 두통이 아닌 때에 인식할 수가 있었다. 이런 사실에 의하여 매일로부터 일시적 동맥 맥박 내(temporal artery pulsations)에 고려할만한 가치가 있다고 했다. 이것은 일반 실험이고 당뇨병인 환자에게는 최후 생애에 일찍이 저혈당증(hypoglycemia)에 복잡성을 갖는 것으로 발전된다. 많은 질병에 반응은 단순히 정상적 적응 반응에 본질적으로 너무 적거나 너무 많기 때문이고 이들 작용에 조절은 종종 항상성 계통(homeostatic system) 내에 주기적 변동(thru cyclic variation)을 성취하기 되고 한 주기 내가 넓은 진동은 질병이나 그리고 이와 같은 증거를 구성하게 되고 건강과 질병 간 균형점(point of Equilibrium)에 이들 넓은 파동 내 수정은 중추신경조직이 높은 중앙으로부터 조절적 진행 뒤로 영향을 통해서 이루어지는데 이 균형점은 다시 말해서 음적 세력과 양적 세력의 차이가 없이 균형을 이루었을 때는 건강이고 여기에 이그러질 때는 질병이 오게 되는 것이다.\n\n1세기 전에 최종적으로 파스퇴르 이론(Pasteur's Theory)이 수락을 얻었을 때 그것은 일반적으로 질병은 미생물(Microbes)에 의한 침입(Invasion)에 의한 결과라고 되었다. 죽음을 신체에 의한 방어에 결핍이고 회복은 한 성공적 방어이다. 최근 보도된 실험은 관찰에 한 다른 점을 보강하는데 도움이 되었다. 기가 어떤 신경친화성 바이러스(Neurotrophic Virus)로 감염되었을 때 모두 이환되고 마침내 전부 속았다. 이들 쥐의 백혈구 반응(Leukocyte Response)은 생존 시 X-선 치료(X-Ray treatment)에 의하여 금지되었다. 이런 사실에서 바이러스일지라도 감염된 동물로부터 며칠 후에 회복될 수까지 있었다. 거기에는 무엇이든 질병에 아무 증거가 없었다. 필라델피아 동물원(Philadelphia Zoo)에 펜로즈 연구소(Penrose Research Laboratory)에 래트클리프(Ratcliff)는 그의 원숭이 장 속에 병원성 기생충(pathogenic parasites)을 말했다. 그러나 그들로 부터 다만 거기에 어떤 환경적 스트레스(Environment stress)가 먼저 이환된다. 하나로 부\n우리 생명체는 바로 대우주와의 관계에 있어서 우주 변화(Cosmic Event)에 연락되어 있고 항상 영향을 받고 있는 것이다.\n치료는 어그러진 양적 세력과 음적 세력을 조절하는 것이다. 이 양 세력의 균형화가 바로 건강인데 이것은 생리적 복원력에 의해서 균형 상태를 이루려는 자연 치유력이 있기 때문이고 이 힘을 도와주는 것이 치료가 되는 것이다.\n① The Journal of the American Medical Association Vol 184 No. 2 April 13. 1963(p. 129)\n② 상동 (p. 129)\n③ 상동 (p. 129)"
+ },
+ "summary": "이 글은 1966년 경희대학교 의과대학 침구학 교실 이수호가 발표한 ‘우주자연과 생명체(2)’로, 인체와 질병의 본질을 음양 균형과 주기적 리듬의 관점에서 고찰한다. 저자는 인체가 외부 환경과 칠정(감정)의 영향을 받으며, 음양의 균형이 깨질 때 질병이 발생한다고 본다. 현대 의학적 관찰을 인용하여 폐기종, 빈혈, 당뇨병 등에서 호르몬·혈액·면역 반응의 주기적 변동과 피드백 기전이 건강에 관여함을 설명한다. 파스퇴르의 미생물 침입설과 달리, 르네 뒤보스와 도교 철학에서는 질병을 환경과 인간 균형의 왜곡 결과로 보며, 치료는 음과 양 세력의 조절과 자연 치유력 보조라고 주장한다. 신경생리학·호르몬·면역·주기 리듬 연구들을 종합하며, 건강과 질병은 음양 세력의 균형점 유지 여부에 달려 있음을 강조한다.",
+ "scripts": {
+  "podcast_title": "1966년 대한한의학회지 구논문 소개",
+  "narration": "안녕하세요, 오늘은 1966년 경희대학교 의과대학 침구학 교실 이수호 선생이 쓴 우주자연과 생명체 두 번째 이야기를 들려드립니다. 이 글에서 선생은 우리 몸이 바깥 환경과 감정, 즉 칠정의 영향을 받는다고 말합니다. 음과 양의 균형이 무너지면 우리는 그것을 질병이라고 부릅니다. 폐기종 환자는 산소가 부족해도 혈액의 에리트로포이에틴 총량이 줄지 않아 다혈구혈증으로 충분히 보상하지 못합니다. 혈액 응고와 응고용해의 싸움은 우리가 매일 일하듯 매시간 진행됩니다. Mock와 연구진은 건강한 사람에게서 염분과 수분 배설이 뚜렷한 진동을 보인다는 것을 관찰했습니다. 콜린성 약물은 이런 자발적 주기 끝에 수축을 일으킵니다. 정오에는 쥐 팔십오 퍼센트가 죽지만 밤에는 오 퍼센트만 죽었습니다. 고대 중국 도교 철학도 질병을 환경과 인간 균형이 어그러진 결과로 보았습니다. 생리적 복원력이 균형을 이루려 하고, 그 힘을 돕는 것이 치료입니다. 클로드 베르나르는 뇌 자극으로 당뇨를 만들었고, 하비 쿠싱은 뇌 손상이 위궤양을 일으킨다고 보았습니다. 중추신경계는 여러 병인적 과정에 관여합니다. 부신피질자극호르몬과 코르티손은 억압과 완화에 큰 역할을 하지만, 지나치면 염증과 섬유화로 방어를 낭비합니다. 결국 건강과 질병은 음과 양 세력의 균형점 유지 여부에 달려 있습니다. 우리는 대우주와 이어진 생명체로서 우주 변화의 영향을 늘 받고 있습니다. 음과 양의 균형을 조절하는 것, 그것이 바로 건강을 지키는 길입니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1966년 경희대학교 의과대학 침구학 교실 이수호 선생이 쓴 우주자연과 생명체 두 번째 이야기를 함께 살펴보려고 합니다. 전문가 선생님, 이 글에서 가장 먼저 눈에 띄는 주장은 무엇인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 글은 우리 몸이 바깥 환경과 감정, 즉 칠정의 영향을 받는다고 말합니다. 음과 양의 균형이 무너지면 그것을 질병이라고 부른다는 점이 핵심입니다. 균형 상태가 깨질 때 병이 온다는 관점을 먼저 세우고 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "주기적 리듬에 대한 구체적인 연구도 나오나요? 염분과 수분 배설 이야기가 기억납니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "Mock와 연구진은 건강한 사람에게서 염분과 수분 배설이 뚜렷한 진동을 보인다는 것을 관찰했습니다. 위 운동도 공복 상태에서는 삼십 분이나 이십 분 주기로 움직인다고 말합니다. 콜린성 약물은 이런 자발적 주기 끝에 수축을 일으킨다고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "Halberg의 쥐 실험도 인상적입니다. 빛과 어둠의 일주기 리듬이 독소 저항력에 영향을 준다는 내용이죠?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, Halberg는 쥐 실험에서 빛과 어둠의 일주기 리듬에 따라 대장균 독소 저항력이 달라진다고 보고했습니다. 정오에는 쥐 팔십오 퍼센트가 죽지만 밤에는 오 퍼센트만 죽었다는 결과를 제시합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 치료의 핵심은 무엇인가요? 음과 양 세력을 조절한다는 말이 반복해서 나옵니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "치료는 어그러진 양적 세력과 음적 세력을 조절하는 것이라고 말합니다. 생리적 복원력이 균형을 이루려 하고, 그 힘을 돕는 것이 치료라는 입장입니다. 결국 건강이란 음과 양 세력의 균형점을 유지하는 상태라고 정리합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "뇌와 신경계의 역할도 중요하게 다뤄지나요? 클로드 베르나르와 하비 쿠싱의 이름이 보입니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "클로드 베르나르는 뇌 자극으로 당뇨를 만들었고, 하비 쿠싱은 뇌 손상이 위궤양을 일으킨다고 보았습니다. 건과 연구진은 시상하부 자극이 부정맥을 일으킨다는 사실을 밝혔습니다. 중추신경계가 여러 병인적 과정에 관여한다는 점을 강조합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "면역 반응에 대한 경고도 나오네요. 지나친 면역 활동이 오히려 질병이 될 수 있다는 뜻인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "면역 활동이 지나치면 홍반성 루푸스 같은 질병이 나타난다고 말합니다. 부신피질자극호르몬과 코르티손은 억압과 완화에 큰 역할을 하지만, 지나치면 염증과 섬유화로 방어를 낭비하게 된다고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 감사합니다. 1966년 논문이지만 음양 균형과 주기적 리듬을 함께 보는 시선이 지금도 흥미롭게 다가옵니다. 다음 시간에도 좋은 논문으로 찾아뵙겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1966년 경희대학교 의과대학 침구학 교실 이수호 선생이 쓴 우주자연과 생명체 두 번째 이야기를 함께 살펴보려고 합니다. 전문가 선생님, 이 글에서 가장 먼저 눈에 띄는 주장은 무엇인가요?\n\n전문가: 네, 이 글은 우리 몸이 바깥 환경과 감정, 즉 칠정의 영향을 받는다고 말합니다. 음과 양의 균형이 무너지면 그것을 질병이라고 부른다는 점이 핵심입니다. 균형 상태가 깨질 때 병이 온다는 관점을 먼저 세우고 있습니다.\n\n진행자: 주기적 리듬에 대한 구체적인 연구도 나오나요? 염분과 수분 배설 이야기가 기억납니다.\n\n전문가: Mock와 연구진은 건강한 사람에게서 염분과 수분 배설이 뚜렷한 진동을 보인다는 것을 관찰했습니다. 위 운동도 공복 상태에서는 삼십 분이나 이십 분 주기로 움직인다고 말합니다. 콜린성 약물은 이런 자발적 주기 끝에 수축을 일으킨다고 설명합니다.\n\n진행자: Halberg의 쥐 실험도 인상적입니다. 빛과 어둠의 일주기 리듬이 독소 저항력에 영향을 준다는 내용이죠?\n\n전문가: 네, Halberg는 쥐 실험에서 빛과 어둠의 일주기 리듬에 따라 대장균 독소 저항력이 달라진다고 보고했습니다. 정오에는 쥐 팔십오 퍼센트가 죽지만 밤에는 오 퍼센트만 죽었다는 결과를 제시합니다.\n\n진행자: 그렇다면 치료의 핵심은 무엇인가요? 음과 양 세력을 조절한다는 말이 반복해서 나옵니다.\n\n전문가: 치료는 어그러진 양적 세력과 음적 세력을 조절하는 것이라고 말합니다. 생리적 복원력이 균형을 이루려 하고, 그 힘을 돕는 것이 치료라는 입장입니다. 결국 건강이란 음과 양 세력의 균형점을 유지하는 상태라고 정리합니다.\n\n진행자: 뇌와 신경계의 역할도 중요하게 다뤄지나요? 클로드 베르나르와 하비 쿠싱의 이름이 보입니다.\n\n전문가: 클로드 베르나르는 뇌 자극으로 당뇨를 만들었고, 하비 쿠싱은 뇌 손상이 위궤양을 일으킨다고 보았습니다. 건과 연구진은 시상하부 자극이 부정맥을 일으킨다는 사실을 밝혔습니다. 중추신경계가 여러 병인적 과정에 관여한다는 점을 강조합니다.\n\n진행자: 면역 반응에 대한 경고도 나오네요. 지나친 면역 활동이 오히려 질병이 될 수 있다는 뜻인가요?\n\n전문가: 면역 활동이 지나치면 홍반성 루푸스 같은 질병이 나타난다고 말합니다. 부신피질자극호르몬과 코르티손은 억압과 완화에 큰 역할을 하지만, 지나치면 염증과 섬유화로 방어를 낭비하게 된다고 설명합니다.\n\n진행자: 오늘 말씀 감사합니다. 1966년 논문이지만 음양 균형과 주기적 리듬을 함께 보는 시선이 지금도 흥미롭게 다가옵니다. 다음 시간에도 좋은 논문으로 찾아뵙겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1966_4_7_425_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 111.91,
+   "bytes": 671709,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1966_4_7_425_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 13,
+   "gap_sec": 0.35,
+   "duration_sec": 185.86,
+   "bytes": 1115373,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "qmphysema",
+   "corrected": "emphysema",
+   "reason": "의학용어 emphysema의 OCR 오기"
+  },
+  {
+   "ocr": "qrythropoietin",
+   "corrected": "erythropoietin",
+   "reason": "의학용어 erythropoietin의 OCR 오기"
+  },
+  {
+   "ocr": "polycythema",
+   "corrected": "polycythemia",
+   "reason": "의학용어 polycythemia의 OCR 오기"
+  },
+  {
+   "ocr": "dynamis system",
+   "corrected": "dynamic system",
+   "reason": "문맥상 dynamic system의 OCR 오기"
+  },
+  {
+   "ocr": "bodys qquilibriun",
+   "corrected": "body's equilibrium",
+   "reason": "문맥상 body's equilibrium의 OCR 오기"
+  },
+  {
+   "ocr": "cosmic quent",
+   "corrected": "cosmic event",
+   "reason": "문맥상 cosmic event의 OCR 오기"
+  },
+  {
+   "ocr": "potnt diuretic",
+   "corrected": "potent diuretic",
+   "reason": "문맥상 potent diuretic의 OCR 오기"
+  },
+  {
+   "ocr": "利尿劑급",
+   "corrected": "利尿劑群",
+   "reason": "문맥상 群의 OCR 오기"
+  },
+  {
+   "ocr": "種似하게",
+   "corrected": "類似하게",
+   "reason": "문맥상 類似하게의 OCR 오기"
+  },
+  {
+   "ocr": "萬苔 活動",
+   "corrected": "蠕動 活動",
+   "reason": "위장관 운동 문맥상 蠕動의 OCR 오기"
+  },
+  {
+   "ocr": "感應은",
+   "corrected": "感應은",
+   "reason": "문맥상 感應의 OCR 오기"
+  },
+  {
+   "ocr": "매로는",
+   "corrected": "때로",
+   "reason": "문맥상 때로의 OCR 오기"
+  },
+  {
+   "ocr": "Circaian Cycle",
+   "corrected": "Circadian Cycle",
+   "reason": "의학용어 circadian의 OCR 오기"
+  },
+  {
+   "ocr": "ontside hostile force",
+   "corrected": "outside hostile force",
+   "reason": "문맥상 outside의 OCR 오기"
+  },
+  {
+   "ocr": "Pastenr",
+   "corrected": "Pasteur",
+   "reason": "인물명 Pasteur의 OCR 오기"
+  },
+  {
+   "ocr": "Pidonx",
+   "corrected": "Pidonx [?]",
+   "reason": "인물명 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "Rene Dnbos",
+   "corrected": "Rene Dubos",
+   "reason": "인물명 Dubos의 OCR 오기"
+  },
+  {
+   "ocr": "bnvironment",
+   "corrected": "environment",
+   "reason": "문맥상 environment의 OCR 오기"
+  },
+  {
+   "ocr": "Cnre",
+   "corrected": "Care",
+   "reason": "문맥상 Care의 OCR 오기"
+  },
+  {
+   "ocr": "Prinstine",
+   "corrected": "Pristine",
+   "reason": "문맥상 Pristine의 OCR 오기"
+  },
+  {
+   "ocr": "balame",
+   "corrected": "balance",
+   "reason": "문맥상 balance의 OCR 오기"
+  },
+  {
+   "ocr": "Insnlin",
+   "corrected": "Insulin",
+   "reason": "의학용어 Insulin의 OCR 오기"
+  },
+  {
+   "ocr": "람브라 더 량이",
+   "corrected": "람브라 더 량이 [?]",
+   "reason": "문장 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "더칠 동안에",
+   "corrected": "더칠 동안에 [?]",
+   "reason": "문장 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "公평하게",
+   "corrected": "公平하게",
+   "reason": "한자 혼용 문맥상 公平하게의 OCR 오기"
+  },
+  {
+   "ocr": "두렷한",
+   "corrected": "뚜렷한",
+   "reason": "문맥상 뚜렷한의 OCR 오기"
+  },
+  {
+   "ocr": "振動內에",
+   "corrected": "振動內에서",
+   "reason": "문맥상 조사 추가 교정"
+  },
+  {
+   "ocr": "胃原動力",
+   "corrected": "胃原動力 [?]",
+   "reason": "의학용어 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "發現했다",
+   "corrected": "發見했다",
+   "reason": "문맥상 發見했다의 OCR 오기"
+  },
+  {
+   "ocr": "鼠에 力量이",
+   "corrected": "鼠에 力量이 [?]",
+   "reason": "문장 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "暗黑에",
+   "corrected": "暗黑에 [?]",
+   "reason": "문장 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "抗拒하는 것",
+   "corrected": "抗拒하는 것 [?]",
+   "reason": "문장 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "Pastenr가 지도",
+   "corrected": "Pastenr가 지도 [?]",
+   "reason": "문장 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "器管",
+   "corrected": "器管 [?]",
+   "reason": "의학용어 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "發展되 ①道教에",
+   "corrected": "發展된 ①道教에",
+   "reason": "문맥상 조사 교정"
+  },
+  {
+   "ocr": "陽的(the positive)]",
+   "corrected": "陽的(the positive)] [?]",
+   "reason": "괄호 표기 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "健康한 사",
+   "corrected": "健康한 사 [?]",
+   "reason": "문장 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "2-485",
+   "corrected": "2-485 [?]",
+   "reason": "헤더 번호 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "③",
+   "corrected": "③ [?]",
+   "reason": "기호 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "Unfed Human內",
+   "corrected": "Unfed Human內 [?]",
+   "reason": "문장 판독 불명, 원문 유지 후 [?] 표시"
+  },
+  {
+   "ocr": "직지 죽인다",
+   "corrected": "밖에 죽이지 않는다",
+   "reason": "문맥상 '밤중에는 쥐를 5% 밖에 죽이지 않는다'로 교정"
+  },
+  {
+   "ocr": "Chushin",
+   "corrected": "Cushing",
+   "reason": "Harvey Cushing의 오기로 판단"
+  },
+  {
+   "ocr": "peptio ulcer",
+   "corrected": "peptic ulcer",
+   "reason": "의학용어 peptic ulcer의 오기"
+  },
+  {
+   "ocr": "硬腦構下血腫",
+   "corrected": "硬腦膜下血腫",
+   "reason": "Subdural hematoma의 올바른 한자 표기는 硬腦膜下血腫"
+  },
+  {
+   "ocr": "人類主題內",
+   "corrected": "人類主題內",
+   "reason": "원문 유지, 문맥상 '人類體內'의 오기 가능성 있으나 판독 불명으로 유지"
+  },
+  {
+   "ocr": "血脂質(Blood lipid)內에 多量向上에 證明",
+   "corrected": "血脂質(Blood lipid)內에 多量向上에 證明",
+   "reason": "원문 유지, '多量向上'은 '多量增加'의 오기 가능성 있으나 판독 불명"
+  },
+  {
+   "ocr": "大動脈弱狀腫",
+   "corrected": "大動脈粥狀腫",
+   "reason": "aortic atheroma는 죽상종(粥狀腫)이므로 교정"
+  },
+  {
+   "ocr": "力說",
+   "corrected": "力說",
+   "reason": "원문 유지, '力說'은 '說明' 또는 '證據'의 오기 가능성 있으나 판독 불명"
+  },
+  {
+   "ocr": "ostraarthropathy",
+   "corrected": "ostraarthropathy",
+   "reason": "원문 유지, hypertrophic pulmonary osteoarthropathy의 약어 오기 가능성 있으나 판독 불명"
+  },
+  {
+   "ocr": "紅斑性痕瘡",
+   "corrected": "紅斑性狼瘡",
+   "reason": "lupus Erythematosus는 홍반성狼瘡이 올바른 표기"
+  },
+  {
+   "ocr": "Corticotropin",
+   "corrected": "Corticotropin",
+   "reason": "원문 유지, ACTH의 옛 표기이나 판독 불명"
+  },
+  {
+   "ocr": "cortison",
+   "corrected": "cortisone",
+   "reason": "cortisone의 오기 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Inflammation gamma globin",
+   "corrected": "Inflammation gamma globin",
+   "reason": "원문 유지, 'gamma globulin'의 오기 가능성 있으나 판독 불명"
+  },
+  {
+   "ocr": "動脈脈 臍",
+   "corrected": "動脈脈 臍",
+   "reason": "원문 유지, '動脈脈 搏' 또는 '動脈脈 波'의 오기 가능성 있으나 판독 불명"
+  },
+  {
+   "ocr": "萬若 1日에",
+   "corrected": "萬若 1日에",
+   "reason": "원문 유지, 문맥상 '萬若 1日에 一時的'의 의미 불명"
+  },
+  {
+   "ocr": "temperal",
+   "corrected": "temporal",
+   "reason": "temporal artery의 오기"
+  },
+  {
+   "ocr": "複雜性를",
+   "corrected": "複雜性를",
+   "reason": "원문 유지, '複雜性을'의 오기 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "thru",
+   "corrected": "thru",
+   "reason": "원문 유지, 'through'의 약어이나 원문 유지"
+  },
+  {
+   "ocr": "週期内이",
+   "corrected": "週期内이",
+   "reason": "원문 유지, '週期內의'의 오기 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "이그러질",
+   "corrected": "이그러질",
+   "reason": "원문 유지, '어그러질'의 오기 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "도읍게",
+   "corrected": "도웁게",
+   "reason": "문맥상 '돕게'의 오기로 판단됨"
+  },
+  {
+   "ocr": "속었다",
+   "corrected": "죽었다",
+   "reason": "문맥상 '죽었다'의 오기로 판단됨"
+  },
+  {
+   "ocr": "이그럭진",
+   "corrected": "이그러진",
+   "reason": "문맥상 '이그러진(찌그러진)'의 오기로 판단됨"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단, 첫 문단",
+   "issue": "람브라 더 량이 血液內의 Insulin을 가졌을때) — 문장 구조가 불완전하고 판독 불명, 원문 확인 필요",
+   "detail": "람브라 더 량이 부분이 인물명·용어인지 불명확하며 괄호 닫힘만 존재해 원문 대조 필요"
+  },
+  {
+   "location": "page 1, <疾病의 새로운 觀察> 앞",
+   "issue": "qmphysema / qrythropoietin / polycythema 등 영문 의학용어 OCR 오기 다수",
+   "detail": "emphysema, erythropoietin, polycythemia 등 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "dynamis system / bodys qquilibriun / cosmic quent 등 영문 OCR 오기",
+   "detail": "dynamic system, body's equilibrium, cosmic event 등 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "potnt diuretic / 利尿劑급 / 種似하게 / 萬苔 活動 등 한자·영문 혼용 오기",
+   "detail": "potent diuretic, 利尿劑群, 類似하게, 蠕動活動 등 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "胃原動力(gastric motor activity) 용어 판독",
+   "detail": "胃原動力이 원문 용어인지, gastric motor activity의 대응어인지 확인 필요"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "Cholinergic drug / 萬苔 活動 / 自發的인 事件週期 관련 문장",
+   "detail": "蠕動活動, 自發的인 事件週期 등 문맥상 용어 확인 필요"
+  },
+  {
+   "location": "page 1, 중반",
+   "issue": "Halberg / 鼠에 力量이 / 光線과 暗黑에 / Circaian Cycle / 大腸菌(Escherichia coli) 문장",
+   "detail": "circadian cycle, 쥐 실험 관련 서술의 원문 대조 필요"
+  },
+  {
+   "location": "page 1, 후반",
+   "issue": "Pastenr / Pidonx / Rene Dnbos 등 인물명 OCR 오기",
+   "detail": "Pasteur, Pidonx [?], Rene Dubos 등 원문 표기 확인 필요"
+  },
+  {
+   "location": "page 1, 후반",
+   "issue": "Pidonx 인물명 판독 불명",
+   "detail": "반대 인물명이 실제 존재하는지, 원문 철자 확인 필요"
+  },
+  {
+   "location": "page 1, 후반",
+   "issue": "French Academy內에 導入시킨다 / 器管 破壞 등 문장",
+   "detail": "도입 주체와 器管 용어 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 후반",
+   "issue": "Christ가 誕生前 世紀동안 發展되 ①道教에 古代 中國哲學 문장",
+   "detail": "① 기호와 道教 관련 서술의 원문 구조 확인 필요"
+  },
+  {
+   "location": "page 1, 후반",
+   "issue": "bnvironment / Cnre / yin……陰的 宇宙力 / yang……陽的(the positive) 표기",
+   "detail": "environment, Care, 괄호·기호 표기 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 후반",
+   "issue": "Prinstine / 本來 意味 / complex balame 등 용어",
+   "detail": "Pristine, 本來 意味, complex balance 등 원문 확인 필요"
+  },
+  {
+   "location": "page 1, 마지막 문단",
+   "issue": "Insnlin / 2.3倍의 健康한 사 문장 절단",
+   "detail": "Insulin, 2.3倍의 健康한 사 이후 문장 이어짐 여부 확인 필요"
+  },
+  {
+   "location": "page 1, 헤더/푸터",
+   "issue": "2-485 / ( 5 ) 31 등 페이지·번호 표기",
+   "detail": "헤더 번호와 푸터 페이지 번호 원문 대조 필요"
+  },
+  {
+   "location": "page 1 전체",
+   "issue": "한자·영문·기호 혼용 및 세로쓰기 복원 과정에서 문장 경계 불명확",
+   "detail": "문장 단위 복원 정확도 확인을 위해 원문 PDF 대조 필요"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "大韓漢医学会報 : Vol. 1. No.5 — 메타데이터는 4권 7호(1966)인데 헤더는 Vol.1 No.5로 표기되어 불일치, 확인 필요",
+   "detail": "권호 정보 불일치 가능성"
+  },
+  {
+   "location": "page 2 첫 문단",
+   "issue": "티 다른 것으로 옮기게 된다 — 앞 문장과의 연결이 불명확, '티'의 판독 불명",
+   "detail": "앞 청크와의 연결 확인 필요"
+  },
+  {
+   "location": "page 2 첫 문단",
+   "issue": "陰(yin)이런지 方(yang)이든지 間에 — '方'은 '陽'의 오기 가능성, 한의학 용어상 '陰陽'이 적절",
+   "detail": "한자 표기 확인 필요"
+  },
+  {
+   "location": "page 2 첫 문단",
+   "issue": "器管障礙(organ disturbances)는 陽이 交叉(alternation of positive)나 陰的인 힘(negative force)이 不充分할때에 많이 잃어버리고 — 문장 구조가 부자연스럽고 '잃어버리고'의 의미 불명",
+   "detail": "원문 의미 파악 및 교정 필요"
+  },
+  {
+   "location": "page 2 둘째 문단 시작",
+   "issue": "을 發見했다 — 앞 문장과 단절된 형태, 앞 청크의 내용과 연결 확인 필요",
+   "detail": "청크 경계 문장 연결 확인"
+  },
+  {
+   "location": "page 2 둘째 문단",
+   "issue": "一回用量은 正午에 鼠 85%를 죽이지만 밤中에는 鼠를 5% 밖에 죽이지 않는다 — 실험 내용 출처 및 정확한 수치 확인 필요",
+   "detail": "인용 출처 확인"
+  },
+  {
+   "location": "page 2 셋째 문단",
+   "issue": "Claude Bernard는 腦에서 바늘針에 依하여 olycosuria를 生產한다 — '바늘針'의 의미 불명, '바늘 자극'으로 추정되나 확인 필요",
+   "detail": "실험 방법 기술 확인"
+  },
+  {
+   "location": "page 2 셋째 문단",
+   "issue": "Harvey Chushin → Cushing 교정했으나 원문 판독 확인 필요",
+   "detail": "인명 판독 재확인"
+  },
+  {
+   "location": "page 2 셋째 문단",
+   "issue": "硬腦構下血腫 → 硬腦膜下血腫 교정, 원문 한자 확인 필요",
+   "detail": "한자 표기 재확인"
+  },
+  {
+   "location": "page 2 셋째 문단",
+   "issue": "人類主題內에 同一視 — '主題內'는 '體內'의 오기 가능성, 문맥 확인 필요",
+   "detail": "한자 판독 재확인"
+  },
+  {
+   "location": "page 2 셋째 문단",
+   "issue": "大動脈弱狀腫 → 大動脈粥狀腫 교정, 원문 한자 확인 필요",
+   "detail": "한자 표기 재확인"
+  },
+  {
+   "location": "page 2 셋째 문단",
+   "issue": "肥滿性肺骨關節症(hypertrophic pulmonary ostraarthropathy) — 'ostraarthropathy'는 'osteoarthropathy'의 오기 가능성, 원문 확인 필요",
+   "detail": "의학용어 표기 확인"
+  },
+  {
+   "location": "page 2 셋째 문단",
+   "issue": "紅斑性痕瘡 → 紅斑性狼瘡 교정, 원문 한자 확인 필요",
+   "detail": "한자 표기 재확인"
+  },
+  {
+   "location": "page 2 넷째 문단",
+   "issue": "動脈脈 臍 — '臍'는 '搏' 또는 '波'의 오기 가능성, 문맥상 동맥 맥박 관련으로 추정",
+   "detail": "한자 판독 재확인"
+  },
+  {
+   "location": "page 2 넷째 문단",
+   "issue": "temperal artery pulsations → temporal 교정, 원문 영문 확인 필요",
+   "detail": "영문 표기 재확인"
+  },
+  {
+   "location": "page 2 넷째 문단",
+   "issue": "最後 生涯에 일찌기 低血糖症(hypoglycemia)에 複雜性를 갖는 것으로 發展된다 — 문장 의미 불명, '最後 生涯'의 해석 확인 필요",
+   "detail": "문장 의미 파악 필요"
+  },
+  {
+   "location": "page 2 넷째 문단",
+   "issue": "thru cyclic variation — 'thru'는 'through'의 약어, 원문 유지했으나 정식 표기로 교정할지 확인 필요",
+   "detail": "영문 약어 처리 확인"
+  },
+  {
+   "location": "page 2 넷째 문단",
+   "issue": "中樞神經組織이 높은 中央으로 부터 調節的 進行 뒤로 影響을 通해서 이루워지는데 — 문장 구조가 난해하고 의미 불명",
+   "detail": "문장 의미 파악 및 교정 필요"
+  },
+  {
+   "location": "page 2 전체",
+   "issue": "국한문 혼용 및 영문·한자 혼용으로 OCR 판독 오류 가능성 다수, 특히 의학용어·인명·지명 확인 필요",
+   "detail": "전반적 판독 품질 검토 필요"
+  },
+  {
+   "location": "page 2 전체",
+   "issue": "청크 2/3로 제공된 부분으로, 앞(청크1)·뒤(청크3) 청크와의 문장 연결 및 내용 연속성 확인 필요",
+   "detail": "청크 간 연결 확인"
+  },
+  {
+   "location": "page 2, 첫 문단",
+   "issue": "'氣가 어떤 Neurotrophic Virus로 感染되었을 때' — '氣'가 '쥐(mouse/rat)'의 오기인지 확인 필요",
+   "detail": "앞뒤 문맥이 쥐(鼠) 실험이므로 '氣'는 '鼠' 또는 '쥐'의 OCR 오류 가능성 있음"
+  },
+  {
+   "location": "page 2, 첫 문단",
+   "issue": "'乃終에 全部 속었다' — '속었다'의 정확한 의미 확인 필요",
+   "detail": "문맥상 '죽었다'로 교정했으나 원문의 정확한 표기 확인 필요"
+  },
+  {
+   "location": "page 2, 첫 문단",
+   "issue": "'Philadelphia 動物園에 Penrose Research Laboratory에 Ratcliff는' — 조사 '에'의 반복이 부자연스러움",
+   "detail": "원문 구조상 'Philadelphia 動物園의 Penrose Research Laboratory의 Ratcliff는' 등이 자연스러울 수 있음"
+  },
+  {
+   "location": "page 2, 첫 문단",
+   "issue": "'그의 원숭이 장속에 pathogenic parasites를 말했다' — '말했다'의 의미 불명확",
+   "detail": "원문 확인 필요, '발견했다' 또는 '관찰했다' 등의 의미일 가능성"
+  },
+  {
+   "location": "page 2, 첫 문단",
+   "issue": "'하나로 부' — 문장 절단으로 보임",
+   "detail": "다음 청크와의 연결 확인 필요, '하나로 부터' 등의 절단 가능성"
+  },
+  {
+   "location": "page 2, 각주 ①",
+   "issue": "인용 출처 'The Journal of the American Medical Association Vol 184 No. 2 April 13. 1963(p. 129)'의 정확성 확인",
+   "detail": "1963년 4월 13일자 JAMA Vol 184 No. 2 존재 여부 및 페이지 확인 필요"
+  },
+  {
+   "location": "page 2, 각주 ②③",
+   "issue": "'上同' 표기의 원문 확인",
+   "detail": "각주 ②③이 모두 같은 페이지(p.129)를 가리키는지 원문 대조 필요"
+  },
+  {
+   "location": "page 2, [FOOTER]",
+   "issue": "'32 ( 8 )' — 지면번호 표기 확인",
+   "detail": "32쪽, 8단 등의 의미인지 원문 레이아웃 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 10.67,
+   "usage": {
+    "pages": 2,
+    "enhanced": [
+     1,
+     2
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T08:56:17.451216+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 43.07,
+   "usage": {
+    "prompt_tokens": 4429,
+    "completion_tokens": 7709,
+    "total_tokens": 12138
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 18.44,
+   "usage": {
+    "prompt_tokens": 3068,
+    "completion_tokens": 2168,
+    "total_tokens": 5236,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 11.9,
+   "usage": {
+    "prompt_tokens": 2797,
+    "completion_tokens": 1627,
+    "total_tokens": 4424,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 58.61,
+   "dialogue_elapsed_sec": 30.21
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1966_4_7_425/document_parse_enhanced.json",
+  "layout_analysis": "working/1966_4_7_425/layout_analysis.json",
+  "ocr_reading_order": "working/1966_4_7_425/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1966_4_7_425/solar_restore_raw.json",
+  "solar_translate_raw": "working/1966_4_7_425/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1966_4_7_425/solar_scripts_raw.json",
+  "analysis": "working/1966_4_7_425/analysis.json",
+  "scripts": "working/1966_4_7_425/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 2,
+   "page_chars": {
+    "1": 1851,
+    "2": 2287
+   },
+   "ocr_page_chars": {
+    "1": 1850,
+    "2": 2285
+   },
+   "min_page_chars": 1851,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 44,
+   "audio": {
+    "narration": {
+     "duration_sec": 111.91,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 671709
+    },
+    "dialogue": {
+     "duration_sec": 185.86,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1115373
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T08:59:14+09:00"
+ }
+}

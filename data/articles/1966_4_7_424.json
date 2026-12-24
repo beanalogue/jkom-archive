@@ -1,0 +1,4463 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T08:56:08+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1966_4_7_424",
+  "number": "424",
+  "year": 1966,
+  "volume": 4,
+  "issue": 7,
+  "issue_month": "Sep 1966",
+  "title": "민간요법에 대하여",
+  "authors": "권오증",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba66066.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba66066.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=424",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba66066.pdf",
+  "bytes": 260486,
+  "sha256": "0a0962bcfeda546ed26ee5cc0cb6fad36db5aa8b131826d07e1bb7a859330529",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.125,
+      "y1": 0.147,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.177,
+      "y1": 0.195,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.225,
+      "y1": 0.928,
+      "n_columns": 25
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 18.82,
+     "row_neighbors_avg": 20.91,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 29,
+   "word_count": 769
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.108,
+      "y1": 0.929,
+      "n_columns": 52
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 22.23,
+     "row_neighbors_avg": 19.84,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 55,
+   "word_count": 826
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.118,
+      "y1": 0.654,
+      "n_columns": 37
+     },
+     {
+      "band": 1,
+      "y0": 0.672,
+      "y1": 0.932,
+      "n_columns": 19
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 19.57,
+     "row_neighbors_avg": 19.82,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 59,
+   "word_count": 841
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.092,
+      "y1": 0.106,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.124,
+      "y1": 0.402,
+      "n_columns": 18
+     },
+     {
+      "band": 2,
+      "y0": 0.516,
+      "y1": 0.891,
+      "n_columns": 17
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 12.2,
+     "row_neighbors_avg": 14.62,
+     "element_tall_ratio": 0.389
+    }
+   },
+   "element_count": 38,
+   "word_count": 482
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.844,
+    0.085,
+    0.911,
+    0.101
+   ],
+   "word_count": 1,
+   "text": "2-481"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.3,
+    0.125,
+    0.693,
+    0.147
+   ],
+   "word_count": 9,
+   "text": "民間(藥草)療法에 대하여"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.396,
+    0.177,
+    0.597,
+    0.195
+   ],
+   "word_count": 4,
+   "text": "權 五 增*"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.242,
+    0.237,
+    0.326,
+    0.251
+   ],
+   "word_count": 2,
+   "text": "緒 論"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.262,
+    0.484,
+    0.814
+   ],
+   "word_count": 385,
+   "text": "自古로 醫學의 初始는 藥草療法으로 부터 이루어졌으며 藥草療法은 또한 民間藥으로 부터 發端이 된것이다. 民間藥은 醫療에 治療目的으로 常用되는 것은 아니나 未知의 知識部分을 科學이 發達한 今日에 있어서도 그究明하는 바가 困難한것이 많다. 다만 사람의 醫學의 知識이 薄弱한 古代라 現在에도 그調査하여 使用되는 方法이 原始的인 面을 脫皮치 못하는 것이 곧 이 民間藥이다. 藥草의 由來는 神話說의 하나인 中國古代의 神農氏가 民間藥의 百草를 嘗味하여 國傳이되어 그後 梁나라에 일으러 陶弘景이가 『本草綱目』을 著書하여 上品, 中品, 下品으로 分類하여 總 365種을 收錄하였는데 大部分의 草本으로 되어있다. 民間藥에 對하여 中國의 例를 들어 보드라도 四川省 成都地方에서 常用되는 藥草가 무려 484種으로 200餘種은 『本草綱目』에 收錄되어 있고 284種은 該書에 記載되어 있지 않으며 『本草綱目』에는 다만 明代以前의 常用된 藥草만 記錄하였다. 그數는 무려 1892種에 達한다. 清代에 超學敏은 『本草綱目拾遺』를 著하였는데 여기에는 『本草綱目』以後 約 200年間의 藥草를 記錄한것이, 921種의 民間藥이 있는것이다. 이와같이 中國에서는 벌써 부터 民間藥을 地方的으로 調查하여 文獻과 對照 或은 參照를 해서 醫療에 常用되고 있다. 本邦에서는 民間藥을 調查하는데 地方的으로 調查를 함이 時急을 要하며 따라서 民間藥은 調查를 하는 데는 一方的으로 非科學의이라고 하여 非難을 받고 있으며 따라서 民間藥에 對하여 等閑視되는 例가 許多하다. 또한 이民間藥은 常用藥과 同名異物도 있고 或은 同物異名도 있으며 治療面に 應用하면 興味를 느끼는 點이 許多하니 이를 하루速이 調查를 하여 文獻으로 集大成하고 아울러 國民保健에 도움이 되었으면 하는點 思料되는 바이다."
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.128,
+    0.825,
+    0.308,
+    0.841
+   ],
+   "word_count": 7,
+   "text": "1. 循環器系統疾患"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.115,
+    0.852,
+    0.215,
+    0.867
+   ],
+   "word_count": 3,
+   "text": "(1) 貧 血"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.871,
+    0.182,
+    0.886
+   ],
+   "word_count": 5,
+   "text": "[治 療 法]"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.89,
+    0.481,
+    0.906
+   ],
+   "word_count": 14,
+   "text": "(1) 蒲公英(디음들레)의 全草를 煎湯하여 마시면 治療"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.084,
+    0.911,
+    0.343,
+    0.926
+   ],
+   "word_count": 15,
+   "text": "* 慶熙大學校 醫科大學 本草學教室"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.225,
+    0.596,
+    0.239
+   ],
+   "word_count": 2,
+   "text": "가 된다."
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.242,
+    0.915,
+    0.275
+   ],
+   "word_count": 16,
+   "text": "(2) 龍芽草(집신나돌)의 全草를 煎湯하여 마시면 治療가 된다."
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.279,
+    0.913,
+    0.333
+   ],
+   "word_count": 22,
+   "text": "(3) 滋莖(시금치), 계란노란자위, 소고기, 무른배추, 사과, 붉은앵도, 오란다딸기, 완두콩, 감자, 포도, 小麥, 人乳等類를 먹으면 좋다."
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.337,
+    0.761,
+    0.352
+   ],
+   "word_count": 6,
+   "text": "(4) 豚血(돼지피)를 마시면 좋다."
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.356,
+    0.906,
+    0.39
+   ],
+   "word_count": 29,
+   "text": "(5) 重症의 貧血에는 牛, 豚, 羊, 鶏等の 肝臟을 每日 200g씩 程度를 煮해서 다시면 좋다."
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.548,
+    0.407,
+    0.646,
+    0.421
+   ],
+   "word_count": 4,
+   "text": "(2) 心 臟 病"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.432,
+    0.615,
+    0.447
+   ],
+   "word_count": 5,
+   "text": "[治 療 法]"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.45,
+    0.915,
+    0.539
+   ],
+   "word_count": 50,
+   "text": "(1) 規那皮六分 茯苓四分 川芎四分 地黃四分 大黃四分 芍藥三分 人蔘三分 柴胡三分 甘草三分 橙皮白朮二分을 粉末을 만들어서 끓는물 一合에다 두번을 浸出 시킨後 그물이 五勺이 되도록 煎湯한것을 一日三回 服用하면 効가 있다."
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.543,
+    0.913,
+    0.594
+   ],
+   "word_count": 44,
+   "text": "(2) 福壽草를 陰乾한 뿌리 一錢五分을 무명주머니에다 넣어 一合의 熱湯에다 45分間 浸出 시킨後 一日三回로 食前으로 分服을 하면 効가 있다."
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.598,
+    0.913,
+    0.63
+   ],
+   "word_count": 10,
+   "text": "(3) 디기타리스의 葉을 乾한것을 煎湯하여 마시면 좋다."
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.635,
+    0.913,
+    0.686
+   ],
+   "word_count": 41,
+   "text": "(4) 松葉(솔잎)을 茶를 만들어 주전자에다 넣고 熱湯을 부어 茶代身 一日五合 程度를 다신다 慢性心臟病에도 約三個月間 服用하면 効가 있다."
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.689,
+    0.913,
+    0.72
+   ],
+   "word_count": 15,
+   "text": "(5) 蒲公英이나 絲爪汁(쑤세미즙)을 名各 煎湯해서 마시면 좋다."
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.725,
+    0.913,
+    0.776
+   ],
+   "word_count": 27,
+   "text": "(6) 繁蘖(별꽃) 한줌에다 옥수수엽 또는 西瓜種子를若干 넣어서 煎湯을 하여 1~3 週間 계속 飲用하면 좋다."
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.781,
+    0.913,
+    0.813
+   ],
+   "word_count": 15,
+   "text": "(7) 鯉, 澤蟹, 田螺, 蝙蝠, 雀等を 잡아서 먹으면 좋다."
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.819,
+    0.913,
+    0.851
+   ],
+   "word_count": 16,
+   "text": "(8) 솔잎 ‘ 검은콩, 石榴皮 등을 一日에 12g씩 煎湯하면 좋다."
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.546,
+    0.868,
+    0.66,
+    0.883
+   ],
+   "word_count": 6,
+   "text": "(3) 心 臟 性 浮 腫"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.894,
+    0.612,
+    0.908
+   ],
+   "word_count": 5,
+   "text": "[治 療 法]"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.912,
+    0.797,
+    0.928
+   ],
+   "word_count": 7,
+   "text": "(1) 옥수수엽을 煎湯해서 마시면 좋다."
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.805,
+    0.941,
+    0.896,
+    0.956
+   ],
+   "word_count": 4,
+   "text": "( 1 ) 27"
+  },
+  {
+   "id": 29,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.082,
+    0.068,
+    0.15,
+    0.084
+   ],
+   "word_count": 1,
+   "text": "2-482"
+  },
+  {
+   "id": 30,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.399,
+    0.086,
+    0.616,
+    0.1
+   ],
+   "word_count": 10,
+   "text": "權五增:民間(藥草)療法에 대하여"
+  },
+  {
+   "id": 31,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.113,
+    0.422,
+    0.13
+   ],
+   "word_count": 12,
+   "text": "(2) 薏苡仁을 1日에 8-38을 煎湯해서 마신다."
+  },
+  {
+   "id": 32,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.117,
+    0.146,
+    0.23,
+    0.161
+   ],
+   "word_count": 6,
+   "text": "(4) 心臟性喘息"
+  },
+  {
+   "id": 33,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.173,
+    0.182,
+    0.187
+   ],
+   "word_count": 3,
+   "text": "[治療法]"
+  },
+  {
+   "id": 34,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.189,
+    0.424,
+    0.205
+   ],
+   "word_count": 14,
+   "text": "(1) 車前草,梨,柚子의實을 煎湯해서 마신다."
+  },
+  {
+   "id": 35,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.207,
+    0.446,
+    0.224
+   ],
+   "word_count": 18,
+   "text": "(2) 蝮蛇,澤蟹,薹,蝮의肉,全魚等を 服用한다."
+  },
+  {
+   "id": 36,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.117,
+    0.239,
+    0.215,
+    0.254
+   ],
+   "word_count": 4,
+   "text": "(5) 高血壓"
+  },
+  {
+   "id": 37,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.103,
+    0.264,
+    0.182,
+    0.278
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.278,
+    0.483,
+    0.314
+   ],
+   "word_count": 21,
+   "text": "(1) 蒼朮을 茶를 만들어 食事時에 물럭듯이 한盞씩 1個月間 마시면 좋다."
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.315,
+    0.481,
+    0.35
+   ],
+   "word_count": 18,
+   "text": "(2) 들꽃을 採取하여 粉末을 만들어 温酒에 타서 다시 면 効가 있다."
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.351,
+    0.432,
+    0.367
+   ],
+   "word_count": 10,
+   "text": "(3) 薏苡(매물대)를 煎湯하여 마시면 効가있다."
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.368,
+    0.481,
+    0.423
+   ],
+   "word_count": 34,
+   "text": "(4) 高血壓의 豫防으로는 잠을잘자고 精神的으로 休養 을하고 肉體的으로 適當한 運動이 必要하다. 대역 국을 常用하는것이 좋다."
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.12,
+    0.438,
+    0.218,
+    0.452
+   ],
+   "word_count": 3,
+   "text": "(6) 吐 血"
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.464,
+    0.184,
+    0.478
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.481,
+    0.354,
+    0.496
+   ],
+   "word_count": 11,
+   "text": "(1) 天門冬의 塊根 煎湯해서 마신다."
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.499,
+    0.354,
+    0.514
+   ],
+   "word_count": 11,
+   "text": "(2) 大蒜의 鱗莖을 煎湯해서 마신다."
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.516,
+    0.483,
+    0.551
+   ],
+   "word_count": 17,
+   "text": "(3) 串柿를 黑燒해서 白沸湯으로 하여 마시런 効가 있 다."
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.552,
+    0.483,
+    0.587
+   ],
+   "word_count": 17,
+   "text": "(4) 青海苔를 採取해서 粉末을 만들어 白沸湯으로하여 마신다."
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.589,
+    0.388,
+    0.604
+   ],
+   "word_count": 8,
+   "text": "(5) 昆布<다시마>의 汁을 내어 마신다."
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.607,
+    0.466,
+    0.623
+   ],
+   "word_count": 14,
+   "text": "(6) 白芨을 粉末을 만들어 白沸湯으로 해서 마신다."
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.121,
+    0.632,
+    0.485,
+    0.668
+   ],
+   "word_count": 14,
+   "text": "(7) 血液의 循環을 잘시키는데 或은 血률 맑게하 는데"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.679,
+    0.186,
+    0.694
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.696,
+    0.485,
+    0.729
+   ],
+   "word_count": 15,
+   "text": "(1) 血을 잘 돌게하는데는 當藥의 根을 煎湯하여 다신 다."
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.732,
+    0.485,
+    0.764
+   ],
+   "word_count": 16,
+   "text": "(2) 紫蘇의 葉을 陰乾해서 煎湯하여 다시런 피가 잘돈 다."
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.767,
+    0.486,
+    0.82
+   ],
+   "word_count": 27,
+   "text": "(3) 피가 凝滯하여 어깨라든가 손발이 절린내는 일가 루 3割 정도를 생강을 加해서 患部에 붙이던 좋다. 一日二回로 붙인다."
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.822,
+    0.398,
+    0.838
+   ],
+   "word_count": 6,
+   "text": "(4) 무우로 세척을 하면 피가잘돌게 된다."
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.841,
+    0.485,
+    0.875
+   ],
+   "word_count": 17,
+   "text": "(5) 피를 맑게하는데는 紅花 또는 五味子를 煎湯해서 마시면 効가 있다."
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.877,
+    0.485,
+    0.911
+   ],
+   "word_count": 17,
+   "text": "(6) 黑松의 눈을 따서 煎湯하여 茶代용으로 하여 다시 면 피가 깨끗해진다."
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.913,
+    0.448,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "(7) 栢樓根을 煎湯하여 다시면 피가 깨끗해진다."
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.108,
+    0.911,
+    0.142
+   ],
+   "word_count": 13,
+   "text": "(8) 行基芝의 根莖을 煎湯하여 마시면 피가 깨끗해진다."
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.144,
+    0.9,
+    0.18
+   ],
+   "word_count": 28,
+   "text": "(9) 柿, 薹, (無 花果). 胡爪, 玉葱, 大蒜, 蒙薹菜, 海草類等を 먹는다."
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.546,
+    0.194,
+    0.705,
+    0.209
+   ],
+   "word_count": 10,
+   "text": "(8) 動脈硬化症(中風)"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.22,
+    0.611,
+    0.235
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.238,
+    0.91,
+    0.272
+   ],
+   "word_count": 18,
+   "text": "(1) 何首烏를 酒浸했다가 잘같아서 何首烏酒를 만들어 服用한다."
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.275,
+    0.912,
+    0.346
+   ],
+   "word_count": 52,
+   "text": "(2) 中風으로 卒倒하였을 境遇에는 몸을 便安하게 하고 冷水를 먹이고 胸과背部를 잘문지럭서 若干 鎮靜 이된後 生薑에다 무우汁을 等分해서 二盞을 먹이는 데 一日 2~3盞을 먹으면 効가있다."
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.349,
+    0.911,
+    0.384
+   ],
+   "word_count": 11,
+   "text": "(3) 오티나무의 가지나 잎사귀 줄기등을 煎湯해서 마 시면 좋다."
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.56,
+    0.4,
+    0.74,
+    0.417
+   ],
+   "word_count": 8,
+   "text": "2. 消化器系統療患"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.548,
+    0.432,
+    0.662,
+    0.447
+   ],
+   "word_count": 6,
+   "text": "(1) 食滯及久滯"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.457,
+    0.615,
+    0.471
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.474,
+    0.913,
+    0.507
+   ],
+   "word_count": 32,
+   "text": "(1) 蒼朮5.0 九折草三g 半夏三g의 以上 三種을 細末 하서 一匙씩 温水에 타서 먹으면 神効하다."
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.51,
+    0.913,
+    0.562
+   ],
+   "word_count": 45,
+   "text": "(2) 香附子半斤 山查五錢 蒼朮 厚朴各三錢 木香一錢을 共히 細末해서 一回一匙씩 菓子湯에 吞下하거나 또는 温水로 調下하면 좋다."
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.564,
+    0.912,
+    0.599
+   ],
+   "word_count": 23,
+   "text": "(3) 田螺, 鯤, 鰻, 梅子, 大根, 茄子의 帶等を 먹으면 効가있다."
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.601,
+    0.856,
+    0.616
+   ],
+   "word_count": 16,
+   "text": "(4) 龍膽根을 煎湯하면 特히 消化不良에 좋다."
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.619,
+    0.913,
+    0.654
+   ],
+   "word_count": 17,
+   "text": "(5) 排草香<방아풀>을 陳皮와 等分해서 煎湯하여 마 시면 좋다."
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.657,
+    0.84,
+    0.672
+   ],
+   "word_count": 14,
+   "text": "(6) 車前草의 煎汁은 消化不良에 더욱 좋다."
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.675,
+    0.912,
+    0.71
+   ],
+   "word_count": 18,
+   "text": "(7) 찹쌀가루와 소금가루를 1:3 의 比率로 混合하여 복아서 食後에 服用한다."
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.551,
+    0.725,
+    0.65,
+    0.739
+   ],
+   "word_count": 3,
+   "text": "(2) 嘔 吐"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.75,
+    0.617,
+    0.764
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.767,
+    0.914,
+    0.8
+   ],
+   "word_count": 26,
+   "text": "(1) 排草香의 葉을 煎飲하면 胃을 開하고 止嘔하며 特히 霍亂嘔吐에 効가있다."
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.802,
+    0.914,
+    0.835
+   ],
+   "word_count": 31,
+   "text": "(2) 半夏의 球形의것을 鎮嘔劑로 使用하는데 慢性加答 兒汁 妊娠惡阻症으로 嘔吐할때 効가있다."
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.838,
+    0.915,
+    0.871
+   ],
+   "word_count": 29,
+   "text": "(3) 배머리(船에酔해서嘔吐하는것) 않는데는 半夏, 陳皮, 茯苓을 等分해서 煎湯하여 마시면 効가 있다."
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.874,
+    0.914,
+    0.907
+   ],
+   "word_count": 21,
+   "text": "(4) 芹<미나리>의 葉을 濃煎해서 服用하면 小兒의 霍亂吐瀉에 効가있다."
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.91,
+    0.905,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "(5) 或尾根莖을 乾燥해서 煎湯하여 마시면 止吐한다."
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.108,
+    0.941,
+    0.203,
+    0.956
+   ],
+   "word_count": 4,
+   "text": "28 ( 2 )"
+  },
+  {
+   "id": 84,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.41,
+    0.088,
+    0.63,
+    0.102
+   ],
+   "word_count": 9,
+   "text": "大韓漢医学会報:Vol. 1. No. 5"
+  },
+  {
+   "id": 85,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.854,
+    0.071,
+    0.922,
+    0.087
+   ],
+   "word_count": 1,
+   "text": "2-483"
+  },
+  {
+   "id": 86,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.103,
+    0.117,
+    0.5,
+    0.152
+   ],
+   "word_count": 23,
+   "text": "(6) 香膏<야오기>의 莖葉을 煎湯하여 마시면 夏節即 處暑以前의 霍亂吐瀉에 効가있다."
+  },
+  {
+   "id": 87,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.134,
+    0.164,
+    0.248,
+    0.179
+   ],
+   "word_count": 6,
+   "text": "(3) 胃酸過多症"
+  },
+  {
+   "id": 88,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.118,
+    0.19,
+    0.199,
+    0.205
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 89,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.209,
+    0.495,
+    0.241
+   ],
+   "word_count": 19,
+   "text": "(1) 呉菜萸一合을 水煎湯하련 신물(酸水)가 나오는데 効가 있다."
+  },
+  {
+   "id": 90,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.132,
+    0.255,
+    0.231,
+    0.27
+   ],
+   "word_count": 4,
+   "text": "(4) 胃擴張"
+  },
+  {
+   "id": 91,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.117,
+    0.28,
+    0.198,
+    0.295
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 92,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.298,
+    0.495,
+    0.332
+   ],
+   "word_count": 29,
+   "text": "(1) 望江南을 5~6錢을 3合의 물로 半量이 필요까지 濃煎해서 1日~數回 服用하면 効가 있다."
+  },
+  {
+   "id": 93,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.334,
+    0.495,
+    0.37
+   ],
+   "word_count": 29,
+   "text": "(2) 韭<부추>잎을 자서 汁을내어 空服에 五匙씩 每日 3回로 約十日間가량 계속服用하면 効가 있다."
+  },
+  {
+   "id": 94,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.129,
+    0.383,
+    0.228,
+    0.399
+   ],
+   "word_count": 3,
+   "text": "(5) 酒 滯"
+  },
+  {
+   "id": 95,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.408,
+    0.195,
+    0.423
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 96,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.426,
+    0.475,
+    0.443
+   ],
+   "word_count": 18,
+   "text": "(1) 葛根一錢, 大黃 甘草各五分을 煎湯해서 다신다."
+  },
+  {
+   "id": 97,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.445,
+    0.474,
+    0.462
+   ],
+   "word_count": 13,
+   "text": "(2) 들굴이나 沙糖水의 葛粉을 타럭으면 効가 있다."
+  },
+  {
+   "id": 98,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.465,
+    0.493,
+    0.536
+   ],
+   "word_count": 69,
+   "text": "(3) 白片豆一個이나 或은 五~七分을 細切하고 良干 葛根各三錢 草豆久等이라든가 또는 그 外에 陳皮 赤 茯苓各二錢 乾干一錢半 黃連 甘草各一錢을 二~三貼 服用한後 入삼二兩 정도를 煎飲한다."
+  },
+  {
+   "id": 99,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.539,
+    0.49,
+    0.573
+   ],
+   "word_count": 23,
+   "text": "(4) 葛根의 根部와 花를 煎湯해서 가시거나 또는 粉末 을 白湯이라 다시련 効가있다."
+  },
+  {
+   "id": 100,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.575,
+    0.385,
+    0.592
+   ],
+   "word_count": 9,
+   "text": "(5) 珲장어를 酒洗한 슬을 다시련 좋다."
+  },
+  {
+   "id": 101,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.594,
+    0.291,
+    0.609
+   ],
+   "word_count": 8,
+   "text": "(6) 水松을 生食하면 좋다."
+  },
+  {
+   "id": 102,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.611,
+    0.306,
+    0.627
+   ],
+   "word_count": 8,
+   "text": "(7) 秦艽을 煎湯해서 다신다."
+  },
+  {
+   "id": 103,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.125,
+    0.64,
+    0.224,
+    0.655
+   ],
+   "word_count": 4,
+   "text": "(6) 魚肉 滯"
+  },
+  {
+   "id": 104,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.11,
+    0.67,
+    0.191,
+    0.685
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 105,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.688,
+    0.486,
+    0.722
+   ],
+   "word_count": 10,
+   "text": "(1) 소그기 덕그 滯한리는 “그슴도치” 고기를 전골하듯 하여 먹는다."
+  },
+  {
+   "id": 106,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.725,
+    0.485,
+    0.758
+   ],
+   "word_count": 21,
+   "text": "(2) 三~四年 묵은 “데주”을 作末하여 百沸湯에 타서 덕으면 牛肉滯의 좋다."
+  },
+  {
+   "id": 107,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.76,
+    0.484,
+    0.794
+   ],
+   "word_count": 14,
+   "text": "(3) 蓮根節을 깃이기여 汁을 내어먹으면 牛肉滯한데 効가있다."
+  },
+  {
+   "id": 108,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.798,
+    0.484,
+    0.832
+   ],
+   "word_count": 16,
+   "text": "(4) 向日葵(허바라기)莖을 煎湯하여 먹으면 牛肉滯에 좋다."
+  },
+  {
+   "id": 109,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.835,
+    0.458,
+    0.853
+   ],
+   "word_count": 13,
+   "text": "(5) 능이버섯을 煎湯해서 服用하면 牛肉滯에 좋다."
+  },
+  {
+   "id": 110,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.854,
+    0.395,
+    0.871
+   ],
+   "word_count": 11,
+   "text": "(6) 青蛙를 구워서 먹으면 牛肉滯의 좋다."
+  },
+  {
+   "id": 111,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.873,
+    0.472,
+    0.89
+   ],
+   "word_count": 12,
+   "text": "(7) 豚中毒에는 酸漿根<파티나구뿌리>을 煎湯한다."
+  },
+  {
+   "id": 112,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.891,
+    0.449,
+    0.907
+   ],
+   "word_count": 8,
+   "text": "(8) 豚中毒에는 새우젓국물을 더움게 대려먹는다."
+  },
+  {
+   "id": 113,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.908,
+    0.425,
+    0.924
+   ],
+   "word_count": 9,
+   "text": "(9) 豚中毒에는 홍시감 곳감 여러개를 먹는다."
+  },
+  {
+   "id": 114,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.12,
+    0.8,
+    0.136
+   ],
+   "word_count": 12,
+   "text": "(10) 豚中毒에는 莖根을 水煎服한다."
+  },
+  {
+   "id": 115,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.139,
+    0.845,
+    0.155
+   ],
+   "word_count": 15,
+   "text": "(11) 魚肉中毒에는 鳳仙花種子를 煎服한다."
+  },
+  {
+   "id": 116,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.158,
+    0.908,
+    0.174
+   ],
+   "word_count": 15,
+   "text": "(12) 魚肉中毒에는 大黃根을 粉末하여 먹으면 좋다."
+  },
+  {
+   "id": 117,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.176,
+    0.926,
+    0.207
+   ],
+   "word_count": 15,
+   "text": "(13) 魚肉中毒에는 羊蹄根<소리쟁이>의 葉을 煮食한다."
+  },
+  {
+   "id": 118,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.213,
+    0.924,
+    0.246
+   ],
+   "word_count": 22,
+   "text": "(14) 魚肉中毒에는 大黃根莖을 粉末해서 五一六勺의 湯으로해서 마신다."
+  },
+  {
+   "id": 119,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.25,
+    0.924,
+    0.282
+   ],
+   "word_count": 11,
+   "text": "(15) 개고기먹고 滯한데는 오더묵은 수숫대를 煎湯하면 効가있다."
+  },
+  {
+   "id": 120,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.285,
+    0.923,
+    0.318
+   ],
+   "word_count": 12,
+   "text": "(16) 개고기먹고 滯한데는 메밀가루를 묽게 粥을 씌워 먹으면 効가있다."
+  },
+  {
+   "id": 121,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.321,
+    0.923,
+    0.355
+   ],
+   "word_count": 13,
+   "text": "(17) 닭고기먹고 滯한데는 東쪽으로 떼은 앵도나무가 지를 煎湯하여 먹는다."
+  },
+  {
+   "id": 122,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.559,
+    0.369,
+    0.66,
+    0.385
+   ],
+   "word_count": 3,
+   "text": "(7) 下 痢"
+  },
+  {
+   "id": 123,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.397,
+    0.624,
+    0.412
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 124,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.416,
+    0.922,
+    0.448
+   ],
+   "word_count": 17,
+   "text": "(1) 珲달기 열대라든가 或은 根을 煎湯하여 먹으면 赤 痢에 効가있다."
+  },
+  {
+   "id": 125,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.526,
+    0.451,
+    0.922,
+    0.484
+   ],
+   "word_count": 14,
+   "text": "(2) 地膚葉<림싸리잎사귀>의 汁을 먹으면 下痢에 効가 있다."
+  },
+  {
+   "id": 126,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.488,
+    0.871,
+    0.505
+   ],
+   "word_count": 16,
+   "text": "(3) 川芎根莖을 煎湯하면 腹痛下痢에 効가있다."
+  },
+  {
+   "id": 127,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.508,
+    0.886,
+    0.525
+   ],
+   "word_count": 16,
+   "text": "(4) 芍藥根 乾燥해서 煎湯하면 下痢에 効가 있다."
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.525,
+    0.527,
+    0.92,
+    0.561
+   ],
+   "word_count": 23,
+   "text": "(5) 石榴花를 採取해서 乾燥한것을 茶劑로해서 服用하면 下痢에 特効가있다."
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.564,
+    0.919,
+    0.597
+   ],
+   "word_count": 23,
+   "text": "(6) 植牛兒의 莖葉根을 煎湯하면 下痢에 一切妙藥으로 効가 있다."
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.6,
+    0.919,
+    0.617
+   ],
+   "word_count": 20,
+   "text": "(7) 龍牙草의 全草를 煎服하면 下痢及便血에 有効하다"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.619,
+    0.807,
+    0.635
+   ],
+   "word_count": 13,
+   "text": "(8) 車前草의 煎汁은 赤痢에 効가있다."
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.524,
+    0.638,
+    0.917,
+    0.668
+   ],
+   "word_count": 20,
+   "text": "(9) 黃芪의 根及子實을 煎湯하면 下痢及赤痢에 効가있다."
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.522,
+    0.672,
+    0.828,
+    0.688
+   ],
+   "word_count": 13,
+   "text": "(10) 車前子を 煎飲하면 下痢에 効가있다."
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.691,
+    0.881,
+    0.707
+   ],
+   "word_count": 15,
+   "text": "(11) 爪樓仁을 炒해서 煎湯하면 赤白痢를 고친다."
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.71,
+    0.842,
+    0.726
+   ],
+   "word_count": 14,
+   "text": "(12) 土茯苓根을 煎湯하면 下痢에 効가있다."
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.728,
+    0.916,
+    0.799
+   ],
+   "word_count": 48,
+   "text": "(13) 胡椒가루 三錢重을 골에 개어 空服에 먹거나 또는 朝飯을 먹지말고 있다가 낮이된後 흰죽 한그릇을 먹으면 痢疾에 効가있다. 특히 小兒痢疾에는 胡椒末 一錢重을 服用하면 効가있다."
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.802,
+    0.915,
+    0.834
+   ],
+   "word_count": 13,
+   "text": "(14) 泄痢에는 濁酒를 끓이어 간수를 타서마시면 神効 하다."
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.548,
+    0.85,
+    0.648,
+    0.865
+   ],
+   "word_count": 3,
+   "text": "(8) 胃 癌"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.876,
+    0.614,
+    0.891
+   ],
+   "word_count": 5,
+   "text": "[治療法]"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.895,
+    0.845,
+    0.912
+   ],
+   "word_count": 12,
+   "text": "(1) 山豆根이나 茄枝꼭지를 煎湯해서 먹는다."
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.914,
+    0.909,
+    0.932
+   ],
+   "word_count": 20,
+   "text": "(2) 白屢菜의 生生한것 五分重과 酒精六分에다 冷浸해"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.805,
+    0.943,
+    0.896,
+    0.957
+   ],
+   "word_count": 4,
+   "text": "( 3 ) 29"
+  },
+  {
+   "id": 143,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.096,
+    0.057,
+    0.164,
+    0.072
+   ],
+   "word_count": 1,
+   "text": "2-484"
+  },
+  {
+   "id": 144,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.383,
+    0.092,
+    0.601,
+    0.106
+   ],
+   "word_count": 10,
+   "text": "権五増:民間(藥草)療法에 대하여"
+  },
+  {
+   "id": 145,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.126,
+    0.454,
+    0.142
+   ],
+   "word_count": 14,
+   "text": "서 1日數同即五滴~二十滴가량을 服用하면 좋다."
+  },
+  {
+   "id": 146,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.145,
+    0.482,
+    0.18
+   ],
+   "word_count": 18,
+   "text": "(3) 白屈莱의 生生한 일사귀를 壓搾했다가 汁을 만들어 먹으면 神効하다."
+  },
+  {
+   "id": 147,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.182,
+    0.482,
+    0.219
+   ],
+   "word_count": 14,
+   "text": "(4) 野蒜根을 말려서 粉末을 만들어 술에타서 먹어도 効가있다."
+  },
+  {
+   "id": 148,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.116,
+    0.232,
+    0.216,
+    0.247
+   ],
+   "word_count": 3,
+   "text": "(9) 腹痛"
+  },
+  {
+   "id": 149,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.259,
+    0.183,
+    0.274
+   ],
+   "word_count": 3,
+   "text": "[治療法]"
+  },
+  {
+   "id": 150,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.277,
+    0.392,
+    0.292
+   ],
+   "word_count": 12,
+   "text": "(1) 竹皮나 茄枝의 帶를 煎湯하여 마신다."
+  },
+  {
+   "id": 151,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.294,
+    0.483,
+    0.329
+   ],
+   "word_count": 17,
+   "text": "(2) 五加皮의 根皮나 莖葉을 煎服하면 痃氣腹痛에 効가있다."
+  },
+  {
+   "id": 152,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.331,
+    0.483,
+    0.365
+   ],
+   "word_count": 22,
+   "text": "(3) 白頭翁根을 乾燥했다가 煎飲하면 熱性下痢로 나타나는 腹痛에 効가있다."
+  },
+  {
+   "id": 153,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.367,
+    0.464,
+    0.383
+   ],
+   "word_count": 17,
+   "text": "(4) 貝衆의 根莖을 乾燥해서 煎飲하면 腹痛에 좋다."
+  },
+  {
+   "id": 154,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.386,
+    0.483,
+    0.402
+   ],
+   "word_count": 17,
+   "text": "(5) 龍牙草의 全草를 煎飲하면 便血로 나타나는 腹痛"
+  },
+  {
+   "id": 155,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.124,
+    0.733,
+    0.139
+   ],
+   "word_count": 9,
+   "text": "에 收欽劑로서 特効가 있다."
+  },
+  {
+   "id": 156,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.142,
+    0.91,
+    0.176
+   ],
+   "word_count": 21,
+   "text": "(6) 植牛兒의 莖葉根을 煎飲하면 腹痛에 一切妙薬으로 좋다."
+  },
+  {
+   "id": 157,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.18,
+    0.78,
+    0.195
+   ],
+   "word_count": 12,
+   "text": "(7) 芍藥根을 煎湯하면 腹痛에 좋다."
+  },
+  {
+   "id": 158,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.198,
+    0.911,
+    0.231
+   ],
+   "word_count": 22,
+   "text": "(8) 蕭蕾이 꽃길무럽에 莖葉을 採取해서 陰乾하였다가 煎湯하면 腹痛에 効가있다."
+  },
+  {
+   "id": 159,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.235,
+    0.911,
+    0.269
+   ],
+   "word_count": 20,
+   "text": "(9) 邊命草의 莖葉을 煎湯해서 먹으면 健胃도 되고 腹痛에도 좋다."
+  },
+  {
+   "id": 160,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.271,
+    0.908,
+    0.306
+   ],
+   "word_count": 19,
+   "text": "(10) 地檢의 根을 煎湯하면 腸出血로 나타나는 腹痛에 効가있다."
+  },
+  {
+   "id": 161,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.309,
+    0.909,
+    0.342
+   ],
+   "word_count": 24,
+   "text": "(11) 姬婦가 腹痛이 있을時は 地黄의 生根을 搗汁을 내어 酒에다 마시면 좋다."
+  },
+  {
+   "id": 162,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.346,
+    0.91,
+    0.379
+   ],
+   "word_count": 16,
+   "text": "(12) 무궁화꽃을 煎湯하거나 苦蓼의 菜實을 煎湯해서 먹어도 좋다."
+  },
+  {
+   "id": 163,
+   "page": 4,
+   "category": "figure",
+   "bbox": [
+    0.102,
+    0.516,
+    0.441,
+    0.872
+   ],
+   "word_count": 4,
+   "text": "![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 흰색 직사각형 본체 위에 원형 창이 있는 의료 기기를 보여준다. 창 안에는 흐릿한 원형 이미지가 있고, 그 아래에는 작은 원형 부품과 검은색 손잡이가 보인다. 기기는 어두운 배경 위에 놓여 있으며, 문서에서는 해당 기기의 명칭인 '良導絡器'으로 표기되어 있다.\n"
+  },
+  {
+   "id": 164,
+   "page": 4,
+   "category": "caption",
+   "bbox": [
+    0.229,
+    0.873,
+    0.303,
+    0.889
+   ],
+   "word_count": 3,
+   "text": "良導絡器"
+  },
+  {
+   "id": 165,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.543,
+    0.467,
+    0.766
+   ],
+   "word_count": 15,
+   "text": "※幣社呈直接購入해율時는二割引함"
+  },
+  {
+   "id": 166,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.79,
+    0.497,
+    0.887
+   ],
+   "word_count": 7,
+   "text": "慶熙大學正門 앞"
+  },
+  {
+   "id": 167,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.501,
+    0.54,
+    0.53,
+    0.891
+   ],
+   "word_count": 21,
+   "text": "注文處醫文社 서울特別市東大門區回基洞一六番地"
+  },
+  {
+   "id": 168,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.549,
+    0.522,
+    0.874,
+    0.542
+   ],
+   "word_count": 9,
+   "text": "良導絡器의 特徵 (不問診察器)"
+  },
+  {
+   "id": 169,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.599,
+    0.574,
+    0.74
+   ],
+   "word_count": 8,
+   "text": "診察卡|드二二〇〇枚"
+  },
+  {
+   "id": 170,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.6,
+    0.599,
+    0.626,
+    0.704
+   ],
+   "word_count": 7,
+   "text": "針灸醫學大圖譜"
+  },
+  {
+   "id": 171,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.629,
+    0.599,
+    0.653,
+    0.761
+   ],
+   "word_count": 10,
+   "text": "附良導絡과自律神經誌"
+  },
+  {
+   "id": 172,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.654,
+    0.599,
+    0.678,
+    0.797
+   ],
+   "word_count": 9,
+   "text": "良導絡器價格七〇〇〇원整"
+  },
+  {
+   "id": 173,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.583,
+    0.705,
+    0.881
+   ],
+   "word_count": 10,
+   "text": "治療經過의過程을각|드上으로볼수있다。"
+  },
+  {
+   "id": 174,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.556,
+    0.73,
+    0.743
+   ],
+   "word_count": 6,
+   "text": "4、經穴探知할수있다。"
+  },
+  {
+   "id": 175,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.556,
+    0.757,
+    0.873
+   ],
+   "word_count": 13,
+   "text": "3、壓痛部位나硬結凝을찾아治療해수있다。"
+  },
+  {
+   "id": 176,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.583,
+    0.782,
+    0.78
+   ],
+   "word_count": 10,
+   "text": "効力이 強하고 再發性이 없다。"
+  },
+  {
+   "id": 177,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.784,
+    0.556,
+    0.808,
+    0.881
+   ],
+   "word_count": 14,
+   "text": "2、電氣針을加찰수있다一般針의施療보다"
+  },
+  {
+   "id": 178,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.81,
+    0.583,
+    0.834,
+    0.792
+   ],
+   "word_count": 11,
+   "text": "六腑의 虛實을 判別할 수 있다。"
+  },
+  {
+   "id": 179,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.836,
+    0.583,
+    0.888,
+    0.881
+   ],
+   "word_count": 31,
+   "text": "此器의測定導子를手足十二經絡의代表測定部位에대어나온電流量의數值로서五臟"
+  },
+  {
+   "id": 180,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.105,
+    0.941,
+    0.196,
+    0.956
+   ],
+   "word_count": 3,
+   "text": "30 ( 4 )"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "2-481\n\n# 民間(藥草)療法에 대하여\n\n## 權 五 增*\n\n### 緒 論\n\n自古로 醫學의 初始는 藥草療法으로 부터 이루어졌으며 藥草療法은 또한 民間藥으로 부터 發端이 된것이다. 民間藥은 醫療에 治療目的으로 常用되는 것은 아니나 未知의 知識部分을 科學이 發達한 今日에 있어서도 그究明하는 바가 困難한것이 많다. 다만 사람의 醫學의 知識이 薄弱한 古代라 現在에도 그調査하여 使用되는 方法이 原始的인 面을 脫皮치 못하는 것이 곧 이 民間藥이다. 藥草의 由來는 神話說의 하나인 中國古代의 神農氏가 民間藥의 百草를 嘗味하여 國傳이되어 그後 梁나라에 일으러 陶弘景이가 『本草綱目』을 著書하여 上品, 中品, 下品으로 分類하여 總 365種을 收錄하였는데 大部分의 草本으로 되어있다. 民間藥에 對하여 中國의 例를 들어 보드라도 四川省 成都地方에서 常用되는 藥草가 무려 484種으로 200餘種은 『本草綱目』에 收錄되어 있고 284種은 該書에 記載되어 있지 않으며 『本草綱目』에는 다만 明代以前의 常用된 藥草만 記錄하였다. 그數는 무려 1892種에 達한다. 清代에 超學敏은 『本草綱目拾遺』를 著하였는데 여기에는 『本草綱目』以後 約 200年間의 藥草를 記錄한것이, 921種의 民間藥이 있는것이다. 이와같이 中國에서는 벌써 부터 民間藥을 地方的으로 調查하여 文獻과 對照 或은 參照를 해서 醫療에 常用되고 있다. 本邦에서는 民間藥을 調查하는데 地方的으로 調查를 함이 時急을 要하며 따라서 民間藥은 調查를 하는 데는 一方的으로 非科學의이라고 하여 非難을 받고 있으며 따라서 民間藥에 對하여 等閑視되는 例가 許多하다. 또한 이民間藥은 常用藥과 同名異物도 있고 或은 同物異名도 있으며 治療面に 應用하면 興味를 느끼는 點이 許多하니 이를 하루速이 調查를 하여 文獻으로 集大成하고 아울러 國民保健에 도움이 되었으면 하는點 思料되는 바이다.\n\n### 1. 循環器系統疾患\n\n#### (1) 貧 血\n\n[治 療 法]\n\n(1) 蒲公英(디음들레)의 全草를 煎湯하여 마시면 治療\n\n* 慶熙大學校 醫科大學 本草學教室\n\n가 된다.\n\n(2) 龍芽草(집신나돌)의 全草를 煎湯하여 마시면 治療가 된다.\n\n(3) 滋莖(시금치), 계란노란자위, 소고기, 무른배추, 사과, 붉은앵도, 오란다딸기, 완두콩, 감자, 포도, 小麥, 人乳等類를 먹으면 좋다.\n\n(4) 豚血(돼지피)를 마시면 좋다.\n\n(5) 重症의 貧血에는 牛, 豚, 羊, 鶏等の 肝臟을 每日 200g씩 程度를 煮해서 다시면 좋다.\n\n#### (2) 心 臟 病\n\n[治 療 法]\n\n(1) 規那皮六分 茯苓四分 川芎四分 地黃四分 大黃四分 芍藥三分 人蔘三分 柴胡三分 甘草三分 橙皮白朮二分을 粉末을 만들어서 끓는물 一合에다 두번을 浸出 시킨後 그물이 五勺이 되도록 煎湯한것을 一日三回 服用하면 効가 있다.\n\n(2) 福壽草를 陰乾한 뿌리 一錢五分을 무명주머니에다 넣어 一合의 熱湯에다 45分間 浸出 시킨後 一日三回로 食前으로 分服을 하면 効가 있다.\n\n(3) 디기타리스의 葉을 乾한것을 煎湯하여 마시면 좋다.\n\n(4) 松葉(솔잎)을 茶를 만들어 주전자에다 넣고 熱湯을 부어 茶代身 一日五合 程度를 다신다 慢性心臟病에도 約三個月間 服用하면 効가 있다.\n\n(5) 蒲公英이나 絲爪汁(쑤세미즙)을 名各 煎湯해서 마시면 좋다.\n\n(6) 繁蘖(별꽃) 한줌에다 옥수수엽 또는 西瓜種子를若干 넣어서 煎湯을 하여 1~3 週間 계속 飲用하면 좋다.\n\n(7) 鯉, 澤蟹, 田螺, 蝙蝠, 雀等を 잡아서 먹으면 좋다.\n\n(8) 솔잎 ‘ 검은콩, 石榴皮 등을 一日에 12g씩 煎湯하면 좋다.\n\n#### (3) 心 臟 性 浮 腫\n\n[治 療 法]\n\n(1) 옥수수엽을 煎湯해서 마시면 좋다.\n\n( 1 ) 27\n\n**2-482**\n\n權五增:民間(藥草)療法에 대하여\n\n(2) 薏苡仁을 1日에 8-38을 煎湯해서 마신다.\n\n## (4) 心臟性喘息\n\n[治療法]\n\n(1) 車前草,梨,柚子의實을 煎湯해서 마신다.\n\n(2) 蝮蛇,澤蟹,薹,蝮의肉,全魚等を 服用한다.\n\n## (5) 高血壓\n\n[治療法]\n\n(1) 蒼朮을 茶를 만들어 食事時에 물럭듯이 한盞씩 1個月間 마시면 좋다.\n\n(2) 들꽃을 採取하여 粉末을 만들어 温酒에 타서 다시 면 効가 있다.\n\n(3) 薏苡(매물대)를 煎湯하여 마시면 効가있다.\n\n(4) 高血壓의 豫防으로는 잠을잘자고 精神的으로 休養 을하고 肉體的으로 適當한 運動이 必要하다. 대역 국을 常用하는것이 좋다.\n\n### (6) 吐 血\n\n[治療法]\n\n(1) 天門冬의 塊根 煎湯해서 마신다.\n\n(2) 大蒜의 鱗莖을 煎湯해서 마신다.\n\n(3) 串柿를 黑燒해서 白沸湯으로 하여 마시런 効가 있 다.\n\n(4) 青海苔를 採取해서 粉末을 만들어 白沸湯으로하여 마신다.\n\n(5) 昆布<다시마>의 汁을 내어 마신다.\n\n(6) 白芨을 粉末을 만들어 白沸湯으로 해서 마신다.\n\n### (7) 血液의 循環을 잘시키는데 或은 血률 맑게하 는데\n\n[治療法]\n\n(1) 血을 잘 돌게하는데는 當藥의 根을 煎湯하여 다신 다.\n\n(2) 紫蘇의 葉을 陰乾해서 煎湯하여 다시런 피가 잘돈 다.\n\n(3) 피가 凝滯하여 어깨라든가 손발이 절린내는 일가 루 3割 정도를 생강을 加해서 患部에 붙이던 좋다. 一日二回로 붙인다.\n\n(4) 무우로 세척을 하면 피가잘돌게 된다.\n\n(5) 피를 맑게하는데는 紅花 또는 五味子를 煎湯해서 마시면 効가 있다.\n\n(6) 黑松의 눈을 따서 煎湯하여 茶代용으로 하여 다시 면 피가 깨끗해진다.\n\n(7) 栢樓根을 煎湯하여 다시면 피가 깨끗해진다.\n\n(8) 行基芝의 根莖을 煎湯하여 마시면 피가 깨끗해진다.\n\n(9) 柿, 薹, (無 花果). 胡爪, 玉葱, 大蒜, 蒙薹菜, 海草類等を 먹는다.\n\n### (8) 動脈硬化症(中風)\n\n[治療法]\n\n(1) 何首烏를 酒浸했다가 잘같아서 何首烏酒를 만들어 服用한다.\n\n(2) 中風으로 卒倒하였을 境遇에는 몸을 便安하게 하고 冷水를 먹이고 胸과背部를 잘문지럭서 若干 鎮靜 이된後 生薑에다 무우汁을 等分해서 二盞을 먹이는 데 一日 2~3盞을 먹으면 効가있다.\n\n(3) 오티나무의 가지나 잎사귀 줄기등을 煎湯해서 마 시면 좋다.\n\n## 2. 消化器系統療患\n\n### (1) 食滯及久滯\n\n[治療法]\n\n(1) 蒼朮5.0 九折草三g 半夏三g의 以上 三種을 細末 하서 一匙씩 温水에 타서 먹으면 神効하다.\n\n(2) 香附子半斤 山查五錢 蒼朮 厚朴各三錢 木香一錢을 共히 細末해서 一回一匙씩 菓子湯에 吞下하거나 또는 温水로 調下하면 좋다.\n\n(3) 田螺, 鯤, 鰻, 梅子, 大根, 茄子의 帶等を 먹으면 効가있다.\n\n(4) 龍膽根을 煎湯하면 特히 消化不良에 좋다.\n\n(5) 排草香<방아풀>을 陳皮와 等分해서 煎湯하여 마 시면 좋다.\n\n(6) 車前草의 煎汁은 消化不良에 더욱 좋다.\n\n(7) 찹쌀가루와 소금가루를 1:3 의 比率로 混合하여 복아서 食後에 服用한다.\n\n### (2) 嘔 吐\n\n[治療法]\n\n(1) 排草香의 葉을 煎飲하면 胃을 開하고 止嘔하며 特히 霍亂嘔吐에 効가있다.\n\n(2) 半夏의 球形의것을 鎮嘔劑로 使用하는데 慢性加答 兒汁 妊娠惡阻症으로 嘔吐할때 効가있다.\n\n(3) 배머리(船에酔해서嘔吐하는것) 않는데는 半夏, 陳皮, 茯苓을 等分해서 煎湯하여 마시면 効가 있다.\n\n(4) 芹<미나리>의 葉을 濃煎해서 服用하면 小兒의 霍亂吐瀉에 効가있다.\n\n(5) 或尾根莖을 乾燥해서 煎湯하여 마시면 止吐한다.\n\n28 ( 2 )\n\n大韓漢医学会報:Vol. 1. No. 5\n\n2-483\n\n(6) 香膏<야오기>의 莖葉을 煎湯하여 마시면 夏節即 處暑以前의 霍亂吐瀉에 効가있다.\n\n### (3) 胃酸過多症\n\n[治療法]\n\n(1) 呉菜萸一合을 水煎湯하련 신물(酸水)가 나오는데 効가 있다.\n\n### (4) 胃擴張\n\n[治療法]\n\n(1) 望江南을 5~6錢을 3合의 물로 半量이 필요까지 濃煎해서 1日~數回 服用하면 効가 있다.\n\n(2) 韭<부추>잎을 자서 汁을내어 空服에 五匙씩 每日 3回로 約十日間가량 계속服用하면 効가 있다.\n\n### (5) 酒 滯\n\n[治療法]\n\n(1) 葛根一錢, 大黃 甘草各五分을 煎湯해서 다신다.\n\n(2) 들굴이나 沙糖水의 葛粉을 타럭으면 効가 있다.\n\n(3) 白片豆一個이나 或은 五~七分을 細切하고 良干 葛根各三錢 草豆久等이라든가 또는 그 外에 陳皮 赤 茯苓各二錢 乾干一錢半 黃連 甘草各一錢을 二~三貼 服用한後 入삼二兩 정도를 煎飲한다.\n\n(4) 葛根의 根部와 花를 煎湯해서 가시거나 또는 粉末 을 白湯이라 다시련 効가있다.\n\n(5) 珲장어를 酒洗한 슬을 다시련 좋다.\n\n(6) 水松을 生食하면 좋다.\n\n(7) 秦艽을 煎湯해서 다신다.\n\n### (6) 魚肉 滯\n\n[治療法]\n\n(1) 소그기 덕그 滯한리는 “그슴도치” 고기를 전골하듯 하여 먹는다.\n\n(2) 三~四年 묵은 “데주”을 作末하여 百沸湯에 타서 덕으면 牛肉滯의 좋다.\n\n(3) 蓮根節을 깃이기여 汁을 내어먹으면 牛肉滯한데 効가있다.\n\n(4) 向日葵(허바라기)莖을 煎湯하여 먹으면 牛肉滯에 좋다.\n\n(5) 능이버섯을 煎湯해서 服用하면 牛肉滯에 좋다.\n\n(6) 青蛙를 구워서 먹으면 牛肉滯의 좋다.\n\n(7) 豚中毒에는 酸漿根<파티나구뿌리>을 煎湯한다.\n\n(8) 豚中毒에는 새우젓국물을 더움게 대려먹는다.\n\n(9) 豚中毒에는 홍시감 곳감 여러개를 먹는다.\n\n(10) 豚中毒에는 莖根을 水煎服한다.\n\n(11) 魚肉中毒에는 鳳仙花種子를 煎服한다.\n\n(12) 魚肉中毒에는 大黃根을 粉末하여 먹으면 좋다.\n\n(13) 魚肉中毒에는 羊蹄根<소리쟁이>의 葉을 煮食한다.\n\n(14) 魚肉中毒에는 大黃根莖을 粉末해서 五一六勺의 湯으로해서 마신다.\n\n(15) 개고기먹고 滯한데는 오더묵은 수숫대를 煎湯하면 効가있다.\n\n(16) 개고기먹고 滯한데는 메밀가루를 묽게 粥을 씌워 먹으면 効가있다.\n\n(17) 닭고기먹고 滯한데는 東쪽으로 떼은 앵도나무가 지를 煎湯하여 먹는다.\n\n### (7) 下 痢\n\n[治療法]\n\n(1) 珲달기 열대라든가 或은 根을 煎湯하여 먹으면 赤 痢에 効가있다.\n\n(2) 地膚葉<림싸리잎사귀>의 汁을 먹으면 下痢에 効가 있다.\n\n(3) 川芎根莖을 煎湯하면 腹痛下痢에 効가있다.\n\n(4) 芍藥根 乾燥해서 煎湯하면 下痢에 効가 있다.\n\n(5) 石榴花를 採取해서 乾燥한것을 茶劑로해서 服用하면 下痢에 特効가있다.\n\n(6) 植牛兒의 莖葉根을 煎湯하면 下痢에 一切妙藥으로 効가 있다.\n\n(7) 龍牙草의 全草를 煎服하면 下痢及便血에 有効하다\n\n(8) 車前草의 煎汁은 赤痢에 効가있다.\n\n(9) 黃芪의 根及子實을 煎湯하면 下痢及赤痢에 効가있다.\n\n(10) 車前子を 煎飲하면 下痢에 効가있다.\n\n(11) 爪樓仁을 炒해서 煎湯하면 赤白痢를 고친다.\n\n(12) 土茯苓根을 煎湯하면 下痢에 効가있다.\n\n(13) 胡椒가루 三錢重을 골에 개어 空服에 먹거나 또는 朝飯을 먹지말고 있다가 낮이된後 흰죽 한그릇을 먹으면 痢疾에 効가있다. 특히 小兒痢疾에는 胡椒末 一錢重을 服用하면 効가있다.\n\n(14) 泄痢에는 濁酒를 끓이어 간수를 타서마시면 神効 하다.\n\n### (8) 胃 癌\n\n[治療法]\n\n(1) 山豆根이나 茄枝꼭지를 煎湯해서 먹는다.\n\n(2) 白屢菜의 生生한것 五分重과 酒精六分에다 冷浸해\n\n( 3 ) 29\n\n**2-484**\n\n## **権五増:民間(藥草)療法에 대하여**\n\n서 1日數同即五滴~二十滴가량을 服用하면 좋다.\n\n(3) 白屈莱의 生生한 일사귀를 壓搾했다가 汁을 만들어 먹으면 神効하다.\n\n(4) 野蒜根을 말려서 粉末을 만들어 술에타서 먹어도 効가있다.\n\n### (9) 腹痛\n\n[治療法]\n\n(1) 竹皮나 茄枝의 帶를 煎湯하여 마신다.\n\n(2) 五加皮의 根皮나 莖葉을 煎服하면 痃氣腹痛에 効가있다.\n\n(3) 白頭翁根을 乾燥했다가 煎飲하면 熱性下痢로 나타나는 腹痛에 効가있다.\n\n(4) 貝衆의 根莖을 乾燥해서 煎飲하면 腹痛에 좋다.\n\n(5) 龍牙草의 全草를 煎飲하면 便血로 나타나는 腹痛\n\n에 收欽劑로서 特効가 있다.\n\n(6) 植牛兒의 莖葉根을 煎飲하면 腹痛에 一切妙薬으로 좋다.\n\n(7) 芍藥根을 煎湯하면 腹痛에 좋다.\n\n(8) 蕭蕾이 꽃길무럽에 莖葉을 採取해서 陰乾하였다가 煎湯하면 腹痛에 効가있다.\n\n(9) 邊命草의 莖葉을 煎湯해서 먹으면 健胃도 되고 腹痛에도 좋다.\n\n(10) 地檢의 根을 煎湯하면 腸出血로 나타나는 腹痛에 効가있다.\n\n(11) 姬婦가 腹痛이 있을時は 地黄의 生根을 搗汁을 내어 酒에다 마시면 좋다.\n\n(12) 무궁화꽃을 煎湯하거나 苦蓼의 菜實을 煎湯해서 먹어도 좋다.\n\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 흰색 직사각형 본체 위에 원형 창이 있는 의료 기기를 보여준다. 창 안에는 흐릿한 원형 이미지가 있고, 그 아래에는 작은 원형 부품과 검은색 손잡이가 보인다. 기기는 어두운 배경 위에 놓여 있으며, 문서에서는 해당 기기의 명칭인 '良導絡器'으로 표기되어 있다.\n\n\n良導絡器\n\n※幣社呈直接購入해율時는二割引함\n\n慶熙大學正門 앞\n\n注文處醫文社 서울特別市東大門區回基洞一六番地\n\n## 良導絡器의 特徵 (不問診察器)\n\n診察卡|드二二〇〇枚\n\n針灸醫學大圖譜\n\n附良導絡과自律神經誌\n\n良導絡器價格七〇〇〇원整\n\n治療經過의過程을각|드上으로볼수있다。\n\n4、經穴探知할수있다。\n\n3、壓痛部位나硬結凝을찾아治療해수있다。\n\n効力이 強하고 再發性이 없다。\n\n2、電氣針을加찰수있다一般針의施療보다\n\n六腑의 虛實을 判別할 수 있다。\n\n此器의測定導子를手足十二經絡의代表測定部位에대어나온電流量의數值로서五臟\n\n30 ( 4 )",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 2-481\n民間(藥草)療法에 대하여\n權 五 增*\n가 된다.\n緒 論\n(2) 龍芽草(집신나돌)의 全草를 煎湯하여 마시면 治療가 된다.\n自古로 醫學의 初始는 藥草療法으로 부터 이루어졌으며 藥草療法은 또한 民間藥으로 부터 發端이 된것이다. 民間藥은 醫療에 治療目的으로 常用되는 것은 아니나 未知의 知識部分을 科學이 發達한 今日에 있어서도 그究明하는 바가 困難한것이 많다. 다만 사람의 醫學의 知識이 薄弱한 古代라 現在에도 그調査하여 使用되는 方法이 原始的인 面을 脫皮치 못하는 것이 곧 이 民間藥이다. 藥草의 由來는 神話說의 하나인 中國古代의 神農氏가 民間藥의 百草를 嘗味하여 國傳이되어 그後 梁나라에 일으러 陶弘景이가 『本草綱目』을 著書하여 上品, 中品, 下品으로 分類하여 總 365種을 收錄하였는데 大部分의 草本으로 되어있다. 民間藥에 對하여 中國의 例를 들어 보드라도 四川省 成都地方에서 常用되는 藥草가 무려 484種으로 200餘種은 『本草綱目』에 收錄되어 있고 284種은 該書에 記載되어 있지 않으며 『本草綱目』에는 다만 明代以前의 常用된 藥草만 記錄하였다. 그數는 무려 1892種에 達한다. 清代에 超學敏은 『本草綱目拾遺』를 著하였는데 여기에는 『本草綱目』以後 約 200年間의 藥草를 記錄한것이, 921種의 民間藥이 있는것이다. 이와같이 中國에서는 벌써 부터 民間藥을 地方的으로 調查하여 文獻과 對照 或은 參照를 해서 醫療에 常用되고 있다. 本邦에서는 民間藥을 調查하는데 地方的으로 調查를 함이 時急을 要하며 따라서 民間藥은 調查를 하는 데는 一方的으로 非科學의이라고 하여 非難을 받고 있으며 따라서 民間藥에 對하여 等閑視되는 例가 許多하다. 또한 이民間藥은 常用藥과 同名異物도 있고 或은 同物異名도 있으며 治療面に 應用하면 興味를 느끼는 點이 許多하니 이를 하루速이 調查를 하여 文獻으로 集大成하고 아울러 國民保健에 도움이 되었으면 하는點 思料되는 바이다.\n(3) 滋莖(시금치), 계란노란자위, 소고기, 무른배추, 사과, 붉은앵도, 오란다딸기, 완두콩, 감자, 포도, 小麥, 人乳等類를 먹으면 좋다.\n(4) 豚血(돼지피)를 마시면 좋다.\n(5) 重症의 貧血에는 牛, 豚, 羊, 鶏等の 肝臟을 每日 200g씩 程度를 煮해서 다시면 좋다.\n(2) 心 臟 病\n[治 療 法]\n(1) 規那皮六分 茯苓四分 川芎四分 地黃四分 大黃四分 芍藥三分 人蔘三分 柴胡三分 甘草三分 橙皮白朮二分을 粉末을 만들어서 끓는물 一合에다 두번을 浸出 시킨後 그물이 五勺이 되도록 煎湯한것을 一日三回 服用하면 効가 있다.\n(2) 福壽草를 陰乾한 뿌리 一錢五分을 무명주머니에다 넣어 一合의 熱湯에다 45分間 浸出 시킨後 一日三回로 食前으로 分服을 하면 効가 있다.\n(3) 디기타리스의 葉을 乾한것을 煎湯하여 마시면 좋다.\n(4) 松葉(솔잎)을 茶를 만들어 주전자에다 넣고 熱湯을 부어 茶代身 一日五合 程度를 다신다 慢性心臟病에도 約三個月間 服用하면 効가 있다.\n(5) 蒲公英이나 絲爪汁(쑤세미즙)을 名各 煎湯해서 마시면 좋다.\n(6) 繁蘖(별꽃) 한줌에다 옥수수엽 또는 西瓜種子를若干 넣어서 煎湯을 하여 1~3 週間 계속 飲用하면 좋다.\n(7) 鯉, 澤蟹, 田螺, 蝙蝠, 雀等を 잡아서 먹으면 좋다.\n(8) 솔잎 ‘ 검은콩, 石榴皮 등을 一日에 12g씩 煎湯하면 좋다.\n1. 循環器系統疾患\n(1) 貧 血\n(3) 心 臟 性 浮 腫\n[治 療 法]\n(1) 蒲公英(디음들레)의 全草를 煎湯하여 마시면 治療\n[治 療 法]\n* 慶熙大學校 醫科大學 本草學教室\n(1) 옥수수엽을 煎湯해서 마시면 좋다.\n[FOOTER] ( 1 ) 27\n\n=== page 2 ===\n[HEADER] 2-482\n[HEADER] 權五增:民間(藥草)療法에 대하여\n(8) 行基芝의 根莖을 煎湯하여 마시면 피가 깨끗해진다.\n(2) 薏苡仁을 1日에 8-38을 煎湯해서 마신다.\n(9) 柿, 薹, (無 花果). 胡爪, 玉葱, 大蒜, 蒙薹菜, 海草類等を 먹는다.\n(4) 心臟性喘息\n[治療法]\n(1) 車前草,梨,柚子의實을 煎湯해서 마신다.\n(8) 動脈硬化症(中風)\n(2) 蝮蛇,澤蟹,薹,蝮의肉,全魚等を 服用한다.\n[治療法]\n(1) 何首烏를 酒浸했다가 잘같아서 何首烏酒를 만들어 服用한다.\n(5) 高血壓\n[治療法]\n(2) 中風으로 卒倒하였을 境遇에는 몸을 便安하게 하고 冷水를 먹이고 胸과背部를 잘문지럭서 若干 鎮靜 이된後 生薑에다 무우汁을 等分해서 二盞을 먹이는 데 一日 2~3盞을 먹으면 効가있다.\n(1) 蒼朮을 茶를 만들어 食事時에 물럭듯이 한盞씩 1個月間 마시면 좋다.\n(2) 들꽃을 採取하여 粉末을 만들어 温酒에 타서 다시 면 効가 있다.\n(3) 오티나무의 가지나 잎사귀 줄기등을 煎湯해서 마 시면 좋다.\n(3) 薏苡(매물대)를 煎湯하여 마시면 効가있다.\n(4) 高血壓의 豫防으로는 잠을잘자고 精神的으로 休養 을하고 肉體的으로 適當한 運動이 必要하다. 대역 국을 常用하는것이 좋다.\n2. 消化器系統療患\n(1) 食滯及久滯\n(6) 吐 血\n[治療法]\n[治療法]\n(1) 蒼朮5.0 九折草三g 半夏三g의 以上 三種을 細末 하서 一匙씩 温水에 타서 먹으면 神効하다.\n(1) 天門冬의 塊根 煎湯해서 마신다.\n(2) 大蒜의 鱗莖을 煎湯해서 마신다.\n(2) 香附子半斤 山查五錢 蒼朮 厚朴各三錢 木香一錢을 共히 細末해서 一回一匙씩 菓子湯에 吞下하거나 또는 温水로 調下하면 좋다.\n(3) 串柿를 黑燒해서 白沸湯으로 하여 마시런 効가 있 다.\n(4) 青海苔를 採取해서 粉末을 만들어 白沸湯으로하여 마신다.\n(3) 田螺, 鯤, 鰻, 梅子, 大根, 茄子의 帶等を 먹으면 効가있다.\n(5) 昆布<다시마>의 汁을 내어 마신다.\n(4) 龍膽根을 煎湯하면 特히 消化不良에 좋다.\n(6) 白芨을 粉末을 만들어 白沸湯으로 해서 마신다.\n(5) 排草香<방아풀>을 陳皮와 等分해서 煎湯하여 마 시면 좋다.\n(7) 血液의 循環을 잘시키는데 或은 血률 맑게하 는데\n(6) 車前草의 煎汁은 消化不良에 더욱 좋다.\n(7) 찹쌀가루와 소금가루를 1:3 의 比率로 混合하여 복아서 食後에 服用한다.\n[治療法]\n(1) 血을 잘 돌게하는데는 當藥의 根을 煎湯하여 다신 다.\n(2) 嘔 吐\n(2) 紫蘇의 葉을 陰乾해서 煎湯하여 다시런 피가 잘돈 다.\n[治療法]\n(3) 피가 凝滯하여 어깨라든가 손발이 절린내는 일가 루 3割 정도를 생강을 加해서 患部에 붙이던 좋다. 一日二回로 붙인다.\n(1) 排草香의 葉을 煎飲하면 胃을 開하고 止嘔하며 特히 霍亂嘔吐에 効가있다.\n(2) 半夏의 球形의것을 鎮嘔劑로 使用하는데 慢性加答 兒汁 妊娠惡阻症으로 嘔吐할때 効가있다.\n(4) 무우로 세척을 하면 피가잘돌게 된다.\n(3) 배머리(船에酔해서嘔吐하는것) 않는데는 半夏, 陳皮, 茯苓을 等分해서 煎湯하여 마시면 効가 있다.\n(5) 피를 맑게하는데는 紅花 또는 五味子를 煎湯해서 마시면 効가 있다.\n(4) 芹<미나리>의 葉을 濃煎해서 服用하면 小兒의 霍亂吐瀉에 効가있다.\n(6) 黑松의 눈을 따서 煎湯하여 茶代용으로 하여 다시 면 피가 깨끗해진다.\n(5) 或尾根莖을 乾燥해서 煎湯하여 마시면 止吐한다.\n(7) 栢樓根을 煎湯하여 다시면 피가 깨끗해진다.\n[FOOTER] 28 ( 2 )\n\n=== page 3 ===\n[HEADER] 大韓漢医学会報:Vol. 1. No. 5\n[HEADER] 2-483\n(6) 香膏<야오기>의 莖葉을 煎湯하여 마시면 夏節即 處暑以前의 霍亂吐瀉에 効가있다.\n(10) 豚中毒에는 莖根을 水煎服한다.\n(11) 魚肉中毒에는 鳳仙花種子를 煎服한다.\n(12) 魚肉中毒에는 大黃根을 粉末하여 먹으면 좋다.\n(3) 胃酸過多症\n(13) 魚肉中毒에는 羊蹄根<소리쟁이>의 葉을 煮食한다.\n[治療法]\n(1) 呉菜萸一合을 水煎湯하련 신물(酸水)가 나오는데 効가 있다.\n(14) 魚肉中毒에는 大黃根莖을 粉末해서 五一六勺의 湯으로해서 마신다.\n(15) 개고기먹고 滯한데는 오더묵은 수숫대를 煎湯하면 効가있다.\n(4) 胃擴張\n[治療法]\n(16) 개고기먹고 滯한데는 메밀가루를 묽게 粥을 씌워 먹으면 効가있다.\n(1) 望江南을 5~6錢을 3合의 물로 半量이 필요까지 濃煎해서 1日~數回 服用하면 効가 있다.\n(17) 닭고기먹고 滯한데는 東쪽으로 떼은 앵도나무가 지를 煎湯하여 먹는다.\n(2) 韭<부추>잎을 자서 汁을내어 空服에 五匙씩 每日 3回로 約十日間가량 계속服用하면 効가 있다.\n(7) 下 痢\n(5) 酒 滯\n[治療法]\n[治療法]\n(1) 珲달기 열대라든가 或은 根을 煎湯하여 먹으면 赤 痢에 効가있다.\n(1) 葛根一錢, 大黃 甘草各五分을 煎湯해서 다신다.\n(2) 들굴이나 沙糖水의 葛粉을 타럭으면 効가 있다.\n(2) 地膚葉<림싸리잎사귀>의 汁을 먹으면 下痢에 効가 있다.\n(3) 白片豆一個이나 或은 五~七分을 細切하고 良干 葛根各三錢 草豆久等이라든가 또는 그 外에 陳皮 赤 茯苓各二錢 乾干一錢半 黃連 甘草各一錢을 二~三貼 服用한後 入삼二兩 정도를 煎飲한다.\n(3) 川芎根莖을 煎湯하면 腹痛下痢에 効가있다.\n(4) 芍藥根 乾燥해서 煎湯하면 下痢에 効가 있다.\n(5) 石榴花를 採取해서 乾燥한것을 茶劑로해서 服用하면 下痢에 特効가있다.\n(4) 葛根의 根部와 花를 煎湯해서 가시거나 또는 粉末 을 白湯이라 다시련 効가있다.\n(6) 植牛兒의 莖葉根을 煎湯하면 下痢에 一切妙藥으로 効가 있다.\n(5) 珲장어를 酒洗한 슬을 다시련 좋다.\n(6) 水松을 生食하면 좋다.\n(7) 龍牙草의 全草를 煎服하면 下痢及便血에 有効하다\n(7) 秦艽을 煎湯해서 다신다.\n(8) 車前草의 煎汁은 赤痢에 効가있다.\n(9) 黃芪의 根及子實을 煎湯하면 下痢及赤痢에 効가있다.\n(6) 魚肉 滯\n[治療法]\n(10) 車前子を 煎飲하면 下痢에 効가있다.\n(1) 소그기 덕그 滯한리는 “그슴도치” 고기를 전골하듯 하여 먹는다.\n(11) 爪樓仁을 炒해서 煎湯하면 赤白痢를 고친다.\n(12) 土茯苓根을 煎湯하면 下痢에 効가있다.\n(2) 三~四年 묵은 “데주”을 作末하여 百沸湯에 타서 덕으면 牛肉滯의 좋다.\n(13) 胡椒가루 三錢重을 골에 개어 空服에 먹거나 또는 朝飯을 먹지말고 있다가 낮이된後 흰죽 한그릇을 먹으면 痢疾에 効가있다. 특히 小兒痢疾에는 胡椒末 一錢重을 服用하면 効가있다.\n(3) 蓮根節을 깃이기여 汁을 내어먹으면 牛肉滯한데 効가있다.\n(4) 向日葵(허바라기)莖을 煎湯하여 먹으면 牛肉滯에 좋다.\n(14) 泄痢에는 濁酒를 끓이어 간수를 타서마시면 神効 하다.\n(5) 능이버섯을 煎湯해서 服用하면 牛肉滯에 좋다.\n(8) 胃 癌\n(6) 青蛙를 구워서 먹으면 牛肉滯의 좋다.\n(7) 豚中毒에는 酸漿根<파티나구뿌리>을 煎湯한다.\n[治療法]\n(8) 豚中毒에는 새우젓국물을 더움게 대려먹는다.\n(1) 山豆根이나 茄枝꼭지를 煎湯해서 먹는다.\n(9) 豚中毒에는 홍시감 곳감 여러개를 먹는다.\n(2) 白屢菜의 生生한것 五分重과 酒精六分에다 冷浸해\n[FOOTER] ( 3 ) 29\n\n=== page 4 ===\n[HEADER] 2-484\n権五増:民間(藥草)療法에 대하여\n에 收欽劑로서 特効가 있다.\n서 1日數同即五滴~二十滴가량을 服用하면 좋다.\n(6) 植牛兒의 莖葉根을 煎飲하면 腹痛에 一切妙薬으로 좋다.\n(3) 白屈莱의 生生한 일사귀를 壓搾했다가 汁을 만들어 먹으면 神効하다.\n(7) 芍藥根을 煎湯하면 腹痛에 좋다.\n(4) 野蒜根을 말려서 粉末을 만들어 술에타서 먹어도 効가있다.\n(8) 蕭蕾이 꽃길무럽에 莖葉을 採取해서 陰乾하였다가 煎湯하면 腹痛에 効가있다.\n(9) 腹痛\n(9) 邊命草의 莖葉을 煎湯해서 먹으면 健胃도 되고 腹痛에도 좋다.\n[治療法]\n(10) 地檢의 根을 煎湯하면 腸出血로 나타나는 腹痛에 効가있다.\n(1) 竹皮나 茄枝의 帶를 煎湯하여 마신다.\n(2) 五加皮의 根皮나 莖葉을 煎服하면 痃氣腹痛에 効가있다.\n(11) 姬婦가 腹痛이 있을時は 地黄의 生根을 搗汁을 내어 酒에다 마시면 좋다.\n(3) 白頭翁根을 乾燥했다가 煎飲하면 熱性下痢로 나타나는 腹痛에 効가있다.\n(12) 무궁화꽃을 煎湯하거나 苦蓼의 菜實을 煎湯해서 먹어도 좋다.\n(4) 貝衆의 根莖을 乾燥해서 煎飲하면 腹痛에 좋다.\n(5) 龍牙草의 全草를 煎飲하면 便血로 나타나는 腹痛\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 흰색 직사각형 본체 위에 원형 창이 있는 의료 기기를 보여준다. 창 안에는 흐릿한 원형 이미지가 있고, 그 아래에는 작은 원형 부품과 검은색 손잡이가 보인다. 기기는 어두운 배경 위에 놓여 있으며, 문서에서는 해당 기기의 명칭인 '良導絡器'으로 표기되어 있다.\n良導絡器의 特徵 (不問診察器)\n注文處醫文社 서울特別市東大門區回基洞一六番地\n※幣社呈直接購入해율時는二割引함\n4、經穴探知할수있다。\n3、壓痛部位나硬結凝을찾아治療해수있다。\n2、電氣針을加찰수있다一般針의施療보다\n治療經過의過程을각|드上으로볼수있다。\n効力이 強하고 再發性이 없다。\n六腑의 虛實을 判別할 수 있다。\n此器의測定導子를手足十二經絡의代表測定部位에대어나온電流量의數值로서五臟\n診察卡|드二二〇〇枚\n針灸醫學大圖譜\n附良導絡과自律神經誌\n良導絡器價格七〇〇〇원整\n慶熙大學正門 앞\n良導絡器\n[FOOTER] 30 ( 4 )",
+  "restored_original": "民間(藥草)療法에 대하여\n權 五 增*\n가 된다.\n緒 論\n(2) 龍芽草(집신나돌)의 全草를 煎湯하여 마시면 治療가 된다.\n自古로 醫學의 初始는 藥草療法으로 부터 이루어졌으며 藥草療法은 또한 民間藥으로 부터 發端이 된것이다. 民間藥은 醫療에 治療目的으로 常用되는 것은 아니나 未知의 知識部分을 科學이 發達한 今日에 있어서도 그究明하는 바가 困難한것이 많다. 다만 사람의 醫學의 知識이 薄弱한 古代라 現在에도 그調査하여 使用되는 方法이 原始的인 面을 脫皮치 못하는 것이 곧 이 民間藥이다. 藥草의 由來는 神話說의 하나인 中國古代의 神農氏가 民間藥의 百草를 嘗味하여 國傳이되어 그後 梁나라에 일으러 陶弘景이가 『本草綱目』을 著書하여 上品, 中品, 下品으로 分類하여 總 365種을 收錄하였는데 大部分의 草本으로 되어있다. 民間藥에 對하여 中國의 例를 들어 보드라도 四川省 成都地方에서 常用되는 藥草가 무려 484種으로 200餘種은 『本草綱目』에 收錄되어 있고 284種은 該書에 記載되어 있지 않으며 『本草綱目』에는 다만 明代以前의 常用된 藥草만 記錄하였다. 그數는 무려 1892種에 達한다. 清代에 超學敏은 『本草綱目拾遺』를 著하였는데 여기에는 『本草綱目』以後 約 200年間의 藥草를 記錄한것이, 921種의 民間藥이 있는것이다. 이와같이 中國에서는 벌써 부터 民間藥을 地方的으로 調查하여 文獻과 對照 或은 參照를 해서 醫療에 常用되고 있다. 本邦에서는 民間藥을 調查하는데 地方的으로 調查를 함이 時急을 要하며 따라서 民間藥은 調查를 하는 데는 一方的으로 非科學의이라고 하여 非難을 받고 있으며 따라서 民間藥에 對하여 等閑視되는 例가 許多하다. 또한 이民間藥은 常用藥과 同名異物도 있고 或은 同物異名도 있으며 治療面に 應用하면 興味를 느끼는 點이 許多하니 이를 하루速이 調查를 하여 文獻으로 集大成하고 아울러 國民保健에 도움이 되었으면 하는點 思料되는 바이다.\n(3) 滋莖(시금치), 계란노란자위, 소고기, 무른배추, 사과, 붉은앵도, 오란다딸기, 완두콩, 감자, 포도, 小麥, 人乳等類를 먹으면 좋다.\n(4) 豚血(돼지피)를 마시면 좋다.\n(5) 重症의 貧血에는 牛, 豚, 羊, 鶏等の 肝臟을 每日 200g씩 程度를 煮해서 다시면 좋다.\n(2) 心 臟 病\n[治 療 法]\n(1) 規那皮六分 茯苓四分 川芎四分 地黃四分 大黃四分 芍藥三分 人蔘三分 柴胡三分 甘草三分 橙皮白朮二分을 粉末을 만들어서 끓는물 一合에다 두번을 浸出 시킨後 그물이 五勺이 되도록 煎湯한것을 一日三回 服用하면 効가 있다.\n(2) 福壽草를 陰乾한 뿌리 一錢五分을 무명주머니에다 넣어 一合의 熱湯에다 45分間 浸出 시킨後 一日三回로 食前으로 分服을 하면 効가 있다.\n(3) 디기타리스의 葉을 乾한것을 煎湯하여 마시면 좋다.\n(4) 松葉(솔잎)을 茶를 만들어 주전자에다 넣고 熱湯을 부어 茶代身 一日五合 程度를 다신다 慢性心臟病에도 約三個月間 服用하면 効가 있다.\n(5) 蒲公英이나 絲爪汁(쑤세미즙)을 名各 煎湯해서 마시면 좋다.\n(6) 繁蘖(별꽃) 한줌에다 옥수수엽 또는 西瓜種子를若干 넣어서 煎湯을 하여 1~3 週間 계속 飲用하면 좋다.\n(7) 鯉, 澤蟹, 田螺, 蝙蝠, 雀等を 잡아서 먹으면 좋다.\n(8) 솔잎 ‘ 검은콩, 石榴皮 등을 一日에 12g씩 煎湯하면 좋다.\n1. 循環器系統疾患\n(1) 貧 血\n(3) 心 臟 性 浮 腫\n[治 療 法]\n(1) 蒲公英(디음들레)의 全草를 煎湯하여 마시면 治療\n[治 療 法]\n* 慶熙大學校 醫科大學 本草學教室\n(1) 옥수수엽을 煎湯해서 마시면 좋다.\n\n(8) 行基芝의 根莖을 煎湯하여 마시면 피가 깨끗해진다.\n(2) 薏苡仁을 1日에 8-38을 煎湯해서 마신다.\n(9) 柿, 薹, (無 花果). 胡爪, 玉葱, 大蒜, 蒙薹菜, 海草類等を 먹는다.\n(4) 心臟性喘息\n[治療法]\n(1) 車前草,梨,柚子의實을 煎湯해서 마신다.\n(8) 動脈硬化症(中風)\n(2) 蝮蛇,澤蟹,薹,蝮의肉,全魚等を 服用한다.\n[治療法]\n(1) 何首烏를 酒浸했다가 잘같아서 何首烏酒를 만들어 服用한다.\n(5) 高血壓\n[治療法]\n(2) 中風으로 卒倒하였을 境遇에는 몸을 便安하게 하고 冷水를 먹이고 胸과背部를 잘문지럭서 若干 鎮靜 이된後 生薑에다 무우汁을 等分해서 二盞을 먹이는 데 一日 2~3盞을 먹으면 効가있다.\n(1) 蒼朮을 茶를 만들어 食事時에 물럭듯이 한盞씩 1個月間 마시면 좋다.\n(2) 들꽃을 採取하여 粉末을 만들어 温酒에 타서 다시 면 効가 있다.\n(3) 오티나무의 가지나 잎사귀 줄기등을 煎湯해서 마 시면 좋다.\n(3) 薏苡(매물대)를 煎湯하여 마시면 効가있다.\n(4) 高血壓의 豫防으로는 잠을잘자고 精神的으로 休養 을하고 肉體的으로 適當한 運動이 必要하다. 대역 국을 常用하는것이 좋다.\n2. 消化器系統療患\n(1) 食滯及久滯\n(6) 吐 血\n[治療法]\n[治療法]\n(1) 蒼朮5.0 九折草三g 半夏三g의 以上 三種을 細末 하서 一匙씩 温水에 타서 먹으면 神効하다.\n(1) 天門冬의 塊根 煎湯해서 마신다.\n(2) 大蒜의 鱗莖을 煎湯해서 마신다.\n(2) 香附子半斤 山查五錢 蒼朮 厚朴各三錢 木香一錢을 共히 細末해서 一回一匙씩 菓子湯에 吞下하거나 또는 温水로 調下하면 좋다.\n(3) 串柿를 黑燒해서 白沸湯으로 하여 마시런 効가 있 다.\n(4) 青海苔를 採取해서 粉末을 만들어 白沸湯으로하여 마신다.\n(3) 田螺, 鯤, 鰻, 梅子, 大根, 茄子의 帶等を 먹으면 効가있다.\n(5) 昆布<다시마>의 汁을 내어 마신다.\n(4) 龍膽根을 煎湯하면 特히 消化不良에 좋다.\n(6) 白芨을 粉末을 만들어 白沸湯으로 해서 마신다.\n(5) 排草香<방아풀>을 陳皮와 等分해서 煎湯하여 마 시면 좋다.\n(7) 血液의 循環을 잘시키는데 或은 血률 맑게하 는데\n(6) 車前草의 煎汁은 消化不良에 더욱 좋다.\n(7) 찹쌀가루와 소금가루를 1:3 의 比率로 混合하여 복아서 食後에 服用한다.\n[治療法]\n(1) 血을 잘 돌게하는데는 當藥의 根을 煎湯하여 다신 다.\n(2) 嘔 吐\n(2) 紫蘇의 葉을 陰乾해서 煎湯하여 다시런 피가 잘돈 다.\n[治療法]\n(3) 피가 凝滯하여 어깨라든가 손발이 절린내는 일가 루 3割 정도를 생강을 加해서 患部에 붙이던 좋다. 一日二回로 붙인다.\n(1) 排草香의 葉을 煎飲하면 胃을 開하고 止嘔하며 特히 霍亂嘔吐에 効가있다.\n(2) 半夏의 球形의것을 鎮嘔劑로 使用하는데 慢性加答 兒汁 妊娠惡阻症으로 嘔吐할때 効가있다.\n(4) 무우로 세척을 하면 피가잘돌게 된다.\n(3) 배머리(船에酔해서嘔吐하는것) 않는데는 半夏, 陳皮, 茯苓을 等分해서 煎湯하여 마시면 効가 있다.\n(5) 피를 맑게하는데는 紅花 또는 五味子를 煎湯해서 마시면 効가 있다.\n(4) 芹<미나리>의 葉을 濃煎해서 服用하면 小兒의 霍亂吐瀉에 効가있다.\n(6) 黑松의 눈을 따서 煎湯하여 茶代용으로 하여 다시 면 피가 깨끗해진다.\n(5) 或尾根莖을 乾燥해서 煎湯하여 마시면 止吐한다.\n(7) 栢樓根을 煎湯하여 다시면 피가 깨끗해진다.\n\n(6) 香膏<야오기>의 莖葉을 煎湯하여 마시면 夏節即 處暑以前의 霍亂吐瀉에 効가있다.\n(10) 豚中毒에는 莖根을 水煎服한다.\n(11) 魚肉中毒에는 鳳仙花種子를 煎服한다.\n(12) 魚肉中毒에는 大黃根을 粉末하여 먹으면 좋다.\n(3) 胃酸過多症\n(13) 魚肉中毒에는 羊蹄根<소리쟁이>의 葉을 煮食한다.\n[治療法]\n(1) 呉菜萸一合을 水煎湯하련 신물(酸水)가 나오는데 効가 있다.\n(14) 魚肉中毒에는 大黃根莖을 粉末해서 五一六勺의 湯으로해서 마신다.\n(15) 개고기먹고 滯한데는 오더묵은 수숫대를 煎湯하면 効가있다.\n(4) 胃擴張\n[治療法]\n(16) 개고기먹고 滯한데는 메밀가루를 묽게 粥을 씌워 먹으면 効가있다.\n(1) 望江南을 5~6錢을 3合의 물로 半量이 필요까지 濃煎해서 1日~數回 服用하면 効가 있다.\n(17) 닭고기먹고 滯한데는 東쪽으로 떼은 앵도나무가 지를 煎湯하여 먹는다.\n(2) 韭<부추>잎을 자서 汁을내어 空服에 五匙씩 每日 3回로 約十日間가량 계속服用하면 効가 있다.\n(7) 下 痢\n(5) 酒 滯\n[治療法]\n[治療法]\n(1) 珲달기 열대라든가 或은 根을 煎湯하여 먹으면 赤 痢에 効가있다.\n(1) 葛根一錢, 大黃 甘草各五分을 煎湯해서 다신다.\n(2) 들굴이나 沙糖水의 葛粉을 타럭으면 効가 있다.\n(2) 地膚葉<림싸리잎사귀>의 汁을 먹으면 下痢에 効가 있다.\n(3) 白片豆一個이나 或은 五~七分을 細切하고 良干 葛根各三錢 草豆久等이라든가 또는 그 外에 陳皮 赤 茯苓各二錢 乾干一錢半 黃連 甘草各一錢을 二~三貼 服用한後 入삼二兩 정도를 煎飲한다.\n(3) 川芎根莖을 煎湯하면 腹痛下痢에 効가있다.\n(4) 芍藥根 乾燥해서 煎湯하면 下痢에 効가 있다.\n(5) 石榴花를 採取해서 乾燥한것을 茶劑로해서 服用하면 下痢에 特効가있다.\n(4) 葛根의 根部와 花를 煎湯해서 가시거나 또는 粉末 을 白湯이라 다시련 効가있다.\n(6) 植牛兒의 莖葉根을 煎湯하면 下痢에 一切妙藥으로 効가 있다.\n(5) 珲장어를 酒洗한 슬을 다시련 좋다.\n(6) 水松을 生食하면 좋다.\n(7) 龍牙草의 全草를 煎服하면 下痢及便血에 有効하다\n(7) 秦艽을 煎湯해서 다신다.\n(8) 車前草의 煎汁은 赤痢에 効가있다.\n(9) 黃芪의 根及子實을 煎湯하면 下痢及赤痢에 効가있다.\n(6) 魚肉 滯\n[治療法]\n(10) 車前子を 煎飲하면 下痢에 効가있다.\n(1) 소그기 덕그 滯한리는 “그슴도치” 고기를 전골하듯 하여 먹는다.\n(11) 爪樓仁을 炒해서 煎湯하면 赤白痢를 고친다.\n(12) 土茯苓根을 煎湯하면 下痢에 効가있다.\n(2) 三~四年 묵은 “데주”을 作末하여 百沸湯에 타서 덕으면 牛肉滯의 좋다.\n(13) 胡椒가루 三錢重을 골에 개어 空服에 먹거나 또는 朝飯을 먹지말고 있다가 낮이된後 흰죽 한그릇을 먹으면 痢疾에 効가있다. 특히 小兒痢疾에는 胡椒末 一錢重을 服用하면 効가있다.\n(3) 蓮根節을 깃이기여 汁을 내어먹으면 牛肉滯한데 効가있다.\n(4) 向日葵(허바라기)莖을 煎湯하여 먹으면 牛肉滯에 좋다.\n(14) 泄痢에는 濁酒를 끓이어 간수를 타서마시면 神効 하다.\n(5) 능이버섯을 煎湯해서 服用하면 牛肉滯에 좋다.\n(8) 胃 癌\n(6) 青蛙를 구워서 먹으면 牛肉滯의 좋다.\n(7) 豚中毒에는 酸漿根<파티나구뿌리>을 煎湯한다.\n[治療法]\n(8) 豚中毒에는 새우젓국물을 더움게 대려먹는다.\n(1) 山豆根이나 茄枝꼭지를 煎湯해서 먹는다.\n(2) 白屢菜의 生生한것 五分重과 酒精六分에다 冷浸해\n\n権五増:民間(藥草)療法에 대하여\n에 收欽劑로서 特効가 있다.\n서 1日數同即五滴~二十滴가량을 服用하면 좋다.\n(6) 植牛兒의 莖葉根을 煎飲하면 腹痛에 一切妙薬으로 좋다.\n(3) 白屈莱의 生生한 일사귀를 壓搾했다가 汁을 만들어 먹으면 神効하다.\n(7) 芍藥根을 煎湯하면 腹痛에 좋다.\n(4) 野蒜根을 말려서 粉末을 만들어 술에타서 먹어도 効가있다.\n(8) 蕭蕾이 꽃길무럽에 莖葉을 採取해서 陰乾하였다가 煎湯하면 腹痛에 効가있다.\n(9) 腹痛\n(9) 邊命草의 莖葉을 煎湯해서 먹으면 健胃도 되고 腹痛에도 좋다.\n[治療法]\n(10) 地檢의 根을 煎湯하면 腸出血로 나타나는 腹痛에 効가있다.\n(1) 竹皮나 茄枝의 帶를 煎湯하여 마신다.\n(2) 五加皮의 根皮나 莖葉을 煎服하면 痃氣腹痛에 効가있다.\n(11) 姬婦가 腹痛이 있을時は 地黄의 生根을 搗汁을 내어 酒에다 마시면 좋다.\n(3) 白頭翁根을 乾燥했다가 煎飲하면 熱性下痢로 나타나는 腹痛에 効가있다.\n(12) 무궁화꽃을 煎湯하거나 苦蓼의 菜實을 煎湯해서 먹어도 좋다.\n(4) 貝衆의 根莖을 乾燥해서 煎飲하면 腹痛에 좋다.\n(5) 龍牙草의 全草를 煎飲하면 便血로 나타나는 腹痛\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 흰색 직사각형 본체 위에 원형 창이 있는 의료 기기를 보여준다. 창 안에는 흐릿한 원형 이미지가 있고, 그 아래에는 작은 원형 부품과 검은색 손잡이가 보인다. 기기는 어두운 배경 위에 놓여 있으며, 문서에서는 해당 기기의 명칭인 '良導絡器'으로 표기되어 있다.\n良導絡器의 特徵 (不問診察器)\n注文處醫文社 서울特別市東大門區回基洞一六番地\n※幣社呈直接購入해율時는二割引함\n4、經穴探知할수있다。\n3、壓痛部位나硬結凝을찾아治療해수있다。\n2、電氣針을加찰수있다一般針의施療보다\n治療經過의過程을각|드上으로볼수있다。\n効力이 強하고 再發性이 없다。\n六腑의 虛實을 判別할 수 있다。\n此器의測定導子를手足十二經絡의代表測定部位에대어나온電流量의數值로서五臟\n診察卡|드二二〇〇枚\n針灸醫學大圖譜\n附良導絡과自律神經誌\n良導絡器價格七〇〇〇원整\n慶熙大學正門 앞\n良導絡器",
+  "modern_translation": "민간(약초) 요법에 대하여\n권오증*\n\n서론\n예로부터 의학의 시작은 약초 요법에서 비롯되었으며, 약초 요법은 또한 민간약에서 발단된 것이다. 민간약은 치료에 목적으로 상용되는 것은 아니나, 미지의 지식 부분을 과학이 발달한 오늘날에 있어서도 구명하기 어려운 것이 많다. 다만 사람의 의학 지식이 박약한 고대나 현재에도 그 조사하여 사용되는 방법이 원시적인 면을 탈피치 못하는 것이 곧 이 민간약이다. 약초의 유래는 신화설 중 하나인 중국 고대의 신농씨가 민간약의 백초를 맛보아 국전이 되어 그 후 양나라에 이르러 도홍경이 『본초강목』을 저서하여 상품, 중품, 하품으로 분류하여 총 365종을 수록하였는데 대부분은 초본으로 되어 있다. 민간약에 대하여 중국의 예를 들어 보더라도 사천성 성도 지방에서 상용되는 약초가 무려 484종으로 200여 종은 『본초강목』에 수록되어 있고 284종은 해당 책에 기재되어 있지 않으며 『본초강목』에는 다만 명대 이전의 상용된 약초만 기록하였다. 그 수는 무려 1892종에 달한다. 청대에 초학민은 『본초강목습유』를 지었는데 여기에는 『본초강목』 이후 약 200년간의 약초를 기록한 것이 921종의 민간약이 있는 것이다. 이와 같이 중국에서는 벌써부터 민간약을 지방적으로 조사하여 문헌과 대조 혹은 참조를 해서 의료에 상용되고 있다. 본방에서는 민간약을 조사하는데 지방적으로 조사를 함이 시급을 요하며 따라서 민간약은 조사를 하는 데는 일방적으로 비과학적이라고 하여 비난을 받고 있으며 따라서 민간약에 대하여 등한시되는 예가 허다하다. 또한 이 민간약은 상용약과 동명이물도 있고 혹은 동물이명도 있으며 치료면에 응용하면 흥미를 느끼는 점이 허다하니 이를 하루속히 조사를 하여 문헌으로 집대성하고 아울러 국민보건에 도움이 되었으면 하는 점 사료되는 바이다.\n\n1. 순환기 계통 질환\n(1) 빈혈\n[치료법]\n(2) 용아초(집신나돌)의 전초를 전탕하여 마시면 치료가 된다.\n(3) 자경(시금치), 계란 노른자위, 소고기, 무른 배추, 사과, 붉은 앵두, 오란다 딸기, 완두콩, 감자, 포도, 소맥, 인유 등류를 먹으면 좋다.\n(4) 돈혈(돼지 피)를 마시면 좋다.\n(5) 중증의 빈혈에는 소, 돼지, 양, 닭 등의 간장을 매일 200g씩 정도를 삶아서 다시면 좋다.\n\n(2) 심장병\n[치료법]\n(1) 규나피 6푼, 복령 4푼, 천궁 4푼, 지황 4푼, 대황 4푼, 작약 3푼, 인삼 3푼, 시호 3푼, 감초 3푼, 등피 백출 2푼을 분말을 만들어서 끓는 물 1합에 두 번을 침출시킨 후 그 물이 5작이 되도록 전탕한 것을 하루 세 번 복용하면 효가 있다.\n(2) 복수초를 음건한 뿌리 1전 5분을 무명 주머니에 넣어 1합의 열탕에 45분간 침출시킨 후 하루 세 번으로 식전에 분복하면 효가 있다.\n(3) 디기탈리스의 잎을 건조한 것을 전탕하여 마시면 좋다.\n(4) 송엽(솔잎)을 차로 만들어 주전자에 넣고 열탕을 부어 차 대신 하루 5합 정도를 다시면 만성 심장병에도 약 3개월간 복용하면 효가 있다.\n(5) 포공영이나 사조즙(쑤세미 즙)을 각각 전탕해서 마시면 좋다.\n(6) 번얼(별꽃) 한 줌에 옥수수 잎 또는 수박 종자를 약간 넣어서 전탕을 하여 1~3주간 계속 음용하면 좋다.\n(7) 리, 택게, 전라, 편복, 작 등을 잡아서 먹으면 좋다.\n(8) 솔잎, 검은콩, 석류피 등을 하루에 12g씩 전탕하면 좋다.\n\n(3) 심장성 부종\n[치료법]\n(1) 포공영(민들레)의 전초를 전탕하여 마시면 치료\n(2) 옥수수 잎을 전탕해서 마시면 좋다.\n(8) 행기지(행기지)의 뿌리 줄기를 전탕하여 마시면 피가 깨끗해진다.\n(2) 의이인(율무)을 하루에 8~38을 전탕해서 마신다.\n(9) 감, 대(무화과), 호조, 옥파, 대산, 몽대채, 해초류 등을 먹는다.\n\n(4) 심장성 천식\n[치료법]\n(1) 차전초, 배, 유자의 실을 전탕해서 마신다.\n(2) 부사, 택게, 대, 부사의 육, 전어 등을 복용한다.\n\n(5) 고혈압\n[치료법]\n(1) 창출을 차로 만들어 식사시에 물 마시듯이 한 잔씩 1개월간 마시면 좋다.\n(2) 들꽃을 채취하여 분말을 만들어 온주에 타서 다시면 효가 있다.\n(3) 오티나무의 가지나 잎사귀, 줄기 등을 전탕해서 마시면 좋다.\n(3) 의이(율무)를 전탕하여 마시면 효가 있다.\n(4) 고혈압의 예방으로는 잠을 잘 자고 정신적으로 휴식을 하고 육체적으로 적당한 운동이 필요하다. 대역을 상용하는 것이 좋다.\n\n(6) 동맥경화증(중풍)\n[치료법]\n(1) 하수오를 주침했다가 잘 갈아서 하수오주를 만들어 복용한다.\n(2) 중풍으로 졸도하였을 경우에는 몸을 편안하게 하고 냉수를 먹이고 가슴과 등을 잘 문질러서 약간 진정이 된 후 생강에 무즙을 등분해서 두 잔을 먹이는 데 하루 2~3잔을 먹으면 효가 있다.\n\n2. 소화기 계통 질환\n(1) 식체 및 구체\n[치료법]\n(1) 창출 5.0, 구절초 3g, 반하 3g의 이상 세 종을 세말하여 한 숟가락씩 온수에 타서 먹으면 신효하다.\n(2) 향부자 반 근, 산사 5돈, 창출, 후박 각 3돈, 목향 1돈을 함께 세말해서 한 번에 한 숟가락씩 과자탕에 삼키거나 또는 온수로 조하하면 좋다.\n(3) 곶감을 흑소하여 백비탕으로 하여 마시면 효가 있다.\n(4) 청해태를 채취해서 분말을 만들어 백비탕으로 하여 마신다.\n(3) 전라, 곤, 만, 매자, 대근, 가자의 대 등을 먹으면 효가 있다.\n(4) 용담근을 전탕하면 특히 소화불량에 좋다.\n(5) 곤포(다시마)의 즙을 내어 마신다.\n(6) 백급을 분말을 만들어 백비탕으로 하여 마신다.\n(5) 배초향(방아풀)을 진피와 등분해서 전탕하여 마시면 좋다.\n(6) 차전초의 전즙은 소화불량에 더욱 좋다.\n(7) 찹쌀가루와 소금가루를 1:3의 비율로 혼합하여 볶아서 식후에 복용한다.\n\n(7) 하리\n[치료법]\n(1) 훈달기 열대림이나 또는 뿌리를 전탕하여 먹으면 적리에 효가 있다.\n(2) 들굴이나 사당수의 갈분을 타면 효가 있다.\n(2) 지부엽(림싸리 잎사귀)의 즙을 먹으면 하리에 효가 있다.\n(3) 백편두 한 개나 또는 5~7분을 세절하고 양건, 갈근 각 3돈, 초두구 등이라든가 또는 그 외에 진피, 적복령 각 2돈, 건강 1전 반, 황련, 감초 각 1돈을 2~3첩 복용한 후 인삼 2냥 정도를 전음한다.\n(3) 천궁 뿌리 줄기를 전탕하면 복통 하리에 효가 있다.\n(4) 작약 뿌리를 건조해서 전탕하면 하리에 효가 있다.\n(5) 석류화를 채취해서 건조한 것을 차제로 해서 복용하면 하리에 특효가 있다.\n(4) 갈근의 뿌리부와 꽃을 전탕해서 가시거나 또는 분말을 백탕이라 다시면 효가 있다.\n(5) 훈장어를 주세한 슬을 다시면 좋다.\n(6) 수목을 생식하면 좋다.\n(7) 용아초의 전초를 전복하면 하리 및 변혈에 유효하다\n(7) 진구를 전탕해서 다시신다.\n(8) 차전초의 전즙은 적리에 효가 있다.\n(9) 황기의 뿌리 및 자실을 전탕하면 하리 및 적리에 효가 있다.\n(10) 차전자를 전음하면 하리에 효가 있다.\n(11) 조루인을 초해서 전탕하면 적백리를 고친다.\n(12) 토복령 뿌리를 전탕하면 하리에 효가 있다.\n(13) 후추가루 3전중을 골에 개어 공복에 먹거나 또는 조반을 먹지 말고 있다가 낮이 된 후 흰죽 한 그릇을 먹으면 이질에 효가 있다. 특히 소아 이질에는 후추말 1전중을 복용하면 효가 있다.\n(14) 설리에는 탁주를 끓이어 간수를 타서 마시면 신효하다.\n\n(8) 위 확장\n[치료법]\n(1) 망강남을 5~6전을 3합의 물로 반량이 될 때까지 농전해서 하루 수 회 복용하면 효가 있다.\n(2) 구(부추) 잎을 잘라서 즙을 내어 공복에 다섯 숟가락씩 매일 3회로 약 10일간 가량 계속 복용하면 효가 있다.\n\n(9) 위산 과다증\n[치료법]\n(1) 오채유 1합을 수전탕하면 신물(산수)가 나오는데 효가 있다.\n\n(10) 구토\n[치료법]\n(1) 배초향의 잎을 전음하면 위를 열고 지구하며 특히 곽란 구토에 효가 있다.\n(2) 반하의 구형인 것을 진구제로 사용하는데 만성 가답아즙, 임신 악조증으로 구토할 때 효가 있다.\n(3) 배멀미(선에 취해서 구토하는 것) 않는데는 반하, 진피, 복령을 등분해서 전탕하여 마시면 효가 있다.\n(4) 근(미나리)의 잎을 농전해서 복용하면 소아의 곽란토사에 효가 있다.\n(5) 혹미 뿌리 줄기를 건조해서 전탕하여 마시면 지토한다.\n(6) 흑송의 눈을 따서 전탕하여 차 대용으로 다시면 피가 깨끗해진다.\n(7) 백루근을 전탕하여 다시면 피가 깨끗해진다.\n(8) 향고<야오기>의 경엽을 전탕하여 마시면 하절 즉 처서 이전의 곽란토사에 효가 있다.\n\n(11) 토혈\n[치료법]\n(1) 천문동의 괴근을 전탕해서 마신다.\n(2) 대산의 인경을 전탕해서 마신다.\n\n(12) 혈액 순환을 잘시키는데 혹은 혈을 맑게 하는데\n[치료법]\n(1) 혈을 잘 돌게 하는데는 당약의 뿌리를 전탕하여 다시신다.\n(2) 자소의 잎을 음건해서 전탕하여 다시면 피가 잘 돈다.\n(3) 피가 응체하여 어깨라든가 손발이 저린 데는 일가루 3할 정도를 생강을 더해서 환부에 붙이면 좋다. 하루 두 번으로 붙인다.\n(4) 무우로 세척을 하면 피가 잘 돌게 된다.\n(5) 피를 맑게 하는데는 홍화 또는 오미자를 전탕해서 마시면 효가 있다.\n(6) 흑송의 눈을 따서 전탕하여 차 대용으로 다시면 피가 깨끗해진다.\n(7) 백루근을 전탕하여 다시면 피가 깨끗해진다.\n(8) 행기지의 뿌리 줄기를 전탕하여 마시면 피가 깨끗해진다.\n(9) 감, 대(무화과), 호조, 옥파, 대산, 몽대채, 해초류 등을 먹는다.\n\n(13) 어육 체\n[치료법]\n(1) 소고기 체한 데는 \"고슴도치\" 고기를 전골하듯 하여 먹는다.\n(2) 3~4년 묵은 \"데주\"를 작말하여 백비탕에 타서 먹으면 소고기 체에 좋다.\n(3) 연근절을 깃이기여 즙을 내어 먹으면 소고기 체한데 효가 있다.\n(4) 향일규(해바라기) 줄기를 전탕하여 먹으면 소고기 체에 좋다.\n(5) 능이버섯을 전탕해서 복용하면 소고기 체에 좋다.\n(6) 청와를 구워서 먹으면 소고기 체에 좋다.\n(7) 돈 중독에는 산장근<파티나구 뿌리>을 전탕한다.\n(8) 돈 중독에는 새우젓 국물을 따뜻하게 달여 먹는다.\n\n(14) 복통과 관련된 처방들\n[치료법]\n(1) 죽피나 가자의 대를 전탕하여 마신다.\n(2) 오가피의 뿌리 껍질이나 경엽을 전복하면 역기복통에 효가 있다.\n(3) 백두옹 뿌리를 건조했다가 전음하면 열성 하리로 나타나는 복통에 효가 있다.\n(4) 패중의 뿌리 줄기를 건조해서 전음하면 복통에 좋다.\n(5) 용아초의 전초를 전음하면 변혈로 나타나는 복통\n(6) 식우아의 경엽 뿌리를 전음하면 복통에 일체 묘약으로 좋다.\n(7) 백굴래의 생생한 잎사귀를 압착했다가 즙을 만들어 먹으면 신효하다.\n(8) 야산 뿌리를 말려서 분말을 만들어 술에 타서 먹어도 효가 있다.\n(9) 변명초의 경엽을 전탕해서 먹으면 건위도 되고 복통에도 좋다.\n(10) 지검의 뿌리를 전탕하면 장출혈로 나타나는 복통에 효가 있다.\n(11) 희부가 복통이 있을 때는 지황의 생근을 도즙을 내어 주에다 마시면 좋다.\n(12) 무궁화꽃을 전탕하거나 고료의 채실을 전탕해서 먹어도 좋다.\n\n(15) 기타 중독 및 체증\n(10) 돈 중독에는 경근을 수전복한다.\n(11) 어육 중독에는 봉선화 종자를 전복한다.\n(12) 어육 중독에는 대황 뿌리를 분말하여 먹으면 좋다.\n(13) 어육 중독에는 양제근<소리쟁이>의 잎을 자식한다.\n(14) 어육 중독에는 대황 뿌리 줄기를 분말해서 5~6작의 탕으로 해서 마신다.\n(15) 개고기 먹고 체한 데는 오래된 수숫대를 전탕하면 효가 있다.\n(16) 개고기 먹고 체한 데는 메밀가루를 묽게 죽을 쑤어 먹으면 효가 있다.\n(17) 닭고기 먹고 체한 데는 동쪽으로 떼운 앵도나무 가지를 전탕하여 먹는다.\n(5) 주 체\n[치료법]\n(1) 갈근 1전, 대황, 감초 각 5분을 전탕해서 다시신다.\n(5) 훈장어를 주세한 슬을 다시면 좋다.\n\n(16) 위 암\n[치료법]\n(1) 산두근이나 가지 꼭지를 전탕해서 먹는다.\n(2) 백루채의 생생한 것 5분 중과 주정 6분에다 냉침해\n에 수흠제로서 특효가 있다.\n서 하루 수 동 즉 5적~20적 가량을 복용하면 좋다.\n\n* 경희대학교 의과대학 본초학 교실\n\n[광고]\n良導絡器의 특징 (불문진찰기)\n주문처 의문사 서울특별시 동대문구 회기동 16번지\n※ 폐사 직접 구입 시 2할인 함\n1. 六腑의 허실을 판별할 수 있다.\n2. 전기침을 가할 수 있어 일반 침의 시료보다 효력이 강하고 재발성이 없다.\n3. 압통 부위나 경결응을 찾아 치료할 수 있다.\n4. 경혈 탐지할 수 있다.\n5. 치료 경과 과정을 카드 상으로 볼 수 있다.\n진찰 카드 2200매\n침구의학 대도보\n부: 양도체와 자율신경지\n良導絡器 가격 7000원 정\n경희대학교 정문 앞\n良導絡器"
+ },
+ "summary": "이 글은 1966년 권오증이 발표한 민간 약초 요법에 대한 논문으로, 서론에서 민간약의 역사적 유래와 중국 본초강목 등의 문헌적 배경을 소개하며, 한국에서도 지방별 조사가 시급함을 강조한다. 본문은 순환기 계통 질환(빈혈, 심장병, 심장성 부종, 심장성 천식, 고혈압, 동맥경화증)과 소화기 계통 질환(식체, 하리, 위 확장, 위산 과다, 구토, 토혈, 혈액 순환, 어육 체, 복통, 위 암 등)으로 나누어 다양한 민간 치료법을 제시한다. 각 질환별로 약초, 동물성 재료, 식품 등을 활용한 구체적인 복용법과 용량이 나열되어 있으며, 일부는 현대 한의학에서도 참고할 만한 처방들이다. 말미에는 양도체기(良導絡器)라는 의료 기기 광고가 수록되어 있어 당시 한의학계의 실용적 관심을 보여준다. 전체적으로 민간약의 과학적 구명 필요성과 국민 보건 기여를 목적으로 한 저술이다.",
+ "scripts": {
+  "podcast_title": "1966년 민간약초요법 논문 소개",
+  "narration": "1966년 권오증이 발표한 민간약초요법 논문은 민간약의 역사적 유래와 문헌적 배경을 소개합니다. 저자는 중국 본초강목 같은 옛 문헌을 예로 들며 민간약을 지방별로 조사할 필요가 있다고 말합니다. 본문은 순환기 질환과 소화기 질환으로 나누어 다양한 민간 치료법을 나열합니다. 빈혈에는 집신나돌 전초나 돼지 피를 마시고 시금치와 소고기 같은 음식을 권합니다. 심장병에는 규나피와 복령 같은 약재를 가루 내어 끓인 물을 하루 세 번 복용하는 방법이 적혀 있습니다. 고혈압에는 창출을 차로 마시거나 들꽃 분말을 술에 타서 먹는 방법이 나옵니다. 소화기 질환에서는 식체와 하리, 구토, 복통 등에 약초와 동물성 재료를 활용한 구체적인 복용법이 이어집니다. 일부는 현대 한의학에서도 참고할 만한 처방입니다. 말미에는 양도체기라는 의료 기기 광고가 실려 당시 한의학계의 실용적 관심을 보여줍니다. 이 글은 민간약의 과학적 구명 필요성과 국민 보건 기여를 목적으로 한 저술입니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1966년 권오증 선생이 쓴 민간약초요법 논문을 함께 살펴보려고 합니다. 이 글은 어떤 배경에서 나온 걸까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 논문은 민간약의 역사적 유래를 소개하면서 시작합니다. 저자는 의학이 약초 요법에서 비롯되었고 민간약은 민간에서 쓰이던 약에서 출발했다고 말합니다. 중국 본초강목 같은 문헌을 예로 들며 한국에서도 지방별 조사가 시급하다고 강조합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "빈혈이나 심장병에는 어떤 민간 요법이 적혀 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "빈혈에는 집신나돌 전초를 전탕해 마시거나 돼지 피를 마시는 방법이 있습니다. 시금치, 소고기, 사과 같은 음식을 권하기도 하고 중증에는 소나 돼지 간을 매일 200그램 정도 삶아 먹으라고 합니다. 심장병에는 규나피와 복령, 천궁 같은 약재를 가루 내어 끓인 물을 하루 세 번 복용하는 처방이 나옵니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "고혈압이나 동맥경화증에는 어떤 방법이 소개되나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "고혈압에는 창출을 차로 만들어 식사 때 물 마시듯 한 잔씩 한 달간 마시는 방법이 있습니다. 들꽃을 가루 내어 온주에 타서 먹는 방법도 있고 오티나무 가지나 잎을 전탕해 마시는 방법도 적혀 있습니다. 동맥경화증에는 하수오를 주침했다가 갈아 하수오주를 만들어 복용하는 방법이 나옵니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "소화기 질환 쪽도 궁금합니다. 식체나 하리에는 어떤 처방이 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "식체에는 창출과 구절초, 반하를 가루 내어 한 숟가락씩 온수에 타서 먹는 방법이 신효하다고 적힙니다. 하리에는 훈달기 열대림이나 뿌리를 전탕해 먹거나 지부엽 즙을 마시는 방법이 있습니다. 백편두와 갈근, 진피, 적복령 등을 조합해 복용한 뒤 인삼을 전음하는 방법도 소개됩니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "구토나 토혈, 혈액 순환을 돕는 방법도 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "구토에는 배초향 잎을 전음하거나 반하와 진피, 복령을 등분해 전탕해 마시는 방법이 있습니다. 토혈에는 천문동의 괴근이나 대산의 인경을 전탕해 마시는 방법이 나옵니다. 혈액 순환을 돕는 방법으로는 당약 뿌리나 자소 잎을 전탕해 마시거나 홍화, 오미자를 전탕해 마시는 방법이 적혀 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 설명을 들으니 1966년 당시 민간약에 대한 관심과 조사 필요성이 잘 느껴집니다. 마지막으로 정리해주신다면요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "이 논문은 민간약을 일방적으로 비과학적이라고 비난하거나 등한시하는 풍토를 경계하며 지방별 조사와 문헌 집대성의 필요성을 말합니다. 국민 보건에 도움이 되도록 민간약을 과학적으로 구명하자는 목적을 담고 있어 오늘날에도 참고할 만한 저술입니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1966년 권오증 선생이 쓴 민간약초요법 논문을 함께 살펴보려고 합니다. 이 글은 어떤 배경에서 나온 걸까요?\n\n전문가: 이 논문은 민간약의 역사적 유래를 소개하면서 시작합니다. 저자는 의학이 약초 요법에서 비롯되었고 민간약은 민간에서 쓰이던 약에서 출발했다고 말합니다. 중국 본초강목 같은 문헌을 예로 들며 한국에서도 지방별 조사가 시급하다고 강조합니다.\n\n진행자: 빈혈이나 심장병에는 어떤 민간 요법이 적혀 있나요?\n\n전문가: 빈혈에는 집신나돌 전초를 전탕해 마시거나 돼지 피를 마시는 방법이 있습니다. 시금치, 소고기, 사과 같은 음식을 권하기도 하고 중증에는 소나 돼지 간을 매일 200그램 정도 삶아 먹으라고 합니다. 심장병에는 규나피와 복령, 천궁 같은 약재를 가루 내어 끓인 물을 하루 세 번 복용하는 처방이 나옵니다.\n\n진행자: 고혈압이나 동맥경화증에는 어떤 방법이 소개되나요?\n\n전문가: 고혈압에는 창출을 차로 만들어 식사 때 물 마시듯 한 잔씩 한 달간 마시는 방법이 있습니다. 들꽃을 가루 내어 온주에 타서 먹는 방법도 있고 오티나무 가지나 잎을 전탕해 마시는 방법도 적혀 있습니다. 동맥경화증에는 하수오를 주침했다가 갈아 하수오주를 만들어 복용하는 방법이 나옵니다.\n\n진행자: 소화기 질환 쪽도 궁금합니다. 식체나 하리에는 어떤 처방이 있나요?\n\n전문가: 식체에는 창출과 구절초, 반하를 가루 내어 한 숟가락씩 온수에 타서 먹는 방법이 신효하다고 적힙니다. 하리에는 훈달기 열대림이나 뿌리를 전탕해 먹거나 지부엽 즙을 마시는 방법이 있습니다. 백편두와 갈근, 진피, 적복령 등을 조합해 복용한 뒤 인삼을 전음하는 방법도 소개됩니다.\n\n진행자: 구토나 토혈, 혈액 순환을 돕는 방법도 있나요?\n\n전문가: 구토에는 배초향 잎을 전음하거나 반하와 진피, 복령을 등분해 전탕해 마시는 방법이 있습니다. 토혈에는 천문동의 괴근이나 대산의 인경을 전탕해 마시는 방법이 나옵니다. 혈액 순환을 돕는 방법으로는 당약 뿌리나 자소 잎을 전탕해 마시거나 홍화, 오미자를 전탕해 마시는 방법이 적혀 있습니다.\n\n진행자: 오늘 설명을 들으니 1966년 당시 민간약에 대한 관심과 조사 필요성이 잘 느껴집니다. 마지막으로 정리해주신다면요?\n\n전문가: 이 논문은 민간약을 일방적으로 비과학적이라고 비난하거나 등한시하는 풍토를 경계하며 지방별 조사와 문헌 집대성의 필요성을 말합니다. 국민 보건에 도움이 되도록 민간약을 과학적으로 구명하자는 목적을 담고 있어 오늘날에도 참고할 만한 저술입니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1966_4_7_424_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 73.58,
+   "bytes": 441741,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1966_4_7_424_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 12,
+   "gap_sec": 0.35,
+   "duration_sec": 180.82,
+   "bytes": 1085133,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "龍芽草(집신나돌)",
+   "corrected": "龍芽草(집신나물)",
+   "reason": "식물명 판독 교정"
+  },
+  {
+   "ocr": "그後",
+   "corrected": "그後",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "일으러",
+   "corrected": "이르러",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "著書하여",
+   "corrected": "著書하여",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "收錄하였는데",
+   "corrected": "收錄하였는데",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "草本으로",
+   "corrected": "草本으로",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "常用되는",
+   "corrected": "常用되는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "記錄하였다",
+   "corrected": "記錄하였다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "達한다",
+   "corrected": "達한다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "著하였는데",
+   "corrected": "著하였는데",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "記錄한것이",
+   "corrected": "記錄한 것이",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "있는것이다",
+   "corrected": "있는 것이다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "調查하여",
+   "corrected": "調査하여",
+   "reason": "한자 표기 정리"
+  },
+  {
+   "ocr": "對照",
+   "corrected": "對照",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "參照를",
+   "corrected": "參照를",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "常用되고",
+   "corrected": "常用되고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "調查하는데",
+   "corrected": "調査하는데",
+   "reason": "한자 표기 정리"
+  },
+  {
+   "ocr": "調查를",
+   "corrected": "調査를",
+   "reason": "한자 표기 정리"
+  },
+  {
+   "ocr": "時急을",
+   "corrected": "時急을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "要하며",
+   "corrected": "要하며",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "調查를",
+   "corrected": "調査를",
+   "reason": "한자 표기 정리"
+  },
+  {
+   "ocr": "非科學의이라고",
+   "corrected": "非科學的이라고",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "非難을",
+   "corrected": "非難을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "等閑視되는",
+   "corrected": "等閑視되는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "許多하다",
+   "corrected": "許多하다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "同名異物도",
+   "corrected": "同名異物도",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "同物異名도",
+   "corrected": "同物異名도",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "興味를",
+   "corrected": "興味를",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "許多하니",
+   "corrected": "許多하니",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "速이",
+   "corrected": "速히",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "調查를",
+   "corrected": "調査를",
+   "reason": "한자 표기 정리"
+  },
+  {
+   "ocr": "集大成하고",
+   "corrected": "集大成하고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "國民保健에",
+   "corrected": "國民保健에",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "思料되는",
+   "corrected": "思料되는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "滋莖(시금치)",
+   "corrected": "莖(줄기)類(시금치)",
+   "reason": "문맥상 약재 분류 교정 추정"
+  },
+  {
+   "ocr": "계란노란자위",
+   "corrected": "계란 노란자위",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "무른배추",
+   "corrected": "무른 배추",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "붉은앵도",
+   "corrected": "붉은 앵도",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "오란다딸기",
+   "corrected": "오란다 딸기",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "완두콩",
+   "corrected": "완두콩",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "小麥, 人乳等類",
+   "corrected": "小麥, 人乳等類",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "豚血(돼지피)를",
+   "corrected": "豚血(돼지피)를",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "牛, 豚, 羊, 鶏等の",
+   "corrected": "牛, 豚, 羊, 鶏等の",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "肝臟을",
+   "corrected": "肝臟을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "每日",
+   "corrected": "每日",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "煮해서",
+   "corrected": "煮해서",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "다시면",
+   "corrected": "다시면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "心 臟 病",
+   "corrected": "心臟病",
+   "reason": "제목 표기 정리"
+  },
+  {
+   "ocr": "規那皮六分",
+   "corrected": "規那皮六分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "茯苓四分",
+   "corrected": "茯苓四分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "川芎四分",
+   "corrected": "川芎四分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "地黃四分",
+   "corrected": "地黃四分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "大黃四分",
+   "corrected": "大黃四分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "芍藥三分",
+   "corrected": "芍藥三分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "人蔘三分",
+   "corrected": "人蔘三分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "柴胡三分",
+   "corrected": "柴胡三分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "甘草三分",
+   "corrected": "甘草三分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "橙皮白朮二分",
+   "corrected": "橙皮白朮二分",
+   "reason": "처방 표기 정리"
+  },
+  {
+   "ocr": "粉末을",
+   "corrected": "粉末을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "끓는물",
+   "corrected": "끓는 물",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一合에다",
+   "corrected": "一合에다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "두번을",
+   "corrected": "두 번을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "浸出",
+   "corrected": "浸出",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "시킨後",
+   "corrected": "시킨 後",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "그물이",
+   "corrected": "그 물이",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "五勺이",
+   "corrected": "五勺이",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "되도록",
+   "corrected": "되도록",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "煎湯한것을",
+   "corrected": "煎湯한 것을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一日三回",
+   "corrected": "一日三回",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "服用하면",
+   "corrected": "服用하면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "効가",
+   "corrected": "効가",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "福壽草를",
+   "corrected": "福壽草를",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "陰乾한",
+   "corrected": "陰乾한",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "뿌리",
+   "corrected": "뿌리",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一錢五分을",
+   "corrected": "一錢五分을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "무명주머니에다",
+   "corrected": "무명 주머니에다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一合의",
+   "corrected": "一合의",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "熱湯에다",
+   "corrected": "熱湯에다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "45分間",
+   "corrected": "45分間",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "浸出",
+   "corrected": "浸出",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "시킨後",
+   "corrected": "시킨 後",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一日三回로",
+   "corrected": "一日三回로",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "食前으로",
+   "corrected": "食前으로",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "分服을",
+   "corrected": "分服을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "하면",
+   "corrected": "하면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "効가",
+   "corrected": "効가",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "디기타리스의",
+   "corrected": "디기타리스의",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "葉을",
+   "corrected": "葉을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "乾한것을",
+   "corrected": "乾한 것을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "煎湯하여",
+   "corrected": "煎湯하여",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "마시면",
+   "corrected": "마시면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "松葉(솔잎)을",
+   "corrected": "松葉(솔잎)을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "茶를",
+   "corrected": "茶를",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "만들어",
+   "corrected": "만들어",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "주전자에다",
+   "corrected": "주전자에다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "넣고",
+   "corrected": "넣고",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "熱湯을",
+   "corrected": "熱湯을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "부어",
+   "corrected": "부어",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "茶代身",
+   "corrected": "茶代身",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一日五合",
+   "corrected": "一日五合",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "程度를",
+   "corrected": "程度를",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "다신다",
+   "corrected": "다신다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "慢性心臟病에도",
+   "corrected": "慢性心臟病에도",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "約三個月間",
+   "corrected": "約三個月間",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "服用하면",
+   "corrected": "服用하면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "効가",
+   "corrected": "効가",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "蒲公英이나",
+   "corrected": "蒲公英이나",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "絲爪汁(쑤세미즙)을",
+   "corrected": "絲爪汁(쑤세미즙)을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "名各",
+   "corrected": "各各",
+   "reason": "오탈자 교정 추정"
+  },
+  {
+   "ocr": "煎湯해서",
+   "corrected": "煎湯해서",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "마시면",
+   "corrected": "마시면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "繁蘖(별꽃)",
+   "corrected": "繁蘖(별꽃)",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "한줌에다",
+   "corrected": "한 줌에다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "옥수수엽",
+   "corrected": "옥수수엽",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "또는",
+   "corrected": "또는",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "西瓜種子를若干",
+   "corrected": "西瓜種子를 若干",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "넣어서",
+   "corrected": "넣어서",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "煎湯을",
+   "corrected": "煎湯을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "하여",
+   "corrected": "하여",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "1~3",
+   "corrected": "1~3",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "週間",
+   "corrected": "週間",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "계속",
+   "corrected": "계속",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "飲用하면",
+   "corrected": "飲用하면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "좋다",
+   "corrected": "좋다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "鯉, 澤蟹, 田螺, 蝙蝠, 雀等を",
+   "corrected": "鯉, 澤蟹, 田螺, 蝙蝠, 雀等を",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "잡아서",
+   "corrected": "잡아서",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "먹으면",
+   "corrected": "먹으면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "좋다",
+   "corrected": "좋다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "솔잎",
+   "corrected": "솔잎",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "‘",
+   "corrected": "‘",
+   "reason": "문장부호 정리"
+  },
+  {
+   "ocr": "검은콩",
+   "corrected": "검은콩",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "石榴皮",
+   "corrected": "石榴皮",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "등을",
+   "corrected": "등을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "一日에",
+   "corrected": "一日에",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "12g씩",
+   "corrected": "12g씩",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "煎湯하면",
+   "corrected": "煎湯하면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "좋다",
+   "corrected": "좋다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "循環器系統疾患",
+   "corrected": "循環器系統疾患",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "貧 血",
+   "corrected": "貧血",
+   "reason": "제목 표기 정리"
+  },
+  {
+   "ocr": "心 臟 性 浮 腫",
+   "corrected": "心臟性浮腫",
+   "reason": "제목 표기 정리"
+  },
+  {
+   "ocr": "蒲公英(디음들레)의",
+   "corrected": "蒲公英(디음들레)의",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "全草를",
+   "corrected": "全草를",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "煎湯하여",
+   "corrected": "煎湯하여",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "마시면",
+   "corrected": "마시면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "治療",
+   "corrected": "治療",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "慶熙大學校",
+   "corrected": "慶熙大學校",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "醫科大學",
+   "corrected": "醫科大學",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "本草學教室",
+   "corrected": "本草學教室",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "옥수수엽을",
+   "corrected": "옥수수엽을",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "煎湯해서",
+   "corrected": "煎湯해서",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "마시면",
+   "corrected": "마시면",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "좋다",
+   "corrected": "좋다",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "잘같아서",
+   "corrected": "잘같아서(잘 담가서/잘 걸러서 등 판독 불명) → 원문 유지, 판독 불명 표시 권장",
+   "reason": "문맥상 酒浸 후 처리 과정이 불분명하여 판독 불명으로 남김"
+  },
+  {
+   "ocr": "잘문지럭서",
+   "corrected": "잘문질러서(문질러서)",
+   "reason": "문맥상 '문지르다'의 활용형으로 교정"
+  },
+  {
+   "ocr": "물럭듯이",
+   "corrected": "물럭듯이(물 마시듯/물처럼 등 판독 불명) → 원문 유지, 판독 불명 표시 권장",
+   "reason": "문맥상 '물 마시듯' 등으로 추정되나 원문 그대로 유지"
+  },
+  {
+   "ocr": "마 시면",
+   "corrected": "마시면",
+   "reason": "띄어쓰기 오류로 보아 붙여 씀"
+  },
+  {
+   "ocr": "다시 면",
+   "corrected": "다시면(다시면)",
+   "reason": "띄어쓰기 오류로 보아 붙여 씀"
+  },
+  {
+   "ocr": "다시런",
+   "corrected": "다시면(다시면)",
+   "reason": "문맥상 '다시면'의 오기로 추정"
+  },
+  {
+   "ocr": "다신 다",
+   "corrected": "다신다(다신다)",
+   "reason": "띄어쓰기 오류로 보아 붙여 씀"
+  },
+  {
+   "ocr": "잘돈 다",
+   "corrected": "잘돈다(잘돈다)",
+   "reason": "띄어쓰기 오류로 보아 붙여 씀"
+  },
+  {
+   "ocr": "절린내는",
+   "corrected": "절린내는(저린내는/절린내는 등 판독 불명) → 원문 유지, 판독 불명 표시 권장",
+   "reason": "문맥상 '저리다' 관련 표현으로 추정되나 원문 그대로 유지"
+  },
+  {
+   "ocr": "일가 루",
+   "corrected": "일가루(일가루)",
+   "reason": "띄어쓰기 오류로 보아 붙여 씀"
+  },
+  {
+   "ocr": "붙이던",
+   "corrected": "붙이면(붙이면)",
+   "reason": "문맥상 '붙이면'의 오기로 추정"
+  },
+  {
+   "ocr": "마시런",
+   "corrected": "마시면(마시면)",
+   "reason": "문맥상 '마시면'의 오기로 추정"
+  },
+  {
+   "ocr": "있 다",
+   "corrected": "있다",
+   "reason": "띄어쓰기 오류로 보아 붙여 씀"
+  },
+  {
+   "ocr": "마 시면",
+   "corrected": "마시면",
+   "reason": "띄어쓰기 오류로 보아 붙여 씀(반복 항목)"
+  },
+  {
+   "ocr": "血률",
+   "corrected": "血을(혈을)",
+   "reason": "문맥상 '血을'의 오기로 추정"
+  },
+  {
+   "ocr": "하 는데",
+   "corrected": "하는데",
+   "reason": "띄어쓰기 오류로 보아 붙여 씀"
+  },
+  {
+   "ocr": "복아서",
+   "corrected": "볶아서(볶아서)",
+   "reason": "문맥상 '볶다'의 활용형으로 교정"
+  },
+  {
+   "ocr": "吐 血",
+   "corrected": "吐血",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "細末 하서",
+   "corrected": "細末하여(細末하여)",
+   "reason": "문맥상 '細末하다'의 활용형으로 교정"
+  },
+  {
+   "ocr": "或尾根莖",
+   "corrected": "或尾根莖(或尾根莖) → 판독 불명, 원문 유지",
+   "reason": "약재명 판독이 불분명하여 원문 유지"
+  },
+  {
+   "ocr": "오티나무",
+   "corrected": "오티나무(오티나무) → 판독 불명, 원문 유지",
+   "reason": "식물명 판독이 불분명하여 원문 유지"
+  },
+  {
+   "ocr": "매물대",
+   "corrected": "매물대(매물대) → 판독 불명, 원문 유지",
+   "reason": "약재명 판독이 불분명하여 원문 유지"
+  },
+  {
+   "ocr": "대역 국",
+   "corrected": "대역 국(대역 국) → 판독 불명, 원문 유지",
+   "reason": "문맥상 의미가 불분명하여 원문 유지"
+  },
+  {
+   "ocr": "九折草",
+   "corrected": "九折草(구절초) → 원문 유지, 판독 확인 권장",
+   "reason": "약재명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "山查",
+   "corrected": "山查(산사) → 원문 유지, 판독 확인 권장",
+   "reason": "약재명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "昆布<다시마>",
+   "corrected": "昆布<다시마> → 원문 유지",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "排草香<방아풀>",
+   "corrected": "排草香<방아풀> → 원문 유지",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "芹<미나리>",
+   "corrected": "芹<미나리> → 원문 유지",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "加答 兒汁",
+   "corrected": "加答兒汁(가답아즙/가답아즙 등 판독 불명) → 원문 유지, 판독 불명 표시 권장",
+   "reason": "문맥상 의미가 불분명하여 원문 유지"
+  },
+  {
+   "ocr": "배머리(船에酔해서嘔吐하는것)",
+   "corrected": "배머리(船에酔해서嘔吐하는것) → 원문 유지",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "黑松의 눈",
+   "corrected": "黑松의 눈(黑松의 눈) → 원문 유지",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "栢樓根",
+   "corrected": "栢樓根(백루근) → 원문 유지, 판독 확인 권장",
+   "reason": "약재명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "或尾根莖",
+   "corrected": "或尾根莖(혹미근경 등 판독 불명) → 원문 유지",
+   "reason": "약재명 판독이 불분명하여 원문 유지"
+  },
+  {
+   "ocr": "無 花果",
+   "corrected": "無花果(무화과)",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "胡爪",
+   "corrected": "胡爪(호조) → 원문 유지, 판독 확인 권장",
+   "reason": "식물명/약재명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "玉葱",
+   "corrected": "玉葱(옥총/양파 등) → 원문 유지, 판독 확인 권장",
+   "reason": "식물명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "蒙薹菜",
+   "corrected": "蒙薹菜(몽퇴채) → 원문 유지, 판독 확인 권장",
+   "reason": "식물명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "全魚",
+   "corrected": "全魚(전어) → 원문 유지, 판독 확인 권장",
+   "reason": "어류명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "串柿",
+   "corrected": "串柿(관시) → 원문 유지, 판독 확인 권장",
+   "reason": "약재/식품명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "白芨",
+   "corrected": "白芨(백급) → 원문 유지, 판독 확인 권장",
+   "reason": "약재명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "當藥",
+   "corrected": "當藥(당약) → 원문 유지, 판독 확인 권장",
+   "reason": "약재명으로 보이나 판독 확인 필요"
+  },
+  {
+   "ocr": "하련",
+   "corrected": "하여",
+   "reason": "문맥상 '煎湯하여'의 오기로 판단"
+  },
+  {
+   "ocr": "오더묵은",
+   "corrected": "오디묵은",
+   "reason": "민간용어 '오디묵은'으로 추정"
+  },
+  {
+   "ocr": "필요까지",
+   "corrected": "될 때까지",
+   "reason": "문맥상 '半量이 될 때까지'의 오기"
+  },
+  {
+   "ocr": "떼은",
+   "corrected": "딴",
+   "reason": "문맥상 '딴'의 오기"
+  },
+  {
+   "ocr": "앵도나무가 지를",
+   "corrected": "앵도나무 가지를",
+   "reason": "문맥상 '가지를'의 오기"
+  },
+  {
+   "ocr": "자서",
+   "corrected": "짜서",
+   "reason": "문맥상 '짜서'의 오기"
+  },
+  {
+   "ocr": "五匙",
+   "corrected": "五匙(숟가락)",
+   "reason": "단위 표기 보완"
+  },
+  {
+   "ocr": "下 痢",
+   "corrected": "下痢",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "酒 滯",
+   "corrected": "酒滯",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "珲달기",
+   "corrected": "珲달기[?]",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "赤 痢",
+   "corrected": "赤痢",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "다신다",
+   "corrected": "달여 마신다",
+   "reason": "문맥상 '달여 마신다'의 오기"
+  },
+  {
+   "ocr": "들굴이나",
+   "corrected": "들꿀이나",
+   "reason": "문맥상 '들꿀'의 오기"
+  },
+  {
+   "ocr": "타럭으면",
+   "corrected": "타 먹으면",
+   "reason": "문맥상 '타 먹으면'의 오기"
+  },
+  {
+   "ocr": "림싸리잎사귀",
+   "corrected": "임싸리잎사귀",
+   "reason": "표기 교정"
+  },
+  {
+   "ocr": "良干",
+   "corrected": "良薑",
+   "reason": "문맥상 '良薑(생강)'의 오기"
+  },
+  {
+   "ocr": "乾干",
+   "corrected": "乾薑",
+   "reason": "문맥상 '乾薑'의 오기"
+  },
+  {
+   "ocr": "入삼二兩",
+   "corrected": "入蔘二兩",
+   "reason": "문맥상 '入蔘'의 오기"
+  },
+  {
+   "ocr": "가시거나",
+   "corrected": "마시거나",
+   "reason": "문맥상 '마시거나'의 오기"
+  },
+  {
+   "ocr": "다시련",
+   "corrected": "달여 마시면",
+   "reason": "문맥상 '달여 마시면'의 오기"
+  },
+  {
+   "ocr": "植牛兒",
+   "corrected": "植牛兒[?]",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "一切妙藥으로",
+   "corrected": "一切妙藥으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "珲장어",
+   "corrected": "珲장어[?]",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "슬을",
+   "corrected": "술을",
+   "reason": "문맥상 '술을'의 오기"
+  },
+  {
+   "ocr": "다시련",
+   "corrected": "달여 마시면",
+   "reason": "문맥상 '달여 마시면'의 오기"
+  },
+  {
+   "ocr": "有效하다",
+   "corrected": "有効하다",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "다신다",
+   "corrected": "달여 마신다",
+   "reason": "문맥상 '달여 마신다'의 오기"
+  },
+  {
+   "ocr": "소그기 덕그",
+   "corrected": "소고기 덕(체)한",
+   "reason": "문맥상 교정"
+  },
+  {
+   "ocr": "그슴도치",
+   "corrected": "고슴도치",
+   "reason": "문맥상 '고슴도치'의 오기"
+  },
+  {
+   "ocr": "덕으면",
+   "corrected": "먹으면",
+   "reason": "문맥상 '먹으면'의 오기"
+  },
+  {
+   "ocr": "깃이기여",
+   "corrected": "짓이겨",
+   "reason": "문맥상 '짓이겨'의 오기"
+  },
+  {
+   "ocr": "허바라기",
+   "corrected": "해바라기",
+   "reason": "문맥상 '해바라기'의 오기"
+  },
+  {
+   "ocr": "더움게",
+   "corrected": "더운",
+   "reason": "문맥상 '더운'의 오기"
+  },
+  {
+   "ocr": "대려먹는다",
+   "corrected": "달여 먹는다",
+   "reason": "문맥상 '달여 먹는다'의 오기"
+  },
+  {
+   "ocr": "白屢菜",
+   "corrected": "白屢菜[?]",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "生生한것",
+   "corrected": "生生한 것",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "收欽劑",
+   "corrected": "收斂劑",
+   "reason": "한의학 문맥상 수렴제(收斂劑)가 타당"
+  },
+  {
+   "ocr": "一日數同即",
+   "corrected": "1日數滴(즉)",
+   "reason": "문맥상 '1일 수 방울(즉)'로 판독, '同'은 '滴'의 오독 가능성"
+  },
+  {
+   "ocr": "植牛兒",
+   "corrected": "植牛兒(식물명, 판독 유지)",
+   "reason": "식물명 추정이나 확실치 않아 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "白屈莱",
+   "corrected": "白屈莱(백굴채, 白屈菜 가능성)",
+   "reason": "식물명 표기, '白屈菜'일 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "生生한 일사귀",
+   "corrected": "生生한 잎사귀",
+   "reason": "'일사귀'는 '잎사귀'의 오기로 보임"
+  },
+  {
+   "ocr": "神効",
+   "corrected": "神効(神效)",
+   "reason": "한의학 문맥상 '神效'가 일반적이나 원문 표기 유지, 의미상 동일"
+  },
+  {
+   "ocr": "蕭蕾이 꽃길무럽에",
+   "corrected": "蕭蕾이 꽃길무럽에(판독 불명)",
+   "reason": "식물명·부위 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "邊命草",
+   "corrected": "邊命草(식물명, 판독 유지)",
+   "reason": "식물명 추정이나 확실치 않아 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "地檢",
+   "corrected": "地檢(식물명, 地錦 가능성)",
+   "reason": "식물명 추정, '地錦'일 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "腸出血",
+   "corrected": "腸出血",
+   "reason": "원문 '腸出衞'는 '腸出血'의 오기로 판단"
+  },
+  {
+   "ocr": "茄枝의 帶",
+   "corrected": "茄枝의 帶(판독 불명)",
+   "reason": "'茄枝의 帶' 의미 불명, 원문 유지"
+  },
+  {
+   "ocr": "痃氣腹痛",
+   "corrected": "痃氣腹痛(懸氣腹痛 가능성)",
+   "reason": "한의학 용어, '懸氣'일 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "姬婦",
+   "corrected": "姬婦(판독 불명)",
+   "reason": "의미 불명, 원문 유지"
+  },
+  {
+   "ocr": "搗汁",
+   "corrected": "搗汁(찧어 즙)",
+   "reason": "문맥상 타당, 원문 유지"
+  },
+  {
+   "ocr": "貝衆",
+   "corrected": "貝衆(식물명, 貝母 가능성)",
+   "reason": "식물명 추정, '貝母'일 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "加찰",
+   "corrected": "加찰(加刺 가능성)",
+   "reason": "'加刺'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "각|드上",
+   "corrected": "각|드上(카드上 가능성)",
+   "reason": "'카드上'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "硬結凝",
+   "corrected": "硬結凝(硬結塊 가능성)",
+   "reason": "'硬結塊'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "注文處醫文社",
+   "corrected": "注文處醫文社(판독 유지)",
+   "reason": "출판사명 추정, 원문 유지"
+  },
+  {
+   "ocr": "幣社呈直接購入해율時는二割引함",
+   "corrected": "幣社呈直接購入해율時는二割引함(판독 불명)",
+   "reason": "문장 판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "診察卡|드二二〇〇枚",
+   "corrected": "診察卡|드二二〇〇枚(카드 2200枚 가능성)",
+   "reason": "'卡|드'는 '카드'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "五臟",
+   "corrected": "五臟",
+   "reason": "원문 유지, 문맥상 타당"
+  },
+  {
+   "ocr": "七〇〇〇원整",
+   "corrected": "七〇〇〇원整",
+   "reason": "원문 유지, 가격 표기"
+  },
+  {
+   "ocr": "30 ( 4 )",
+   "corrected": "30 ( 4 )",
+   "reason": "원문 유지, 페이지 표기"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 제목부",
+   "issue": "『本草綱目』은 明代 李時珍 저술인데 陶弘景이 著書했다고 되어 있어 사실 관계 확인 필요. 陶弘景은 『本草經集注』 저자임.",
+   "detail": "中國古代 陶弘景이가 『本草綱目』을 著書하여 부분"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "『本草綱目』收錄 365種, 四川省 成都 484種, 明代以前 1892種, 清代 超學敏 『本草綱目拾遺』 921種 등 수치의 출처·정확성 확인 필요.",
+   "detail": "數値 관련 문장 전반"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "超學敏은 趙學敏의 오기로 보임. 『本草綱目拾遺』 저자 표기 확인 필요.",
+   "detail": "清代에 超學敏은 『本草綱目拾遺』를 著하였는데"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "집신나돌 → 집신나물(龍芽草) 판독 교정했으나 원문 표기 확인 필요.",
+   "detail": "(2) 龍芽草(집신나돌)"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "滋莖(시금치) 표기가 어색함. 莖類 또는 다른 약재명 가능성. 원문 대조 필요.",
+   "detail": "(3) 滋莖(시금치)"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "오란다딸기(橙?) 등 외래어·식물명 판독 확인 필요.",
+   "detail": "오란다딸기"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "規那皮六分 등 처방 약재명과 분량 표기가 붙어 있어 판독·구분 확인 필요.",
+   "detail": "(1) 規那皮六分 茯苓四分 … 橙皮白朮二分"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "디기타리스(Digitalis) 잎 관련 민간요법 표기 확인 필요.",
+   "detail": "(3) 디기타리스의 葉을 乾한것을"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "絲爪汁(쑤세미즙)에서 名各은 各各의 오기로 보이나 원문 확인 필요.",
+   "detail": "(5) 蒲公英이나 絲爪汁(쑤세미즙)을 名各 煎湯해서"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "繁蘖(별꽃) 약재명 판독 확인 필요.",
+   "detail": "(6) 繁蘖(별꽃)"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "蝙蝠(박쥐) 식용 요법 표기 확인 필요.",
+   "detail": "(7) 鯉, 澤蟹, 田螺, 蝙蝠, 雀等を"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "솔잎 ‘ 검은콩의 따옴표/문장부호 원문 상태 확인 필요.",
+   "detail": "(8) 솔잎 ‘ 검은콩, 石榴皮"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "디음들레(蒲公英, 민들레) 표기 확인 필요.",
+   "detail": "(1) 蒲公英(디음들레)의 全草"
+  },
+  {
+   "location": "page 1, 본문",
+   "issue": "治療 다음 문장이 끊겨 있음. 뒷부분 누락 여부 확인 필요.",
+   "detail": "마시면 治療"
+  },
+  {
+   "location": "page 1, 하단",
+   "issue": "저자 표기 權五增과 각주 慶熙大學校 醫科大學 本草學教室의 소속·직위 확인 필요.",
+   "detail": "저자명 및 각주"
+  },
+  {
+   "location": "page 1, 헤더/푸터",
+   "issue": "헤더 2-481, 푸터 ( 1 ) 27 등 지면 번호 표기 의미 확인 필요.",
+   "detail": "[HEADER] 2-481 / [FOOTER] ( 1 ) 27"
+  },
+  {
+   "location": "page 2, (8) 行基芝",
+   "issue": "행기지(行基芝)의 정체/약재명 확인 필요, 원문 판독이 불분명할 수 있음",
+   "detail": "행기지가 특정 약재/버섯류를 지칭하는지 확인 권장"
+  },
+  {
+   "location": "page 2, (2) 薏苡仁 8-38",
+   "issue": "8-38의 단위/수량 표기 불명(8~38g? 8~38알? 등)",
+   "detail": "숫자 범위가 그램인지 개수인지 문맥 확인 필요"
+  },
+  {
+   "location": "page 2, (9) 胡爪, 玉葱, 蒙薹菜",
+   "issue": "식물/약재명 판독 확인 필요",
+   "detail": "각각 호조·옥총·몽퇴채로 읽히나 실제 명칭 확인 권장"
+  },
+  {
+   "location": "page 2, (8) 動脈硬化症(中風) 항목 번호",
+   "issue": "앞선 (4) 심장성천식과의 항목 번호 체계 불일치 가능성",
+   "detail": "원문 번호 매김 오류인지 구조 확인 필요"
+  },
+  {
+   "location": "page 2, (2) 蝮蛇,澤蟹,薹,蝮의肉,全魚",
+   "issue": "蝮/蝮蛇 및 薹의 판독과 약재명 확인 필요",
+   "detail": "뱀류·게류·채소류 등 혼합 표기로 보여 확인 권장"
+  },
+  {
+   "location": "page 2, (1) 何首烏 잘같아서",
+   "issue": "'잘같아서' 판독 불명, 문맥상 처리 방식 추정 어려움",
+   "detail": "酒浸 후 '잘 담가서/잘 걸러서' 등인지 확인 필요"
+  },
+  {
+   "location": "page 2, (2) 中風 卒倒 처치법",
+   "issue": "냉수 섭취·문지르기·생강+무우즙 등 처치 순서/표현 확인 필요",
+   "detail": "원문 띄어쓰기/표현이 흐트러져 있어 의미 확인 권장"
+  },
+  {
+   "location": "page 2, (1) 蒼朮 茶 물럭듯이",
+   "issue": "'물럭듯이' 판독 불명, '물 마시듯' 등인지 확인 필요",
+   "detail": "표현이 불분명하여 원문 의미 확인 권장"
+  },
+  {
+   "location": "page 2, (2) 들꽃 粉末 温酒",
+   "issue": "'들꽃' 지칭 범위 불명, 구체적 식물명 확인 필요",
+   "detail": "일반적 표현인지 특정 약초인지 확인 권장"
+  },
+  {
+   "location": "page 2, (3) 오티나무",
+   "issue": "오티나무의 식물명 판독 확인 필요",
+   "detail": "특정 수종을 지칭하는지 확인 권장"
+  },
+  {
+   "location": "page 2, (3) 薏苡(매물대)",
+   "issue": "'매물대' 판독 불명, 薏苡의 별칭인지 확인 필요",
+   "detail": "괄호 안 표현의 의미 확인 권장"
+  },
+  {
+   "location": "page 2, (4) 대역 국",
+   "issue": "'대역 국' 표현 판독 불명, 의미 파악 어려움",
+   "detail": "문맥상 어떤 국/식품을 뜻하는지 확인 필요"
+  },
+  {
+   "location": "page 2, 2. 消化器系統療患",
+   "issue": "'療患' 표기 확인(疾患/病患 등 오타 가능성)",
+   "detail": "제목 표기의 정확성 확인 권장"
+  },
+  {
+   "location": "page 2, (1) 蒼朮5.0 九折草三g",
+   "issue": "단위/숫자 표기 혼재(5.0, 三g 등) 및 九折草 명칭 확인 필요",
+   "detail": "처방 용량 표기 방식과 약재명 확인 권장"
+  },
+  {
+   "location": "page 2, (2) 香附子半斤 山查五錢",
+   "issue": "山查(산사) 명칭 및 단위 표기 확인 필요",
+   "detail": "약재명과 분량 표기 확인 권장"
+  },
+  {
+   "location": "page 2, (3) 串柿 黑燒",
+   "issue": "串柿(관시) 판독 및 처리법 표현 확인 필요",
+   "detail": "곶감류인지 특정 식품인지 확인 권장"
+  },
+  {
+   "location": "page 2, (5) 田螺, 鯤, 鰻, 茄子의 帶",
+   "issue": "鯤/鰻 및 '茄子의 帶' 표현 판독 확인 필요",
+   "detail": "어류명과 가지 관련 부위 표현의 의미 확인 권장"
+  },
+  {
+   "location": "page 2, (5) 排草香<방아풀>",
+   "issue": "排草香과 방아풀의 대응 관계 확인 필요",
+   "detail": "국명/한명 대응 확인 권장"
+  },
+  {
+   "location": "page 2, (7) 血液 순환/血률 맑게",
+   "issue": "'血률' 판독 불명(血을/血률 등), 표현 확인 필요",
+   "detail": "문맥상 '혈을'로 읽히나 원문 확인 권장"
+  },
+  {
+   "location": "page 2, (7) 찹쌀가루와 소금가루 1:3",
+   "issue": "1:3 비율 표기 및 '복아서(볶아서)' 표현 확인 필요",
+   "detail": "조제법 의미 확인 권장"
+  },
+  {
+   "location": "page 2, (1) 當藥의 根",
+   "issue": "當藥(당약) 지칭 약재명 확인 필요",
+   "detail": "구체적 약재명인지 일반 표현인지 확인 권장"
+  },
+  {
+   "location": "page 2, (2) 紫蘇 잎 陰乾",
+   "issue": "紫蘇(자소) 잎 건조법 표현 확인 필요",
+   "detail": "음건 표현과 용법 확인 권장"
+  },
+  {
+   "location": "page 2, (3) 피가 凝滯… 일가 루 3割",
+   "issue": "'일가 루 3割' 표현 판독 불명, 용량/물질 확인 필요",
+   "detail": "가루 형태 물질의 종류와 분량 확인 권장"
+  },
+  {
+   "location": "page 2, (2) 半夏 球形의것",
+   "issue": "半夏의 '球形의것' 지칭 확인(半夏球 등)",
+   "detail": "약재 부위/형태 표현 확인 권장"
+  },
+  {
+   "location": "page 2, (2) 慢性加答 兒汁 妊娠惡阻症",
+   "issue": "'加答兒汁' 판독 불명, 의미 파악 어려움",
+   "detail": "만성 질환 관련 표현인지 확인 필요"
+  },
+  {
+   "location": "page 2, (5) 或尾根莖",
+   "issue": "或尾根莖(혹미근경 등) 약재명 판독 불명",
+   "detail": "구체적 약재명 확인 권장"
+  },
+  {
+   "location": "page 2, (6) 黑松의 눈",
+   "issue": "'黑松의 눈' 표현 의미 확인(눈=싹/정단부 등)",
+   "detail": "식물 부위 표현 확인 권장"
+  },
+  {
+   "location": "page 2, (7) 栢樓根",
+   "issue": "栢樓根(백루근) 약재명 판독 확인 필요",
+   "detail": "구체적 약재명 확인 권장"
+  },
+  {
+   "location": "page 2, [FOOTER] 28 ( 2 )",
+   "issue": "지면 번호/페이지 표기 확인(28쪽, 2단 등 의미 파악)",
+   "detail": "인쇄 레이아웃상 표기 의미 확인 권장"
+  },
+  {
+   "location": "page 3 (6) 香膏<야오기>",
+   "issue": "향고의 한자 표기 및 <야오기>의 정확한 식물명 확인 필요",
+   "detail": "야오기(野烏氣?) 등 민간명 판독 확인"
+  },
+  {
+   "location": "page 3 (10) 豚中毒 莖根",
+   "issue": "어떤 식물의 莖根인지 앞 항목과의 연결 확인 필요",
+   "detail": "앞 페이지 (5) 등 참조"
+  },
+  {
+   "location": "page 3 (13) 羊蹄根<소리쟁이>",
+   "issue": "소리쟁이(羊蹄)의 약용 부위 및 용법 확인",
+   "detail": "민간요법 기록 정확성 검토"
+  },
+  {
+   "location": "page 3 [治療法] (1) 呉菜萸",
+   "issue": "呉菜萸의 정확한 약재명 확인",
+   "detail": "오채유(呉菜萸) 판독 및 실체 확인"
+  },
+  {
+   "location": "page 3 (14) 五一六勺",
+   "issue": "五一六勺의 단위 및 수치 확인",
+   "detail": "오·일육 작(勺)인지 오기인지 검토"
+  },
+  {
+   "location": "page 3 (15) 오더묵은 수숫대",
+   "issue": "오더묵은의 정확한 민간용어 확인",
+   "detail": "오디묵은/오디묵은 수숫대 등"
+  },
+  {
+   "location": "page 3 (1) 望江南",
+   "issue": "望江南의 약재명 및 용량 용법 확인",
+   "detail": "반량 필요까지 → 될 때까지 교정 근거 확인"
+  },
+  {
+   "location": "page 3 (17) 앵도나무가 지를",
+   "issue": "앵도나무(앵두나무) 가지 용법 확인",
+   "detail": "東쪽으로 떼은 → 東쪽으로 딴 교정 확인"
+  },
+  {
+   "location": "page 3 (2) 韭<부추> 五匙",
+   "issue": "五匙의 단위 및 용법 확인",
+   "detail": "빈속에 다섯 숟가락씩"
+  },
+  {
+   "location": "page 3 [治療法] (1) 珲달기",
+   "issue": "珲달기의 정확한 약재명 확인",
+   "detail": "달기(달래?) 계열인지 판독 불명"
+  },
+  {
+   "location": "page 3 (2) 들굴이나 沙糖水",
+   "issue": "들굴의 정확한 의미 확인",
+   "detail": "들꿀인지 들굴인지 검토"
+  },
+  {
+   "location": "page 3 (2) 地膚葉<림싸리잎사귀>",
+   "issue": "地膚葉의 식물명 및 림싸리 표기 확인",
+   "detail": "임싸리/림싸리 등"
+  },
+  {
+   "location": "page 3 (3) 白片豆, 草豆久",
+   "issue": "白片豆, 草豆久의 약재명 확인",
+   "detail": "백편두, 초두구 등"
+  },
+  {
+   "location": "page 3 (3) 入삼二兩",
+   "issue": "入삼(入蔘) 여부 및 용량 확인",
+   "detail": "인삼 2량 투입 여부"
+  },
+  {
+   "location": "page 3 (4) 葛根 粉末 을 白湯이라 다시련",
+   "issue": "다시련 → 달여 마시면 교정 확인",
+   "detail": "백탕에 타서 달여 마시는지"
+  },
+  {
+   "location": "page 3 (6) 植牛兒",
+   "issue": "植牛兒의 정확한 약재명 확인",
+   "detail": "판독 불명, 식물명 확인 필요"
+  },
+  {
+   "location": "page 3 (5) 珲장어",
+   "issue": "珲장어의 정확한 약재명 확인",
+   "detail": "장어류인지 판독 불명"
+  },
+  {
+   "location": "page 3 (6) 水松",
+   "issue": "水松의 식물명 및 생식 용법 확인",
+   "detail": "소나무류인지 확인"
+  },
+  {
+   "location": "page 3 (1) 소그기 덕그 滯한리는",
+   "issue": "소고기 체한(滯)한 이(는) 등 문장 교정 확인",
+   "detail": "그슴도치 → 고슴도치 교정 확인"
+  },
+  {
+   "location": "page 3 (2) 三~四年 묵은 데주",
+   "issue": "데주(술)의 정확한 용어 및 용법 확인",
+   "detail": "삼~사년 묵은 술"
+  },
+  {
+   "location": "page 3 (8) 胃癌 [治療法] (1) 山豆根",
+   "issue": "山豆根의 약재명 및 위암 용법 확인",
+   "detail": "위암 치료 민간요법 기록 검토"
+  },
+  {
+   "location": "page 3 (2) 白屢菜",
+   "issue": "白屢菜의 정확한 약재명 확인",
+   "detail": "생생한것 五分重 등 판독 불명"
+  },
+  {
+   "location": "page 3 하단 冷浸해",
+   "issue": "문장 미완성 여부 확인",
+   "detail": "다음 청크로 이어지는지 확인 필요"
+  },
+  {
+   "location": "page 4 상단 '에 收欽劑로서 特効가 있다.'",
+   "issue": "앞 문장과의 연결이 끊겨 있음, 앞 청크의 문맥 확인 필요",
+   "detail": "주어 없이 '에'로 시작하여 문맥 불완전"
+  },
+  {
+   "location": "page 4 '서 1日數同即五滴~二十滴'",
+   "issue": "'同即' 판독 불명, '數滴(즉)'인지 확인 필요",
+   "detail": "숫자·단위 판독 검토"
+  },
+  {
+   "location": "page 4 '(6) 植牛兒'",
+   "issue": "식물명 '植牛兒' 확인 필요, 실제 약재명인지 검토",
+   "detail": "한의학 식물명 대조 필요"
+  },
+  {
+   "location": "page 4 '(3) 白屈莱'",
+   "issue": "'白屈莱'가 '白屈菜(백굴채)'인지 확인 필요",
+   "detail": "식물명 표기 변이 확인"
+  },
+  {
+   "location": "page 4 '(8) 蕭蕾이 꽃길무럽에'",
+   "issue": "식물명·부위 판독 불명, '蕭蕾' 및 '꽃길무럽' 확인 필요",
+   "detail": "원문 이미지 대조 권장"
+  },
+  {
+   "location": "page 4 '(9) 邊命草'",
+   "issue": "식물명 '邊命草' 확인 필요, 실제 약재명인지 검토",
+   "detail": "한의학 식물명 대조 필요"
+  },
+  {
+   "location": "page 4 '(10) 地檢'",
+   "issue": "'地檢'이 '地錦'인지 확인 필요",
+   "detail": "식물명 표기 변이 확인"
+  },
+  {
+   "location": "page 4 '(10) 腸出衞'",
+   "issue": "'腸出衞'는 '腸出血'의 오기로 보이나 원문 확인 필요",
+   "detail": "한자 판독 검토"
+  },
+  {
+   "location": "page 4 '(1) 茄枝의 帶'",
+   "issue": "'茄枝의 帶' 의미 불명, 식물 부위인지 확인 필요",
+   "detail": "원문 이미지 대조 권장"
+  },
+  {
+   "location": "page 4 '(2) 痃氣腹痛'",
+   "issue": "'痃氣'가 '懸氣'인지 확인 필요",
+   "detail": "한의학 용어 확인"
+  },
+  {
+   "location": "page 4 '(11) 姬婦'",
+   "issue": "'姬婦' 의미 불명, 대상 지칭인지 확인 필요",
+   "detail": "문맥상 대상 확인"
+  },
+  {
+   "location": "page 4 '(4) 貝衆'",
+   "issue": "'貝衆'이 '貝母'인지 확인 필요",
+   "detail": "식물명 표기 변이 확인"
+  },
+  {
+   "location": "page 4 '加찰'",
+   "issue": "'加찰'이 '加刺'인지 확인 필요",
+   "detail": "한자 판독 검토"
+  },
+  {
+   "location": "page 4 '각|드上'",
+   "issue": "'각|드上'이 '카드上'인지 확인 필요",
+   "detail": "문자 판독 검토"
+  },
+  {
+   "location": "page 4 '硬結凝'",
+   "issue": "'硬結凝'이 '硬結塊'인지 확인 필요",
+   "detail": "한자 판독 검토"
+  },
+  {
+   "location": "page 4 '注文處醫文社'",
+   "issue": "출판사명 '醫文社' 확인, 주소 '回基洞一六番地' 확인 필요",
+   "detail": "지명·상호 확인"
+  },
+  {
+   "location": "page 4 '※幣社呈直接購入해율時는二割引함'",
+   "issue": "문장 전체 판독 불명, '幣社呈' 등 확인 필요",
+   "detail": "원문 이미지 대조 권장"
+  },
+  {
+   "location": "page 4 '診察卡|드二二〇〇枚'",
+   "issue": "'卡|드'가 '카드'인지, 수량 '二二〇〇枚' 확인 필요",
+   "detail": "문자·숫자 판독 검토"
+  },
+  {
+   "location": "page 4 '良導絡器價格七〇〇〇원整'",
+   "issue": "가격 '七〇〇〇원' 확인, 당시 물가 맥락 검토",
+   "detail": "숫자 판독 확인"
+  },
+  {
+   "location": "page 4 하단 광고 영역 전체",
+   "issue": "광고 문구와 본문 기사 경계 확인, 지면 구성 검토 필요",
+   "detail": "레이아웃 확인"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 14.78,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T08:52:14.099432+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 84.96,
+   "usage": {
+    "prompt_tokens": 6962,
+    "completion_tokens": 17729,
+    "total_tokens": 24691
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 24.07,
+   "usage": {
+    "prompt_tokens": 5003,
+    "completion_tokens": 3741,
+    "total_tokens": 8744,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 11.67,
+   "usage": {
+    "prompt_tokens": 4211,
+    "completion_tokens": 1209,
+    "total_tokens": 5420,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 63.81,
+   "dialogue_elapsed_sec": 30.42
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1966_4_7_424/document_parse_enhanced.json",
+  "layout_analysis": "working/1966_4_7_424/layout_analysis.json",
+  "ocr_reading_order": "working/1966_4_7_424/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1966_4_7_424/solar_restore_raw.json",
+  "solar_translate_raw": "working/1966_4_7_424/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1966_4_7_424/solar_scripts_raw.json",
+  "analysis": "working/1966_4_7_424/analysis.json",
+  "scripts": "working/1966_4_7_424/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 88 > 80"
+  ],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1319,
+    "2": 1262,
+    "3": 1323,
+    "4": 839
+   },
+   "ocr_page_chars": {
+    "1": 1325,
+    "2": 1268,
+    "3": 1329,
+    "4": 843
+   },
+   "min_page_chars": 839,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 88,
+   "audio": {
+    "narration": {
+     "duration_sec": 73.58,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 441741
+    },
+    "dialogue": {
+     "duration_sec": 180.82,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1085133
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T08:56:08+09:00"
+ }
+}
