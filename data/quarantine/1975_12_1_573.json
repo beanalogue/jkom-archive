@@ -1,0 +1,62 @@
+{
+ "schema": "jkom-quarantine/v1",
+ "article_id": "1975_12_1_573",
+ "verdict": "needs_check",
+ "reasons": [
+  "page_chars_below_min: p2=176 < 250"
+ ],
+ "warnings": [],
+ "metrics": {
+  "page_count": 2,
+  "page_chars": {
+   "1": 1035,
+   "2": 176
+  },
+  "ocr_page_chars": {
+   "1": 1035,
+   "2": 176
+  },
+  "min_page_chars": 176,
+  "page_chars_threshold": 250,
+  "exception_applied": null,
+  "empty_pages": [],
+  "empty_page_ratio": 0.0,
+  "replacement_chars": 0,
+  "replacement_ratio": 0.0,
+  "review_candidates": 19,
+  "audio": {
+   "narration": {
+    "duration_sec": 87.53,
+    "decode_errors": 0,
+    "checks_passed": true,
+    "bytes": 525405
+   },
+   "dialogue": {
+    "duration_sec": 189.77,
+    "decode_errors": 0,
+    "checks_passed": true,
+    "bytes": 1138845
+   }
+  },
+  "audio_exempt_text_only": false
+ },
+ "title": "舍岩五行鍼灸學應用報告",
+ "authors": "崔 種 植",
+ "year": 1975,
+ "volume": 12,
+ "issue": 1,
+ "number": "573",
+ "layout_signature": "h3_ltr",
+ "archive_json": "data/articles/1975_12_1_573.json",
+ "audio_files": [
+  "data/audio/1975_12_1_573_narration.mp3",
+  "data/audio/1975_12_1_573_dialogue.mp3"
+ ],
+ "quarantined_at_kst": "2026-12-24T14:58:30+09:00",
+ "review_steps": [
+  "1) data/quarantine/1975_12_1_573.json 의 reasons·metrics 확인",
+  "2) 원본 대조: working/1975_12_1_573/layout_analysis.json · solar_restore.json · OCR 원문",
+  "3) 수정·재처리: python3 scripts/process_one.py --year Y --vol V --no N --article A --force",
+  "4) 승격(공개): data/quarantine/{id}.json 삭제 + progress.json status 를 done 으로 되돌린 뒤 python3 scripts/build_site.py && bash scripts/publish_site.sh"
+ ]
+}

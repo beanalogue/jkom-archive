@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T14:52:39+09:00",
+ "updated_at_kst": "2026-12-24T16:19:35+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -411,7 +411,7 @@
    "issue": 1,
    "month": "Mar 1975",
    "status": "in_progress",
-   "articles_done": 2,
+   "articles_done": 8,
    "articles_total": 18
   },
   {
@@ -420,8 +420,8 @@
    "volume": 12,
    "issue": 2,
    "month": "Jul 1975",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 4,
    "articles_total": 12
   },
   {
@@ -12542,17 +12542,420 @@
    },
    "review_candidates_count": 98,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_573",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "573",
+   "title": "舍岩五行鍼灸學應用報告",
+   "authors": "崔 種 植",
+   "kind": "article",
+   "pdf_filename": "12_1_8.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_8.pdf",
+   "status": "needs_check",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T14:58:30+09:00",
+   "archive_json": "data/articles/1975_12_1_573.json",
+   "audio": {
+    "narration_sec": 87.53,
+    "dialogue_sec": 189.77
+   },
+   "review_candidates_count": 19,
+   "quarantined_at_kst": "2026-12-24T14:58:30+09:00",
+   "quarantine_reasons": [
+    "page_chars_below_min: p2=176 < 250"
+   ],
+   "quarantine_warnings": [],
+   "quality_verdict": "needs_check"
+  },
+  {
+   "id": "1975_12_1_574",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "574",
+   "title": "高血壓과 中風에 對한 漢方 治驗法의 考察",
+   "authors": "車 相 賢",
+   "kind": "article",
+   "pdf_filename": "12_1_7.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_7.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T15:04:42+09:00",
+   "archive_json": "data/articles/1975_12_1_574.json",
+   "audio": {
+    "narration_sec": 128.02,
+    "dialogue_sec": 152.38
+   },
+   "review_candidates_count": 51,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_575",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "575",
+   "title": "人蔘淸心元(牛黃淸心元)의 臨床治驗結果",
+   "authors": "任 德 盛",
+   "kind": "article",
+   "pdf_filename": "12_1_6.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_6.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T15:09:43+09:00",
+   "archive_json": "data/articles/1975_12_1_575.json",
+   "audio": {
+    "narration_sec": 92.26,
+    "dialogue_sec": 222.0
+   },
+   "review_candidates_count": 42,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_576",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "576",
+   "title": "家族計劃<避姙法>에 對한 鍼灸 治驗報告",
+   "authors": "金 正 玉",
+   "kind": "article",
+   "pdf_filename": "12_1_5.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_5.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T15:14:15+09:00",
+   "archive_json": "data/articles/1975_12_1_576.json",
+   "audio": {
+    "narration_sec": 77.57,
+    "dialogue_sec": 189.98
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_577",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "577",
+   "title": "顔面神經痲痺의 臨床治驗에 對한 報告",
+   "authors": "孫 壽 命",
+   "kind": "article",
+   "pdf_filename": "12_1_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_4.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T15:18:12+09:00",
+   "archive_json": "data/articles/1975_12_1_577.json",
+   "audio": {
+    "narration_sec": 84.94,
+    "dialogue_sec": 170.93
+   },
+   "review_candidates_count": 22,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_578",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "578",
+   "title": "羚羊角이 中風治療에 미치는 治驗例",
+   "authors": "曺,  增,  강",
+   "kind": "article",
+   "pdf_filename": "12_1_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T15:24:28+09:00",
+   "archive_json": "data/articles/1975_12_1_578.json",
+   "audio": {
+    "narration_sec": 66.62,
+    "dialogue_sec": 233.18
+   },
+   "review_candidates_count": 69,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_579",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "579",
+   "title": "東西醫學比較에 있어 漢醫學의 優秀性",
+   "authors": "崔 錫 瑾",
+   "kind": "article",
+   "pdf_filename": "12_1_2.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_2.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done"
+   },
+   "updated_at_kst": "2026-12-24T15:28:27+09:00",
+   "archive_json": "data/articles/1975_12_1_579.json",
+   "batch_failure": {
+    "phase": "tts",
+    "returncode": 1,
+    "ts": "2026-12-24T15:28:27+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1975_12_1_580",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "580",
+   "title": "券頭言",
+   "authors": "한,  요,  옥",
+   "kind": "article",
+   "pdf_filename": "12_1_1.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_1.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T15:32:48+09:00",
+   "archive_json": "data/articles/1975_12_1_580.json",
+   "audio": {
+    "narration_sec": 119.4,
+    "dialogue_sec": 198.86
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_581",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "581",
+   "title": "內科處方(特輯)",
+   "authors": "編 輯 室",
+   "kind": "article",
+   "pdf_filename": "12_2_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_12.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done"
+   },
+   "updated_at_kst": "2026-12-24T15:46:24+09:00",
+   "archive_json": "data/articles/1975_12_2_581.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-24T15:46:24+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1975_12_2_582",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "582",
+   "title": "五行學的 體質鑑別",
+   "authors": "申 昌 秀",
+   "kind": "article",
+   "pdf_filename": "12_2_11.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_11.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T15:52:43+09:00",
+   "archive_json": "data/articles/1975_12_2_582.json",
+   "audio": {
+    "narration_sec": 89.04,
+    "dialogue_sec": 189.82
+   },
+   "review_candidates_count": 47,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_583",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "583",
+   "title": "金粒子 埋沒療法에 依한 關節疾患에 關하여",
+   "authors": "鞠 明 雄",
+   "kind": "article",
+   "pdf_filename": "12_2_10.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_10.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T16:01:56+09:00",
+   "archive_json": "data/articles/1975_12_2_583.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T16:01:56+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1975_12_2_584",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "584",
+   "title": "第四次 世界鍼術大會 參加記",
+   "authors": "崔 容 泰",
+   "kind": "article",
+   "pdf_filename": "12_2_9.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_9.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T16:08:02+09:00",
+   "archive_json": "data/articles/1975_12_2_584.json",
+   "audio": {
+    "narration_sec": 90.07,
+    "dialogue_sec": 190.27
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_585",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "585",
+   "title": "精神病의 鍼灸效能에 對하여",
+   "authors": "崔 種 植",
+   "kind": "article",
+   "pdf_filename": "12_2_8.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_8.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T16:12:41+09:00",
+   "archive_json": "data/articles/1975_12_2_585.json",
+   "audio": {
+    "narration_sec": 87.1,
+    "dialogue_sec": 214.54
+   },
+   "review_candidates_count": 65,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_586",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "586",
+   "title": "四象醫學의 硏究方法論",
+   "authors": "吳 世 井",
+   "kind": "article",
+   "pdf_filename": "12_2_7.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_7.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T16:19:35+09:00",
+   "archive_json": "data/articles/1975_12_2_586.json",
+   "audio": {
+    "narration_sec": 122.74,
+    "dialogue_sec": 184.92
+   },
+   "review_candidates_count": 68,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 12,
-  "issues_in_progress": 23,
-  "issues_todo": 166,
-  "articles_done": 340,
+  "issues_in_progress": 24,
+  "issues_todo": 165,
+  "articles_done": 350,
   "articles_text_only": 2,
-  "articles_in_progress": 22,
-  "articles_needs_check": 1,
-  "articles_total": 364
+  "articles_in_progress": 25,
+  "articles_needs_check": 2,
+  "articles_total": 377
  }
 }

@@ -1,0 +1,3671 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T15:04:42+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1975_12_1_574",
+  "number": "574",
+  "year": 1975,
+  "volume": 12,
+  "issue": 1,
+  "issue_month": "Mar 1975",
+  "title": "高血壓과 中風에 對한 漢方 治驗法의 考察",
+  "authors": "車 相 賢",
+  "journal": "대한한의학회지",
+  "pdf_filename": "12_1_7.pdf",
+  "pdf_url": "https://www.jkom.org/upload/12_1_7.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=574",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/12_1_7.pdf",
+  "bytes": 364531,
+  "sha256": "1c2c6a88640c78f4471de788d115a206893657a2ef54b382e10f8105e4a6eda9",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.15,
+      "y1": 0.173,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.22,
+      "y1": 0.238,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.266,
+      "y1": 0.91,
+      "n_columns": 35
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 20.85,
+     "row_neighbors_avg": 17.91,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 42,
+   "word_count": 774
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.073,
+      "y1": 0.907,
+      "n_columns": 66
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 24.34,
+     "row_neighbors_avg": 18.82,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 68,
+   "word_count": 860
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.081,
+      "y1": 0.919,
+      "n_columns": 62
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 27.63,
+     "row_neighbors_avg": 23.27,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 64,
+   "word_count": 1065
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.072,
+      "y1": 0.386,
+      "n_columns": 19
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 8.44,
+     "row_neighbors_avg": 21.6,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 21,
+   "word_count": 367
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.807,
+    0.039,
+    0.874,
+    0.055
+   ],
+   "word_count": 1,
+   "text": "3-429"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.645,
+    0.074,
+    0.861,
+    0.088
+   ],
+   "word_count": 7,
+   "text": "大韓漢醫學會誌"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.647,
+    0.088,
+    0.859,
+    0.098
+   ],
+   "word_count": 4,
+   "text": "Kor. J. Oriental Medicine"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.647,
+    0.098,
+    0.857,
+    0.11
+   ],
+   "word_count": 11,
+   "text": "第12卷第1號 通卷43號 75.3."
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.189,
+    0.15,
+    0.726,
+    0.173
+   ],
+   "word_count": 17,
+   "text": "高血壓斗 中風에 對한 漢方 治療法의 考察"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.22,
+    0.567,
+    0.238
+   ],
+   "word_count": 4,
+   "text": "卓 相 賢 *"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.033,
+    0.269,
+    0.443,
+    0.328
+   ],
+   "word_count": 34,
+   "text": "高血壓과 中風은 一言하여 相對性인 條件을 가지고 있다. 但, 血壓은 高血壓과 低血壓으로 區分된다."
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.057,
+    0.351,
+    0.238,
+    0.368
+   ],
+   "word_count": 10,
+   "text": "I. 最大血壓(高血壓)"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.034,
+    0.391,
+    0.443,
+    0.428
+   ],
+   "word_count": 29,
+   "text": "血管內에 血行하는 血液中, 心臟이 收縮하는 時期의 血壓을 高血壓이라고 稱한다."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.057,
+    0.451,
+    0.238,
+    0.467
+   ],
+   "word_count": 10,
+   "text": "II. 最低血壓(低血壓)"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.034,
+    0.486,
+    0.443,
+    0.522
+   ],
+   "word_count": 29,
+   "text": "血管內에 血行하는 血液中, 心臟이 擴張하는 時期의 血壓을 低血壓이라고 稱한다."
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.035,
+    0.526,
+    0.446,
+    0.663
+   ],
+   "word_count": 88,
+   "text": "1) 高血壓의 原因: 어떠한 病으로 因하여 血管內部가 좁아지는 例도 있고 또한 機能上痙攣으로 減어져 좁아지기도 하고 其外 血液量이 增加됨에 따라 血液이 變化되어 心臟機能이 增進함으로 血壓이 上昇하는 例가 主原因이 된다. 특히 體質上 심한 飲酒와 吸煙은 高血壓에 큰 原因이 되어간다."
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.035,
+    0.667,
+    0.447,
+    0.763
+   ],
+   "word_count": 76,
+   "text": "2) 高血壓의 種類:① 本態性高血壓 ② 神經性高血壓 ③ 心臟性高血壓 ④ 腎臟性高血壓 ⑤ 其他原因不明等 五種類로 區分된다. 그러나 臨床的으로 高血壓은 神經性和 心臟性 그리고 腎臟性等이 가장 많은 比重을 차지하고 있다."
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.036,
+    0.766,
+    0.448,
+    0.864
+   ],
+   "word_count": 72,
+   "text": "3) 高血壓의 證狀: 高血壓의 種類에 따라서 證狀도 變化되고 있으나 大體로 拾似한 證狀은 頭項強痛 眩暈視力減退 血液循環障害로 因址 運動神經麻痹 不安,緊張,興奮,焦燥,便秘 等證이 有함."
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.875,
+    0.286,
+    0.891
+   ],
+   "word_count": 6,
+   "text": "* 祝 福 漢 醫 院"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.894,
+    0.314,
+    0.91
+   ],
+   "word_count": 9,
+   "text": "釜山市 西區 岩南洞 90-9"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.475,
+    0.266,
+    0.881,
+    0.364
+   ],
+   "word_count": 72,
+   "text": "4) 高血壓의 豫防 與 治療法:豫防醫學의 民間療法 ① 精神的休養 ② 肉體的休養 ③ 環境轉換 ④ 充分睡眠 ⑤ 每日規則的以. 用便 ⑥ 가벼운 運動으로 健康維持 ⑦ 飲食은 肉食보다 菜食이 重要하다."
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.494,
+    0.368,
+    0.678,
+    0.383
+   ],
+   "word_count": 9,
+   "text": "1) 高血壓의 藥物療法"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.495,
+    0.391,
+    0.652,
+    0.407
+   ],
+   "word_count": 7,
+   "text": "(A) 心臟性高血壓"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.414,
+    0.767,
+    0.43
+   ],
+   "word_count": 11,
+   "text": "(其一) 加減治風養榮湯"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.438,
+    0.608,
+    0.453
+   ],
+   "word_count": 5,
+   "text": "生地黄 五錢"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.457,
+    0.732,
+    0.473
+   ],
+   "word_count": 12,
+   "text": "當歸, 川芎, 白芍藥 各二錢"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.476,
+    0.881,
+    0.513
+   ],
+   "word_count": 38,
+   "text": "麥門冬,遠志,菖蒲,白茯苓,陳皮,鳥藥,防風;枳實,羌活,秦艽,半夏,竹如 各一錢"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.516,
+    0.715,
+    0.532
+   ],
+   "word_count": 11,
+   "text": "南星,黄連,甘草 各七分"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.535,
+    0.734,
+    0.551
+   ],
+   "word_count": 12,
+   "text": "干二食後 40分 1日 3回 服用"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.556,
+    0.734,
+    0.572
+   ],
+   "word_count": 12,
+   "text": "便秘者:生地黄,當歸 增量"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.576,
+    0.716,
+    0.592
+   ],
+   "word_count": 7,
+   "text": "半夏, 南星 減量"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.596,
+    0.734,
+    0.612
+   ],
+   "word_count": 12,
+   "text": "泄瀉者:生地黄,當歸 減量"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.616,
+    0.731,
+    0.632
+   ],
+   "word_count": 9,
+   "text": "此方으로 血壓이 降下안되면"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.636,
+    0.884,
+    0.671
+   ],
+   "word_count": 25,
+   "text": "脚痛加:牛藤,木果 各二錢 生地黄汁此方으로 血壓이 降下 안되며"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.675,
+    0.807,
+    0.691
+   ],
+   "word_count": 16,
+   "text": "上方加:草龍膽,麥芽,菌藻 各一錢"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.699,
+    0.734,
+    0.715
+   ],
+   "word_count": 9,
+   "text": "(其二) 加減建令湯"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.72,
+    0.671,
+    0.735
+   ],
+   "word_count": 8,
+   "text": "山藥,牛膝 各三錢"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.739,
+    0.628,
+    0.755
+   ],
+   "word_count": 6,
+   "text": "代諸石 二錢半"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.763,
+    0.755,
+    0.779
+   ],
+   "word_count": 13,
+   "text": "龍骨,牡蠣粉,生地黄 各二錢"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.784,
+    0.843,
+    0.8
+   ],
+   "word_count": 18,
+   "text": "生白芍藥, 栝子仁, 玄參, 川練子 各二錢"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.804,
+    0.807,
+    0.82
+   ],
+   "word_count": 16,
+   "text": "草龍膽,天門冬,麥芽,菌藻 各一錢"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.825,
+    0.593,
+    0.84
+   ],
+   "word_count": 4,
+   "text": "甘草 七分"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.843,
+    0.815,
+    0.859
+   ],
+   "word_count": 15,
+   "text": "食後 1時間 服用 1日 3回 15日~20日"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.497,
+    0.869,
+    0.649,
+    0.884
+   ],
+   "word_count": 7,
+   "text": "(B) 心臟性高血壓"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.892,
+    0.729,
+    0.908
+   ],
+   "word_count": 9,
+   "text": "(其一) 加味温醴湯"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.419,
+    0.921,
+    0.504,
+    0.935
+   ],
+   "word_count": 4,
+   "text": "- 2 1 -"
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.083,
+    0.037,
+    0.152,
+    0.052
+   ],
+   "word_count": 1,
+   "text": "3-430"
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.073,
+    0.217,
+    0.089
+   ],
+   "word_count": 6,
+   "text": "白茯苓 三錢半"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.094,
+    0.272,
+    0.109
+   ],
+   "word_count": 8,
+   "text": "香附子,陳皮 各二錢"
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.113,
+    0.27,
+    0.129
+   ],
+   "word_count": 9,
+   "text": "竹如,羌活 各一錢半"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.133,
+    0.462,
+    0.168
+   ],
+   "word_count": 20,
+   "text": "枳實,半夏,麥門冬,遠志,酸棗仁,藿卜子,各一錢"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.172,
+    0.303,
+    0.188
+   ],
+   "word_count": 11,
+   "text": "黃連,梔子,甘草 各七分"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.192,
+    0.303,
+    0.208
+   ],
+   "word_count": 11,
+   "text": "干三 棗二 食間服 1日 3回"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.211,
+    0.277,
+    0.227
+   ],
+   "word_count": 10,
+   "text": "泄瀉者 去:黃連,梔子"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.232,
+    0.277,
+    0.248
+   ],
+   "word_count": 6,
+   "text": "加:葛根 三錢"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.182,
+    0.253,
+    0.366,
+    0.269
+   ],
+   "word_count": 8,
+   "text": "鈞鉤藤,澤瀉 各二錢"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.103,
+    0.271,
+    0.16,
+    0.287
+   ],
+   "word_count": 3,
+   "text": "(其二)"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.29,
+    0.179,
+    0.306
+   ],
+   "word_count": 4,
+   "text": "石膏 二錢"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.31,
+    0.47,
+    0.364
+   ],
+   "word_count": 38,
+   "text": "香附,子白茯苓,陳皮,鈞鉤藤,枳實 各一錢半 半夏麥,門冬,竹如,當歸,元肉,川芎,酸棗 仁炒 各一錢"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.368,
+    0.408,
+    0.385
+   ],
+   "word_count": 17,
+   "text": "遠志,黃連,梔子,菖蒲,甘草 各七分"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.388,
+    0.185,
+    0.403
+   ],
+   "word_count": 4,
+   "text": "干三 棗二"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.407,
+    0.467,
+    0.442
+   ],
+   "word_count": 20,
+   "text": "上二方은 比較的 輕淡 者로서 血壓의 高低가 甚淡 者 p.p. 180-110"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.447,
+    0.354,
+    0.464
+   ],
+   "word_count": 10,
+   "text": "(其三) 加味清心蓮子湯"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.466,
+    0.265,
+    0.483
+   ],
+   "word_count": 9,
+   "text": "川蓮子,山藥 二錢半"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.486,
+    0.336,
+    0.503
+   ],
+   "word_count": 13,
+   "text": "麥門冬(去心),藁卜子 一錢半"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.506,
+    0.467,
+    0.524
+   ],
+   "word_count": 18,
+   "text": "菖蒲,黃芩,元肉,竹如,山棗仁,栢子仁 一錢"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.526,
+    0.388,
+    0.543
+   ],
+   "word_count": 14,
+   "text": "黃蓮,遠志,梔子,甘菊,甘草 七分"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.546,
+    0.298,
+    0.562
+   ],
+   "word_count": 10,
+   "text": "食前 40分 1日 3回 服用"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.566,
+    0.417,
+    0.583
+   ],
+   "word_count": 13,
+   "text": "上方은 重症으로 p.p. 200以上~130以上"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.08,
+    0.585,
+    0.231,
+    0.6
+   ],
+   "word_count": 7,
+   "text": "(C) 腎臟性高血壓"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.605,
+    0.369,
+    0.622
+   ],
+   "word_count": 11,
+   "text": "(其一) 加減茯苓香附湯"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.624,
+    0.208,
+    0.64
+   ],
+   "word_count": 6,
+   "text": "赤茯苓 三錢半"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.645,
+    0.314,
+    0.662
+   ],
+   "word_count": 12,
+   "text": "香附子,蒼朮,陳皮 三錢半"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.665,
+    0.314,
+    0.682
+   ],
+   "word_count": 12,
+   "text": "黃芩,黃栢,地膚子 一錢半"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.685,
+    0.225,
+    0.701
+   ],
+   "word_count": 7,
+   "text": "澤瀉,猪苓 一錢"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.705,
+    0.295,
+    0.721
+   ],
+   "word_count": 11,
+   "text": "車前子,草果,甘草 七分"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.725,
+    0.303,
+    0.741
+   ],
+   "word_count": 11,
+   "text": "食後 1時間 1日 3回 服用"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.745,
+    0.33,
+    0.762
+   ],
+   "word_count": 10,
+   "text": "(其二) 加味小青龍湯"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.765,
+    0.189,
+    0.78
+   ],
+   "word_count": 5,
+   "text": "白茯苓 三錢"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.785,
+    0.348,
+    0.801
+   ],
+   "word_count": 13,
+   "text": "白芍藥,桂枝,半夏,澤瀉 二錢"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.078,
+    0.805,
+    0.329,
+    0.821
+   ],
+   "word_count": 13,
+   "text": "厚朴,大卜皮,乃卜子 一錢半"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.077,
+    0.824,
+    0.294,
+    0.84
+   ],
+   "word_count": 11,
+   "text": "猪苓,桑白皮,皮皮 一錢"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.077,
+    0.845,
+    0.461,
+    0.863
+   ],
+   "word_count": 21,
+   "text": "車前子,五味子,細辛,麻黃,乾干,甘草 七分"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.865,
+    0.292,
+    0.881
+   ],
+   "word_count": 10,
+   "text": "食前 40分 1日 3回 服用"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.884,
+    0.318,
+    0.901
+   ],
+   "word_count": 9,
+   "text": "上 方 p.p 180以上~110以上"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.525,
+    0.076,
+    0.725,
+    0.092
+   ],
+   "word_count": 10,
+   "text": "2) 高血壓의 針灸治療法"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.097,
+    0.913,
+    0.153
+   ],
+   "word_count": 46,
+   "text": "崑崙 陽谿 條口 懸鍾等四穴을 모두 瀉法하고 足三里는 補하며 面側에 留針 40分後면 即時血壓 이 下降된다:重症~1個月治療"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.621,
+    0.157,
+    0.76,
+    0.173
+   ],
+   "word_count": 6,
+   "text": "輕症~15日 治療"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.665,
+    0.197,
+    0.741,
+    0.213
+   ],
+   "word_count": 2,
+   "text": "中 風"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.523,
+    0.234,
+    0.664,
+    0.25
+   ],
+   "word_count": 7,
+   "text": "1) 中風의 原因:"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.505,
+    0.255,
+    0.909,
+    0.309
+   ],
+   "word_count": 34,
+   "text": "血管內의 血液이 어떠한 病으로 因하여 血液量 이 增加되거나 低下되었을 時 腦血管에 손상이 主로 原因이 된다."
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.522,
+    0.313,
+    0.651,
+    0.329
+   ],
+   "word_count": 6,
+   "text": "2) 中風의 種類"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.333,
+    0.8,
+    0.351
+   ],
+   "word_count": 14,
+   "text": "類中風:① 偏枯症~半身運動麻痺"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.354,
+    0.788,
+    0.37
+   ],
+   "word_count": 9,
+   "text": "② 風癲症~四肢 \" \""
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.373,
+    0.765,
+    0.389
+   ],
+   "word_count": 9,
+   "text": "③ 風懿症~燕下麻痺"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.391,
+    0.764,
+    0.409
+   ],
+   "word_count": 11,
+   "text": "진中風……卒中風:① 中藏症"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.413,
+    0.765,
+    0.429
+   ],
+   "word_count": 4,
+   "text": "② 中腑症"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.433,
+    0.764,
+    0.449
+   ],
+   "word_count": 4,
+   "text": "③ 中血脈"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.451,
+    0.674,
+    0.468
+   ],
+   "word_count": 7,
+   "text": "洋方學:① 腦出血"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.472,
+    0.674,
+    0.488
+   ],
+   "word_count": 4,
+   "text": "② 腦血栓"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.492,
+    0.726,
+    0.509
+   ],
+   "word_count": 7,
+   "text": "③ 腦動脈硬化症"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.591,
+    0.513,
+    0.855,
+    0.531
+   ],
+   "word_count": 12,
+   "text": "④ 腦動脈硬塞症 等으로 區分함."
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.519,
+    0.531,
+    0.648,
+    0.547
+   ],
+   "word_count": 6,
+   "text": "3) 中風의 症狀"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.5,
+    0.552,
+    0.905,
+    0.647
+   ],
+   "word_count": 80,
+   "text": "中風의 種類에 따라서 各其症狀도 다르다 大路 高血壓症狀과 拾似하나 頭項強痛 視力減退 心臟 肥大 運動神經 言語神經及知覺神經이 麻痺되기도 하고 左右半身不遂 或은 全身不遂 口眼喎斜 甚한 者는 人事不省死亡"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.516,
+    0.651,
+    0.725,
+    0.668
+   ],
+   "word_count": 10,
+   "text": "4) 中風의 豫防과 治療法"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.671,
+    0.903,
+    0.748
+   ],
+   "word_count": 55,
+   "text": "(A) 豫防醫學으로서 民間療法은 高血壓豫防法 과 같다. 但 臨床學으로 飲酒와 吸煙은 體質上達 하는 것이 좋으며 飲食은 肉食보다 菜食이 比較 的中風에 적게 나타나고 있다."
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.516,
+    0.751,
+    0.695,
+    0.768
+   ],
+   "word_count": 8,
+   "text": "(B) 中風의 藥物療法"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.771,
+    0.69,
+    0.788
+   ],
+   "word_count": 9,
+   "text": "① 偏枯症~半身不遂"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.792,
+    0.902,
+    0.826
+   ],
+   "word_count": 28,
+   "text": "左半身不遂(血虛側~高血壓 頭項痛 喘息咳嗽 大小便不利 貧血症"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.83,
+    0.75,
+    0.847
+   ],
+   "word_count": 9,
+   "text": "(其一) 加減補血湯"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.85,
+    0.714,
+    0.867
+   ],
+   "word_count": 10,
+   "text": "熟地黄,麥門冬 三錢半"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.869,
+    0.609,
+    0.885
+   ],
+   "word_count": 4,
+   "text": "鹿茸 三錢"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.89,
+    0.804,
+    0.907
+   ],
+   "word_count": 13,
+   "text": "山藥,當歸,枸杞子,黃莖炒 二錢"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.445,
+    0.917,
+    0.524,
+    0.93
+   ],
+   "word_count": 4,
+   "text": "- 2 2 -"
+  },
+  {
+   "id": 110,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.807,
+    0.046,
+    0.874,
+    0.063
+   ],
+   "word_count": 1,
+   "text": "3-431"
+  },
+  {
+   "id": 111,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.081,
+    0.398,
+    0.099
+   ],
+   "word_count": 12,
+   "text": "白茯苓, 澤瀉, 牧丹皮, 鈞鈞藤 一錢半"
+  },
+  {
+   "id": 112,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.101,
+    0.292,
+    0.117
+   ],
+   "word_count": 9,
+   "text": "山茱萸, 牛膝, 川芎 一錢"
+  },
+  {
+   "id": 113,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.121,
+    0.361,
+    0.137
+   ],
+   "word_count": 13,
+   "text": "天麻, 黄栢炒, 知母炒, 甘草 七分"
+  },
+  {
+   "id": 114,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.141,
+    0.318,
+    0.157
+   ],
+   "word_count": 10,
+   "text": "1日 3回 1貼~3蕪 食間服用"
+  },
+  {
+   "id": 115,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.161,
+    0.326,
+    0.177
+   ],
+   "word_count": 8,
+   "text": "(其二) 加味地黄飲子"
+  },
+  {
+   "id": 116,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.181,
+    0.273,
+    0.197
+   ],
+   "word_count": 10,
+   "text": "熟地黄, 枸杞子 三錢半"
+  },
+  {
+   "id": 117,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.201,
+    0.379,
+    0.217
+   ],
+   "word_count": 15,
+   "text": "麥門冬, 栢子仁, 沙參, 肉蓯蓉 二錢"
+  },
+  {
+   "id": 118,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.221,
+    0.397,
+    0.238
+   ],
+   "word_count": 14,
+   "text": "巴戟, 石劑, 山茱萸, 菖蒲, 遠志 一錢"
+  },
+  {
+   "id": 119,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.24,
+    0.235,
+    0.255
+   ],
+   "word_count": 8,
+   "text": "五味子, 甘草 七分"
+  },
+  {
+   "id": 120,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.26,
+    0.216,
+    0.275
+   ],
+   "word_count": 6,
+   "text": "食間服 1日 2回"
+  },
+  {
+   "id": 121,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.28,
+    0.449,
+    0.297
+   ],
+   "word_count": 17,
+   "text": "腦出血 舌捲 缩 氣短 心悸 言語不能 便閉者"
+  },
+  {
+   "id": 122,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.3,
+    0.423,
+    0.316
+   ],
+   "word_count": 18,
+   "text": "右半身不遂(氣虛側)~高血壓 頭眩項強痛"
+  },
+  {
+   "id": 123,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.319,
+    0.324,
+    0.336
+   ],
+   "word_count": 10,
+   "text": "(其一) 加味四君子湯"
+  },
+  {
+   "id": 124,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.339,
+    0.271,
+    0.356
+   ],
+   "word_count": 9,
+   "text": "半夏, 秦艽酒洗 二錢半"
+  },
+  {
+   "id": 125,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.36,
+    0.412,
+    0.377
+   ],
+   "word_count": 14,
+   "text": "陳皮, 石膏, 赤茯苓, 白朮, 黃芩 一錢半"
+  },
+  {
+   "id": 126,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.379,
+    0.447,
+    0.397
+   ],
+   "word_count": 17,
+   "text": "大卜古, 獨活, 牛膝, 鳥藥, 竹瀝, 藿香 一錢"
+  },
+  {
+   "id": 127,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.399,
+    0.332,
+    0.415
+   ],
+   "word_count": 11,
+   "text": "南星, 木香, 甘草 七分 干三"
+  },
+  {
+   "id": 128,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.419,
+    0.295,
+    0.435
+   ],
+   "word_count": 11,
+   "text": "1日 3回 食後 1時間 服用"
+  },
+  {
+   "id": 129,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.439,
+    0.305,
+    0.455
+   ],
+   "word_count": 9,
+   "text": "(其二) 加味通順湯"
+  },
+  {
+   "id": 130,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.459,
+    0.331,
+    0.475
+   ],
+   "word_count": 13,
+   "text": "高血壓 言語不能 便秘 小便數者"
+  },
+  {
+   "id": 131,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.478,
+    0.252,
+    0.494
+   ],
+   "word_count": 9,
+   "text": "忍冬, 生地黄 二錢半"
+  },
+  {
+   "id": 132,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.498,
+    0.322,
+    0.514
+   ],
+   "word_count": 12,
+   "text": "阿首烏, 赤茯苓, 鈞鈞藤 三錢"
+  },
+  {
+   "id": 133,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.517,
+    0.286,
+    0.534
+   ],
+   "word_count": 9,
+   "text": "木蓮, 枳角, 牛膝 一錢半"
+  },
+  {
+   "id": 134,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.048,
+    0.538,
+    0.454,
+    0.572
+   ],
+   "word_count": 21,
+   "text": "大黃, 當歸, 羌活, 川芎, 鳥藥, 澤瀉, 甘草 一錢"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.578,
+    0.231,
+    0.594
+   ],
+   "word_count": 8,
+   "text": "1日 2回 食間服用"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.067,
+    0.598,
+    0.331,
+    0.614
+   ],
+   "word_count": 13,
+   "text": "2) 風霏症~(全身不遂)~高血壓"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.617,
+    0.392,
+    0.634
+   ],
+   "word_count": 17,
+   "text": "口眼頰斜便秘小便數者 言澁 氣血俱盡者"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.638,
+    0.338,
+    0.655
+   ],
+   "word_count": 11,
+   "text": "(其一) 加味補陽還五湯"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.067,
+    0.658,
+    0.159,
+    0.673
+   ],
+   "word_count": 4,
+   "text": "黃芪 四錢"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.066,
+    0.678,
+    0.393,
+    0.695
+   ],
+   "word_count": 17,
+   "text": "當歸, 生地黄, 赤芍藥, 熟地黄 一錢半"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.048,
+    0.698,
+    0.453,
+    0.732
+   ],
+   "word_count": 25,
+   "text": "桃仁, 川芎, 代赭石, 地龍, 半夏, 白芷, 遠志 牛膝 一錢"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.736,
+    0.319,
+    0.753
+   ],
+   "word_count": 12,
+   "text": "紅花, 杜仲, 天麻, 甘草 七分"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.757,
+    0.3,
+    0.773
+   ],
+   "word_count": 9,
+   "text": "(其二) 加味循環飲"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.777,
+    0.345,
+    0.793
+   ],
+   "word_count": 14,
+   "text": "頭眩 高血壓 心愁抗進 下肢無力者"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.796,
+    0.175,
+    0.811
+   ],
+   "word_count": 5,
+   "text": "雙奇生 五錢"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.817,
+    0.228,
+    0.833
+   ],
+   "word_count": 8,
+   "text": "熟地黄, 當歸 三錢"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.064,
+    0.838,
+    0.372,
+    0.855
+   ],
+   "word_count": 16,
+   "text": "黃芪, 鬼絲子, 杜仲, 白芍藥 一錢半"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.045,
+    0.858,
+    0.45,
+    0.893
+   ],
+   "word_count": 31,
+   "text": "川芎, 天麻, 秦艽, 威靈仙, 防風, 桂枝, 羌活 山茱萸, 甘草 七分 干三"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.079,
+    0.897,
+    0.341,
+    0.914
+   ],
+   "word_count": 13,
+   "text": "上二方 1日 3回 食後 40分 服用"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.513,
+    0.083,
+    0.775,
+    0.1
+   ],
+   "word_count": 13,
+   "text": "3) 風懿症~(嚥下麻痺)~血栓症"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.103,
+    0.826,
+    0.119
+   ],
+   "word_count": 16,
+   "text": "高血壓 身行步數 言語澁數 四肢强直者"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.123,
+    0.71,
+    0.138
+   ],
+   "word_count": 7,
+   "text": "(其一) 循環飲"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.143,
+    0.624,
+    0.159
+   ],
+   "word_count": 5,
+   "text": "熟地黄 三錢"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.163,
+    0.657,
+    0.179
+   ],
+   "word_count": 7,
+   "text": "當歸, 黃芩 密灸"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.183,
+    0.606,
+    0.198
+   ],
+   "word_count": 4,
+   "text": "鹿茸 二錢"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.203,
+    0.71,
+    0.219
+   ],
+   "word_count": 10,
+   "text": "白芍藥, 山棗仁 一錢半"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.223,
+    0.903,
+    0.259
+   ],
+   "word_count": 32,
+   "text": "肉蓯蓉, 巴戟, 去心, 枸杞子, 鬼絲子, 金狗脊, 羌活, 秦艽, 川芎 一錢"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.263,
+    0.816,
+    0.278
+   ],
+   "word_count": 14,
+   "text": "菖蒲, 遠志, 全蝸 七分 干三 棗二"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.282,
+    0.797,
+    0.298
+   ],
+   "word_count": 14,
+   "text": "1日 3回 1貼 3蕪 食後 40分 服用"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.302,
+    0.78,
+    0.318
+   ],
+   "word_count": 11,
+   "text": "(其二) 加味鳥藥順氣散"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.322,
+    0.675,
+    0.337
+   ],
+   "word_count": 8,
+   "text": "生地黄, 鳥藥 三錢"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.343,
+    0.779,
+    0.359
+   ],
+   "word_count": 12,
+   "text": "陳皮, 川芎, 當歸, 半夏 一錢半"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.363,
+    0.87,
+    0.38
+   ],
+   "word_count": 18,
+   "text": "桔梗, 枳角, 羌活, 防風, 地龍, 竹瀝 一錢"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.384,
+    0.895,
+    0.418
+   ],
+   "word_count": 24,
+   "text": "麻黃, 乾干, 蟠荑, 水蛭, 南星, 白干잠, 天麻 甘草 七分"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.423,
+    0.601,
+    0.438
+   ],
+   "word_count": 4,
+   "text": "黃栢 五分"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.443,
+    0.734,
+    0.459
+   ],
+   "word_count": 11,
+   "text": "食後 1時間 1日 3回 服用"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.51,
+    0.463,
+    0.702,
+    0.478
+   ],
+   "word_count": 9,
+   "text": "(C) 中風의 針灸治療法"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.483,
+    0.751,
+    0.498
+   ],
+   "word_count": 13,
+   "text": "左右半身不隨同一 針灸補瀉法"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.502,
+    0.724,
+    0.518
+   ],
+   "word_count": 11,
+   "text": "左半身不隨時 右側은 瀉法"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.522,
+    0.634,
+    0.537
+   ],
+   "word_count": 7,
+   "text": "初針~右側早巳"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.546,
+    0.895,
+    0.778
+   ],
+   "word_count": 195,
+   "text": "太衝 足三里 合谷 曲池等 四穴을 强刺戟留針計 立 麻痺兒 痰側은 太衝 懸鐘 豊隆足三里 陽陵泉 風市 環跳 外關 合谷 手三里 曲池 肩우 巨骨等を 補法하고 40分間留針시킨다. 其後 至陰 通谷 東 骨 京骨 申脈 崑崙 承山 承筋 合陽 委中 委陽 承 扶 陽關, 穴等を 가법게 瀉한다. 但 中風初日부터 七日間은 換側部位에는 弱하게 하고 健側部位 에 强刺 衝法한다. 合谷 外關 太大 足三里 百會 人中 中脘 關元 湧泉穴等に만 10分間 留針시킴 中風八日後부터 上記穴에 正常的으로 1日 40分間 留針시킨다. 重症은 1個月半 治療하고 輕症은 15 日~20日 治療함."
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.782,
+    0.892,
+    0.919
+   ],
+   "word_count": 127,
+   "text": "① 口眼喝斜 針灸治療法~顔面神經麻痺 左側喝斜時 初針은 健側部位陽陵泉止針하고 換側에 太衝足三里 合谷 外關 曲池肩髃 巨骨 承獎 人中 地倉 頰車 大迎 承泣 晴明 攢竹 陽白 絲竹空 角孫風池等 留針 30分後針去換側하고 健側內關灸三壯함 10日~20日完治 但 貧血症患者에게는 10分間留針하여 留針時貧血로 卒倒時에는 即時針을 去"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.428,
+    0.927,
+    0.51,
+    0.94
+   ],
+   "word_count": 4,
+   "text": "- 2 3 -"
+  },
+  {
+   "id": 174,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.075,
+    0.037,
+    0.143,
+    0.053
+   ],
+   "word_count": 1,
+   "text": "3-432"
+  },
+  {
+   "id": 175,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.072,
+    0.471,
+    0.108
+   ],
+   "word_count": 23,
+   "text": "하고 人中商陽 十井穴出血하고 合谷足三里 百會 等을 補法한다."
+  },
+  {
+   "id": 176,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.111,
+    0.186,
+    0.126
+   ],
+   "word_count": 3,
+   "text": "即時 회복됨"
+  },
+  {
+   "id": 177,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.131,
+    0.36,
+    0.147
+   ],
+   "word_count": 9,
+   "text": "회복後 糖液을 服用 시켜도 된다."
+  },
+  {
+   "id": 178,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.152,
+    0.312,
+    0.167
+   ],
+   "word_count": 11,
+   "text": "② 中風言語 不能者 針瀉法"
+  },
+  {
+   "id": 179,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.17,
+    0.469,
+    0.227
+   ],
+   "word_count": 52,
+   "text": "合谷 天突 風池 通谷 通星 小商 魚際 液門 哑 門 湧泉穴等이 言語神經에 適中됨 留針 30分 但 腦出血甚者 人事不省 痰聲多한 者 不治 死亡"
+  },
+  {
+   "id": 180,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.231,
+    0.336,
+    0.247
+   ],
+   "word_count": 11,
+   "text": "5) 中風 治療法의 臨床的 所見"
+  },
+  {
+   "id": 181,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.063,
+    0.251,
+    0.467,
+    0.385
+   ],
+   "word_count": 103,
+   "text": "主로 中風患者는 氣溫의 差異가 많은 濕地帶에 서 많이 發病되고 特히 換節期에 發病됨 年齡的 으로는 13年間 集計結果 50代~60代가 으뜸이고 다음이 40代~50代 順이며 女子보다 男子가 1:3 의 比重을 차지하고 特히 30代에 飲酒와 吸煙을 많이 하는 사람으로서 更年期에 達하여 血管障害 가 甚하다는 點을 臨床으로 알아 보았다. 全體治"
+  },
+  {
+   "id": 182,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.505,
+    0.073,
+    0.911,
+    0.128
+   ],
+   "word_count": 32,
+   "text": "療율은 上記된 藥物療法과 針灸療法으로서 70% 以上을 完治 시켰고 10%는 良好하며 20%는 不治 死亡 하였음."
+  },
+  {
+   "id": 183,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.133,
+    0.907,
+    0.169
+   ],
+   "word_count": 27,
+   "text": "結論的으로 高血壓 治療法이 直接 中風治療에 連結된다는 點을 強調하는 바이다."
+  },
+  {
+   "id": 184,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.522,
+    0.172,
+    0.697,
+    0.187
+   ],
+   "word_count": 9,
+   "text": "針灸治療法의 重要性"
+  },
+  {
+   "id": 185,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.522,
+    0.192,
+    0.757,
+    0.208
+   ],
+   "word_count": 9,
+   "text": "어떠한 疾患에도 針灸療法은"
+  },
+  {
+   "id": 186,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.212,
+    0.668,
+    0.227
+   ],
+   "word_count": 6,
+   "text": "① 原因 規明하고"
+  },
+  {
+   "id": 187,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.231,
+    0.666,
+    0.247
+   ],
+   "word_count": 4,
+   "text": "② 體質 파악하며"
+  },
+  {
+   "id": 188,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.251,
+    0.71,
+    0.267
+   ],
+   "word_count": 6,
+   "text": "③ 經絡을 정확히 알고"
+  },
+  {
+   "id": 189,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.271,
+    0.888,
+    0.288
+   ],
+   "word_count": 10,
+   "text": "④ 止針時 患者의 자세를 올바르게 선정하고"
+  },
+  {
+   "id": 190,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.29,
+    0.832,
+    0.307
+   ],
+   "word_count": 8,
+   "text": "⑤ 針의 點수를 정확하게 놓아야 하며"
+  },
+  {
+   "id": 191,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.31,
+    0.834,
+    0.326
+   ],
+   "word_count": 9,
+   "text": "⑥ 補瀉法을 명확히 응용 하여야 하고"
+  },
+  {
+   "id": 192,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.33,
+    0.795,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "⑦ 止針 時間을 정확히 測定할 것"
+  },
+  {
+   "id": 193,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.35,
+    0.903,
+    0.386
+   ],
+   "word_count": 19,
+   "text": "上記 상황을 준수하였을 時 藥物療法보다 針灸 療法이 월등히 우세 하다고 본다"
+  },
+  {
+   "id": 194,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.431,
+    0.92,
+    0.514,
+    0.933
+   ],
+   "word_count": 4,
+   "text": "- 2 4 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "3-429\n\n大韓漢醫學會誌\n\nKor. J. Oriental Medicine\n\n第12卷第1號 通卷43號 75.3.\n\n# 高血壓斗 中風에 對한 漢方 治療法의 考察\n\n卓 相 賢 *\n\n高血壓과 中風은 一言하여 相對性인 條件을 가지고 있다. 但, 血壓은 高血壓과 低血壓으로 區分된다.\n\n## I. 最大血壓(高血壓)\n\n血管內에 血行하는 血液中, 心臟이 收縮하는 時期의 血壓을 高血壓이라고 稱한다.\n\n## II. 最低血壓(低血壓)\n\n血管內에 血行하는 血液中, 心臟이 擴張하는 時期의 血壓을 低血壓이라고 稱한다.\n\n1) 高血壓의 原因: 어떠한 病으로 因하여 血管內部가 좁아지는 例도 있고 또한 機能上痙攣으로 減어져 좁아지기도 하고 其外 血液量이 增加됨에 따라 血液이 變化되어 心臟機能이 增進함으로 血壓이 上昇하는 例가 主原因이 된다. 특히 體質上 심한 飲酒와 吸煙은 高血壓에 큰 原因이 되어간다.\n\n2) 高血壓의 種類:① 本態性高血壓 ② 神經性高血壓 ③ 心臟性高血壓 ④ 腎臟性高血壓 ⑤ 其他原因不明等 五種類로 區分된다. 그러나 臨床的으로 高血壓은 神經性和 心臟性 그리고 腎臟性等이 가장 많은 比重을 차지하고 있다.\n\n3) 高血壓의 證狀: 高血壓의 種類에 따라서 證狀도 變化되고 있으나 大體로 拾似한 證狀은 頭項強痛 眩暈視力減退 血液循環障害로 因址 運動神經麻痹 不安,緊張,興奮,焦燥,便秘 等證이 有함.\n\n* 祝 福 漢 醫 院\n\n釜山市 西區 岩南洞 90-9\n\n4) 高血壓의 豫防 與 治療法:豫防醫學의 民間療法 ① 精神的休養 ② 肉體的休養 ③ 環境轉換 ④ 充分睡眠 ⑤ 每日規則的以. 用便 ⑥ 가벼운 運動으로 健康維持 ⑦ 飲食은 肉食보다 菜食이 重要하다.\n\n## 1) 高血壓의 藥物療法\n\n## (A) 心臟性高血壓\n\n(其一) 加減治風養榮湯\n\n生地黄 五錢\n\n當歸, 川芎, 白芍藥 各二錢\n\n麥門冬,遠志,菖蒲,白茯苓,陳皮,鳥藥,防風;枳實,羌活,秦艽,半夏,竹如 各一錢\n\n南星,黄連,甘草 各七分\n\n干二食後 40分 1日 3回 服用\n\n便秘者:生地黄,當歸 增量\n\n半夏, 南星 減量\n\n泄瀉者:生地黄,當歸 減量\n\n此方으로 血壓이 降下안되면\n\n脚痛加:牛藤,木果 各二錢 生地黄汁此方으로 血壓이 降下 안되며\n\n上方加:草龍膽,麥芽,菌藻 各一錢\n\n(其二) 加減建令湯\n\n山藥,牛膝 各三錢\n\n代諸石 二錢半\n\n龍骨,牡蠣粉,生地黄 各二錢\n\n生白芍藥, 栝子仁, 玄參, 川練子 各二錢\n\n草龍膽,天門冬,麥芽,菌藻 各一錢\n\n甘草 七分\n\n食後 1時間 服用 1日 3回 15日~20日\n\n## (B) 心臟性高血壓\n\n(其一) 加味温醴湯\n\n- 2 1 -\n\n**3-430**\n\n白茯苓 三錢半\n\n香附子,陳皮 各二錢\n\n竹如,羌活 各一錢半\n\n枳實,半夏,麥門冬,遠志,酸棗仁,藿卜子,各一錢\n\n黃連,梔子,甘草 各七分\n\n干三 棗二 食間服 1日 3回\n\n泄瀉者 去:黃連,梔子\n\n加:葛根 三錢\n\n鈞鉤藤,澤瀉 各二錢\n\n(其二)\n\n石膏 二錢\n\n香附,子白茯苓,陳皮,鈞鉤藤,枳實 各一錢半 半夏麥,門冬,竹如,當歸,元肉,川芎,酸棗 仁炒 各一錢\n\n遠志,黃連,梔子,菖蒲,甘草 各七分\n\n干三 棗二\n\n上二方은 比較的 輕淡 者로서 血壓의 高低가 甚淡 者 p.p. 180-110\n\n(其三) 加味清心蓮子湯\n\n川蓮子,山藥 二錢半\n\n麥門冬(去心),藁卜子 一錢半\n\n菖蒲,黃芩,元肉,竹如,山棗仁,栢子仁 一錢\n\n黃蓮,遠志,梔子,甘菊,甘草 七分\n\n食前 40分 1日 3回 服用\n\n上方은 重症으로 p.p. 200以上~130以上\n\n## (C) 腎臟性高血壓\n\n(其一) 加減茯苓香附湯\n\n赤茯苓 三錢半\n\n香附子,蒼朮,陳皮 三錢半\n\n黃芩,黃栢,地膚子 一錢半\n\n澤瀉,猪苓 一錢\n\n車前子,草果,甘草 七分\n\n食後 1時間 1日 3回 服用\n\n(其二) 加味小青龍湯\n\n白茯苓 三錢\n\n白芍藥,桂枝,半夏,澤瀉 二錢\n\n厚朴,大卜皮,乃卜子 一錢半\n\n猪苓,桑白皮,皮皮 一錢\n\n車前子,五味子,細辛,麻黃,乾干,甘草 七分\n\n食前 40分 1日 3回 服用\n\n上 方 p.p 180以上~110以上\n\n## 2) 高血壓의 針灸治療法\n\n崑崙 陽谿 條口 懸鍾等四穴을 모두 瀉法하고 足三里는 補하며 面側에 留針 40分後면 即時血壓 이 下降된다:重症~1個月治療\n\n輕症~15日 治療\n\n## 中 風\n\n### 1) 中風의 原因:\n\n血管內의 血液이 어떠한 病으로 因하여 血液量 이 增加되거나 低下되었을 時 腦血管에 손상이 主로 原因이 된다.\n\n### 2) 中風의 種類\n\n類中風:① 偏枯症~半身運動麻痺\n\n② 風癲症~四肢 \" \"\n\n③ 風懿症~燕下麻痺\n\n진中風……卒中風:① 中藏症\n\n② 中腑症\n\n③ 中血脈\n\n洋方學:① 腦出血\n\n② 腦血栓\n\n③ 腦動脈硬化症\n\n④ 腦動脈硬塞症 等으로 區分함.\n\n### 3) 中風의 症狀\n\n中風의 種類에 따라서 各其症狀도 다르다 大路 高血壓症狀과 拾似하나 頭項強痛 視力減退 心臟 肥大 運動神經 言語神經及知覺神經이 麻痺되기도 하고 左右半身不遂 或은 全身不遂 口眼喎斜 甚한 者는 人事不省死亡\n\n### 4) 中風의 豫防과 治療法\n\n(A) 豫防醫學으로서 民間療法은 高血壓豫防法 과 같다. 但 臨床學으로 飲酒와 吸煙은 體質上達 하는 것이 좋으며 飲食은 肉食보다 菜食이 比較 的中風에 적게 나타나고 있다.\n\n### (B) 中風의 藥物療法\n\n① 偏枯症~半身不遂\n\n左半身不遂(血虛側~高血壓 頭項痛 喘息咳嗽 大小便不利 貧血症\n\n(其一) 加減補血湯\n\n熟地黄,麥門冬 三錢半\n\n鹿茸 三錢\n\n山藥,當歸,枸杞子,黃莖炒 二錢\n\n- 2 2 -\n\n**3-431**\n\n白茯苓, 澤瀉, 牧丹皮, 鈞鈞藤 一錢半\n\n山茱萸, 牛膝, 川芎 一錢\n\n天麻, 黄栢炒, 知母炒, 甘草 七分\n\n1日 3回 1貼~3蕪 食間服用\n\n(其二) 加味地黄飲子\n\n熟地黄, 枸杞子 三錢半\n\n麥門冬, 栢子仁, 沙參, 肉蓯蓉 二錢\n\n巴戟, 石劑, 山茱萸, 菖蒲, 遠志 一錢\n\n五味子, 甘草 七分\n\n食間服 1日 2回\n\n腦出血 舌捲 缩 氣短 心悸 言語不能 便閉者\n\n右半身不遂(氣虛側)~高血壓 頭眩項強痛\n\n(其一) 加味四君子湯\n\n半夏, 秦艽酒洗 二錢半\n\n陳皮, 石膏, 赤茯苓, 白朮, 黃芩 一錢半\n\n大卜古, 獨活, 牛膝, 鳥藥, 竹瀝, 藿香 一錢\n\n南星, 木香, 甘草 七分 干三\n\n1日 3回 食後 1時間 服用\n\n(其二) 加味通順湯\n\n高血壓 言語不能 便秘 小便數者\n\n忍冬, 生地黄 二錢半\n\n阿首烏, 赤茯苓, 鈞鈞藤 三錢\n\n木蓮, 枳角, 牛膝 一錢半\n\n大黃, 當歸, 羌活, 川芎, 鳥藥, 澤瀉, 甘草 一錢\n\n1日 2回 食間服用\n\n## 2) 風霏症~(全身不遂)~高血壓\n\n口眼頰斜便秘小便數者 言澁 氣血俱盡者\n\n(其一) 加味補陽還五湯\n\n黃芪 四錢\n\n當歸, 生地黄, 赤芍藥, 熟地黄 一錢半\n\n桃仁, 川芎, 代赭石, 地龍, 半夏, 白芷, 遠志 牛膝 一錢\n\n紅花, 杜仲, 天麻, 甘草 七分\n\n(其二) 加味循環飲\n\n頭眩 高血壓 心愁抗進 下肢無力者\n\n雙奇生 五錢\n\n熟地黄, 當歸 三錢\n\n黃芪, 鬼絲子, 杜仲, 白芍藥 一錢半\n\n川芎, 天麻, 秦艽, 威靈仙, 防風, 桂枝, 羌活 山茱萸, 甘草 七分 干三\n\n上二方 1日 3回 食後 40分 服用\n\n### 3) 風懿症~(嚥下麻痺)~血栓症\n\n高血壓 身行步數 言語澁數 四肢强直者\n\n(其一) 循環飲\n\n熟地黄 三錢\n\n當歸, 黃芩 密灸\n\n鹿茸 二錢\n\n白芍藥, 山棗仁 一錢半\n\n肉蓯蓉, 巴戟, 去心, 枸杞子, 鬼絲子, 金狗脊, 羌活, 秦艽, 川芎 一錢\n\n菖蒲, 遠志, 全蝸 七分 干三 棗二\n\n1日 3回 1貼 3蕪 食後 40分 服用\n\n(其二) 加味鳥藥順氣散\n\n生地黄, 鳥藥 三錢\n\n陳皮, 川芎, 當歸, 半夏 一錢半\n\n桔梗, 枳角, 羌活, 防風, 地龍, 竹瀝 一錢\n\n麻黃, 乾干, 蟠荑, 水蛭, 南星, 白干잠, 天麻 甘草 七分\n\n黃栢 五分\n\n食後 1時間 1日 3回 服用\n\n### (C) 中風의 針灸治療法\n\n左右半身不隨同一 針灸補瀉法\n\n左半身不隨時 右側은 瀉法\n\n初針~右側早巳\n\n太衝 足三里 合谷 曲池等 四穴을 强刺戟留針計 立 麻痺兒 痰側은 太衝 懸鐘 豊隆足三里 陽陵泉 風市 環跳 外關 合谷 手三里 曲池 肩우 巨骨等を 補法하고 40分間留針시킨다. 其後 至陰 通谷 東 骨 京骨 申脈 崑崙 承山 承筋 合陽 委中 委陽 承 扶 陽關, 穴等を 가법게 瀉한다. 但 中風初日부터 七日間은 換側部位에는 弱하게 하고 健側部位 에 强刺 衝法한다. 合谷 外關 太大 足三里 百會 人中 中脘 關元 湧泉穴等に만 10分間 留針시킴 中風八日後부터 上記穴에 正常的으로 1日 40分間 留針시킨다. 重症은 1個月半 治療하고 輕症은 15 日~20日 治療함.\n\n① 口眼喝斜 針灸治療法~顔面神經麻痺 左側喝斜時 初針은 健側部位陽陵泉止針하고 換側에 太衝足三里 合谷 外關 曲池肩髃 巨骨 承獎 人中 地倉 頰車 大迎 承泣 晴明 攢竹 陽白 絲竹空 角孫風池等 留針 30分後針去換側하고 健側內關灸三壯함 10日~20日完治 但 貧血症患者에게는 10分間留針하여 留針時貧血로 卒倒時에는 即時針을 去\n\n**- 2 3 -**\n\n**3-432**\n\n하고 人中商陽 十井穴出血하고 合谷足三里 百會 等을 補法한다.\n\n即時 회복됨\n\n회복後 糖液을 服用 시켜도 된다.\n\n② 中風言語 不能者 針瀉法\n\n合谷 天突 風池 通谷 通星 小商 魚際 液門 哑 門 湧泉穴等이 言語神經에 適中됨 留針 30分 但 腦出血甚者 人事不省 痰聲多한 者 不治 死亡\n\n5) 中風 治療法의 臨床的 所見\n\n主로 中風患者는 氣溫의 差異가 많은 濕地帶에 서 많이 發病되고 特히 換節期에 發病됨 年齡的 으로는 13年間 集計結果 50代~60代가 으뜸이고 다음이 40代~50代 順이며 女子보다 男子가 1:3 의 比重을 차지하고 特히 30代에 飲酒와 吸煙을 많이 하는 사람으로서 更年期에 達하여 血管障害 가 甚하다는 點을 臨床으로 알아 보았다. 全體治\n\n療율은 上記된 藥物療法과 針灸療法으로서 70% 以上을 完治 시켰고 10%는 良好하며 20%는 不治 死亡 하였음.\n\n結論的으로 高血壓 治療法이 直接 中風治療에 連結된다는 點을 強調하는 바이다.\n\n針灸治療法의 重要性\n\n어떠한 疾患에도 針灸療法은\n\n① 原因 規明하고\n\n② 體質 파악하며\n\n③ 經絡을 정확히 알고\n\n④ 止針時 患者의 자세를 올바르게 선정하고\n\n⑤ 針의 點수를 정확하게 놓아야 하며\n\n⑥ 補瀉法을 명확히 응용 하여야 하고\n\n⑦ 止針 時間을 정확히 測定할 것\n\n上記 상황을 준수하였을 時 藥物療法보다 針灸 療法이 월등히 우세 하다고 본다\n\n- 2 4 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 3-429\n[HEADER] 大韓漢醫學會誌\n[HEADER] Kor. J. Oriental Medicine\n[HEADER] 第12卷第1號 通卷43號 75.3.\n高血壓斗 中風에 對한 漢方 治療法의 考察\n卓 相 賢 *\n4) 高血壓의 豫防 與 治療法:豫防醫學의 民間療法 ① 精神的休養 ② 肉體的休養 ③ 環境轉換 ④ 充分睡眠 ⑤ 每日規則的以. 用便 ⑥ 가벼운 運動으로 健康維持 ⑦ 飲食은 肉食보다 菜食이 重要하다.\n高血壓과 中風은 一言하여 相對性인 條件을 가지고 있다. 但, 血壓은 高血壓과 低血壓으로 區分된다.\nI. 最大血壓(高血壓)\n1) 高血壓의 藥物療法\n血管內에 血行하는 血液中, 心臟이 收縮하는 時期의 血壓을 高血壓이라고 稱한다.\n(A) 心臟性高血壓\n(其一) 加減治風養榮湯\n生地黄 五錢\nII. 最低血壓(低血壓)\n當歸, 川芎, 白芍藥 各二錢\n麥門冬,遠志,菖蒲,白茯苓,陳皮,鳥藥,防風;枳實,羌活,秦艽,半夏,竹如 各一錢\n血管內에 血行하는 血液中, 心臟이 擴張하는 時期의 血壓을 低血壓이라고 稱한다.\n南星,黄連,甘草 各七分\n1) 高血壓의 原因: 어떠한 病으로 因하여 血管內部가 좁아지는 例도 있고 또한 機能上痙攣으로 減어져 좁아지기도 하고 其外 血液量이 增加됨에 따라 血液이 變化되어 心臟機能이 增進함으로 血壓이 上昇하는 例가 主原因이 된다. 특히 體質上 심한 飲酒와 吸煙은 高血壓에 큰 原因이 되어간다.\n干二食後 40分 1日 3回 服用\n便秘者:生地黄,當歸 增量\n半夏, 南星 減量\n泄瀉者:生地黄,當歸 減量\n此方으로 血壓이 降下안되면\n脚痛加:牛藤,木果 各二錢 生地黄汁此方으로 血壓이 降下 안되며\n2) 高血壓의 種類:① 本態性高血壓 ② 神經性高血壓 ③ 心臟性高血壓 ④ 腎臟性高血壓 ⑤ 其他原因不明等 五種類로 區分된다. 그러나 臨床的으로 高血壓은 神經性和 心臟性 그리고 腎臟性等이 가장 많은 比重을 차지하고 있다.\n上方加:草龍膽,麥芽,菌藻 各一錢\n(其二) 加減建令湯\n山藥,牛膝 各三錢\n代諸石 二錢半\n龍骨,牡蠣粉,生地黄 各二錢\n3) 高血壓의 證狀: 高血壓의 種類에 따라서 證狀도 變化되고 있으나 大體로 拾似한 證狀은 頭項強痛 眩暈視力減退 血液循環障害로 因址 運動神經麻痹 不安,緊張,興奮,焦燥,便秘 等證이 有함.\n生白芍藥, 栝子仁, 玄參, 川練子 各二錢\n草龍膽,天門冬,麥芽,菌藻 各一錢\n甘草 七分\n食後 1時間 服用 1日 3回 15日~20日\n(B) 心臟性高血壓\n* 祝 福 漢 醫 院\n(其一) 加味温醴湯\n釜山市 西區 岩南洞 90-9\n[FOOTER] - 2 1 -\n\n=== page 2 ===\n[HEADER] 3-430\n白茯苓 三錢半\n2) 高血壓의 針灸治療法\n香附子,陳皮 各二錢\n崑崙 陽谿 條口 懸鍾等四穴을 모두 瀉法하고 足三里는 補하며 面側에 留針 40分後면 即時血壓 이 下降된다:重症~1個月治療\n竹如,羌活 各一錢半\n枳實,半夏,麥門冬,遠志,酸棗仁,藿卜子,各一錢\n輕症~15日 治療\n黃連,梔子,甘草 各七分\n干三 棗二 食間服 1日 3回\n中 風\n泄瀉者 去:黃連,梔子\n加:葛根 三錢\n1) 中風의 原因:\n鈞鉤藤,澤瀉 各二錢\n血管內의 血液이 어떠한 病으로 因하여 血液量 이 增加되거나 低下되었을 時 腦血管에 손상이 主로 原因이 된다.\n(其二)\n石膏 二錢\n香附,子白茯苓,陳皮,鈞鉤藤,枳實 各一錢半 半夏麥,門冬,竹如,當歸,元肉,川芎,酸棗 仁炒 各一錢\n2) 中風의 種類\n類中風:① 偏枯症~半身運動麻痺\n② 風癲症~四肢 \" \"\n遠志,黃連,梔子,菖蒲,甘草 各七分\n③ 風懿症~燕下麻痺\n干三 棗二\n진中風……卒中風:① 中藏症\n上二方은 比較的 輕淡 者로서 血壓의 高低가 甚淡 者 p.p. 180-110\n② 中腑症\n③ 中血脈\n(其三) 加味清心蓮子湯\n洋方學:① 腦出血\n川蓮子,山藥 二錢半\n② 腦血栓\n麥門冬(去心),藁卜子 一錢半\n③ 腦動脈硬化症\n菖蒲,黃芩,元肉,竹如,山棗仁,栢子仁 一錢\n④ 腦動脈硬塞症 等으로 區分함.\n黃蓮,遠志,梔子,甘菊,甘草 七分\n3) 中風의 症狀\n食前 40分 1日 3回 服用\n中風의 種類에 따라서 各其症狀도 다르다 大路 高血壓症狀과 拾似하나 頭項強痛 視力減退 心臟 肥大 運動神經 言語神經及知覺神經이 麻痺되기도 하고 左右半身不遂 或은 全身不遂 口眼喎斜 甚한 者는 人事不省死亡\n上方은 重症으로 p.p. 200以上~130以上\n(C) 腎臟性高血壓\n(其一) 加減茯苓香附湯\n赤茯苓 三錢半\n香附子,蒼朮,陳皮 三錢半\n4) 中風의 豫防과 治療法\n黃芩,黃栢,地膚子 一錢半\n(A) 豫防醫學으로서 民間療法은 高血壓豫防法 과 같다. 但 臨床學으로 飲酒와 吸煙은 體質上達 하는 것이 좋으며 飲食은 肉食보다 菜食이 比較 的中風에 적게 나타나고 있다.\n澤瀉,猪苓 一錢\n車前子,草果,甘草 七分\n食後 1時間 1日 3回 服用\n(其二) 加味小青龍湯\n(B) 中風의 藥物療法\n白茯苓 三錢\n① 偏枯症~半身不遂\n白芍藥,桂枝,半夏,澤瀉 二錢\n左半身不遂(血虛側~高血壓 頭項痛 喘息咳嗽 大小便不利 貧血症\n厚朴,大卜皮,乃卜子 一錢半\n猪苓,桑白皮,皮皮 一錢\n(其一) 加減補血湯\n車前子,五味子,細辛,麻黃,乾干,甘草 七分\n熟地黄,麥門冬 三錢半\n食前 40分 1日 3回 服用\n鹿茸 三錢\n上 方 p.p 180以上~110以上\n山藥,當歸,枸杞子,黃莖炒 二錢\n[FOOTER] - 2 2 -\n\n=== page 3 ===\n[HEADER] 3-431\n白茯苓, 澤瀉, 牧丹皮, 鈞鈞藤 一錢半\n3) 風懿症~(嚥下麻痺)~血栓症\n山茱萸, 牛膝, 川芎 一錢\n高血壓 身行步數 言語澁數 四肢强直者\n天麻, 黄栢炒, 知母炒, 甘草 七分\n(其一) 循環飲\n1日 3回 1貼~3蕪 食間服用\n熟地黄 三錢\n(其二) 加味地黄飲子\n當歸, 黃芩 密灸\n熟地黄, 枸杞子 三錢半\n鹿茸 二錢\n麥門冬, 栢子仁, 沙參, 肉蓯蓉 二錢\n白芍藥, 山棗仁 一錢半\n巴戟, 石劑, 山茱萸, 菖蒲, 遠志 一錢\n肉蓯蓉, 巴戟, 去心, 枸杞子, 鬼絲子, 金狗脊, 羌活, 秦艽, 川芎 一錢\n五味子, 甘草 七分\n食間服 1日 2回\n菖蒲, 遠志, 全蝸 七分 干三 棗二\n腦出血 舌捲 缩 氣短 心悸 言語不能 便閉者\n1日 3回 1貼 3蕪 食後 40分 服用\n右半身不遂(氣虛側)~高血壓 頭眩項強痛\n(其二) 加味鳥藥順氣散\n(其一) 加味四君子湯\n生地黄, 鳥藥 三錢\n半夏, 秦艽酒洗 二錢半\n陳皮, 川芎, 當歸, 半夏 一錢半\n陳皮, 石膏, 赤茯苓, 白朮, 黃芩 一錢半\n桔梗, 枳角, 羌活, 防風, 地龍, 竹瀝 一錢\n大卜古, 獨活, 牛膝, 鳥藥, 竹瀝, 藿香 一錢\n麻黃, 乾干, 蟠荑, 水蛭, 南星, 白干잠, 天麻 甘草 七分\n南星, 木香, 甘草 七分 干三\n1日 3回 食後 1時間 服用\n黃栢 五分\n(其二) 加味通順湯\n食後 1時間 1日 3回 服用\n高血壓 言語不能 便秘 小便數者\n(C) 中風의 針灸治療法\n忍冬, 生地黄 二錢半\n左右半身不隨同一 針灸補瀉法\n阿首烏, 赤茯苓, 鈞鈞藤 三錢\n左半身不隨時 右側은 瀉法\n木蓮, 枳角, 牛膝 一錢半\n初針~右側早巳\n大黃, 當歸, 羌活, 川芎, 鳥藥, 澤瀉, 甘草 一錢\n太衝 足三里 合谷 曲池等 四穴을 强刺戟留針計 立 麻痺兒 痰側은 太衝 懸鐘 豊隆足三里 陽陵泉 風市 環跳 外關 合谷 手三里 曲池 肩우 巨骨等を 補法하고 40分間留針시킨다. 其後 至陰 通谷 東 骨 京骨 申脈 崑崙 承山 承筋 合陽 委中 委陽 承 扶 陽關, 穴等を 가법게 瀉한다. 但 中風初日부터 七日間은 換側部位에는 弱하게 하고 健側部位 에 强刺 衝法한다. 合谷 外關 太大 足三里 百會 人中 中脘 關元 湧泉穴等に만 10分間 留針시킴 中風八日後부터 上記穴에 正常的으로 1日 40分間 留針시킨다. 重症은 1個月半 治療하고 輕症은 15 日~20日 治療함.\n1日 2回 食間服用\n2) 風霏症~(全身不遂)~高血壓\n口眼頰斜便秘小便數者 言澁 氣血俱盡者\n(其一) 加味補陽還五湯\n黃芪 四錢\n當歸, 生地黄, 赤芍藥, 熟地黄 一錢半\n桃仁, 川芎, 代赭石, 地龍, 半夏, 白芷, 遠志 牛膝 一錢\n紅花, 杜仲, 天麻, 甘草 七分\n(其二) 加味循環飲\n頭眩 高血壓 心愁抗進 下肢無力者\n① 口眼喝斜 針灸治療法~顔面神經麻痺 左側喝斜時 初針은 健側部位陽陵泉止針하고 換側에 太衝足三里 合谷 外關 曲池肩髃 巨骨 承獎 人中 地倉 頰車 大迎 承泣 晴明 攢竹 陽白 絲竹空 角孫風池等 留針 30分後針去換側하고 健側內關灸三壯함 10日~20日完治 但 貧血症患者에게는 10分間留針하여 留針時貧血로 卒倒時에는 即時針을 去\n雙奇生 五錢\n熟地黄, 當歸 三錢\n黃芪, 鬼絲子, 杜仲, 白芍藥 一錢半\n川芎, 天麻, 秦艽, 威靈仙, 防風, 桂枝, 羌活 山茱萸, 甘草 七分 干三\n上二方 1日 3回 食後 40分 服用\n[FOOTER] - 2 3 -\n\n=== page 4 ===\n[HEADER] 3-432\n하고 人中商陽 十井穴出血하고 合谷足三里 百會 等을 補法한다.\n療율은 上記된 藥物療法과 針灸療法으로서 70% 以上을 完治 시켰고 10%는 良好하며 20%는 不治 死亡 하였음.\n即時 회복됨\n회복後 糖液을 服用 시켜도 된다.\n結論的으로 高血壓 治療法이 直接 中風治療에 連結된다는 點을 強調하는 바이다.\n② 中風言語 不能者 針瀉法\n合谷 天突 風池 通谷 通星 小商 魚際 液門 哑 門 湧泉穴等이 言語神經에 適中됨 留針 30分 但 腦出血甚者 人事不省 痰聲多한 者 不治 死亡\n針灸治療法의 重要性\n어떠한 疾患에도 針灸療法은\n① 原因 規明하고\n5) 中風 治療法의 臨床的 所見\n② 體質 파악하며\n主로 中風患者는 氣溫의 差異가 많은 濕地帶에 서 많이 發病되고 特히 換節期에 發病됨 年齡的 으로는 13年間 集計結果 50代~60代가 으뜸이고 다음이 40代~50代 順이며 女子보다 男子가 1:3 의 比重을 차지하고 特히 30代에 飲酒와 吸煙을 많이 하는 사람으로서 更年期에 達하여 血管障害 가 甚하다는 點을 臨床으로 알아 보았다. 全體治\n③ 經絡을 정확히 알고\n④ 止針時 患者의 자세를 올바르게 선정하고\n⑤ 針의 點수를 정확하게 놓아야 하며\n⑥ 補瀉法을 명확히 응용 하여야 하고\n⑦ 止針 時間을 정확히 測定할 것\n上記 상황을 준수하였을 時 藥物療法보다 針灸 療法이 월등히 우세 하다고 본다\n[FOOTER] - 2 4 -",
+  "restored_original": "高血壓과 中風에 對한 漢方 治療法의 考察\n車 相 賢 *\n4) 高血壓의 豫防 與 治療法:豫防醫學의 民間療法 ① 精神的休養 ② 肉體的休養 ③ 環境轉換 ④ 充分睡眠 ⑤ 每日規則的以. 用便 ⑥ 가벼운 運動으로 健康維持 ⑦ 飲食은 肉食보다 菜食이 重要하다.\n高血壓과 中風은 一言하여 相對性인 條件을 가지고 있다. 但, 血壓은 高血壓과 低血壓으로 區分된다.\nI. 最大血壓(高血壓)\n1) 高血壓의 藥物療法\n血管內에 血行하는 血液中, 心臟이 收縮하는 時期의 血壓을 高血壓이라고 稱한다.\n(A) 心臟性高血壓\n(其一) 加減治風養榮湯\n生地黄 五錢\nII. 最低血壓(低血壓)\n當歸, 川芎, 白芍藥 各二錢\n麥門冬,遠志,菖蒲,白茯苓,陳皮,鳥藥,防風;枳實,羌活,秦艽,半夏,竹如 各一錢\n血管內에 血行하는 血液中, 心臟이 擴張하는 時期의 血壓을 低血壓이라고 稱한다.\n南星,黄連,甘草 各七分\n1) 高血壓의 原因: 어떠한 病으로 因하여 血管內部가 좁아지는 例도 있고 또한 機能上痙攣으로 減어져 좁아지기도 하고 其外 血液量이 增加됨에 따라 血液이 變化되어 心臟機能이 增進함으로 血壓이 上昇하는 例가 主原因이 된다. 특히 體質上 심한 飲酒와 吸煙은 高血壓에 큰 原因이 되어간다.\n干二食後 40分 1日 3回 服用\n便秘者:生地黄,當歸 增量\n半夏, 南星 減量\n泄瀉者:生地黄,當歸 減量\n此方으로 血壓이 降下안되면\n脚痛加:牛藤,木果 各二錢 生地黄汁此方으로 血壓이 降下 안되며\n2) 高血壓의 種類:① 本態性高血壓 ② 神經性高血壓 ③ 心臟性高血壓 ④ 腎臟性高血壓 ⑤ 其他原因不明等 五種類로 區分된다. 그러나 臨床的으로 高血壓은 神經性和 心臟性 그리고 腎臟性等이 가장 많은 比重을 차지하고 있다.\n上方加:草龍膽,麥芽,菌藻 各一錢\n(其二) 加減建令湯\n山藥,牛膝 各三錢\n代諸石 二錢半\n龍骨,牡蠣粉,生地黄 各二錢\n3) 高血壓의 證狀: 高血壓의 種類에 따라서 證狀도 變化되고 있으나 大體로 拾似한 證狀은 頭項強痛 眩暈視力減退 血液循環障害로 因址 運動神經麻痹 不安,緊張,興奮,焦燥,便秘 等證이 有함.\n生白芍藥, 栝子仁, 玄參, 川練子 各二錢\n草龍膽,天門冬,麥芽,菌藻 各一錢\n甘草 七分\n食後 1時間 服用 1日 3回 15日~20日\n(B) 心臟性高血壓\n* 祝 福 漢 醫 院\n(其一) 加味温醴湯\n釜山市 西區 岩南洞 90-9\n\n白茯苓 三錢半\n2) 高血壓의 針灸治療法\n香附子,陳皮 各二錢\n崑崙 陽谿 條口 懸鍾等四穴을 모두 瀉法하고 足三里는 補하며 面側에 留針 40分後면 即時血壓 이 下降된다:重症~1個月治療\n竹茹,羌活 各一錢半\n枳實,半夏,麥門冬,遠志,酸棗仁,藿卜子,各一錢\n輕症~15日 治療\n黃連,梔子,甘草 各七分\n干三 棗二 食間服 1日 3回\n中 風\n泄瀉者 去:黃連,梔子\n加:葛根 三錢\n1) 中風의 原因:\n鉤藤,澤瀉 各二錢\n血管內의 血液이 어떠한 病으로 因하여 血液量 이 增加되거나 低下되었을 時 腦血管에 손상이 主로 原因이 된다.\n(其二)\n石膏 二錢\n香附子,白茯苓,陳皮,鉤藤,枳實 各一錢半 半夏麥門冬,竹茹,當歸,元肉,川芎,酸棗仁炒 各一錢\n2) 中風의 種類\n類中風:① 偏枯症~半身運動麻痺\n② 風癲症~四肢 \" \"\n遠志,黃連,梔子,菖蒲,甘草 各七分\n③ 風懿症~燕下麻痺\n干三 棗二\n眞中風……卒中風:① 中藏症\n上二方은 比較的 輕淡 者로서 血壓의 高低가 甚淡 者 p.p. 180-110\n② 中腑症\n③ 中血脈\n(其三) 加味清心蓮子湯\n洋方學:① 腦出血\n川蓮子,山藥 二錢半\n② 腦血栓\n麥門冬(去心),藁卜子 一錢半\n③ 腦動脈硬化症\n菖蒲,黃芩,元肉,竹茹,酸棗仁,栢子仁 一錢\n④ 腦動脈硬塞症 等으로 區分함.\n黃連,遠志,梔子,甘菊,甘草 七分\n食前 40分 1日 3回 服用\n中風의 種類에 따라서 各其症狀도 다르다 大路 高血壓症狀과 拾似하나 頭項強痛 視力減退 心臟 肥大 運動神經 言語神經及知覺神經이 麻痺되기도 하고 左右半身不遂 或은 全身不遂 口眼喎斜 甚한 者는 人事不省死亡\n上方은 重症으로 p.p. 200以上~130以上\n(C) 腎臟性高血壓\n(其一) 加減茯苓香附湯\n赤茯苓 三錢半\n香附子,蒼朮,陳皮 三錢半\n4) 中風의 豫防과 治療法\n黃芩,黃栢,地膚子 一錢半\n(A) 豫防醫學으로서 民間療法은 高血壓豫防法 과 같다. 但 臨床學으로 飲酒와 吸煙은 體質上達 하는 것이 좋으며 飲食은 肉食보다 菜食이 比較的 中風에 적게 나타나고 있다.\n澤瀉,猪苓 一錢\n車前子,草果,甘草 七分\n食後 1時間 1日 3回 服用\n(B) 中風의 藥物療法\n① 偏枯症~半身不遂\n左半身不遂(血虛側~高血壓 頭項痛 喘息咳嗽 大小便不利 貧血症\n(其一) 加減補血湯\n熟地黃,麥門冬 三錢半\n鹿茸 三錢\n山藥,當歸,枸杞子,黃耆炒 二錢\n上 方 p.p 180以上~110以上\n\n白茯苓, 澤瀉, 牧丹皮, 鈞鈞藤 一錢半\n3) 風懿症~(嚥下麻痺)~血栓症\n山茱萸, 牛膝, 川芎 一錢\n高血壓 身行步數 言語澁數 四肢强直者\n天麻, 黄栢炒, 知母炒, 甘草 七分\n(其一) 循環飲\n1日 3回 1貼~3蕪 食間服用\n熟地黄 三錢\n(其二) 加味地黄飲子\n當歸, 黃芩 密灸\n熟地黄, 枸杞子 三錢半\n鹿茸 二錢\n麥門冬, 栢子仁, 沙參, 肉蓯蓉 二錢\n白芍藥, 山棗仁 一錢半\n巴戟, 石劑, 山茱萸, 菖蒲, 遠志 一錢\n肉蓯蓉, 巴戟, 去心, 枸杞子, 鬼絲子, 金狗脊, 羌活, 秦艽, 川芎 一錢\n五味子, 甘草 七分\n食間服 1日 2回\n菖蒲, 遠志, 全蝸 七分 干三 棗二\n腦出血 舌捲 缩 氣短 心悸 言語不能 便閉者\n1日 3回 1貼 3蕪 食後 40分 服用\n右半身不遂(氣虛側)~高血壓 頭眩項強痛\n(其二) 加味鳥藥順氣散\n(其一) 加味四君子湯\n生地黄, 鳥藥 三錢\n半夏, 秦艽酒洗 二錢半\n陳皮, 川芎, 當歸, 半夏 一錢半\n陳皮, 石膏, 赤茯苓, 白朮, 黃芩 一錢半\n桔梗, 枳角, 羌活, 防風, 地龍, 竹瀝 一錢\n大卜古, 獨活, 牛膝, 鳥藥, 竹瀝, 藿香 一錢\n麻黃, 乾干, 蟠荑, 水蛭, 南星, 白干잠, 天麻 甘草 七分\n南星, 木香, 甘草 七分 干三\n1日 3回 食後 1時間 服用\n黃栢 五分\n(其二) 加味通順湯\n食後 1時間 1日 3回 服用\n高血壓 言語不能 便秘 小便數者\n(C) 中風의 針灸治療法\n忍冬, 生地黄 二錢半\n左右半身不隨同一 針灸補瀉法\n阿首烏, 赤茯苓, 鈞鈞藤 三錢\n木蓮, 枳角, 牛膝 一錢半\n大黃, 當歸, 羌活, 川芎, 鳥藥, 澤瀉, 甘草 一錢\n太衝 足三里 合谷 曲池等 四穴을 强刺戟留針計 立 麻痺兒 痰側은 太衝 懸鐘 豊隆足三里 陽陵泉 風市 環跳 外關 合谷 手三里 曲池 肩우 巨骨等を 補法하고 40分間留針시킨다. 其後 至陰 通谷 東 骨 京骨 申脈 崑崙 承山 承筋 合陽 委中 委陽 承 扶 陽關, 穴等を 가법게 瀉한다. 但 中風初日부터 七日間은 換側部位에는 弱하게 하고 健側部位 에 強刺 衝法한다. 合谷 外關 太大 足三里 百會 人中 中脘 關元 湧泉穴等に만 10分間 留針시킴 中風八日後부터 上記穴에 正常的으로 1日 40分間 留針시킨다. 重症은 1個月半 治療하고 輕症은 15 日~20日 治療함.\n1日 2回 食間服用\n2) 風霏症~(全身不遂)~高血壓\n口眼頰斜便秘小便數者 言澁 氣血俱盡者\n(其一) 加味補陽還五湯\n黃芪 四錢\n當歸, 生地黄, 赤芍藥, 熟地黄 一錢半\n桃仁, 川芎, 代赭石, 地龍, 半夏, 白芷, 遠志 牛膝 一錢\n紅花, 杜仲, 天麻, 甘草 七分\n(其二) 加味循環飲\n頭眩 高血壓 心愁抗進 下肢無力者\n① 口眼喝斜 針灸治療法~顔面神經麻痺 左側喝斜時 初針은 健側部位陽陵泉止針하고 換側에 太衝足三里 合谷 外關 曲池肩髃 巨骨 承獎 人中 地倉 頰車 大迎 承泣 晴明 攢竹 陽白 絲竹空 角孫風池等 留針 30分後針去換側하고 健側內關灸三壯함 10日~20日完治 但 貧血症患者에게는 10分間留針하여 留針時貧血로 卒倒時에는 即時針을 去\n雙奇生 五錢\n熟地黄, 當歸 三錢\n黃芪, 鬼絲子, 杜仲, 白芍藥 一錢半\n川芎, 天麻, 秦艽, 威靈仙, 防風, 桂枝, 羌活 山茱萸, 甘草 七分 干三\n上二方 1日 3回 食後 40分 服用\n\n하고 人中商陽 十井穴出血하고 合谷足三里 百會 等을 補法한다.\n療율은 上記된 藥物療法과 針灸療法으로서 70% 以上을 完治 시켰고 10%는 良好하며 20%는 不治 死亡 하였음.\n即時 회복됨\n회복後 糖液을 服用 시켜도 된다.\n結論的으로 高血壓 治療法이 直接 中風治療에 連結된다는 點을 強調하는 바이다.\n② 中風言語 不能者 針瀉法\n合谷 天突 風池 通谷 通星 小商 魚際 液門 哑 門 湧泉穴等이 言語神經에 適中됨 留針 30分 但 腦出血甚者 人事不省 痰聲多한 者 不治 死亡\n針灸治療法의 重要性\n어떠한 疾患에도 針灸療法은\n① 原因 規明하고\n5) 中風 治療法의 臨床的 所見\n② 體質 파악하며\n主로 中風患者는 氣溫의 差異가 많은 濕地帶에 서 많이 發病되고 特히 換節期에 發病됨 年齡的 으로는 13年間 集計結果 50代~60代가 으뜸이고 다음이 40代~50代 順이며 女子보다 男子가 1:3 의 比重을 차지하고 特히 30代에 飲酒와 吸煙을 많이 하는 사람으로서 更年期에 達하여 血管障害 가 甚하다는 點을 臨床으로 알아 보았다. 全體治\n③ 經絡을 정확히 알고\n④ 止針時 患者의 자세를 올바르게 선정하고\n⑤ 針의 點수를 정확하게 놓아야 하며\n⑥ 補瀉法을 명확히 응용 하여야 하고\n⑦ 止針 時間을 정확히 測定할 것\n上記 상황을 준수하였을 時 藥物療法보다 針灸 療法이 월등히 우세 하다고 본다",
+  "modern_translation": "고혈압과 중풍에 대한 한방 치료법의 고찰\n차상현 *\n\n4) 고혈압의 예방과 치료법: 예방의학의 민간요법\n① 정신적 휴양 ② 육체적 휴양 ③ 환경 전환 ④ 충분한 수면 ⑤ 매일 규칙적인 배변 ⑥ 가벼운 운동으로 건강 유지 ⑦ 식사는 육식보다 채식이 중요하다.\n\n고혈압과 중풍은 한마디로 상대적인 조건을 가지고 있다. 다만, 혈압은 고혈압과 저혈압으로 구분된다.\n\nI. 최대 혈압(고혈압)\n1) 고혈압의 약물요법\n혈관 내에 혈행하는 혈액 중, 심장이 수축하는 시기의 혈압을 고혈압이라고 칭한다.\n\n(A) 심장성 고혈압\n(첫째) 가감치풍양영탕\n생지황 5전\n당귀, 천궁, 백작약 각 2전\n맥문동, 원지, 창포, 백복령, 진피, 조약, 방풍, 지실, 강활, 진교, 반하, 죽여 각 1전\n남성, 황련, 감초 각 7분\n\n2식 후 40분, 1일 3회 복용\n변비 환자: 생지황, 당귀 증량\n반하, 남성 감량\n설사 환자: 생지황, 당귀 감량\n이 처방으로 혈압이 하강되지 않으면\n다리 통증 추가: 우등, 목과 각 2전\n생지황즙\n이 처방으로 혈압이 하강되지 않으면\n위 처방에 추가: 초룡담, 맥아, 해조 각 1전\n\n(둘째) 가감건령탕\n산약, 우슬 각 3전\n대석(代諸石) 2전 5분\n용골, 모려분, 생지황 각 2전\n생백작약, 괄자(괄루)인, 현삼, 천련자 각 2전\n초룡담, 천문동, 맥아, 해조 각 1전\n감초 7분\n식후 1시간 복용, 1일 3회, 15일~20일\n\n(B) 심장성 고혈압\n(첫째) 가미온례탕\n백복령 3전 5분\n향부자, 진피 각 2전\n죽여, 강활 각 1전 5분\n지실, 반하, 맥문동, 원지, 산조인, 곽향(곽복)자 각 1전\n황련, 치자, 감초 각 7분\n\n2식 후 1시간 복용, 1일 3회\n설사 환자: 황련, 치자 제거\n추가: 갈근 3전\n\n2) 고혈압의 침구 치료법\n곤륜, 양계, 조구, 현종 등 네 혈을 모두 사법(瀉法)으로 하고 족삼리는 보(補)하며, 면측(面側)에 유침 40분이면 즉시 혈압이 하강된다: 중증~1개월 치료\n경증~15일 치료\n\n중풍\n1) 중풍의 원인:\n혈관 내의 혈액이 어떠한 병으로 인하여 혈액량이 증가되거나 저하되었을 때 뇌혈관에 손상이 주로 원인이 된다.\n\n2) 중풍의 종류\n유중풍(類中風): ① 편고증(偏枯症)~반신 운동 마비\n② 풍전증(風癲症)~사지 \" \"\n③풍의증(風懿症)~연하 마비\n진중풍(眞中風)……졸중풍(卒中風): ① 중장증(中藏症)\n② 중부증(中腑症)\n③ 중혈맥(中血脈)\n\n(둘째)\n석고 2전\n향부자, 백복령, 진피, 조등, 지실 각 1전 5분\n반하, 맥문동, 죽여, 당귀, 원육, 천궁, 산조인(초) 각 1전\n원지, 황련, 치자, 창포, 감초 각 7분\n\n3) 중풍의 예방과 치료법\n(A) 예방의학으로서 민간요법은 고혈압 예방법과 같다. 다만 임상학적으로 음주와 흡연은 체질상 삼가는 것이 좋으며, 식사는 육식보다 채식이 비교적 중풍에 적게 나타나고 있다.\n\n(B) 중풍의 약물요법\n① 편고증~반신불수\n좌반신불수(혈허측~고혈압, 두항통, 천식해수, 대소변불리, 빈혈증)\n(첫째) 가감보혈탕\n숙지황, 맥문동 3전 5분\n녹용 3전\n산약, 당귀, 구기자, 황기(초) 2전\n백복령, 택사, 목단피, 천등(천궁등) 1전 5분\n산수유, 우슬, 천궁 1전\n천마, 황백(초), 지모(초), 감초 7분\n1일 3회, 1첩~3냥, 식간 복용\n\n(둘째) 가미지황음자\n숙지황, 구기자 3전 5분\n녹용 2전\n맥문동, 백자인, 사삼, 육종용 2전\n백작약, 산조인 1전 5분\n바극(파극천), 석제(석결명?), 산수유, 창포, 원지 1전\n육종용, 파극천, 거심(거심?), 구기자, 귀사(귀곡?)자, 금고척(금구척?), 강활, 진교, 천궁 1전\n창포, 원지, 전와(전와?) 7분\n2식 3조(2식 3조?)\n1일 3회, 1첩~3냥, 식후 40분 복용\n\n뇌출혈, 설권(혀가 말림), 축(縮), 기단, 심계, 언어불능, 변폐(변비) 환자\n(첫째) 가미사군자탕\n생지황, 조약 3전\n반하, 진교(주세) 2전 5분\n진피, 천궁, 당귀, 반하 1전 5분\n길경, 지각, 강활, 방풍, 지룡, 죽력 1전\n대복고(대복고?), 독활, 우슬, 조약, 죽력, 곽향 1전\n마황, 건강, 반이(반하?), 수질, 남성, 백간잠(백간잠?), 천마, 감초 7분\n\n(둘째) 가미용약순기산\n진피, 천궁, 당귀, 반하 1전 5분\n지각, 강활, 방풍, 지룡, 죽력 1전\n대복고, 독활, 우슬, 조약, 죽력, 곽향 1전\n남성, 목향, 감초 7분\n2식 3조\n황백 5분\n식후 1시간, 1일 3회 복용\n\n(둘째) 가미통순탕\n인동, 생지황 2전 5분\n아수오(아수오?), 적복령, 천등 3전\n목련, 지각, 우슬 1전 5분\n대황, 당귀, 강활, 천궁, 조약, 택사, 감초 1전\n1일 2회, 식간 복용\n\n2) 풍비증(風霏症)~(전신불수)~고혈압\n구안와사, 변비, 소변수(빈뇨), 언삽(말더듬), 기혈구진(氣血俱盡) 환자\n(첫째) 가미보양환오탕\n황기 4전\n당귀, 생지황, 적작약, 숙지황 1전 5분\n도인, 천궁, 대석, 지룡, 반하, 백지, 원지, 우슬 1전\n홍화, 두충, 천마, 감초 7분\n\n(둘째) 가미순환음\n두현(어지럼증), 고혈압, 심수항진(심계항진), 하지무력 환자\n쌍기생 5전\n숙지황, 당귀 3전\n황기, 귀사(귀곡?)자, 두충, 백작약 1전 5분\n천궁, 천마, 진교, 위령선, 방풍, 계지, 강활, 산수유, 감초 7분\n2식 3조\n위 두 처방은 1일 3회, 식후 40분 복용\n\n3) 풍비증~(전신불수)~고혈압\n구안와사, 변비, 소변수, 언삽, 기혈구진 환자\n(첫째) 가미보양환오탕\n황기 4전\n당귀, 생지황, 적작약, 숙지황 1전 5분\n도인, 천궁, 대석, 지룡, 반하, 백지, 원지, 우슬 1전\n홍화, 두충, 천마, 감초 7분\n\n(둘째) 가미순환음\n두현, 고혈압, 심수항진, 하지무력 환자\n쌍기생 5전\n숙지황, 당귀 3전\n황기, 귀사(귀곡?)자, 두충, 백작약 1전 5분\n천궁, 천마, 진교, 위령선, 방풍, 계지, 강활, 산수유, 감초 7분\n2식 3조\n위 두 처방은 1일 3회, 식후 40분 복용\n\n4) 중풍의 침구 치료법\n좌우 반신불수 동일 침구 보사법\n태충, 족삼리, 합곡, 곡지 등 네 혈을 강자극 유침하여 마비된 측의 태충, 현종, 풍륭, 족삼리, 양릉천, 풍시, 환도, 외관, 합곡, 수소삼리, 곡지, 견우, 거골 등을 보법(補法)으로 40분간 유침시킨다. 그 후 지음, 통곡, 동골(경골?), 신맥, 곤륜, 승산, 승근, 합양, 위중, 위양, 승부, 양관 등의 혈을 가볍게 사법(瀉法)으로 한다. 다만 중풍 첫날부터 7일간은 환측 부위는 약하게 하고 건측 부위는 강자극(強刺戟)한다. 합곡, 외관, 태충, 족삼리, 백회, 인중, 중완, 관원, 용천혈 등에만 10분간 유침시킨다. 중풍 8일 후부터 상기 혈에 정상적으로 1일 40분간 유침시킨다. 중증은 1개월 반 치료하고 경증은 15일~20일 치료한다.\n\n2) 풍비증~(전신불수)~고혈압\n구안와사, 변비, 소변수, 언삽, 기혈구진 환자\n(첫째) 가미보양환오탕\n황기 4전\n당귀, 생지황, 적작약, 숙지황 1전 5분\n도인, 천궁, 대석, 지룡, 반하, 백지, 원지, 우슬 1전\n홍화, 두충, 천마, 감초 7분\n\n(둘째) 가미순환음\n두현, 고혈압, 심수항진, 하지무력 환자\n쌍기생 5전\n숙지황, 당귀 3전\n황기, 귀사(귀곡?)자, 두충, 백작약 1전 5분\n천궁, 천마, 진교, 위령선, 방풍, 계지, 강활, 산수유, 감초 7분\n2식 3조\n위 두 처방은 1일 3회, 식후 40분 복용\n\n① 구안와사(口眼喎斜) 침구 치료법~안면신경마비\n좌측 와사 시 초침은 건측 부위 양릉천에서 지침(止針)하고 환측에 태충, 족삼리, 합곡, 외관, 곡지, 견우, 거골, 승장, 인중, 지창, 협차, 대영, 승읍, 청명, 찬죽, 양백, 사죽공, 각손, 풍지 등 유침 30분 후 침을 빼고 환측으로 바꾸어 건측 내관에 뜸 3장(壯)한다. 10일~20일 완치. 다만 빈혈증 환자에게는 10분간 유침하여 유침 시 빈혈로 졸도할 때는 즉시 침을 빼고 인중, 상양, 십정혈에서 출혈시키고 합곡, 족삼리, 백회 등을 보법(補法)한다.\n즉시 회복됨\n회복 후 당액(糖液)을 복용시켜도 된다.\n\n② 중풍 언어 불능자 침사법\n합곡, 천돌, 풍지, 통곡, 통성, 소상, 어제, 액문, 아(啞?), 문(門?), 용천혈 등이 언어신경에 적중됨. 유침 30분. 다만 뇌출혈이 심한 자, 인사불성, 담성(痰聲)이 많은 자는 불치, 사망.\n\n침구 치료법의 중요성\n어떠한 질환에도 침구 요법은\n① 원인 규명하고\n② 체질 파악하며\n③ 경락을 정확히 알고\n④ 지침(止針) 시 환자의 자세를 올바르게 선정하고\n⑤ 침의 점수를 정확하게 놓아야 하며\n⑥ 보사법을 명확히 응용하여야 하고\n⑦ 지침 시간을 정확히 측정할 것\n상기 상황을 준수하였을 때 약물요법보다 침구 요법이 월등히 우세하다고 본다.\n\n중풍 치료법의 임상적 소견\n주로 중풍 환자는 기온의 차이가 많은 습지대에서 많이 발병되고 특히 환절기에 발병됨. 연령적으로는 13년간 집계 결과 50대~60대가 으뜸이고 다음이 40대~50대 순이며 여자보다 남자가 1:3의 비중을 차지하고 특히 30대에 음주와 흡연을 많이 하는 사람으로서 갱년기에 달하여 혈관장애가 심하다는 점을 임상으로 알아보았다. 전체 치료율은 상기된 약물요법과 침구 요법으로서 70% 이상을 완치시켰고 10%는 양호하며 20%는 불치 사망하였다.\n\n결론적으로 고혈압 치료법이 직접 중풍 치료에 연결된다는 점을 강조하는 바이다.\n\n* 복한의원\n부산시 서구 암남동 90-9"
+ },
+ "summary": "본 논문은 1975년 차상현이 발표한 고혈압과 중풍에 대한 한방 치료법에 관한 고찰이다. 저자는 고혈압과 중풍이 상대적인 조건을 가지며, 혈압을 고혈압과 저혈압으로 구분하여 설명한다. 고혈압의 원인으로 혈관 협착, 기능적 경련, 혈액량 증가, 심장 기능 항진 등을 제시하며, 특히 음주와 흡연이 주요 원인임을 강조한다. 고혈압의 종류로 본태성, 신경성, 심장성, 신장성, 기타 원인 불명 등 다섯 가지를 들고, 임상적으로는 신경성, 심장성, 신장성이 가장 많다고 한다. 고혈압의 증상으로는 두통, 현훈, 시력 감퇴, 운동 신경 마비, 불안, 긴장, 변비 등을 언급한다. 고혈압의 약물요법으로 가감치풍양영탕, 가감건령탕, 가미온례탕 등의 처방을 제시하고, 침구 치료법으로 곤륜, 양계, 조구, 현종, 족삼리 등의 혈을 활용한다. 중풍의 원인과 종류로 유중풍(편고증, 풍전증, 풍의증)과 진중풍(중장증, 중부증, 중혈맥)을 구분하고, 양방학적 분류로 뇌출혈, 뇌혈전, 뇌동맥경화증, 뇌동맥경색증 등을 제시한다. 중풍의 예방과 치료법으로 고혈압 예방법과 유사한 민간요법을 소개하고, 편고증, 풍비증(전신불수), 구안와사, 언어 불능 등에 대한 약물요법과 침구 치료법의 구체적인 혈자리와 시술 방법을 상세히 기술한다. 저자는 13년간의 임상 경험을 바탕으로 중풍 환자가 습지대와 환절기에 많이 발병하며, 50~60대가 가장 많고 남성이 여성보다 3배 많다고 보고한다. 전체 치료율은 약물요법과 침구 요법을 통해 70% 이상 완치, 10% 양호, 20% 불치 사망이었다고 한다. 결론적으로 고혈압 치료법이 중풍 치료에 직접 연결됨을 강조하며, 침구 치료법의 중요성을 원인 규명, 체질 파악, 경락 이해, 정확한 시술, 보사법 응용, 시간 측정 등의 측면에서 논하고 약물요법보다 우수하다고 주장한다.",
+ "scripts": {
+  "podcast_title": "1975년 한방 고혈압·중풍 치료법 고찰",
+  "narration": "1975년 대한한의학회지에 실린 차상현 선생의 고찰을 소개합니다. 고혈압과 중풍은 서로 상대적인 조건을 가지며 혈압은 고혈압과 저혈압으로 나뉩니다. 고혈압의 예방과 치료는 정신적 휴양, 육체적 휴양, 환경 전환, 충분한 수면, 규칙적인 배변, 가벼운 운동, 그리고 육식보다 채식이 중요합니다. 약물요법으로는 심장성 고혈압에 가감치풍양영탕과 가감건령탕, 가미온례탕을 씁니다. 침구 치료에는 곤륜, 양계, 조구, 현종 네 혈을 사법으로 하고 족삼리를 보하며 면측에 사십 분 유침하면 혈압이 즉시 내려갑니다. 중풍은 혈관 속 혈액량이 늘거나 줄어 뇌혈관이 손상되는 것이 주된 원인입니다. 중풍은 유중풍과 진중풍으로 나뉘고 편고증, 풍전증, 풍의증, 중장증, 중부증, 중혈맥 등으로 구분합니다. 예방과 치료는 고혈압 예방법과 비슷하며 음주와 흡연은 체질상 삼가고 육식보다 채식이 중풍에 적게 나타납니다. 편고증에는 가감보혈탕과 가미지황음자를 쓰고 전신불수에는 가미보양환오탕과 가미순환음을 씁니다. 구안와사에는 침을 환측에 삼십 분 유침한 뒤 건측에 뜸을 삼 장 합니다. 언어 불능에는 합곡, 천돌, 풍지, 통곡, 통성, 소상, 어제, 액문, 용천혈 등을 삼십 분 유침합니다. 저자는 십삼 년간 임상에서 습지대와 환절기에 발병이 많고 오십 대에서 육십 대가 가장 많으며 남성이 여성보다 세 배 많다고 보았습니다. 전체 치료율은 약물과 침구로 칠십 퍼센트 이상 완치, 십 퍼센트 양호, 이십 퍼센트 불치 사망이었습니다. 고혈압 치료법이 중풍 치료에 직접 연결된다는 점을 강조하며 침구 요법이 약물보다 우세하다고 주장합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘 소개할 논문은 1975년 차상현 선생이 대한한의학회지에 발표한 고혈압과 중풍에 대한 한방 치료법 고찰입니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 선생은 고혈압과 중풍이 상대적인 조건을 가지며 혈압을 고혈압과 저혈압으로 나누어 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "약물요법으로는 어떤 처방을 썼는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "심장성 고혈압에 가감치풍양영탕과 가감건령탕, 가미온례탕을 쓰며 증상에 따라 약재를 더하거나 줄였습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "침구 치료는 어떻게 했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "곤륜, 양계, 조구, 현종 네 혈을 사법으로 하고 족삼리를 보하며 면측에 사십 분 유침하면 혈압이 즉시 내려간다고 했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "중풍은 어떤 원인으로 발생한다고 보았나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "혈관 속 혈액이 병으로 늘거나 줄어 뇌혈관이 손상되는 것이 주된 원인이라고 설명합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "중풍의 종류도 자세히 나누었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "유중풍과 진중풍으로 나누고 편고증, 풍전증, 풍의증, 중장증, 중부증, 중혈맥 등으로 구분했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "편고증, 즉 반신불수에는 어떤 약물을 썼나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "가감보혈탕과 가미지황음자를 쓰며 식간이나 식후 사십 분에 하루 세 번 복용했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "전신불수와 구안와사, 언어 불능에는 어떻게 치료했나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "전신불수에는 가미보양환오탕과 가미순환음을 쓰고 구안와사에는 환측 유침 뒤 건측 뜸을 삼 장 하며 언어 불능에는 여러 혈을 삼십 분 유침했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "선생은 십삼 년간 임상에서 어떤 경향을 보았나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "습지대와 환절기에 발병이 많고 오십 대에서 육십 대가 가장 많으며 남성이 여성보다 세 배 많다고 보고했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "전체 치료율은 어느 정도였나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "약물과 침구 요법으로 칠십 퍼센트 이상 완치, 십 퍼센트 양호, 이십 퍼센트 불치 사망이었다고 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 저자가 강조한 점은 무엇인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "고혈압 치료법이 중풍 치료에 직접 연결된다고 강조하며 침구 요법이 약물보다 우세하다고 주장했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "네, 오늘 대담은 여기까지입니다. 고맙습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘 소개할 논문은 1975년 차상현 선생이 대한한의학회지에 발표한 고혈압과 중풍에 대한 한방 치료법 고찰입니다.\n\n전문가: 네, 선생은 고혈압과 중풍이 상대적인 조건을 가지며 혈압을 고혈압과 저혈압으로 나누어 설명합니다.\n\n진행자: 약물요법으로는 어떤 처방을 썼는지 궁금합니다.\n\n전문가: 심장성 고혈압에 가감치풍양영탕과 가감건령탕, 가미온례탕을 쓰며 증상에 따라 약재를 더하거나 줄였습니다.\n\n진행자: 침구 치료는 어떻게 했나요?\n\n전문가: 곤륜, 양계, 조구, 현종 네 혈을 사법으로 하고 족삼리를 보하며 면측에 사십 분 유침하면 혈압이 즉시 내려간다고 했습니다.\n\n진행자: 중풍은 어떤 원인으로 발생한다고 보았나요?\n\n전문가: 혈관 속 혈액이 병으로 늘거나 줄어 뇌혈관이 손상되는 것이 주된 원인이라고 설명합니다.\n\n진행자: 중풍의 종류도 자세히 나누었나요?\n\n전문가: 유중풍과 진중풍으로 나누고 편고증, 풍전증, 풍의증, 중장증, 중부증, 중혈맥 등으로 구분했습니다.\n\n진행자: 편고증, 즉 반신불수에는 어떤 약물을 썼나요?\n\n전문가: 가감보혈탕과 가미지황음자를 쓰며 식간이나 식후 사십 분에 하루 세 번 복용했습니다.\n\n진행자: 전신불수와 구안와사, 언어 불능에는 어떻게 치료했나요?\n\n전문가: 전신불수에는 가미보양환오탕과 가미순환음을 쓰고 구안와사에는 환측 유침 뒤 건측 뜸을 삼 장 하며 언어 불능에는 여러 혈을 삼십 분 유침했습니다.\n\n진행자: 선생은 십삼 년간 임상에서 어떤 경향을 보았나요?\n\n전문가: 습지대와 환절기에 발병이 많고 오십 대에서 육십 대가 가장 많으며 남성이 여성보다 세 배 많다고 보고했습니다.\n\n진행자: 전체 치료율은 어느 정도였나요?\n\n전문가: 약물과 침구 요법으로 칠십 퍼센트 이상 완치, 십 퍼센트 양호, 이십 퍼센트 불치 사망이었다고 합니다.\n\n진행자: 마지막으로 저자가 강조한 점은 무엇인가요?\n\n전문가: 고혈압 치료법이 중풍 치료에 직접 연결된다고 강조하며 침구 요법이 약물보다 우세하다고 주장했습니다.\n\n진행자: 네, 오늘 대담은 여기까지입니다. 고맙습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1975_12_1_574_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 128.02,
+   "bytes": 768333,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1975_12_1_574_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 21,
+   "gap_sec": 0.35,
+   "duration_sec": 152.38,
+   "bytes": 914493,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "卓 相 賢",
+   "corrected": "車 相 賢",
+   "reason": "메타데이터 저자명과 불일치, 문맥상 저자명 교정"
+  },
+  {
+   "ocr": "每日規則的以. 用便",
+   "corrected": "每日規則的以用便",
+   "reason": "불필요한 마침표 제거"
+  },
+  {
+   "ocr": "加減治風養榮湯",
+   "corrected": "加減治風養榮湯",
+   "reason": "처방명 표기 유지(판독 불명확 가능성 있으나 원문 유지)"
+  },
+  {
+   "ocr": "麥門冬,遠志,菖蒲,白茯苓,陳皮,鳥藥,防風;枳實,羌活,秦艽,半夏,竹如",
+   "corrected": "麥門冬,遠志,菖蒲,白茯苓,陳皮,鳥藥,防風;枳實,羌活,秦艽,半夏,竹如",
+   "reason": "약재 나열부호(;) 유지, 원문 그대로"
+  },
+  {
+   "ocr": "干二食後",
+   "corrected": "干二食後",
+   "reason": "판독 불명이나 원문 유지, review_candidates에 기록"
+  },
+  {
+   "ocr": "脚痛加:牛藤,木果 各二錢 生地黄汁此方으로 血壓이 降下 안되며",
+   "corrected": "脚痛加:牛藤,木果 各二錢 生地黄汁此方으로 血壓이 降下 안되며",
+   "reason": "띄어쓰기·문장 경계 불명확하나 원문 유지"
+  },
+  {
+   "ocr": "代諸石",
+   "corrected": "代諸石",
+   "reason": "약재명 판독 불명확, 원문 유지"
+  },
+  {
+   "ocr": "拾似한",
+   "corrected": "拾似한",
+   "reason": "문맥상 '類似한' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "因址",
+   "corrected": "因址",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "栝子仁",
+   "corrected": "栝子仁",
+   "reason": "약재명 표기 유지(栝樓子仁 가능성 있으나 원문 유지)"
+  },
+  {
+   "ocr": "祝 福 漢 醫 院",
+   "corrected": "祝 福 漢 醫 院",
+   "reason": "기관명 띄어쓰기 원문 유지"
+  },
+  {
+   "ocr": "加味温醴湯",
+   "corrected": "加味温醴湯",
+   "reason": "처방명 표기 유지"
+  },
+  {
+   "ocr": "竹如",
+   "corrected": "竹茹",
+   "reason": "맥락상 竹茹(죽여)로 교정"
+  },
+  {
+   "ocr": "麥門冬,遠志,酸棗仁,藿卜子",
+   "corrected": "麥門冬,遠志,酸棗仁,藿卜子",
+   "reason": "藿卜子는 藿朴子 가능성 있으나 원문 유지, 교정 보류"
+  },
+  {
+   "ocr": "鈞鉤藤",
+   "corrected": "鉤藤",
+   "reason": "鈞은 鉤의 오기로 보아 鉤藤으로 교정"
+  },
+  {
+   "ocr": "香附,子白茯苓,陳皮,鈞鉤藤,枳實",
+   "corrected": "香附子,白茯苓,陳皮,鉤藤,枳實",
+   "reason": "쉼표·띄어쓰기 및 鈞→鉤 교정"
+  },
+  {
+   "ocr": "半夏麥,門冬,竹如,當歸,元肉,川芎,酸棗 仁炒",
+   "corrected": "半夏麥門冬,竹茹,當歸,元肉,川芎,酸棗仁炒",
+   "reason": "쉼표·띄어쓰기 및 竹如→竹茹 교정"
+  },
+  {
+   "ocr": "風懿症~燕下麻痺",
+   "corrected": "風懿症~燕下麻痺",
+   "reason": "燕下는 嚥下의 오기 가능성 있으나 원문 유지, 교정 보류"
+  },
+  {
+   "ocr": "眞中風……卒中風",
+   "corrected": "眞中風……卒中風",
+   "reason": "진→眞 교정"
+  },
+  {
+   "ocr": "黃蓮",
+   "corrected": "黃連",
+   "reason": "蓮→連 교정"
+  },
+  {
+   "ocr": "甘菊",
+   "corrected": "甘菊",
+   "reason": "甘菊은 甘菊(국화) 가능성, 원문 유지"
+  },
+  {
+   "ocr": "山棗仁",
+   "corrected": "酸棗仁",
+   "reason": "山→酸 교정"
+  },
+  {
+   "ocr": "栢子仁",
+   "corrected": "柏子仁",
+   "reason": "栢→柏 교정"
+  },
+  {
+   "ocr": "黃栢",
+   "corrected": "黃柏",
+   "reason": "栢→柏 교정"
+  },
+  {
+   "ocr": "地膚子",
+   "corrected": "地膚子",
+   "reason": "地膚子는 地膚子 가능성, 원문 유지"
+  },
+  {
+   "ocr": "吸煙",
+   "corrected": "吸煙",
+   "reason": "煙→煙 교정"
+  },
+  {
+   "ocr": "體質上達",
+   "corrected": "體質上達",
+   "reason": "문맥상 어색하나 원문 유지, 교정 보류"
+  },
+  {
+   "ocr": "比較的 中風에 적게",
+   "corrected": "比較的 中風에 적게",
+   "reason": "的 누락 가능성 있으나 원문 유지, 교정 보류"
+  },
+  {
+   "ocr": "皮皮",
+   "corrected": "皮皮",
+   "reason": "桑白皮,皮皮는 桑白皮,何首烏皮 등 가능성, 원문 유지"
+  },
+  {
+   "ocr": "乃卜子",
+   "corrected": "乃卜子",
+   "reason": "乃卜子는 訶子/蒲黃 등 가능성, 원문 유지"
+  },
+  {
+   "ocr": "大卜皮",
+   "corrected": "大卜皮",
+   "reason": "大卜皮는 大腹皮 가능성, 원문 유지"
+  },
+  {
+   "ocr": "黃莖炒",
+   "corrected": "黃耆炒",
+   "reason": "黃莖→黃耆(황기) 교정"
+  },
+  {
+   "ocr": "干三 棗二",
+   "corrected": "干三 棗二",
+   "reason": "干은 薑의 오기 가능성, 원문 유지"
+  },
+  {
+   "ocr": "p.p. 180-110",
+   "corrected": "p.p. 180-110",
+   "reason": "혈압 수치 표기, 원문 유지"
+  },
+  {
+   "ocr": "p.p. 200以上~130以上",
+   "corrected": "p.p. 200以上~130以上",
+   "reason": "혈압 수치 표기, 원문 유지"
+  },
+  {
+   "ocr": "上 方 p.p 180以上~110以上",
+   "corrected": "上 方 p.p 180以上~110以上",
+   "reason": "혈압 수치 표기, 원문 유지"
+  },
+  {
+   "ocr": "大路 高血壓症狀과 拾似하나",
+   "corrected": "大抵 高血壓症狀과 拾似하나",
+   "reason": "大路→大抵 교정, 拾似는 類似 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "運動神經 言語神經及知覺神經",
+   "corrected": "運動神經 言語神經及知覺神經",
+   "reason": "띄어쓰기 유지"
+  },
+  {
+   "ocr": "口眼喎斜",
+   "corrected": "口眼喎斜",
+   "reason": "喎는 歪 가능성, 원문 유지"
+  },
+  {
+   "ocr": "人事不省死亡",
+   "corrected": "人事不省死亡",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "中 風",
+   "corrected": "中 風",
+   "reason": "띄어쓰기 유지"
+  },
+  {
+   "ocr": "泄瀉者 去:黃連,梔子",
+   "corrected": "泄瀉者 去:黃連,梔子",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "加:葛根 三錢",
+   "corrected": "加:葛根 三錢",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "血管內의 血液이 어떠한 病으로 因하여",
+   "corrected": "血管內의 血液이 어떠한 病으로 因하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "血液量 이 增加되거나",
+   "corrected": "血液量 이 增加되거나",
+   "reason": "띄어쓰기 유지"
+  },
+  {
+   "ocr": "腦血管에 손상을 主로 原因이 된다",
+   "corrected": "腦血管에 손상을 主로 原因이 된다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "上二方은 比較的 輕淡 者로서",
+   "corrected": "上二方은 比較的 輕淡 者로서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "血壓의 高低가 甚淡 者",
+   "corrected": "血壓의 高低가 甚淡 者",
+   "reason": "甚淡은 甚澁/甚異 가능성, 원문 유지"
+  },
+  {
+   "ocr": "食前 40分 1日 3回 服用",
+   "corrected": "食前 40分 1日 3回 服用",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "食後 1時間 1日 3回 服用",
+   "corrected": "食後 1時間 1日 3回 服用",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "左半身不遂(血虛側~高血壓 頭項痛 喘息咳嗽 大小便不利 貧血症",
+   "corrected": "左半身不遂(血虛側~高血壓 頭項痛 喘息咳嗽 大小便不利 貧血症",
+   "reason": "괄호 미폐쇄, 원문 유지"
+  },
+  {
+   "ocr": "上 方 p.p 180以上~110以上",
+   "corrected": "上 方 p.p 180以上~110以上",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "風懿症",
+   "corrected": "風懿症(風痿症)",
+   "reason": "한의학 병명 '風痿'로 추정되나 원문 표기 유지, 판독 불명 표시"
+  },
+  {
+   "ocr": "密灸",
+   "corrected": "密灸(蜜灸)",
+   "reason": "약재명 뒤 '밀구(蜜灸)'로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "全蝸",
+   "corrected": "全蝸(全蛸)",
+   "reason": "약재명 '전초(全蛸)'의 오기로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "舌捲 缩",
+   "corrected": "舌捲 縮",
+   "reason": "축약/오기로 보이나 원문 표기 유지"
+  },
+  {
+   "ocr": "大卜古",
+   "corrected": "大卜古(大補骨)",
+   "reason": "약재명 '대보골(大補骨)'의 오기로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "白干잠",
+   "corrected": "白干잠(白干蠶)",
+   "reason": "약재명 '백간잠(白干蠶)'의 오기로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "蟠荑",
+   "corrected": "蟠荑(蟠葶)",
+   "reason": "약재명 '반정(蟠葶)'의 오기로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "肩우",
+   "corrected": "肩우(肩髃)",
+   "reason": "경혈명 '견우(肩髃)'의 오기로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "가법게",
+   "corrected": "가법게(가볍게)",
+   "reason": "문맥상 '가볍게'의 오기, 원문 표기 유지"
+  },
+  {
+   "ocr": "強刺 衝法",
+   "corrected": "強刺 衝法(強刺戟法)",
+   "reason": "앞 문맥 '強刺戟'과 연결, 원문 표기 유지"
+  },
+  {
+   "ocr": "太大",
+   "corrected": "太大(太衝)",
+   "reason": "경혈명 '태충(太衝)'의 오기로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "風霏症",
+   "corrected": "風霏症(風痺症)",
+   "reason": "병명 '풍비(風痺)'로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "心愁抗進",
+   "corrected": "心愁抗進(心愁亢進)",
+   "reason": "문맥상 '심수항진(心愁亢進)'의 오기, 원문 표기 유지"
+  },
+  {
+   "ocr": "口眼喝斜",
+   "corrected": "口眼喝斜(口眼喎斜)",
+   "reason": "병명 '구안와사(口眼喎斜)'의 오기, 원문 표기 유지"
+  },
+  {
+   "ocr": "承獎",
+   "corrected": "承獎(承漿)",
+   "reason": "경혈명 '승장(承漿)'의 오기로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "晴明",
+   "corrected": "晴明(睛明)",
+   "reason": "경혈명 '정명(睛明)'의 오기로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "雙奇生",
+   "corrected": "雙奇生(雙擬生)",
+   "reason": "약재명 판독 불명, 원문 표기 유지"
+  },
+  {
+   "ocr": "通星",
+   "corrected": "通星(通腧)",
+   "reason": "경혈명 '통수(通腧)'의 오기로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "哑 門",
+   "corrected": "哑 門(啞門)",
+   "reason": "경혈명 '아문(啞門)'의 띄어쓰기/오기, 원문 표기 유지"
+  },
+  {
+   "ocr": "規明",
+   "corrected": "規明(糾明)",
+   "reason": "문맥상 '규명(糾明)'의 오기, 원문 표기 유지"
+  },
+  {
+   "ocr": "濕地帶에 서",
+   "corrected": "濕地帶에서",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "年齡的 으로는",
+   "corrected": "年齡的으로는",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "全體治",
+   "corrected": "全體治療",
+   "reason": "문맥상 '전체치료'로 추정, 원문 표기 유지"
+  },
+  {
+   "ocr": "吸煙",
+   "corrected": "吸煙(吸煙)",
+   "reason": "원문 표기 유지, '흡연' 의미"
+  },
+  {
+   "ocr": "血管障害 가",
+   "corrected": "血管障害가",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "點수",
+   "corrected": "點수(點數)",
+   "reason": "원문 표기 유지, '점수' 의미"
+  },
+  {
+   "ocr": "우세 하다고",
+   "corrected": "우세하다고",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "十井穴出血",
+   "corrected": "十井穴出血(十井穴出血)",
+   "reason": "원문 표기 유지, 십정혈 사혈 의미"
+  },
+  {
+   "ocr": "糖液",
+   "corrected": "糖液(糖液)",
+   "reason": "원문 표기 유지, 당액 의미"
+  },
+  {
+   "ocr": "連結",
+   "corrected": "連結(連結)",
+   "reason": "원문 표기 유지, 연결 의미"
+  },
+  {
+   "ocr": "人事不省",
+   "corrected": "人事不省(人事不省)",
+   "reason": "원문 표기 유지, 의식불명 의미"
+  },
+  {
+   "ocr": "痰聲多",
+   "corrected": "痰聲多(痰聲多)",
+   "reason": "원문 표기 유지, 담성다 의미"
+  },
+  {
+   "ocr": "即時針을 去",
+   "corrected": "即時針을 去(即時針을 去)",
+   "reason": "원문 표기 유지, 즉시 침 제거 의미"
+  },
+  {
+   "ocr": "完治 시켰고",
+   "corrected": "完治시켰고",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "良好하며",
+   "corrected": "良好하며(良好하며)",
+   "reason": "원문 표기 유지, 양호 의미"
+  },
+  {
+   "ocr": "不治 死亡",
+   "corrected": "不治死亡",
+   "reason": "띄어쓰기 오류 교정"
+  },
+  {
+   "ocr": "回復後",
+   "corrected": "회복後",
+   "reason": "한자/한글 혼용 원문 유지, 의미상 동일"
+  },
+  {
+   "ocr": "強調",
+   "corrected": "強調(強調)",
+   "reason": "원문 표기 유지, 강조 의미"
+  },
+  {
+   "ocr": "適中됨",
+   "corrected": "適中됨(適中됨)",
+   "reason": "원문 표기 유지, 적합 의미"
+  },
+  {
+   "ocr": "言語神經",
+   "corrected": "言語神經(言語神經)",
+   "reason": "원문 표기 유지, 언어신경 의미"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목 하단 저자명",
+   "issue": "OCR '卓 相 賢' vs 메타데이터 '車 相 賢' — 저자명 확인 필요",
+   "detail": "원문 스캔에서 한자 車/卓 혼동 가능성"
+  },
+  {
+   "location": "4) 豫防 與 治療法 항목 ⑤",
+   "issue": "每日規則的以. 用便 — 마침표 및 '的以用便' 표현 어색",
+   "detail": "'每日規則的排便' 등 의도였을 가능성"
+  },
+  {
+   "location": "II. 最低血壓 항목 내 약재 나열부",
+   "issue": "白茯苓,陳皮,鳥藥,防風;枳實 — 세미콜론(;) 사용 의도 불명",
+   "detail": "처방 구성상 구분 부호가 쉼표여야 하는지 확인"
+  },
+  {
+   "location": "1) 高血壓의 原因 항목",
+   "issue": "吸煙 — '吸菸(흡연)'의 오탈자 가능성",
+   "detail": "문맥상 흡연 의미라면 吸菸이 타당"
+  },
+  {
+   "location": "干二食後 40分",
+   "issue": "'干二' 판독 불명 — 용량·시기 표현 추정",
+   "detail": "'飯後' 또는 '干二'가 특정 약재/단위인지 확인"
+  },
+  {
+   "location": "此方으로 血壓이 降下안되면 / 降下 안되며",
+   "issue": "띄어쓰기 및 문장 경계 불명확, 중복 표현",
+   "detail": "원문 줄바꿈·문장 구분 확인 필요"
+  },
+  {
+   "location": "(其二) 加減建令湯 아래 代諸石",
+   "issue": "'代諸石' 약재명 판독 불명",
+   "detail": "'代赭石' 등 가능성, 약재명 확인 필요"
+  },
+  {
+   "location": "3) 證狀 항목 拾似한",
+   "issue": "'拾似한'은 '類似한'의 오독 가능성",
+   "detail": "문맥상 '大體로 類似한 證狀'이 자연스러움"
+  },
+  {
+   "location": "因址 運動神經麻痹",
+   "issue": "'因址' 판독 불명 — '因하여' 또는 '引起' 등 가능성",
+   "detail": "문맥상 원인-결과 연결어 확인 필요"
+  },
+  {
+   "location": "生白芍藥, 栝子仁, 玄參, 川練子",
+   "issue": "'栝子仁' 약재명 확인 — '栝樓子仁' 등 가능성",
+   "detail": "처방 구성상 약재명 정확 여부 검토"
+  },
+  {
+   "location": "* 祝 福 漢 醫 院 / 釜山市 西區 岩南洞 90-9",
+   "issue": "저자 소속·주소 표기 위치와 지면 배치 확인",
+   "detail": "원문 레이아웃상 소속 표기가 처방 중간에 삽입된 이유 확인"
+  },
+  {
+   "location": "[FOOTER] - 2 1 -",
+   "issue": "지면 번호 표기 '- 2 1 -' 의미 불명",
+   "detail": "실제 지면 번호(예: 2-1, 21 등) 확인 필요"
+  },
+  {
+   "location": "page 2 상단 藿卜子",
+   "issue": "藿朴子인지 藿卜子인지 판독 확인 필요(약재명)",
+   "detail": "맥락상 藿朴子 가능성"
+  },
+  {
+   "location": "page 2 中風 種類 風懿症~燕下麻痺",
+   "issue": "燕下는 嚥下의 오기일 가능성, 약재/증상명 확인 필요",
+   "detail": "嚥下麻痺가 타당해 보임"
+  },
+  {
+   "location": "page 2 (其二) 半夏麥,門冬",
+   "issue": "半夏麥門冬의 쉼표 위치 및 麥門冬 분리 여부 확인",
+   "detail": "처방 구성상 半夏麥門冬으로 붙여 읽는 것이 자연스러움"
+  },
+  {
+   "location": "page 2 竹如 반복",
+   "issue": "竹如가 여러 곳에서 등장, 竹茹인지 일괄 확인 필요",
+   "detail": "죽여(竹茹)로 추정되나 원문 표기 확인"
+  },
+  {
+   "location": "page 2 鈞鉤藤",
+   "issue": "鈞鉤藤은 鉤藤의 오기로 보이나 원문 확인 필요",
+   "detail": "조구등(鉤藤) 가능성"
+  },
+  {
+   "location": "page 2 皮皮 / 乃卜子 / 大卜皮",
+   "issue": "皮皮, 乃卜子, 大卜皮 등 약재명 판독 불명",
+   "detail": "何首烏皮, 蒲黃, 大腹皮 등 가능성"
+  },
+  {
+   "location": "page 2 吸煙",
+   "issue": "吸煙은 吸煙의 오기로 보이나 확인 필요",
+   "detail": "흡연(吸煙) 문맥"
+  },
+  {
+   "location": "page 2 體質上達",
+   "issue": "體質上達 표현이 부자연스러워 원문 오기 가능성",
+   "detail": "體質相達/體質向上 등 확인"
+  },
+  {
+   "location": "page 2 的 누락 가능성(比較的 中風에)",
+   "issue": "比較的 中風에 적게 → 的 누락 여부 확인",
+   "detail": "比較的的 中風에 등이 자연스러움"
+  },
+  {
+   "location": "page 2 拾似",
+   "issue": "拾似는 類似의 오기일 가능성",
+   "detail": "유사(類似)로 추정"
+  },
+  {
+   "location": "page 2 黃莖炒",
+   "issue": "黃莖炒는 黃耆炒(황기)의 오기로 보이나 확인 필요",
+   "detail": "황기(黃耆) 가능성"
+  },
+  {
+   "location": "page 2 干三 棗二",
+   "issue": "干三은 薑三(생강 3)의 오기일 가능성",
+   "detail": "생강 3쪽, 대추 2개로 추정"
+  },
+  {
+   "location": "page 2 p.p. 수치 표기(180-110, 200以上~130以上 등)",
+   "issue": "혈압 수치 범위 표기가 모호하여 원문 의도 확인 필요",
+   "detail": "수축기/이완기 범위인지 확인"
+  },
+  {
+   "location": "page 2 中風 症狀 大路 高血壓症狀과",
+   "issue": "大路는 大抵의 오기로 보이나 확인 필요",
+   "detail": "대개(大抵)로 추정"
+  },
+  {
+   "location": "page 2 口眼喎斜",
+   "issue": "喎는 歪의 이체/오기일 가능성",
+   "detail": "구안와사(口眼喎斜) 표준 표기와 비교"
+  },
+  {
+   "location": "page 2 眞中風……卒中風",
+   "issue": "진→眞 교정했으나 원문 표기 확인",
+   "detail": "진중풍(眞中風) 표기 확인"
+  },
+  {
+   "location": "page 2 桑白皮,皮皮",
+   "issue": "皮皮 중복 표기의 의도 확인",
+   "detail": "何首烏皮 등 다른 약재 가능성"
+  },
+  {
+   "location": "page 2 左半身不遂(血虛側~高血壓 … 貧血症",
+   "issue": "괄호 미폐쇄 및 증상 나열 구분 확인",
+   "detail": "좌반신불수 증상 기술 부분"
+  },
+  {
+   "location": "page 2 1日 3回 / 食前 40分 / 食後 1時間",
+   "issue": "복용법 표기의 일관성 및 원문 확인",
+   "detail": "복용 시점·횟수 표기 확인"
+  },
+  {
+   "location": "page 2 [HEADER] 3-430 / [FOOTER] - 2 2 -",
+   "issue": "지면 번호·쪽수 표기의 의미 확인",
+   "detail": "원문 구조상 페이지/지면 표시로 추정"
+  },
+  {
+   "location": "page 3, 3) 風懿症",
+   "issue": "병명 '風懿'의 정확한 한자 표기 불명(風痿/風痺 등 추정), 원문 확인 필요",
+   "detail": "한의학 병명 판독 불명, 문맥상 중풍 관련 증후로 보이나 정확한 용어 확인 요망"
+  },
+  {
+   "location": "page 3, (其二) 加味地黄飲子",
+   "issue": "약재명 '密灸'의 의미 불명(蜜灸로 추정되나 약재명인지 법제한 약재인지 불명)",
+   "detail": "처방 구성에서 '밀구'가 약재명으로 기재된 것인지, 별도 구법 지시인지 확인 필요"
+  },
+  {
+   "location": "page 3, 菖蒲, 遠志, 全蝸 七分",
+   "issue": "약재명 '全蝸'의 정확한 표기 불명(全蛸/全蝎 등 추정)",
+   "detail": "중풍 처방에 사용되는 약재로 보이나 정확한 약재명 확인 필요"
+  },
+  {
+   "location": "page 3, 腦出血 舌捲 缩",
+   "issue": "'缩' 자의 의미 불명(縮의 약자/오기 가능성)",
+   "detail": "설강직 관련 증상으로 보이나 정확한 한자 확인 필요"
+  },
+  {
+   "location": "page 3, 大卜古",
+   "issue": "약재명 '大卜古'의 정확한 표기 불명(大補骨 추정)",
+   "detail": "처방 구성 약재명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 白干잠",
+   "issue": "약재명 '白干잠'의 정확한 표기 불명(白干蠶 추정)",
+   "detail": "백간잠으로 추정되나 정확한 약재명 확인 필요"
+  },
+  {
+   "location": "page 3, 蟠荑",
+   "issue": "약재명 '蟠荑'의 정확한 표기 불명(蟠葶 추정)",
+   "detail": "반정으로 추정되나 정확한 약재명 확인 필요"
+  },
+  {
+   "location": "page 3, 肩우",
+   "issue": "경혈명 '肩우'의 정확한 표기 불명(肩髃 추정)",
+   "detail": "견우혈로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 가법게 瀉한다",
+   "issue": "'가법게'의 정확한 의미 불명(가볍게의 오기 추정)",
+   "detail": "문맥상 사법의 강도를 나타내는 표현으로 보이나 정확한 용어 확인 필요"
+  },
+  {
+   "location": "page 3, 太大 足三里",
+   "issue": "'太大'의 정확한 의미 불명(太衝의 오기 추정)",
+   "detail": "경혈명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 風霏症",
+   "issue": "병명 '風霏'의 정확한 한자 표기 불명(風痺/風痿 등 추정)",
+   "detail": "중풍 관련 병명으로 보이나 정확한 용어 확인 필요"
+  },
+  {
+   "location": "page 3, 心愁抗進",
+   "issue": "'心愁抗進'의 정확한 의미 불명(心愁亢進 추정)",
+   "detail": "증상 기재의 정확한 용어 확인 필요"
+  },
+  {
+   "location": "page 3, 口眼喝斜",
+   "issue": "'口眼喝斜'의 정확한 표기 불명(口眼喎斜 추정)",
+   "detail": "구안와사 병명의 정확한 한자 확인 필요"
+  },
+  {
+   "location": "page 3, 承獎",
+   "issue": "경혈명 '承獎'의 정확한 표기 불명(承漿 추정)",
+   "detail": "승장혈로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 晴明",
+   "issue": "경혈명 '晴明'의 정확한 표기 불명(睛明 추정)",
+   "detail": "정명혈로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 3, 雙奇生",
+   "issue": "약재명 '雙奇生'의 정확한 표기 불명",
+   "detail": "처방 구성 약재명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 通星",
+   "issue": "경혈명 '通星'의 정확한 표기 불명(通腧 추정)",
+   "detail": "경혈명 판독 불명, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 哑 門",
+   "issue": "경혈명 '哑 門'의 띄어쓰기/표기 불명(啞門 추정)",
+   "detail": "아문혈로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 規明",
+   "issue": "'規明'의 정확한 의미 불명(糾明 추정)",
+   "detail": "침구치료법 중요성 설명 중 용어 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 18.84,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T14:58:48.318259+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 67.81,
+   "usage": {
+    "prompt_tokens": 5951,
+    "completion_tokens": 10983,
+    "total_tokens": 16934
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 24.71,
+   "usage": {
+    "prompt_tokens": 4335,
+    "completion_tokens": 3535,
+    "total_tokens": 7870,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 8.14,
+   "usage": {
+    "prompt_tokens": 4125,
+    "completion_tokens": 1243,
+    "total_tokens": 5368,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 179.86,
+   "dialogue_elapsed_sec": 50.37
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1975_12_1_574/document_parse_enhanced.json",
+  "layout_analysis": "working/1975_12_1_574/layout_analysis.json",
+  "ocr_reading_order": "working/1975_12_1_574/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1975_12_1_574/solar_restore_raw.json",
+  "solar_translate_raw": "working/1975_12_1_574/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1975_12_1_574/solar_scripts_raw.json",
+  "analysis": "working/1975_12_1_574/analysis.json",
+  "scripts": "working/1975_12_1_574/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 836,
+    "2": 941,
+    "3": 1118,
+    "4": 473
+   },
+   "ocr_page_chars": {
+    "1": 864,
+    "2": 973,
+    "3": 1156,
+    "4": 489
+   },
+   "min_page_chars": 473,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 51,
+   "audio": {
+    "narration": {
+     "duration_sec": 128.02,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 768333
+    },
+    "dialogue": {
+     "duration_sec": 152.38,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 914493
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T15:04:42+09:00"
+ }
+}
