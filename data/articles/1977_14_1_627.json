@@ -1,0 +1,1385 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T20:56:48+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1977_14_1_627",
+  "number": "627",
+  "year": 1977,
+  "volume": 14,
+  "issue": 1,
+  "issue_month": "Oct 1977",
+  "title": "人參이 酒精代謝에 미치는 影響에 관한 硏究",
+  "authors": "姜 孝 信",
+  "journal": "대한한의학회지",
+  "pdf_filename": "14_1_2.pdf",
+  "pdf_url": "https://www.jkom.org/upload/14_1_2.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=627",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 238929,
+  "sha256": "a7e8955b7f1c537e0c1a3d4445a054d6e359e0770ea8d1d36c54bd4437a5d755",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.11,
+      "y1": 0.133,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.151,
+      "y1": 0.165,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.196,
+      "y1": 0.237,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.259,
+      "y1": 0.921,
+      "n_columns": 14
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 22.82,
+     "row_neighbors_avg": 23.21,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 19,
+   "word_count": 920
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.093,
+      "y1": 0.105,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.118,
+      "y1": 0.158,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.184,
+      "y1": 0.199,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.26,
+      "y1": 0.909,
+      "n_columns": 9
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 12.71,
+     "row_neighbors_avg": 11.63,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 14,
+   "word_count": 489
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.082,
+      "y1": 0.286,
+      "n_columns": 6
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 2.9,
+     "row_neighbors_avg": 11.7,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 8,
+   "word_count": 139
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.812,
+    0.081,
+    0.86,
+    0.097
+   ],
+   "word_count": 1,
+   "text": "4-5"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.143,
+    0.107,
+    0.82,
+    0.135
+   ],
+   "word_count": 14,
+   "text": "人蔘이 酒精代謝에 미치는 影響에 關한 研究"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.404,
+    0.149,
+    0.611,
+    0.166
+   ],
+   "word_count": 4,
+   "text": "姜 孝 信**"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.092,
+    0.192,
+    0.9,
+    0.238
+   ],
+   "word_count": 16,
+   "text": "AN EXPERIMENTAL STUDY ON THE EFFECT OF DIETARY PANAX GINSENG ON THE ETHANOL METABOLISM IN RAT"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.258,
+    0.477,
+    0.484
+   ],
+   "word_count": 159,
+   "text": "보다 나은 健康과 長壽의 追求에 있어서 古代東洋의 貴族들은 그 藥効로 말미암아 人蔘을 貴하여졌고 二千年 以上을 多角度에 걸친 醫學的 水準을 이겨냈다. 이 物質의 醫學的 適用은 여러가지 중에서도 身体的 및 精神的 不安 또는 焦燥로 부터 한 生物体を 保護하는 効能이 있는 것으로 傳해져 있다. 이것이 現代 愛酒家들이 飲酒前에 人蔘을 愛用하는 原因일 것이다. 愛酒家들의 다른 또 하나의 사치스러운 習性은 飲酒와 더불어 高級 飲食 따라서 高蛋白食品을 攝取하는 것인데 이는 不斷한 飲酒 및 過飲에 依하여 일어나는 宿醉가 高蛋白 食餌로 除去된다는데 基因할 것이다."
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.487,
+    0.477,
+    0.657
+   ],
+   "word_count": 123,
+   "text": "이와같은 理由로 말미암아 本 實驗이 構想되었고, 14, 26 및 48%의 蛋白質을 包含하는 食餌를 편쥐에게 給與하고 1% 水準의 人蔘을 投與한 後 人蔘의 酒精 代謝에 對한 効能을 決定하기, 為하여 實行되었다. 4 週間に 걸쳐 매일 아침 一定한 量의 酒精(生体中 1kg當 2g)을 腹腔内 注入으로 投與하였다. 酒精의 最終 投與 2時間後 必要한 臟器를 摘出하여 化學的 및 酵素學的 分析에 供하였다. 얻어진 實驗 結果는 다음과 같다."
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.66,
+    0.478,
+    0.752
+   ],
+   "word_count": 67,
+   "text": "1. 血液内 注精의 除去 速度는 食餌性 人蔘의 投與로 크게 影響을 받으며, 處理區間의 差異는 統計學的으로 高度로 有意하다. 食餌의 蛋白質 水準 增加는 편쥐에 있어서 酒精 除去 速度에 影響을 미치지 못한다."
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.756,
+    0.48,
+    0.848
+   ],
+   "word_count": 62,
+   "text": "2. 쥐의 血液内 Acetaldehyde 量은 人蔘 投與로 말미암아 正反對로 나타났으며 血液内 酒精이 많을수록 Acetaldehede 量은 적어진다. 處理間의 差異는 高度로 有意하다. 食餌의 蛋白質 水準 增加는 分明히 Acetaldehyde 增量으로 나타난다."
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.103,
+    0.856,
+    0.47,
+    0.881
+   ],
+   "word_count": 36,
+   "text": "* 本 論文은 1976年8月30日 慶熙大學校 後期卒業式에서 授與된 漢醫學博士學位 論文抄錄임."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.103,
+    0.882,
+    0.463,
+    0.921
+   ],
+   "word_count": 20,
+   "text": "** 慶熙大學校 漢醫科大學 Department of Oriental Medicine Graduate School Kyung Hee University"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.505,
+    0.259,
+    0.892,
+    0.352
+   ],
+   "word_count": 57,
+   "text": "3. 血清内 glutamic pyruvic transaminase 活性은 食餌性 人蔘으로 因하여 影響을 받으며 處理區間의 差異는 有意하다. 同一水準의 蛋白質 食餌의 경우 人蔘은 이 酵素의 活性을 약간 低下시킨다."
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.505,
+    0.357,
+    0.892,
+    0.466
+   ],
+   "word_count": 68,
+   "text": "4. 血清의 glutamic-Oxaloacetic transaminase 의 活性은 食餌性 人蔘에 依하여 크게 左右 된다. 同一한 蛋白質 水準의 食餌로 유지되는 쥐에게 人蔘을 投與하면 그 酵素 活性을 크게 低下시킨다. 이에 恰似한 傾向은 食餌의 蛋白質 水準 增加에 있어서도 觀察된다."
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.505,
+    0.469,
+    0.891,
+    0.561
+   ],
+   "word_count": 69,
+   "text": "5. 食餌性 人蔘 投與와 蛋白質 水準 增加는 다 같이 血清의 乳酸脫水素酵素의 活性에 至大한 影響을 미치는 바 이는 長期的 및 反復的 飲酒에 依한 肝機能 抵下に 對하여 實로 人蔘의 保護的 效果를 지녔음을 시사한다."
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.505,
+    0.565,
+    0.892,
+    0.641
+   ],
+   "word_count": 51,
+   "text": "6. 肝 均質物로 測定한 肝臟의 酒精脫水素酵素의 活性은 實驗動物에게 1%의 人蔘을 給與함으로서 分明히 抑制되는데 이 效果는 매우 높은 有意性을 지닌다."
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.644,
+    0.888,
+    0.697
+   ],
+   "word_count": 39,
+   "text": "7. 肝臟의 活性型 Vatamin A 含量은 食餌性 蛋白質의 增加로 말미암아 크게 增加되나 食餌性 人蔘 投與는 그 反對 現象을 나타낸다."
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.7,
+    0.888,
+    0.794
+   ],
+   "word_count": 58,
+   "text": "8. 食餌性 蛋白 水準이나 人蔘 投與도 血清 蛋白質의 量的 變化를 나타내지 않는데 이는 14% 水準의 食餌性 蛋白質이 쥐에 있어서 이 營養素에 對한 要求量을 充足시킨다는 것을 意味한다."
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.797,
+    0.888,
+    0.869
+   ],
+   "word_count": 43,
+   "text": "9. 4 週間 酒精을 投與한 쥐에 있어서 食餌性 蛋白 水準 增加와 人蔘 投與는 다 같이 血液의 Cholesterol 含量을 抵下시키는 傾向을 나타낸다."
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.872,
+    0.888,
+    0.906
+   ],
+   "word_count": 30,
+   "text": "10. 食餌의 蛋白質 水準 增加나 人蔘의 投與도 血糖值의 뚜렷한 變化를 招來하지 아니한다."
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.459,
+    0.92,
+    0.532,
+    0.932
+   ],
+   "word_count": 3,
+   "text": "- 7 -"
+  },
+  {
+   "id": 19,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.108,
+    0.064,
+    0.155,
+    0.079
+   ],
+   "word_count": 1,
+   "text": "4-6"
+  },
+  {
+   "id": 20,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.235,
+    0.091,
+    0.368,
+    0.107
+   ],
+   "word_count": 3,
+   "text": "> Abstract <"
+  },
+  {
+   "id": 21,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.227,
+    0.115,
+    0.79,
+    0.16
+   ],
+   "word_count": 16,
+   "text": "An Experimental Study On the Effect of Dietary Panax Ginseng on the Ethanol Metabolism in Rat"
+  },
+  {
+   "id": 22,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.345,
+    0.182,
+    0.639,
+    0.2
+   ],
+   "word_count": 7,
+   "text": "Kang, Hyo-Shin, O. M. D., ph. D."
+  },
+  {
+   "id": 23,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.258,
+    0.499,
+    0.595
+   ],
+   "word_count": 132,
+   "text": "In search for a better health and longevity the ancient oriental nobles revered a plant named Panax Ginseng Meyer for its medical effects and this plant has withstood medical scrutinization from a multiple aspects for more than a score centuries. Medical application of this product is reputed to have a protective effect for a biological subject from physical as well as mental stress or strain. It may have been for this reason that certain contemporary oenophiles adopted a custom of savoring this plant or its product prior to a sumptious intake of alcoholic beverage. Another energetic habit of these people is to consume a high quality dish, hence high protein diet together with ethanol uptake probably with uncontested conviction that high protein diet reduce ill effect due a quantitative and chronic ingestion of ethanol."
+  },
+  {
+   "id": 24,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.085,
+    0.601,
+    0.484,
+    0.866
+   ],
+   "word_count": 98,
+   "text": "The present experiment was conceived for these reasons and carried out to determine any favorable effect of Panax Ginseng on ethanol metabolism in albino rats fed with 14, 26 and 48 percent of protein diets with or without a dietary addition of Ginseng at 1 percent lever. A known amount of ethanol (2 g/kg of live weight) was administered intraperitoneally each morning for a period of 4 weeks. Two hours after the last ethanol administration experimental subjects were sacrificed and necessary biological materials were subjected to chemical and enzymatic analysis. The experimental results thus obtained are as follows."
+  },
+  {
+   "id": 25,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.874,
+    0.474,
+    0.909
+   ],
+   "word_count": 15,
+   "text": "1. The clearance rate of blood ethanol is highly influenced by the treatment with dietary"
+  },
+  {
+   "id": 26,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.261,
+    0.902,
+    0.351
+   ],
+   "word_count": 29,
+   "text": "Panax Ginseng the difference between the groups being highly significant in terms of statistics. Increase in protein lever of diet does not affect the ethanol clearance rate in rats."
+  },
+  {
+   "id": 27,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.356,
+    0.912,
+    0.488
+   ],
+   "word_count": 49,
+   "text": "2. The amount of acetaldehyde found in blood of rats is reversely affect by panax Ginseng feeding i.e., the more blood ethanol found the lesser the amount of acetaldehyde. The difference is also highly significant. Augmentation of protein content of diet resulted in an evidently increased amount of acetaldehyde."
+  },
+  {
+   "id": 28,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.491,
+    0.895,
+    0.604
+   ],
+   "word_count": 36,
+   "text": "3. The enzymatic activity of serum glutamic-pyruvic transaminase is influenced by the addition of Ginseng into diet and the difference between treatments is significant. At the same level of dietary protein Ginseng decreases slightly this enzymatic activity."
+  },
+  {
+   "id": 29,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.608,
+    0.902,
+    0.739
+   ],
+   "word_count": 43,
+   "text": "4. Serum glutamic-oxaloacetic transaminase activity is highly influenced by dietary Ginseng. The administration of this-plant to rats maintained with a same level of dietary protein significantly decreases its enzymatic activity. A similar teneency is also observed with the increase of dietary protein level."
+  },
+  {
+   "id": 30,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.741,
+    0.895,
+    0.872
+   ],
+   "word_count": 45,
+   "text": "5. Both the addition of dietary Ginseng and the increase in dietary protein level exert a profound influence on the enzymatic activity of serum lactic dehydrogenase indicating that Ginseng really have a protective effect on liver from deterioration caused by a prolonged and repeated ethanol ingestion."
+  },
+  {
+   "id": 31,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.876,
+    0.893,
+    0.911
+   ],
+   "word_count": 12,
+   "text": "6. Hepatic ethanol dehydrogenase activity as determined with liver homogenate is evidently"
+  },
+  {
+   "id": 32,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.456,
+    0.923,
+    0.529,
+    0.935
+   ],
+   "word_count": 3,
+   "text": "- 8 -"
+  },
+  {
+   "id": 33,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.82,
+    0.057,
+    0.867,
+    0.071
+   ],
+   "word_count": 1,
+   "text": "4-7"
+  },
+  {
+   "id": 34,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.082,
+    0.457,
+    0.134
+   ],
+   "word_count": 19,
+   "text": "inhibited by feeding the experimental animals with 1 percent of Ginseng. This effect is observed to be highly significant."
+  },
+  {
+   "id": 35,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.074,
+    0.139,
+    0.469,
+    0.228
+   ],
+   "word_count": 30,
+   "text": "7. Preformed hepatic vitamin A content is increased with the augmentation of dietary protein level in a significant way but the reverse is true in the case of, dietary Ginseng treatment."
+  },
+  {
+   "id": 36,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.074,
+    0.233,
+    0.457,
+    0.286
+   ],
+   "word_count": 20,
+   "text": "8. Neither dietary protein level nor Ginseng treatment changes the amount of serum protein indicating that 14 percent of dietary"
+  },
+  {
+   "id": 37,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.52,
+    0.083,
+    0.874,
+    0.114
+   ],
+   "word_count": 8,
+   "text": "protein satisfy the requirement of this nutrient in rats."
+  },
+  {
+   "id": 38,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.491,
+    0.119,
+    0.877,
+    0.19
+   ],
+   "word_count": 31,
+   "text": "9. Both the increase in protein level of diet and the feeding of Ginseng tend to decrease blood cholesterol level in rats treated with ethanol for a period of 4 weeks."
+  },
+  {
+   "id": 39,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.194,
+    0.879,
+    0.267
+   ],
+   "word_count": 27,
+   "text": "10. No clear cut changes are brought about on the blood glucose content either by an increase in dietary protein level or by the dietary Ginseng treatment."
+  },
+  {
+   "id": 40,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.434,
+    0.912,
+    0.509,
+    0.924
+   ],
+   "word_count": 3,
+   "text": "- 9 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "4-5\n\n# 人蔘이 酒精代謝에 미치는 影響에 關한 研究\n\n姜 孝 信**\n\n## AN EXPERIMENTAL STUDY ON THE EFFECT OF DIETARY PANAX GINSENG ON THE ETHANOL METABOLISM IN RAT\n\n보다 나은 健康과 長壽의 追求에 있어서 古代東洋의 貴族들은 그 藥効로 말미암아 人蔘을 貴하여졌고 二千年 以上을 多角度에 걸친 醫學的 水準을 이겨냈다. 이 物質의 醫學的 適用은 여러가지 중에서도 身体的 및 精神的 不安 또는 焦燥로 부터 한 生物体を 保護하는 効能이 있는 것으로 傳해져 있다. 이것이 現代 愛酒家들이 飲酒前에 人蔘을 愛用하는 原因일 것이다. 愛酒家들의 다른 또 하나의 사치스러운 習性은 飲酒와 더불어 高級 飲食 따라서 高蛋白食品을 攝取하는 것인데 이는 不斷한 飲酒 및 過飲에 依하여 일어나는 宿醉가 高蛋白 食餌로 除去된다는데 基因할 것이다.\n\n이와같은 理由로 말미암아 本 實驗이 構想되었고, 14, 26 및 48%의 蛋白質을 包含하는 食餌를 편쥐에게 給與하고 1% 水準의 人蔘을 投與한 後 人蔘의 酒精 代謝에 對한 効能을 決定하기, 為하여 實行되었다. 4 週間に 걸쳐 매일 아침 一定한 量의 酒精(生体中 1kg當 2g)을 腹腔内 注入으로 投與하였다. 酒精의 最終 投與 2時間後 必要한 臟器를 摘出하여 化學的 및 酵素學的 分析에 供하였다. 얻어진 實驗 結果는 다음과 같다.\n\n1. 血液内 注精의 除去 速度는 食餌性 人蔘의 投與로 크게 影響을 받으며, 處理區間의 差異는 統計學的으로 高度로 有意하다. 食餌의 蛋白質 水準 增加는 편쥐에 있어서 酒精 除去 速度에 影響을 미치지 못한다.\n\n2. 쥐의 血液内 Acetaldehyde 量은 人蔘 投與로 말미암아 正反對로 나타났으며 血液内 酒精이 많을수록 Acetaldehede 量은 적어진다. 處理間의 差異는 高度로 有意하다. 食餌의 蛋白質 水準 增加는 分明히 Acetaldehyde 增量으로 나타난다.\n\n* 本 論文은 1976年8月30日 慶熙大學校 後期卒業式에서 授與된 漢醫學博士學位 論文抄錄임.\n\n** 慶熙大學校 漢醫科大學 Department of Oriental Medicine Graduate School Kyung Hee University\n\n3. 血清内 glutamic pyruvic transaminase 活性은 食餌性 人蔘으로 因하여 影響을 받으며 處理區間의 差異는 有意하다. 同一水準의 蛋白質 食餌의 경우 人蔘은 이 酵素의 活性을 약간 低下시킨다.\n\n4. 血清의 glutamic-Oxaloacetic transaminase 의 活性은 食餌性 人蔘에 依하여 크게 左右 된다. 同一한 蛋白質 水準의 食餌로 유지되는 쥐에게 人蔘을 投與하면 그 酵素 活性을 크게 低下시킨다. 이에 恰似한 傾向은 食餌의 蛋白質 水準 增加에 있어서도 觀察된다.\n\n5. 食餌性 人蔘 投與와 蛋白質 水準 增加는 다 같이 血清의 乳酸脫水素酵素의 活性에 至大한 影響을 미치는 바 이는 長期的 및 反復的 飲酒에 依한 肝機能 抵下に 對하여 實로 人蔘의 保護的 效果를 지녔음을 시사한다.\n\n6. 肝 均質物로 測定한 肝臟의 酒精脫水素酵素의 活性은 實驗動物에게 1%의 人蔘을 給與함으로서 分明히 抑制되는데 이 效果는 매우 높은 有意性을 지닌다.\n\n7. 肝臟의 活性型 Vatamin A 含量은 食餌性 蛋白質의 增加로 말미암아 크게 增加되나 食餌性 人蔘 投與는 그 反對 現象을 나타낸다.\n\n8. 食餌性 蛋白 水準이나 人蔘 投與도 血清 蛋白質의 量的 變化를 나타내지 않는데 이는 14% 水準의 食餌性 蛋白質이 쥐에 있어서 이 營養素에 對한 要求量을 充足시킨다는 것을 意味한다.\n\n9. 4 週間 酒精을 投與한 쥐에 있어서 食餌性 蛋白 水準 增加와 人蔘 投與는 다 같이 血液의 Cholesterol 含量을 抵下시키는 傾向을 나타낸다.\n\n10. 食餌의 蛋白質 水準 增加나 人蔘의 投與도 血糖值의 뚜렷한 變化를 招來하지 아니한다.\n\n- 7 -\n\n4-6\n\n## > Abstract <\n\n# An Experimental Study On the Effect of Dietary Panax Ginseng on the Ethanol Metabolism in Rat\n\nKang, Hyo-Shin, O. M. D., ph. D.\n\nIn search for a better health and longevity the ancient oriental nobles revered a plant named Panax Ginseng Meyer for its medical effects and this plant has withstood medical scrutinization from a multiple aspects for more than a score centuries. Medical application of this product is reputed to have a protective effect for a biological subject from physical as well as mental stress or strain. It may have been for this reason that certain contemporary oenophiles adopted a custom of savoring this plant or its product prior to a sumptious intake of alcoholic beverage. Another energetic habit of these people is to consume a high quality dish, hence high protein diet together with ethanol uptake probably with uncontested conviction that high protein diet reduce ill effect due a quantitative and chronic ingestion of ethanol.\n\nThe present experiment was conceived for these reasons and carried out to determine any favorable effect of Panax Ginseng on ethanol metabolism in albino rats fed with 14, 26 and 48 percent of protein diets with or without a dietary addition of Ginseng at 1 percent lever. A known amount of ethanol (2 g/kg of live weight) was administered intraperitoneally each morning for a period of 4 weeks. Two hours after the last ethanol administration experimental subjects were sacrificed and necessary biological materials were subjected to chemical and enzymatic analysis. The experimental results thus obtained are as follows.\n\n1. The clearance rate of blood ethanol is highly influenced by the treatment with dietary\n\nPanax Ginseng the difference between the groups being highly significant in terms of statistics. Increase in protein lever of diet does not affect the ethanol clearance rate in rats.\n\n2. The amount of acetaldehyde found in blood of rats is reversely affect by panax Ginseng feeding i.e., the more blood ethanol found the lesser the amount of acetaldehyde. The difference is also highly significant. Augmentation of protein content of diet resulted in an evidently increased amount of acetaldehyde.\n\n3. The enzymatic activity of serum glutamic-pyruvic transaminase is influenced by the addition of Ginseng into diet and the difference between treatments is significant. At the same level of dietary protein Ginseng decreases slightly this enzymatic activity.\n\n4. Serum glutamic-oxaloacetic transaminase activity is highly influenced by dietary Ginseng. The administration of this-plant to rats maintained with a same level of dietary protein significantly decreases its enzymatic activity. A similar teneency is also observed with the increase of dietary protein level.\n\n5. Both the addition of dietary Ginseng and the increase in dietary protein level exert a profound influence on the enzymatic activity of serum lactic dehydrogenase indicating that Ginseng really have a protective effect on liver from deterioration caused by a prolonged and repeated ethanol ingestion.\n\n6. Hepatic ethanol dehydrogenase activity as determined with liver homogenate is evidently\n\n- 8 -\n\n**4-7**\n\ninhibited by feeding the experimental animals with 1 percent of Ginseng. This effect is observed to be highly significant.\n\n7. Preformed hepatic vitamin A content is increased with the augmentation of dietary protein level in a significant way but the reverse is true in the case of, dietary Ginseng treatment.\n\n8. Neither dietary protein level nor Ginseng treatment changes the amount of serum protein indicating that 14 percent of dietary\n\nprotein satisfy the requirement of this nutrient in rats.\n\n9. Both the increase in protein level of diet and the feeding of Ginseng tend to decrease blood cholesterol level in rats treated with ethanol for a period of 4 weeks.\n\n10. No clear cut changes are brought about on the blood glucose content either by an increase in dietary protein level or by the dietary Ginseng treatment.\n\n- 9 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 4-5\n人蔘이 酒精代謝에 미치는 影響에 關한 研究\n姜 孝 信**\nAN EXPERIMENTAL STUDY ON THE EFFECT OF DIETARY PANAX GINSENG ON THE ETHANOL METABOLISM IN RAT\n보다 나은 健康과 長壽의 追求에 있어서 古代東洋의 貴族들은 그 藥効로 말미암아 人蔘을 貴하여졌고 二千年 以上을 多角度에 걸친 醫學的 水準을 이겨냈다. 이 物質의 醫學的 適用은 여러가지 중에서도 身体的 및 精神的 不安 또는 焦燥로 부터 한 生物体を 保護하는 効能이 있는 것으로 傳해져 있다. 이것이 現代 愛酒家들이 飲酒前에 人蔘을 愛用하는 原因일 것이다. 愛酒家들의 다른 또 하나의 사치스러운 習性은 飲酒와 더불어 高級 飲食 따라서 高蛋白食品을 攝取하는 것인데 이는 不斷한 飲酒 및 過飲에 依하여 일어나는 宿醉가 高蛋白 食餌로 除去된다는데 基因할 것이다.\n3. 血清内 glutamic pyruvic transaminase 活性은 食餌性 人蔘으로 因하여 影響을 받으며 處理區間의 差異는 有意하다. 同一水準의 蛋白質 食餌의 경우 人蔘은 이 酵素의 活性을 약간 低下시킨다.\n4. 血清의 glutamic-Oxaloacetic transaminase 의 活性은 食餌性 人蔘에 依하여 크게 左右 된다. 同一한 蛋白質 水準의 食餌로 유지되는 쥐에게 人蔘을 投與하면 그 酵素 活性을 크게 低下시킨다. 이에 恰似한 傾向은 食餌의 蛋白質 水準 增加에 있어서도 觀察된다.\n5. 食餌性 人蔘 投與와 蛋白質 水準 增加는 다 같이 血清의 乳酸脫水素酵素의 活性에 至大한 影響을 미치는 바 이는 長期的 및 反復的 飲酒에 依한 肝機能 抵下に 對하여 實로 人蔘의 保護的 效果를 지녔음을 시사한다.\n이와같은 理由로 말미암아 本 實驗이 構想되었고, 14, 26 및 48%의 蛋白質을 包含하는 食餌를 편쥐에게 給與하고 1% 水準의 人蔘을 投與한 後 人蔘의 酒精 代謝에 對한 効能을 決定하기, 為하여 實行되었다. 4 週間に 걸쳐 매일 아침 一定한 量의 酒精(生体中 1kg當 2g)을 腹腔内 注入으로 投與하였다. 酒精의 最終 投與 2時間後 必要한 臟器를 摘出하여 化學的 및 酵素學的 分析에 供하였다. 얻어진 實驗 結果는 다음과 같다.\n6. 肝 均質物로 測定한 肝臟의 酒精脫水素酵素의 活性은 實驗動物에게 1%의 人蔘을 給與함으로서 分明히 抑制되는데 이 效果는 매우 높은 有意性을 지닌다.\n7. 肝臟의 活性型 Vatamin A 含量은 食餌性 蛋白質의 增加로 말미암아 크게 增加되나 食餌性 人蔘 投與는 그 反對 現象을 나타낸다.\n1. 血液内 注精의 除去 速度는 食餌性 人蔘의 投與로 크게 影響을 받으며, 處理區間의 差異는 統計學的으로 高度로 有意하다. 食餌의 蛋白質 水準 增加는 편쥐에 있어서 酒精 除去 速度에 影響을 미치지 못한다.\n8. 食餌性 蛋白 水準이나 人蔘 投與도 血清 蛋白質의 量的 變化를 나타내지 않는데 이는 14% 水準의 食餌性 蛋白質이 쥐에 있어서 이 營養素에 對한 要求量을 充足시킨다는 것을 意味한다.\n2. 쥐의 血液内 Acetaldehyde 量은 人蔘 投與로 말미암아 正反對로 나타났으며 血液内 酒精이 많을수록 Acetaldehede 量은 적어진다. 處理間의 差異는 高度로 有意하다. 食餌의 蛋白質 水準 增加는 分明히 Acetaldehyde 增量으로 나타난다.\n9. 4 週間 酒精을 投與한 쥐에 있어서 食餌性 蛋白 水準 增加와 人蔘 投與는 다 같이 血液의 Cholesterol 含量을 抵下시키는 傾向을 나타낸다.\n* 本 論文은 1976年8月30日 慶熙大學校 後期卒業式에서 授與된 漢醫學博士學位 論文抄錄임.\n10. 食餌의 蛋白質 水準 增加나 人蔘의 投與도 血糖值의 뚜렷한 變化를 招來하지 아니한다.\n** 慶熙大學校 漢醫科大學 Department of Oriental Medicine Graduate School Kyung Hee University\n[FOOTER] - 7 -\n\n=== page 2 ===\n[HEADER] 4-6\n> Abstract <\nAn Experimental Study On the Effect of Dietary Panax Ginseng on the Ethanol Metabolism in Rat\nKang, Hyo-Shin, O. M. D., ph. D.\nIn search for a better health and longevity the ancient oriental nobles revered a plant named Panax Ginseng Meyer for its medical effects and this plant has withstood medical scrutinization from a multiple aspects for more than a score centuries. Medical application of this product is reputed to have a protective effect for a biological subject from physical as well as mental stress or strain. It may have been for this reason that certain contemporary oenophiles adopted a custom of savoring this plant or its product prior to a sumptious intake of alcoholic beverage. Another energetic habit of these people is to consume a high quality dish, hence high protein diet together with ethanol uptake probably with uncontested conviction that high protein diet reduce ill effect due a quantitative and chronic ingestion of ethanol.\nPanax Ginseng the difference between the groups being highly significant in terms of statistics. Increase in protein lever of diet does not affect the ethanol clearance rate in rats.\n2. The amount of acetaldehyde found in blood of rats is reversely affect by panax Ginseng feeding i.e., the more blood ethanol found the lesser the amount of acetaldehyde. The difference is also highly significant. Augmentation of protein content of diet resulted in an evidently increased amount of acetaldehyde.\n3. The enzymatic activity of serum glutamic-pyruvic transaminase is influenced by the addition of Ginseng into diet and the difference between treatments is significant. At the same level of dietary protein Ginseng decreases slightly this enzymatic activity.\nThe present experiment was conceived for these reasons and carried out to determine any favorable effect of Panax Ginseng on ethanol metabolism in albino rats fed with 14, 26 and 48 percent of protein diets with or without a dietary addition of Ginseng at 1 percent lever. A known amount of ethanol (2 g/kg of live weight) was administered intraperitoneally each morning for a period of 4 weeks. Two hours after the last ethanol administration experimental subjects were sacrificed and necessary biological materials were subjected to chemical and enzymatic analysis. The experimental results thus obtained are as follows.\n4. Serum glutamic-oxaloacetic transaminase activity is highly influenced by dietary Ginseng. The administration of this-plant to rats maintained with a same level of dietary protein significantly decreases its enzymatic activity. A similar teneency is also observed with the increase of dietary protein level.\n5. Both the addition of dietary Ginseng and the increase in dietary protein level exert a profound influence on the enzymatic activity of serum lactic dehydrogenase indicating that Ginseng really have a protective effect on liver from deterioration caused by a prolonged and repeated ethanol ingestion.\n1. The clearance rate of blood ethanol is highly influenced by the treatment with dietary\n6. Hepatic ethanol dehydrogenase activity as determined with liver homogenate is evidently\n[FOOTER] - 8 -\n\n=== page 3 ===\n[HEADER] 4-7\ninhibited by feeding the experimental animals with 1 percent of Ginseng. This effect is observed to be highly significant.\nprotein satisfy the requirement of this nutrient in rats.\n9. Both the increase in protein level of diet and the feeding of Ginseng tend to decrease blood cholesterol level in rats treated with ethanol for a period of 4 weeks.\n7. Preformed hepatic vitamin A content is increased with the augmentation of dietary protein level in a significant way but the reverse is true in the case of, dietary Ginseng treatment.\n10. No clear cut changes are brought about on the blood glucose content either by an increase in dietary protein level or by the dietary Ginseng treatment.\n8. Neither dietary protein level nor Ginseng treatment changes the amount of serum protein indicating that 14 percent of dietary\n[FOOTER] - 9 -",
+  "restored_original": "人蔘이 酒精代謝에 미치는 影響에 關한 研究\n姜 孝 信**\nAN EXPERIMENTAL STUDY ON THE EFFECT OF DIETARY PANAX GINSENG ON THE ETHANOL METABOLISM IN RAT\n보다 나은 健康과 長壽의 追求에 있어서 古代東洋의 貴族들은 그 藥効로 말미암아 人蔘을 貴하여졌고 二千年 以上을 多角度에 걸친 醫學的 水準을 이겨냈다. 이 物質의 醫學的 適用은 여러가지 중에서도 身体的 및 精神的 不安 또는 焦燥로 부터 한 生物体を 保護하는 効能이 있는 것으로 傳해져 있다. 이것이 現代 愛酒家들이 飲酒前에 人蔘을 愛用하는 原因일 것이다. 愛酒家들의 다른 또 하나의 사치스러운 習性은 飲酒와 더불어 高級 飲食 따라서 高蛋白食品을 攝取하는 것인데 이는 不斷한 飲酒 및 過飲에 依하여 일어나는 宿醉가 高蛋白 食餌로 除去된다는데 基因할 것이다.\n3. 血清内 glutamic pyruvic transaminase 活性은 食餌性 人蔘으로 因하여 影響을 받으며 處理區間의 差異는 有意하다. 同一水準의 蛋白質 食餌의 경우 人蔘은 이 酵素의 活性을 약간 低下시킨다.\n4. 血清의 glutamic-Oxaloacetic transaminase 의 活性은 食餌性 人蔘에 依하여 크게 左右 된다. 同一한 蛋白質 水準의 食餌로 유지되는 쥐에게 人蔘을 投與하면 그 酵素 活性을 크게 低下시킨다. 이에 恰似한 傾向은 食餌의 蛋白質 水準 增加에 있어서도 觀察된다.\n5. 食餌性 人蔘 投與와 蛋白質 水準 增加는 다 같이 血清의 乳酸脫水素酵素의 活性에 至大한 影響을 미치는 바 이는 長期的 및 反復的 飲酒에 依한 肝機能 抵下に 對하여 實로 人蔘의 保護的 效果를 지녔음을 시사한다.\n이와같은 理由로 말미암아 本 實驗이 構想되었고, 14, 26 및 48%의 蛋白質을 包含하는 食餌를 편쥐에게 給與하고 1% 水準의 人蔘을 投與한 後 人蔘의 酒精 代謝에 對한 効能을 決定하기, 為하여 實行되었다. 4 週間に 걸쳐 매일 아침 一定한 量의 酒精(生体中 1kg當 2g)을 腹腔内 注入으로 投與하였다. 酒精의 最終 投與 2時間後 必要한 臟器를 摘出하여 化學的 및 酵素學的 分析에 供하였다. 얻어진 實驗 結果는 다음과 같다.\n6. 肝 均質物로 測定한 肝臟의 酒精脫水素酵素의 活性은 實驗動物에게 1%의 人蔘을 給與함으로서 分明히 抑制되는데 이 效果는 매우 높은 有意性을 지닌다.\n7. 肝臟의 活性型 Vatamin A 含量은 食餌性 蛋白質의 增加로 말미암아 크게 增加되나 食餌性 人蔘 投與는 그 反對 現象을 나타낸다.\n1. 血液内 注精의 除去 速度는 食餌性 人蔘의 投與로 크게 影響을 받으며, 處理區間의 差異는 統計學的으로 高度로 有意하다. 食餌의 蛋白質 水準 增加는 편쥐에 있어서 酒精 除去 速度에 影響을 미치지 못한다.\n8. 食餌性 蛋白 水準이나 人蔘 投與도 血清 蛋白質의 量的 變化를 나타내지 않는데 이는 14% 水準의 食餌性 蛋白質이 쥐에 있어서 이 營養素에 對한 要求量을 充足시킨다는 것을 意味한다.\n2. 쥐의 血液内 Acetaldehyde 量은 人蔘 投與로 말미암아 正反對로 나타났으며 血液内 酒精이 많을수록 Acetaldehede 量은 적어진다. 處理間의 差異는 高度로 有意하다. 食餌의 蛋白質 水準 增加는 分明히 Acetaldehyde 增量으로 나타난다.\n9. 4 週間 酒精을 投與한 쥐에 있어서 食餌性 蛋白 水準 增加와 人蔘 投與는 다 같이 血液의 Cholesterol 含量을 抵下시키는 傾向을 나타낸다.\n* 本 論文은 1976年8月30日 慶熙大學校 後期卒業式에서 授與된 漢醫學博士學位 論文抄錄임.\n10. 食餌의 蛋白質 水準 增加나 人蔘의 投與도 血糖值의 뚜렷한 變化를 招來하지 아니한다.\n** 慶熙大學校 漢醫科大學 Department of Oriental Medicine Graduate School Kyung Hee University\n\n> Abstract <\nAn Experimental Study On the Effect of Dietary Panax Ginseng on the Ethanol Metabolism in Rat\nKang, Hyo-Shin, O. M. D., Ph. D.\nIn search for a better health and longevity the ancient oriental nobles revered a plant named Panax Ginseng Meyer for its medical effects and this plant has withstood medical scrutinization from a multiple aspects for more than a score centuries. Medical application of this product is reputed to have a protective effect for a biological subject from physical as well as mental stress or strain. It may have been for this reason that certain contemporary oenophiles adopted a custom of savoring this plant or its product prior to a sumptious intake of alcoholic beverage. Another energetic habit of these people is to consume a high quality dish, hence high protein diet together with ethanol uptake probably with uncontested conviction that high protein diet reduce ill effect due a quantitative and chronic ingestion of ethanol.\nPanax Ginseng the difference between the groups being highly significant in terms of statistics. Increase in protein level of diet does not affect the ethanol clearance rate in rats.\n2. The amount of acetaldehyde found in blood of rats is reversely affected by Panax Ginseng feeding i.e., the more blood ethanol found the lesser the amount of acetaldehyde. The difference is also highly significant. Augmentation of protein content of diet resulted in an evidently increased amount of acetaldehyde.\n3. The enzymatic activity of serum glutamic-pyruvic transaminase is influenced by the addition of Ginseng into diet and the difference between treatments is significant. At the same level of dietary protein Ginseng decreases slightly this enzymatic activity.\nThe present experiment was conceived for these reasons and carried out to determine any favorable effect of Panax Ginseng on ethanol metabolism in albino rats fed with 14, 26 and 48 percent of protein diets with or without a dietary addition of Ginseng at 1 percent level. A known amount of ethanol (2 g/kg of live weight) was administered intraperitoneally each morning for a period of 4 weeks. Two hours after the last ethanol administration experimental subjects were sacrificed and necessary biological materials were subjected to chemical and enzymatic analysis. The experimental results thus obtained are as follows.\n\n4. Serum glutamic-oxaloacetic transaminase activity is highly influenced by dietary Ginseng. The administration of this plant to rats maintained with a same level of dietary protein significantly decreases its enzymatic activity. A similar tendency is also observed with the increase of dietary protein level.\n5. Both the addition of dietary Ginseng and the increase in dietary protein level exert a profound influence on the enzymatic activity of serum lactic dehydrogenase indicating that Ginseng really have a protective effect on liver from deterioration caused by a prolonged and repeated ethanol ingestion.\n6. Hepatic ethanol dehydrogenase activity as determined with liver homogenate is evidently inhibited by feeding the experimental animals with 1 percent of Ginseng. This effect is observed to be highly significant.\n7. Preformed hepatic vitamin A content is increased with the augmentation of dietary protein level in a significant way but the reverse is true in the case of dietary Ginseng treatment.\n8. Neither dietary protein level nor Ginseng treatment changes the amount of serum protein indicating that 14 percent of dietary protein satisfy the requirement of this nutrient in rats.\n9. Both the increase in protein level of diet and the feeding of Ginseng tend to decrease blood cholesterol level in rats treated with ethanol for a period of 4 weeks.\n10. No clear cut changes are brought about on the blood glucose content either by an increase in dietary protein level or by the dietary Ginseng treatment.",
+  "modern_translation": "인삼이 주정(에탄올) 대사에 미치는 영향에 관한 연구\n강효신\n\n더 나은 건강과 장수를 추구하는 과정에서 고대 동양의 귀족들은 인삼의 약효 때문에 이를 귀하게 여겼으며, 인삼은 2천 년 이상 다양한 의학적 검증을 견뎌냈다. 이 물질의 의학적 적용은 여러 가지 중에서도 신체적 및 정신적 불안이나 초조로부터 생물체를 보호하는 효능이 있는 것으로 전해져 왔다. 이것이 현대 애주가들이 음주 전에 인삼을 애용하는 원인일 것이다. 애주가들의 또 다른 사치스러운 습성은 음주와 더불어 고급 음식, 따라서 고단백 식품을 섭취하는 것인데, 이는 끊임없는 음주 및 과음으로 인해 발생하는 숙취가 고단백 식이로 제거된다는 데 기인할 것이다.\n\n1. 혈액 내 주정의 제거 속도는 식이성 인삼의 투여로 크게 영향을 받으며, 처리 구간 간의 차이는 통계적으로 고도로 유의하다. 식이의 단백질 수준 증가는 쥐의 주정 제거 속도에 영향을 미치지 않는다.\n\n2. 쥐의 혈액 내 아세트알데하이드 양은 인삼 투여로 인해 반대로 나타났으며, 혈액 내 주정이 많을수록 아세트알데하이드 양은 적어진다. 처리 간 차이는 고도로 유의하다. 식이의 단백질 수준 증가는 분명히 아세트알데하이드 증가로 나타난다.\n\n3. 혈청 내 글루탐산 피루브산 트랜스아미나제(GPT) 활성은 식이성 인삼에 의해 영향을 받으며, 처리 구간 간의 차이는 유의하다. 동일한 수준의 단백질 식이에서 인삼은 이 효소의 활성을 약간 저하시킨다.\n\n4. 혈청의 글루탐산 옥살로아세트산 트랜스아미나제(GOT) 활성은 식이성 인삼에 의해 크게 좌우된다. 동일한 단백질 수준의 식이로 유지되는 쥐에게 인삼을 투여하면 그 효소 활성을 크게 저하시킨다. 이에 유사한 경향은 식이의 단백질 수준 증가에서도 관찰된다.\n\n5. 식이성 인삼 투여와 단백질 수준 증가는 모두 혈청 젖산 탈수소효소(LDH)의 활성에 지대한 영향을 미치는데, 이는 장기적 및 반복적 음주로 인한 간 기능 저하에 대해 실로 인삼의 보호적 효과를 지녔음을 시사한다.\n\n이와 같은 이유로 말미암아 본 실험이 구상되었고, 14%, 26% 및 48%의 단백질을 포함하는 식이를 흰쥐에게 급여하고 1% 수준의 인삼을 투여한 후 인삼의 주정 대사에 대한 효능을 결정하기 위하여 실행되었다. 4주간에 걸쳐 매일 아침 일정한 양의 주정(생체 중 1kg당 2g)을 복강 내 주입으로 투여하였다. 주정의 최종 투여 2시간 후 필요한 장기를 적출하여 화학적 및 효소학적 분석에 제공하였다. 얻어진 실험 결과는 다음과 같다.\n\n6. 간 균질물로 측정한 간장의 주정 탈수소효소(ADH) 활성은 실험동물에게 1%의 인삼을 급여함으로써 분명히 억제되는데, 이 효과는 매우 높은 유의성을 지닌다.\n\n7. 간장의 활성형 비타민 A 함량은 식이성 단백질의 증가로 말미암아 크게 증가되나, 식이성 인삼 투여는 그 반대 현상을 나타낸다.\n\n8. 식이성 단백질 수준이나 인삼 투여도 혈청 단백질의 양적 변화를 나타내지 않는데, 이는 14% 수준의 식이성 단백질이 쥐에 있어서 이 영양소에 대한 요구량을 충족시킨다는 것을 의미한다.\n\n9. 4주간 주정을 투여한 쥐에 있어서 식이성 단백질 수준 증가와 인삼 투여는 다 같이 혈액의 콜레스테롤 함량을 저하시키는 경향을 나타낸다.\n\n10. 식이의 단백질 수준 증가나 인삼의 투여도 혈당치의 뚜렷한 변화를 초래하지 아니한다.\n\n* 본 논문은 1976년 8월 30일 경희대학교 후기 졸업식에서 수여된 한의학 박사 학위 논문 초록임.\n\n** 경희대학교 한의과대학 한의학과 대학원 Department of Oriental Medicine Graduate School Kyung Hee University\n\n<Abstract>\n식이성 인삼이 쥐의 에탄올 대사에 미치는 영향에 관한 실험 연구\n강효신, 한의학 박사\n\n더 나은 건강과 장수를 추구하는 과정에서 고대 동양의 귀족들은 약효 때문에 파낙스 진셍(Panax Ginseng Meyer)이라는 식물을 숭배했으며, 이 식물은 20세기 이상 다양한 측면에서 의학적 검증을 견뎌냈다. 이 제품의 의학적 적용은 신체적 및 정신적 스트레스나 긴장으로부터 생물체를 보호하는 효과가 있는 것으로 reputed 된다. 이것이 특정 현대 애주가들이 고급 알코올 음료를 섭취하기 전에 이 식물이나 그 제품을 음미하는 습관을 채택한 이유일 수 있다. 이 사람들의 또 다른 활기찬 습성은 에탄올 섭취와 함께 고품질 요리, 따라서 고단백 식이를 섭취하는 것인데, 이는 아마도 지속적이고 만성적인 에탄올 섭취로 인한 악영향을 고단백 식이가 줄인다는 확신에 기인할 것이다.\n\n본 실험은 이러한 이유로 구상되었으며, 1% 수준의 인삼을 식이에 첨가하거나 첨가하지 않은 14%, 26% 및 48% 단백질 식이를 급여한 흰쥐에서 인삼이 에탄올 대사에 미치는 유익한 효과를 결정하기 위해 수행되었다. 알려진 양의 에탄올(생체 중량 1kg당 2g)을 4주 동안 매일 아침 복강 내 투여하였다. 마지막 에탄올 투여 2시간 후 실험 대상을 희생시키고 필요한 생물학적 물질을 화학적 및 효소학적 분석에 제공하였다. 얻어진 실험 결과는 다음과 같다.\n\n1. 혈액 내 에탄올 제거 속도는 식이성 인삼 투여에 의해 크게 영향을 받으며, 처리 간 차이는 통계적으로 고도로 유의하다. 식이의 단백질 수준 증가는 쥐의 에탄올 제거 속도에 영향을 미치지 않는다.\n\n2. 쥐의 혈액에서 발견되는 아세트알데하이드 양은 인삼 급여에 의해 역으로 영향을 받는데, 즉 혈액 에탄올이 많을수록 아세트알데하이드 양은 적어진다. 이 차이도 고도로 유의하다. 식이의 단백질 함량 증가는 분명히 증가된 아세트알데하이드 양을 초래했다.\n\n3. 혈청 글루탐산 피루브산 트랜스아미나제의 효소 활성은 인삼을 식이에 첨가함으로써 영향을 받으며, 처리 간 차이는 유의하다. 동일한 수준의 식이 단백질에서 인삼은 이 효소 활성을 약간 감소시킨다.\n\n4. 혈청 글루탐산 옥살로아세트산 트랜스아미나제 활성은 식이성 인삼에 의해 크게 영향을 받는다. 동일한 수준의 식이 단백질로 유지된 쥐에 이 식물을 투여하면 그 효소 활성이 유의하게 감소한다. 식이 단백질 수준 증가에서도 유사한 경향이 관찰된다.\n\n5. 식이성 인삼의 첨가와 식이 단백질 수준의 증가는 모두 혈청 젖산 탈수소효소의 효소 활성에 깊은 영향을 미치며, 이는 인삼이 지속적이고 반복적인 에탄올 섭취로 인한 간 기능 저하로부터 간을 실제로 보호하는 효과가 있음을 시사한다.\n\n6. 간 균질물로 측정한 간 에탄올 탈수소효소 활성은 실험동물에게 1%의 인삼을 급여함으로써 분명히 억제된다. 이 효과는 고도로 유의한 것으로 관찰된다.\n\n7. 사전 형성된 간 비타민 A 함량은 식이 단백질 수준의 증가와 함께 유의하게 증가하지만, 식이성 인삼 처리의 경우 그 반대이다.\n\n8. 식이 단백질 수준이나 인삼 처리 모두 혈청 단백질의 양을 변화시키지 않으며, 이는 14%의 식이 단백질이 쥐의 이 영양소 요구량을 충족시킨다는 것을 의미한다.\n\n9. 식이 단백질 수준의 증가와 인삼 급여 모두 4주 동안 에탄올로 처리된 쥐의 혈중 콜레스테롤 수치를 감소시키는 경향이 있다.\n\n10. 식이 단백질 수준의 증가나 식이성 인삼 처리에 의해 혈당 함량에 뚜렷한 변화는 나타나지 않는다."
+ },
+ "summary": "본 연구는 식이성 인삼이 쥐의 에탄올 대사에 미치는 영향을 규명하기 위해 수행되었다. 14%, 26%, 48%의 단백질 식이와 1% 인삼을 4주간 투여한 흰쥐를 대상으로 주정(2g/kg)을 매일 복강 내 주입하고, 최종 투여 2시간 후 혈액 및 간 조직을 분석하였다. 주요 결과로, 인삼 투여는 혈액 내 에탄올 제거 속도를 유의하게 변화시키고 아세트알데하이드 양을 감소시켰으며, 혈청 GPT·GOT·LDH 활성을 저하시켜 간 보호 효과를 시사하였다. 간 주정 탈수소효소(ADH) 활성은 인삼에 의해 억제되었고, 간 비타민 A 함량은 단백질 증가 시 상승하나 인삼 투여 시 감소하는 반대 경향을 보였다. 혈청 단백질량은 변화가 없어 14% 단백질 식이로 요구량이 충족됨을 나타냈으며, 콜레스테롤은 인삼과 단백질 증가 모두 저하 경향을, 혈당은 뚜렷한 변화가 없었다. 이는 인삼이 만성 음주로 인한 간 기능 저하에 보호적 효과를 가질 수 있음을 시사한다.",
+ "scripts": {
+  "podcast_title": "1977년 한의학 연구 노트",
+  "narration": "1977년 대한한의학회지에 실린 강효신의 연구입니다. 인삼이 술, 즉 에탄올 대사에 어떤 영향을 주는지 흰쥐로 살폈습니다. 실험은 단백질 비율을 14퍼센트, 26퍼센트, 48퍼센트로 나눈 먹이에 인삼 1퍼센트를 섞어 넉 주 동안 진행했습니다. 먼저 혈액에서 에탄올이 사라지는 속도는 인삼을 먹인 쪽에서 크게 달라졌고, 그 차이는 통계적으로 매우 뚜렷했습니다. 혈액 속 아세트알데하이드 양은 인삼을 주면 오히려 줄었습니다. 단백질 섭취만 늘리면 아세트알데하이드는 오히려 늘었습니다. 글루탐산 피루브산 트랜스아미나제, 즉 GPT와 글루탐산 옥살로아세트산 트랜스아미나제, 즉 GOT, 그리고 젖산 탈수소효소 LDH의 활성이 인삼 투여로 낮아졌습니다. 이는 반복된 음주로 간이 지치는 상황에서 인삼이 간을 보호하는 효과를 낼 수 있음을 시사합니다. 간 에탄올 탈수소효소 ADH 활성은 인삼 1퍼센트 급여로 분명히 억제됐고, 이 효과는 매우 유의했습니다. 혈청 단백질 양은 단백질 수준이나 인삼 투여와 상관없이 변하지 않았습니다. 콜레스테롤은 넉 주 동안 에탄올을 받은 쥐에서 단백질과 인삼 모두 낮추는 경향을 보였습니다. 정리하면 인삼은 혈액 속 에탄올 제거와 아세트알데하이드 감소에 영향을 주고, 간 효소 활성을 낮추며, 간 보호 가능성을 드러냈습니다. 1976년 경희대 한의학 박사 학위 논문 초록인 이 연구는 인삼이 애주가의 간 건강에 어떤 도움을 줄 수 있는지 초기 실험으로 보여줍니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1977년 대한한의학회지에 실린 강효신의 연구를 함께 보겠습니다. 인삼이 술 대사에 어떤 영향을 주는지 흰쥐로 살핀 실험입니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 이 연구는 단백질 비율을 14퍼센트, 26퍼센트, 48퍼센트로 나눈 먹이에 인삼 1퍼센트를 섞어 넉 주 동안 진행했습니다. 매일 아침 몸무게 1킬로그램당 2그램의 에탄올을 배에 주입했고, 마지막 투여 두 시간 뒤에 혈액과 간을 떼어 분석했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "먼저 혈액에서 에탄올이 사라지는 속도는 인삼의 영향을 받았나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 인삼을 먹인 쪽에서 에탄올 제거 속도가 크게 달라졌고, 그 차이는 통계적으로 매우 뚜렷했습니다. 반면 먹이 단백질 양을 늘려도 에탄올 제거 속도는 달라지지 않았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "숙취와 관련된 아세트알데하이드 수치는 어땠습니까?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "혈액 속 아세트알데하이드 양은 인삼을 주면 오히려 줄었습니다. 에탄올이 많을수록 아세트알데하이드가 적어지는 반대 관계가 나타났고, 이 차이도 매우 유의했습니다. 단백질 섭취만 늘리면 아세트알데하이드는 오히려 늘었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "간 기능 지표로 보는 혈청 효소들도 변화가 있었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. GPT와 GOT, 그리고 LDH의 활성이 인삼 투여로 낮아졌습니다. 같은 단백질 수준에서도 인삼은 이 효소들의 활성을 약간 또는 크게 떨어뜨렸습니다. 이는 반복된 음주로 간이 지치는 상황에서 인삼이 간을 보호하는 효과를 낼 수 있음을 시사합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "간 조직을 직접 본 결과도 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "간 에탄올 탈수소효소 ADH 활성은 인삼 1퍼센트 급여로 분명히 억제됐고, 이 효과는 매우 유의했습니다. 간 속 활성형 비타민 A는 단백질 섭취가 늘면 크게 올라갔지만, 인삼을 주면 반대로 내려갔습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "혈청 단백질 양은 달라졌나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "혈청 단백질 양은 단백질 수준이나 인삼 투여와 상관없이 변하지 않았습니다. 이는 14퍼센트 단백질 먹이만으로도 쥐의 단백질 필요량이 채워진다는 뜻입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "콜레스테롤과 혈당은 어땠는지 마지막으로 정리해 주시죠."
+   },
+   {
+    "speaker": "전문가",
+    "text": "콜레스테롤은 넉 주 동안 에탄올을 받은 쥐에서 단백질과 인삼 모두 낮추는 경향을 보였습니다. 혈당은 단백질 증가나 인삼 투여 모두 뚜렷한 변화를 보이지 않았습니다. 정리하면 인삼은 에탄올 제거와 아세트알데하이드 감소에 영향을 주고, 간 효소 활성을 낮추며 간 보호 가능성을 드러냈습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 말씀 감사합니다. 1976년 경희대 한의학 박사 학위 논문 초록인 이 연구는 인삼이 애주가의 간 건강에 어떤 도움을 줄 수 있는지 초기 실험으로 보여줍니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1977년 대한한의학회지에 실린 강효신의 연구를 함께 보겠습니다. 인삼이 술 대사에 어떤 영향을 주는지 흰쥐로 살핀 실험입니다.\n\n전문가: 네. 이 연구는 단백질 비율을 14퍼센트, 26퍼센트, 48퍼센트로 나눈 먹이에 인삼 1퍼센트를 섞어 넉 주 동안 진행했습니다. 매일 아침 몸무게 1킬로그램당 2그램의 에탄올을 배에 주입했고, 마지막 투여 두 시간 뒤에 혈액과 간을 떼어 분석했습니다.\n\n진행자: 먼저 혈액에서 에탄올이 사라지는 속도는 인삼의 영향을 받았나요?\n\n전문가: 네. 인삼을 먹인 쪽에서 에탄올 제거 속도가 크게 달라졌고, 그 차이는 통계적으로 매우 뚜렷했습니다. 반면 먹이 단백질 양을 늘려도 에탄올 제거 속도는 달라지지 않았습니다.\n\n진행자: 숙취와 관련된 아세트알데하이드 수치는 어땠습니까?\n\n전문가: 혈액 속 아세트알데하이드 양은 인삼을 주면 오히려 줄었습니다. 에탄올이 많을수록 아세트알데하이드가 적어지는 반대 관계가 나타났고, 이 차이도 매우 유의했습니다. 단백질 섭취만 늘리면 아세트알데하이드는 오히려 늘었습니다.\n\n진행자: 간 기능 지표로 보는 혈청 효소들도 변화가 있었나요?\n\n전문가: 네. GPT와 GOT, 그리고 LDH의 활성이 인삼 투여로 낮아졌습니다. 같은 단백질 수준에서도 인삼은 이 효소들의 활성을 약간 또는 크게 떨어뜨렸습니다. 이는 반복된 음주로 간이 지치는 상황에서 인삼이 간을 보호하는 효과를 낼 수 있음을 시사합니다.\n\n진행자: 간 조직을 직접 본 결과도 궁금합니다.\n\n전문가: 간 에탄올 탈수소효소 ADH 활성은 인삼 1퍼센트 급여로 분명히 억제됐고, 이 효과는 매우 유의했습니다. 간 속 활성형 비타민 A는 단백질 섭취가 늘면 크게 올라갔지만, 인삼을 주면 반대로 내려갔습니다.\n\n진행자: 혈청 단백질 양은 달라졌나요?\n\n전문가: 혈청 단백질 양은 단백질 수준이나 인삼 투여와 상관없이 변하지 않았습니다. 이는 14퍼센트 단백질 먹이만으로도 쥐의 단백질 필요량이 채워진다는 뜻입니다.\n\n진행자: 콜레스테롤과 혈당은 어땠는지 마지막으로 정리해 주시죠.\n\n전문가: 콜레스테롤은 넉 주 동안 에탄올을 받은 쥐에서 단백질과 인삼 모두 낮추는 경향을 보였습니다. 혈당은 단백질 증가나 인삼 투여 모두 뚜렷한 변화를 보이지 않았습니다. 정리하면 인삼은 에탄올 제거와 아세트알데하이드 감소에 영향을 주고, 간 효소 활성을 낮추며 간 보호 가능성을 드러냈습니다.\n\n진행자: 오늘 말씀 감사합니다. 1976년 경희대 한의학 박사 학위 논문 초록인 이 연구는 인삼이 애주가의 간 건강에 어떤 도움을 줄 수 있는지 초기 실험으로 보여줍니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1977_14_1_627_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 107.59,
+   "bytes": 645789,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1977_14_1_627_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 15,
+   "gap_sec": 0.35,
+   "duration_sec": 190.03,
+   "bytes": 1140429,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "人參",
+   "corrected": "人蔘",
+   "reason": "제목과 본문에서 일관되게 人蔘으로 표기됨"
+  },
+  {
+   "ocr": "酒精代謝",
+   "corrected": "酒精代謝",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "酒精",
+   "corrected": "酒精",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "Vatamin",
+   "corrected": "Vitamin",
+   "reason": "철자 오류"
+  },
+  {
+   "ocr": "Acetaldehede",
+   "corrected": "Acetaldehyde",
+   "reason": "철자 오류"
+  },
+  {
+   "ocr": "注精",
+   "corrected": "酒精",
+   "reason": "문맥상 酒精의 오독으로 판단됨"
+  },
+  {
+   "ocr": "편쥐",
+   "corrected": "흰쥐",
+   "reason": "실험동물 표기상 '흰쥐'의 오기로 추정됨"
+  },
+  {
+   "ocr": "生体中",
+   "corrected": "生体重",
+   "reason": "체중 기준 투여량 표기로 추정됨"
+  },
+  {
+   "ocr": "1kg當",
+   "corrected": "1kg當",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "4 週間",
+   "corrected": "4 週間",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "2時間後",
+   "corrected": "2時間後",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "腹腔内",
+   "corrected": "腹腔内",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "臟器",
+   "corrected": "臟器",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "化學的",
+   "corrected": "化學的",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "酵素學的",
+   "corrected": "酵素學的",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "肝 均質物",
+   "corrected": "肝 均質物",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "酒精脫水素酵素",
+   "corrected": "酒精脫水素酵素",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "活性型",
+   "corrected": "活性型",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "反對",
+   "corrected": "反對",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "處理區間",
+   "corrected": "處理區間",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "統計學的",
+   "corrected": "統計學的",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "高度로",
+   "corrected": "高度로",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "血清 蛋白質",
+   "corrected": "血清 蛋白質",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "量的 變化",
+   "corrected": "量的 變化",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "14% 水準",
+   "corrected": "14% 水準",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "營養素",
+   "corrected": "營養素",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "要求量",
+   "corrected": "要求量",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "充足",
+   "corrected": "充足",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "Cholesterol",
+   "corrected": "Cholesterol",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "抵下",
+   "corrected": "抵下",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "血液의",
+   "corrected": "血液의",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "傾向",
+   "corrected": "傾向",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "血糖值",
+   "corrected": "血糖值",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "變化",
+   "corrected": "變化",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "招來",
+   "corrected": "招來",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "漢醫學博士",
+   "corrected": "漢醫學博士",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "論文抄錄",
+   "corrected": "論文抄錄",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "Department of Oriental Medicine",
+   "corrected": "Department of Oriental Medicine",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "Graduate School",
+   "corrected": "Graduate School",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "Kyung Hee University",
+   "corrected": "Kyung Hee University",
+   "reason": "원문 유지(의미상 문제 없음)"
+  },
+  {
+   "ocr": "ph. D.",
+   "corrected": "Ph. D.",
+   "reason": "학위 표기 대문자 교정"
+  },
+  {
+   "ocr": "sumptious",
+   "corrected": "sumptious",
+   "reason": "원문 철자 유지(판독 오류 가능성 있으나 교정 근거 약함)"
+  },
+  {
+   "ocr": "Panax Ginseng the difference",
+   "corrected": "Panax Ginseng the difference",
+   "reason": "문장 연결부 누락 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "protein lever of diet",
+   "corrected": "protein level of diet",
+   "reason": "맥락상 'level'의 오기로 판단"
+  },
+  {
+   "ocr": "reversely affect",
+   "corrected": "reversely affected",
+   "reason": "수동/과거형 문맥상 'affected'로 교정"
+  },
+  {
+   "ocr": "Panax Ginseng feeding",
+   "corrected": "Panax Ginseng feeding",
+   "reason": "대문자 표기 일관성 유지(원문 유지)"
+  },
+  {
+   "ocr": "1 percent lever",
+   "corrected": "1 percent level",
+   "reason": "맥락상 'level'의 오기로 판단"
+  },
+  {
+   "ocr": "this-plant",
+   "corrected": "this plant",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "teneency",
+   "corrected": "tendency",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "Ginseng really have",
+   "corrected": "Ginseng really has",
+   "reason": "주어-동사 수 일치 교정(문맥상 단수 취급)"
+  },
+  {
+   "ocr": "1. The clearance rate of blood ethanol is highly influenced by the treatment with dietary",
+   "corrected": "6. Hepatic ethanol dehydrogenase activity as determined with liver homogenate is evidently",
+   "reason": "번호 및 문장 뒤섞임 재정렬(6번 항목 복원)"
+  },
+  {
+   "ocr": "inhibited by feeding the experimental animals with 1 percent of Ginseng. This effect is observed to be highly significant.\nprotein satisfy the requirement of this nutrient in rats.",
+   "corrected": "inhibited by feeding the experimental animals with 1 percent of Ginseng. This effect is observed to be highly significant.\n8. Neither dietary protein level nor Ginseng treatment changes the amount of serum protein indicating that 14 percent of dietary protein satisfy the requirement of this nutrient in rats.",
+   "reason": "7번 항목 누락 및 8번 항목 앞부분 누락 복원"
+  },
+  {
+   "ocr": "of, dietary Ginseng treatment",
+   "corrected": "of dietary Ginseng treatment",
+   "reason": "불필요한 쉼표 제거"
+  },
+  {
+   "ocr": "clear cut",
+   "corrected": "clear-cut",
+   "reason": "합성어 하이픈 표기 교정(선택)"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목부 人參 → 人蔘",
+   "issue": "제목의 첫 글자가 人參으로 OCR됨. 본문과 통일성 확인 필요.",
+   "detail": "제목 '人參이 酒精代謝에…'에서 人參은 人蔘의 오식 가능성 높음."
+  },
+  {
+   "location": "본문 '注精의 除去 速度'",
+   "issue": "注精이 酒精의 오독인지 확인 필요.",
+   "detail": "문맥상 酒精 제거 속도로 해석되나 원문 판본 대조 필요."
+  },
+  {
+   "location": "본문 '편쥐'",
+   "issue": "편쥐가 흰쥐의 오탈자인지 확인 필요.",
+   "detail": "실험동물 표기 관행상 '흰쥐'로 교정 추정했으나 원문 확인 필요."
+  },
+  {
+   "location": "본문 '生体中 1kg當 2g'",
+   "issue": "生体中이 生体重의 오독인지 확인 필요.",
+   "detail": "투여량 기준이 체중당인지 원문 대조 필요."
+  },
+  {
+   "location": "본문 'Vatamin A'",
+   "issue": "Vitamin의 철자 오류 가능성.",
+   "detail": "원문 인쇄 상태상 Vatamin으로 판독되었으나 Vitamin이 타당함."
+  },
+  {
+   "location": "본문 'Acetaldehede'",
+   "issue": "Acetaldehyde의 철자 오류 가능성.",
+   "detail": "동일 문단 내 Acetaldehyde와 혼용되어 철자 오류 추정."
+  },
+  {
+   "location": "결과 항목 번호 순서(3,4,5,6,7,1,8,2,9,10)",
+   "issue": "결과 번호 배열이 1~10 순차적이지 않고 뒤섞여 있음.",
+   "detail": "원문 조판상 번호 순서 오류인지, 실제 배열인지 확인 필요."
+  },
+  {
+   "location": "본문 '恰似한'",
+   "issue": "恰似한이 恰似한(흡사한) 표기인지 확인 필요.",
+   "detail": "현대 표기 '흡사'와 한자 표기 차이 확인 필요."
+  },
+  {
+   "location": "본문 '抵下'",
+   "issue": "抵下가 低下/低下의 의미로 쓰였는지 확인 필요.",
+   "detail": "문맥상 기능 저하/함량 저하로 해석되나 표기 통일성 확인 필요."
+  },
+  {
+   "location": "본문 '至大한'",
+   "issue": "至大한이 至大한(매우 큰) 표기인지 확인 필요.",
+   "detail": "한자어 사용 관행상 원문 유지 가능하나 의미 확인 필요."
+  },
+  {
+   "location": "본문 '基因할 것이다'",
+   "issue": "基因할 것이다가 基因(기인)할 것이다로 자연스러운지 확인 필요.",
+   "detail": "문맥상 원인 기인으로 해석되나 표기 확인 필요."
+  },
+  {
+   "location": "본문 '保護的 效果를 지녔음을'",
+   "issue": "지녔음을이 지녔음을(갖고 있음을) 표기인지 확인 필요.",
+   "detail": "문법 및 표기 관행 확인 필요."
+  },
+  {
+   "location": "본문 '決定하기, 為하여'",
+   "issue": "결정하기, 위하여 사이 쉼표 및 為하여 표기 확인 필요.",
+   "detail": "원문 구두점 및 한자 표기(為/爲) 확인 필요."
+  },
+  {
+   "location": "본문 '1% 水準의 人蔘'",
+   "issue": "1% 수준 인삼의 의미(식이 포함 비율 등) 확인 필요.",
+   "detail": "실험 설계상 1% 인삼 식이 여부 원문 대조 필요."
+  },
+  {
+   "location": "본문 '14, 26 및 48%의 蛋白質'",
+   "issue": "단백질 수준 수치 표기 확인 필요.",
+   "detail": "식이 단백질 농도(%) 표기 정확성 확인 필요."
+  },
+  {
+   "location": "본문 '4 週間', '2時間後'",
+   "issue": "간격 표기(4週間, 2時間後)의 원문 표기 확인 필요.",
+   "detail": "숫자-단위 간격 및 한자 표기 확인 필요."
+  },
+  {
+   "location": "본문 '血清内 glutamic pyruvic transaminase'",
+   "issue": "효소명 영문 표기 및 한글 병기 확인 필요.",
+   "detail": "GPT(ALT) 표기 정확성 및 원문 대조 필요."
+  },
+  {
+   "location": "본문 'glutamic-Oxaloacetic transaminase'",
+   "issue": "GOT 표기 및 하이픈 사용 확인 필요.",
+   "detail": "원문 영문 표기 정확성 확인 필요."
+  },
+  {
+   "location": "본문 '乳酸脫水素酵素'",
+   "issue": "LDH 한글 표기 확인 필요.",
+   "detail": "젖산탈수소효소 표기 관행 확인 필요."
+  },
+  {
+   "location": "FOOTER '- 7 -'",
+   "issue": "페이지 번호/지면 표시 확인 필요.",
+   "detail": "원문 지면 번호와 OCR 추출값 일치 여부 확인 필요."
+  },
+  {
+   "location": "Abstract 본문 첫 문장",
+   "issue": "'Panax Ginseng Meyer' 표기의 정확성 및 'Meyer' 포함 여부 확인 필요",
+   "detail": "학명 표기 관행상 'Panax ginseng Meyer' 또는 'Panax ginseng C.A. Meyer'인지 확인"
+  },
+  {
+   "location": "Abstract 첫 단락 말미",
+   "issue": "'due a quantitative and chronic ingestion' 부분의 'due [to?] a' 누락 가능성",
+   "detail": "전치사 누락 여부 원문 대조 필요"
+  },
+  {
+   "location": "Abstract 두 번째 항목 앞",
+   "issue": "'Panax Ginseng the difference between the groups...' 문장의 선행 문장 누락 또는 절단 가능성",
+   "detail": "1번 항목 번호가 보이지 않으며 문장이 불완전하게 시작됨"
+  },
+  {
+   "location": "Abstract 두 번째 항목",
+   "issue": "'reversely affect' -> 'reversely affected' 교정 타당성 재확인",
+   "detail": "원문 인쇄상 'affected'가 'affect'로 잘못 인쇄되었는지 확인"
+  },
+  {
+   "location": "Abstract 세 번째 항목",
+   "issue": "'glutamic-pyruvic transaminase' 표기 및 효소명 정확성 확인",
+   "detail": "GPT(GPT-ALT) 표기 관행과 일치하는지 확인"
+  },
+  {
+   "location": "Abstract 네 번째 항목(실험 방법)",
+   "issue": "'1 percent lever' -> '1 percent level' 교정 타당성 재확인",
+   "detail": "원문 인쇄상 'level'이 'lever'로 오식되었는지 확인"
+  },
+  {
+   "location": "Abstract 네 번째 항목(실험 방법)",
+   "issue": "'live weight' 표현이 'body weight' 또는 'live body weight'인지 확인",
+   "detail": "동물실험 기술에서 통상 쓰이는 표현인지 확인"
+  },
+  {
+   "location": "Abstract 네 번째 항목(실험 방법)",
+   "issue": "'intraperitoneally each morning for a period of 4 weeks' 투여 방식의 구체성 확인",
+   "detail": "매일 복강 투여가 맞는지, 투여 시점·용량 표기 확인"
+  },
+  {
+   "location": "Abstract 말미",
+   "issue": "'The experimental results thus obtained are as follows.' 이후 결과 항목 번호(1,2,3) 배치가 자연스러운지 확인",
+   "detail": "1번 항목이 누락된 채 2,3번만 제시된 구조인지 확인"
+  },
+  {
+   "location": "[HEADER] 4-6",
+   "issue": "헤더 '4-6'이 페이지 범위인지, 논문 내 절 번호인지 확인",
+   "detail": "원저널 레이아웃상 의미 파악 필요"
+  },
+  {
+   "location": "page 2, 항목 4",
+   "issue": "this-plant의 원문 띄어쓰기/하이픈 여부 확인 필요",
+   "detail": "OCR상 'this-plant'로 붙어 있으나 문맥상 'this plant'로 교정함. 원문의 의도 확인 권장"
+  },
+  {
+   "location": "page 2, 항목 4",
+   "issue": "teneency 판독 불명",
+   "detail": "tendency로 교정했으나 원지 인쇄 상태 확인 필요"
+  },
+  {
+   "location": "page 2, 항목 5",
+   "issue": "Ginseng really have의 수 일치",
+   "detail": "원문이 복수형 have로 인쇄되었는지, 교정본에서 has로 볼지 확인 권장"
+  },
+  {
+   "location": "page 2 하단~page 3 상단",
+   "issue": "6번 항목 번호 및 문장 분할/뒤섞임",
+   "detail": "OCR에서 '1. The clearance rate...'와 '6. Hepatic ethanol...'가 섞여 있음. 실제 지면 번호 체계 확인 필요"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "7번 항목 누락 가능성",
+   "detail": "원문 청크상 7번 문장이 보이지 않아 8번 앞부분에서 복원했으나 원문 누락 여부 확인 필요"
+  },
+  {
+   "location": "page 3, 항목 7",
+   "issue": "of, dietary의 쉼표",
+   "detail": "쉼표가 원문에 있었는지 OCR 오류인지 확인 권장"
+  },
+  {
+   "location": "page 3, 항목 8",
+   "issue": "14 percent of dietary protein satisfy의 수 일치",
+   "detail": "'14 percent'가 단수/복수 중 무엇으로 의도되었는지 확인 권장"
+  },
+  {
+   "location": "page 3, 항목 9",
+   "issue": "blood cholesterol level 표기",
+   "detail": "cholesterol 철자 및 하이픈/띄어쓰기 원문 확인 권장"
+  },
+  {
+   "location": "page 3, 항목 10",
+   "issue": "clear cut / clear-cut 표기",
+   "detail": "원문 하이픈 여부 확인 권장"
+  },
+  {
+   "location": "FOOTER - 8 - / - 9 -",
+   "issue": "지면 번호와 항목 번호 정합성",
+   "detail": "페이지 하단 풋터 번호와 본문 항목 번호(6~10)의 대응 관계 확인 권장"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 11.24,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T20:52:12.806099+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 52.94,
+   "usage": {
+    "prompt_tokens": 3691,
+    "completion_tokens": 5961,
+    "total_tokens": 9652
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 14.85,
+   "usage": {
+    "prompt_tokens": 2280,
+    "completion_tokens": 1638,
+    "total_tokens": 3918,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 19.5,
+   "usage": {
+    "prompt_tokens": 2247,
+    "completion_tokens": 1172,
+    "total_tokens": 3419,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 122.09,
+   "dialogue_elapsed_sec": 51.91
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1427,
+    "2": 2614,
+    "3": 673
+   },
+   "ocr_page_chars": {
+    "1": 1450,
+    "2": 2656,
+    "3": 684
+   },
+   "min_page_chars": 673,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 40,
+   "audio": {
+    "narration": {
+     "duration_sec": 107.59,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 645789
+    },
+    "dialogue": {
+     "duration_sec": 190.03,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1140429
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T20:56:48+09:00"
+ }
+}
