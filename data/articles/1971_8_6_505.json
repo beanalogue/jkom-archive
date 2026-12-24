@@ -1,0 +1,2053 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T14:12:19+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1971_8_6_505",
+  "number": "505",
+  "year": 1971,
+  "volume": 8,
+  "issue": 6,
+  "issue_month": "Dec 1971",
+  "title": "한방의학에서 중요시해야 할 치과질환 -혀(舌)를 중심으로-",
+  "authors": "고진수",
+  "journal": "대한한의학회지",
+  "pdf_filename": "36_01.pdf",
+  "pdf_url": "https://www.jkom.org/upload/36_01.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=505",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 279334,
+  "sha256": "47f046261bfa0f23fb632230bcae58fe883157e425b2eef56011d2194ee20bf7",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.13,
+      "y1": 0.151,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.164,
+      "y1": 0.182,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.229,
+      "y1": 0.244,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.262,
+      "y1": 0.959,
+      "n_columns": 11
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 11.03,
+     "row_neighbors_avg": 10.97,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 15,
+   "word_count": 454
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.115,
+      "y1": 0.96,
+      "n_columns": 14
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 13.48,
+     "row_neighbors_avg": 11.39,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 15,
+   "word_count": 557
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.109,
+      "y1": 0.957,
+      "n_columns": 15
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 13.36,
+     "row_neighbors_avg": 10.39,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 16,
+   "word_count": 521
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.112,
+      "y1": 0.952,
+      "n_columns": 33
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 14.54,
+     "row_neighbors_avg": 11.73,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 35,
+   "word_count": 563
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.832,
+    0.06,
+    0.929,
+    0.092
+   ],
+   "word_count": 4,
+   "text": "3-95\n- 1 -"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.278,
+    0.127,
+    0.757,
+    0.152
+   ],
+   "word_count": 4,
+   "text": "한방의학에서 중요시해야 할 치과질환"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.376,
+    0.162,
+    0.654,
+    0.184
+   ],
+   "word_count": 4,
+   "text": "—혀(舌)를 중심으로—"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.227,
+    0.87,
+    0.245
+   ],
+   "word_count": 9,
+   "text": "醫學博士: 高 鎮 洙*"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.26,
+    0.5,
+    0.337
+   ],
+   "word_count": 23,
+   "text": "독일 속담에 “구강은 신체의 거울”이라는 말이 있다. 이 말을 다시 음미해 보면 모든 신체적 조건이 양호함과 불량함이 구강내에 즉시 반영된다는 것을 뜻하는 것이라 하겠다."
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.097,
+    0.34,
+    0.504,
+    0.621
+   ],
+   "word_count": 96,
+   "text": "몸이 고단 하거나 소화가 잘 안되거나 만족 할 만한 수면을 취하지 못하였을 경우에는 혀에 백태가 생긴다던지, 편도선에 종창이 온다던지, 그 형태는 여러 가지로 나타날 수 있다. 특히 한방 의학 분야에서는 환자 초진시에 거의 구강상태를 검사 하는 것을 볼 수 있다. 이는 앞에 서술한 독일 속담의 진실됨을 그대로 나타내는 것이라 할 수 있다. 본래 인체는 대단히 복잡 다단한 유기체인 만큼 발병의 증상 또한 복잡하다 아니할 수 없다. 수많은 질병이 발생될 때 마다 구강 내에 나타나는 증상 역시 현저히 다를 때가 많다. 이 많은 질병에 있어서의 치과증상을 한번에 다 요약하기는 극히 어려우므로 우선 혀(舌)에 나타나는 증상을 중심으로 엮어 보려한다."
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.624,
+    0.507,
+    0.803
+   ],
+   "word_count": 62,
+   "text": "먼저 혀의 조직학적인 구조를 살펴 보면 한 개의 근육성 기관이며, 그의 횡문근 섬유는 아주 가늘고 분기성이 많으며, 서로 교차하는 속상(束狀)으로 나타난다. 혀의 겉표면은 구강점막의 연속으로 덮혀 있는데, 혀의 뒷면은 평활하다. 또한 혀에는 4가지의 큰 점막이 있는데, 糸狀乳頭(filiform papillae), 茸狀乳頭 (fungiform papillae), 有廓乳頭(vallate papillae), 葉狀乳頭(foliate papillae) 등이다."
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.806,
+    0.509,
+    0.925
+   ],
+   "word_count": 35,
+   "text": "대게의 임상가들은 혀를 아주 소홀히 하고 검사하기 쉬운 것으로 생각한다. 그러나 A.D. 2세기에 Greek의 Dr. Galen은 혀만큼 환자에 있어서 뚜렷한 증상을 나타내는 기관도 드물며, 특별한 진단을 하는데도 아주 유용하게 이용할 수 있다고 역설하였던 것이다. 또한 서양에서"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.259,
+    0.938,
+    0.338
+   ],
+   "word_count": 19,
+   "text": "는 혀를 “window of the digestive system” 또는 “mirror of the stomach’s condition”이라 하여 소화기관의 창문이라든가 위장 상태의 거울등으로 표현하고 있다."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.342,
+    0.939,
+    0.478
+   ],
+   "word_count": 43,
+   "text": "먼저 혀를 검사 하는데 유의 하여야 할 것은, 1) 혀의 모양과 색깔, 2) 혀의 유두 분포상태, 3) 혀근육의 긴장력, 4) 표면이나 내부 근조직의 병변유무 등을 표기하여야 한다. 특히 색깔을 살필 때에는 전기불이나 건전지 등을 사용하는 것보다는 자연광선하에서 검사하는 것이 이상적이라 할 수 있겠다."
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.481,
+    0.937,
+    0.517
+   ],
+   "word_count": 7,
+   "text": "이제부터 혀에 나타나는 이상유무를 열거하면 아래와 같다."
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.52,
+    0.941,
+    0.635
+   ],
+   "word_count": 39,
+   "text": "1. Developmental anomalies(발육이상): 혀의 발육이 정상적으로 되지 못한 상태를 말하며, 대표적인 것은 설유착증(舌癒着症)과 이열구설(二裂口舌)을 들 수 있다. 이러한 환자는 어린 아이에게서 많이 볼 수 있으며, 심한 언어장애 등을 나타낸다."
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.638,
+    0.944,
+    0.795
+   ],
+   "word_count": 47,
+   "text": "한편 열구설(裂口舌)이 있는바 이는 전체 인구의 5% 미만에 해당하는 것으로서 혀표면에 작은 홈과 같은 모양이 분포되어 있는 것을 뜻한다. 이의 원인은 아직도 정확히 밝혀지지 못하고 있는 실정이며, 연령이 증가함에 따라 다소 없어지는 경향이 있다. 동물실험에 의하면 Vitamin B complex의 결핍으로 인하여 이러한 현상이 온다고 주장하는 학자도 있다."
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.798,
+    0.946,
+    0.954
+   ],
+   "word_count": 52,
+   "text": "이 홈이 파진 모양은 혀의 표면에 흔히 나타나나 메모는 뒷면에까지 연장되는 깅우도 있다. 어느 병변에 의한 것이라고 잘못 오진하는 수도 있으나, 면밀히 살펴보면 선천적인 발육부전에 원인이 있는 것이다. 다음으로는 median rhomboid glossitis(中央菱形舌炎)을 들 수 있다. 이 병은 진단하기에 꽤 까다로운 것으로서 혀의 중간 부위에 다이아몬드 모양이나 “V”자형으로 유두가 나"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.106,
+    0.944,
+    0.309,
+    0.959
+   ],
+   "word_count": 10,
+   "text": "*서울大學校 齒科大學 教授"
+  },
+  {
+   "id": 15,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.059,
+    0.06,
+    0.163,
+    0.094
+   ],
+   "word_count": 4,
+   "text": "3-96\n- 2 -"
+  },
+  {
+   "id": 16,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.059,
+    0.115,
+    0.461,
+    0.353
+   ],
+   "word_count": 86,
+   "text": "타난 것이다. 이의 표면은 평탄할 때도 있고 때로는 좁쌀알과 같은 모양으로 튀어 나올 때도 있다. 때로는 구(球)형 또는 망(網)상을 형성하기도 하며 소엽(小葉)과 같은 모양을 보이기도 한다. 그 색체는 연분홍 빛으로 부터 진한 적색을 나타낸다. 이는 남자에서 78~80% 정도이고, 여자에 있어서는 20% 내외가 되고, 이를 촉진(觸診)하여 보면 근육과 같은 경도(硬度)로 단단하게 느껴지며, 대개는 동통을 호소하지 않으며, 2차 감염이 나타날 때는 약간의 동통이 있기도 하다. 이것이 심하게 된 경우에는 피하출혈이 있게 되고 때로는 악성암종이 아닌가 하는 경우도 있다."
+  },
+  {
+   "id": 17,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.059,
+    0.357,
+    0.461,
+    0.432
+   ],
+   "word_count": 27,
+   "text": "이를 진단할 때에는 병소의 위치, 색채, 유두의 유무 등을 살피면 되고, 이의 치료 방법으로는 특별한 것이 없고 자연치유 된다. 될수록 자극성 있는 음식물을 피하는 것이 좋을 것이다."
+  },
+  {
+   "id": 18,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.059,
+    0.434,
+    0.462,
+    0.588
+   ],
+   "word_count": 53,
+   "text": "2. Benign migratory glossitis(移動性良性舌炎): 이는 혀에 홍진(紅疹)이 생기는 것을 말하며, 이의 원인은 확실한 설이 없으나, keratinase enzyme(角質酵素)의 감소로서 일어난다고 추정하고 있다. 대개는 어린이나 미성년에 다발하고 여성에게서는 남자보다 더 많이 나타나며, 특히 여자의 경우 월경이 일어나는 동안에는 더욱 많이 발병된다고 보고하였다."
+  },
+  {
+   "id": 19,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.061,
+    0.59,
+    0.462,
+    0.647
+   ],
+   "word_count": 20,
+   "text": "또한 정신적인 환경이 좋지 않은 경우, 즉 신경을 너무 많이 쓰는 사람에게도 흔히 볼 수 있으니 임상가들은 이 점에 유의 하여야 되겠다."
+  },
+  {
+   "id": 20,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.061,
+    0.649,
+    0.464,
+    0.863
+   ],
+   "word_count": 71,
+   "text": "어떤 학자는 이의 원인이 bacteria 나 fungus 감염에 의한다고 생각하는 수가 있으나 이것은 옳지 않다. 때로는 환자가 병소부위의 작열감(灼熱感)이나 가려움을 느끼기도 하고, 이 부위는 한곳에만 중점적으로 집중되어 있는 경우 보다는 다발성으로 여기 저기에 산재하여 있는 경우가 있다. 그 병소의 경계는 항상 불확실하며, 선홍색의 유두를 갖고 있는 것이 특징이라 할 수 있다. 혀의 후면에 생겼을 경우에는 병소모양 자체가 지도처럼 생기는 경우가 있어, 일명 geographic tongue(地圖舌)이라고도 한다."
+  },
+  {
+   "id": 21,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.062,
+    0.866,
+    0.464,
+    0.96
+   ],
+   "word_count": 30,
+   "text": "앞에 말한 작열감은 음식을 먹을때, 탄산음료, 술 또는 흡연을 할 경우에는 더욱 심하게 나타난다. 이러한 동통이나 불편함을 치료하는 데는 특별한 방법이 없다. 왜냐하면 입속에 들었던 자극적인 물질이 없어지는 동시에 증상 또한 사라지기 때문이다."
+  },
+  {
+   "id": 22,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.116,
+    0.602,
+    0.133
+   ],
+   "word_count": 2,
+   "text": "기 때문이다."
+  },
+  {
+   "id": 23,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.137,
+    0.898,
+    0.355
+   ],
+   "word_count": 80,
+   "text": "3. Black hairy tongue(黑毛性舌): 이는 검은 색소 침착을 수반한 모상(毛狀)의 유두가 성장하고 있는 것을 말한다. 이것과 필연적으로 구별하여야 할 것은 과일이나 과자, 약물 등의 투여로 인하여 혀에 색채 변화를 가져 온 것을 들 수 있다. 또한 혀를 잘못 깨물어 혈액이 피하에 응혈된 것과도 면밀히 감별진단 되어야 할 것이다. 이의 원인은 색소 침착을 유발하는 bacteria 나 fungus가 혀에 부착되어 있다가 자기 자신이 크게 성장할 수 있는 조건이 구비되면 이러한 현상이 나타난다고 Dr. Casper 는 말하였다."
+  },
+  {
+   "id": 24,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.358,
+    0.899,
+    0.455
+   ],
+   "word_count": 33,
+   "text": "그러나 Weidman 은 검은 혀에서 Streptothrix 를 발견하였고, Kennedy 와 Howles 는 monilia albicans 를 검출하였다고 하였다. 이러한 보고로 미루어 보아 어떠한 외부적인 미생물의 작용이 이 흑모성 혀를 만들어 낸다고 추정할 수 있다."
+  },
+  {
+   "id": 25,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.458,
+    0.899,
+    0.615
+   ],
+   "word_count": 49,
+   "text": "그 외 많은 학자들간의 의견이 분분한 바 흡연을 많이 하는 사람에게서만 볼 수 있다던가 penicillin, tetracycline, aureomycin 등을 구강내로 투여 후에 그 부작용으로 나타난다고 보고한 사람도 있다. 근래에 와서는 이러한 항생물질의 투여로 인하여 나타나는 현성이 빈발하니 이 또한 무시할 수 없을 것이다. 이 질환이 가장 많이 발생되는 연령은 미성년의 남자에게 있어서이다."
+  },
+  {
+   "id": 26,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.62,
+    0.899,
+    0.78
+   ],
+   "word_count": 50,
+   "text": "환자는 毛狀의 유두가 입천장에 닿기 때문에 동통을 호소하기도 하며, 혀 자체가 근질근질 하기도 하며, 구토를 하여야 할 것같은 느낌을 갖는다고 하였다. 그러나 이 검은 혀 자체가 해로운 것은 아니며 서서히 없어지는 것이 통례로 되어 있다. 어떤 경우에는 한번 발생하였든(검은 혼적 자체가 완전히 없어지지 않고 그대로 남아 있는 경우도 있다."
+  },
+  {
+   "id": 27,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.783,
+    0.9,
+    0.839
+   ],
+   "word_count": 18,
+   "text": "가장 이상적인 치료 방법은 0.25%의 triamcinolone acetonide 를 혀에 도포해 주는 것이라고 Dr. Weinstein 과 Rasencrans 는 말하였다."
+  },
+  {
+   "id": 28,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.5,
+    0.842,
+    0.899,
+    0.878
+   ],
+   "word_count": 7,
+   "text": "이 약물은 Kenalog 라는 이름으로 시판되고 있다."
+  },
+  {
+   "id": 29,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.883,
+    0.9,
+    0.96
+   ],
+   "word_count": 27,
+   "text": "4. Glossopyrosis(舌痛): 이것은 혀에 나타나는 동통과 작열감을 말한다. 이는 신체 다른 기관이 건강할 때에도 혀에만 국소적으로 동통이 나타나는 경우도 있는 것이 특징으로 되어 있다. 이의"
+  },
+  {
+   "id": 30,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.814,
+    0.062,
+    0.913,
+    0.095
+   ],
+   "word_count": 4,
+   "text": "3-97\n- 3 -"
+  },
+  {
+   "id": 31,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.077,
+    0.109,
+    0.479,
+    0.248
+   ],
+   "word_count": 44,
+   "text": "큰 원인은 심리적인 요인에 그 근거를 들 수 있다. 신경질적이거나 늘 긴장감을 가지고 있는 사람에게서 이 병이 호발된다. 이러한 환자들의 구강상태를 검사해 보면 크게 두 가지로 대별할 수 있는바, 첫째는 동통이나 작열감이 있을만한 병소를 발견 할 수 있는 경우가 있고, 둘째로는 아무런 임상적인 병변이 없는 경우도 있다."
+  },
+  {
+   "id": 32,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.251,
+    0.479,
+    0.428
+   ],
+   "word_count": 55,
+   "text": "먼저 병변이 있는 환자를 살펴보면 국소적인 원인이 있거나 또는 전신적인 원인에 의해서 아픔을 호소하기도 하고 위에 말한 두 가지를 다 겸비하여 합병증으로 나타나는 경우가 있다. 이런 경우는 전체 환자의 25%정도 된다. 이의 원인 역시 Vitamin B complex의 결핍, 특히 nicotinic acid의 결핍을 수반한 영양부족의 환자라던가, 악성빈혈, 철이 결핍된 빈혈, 발견되지 못한 당뇨병이나 생식선의 이상으로 오는 수가 많다."
+  },
+  {
+   "id": 33,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.431,
+    0.478,
+    0.55
+   ],
+   "word_count": 39,
+   "text": "국소적인 요인에는 혀를 깨무는 습관, 치아의 부정교열, 심한 치석침착, 보철문, 치아 교정장치, 약물사용, 좋지 못한 치약사용이 있고, 여성에 있어서는 화장품 사용으로 인한 allergy 반응 등을 들 수 있다. 이런 경우에는 상기의 원인을 제거해 주는 것이 가장 현명한 방법이라 하겠다."
+  },
+  {
+   "id": 34,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.553,
+    0.479,
+    0.751
+   ],
+   "word_count": 52,
+   "text": "이중에서 특기해야 할 것은 악성빈혈 환자에서는 혀의 끝부분이나 가장자리가 밝으면서도 불타는 듯한 적색을 나타내고 Vitamin B complex의 결핍에 있어서는 혀의 유두가 위축에 빠지게 되어 색체가 적색 또는 청적색으로 되는 경우가 있다. 다음으로 아무 병변을 발견할 수 없으면서도 동통을 호소하는 환자는 대개가 40대에서 70대에 이르는 중년기 이후의 사람들이다. 특히 여성에 있어서는 월경폐쇄기가 지난 사람들에게서 흔히 발견된다."
+  },
+  {
+   "id": 35,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.755,
+    0.478,
+    0.932
+   ],
+   "word_count": 54,
+   "text": "이들의 주된 호소는 불면증과 결부되는 수가 많으며, 잘 조절되지 못한 부부 관계와 만족스럽지 못한 성관계도 함유될 수 있다. 그들은 항상 근심과 개인적인 걱정에 차 있으며, 혹시 암종에 걸리지 않을까 하는 막연한 공포감에 사로 잡혀 의사나 치과의사에게 찾아가 의논을 거듭하는 수가 많다. 겸하여 음식 등의 맛을 보는데 큰 지장이 있게 되어, 신맛이 난다거나 금속성 소금맛이 난다고 호소하게 된다."
+  },
+  {
+   "id": 36,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.935,
+    0.476,
+    0.953
+   ],
+   "word_count": 8,
+   "text": "이와 같은 모든 환자들의 치료 방법은 그 증상"
+  },
+  {
+   "id": 37,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.114,
+    0.913,
+    0.174
+   ],
+   "word_count": 21,
+   "text": "에 알맞는 치료 방법과 정신적인 치료 방법을 병행 하여야 할 것이다. 구강내는 항상 청결하게 하는 습관을 길러 주도록 하는 것이 중요할 것이다."
+  },
+  {
+   "id": 38,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.177,
+    0.913,
+    0.214
+   ],
+   "word_count": 9,
+   "text": "아울러 심한 환자는 정신 신경과 의사와 상의하여 치료하는 것이 좋다."
+  },
+  {
+   "id": 39,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.216,
+    0.913,
+    0.313
+   ],
+   "word_count": 25,
+   "text": "약물로서는 estrogen이나 Vitam B 12 등이 효과 있다고 보고 되었으나, 전체 환자에서 다 적용되는 것은 아닐 것이다. 한편 항생물질은 효과가 거의 없는 것으로 보고 되었으니 이점 유의하여야 되겠다."
+  },
+  {
+   "id": 40,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.318,
+    0.913,
+    0.497
+   ],
+   "word_count": 71,
+   "text": "5. Changes in tongue coating(舌苔의 變化): 이 질환은 혀에 흰 백색의 막이 형성되는 것을 맡하며, 혀에 태(苔)가 있는 경우는 크게 두 가지로 나눌 수 있다. 첫째로는 설태의 위축을 들 수 있는데, 이것은 아침이나 취침 또는 편히 쉬고 난 후에 혀에 막이 형성되는 것으로서 근육 자체의 긴장감이 저하되는데 그 원인이 있는 것이다. 이때에 나타나는 증상은 심하거나 그 기간이 길지 않고 신체적인 운동을 하므로서 쉽게 사라질 수 있다."
+  },
+  {
+   "id": 41,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.5,
+    0.913,
+    0.596
+   ],
+   "word_count": 30,
+   "text": "많은 학자는 산화효소(酸化酵素)의 결핍이나 nicotinic acid, 철의 결핍 등이 원인이 된다고 주장하였다. 그러나 임상적인 면에서 보면 이의 변화는 상당히 다양하므로 한 가지로 꼬집어 말하기는 매우 힘든 것이다."
+  },
+  {
+   "id": 42,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.599,
+    0.913,
+    0.657
+   ],
+   "word_count": 18,
+   "text": "근년에 와서 철결핍으로 인한 빈혈 환자를 대상으로 조사 실시 하였든 바, 정상인 보다도 발병율이 크게 높았다는 사실을 발견하였다."
+  },
+  {
+   "id": 43,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.659,
+    0.913,
+    0.776
+   ],
+   "word_count": 37,
+   "text": "아울러 술을 많이 드는 사람에게서 심하게 나타나며 의치(義品)를 장착하고 있는 경우도 이의 원인이 될 수 있다. 다음은 설태가 감소되는 경우가 있는데, 이는 설태 자체가 bacteria 나 음식물의 잔사가 유두간에 쌓여서 표면세포 자체를 각화시키는 것이다."
+  },
+  {
+   "id": 44,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.779,
+    0.913,
+    0.835
+   ],
+   "word_count": 14,
+   "text": "정상적인 구강 생리작용에 있어서 국소적이거나 전신적인 장애가 있을 때 설태가 생기는 것은 틀림 없다."
+  },
+  {
+   "id": 45,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.838,
+    0.913,
+    0.957
+   ],
+   "word_count": 40,
+   "text": "심한 열병에 걸렸을 경우에는 타액의 유출자체가 높은 온도이므로 신체 전반적인 탈수 현상이 오므로서 설태가 생기고, 부드럽거나 액체로 된 음식물을 섭취했을 때 자칫 잘못하면 구강내 청결을 게을리 하게 된다. 이 때 역시 설태 현상이 오며, 특히 임신부에 있어서는 몸의 활동이 부자"
+  },
+  {
+   "id": 46,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.09,
+    0.06,
+    0.147,
+    0.075
+   ],
+   "word_count": 1,
+   "text": "3-98"
+  },
+  {
+   "id": 47,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.108,
+    0.079,
+    0.191,
+    0.092
+   ],
+   "word_count": 3,
+   "text": "- 4 -"
+  },
+  {
+   "id": 48,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.114,
+    0.49,
+    0.15
+   ],
+   "word_count": 7,
+   "text": "연스럽기 때문에 더욱 뚜렷한 증상을 보이기도 한다."
+  },
+  {
+   "id": 49,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.153,
+    0.49,
+    0.209
+   ],
+   "word_count": 14,
+   "text": "미세한 설태를 검사할 때에는 Wood's light 라는 기구를 사용하여 혀 자체의 투명도를 검진하는 경우도 있다."
+  },
+  {
+   "id": 50,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.213,
+    0.493,
+    0.327
+   ],
+   "word_count": 33,
+   "text": "위장 장애와 관련된 설태는 Crohn 과 Drosd 씨가 연구한바, 건강한 사람이라도 3~6일 정도 변비중세가 있게 되면 설태가 발현된다고 하였다. 이때에 대장과 소장을 검사해 본 결과 특기할만한 병변을 발견하지 못하였다. 그러나 설태는 6~12시간 계속된다고 하였다."
+  },
+  {
+   "id": 51,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.331,
+    0.493,
+    0.467
+   ],
+   "word_count": 44,
+   "text": "또한 위장의 산도(酸度)가 높을 경우, 그 영향이 혀에 까지 미치게 된다. 이 외에도 구강으로 호흡을 하는 사람과 취침시에 입을 열고 잠을 자는 사람에게도 일시적인 설태가 올 수 있다. 이의 치료 역시 원인 제거와 동시에 sodium perborate 나 hydrogen peroxide 를 투여하면 효과가 있다."
+  },
+  {
+   "id": 52,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.47,
+    0.492,
+    0.546
+   ],
+   "word_count": 31,
+   "text": "이상 열거한 5가지 이외에도 거치상(鋸齒狀)의 혀라든가 외상을 입었을 때의 혀, Mollers 씨 설염, 설혈관의 팽창, 설에 생기는 양성 내지 악성 종양 등이 있으나 다음 기회로 미루도록 하겠다."
+  },
+  {
+   "id": 53,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.549,
+    0.493,
+    0.604
+   ],
+   "word_count": 19,
+   "text": "무릇 모든 질환이 다 그렇듯이 한 가지 요인에 의하여 발병되는 경우 보다는 여러가지 복잡한 요인이 결합되어 발생되는 수가 많다."
+  },
+  {
+   "id": 54,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.607,
+    0.493,
+    0.664
+   ],
+   "word_count": 16,
+   "text": "혀에 대해서만 간단히 설명하였다고 해서 혀에서만 모든 질환의 원인을 찾으려 한다는 것은 훌륭한 임상가가 되지 못할 것으로 사료된다."
+  },
+  {
+   "id": 55,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.668,
+    0.493,
+    0.724
+   ],
+   "word_count": 15,
+   "text": "끝으로 본인에게 지면을 할애하여 주신 한의학회 이사장님에게 감사를 드리며, 한의학 발전이 무궁하기를 바라는 마음 간절하다."
+  },
+  {
+   "id": 56,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.234,
+    0.742,
+    0.349,
+    0.757
+   ],
+   "word_count": 4,
+   "text": "참 고 문 헌"
+  },
+  {
+   "id": 57,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.77,
+    0.495,
+    0.804
+   ],
+   "word_count": 13,
+   "text": "1. Anderson. D.: The tongue in medical diagnosis, Med. J. Aust. 1:308, 1949."
+  },
+  {
+   "id": 58,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.808,
+    0.498,
+    0.841
+   ],
+   "word_count": 15,
+   "text": "2. Ayre, W., et al.: Black tongue following penicillin, J. A. M. A. 141, 548, 1949."
+  },
+  {
+   "id": 59,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.103,
+    0.845,
+    0.498,
+    0.896
+   ],
+   "word_count": 19,
+   "text": "3. Bartels, H. A., and Maillard, E. R.: Hairy tongue, Oral Surg., Oral Med. & Oral Path. 8659, 1955."
+  },
+  {
+   "id": 60,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.103,
+    0.9,
+    0.497,
+    0.934
+   ],
+   "word_count": 14,
+   "text": "4. Bedford, P. D.: Black tongue and oral penicillin, Brit. Med. J. 2:63, 1946."
+  },
+  {
+   "id": 61,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.103,
+    0.938,
+    0.5,
+    0.952
+   ],
+   "word_count": 8,
+   "text": "5. Boucher, R.: Burning sensation of the tongue-"
+  },
+  {
+   "id": 62,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.554,
+    0.112,
+    0.928,
+    0.145
+   ],
+   "word_count": 10,
+   "text": "early sign of gastric ulcer, Union Med. Canada 61:1000, 1932."
+  },
+  {
+   "id": 63,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.149,
+    0.928,
+    0.182
+   ],
+   "word_count": 16,
+   "text": "6. Darby, W. J: The oral manifestations of iron deficiency, J. A. M. A. 139:830, 1946."
+  },
+  {
+   "id": 64,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.187,
+    0.928,
+    0.22
+   ],
+   "word_count": 15,
+   "text": "7. Dipalms, J. R.: Objective and clinical study of tongue, Arch. Intern. Med. 78:405, 1946."
+  },
+  {
+   "id": 65,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.224,
+    0.928,
+    0.258
+   ],
+   "word_count": 16,
+   "text": "8. Ellinger, P., & Shttock, D.: Black tongue and oral penicillin, Brit. Med. J. 10:208, 1946."
+  },
+  {
+   "id": 66,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.262,
+    0.928,
+    0.313
+   ],
+   "word_count": 18,
+   "text": "9. Frantzell, A., et al.: Examination of tongue: clinical and photographic study, Acta Med. Scand 122: 207, 1945."
+  },
+  {
+   "id": 67,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.316,
+    0.928,
+    0.368
+   ],
+   "word_count": 19,
+   "text": "10. Grau, C.R.: Deformity of the tongue associated with amino acid deficiencies, Proc. Soc. Exp. Biol. Med. 59:177, 1945."
+  },
+  {
+   "id": 68,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.371,
+    0.926,
+    0.404
+   ],
+   "word_count": 17,
+   "text": "11. Hine, M. K.: Diseases of the tongue, Oral Surg., Oral Med. & Oral Path. 9:619. 1956."
+  },
+  {
+   "id": 69,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.408,
+    0.929,
+    0.46
+   ],
+   "word_count": 21,
+   "text": "12. Jeghers, Harold: Nutrition: the appearance of the tongue as an index of nutritional deficiency, New Eng. J. Med. 227:221, 1942."
+  },
+  {
+   "id": 70,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.463,
+    0.93,
+    0.513
+   ],
+   "word_count": 15,
+   "text": "13. Katzenellenbogen, L.: Nicotinic acid in the treatment of endemic glossitis Dental Rec. 60:34, 1940."
+  },
+  {
+   "id": 71,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.517,
+    0.93,
+    0.551
+   ],
+   "word_count": 16,
+   "text": "14. Kennedy, C. B., & Howled, J. K.: Black hairy tongue, Arch. Derm. Syph. 42:566, 1940."
+  },
+  {
+   "id": 72,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.554,
+    0.928,
+    0.586
+   ],
+   "word_count": 14,
+   "text": "15. Lefkovitz, A. M., & Lapidue, B.: Hairy tongue. J:A. M. A. 143:1482, 1950."
+  },
+  {
+   "id": 73,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.589,
+    0.931,
+    0.623
+   ],
+   "word_count": 15,
+   "text": "16. McEnery, T.E., & Gaines, F.P.: Tongue-tie in infants and children, J. Pediat. 18:252, 1941."
+  },
+  {
+   "id": 74,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.627,
+    0.931,
+    0.66
+   ],
+   "word_count": 13,
+   "text": "17. Martin, H.E., & Howe, M.E.: Glossitis rhombica mediana, Am. Surg. 107:39, 1938."
+  },
+  {
+   "id": 75,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.664,
+    0.932,
+    0.716
+   ],
+   "word_count": 23,
+   "text": "18. Meskin, L. H., et al.: Incidence of geographic tongue among 3.668 students at the University of Minnesota, J. Dent. Res. 42:895, 1963."
+  },
+  {
+   "id": 76,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.719,
+    0.932,
+    0.77
+   ],
+   "word_count": 20,
+   "text": "19. Rappaport, I., & Shiffman, M. A.: The significance of oral angiomas, Oral Surg., Oral Med. & Oral Path. 17:263, 1947."
+  },
+  {
+   "id": 77,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.775,
+    0.932,
+    0.808
+   ],
+   "word_count": 14,
+   "text": "20. Sage, R. S.: Some interesting lesions of the tongue, Arch. Otolaryng. 43:122, 1946."
+  },
+  {
+   "id": 78,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.811,
+    0.928,
+    0.843
+   ],
+   "word_count": 9,
+   "text": "21. Schroff, J.: Burning tongue, Rev. Gastroenterol. 2:347, 1935."
+  },
+  {
+   "id": 79,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.846,
+    0.932,
+    0.895
+   ],
+   "word_count": 16,
+   "text": "22. Tomaszewski, W.: The fluorescence phenomenon of the tongue, Brit, Med. J. 1, No. 4698:117, 1951."
+  },
+  {
+   "id": 80,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.53,
+    0.899,
+    0.932,
+    0.952
+   ],
+   "word_count": 20,
+   "text": "23. Woods, J. W., et al.: Monilial infections complicating the therapeutic use of antibiotics, J. A. M. A. 145:207, 1951."
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "3-95\n- 1 -\n\n# 한방의학에서 중요시해야 할 치과질환\n\n## —혀(舌)를 중심으로—\n\n醫學博士: 高 鎮 洙*\n\n독일 속담에 “구강은 신체의 거울”이라는 말이 있다. 이 말을 다시 음미해 보면 모든 신체적 조건이 양호함과 불량함이 구강내에 즉시 반영된다는 것을 뜻하는 것이라 하겠다.\n\n몸이 고단 하거나 소화가 잘 안되거나 만족 할 만한 수면을 취하지 못하였을 경우에는 혀에 백태가 생긴다던지, 편도선에 종창이 온다던지, 그 형태는 여러 가지로 나타날 수 있다. 특히 한방 의학 분야에서는 환자 초진시에 거의 구강상태를 검사 하는 것을 볼 수 있다. 이는 앞에 서술한 독일 속담의 진실됨을 그대로 나타내는 것이라 할 수 있다. 본래 인체는 대단히 복잡 다단한 유기체인 만큼 발병의 증상 또한 복잡하다 아니할 수 없다. 수많은 질병이 발생될 때 마다 구강 내에 나타나는 증상 역시 현저히 다를 때가 많다. 이 많은 질병에 있어서의 치과증상을 한번에 다 요약하기는 극히 어려우므로 우선 혀(舌)에 나타나는 증상을 중심으로 엮어 보려한다.\n\n먼저 혀의 조직학적인 구조를 살펴 보면 한 개의 근육성 기관이며, 그의 횡문근 섬유는 아주 가늘고 분기성이 많으며, 서로 교차하는 속상(束狀)으로 나타난다. 혀의 겉표면은 구강점막의 연속으로 덮혀 있는데, 혀의 뒷면은 평활하다. 또한 혀에는 4가지의 큰 점막이 있는데, 糸狀乳頭(filiform papillae), 茸狀乳頭 (fungiform papillae), 有廓乳頭(vallate papillae), 葉狀乳頭(foliate papillae) 등이다.\n\n대게의 임상가들은 혀를 아주 소홀히 하고 검사하기 쉬운 것으로 생각한다. 그러나 A.D. 2세기에 Greek의 Dr. Galen은 혀만큼 환자에 있어서 뚜렷한 증상을 나타내는 기관도 드물며, 특별한 진단을 하는데도 아주 유용하게 이용할 수 있다고 역설하였던 것이다. 또한 서양에서\n\n는 혀를 “window of the digestive system” 또는 “mirror of the stomach’s condition”이라 하여 소화기관의 창문이라든가 위장 상태의 거울등으로 표현하고 있다.\n\n먼저 혀를 검사 하는데 유의 하여야 할 것은, 1) 혀의 모양과 색깔, 2) 혀의 유두 분포상태, 3) 혀근육의 긴장력, 4) 표면이나 내부 근조직의 병변유무 등을 표기하여야 한다. 특히 색깔을 살필 때에는 전기불이나 건전지 등을 사용하는 것보다는 자연광선하에서 검사하는 것이 이상적이라 할 수 있겠다.\n\n이제부터 혀에 나타나는 이상유무를 열거하면 아래와 같다.\n\n1. Developmental anomalies(발육이상): 혀의 발육이 정상적으로 되지 못한 상태를 말하며, 대표적인 것은 설유착증(舌癒着症)과 이열구설(二裂口舌)을 들 수 있다. 이러한 환자는 어린 아이에게서 많이 볼 수 있으며, 심한 언어장애 등을 나타낸다.\n\n한편 열구설(裂口舌)이 있는바 이는 전체 인구의 5% 미만에 해당하는 것으로서 혀표면에 작은 홈과 같은 모양이 분포되어 있는 것을 뜻한다. 이의 원인은 아직도 정확히 밝혀지지 못하고 있는 실정이며, 연령이 증가함에 따라 다소 없어지는 경향이 있다. 동물실험에 의하면 Vitamin B complex의 결핍으로 인하여 이러한 현상이 온다고 주장하는 학자도 있다.\n\n이 홈이 파진 모양은 혀의 표면에 흔히 나타나나 메모는 뒷면에까지 연장되는 깅우도 있다. 어느 병변에 의한 것이라고 잘못 오진하는 수도 있으나, 면밀히 살펴보면 선천적인 발육부전에 원인이 있는 것이다. 다음으로는 median rhomboid glossitis(中央菱形舌炎)을 들 수 있다. 이 병은 진단하기에 꽤 까다로운 것으로서 혀의 중간 부위에 다이아몬드 모양이나 “V”자형으로 유두가 나\n\n*서울大學校 齒科大學 教授\n\n**3-96**\n**- 2 -**\n\n타난 것이다. 이의 표면은 평탄할 때도 있고 때로는 좁쌀알과 같은 모양으로 튀어 나올 때도 있다. 때로는 구(球)형 또는 망(網)상을 형성하기도 하며 소엽(小葉)과 같은 모양을 보이기도 한다. 그 색체는 연분홍 빛으로 부터 진한 적색을 나타낸다. 이는 남자에서 78~80% 정도이고, 여자에 있어서는 20% 내외가 되고, 이를 촉진(觸診)하여 보면 근육과 같은 경도(硬度)로 단단하게 느껴지며, 대개는 동통을 호소하지 않으며, 2차 감염이 나타날 때는 약간의 동통이 있기도 하다. 이것이 심하게 된 경우에는 피하출혈이 있게 되고 때로는 악성암종이 아닌가 하는 경우도 있다.\n\n이를 진단할 때에는 병소의 위치, 색채, 유두의 유무 등을 살피면 되고, 이의 치료 방법으로는 특별한 것이 없고 자연치유 된다. 될수록 자극성 있는 음식물을 피하는 것이 좋을 것이다.\n\n**2. Benign migratory glossitis(移動性良性舌炎):** 이는 혀에 홍진(紅疹)이 생기는 것을 말하며, 이의 원인은 확실한 설이 없으나, keratinase enzyme(角質酵素)의 감소로서 일어난다고 추정하고 있다. 대개는 어린이나 미성년에 다발하고 여성에게서는 남자보다 더 많이 나타나며, 특히 여자의 경우 월경이 일어나는 동안에는 더욱 많이 발병된다고 보고하였다.\n\n또한 정신적인 환경이 좋지 않은 경우, 즉 신경을 너무 많이 쓰는 사람에게도 흔히 볼 수 있으니 임상가들은 이 점에 유의 하여야 되겠다.\n\n어떤 학자는 이의 원인이 bacteria 나 fungus 감염에 의한다고 생각하는 수가 있으나 이것은 옳지 않다. 때로는 환자가 병소부위의 작열감(灼熱感)이나 가려움을 느끼기도 하고, 이 부위는 한곳에만 중점적으로 집중되어 있는 경우 보다는 다발성으로 여기 저기에 산재하여 있는 경우가 있다. 그 병소의 경계는 항상 불확실하며, 선홍색의 유두를 갖고 있는 것이 특징이라 할 수 있다. 혀의 후면에 생겼을 경우에는 병소모양 자체가 지도처럼 생기는 경우가 있어, 일명 geographic tongue(地圖舌)이라고도 한다.\n\n앞에 말한 작열감은 음식을 먹을때, 탄산음료, 술 또는 흡연을 할 경우에는 더욱 심하게 나타난다. 이러한 동통이나 불편함을 치료하는 데는 특별한 방법이 없다. 왜냐하면 입속에 들었던 자극적인 물질이 없어지는 동시에 증상 또한 사라지기 때문이다.\n\n기 때문이다.\n\n**3. Black hairy tongue(黑毛性舌):** 이는 검은 색소 침착을 수반한 모상(毛狀)의 유두가 성장하고 있는 것을 말한다. 이것과 필연적으로 구별하여야 할 것은 과일이나 과자, 약물 등의 투여로 인하여 혀에 색채 변화를 가져 온 것을 들 수 있다. 또한 혀를 잘못 깨물어 혈액이 피하에 응혈된 것과도 면밀히 감별진단 되어야 할 것이다. 이의 원인은 색소 침착을 유발하는 bacteria 나 fungus가 혀에 부착되어 있다가 자기 자신이 크게 성장할 수 있는 조건이 구비되면 이러한 현상이 나타난다고 Dr. Casper 는 말하였다.\n\n그러나 Weidman 은 검은 혀에서 Streptothrix 를 발견하였고, Kennedy 와 Howles 는 monilia albicans 를 검출하였다고 하였다. 이러한 보고로 미루어 보아 어떠한 외부적인 미생물의 작용이 이 흑모성 혀를 만들어 낸다고 추정할 수 있다.\n\n그 외 많은 학자들간의 의견이 분분한 바 흡연을 많이 하는 사람에게서만 볼 수 있다던가 penicillin, tetracycline, aureomycin 등을 구강내로 투여 후에 그 부작용으로 나타난다고 보고한 사람도 있다. 근래에 와서는 이러한 항생물질의 투여로 인하여 나타나는 현성이 빈발하니 이 또한 무시할 수 없을 것이다. 이 질환이 가장 많이 발생되는 연령은 미성년의 남자에게 있어서이다.\n\n환자는 毛狀의 유두가 입천장에 닿기 때문에 동통을 호소하기도 하며, 혀 자체가 근질근질 하기도 하며, 구토를 하여야 할 것같은 느낌을 갖는다고 하였다. 그러나 이 검은 혀 자체가 해로운 것은 아니며 서서히 없어지는 것이 통례로 되어 있다. 어떤 경우에는 한번 발생하였든(검은 혼적 자체가 완전히 없어지지 않고 그대로 남아 있는 경우도 있다.\n\n가장 이상적인 치료 방법은 0.25%의 triamcinolone acetonide 를 혀에 도포해 주는 것이라고 Dr. Weinstein 과 Rasencrans 는 말하였다.\n\n이 약물은 Kenalog 라는 이름으로 시판되고 있다.\n\n**4. Glossopyrosis(舌痛):** 이것은 혀에 나타나는 동통과 작열감을 말한다. 이는 신체 다른 기관이 건강할 때에도 혀에만 국소적으로 동통이 나타나는 경우도 있는 것이 특징으로 되어 있다. 이의\n\n**3-97**\n**- 3 -**\n\n큰 원인은 심리적인 요인에 그 근거를 들 수 있다. 신경질적이거나 늘 긴장감을 가지고 있는 사람에게서 이 병이 호발된다. 이러한 환자들의 구강상태를 검사해 보면 크게 두 가지로 대별할 수 있는바, 첫째는 동통이나 작열감이 있을만한 병소를 발견 할 수 있는 경우가 있고, 둘째로는 아무런 임상적인 병변이 없는 경우도 있다.\n\n먼저 병변이 있는 환자를 살펴보면 국소적인 원인이 있거나 또는 전신적인 원인에 의해서 아픔을 호소하기도 하고 위에 말한 두 가지를 다 겸비하여 합병증으로 나타나는 경우가 있다. 이런 경우는 전체 환자의 25%정도 된다. 이의 원인 역시 Vitamin B complex의 결핍, 특히 nicotinic acid의 결핍을 수반한 영양부족의 환자라던가, 악성빈혈, 철이 결핍된 빈혈, 발견되지 못한 당뇨병이나 생식선의 이상으로 오는 수가 많다.\n\n국소적인 요인에는 혀를 깨무는 습관, 치아의 부정교열, 심한 치석침착, 보철문, 치아 교정장치, 약물사용, 좋지 못한 치약사용이 있고, 여성에 있어서는 화장품 사용으로 인한 allergy 반응 등을 들 수 있다. 이런 경우에는 상기의 원인을 제거해 주는 것이 가장 현명한 방법이라 하겠다.\n\n이중에서 특기해야 할 것은 악성빈혈 환자에서는 혀의 끝부분이나 가장자리가 밝으면서도 불타는 듯한 적색을 나타내고 Vitamin B complex의 결핍에 있어서는 혀의 유두가 위축에 빠지게 되어 색체가 적색 또는 청적색으로 되는 경우가 있다. 다음으로 아무 병변을 발견할 수 없으면서도 동통을 호소하는 환자는 대개가 40대에서 70대에 이르는 중년기 이후의 사람들이다. 특히 여성에 있어서는 월경폐쇄기가 지난 사람들에게서 흔히 발견된다.\n\n이들의 주된 호소는 불면증과 결부되는 수가 많으며, 잘 조절되지 못한 부부 관계와 만족스럽지 못한 성관계도 함유될 수 있다. 그들은 항상 근심과 개인적인 걱정에 차 있으며, 혹시 암종에 걸리지 않을까 하는 막연한 공포감에 사로 잡혀 의사나 치과의사에게 찾아가 의논을 거듭하는 수가 많다. 겸하여 음식 등의 맛을 보는데 큰 지장이 있게 되어, 신맛이 난다거나 금속성 소금맛이 난다고 호소하게 된다.\n\n이와 같은 모든 환자들의 치료 방법은 그 증상\n\n에 알맞는 치료 방법과 정신적인 치료 방법을 병행 하여야 할 것이다. 구강내는 항상 청결하게 하는 습관을 길러 주도록 하는 것이 중요할 것이다.\n\n아울러 심한 환자는 정신 신경과 의사와 상의하여 치료하는 것이 좋다.\n\n약물로서는 estrogen이나 Vitam B <sub>12</sub> 등이 효과 있다고 보고 되었으나, 전체 환자에서 다 적용되는 것은 아닐 것이다. 한편 항생물질은 효과가 거의 없는 것으로 보고 되었으니 이점 유의하여야 되겠다.\n\n5. Changes in tongue coating(舌苔의 變化): 이 질환은 혀에 흰 백색의 막이 형성되는 것을 맡하며, 혀에 태(苔)가 있는 경우는 크게 두 가지로 나눌 수 있다. 첫째로는 설태의 위축을 들 수 있는데, 이것은 아침이나 취침 또는 편히 쉬고 난 후에 혀에 막이 형성되는 것으로서 근육 자체의 긴장감이 저하되는데 그 원인이 있는 것이다. 이때에 나타나는 증상은 심하거나 그 기간이 길지 않고 신체적인 운동을 하므로서 쉽게 사라질 수 있다.\n\n많은 학자는 산화효소(酸化酵素)의 결핍이나 nicotinic acid, 철의 결핍 등이 원인이 된다고 주장하였다. 그러나 임상적인 면에서 보면 이의 변화는 상당히 다양하므로 한 가지로 꼬집어 말하기는 매우 힘든 것이다.\n\n근년에 와서 철결핍으로 인한 빈혈 환자를 대상으로 조사 실시 하였든 바, 정상인 보다도 발병율이 크게 높았다는 사실을 발견하였다.\n\n아울러 술을 많이 드는 사람에게서 심하게 나타나며 의치(義品)를 장착하고 있는 경우도 이의 원인이 될 수 있다. 다음은 설태가 감소되는 경우가 있는데, 이는 설태 자체가 bacteria 나 음식물의 잔사가 유두간에 쌓여서 표면세포 자체를 각화시키는 것이다.\n\n정상적인 구강 생리작용에 있어서 국소적이거나 전신적인 장애가 있을 때 설태가 생기는 것은 틀림 없다.\n\n심한 열병에 걸렸을 경우에는 타액의 유출자체가 높은 온도이므로 신체 전반적인 탈수 현상이 오므로서 설태가 생기고, 부드럽거나 액체로 된 음식물을 섭취했을 때 자칫 잘못하면 구강내 청결을 게을리 하게 된다. 이 때 역시 설태 현상이 오며, 특히 임신부에 있어서는 몸의 활동이 부자\n\n3-98\n\n- 4 -\n\n연스럽기 때문에 더욱 뚜렷한 증상을 보이기도 한다.\n\n미세한 설태를 검사할 때에는 Wood's light 라는 기구를 사용하여 혀 자체의 투명도를 검진하는 경우도 있다.\n\n위장 장애와 관련된 설태는 Crohn 과 Drosd 씨가 연구한바, 건강한 사람이라도 3~6일 정도 변비중세가 있게 되면 설태가 발현된다고 하였다. 이때에 대장과 소장을 검사해 본 결과 특기할만한 병변을 발견하지 못하였다. 그러나 설태는 6~12시간 계속된다고 하였다.\n\n또한 위장의 산도(酸度)가 높을 경우, 그 영향이 혀에 까지 미치게 된다. 이 외에도 구강으로 호흡을 하는 사람과 취침시에 입을 열고 잠을 자는 사람에게도 일시적인 설태가 올 수 있다. 이의 치료 역시 원인 제거와 동시에 sodium perborate 나 hydrogen peroxide 를 투여하면 효과가 있다.\n\n이상 열거한 5가지 이외에도 거치상(鋸齒狀)의 혀라든가 외상을 입었을 때의 혀, Mollers 씨 설염, 설혈관의 팽창, 설에 생기는 양성 내지 악성 종양 등이 있으나 다음 기회로 미루도록 하겠다.\n\n무릇 모든 질환이 다 그렇듯이 한 가지 요인에 의하여 발병되는 경우 보다는 여러가지 복잡한 요인이 결합되어 발생되는 수가 많다.\n\n혀에 대해서만 간단히 설명하였다고 해서 혀에서만 모든 질환의 원인을 찾으려 한다는 것은 훌륭한 임상가가 되지 못할 것으로 사료된다.\n\n끝으로 본인에게 지면을 할애하여 주신 한의학회 이사장님에게 감사를 드리며, 한의학 발전이 무궁하기를 바라는 마음 간절하다.\n\n### 참 고 문 헌\n\n1. Anderson. D.: The tongue in medical diagnosis, Med. J. Aust. 1:308, 1949.\n\n2. Ayre, W., et al.: Black tongue following penicillin, J. A. M. A. 141, 548, 1949.\n\n3. Bartels, H. A., and Maillard, E. R.: Hairy tongue, Oral Surg., Oral Med. & Oral Path. 8659, 1955.\n\n4. Bedford, P. D.: Black tongue and oral penicillin, Brit. Med. J. 2:63, 1946.\n\n5. Boucher, R.: Burning sensation of the tongue-\n\nearly sign of gastric ulcer, Union Med. Canada 61:1000, 1932.\n\n6. Darby, W. J: The oral manifestations of iron deficiency, J. A. M. A. 139:830, 1946.\n\n7. Dipalms, J. R.: Objective and clinical study of tongue, Arch. Intern. Med. 78:405, 1946.\n\n8. Ellinger, P., & Shttock, D.: Black tongue and oral penicillin, Brit. Med. J. 10:208, 1946.\n\n9. Frantzell, A., et al.: Examination of tongue: clinical and photographic study, Acta Med. Scand 122: 207, 1945.\n\n10. Grau, C.R.: Deformity of the tongue associated with amino acid deficiencies, Proc. Soc. Exp. Biol. Med. 59:177, 1945.\n\n11. Hine, M. K.: Diseases of the tongue, Oral Surg., Oral Med. & Oral Path. 9:619. 1956.\n\n12. Jeghers, Harold: Nutrition: the appearance of the tongue as an index of nutritional deficiency, New Eng. J. Med. 227:221, 1942.\n\n13. Katzenellenbogen, L.: Nicotinic acid in the treatment of endemic glossitis Dental Rec. 60:34, 1940.\n\n14. Kennedy, C. B., & Howled, J. K.: Black hairy tongue, Arch. Derm. Syph. 42:566, 1940.\n\n15. Lefkovitz, A. M., & Lapidue, B.: Hairy tongue. J:A. M. A. 143:1482, 1950.\n\n16. McEnery, T.E., & Gaines, F.P.: Tongue-tie in infants and children, J. Pediat. 18:252, 1941.\n\n17. Martin, H.E., & Howe, M.E.: Glossitis rhombica mediana, Am. Surg. 107:39, 1938.\n\n18. Meskin, L. H., et al.: Incidence of geographic tongue among 3.668 students at the University of Minnesota, J. Dent. Res. 42:895, 1963.\n\n19. Rappaport, I., & Shiffman, M. A.: The significance of oral angiomas, Oral Surg., Oral Med. & Oral Path. 17:263, 1947.\n\n20. Sage, R. S.: Some interesting lesions of the tongue, Arch. Otolaryng. 43:122, 1946.\n\n21. Schroff, J.: Burning tongue, Rev. Gastroenterol. 2:347, 1935.\n\n22. Tomaszewski, W.: The fluorescence phenomenon of the tongue, Brit, Med. J. 1, No. 4698:117, 1951.\n\n23. Woods, J. W., et al.: Monilial infections complicating the therapeutic use of antibiotics, J. A. M. A. 145:207, 1951.",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 3-95\n- 1 -\n한방의학에서 중요시해야 할 치과질환\n—혀(舌)를 중심으로—\n醫學博士: 高 鎮 洙*\n는 혀를 “window of the digestive system” 또는 “mirror of the stomach’s condition”이라 하여 소화기관의 창문이라든가 위장 상태의 거울등으로 표현하고 있다.\n독일 속담에 “구강은 신체의 거울”이라는 말이 있다. 이 말을 다시 음미해 보면 모든 신체적 조건이 양호함과 불량함이 구강내에 즉시 반영된다는 것을 뜻하는 것이라 하겠다.\n몸이 고단 하거나 소화가 잘 안되거나 만족 할 만한 수면을 취하지 못하였을 경우에는 혀에 백태가 생긴다던지, 편도선에 종창이 온다던지, 그 형태는 여러 가지로 나타날 수 있다. 특히 한방 의학 분야에서는 환자 초진시에 거의 구강상태를 검사 하는 것을 볼 수 있다. 이는 앞에 서술한 독일 속담의 진실됨을 그대로 나타내는 것이라 할 수 있다. 본래 인체는 대단히 복잡 다단한 유기체인 만큼 발병의 증상 또한 복잡하다 아니할 수 없다. 수많은 질병이 발생될 때 마다 구강 내에 나타나는 증상 역시 현저히 다를 때가 많다. 이 많은 질병에 있어서의 치과증상을 한번에 다 요약하기는 극히 어려우므로 우선 혀(舌)에 나타나는 증상을 중심으로 엮어 보려한다.\n먼저 혀를 검사 하는데 유의 하여야 할 것은, 1) 혀의 모양과 색깔, 2) 혀의 유두 분포상태, 3) 혀근육의 긴장력, 4) 표면이나 내부 근조직의 병변유무 등을 표기하여야 한다. 특히 색깔을 살필 때에는 전기불이나 건전지 등을 사용하는 것보다는 자연광선하에서 검사하는 것이 이상적이라 할 수 있겠다.\n이제부터 혀에 나타나는 이상유무를 열거하면 아래와 같다.\n1. Developmental anomalies(발육이상): 혀의 발육이 정상적으로 되지 못한 상태를 말하며, 대표적인 것은 설유착증(舌癒着症)과 이열구설(二裂口舌)을 들 수 있다. 이러한 환자는 어린 아이에게서 많이 볼 수 있으며, 심한 언어장애 등을 나타낸다.\n먼저 혀의 조직학적인 구조를 살펴 보면 한 개의 근육성 기관이며, 그의 횡문근 섬유는 아주 가늘고 분기성이 많으며, 서로 교차하는 속상(束狀)으로 나타난다. 혀의 겉표면은 구강점막의 연속으로 덮혀 있는데, 혀의 뒷면은 평활하다. 또한 혀에는 4가지의 큰 점막이 있는데, 糸狀乳頭(filiform papillae), 茸狀乳頭 (fungiform papillae), 有廓乳頭(vallate papillae), 葉狀乳頭(foliate papillae) 등이다.\n한편 열구설(裂口舌)이 있는바 이는 전체 인구의 5% 미만에 해당하는 것으로서 혀표면에 작은 홈과 같은 모양이 분포되어 있는 것을 뜻한다. 이의 원인은 아직도 정확히 밝혀지지 못하고 있는 실정이며, 연령이 증가함에 따라 다소 없어지는 경향이 있다. 동물실험에 의하면 Vitamin B complex의 결핍으로 인하여 이러한 현상이 온다고 주장하는 학자도 있다.\n이 홈이 파진 모양은 혀의 표면에 흔히 나타나나 메모는 뒷면에까지 연장되는 깅우도 있다. 어느 병변에 의한 것이라고 잘못 오진하는 수도 있으나, 면밀히 살펴보면 선천적인 발육부전에 원인이 있는 것이다. 다음으로는 median rhomboid glossitis(中央菱形舌炎)을 들 수 있다. 이 병은 진단하기에 꽤 까다로운 것으로서 혀의 중간 부위에 다이아몬드 모양이나 “V”자형으로 유두가 나\n대게의 임상가들은 혀를 아주 소홀히 하고 검사하기 쉬운 것으로 생각한다. 그러나 A.D. 2세기에 Greek의 Dr. Galen은 혀만큼 환자에 있어서 뚜렷한 증상을 나타내는 기관도 드물며, 특별한 진단을 하는데도 아주 유용하게 이용할 수 있다고 역설하였던 것이다. 또한 서양에서\n*서울大學校 齒科大學 教授\n\n=== page 2 ===\n[HEADER] 3-96\n- 2 -\n타난 것이다. 이의 표면은 평탄할 때도 있고 때로는 좁쌀알과 같은 모양으로 튀어 나올 때도 있다. 때로는 구(球)형 또는 망(網)상을 형성하기도 하며 소엽(小葉)과 같은 모양을 보이기도 한다. 그 색체는 연분홍 빛으로 부터 진한 적색을 나타낸다. 이는 남자에서 78~80% 정도이고, 여자에 있어서는 20% 내외가 되고, 이를 촉진(觸診)하여 보면 근육과 같은 경도(硬度)로 단단하게 느껴지며, 대개는 동통을 호소하지 않으며, 2차 감염이 나타날 때는 약간의 동통이 있기도 하다. 이것이 심하게 된 경우에는 피하출혈이 있게 되고 때로는 악성암종이 아닌가 하는 경우도 있다.\n기 때문이다.\n3. Black hairy tongue(黑毛性舌): 이는 검은 색소 침착을 수반한 모상(毛狀)의 유두가 성장하고 있는 것을 말한다. 이것과 필연적으로 구별하여야 할 것은 과일이나 과자, 약물 등의 투여로 인하여 혀에 색채 변화를 가져 온 것을 들 수 있다. 또한 혀를 잘못 깨물어 혈액이 피하에 응혈된 것과도 면밀히 감별진단 되어야 할 것이다. 이의 원인은 색소 침착을 유발하는 bacteria 나 fungus가 혀에 부착되어 있다가 자기 자신이 크게 성장할 수 있는 조건이 구비되면 이러한 현상이 나타난다고 Dr. Casper 는 말하였다.\n이를 진단할 때에는 병소의 위치, 색채, 유두의 유무 등을 살피면 되고, 이의 치료 방법으로는 특별한 것이 없고 자연치유 된다. 될수록 자극성 있는 음식물을 피하는 것이 좋을 것이다.\n그러나 Weidman 은 검은 혀에서 Streptothrix 를 발견하였고, Kennedy 와 Howles 는 monilia albicans 를 검출하였다고 하였다. 이러한 보고로 미루어 보아 어떠한 외부적인 미생물의 작용이 이 흑모성 혀를 만들어 낸다고 추정할 수 있다.\n2. Benign migratory glossitis(移動性良性舌炎): 이는 혀에 홍진(紅疹)이 생기는 것을 말하며, 이의 원인은 확실한 설이 없으나, keratinase enzyme(角質酵素)의 감소로서 일어난다고 추정하고 있다. 대개는 어린이나 미성년에 다발하고 여성에게서는 남자보다 더 많이 나타나며, 특히 여자의 경우 월경이 일어나는 동안에는 더욱 많이 발병된다고 보고하였다.\n그 외 많은 학자들간의 의견이 분분한 바 흡연을 많이 하는 사람에게서만 볼 수 있다던가 penicillin, tetracycline, aureomycin 등을 구강내로 투여 후에 그 부작용으로 나타난다고 보고한 사람도 있다. 근래에 와서는 이러한 항생물질의 투여로 인하여 나타나는 현성이 빈발하니 이 또한 무시할 수 없을 것이다. 이 질환이 가장 많이 발생되는 연령은 미성년의 남자에게 있어서이다.\n또한 정신적인 환경이 좋지 않은 경우, 즉 신경을 너무 많이 쓰는 사람에게도 흔히 볼 수 있으니 임상가들은 이 점에 유의 하여야 되겠다.\n환자는 毛狀의 유두가 입천장에 닿기 때문에 동통을 호소하기도 하며, 혀 자체가 근질근질 하기도 하며, 구토를 하여야 할 것같은 느낌을 갖는다고 하였다. 그러나 이 검은 혀 자체가 해로운 것은 아니며 서서히 없어지는 것이 통례로 되어 있다. 어떤 경우에는 한번 발생하였든(검은 혼적 자체가 완전히 없어지지 않고 그대로 남아 있는 경우도 있다.\n어떤 학자는 이의 원인이 bacteria 나 fungus 감염에 의한다고 생각하는 수가 있으나 이것은 옳지 않다. 때로는 환자가 병소부위의 작열감(灼熱感)이나 가려움을 느끼기도 하고, 이 부위는 한곳에만 중점적으로 집중되어 있는 경우 보다는 다발성으로 여기 저기에 산재하여 있는 경우가 있다. 그 병소의 경계는 항상 불확실하며, 선홍색의 유두를 갖고 있는 것이 특징이라 할 수 있다. 혀의 후면에 생겼을 경우에는 병소모양 자체가 지도처럼 생기는 경우가 있어, 일명 geographic tongue(地圖舌)이라고도 한다.\n가장 이상적인 치료 방법은 0.25%의 triamcinolone acetonide 를 혀에 도포해 주는 것이라고 Dr. Weinstein 과 Rasencrans 는 말하였다.\n이 약물은 Kenalog 라는 이름으로 시판되고 있다.\n앞에 말한 작열감은 음식을 먹을때, 탄산음료, 술 또는 흡연을 할 경우에는 더욱 심하게 나타난다. 이러한 동통이나 불편함을 치료하는 데는 특별한 방법이 없다. 왜냐하면 입속에 들었던 자극적인 물질이 없어지는 동시에 증상 또한 사라지기 때문이다.\n4. Glossopyrosis(舌痛): 이것은 혀에 나타나는 동통과 작열감을 말한다. 이는 신체 다른 기관이 건강할 때에도 혀에만 국소적으로 동통이 나타나는 경우도 있는 것이 특징으로 되어 있다. 이의\n\n=== page 3 ===\n[HEADER] 3-97\n- 3 -\n큰 원인은 심리적인 요인에 그 근거를 들 수 있다. 신경질적이거나 늘 긴장감을 가지고 있는 사람에게서 이 병이 호발된다. 이러한 환자들의 구강상태를 검사해 보면 크게 두 가지로 대별할 수 있는바, 첫째는 동통이나 작열감이 있을만한 병소를 발견 할 수 있는 경우가 있고, 둘째로는 아무런 임상적인 병변이 없는 경우도 있다.\n에 알맞는 치료 방법과 정신적인 치료 방법을 병행 하여야 할 것이다. 구강내는 항상 청결하게 하는 습관을 길러 주도록 하는 것이 중요할 것이다.\n아울러 심한 환자는 정신 신경과 의사와 상의하여 치료하는 것이 좋다.\n약물로서는 estrogen이나 Vitam B 12 등이 효과 있다고 보고 되었으나, 전체 환자에서 다 적용되는 것은 아닐 것이다. 한편 항생물질은 효과가 거의 없는 것으로 보고 되었으니 이점 유의하여야 되겠다.\n먼저 병변이 있는 환자를 살펴보면 국소적인 원인이 있거나 또는 전신적인 원인에 의해서 아픔을 호소하기도 하고 위에 말한 두 가지를 다 겸비하여 합병증으로 나타나는 경우가 있다. 이런 경우는 전체 환자의 25%정도 된다. 이의 원인 역시 Vitamin B complex의 결핍, 특히 nicotinic acid의 결핍을 수반한 영양부족의 환자라던가, 악성빈혈, 철이 결핍된 빈혈, 발견되지 못한 당뇨병이나 생식선의 이상으로 오는 수가 많다.\n5. Changes in tongue coating(舌苔의 變化): 이 질환은 혀에 흰 백색의 막이 형성되는 것을 맡하며, 혀에 태(苔)가 있는 경우는 크게 두 가지로 나눌 수 있다. 첫째로는 설태의 위축을 들 수 있는데, 이것은 아침이나 취침 또는 편히 쉬고 난 후에 혀에 막이 형성되는 것으로서 근육 자체의 긴장감이 저하되는데 그 원인이 있는 것이다. 이때에 나타나는 증상은 심하거나 그 기간이 길지 않고 신체적인 운동을 하므로서 쉽게 사라질 수 있다.\n국소적인 요인에는 혀를 깨무는 습관, 치아의 부정교열, 심한 치석침착, 보철문, 치아 교정장치, 약물사용, 좋지 못한 치약사용이 있고, 여성에 있어서는 화장품 사용으로 인한 allergy 반응 등을 들 수 있다. 이런 경우에는 상기의 원인을 제거해 주는 것이 가장 현명한 방법이라 하겠다.\n많은 학자는 산화효소(酸化酵素)의 결핍이나 nicotinic acid, 철의 결핍 등이 원인이 된다고 주장하였다. 그러나 임상적인 면에서 보면 이의 변화는 상당히 다양하므로 한 가지로 꼬집어 말하기는 매우 힘든 것이다.\n이중에서 특기해야 할 것은 악성빈혈 환자에서는 혀의 끝부분이나 가장자리가 밝으면서도 불타는 듯한 적색을 나타내고 Vitamin B complex의 결핍에 있어서는 혀의 유두가 위축에 빠지게 되어 색체가 적색 또는 청적색으로 되는 경우가 있다. 다음으로 아무 병변을 발견할 수 없으면서도 동통을 호소하는 환자는 대개가 40대에서 70대에 이르는 중년기 이후의 사람들이다. 특히 여성에 있어서는 월경폐쇄기가 지난 사람들에게서 흔히 발견된다.\n근년에 와서 철결핍으로 인한 빈혈 환자를 대상으로 조사 실시 하였든 바, 정상인 보다도 발병율이 크게 높았다는 사실을 발견하였다.\n아울러 술을 많이 드는 사람에게서 심하게 나타나며 의치(義品)를 장착하고 있는 경우도 이의 원인이 될 수 있다. 다음은 설태가 감소되는 경우가 있는데, 이는 설태 자체가 bacteria 나 음식물의 잔사가 유두간에 쌓여서 표면세포 자체를 각화시키는 것이다.\n이들의 주된 호소는 불면증과 결부되는 수가 많으며, 잘 조절되지 못한 부부 관계와 만족스럽지 못한 성관계도 함유될 수 있다. 그들은 항상 근심과 개인적인 걱정에 차 있으며, 혹시 암종에 걸리지 않을까 하는 막연한 공포감에 사로 잡혀 의사나 치과의사에게 찾아가 의논을 거듭하는 수가 많다. 겸하여 음식 등의 맛을 보는데 큰 지장이 있게 되어, 신맛이 난다거나 금속성 소금맛이 난다고 호소하게 된다.\n정상적인 구강 생리작용에 있어서 국소적이거나 전신적인 장애가 있을 때 설태가 생기는 것은 틀림 없다.\n심한 열병에 걸렸을 경우에는 타액의 유출자체가 높은 온도이므로 신체 전반적인 탈수 현상이 오므로서 설태가 생기고, 부드럽거나 액체로 된 음식물을 섭취했을 때 자칫 잘못하면 구강내 청결을 게을리 하게 된다. 이 때 역시 설태 현상이 오며, 특히 임신부에 있어서는 몸의 활동이 부자\n이와 같은 모든 환자들의 치료 방법은 그 증상\n\n=== page 4 ===\n[HEADER] 3-98\n[HEADER] - 4 -\nearly sign of gastric ulcer, Union Med. Canada 61:1000, 1932.\n연스럽기 때문에 더욱 뚜렷한 증상을 보이기도 한다.\n6. Darby, W. J: The oral manifestations of iron deficiency, J. A. M. A. 139:830, 1946.\n미세한 설태를 검사할 때에는 Wood's light 라는 기구를 사용하여 혀 자체의 투명도를 검진하는 경우도 있다.\n7. Dipalms, J. R.: Objective and clinical study of tongue, Arch. Intern. Med. 78:405, 1946.\n위장 장애와 관련된 설태는 Crohn 과 Drosd 씨가 연구한바, 건강한 사람이라도 3~6일 정도 변비중세가 있게 되면 설태가 발현된다고 하였다. 이때에 대장과 소장을 검사해 본 결과 특기할만한 병변을 발견하지 못하였다. 그러나 설태는 6~12시간 계속된다고 하였다.\n8. Ellinger, P., & Shttock, D.: Black tongue and oral penicillin, Brit. Med. J. 10:208, 1946.\n9. Frantzell, A., et al.: Examination of tongue: clinical and photographic study, Acta Med. Scand 122: 207, 1945.\n10. Grau, C.R.: Deformity of the tongue associated with amino acid deficiencies, Proc. Soc. Exp. Biol. Med. 59:177, 1945.\n또한 위장의 산도(酸度)가 높을 경우, 그 영향이 혀에 까지 미치게 된다. 이 외에도 구강으로 호흡을 하는 사람과 취침시에 입을 열고 잠을 자는 사람에게도 일시적인 설태가 올 수 있다. 이의 치료 역시 원인 제거와 동시에 sodium perborate 나 hydrogen peroxide 를 투여하면 효과가 있다.\n11. Hine, M. K.: Diseases of the tongue, Oral Surg., Oral Med. & Oral Path. 9:619. 1956.\n12. Jeghers, Harold: Nutrition: the appearance of the tongue as an index of nutritional deficiency, New Eng. J. Med. 227:221, 1942.\n13. Katzenellenbogen, L.: Nicotinic acid in the treatment of endemic glossitis Dental Rec. 60:34, 1940.\n이상 열거한 5가지 이외에도 거치상(鋸齒狀)의 혀라든가 외상을 입었을 때의 혀, Mollers 씨 설염, 설혈관의 팽창, 설에 생기는 양성 내지 악성 종양 등이 있으나 다음 기회로 미루도록 하겠다.\n14. Kennedy, C. B., & Howled, J. K.: Black hairy tongue, Arch. Derm. Syph. 42:566, 1940.\n무릇 모든 질환이 다 그렇듯이 한 가지 요인에 의하여 발병되는 경우 보다는 여러가지 복잡한 요인이 결합되어 발생되는 수가 많다.\n15. Lefkovitz, A. M., & Lapidue, B.: Hairy tongue. J:A. M. A. 143:1482, 1950.\n16. McEnery, T.E., & Gaines, F.P.: Tongue-tie in infants and children, J. Pediat. 18:252, 1941.\n혀에 대해서만 간단히 설명하였다고 해서 혀에서만 모든 질환의 원인을 찾으려 한다는 것은 훌륭한 임상가가 되지 못할 것으로 사료된다.\n17. Martin, H.E., & Howe, M.E.: Glossitis rhombica mediana, Am. Surg. 107:39, 1938.\n18. Meskin, L. H., et al.: Incidence of geographic tongue among 3.668 students at the University of Minnesota, J. Dent. Res. 42:895, 1963.\n끝으로 본인에게 지면을 할애하여 주신 한의학회 이사장님에게 감사를 드리며, 한의학 발전이 무궁하기를 바라는 마음 간절하다.\n19. Rappaport, I., & Shiffman, M. A.: The significance of oral angiomas, Oral Surg., Oral Med. & Oral Path. 17:263, 1947.\n참 고 문 헌\n1. Anderson. D.: The tongue in medical diagnosis, Med. J. Aust. 1:308, 1949.\n20. Sage, R. S.: Some interesting lesions of the tongue, Arch. Otolaryng. 43:122, 1946.\n2. Ayre, W., et al.: Black tongue following penicillin, J. A. M. A. 141, 548, 1949.\n21. Schroff, J.: Burning tongue, Rev. Gastroenterol. 2:347, 1935.\n3. Bartels, H. A., and Maillard, E. R.: Hairy tongue, Oral Surg., Oral Med. & Oral Path. 8659, 1955.\n22. Tomaszewski, W.: The fluorescence phenomenon of the tongue, Brit, Med. J. 1, No. 4698:117, 1951.\n23. Woods, J. W., et al.: Monilial infections complicating the therapeutic use of antibiotics, J. A. M. A. 145:207, 1951.\n4. Bedford, P. D.: Black tongue and oral penicillin, Brit. Med. J. 2:63, 1946.\n5. Boucher, R.: Burning sensation of the tongue-",
+  "restored_original": "- 1 -\n한방의학에서 중요시해야 할 치과질환\n—혀(舌)를 중심으로—\n醫學博士: 高 鎮 洙*\n는 혀를 “window of the digestive system” 또는 “mirror of the stomach’s condition”이라 하여 소화기관의 창문이라든가 위장 상태의 거울등으로 표현하고 있다.\n독일 속담에 “구강은 신체의 거울”이라는 말이 있다. 이 말을 다시 음미해 보면 모든 신체적 조건이 양호함과 불량함이 구강내에 즉시 반영된다는 것을 뜻하는 것이라 하겠다.\n몸이 고단 하거나 소화가 잘 안되거나 만족 할 만한 수면을 취하지 못하였을 경우에는 혀에 백태가 생긴다던지, 편도선에 종창이 온다던지, 그 형태는 여러 가지로 나타날 수 있다. 특히 한방 의학 분야에서는 환자 초진시에 거의 구강상태를 검사 하는 것을 볼 수 있다. 이는 앞에 서술한 독일 속담의 진실됨을 그대로 나타내는 것이라 할 수 있다. 본래 인체는 대단히 복잡 다단한 유기체인 만큼 발병의 증상 또한 복잡하다 아니할 수 없다. 수많은 질병이 발생될 때 마다 구강 내에 나타나는 증상 역시 현저히 다를 때가 많다. 이 많은 질병에 있어서의 치과증상을 한번에 다 요약하기는 극히 어려우므로 우선 혀(舌)에 나타나는 증상을 중심으로 엮어 보려한다.\n먼저 혀를 검사 하는데 유의 하여야 할 것은, 1) 혀의 모양과 색깔, 2) 혀의 유두 분포상태, 3) 혀근육의 긴장력, 4) 표면이나 내부 근조직의 병변유무 등을 표기하여야 한다. 특히 색깔을 살필 때에는 전기불이나 건전지 등을 사용하는 것보다는 자연광선하에서 검사하는 것이 이상적이라 할 수 있겠다.\n이제부터 혀에 나타나는 이상유무를 열거하면 아래와 같다.\n1. Developmental anomalies(발육이상): 혀의 발육이 정상적으로 되지 못한 상태를 말하며, 대표적인 것은 설유착증(舌癒着症)과 이열구설(二裂口舌)을 들 수 있다. 이러한 환자는 어린 아이에게서 많이 볼 수 있으며, 심한 언어장애 등을 나타낸다.\n먼저 혀의 조직학적인 구조를 살펴 보면 한 개의 근육성 기관이며, 그의 횡문근 섬유는 아주 가늘고 분기성이 많으며, 서로 교차하는 속상(束狀)으로 나타난다. 혀의 겉표면은 구강점막의 연속으로 덮혀 있는데, 혀의 뒷면은 평활하다. 또한 혀에는 4가지의 큰 점막이 있는데, 糸狀乳頭(filiform papillae), 茸狀乳頭 (fungiform papillae), 有廓乳頭(vallate papillae), 葉狀乳頭(foliate papillae) 등이다.\n한편 열구설(裂口舌)이 있는바 이는 전체 인구의 5% 미만에 해당하는 것으로서 혀표면에 작은 홈과 같은 모양이 분포되어 있는 것을 뜻한다. 이의 원인은 아직도 정확히 밝혀지지 못하고 있는 실정이며, 연령이 증가함에 따라 다소 없어지는 경향이 있다. 동물실험에 의하면 Vitamin B complex의 결핍으로 인하여 이러한 현상이 온다고 주장하는 학자도 있다.\n이 홈이 파진 모양은 혀의 표면에 흔히 나타나나 메모는 뒷면에까지 연장되는 깅우도 있다. 어느 병변에 의한 것이라고 잘못 오진하는 수도 있으나, 면밀히 살펴보면 선천적인 발육부전에 원인이 있는 것이다. 다음으로는 median rhomboid glossitis(中央菱形舌炎)을 들 수 있다. 이 병은 진단하기에 꽤 까다로운 것으로서 혀의 중간 부위에 다이아몬드 모양이나 “V”자형으로 유두가 나\n대게의 임상가들은 혀를 아주 소홀히 하고 검사하기 쉬운 것으로 생각한다. 그러나 A.D. 2세기에 Greek의 Dr. Galen은 혀만큼 환자에 있어서 뚜렷한 증상을 나타내는 기관도 드물며, 특별한 진단을 하는데도 아주 유용하게 이용할 수 있다고 역설하였던 것이다. 또한 서양에서\n*서울大學校 齒科大學 教授\n\n타난 것이다. 이의 표면은 평탄할 때도 있고 때로는 좁쌀알과 같은 모양으로 튀어 나올 때도 있다. 때로는 구(球)형 또는 망(網)상을 형성하기도 하며 소엽(小葉)과 같은 모양을 보이기도 한다. 그 색체는 연분홍 빛으로부터 진한 적색을 나타낸다. 이는 남자에서 78~80% 정도이고, 여자에 있어서는 20% 내외가 되고, 이를 촉진(觸診)하여 보면 근육과 같은 경도(硬度)로 단단하게 느껴지며, 대개는 동통을 호소하지 않으며, 2차 감염이 나타날 때는 약간의 동통이 있기도 하다. 이것이 심하게 된 경우에는 피하출혈이 있게 되고 때로는 악성암종이 아닌가 하는 경우도 있다.\n기 때문이다.\n3. Black hairy tongue(黑毛性舌): 이는 검은 색소 침착을 수반한 모상(毛狀)의 유두가 성장하고 있는 것을 말한다. 이것과 필연적으로 구별하여야 할 것은 과일이나 과자, 약물 등의 투여로 인하여 혀에 색채 변화를 가져 온 것을 들 수 있다. 또한 혀를 잘못 깨물어 혈액이 피하에 응혈된 것과도 면밀히 감별진단 되어야 할 것이다. 이의 원인은 색소 침착을 유발하는 bacteria나 fungus가 혀에 부착되어 있다가 자기 자신이 크게 성장할 수 있는 조건이 구비되면 이러한 현상이 나타난다고 Dr. Casper는 말하였다.\n이를 진단할 때에는 병소의 위치, 색채, 유두의 유무 등을 살피면 되고, 이의 치료 방법으로는 특별한 것이 없고 자연치유 된다. 될수록 자극성 있는 음식물을 피하는 것이 좋을 것이다.\n그러나 Weidman은 검은 혀에서 Streptothrix를 발견하였고, Kennedy와 Howles는 monilia albicans를 검출하였다고 하였다. 이러한 보고로 미루어 보아 어떠한 외부적인 미생물의 작용이 이 흑모성 혀를 만들어 낸다고 추정할 수 있다.\n2. Benign migratory glossitis(移動性良性舌炎): 이는 혀에 홍진(紅疹)이 생기는 것을 말하며, 이의 원인은 확실한 설이 없으나, keratinase enzyme(角質酵素)의 감소로서 일어난다고 추정하고 있다. 대개는 어린이나 미성년에 다발하고 여성에게서는 남자보다 더 많이 나타나며, 특히 여자의 경우 월경이 일어나는 동안에는 더욱 많이 발병된다고 보고하였다.\n그 외 많은 학자들간의 의견이 분분한 바 흡연을 많이 하는 사람에게서만 볼 수 있다던가 penicillin, tetracycline, aureomycin 등을 구강내로 투여 후에 그 부작용으로 나타난다고 보고한 사람도 있다. 근래에 와서는 이러한 항생물질의 투여로 인하여 나타나는 현상이 빈발하니 이 또한 무시할 수 없을 것이다. 이 질환이 가장 많이 발생되는 연령은 미성년의 남자에게 있어서이다.\n또한 정신적인 환경이 좋지 않은 경우, 즉 신경을 너무 많이 쓰는 사람에게도 흔히 볼 수 있으니 임상가들은 이 점에 유의 하여야 되겠다.\n환자는 毛狀의 유두가 입천장에 닿기 때문에 동통을 호소하기도 하며, 혀 자체가 근질근질 하기도 하며, 구토를 하여야 할 것 같은 느낌을 갖는다고 하였다. 그러나 이 검은 혀 자체가 해로운 것은 아니며 서서히 없어지는 것이 통례로 되어 있다. 어떤 경우에는 한번 발생하였든 검은 혼적 자체가 완전히 없어지지 않고 그대로 남아 있는 경우도 있다.\n어떤 학자는 이의 원인이 bacteria나 fungus 감염에 의한다고 생각하는 수가 있으나 이것은 옳지 않다. 때로는 환자가 병소부위의 작열감(灼熱感)이나 가려움을 느끼기도 하고, 이 부위는 한곳에만 중점적으로 집중되어 있는 경우 보다는 다발성으로 여기 저기에 산재하여 있는 경우가 있다. 그 병소의 경계는 항상 불확실하며, 선홍색의 유두를 갖고 있는 것이 특징이라 할 수 있다. 혀의 후면에 생겼을 경우에는 병소모양 자체가 지도처럼 생기는 경우가 있어, 일명 geographic tongue(地圖舌)이라고도 한다.\n가장 이상적인 치료 방법은 0.25%의 triamcinolone acetonide를 혀에 도포해 주는 것이라고 Dr. Weinstein과 Rasencrans는 말하였다.\n이 약물은 Kenalog라는 이름으로 시판되고 있다.\n앞에 말한 작열감은 음식을 먹을 때, 탄산음료, 술 또는 흡연을 할 경우에는 더욱 심하게 나타난다. 이러한 동통이나 불편함을 치료하는 데는 특별한 방법이 없다. 왜냐하면 입속에 들었던 자극적인 물질이 없어지는 동시에 증상 또한 사라지기 때문이다.\n4. Glossopyrosis(舌痛): 이것은 혀에 나타나는 동통과 작열감을 말한다. 이는 신체 다른 기관이 건강할 때에도 혀에만 국소적으로 동통이 나타나는 경우도 있는 것이 특징으로 되어 있다. 이의\n\n- 3 -\n큰 원인은 심리적인 요인에 그 근거를 들 수 있다. 신경질적이거나 늘 긴장감을 가지고 있는 사람에게서 이 병이 호발된다. 이러한 환자들의 구강상태를 검사해 보면 크게 두 가지로 대별할 수 있는바, 첫째는 동통이나 작열감이 있을만한 병소를 발견 할 수 있는 경우가 있고, 둘째로는 아무런 임상적인 병변이 없는 경우도 있다.\n이에 알맞는 치료 방법과 정신적인 치료 방법을 병행 하여야 할 것이다. 구강내는 항상 청결하게 하는 습관을 길러 주도록 하는 것이 중요할 것이다.\n아울러 심한 환자는 정신 신경과 의사와 상의하여 치료하는 것이 좋다.\n약물로서는 estrogen이나 Vitam B 12 등이 효과 있다고 보고 되었으나, 전체 환자에서 다 적용되는 것은 아닐 것이다. 한편 항생물질은 효과가 거의 없는 것으로 보고 되었으니 이점 유의하여야 되겠다.\n먼저 병변이 있는 환자를 살펴보면 국소적인 원인이 있거나 또는 전신적인 원인에 의해서 아픔을 호소하기도 하고 위에 말한 두 가지를 다 겸비하여 합병증으로 나타나는 경우가 있다. 이런 경우는 전체 환자의 25%정도 된다. 이의 원인 역시 Vitamin B complex의 결핍, 특히 nicotinic acid의 결핍을 수반한 영양부족의 환자라던가, 악성빈혈, 철이 결핍된 빈혈, 발견되지 못한 당뇨병이나 생식선의 이상으로 오는 수가 많다.\n5. Changes in tongue coating(舌苔의 變化): 이 질환은 혀에 흰 백색의 막이 형성되는 것을 말하며, 혀에 태(苔)가 있는 경우는 크게 두 가지로 나눌 수 있다. 첫째로는 설태의 위축을 들 수 있는데, 이것은 아침이나 취침 또는 편히 쉬고 난 후에 혀에 막이 형성되는 것으로서 근육 자체의 긴장감이 저하되는데 그 원인이 있는 것이다. 이때에 나타나는 증상은 심하거나 그 기간이 길지 않고 신체적인 운동을 하므로서 쉽게 사라질 수 있다.\n국소적인 요인에는 혀를 깨무는 습관, 치아의 부정교열, 심한 치석침착, 보철물, 치아 교정장치, 약물사용, 좋지 못한 치약사용이 있고, 여성에 있어서는 화장품 사용으로 인한 allergy 반응 등을 들 수 있다. 이런 경우에는 상기의 원인을 제거해 주는 것이 가장 현명한 방법이라 하겠다.\n많은 학자는 산화효소(酸化酵素)의 결핍이나 nicotinic acid, 철의 결핍 등이 원인이 된다고 주장하였다. 그러나 임상적인 면에서 보면 이의 변화는 상당히 다양하므로 한 가지로 꼬집어 말하기는 매우 힘든 것이다.\n이중에서 특기해야 할 것은 악성빈혈 환자에서는 혀의 끝부분이나 가장자리가 밝으면서도 불타는 듯한 적색을 나타내고 Vitamin B complex의 결핍에 있어서는 혀의 유두가 위축에 빠지게 되어 색체가 적색 또는 청적색으로 되는 경우가 있다. 다음으로 아무 병변을 발견할 수 없으면서도 동통을 호소하는 환자는 대개가 40대에서 70대에 이르는 중년기 이후의 사람들이다. 특히 여성에 있어서는 월경폐쇄기가 지난 사람들에게서 흔히 발견된다.\n근년에 와서 철결핍으로 인한 빈혈 환자를 대상으로 조사 실시 하였든 바, 정상인 보다도 발병율이 크게 높았다는 사실을 발견하였다.\n아울러 술을 많이 드는 사람에게서 심하게 나타나며 의치(義齒)를 장착하고 있는 경우도 이의 원인이 될 수 있다. 다음은 설태가 감소되는 경우가 있는데, 이는 설태 자체가 bacteria 나 음식물의 잔사가 유두간에 쌓여서 표면세포 자체를 각화시키는 것이다.\n이들의 주된 호소는 불면증과 결부되는 수가 많으며, 잘 조절되지 못한 부부 관계와 만족스럽지 못한 성관계도 함유될 수 있다. 그들은 항상 근심과 개인적인 걱정에 차 있으며, 혹시 암종에 걸리지 않을까 하는 막연한 공포감에 사로 잡혀 의사나 치과의사에게 찾아가 의논을 거듭하는 수가 많다. 겸하여 음식 등의 맛을 보는데 큰 지장이 있게 되어, 신맛이 난다거나 금속성 소금맛이 난다고 호소하게 된다.\n정상적인 구강 생리작용에 있어서 국소적이거나 전신적인 장애가 있을 때 설태가 생기는 것은 틀림 없다.\n심한 열병에 걸렸을 경우에는 타액의 유출자체가 높은 온도이므로 신체 전반적인 탈수 현상이 오므로서 설태가 생기고, 부드럽거나 액체로 된 음식물을 섭취했을 때 자칫 잘못하면 구강내 청결을 게을리 하게 된다. 이 때 역시 설태 현상이 오며, 특히 임신부에 있어서는 몸의 활동이 부자\n이와 같은 모든 환자들의 치료 방법은 그 증상\n\nearly sign of gastric ulcer, Union Med. Canada 61:1000, 1932.\n연스럽기 때문에 더욱 뚜렷한 증상을 보이기도 한다.\n6. Darby, W. J: The oral manifestations of iron deficiency, J. A. M. A. 139:830, 1946.\n미세한 설태를 검사할 때에는 Wood's light 라는 기구를 사용하여 혀 자체의 투명도를 검진하는 경우도 있다.\n7. Dipalms, J. R.: Objective and clinical study of tongue, Arch. Intern. Med. 78:405, 1946.\n위장 장애와 관련된 설태는 Crohn 과 Drosd 씨가 연구한바, 건강한 사람이라도 3~6일 정도 변비중세가 있게 되면 설태가 발현된다고 하였다. 이때에 대장과 소장을 검사해 본 결과 특기할만한 병변을 발견하지 못하였다. 그러나 설태는 6~12시간 계속된다고 하였다.\n8. Ellinger, P., & Shttock, D.: Black tongue and oral penicillin, Brit. Med. J. 10:208, 1946.\n9. Frantzell, A., et al.: Examination of tongue: clinical and photographic study, Acta Med. Scand 122: 207, 1945.\n10. Grau, C.R.: Deformity of the tongue associated with amino acid deficiencies, Proc. Soc. Exp. Biol. Med. 59:177, 1945.\n또한 위장의 산도(酸度)가 높을 경우, 그 영향이 혀에 까지 미치게 된다. 이 외에도 구강으로 호흡을 하는 사람과 취침시에 입을 열고 잠을 자는 사람에게도 일시적인 설태가 올 수 있다. 이의 치료 역시 원인 제거와 동시에 sodium perborate 나 hydrogen peroxide 를 투여하면 효과가 있다.\n11. Hine, M. K.: Diseases of the tongue, Oral Surg., Oral Med. & Oral Path. 9:619. 1956.\n12. Jeghers, Harold: Nutrition: the appearance of the tongue as an index of nutritional deficiency, New Eng. J. Med. 227:221, 1942.\n13. Katzenellenbogen, L.: Nicotinic acid in the treatment of endemic glossitis Dental Rec. 60:34, 1940.\n이상 열거한 5가지 이외에도 거치상(鋸齒狀)의 혀라든가 외상을 입었을 때의 혀, Mollers 씨 설염, 설혈관의 팽창, 설에 생기는 양성 내지 악성 종양 등이 있으나 다음 기회로 미루도록 하겠다.\n14. Kennedy, C. B., & Howled, J. K.: Black hairy tongue, Arch. Derm. Syph. 42:566, 1940.\n무릇 모든 질환이 다 그렇듯이 한 가지 요인에 의하여 발병되는 경우 보다는 여러가지 복잡한 요인이 결합되어 발생되는 수가 많다.\n15. Lefkovitz, A. M., & Lapidue, B.: Hairy tongue. J:A. M. A. 143:1482, 1950.\n16. McEnery, T.E., & Gaines, F.P.: Tongue-tie in infants and children, J. Pediat. 18:252, 1941.\n혀에 대해서만 간단히 설명하였다고 해서 혀에서만 모든 질환의 원인을 찾으려 한다는 것은 훌륭한 임상가가 되지 못할 것으로 사료된다.\n17. Martin, H.E., & Howe, M.E.: Glossitis rhombica mediana, Am. Surg. 107:39, 1938.\n18. Meskin, L. H., et al.: Incidence of geographic tongue among 3.668 students at the University of Minnesota, J. Dent. Res. 42:895, 1963.\n끝으로 본인에게 지면을 할애하여 주신 한의학회 이사장님에게 감사를 드리며, 한의학 발전이 무궁하기를 바라는 마음 간절하다.\n19. Rappaport, I., & Shiffman, M. A.: The significance of oral angiomas, Oral Surg., Oral Med. & Oral Path. 17:263, 1947.\n참 고 문 헌\n1. Anderson. D.: The tongue in medical diagnosis, Med. J. Aust. 1:308, 1949.\n\n20. Sage, R. S.: Some interesting lesions of the tongue, Arch. Otolaryng. 43:122, 1946.\n21. Schroff, J.: Burning tongue, Rev. Gastroenterol. 2:347, 1935.\n22. Tomaszewski, W.: The fluorescence phenomenon of the tongue, Brit, Med. J. 1, No. 4698:117, 1951.\n23. Woods, J. W., et al.: Monilial infections complicating the therapeutic use of antibiotics, J. A. M. A. 145:207, 1951.\n4. Bedford, P. D.: Black tongue and oral penicillin, Brit. Med. J. 2:63, 1946.\n5. Boucher, R.: Burning sensation of the tongue-",
+  "modern_translation": "한방의학에서 중요시해야 할 치과질환 — 혀(舌)를 중심으로 —\n의학박사: 고진수*\n\n는 혀를 “소화기관의 창문(window of the digestive system)” 또는 “위장 상태의 거울(mirror of the stomach’s condition)”이라 하여 소화기관의 창문이라든가 위장 상태의 거울 등으로 표현하고 있다.\n\n독일 속담에 “구강은 신체의 거울”이라는 말이 있다. 이 말을 다시 음미해 보면 모든 신체적 조건이 양호함과 불량함이 구강 내에 즉시 반영된다는 것을 뜻하는 것이라 하겠다.\n\n몸이 고단하거나 소화가 잘 안되거나 만족할 만한 수면을 취하지 못하였을 경우에는 혀에 백태가 생긴다든지, 편도선에 종창이 온다든지, 그 형태는 여러 가지로 나타날 수 있다. 특히 한방의학 분야에서는 환자 초진 시에 거의 구강 상태를 검사하는 것을 볼 수 있다. 이는 앞에 서술한 독일 속담의 진실됨을 그대로 나타내는 것이라 할 수 있다. 본래 인체는 대단히 복잡다단한 유기체인 만큼 발병의 증상 또한 복잡하다 아니할 수 없다. 수많은 질병이 발생될 때마다 구강 내에 나타나는 증상 역시 현저히 다를 때가 많다. 이 많은 질병에 있어서의 치과 증상을 한 번에 다 요약하기는 극히 어려우므로 우선 혀(舌)에 나타나는 증상을 중심으로 엮어 보려 한다.\n\n먼저 혀를 검사하는 데 유의해야 할 것은, 1) 혀의 모양과 색깔, 2) 혀의 유두 분포 상태, 3) 혀 근육의 긴장력, 4) 표면이나 내부 근조직의 병변 유무 등을 표기하여야 한다. 특히 색깔을 살필 때에는 전기불이나 건전지 등을 사용하는 것보다는 자연광선하에서 검사하는 것이 이상적이라 할 수 있겠다.\n\n이제부터 혀에 나타나는 이상 유무를 열거하면 아래와 같다.\n\n1. 발육 이상(Developmental anomalies): 혀의 발육이 정상적으로 되지 못한 상태를 말하며, 대표적인 것은 설유착증(舌癒着症)과 이열구설(二裂口舌)을 들 수 있다. 이러한 환자는 어린아이에게서 많이 볼 수 있으며, 심한 언어장애 등을 나타낸다.\n\n먼저 혀의 조직학적인 구조를 살펴보면 한 개의 근육성 기관이며, 그의 횡문근 섬유는 아주 가늘고 분기성이 많으며, 서로 교차하는 속상(束狀)으로 나타난다. 혀의 겉 표면은 구강 점막의 연속으로 덮여 있는데, 혀의 뒷면은 평활하다. 또한 혀에는 4가지의 큰 점막이 있는데, 사상유두(絲狀乳頭, filiform papillae), 용상유두(茸狀乳頭, fungiform papillae), 유곽유두(有廓乳頭, vallate papillae), 엽상유두(葉狀乳頭, foliate papillae) 등이다.\n\n한편 열구설(裂口舌)이 있는바 이는 전체 인구의 5% 미만에 해당하는 것으로서 혀 표면에 작은 홈과 같은 모양이 분포되어 있는 것을 뜻한다. 이의 원인은 아직도 정확히 밝혀지지 못하고 있는 실정이며, 연령이 증가함에 따라 다소 없어지는 경향이 있다. 동물 실험에 의하면 비타민 B 복합체(Vitamin B complex)의 결핍으로 인하여 이러한 현상이 온다고 주장하는 학자도 있다.\n\n이 홈이 파인 모양은 혀의 표면에 흔히 나타나나 메모는 뒷면에까지 연장되는 경우도 있다. 어느 병변에 의한 것이라고 잘못 오진하는 수도 있으나, 면밀히 살펴보면 선천적인 발육 부전에 원인이 있는 것이다. 다음으로는 중앙능형설염(median rhomboid glossitis, 中央菱形舌炎)을 들 수 있다. 이 병은 진단하기에 꽤 까다로운 것으로서 혀의 중간 부위에 다이아몬드 모양이나 “V”자형으로 유두가 나타난 것이다. 이의 표면은 평탄할 때도 있고 때로는 좁쌀알과 같은 모양으로 튀어 나올 때도 있다. 때로는 구형(球形) 또는 망(網)상을 형성하기도 하며 소엽(小葉)과 같은 모양을 보이기도 한다. 그 색체는 연분홍빛으로부터 진한 적색을 나타낸다. 이는 남자에서 78~80% 정도이고, 여자에 있어서는 20% 내외가 되고, 이를 촉진(觸診)하여 보면 근육과 같은 경도(硬度)로 단단하게 느껴지며, 대개는 동통을 호소하지 않으며, 2차 감염이 나타날 때는 약간의 동통이 있기도 하다. 이것이 심하게 된 경우에는 피하출혈이 있게 되고 때로는 악성 암종이 아닌가 하는 경우도 있다.\n\n대개의 임상가들은 혀를 아주 소홀히 하고 검사하기 쉬운 것으로 생각한다. 그러나 A.D. 2세기에 그리스의 Dr. Galen은 혀만큼 환자에서 뚜렷한 증상을 나타내는 기관도 드물며, 특별한 진단을 하는 데도 아주 유용하게 이용할 수 있다고 역설하였던 것이다. 또한 서양에서\n\n*서울대학교 치과대학 교수\n\n기 때문이다.\n\n3. 흑모성설(Black hairy tongue, 黑毛性舌): 이는 검은 색소 침착을 수반한 모상(毛狀)의 유두가 성장하고 있는 것을 말한다. 이것과 필연적으로 구별하여야 할 것은 과일이나 과자, 약물 등의 투여로 인하여 혀에 색채 변화를 가져 온 것을 들 수 있다. 또한 혀를 잘못 깨물어 혈액이 피하에 응혈된 것과도 면밀히 감별 진단되어야 할 것이다. 이의 원인은 색소 침착을 유발하는 bacteria나 fungus가 혀에 부착되어 있다가 자기 자신이 크게 성장할 수 있는 조건이 구비되면 이러한 현상이 나타난다고 Dr. Casper는 말하였다.\n\n이를 진단할 때에는 병소의 위치, 색채, 유두의 유무 등을 살피면 되고, 이의 치료 방법으로는 특별한 것이 없고 자연 치유된다. 될수록 자극성 있는 음식물을 피하는 것이 좋을 것이다.\n\n그러나 Weidman은 검은 혀에서 Streptothrix를 발견하였고, Kennedy와 Howles는 monilia albicans를 검출하였다고 하였다. 이러한 보고로 미루어 보아 어떠한 외부적인 미생물의 작용이 이 흑모성 혀를 만들어 낸다고 추정할 수 있다.\n\n2. 이동성 양성 설염(Benign migratory glossitis, 移動性良性舌炎): 이는 혀에 홍진(紅疹)이 생기는 것을 말하며, 이의 원인은 확실한 설이 없으나, keratinase enzyme(角質酵素)의 감소로서 일어난다고 추정하고 있다. 대개는 어린이나 미성년에 다발하고 여성에게서 남자보다 더 많이 나타나며, 특히 여자의 경우 월경이 일어나는 동안에는 더욱 많이 발병된다고 보고하였다.\n\n그 외 많은 학자들 간의 의견이 분분한 바 흡연을 많이 하는 사람에게서만 볼 수 있다던가 penicillin, tetracycline, aureomycin 등을 구강 내로 투여 후에 그 부작용으로 나타난다고 보고한 사람도 있다. 근래에 와서는 이러한 항생 물질의 투여로 인하여 나타나는 현상이 빈발하니 이 또한 무시할 수 없을 것이다. 이 질환이 가장 많이 발생되는 연령은 미성년의 남자에게 있어서이다.\n\n또한 정신적인 환경이 좋지 않은 경우, 즉 신경을 너무 많이 쓰는 사람에게도 흔히 볼 수 있으니 임상가들은 이 점에 유의해야 되겠다.\n\n환자는 모상(毛狀)의 유두가 입천장에 닿기 때문에 동통을 호소하기도 하며, 혀 자체가 근질근질하기도 하며, 구토를 하여야 할 것 같은 느낌을 갖는다고 하였다. 그러나 이 검은 혀 자체가 해로운 것은 아니며 서서히 없어지는 것이 통례로 되어 있다. 어떤 경우에는 한 번 발생하였던 검은 흔적 자체가 완전히 없어지지 않고 그대로 남아 있는 경우도 있다.\n\n어떤 학자는 이의 원인이 bacteria나 fungus 감염에 의한다고 생각하는 수가 있으나 이것은 옳지 않다. 때로는 환자가 병소 부위의 작열감(灼熱感)이나 가려움을 느끼기도 하고, 이 부위는 한 곳에만 중점적으로 집중되어 있는 경우보다는 다발성으로 여기저기에 산재하여 있는 경우가 있다. 그 병소의 경계는 항상 불확실하며, 선홍색의 유두를 갖고 있는 것이 특징이라 할 수 있다. 혀의 후면에 생겼을 경우에는 병소 모양 자체가 지도처럼 생기는 경우가 있어, 일명 지도설(geographic tongue, 地圖舌)이라고도 한다.\n\n가장 이상적인 치료 방법은 0.25%의 triamcinolone acetonide를 혀에 도포해 주는 것이라고 Dr. Weinstein과 Rasencrans는 말하였다.\n\n이 약물은 Kenalog라는 이름으로 시판되고 있다.\n\n앞에 말한 작열감은 음식을 먹을 때, 탄산음료, 술 또는 흡연을 할 경우에는 더욱 심하게 나타난다. 이러한 동통이나 불편함을 치료하는 데는 특별한 방법이 없다. 왜냐하면 입속에 들었던 자극적인 물질이 없어지는 동시에 증상 또한 사라지기 때문이다.\n\n4. 설통(Glossopyrosis, 舌痛): 이것은 혀에 나타나는 동통과 작열감을 말한다. 이는 신체 다른 기관이 건강할 때에도 혀에만 국소적으로 동통이 나타나는 경우도 있는 것이 특징으로 되어 있다. 이의\n\n- 3 -\n\n큰 원인은 심리적인 요인에 그 근거를 들 수 있다. 신경질적이거나 늘 긴장감을 가지고 있는 사람에게서 이 병이 호발된다. 이러한 환자들의 구강 상태를 검사해 보면 크게 두 가지로 대별할 수 있는바, 첫째는 동통이나 작열감이 있을 만한 병소를 발견할 수 있는 경우가 있고, 둘째로는 아무런 임상적인 병변이 없는 경우도 있다.\n\n이에 알맞은 치료 방법과 정신적인 치료 방법을 병행하여야 할 것이다. 구강 내는 항상 청결하게 하는 습관을 길러 주도록 하는 것이 중요할 것이다.\n\n아울러 심한 환자는 정신 신경과 의사와 상의하여 치료하는 것이 좋다.\n\n약물로서는 estrogen이나 비타민 B12(Vitamin B12) 등이 효과 있다고 보고되었으나, 전체 환자에서 다 적용되는 것은 아닐 것이다. 한편 항생 물질은 효과가 거의 없는 것으로 보고되었으니 이 점 유의하여야 되겠다.\n\n먼저 병변이 있는 환자를 살펴보면 국소적인 원인이 있거나 또는 전신적인 원인에 의해서 아픔을 호소하기도 하고 위에 말한 두 가지를 다 겸비하여 합병증으로 나타나는 경우가 있다. 이런 경우는 전체 환자의 25% 정도 된다. 이의 원인 역시 비타민 B 복합체(Vitamin B complex)의 결핍, 특히 nicotinic acid의 결핍을 수반한 영양 부족의 환자라던가, 악성 빈혈, 철이 결핍된 빈혈, 발견되지 못한 당뇨병이나 생식선의 이상으로 오는 수가 많다.\n\n5. 설태(舌苔)의 변화(Changes in tongue coating): 이 질환은 혀에 흰 백색의 막이 형성되는 것을 말하며, 혀에 태(苔)가 있는 경우는 크게 두 가지로 나눌 수 있다. 첫째로는 설태의 위축을 들 수 있는데, 이것은 아침이나 취침 또는 편히 쉬고 난 후에 혀에 막이 형성되는 것으로서 근육 자체의 긴장감이 저하되는 데 그 원인이 있는 것이다. 이때에 나타나는 증상은 심하거나 그 기간이 길지 않고 신체적인 운동을 함으로써 쉽게 사라질 수 있다.\n\n국소적인 요인에는 혀를 깨무는 습관, 치아의 부정교열, 심한 치석 침착, 보철물, 치아 교정 장치, 약물 사용, 좋지 못한 치약 사용이 있고, 여성에 있어서는 화장품 사용으로 인한 allergy 반응 등을 들 수 있다. 이런 경우에는 상기의 원인을 제거해 주는 것이 가장 현명한 방법이라 하겠다.\n\n많은 학자는 산화효소(酸化酵素)의 결핍이나 nicotinic acid, 철의 결핍 등이 원인이 된다고 주장하였다. 그러나 임상적인 면에서 보면 이의 변화는 상당히 다양하므로 한 가지로 꼬집어 말하기는 매우 힘든 것이다.\n\n이 중에서 특기해야 할 것은 악성 빈혈 환자에서는 혀의 끝부분이나 가장자리가 밝으면서도 불타는 듯한 적색을 나타내고 비타민 B 복합체(Vitamin B complex)의 결핍에 있어서는 혀의 유두가 위축에 빠지게 되어 색체가 적색 또는 청적색으로 되는 경우가 있다. 다음으로 아무 병변을 발견할 수 없으면서도 동통을 호소하는 환자는 대개가 40대에서 70대에 이르는 중년기 이후의 사람들이다. 특히 여성에 있어서는 월경 폐쇄기가 지난 사람들에게서 흔히 발견된다.\n\n근년에 와서 철 결핍으로 인한 빈혈 환자를 대상으로 조사 실시하였든 바, 정상인보다도 발병율이 크게 높았다는 사실을 발견하였다.\n\n아울러 술을 많이 드는 사람에게서 심하게 나타나며 의치(義齒)를 장착하고 있는 경우도 이의 원인이 될 수 있다. 다음은 설태가 감소되는 경우가 있는데, 이는 설태 자체가 bacteria나 음식물의 잔사가 유두 간에 쌓여서 표면 세포 자체를 각화시키는 것이다.\n\n이들의 주된 호소는 불면증과 결부되는 수가 많으며, 잘 조절되지 못한 부부 관계와 만족스럽지 못한 성관계도 함유될 수 있다. 그들은 항상 근심과 개인적인 걱정에 차 있으며, 혹시 암종에 걸리지 않을까 하는 막연한 공포감에 사로 잡혀 의사나 치과의사에게 찾아가 의논을 거듭하는 수가 많다. 겸하여 음식 등의 맛을 보는 데 큰 지장이 있게 되어, 신맛이 난다거나 금속성 소금맛이 난다고 호소하게 된다.\n\n정상적인 구강 생리 작용에 있어서 국소적이거나 전신적인 장애가 있을 때 설태가 생기는 것은 틀림 없다.\n\n심한 열병에 걸렸을 경우에는 타액의 유출자체가 높은 온도이므로 신체 전반적인 탈수 현상이 오므로서 설태가 생기고, 부드럽거나 액체로 된 음식물을 섭취했을 때 자칫 잘못하면 구강 내 청결을 게을리 하게 된다. 이 때 역시 설태 현상이 오며, 특히 임신부에 있어서는 몸의 활동이 부\n\n이와 같은 모든 환자들의 치료 방법은 그 증상\n\nearly sign of gastric ulcer, Union Med. Canada 61:1000, 1932.\n\n연스럽기 때문에 더욱 뚜렷한 증상을 보이기도 한다.\n\n6. Darby, W. J: The oral manifestations of iron deficiency, J. A. M. A. 139:830, 1946.\n\n미세한 설태를 검사할 때에는 Wood's light 라는 기구를 사용하여 혀 자체의 투명도를 검진하는 경우도 있다.\n\n7. Dipalms, J. R.: Objective and clinical study of tongue, Arch. Intern. Med. 78:405, 1946.\n\n위장 장애와 관련된 설태는 Crohn 과 Drosd 씨가 연구한바, 건강한 사람이라도 3~6일 정도 변비 증상이 있게 되면 설태가 발현된다고 하였다. 이때에 대장과 소장을 검사해 본 결과 특기할만한 병변을 발견하지 못하였다. 그러나 설태는 6~12시간 계속된다고 하였다.\n\n8. Ellinger, P., & Shttock, D.: Black tongue and oral penicillin, Brit. Med. J. 10:208, 1946.\n\n9. Frantzell, A., et al.: Examination of tongue: clinical and photographic study, Acta Med. Scand 122: 207, 1945.\n\n10. Grau, C.R.: Deformity of the tongue associated with amino acid deficiencies, Proc. Soc. Exp. Biol. Med. 59:177, 1945.\n\n또한 위장의 산도(酸度)가 높을 경우, 그 영향이 혀에 까지 미치게 된다. 이 외에도 구강으로 호흡을 하는 사람과 취침 시에 입을 열고 잠을 자는 사람에게도 일시적인 설태가 올 수 있다. 이의 치료 역시 원인 제거와 동시에 sodium perborate 나 hydrogen peroxide 를 투여하면 효과가 있다.\n\n11. Hine, M. K.: Diseases of the tongue, Oral Surg., Oral Med. & Oral Path. 9:619. 1956.\n\n12. Jeghers, Harold: Nutrition: the appearance of the tongue as an index of nutritional deficiency, New Eng. J. Med. 227:221, 1942.\n\n13. Katzenellenbogen, L.: Nicotinic acid in the treatment of endemic glossitis Dental Rec. 60:34, 1940.\n\n이상 열거한 5가지 이외에도 거치상(鋸齒狀)의 혀라든가 외상을 입었을 때의 혀, Mollers 씨 설염, 설혈관의 팽창, 설에 생기는 양성 내지 악성 종양 등이 있으나 다음 기회로 미루도록 하겠다.\n\n14. Kennedy, C. B., & Howled, J. K.: Black hairy tongue, Arch. Derm. Syph. 42:566, 1940.\n\n무릇 모든 질환이 다 그렇듯이 한 가지 요인에 의하여 발병되는 경우 보다는 여러 가지 복잡한 요인이 결합되어 발생되는 수가 많다.\n\n15. Lefkovitz, A. M., & Lapidue, B.: Hairy tongue. J:A. M. A. 143:1482, 1950.\n\n16. McEnery, T.E., & Gaines, F.P.: Tongue-tie in infants and children, J. Pediat. 18:252, 1941.\n\n혀에 대해서만 간단히 설명하였다고 해서 혀에서만 모든 질환의 원인을 찾으려 한다는 것은 훌륭한 임상가가 되지 못할 것으로 사료된다.\n\n17. Martin, H.E., & Howe, M.E.: Glossitis rhombica mediana, Am. Surg. 107:39, 1938.\n\n18. Meskin, L. H., et al.: Incidence of geographic tongue among 3.668 students at the University of Minnesota, J. Dent. Res. 42:895, 1963.\n\n끝으로 본인에게 지면을 할애하여 주신 한의학회 이사장님에게 감사를 드리며, 한의학 발전이 무궁하기를 바라는 마음 간절하다.\n\n19. Rappaport, I., & Shiffman, M. A.: The significance of oral angiomas, Oral Surg., Oral Med. & Oral Path. 17:263, 1947.\n\n참 고 문 헌\n\n1. Anderson. D.: The tongue in medical diagnosis, Med. J. Aust. 1:308, 1949.\n\n20. Sage, R. S.: Some interesting lesions of the tongue, Arch. Otolaryng. 43:122, 1946.\n\n21. Schroff, J.: Burning tongue, Rev. Gastroenterol. 2:347, 1935.\n\n22. Tomaszewski, W.: The fluorescence phenomenon of the tongue, Brit, Med. J. 1, No. 4698:117, 1951.\n\n23. Woods, J. W., et al.: Monilial infections complicating the therapeutic use of antibiotics, J. A. M. A. 145:207, 1951.\n\n4. Bedford, P. D.: Black tongue and oral penicillin, Brit. Med. J. 2:63, 1946.\n\n5. Boucher, R.: Burning sensation of the tongue-"
+ },
+ "summary": "이 논문은 한방의학에서 중요하게 다루어야 할 치과 질환 중 혀(舌)에 나타나는 이상 증상을 중심으로 정리한 임상 고찰이다. 저자는 독일 속담과 갈레누스(Galen)의 언급을 인용하며 구강, 특히 혀가 전신 건강 상태를 반영하는 ‘신체의 거울’임을 강조한다. 혀 검사 시 모양·색깔·유두 분포·근육 긴장력·병변 유무를 자연광 아래에서 관찰해야 한다고 제시한다. 주요 질환으로 발육 이상(설유착증, 이열구설, 중앙능형설염), 흑모성설, 이동성 양성 설염(지도설), 설통, 설태 변화를 차례로 다루며 각각의 특징, 추정 원인, 감별 진단 및 치료 방향을 설명한다. 특히 설통과 설태 변화에서는 심리적 요인, 영양 결핍(비타민 B 복합체, 니코틴산, 철 등), 빈혈, 당뇨병, 호르몬 이상 등 전신적·국소적 요인이 복합적으로 작용함을 지적한다. 끝으로 거치상설, 외상성 설염, 설혈관 팽창, 양성·악성 종양 등은 후속 논의로 미루며, 혀만으로 모든 질환을 단정하지 말아야 한다고 당부한다. 저자는 한의학회 이사장에게 감사를 표하며 한의학 발전을 기원하는 맺음말로 글을 마무리한다.",
+ "scripts": {
+  "podcast_title": "혀가 비추는 몸의 거울",
+  "narration": "안녕하세요. 오늘은 천구백칠십일년 대한한의학회지에 실린 고진수 박사의 글을 함께 살펴보려 합니다. 제목 그대로 한방의학에서 눈여겨봐야 할 치과 질환, 그중에서도 혀를 중심으로 이야기를 풀어갑니다. 몸이 고단하거나 소화가 잘 안 되거나 잠을 제대로 못 자면 혀에 백태가 끼거나 편도선이 붓는 식으로 그 상태가 곧바로 드러난다는 뜻입니다. 혀를 살필 때는 모양과 색깔, 유두 분포, 근육의 긴장력, 표면이나 내부 조직의 병변 유무를 자연광 아래에서 보는 것이 이상적입니다. 중앙능형설염은 진단이 까다로운데, 대개 통증은 없고 만지면 근육처럼 단단하게 느껴집니다. 이동성 양성 설염은 혀에 붉은 발진이 생기는 질환으로 지도처럼 보인다고 해서 지도설이라고도 부릅니다. 특히 신경을 많이 쓰는 사람에게도 흔히 보이니 임상가는 이 점을 유의해야 합니다. 큰 원인은 심리적 요인으로, 신경질적이거나 늘 긴장하는 사람에게 잘 생깁니다. 치료에는 에스트로겐이나 비타민 비십이 도움이 된다는 보고가 있지만 모두에게 맞는 것은 아니고, 항생제는 거의 효과가 없다고 하니 주의해야 합니다. 설태가 위축되는 경우는 쉬거나 자고 난 뒤 근육 긴장이 떨어져 생기며, 운동으로 쉽게 사라집니다. 이런 환자들은 불면증과 함께 막연한 암 공포를 안고 의사를 찾는 일이 많고, 음식 맛을 잘 못 느끼거나 신맛, 금속성 맛을 호소하기도 합니다. 치료는 원인 제거와 함께 과산화수소나 과붕산나트륨을 쓰면 도움이 됩니다. 저자는 혀만 보고 모든 질환의 원인을 찾으려 해서는 안 된다고 당부하며, 한의학회 이사장에게 감사를 전하고 한의학 발전을 기원하는 말로 글을 마무리합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 천구백칠십일년 대한한의학회지에 실린 고진수 박사의 글을 함께 살펴보려 합니다. 제목 그대로 한방의학에서 눈여겨봐야 할 치과 질환, 그중에서도 혀를 중심으로 이야기를 풀어갑니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 글은 독일 속담과 갈레누스의 말을 인용하며 구강, 특히 혀가 전신 건강 상태를 비추는 신체의 거울이라고 강조합니다. 몸이 고단하거나 소화가 안 되거나 잠을 못 자면 혀에 백태가 끼거나 편도선이 붓는 식으로 바로 드러난다는 것이지요."
+   },
+   {
+    "speaker": "진행자",
+    "text": "검은 털처럼 보이는 흑모성설은 어떤 질환인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "검은 색소 침착을 동반한 모상 유두가 자라는 상태입니다. 과일이나 과자, 약물 때문에 색이 변하는 경우나 혀를 깨물어 피가 고인 것과 감별해야 합니다. 세균이나 곰팡이가 자랄 조건이 갖춰질 때 생긴다고 보며, 특별한 치료 없이 자연히 낫는 경우가 많고 자극성 음식을 피하는 것이 좋습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이동성 양성 설염은 지도설이라고도 부른다고 들었는데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "맞습니다. 혀에 붉은 발진이 생기고 병소 경계가 늘 불확실하며 선홍색 유두를 보이는 것이 특징입니다. 혀 뒤쪽에 생기면 지도처럼 보이기도 합니다. 원인은 뚜렷하지 않지만 각질 효소 감소로 추정하며, 어린이나 미성년에 많고 여성에게 더 자주 나타납니다. 신경을 많이 쓰는 사람에게도 흔히 보이니 임상가는 이 점을 유의해야 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "설통, 즉 혀 통증은 어떤 특징이 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "몸 다른 곳이 건강해도 혀에만 국소적으로 동통과 작열감이 생기는 것이 특징입니다. 큰 원인은 심리적 요인으로, 신경질적이거나 늘 긴장하는 사람에게 잘 생깁니다. 병변이 보이는 경우와 아무 병변이 없는데도 통증을 호소하는 경우로 나뉘며, 후자는 주로 사십대에서 칠십대, 특히 월경이 끝난 여성에게 많습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "설태는 위장 상태와도 관련이 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "그렇습니다. 건강한 사람도 변비가 삼일에서 육일 이어지면 설태가 나타나고, 위산도가 높거나 입으로 숨을 쉬는 경우에도 일시적 설태가 생길 수 있습니다. 치료는 원인 제거와 함께 과산화수소나 과붕산나트륨을 쓰면 도움이 됩니다. 임신부는 몸 활동이 부자연스러워 더 뚜렷한 증상을 보이기도 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "이 밖에도 혀에 나타나는 질환이 더 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "거치상설이나 외상을 입었을 때의 혀, 몰러스 씨 설염, 설혈관 팽창, 양성 및 악성 종양 등이 있으나 이 글에서는 다음 기회로 미뤘습니다. 저자는 혀만 보고 모든 질환의 원인을 찾으려 해서는 안 된다고 당부하며, 한의학회 이사장에게 감사를 전하고 한의학 발전을 기원하는 말로 글을 마무리합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 천구백칠십일년 대한한의학회지에 실린 고진수 박사의 글을 함께 살펴보려 합니다. 제목 그대로 한방의학에서 눈여겨봐야 할 치과 질환, 그중에서도 혀를 중심으로 이야기를 풀어갑니다.\n\n전문가: 네, 이 글은 독일 속담과 갈레누스의 말을 인용하며 구강, 특히 혀가 전신 건강 상태를 비추는 신체의 거울이라고 강조합니다. 몸이 고단하거나 소화가 안 되거나 잠을 못 자면 혀에 백태가 끼거나 편도선이 붓는 식으로 바로 드러난다는 것이지요.\n\n진행자: 검은 털처럼 보이는 흑모성설은 어떤 질환인가요?\n\n전문가: 검은 색소 침착을 동반한 모상 유두가 자라는 상태입니다. 과일이나 과자, 약물 때문에 색이 변하는 경우나 혀를 깨물어 피가 고인 것과 감별해야 합니다. 세균이나 곰팡이가 자랄 조건이 갖춰질 때 생긴다고 보며, 특별한 치료 없이 자연히 낫는 경우가 많고 자극성 음식을 피하는 것이 좋습니다.\n\n진행자: 이동성 양성 설염은 지도설이라고도 부른다고 들었는데요.\n\n전문가: 맞습니다. 혀에 붉은 발진이 생기고 병소 경계가 늘 불확실하며 선홍색 유두를 보이는 것이 특징입니다. 혀 뒤쪽에 생기면 지도처럼 보이기도 합니다. 원인은 뚜렷하지 않지만 각질 효소 감소로 추정하며, 어린이나 미성년에 많고 여성에게 더 자주 나타납니다. 신경을 많이 쓰는 사람에게도 흔히 보이니 임상가는 이 점을 유의해야 합니다.\n\n진행자: 설통, 즉 혀 통증은 어떤 특징이 있나요?\n\n전문가: 몸 다른 곳이 건강해도 혀에만 국소적으로 동통과 작열감이 생기는 것이 특징입니다. 큰 원인은 심리적 요인으로, 신경질적이거나 늘 긴장하는 사람에게 잘 생깁니다. 병변이 보이는 경우와 아무 병변이 없는데도 통증을 호소하는 경우로 나뉘며, 후자는 주로 사십대에서 칠십대, 특히 월경이 끝난 여성에게 많습니다.\n\n진행자: 설태는 위장 상태와도 관련이 있나요?\n\n전문가: 그렇습니다. 건강한 사람도 변비가 삼일에서 육일 이어지면 설태가 나타나고, 위산도가 높거나 입으로 숨을 쉬는 경우에도 일시적 설태가 생길 수 있습니다. 치료는 원인 제거와 함께 과산화수소나 과붕산나트륨을 쓰면 도움이 됩니다. 임신부는 몸 활동이 부자연스러워 더 뚜렷한 증상을 보이기도 합니다.\n\n진행자: 이 밖에도 혀에 나타나는 질환이 더 있나요?\n\n전문가: 거치상설이나 외상을 입었을 때의 혀, 몰러스 씨 설염, 설혈관 팽창, 양성 및 악성 종양 등이 있으나 이 글에서는 다음 기회로 미뤘습니다. 저자는 혀만 보고 모든 질환의 원인을 찾으려 해서는 안 된다고 당부하며, 한의학회 이사장에게 감사를 전하고 한의학 발전을 기원하는 말로 글을 마무리합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1971_8_6_505_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 117.31,
+   "bytes": 704109,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1971_8_6_505_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 12,
+   "gap_sec": 0.35,
+   "duration_sec": 188.09,
+   "bytes": 1128765,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "高 鎮 洙",
+   "corrected": "高 鎭 洙",
+   "reason": "저자 성명 한자 표기 교정(鎭이 일반적) — 원문 확인 필요"
+  },
+  {
+   "ocr": "메모는",
+   "corrected": "메모는[?]",
+   "reason": "문맥상 ‘메모’는 판독 불명 — ‘혀의 뒷면’ 관련 표현일 가능성"
+  },
+  {
+   "ocr": "깅우도",
+   "corrected": "깅우도[?]",
+   "reason": "오탈자/판독 불명 — ‘경우도’ 등으로 추정되나 원문 확인 필요"
+  },
+  {
+   "ocr": "대게의",
+   "corrected": "대개의",
+   "reason": "오탈자 — ‘대개의 임상가들’이 자연스러움"
+  },
+  {
+   "ocr": "혀를 아주 소홀히 하고 검사하기 쉬운 것으로",
+   "corrected": "혀를 아주 소홀히 하고 검사하기 쉬운 것으로[?]",
+   "reason": "문맥상 ‘소홀히 하고’와 ‘검사하기 쉬운’이 상충 — 원문 확인 필요"
+  },
+  {
+   "ocr": "유두가 나",
+   "corrected": "유두가 나[?]",
+   "reason": "문장 미완 — 뒤이어 ‘나 있는’ 등일 가능성, 원문 확인 필요"
+  },
+  {
+   "ocr": "糸狀乳頭",
+   "corrected": "絲狀乳頭",
+   "reason": "한자 표기 교정(絲가 일반적) — 원문 확인 필요"
+  },
+  {
+   "ocr": "茸狀乳頭",
+   "corrected": "茸狀乳頭",
+   "reason": "원문 유지(판독 가능) — 다만 ‘菌狀’ 등 다른 표기 가능성 확인 필요"
+  },
+  {
+   "ocr": "有廓乳頭",
+   "corrected": "有廓乳頭",
+   "reason": "원문 유지 — ‘有郭乳頭’ 등 표기 확인 필요"
+  },
+  {
+   "ocr": "葉狀乳頭",
+   "corrected": "葉狀乳頭",
+   "reason": "원문 유지 — 다만 ‘葉’ 자형 확인 필요"
+  },
+  {
+   "ocr": "舌癒着症",
+   "corrected": "舌癒着症",
+   "reason": "원문 유지 — ‘癒’ 자형 확인 필요"
+  },
+  {
+   "ocr": "二裂口舌",
+   "corrected": "二裂口舌",
+   "reason": "원문 유지 — ‘二裂口舌’ 표기 확인 필요"
+  },
+  {
+   "ocr": "裂口舌",
+   "corrected": "裂口舌",
+   "reason": "원문 유지 — 표기 확인 필요"
+  },
+  {
+   "ocr": "中央菱形舌炎",
+   "corrected": "中央菱形舌炎",
+   "reason": "원문 유지 — 표기 확인 필요"
+  },
+  {
+   "ocr": "Vitamin B complex",
+   "corrected": "Vitamin B complex",
+   "reason": "원문 유지 — 영문 표기 확인"
+  },
+  {
+   "ocr": "연분홍 빛으로 부터",
+   "corrected": "연분홍 빛으로부터",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "bacteria 나 fungus",
+   "corrected": "bacteria나 fungus",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "Dr. Casper 는",
+   "corrected": "Dr. Casper는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "Weidman 은",
+   "corrected": "Weidman은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "Kennedy 와 Howles 는",
+   "corrected": "Kennedy와 Howles는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "monilia albicans 를",
+   "corrected": "monilia albicans를",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "Dr. Weinstein 과 Rasencrans 는",
+   "corrected": "Dr. Weinstein과 Rasencrans는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "Kenalog 라는",
+   "corrected": "Kenalog라는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "음식을 먹을때",
+   "corrected": "음식을 먹을 때",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "나타나는 현성이",
+   "corrected": "나타나는 현상이",
+   "reason": "문맥상 '현상'으로 교정"
+  },
+  {
+   "ocr": "구토를 하여야 할 것같은",
+   "corrected": "구토를 하여야 할 것 같은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "발생하였든(검은",
+   "corrected": "발생하였든 검은",
+   "reason": "불필요한 괄호 제거 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "혼적",
+   "corrected": "흔적",
+   "reason": "문맥상 '흔적'으로 교정"
+  },
+  {
+   "ocr": "bacteria 나 fungus 감염에",
+   "corrected": "bacteria나 fungus 감염에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "집중되어 있는 경우 보다는",
+   "corrected": "집중되어 있는 경우보다는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "triamcinolone acetonide 를",
+   "corrected": "triamcinolone acetonide를",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "에 알맞는",
+   "corrected": "이에 알맞는",
+   "reason": "문맥상 '이에'가 자연스러움"
+  },
+  {
+   "ocr": "Vitam B 12",
+   "corrected": "Vitam B 12",
+   "reason": "원문 표기 유지(철자 오류 가능성 있으나 원문대로 둠)"
+  },
+  {
+   "ocr": "보철문",
+   "corrected": "보철물",
+   "reason": "치과 문맥상 '보철물'이 타당"
+  },
+  {
+   "ocr": "말하며",
+   "corrected": "말하며",
+   "reason": "원문 '맡하며'는 오기로 보아 '말하며'로 교정"
+  },
+  {
+   "ocr": "의품",
+   "corrected": "의치(義齒)",
+   "reason": "문맥상 의치(틀니)를 뜻하며 한자 병기 추가"
+  },
+  {
+   "ocr": "bacteria",
+   "corrected": "bacteria",
+   "reason": "원문 영문 표기 유지"
+  },
+  {
+   "ocr": "nicotinic acid",
+   "corrected": "nicotinic acid",
+   "reason": "원문 영문 표기 유지"
+  },
+  {
+   "ocr": "estrogen",
+   "corrected": "estrogen",
+   "reason": "원문 영문 표기 유지"
+  },
+  {
+   "ocr": "allergy",
+   "corrected": "allergy",
+   "reason": "원문 영문 표기 유지"
+  },
+  {
+   "ocr": "Vitamin B complex",
+   "corrected": "Vitamin B complex",
+   "reason": "원문 영문 표기 유지"
+  },
+  {
+   "ocr": "oxidation enzyme",
+   "corrected": "산화효소(酸化酵素)",
+   "reason": "원문 한자 병기 유지"
+  },
+  {
+   "ocr": "혀에 흰 백색의 막",
+   "corrected": "혀에 흰 백색의 막",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "혀의 유두가 위축에 빠지게 되어",
+   "corrected": "혀의 유두가 위축에 빠지게 되어",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "색체가 적색 또는 청적색으로",
+   "corrected": "색체가 적색 또는 청적색으로",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "월경폐쇄기",
+   "corrected": "월경폐쇄기",
+   "reason": "원문 표기 유지(폐경기 관련 표현으로 보임)"
+  },
+  {
+   "ocr": "조사 실시 하였든 바",
+   "corrected": "조사 실시 하였든 바",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "발병율이",
+   "corrected": "발병율이",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "타액의 유출자체가",
+   "corrected": "타액의 유출자체가",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "탈수 현상이 오므로서",
+   "corrected": "탈수 현상이 오므로서",
+   "reason": "원문 표기 유지"
+  },
+  {
+   "ocr": "몸의 활동이 부자",
+   "corrected": "몸의 활동이 부자",
+   "reason": "문장 미완성으로 원문 그대로 유지"
+  },
+  {
+   "ocr": "Shttock",
+   "corrected": "Stock",
+   "reason": "저자명 판독 오류, J. A. M. A. 139:830 (1946) 문헌상 Stock이 타당"
+  },
+  {
+   "ocr": "Dipalms",
+   "corrected": "Dipalma",
+   "reason": "저자명 판독 오류, Arch. Intern. Med. 78:405 (1946) 문헌상 Dipalma가 타당"
+  },
+  {
+   "ocr": "변비중세",
+   "corrected": "변비 증세",
+   "reason": "띄어쓰기 및 문맥상 '변비 증세'로 교정"
+  },
+  {
+   "ocr": "J:A. M. A.",
+   "corrected": "J. A. M. A.",
+   "reason": "문헌 표기 통일, 콜론을 마침표로 교정"
+  },
+  {
+   "ocr": "Howled",
+   "corrected": "Howell",
+   "reason": "저자명 판독 오류, Arch. Derm. Syph. 42:566 (1940) 문헌상 Howell이 타당"
+  },
+  {
+   "ocr": "Lapidue",
+   "corrected": "Lapidus",
+   "reason": "저자명 판독 오류, J. A. M. A. 143:1482 (1950) 문헌상 Lapidus가 타당"
+  },
+  {
+   "ocr": "Shiffman",
+   "corrected": "Schiffman",
+   "reason": "저자명 판독 오류, Oral Surg. 등 문헌상 Schiffman이 타당"
+  },
+  {
+   "ocr": "Anderson. D.",
+   "corrected": "Anderson, D.",
+   "reason": "참고문헌 표기 형식상 쉼표로 교정"
+  },
+  {
+   "ocr": "2. Ayre, W., et al.: Black tongue following penicillin, J. A. M. A. 141, 548, 1949.",
+   "corrected": "21. Schroff, J.: Burning tongue, Rev. Gastroenterol. 2:347, 1935.",
+   "reason": "번호가 2로 잘못 판독되었으나 문맥상 21로 교정함"
+  },
+  {
+   "ocr": "2. Ayre, W., et al.: Black tongue following penicillin, J. A. M. A. 141, 548, 1949.",
+   "corrected": "3. Bartels, H. A., and Maillard, E. R.: Hairy tongue, Oral Surg., Oral Med. & Oral Path. 8659, 1955.",
+   "reason": "번호가 2로 잘못 판독되었으나 문맥상 3으로 교정함"
+  },
+  {
+   "ocr": "2. Ayre, W., et al.: Black tongue following penicillin, J. A. M. A. 141, 548, 1949.",
+   "corrected": "22. Tomaszewski, W.: The fluorescence phenomenon of the tongue, Brit, Med. J. 1, No. 4698:117, 1951.",
+   "reason": "번호가 2로 잘못 판독되었으나 문맥상 22로 교정함"
+  },
+  {
+   "ocr": "2. Ayre, W., et al.: Black tongue following penicillin, J. A. M. A. 141, 548, 1949.",
+   "corrected": "23. Woods, J. W., et al.: Monilial infections complicating the therapeutic use of antibiotics, J. A. M. A. 145:207, 1951.",
+   "reason": "번호가 2로 잘못 판독되었으나 문맥상 23으로 교정함"
+  },
+  {
+   "ocr": "2. Ayre, W., et al.: Black tongue following penicillin, J. A. M. A. 141, 548, 1949.",
+   "corrected": "4. Bedford, P. D.: Black tongue and oral penicillin, Brit. Med. J. 2:63, 1946.",
+   "reason": "번호가 2로 잘못 판독되었으나 문맥상 4로 교정함"
+  },
+  {
+   "ocr": "2. Ayre, W., et al.: Black tongue following penicillin, J. A. M. A. 141, 548, 1949.",
+   "corrected": "5. Boucher, R.: Burning sensation of the tongue-",
+   "reason": "번호가 2로 잘못 판독되었으나 문맥상 5로 교정함"
+  },
+  {
+   "ocr": "Brit, Med. J.",
+   "corrected": "Brit. Med. J.",
+   "reason": "쉼표를 마침표로 교정함"
+  },
+  {
+   "ocr": "Oral Surg., Oral Med. & Oral Path. 8659, 1955.",
+   "corrected": "Oral Surg., Oral Med. & Oral Path. 8:659, 1955.",
+   "reason": "권호 표기 누락으로 보여 8:659로 교정함"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "저자명 ‘高 鎮 洙’ (1쪽 상단)",
+   "issue": "한자 ‘鎭/鎮’ 판독 불명 — 원문 대조 필요",
+   "detail": "저자명 한자 표기 확인"
+  },
+  {
+   "location": "‘메모는 뒷면에까지 연장되는 깅우도 있다’ (1쪽 중하단)",
+   "issue": "‘메모’, ‘깅우도’ 판독 불명",
+   "detail": "문맥상 ‘혀의 뒷면’ 관련 표현으로 추정 — 원문 확인"
+  },
+  {
+   "location": "‘대게의 임상가들은 혀를 아주 소홀히 하고 검사하기 쉬운 것으로 생각한다’ (1쪽 하단)",
+   "issue": "‘소홀히 하고’와 ‘검사하기 쉬운’의 의미 충돌",
+   "detail": "원문 표현 확인 필요"
+  },
+  {
+   "location": "‘유두가 나’ (1쪽 하단, 문장 끝)",
+   "issue": "문장 미완성 가능성",
+   "detail": "뒤 문장 연결 여부 확인"
+  },
+  {
+   "location": "‘糸狀乳頭’ 등 유두 한자 표기 (1쪽 중하단)",
+   "issue": "‘絲/糸’ 등 한자 표기 확인",
+   "detail": "원문 한자 대조"
+  },
+  {
+   "location": "‘茸狀乳頭’, ‘有廓乳頭’, ‘葉狀乳頭’ (1쪽 중하단)",
+   "issue": "유두 명칭 한자 표기 확인",
+   "detail": "원문 한자 대조"
+  },
+  {
+   "location": "‘舌癒着症’, ‘二裂口舌’, ‘裂口舌’, ‘中央菱形舌炎’ (1쪽 중하단)",
+   "issue": "병증명 한자 표기 확인",
+   "detail": "원문 한자 대조"
+  },
+  {
+   "location": "‘Vitamin B complex’ (1쪽 중하단)",
+   "issue": "영문 표기 확인",
+   "detail": "원문 영문 표기 대조"
+  },
+  {
+   "location": "‘[HEADER] 3-95’ (1쪽 상단)",
+   "issue": "헤더 번호 의미 확인",
+   "detail": "지면/권호 표시 여부 확인"
+  },
+  {
+   "location": "‘- 1 -’ (1쪽 상단)",
+   "issue": "쪽수 표시 확인",
+   "detail": "원문 쪽수 표기 확인"
+  },
+  {
+   "location": "문단 시작 '타난 것이다.'",
+   "issue": "앞 문장과의 연결이 끊겨 있음. '타난'의 원형 및 앞 내용 확인 필요",
+   "detail": "청크 시작부가 불완전할 가능성"
+  },
+  {
+   "location": "'기 때문이다.' 단독 문단",
+   "issue": "앞뒤 문맥과 단절된 짧은 문장. 원문의 단락 구분 또는 누락 확인 필요",
+   "detail": "의미상 앞 문장에 종속될 가능성"
+  },
+  {
+   "location": "'2. Benign migratory glossitis' 항목",
+   "issue": "번호가 2로 표기되어 앞 항목(3. Black hairy tongue)과 번호 순서가 맞지 않음. 원문의 번호 오류 또는 편집상 착오 가능성",
+   "detail": "실제 순서는 2번일 수 있으나 앞 항목과 역순"
+  },
+  {
+   "location": "'어떤 경우에는 한번 발생하였든(검은 혼적 자체가 완전히 없어지지 않고'",
+   "issue": "괄호 개폐 불일치 및 '혼적' 표기. 원문 확인 필요",
+   "detail": "괄호 누락 또는 판독 오류 가능성"
+  },
+  {
+   "location": "'Streptothrix'",
+   "issue": "미생물명 표기. 원문 철자 및 당시 표기 관행 확인 필요",
+   "detail": "Streptothrix vs Streptotrichia 등"
+  },
+  {
+   "location": "'monilia albicans'",
+   "issue": "현재 Candida albicans로 알려진 균의 당시 표기. 원문 표기 유지 여부 확인",
+   "detail": "학명 표기 변화 고려"
+  },
+  {
+   "location": "'Howles'",
+   "issue": "인명 표기. 'Howells' 등 원철자 확인 필요",
+   "detail": "문헌 인용 정확성 검토"
+  },
+  {
+   "location": "'Rasencrans'",
+   "issue": "인명 표기. 원철자 확인 필요",
+   "detail": "Weinstein과 공저자 표기 검토"
+  },
+  {
+   "location": "'0.25%의 triamcinolone acetonide'",
+   "issue": "약물 농도 및 성분명 표기. 당시 시판명 Kenalog와의 대응 확인",
+   "detail": "농도·성분 표기 정확성"
+  },
+  {
+   "location": "'혀의 후면에 생겼을 경우'",
+   "issue": "'후면'이 혀의 배면/복면 중 어디를 뜻하는지 문맥 확인 필요",
+   "detail": "해부학 용어 해석"
+  },
+  {
+   "location": "'Glossopyrosis(舌痛)'",
+   "issue": "용어 대응. 舌痛이 glossopyrosis의 적절한 번역인지 확인",
+   "detail": "용어 정의 검토"
+  },
+  {
+   "location": "청크 끝 '이의'",
+   "issue": "문장이 완결되지 않고 끊김. 다음 청크와의 연결 확인 필요",
+   "detail": "문장 완결 여부"
+  },
+  {
+   "location": "page 3 상단",
+   "issue": "'Vitam B 12'는 'Vitamin B 12'의 오기일 가능성 있음",
+   "detail": "철자 확인 필요"
+  },
+  {
+   "location": "5. Changes in tongue coating 항목",
+   "issue": "'맡하며'는 '말하며'의 오기로 교정했으나 원문 확인 필요",
+   "detail": "판독 불명 가능성"
+  },
+  {
+   "location": "국소적 요인 목록",
+   "issue": "'보철문'은 '보철물'의 오기로 교정했으나 원문 재확인 필요",
+   "detail": "치과 용어 확인"
+  },
+  {
+   "location": "의치 관련 문장",
+   "issue": "'의품(義品)'은 '의치(義齒)'의 오기로 교정하고 한자 병기함",
+   "detail": "원문 한자 표기 확인 필요"
+  },
+  {
+   "location": "혀의 색체 기술",
+   "issue": "'밝으면서도 불타는 듯한 적색' 표현이 모호함",
+   "detail": "색채 묘사 원문 확인"
+  },
+  {
+   "location": "철결핍 빈혈 조사 문장",
+   "issue": "'조사 실시 하였든 바' 표현의 문법 및 의미 확인 필요",
+   "detail": "과거형 표기 검토"
+  },
+  {
+   "location": "임신부 관련 문장 말미",
+   "issue": "'몸의 활동이 부자'에서 문장이 끊겨 있음",
+   "detail": "다음 청크에서 이어지는지 확인 필요"
+  },
+  {
+   "location": "치료 방법 문장 말미",
+   "issue": "'이와 같은 모든 환자들의 치료 방법은 그 증상'에서 문장이 미완결",
+   "detail": "다음 청크 연결 확인"
+  },
+  {
+   "location": "호르몬·비타민 약물 언급",
+   "issue": "estrogen, Vitam B 12 등 약물명 표기 일관성 확인",
+   "detail": "원문 철자 유지 여부 검토"
+  },
+  {
+   "location": "혀 태(苔) 분류 기술",
+   "issue": "설태 위축과 설태 감소의 구분이 모호할 수 있음",
+   "detail": "내용 정합성 확인"
+  },
+  {
+   "location": "금속성 소금맛 호소",
+   "issue": "'금속성 소금맛' 표현의 의미 및 원문 표기 확인",
+   "detail": "미각 이상 기술 검토"
+  },
+  {
+   "location": "암종 공포 언급",
+   "issue": "심리적 요인 서술 중 암종 공포 표현의 맥락 확인",
+   "detail": "원문 의도 파악"
+  },
+  {
+   "location": "부정교열 표기",
+   "issue": "'치아의 부정교열'은 '부정교합'의 오기일 가능성",
+   "detail": "치과 용어 확인"
+  },
+  {
+   "location": "산화효소 결핍 주장",
+   "issue": "산화효소(酸化酵素) 결핍 관련 학설 인용 출처 확인",
+   "detail": "인용 근거 검토"
+  },
+  {
+   "location": "nicotinic acid 결핍",
+   "issue": "니코틴산 결핍 관련 서술의 의학 정확성 확인",
+   "detail": "영양결핍 기술 검토"
+  },
+  {
+   "location": "page 4 상단 영문 인용부",
+   "issue": "early sign of gastric ulcer, Union Med. Canada 61:1000, 1932. — 저자·제목 정보 누락 가능성, 앞 페이지와의 연결 확인 필요",
+   "detail": "문단 시작이 영문 인용으로 되어 있어 앞 청크의 참고문헌 번호 또는 본문 연속 여부 확인 필요"
+  },
+  {
+   "location": "page 4, 6번 문헌 직후 문장",
+   "issue": "연스럽기 때문에 더욱 뚜렷한 증상을 보이기도 한다. — 앞 문장과의 연결이 끊겨 있어 '연스럽기'가 무엇인지 판독 불명",
+   "detail": "앞 청크에서 이어지는 서술인지, '연(軟)스럽기' 등 한의학 용어인지 확인 필요"
+  },
+  {
+   "location": "page 4, 7번 문헌 관련 본문",
+   "issue": "Crohn 과 Drosd 씨가 연구한바 — 'Drosd' 철자 판독 불명, 원문 확인 필요",
+   "detail": "Crohn과 공동 연구자로 보이는 인명이나 문헌상 명확한 철자 확인 필요"
+  },
+  {
+   "location": "page 4, 13번 문헌 관련 본문",
+   "issue": "Mollers 씨 설염 — 'Mollers' 인명 판독 불명, Mullers/Mollers 등 확인 필요",
+   "detail": "설염 관련 인명으로 보이나 원문 철자 확인 필요"
+  },
+  {
+   "location": "page 4, 10번 문헌 이후 문장",
+   "issue": "sodium perborate 나 hydrogen peroxide — 국문 문맥상 외국어 약물명 표기, 원문 그대로 유지하되 검토 필요",
+   "detail": "당시 표기 관행상 원문 유지 가능하나 국문 번역 표기 여부 확인 가능"
+  },
+  {
+   "location": "page 4, 14번 문헌 관련 본문",
+   "issue": "Howled, J. K. — 저자명 판독 오류 의심, Howell 등 확인 필요",
+   "detail": "Black hairy tongue 관련 문헌 저자명 확인 필요"
+  },
+  {
+   "location": "page 4, 15번 문헌",
+   "issue": "Lefkovitz, A. M., & Lapidue, B. — Lapidue 판독 불명, Lapidus 등 확인 필요",
+   "detail": "Hairy tongue 관련 문헌 저자명 확인 필요"
+  },
+  {
+   "location": "page 4, 19번 문헌",
+   "issue": "Shiffman, M. A. — 저자명 판독 불명, Schiffman 등 확인 필요",
+   "detail": "oral angiomas 관련 문헌 저자명 확인 필요"
+  },
+  {
+   "location": "page 4, 참고문헌 1번",
+   "issue": "Anderson. D. — 쉼표 대신 마침표로 표기되어 있어 참고문헌 형식상 확인 필요",
+   "detail": "원문 표기인지 OCR 오류인지 확인 필요"
+  },
+  {
+   "location": "page 4, 참고문헌 목록 전체",
+   "issue": "참고문헌 번호가 1번만 제시되고 2번 이하가 보이지 않음 — 지면 절단 또는 누락 가능성",
+   "detail": "다음 청크에서 이어지는지 확인 필요"
+  },
+  {
+   "location": "page 4, 본문 마지막 문단",
+   "issue": "이상 열거한 5가지 이외에도 — 앞서 '5가지'로 정리한 기준이 본문 앞부분에 있는지 확인 필요",
+   "detail": "앞 청크에서 5가지 분류가 제시되었는지 확인 필요"
+  },
+  {
+   "location": "page 4, 18번 문헌",
+   "issue": "3.668 students — 숫자 표기에서 천 단위 구분점 사용, 원문 그대로인지 확인 필요",
+   "detail": "당시 표기 관행상 '.'을 천 단위 구분으로 썼을 가능성 있으나 확인 필요"
+  },
+  {
+   "location": "2. Ayre, W., et al. 행",
+   "issue": "번호가 2로 판독되었으나 실제는 21로 보임. Ayre 문헌의 정확한 서지정보 확인 필요",
+   "detail": "J. A. M. A. 141, 548, 1949"
+  },
+  {
+   "location": "3. Bartels, H. A. 행",
+   "issue": "Oral Surg., Oral Med. & Oral Path. 8659, 1955의 권·호·쪽수 표기 확인 필요",
+   "detail": "8:659 또는 86:59 등 가능성"
+  },
+  {
+   "location": "5. Boucher, R. 행",
+   "issue": "문장이 하이픈으로 끊겨 있음. 다음 청크에 이어지는지 확인 필요",
+   "detail": "Burning sensation of the tongue-"
+  },
+  {
+   "location": "20. Sage, R. S. 행",
+   "issue": "Arch. Otolaryng. 43:122, 1946의 쪽수 표기 확인",
+   "detail": ""
+  },
+  {
+   "location": "21. Schroff, J. 행",
+   "issue": "Rev. Gastroenterol. 2:347, 1935의 권·호·쪽수 확인",
+   "detail": ""
+  },
+  {
+   "location": "22. Tomaszewski, W. 행",
+   "issue": "Brit, Med. J. 1, No. 4698:117, 1951의 쉼표/마침표 및 호수 표기 확인",
+   "detail": ""
+  },
+  {
+   "location": "23. Woods, J. W. 행",
+   "issue": "J. A. M. A. 145:207, 1951의 쪽수 표기 확인",
+   "detail": ""
+  },
+  {
+   "location": "4. Bedford, P. D. 행",
+   "issue": "Brit. Med. J. 2:63, 1946의 쪽수 표기 확인",
+   "detail": ""
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 12.75,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T14:06:55.870485+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 70.64,
+   "usage": {
+    "prompt_tokens": 6376,
+    "completion_tokens": 9578,
+    "total_tokens": 15954
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 35.51,
+   "usage": {
+    "prompt_tokens": 3868,
+    "completion_tokens": 4013,
+    "total_tokens": 7881,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 17.86,
+   "usage": {
+    "prompt_tokens": 4525,
+    "completion_tokens": 1745,
+    "total_tokens": 6270,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 138.43,
+   "dialogue_elapsed_sec": 43.22
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1382,
+    "2": 1709,
+    "3": 1575,
+    "4": 2414
+   },
+   "ocr_page_chars": {
+    "1": 1412,
+    "2": 1746,
+    "3": 1609,
+    "4": 2466
+   },
+   "min_page_chars": 1382,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 57,
+   "audio": {
+    "narration": {
+     "duration_sec": 117.31,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 704109
+    },
+    "dialogue": {
+     "duration_sec": 188.09,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1128765
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T14:12:19+09:00"
+ }
+}
