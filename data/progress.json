@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T13:38:02+09:00",
+ "updated_at_kst": "2026-12-24T14:52:39+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -341,7 +341,7 @@
    "issue": 5,
    "month": "Nov 1971",
    "status": "in_progress",
-   "articles_done": 1,
+   "articles_done": 5,
    "articles_total": 6
   },
   {
@@ -350,8 +350,8 @@
    "volume": 8,
    "issue": 6,
    "month": "Dec 1971",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 4,
    "articles_total": 5
   },
   {
@@ -410,8 +410,8 @@
    "volume": 12,
    "issue": 1,
    "month": "Mar 1975",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 2,
    "articles_total": 18
   },
   {
@@ -12227,17 +12227,332 @@
    },
    "review_candidates_count": 62,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_5_500",
+   "year": 1971,
+   "volume": 8,
+   "issue": 5,
+   "number": "500",
+   "title": "사암(舍岩) 음양(陰陽) 오행침구학(五行針灸學)과 인류(人類)의 보건(保健)",
+   "authors": "김동필",
+   "kind": "article",
+   "pdf_filename": "35_02.pdf",
+   "pdf_url": "https://www.jkom.org/upload/35_02.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:44:33+09:00",
+   "archive_json": "data/articles/1971_8_5_500.json",
+   "audio": {
+    "narration_sec": 86.57,
+    "dialogue_sec": 210.12
+   },
+   "review_candidates_count": 58,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_5_501",
+   "year": 1971,
+   "volume": 8,
+   "issue": 5,
+   "number": "501",
+   "title": "동무공(東武公)의 일화(逸話)",
+   "authors": "박석언",
+   "kind": "article",
+   "pdf_filename": "35_03.pdf",
+   "pdf_url": "https://www.jkom.org/upload/35_03.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:48:39+09:00",
+   "archive_json": "data/articles/1971_8_5_501.json",
+   "audio": {
+    "narration_sec": 100.01,
+    "dialogue_sec": 198.82
+   },
+   "review_candidates_count": 30,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_5_502",
+   "year": 1971,
+   "volume": 8,
+   "issue": 5,
+   "number": "502",
+   "title": "동양의학적(東洋醫學的) 견지에서 비교하여 본 자율신경기능(自律神經機能)",
+   "authors": "채병윤",
+   "kind": "article",
+   "pdf_filename": "35_04.pdf",
+   "pdf_url": "https://www.jkom.org/upload/35_04.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:53:34+09:00",
+   "archive_json": "data/articles/1971_8_5_502.json",
+   "audio": {
+    "narration_sec": 111.34,
+    "dialogue_sec": 192.02
+   },
+   "review_candidates_count": 30,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_5_503",
+   "year": 1971,
+   "volume": 8,
+   "issue": 5,
+   "number": "503",
+   "title": "소아설사(小兒泄瀉)의 사상처방(四象處方)",
+   "authors": "노을선",
+   "kind": "article",
+   "pdf_filename": "35_05.pdf",
+   "pdf_url": "https://www.jkom.org/upload/35_05.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:57:17+09:00",
+   "archive_json": "data/articles/1971_8_5_503.json",
+   "audio": {
+    "narration_sec": 73.8,
+    "dialogue_sec": 178.97
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_5_504",
+   "year": 1971,
+   "volume": 8,
+   "issue": 5,
+   "number": "504",
+   "title": "대하치료(帶下治療)에 있어서 촉규(蜀葵)의 임상적(臨床的) 효과(效果)",
+   "authors": "조세형",
+   "kind": "article",
+   "pdf_filename": "35_06.pdf",
+   "pdf_url": "https://www.jkom.org/upload/35_06.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T14:06:51+09:00",
+   "archive_json": "data/articles/1971_8_5_504.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T14:06:51+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1971_8_6_505",
+   "year": 1971,
+   "volume": 8,
+   "issue": 6,
+   "number": "505",
+   "title": "한방의학에서 중요시해야 할 치과질환 -혀(舌)를 중심으로-",
+   "authors": "고진수",
+   "kind": "article",
+   "pdf_filename": "36_01.pdf",
+   "pdf_url": "https://www.jkom.org/upload/36_01.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T14:12:19+09:00",
+   "archive_json": "data/articles/1971_8_6_505.json",
+   "audio": {
+    "narration_sec": 117.31,
+    "dialogue_sec": 188.09
+   },
+   "review_candidates_count": 57,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_6_506",
+   "year": 1971,
+   "volume": 8,
+   "issue": 6,
+   "number": "506",
+   "title": "임상경험(臨床經驗)을 통하여 본 신경성(神經性) 고혈압(高血壓)에 대한 고찰(考察)",
+   "authors": "오흥근",
+   "kind": "article",
+   "pdf_filename": "36_02.pdf",
+   "pdf_url": "https://www.jkom.org/upload/36_02.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T14:19:22+09:00",
+   "archive_json": "data/articles/1971_8_6_506.json",
+   "audio": {
+    "narration_sec": 127.1,
+    "dialogue_sec": 181.68
+   },
+   "review_candidates_count": 35,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_6_507",
+   "year": 1971,
+   "volume": 8,
+   "issue": 6,
+   "number": "507",
+   "title": "암치료(癌治療)에 대한 소고(小考)",
+   "authors": "임좌빈",
+   "kind": "article",
+   "pdf_filename": "36_03.pdf",
+   "pdf_url": "https://www.jkom.org/upload/36_03.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T14:25:00+09:00",
+   "archive_json": "data/articles/1971_8_6_507.json",
+   "audio": {
+    "narration_sec": 75.5,
+    "dialogue_sec": 193.61
+   },
+   "review_candidates_count": 55,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_6_508",
+   "year": 1971,
+   "volume": 8,
+   "issue": 6,
+   "number": "508",
+   "title": "대하(帶下)치료에 있어서 촉규(蜀葵)의 임상적(臨床的) 효과(效果)(其II)",
+   "authors": "조세형",
+   "kind": "article",
+   "pdf_filename": "36_04.pdf",
+   "pdf_url": "https://www.jkom.org/upload/36_04.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T14:33:45+09:00",
+   "archive_json": "data/articles/1971_8_6_508.json",
+   "audio": {
+    "narration_sec": 91.75,
+    "dialogue_sec": 213.24
+   },
+   "review_candidates_count": 81,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_571",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "571",
+   "title": "라력에 對한 臨床的 硏究",
+   "authors": "李 珩 九",
+   "kind": "article",
+   "pdf_filename": "12_1_10.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_10.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T14:46:55+09:00",
+   "archive_json": "data/articles/1975_12_1_571.json",
+   "audio": {
+    "narration_sec": 70.22,
+    "dialogue_sec": 197.3
+   },
+   "review_candidates_count": 61,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_572",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "572",
+   "title": "舍岩陰陽五行針灸와 漢藥物의 連繫的 處方運用例 基 1,2,3,4,5",
+   "authors": "孔 泰 泳",
+   "kind": "article",
+   "pdf_filename": "12_1_9.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_9.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T14:52:39+09:00",
+   "archive_json": "data/articles/1975_12_1_572.json",
+   "audio": {
+    "narration_sec": 65.38,
+    "dialogue_sec": 190.8
+   },
+   "review_candidates_count": 98,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 12,
-  "issues_in_progress": 21,
-  "issues_todo": 168,
-  "articles_done": 330,
+  "issues_in_progress": 23,
+  "issues_todo": 166,
+  "articles_done": 340,
   "articles_text_only": 2,
-  "articles_in_progress": 21,
+  "articles_in_progress": 22,
   "articles_needs_check": 1,
-  "articles_total": 353
+  "articles_total": 364
  }
 }
