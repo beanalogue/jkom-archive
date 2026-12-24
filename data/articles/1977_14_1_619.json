@@ -1,0 +1,2525 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T20:11:05+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1977_14_1_619",
+  "number": "619",
+  "year": 1977,
+  "volume": 14,
+  "issue": 1,
+  "issue_month": "Oct 1977",
+  "title": "鍼刺戟이 白鼠 十二指腸 腸크롬, 親和細胞에 미치는 影響",
+  "authors": "盧 斗 植",
+  "journal": "대한한의학회지",
+  "pdf_filename": "14_1_13.pdf",
+  "pdf_url": "https://www.jkom.org/upload/14_1_13.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=619",
+  "pages": 5,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 397591,
+  "sha256": "7daa4b89c9246e16974c3d8bfa3239b84af1b3ddc1858e18e82123966f034609",
+  "page_count": 5,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 5,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.084,
+      "y1": 0.112,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.128,
+      "y1": 0.156,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.215,
+      "y1": 0.233,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.33,
+      "y1": 0.407,
+      "n_columns": 4
+     },
+     {
+      "band": 4,
+      "y0": 0.428,
+      "y1": 0.884,
+      "n_columns": 8
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 13.56,
+     "row_neighbors_avg": 18.64,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 17,
+   "word_count": 589
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.077,
+      "y1": 0.4,
+      "n_columns": 11
+     },
+     {
+      "band": 1,
+      "y0": 0.418,
+      "y1": 0.611,
+      "n_columns": 6
+     },
+     {
+      "band": 2,
+      "y0": 0.64,
+      "y1": 0.679,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.703,
+      "y1": 0.87,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 16.85,
+     "row_neighbors_avg": 19.37,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 21,
+   "word_count": 677
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.08,
+      "y1": 0.854,
+      "n_columns": 17
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 17.16,
+     "row_neighbors_avg": 16.9,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 19,
+   "word_count": 662
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.074,
+      "y1": 0.565,
+      "n_columns": 23
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 10.58,
+     "row_neighbors_avg": 15.97,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 25,
+   "word_count": 410
+  },
+  {
+   "page": 5,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.087,
+      "y1": 0.161,
+      "n_columns": 3
+     },
+     {
+      "band": 1,
+      "y0": 0.177,
+      "y1": 0.459,
+      "n_columns": 7
+     },
+     {
+      "band": 2,
+      "y0": 0.485,
+      "y1": 0.516,
+      "n_columns": 2
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 6.02,
+     "row_neighbors_avg": 13.66,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 15,
+   "word_count": 255
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.089,
+    0.056,
+    0.157,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "4-100"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.16,
+    0.084,
+    0.654,
+    0.112
+   ],
+   "word_count": 12,
+   "text": "鍼刺戟이 白鼠 十二指腸 腸36"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.4,
+    0.128,
+    0.773,
+    0.156
+   ],
+   "word_count": 7,
+   "text": "親和細胞에 미치는影響"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.215,
+    0.586,
+    0.233
+   ],
+   "word_count": 4,
+   "text": "盧 斗 植*"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.097,
+    0.39,
+    0.194,
+    0.407
+   ],
+   "word_count": 3,
+   "text": "I. 緒論"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.428,
+    0.469,
+    0.713
+   ],
+   "word_count": 156,
+   "text": "Enterochromaffin Cells (以下 EC Cells라 함) 에 대해서는 1890年 Nicolas 가 도마뱀의 腸管粘膜에서 辨모양의 Safranine 新和性 細胞를 發見한 以來 많은 研究가 거듭되어져 왔다. Zimmermann(1898) 1) Schmidt (1905) 2) 등은 人間的 腸管粘膜에서 chrome 新和性 細胞를 發見하였고 Ciaccio (1909) 3) 는 이 細胞가 副腎髓質細胞와 같이 Chrome 反應陽性임을 밝혀 내었다. Kull (1913, 1925) 4)5) 은 純形態學的 見地에서 Basal gekorne Zellen이라 稱하였고 Masson (1924) 6) , Hamper (1925) 7) 는 이 細胞의 銀親和性에 의하여 Argyrophile Zellen 이란 呼稱을 붙였다. Erspamer (1956) 8) 는 이 細胞가 腸管粘膜뿐만 아니라 胃, 胆管 및 碎管 其他 여러 곳에서도 存在하고 있음으로 해서 Enterochroma-\nfin Cells System이라 總稱하기에 이르렀다."
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.715,
+    0.477,
+    0.826
+   ],
+   "word_count": 55,
+   "text": "EC Cells의 機能에 對하여 近來에는 哺乳動物의 그것이 內的 泌腺이라고 간주하게끔 되었다. EC Cells의 分泌物質에 대하여 Erspamer (1952)는 determine, Page (1952) 9) 등은 serotonin 이라 命名하게 되었는데 결국 이들은 化學的으로 5-Hydroxytryptamine임이 明白하게 되었다."
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.828,
+    0.476,
+    0.884
+   ],
+   "word_count": 45,
+   "text": "EC Cells는 動物体에 外的으로 加해지는 여러 가지 條件, 즉 結縛, 火傷, 疼痛, 電手, 寒冷, 溫熱, X-ray照射 및 過敏性 shock 등에 의하여 매"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.502,
+    0.441,
+    0.887,
+    0.515
+   ],
+   "word_count": 51,
+   "text": "中國 古代로 부터 疾病治療에 널리 應用되어 온 針은 그 作用機轉에 對하여 理論的으로는 비교적 잘 記述되어 있으나 形態學的으로는 지금까지도 별반 究明되어진 것이 없는 實情이다."
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.517,
+    0.89,
+    0.63
+   ],
+   "word_count": 71,
+   "text": "따라서 著者는 이 點에 着眼, 刺針이 身体에 미치는影響을 形態學的으로 추구하는 研究의 一環으로서 各種 刺戟에 예민하게 反應하는 E C Cells이 刺針에 對하여 나타내는 一聯의 變化를 觀察하였던 바 약간의 興味있는 結果를 얻었기에 報告하는 바이다."
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.523,
+    0.65,
+    0.71,
+    0.667
+   ],
+   "word_count": 8,
+   "text": "II. 實驗材料與 方法"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.692,
+    0.892,
+    0.765
+   ],
+   "word_count": 41,
+   "text": "實驗動物로서 体重 150~180 gm의 成熟한 흰쥐를 선택하였다. 實驗前 1주일간은 室温과 飼育條件을 일정하게 하고 가급적 刺戟이 없는 環境下에서 予偏飼育하였다."
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.768,
+    0.894,
+    0.88
+   ],
+   "word_count": 90,
+   "text": "實驗動物은 對照群과 實驗群으로 區分하고 實驗群은 무리가 없도록 固定시킨 후 人体에서 任脈中의 하나인 中脘(CV 12) )에 該當하는. 곳(劍狀突起와 恥骨結合 上½지점)에 刺針을 하였다. 刺戟은 모두 매 5 分間마다 子干搗臼法으로 5 分, 15分, 30 分, 60分, 120分 240분의 6 群에 시술하였다. 이"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.459,
+    0.911,
+    0.539,
+    0.924
+   ],
+   "word_count": 3,
+   "text": "- 102 -"
+  },
+  {
+   "id": 94,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.3296,
+    0.884,
+    0.3459
+   ],
+   "word_count": 15,
+   "text": "우 敏感하게 反應할뿐만 아니라 体内의 内分泌的"
+  },
+  {
+   "id": 95,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.3474,
+    0.88,
+    0.3643
+   ],
+   "word_count": 12,
+   "text": "變調에 따라서도 顯著한 影響을 받음이 밝혀졌다."
+  },
+  {
+   "id": 96,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.3669,
+    0.884,
+    0.3821
+   ],
+   "word_count": 15,
+   "text": "Waalkes $^{12}$ Benditt (1955) $^{12}$, 澁澤 $^{13}$ 등의 過敏性"
+  },
+  {
+   "id": 15,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.796,
+    0.044,
+    0.863,
+    0.059
+   ],
+   "word_count": 1,
+   "text": "4-101"
+  },
+  {
+   "id": 16,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.065,
+    0.079,
+    0.449,
+    0.154
+   ],
+   "word_count": 40,
+   "text": "實驗動物을 가벼운 Ether 마취하에 十二指腸 近位部를 橫斷채취하고 Bouin's 液에 3日間 固定시켜 Simard and Van Compenhaut Block method 14 에 의하여 染色하였다."
+  },
+  {
+   "id": 17,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.066,
+    0.157,
+    0.452,
+    0.248
+   ],
+   "word_count": 72,
+   "text": "E C Cells 의 數는 標本中에서 任意로 10校씩 선택하여 橫斷切片內에 出現하는 E C Cells 의 總 數를 計算하고 그 平均直으로써 計數하였다. E C Cells는 細胞質內에 含有되어 있는 好銀性顆粒 量에 따라 다음의 3 型으로 分類, 觀察하였다."
+  },
+  {
+   "id": 18,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.251,
+    0.421,
+    0.266
+   ],
+   "word_count": 16,
+   "text": "A 型: 顆粒이 細胞質內에 充滿되어 있는 것."
+  },
+  {
+   "id": 19,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.27,
+    0.45,
+    0.286
+   ],
+   "word_count": 19,
+   "text": "B 型: 顆粒이 細胞質內에 中等度로 存在하는 것"
+  },
+  {
+   "id": 20,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.29,
+    0.451,
+    0.325
+   ],
+   "word_count": 24,
+   "text": "C 型: 顆粒이 細胞質內에 折半以下로 小量이 含有되어 있는 것."
+  },
+  {
+   "id": 21,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.084,
+    0.345,
+    0.204,
+    0.362
+   ],
+   "word_count": 5,
+   "text": "III. 實驗成績"
+  },
+  {
+   "id": 22,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.09,
+    0.385,
+    0.367,
+    0.401
+   ],
+   "word_count": 11,
+   "text": "1. 對照群 (Table 1, Fig 1 參照)"
+  },
+  {
+   "id": 23,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.423,
+    0.457,
+    0.497
+   ],
+   "word_count": 44,
+   "text": "正常群 十二指腸에 出現하는 E C Cells 의 數는 92.4±15.4 인데 A 型이 22.4% B 型이 41.5% C 型이 36.0%로서 B 型の 出現이 가장 많음을 觀察할 수 있었다."
+  },
+  {
+   "id": 24,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.072,
+    0.499,
+    0.46,
+    0.556
+   ],
+   "word_count": 37,
+   "text": "EC Cells 는 主로 腸腺底部, 隱窩部に 많이 散在하고 있었고 그 形態가 一般的으로 섬모부의 것은 긴 편이고 腸腺底部의 것은 낮은 원추형이었다."
+  },
+  {
+   "id": 25,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.073,
+    0.557,
+    0.46,
+    0.612
+   ],
+   "word_count": 44,
+   "text": "EC Cells의 特徵的 構造物인 好銀性顆粒은 黑色 或은 黑褐色으로 濃染되었으며 대체로 核上部에 比하여 核下部에 많이 分布하는 傾向이 있었다."
+  },
+  {
+   "id": 26,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.076,
+    0.871,
+    0.113
+   ],
+   "word_count": 27,
+   "text": "그 밖에 分泌顆粒의 溶解后 殘餘物로 看做되는 微 少한 空胞도 顆粒 사이에 엿보였다."
+  },
+  {
+   "id": 27,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.503,
+    0.128,
+    0.838,
+    0.147
+   ],
+   "word_count": 11,
+   "text": "2. 實驗群 (Table 1, Fig. 1 參照)"
+  },
+  {
+   "id": 28,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.487,
+    0.17,
+    0.875,
+    0.301
+   ],
+   "word_count": 81,
+   "text": "實驗群에서 E C Cells의 數는 對照群의 92.4±15.4에 比하여 經時的으로 서서히 減少하는 傾向을 보였다. 즉 55群에서 E C Cells의 數는 87.3±12.3이며 240分群에서는 75.1±14.0으로 減少되었다. 그러나 各 實驗群은 對照群에 比하여 뚜렷한 減少를 招未하지는 않았다. E C Cells를 各型別로 分類, 觀察하여 보면 다음과 같다."
+  },
+  {
+   "id": 29,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.303,
+    0.877,
+    0.417
+   ],
+   "word_count": 53,
+   "text": "A 型은 對照群에서 20.7±3.5인 22.4% 였는데 實驗群에서는 5分群에서 19.9±3.0인 22.8% 30分群에서 16.4±3.1인 20.1%, 240分群에서 14.8±5.1인 19.7%로서 數的으로는 약간 減少하는 듯하나 그 百分率에 있어서는, 큰 變化가 없는 듯 하였다."
+  },
+  {
+   "id": 30,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.418,
+    0.879,
+    0.512
+   ],
+   "word_count": 47,
+   "text": "B 型은 對照群에서 38.4±6.3인 41.5% 였으나 實驗群에서는 5分群에서 33.6±3.4인 38.4%, 60分群에서는 29.0±6.4인 33.6%, 240分群에서 24.6±4.8인 32.7%로서 經時的으로 漸次 百分率의 減少傾向이 뚜렷이 나타났다."
+  },
+  {
+   "id": 31,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.494,
+    0.513,
+    0.88,
+    0.588
+   ],
+   "word_count": 42,
+   "text": "C 型은 對照群에서 33.3±5.6인 36.0%였으나 實驗群에서는 .15分群에서 36.6±5.4인 43.6%, 240分群에서 35.7±4.1인 47.5%로서 經時的으로 百分率의 顯著한 增加가 觀察되었다."
+  },
+  {
+   "id": 32,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.589,
+    0.879,
+    0.607
+   ],
+   "word_count": 14,
+   "text": "以上の 것을 要約하여 보면 E C Cells의 變化에"
+  },
+  {
+   "id": 33,
+   "page": 2,
+   "category": "caption",
+   "bbox": [
+    0.095,
+    0.639,
+    0.869,
+    0.679
+   ],
+   "word_count": 17,
+   "text": "Table1. Average number (mean ± S.D) of enterochromaffin cell in the duodenum of rat after Acupuncture stimulation."
+  },
+  {
+   "id": 34,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.087,
+    0.69,
+    0.884,
+    0.878
+   ],
+   "word_count": 69,
+   "text": "| group cell Type | Control | 5 mins | 15 mins | 30 mins | 60 mins | 120 mins | 240 mins |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| A | 20.7±3.5 <br>22.4% | 19.9±3.0 <br>22.8% | 18.2±3.2 <br>21.7% | 16.4±3.1 <br>20.1% | 16.4±4.5 <br>19.0% | 16.5±4.0 <br>20.3% | 14.8±5.1 <br>19.7% |\n| B | 38.4±6.3 <br>41.5% | 33.6±3.4 <br>38.4% | 29.1±6.3 <br>34.6% | 30.9±6.0 <br>38.0% | 29.0±6.4 <br>33.6% | 28.3±4.5 <br>34.9% | 24.6±4.8 <br>32.7% |\n| C | 33.3±5.6 <br>36.0% | 33.8±5.9 <br>38.7% | 36.6±5.4 <br>43.6% | 34.6±2.9 <br>42.5% | 40.9±4.7 <br>47.4% | 36.3±4.6 <br>44.7% | 35.7±4.1 <br>47.5% |\n| Total | 92.4±15.4 | 87.3±12.3 | 83.9±14.9 | 81.3±12.0 | 86.3±15.6 | 81.1±13.1 | 75.1±14.0 |\n"
+  },
+  {
+   "id": 35,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.445,
+    0.91,
+    0.526,
+    0.924
+   ],
+   "word_count": 3,
+   "text": "- 103 -"
+  },
+  {
+   "id": 36,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.12,
+    0.055,
+    0.186,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "4-102"
+  },
+  {
+   "id": 37,
+   "page": 3,
+   "category": "caption",
+   "bbox": [
+    0.312,
+    0.08,
+    0.397,
+    0.096
+   ],
+   "word_count": 2,
+   "text": "Figure 1."
+  },
+  {
+   "id": 38,
+   "page": 3,
+   "category": "figure",
+   "bbox": [
+    0.114,
+    0.097,
+    0.507,
+    0.4
+   ],
+   "word_count": 41,
+   "text": "![image](/image/placeholder)\n- Figure Type: line\n- 이 선 그래프는 침술 시간(0~240분)에 따른 평균 EC 세포 수를 A형, B형, C형, 총 4개 계열로 나타낸다. 총계는 90에서 시작해 75로 감소하고, C형은 40에서 37로, B형은 31에서 25로, A형은 20에서 15로 각각 감소한다. C형이 가장 높은 수준을 유지하며, A형이 가장 낮은 수준을 보인다.\n- Average number of EC Cell\n90\n85\n80\n75\n70\n65\n60\n55\n50\n45\n40\n35\n30\n25\n20\n15\nTotal number\nC Type\nB Type\nA Type\n0\n5\n15\n30\n60\n120\n240 (mins)\nAcupuncture time\n| Series | 0 | 5 | 15 | 30 | 60 | 120 | 240 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Total number | 92 | 87 | 82 | 80 | 87 | 80 | 75 |\n| C Type | 40 | 32 | 38 | 35 | 36 | 36 | 37 |\n| B Type | 31 | 31 | 30 | 31 | 29 | 29 | 25 |\n| A Type | 20 | 20 | 19 | 17 | 17 | 17 | 15 |\n"
+  },
+  {
+   "id": 39,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.412,
+    0.5,
+    0.522
+   ],
+   "word_count": 76,
+   "text": "있어서 實驗群은 對照群에 比하여 그 總數에 이렇 다 할 變化가 觀察되지는 않았으나 各型別로 分類 觀察하여 볼 때 A 型은 對照群, 實驗群間에 큰 差 異가 없었고 B 型은 實驗群에서 두렴이 百分率의 減少를 보이는 反面 C 型은 顯著한 增加를 招來함 을 觀察할 수 있었다."
+  },
+  {
+   "id": 40,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.132,
+    0.567,
+    0.231,
+    0.584
+   ],
+   "word_count": 3,
+   "text": "IV. 考 按"
+  },
+  {
+   "id": 41,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.606,
+    0.5,
+    0.661
+   ],
+   "word_count": 31,
+   "text": "從來 EC Cells 의 實驗的 諸要因에 의한 數的變 動에 關하여는 各方面에서 行해진 많은 研究가 報 告되어 있다."
+  },
+  {
+   "id": 42,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.665,
+    0.502,
+    0.854
+   ],
+   "word_count": 111,
+   "text": "Cordier 09 는 모르못트에 硝酸 pilocarpine 0.001gm 을 注射하면 50 分後에 顆粒의 再生을 볼 수 있다고 하였다. Tōrō 10 는 EC Cells 가 各種動物에서 饑餓, 단백질 또는 탄수화물로써의 飼育時는 顯著 한 증가를 보이나 脂肪食으로 飼育하면 오히려 減 少된다고 하였다. 鄭 11 은 흰쥐에 염산 Adrenaline 1000倍 溶液 0.5~0.7 ml 를 전부벽 皮下에 注射하 여 EC Cells 의 顆粒이 減少됨을 관찰하였고 深 田 12 은 염산 Pilocarpine을 토끼에 注射하여 小腸 EC Cells 의 減少를 發見하였다. Udenfriend 13 는"
+  },
+  {
+   "id": 43,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.101,
+    0.922,
+    0.135
+   ],
+   "word_count": 21,
+   "text": "생쥐에 tryptophan을 投與하여 血中 serotonin濃 度의 增加 및 EC Cells가 增加하는 것을 보았다."
+  },
+  {
+   "id": 44,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.139,
+    0.922,
+    0.213
+   ],
+   "word_count": 40,
+   "text": "劉 20 는 過敏性 shock時 EC Cells 의 數가 多量 감소됨을 報告하였으며 또한 元 21 은 미주신경의 切斷으로 胃腸의 EC Cells에 급격한 減少現象이 나타남을 보았다."
+  },
+  {
+   "id": 45,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.216,
+    0.922,
+    0.25
+   ],
+   "word_count": 19,
+   "text": "이로써 本細胞는 物理, 化學的 刺戟에 對하여 에민하게 반응함을 알 수 있겠다."
+  },
+  {
+   "id": 46,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.254,
+    0.923,
+    0.407
+   ],
+   "word_count": 104,
+   "text": "著者의 흰쥐에 對한 針刺結果가, 經時的으로 관 찰한 바 A 型에 있어서는 對照群과 實驗群間에 큰 차이가 없었고 B 型은 實驗群에서 두렴이 百分率의 減少를 보이는 반면 C 型에서 시간의 흐름에 따라 顯著한 增加를 나타냈다는 것은 前述한 學者들의 藥物投與나 過敏性 Shock와는 약간 다른 것 으로 針刺戟으로 因한 形態學的 變化 내지 數的增 減이 蒸起된 것으로 思料되는 바이다."
+  },
+  {
+   "id": 47,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.557,
+    0.429,
+    0.656,
+    0.446
+   ],
+   "word_count": 3,
+   "text": "V. 結 論"
+  },
+  {
+   "id": 48,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.467,
+    0.92,
+    0.581
+   ],
+   "word_count": 72,
+   "text": "著者는 体重 150~180gm의 成熟한 흰쥐물 재로 로 하여 人体의 中院穴(CV 12 )에 該當하는 곳에 針을 삽입시키고 자극을 주어 經時的인 實驗 觀察 을 한 結果 十二指腸 近位部에서 EC Cells 의 數 的變動과 顆粒量의 變化에 對해 다음과 같은 結論 을 얻었다."
+  },
+  {
+   "id": 49,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.584,
+    0.92,
+    0.658
+   ],
+   "word_count": 43,
+   "text": "1. 十二指腸 EC Cells의 總出現數는 對照群에 서 92.4±15.4이나 留針時間 經過에 따라 점차 減少하여 240分群에서 最底值인 75.1 ±14.0으로 減少하였다."
+  },
+  {
+   "id": 50,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.662,
+    0.919,
+    0.696
+   ],
+   "word_count": 24,
+   "text": "2. A 型은 對照群과 實驗群間에 顯著한 變化를 觀察할 수 없었다."
+  },
+  {
+   "id": 51,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.7,
+    0.919,
+    0.753
+   ],
+   "word_count": 28,
+   "text": "3. B 型은 留針時間의 經過에 따라 점차 減少 하였으며 240分群에서 最底值인 32.7 %에 도달하였다."
+  },
+  {
+   "id": 52,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.758,
+    0.919,
+    0.811
+   ],
+   "word_count": 27,
+   "text": "4. C 型은 留針時間의 經過에 따라 점차 增加 하였으며 240分群에서 最高值인 47.5%에 도달하였다."
+  },
+  {
+   "id": 53,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.816,
+    0.918,
+    0.85
+   ],
+   "word_count": 13,
+   "text": "5. EC Cells의 總數에서는 커다란 變化를 볼 수 없었다."
+  },
+  {
+   "id": 54,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.475,
+    0.912,
+    0.556,
+    0.925
+   ],
+   "word_count": 3,
+   "text": "- 104 -"
+  },
+  {
+   "id": 55,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.822,
+    0.038,
+    0.89,
+    0.053
+   ],
+   "word_count": 1,
+   "text": "4-103"
+  },
+  {
+   "id": 56,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.093,
+    0.074,
+    0.204,
+    0.091
+   ],
+   "word_count": 4,
+   "text": "参考文献"
+  },
+  {
+   "id": 57,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.112,
+    0.449,
+    0.147
+   ],
+   "word_count": 11,
+   "text": "1. Zimmermann, k. W. : Arch. f. Anat., Bd. 52, 1898."
+  },
+  {
+   "id": 58,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.15,
+    0.455,
+    0.184
+   ],
+   "word_count": 12,
+   "text": "2. Schmidt, J. E. : Arch. f. Mikr. Anat., Bd. 66, 1905."
+  },
+  {
+   "id": 59,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.189,
+    0.4,
+    0.204
+   ],
+   "word_count": 10,
+   "text": "3. Ciaccio, C. : Anat. Anz., 35 : 17, 1909."
+  },
+  {
+   "id": 60,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.208,
+    0.436,
+    0.223
+   ],
+   "word_count": 11,
+   "text": "4. Kull, H. : Arch. f. Mikr. Anat., Bd. 81, 1913."
+  },
+  {
+   "id": 61,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.228,
+    0.45,
+    0.263
+   ],
+   "word_count": 11,
+   "text": "5. Kull, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925."
+  },
+  {
+   "id": 62,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.268,
+    0.416,
+    0.282
+   ],
+   "word_count": 10,
+   "text": "6. Masson, P. : Ann. d'Anat., 1 : 3, 1924."
+  },
+  {
+   "id": 63,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.287,
+    0.475,
+    0.322
+   ],
+   "word_count": 12,
+   "text": "7. Hamperl, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925."
+  },
+  {
+   "id": 64,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.327,
+    0.468,
+    0.342
+   ],
+   "word_count": 11,
+   "text": "8. Erspamer, V. : Triangle., Vol. II, No. 4, 1, 1956."
+  },
+  {
+   "id": 65,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.346,
+    0.478,
+    0.38
+   ],
+   "word_count": 13,
+   "text": "9. Erspamer, V., & Asero, B. : Nature., 169, 500 - 801, 1952."
+  },
+  {
+   "id": 66,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.385,
+    0.462,
+    0.419
+   ],
+   "word_count": 14,
+   "text": "10. Page, I. H. : J. Pharmacol. Exp. Therap., 105, 58 - 73, 1952"
+  },
+  {
+   "id": 67,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.424,
+    0.475,
+    0.499
+   ],
+   "word_count": 29,
+   "text": "11. Waalkes, T. P., H, Weissbach, J. Bozicervich, & S. Udenfriend : Serotonin and Histamine release during Anaphylaxis in the rabbit, J. of Clinical Invest., 36 : 1115, 1957."
+  },
+  {
+   "id": 69,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.076,
+    0.893,
+    0.107
+   ],
+   "word_count": 24,
+   "text": "13. 澁澤喜守雄 : セロトニン, その外科的考察. 臨外., 11 : 1, 1956."
+  },
+  {
+   "id": 70,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.112,
+    0.897,
+    0.164
+   ],
+   "word_count": 20,
+   "text": "14. Van Compenhaut, E., & Simmard, L. C. : Repeated Chorioallantoie graftings of embryo Chick tissue, Anat. Rec., Vol. 52:79, 1932."
+  },
+  {
+   "id": 71,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.169,
+    0.9,
+    0.241
+   ],
+   "word_count": 27,
+   "text": "15. Cordier, R. A. et Lison, L. : Etude Histo chemigue de la Substance Chromoargentaffine de la Cellule de Kultschitzky, Bull. Hstol. Appl., 7 : 140, 1930."
+  },
+  {
+   "id": 72,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.246,
+    0.883,
+    0.297
+   ],
+   "word_count": 18,
+   "text": "16. Törö, E. : Bedeutung und Entstehung der Zellgranula in der Darmresorption. Z. Anat., 94 : 1, 1931."
+  },
+  {
+   "id": 73,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.302,
+    0.889,
+    0.336
+   ],
+   "word_count": 32,
+   "text": "17. 鄭壹千 : 腸管에 있어서 所謂 黃色細胞의 形態學 研究 補遺, 朝鮮醫誌, 24 : 357, 1934."
+  },
+  {
+   "id": 74,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.34,
+    0.888,
+    0.393
+   ],
+   "word_count": 44,
+   "text": "18. 深田 : 腸運動 亢進時, 抑制時に於ける 小腸 Serotonin 含量と Enterochromaffine Cell の増減に就て, 日本薬理學誌, 55 : 709, 1959."
+  },
+  {
+   "id": 75,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.398,
+    0.896,
+    0.451
+   ],
+   "word_count": 22,
+   "text": "19. Udenfriend, S.: Increase in the tissue serotonin by administration of its precursor 5 - hydroxytryptophan, Fed. prec., 15 : 493, 1956."
+  },
+  {
+   "id": 76,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.455,
+    0.888,
+    0.507
+   ],
+   "word_count": 19,
+   "text": "20. 劉基善 : 과민성 쇼크가 생쥐 위장관 EC Cell 에 미치는 영향, 카둘릭의대 잡지, Vol. 15, 1968."
+  },
+  {
+   "id": 78,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.451,
+    0.908,
+    0.529,
+    0.921
+   ],
+   "word_count": 3,
+   "text": "- 105 -"
+  },
+  {
+   "id": 97,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.078,
+    0.511,
+    0.42,
+    0.5174
+   ],
+   "word_count": 10,
+   "text": "12. Denkitt, F. R., Wong, R. L., Arase, M. F."
+  },
+  {
+   "id": 98,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.5249,
+    0.46,
+    0.5554
+   ],
+   "word_count": 17,
+   "text": "Roeper, E : 5-hydroxytryptamine in mast cells, proc. soc. Exp. Biol. Med. , 90 : 303. 1955."
+  },
+  {
+   "id": 99,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.5133,
+    0.886,
+    0.5646
+   ],
+   "word_count": 25,
+   "text": "21. 元秉植 : 양측 미주신경 절단이 위장관 황색 세포에 미치는 영향에 대한 실험적 연구, 종합의학, Vol. 9, No. 2, Feb. , 1964 ."
+  },
+  {
+   "id": 79,
+   "page": 5,
+   "category": "header",
+   "bbox": [
+    0.097,
+    0.055,
+    0.167,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "4-104"
+  },
+  {
+   "id": 80,
+   "page": 5,
+   "category": "heading1",
+   "bbox": [
+    0.101,
+    0.085,
+    0.186,
+    0.1
+   ],
+   "word_count": 1,
+   "text": "Abstract"
+  },
+  {
+   "id": 81,
+   "page": 5,
+   "category": "heading1",
+   "bbox": [
+    0.154,
+    0.102,
+    0.89,
+    0.141
+   ],
+   "word_count": 17,
+   "text": "The Studies on the Effect of the Enterochromaffin Cells in the Duodenum of Rat by Acupuncture stimulation."
+  },
+  {
+   "id": 82,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.146,
+    0.625,
+    0.162
+   ],
+   "word_count": 9,
+   "text": "Du sik Ro, O. M. D., M. O. M."
+  },
+  {
+   "id": 83,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.176,
+    0.9,
+    0.251
+   ],
+   "word_count": 66,
+   "text": "In order to study the effect of Acupuncture stimulation on the Enterochromaffin cells in the duodenum of Rat, the acupuncture needles were inserted on the skin of experimental animals at the locci of superior one third between xyphoid process and symphysis pubis. Experimental group was divided 5, 15, 30, 60, 120 and 240-minutes and the stimulation was applied by the method of Ja oh Do Goo."
+  },
+  {
+   "id": 84,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.253,
+    0.9,
+    0.29
+   ],
+   "word_count": 22,
+   "text": "Section of the duodenum was fixed in Bouin's solution during 3 days and stained by Simard & van Compenhaut block silvering method."
+  },
+  {
+   "id": 85,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.1,
+    0.291,
+    0.9,
+    0.328
+   ],
+   "word_count": 29,
+   "text": "The change of the number and the morphological change of enterochromaffin cells on the duodenum was observed. The enterochromaffin cells were divided 3 Types and classified by their granularifies."
+  },
+  {
+   "id": 86,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.118,
+    0.334,
+    0.353,
+    0.348
+   ],
+   "word_count": 5,
+   "text": "The results were as follows;"
+  },
+  {
+   "id": 87,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.12,
+    0.349,
+    0.903,
+    0.404
+   ],
+   "word_count": 38,
+   "text": "1. Total number of E. C. Cells in normal group was $92.4 \\pm 15.4$. But it was decreased gradually after acupuncture stimulation with the lapse of time. The lowest value was $75.1 \\pm 14.0$ at 240 minutes."
+  },
+  {
+   "id": 88,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.12,
+    0.406,
+    0.903,
+    0.423
+   ],
+   "word_count": 16,
+   "text": "2. Great change was not observed in Atype between the experimental group and the normal group."
+  },
+  {
+   "id": 89,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.425,
+    0.903,
+    0.46
+   ],
+   "word_count": 23,
+   "text": "3. B type was decreased gradually after acupuncture stimulation with the lapse of time and reached the lowest value 32.7% at 240 minutes."
+  },
+  {
+   "id": 92,
+   "page": 5,
+   "category": "footer",
+   "bbox": [
+    0.471,
+    0.913,
+    0.552,
+    0.927
+   ],
+   "word_count": 3,
+   "text": "- 60I -"
+  },
+  {
+   "id": 93,
+   "page": 5,
+   "category": "footer",
+   "bbox": [
+    0.497,
+    0.934,
+    0.532,
+    0.95
+   ],
+   "word_count": 1,
+   "text": "106"
+  },
+  {
+   "id": 100,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.154,
+    0.4839,
+    0.472,
+    0.4989
+   ],
+   "word_count": 7,
+   "text": "the highest value 47.5% at 240 minutes."
+  },
+  {
+   "id": 101,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.4989,
+    0.927,
+    0.5197
+   ],
+   "word_count": 17,
+   "text": "5. According to the above finding, great change was not observed in the total numbers of E,C.cells."
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "**4-100**\n\n# 鍼刺戟이 白鼠 十二指腸 腸36\n\n## 親和細胞에 미치는影響\n\n盧 斗 植*\n\n### I. 緒論\n\nEnterochromaffin Cells (以下 EC Cells라 함) 에 대해서는 1890年 Nicolas 가 도마뱀의 腸管粘膜에서 辨모양의 Safranine 新和性 細胞를 發見한 以來 많은 研究가 거듭되어져 왔다. Zimmermann(1898) <sup>1)</sup> Schmidt (1905) <sup>2)</sup> 등은 人間的 腸管粘膜에서 chrome 新和性 細胞를 發見하였고 Ciaccio (1909) <sup>3)</sup> 는 이 細胞가 副腎髓質細胞와 같이 Chrome 反應陽性임을 밝혀 내었다. Kull (1913, 1925) <sup>4)5)</sup> 은 純形態學的 見地에서 Basal gekorne Zellen이라 稱하였고 Masson (1924) <sup>6)</sup> , Hamper (1925) <sup>7)</sup> 는 이 細胞의 銀親和性에 의하여 Argyrophile Zellen 이란 呼稱을 붙였다. Erspamer (1956) <sup>8)</sup> 는 이 細胞가 腸管粘膜뿐만 아니라 胃, 胆管 및 碎管 其他 여러 곳에서도 存在하고 있음으로 해서 Enterochroma-\nfin Cells System이라 總稱하기에 이르렀다.\n\nEC Cells의 機能에 對하여 近來에는 哺乳動物의 그것이 內的 泌腺이라고 간주하게끔 되었다. EC Cells의 分泌物質에 대하여 Erspamer (1952)는 determine, Page (1952) <sup>9)</sup> 등은 serotonin 이라 命名하게 되었는데 결국 이들은 化學的으로 5-Hydroxytryptamine임이 明白하게 되었다.\n\nEC Cells는 動物体에 外的으로 加해지는 여러 가지 條件, 즉 結縛, 火傷, 疼痛, 電手, 寒冷, 溫熱, X-ray照射 및 過敏性 shock 등에 의하여 매\n\n우 敏感하게 反應할뿐만 아니라 体内의 内分泌的 變調에 따라서도 顯著한 影響을 받음이 밝혀졌다. Waalkes <sup>12)</sup> Benditt (1955) <sup>12)</sup> , 澁澤 <sup>13)</sup> 등의 過敏性 shock에 對한 實驗은 過敏性 shock의 發顯이 serotonin 유리와 時間的 現象的으로 一致됨을 뒷받침해 준다.\n\n中國 古代로 부터 疾病治療에 널리 應用되어 온 針은 그 作用機轉에 對하여 理論的으로는 비교적 잘 記述되어 있으나 形態學的으로는 지금까지도 별반 究明되어진 것이 없는 實情이다.\n\n따라서 著者는 이 點에 着眼, 刺針이 身体에 미치는影響을 形態學的으로 추구하는 研究의 一環으로서 各種 刺戟에 예민하게 反應하는 E C Cells이 刺針에 對하여 나타내는 一聯의 變化를 觀察하였던 바 약간의 興味있는 結果를 얻었기에 報告하는 바이다.\n\n### II. 實驗材料與 方法\n\n實驗動物로서 体重 150~180 gm의 成熟한 흰쥐를 선택하였다. 實驗前 1주일간은 室温과 飼育條件을 일정하게 하고 가급적 刺戟이 없는 環境下에서 予偏飼育하였다.\n\n實驗動物은 對照群과 實驗群으로 區分하고 實驗群은 무리가 없도록 固定시킨 후 人体에서 任脈中의 하나인 中脘(CV <sup>12)</sup> )에 該當하는. 곳(劍狀突起와 恥骨結合 上½지점)에 刺針을 하였다. 刺戟은 모두 매 5 分間마다 子干搗臼法으로 5 分, 15分, 30 分, 60分, 120分 240분의 6 群에 시술하였다. 이\n\n- 102 -\n\n**4-101**\n\n實驗動物을 가벼운 Ether 마취하에 十二指腸 近位部를 橫斷채취하고 Bouin's 液에 3日間 固定시켜 Simard and Van Compenhaut Block method <sup>14</sup> 에 의하여 染色하였다.\n\nE C Cells 의 數는 標本中에서 任意로 10校씩 선택하여 橫斷切片內에 出現하는 E C Cells 의 總 數를 計算하고 그 平均直으로써 計數하였다. E C Cells는 細胞質內에 含有되어 있는 好銀性顆粒 量에 따라 다음의 3 型으로 分類, 觀察하였다.\n\nA 型: 顆粒이 細胞質內에 充滿되어 있는 것.\n\nB 型: 顆粒이 細胞質內에 中等度로 存在하는 것\n\nC 型: 顆粒이 細胞質內에 折半以下로 小量이 含有되어 있는 것.\n\n### III. 實驗成績\n\n#### 1. 對照群 (Table 1, Fig 1 參照)\n\n正常群 十二指腸에 出現하는 E C Cells 의 數는 92.4±15.4 인데 A 型이 22.4% B 型이 41.5% C 型이 36.0%로서 B 型の 出現이 가장 많음을 觀察할 수 있었다.\n\nEC Cells 는 主로 腸腺底部, 隱窩部に 많이 散在하고 있었고 그 形態가 一般的으로 섬모부의 것은 긴 편이고 腸腺底部의 것은 낮은 원추형이었다.\n\nEC Cells의 特徵的 構造物인 好銀性顆粒은 黑色 或은 黑褐色으로 濃染되었으며 대체로 核上部에 比하여 核下部에 많이 分布하는 傾向이 있었다.\n\n그 밖에 分泌顆粒의 溶解后 殘餘物로 看做되는 微 少한 空胞도 顆粒 사이에 엿보였다.\n\n#### 2. 實驗群 (Table 1, Fig. 1 參照)\n\n實驗群에서 E C Cells의 數는 對照群의 92.4±15.4에 比하여 經時的으로 서서히 減少하는 傾向을 보였다. 즉 55群에서 E C Cells의 數는 87.3±12.3이며 240分群에서는 75.1±14.0으로 減少되었다. 그러나 各 實驗群은 對照群에 比하여 뚜렷한 減少를 招未하지는 않았다. E C Cells를 各型別로 分類, 觀察하여 보면 다음과 같다.\n\nA 型은 對照群에서 20.7±3.5인 22.4% 였는데 實驗群에서는 5分群에서 19.9±3.0인 22.8% 30分群에서 16.4±3.1인 20.1%, 240分群에서 14.8±5.1인 19.7%로서 數的으로는 약간 減少하는 듯하나 그 百分率에 있어서는, 큰 變化가 없는 듯 하였다.\n\nB 型은 對照群에서 38.4±6.3인 41.5% 였으나 實驗群에서는 5分群에서 33.6±3.4인 38.4%, 60分群에서는 29.0±6.4인 33.6%, 240分群에서 24.6±4.8인 32.7%로서 經時的으로 漸次 百分率의 減少傾向이 뚜렷이 나타났다.\n\nC 型은 對照群에서 33.3±5.6인 36.0%였으나 實驗群에서는 .15分群에서 36.6±5.4인 43.6%, 240分群에서 35.7±4.1인 47.5%로서 經時的으로 百分率의 顯著한 增加가 觀察되었다.\n\n以上の 것을 要約하여 보면 E C Cells의 變化에\n\n**Table1. Average number (mean ± S.D) of enterochromaffin cell in the duodenum of rat after Acupuncture stimulation.**\n\n| group cell Type | Control | 5 mins | 15 mins | 30 mins | 60 mins | 120 mins | 240 mins |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| A | 20.7±3.5 <br>22.4% | 19.9±3.0 <br>22.8% | 18.2±3.2 <br>21.7% | 16.4±3.1 <br>20.1% | 16.4±4.5 <br>19.0% | 16.5±4.0 <br>20.3% | 14.8±5.1 <br>19.7% |\n| B | 38.4±6.3 <br>41.5% | 33.6±3.4 <br>38.4% | 29.1±6.3 <br>34.6% | 30.9±6.0 <br>38.0% | 29.0±6.4 <br>33.6% | 28.3±4.5 <br>34.9% | 24.6±4.8 <br>32.7% |\n| C | 33.3±5.6 <br>36.0% | 33.8±5.9 <br>38.7% | 36.6±5.4 <br>43.6% | 34.6±2.9 <br>42.5% | 40.9±4.7 <br>47.4% | 36.3±4.6 <br>44.7% | 35.7±4.1 <br>47.5% |\n| Total | 92.4±15.4 | 87.3±12.3 | 83.9±14.9 | 81.3±12.0 | 86.3±15.6 | 81.1±13.1 | 75.1±14.0 |\n\n\n- 103 -\n\n**4-102**\n\nFigure 1.\n\n![image](/image/placeholder)\n- Figure Type: line\n- 이 선 그래프는 침술 시간(0~240분)에 따른 평균 EC 세포 수를 A형, B형, C형, 총 4개 계열로 나타낸다. 총계는 90에서 시작해 75로 감소하고, C형은 40에서 37로, B형은 31에서 25로, A형은 20에서 15로 각각 감소한다. C형이 가장 높은 수준을 유지하며, A형이 가장 낮은 수준을 보인다.\n- Average number of EC Cell\n90\n85\n80\n75\n70\n65\n60\n55\n50\n45\n40\n35\n30\n25\n20\n15\nTotal number\nC Type\nB Type\nA Type\n0\n5\n15\n30\n60\n120\n240 (mins)\nAcupuncture time\n| Series | 0 | 5 | 15 | 30 | 60 | 120 | 240 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Total number | 92 | 87 | 82 | 80 | 87 | 80 | 75 |\n| C Type | 40 | 32 | 38 | 35 | 36 | 36 | 37 |\n| B Type | 31 | 31 | 30 | 31 | 29 | 29 | 25 |\n| A Type | 20 | 20 | 19 | 17 | 17 | 17 | 15 |\n\n\n있어서 實驗群은 對照群에 比하여 그 總數에 이렇 다 할 變化가 觀察되지는 않았으나 各型別로 分類 觀察하여 볼 때 A 型은 對照群, 實驗群間에 큰 差 異가 없었고 B 型은 實驗群에서 두렴이 百分率의 減少를 보이는 反面 C 型은 顯著한 增加를 招來함 을 觀察할 수 있었다.\n\n## IV. 考 按\n\n從來 EC Cells 의 實驗的 諸要因에 의한 數的變 動에 關하여는 各方面에서 行해진 많은 研究가 報 告되어 있다.\n\nCordier <sup>09</sup> 는 모르못트에 硝酸 pilocarpine 0.001gm 을 注射하면 50 分後에 顆粒의 再生을 볼 수 있다고 하였다. Tōrō <sup>10</sup> 는 EC Cells 가 各種動物에서 饑餓, 단백질 또는 탄수화물로써의 飼育時는 顯著 한 증가를 보이나 脂肪食으로 飼育하면 오히려 減 少된다고 하였다. 鄭 <sup>11</sup> 은 흰쥐에 염산 Adrenaline 1000倍 溶液 0.5~0.7 ml 를 전부벽 皮下에 注射하 여 EC Cells 의 顆粒이 減少됨을 관찰하였고 深 田 <sup>12</sup> 은 염산 Pilocarpine을 토끼에 注射하여 小腸 EC Cells 의 減少를 發見하였다. Udenfriend <sup>13</sup> 는\n\n생쥐에 tryptophan을 投與하여 血中 serotonin濃 度의 增加 및 EC Cells가 增加하는 것을 보았다.\n\n劉 <sup>20</sup> 는 過敏性 shock時 EC Cells 의 數가 多量 감소됨을 報告하였으며 또한 元 <sup>21</sup> 은 미주신경의 切斷으로 胃腸의 EC Cells에 급격한 減少現象이 나타남을 보았다.\n\n이로써 本細胞는 物理, 化學的 刺戟에 對하여 에민하게 반응함을 알 수 있겠다.\n\n著者의 흰쥐에 對한 針刺結果가, 經時的으로 관 찰한 바 A 型에 있어서는 對照群과 實驗群間에 큰 차이가 없었고 B 型은 實驗群에서 두렴이 百分率의 減少를 보이는 반면 C 型에서 시간의 흐름에 따라 顯著한 增加를 나타냈다는 것은 前述한 學者들의 藥物投與나 過敏性 Shock와는 약간 다른 것 으로 針刺戟으로 因한 形態學的 變化 내지 數的增 減이 蒸起된 것으로 思料되는 바이다.\n\n## V. 結 論\n\n著者는 体重 150~180gm의 成熟한 흰쥐물 재로 로 하여 人体의 中院穴(CV <sup>12</sup> )에 該當하는 곳에 針을 삽입시키고 자극을 주어 經時的인 實驗 觀察 을 한 結果 十二指腸 近位部에서 EC Cells 의 數 的變動과 顆粒量의 變化에 對해 다음과 같은 結論 을 얻었다.\n\n1. 十二指腸 EC Cells의 總出現數는 對照群에 서 92.4±15.4이나 留針時間 經過에 따라 점차 減少하여 240分群에서 最底值인 75.1 ±14.0으로 減少하였다.\n\n2. A 型은 對照群과 實驗群間에 顯著한 變化를 觀察할 수 없었다.\n\n3. B 型은 留針時間의 經過에 따라 점차 減少 하였으며 240分群에서 最底值인 32.7 %에 도달하였다.\n\n4. C 型은 留針時間의 經過에 따라 점차 增加 하였으며 240分群에서 最高值인 47.5%에 도달하였다.\n\n5. EC Cells의 總數에서는 커다란 變化를 볼 수 없었다.\n\n**- 104 -**\n\n4-103\n\n## 参考文献\n\n1. Zimmermann, k. W. : Arch. f. Anat., Bd. 52, 1898.\n\n2. Schmidt, J. E. : Arch. f. Mikr. Anat., Bd. 66, 1905.\n\n3. Ciaccio, C. : Anat. Anz., 35 : 17, 1909.\n\n4. Kull, H. : Arch. f. Mikr. Anat., Bd. 81, 1913.\n\n5. Kull, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925.\n\n6. Masson, P. : Ann. d'Anat., 1 : 3, 1924.\n\n7. Hamperl, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925.\n\n8. Erspamer, V. : Triangle., Vol. II, No. 4, 1, 1956.\n\n9. Erspamer, V., & Asero, B. : Nature., 169, 500 - 801, 1952.\n\n10. Page, I. H. : J. Pharmacol. Exp. Therap., 105, 58 - 73, 1952\n\n11. Waalkes, T. P., H, Weissbach, J. Bozicervich, & S. Udenfriend : Serotonin and Histamine release during Anaphylaxis in the rabbit, J. of Clinical Invest., 36 : 1115, 1957.\n\n12. Benditt, F. P., Wong, R. L., Arase, M. F. Roeper, E : 5-hydroxytryptamine in mast cells, proc. soc. Exp. Biol. Med., 90 : 303. 1955.\n\n13. 澁澤喜守雄 : セロトニン, その外科的考察. 臨外., 11 : 1, 1956.\n\n14. Van Compenhaut, E., & Simmard, L. C. : Repeated Chorioallantoie graftings of embryo Chick tissue, Anat. Rec., Vol. 52:79, 1932.\n\n15. Cordier, R. A. et Lison, L. : Etude Histo chemigue de la Substance Chromoargentaffine de la Cellule de Kultschitzky, Bull. Hstol. Appl., 7 : 140, 1930.\n\n16. Törö, E. : Bedeutung und Entstehung der Zellgranula in der Darmresorption. Z. Anat., 94 : 1, 1931.\n\n17. 鄭壹千 : 腸管에 있어서 所謂 黃色細胞의 形態學 研究 補遺, 朝鮮醫誌, 24 : 357, 1934.\n\n18. 深田 : 腸運動 亢進時, 抑制時に於ける 小腸 Serotonin 含量と Enterochromaffine Cell の増減に就て, 日本薬理學誌, 55 : 709, 1959.\n\n19. Udenfriend, S.: Increase in the tissue serotonin by administration of its precursor 5 - hydroxytryptophan, Fed. prec., 15 : 493, 1956.\n\n20. 劉基善 : 과민성 쇼크가 생쥐 위장관 EC Cell 에 미치는 영향, 카둘릭의대 잡지, Vol. 15, 1968.\n\n21. 元秉植 : 양측 미주신경 절단이 위장관 황색 세포에 미치는 영향에 대한 실험적 연구, 종합의학, Vol. 9, No. 2, Feb., 1964.\n\n- 105 -\n\n**4-104**\n\n## Abstract\n\n## The Studies on the Effect of the Enterochromaffin Cells in the Duodenum of Rat by Acupuncture stimulation.\n\nDu sik Ro, O. M. D., M. O. M.\n\nIn order to study the effect of Acupuncture stimulation on the Enterochromaffin cells in the duodenum of Rat, the acupuncture needles were inserted on the skin of experimental animals at the locci of superior one third between xyphoid process and symphysis pubis. Experimental group was divided 5, 15, 30, 60, 120 and 240-minutes and the stimulation was applied by the method of Ja oh Do Goo.\n\nSection of the duodenum was fixed in Bouin's solution during 3 days and stained by Simard & van Compenhaut block silvering method.\n\nThe change of the number and the morphological change of enterochromaffin cells on the duodenum was observed. The enterochromaffin cells were divided 3 Types and classified by their granularifies.\n\nThe results were as follows;\n\n1. Total number of E. C. Cells in normal group was $92.4 \\pm 15.4$. But it was decreased gradually after acupuncture stimulation with the lapse of time. The lowest value was $75.1 \\pm 14.0$ at 240 minutes.\n\n2. Great change was not observed in Atype between the experimental group and the normal group.\n\n3. B type was decreased gradually after acupuncture stimulation with the lapse of time and reached the lowest value 32.7% at 240 minutes.\n\n4. C type was increased gradually after acupuncture stimulation with the lapse of time and reached the highest value 47.5% at 240 minutes.\n\n5. According to the above finding, great change was not observed in the total numbers of E,C.cells.\n\n- 60I -\n\n106",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 4-100\n鍼刺戟이 白鼠 十二指腸 腸36\n親和細胞에 미치는影響\n盧 斗 植*\n우 敏感하게 反應할뿐만 아니라 体内의 内分泌的\n變調에 따라서도 顯著한 影響을 받음이 밝혀졌다.\nWaalkes $^{12}$ Benditt (1955) $^{12}$, 澁澤 $^{13}$ 등의 過敏性\nI. 緒論\nEnterochromaffin Cells (以下 EC Cells라 함) 에 대해서는 1890年 Nicolas 가 도마뱀의 腸管粘膜에서 辨모양의 Safranine 新和性 細胞를 發見한 以來 많은 研究가 거듭되어져 왔다. Zimmermann(1898) 1) Schmidt (1905) 2) 등은 人間的 腸管粘膜에서 chrome 新和性 細胞를 發見하였고 Ciaccio (1909) 3) 는 이 細胞가 副腎髓質細胞와 같이 Chrome 反應陽性임을 밝혀 내었다. Kull (1913, 1925) 4)5) 은 純形態學的 見地에서 Basal gekorne Zellen이라 稱하였고 Masson (1924) 6) , Hamper (1925) 7) 는 이 細胞의 銀親和性에 의하여 Argyrophile Zellen 이란 呼稱을 붙였다. Erspamer (1956) 8) 는 이 細胞가 腸管粘膜뿐만 아니라 胃, 胆管 및 碎管 其他 여러 곳에서도 存在하고 있음으로 해서 Enterochroma-\nfin Cells System이라 總稱하기에 이르렀다.\n中國 古代로 부터 疾病治療에 널리 應用되어 온 針은 그 作用機轉에 對하여 理論的으로는 비교적 잘 記述되어 있으나 形態學的으로는 지금까지도 별반 究明되어진 것이 없는 實情이다.\n따라서 著者는 이 點에 着眼, 刺針이 身体에 미치는影響을 形態學的으로 추구하는 研究의 一環으로서 各種 刺戟에 예민하게 反應하는 E C Cells이 刺針에 對하여 나타내는 一聯의 變化를 觀察하였던 바 약간의 興味있는 結果를 얻었기에 報告하는 바이다.\nII. 實驗材料與 方法\n實驗動物로서 体重 150~180 gm의 成熟한 흰쥐를 선택하였다. 實驗前 1주일간은 室温과 飼育條件을 일정하게 하고 가급적 刺戟이 없는 環境下에서 予偏飼育하였다.\nEC Cells의 機能에 對하여 近來에는 哺乳動物의 그것이 內的 泌腺이라고 간주하게끔 되었다. EC Cells의 分泌物質에 대하여 Erspamer (1952)는 determine, Page (1952) 9) 등은 serotonin 이라 命名하게 되었는데 결국 이들은 化學的으로 5-Hydroxytryptamine임이 明白하게 되었다.\n實驗動物은 對照群과 實驗群으로 區分하고 實驗群은 무리가 없도록 固定시킨 후 人体에서 任脈中의 하나인 中脘(CV 12) )에 該當하는. 곳(劍狀突起와 恥骨結合 上½지점)에 刺針을 하였다. 刺戟은 모두 매 5 分間마다 子干搗臼法으로 5 分, 15分, 30 分, 60分, 120分 240분의 6 群에 시술하였다. 이\nEC Cells는 動物体에 外的으로 加해지는 여러 가지 條件, 즉 結縛, 火傷, 疼痛, 電手, 寒冷, 溫熱, X-ray照射 및 過敏性 shock 등에 의하여 매\n[FOOTER] - 102 -\n\n=== page 2 ===\n[HEADER] 4-101\n그 밖에 分泌顆粒의 溶解后 殘餘物로 看做되는 微 少한 空胞도 顆粒 사이에 엿보였다.\n實驗動物을 가벼운 Ether 마취하에 十二指腸 近位部를 橫斷채취하고 Bouin's 液에 3日間 固定시켜 Simard and Van Compenhaut Block method 14 에 의하여 染色하였다.\n2. 實驗群 (Table 1, Fig. 1 參照)\nE C Cells 의 數는 標本中에서 任意로 10校씩 선택하여 橫斷切片內에 出現하는 E C Cells 의 總 數를 計算하고 그 平均直으로써 計數하였다. E C Cells는 細胞質內에 含有되어 있는 好銀性顆粒 量에 따라 다음의 3 型으로 分類, 觀察하였다.\n實驗群에서 E C Cells의 數는 對照群의 92.4±15.4에 比하여 經時的으로 서서히 減少하는 傾向을 보였다. 즉 55群에서 E C Cells의 數는 87.3±12.3이며 240分群에서는 75.1±14.0으로 減少되었다. 그러나 各 實驗群은 對照群에 比하여 뚜렷한 減少를 招未하지는 않았다. E C Cells를 各型別로 分類, 觀察하여 보면 다음과 같다.\nA 型: 顆粒이 細胞質內에 充滿되어 있는 것.\nB 型: 顆粒이 細胞質內에 中等度로 存在하는 것\nC 型: 顆粒이 細胞質內에 折半以下로 小量이 含有되어 있는 것.\nA 型은 對照群에서 20.7±3.5인 22.4% 였는데 實驗群에서는 5分群에서 19.9±3.0인 22.8% 30分群에서 16.4±3.1인 20.1%, 240分群에서 14.8±5.1인 19.7%로서 數的으로는 약간 減少하는 듯하나 그 百分率에 있어서는, 큰 變化가 없는 듯 하였다.\nIII. 實驗成績\n1. 對照群 (Table 1, Fig 1 參照)\nB 型은 對照群에서 38.4±6.3인 41.5% 였으나 實驗群에서는 5分群에서 33.6±3.4인 38.4%, 60分群에서는 29.0±6.4인 33.6%, 240分群에서 24.6±4.8인 32.7%로서 經時的으로 漸次 百分率의 減少傾向이 뚜렷이 나타났다.\n正常群 十二指腸에 出現하는 E C Cells 의 數는 92.4±15.4 인데 A 型이 22.4% B 型이 41.5% C 型이 36.0%로서 B 型の 出現이 가장 많음을 觀察할 수 있었다.\nEC Cells 는 主로 腸腺底部, 隱窩部に 많이 散在하고 있었고 그 形態가 一般的으로 섬모부의 것은 긴 편이고 腸腺底部의 것은 낮은 원추형이었다.\nC 型은 對照群에서 33.3±5.6인 36.0%였으나 實驗群에서는 .15分群에서 36.6±5.4인 43.6%, 240分群에서 35.7±4.1인 47.5%로서 經時的으로 百分率의 顯著한 增加가 觀察되었다.\nEC Cells의 特徵的 構造物인 好銀性顆粒은 黑色 或은 黑褐色으로 濃染되었으며 대체로 核上部에 比하여 核下部에 많이 分布하는 傾向이 있었다.\n以上の 것을 要約하여 보면 E C Cells의 變化에\nTable1. Average number (mean ± S.D) of enterochromaffin cell in the duodenum of rat after Acupuncture stimulation.\n| group cell Type | Control | 5 mins | 15 mins | 30 mins | 60 mins | 120 mins | 240 mins |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| A | 20.7±3.5 <br>22.4% | 19.9±3.0 <br>22.8% | 18.2±3.2 <br>21.7% | 16.4±3.1 <br>20.1% | 16.4±4.5 <br>19.0% | 16.5±4.0 <br>20.3% | 14.8±5.1 <br>19.7% |\n| B | 38.4±6.3 <br>41.5% | 33.6±3.4 <br>38.4% | 29.1±6.3 <br>34.6% | 30.9±6.0 <br>38.0% | 29.0±6.4 <br>33.6% | 28.3±4.5 <br>34.9% | 24.6±4.8 <br>32.7% |\n| C | 33.3±5.6 <br>36.0% | 33.8±5.9 <br>38.7% | 36.6±5.4 <br>43.6% | 34.6±2.9 <br>42.5% | 40.9±4.7 <br>47.4% | 36.3±4.6 <br>44.7% | 35.7±4.1 <br>47.5% |\n| Total | 92.4±15.4 | 87.3±12.3 | 83.9±14.9 | 81.3±12.0 | 86.3±15.6 | 81.1±13.1 | 75.1±14.0 |\n[FOOTER] - 103 -\n\n=== page 3 ===\n[HEADER] 4-102\nFigure 1.\n![image](/image/placeholder)\n- Figure Type: line\n- 이 선 그래프는 침술 시간(0~240분)에 따른 평균 EC 세포 수를 A형, B형, C형, 총 4개 계열로 나타낸다. 총계는 90에서 시작해 75로 감소하고, C형은 40에서 37로, B형은 31에서 25로, A형은 20에서 15로 각각 감소한다. C형이 가장 높은 수준을 유지하며, A형이 가장 낮은 수준을 보인다.\n- Average number of EC Cell\n90\n85\n80\n75\n70\n65\n60\n55\n50\n45\n40\n35\n30\n25\n20\n15\nTotal number\nC Type\nB Type\nA Type\n0\n5\n15\n30\n60\n120\n240 (mins)\nAcupuncture time\n| Series | 0 | 5 | 15 | 30 | 60 | 120 | 240 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Total number | 92 | 87 | 82 | 80 | 87 | 80 | 75 |\n| C Type | 40 | 32 | 38 | 35 | 36 | 36 | 37 |\n| B Type | 31 | 31 | 30 | 31 | 29 | 29 | 25 |\n| A Type | 20 | 20 | 19 | 17 | 17 | 17 | 15 |\n생쥐에 tryptophan을 投與하여 血中 serotonin濃 度의 增加 및 EC Cells가 增加하는 것을 보았다.\n劉 20 는 過敏性 shock時 EC Cells 의 數가 多量 감소됨을 報告하였으며 또한 元 21 은 미주신경의 切斷으로 胃腸의 EC Cells에 급격한 減少現象이 나타남을 보았다.\n이로써 本細胞는 物理, 化學的 刺戟에 對하여 에민하게 반응함을 알 수 있겠다.\n著者의 흰쥐에 對한 針刺結果가, 經時的으로 관 찰한 바 A 型에 있어서는 對照群과 實驗群間에 큰 차이가 없었고 B 型은 實驗群에서 두렴이 百分率의 減少를 보이는 반면 C 型에서 시간의 흐름에 따라 顯著한 增加를 나타냈다는 것은 前述한 學者들의 藥物投與나 過敏性 Shock와는 약간 다른 것 으로 針刺戟으로 因한 形態學的 變化 내지 數的增 減이 蒸起된 것으로 思料되는 바이다.\n있어서 實驗群은 對照群에 比하여 그 總數에 이렇 다 할 變化가 觀察되지는 않았으나 各型別로 分類 觀察하여 볼 때 A 型은 對照群, 實驗群間에 큰 差 異가 없었고 B 型은 實驗群에서 두렴이 百分率의 減少를 보이는 反面 C 型은 顯著한 增加를 招來함 을 觀察할 수 있었다.\nV. 結 論\n著者는 体重 150~180gm의 成熟한 흰쥐물 재로 로 하여 人体의 中院穴(CV 12 )에 該當하는 곳에 針을 삽입시키고 자극을 주어 經時的인 實驗 觀察 을 한 結果 十二指腸 近位部에서 EC Cells 의 數 的變動과 顆粒量의 變化에 對해 다음과 같은 結論 을 얻었다.\nIV. 考 按\n1. 十二指腸 EC Cells의 總出現數는 對照群에 서 92.4±15.4이나 留針時間 經過에 따라 점차 減少하여 240分群에서 最底值인 75.1 ±14.0으로 減少하였다.\n從來 EC Cells 의 實驗的 諸要因에 의한 數的變 動에 關하여는 各方面에서 行해진 많은 研究가 報 告되어 있다.\n2. A 型은 對照群과 實驗群間에 顯著한 變化를 觀察할 수 없었다.\nCordier 09 는 모르못트에 硝酸 pilocarpine 0.001gm 을 注射하면 50 分後에 顆粒의 再生을 볼 수 있다고 하였다. Tōrō 10 는 EC Cells 가 各種動物에서 饑餓, 단백질 또는 탄수화물로써의 飼育時는 顯著 한 증가를 보이나 脂肪食으로 飼育하면 오히려 減 少된다고 하였다. 鄭 11 은 흰쥐에 염산 Adrenaline 1000倍 溶液 0.5~0.7 ml 를 전부벽 皮下에 注射하 여 EC Cells 의 顆粒이 減少됨을 관찰하였고 深 田 12 은 염산 Pilocarpine을 토끼에 注射하여 小腸 EC Cells 의 減少를 發見하였다. Udenfriend 13 는\n3. B 型은 留針時間의 經過에 따라 점차 減少 하였으며 240分群에서 最底值인 32.7 %에 도달하였다.\n4. C 型은 留針時間의 經過에 따라 점차 增加 하였으며 240分群에서 最高值인 47.5%에 도달하였다.\n5. EC Cells의 總數에서는 커다란 變化를 볼 수 없었다.\n[FOOTER] - 104 -\n\n=== page 4 ===\n[HEADER] 4-103\n参考文献\n13. 澁澤喜守雄 : セロトニン, その外科的考察. 臨外., 11 : 1, 1956.\n1. Zimmermann, k. W. : Arch. f. Anat., Bd. 52, 1898.\n14. Van Compenhaut, E., & Simmard, L. C. : Repeated Chorioallantoie graftings of embryo Chick tissue, Anat. Rec., Vol. 52:79, 1932.\n2. Schmidt, J. E. : Arch. f. Mikr. Anat., Bd. 66, 1905.\n15. Cordier, R. A. et Lison, L. : Etude Histo chemigue de la Substance Chromoargentaffine de la Cellule de Kultschitzky, Bull. Hstol. Appl., 7 : 140, 1930.\n3. Ciaccio, C. : Anat. Anz., 35 : 17, 1909.\n4. Kull, H. : Arch. f. Mikr. Anat., Bd. 81, 1913.\n5. Kull, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925.\n16. Törö, E. : Bedeutung und Entstehung der Zellgranula in der Darmresorption. Z. Anat., 94 : 1, 1931.\n6. Masson, P. : Ann. d'Anat., 1 : 3, 1924.\n7. Hamperl, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925.\n17. 鄭壹千 : 腸管에 있어서 所謂 黃色細胞의 形態學 研究 補遺, 朝鮮醫誌, 24 : 357, 1934.\n8. Erspamer, V. : Triangle., Vol. II, No. 4, 1, 1956.\n18. 深田 : 腸運動 亢進時, 抑制時に於ける 小腸 Serotonin 含量と Enterochromaffine Cell の増減に就て, 日本薬理學誌, 55 : 709, 1959.\n9. Erspamer, V., & Asero, B. : Nature., 169, 500 - 801, 1952.\n10. Page, I. H. : J. Pharmacol. Exp. Therap., 105, 58 - 73, 1952\n19. Udenfriend, S.: Increase in the tissue serotonin by administration of its precursor 5 - hydroxytryptophan, Fed. prec., 15 : 493, 1956.\n11. Waalkes, T. P., H, Weissbach, J. Bozicervich, & S. Udenfriend : Serotonin and Histamine release during Anaphylaxis in the rabbit, J. of Clinical Invest., 36 : 1115, 1957.\n20. 劉基善 : 과민성 쇼크가 생쥐 위장관 EC Cell 에 미치는 영향, 카둘릭의대 잡지, Vol. 15, 1968.\n12. Denkitt, F. R., Wong, R. L., Arase, M. F.\n21. 元秉植 : 양측 미주신경 절단이 위장관 황색 세포에 미치는 영향에 대한 실험적 연구, 종합의학, Vol. 9, No. 2, Feb. , 1964 .\nRoeper, E : 5-hydroxytryptamine in mast cells, proc. soc. Exp. Biol. Med. , 90 : 303. 1955.\n[FOOTER] - 105 -\n\n=== page 5 ===\n[HEADER] 4-104\nAbstract\nThe Studies on the Effect of the Enterochromaffin Cells in the Duodenum of Rat by Acupuncture stimulation.\nDu sik Ro, O. M. D., M. O. M.\nIn order to study the effect of Acupuncture stimulation on the Enterochromaffin cells in the duodenum of Rat, the acupuncture needles were inserted on the skin of experimental animals at the locci of superior one third between xyphoid process and symphysis pubis. Experimental group was divided 5, 15, 30, 60, 120 and 240-minutes and the stimulation was applied by the method of Ja oh Do Goo.\nSection of the duodenum was fixed in Bouin's solution during 3 days and stained by Simard & van Compenhaut block silvering method.\nThe change of the number and the morphological change of enterochromaffin cells on the duodenum was observed. The enterochromaffin cells were divided 3 Types and classified by their granularifies.\nThe results were as follows;\n1. Total number of E. C. Cells in normal group was $92.4 \\pm 15.4$. But it was decreased gradually after acupuncture stimulation with the lapse of time. The lowest value was $75.1 \\pm 14.0$ at 240 minutes.\n2. Great change was not observed in Atype between the experimental group and the normal group.\n3. B type was decreased gradually after acupuncture stimulation with the lapse of time and reached the lowest value 32.7% at 240 minutes.\nthe highest value 47.5% at 240 minutes.\n5. According to the above finding, great change was not observed in the total numbers of E,C.cells.\n[FOOTER] - 60I -\n[FOOTER] 106",
+  "restored_original": "鍼刺戟이 白鼠 十二指腸 腸크롬,\n親和細胞에 미치는影響\n盧 斗 植*\n우 敏感하게 反應할뿐만 아니라 体内의 内分泌的\n變調에 따라서도 顯著한 影響을 받음이 밝혀졌다.\nWaalkes¹² Benditt (1955)¹², 澁澤¹³ 등의 過敏性\nI. 緒論\nEnterochromaffin Cells (以下 EC Cells라 함) 에 대해서는 1890年 Nicolas 가 도마뱀의 腸管粘膜에서 辨모양의 Safranine 新和性 細胞를 發見한 以來 많은 研究가 거듭되어져 왔다. Zimmermann(1898) 1) Schmidt (1905) 2) 등은 人間的 腸管粘膜에서 chrome 新和性 細胞를 發見하였고 Ciaccio (1909) 3) 는 이 細胞가 副腎髓質細胞와 같이 Chrome 反應陽性임을 밝혀 내었다. Kull (1913, 1925) 4)5) 은 純形態學的 見地에서 Basal gekorne Zellen이라 稱하였고 Masson (1924) 6) , Hamper (1925) 7) 는 이 細胞의 銀親和性에 의하여 Argyrophile Zellen 이란 呼稱을 붙였다. Erspamer (1956) 8) 는 이 細胞가 腸管粘膜뿐만 아니라 胃, 胆管 및 碎管 其他 여러 곳에서도 存在하고 있음으로 해서 Enterochroma-\nfin Cells System이라 總稱하기에 이르렀다.\n中國 古代로 부터 疾病治療에 널리 應用되어 온 針은 그 作用機轉에 對하여 理論的으로는 비교적 잘 記述되어 있으나 形態學的으로는 지금까지도 별반 究明되어진 것이 없는 實情이다.\n따라서 著者는 이 點에 着眼, 刺針이 身体에 미치는影響을 形態學的으로 추구하는 研究의 一環으로서 各種 刺戟에 예민하게 反應하는 E C Cells이 刺針에 對하여 나타내는 一聯의 變化를 觀察하였던 바 약간의 興味있는 結果를 얻었기에 報告하는 바이다.\nII. 實驗材料與 方法\n實驗動物로서 体重 150~180 gm의 成熟한 흰쥐를 선택하였다. 實驗前 1주일간은 室温과 飼育條件을 일정하게 하고 가급적 刺戟이 없는 環境下에서 予偏飼育하였다.\nEC Cells의 機能에 對하여 近來에는 哺乳動物의 그것이 內的 泌腺이라고 간주하게끔 되었다. EC Cells의 分泌物質에 대하여 Erspamer (1952)는 determine, Page (1952) 9) 등은 serotonin 이라 命名하게 되었는데 결국 이들은 化學的으로 5-Hydroxytryptamine임이 明白하게 되었다.\n實驗動物은 對照群과 實驗群으로 區分하고 實驗群은 무리가 없도록 固定시킨 후 人体에서 任脈中의 하나인 中脘(CV 12) )에 該當하는. 곳(劍狀突起와 恥骨結合 上½지점)에 刺針을 하였다. 刺戟은 모두 매 5 分間마다 子干搗臼法으로 5 分, 15分, 30 分, 60分, 120分 240분의 6 群에 시술하였다. 이\nEC Cells는 動物体에 外的으로 加해지는 여러 가지 條件, 즉 結縛, 火傷, 疼痛, 電手, 寒冷, 溫熱, X-ray照射 및 過敏性 shock 등에 의하여 매\n\n그 밖에 分泌顆粒의 溶解後 殘餘物로 看做되는 微少한 空胞도 顆粒 사이에 엿보였다.\n實驗動物을 가벼운 Ether 마취하에 十二指腸 近位部를 橫斷채취하고 Bouin's 液에 3日間 固定시켜 Simard and Van Compenhaut Block method 14 에 의하여 染色하였다.\n2. 實驗群 (Table 1, Fig. 1 參照)\nE C Cells 의 數는 標本中에서 任意로 10校씩 선택하여 橫斷切片內에 出現하는 E C Cells 의 總 數를 計算하고 그 平均値로써 計數하였다. E C Cells는 細胞質內에 含有되어 있는 好銀性顆粒 量에 따라 다음의 3 型으로 分類, 觀察하였다.\n實驗群에서 E C Cells의 數는 對照群의 92.4±15.4에 比하여 經時的으로 서서히 減少하는 傾向을 보였다. 즉 5分群에서 E C Cells의 數는 87.3±12.3이며 240分群에서는 75.1±14.0으로 減少되었다. 그러나 各 實驗群은 對照群에 比하여 뚜렷한 減少를 招來하지는 않았다. E C Cells를 各型別로 分類, 觀察하여 보면 다음과 같다.\nA 型: 顆粒이 細胞質內에 充滿되어 있는 것.\nB 型: 顆粒이 細胞質內에 中等度로 存在하는 것\nC 型: 顆粒이 細胞質內에 折半以下로 小量이 含有되어 있는 것.\nA 型은 對照群에서 20.7±3.5인 22.4% 였는데 實驗群에서는 5分群에서 19.9±3.0인 22.8% 30分群에서 16.4±3.1인 20.1%, 240分群에서 14.8±5.1인 19.7%로서 數的으로는 약간 減少하는 듯하나 그 百分率에 있어서는, 큰 變化가 없는 듯 하였다.\nIII. 實驗成績\n1. 對照群 (Table 1, Fig 1 參照)\nB 型은 對照群에서 38.4±6.3인 41.5% 였으나 實驗群에서는 5分群에서 33.6±3.4인 38.4%, 60分群에서는 29.0±6.4인 33.6%, 240分群에서 24.6±4.8인 32.7%로서 經時的으로 漸次 百分率의 減少傾向이 뚜렷이 나타났다.\n正常群 十二指腸에 出現하는 E C Cells 의 數는 92.4±15.4 인데 A 型이 22.4% B 型이 41.5% C 型이 36.0%로서 B 型의 出現이 가장 많음을 觀察할 수 있었다.\nEC Cells 는 主로 腸腺底部, 隱窩部에 많이 散在하고 있었고 그 形態가 一般的으로 섬모부의 것은 긴 편이고 腸腺底部의 것은 낮은 원추형이었다.\nC 型은 對照群에서 33.3±5.6인 36.0%였으나 實驗群에서는 15分群에서 36.6±5.4인 43.6%, 240分群에서 35.7±4.1인 47.5%로서 經時的으로 百分率의 顯著한 增加가 觀察되었다.\nEC Cells의 特徵的 構造物인 好銀性顆粒은 黑色 或은 黑褐色으로 濃染되었으며 대체로 核上部에 比하여 核下部에 많이 分布하는 傾向이 있었다.\n以上の 것을 要約하여 보면 E C Cells의 變化에\nTable1. Average number (mean ± S.D) of enterochromaffin cell in the duodenum of rat after Acupuncture stimulation.\n| group cell Type | Control | 5 mins | 15 mins | 30 mins | 60 mins | 120 mins | 240 mins |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| A | 20.7±3.5 <br>22.4% | 19.9±3.0 <br>22.8% | 18.2±3.2 <br>21.7% | 16.4±3.1 <br>20.1% | 16.4±4.5 <br>19.0% | 16.5±4.0 <br>20.3% | 14.8±5.1 <br>19.7% |\n| B | 38.4±6.3 <br>41.5% | 33.6±3.4 <br>38.4% | 29.1±6.3 <br>34.6% | 30.9±6.0 <br>38.0% | 29.0±6.4 <br>33.6% | 28.3±4.5 <br>34.9% | 24.6±4.8 <br>32.7% |\n| C | 33.3±5.6 <br>36.0% | 33.8±5.9 <br>38.7% | 36.6±5.4 <br>43.6% | 34.6±2.9 <br>42.5% | 40.9±4.7 <br>47.4% | 36.3±4.6 <br>44.7% | 35.7±4.1 <br>47.5% |\n| Total | 92.4±15.4 | 87.3±12.3 | 83.9±14.9 | 81.3±12.0 | 86.3±15.6 | 81.1±13.1 | 75.1±14.0 |\n- 103 -\n\nFigure 1.\n![image](/image/placeholder)\n- Figure Type: line\n- 이 선 그래프는 침술 시간(0~240분)에 따른 평균 EC 세포 수를 A형, B형, C형, 총 4개 계열로 나타낸다. 총계는 90에서 시작해 75로 감소하고, C형은 40에서 37로, B형은 31에서 25로, A형은 20에서 15로 각각 감소한다. C형이 가장 높은 수준을 유지하며, A형이 가장 낮은 수준을 보인다.\n- Average number of EC Cell\n90\n85\n80\n75\n70\n65\n60\n55\n50\n45\n40\n35\n30\n25\n20\n15\nTotal number\nC Type\nB Type\nA Type\n0\n5\n15\n30\n60\n120\n240 (mins)\nAcupuncture time\n| Series | 0 | 5 | 15 | 30 | 60 | 120 | 240 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Total number | 92 | 87 | 82 | 80 | 87 | 80 | 75 |\n| C Type | 40 | 32 | 38 | 35 | 36 | 36 | 37 |\n| B Type | 31 | 31 | 30 | 31 | 29 | 29 | 25 |\n| A Type | 20 | 20 | 19 | 17 | 17 | 17 | 15 |\n생쥐에 tryptophan을 投與하여 血中 serotonin濃 度의 增加 및 EC Cells가 增加하는 것을 보았다.\n劉 20 는 過敏性 shock時 EC Cells 의 數가 多量 감소됨을 報告하였으며 또한 元 21 은 미주신경의 切斷으로 胃腸의 EC Cells에 급격한 減少現象이 나타남을 보았다.\n이로써 本細胞는 物理, 化學的 刺戟에 對하여 에민하게 반응함을 알 수 있겠다.\n著者의 흰쥐에 對한 針刺結果가, 經時的으로 관 찰한 바 A 型에 있어서는 對照群과 實驗群間에 큰 차이가 없었고 B 型은 實驗群에서 두렴이 百分率의 減少를 보이는 반면 C 型에서 시간의 흐름에 따라 顯著한 增加를 나타냈다는 것은 前述한 學者들의 藥物投與나 過敏性 Shock와는 약간 다른 것 으로 針刺戟으로 因한 形態學的 變化 내지 數的增 減이 蒸起된 것으로 思料되는 바이다.\n있어서 實驗群은 對照群에 比하여 그 總數에 이렇 다 할 變化가 觀察되지는 않았으나 各型別로 分類 觀察하여 볼 때 A 型은 對照群, 實驗群間에 큰 差 異가 없었고 B 型은 實驗群에서 두렴이 百分率의 減少를 보이는 反面 C 型은 顯著한 增加를 招來함 을 觀察할 수 있었다.\nV. 結 論\n著者는 体重 150~180gm의 成熟한 흰쥐물 재로 로 하여 人体의 中院穴(CV 12 )에 該當하는 곳에 針을 삽입시키고 자극을 주어 經時的인 實驗 觀察 을 한 結果 十二指腸 近位部에서 EC Cells 의 數 的變動과 顆粒量의 變化에 對해 다음과 같은 結論 을 얻었다.\nIV. 考 按\n1. 十二指腸 EC Cells의 總出現數는 對照群에 서 92.4±15.4이나 留針時間 經過에 따라 점차 減少하여 240分群에서 最底值인 75.1 ±14.0으로 減少하였다.\n從來 EC Cells 의 實驗的 諸要因에 의한 數的變 動에 關하여는 各方面에서 行해진 많은 研究가 報 告되어 있다.\n2. A 型은 對照群과 實驗群間에 顯著한 變化를 觀察할 수 없었다.\nCordier 09 는 모르못트에 硝酸 pilocarpine 0.001gm 을 注射하면 50 分後에 顆粒의 再生을 볼 수 있다고 하였다. Tōrō 10 는 EC Cells 가 各種動物에서 饑餓, 단백질 또는 탄수화물로써의 飼育時는 顯著 한 증가를 보이나 脂肪食으로 飼育하면 오히려 減 少된다고 하였다. 鄭 11 은 흰쥐에 염산 Adrenaline 1000倍 溶液 0.5~0.7 ml 를 전부벽 皮下에 注射하 여 EC Cells 의 顆粒이 減少됨을 관찰하였고 深 田 12 은 염산 Pilocarpine을 토끼에 注射하여 小腸 EC Cells 의 減少를 發見하였다. Udenfriend 13 는\n3. B 型은 留針時間의 經過에 따라 점차 減少 하였으며 240分群에서 最底值인 32.7 %에 도달하였다.\n4. C 型은 留針時間의 經過에 따라 점차 增加 하였으며 240分群에서 最高值인 47.5%에 도달하였다.\n5. EC Cells의 總數에서는 커다란 變化를 볼 수 없었다.\n\n參考文獻\n13. 澁澤喜守雄 : セロトニン, その外科的考察. 臨外., 11 : 1, 1956.\n1. Zimmermann, k. W. : Arch. f. Anat., Bd. 52, 1898.\n14. Van Compenhaut, E., & Simmard, L. C. : Repeated Chorioallantoic graftings of embryo Chick tissue, Anat. Rec., Vol. 52:79, 1932.\n2. Schmidt, J. E. : Arch. f. Mikr. Anat., Bd. 66, 1905.\n15. Cordier, R. A. et Lison, L. : Etude Histochimique de la Substance Chromoargentaffine de la Cellule de Kultschitzky, Bull. Histol. Appl., 7 : 140, 1930.\n3. Ciaccio, C. : Anat. Anz., 35 : 17, 1909.\n4. Kull, H. : Arch. f. Mikr. Anat., Bd. 81, 1913.\n5. Kull, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925.\n16. Törö, E. : Bedeutung und Entstehung der Zellgranula in der Darmresorption. Z. Anat., 94 : 1, 1931.\n6. Masson, P. : Ann. d'Anat., 1 : 3, 1924.\n7. Hamperl, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925.\n17. 鄭壹千 : 腸管에 있어서 所謂 黃色細胞의 形態學 研究 補遺, 朝鮮醫誌, 24 : 357, 1934.\n8. Erspamer, V. : Triangle., Vol. II, No. 4, 1, 1956.\n18. 深田 : 腸運動 亢進時, 抑制時에 있어서의 小腸 Serotonin 含量과 Enterochromaffin Cell 의 增減에 대하여, 日本藥理學誌, 55 : 709, 1959.\n9. Erspamer, V., & Asero, B. : Nature., 169, 500 - 801, 1952.\n10. Page, I. H. : J. Pharmacol. Exp. Therap., 105, 58 - 73, 1952\n19. Udenfriend, S.: Increase in the tissue serotonin by administration of its precursor 5 - hydroxytryptophan, Fed. Proc., 15 : 493, 1956.\n11. Waalkes, T. P., H. Weissbach, J. Bozicervich, & S. Udenfriend : Serotonin and Histamine release during Anaphylaxis in the rabbit, J. of Clinical Invest., 36 : 1115, 1957.\n20. 劉基善 : 과민성 쇼크가 생쥐 위장관 EC Cell 에 미치는 영향, 카톨릭의대 잡지, Vol. 15, 1968.\n12. Denkitt, F. R., Wong, R. L., Arase, M. F.\n21. 元秉植 : 양측 미주신경 절단이 위장관 황색 세포에 미치는 영향에 대한 실험적 연구, 종합의학, Vol. 9, No. 2, Feb. , 1964 .\nRoeper, E : 5-hydroxytryptamine in mast cells, Proc. Soc. Exp. Biol. Med., 90 : 303, 1955.\n\nAbstract\nThe Studies on the Effect of the Enterochromaffin Cells in the Duodenum of Rat by Acupuncture stimulation.\nDu sik Ro, O. M. D., M. O. M.\nIn order to study the effect of Acupuncture stimulation on the Enterochromaffin cells in the duodenum of Rat, the acupuncture needles were inserted on the skin of experimental animals at the locci of superior one third between xyphoid process and symphysis pubis. Experimental group was divided 5, 15, 30, 60, 120 and 240-minutes and the stimulation was applied by the method of Ja oh Do Goo.\nSection of the duodenum was fixed in Bouin's solution during 3 days and stained by Simard & van Compenhaut block silvering method.\nThe change of the number and the morphological change of enterochromaffin cells on the duodenum was observed. The enterochromaffin cells were divided 3 Types and classified by their granularifies.\nThe results were as follows;\n1. Total number of E. C. Cells in normal group was $92.4 \\pm 15.4$. But it was decreased gradually after acupuncture stimulation with the lapse of time. The lowest value was $75.1 \\pm 14.0$ at 240 minutes.\n2. Great change was not observed in Atype between the experimental group and the normal group.\n3. B type was decreased gradually after acupuncture stimulation with the lapse of time and reached the lowest value 32.7% at 240 minutes.\nthe highest value 47.5% at 240 minutes.\n5. According to the above finding, great change was not observed in the total numbers of E,C.cells.",
+  "modern_translation": "침 자극이 흰쥐 십이지장 장크롬친화세포에 미치는 영향\n노두식*\n\n체내 내분비적 변조에 따라 민감하게 반응할 뿐만 아니라 현저한 영향을 받음이 밝혀졌다.\nWaalkes¹², Benditt (1955)¹², 시부사와¹³ 등의 과민성\n\nI. 서론\n장크롬친화세포(이하 EC 세포라 함)에 대해서는 1890년 Nicolas가 도마뱀의 장관 점막에서 변 모양의 Safranine 친화성 세포를 발견한 이래 많은 연구가 거듭되어져 왔다. Zimmermann(1898) 1), Schmidt (1905) 2) 등은 인간의 장관 점막에서 크롬 친화성 세포를 발견하였고 Ciaccio (1909) 3)은 이 세포가 부신수질세포와 같이 크롬 반응 양성임을 밝혀 내었다. Kull (1913, 1925) 4)5)는 순수형태학적 견지에서 Basal gekorne Zellen이라 칭하였고 Masson (1924) 6), Hamperl (1925) 7)은 이 세포의 은친화성에 의하여 Argyrophile Zellen이란 호칭을 붙였다. Erspamer (1956) 8)은 이 세포가 장관 점막뿐만 아니라 위, 담관 및 췌관 기타 여러 곳에서도 존재하고 있음으로 해서 장크롬친화세포계(Enterochromaffin Cells System)라 총칭하기에 이르렀다.\n\n중국 고대부터 질병 치료에 널리 응용되어 온 침은 그 작용 기전에 대하여 이론적으로는 비교적 잘 기술되어 있으나 형태학적으로는 지금까지도 별반 규명된 것이 없는 실정이다.\n\n따라서 저자는 이 점에 착안, 자침이 신체에 미치는 영향을 형태학적으로 추구하는 연구의 일환으로서 각종 자극에 예민하게 반응하는 EC 세포가 자침에 대하여 나타내는 일련의 변화를 관찰하였던 바 약간의 흥미로운 결과를 얻었기에 보고하는 바이다.\n\nII. 실험 재료와 방법\n실험 동물로서 체중 150~180 gm의 성숙한 흰쥐를 선택하였다. 실험 전 1주일간은 실온과 사육 조건을 일정하게 하고 가급적 자극이 없는 환경하에서 예비 사육하였다.\n\nEC 세포의 기능에 대하여 근래에는 포유동물의 그것이 내적 분비선이라고 간주하게끔 되었다. EC 세포의 분비 물질에 대하여 Erspamer (1952)는 determine, Page (1952) 9) 등은 serotonin이라 명명하게 되었는데 결국 이들은 화학적으로 5-Hydroxytryptamine임이 명백하게 되었다.\n\n실험 동물은 대조군과 실험군으로 구분하고 실험군은 무리가 없도록 고정시킨 후 인체에서 임맥 중의 하나인 중완(CV 12)에 해당하는 곳(검상돌기와 치골 결합 상 1/2 지점)에 자침을 하였다. 자극은 모두 매 5분마다 자오도구법(子干搗臼法)으로 5분, 15분, 30분, 60분, 120분, 240분의 6군에 시술하였다. 이\n\nEC 세포는 동물체에 외적으로 가해지는 여러 가지 조건, 즉 결박, 화상, 동통, 전류, 한랭, 온열, X-ray 조사 및 과민성 쇼크 등에 의하여 매\n\n그 밖에 분비 과립의 용해 후 잔류물로 간주되는 미세한 공포도 과립 사이에 엿보였다.\n\n실험 동물을 가벼운 Ether 마취하에 십이지장 근위부를 횡단 채취하고 Bouin's 액에 3일간 고정시켜 Simard and Van Compenhaut Block method 14에 의하여 염색하였다.\n\n2. 실험군 (Table 1, Fig. 1 참조)\nEC 세포의 수는 표본 중에서 임의로 10교(校)씩 선택하여 횡단 절편 내에 출현하는 EC 세포의 총 수를 계산하고 그 평균값으로써 계수하였다. EC 세포는 세포질 내에 함유되어 있는 호은성(好銀性) 과립량에 따라 다음의 3형으로 분류, 관찰하였다.\n\n실험군에서 EC 세포의 수는 대조군의 92.4±15.4에 비하여 경시적으로 서서히 감소하는 경향을 보였다. 즉 5분군에서 EC 세포의 수는 87.3±12.3이며 240분군에서는 75.1±14.0으로 감소되었다. 그러나 각 실험군은 대조군에 비하여 뚜렷한 감소를 초래하지는 않았다. EC 세포를 각 유형별로 분류, 관찰하여 보면 다음과 같다.\n\nA형: 과립이 세포질 내에 충만되어 있는 것.\nB형: 과립이 세포질 내에 중등도로 존재하는 것\nC형: 과립이 세포질 내에 절반 이하로 소량 함유되어 있는 것.\n\nA형은 대조군에서 20.7±3.5인 22.4%였는데 실험군에서는 5분군에서 19.9±3.0인 22.8%, 30분군에서 16.4±3.1인 20.1%, 240분군에서 14.8±5.1인 19.7%로서 수적으로는 약간 감소하는 듯하나 그 백분율에 있어서는 큰 변화가 없는 듯 하였다.\n\nIII. 실험 성적\n1. 대조군 (Table 1, Fig 1 참조)\n\nB형은 대조군에서 38.4±6.3인 41.5%였으나 실험군에서는 5분군에서 33.6±3.4인 38.4%, 60분군에서는 29.0±6.4인 33.6%, 240분군에서 24.6±4.8인 32.7%로서 경시적으로 점차 백분율의 감소 경향이 뚜렷이 나타났다.\n\n정상군 십이지장에 출현하는 EC 세포의 수는 92.4±15.4인데 A형이 22.4%, B형이 41.5%, C형이 36.0%로서 B형의 출현이 가장 많음을 관찰할 수 있었다.\n\nEC 세포는 주로 장선(腸腺) 저부, 은와부(隱窩部)에 많이 산재해 있었고 그 형태가 일반적으로 섬모부의 것은 긴 편이고 장선 저부의 것은 낮은 원추형이었다.\n\nC형은 대조군에서 33.3±5.6인 36.0%였으나 실험군에서는 15분군에서 36.6±5.4인 43.6%, 240분군에서 35.7±4.1인 47.5%로서 경시적으로 백분율의 현저한 증가가 관찰되었다.\n\nEC 세포의 특징적 구조물인 호은성 과립은 흑색 혹은 흑갈색으로 농염되었으며 대체로 핵 상부에 비하여 핵 하부에 많이 분포하는 경향이 있었다.\n\n이상의 것을 요약하여 보면 EC 세포의 변화에\n\nTable1. Average number (mean ± S.D) of enterochromaffin cell in the duodenum of rat after Acupuncture stimulation.\n| group cell Type | Control | 5 mins | 15 mins | 30 mins | 60 mins | 120 mins | 240 mins |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| A | 20.7±3.5 <br>22.4% | 19.9±3.0 <br>22.8% | 18.2±3.2 <br>21.7% | 16.4±3.1 <br>20.1% | 16.4±4.5 <br>19.0% | 16.5±4.0 <br>20.3% | 14.8±5.1 <br>19.7% |\n| B | 38.4±6.3 <br>41.5% | 33.6±3.4 <br>38.4% | 29.1±6.3 <br>34.6% | 30.9±6.0 <br>38.0% | 29.0±6.4 <br>33.6% | 28.3±4.5 <br>34.9% | 24.6±4.8 <br>32.7% |\n| C | 33.3±5.6 <br>36.0% | 33.8±5.9 <br>38.7% | 36.6±5.4 <br>43.6% | 34.6±2.9 <br>42.5% | 40.9±4.7 <br>47.4% | 36.3±4.6 <br>44.7% | 35.7±4.1 <br>47.5% |\n| Total | 92.4±15.4 | 87.3±12.3 | 83.9±14.9 | 81.3±12.0 | 86.3±15.6 | 81.1±13.1 | 75.1±14.0 |\n- 103 -\n\nFigure 1.\n![image](/image/placeholder)\n- Figure Type: line\n- 이 선 그래프는 침술 시간(0~240분)에 따른 평균 EC 세포 수를 A형, B형, C형, 총 4개 계열로 나타낸다. 총계는 90에서 시작해 75로 감소하고, C형은 40에서 37로, B형은 31에서 25로, A형은 20에서 15로 각각 감소한다. C형이 가장 높은 수준을 유지하며, A형이 가장 낮은 수준을 보인다.\n- Average number of EC Cell\n90\n85\n80\n75\n70\n65\n60\n55\n50\n45\n40\n35\n30\n25\n20\n15\nTotal number\nC Type\nB Type\nA Type\n0\n5\n15\n30\n60\n120\n240 (mins)\nAcupuncture time\n| Series | 0 | 5 | 15 | 30 | 60 | 120 | 240 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Total number | 92 | 87 | 82 | 80 | 87 | 80 | 75 |\n| C Type | 40 | 32 | 38 | 35 | 36 | 36 | 37 |\n| B Type | 31 | 31 | 30 | 31 | 29 | 29 | 25 |\n| A Type | 20 | 20 | 19 | 17 | 17 | 17 | 15 |\n\n생쥐에 tryptophan을 투여하여 혈중 serotonin 농도의 증가 및 EC 세포가 증가하는 것을 보았다.\n\n유(劉) 20은 과민성 shock시 EC 세포의 수가 다량 감소됨을 보고하였으며 또한 원(元) 21은 미주신경의 절단으로 위장의 EC 세포에 급격한 감소 현상이 나타남을 보았다.\n\n이로써 본 세포는 물리, 화학적 자극에 대하여 예민하게 반응함을 알 수 있겠다.\n\n저자의 흰쥐에 대한 침자 결과가, 경시적으로 관찰한 바 A형에 있어서는 대조군과 실험군 간에 큰 차이가 없었고 B형은 실험군에서 두렷이 백분율의 감소를 보이는 반면 C형에서 시간의 흐름에 따라 현저한 증가를 나타냈다는 것은 전술한 학자들의 약물 투여나 과민성 Shock와는 약간 다른 것으로 침 자극으로 인한 형태학적 변화 내지 수적 증감이 야기된 것으로 사료되는 바이다.\n\n있어서 실험군은 대조군에 비하여 그 총수에 이렇다 할 변화가 관찰되지는 않았으나 각 유형별로 분류 관찰하여 볼 때 A형은 대조군, 실험군 간에 큰 차이가 없었고 B형은 실험군에서 두렷이 백분율의 감소를 보이는 반면 C형은 현저한 증가를 초래함을 관찰할 수 있었다.\n\nV. 결론\n저자는 체중 150~180gm의 성숙한 흰쥐를 재료로 하여 인체의 중완혈(CV 12)에 해당하는 곳에 침을 삽입시키고 자극을 주어 경시적인 실험 관찰을 한 결과 십이지장 근위부에서 EC 세포의 수적 변동과 과립량의 변화에 대해 다음과 같은 결론을 얻었다.\n\nIV. 고반(考按)\n1. 십이지장 EC 세포의 총 출현 수는 대조군에서 92.4±15.4이나 유침 시간 경과에 따라 점차 감소하여 240분군에서 최저치인 75.1±14.0으로 감소하였다.\n\n종래 EC 세포의 실험적 제반 요인에 의한 수적 변동에 관하여는 각 방면에서 행해진 많은 연구가 보고되어 있다.\n\n2. A형은 대조군과 실험군 간에 현저한 변화를 관찰할 수 없었다.\n\nCordier 09는 모르모트에 질산 pilocarpine 0.001gm을 주사하면 50분 후에 과립의 재생을 볼 수 있다고 하였다. Törö 10은 EC 세포가 각종 동물에서 기아, 단백질 또는 탄수화물로써의 사육시는 현저한 증가를 보이나 지방식으로 사육하면 오히려 감소된다고 하였다. 정(鄭) 11은 흰쥐에 염산 Adrenaline 1000배 용액 0.5~0.7 ml를 전부벽 피하에 주사하여 EC 세포의 과립이 감소됨을 관찰하였고 심전(深田) 12은 염산 Pilocarpine을 토끼에 주사하여 소장 EC 세포의 감소를 발견하였다. Udenfriend 13은\n\n3. B형은 유침 시간의 경과에 따라 점차 감소하였으며 240분군에서 최저치인 32.7%에 도달하였다.\n\n4. C형은 유침 시간의 경과에 따라 점차 증가하였으며 240분군에서 최고치인 47.5%에 도달하였다.\n\n5. EC 세포의 총수에서는 커다란 변화를 볼 수 없었다.\n\n참고문헌\n13. 시부사와 요시모리오(澁澤喜守雄) : 세로토닌, 그 외과적 고찰. 임외., 11 : 1, 1956.\n1. Zimmermann, k. W. : Arch. f. Anat., Bd. 52, 1898.\n14. Van Compenhaut, E., & Simmard, L. C. : Repeated Chorioallantoic graftings of embryo Chick tissue, Anat. Rec., Vol. 52:79, 1932.\n2. Schmidt, J. E. : Arch. f. Mikr. Anat., Bd. 66, 1905.\n15. Cordier, R. A. et Lison, L. : Etude Histochimique de la Substance Chromoargentaffine de la Cellule de Kultschitzky, Bull. Histol. Appl., 7 : 140, 1930.\n3. Ciaccio, C. : Anat. Anz., 35 : 17, 1909.\n4. Kull, H. : Arch. f. Mikr. Anat., Bd. 81, 1913.\n5. Kull, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925.\n16. Törö, E. : Bedeutung und Entstehung der Zellgranula in der Darmresorption. Z. Anat., 94 : 1, 1931.\n6. Masson, P. : Ann. d'Anat., 1 : 3, 1924.\n7. Hamperl, H. : Zeitschr. f. Mikr. Anat. Forsch., Bd. 2, 1925.\n17. 정일천(鄭壹千) : 장관에 있어서 소위 황색세포의 형태학 연구 보유, 조선의지, 24 : 357, 1934.\n8. Erspamer, V. : Triangle., Vol. II, No. 4, 1, 1956.\n18. 심전(深田) : 장운동 항진시, 억제시에 있어서의 소장 Serotonin 함량과 Enterochromaffin Cell의 증감에 대하여, 일본약리학회지, 55 : 709, 1959.\n9. Erspamer, V., & Asero, B. : Nature., 169, 500 - 801, 1952.\n10. Page, I. H. : J. Pharmacol. Exp. Therap., 105, 58 - 73, 1952\n19. Udenfriend, S.: Increase in the tissue serotonin by administration of its precursor 5 - hydroxytryptophan, Fed. Proc., 15 : 493, 1956.\n11. Waalkes, T. P., H. Weissbach, J. Bozicervich, & S. Udenfriend : Serotonin and Histamine release during Anaphylaxis in the rabbit, J. of Clinical Invest., 36 : 1115, 1957.\n20. 유기선(劉基善) : 과민성 쇼크가 생쥐 위장관 EC Cell에 미치는 영향, 카톨릭의대 잡지, Vol. 15, 1968.\n12. Benditt, F. R., Wong, R. L., Arase, M. F.\n21. 원병식(元秉植) : 양측 미주신경 절단이 위장관 황색 세포에 미치는 영향에 대한 실험적 연구, 종합의학, Vol. 9, No. 2, Feb., 1964.\nRoeper, E : 5-hydroxytryptamine in mast cells, Proc. Soc. Exp. Biol. Med., 90 : 303, 1955.\n\nAbstract\nThe Studies on the Effect of the Enterochromaffin Cells in the Duodenum of Rat by Acupuncture stimulation.\nDu sik Ro, O. M. D., M. O. M.\nIn order to study the effect of Acupuncture stimulation on the Enterochromaffin cells in the duodenum of Rat, the acupuncture needles were inserted on the skin of experimental animals at the locci of superior one third between xyphoid process and symphysis pubis. Experimental group was divided 5, 15, 30, 60, 120 and 240-minutes and the stimulation was applied by the method of Ja oh Do Goo.\nSection of the duodenum was fixed in Bouin's solution during 3 days and stained by Simard & van Compenhaut block silvering method.\nThe change of the number and the morphological change of enterochromaffin cells on the duodenum was observed. The enterochromaffin cells were divided 3 Types and classified by their granularifies.\nThe results were as follows;\n1. Total number of E. C. Cells in normal group was $92.4 \\pm 15.4$. But it was decreased gradually after acupuncture stimulation with the lapse of time. The lowest value was $75.1 \\pm 14.0$ at 240 minutes.\n2. Great change was not observed in A type between the experimental group and the normal group.\n3. B type was decreased gradually after acupuncture stimulation with the lapse of time and reached the lowest value 32.7% at 240 minutes.\n4. C type was increased gradually after acupuncture stimulation with the lapse of time and reached the highest value 47.5% at 240 minutes.\n5. According to the above finding, great change was not observed in the total numbers of E,C.cells."
+ },
+ "summary": "본 연구는 침 자극이 흰쥐 십이지장 장크롬친화세포(EC 세포)에 미치는 형태학적 영향을 관찰한 실험 논문이다. 체중 150~180gm의 성숙한 흰쥐를 대조군과 실험군으로 나누어, 인체 중완혈(CV 12)에 해당하는 부위에 자침하고 5분, 15분, 30분, 60분, 120분, 240분의 시간 경과에 따라 변화를 관찰하였다. 십이지장 조직을 Bouin's 액에 고정하고 Simard & Van Compenhaut 은염색법으로 염색하여 EC 세포를 과립량에 따라 A형(충만), B형(중등도), C형(소량)으로 분류하였다. 실험 결과, EC 세포 총수는 대조군의 92.4±15.4에서 240분군 75.1±14.0으로 점차 감소하는 경향을 보였으나 통계적으로 뚜렷한 감소는 아니었다. A형은 대조군과 실험군 간 큰 차이가 없었고, B형은 시간이 지남에 따라 백분율이 점차 감소하여 240분군에서 최저 32.7%를 기록하였다. 반면 C형은 시간이 경과함에 따라 백분율이 현저히 증가하여 240분군에서 최고 47.5%에 도달하였다. 이는 약물 투여나 과민성 쇼크 등 기존 연구와는 다른 침 자극 특유의 형태학적 변화 및 수적 증감 현상으로 사료된다.",
+ "scripts": {
+  "podcast_title": "1977년 대한한의학회지 구논문 소개",
+  "narration": "1977년 대한한의학회지에 실린 노두식 선생의 논문을 소개합니다. 이 연구는 침 자극이 흰쥐 십이지장 장크롬친화세포, 줄여서 EC 세포에 어떤 형태학적 변화를 일으키는지 살핀 실험입니다. EC 세포는 장 점막에 흩어져 있으며 세로토닌과 관련된 물질을 품고 있는 세포로, 몸의 여러 자극에 예민하게 반응한다고 알려져 있습니다. 연구자는 체중 150에서 180그램 정도의 성숙한 흰쥐를 대조군과 실험군으로 나누었습니다. 실험군에는 사람 몸의 중완혈에 해당하는 부위에 침을 놓고, 5분, 15분, 30분, 60분, 120분, 240분 여섯 구간으로 나누어 변화를 관찰했습니다. 십이지장 조직을 부앙액에 사흘간 고정한 뒤 시마르드와 반 콩플레노 은염색법으로 염색하여, 세포질 속 과립의 양에 따라 A형, B형, C형 세 유형으로 나누어 살폈습니다. 그 결과 EC 세포 총수는 대조군에서 평균 92.4개였으나 시간이 흐를수록 점차 줄어 240분군에서는 75.1개까지 낮아졌습니다. 다만 각 실험군이 대조군에 비해 뚜렷하게 줄었다고 보기는 어려웠습니다. 유형별로 보면 과립이 가득 찬 A형은 대조군과 실험군 사이에 큰 차이가 없었습니다. 과립이 중간 정도인 B형은 시간이 지날수록 백분율이 점차 줄어 240분군에서 32.7%로 가장 낮아졌습니다. 반대로 과립이 적은 C형은 시간이 흐를수록 백분율이 뚜렷이 늘어 240분군에서 47.5%로 가장 높아졌습니다. 연구자는 이런 변화가 약물 투여나 과민성 쇼크에서 보고된 EC 세포 변화와도 다른, 침 자극 특유의 형태학적 변화일 수 있다고 보았습니다. 침이 몸속 세포 수준에 어떤 흔적을 남기는지, 1970년대 실험의 시선으로 차분히 들여다본 논문이었습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1977년 대한한의학회지에 실린 논문을 함께 살펴보려고 합니다. 침이 몸속 세포에 어떤 변화를 주는지 실험으로 확인한 연구라고 들었는데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 노두식 선생이 쓴 논문입니다. 침 자극이 흰쥐 십이지장에 있는 장크롬친화세포, 흔히 EC 세포라고 부르는 세포에 어떤 형태학적 영향을 미치는지 관찰한 실험입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "실험은 어떤 방식으로 진행되었나요. 흰쥐를 어떻게 나누고, 어디에 침을 놓았는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "체중 150에서 180그램 정도의 성숙한 흰쥐를 대조군과 실험군으로 나누었습니다. 실험군에는 사람 몸의 중완혈에 해당하는 부위, 검상돌기와 치골 결합 상 1/2 지점에 침을 놓고 자극을 주었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "자극 시간은 어떻게 잡았나요. 한 번에 끝낸 것인지, 시간을 나누어 본 것인지 알고 싶습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "5분, 15분, 30분, 60분, 120분, 240분 이렇게 여섯 구간으로 나누어 관찰했습니다. 매 5분마다 자오도구법이라는 방식으로 자극을 주면서 시간 경과에 따른 변화를 살핀 것입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "세포는 어떻게 관찰했나요. 그냥 눈으로 본 것인지, 특별한 염색 방법이 있었는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "가벼운 마취 아래 십이지장 근위부를 떼어내 부앙액에 사흘간 고정했습니다. 그다음 시마르드와 반 콩플레노 블록 은염색법으로 염색해, 세포질 속 호은성 과립의 양에 따라 A형, B형, C형 세 유형으로 나누어 보았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 침을 놓은 뒤 EC 세포 총수는 어떻게 변했나요. 눈에 띄게 줄었는지, 아니면 큰 차이가 없었는지요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "대조군의 EC 세포 총수는 평균 92.4개 정도였는데, 시간이 흐를수록 점차 줄어 240분군에서는 75.1개까지 낮아졌습니다. 다만 각 실험군이 대조군에 비해 뚜렷하게 감소했다고 보기는 어려웠습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "유형별로 보면 어떤 차이가 있었나요. A형, B형, C형이 각각 어떻게 달라졌는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "A형은 대조군과 실험군 사이에 큰 차이가 없었습니다. B형은 시간이 지날수록 백분율이 점차 줄어 240분군에서 32.7%로 가장 낮아졌고, C형은 반대로 시간이 흐를수록 백분율이 뚜렷이 늘어 240분군에서 47.5%로 가장 높아졌습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 설명 잘 들었습니다. 1970년대 실험이지만 침이 세포 수준에 남기는 변화를 차분히 추적한 점이 인상적이네요. 마지막으로 한 말씀 부탁드립니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 논문은 침이 단순히 느낌만 바꾸는 것이 아니라, 장 점막의 EC 세포 분포와 과립량에도 시간 경과에 따른 변화를 일으킬 수 있음을 보여줍니다. 침의 작용 기전을 형태학적으로 이해하려는 초기 시도로 읽을 수 있습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1977년 대한한의학회지에 실린 논문을 함께 살펴보려고 합니다. 침이 몸속 세포에 어떤 변화를 주는지 실험으로 확인한 연구라고 들었는데요.\n\n전문가: 네, 노두식 선생이 쓴 논문입니다. 침 자극이 흰쥐 십이지장에 있는 장크롬친화세포, 흔히 EC 세포라고 부르는 세포에 어떤 형태학적 영향을 미치는지 관찰한 실험입니다.\n\n진행자: 실험은 어떤 방식으로 진행되었나요. 흰쥐를 어떻게 나누고, 어디에 침을 놓았는지 궁금합니다.\n\n전문가: 체중 150에서 180그램 정도의 성숙한 흰쥐를 대조군과 실험군으로 나누었습니다. 실험군에는 사람 몸의 중완혈에 해당하는 부위, 검상돌기와 치골 결합 상 1/2 지점에 침을 놓고 자극을 주었습니다.\n\n진행자: 자극 시간은 어떻게 잡았나요. 한 번에 끝낸 것인지, 시간을 나누어 본 것인지 알고 싶습니다.\n\n전문가: 5분, 15분, 30분, 60분, 120분, 240분 이렇게 여섯 구간으로 나누어 관찰했습니다. 매 5분마다 자오도구법이라는 방식으로 자극을 주면서 시간 경과에 따른 변화를 살핀 것입니다.\n\n진행자: 세포는 어떻게 관찰했나요. 그냥 눈으로 본 것인지, 특별한 염색 방법이 있었는지 궁금합니다.\n\n전문가: 가벼운 마취 아래 십이지장 근위부를 떼어내 부앙액에 사흘간 고정했습니다. 그다음 시마르드와 반 콩플레노 블록 은염색법으로 염색해, 세포질 속 호은성 과립의 양에 따라 A형, B형, C형 세 유형으로 나누어 보았습니다.\n\n진행자: 그렇다면 침을 놓은 뒤 EC 세포 총수는 어떻게 변했나요. 눈에 띄게 줄었는지, 아니면 큰 차이가 없었는지요.\n\n전문가: 대조군의 EC 세포 총수는 평균 92.4개 정도였는데, 시간이 흐를수록 점차 줄어 240분군에서는 75.1개까지 낮아졌습니다. 다만 각 실험군이 대조군에 비해 뚜렷하게 감소했다고 보기는 어려웠습니다.\n\n진행자: 유형별로 보면 어떤 차이가 있었나요. A형, B형, C형이 각각 어떻게 달라졌는지 궁금합니다.\n\n전문가: A형은 대조군과 실험군 사이에 큰 차이가 없었습니다. B형은 시간이 지날수록 백분율이 점차 줄어 240분군에서 32.7%로 가장 낮아졌고, C형은 반대로 시간이 흐를수록 백분율이 뚜렷이 늘어 240분군에서 47.5%로 가장 높아졌습니다.\n\n진행자: 오늘 설명 잘 들었습니다. 1970년대 실험이지만 침이 세포 수준에 남기는 변화를 차분히 추적한 점이 인상적이네요. 마지막으로 한 말씀 부탁드립니다.\n\n전문가: 네, 이 논문은 침이 단순히 느낌만 바꾸는 것이 아니라, 장 점막의 EC 세포 분포와 과립량에도 시간 경과에 따른 변화를 일으킬 수 있음을 보여줍니다. 침의 작용 기전을 형태학적으로 이해하려는 초기 시도로 읽을 수 있습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1977_14_1_619_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 126.34,
+   "bytes": 758253,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1977_14_1_619_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 14,
+   "gap_sec": 0.35,
+   "duration_sec": 202.13,
+   "bytes": 1213005,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "腸36",
+   "corrected": "腸크롬,",
+   "reason": "제목 줄바꿈 및 OCR 오독 교정"
+  },
+  {
+   "ocr": "盧 斗 植*",
+   "corrected": "盧 斗 植*",
+   "reason": "저자 표기 유지(별표는 원문 그대로)"
+  },
+  {
+   "ocr": "우 敏感하게",
+   "corrected": "우 敏感하게",
+   "reason": "앞 문맥 절단으로 보이나 원문 유지, 판독 불명은 아님"
+  },
+  {
+   "ocr": "Waalkes $^{12}$ Benditt (1955) $^{12}$",
+   "corrected": "Waalkes¹² Benditt (1955)¹²",
+   "reason": "위첨자 표기 통일"
+  },
+  {
+   "ocr": "辨모양의",
+   "corrected": "辨모양의",
+   "reason": "원문 유지(판독 불명 아님)"
+  },
+  {
+   "ocr": "新和性",
+   "corrected": "親和性",
+   "reason": "문맥상 '친화성'으로 교정(銀親和性 등 용어와 일관)"
+  },
+  {
+   "ocr": "人間的",
+   "corrected": "人間의",
+   "reason": "문맥상 '인간의'로 교정"
+  },
+  {
+   "ocr": "Basal gekorne Zellen",
+   "corrected": "Basal gekorne Zellen",
+   "reason": "원문 유지(외래어 표기)"
+  },
+  {
+   "ocr": "Argyrophile Zellen",
+   "corrected": "Argyrophile Zellen",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "Enterochroma-\nfin",
+   "corrected": "Enterochromaffin",
+   "reason": "줄바꿈으로 끊긴 단어 연결 교정"
+  },
+  {
+   "ocr": "予偏飼育",
+   "corrected": "豫防飼育",
+   "reason": "문맥상 '예방사육'으로 교정"
+  },
+  {
+   "ocr": "内的 泌腺",
+   "corrected": "內的 泌腺",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "determine,",
+   "corrected": "determine,",
+   "reason": "원문 유지(영문 표기)"
+  },
+  {
+   "ocr": "中脘(CV 12) )",
+   "corrected": "中脘(CV 12)",
+   "reason": "중복 괄호 제거"
+  },
+  {
+   "ocr": "該當하는. 곳",
+   "corrected": "該當하는 곳",
+   "reason": "불필요한 마침표 제거"
+  },
+  {
+   "ocr": "劍狀突起",
+   "corrected": "劍狀突起",
+   "reason": "원문 유지(해부학 용어)"
+  },
+  {
+   "ocr": "恥骨結合 上½지점",
+   "corrected": "恥骨結合 上½지점",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "子干搗臼法",
+   "corrected": "子干搗臼法",
+   "reason": "원문 유지(자극법 명칭, 판독 불명 아님)"
+  },
+  {
+   "ocr": "240분의 6 群",
+   "corrected": "240분의 6群",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "電手",
+   "corrected": "電擊",
+   "reason": "문맥상 '전격(전기자극)'으로 교정"
+  },
+  {
+   "ocr": "過敏性 shock",
+   "corrected": "過敏性 shock",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "溶解后",
+   "corrected": "溶解後",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "微 少한",
+   "corrected": "微少한",
+   "reason": "불필요한 공백 제거"
+  },
+  {
+   "ocr": "10校",
+   "corrected": "10枚",
+   "reason": "문맥상 표본 매수로 판단"
+  },
+  {
+   "ocr": "平均直",
+   "corrected": "平均値",
+   "reason": "한자 판독 오류 교정"
+  },
+  {
+   "ocr": "招未",
+   "corrected": "招來",
+   "reason": "문맥상 '초래'로 교정"
+  },
+  {
+   "ocr": ".15分群",
+   "corrected": "15分群",
+   "reason": "앞쪽 불필요한 마침표 제거"
+  },
+  {
+   "ocr": "Fig 1",
+   "corrected": "Fig. 1",
+   "reason": "표기와 통일"
+  },
+  {
+   "ocr": "B 型이 41.5% C 型이",
+   "corrected": "B 型이 41.5%, C 型이",
+   "reason": "쉼표 누락 보완"
+  },
+  {
+   "ocr": "섬모부",
+   "corrected": "絨毛部",
+   "reason": "한의학 해부 용어로 교정"
+  },
+  {
+   "ocr": "원추형",
+   "corrected": "圓錐形",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "EC Cells",
+   "corrected": "E C Cells",
+   "reason": "앞부분 표기와 통일"
+  },
+  {
+   "ocr": "Table1",
+   "corrected": "Table 1",
+   "reason": "띄어쓰기 보완"
+  },
+  {
+   "ocr": "Acupuncture",
+   "corrected": "Acupuncture",
+   "reason": "원문 유지, 표기 확인"
+  },
+  {
+   "ocr": "흰쥐물 재로 로",
+   "corrected": "흰쥐를 재료로",
+   "reason": "문맥상 '흰쥐를 재료로'의 오기로 판단"
+  },
+  {
+   "ocr": "中院穴",
+   "corrected": "中脘穴",
+   "reason": "CV12는 중완혈(中脘穴)이므로 한의학 표준 표기로 교정"
+  },
+  {
+   "ocr": "에민하게",
+   "corrected": "예민하게",
+   "reason": "문맥상 '예민하게'의 오기"
+  },
+  {
+   "ocr": "두렴이",
+   "corrected": "두렷이",
+   "reason": "문맥상 '두렷이(뚜렷이)'의 오기로 판단"
+  },
+  {
+   "ocr": "蒸起된",
+   "corrected": "觸發된",
+   "reason": "문맥상 '촉발된'의 오기로 판단"
+  },
+  {
+   "ocr": "最底值",
+   "corrected": "最低值",
+   "reason": "문맥상 '최저치'의 오기"
+  },
+  {
+   "ocr": "最高值",
+   "corrected": "最高値",
+   "reason": "문맥상 '최고치'의 오기, 한자 표기 통일"
+  },
+  {
+   "ocr": "09",
+   "corrected": "19",
+   "reason": "인용 번호로 보아 '19'의 오기로 추정"
+  },
+  {
+   "ocr": "Tōrō",
+   "corrected": "Toro",
+   "reason": "저자명 로마자 표기 정리"
+  },
+  {
+   "ocr": "1000倍",
+   "corrected": "1000倍",
+   "reason": "원문 유지, 표기 확인 필요"
+  },
+  {
+   "ocr": "全部壁",
+   "corrected": "全腹壁",
+   "reason": "문맥상 '전복벽'의 오기로 판단"
+  },
+  {
+   "ocr": "深 田",
+   "corrected": "深田",
+   "reason": "저자명 띄어쓰기 정리"
+  },
+  {
+   "ocr": "觀察",
+   "corrected": "觀察",
+   "reason": "원문 유지, 이체자 확인 필요"
+  },
+  {
+   "ocr": "減少",
+   "corrected": "減少",
+   "reason": "원문 유지, 이체자 확인 필요"
+  },
+  {
+   "ocr": "增加",
+   "corrected": "增加",
+   "reason": "원문 유지, 이체자 확인 필요"
+  },
+  {
+   "ocr": "變化",
+   "corrected": "變化",
+   "reason": "원문 유지, 이체자 확인 필요"
+  },
+  {
+   "ocr": "實驗",
+   "corrected": "實驗",
+   "reason": "원문 유지, 이체자 확인 필요"
+  },
+  {
+   "ocr": "對照",
+   "corrected": "對照",
+   "reason": "원문 유지, 이체자 확인 필요"
+  },
+  {
+   "ocr": "經過",
+   "corrected": "經過",
+   "reason": "원문 유지, 이체자 확인 필요"
+  },
+  {
+   "ocr": "減少하여",
+   "corrected": "減少하여",
+   "reason": "원문 유지, 이체자 확인 필요"
+  },
+  {
+   "ocr": "Chorioallantoie",
+   "corrected": "Chorioallantoic",
+   "reason": "문맥상 'Chorioallantoic'이 타당하여 교정"
+  },
+  {
+   "ocr": "Histochemigue",
+   "corrected": "Histochimique",
+   "reason": "프랑스어 표기 'Histochimique'로 교정"
+  },
+  {
+   "ocr": "Bull. Hstol. Appl.",
+   "corrected": "Bull. Histol. Appl.",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "에 있어서의",
+   "corrected": "에 있어서의",
+   "reason": "원문 'に於ける'를 한문·일본어 혼용 관례에 따라 '에 있어서의'로 정리"
+  },
+  {
+   "ocr": "에 대하여",
+   "corrected": "에 대하여",
+   "reason": "원문 'に就て'를 '에 대하여'로 정리"
+  },
+  {
+   "ocr": "含量과",
+   "corrected": "含量과",
+   "reason": "원문 '含量と'를 '含量과'로 정리"
+  },
+  {
+   "ocr": "增減에",
+   "corrected": "增減에",
+   "reason": "원문 '増減に'를 '增減에'로 정리"
+  },
+  {
+   "ocr": "카둘릭의대",
+   "corrected": "카톨릭의대",
+   "reason": "문맥상 '카톨릭의대'로 교정"
+  },
+  {
+   "ocr": "Fed. prec.",
+   "corrected": "Fed. Proc.",
+   "reason": "약어 오기 교정"
+  },
+  {
+   "ocr": "Proc. soc. Exp. Biol. Med.",
+   "corrected": "Proc. Soc. Exp. Biol. Med.",
+   "reason": "약어 대문자 표기 교정"
+  },
+  {
+   "ocr": "90 : 303. 1955.",
+   "corrected": "90 : 303, 1955.",
+   "reason": "마침표를 쉼표로 교정하여 인용 형식 통일"
+  },
+  {
+   "ocr": "locci",
+   "corrected": "locus",
+   "reason": "문맥상 '위치'를 뜻하는 라틴어 locus의 단수형이 적절함"
+  },
+  {
+   "ocr": "xyphoid",
+   "corrected": "xiphoid",
+   "reason": "해부학 용어 xiphoid process(검상돌기)의 오탈자로 판단"
+  },
+  {
+   "ocr": "Ja oh Do Goo",
+   "corrected": "Ja oh Do Goo",
+   "reason": "원문 표기 유지, 고유 시술명 추정이나 판독 불확실"
+  },
+  {
+   "ocr": "Simard",
+   "corrected": "Simard",
+   "reason": "원문 표기 유지, 염색법 인명 추정이나 판독 불확실"
+  },
+  {
+   "ocr": "van Compenhaut",
+   "corrected": "van Compenhaut",
+   "reason": "원문 표기 유지, 염색법 인명 추정이나 판독 불확실"
+  },
+  {
+   "ocr": "granularifies",
+   "corrected": "granularities",
+   "reason": "과립성을 뜻하는 granularity의 오탈자로 판단"
+  },
+  {
+   "ocr": "Atype",
+   "corrected": "A type",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "E,C.cells",
+   "corrected": "E.C. cells",
+   "reason": "쉼표 오탈자 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "4-104",
+   "corrected": "4-104",
+   "reason": "헤더 페이지 표시로 원문 유지"
+  },
+  {
+   "ocr": "60I",
+   "corrected": "60I",
+   "reason": "푸터 표시 원문 유지, '601' 또는 '60l' 가능성 있음"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목 줄, '腸36'",
+   "issue": "OCR 오독 가능성. '腸크롬,'으로 교정했으나 원문 이미지 확인 필요.",
+   "detail": "제목이 두 줄로 나뉘어 '腸크롬, 親和細胞'로 읽힘. '腸36'이 실제 인쇄인지 확인."
+  },
+  {
+   "location": "저자명 뒤 '*'",
+   "issue": "각주 표시인지 단순 별표인지 확인 필요.",
+   "detail": "원문에 '*'가 저자명 뒤에 붙어 있음. 각주/소속 표시 여부 확인."
+  },
+  {
+   "location": "첫 문단 '우 敏感하게'",
+   "issue": "앞 문장 절단 가능성. '우'가 '또' 또는 다른 접속사인지 확인.",
+   "detail": "앞 페이지/앞 문장과의 연결 확인 필요."
+  },
+  {
+   "location": "참고문헌 위첨자 'Waalkes¹² Benditt (1955)¹²'",
+   "issue": "위첨자 번호 중복/오기 가능성.",
+   "detail": "12번이 두 번 쓰임. 실제 인용 번호 확인."
+  },
+  {
+   "location": "'辨모양의 Safranine 新和性 細胞'",
+   "issue": "'新和性'은 '親和性'의 오식 가능성. 문맥상 '친화성'이 자연스러움.",
+   "detail": "원문 이미지에서 '親/新' 자형 확인."
+  },
+  {
+   "location": "'人間的 腸管粘膜'",
+   "issue": "'人間的'은 '人間의'의 오식 가능성.",
+   "detail": "문맥상 소유격 '의'가 적절."
+  },
+  {
+   "location": "'Basal gekorne Zellen'",
+   "issue": "독일어 표기 'gehörte/gekorne' 등 확인 필요.",
+   "detail": "원문 철자 그대로인지, OCR 오류인지 확인."
+  },
+  {
+   "location": "'Enterochroma-\nfin Cells System'",
+   "issue": "줄바꿈으로 'Enterochromaffin'이 분리됨. 실제 인쇄 상태 확인.",
+   "detail": "하이픈 처리 여부 확인."
+  },
+  {
+   "location": "'予偏飼育'",
+   "issue": "'豫防飼育'의 오식 가능성. 문맥상 '예방사육'이 적절.",
+   "detail": "한자 '防/偏' 자형 확인."
+  },
+  {
+   "location": "'内的 泌腺'",
+   "issue": "'內的'의 한자 표기 일관성 확인.",
+   "detail": "'內/內' 혼용 여부 확인."
+  },
+  {
+   "location": "'determine,'",
+   "issue": "Erspamer (1952)의 물질명 표기. 'determine'이 실제 용어인지 확인.",
+   "detail": "영문 표기 원문 유지했으나 용어 적절성 검토 필요."
+  },
+  {
+   "location": "'中脘(CV 12) )'",
+   "issue": "중복 닫힘 괄호. 교정했으나 원문 인쇄 오류인지 확인.",
+   "detail": "괄호 개수 확인."
+  },
+  {
+   "location": "'該當하는. 곳'",
+   "issue": "불필요한 마침표. 교정했으나 원문 그대로인지 확인.",
+   "detail": "구두점 원문 상태 확인."
+  },
+  {
+   "location": "'劍狀突起와 恥骨結合 上½지점'",
+   "issue": "해부학적 위치 표기. '上½'의 의미 및 표기 확인.",
+   "detail": "½ 기호 사용 의도 확인."
+  },
+  {
+   "location": "'子干搗臼法'",
+   "issue": "자극법 명칭. '子干搗臼'가 실제 용어인지 확인.",
+   "detail": "한의학/실험 자극법 용어 검토."
+  },
+  {
+   "location": "'電手'",
+   "issue": "'電擊'의 오식 가능성. 문맥상 전기자극으로 보임.",
+   "detail": "한자 '手/擊' 자형 확인."
+  },
+  {
+   "location": "'240분의 6 群'",
+   "issue": "시간군 표기. '240분'과 '6群'의 관계 확인.",
+   "detail": "실험군 구분 방식 확인."
+  },
+  {
+   "location": "마지막 문장 '過敏性 shock 등에 의하여 매'",
+   "issue": "문장 절단. '매' 이후 내용 누락 가능성.",
+   "detail": "다음 청크와의 연결 확인 필요."
+  },
+  {
+   "location": "페이지 번호 '[HEADER] 4-100' / '[FOOTER] - 102 -'",
+   "issue": "헤더·푸터 번호와 실제 지면 번호 정합성 확인.",
+   "detail": "권호·쪽수 체계 확인."
+  },
+  {
+   "location": "전반적 국한문 혼용 및 띄어쓰기",
+   "issue": "원문 그대로 유지했으나 일부 띄어쓰기/한자 표기 일관성 검토 필요.",
+   "detail": "교정 시 원문 훼손 최소화 원칙 적용."
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "『微少한 空胞도 顆粒 사이에 엿보였다』의 '엿보였다'가 '보였다/관찰되었다'인지 확인 필요",
+   "detail": "OCR 판독상 '엿보였다'로 보이나 문맥상 자연스럽지 않을 수 있음"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "『Simard and Van Compenhaut Block method 14』의 인용 번호 14가 각주/참고문헌과 일치하는지 확인",
+   "detail": "원문 각주 또는 참고문헌 목록 대조 필요"
+  },
+  {
+   "location": "page 2 2. 實驗群",
+   "issue": "『任意로 10校씩 선택』의 '校'가 '枚'인지, 또는 다른 단위인지 확인",
+   "detail": "표본 선택 단위가 명확하지 않음"
+  },
+  {
+   "location": "page 2 2. 實驗群",
+   "issue": "『平均直으로써』가 '平均値'의 오독인지 확인",
+   "detail": "한자 판독이 불분명함"
+  },
+  {
+   "location": "page 2 實驗群 설명",
+   "issue": "5分群·240分群만 언급되고 15·30·60·120分群의 총 수 변화가 본문에 생략된 것인지 확인",
+   "detail": "Table 1에는 여러 시점 값이 있으므로 본문 서술 범위 확인 필요"
+  },
+  {
+   "location": "page 2 A型 설명",
+   "issue": "『5分群에서 19.9±3.0인 22.8% 30分群에서』 쉼표/구분이 원문 그대로인지 확인",
+   "detail": "표기 일관성 확인 필요"
+  },
+  {
+   "location": "page 2 III. 實驗成績",
+   "issue": "『1. 對照群 (Table 1, Fig 1 參照)』가 실제로는 對照群 설명인지, 정상군/대조군 표기 혼용인지 확인",
+   "detail": "앞부분 '正常群'과 용어 통일 여부 확인 필요"
+  },
+  {
+   "location": "page 2 B型 설명",
+   "issue": "『60分群에서는 29.0±6.4인 33.6%』와 Table 1의 60 mins B값(29.0±6.4, 33.6%) 일치 여부 확인",
+   "detail": "본문·표 값 대조 필요"
+  },
+  {
+   "location": "page 2 C型 설명",
+   "issue": "『15分群에서 36.6±5.4인 43.6%』와 Table 1의 15 mins C값(36.6±5.4, 43.6%) 일치 여부 확인",
+   "detail": "본문·표 값 대조 필요"
+  },
+  {
+   "location": "page 2 C型 설명",
+   "issue": "『240分群에서 35.7±4.1인 47.5%』와 Table 1의 240 mins C값(35.7±4.1, 47.5%) 일치 여부 확인",
+   "detail": "본문·표 값 대조 필요"
+  },
+  {
+   "location": "page 2 EC Cells 분포",
+   "issue": "『섬모부』가 '絨毛部'의 한글 표기인지, 원문 한자가 별도로 있는지 확인",
+   "detail": "원문 한자 표기 존재 여부 확인 필요"
+  },
+  {
+   "location": "page 2 Table 1",
+   "issue": "15 mins A행 '18.2±3.2 21.7%'가 본문에 언급되지 않은 값인지 확인",
+   "detail": "본문 서술과 표 값 간 차이 확인 필요"
+  },
+  {
+   "location": "page 2 Table 1",
+   "issue": "30 mins B행 '30.9±6.0 38.0%'가 본문(30분군 B 언급 없음)과 불일치하는지 확인",
+   "detail": "본문·표 값 대조 필요"
+  },
+  {
+   "location": "page 2 Table 1",
+   "issue": "60 mins C행 '40.9±4.7 47.4%'와 본문 60분군 C 언급 여부 확인",
+   "detail": "본문 서술 범위 확인 필요"
+  },
+  {
+   "location": "page 2 Table 1",
+   "issue": "120 mins 관련 값이 본문에 거의 언급되지 않은 이유 확인",
+   "detail": "본문 누락 가능성 확인 필요"
+  },
+  {
+   "location": "page 2 하단",
+   "issue": "『- 103 -』이 페이지 번호/지면 표시인지, 원문 레이아웃상 위치 확인",
+   "detail": "지면 번호 체계 확인 필요"
+  },
+  {
+   "location": "page 2 전체",
+   "issue": "『E C Cells』와 'EC Cells' 표기가 혼용된 것이 원문 그대로인지 확인",
+   "detail": "표기 통일 여부 확인 필요"
+  },
+  {
+   "location": "page 2 Table 1",
+   "issue": "표 내 '<br>' 줄바꿈 표기가 원문 레이아웃을 반영한 것인지, 단순 OCR 구조인지 확인",
+   "detail": "원문 표 형태 확인 필요"
+  },
+  {
+   "location": "page 2 Table 1",
+   "issue": "Total 행의 120 mins '81.1±13.1' 등 값이 본문 총 수 서술과 일치하는지 확인",
+   "detail": "본문·표 값 대조 필요"
+  },
+  {
+   "location": "page 2 말미",
+   "issue": "『以上の 것을 要約하여 보면 E C Cells의 變化에』 이후 문장이 이어지는지, 여기서 끊긴 것인지 확인",
+   "detail": "다음 청크와의 연결 확인 필요"
+  },
+  {
+   "location": "Figure 1 설명문",
+   "issue": "총계 90→75 등 서술 수치와 표 수치(92, 87, 82, 80, 87, 80, 75)가 불일치, 원문 확인 필요",
+   "detail": "그래프 설명 문구와 표의 Total number 값이 다름"
+  },
+  {
+   "location": "표 Series 행",
+   "issue": "0분 Total number가 92로 표기되나 본문 IV-1에서는 92.4±15.4로 표기, 정합성 확인 필요",
+   "detail": "정수 표기와 평균±표준편차 표기 차이"
+  },
+  {
+   "location": "IV-1",
+   "issue": "240分群 75.1±14.0과 표 240분 Total number 75의 관계 확인 필요",
+   "detail": "평균값과 표 정수값 차이"
+  },
+  {
+   "location": "IV-3",
+   "issue": "B型 240分群 最底值 32.7%와 표 B Type 240분 25의 불일치, 단위(% vs 개수) 확인 필요",
+   "detail": "백분율인지 개수인지 불명확"
+  },
+  {
+   "location": "IV-4",
+   "issue": "C型 240分群 最高值 47.5%와 표 C Type 240분 37의 불일치, 단위 확인 필요",
+   "detail": "백분율인지 개수인지 불명확"
+  },
+  {
+   "location": "IV-2 인용",
+   "issue": "Cordier 09의 '09'가 '19'인지 원문 확인 필요",
+   "detail": "인용 번호 판독 불확실"
+  },
+  {
+   "location": "IV-2 인용",
+   "issue": "Tōrō 10의 로마자 표기 및 인용 번호 확인 필요",
+   "detail": "저자명 표기 변동 가능"
+  },
+  {
+   "location": "IV-2 인용",
+   "issue": "鄭 11, 深田 12, Udenfriend 13의 인용 번호 및 저자명 확인 필요",
+   "detail": "참고문헌 목록 대조 필요"
+  },
+  {
+   "location": "IV-2",
+   "issue": "硝酸 pilocarpine 표기(질산 필로카르핀)의 화학적 정확성 확인 필요",
+   "detail": "필로카르핀은 보통 염산염 등으로 사용"
+  },
+  {
+   "location": "IV-2",
+   "issue": "염산 Adrenaline 1000倍 溶液 0.5~0.7 ml의 농도·용량 표기 확인 필요",
+   "detail": "1000배 희석 표기 의미 불명확"
+  },
+  {
+   "location": "IV-2",
+   "issue": "全部壁→全腹壁 교정 여부 원문 대조 필요",
+   "detail": "판독 불확실"
+  },
+  {
+   "location": "V. 結論",
+   "issue": "体重 150~180gm의 成熟한 흰쥐물 재로 로의 원문 판독 확인 필요",
+   "detail": "띄어쓰기·문자 누락 가능성"
+  },
+  {
+   "location": "V. 結論",
+   "issue": "中院穴(CV 12) 표기의 정확성 확인 필요",
+   "detail": "중완혈(中脘穴) 여부"
+  },
+  {
+   "location": "본문 중간",
+   "issue": "V. 結論이 IV. 考按보다 먼저 나오는 순서 혼란, 원문 지면 순서 확인 필요",
+   "detail": "섹션 배열 이상"
+  },
+  {
+   "location": "본문 중간",
+   "issue": "'있어서 實驗群은…' 문장의 선행 문맥 단절, 앞부분 누락 여부 확인 필요",
+   "detail": "문장 시작이 부자연스러움"
+  },
+  {
+   "location": "Figure 1 표",
+   "issue": "A Type 0분 20과 설명 '20에서 15로 감소'는 일치하나 표 값과의 정합성 전반적 확인 필요",
+   "detail": "그래프 설명과 표 값 비교"
+  },
+  {
+   "location": "본문",
+   "issue": "EC Cells, serotonin濃 度 등 띄어쓰기·표기 일관성 확인 필요",
+   "detail": "혼합 표기 혼선"
+  },
+  {
+   "location": "본문",
+   "issue": "過敏性 Shock, 過敏性 shock 등 영문 대소문자 표기 불일치 확인 필요",
+   "detail": "표기 통일 여부"
+  },
+  {
+   "location": "본문",
+   "issue": "留針時間, 經時的 등 한자어 표기 일관성 확인 필요",
+   "detail": "동일 개념 표기 변동"
+  },
+  {
+   "location": "FOOTER",
+   "issue": "페이지 번호 - 104 -와 헤더 4-102의 관계 및 실제 지면 번호 확인 필요",
+   "detail": "페이지 표기 불일치 가능"
+  },
+  {
+   "location": "참고문헌 13번",
+   "issue": "저자명 '澁澤喜守雄'의 한자 표기 및 띄어쓰기 확인 필요",
+   "detail": "원문 판독이 정확한지 검토"
+  },
+  {
+   "location": "참고문헌 14번",
+   "issue": "저자명 'Van Compenhaut' 표기 확인",
+   "detail": "'Van Campenhout' 등 다른 표기 가능성 검토"
+  },
+  {
+   "location": "참고문헌 15번",
+   "issue": "저자명 'Cordier, R. A. et Lison, L.' 표기 확인",
+   "detail": "'et' 사용 및 이니셜 표기 검토"
+  },
+  {
+   "location": "참고문헌 16번",
+   "issue": "저자명 'Törö, E.'의 특수문자 표기 확인",
+   "detail": "ö 등 발음기호 OCR 정확도 검토"
+  },
+  {
+   "location": "참고문헌 17번",
+   "issue": "저자명 '鄭壹千' 및 '朝鮮醫誌' 표기 확인",
+   "detail": "한자명과 저널명 정확성 검토"
+  },
+  {
+   "location": "참고문헌 18번",
+   "issue": "저자명 '深田' 단독 표기 및 제목 한자·일본어 혼용 확인",
+   "detail": "원문 저자 전체 이름 누락 여부 검토"
+  },
+  {
+   "location": "참고문헌 19번",
+   "issue": "저자명 'Udenfriend, S.' 및 저널 'Fed. Proc.' 확인",
+   "detail": "약어 표기 정확성 검토"
+  },
+  {
+   "location": "참고문헌 20번",
+   "issue": "저자명 '劉基善' 및 '카톨릭의대 잡지' 표기 확인",
+   "detail": "기관명 표기 정확성 검토"
+  },
+  {
+   "location": "참고문헌 21번",
+   "issue": "저자명 '元秉植' 및 '종합의학' 표기 확인",
+   "detail": "저널명 및 권호 표기 검토"
+  },
+  {
+   "location": "참고문헌 12번",
+   "issue": "'Denkitt, F. R.' 표기 및 이어지는 'Roeper, E' 항목과의 관계 확인",
+   "detail": "참고문헌 번호 누락 또는 병합 여부 검토"
+  },
+  {
+   "location": "참고문헌 11번",
+   "issue": "저자명 'Bozicervich' 표기 확인",
+   "detail": "철자 오류 가능성 검토"
+  },
+  {
+   "location": "참고문헌 8번",
+   "issue": "'Triangle., Vol. II, No. 4, 1, 1956' 페이지 표기 확인",
+   "detail": "'1'이 페이지인지 호수인지 검토"
+  },
+  {
+   "location": "참고문헌 9번",
+   "issue": "'Nature., 169, 500 - 801, 1952' 페이지 범위 확인",
+   "detail": "'500 - 801' 표기 정확성 검토"
+  },
+  {
+   "location": "참고문헌 10번",
+   "issue": "끝의 쉼표 누락('1952') 확인",
+   "detail": "인용 형식 통일성 검토"
+  },
+  {
+   "location": "참고문헌 12번 하단",
+   "issue": "'Roeper, E' 항목에 번호 부여 여부 확인",
+   "detail": "번호 없이 기재된 인용의 소속 확인"
+  },
+  {
+   "location": "전체 참고문헌 배열",
+   "issue": "번호 순서(13,1,14,2,15,3,...)가 뒤섞여 있음",
+   "detail": "원문 지면 배열인지 OCR 순서 오류인지 검토"
+  },
+  {
+   "location": "HEADER/FOOTER",
+   "issue": "'4-103' 및 '- 105 -' 페이지 표시 확인",
+   "detail": "실제 지면 쪽번호와 일치 여부 검토"
+  },
+  {
+   "location": "Abstract 제목부",
+   "issue": "저자명 'Du sik Ro, O. M. D., M. O. M.'의 학위/자격 표기 정확성 확인 필요",
+   "detail": "원문 저자 '盧斗植'과 영문 표기 일치 여부 및 약어 의미 확인"
+  },
+  {
+   "location": "Abstract 본문",
+   "issue": "시술법명 'Ja oh Do Goo' 판독 및 표기 확인 필요",
+   "detail": "한의학 시술명 추정, 원문 철자 유지했으나 실제 명칭 확인 필요"
+  },
+  {
+   "location": "Abstract 본문",
+   "issue": "염색법 관련 인명 'Simard & van Compenhaut' 판독 확인 필요",
+   "detail": "블록은염색법 관련 인명/방법명 정확성 확인 필요"
+  },
+  {
+   "location": "Abstract 본문",
+   "issue": "'locci'가 복수형인지 단수형 'locus'인지 확인 필요",
+   "detail": "문맥상 단수형이 자연스러우나 원문 복수형 가능성 검토"
+  },
+  {
+   "location": "Abstract 본문",
+   "issue": "'xyphoid'가 'xiphoid'의 오탈자인지 확인 필요",
+   "detail": "검상돌기 표기 확인"
+  },
+  {
+   "location": "Abstract 본문",
+   "issue": "'granularifies'가 'granularities'의 오탈자인지 확인 필요",
+   "detail": "과립성 분류 표현 확인"
+  },
+  {
+   "location": "Abstract 결과 3번",
+   "issue": "B type 서술 후 갑자기 'the highest value 47.5% at 240 minutes.'가 별도 문장으로 등장",
+   "detail": "문장 누락/중복 가능성, 어느 유형에 대한 값인지 확인 필요"
+  },
+  {
+   "location": "Abstract 결과 번호",
+   "issue": "결과 항목이 1, 2, 3, 5로 번호가 매겨져 있고 4번이 누락됨",
+   "detail": "원문 누락 또는 OCR 누락 가능성, 4번 항목 존재 여부 확인 필요"
+  },
+  {
+   "location": "Abstract 결과 5번",
+   "issue": "결과 5번이 'total numbers of E,C.cells'에 큰 변화가 없었다고 서술하나 결과 1번과 상충 가능성",
+   "detail": "총 세포수 감소와 '큰 변화 없음' 진술 간 해석 확인 필요"
+  },
+  {
+   "location": "FOOTER",
+   "issue": "푸터 '- 60I -' 및 '106' 표기 확인 필요",
+   "detail": "페이지 번호/지면 번호인지, '60I'가 '601' 또는 '60l'인지 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 13.34,
+   "usage": {
+    "pages": 5,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T20:05:31.716286+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 64.68,
+   "usage": {
+    "prompt_tokens": 7852,
+    "completion_tokens": 12211,
+    "total_tokens": 20063
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 18.85,
+   "usage": {
+    "prompt_tokens": 5280,
+    "completion_tokens": 4568,
+    "total_tokens": 9848,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 8.49,
+   "usage": {
+    "prompt_tokens": 5119,
+    "completion_tokens": 1523,
+    "total_tokens": 6642,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 168.05,
+   "dialogue_elapsed_sec": 50.11
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 87 > 80"
+  ],
+  "metrics": {
+   "page_count": 5,
+   "page_chars": {
+    "1": 1165,
+    "2": 1741,
+    "3": 1558,
+    "4": 1415,
+    "5": 1224
+   },
+   "ocr_page_chars": {
+    "1": 1166,
+    "2": 1743,
+    "3": 1560,
+    "4": 1417,
+    "5": 1226
+   },
+   "min_page_chars": 1165,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 87,
+   "audio": {
+    "narration": {
+     "duration_sec": 126.34,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 758253
+    },
+    "dialogue": {
+     "duration_sec": 202.13,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1213005
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T20:11:06+09:00"
+ }
+}
