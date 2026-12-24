@@ -1,6 +1,6 @@
 {
  "schema": "jkom-archive-site-index/v1",
- "generated_at_kst": "2026-12-24T09:24:06+09:00",
+ "generated_at_kst": "2026-12-24T10:20:14+09:00",
  "site": {
   "title": "대한한의학회지 구논문 아카이브",
   "subtitle": "제1권 1호부터 순차 전산화 — 원문 복원 · 현대어 번역 · 1인 설명 · 2인 라디오 대담",
@@ -12,15 +12,20 @@
  "progress": {
   "total_issues": 201,
   "issues_done": 10,
-  "issues_in_progress": 17,
-  "issues_todo": 174,
-  "articles_done": 290,
+  "issues_in_progress": 18,
+  "issues_todo": 173,
+  "articles_done": 300,
   "articles_text_only": 2,
-  "articles_in_progress": 14,
+  "articles_in_progress": 16,
   "articles_needs_check": 1,
-  "articles_total": 306
+  "articles_total": 318
  },
  "quarantined_count": 1,
+ "verdict_summary": {
+  "pass": 298,
+  "needs_check": 0,
+  "none": 4
+ },
  "articles": [
   {
    "id": "1963_1_1_101",
@@ -37,6 +42,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_1_3.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=101",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 77.09,
@@ -64,6 +70,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_1_5.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=99",
    "status": "done",
+   "verdict": null,
    "has_audio": true,
    "audio": {
     "narration_sec": 124.2,
@@ -91,6 +98,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_1_6.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=98",
    "status": "done",
+   "verdict": null,
    "has_audio": true,
    "audio": {
     "narration_sec": 120.58,
@@ -118,6 +126,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_1_7.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=97",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 89.28,
@@ -145,6 +154,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_1_8.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=96",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 122.93,
@@ -172,6 +182,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_1_9.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=95",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.69,
@@ -199,6 +210,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_1_10.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=94",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.76,
@@ -226,6 +238,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_1_12.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=92",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 82.49,
@@ -253,6 +266,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63004.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=110",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 102.98,
@@ -280,6 +294,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63010.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=109",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 104.02,
@@ -307,6 +322,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63009.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=108",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 96.67,
@@ -334,6 +350,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63008.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=107",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 84.17,
@@ -361,6 +378,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63007.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=106",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 79.75,
@@ -388,6 +406,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63006.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=105",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 119.71,
@@ -415,6 +434,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63005.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=104",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 116.57,
@@ -442,6 +462,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63018.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=118",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 97.66,
@@ -469,6 +490,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63017.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=117",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 94.34,
@@ -496,6 +518,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63016.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=116",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.81,
@@ -523,6 +546,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63015.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=115",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 89.23,
@@ -550,6 +574,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63014.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=114",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.22,
@@ -577,6 +602,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63013.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=113",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 116.06,
@@ -604,6 +630,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63012.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=112",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 67.8,
@@ -631,6 +658,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63011.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=111",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 88.63,
@@ -658,6 +686,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_1.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=135",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 73.94,
@@ -685,6 +714,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_3.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=133",
    "status": "text_only",
+   "verdict": null,
    "has_audio": false,
    "audio": null,
    "review_candidates_count": 27,
@@ -709,6 +739,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_4.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=132",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 87.36,
@@ -736,6 +767,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_5.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=131",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 98.52,
@@ -763,6 +795,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_6.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=130",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 73.99,
@@ -790,6 +823,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_7.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=129",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 102.38,
@@ -817,6 +851,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_8.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=128",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.38,
@@ -844,6 +879,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_9.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=127",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 129.96,
@@ -871,6 +907,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_10[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=126",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 92.5,
@@ -898,6 +935,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_10.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=125",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 92.9,
@@ -925,6 +963,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_11.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=124",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 80.28,
@@ -952,6 +991,7 @@
    "pdf_url": "https://www.jkom.org/upload/1_4_12.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=123",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 119.33,
@@ -979,6 +1019,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63033.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=143",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 120.74,
@@ -1006,6 +1047,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63032.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=142",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 75.17,
@@ -1033,6 +1075,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63031.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=141",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 99.67,
@@ -1060,6 +1103,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63030.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=140",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 123.19,
@@ -1087,6 +1131,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63029.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=139",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 113.66,
@@ -1114,6 +1159,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63028.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=138",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.46,
@@ -1141,6 +1187,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63027.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=137",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 79.87,
@@ -1168,6 +1215,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63026.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=136",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 74.69,
@@ -1195,6 +1243,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63044.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=154",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.3,
@@ -1222,6 +1271,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63043.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=153",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 131.3,
@@ -1249,6 +1299,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63041.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=152",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.12,
@@ -1276,6 +1327,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63040.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=151",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.74,
@@ -1303,6 +1355,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63039.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=150",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 85.78,
@@ -1330,6 +1383,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63038.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=149",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 111.12,
@@ -1357,6 +1411,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63037.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=148",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 85.08,
@@ -1384,6 +1439,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63036.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=147",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 114.0,
@@ -1411,6 +1467,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63035.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=146",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 111.94,
@@ -1438,6 +1495,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63034.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=145",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 131.42,
@@ -1465,6 +1523,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63042.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=144",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 102.55,
@@ -1492,6 +1551,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63055.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=165",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 123.38,
@@ -1519,6 +1579,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63054.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=164",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 92.64,
@@ -1546,6 +1607,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63053.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=163",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 89.76,
@@ -1573,6 +1635,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63052.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=162",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 119.74,
@@ -1600,6 +1663,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63051.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=161",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 80.64,
@@ -1627,6 +1691,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63050.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=160",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 114.74,
@@ -1654,6 +1719,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63049.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=159",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 96.58,
@@ -1681,6 +1747,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63048.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=158",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 102.62,
@@ -1708,6 +1775,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63047.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=157",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 134.4,
@@ -1735,6 +1803,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63046.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=156",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 115.22,
@@ -1762,6 +1831,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba63045.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=155",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 97.94,
@@ -1789,6 +1859,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_2[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=186",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.5,
@@ -1816,6 +1887,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_2[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=185",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 90.72,
@@ -1843,6 +1915,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_3[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=184",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 81.1,
@@ -1870,6 +1943,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_4[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=183",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 101.64,
@@ -1897,6 +1971,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_5[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=182",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 94.82,
@@ -1924,6 +1999,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_6[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=181",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 74.33,
@@ -1951,6 +2027,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_7[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=180",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 99.48,
@@ -1978,6 +2055,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_8[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=179",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 142.7,
@@ -2005,6 +2083,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_10[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=177",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 137.95,
@@ -2032,6 +2111,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_11[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=176",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 80.59,
@@ -2059,6 +2139,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_12.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=175",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 113.33,
@@ -2086,6 +2167,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_13.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=174",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 129.86,
@@ -2113,6 +2195,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_14.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=173",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 94.87,
@@ -2140,6 +2223,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_15.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=172",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 129.26,
@@ -2167,6 +2251,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_16.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=171",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 93.14,
@@ -2194,6 +2279,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_17.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=170",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 88.82,
@@ -2221,6 +2307,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_1_18.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=169",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 89.76,
@@ -2248,6 +2335,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_1[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=206",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 102.31,
@@ -2275,6 +2363,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_2[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=205",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 129.53,
@@ -2302,6 +2391,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_3[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=204",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 75.5,
@@ -2329,6 +2419,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_4[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=203",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 99.17,
@@ -2356,6 +2447,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_5[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=202",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 78.19,
@@ -2383,6 +2475,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_6[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=201",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.76,
@@ -2410,6 +2503,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_7[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=200",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 68.45,
@@ -2437,6 +2531,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_8[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=199",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 127.8,
@@ -2464,6 +2559,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_11[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=196",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 86.5,
@@ -2491,6 +2587,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_12[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=195",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.45,
@@ -2518,6 +2615,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_13[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=194",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 72.41,
@@ -2545,6 +2643,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_15[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=192",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 80.04,
@@ -2572,6 +2671,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_2_16[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=191",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 112.18,
@@ -2599,6 +2699,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_1.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=224",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 84.94,
@@ -2626,6 +2727,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_2.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=223",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.86,
@@ -2653,6 +2755,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_3.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=222",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 103.22,
@@ -2680,6 +2783,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_4.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=221",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 93.19,
@@ -2707,6 +2811,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_5.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=220",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 111.89,
@@ -2734,6 +2839,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_6.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=219",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 103.39,
@@ -2761,6 +2867,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_7.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=218",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 66.34,
@@ -2788,6 +2895,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_8.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=217",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 95.59,
@@ -2815,6 +2923,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_9.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=216",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 87.36,
@@ -2842,6 +2951,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_10.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=215",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 81.05,
@@ -2869,6 +2979,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_11.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=214",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 80.54,
@@ -2896,6 +3007,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_12.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=213",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 134.98,
@@ -2923,6 +3035,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_13.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=212",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 112.99,
@@ -2950,6 +3063,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_14.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=211",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 87.82,
@@ -2977,6 +3091,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_15[1].pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=210",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 103.7,
@@ -3004,6 +3119,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_15.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=209",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 96.67,
@@ -3031,6 +3147,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_3_16.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=208",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 100.97,
@@ -3058,6 +3175,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_1.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=236",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 75.7,
@@ -3085,6 +3203,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_2.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=235",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 87.86,
@@ -3112,6 +3231,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_3.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=234",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.38,
@@ -3139,6 +3259,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_4.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=233",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 87.7,
@@ -3166,6 +3287,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_5.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=232",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 110.33,
@@ -3193,6 +3315,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_6.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=231",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 78.48,
@@ -3220,6 +3343,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_7.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=230",
    "status": "text_only",
+   "verdict": null,
    "has_audio": false,
    "audio": null,
    "review_candidates_count": 29,
@@ -3244,6 +3368,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_8.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=229",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 104.47,
@@ -3271,6 +3396,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_9.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=228",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 94.97,
@@ -3298,6 +3424,7 @@
    "pdf_url": "https://www.jkom.org/upload/2_4_10.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=227",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 77.95,
@@ -3325,6 +3452,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64041.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=245",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 98.18,
@@ -3352,6 +3480,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64040.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=244",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 77.45,
@@ -3379,6 +3508,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64039.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=243",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 129.67,
@@ -3406,6 +3536,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64038.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=242",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 114.34,
@@ -3433,6 +3564,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64037.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=241",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 118.22,
@@ -3460,6 +3592,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64036.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=240",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 110.62,
@@ -3487,6 +3620,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64035.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=239",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 104.98,
@@ -3514,6 +3648,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64034.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=238",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.59,
@@ -3541,6 +3676,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64033.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=237",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 84.65,
@@ -3568,6 +3704,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64057.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=261",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 100.66,
@@ -3595,6 +3732,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64056.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=260",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 95.64,
@@ -3622,6 +3760,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64055.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=259",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 97.46,
@@ -3649,6 +3788,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64053.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=257",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 100.2,
@@ -3676,6 +3816,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64052.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=256",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 98.02,
@@ -3703,6 +3844,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64051.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=255",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 97.13,
@@ -3730,6 +3872,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64050.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=254",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 68.95,
@@ -3757,6 +3900,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64049.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=253",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 98.62,
@@ -3784,6 +3928,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64048.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=252",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 99.91,
@@ -3811,6 +3956,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64047.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=251",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 128.69,
@@ -3838,6 +3984,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64046.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=250",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 117.22,
@@ -3865,6 +4012,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64045.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=249",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 73.58,
@@ -3892,6 +4040,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64044.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=248",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 94.66,
@@ -3919,6 +4068,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba64043.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=247",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 84.91,
@@ -3946,6 +4096,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65008.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=269",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.41,
@@ -3973,6 +4124,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65007.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=268",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.96,
@@ -4000,6 +4152,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65006.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=267",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.06,
@@ -4027,6 +4180,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65005.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=266",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 103.56,
@@ -4054,6 +4208,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65004.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=265",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.16,
@@ -4081,6 +4236,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65002.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=263",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 95.38,
@@ -4108,6 +4264,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65001.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=262",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 126.65,
@@ -4135,6 +4292,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_2.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=294",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 76.15,
@@ -4162,6 +4320,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_3.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=293",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 109.85,
@@ -4189,6 +4348,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_5.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=291",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 123.34,
@@ -4216,6 +4376,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_6.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=290",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 104.71,
@@ -4243,6 +4404,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_7.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=289",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 78.12,
@@ -4270,6 +4432,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_8.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=288",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 98.28,
@@ -4297,6 +4460,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_9.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=287",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.64,
@@ -4324,6 +4488,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_10.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=286",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 92.54,
@@ -4351,6 +4516,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_11.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=285",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 103.7,
@@ -4378,6 +4544,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_12.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=284",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 105.89,
@@ -4405,6 +4572,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_13.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=283",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 77.06,
@@ -4432,6 +4600,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_14.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=282",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 93.19,
@@ -4459,6 +4628,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_15.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=281",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 121.9,
@@ -4486,6 +4656,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2_16.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=280",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 95.18,
@@ -4513,6 +4684,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65016.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=277",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 120.82,
@@ -4540,6 +4712,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65015.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=276",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 109.56,
@@ -4567,6 +4740,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65014.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=275",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 99.1,
@@ -4594,6 +4768,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65013.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=274",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 110.06,
@@ -4621,6 +4796,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65012.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=273",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 96.55,
@@ -4648,6 +4824,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65011.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=272",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 60.46,
@@ -4675,6 +4852,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65010.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=271",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 115.46,
@@ -4702,6 +4880,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_1.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=318",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 95.09,
@@ -4729,6 +4908,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_2.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=317",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 74.16,
@@ -4756,6 +4936,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_3.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=316",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 138.7,
@@ -4783,6 +4964,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_5.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=314",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 139.18,
@@ -4810,6 +4992,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_6.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=313",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 100.25,
@@ -4837,6 +5020,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_7.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=312",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 102.02,
@@ -4864,6 +5048,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_8.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=311",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 93.38,
@@ -4891,6 +5076,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_9.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=310",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 97.66,
@@ -4918,6 +5104,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_10.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=309",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 111.89,
@@ -4945,6 +5132,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_11.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=308",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 91.73,
@@ -4972,6 +5160,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_12.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=307",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 132.43,
@@ -4999,6 +5188,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_13.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=306",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 104.69,
@@ -5026,6 +5216,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_14.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=305",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 105.94,
@@ -5053,6 +5244,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_16.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=303",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 120.55,
@@ -5080,6 +5272,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_18.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=301",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 89.18,
@@ -5107,6 +5300,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_19.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=300",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 91.22,
@@ -5134,6 +5328,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_20.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=299",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 154.39,
@@ -5161,6 +5356,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_3_21.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=298",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 89.16,
@@ -5188,6 +5384,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_1.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=335",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 114.53,
@@ -5215,6 +5412,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_3.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=333",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 136.01,
@@ -5242,6 +5440,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_4.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=332",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 92.28,
@@ -5269,6 +5468,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_5.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=331",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 86.62,
@@ -5296,6 +5496,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_6.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=330",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 132.84,
@@ -5323,6 +5524,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_7.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=329",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.66,
@@ -5350,6 +5552,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_8.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=328",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 90.02,
@@ -5377,6 +5580,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_10.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=326",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 111.55,
@@ -5404,6 +5608,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_12.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=324",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 88.06,
@@ -5431,6 +5636,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_13.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=323",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 81.6,
@@ -5458,6 +5664,7 @@
    "pdf_url": "https://www.jkom.org/upload/3_4_14.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=322",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 93.74,
@@ -5485,6 +5692,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65060.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=347",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 118.92,
@@ -5512,6 +5720,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65059.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=346",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 120.53,
@@ -5539,6 +5748,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65058.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=345",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 75.24,
@@ -5566,6 +5776,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65057.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=344",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 128.3,
@@ -5593,6 +5804,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65056.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=343",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 69.94,
@@ -5620,6 +5832,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65054.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=341",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 73.2,
@@ -5647,6 +5860,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65053.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=340",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.26,
@@ -5674,6 +5888,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65052.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=339",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 106.46,
@@ -5701,6 +5916,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65051.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=338",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 71.23,
@@ -5728,6 +5944,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65070.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=357",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 80.06,
@@ -5755,6 +5972,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65069.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=356",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 135.74,
@@ -5782,6 +6000,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65068.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=355",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.66,
@@ -5809,6 +6028,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65067.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=354",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 74.18,
@@ -5836,6 +6056,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65066.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=353",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 110.62,
@@ -5863,6 +6084,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65065.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=352",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 84.48,
@@ -5890,6 +6112,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65064.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=351",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 68.06,
@@ -5917,6 +6140,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65063.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=350",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 80.04,
@@ -5944,6 +6168,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65062.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=349",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 63.07,
@@ -5971,6 +6196,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba65061.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=348",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 118.7,
@@ -5998,6 +6224,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66014.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=372",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 86.23,
@@ -6025,6 +6252,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66013.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=371",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 89.66,
@@ -6052,6 +6280,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66012.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=370",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 98.33,
@@ -6079,6 +6308,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66011.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=369",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 88.97,
@@ -6106,6 +6336,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66009.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=367",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 111.29,
@@ -6133,6 +6364,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66008.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=366",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.38,
@@ -6160,6 +6392,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66007.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=365",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 95.54,
@@ -6187,6 +6420,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66006.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=364",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 90.02,
@@ -6214,6 +6448,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66005.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=363",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.29,
@@ -6241,6 +6476,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66004.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=362",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 125.11,
@@ -6268,6 +6504,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66003.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=361",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 122.04,
@@ -6295,6 +6532,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66002.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=360",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 120.17,
@@ -6322,6 +6560,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66001.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=359",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 64.13,
@@ -6349,6 +6588,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66025.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=383",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 80.16,
@@ -6376,6 +6616,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66024.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=382",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 76.75,
@@ -6403,6 +6644,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66023.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=381",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 64.58,
@@ -6430,6 +6672,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66022.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=380",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 110.47,
@@ -6457,6 +6700,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66021.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=379",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 144.74,
@@ -6484,6 +6728,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66020.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=378",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.41,
@@ -6511,6 +6756,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66019.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=377",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.26,
@@ -6538,6 +6784,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66018.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=376",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.35,
@@ -6565,6 +6812,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66017.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=375",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 75.24,
@@ -6592,6 +6840,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66015.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=373",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 102.98,
@@ -6619,6 +6868,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66030.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=388",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 120.98,
@@ -6646,6 +6896,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66029.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=387",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 93.67,
@@ -6673,6 +6924,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66028.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=386",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 108.36,
@@ -6700,6 +6952,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66027.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=385",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 122.76,
@@ -6727,6 +6980,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66039.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=397",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 123.26,
@@ -6754,6 +7008,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66038.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=396",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 63.24,
@@ -6781,6 +7036,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66037.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=395",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 90.02,
@@ -6808,6 +7064,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66036.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=394",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 102.79,
@@ -6835,6 +7092,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66035.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=393",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 89.02,
@@ -6862,6 +7120,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66034.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=392",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 91.32,
@@ -6889,6 +7148,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66033.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=391",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.69,
@@ -6916,6 +7176,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66032.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=390",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 76.32,
@@ -6943,6 +7204,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66031.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=389",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 107.74,
@@ -6970,6 +7232,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66049.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=407",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 104.62,
@@ -6997,6 +7260,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66048.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=406",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 68.86,
@@ -7024,6 +7288,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66047.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=405",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 86.42,
@@ -7051,6 +7316,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66046.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=404",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 95.78,
@@ -7078,6 +7344,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66045.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=403",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 106.99,
@@ -7105,6 +7372,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66044.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=402",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 83.42,
@@ -7132,6 +7400,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66043.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=401",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 78.0,
@@ -7159,6 +7428,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66042.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=400",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 84.12,
@@ -7186,6 +7456,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66041.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=399",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 116.5,
@@ -7213,6 +7484,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66040.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=398",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 79.58,
@@ -7240,6 +7512,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66058.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=416",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 77.74,
@@ -7267,6 +7540,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66057.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=415",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 95.33,
@@ -7294,6 +7568,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66056.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=414",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 96.72,
@@ -7321,6 +7596,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66055.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=413",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 76.56,
@@ -7348,6 +7624,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66054.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=412",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 79.54,
@@ -7375,6 +7652,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66053.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=411",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 91.01,
@@ -7402,6 +7680,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66052.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=410",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 90.1,
@@ -7429,6 +7708,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66051.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=409",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 85.25,
@@ -7456,6 +7736,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66050.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=408",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 80.04,
@@ -7483,6 +7764,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66070.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=428",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 84.72,
@@ -7510,6 +7792,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66069.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=427",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 104.14,
@@ -7537,6 +7820,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66068.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=426",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 91.37,
@@ -7564,6 +7848,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66067.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=425",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 111.91,
@@ -7591,6 +7876,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66066.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=424",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 73.58,
@@ -7618,6 +7904,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66065.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=423",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 115.27,
@@ -7645,6 +7932,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66064.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=422",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 103.73,
@@ -7672,6 +7960,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66063.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=421",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 147.89,
@@ -7699,6 +7988,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66062.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=420",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 97.8,
@@ -7726,6 +8016,7 @@
    "pdf_url": "https://www.jkom.org/upload/ba66061.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=419",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 119.64,
@@ -7753,6 +8044,7 @@
    "pdf_url": "https://www.jkom.org/upload/19660902.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=418",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 131.88,
@@ -7780,6 +8072,7 @@
    "pdf_url": "https://www.jkom.org/upload/19660901.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=417",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 84.31,
@@ -7789,6 +8082,90 @@
    "ocr_corrections_count": 78,
    "summary": "이 논문은 1966년 발표된 녹용의 미량 원소 분석 연구로, 저자는 제1보에서 녹용 수침액의 아미노산을 보고한 데 이어 본 보고에서 녹용의 보약적 가치를 검토하기 위해 미량 원소를 분석하였다. 실험 재료는 서울에서 구입한 녹용을 상대, 중대, 하대로 구분하여 사용하였으며, 원형 종이 크로마토그래피와 분광 분석법을 병행하여 Ca, Mg, Fe, Cu, Co, Ni, Mn, Zn, Al, As 등의 미량 원소를 검출하고자 하였다. 검액 조제를 위해 녹용을 500°C에서 10시간, 700~800°C에서 10시간 회화시킨 후 왕수로 용해하고 증류수로 희석·농축하여 사용하였다. 크로마토그래피 전개 용매로는 n-부탄올-아세트산-물(10:2:1)과 메탄올-HCl(10:5)을 사용하였고, 발색 시약으로는 디티존 클로로포름 용액 등을 사용하였다. 실험 결과 Ca, Mg, Fe, Cu, Zn, Mn, Al, As가 검출되었으며 상대, 중대, 하대 간 성분 차이는 없었다. Co는 종이 크로마토그래피로는 판단이 어려웠으나 분광 분석 결과 녹용 자체에서는 확인되지 않고 녹용 표모(털)에서만 선명한 스펙트럼이 확인되어, Co 검출 시 크로마토그래피 단독 사용에 주의가 필요함을 지적하였다. 저자는 지도와 원조를 해준 여러 교수들에게 감사의 뜻을 표하였다.",
    "podcast_title": "1966년 대한한의학회지 구논문 소개",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1967_5_1_436",
+   "number": "436",
+   "year": 1967,
+   "volume": 5,
+   "issue": 1,
+   "issue_month": "Mar 1967",
+   "title": "담석증에 대한 고찰",
+   "authors": "김용환",
+   "pages": 8,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/28_08.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=436",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 101.86,
+    "dialogue_sec": 186.19
+   },
+   "review_candidates_count": 158,
+   "ocr_corrections_count": 476,
+   "summary": "1967년 김용환이 발표한 담석증에 대한 고찰 논문으로, 한의학적 관점에서 담석증의 원인, 증상, 진단, 치료 및 예방을 종합적으로 다루었다. 저자는 담석증이 단순히 담낭 내 결석 문제가 아니라 간담 기능, 칠정(七情) 특히 분노와의 밀접한 연관 속에서 발생하는 증후군으로 보았다. 서양의학의 담성황달, 간기통, 담황병 등과 공통점을 가지며, 심통·협통·복통의 범주에서 접근할 수 있다고 분석하였다. 원인으로는 담즙 정체와 성분 변화, 자율신경계 이상, 지방 과식, 전염병, 정신적 자극 등을 제시하였고, 증상으로는 우계륵부 둔통, 경련성 산통, 황달, 구토, 발열 등을 기술하였다. 진단은 맥진, 압통 반응, X-Ray 등을 활용하며, 감별진단으로 위경련, 장간막신경 경련통 등과 비교하였다. 치료에는 대시호탕, 시호계지탕, 작약감초탕, 청상음, 추기산, 해세산, 대황부자탕, 가미온등탕 등 다양한 처방을 체질과 증상에 따라 선별 적용하며, 특히 하제(下劑)가 담석 배출에 기여할 수 있음을 강조하였다. 침구 치료도 급성기 진통 및 재발 방지에 효과적이라고 소개하였고, 재발 예방을 위해 심신 안정, 담즙 배출 촉진, 세균 감염 예방, 식이 조절을 제시하였다. 결론적으로 담석증은 한의학적 단일 병명 대응이 어렵더라도 증상과 치료 면에서 우수하며, 외과적 수술이 절대적 적응인 경우를 제외하면 한방 내복약과 침구 치료로 원인 제거와 기능 보강이 가능하다고 주장하였다.",
+   "podcast_title": "1960년대 대한한의학회지 구논문 소개",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1967_5_1_435",
+   "number": "435",
+   "year": 1967,
+   "volume": 5,
+   "issue": 1,
+   "issue_month": "Mar 1967",
+   "title": "난청증(難聽症:耳聾)과 시호가용골모려탕(柴胡加龍骨牡蠣湯)에 대하여",
+   "authors": "이상점",
+   "pages": 1,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/28_07.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=435",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 110.4,
+    "dialogue_sec": 239.71
+   },
+   "review_candidates_count": 20,
+   "ocr_corrections_count": 20,
+   "summary": "이 글은 1967년 대한한의학회지에 게재된 이상점의 임상 체험례로, 시호가용골모려탕이 이명과 난청을 동반한 신경성 증후에 속효를 보인 사례를 기술한다. 저자는 이 처방이 신경쇠약, 심계항진, 불면, 히스테리 등에 널리 쓰이지만 문헌상 이명·난청에 적용된 사례가 드물어 신기하게 여긴다고 밝힌다. 제1례는 35세 여성 교사로, 2년 전부터 이명과 5~6개월 전부터 난청이 진행되어 대화가 어려웠고 심하부 팽만감, 심계항진, 불면, 변비, 백대하 등이 동반되었다. 시호가용골모려탕 20첩 투여로 완치되었으며, 16첩까지는 반응이 없다가 18첩에서 90% 호전, 20첩 완료 후 완전 치유되었다. 이후 40첩을 추가 투여하여 백대하·요리감소·불면이 완전 소실되고 이명과 난청도 절반으로 줄었으며, 다시 20첩을 더해 완전히 소실되고 심계항진·상충·변비 등도 사라졌다. 처방 구성과 함께 심하부 팽만감, 제상 동계, 상충, 심계항진, 불면, 변비, 요리감소, 잘 놀라는 증상을 목표로 투여한다고 설명한다. 제2례는 27세 전쟁 미망인 직업여성으로 9개월 전부터 심계항진, 불면, 이명으로 청력장애가 심해져 직장 사직 위기에 처한 사례를 소개하며 글이 이어진다.",
+   "podcast_title": "1967년 한의학회지 구논문 소개",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1967_5_1_433",
+   "number": "433",
+   "year": 1967,
+   "volume": 5,
+   "issue": 1,
+   "issue_month": "Mar 1967",
+   "title": "자오유주침(子午流注針)의 응용(應用)",
+   "authors": "이수호",
+   "pages": 8,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/28_05.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=433",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 109.03,
+    "dialogue_sec": 217.08
+   },
+   "review_candidates_count": 166,
+   "ocr_corrections_count": 261,
+   "summary": "이 논문은 1967년 경희대학교 심포지움에서 발표된 자오유주침(子午流注鍼)의 이론과 임상 응용법을 체계적으로 정리한 것이다. 저자는 우주 자연과의 유기적 관계 속에서 인체의 음양 균형을 유지하는 것이 건강의 핵심이며, 자오유주는 시간과 경혈의 개폐(開閉)를 음양 오행 및 천간·지지 배속에 따라 조절하여 치료하는 방법이라고 설명한다. 본론에서는 십이경락을 십간(十干)에 배속하고, 각 경락의 정(井)·영(榮)·수(俞)·경(經)·합(合) 오행혈과 장부의 형제·부부 관계를 활용하여 ‘허즉보기모(虛則補其母), 실즉사기자(實則瀉其子)’ 원리를 적용하는 구체적인 자오유주법 응용 사례를 제시한다. 양일 양시에는 양경(양부병)을, 음일 음시에는 음경(음장병)을 주로 치료하며, 주혈이 폐할 때는 객혈이나 부부·자모 상응 관계를 이용해 시침하는 ‘선주후객(先主後客)’, ‘기주종빈(棄主從賓)’의 원칙을 강조한다. 결론적으로 자오유주법은 음양오행의 원리를 인체 경락·장부에 부합시킨 것으로, 시간과 혈의 선택을 통해 음양 균형을 회복하려는 학술적·임상적 가치가 있다고 평가한다. 말미에는 참고문헌 목록과 함께 콜레스테롤 표준 곡선 관련 영문 자료 및 표가 부록으로 수록되어 있다.",
+   "podcast_title": "1960년대 한의학 구논문 소개",
    "blog_title": "",
    "title_hanja": ""
   },
@@ -7807,6 +8184,7 @@
    "pdf_url": "https://www.jkom.org/upload/28_04.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=432",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 124.18,
@@ -7834,6 +8212,7 @@
    "pdf_url": "https://www.jkom.org/upload/28_03.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=431",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 120.38,
@@ -7861,6 +8240,7 @@
    "pdf_url": "https://www.jkom.org/upload/28_02.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=430",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 85.34,
@@ -7888,6 +8268,7 @@
    "pdf_url": "https://www.jkom.org/upload/28_01.pdf",
    "article_url": "https://www.jkom.org/journal/view.php?number=429",
    "status": "done",
+   "verdict": "PASS",
    "has_audio": true,
    "audio": {
     "narration_sec": 64.7,
@@ -7897,6 +8278,202 @@
    "ocr_corrections_count": 204,
    "summary": "본 논문은 1967년 한승연이 발표한 동양의학(東洋醫學)의 병명에 관한 의사학적 연구로, 특히 '열증(熱證)'을 중심으로 고찰하였다. 저자는 내경, 제병원후론, 외대비요, 단계심법, 의학입문, 동의보감 등 역대 주요 의전을 참고하여 72종의 열증 명칭과 증상을 정리하였다. 열증은 장기 및 체부 명칭(간열, 심열 등), 삼초(상·중·하초) 개념, 육기(풍·한·서·습·조·화) 변화, 현대의학 병명 및 증상명, 발열 시기(산후, 삼조), 정신 감동(경, 중) 등 다양한 기준으로 분류되었다. 또한 '열'을 '화'로 대치한 용어(화중, 화동, 음허화동 등)가 혼용되며, 이는 대우주와 소우주의 비유적 사고 및 유추 사상에 기인한다. 저자는 열증 중 실제 발열과 무관한 명칭이 많고, 열감 정도에 불과한 증상군도 광범위하게 포함되어 있음을 지적하며, 동양의학의 '열'은 현대의학과 판이하게 응용되므로 실제 발열 현상과 엄격히 구별해야 한다고 결론지었다. 본 연구는 경험 지식의 집적이며 유추 사상이 반영된 동양의학 열증 개념의 역사적 특성을 밝히는 데 의의가 있다.",
    "podcast_title": "1960년대 한의학 논문 다시 읽기",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1969_6_1_444",
+   "number": "444",
+   "year": 1969,
+   "volume": 6,
+   "issue": 1,
+   "issue_month": "Mar 1969",
+   "title": "탈저증(脫疽症) 치료에 대하여",
+   "authors": "오흥근",
+   "pages": 3,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/29_08.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=444",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 117.53,
+    "dialogue_sec": 208.73
+   },
+   "review_candidates_count": 97,
+   "ocr_corrections_count": 142,
+   "summary": "1969년 대한한의학회지에 실린 오흥근(홍명한의원장)의 탈저증(脫疽症) 임상 치료 보고이다. 1957년 말 경기도 용인에서 개업한 지 1년여 만에 만난 환자 오○선이 한쪽 다리 통증과 저림을 호소하며, 과거 군대에서 동상으로 한쪽 다리를 절단한 경험이 있어 다시 절단할까 두려워 한약 치료를 청하였다. 저자는 은사 박호풍 선생 소개로 얻은 가미보탈탕 방문을 동양의학대사전에서 확인하여 구습보탈탕과 고보보탈탕 두 처방을 찾았고, 먼저 구습보탈탕을 썼으나 효과가 없어 고보보탈탕을 조제하였다. 이 약은 첩당 7냥 3돈에 금은화 3냥이 들어가 1제(20첩)가 10근에 달하는 큰 보따리 분량이었으며, 환자는 큰 가마솥에 온종일 달여 항아리에 담아 조석으로 한 대접씩 20여 일간 복용하여 증상이 거의 소실되었다. 이듬해 수원 이전 후 화성군 남양에서 수지 탈저증 환자가 소개로 찾아와 같은 고보보탈탕 10첩을 복용하고 효과를 보았으며, 수년 후 재회 시 별이상이 없었다. 저자는 대사전과 한방진료실제를 근거로 탈저증의 증상(전구증, 피부색 변화, 통증, 당뇨·매독 병성, 혈관내막염·경화증 등), 원인(두터운 음식과 음탕, 고량약주·방술·단석열약으로 인한 양정 음혹, 동맥강 협착·혈전·순환장애, 외상 등), 치료 원칙(초기 해독제생탕·구습보탈탕·고보보탈탕, 중증 병황환·금은화 달임 등 거제·장복)을 검토하고, 고보보탈탕을 금은화(군)·우슬(신)·황금·당귀·석곡(좌)·인삼(사)의 군신좌사로 해석하여 이상적 양방이라 평가하였다. 아울러 분량이 많은 약을 보따리로 싸가야 하는 현실과 화학구조식 입증만 인정하는 풍토 속에서 한의학 이론이 빛을 못 보는 안타까움을 토로하며, 가까운 장래에 한의학이 치료면에서 우위에 설 것을 확신하고 동학의 사명이 중대함을 강조하였다. 말미에는 변정환(경희대 한의과 대구동문회장, 부인과 전공)의 한시 입선 소식과 약재 목록(부인다하 처방 문헌 연구 일부)이 수록되어 있다.",
+   "podcast_title": "1969년 한의학회지 탈저증 치료 보고",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1969_6_1_443",
+   "number": "443",
+   "year": 1969,
+   "volume": 6,
+   "issue": 1,
+   "issue_month": "Mar 1969",
+   "title": "자연전류(自然電流)를 이용한 전자침요법(電子鍼療法)",
+   "authors": "국명웅",
+   "pages": 6,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/29_07.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=443",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 77.52,
+    "dialogue_sec": 196.08
+   },
+   "review_candidates_count": 108,
+   "ocr_corrections_count": 201,
+   "summary": "1969년 국명웅이 대한한의학회지에 발표한 자연전류(자연전자기)를 이용한 전자침요법 임상 보고이다. 저자는 대기 순환력을 인체 경락 순환의 원동력으로 보고, 장애된 경락에 자연전류를 연결 공급하여 순환을 정상화한다는 원리를 제시하였다. 공중선(태양선)과 지중선(지축선)을 안테나로 설치해 각각 수경과 족경에 연결하고, 주역의 괘수 원리를 응용해 천지 양기를 상교시키는 장치를 고안하였다. 이 전류는 일반 공업용 전력과 달리 혈구 파괴 위험이 적고 인체파를 강화하는 정전기 파라고 주장하였다. 10여 년 임상 경험을 바탕으로 골수염증과 담석증 임신부 증례 2건을 보고하였으며, 전자침 시술과 기주 복용을 병행하거나 전자침만으로 약 2개월 만에 완치되었다고 기술하였다. 저자는 침구요법의 과학화가 시급하며, 적은 비용으로 만성병을 치료할 수 있어 빈곤한 국민에게 유용하다고 결론지었다.",
+   "podcast_title": "1969 전자침요법 임상 보고",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1969_6_1_442",
+   "number": "442",
+   "year": 1969,
+   "volume": 6,
+   "issue": 1,
+   "issue_month": "Mar 1969",
+   "title": "칠정(七情)과 신경증(神經症)",
+   "authors": "임종국",
+   "pages": 5,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/29_06.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=442",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 141.86,
+    "dialogue_sec": 185.33
+   },
+   "review_candidates_count": 123,
+   "ocr_corrections_count": 223,
+   "summary": "이 글은 1969년 한의사 임종국이 칠정(七情)과 신경증의 관계를 한의학적 관점에서 논한 논문이다. 저자는 칠정의 과도함이 내장 기능 장애와 질환을 일으킨다는 전통 한의학 이론을 소개하며, 희·노·우·사·비·공·경 각 정서가 기(氣)의 운행과 오장에 미치는 영향을 고전 의서를 인용해 설명한다. 또한 현대 서양의학이 심리학의 중요성을 인식하며 정신신체의학으로 나아가는 흐름을 언급하고, 노이로제·불안신경증·공포신경증·강박신경증·전환신경증 등 신경증 유형을 칠정의 병리와 연결해 분석한다. 특히 위장 계통 장애, 심장 증상, 월경·갱년기 문제 등 신체 증상이 감정 갈등과 밀접함을 강조하며, 치료에서는 환자의 개성·가족 배경·심리 상태를 고려한 전체적 접근이 필요함을 주장한다. 마지막으로 칠정 병증의 통계화와 한의학의 현대화 필요성을 제언하며 논문을 마무리한다.",
+   "podcast_title": "칠정과 신경증, 1969년 한의학의 시선",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1969_6_1_440",
+   "number": "440",
+   "year": 1969,
+   "volume": 6,
+   "issue": 1,
+   "issue_month": "Mar 1969",
+   "title": "한의학적(漢醫學的)으로 본 가족계획(家族計劃)과 임신(姙娠) 조기진단早期診斷)에 대한 소고(小考)",
+   "authors": "서문교",
+   "pages": 4,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/29_04.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=440",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 121.97,
+    "dialogue_sec": 168.34
+   },
+   "review_candidates_count": 85,
+   "ocr_corrections_count": 374,
+   "summary": "이 글은 1969년 한의사가 한의학적 관점에서 가족계획, 피임, 임신 조기진단, 태아 성별 판별 및 성전환 가능성에 대해 논한 소고이다. 저자는 소파수술이나 약물 주입을 통한 인공유산을 위험한 행위로 규정하고, 진정한 피임은 임신 자체를 예방하는 것임을 강조한다. 일시적 피임법(질외사정, 질 세척, 기구 피임, 약물 피임 등)과 영구적 피임법(나팔관·정관 결찰, 자궁적출 등)을 소개하며, 특히 한방 의약에 기반한 '과기음'이라는 처방을 통해 안전하고 무독한 피임이 가능하다고 주장한다. 또한 맥진과 복부 반응점을 이용한 임신 조기진단이 산부인과 내진보다 빠르고 정확하다고 주장하며, 망진·문진·맥진·안진을 통한 남녀 태아 성별 판별법을 상세히 기술한다. 나아가 '보양정제'라는 처방을 통해 임신 초기(최종 월경 후 60일 이내)에 투약하면 여성 호르몬을 약화시키고 남성 호르몬을 강화하여 여아를 남아로 전환할 수 있다는 이론과 자신의 임상 경험(득효율 약 70%)을 제시하며, 이 학설이 향후 세계 의계에서 공인받을 것이라 확신하며 글을 맺는다.",
+   "podcast_title": "1969년 한의학회지에 실린 가족계획과 임신 진단 이야기",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1969_6_1_439",
+   "number": "439",
+   "year": 1969,
+   "volume": 6,
+   "issue": 1,
+   "issue_month": "Mar 1969",
+   "title": "한의학(漢醫學)의 고방(古方)과 신방(新方)의 논(論)",
+   "authors": "권영식",
+   "pages": 5,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/29_03.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=439",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 88.99,
+    "dialogue_sec": 186.5
+   },
+   "review_candidates_count": 94,
+   "ocr_corrections_count": 174,
+   "summary": "1969년 권영식의 논문으로, 한의학에서 고방(황제내경·동의보감 등 전통 한방)과 신방(이제마의 동의수세보원 사상체질의학)을 비교·검토한다. 저자는 육십갑자와 오운육기 중심의 고방 이론이 과학적 근거가 부족하며, 오행상극설에 머문 고방을 탈피해야 한다고 주장한다. 반면 이제마의 사상체질의학은 인물(체질)의 성리·형체·병증을 구분하고 조·습·한·열에 따라 개별 약물을 배정하는 과학적·경험적 의학이라고 평가한다. 부종과 염분 금기, 토법·땀·하법, 허실보사, 보약 금기식품 등에서 고방의 오류를 지적하고, 사상체질에 따른 약물·식이·치료법의 차이를 구체적 사례로 제시한다. 끝으로 부인 대하증의 한방·양방 원인 비교와 저자의 치험례를 덧붙여, 양한방 병명 통일과 체질 기반 치료의 필요성을 강조한다.",
+   "podcast_title": "고방과 신방, 한의학의 두 길",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1969_6_1_438",
+   "number": "438",
+   "year": 1969,
+   "volume": 6,
+   "issue": 1,
+   "issue_month": "Mar 1969",
+   "title": "좌간우폐(左肝右肺)에 대하여",
+   "authors": "이병행",
+   "pages": 2,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/29_02.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=438",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 72.91,
+    "dialogue_sec": 181.44
+   },
+   "review_candidates_count": 27,
+   "ocr_corrections_count": 93,
+   "summary": "이 글은 1969년 이병행이 발표한 '좌간우폐(左肝右肺)'에 대한 한의학적 해석이다. 저자는 좌간우폐를 해부학적 좌우 위치가 아니라 기능적 작용의 관점에서 이해해야 한다고 주장한다. 즉 간은 오른쪽에 위치하지만 그 기능은 왼쪽에서 작용하고, 폐는 기관지 하단에서 두 엽으로 나뉘지만 기능은 오른쪽에서 작용한다는 것이다. 이를 동의보감, 의학입문, 방약합편 등 고전 문헌의 간적·폐적, 좌우 옆구리 통증 치료방, 좌우 반신불수 및 편두통 처방 등을 근거로 논증한다. 또한 왼쪽 병에는 혈약(사물탕 등)을, 오른쪽 병에는 기약(사군자탕 등)을 사용하는 이유를 천지의 정위와 음양·기혈의 배속, 심·간·폐의 생리 기능으로 설명한다. 결론적으로 좌간우폐설은 해부학적 위치 오류가 아니라 기능적 작용을 나타내는 이론임을 강조하며, 독자들의 비판과 지도를 요청한다.",
+   "podcast_title": "좌간우폐의 한의학적 해석",
+   "blog_title": "",
+   "title_hanja": ""
+  },
+  {
+   "id": "1969_6_1_437",
+   "number": "437",
+   "year": 1969,
+   "volume": 6,
+   "issue": 1,
+   "issue_month": "Mar 1969",
+   "title": "한국의학(韓國醫學)의 연구발전(硏究發展)에 대하여",
+   "authors": "채인식",
+   "pages": 2,
+   "kind": "article",
+   "journal": "대한한의학회지",
+   "pdf_url": "https://www.jkom.org/upload/29_01.pdf",
+   "article_url": "https://www.jkom.org/journal/view.php?number=437",
+   "status": "done",
+   "verdict": "PASS",
+   "has_audio": true,
+   "audio": {
+    "narration_sec": 115.27,
+    "dialogue_sec": 196.99
+   },
+   "review_candidates_count": 31,
+   "ocr_corrections_count": 50,
+   "summary": "1969년 채인식이 대한한의학회 학술지 창간을 계기로 한국의학의 연구발전 방향을 논한 글이다. 저자는 한의학이 중국에서 유래했으나 한국 풍토와 체질에 맞게 발전했으므로 '한국의학'이라 부를 수 있다고 본다. 현재 한국의학은 현대의학과 목적은 같으나 사상적 체계와 진료 법칙이 다르며, 내포된 원리가 초과학적 사고를 다분히 포함한다고 지적한다. 저자는 한국의학 연구방향을 두고 현대의학 기초지식 토대 연구, 고전 번역 연구, 현대의학과 접근되는 부분만 긍정하는 태도, 사상의학만 강조하는 입장, 증후 위주 치료의학으로 보는 입장, 음양오행 원리를 근간으로 보는 입장, 음양오행 생극 논법을 점술로 보고 배제하자는 입장, 오운육기를 원리로 보는 입장 등 다양한 주장이 난립해 있다고 정리한다. 그러나 확고한 연구방향이 정립되지 못했고 일부 퇴보감마저 엿보인다고 우려한다. 과학화·현대화를 오래 제창했으나 자료 정리 작업은 십 년 전이나 지금이나 뚜렷한 진전이 없다고 비판하며, 담(痰)의 생성·변화 과정을 한의학적으로 정리한 뒤 과학적·현대적 방법을 주입하는 식의 연구 추진을 예시로 든다. 저자는 각 주장에 일리가 있으나 절대적인 것은 없으며, 중구난방으로 주류와 중심이 결여된 난마 상태를 지속해서는 안 된다고 본다. 개인 연구는 자유롭지만 한 나라 학술의 연구발전과 후진 양성을 위해서는 확고한 학문적 체계 수립이 급선무라고 강조한다. 끝으로 학회지의 무한한 발전을 기원하며, 연구방향 결정을 제시하고 잡다한 논고를 간추려 한국의학 고유의 체계를 수립해 줄 것을 간절히 요청한다.",
+   "podcast_title": "한국의학의 연구발전을 논하다",
    "blog_title": "",
    "title_hanja": ""
   }
@@ -8169,7 +8746,7 @@
    "issue": 1,
    "month": "Mar 1967",
    "status": "in_progress",
-   "articles_done": 4,
+   "articles_done": 7,
    "articles_total": 8
   },
   {
@@ -8178,8 +8755,8 @@
    "volume": 6,
    "issue": 1,
    "month": "Mar 1969",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 7,
    "articles_total": 13
   },
   {
