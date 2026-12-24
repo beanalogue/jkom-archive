@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T16:19:35+09:00",
+ "updated_at_kst": "2026-12-24T17:55:42+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -421,7 +421,7 @@
    "issue": 2,
    "month": "Jul 1975",
    "status": "in_progress",
-   "articles_done": 4,
+   "articles_done": 9,
    "articles_total": 12
   },
   {
@@ -430,8 +430,8 @@
    "volume": 13,
    "issue": 1,
    "month": "Aug 1976",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 5,
    "articles_total": 17
   },
   {
@@ -12945,17 +12945,332 @@
    },
    "review_candidates_count": 68,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_587",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "587",
+   "title": "農村住民에게서 頻見하는 腰關節 神經通에 關한 治療管見",
+   "authors": "李 鍾 健",
+   "kind": "article",
+   "pdf_filename": "12_2_6.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_6.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T16:30:45+09:00",
+   "archive_json": "data/articles/1975_12_2_587.json",
+   "audio": {
+    "narration_sec": 110.98,
+    "dialogue_sec": 177.48
+   },
+   "review_candidates_count": 48,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_588",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "588",
+   "title": "頭鍼療法의 理論 및 臨床硏究",
+   "authors": "宋 炳 基",
+   "kind": "article",
+   "pdf_filename": "12_2_5.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_5.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T16:37:26+09:00",
+   "archive_json": "data/articles/1975_12_2_588.json",
+   "audio": {
+    "narration_sec": 94.27,
+    "dialogue_sec": 200.86
+   },
+   "review_candidates_count": 67,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_589",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "589",
+   "title": "肝硬變 및 膽石症의 臨床的 考察",
+   "authors": "宋 在 玉",
+   "kind": "article",
+   "pdf_filename": "12_2_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_4.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T16:42:35+09:00",
+   "archive_json": "data/articles/1975_12_2_589.json",
+   "audio": {
+    "narration_sec": 85.15,
+    "dialogue_sec": 211.25
+   },
+   "review_candidates_count": 34,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_590",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "590",
+   "title": "舍岩陰陽 五行針灸 施術을 通하여 본 湯證이 硏究",
+   "authors": "金 東 匹",
+   "kind": "article",
+   "pdf_filename": "12_2_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_3.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T16:53:41+09:00",
+   "archive_json": "data/articles/1975_12_2_590.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T16:53:41+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1975_12_2_591",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "591",
+   "title": "鍼刺麻醉에 對한 槪觀",
+   "authors": "李 秀 鎬",
+   "kind": "article",
+   "pdf_filename": "12_2_2.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_2.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T17:14:12+09:00",
+   "archive_json": "data/articles/1975_12_2_591.json",
+   "audio": {
+    "narration_sec": 103.22,
+    "dialogue_sec": 191.11
+   },
+   "review_candidates_count": 246,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_592",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "592",
+   "title": "券頭言",
+   "authors": "李 鍾 馨",
+   "kind": "article",
+   "pdf_filename": "12_2_1.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_1.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T17:19:14+09:00",
+   "archive_json": "data/articles/1975_12_2_592.json",
+   "audio": {
+    "narration_sec": 139.68,
+    "dialogue_sec": 208.51
+   },
+   "review_candidates_count": 14,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1976_13_1_594",
+   "year": 1976,
+   "volume": 13,
+   "issue": 1,
+   "number": "594",
+   "title": "論文作成의 基礎要領",
+   "authors": "金 永 萬",
+   "kind": "article",
+   "pdf_filename": "13_1_16.pdf",
+   "pdf_url": "https://www.jkom.org/upload/13_1_16.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T17:27:55+09:00",
+   "archive_json": "data/articles/1976_13_1_594.json",
+   "audio": {
+    "narration_sec": 103.46,
+    "dialogue_sec": 218.47
+   },
+   "review_candidates_count": 64,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1976_13_1_595",
+   "year": 1976,
+   "volume": 13,
+   "issue": 1,
+   "number": "595",
+   "title": "漢藥材 規格化의 意義",
+   "authors": "李 鍾 馨",
+   "kind": "article",
+   "pdf_filename": "13_1_15.pdf",
+   "pdf_url": "https://www.jkom.org/upload/13_1_15.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T17:36:25+09:00",
+   "archive_json": "data/articles/1976_13_1_595.json",
+   "audio": {
+    "narration_sec": 100.37,
+    "dialogue_sec": 191.16
+   },
+   "review_candidates_count": 86,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1976_13_1_596",
+   "year": 1976,
+   "volume": 13,
+   "issue": 1,
+   "number": "596",
+   "title": "柴胡加龍骨蠣湯이 神經症에 미치는 影響",
+   "authors": "李 相 漸",
+   "kind": "article",
+   "pdf_filename": "13_1_14.pdf",
+   "pdf_url": "https://www.jkom.org/upload/13_1_14.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T17:41:26+09:00",
+   "archive_json": "data/articles/1976_13_1_596.json",
+   "audio": {
+    "narration_sec": 77.74,
+    "dialogue_sec": 186.48
+   },
+   "review_candidates_count": 50,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1976_13_1_597",
+   "year": 1976,
+   "volume": 13,
+   "issue": 1,
+   "number": "597",
+   "title": "高麗山蔘에 關한 硏究",
+   "authors": "임,  덕,  성",
+   "kind": "article",
+   "pdf_filename": "13_1_13.pdf",
+   "pdf_url": "https://www.jkom.org/upload/13_1_13.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T17:48:34+09:00",
+   "archive_json": "data/articles/1976_13_1_597.json",
+   "audio": {
+    "narration_sec": 120.43,
+    "dialogue_sec": 192.74
+   },
+   "review_candidates_count": 93,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1976_13_1_598",
+   "year": 1976,
+   "volume": 13,
+   "issue": 1,
+   "number": "598",
+   "title": "침자극이 흰쥐장간막 비만세포에 미치는 실험적연구",
+   "authors": "유진화,  한갑수",
+   "kind": "article",
+   "pdf_filename": "13_1_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/13_1_12.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T17:55:42+09:00",
+   "archive_json": "data/articles/1976_13_1_598.json",
+   "audio": {
+    "narration_sec": 111.29,
+    "dialogue_sec": 168.14
+   },
+   "review_candidates_count": 85,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 12,
-  "issues_in_progress": 24,
-  "issues_todo": 165,
-  "articles_done": 350,
+  "issues_in_progress": 25,
+  "issues_todo": 164,
+  "articles_done": 360,
   "articles_text_only": 2,
-  "articles_in_progress": 25,
+  "articles_in_progress": 26,
   "articles_needs_check": 2,
-  "articles_total": 377
+  "articles_total": 388
  }
 }
