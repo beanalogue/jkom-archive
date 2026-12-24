@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T20:22:28+09:00",
+ "updated_at_kst": "2026-12-24T21:35:56+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -441,7 +441,7 @@
    "issue": 1,
    "month": "Oct 1977",
    "status": "in_progress",
-   "articles_done": 10,
+   "articles_done": 14,
    "articles_total": 19
   },
   {
@@ -450,8 +450,8 @@
    "volume": 15,
    "issue": 1,
    "month": "Dec 1978",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 6,
    "articles_total": 22
   },
   {
@@ -13865,17 +13865,332 @@
    },
    "review_candidates_count": 97,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1977_14_1_623",
+   "year": 1977,
+   "volume": 14,
+   "issue": 1,
+   "number": "623",
+   "title": "十全大補湯의 投與方法이 貧血된 家兎의 RBC, Hemoglobin 및Hematocrit値 變化에 미치는 影響",
+   "authors": "李尙仁,  姜孝信",
+   "kind": "article",
+   "pdf_filename": "14_1_6.pdf",
+   "pdf_url": "https://www.jkom.org/upload/14_1_6.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T20:30:55+09:00",
+   "archive_json": "data/articles/1977_14_1_623.json",
+   "audio": {
+    "narration_sec": 85.37,
+    "dialogue_sec": 196.92
+   },
+   "review_candidates_count": 96,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1977_14_1_625",
+   "year": 1977,
+   "volume": 14,
+   "issue": 1,
+   "number": "625",
+   "title": "家兎의 鍼刺出血과 柴胡의 倂用에 따른 解熱效果에 關한實驗的硏究",
+   "authors": "崔 容 泰",
+   "kind": "article",
+   "pdf_filename": "14_1_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/14_1_4.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T20:40:58+09:00",
+   "archive_json": "data/articles/1977_14_1_625.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T20:40:58+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1977_14_1_626",
+   "year": 1977,
+   "volume": 14,
+   "issue": 1,
+   "number": "626",
+   "title": "淫羊藿(Epimedium, KoreanumNakai)의 藥理學的 硏究",
+   "authors": "具 本 泓",
+   "kind": "article",
+   "pdf_filename": "14_1_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/14_1_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T20:52:09+09:00",
+   "archive_json": "data/articles/1977_14_1_626.json",
+   "audio": {
+    "narration_sec": 87.48,
+    "dialogue_sec": 176.62
+   },
+   "review_candidates_count": 147,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1977_14_1_627",
+   "year": 1977,
+   "volume": 14,
+   "issue": 1,
+   "number": "627",
+   "title": "人參이 酒精代謝에 미치는 影響에 관한 硏究",
+   "authors": "姜 孝 信",
+   "kind": "article",
+   "pdf_filename": "14_1_2.pdf",
+   "pdf_url": "https://www.jkom.org/upload/14_1_2.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T20:56:49+09:00",
+   "archive_json": "data/articles/1977_14_1_627.json",
+   "audio": {
+    "narration_sec": 107.59,
+    "dialogue_sec": 190.03
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1977_14_1_628",
+   "year": 1977,
+   "volume": 14,
+   "issue": 1,
+   "number": "628",
+   "title": "券頭言",
+   "authors": "林 種 國",
+   "kind": "article",
+   "pdf_filename": "14_1_1.pdf",
+   "pdf_url": "https://www.jkom.org/upload/14_1_1.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:00:28+09:00",
+   "archive_json": "data/articles/1977_14_1_628.json",
+   "audio": {
+    "narration_sec": 108.98,
+    "dialogue_sec": 164.81
+   },
+   "review_candidates_count": 13,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_629",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "629",
+   "title": "李圭晙의 生涯와 學說에 關한 考察",
+   "authors": "金 勣,  洪元植",
+   "kind": "article",
+   "pdf_filename": "15_1_22.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_22.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:07:29+09:00",
+   "archive_json": "data/articles/1978_15_1_629.json",
+   "audio": {
+    "narration_sec": 94.73,
+    "dialogue_sec": 179.5
+   },
+   "review_candidates_count": 113,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_630",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "630",
+   "title": "圓方補瀉 鍼施術法의 考察",
+   "authors": "林 種 國",
+   "kind": "article",
+   "pdf_filename": "15_1_21.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_21.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:12:57+09:00",
+   "archive_json": "data/articles/1978_15_1_630.json",
+   "audio": {
+    "narration_sec": 123.19,
+    "dialogue_sec": 209.18
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_631",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "631",
+   "title": "藥用 滑石에 對하여",
+   "authors": "安 德 均",
+   "kind": "article",
+   "pdf_filename": "15_1_20.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_20.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:18:05+09:00",
+   "archive_json": "data/articles/1978_15_1_631.json",
+   "audio": {
+    "narration_sec": 97.37,
+    "dialogue_sec": 197.9
+   },
+   "review_candidates_count": 49,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_632",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "632",
+   "title": "酸味가 肝臟에 미치는 영향에 關한 文獻的 考察",
+   "authors": "崔達永,  申玟圭",
+   "kind": "article",
+   "pdf_filename": "15_1_19.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_19.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:23:11+09:00",
+   "archive_json": "data/articles/1978_15_1_632.json",
+   "audio": {
+    "narration_sec": 84.89,
+    "dialogue_sec": 167.88
+   },
+   "review_candidates_count": 56,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_633",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "633",
+   "title": "甘味가 脾系에 미치는 영향",
+   "authors": "梁東植,  金完熙",
+   "kind": "article",
+   "pdf_filename": "15_1_18.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_18.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:29:45+09:00",
+   "archive_json": "data/articles/1978_15_1_633.json",
+   "audio": {
+    "narration_sec": 83.14,
+    "dialogue_sec": 163.03
+   },
+   "review_candidates_count": 80,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_634",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "634",
+   "title": "腎臟과 鹹味와의 相關性에 對한 文獻的 考察",
+   "authors": "金容熱,  金完熙",
+   "kind": "article",
+   "pdf_filename": "15_1_17.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_17.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:35:56+09:00",
+   "archive_json": "data/articles/1978_15_1_634.json",
+   "audio": {
+    "narration_sec": 115.37,
+    "dialogue_sec": 215.21
+   },
+   "review_candidates_count": 50,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 12,
-  "issues_in_progress": 26,
-  "issues_todo": 163,
-  "articles_done": 380,
+  "issues_in_progress": 27,
+  "issues_todo": 162,
+  "articles_done": 390,
   "articles_text_only": 2,
-  "articles_in_progress": 27,
+  "articles_in_progress": 28,
   "articles_needs_check": 2,
-  "articles_total": 409
+  "articles_total": 420
  }
 }
