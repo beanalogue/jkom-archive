@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T12:38:22+09:00",
+ "updated_at_kst": "2026-12-24T13:38:02+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -321,7 +321,7 @@
    "issue": 3,
    "month": "Sep 1971",
    "status": "in_progress",
-   "articles_done": 3,
+   "articles_done": 7,
    "articles_total": 8
   },
   {
@@ -330,8 +330,8 @@
    "volume": 8,
    "issue": 4,
    "month": "Oct 1971",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 5,
    "articles_total": 6
   },
   {
@@ -340,8 +340,8 @@
    "volume": 8,
    "issue": 5,
    "month": "Nov 1971",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 1,
    "articles_total": 6
   },
   {
@@ -11884,17 +11884,360 @@
    },
    "review_candidates_count": 45,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_3_488",
+   "year": 1971,
+   "volume": 8,
+   "issue": 3,
+   "number": "488",
+   "title": "발한제(發汗劑) 응용의 과학적(科學的) 근거(根據)",
+   "authors": "김정수",
+   "kind": "article",
+   "pdf_filename": "33_04.pdf",
+   "pdf_url": "https://www.jkom.org/upload/33_04.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T12:45:22+09:00",
+   "archive_json": "data/articles/1971_8_3_488.json",
+   "audio": {
+    "narration_sec": 89.64,
+    "dialogue_sec": 198.05
+   },
+   "review_candidates_count": 38,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_3_489",
+   "year": 1971,
+   "volume": 8,
+   "issue": 3,
+   "number": "489",
+   "title": "불임증(不姙症)의 고찰(考察)과 치험례(治驗例)",
+   "authors": "고병웅",
+   "kind": "article",
+   "pdf_filename": "33_05.pdf",
+   "pdf_url": "https://www.jkom.org/upload/33_05.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T12:50:08+09:00",
+   "archive_json": "data/articles/1971_8_3_489.json",
+   "audio": {
+    "narration_sec": 116.95,
+    "dialogue_sec": 193.54
+   },
+   "review_candidates_count": 30,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_3_490",
+   "year": 1971,
+   "volume": 8,
+   "issue": 3,
+   "number": "490",
+   "title": "생약(生藥)의 약리(藥理)에 대하여",
+   "authors": "강순수",
+   "kind": "article",
+   "pdf_filename": "33_06.pdf",
+   "pdf_url": "https://www.jkom.org/upload/33_06.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T12:54:03+09:00",
+   "archive_json": "data/articles/1971_8_3_490.json",
+   "audio": {
+    "narration_sec": 79.85,
+    "dialogue_sec": 202.18
+   },
+   "review_candidates_count": 28,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_3_491",
+   "year": 1971,
+   "volume": 8,
+   "issue": 3,
+   "number": "491",
+   "title": "향약집성방(鄕藥集成方)구급침구(救急針灸)\"초(抄)\"",
+   "authors": "최형주",
+   "kind": "article",
+   "pdf_filename": "33_07.pdf",
+   "pdf_url": "https://www.jkom.org/upload/33_07.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done"
+   },
+   "updated_at_kst": "2026-12-24T12:58:36+09:00",
+   "archive_json": "data/articles/1971_8_3_491.json",
+   "batch_failure": {
+    "phase": "tts",
+    "returncode": 1,
+    "ts": "2026-12-24T12:58:36+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1971_8_3_492",
+   "year": 1971,
+   "volume": 8,
+   "issue": 3,
+   "number": "492",
+   "title": "음양(陰陽)과 침술(鍼術)",
+   "authors": "최용태",
+   "kind": "article",
+   "pdf_filename": "33_08.pdf",
+   "pdf_url": "https://www.jkom.org/upload/33_08.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:03:32+09:00",
+   "archive_json": "data/articles/1971_8_3_492.json",
+   "audio": {
+    "narration_sec": 103.01,
+    "dialogue_sec": 189.02
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_4_493",
+   "year": 1971,
+   "volume": 8,
+   "issue": 4,
+   "number": "493",
+   "title": "사상의학(四象醫學)의 전망(展望)",
+   "authors": "이을호",
+   "kind": "article",
+   "pdf_filename": "34_01.pdf",
+   "pdf_url": "https://www.jkom.org/upload/34_01.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:07:19+09:00",
+   "archive_json": "data/articles/1971_8_4_493.json",
+   "audio": {
+    "narration_sec": 92.62,
+    "dialogue_sec": 159.7
+   },
+   "review_candidates_count": 26,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_4_494",
+   "year": 1971,
+   "volume": 8,
+   "issue": 4,
+   "number": "494",
+   "title": "문진(問診)의 개요(槪要)",
+   "authors": "홍순용",
+   "kind": "article",
+   "pdf_filename": "34_02.pdf",
+   "pdf_url": "https://www.jkom.org/upload/34_02.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:13:43+09:00",
+   "archive_json": "data/articles/1971_8_4_494.json",
+   "audio": {
+    "narration_sec": 105.65,
+    "dialogue_sec": 177.17
+   },
+   "review_candidates_count": 42,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_4_495",
+   "year": 1971,
+   "volume": 8,
+   "issue": 4,
+   "number": "495",
+   "title": "어혈(瘀血)과 복진(腹診)",
+   "authors": "이정재",
+   "kind": "article",
+   "pdf_filename": "34_03.pdf",
+   "pdf_url": "https://www.jkom.org/upload/34_03.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:18:21+09:00",
+   "archive_json": "data/articles/1971_8_4_495.json",
+   "audio": {
+    "narration_sec": 108.14,
+    "dialogue_sec": 224.9
+   },
+   "review_candidates_count": 11,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_4_496",
+   "year": 1971,
+   "volume": 8,
+   "issue": 4,
+   "number": "496",
+   "title": "기병(奇病)을 치료(治療)한 예(例)",
+   "authors": "김용운",
+   "kind": "article",
+   "pdf_filename": "34_04.pdf",
+   "pdf_url": "https://www.jkom.org/upload/34_04.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:21:59+09:00",
+   "archive_json": "data/articles/1971_8_4_496.json",
+   "audio": {
+    "narration_sec": 95.11,
+    "dialogue_sec": 163.7
+   },
+   "review_candidates_count": 27,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_4_497",
+   "year": 1971,
+   "volume": 8,
+   "issue": 4,
+   "number": "497",
+   "title": "오운육기(五運六氣)의 관견(管見)",
+   "authors": "이성숙",
+   "kind": "article",
+   "pdf_filename": "34_05.pdf",
+   "pdf_url": "https://www.jkom.org/upload/34_05.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:26:46+09:00",
+   "archive_json": "data/articles/1971_8_4_497.json",
+   "audio": {
+    "narration_sec": 131.3,
+    "dialogue_sec": 168.6
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1971_8_4_498",
+   "year": 1971,
+   "volume": 8,
+   "issue": 4,
+   "number": "498",
+   "title": "<황제내경(黃帝內經)>연구(第一報)",
+   "authors": "홍원식",
+   "kind": "article",
+   "pdf_filename": "34_06.pdf",
+   "pdf_url": "https://www.jkom.org/upload/34_06.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:34:31+09:00",
+   "archive_json": "data/articles/1971_8_4_498.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T13:34:31+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1971_8_5_499",
+   "year": 1971,
+   "volume": 8,
+   "issue": 5,
+   "number": "499",
+   "title": "의약학적(醫藥學的) 교류상(交流上)으로 본 한일간(韓日間)의 관계(關係)",
+   "authors": "이덕봉",
+   "kind": "article",
+   "pdf_filename": "35_01.pdf",
+   "pdf_url": "https://www.jkom.org/upload/35_01.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T13:38:02+09:00",
+   "archive_json": "data/articles/1971_8_5_499.json",
+   "audio": {
+    "narration_sec": 86.66,
+    "dialogue_sec": 172.75
+   },
+   "review_candidates_count": 62,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 12,
-  "issues_in_progress": 19,
-  "issues_todo": 170,
-  "articles_done": 320,
+  "issues_in_progress": 21,
+  "issues_todo": 168,
+  "articles_done": 330,
   "articles_text_only": 2,
-  "articles_in_progress": 19,
+  "articles_in_progress": 21,
   "articles_needs_check": 1,
-  "articles_total": 341
+  "articles_total": 353
  }
 }
