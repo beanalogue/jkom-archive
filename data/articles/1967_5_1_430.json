@@ -1,0 +1,1854 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T09:16:18+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1967_5_1_430",
+  "number": "430",
+  "year": 1967,
+  "volume": 5,
+  "issue": 1,
+  "issue_month": "Mar 1967",
+  "title": "Cholesterol 투여가토(投與家兎)의 혈청(血淸)중 Cholesterol에 미치는 녹용(鹿茸)의 영향",
+  "authors": "용재익",
+  "journal": "대한한의학회지",
+  "pdf_filename": "28_02.pdf",
+  "pdf_url": "https://www.jkom.org/upload/28_02.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=430",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 176838,
+  "sha256": "88f633dc3e9b6892a47623d9c558e9229f6d567ecb9db2376aed5684a1d31328",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 5,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.128,
+      "y1": 0.181,
+      "n_columns": 2
+     },
+     {
+      "band": 1,
+      "y0": 0.207,
+      "y1": 0.224,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.241,
+      "y1": 0.282,
+      "n_columns": 2
+     },
+     {
+      "band": 3,
+      "y0": 0.297,
+      "y1": 0.409,
+      "n_columns": 3
+     },
+     {
+      "band": 4,
+      "y0": 0.423,
+      "y1": 0.932,
+      "n_columns": 24
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 13.84,
+     "row_neighbors_avg": 15.97,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 34,
+   "word_count": 599
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.117,
+      "y1": 0.933,
+      "n_columns": 20
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 17.11,
+     "row_neighbors_avg": 13.94,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 22,
+   "word_count": 672
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.119,
+      "y1": 0.931,
+      "n_columns": 17
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 15.17,
+     "row_neighbors_avg": 13.29,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 19,
+   "word_count": 585
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.844,
+    0.082,
+    0.913,
+    0.098
+   ],
+   "word_count": 1,
+   "text": "2-513"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.377,
+    0.126,
+    0.638,
+    0.145
+   ],
+   "word_count": 11,
+   "text": "鹿茸에 關 結 研究 (第 3 報)"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.125,
+    0.15,
+    0.892,
+    0.182
+   ],
+   "word_count": 16,
+   "text": "Cholesterol 投與家兎의 血清中 Cholesterol에 미치는 鹿茸의 影響"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.205,
+    0.604,
+    0.225
+   ],
+   "word_count": 3,
+   "text": "龍 在 益"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.239,
+    0.696,
+    0.259
+   ],
+   "word_count": 9,
+   "text": "Jai Ik Yong : Studies on Deer Horn (Ⅲ)"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.167,
+    0.261,
+    0.832,
+    0.283
+   ],
+   "word_count": 12,
+   "text": "Effect of Deer Horn on Serum Cholesterol Level in Cholesterol fed Rabbits"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.303,
+    0.295,
+    0.706,
+    0.314
+   ],
+   "word_count": 7,
+   "text": "(Dept. of Pharmacy Tong Yang Medical College)"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.314,
+    0.923,
+    0.386
+   ],
+   "word_count": 51,
+   "text": "Influence of deer horn on serum cholesterol level as well as growth rate of experimental cholesterol-fed rabbit were observed The cholesterol Level rose progressively in all cholesterol-fed rabbit and only after 17th day of experiment, cholesterol-level in animal treated with deer horn significantly increased at much lower rate than control group."
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.103,
+    0.388,
+    0.873,
+    0.41
+   ],
+   "word_count": 13,
+   "text": "Above results suggested that deer iron might decrease the abnormally elevated serum cholesterol."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.147,
+    0.438,
+    0.254,
+    0.455
+   ],
+   "word_count": 3,
+   "text": "I. 緒 論"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.082,
+    0.465,
+    0.487,
+    0.775
+   ],
+   "word_count": 188,
+   "text": "著者は 第1報 $^{1)}$ 에서 鹿茸水浸液中의 遊離 Amino acid에 開하여 調査報告하였고 第2報 $^{2)}$ 에서는 鹿茸의 Trace element에 開하여 報告하였으며 本報에서는 漢方成書 $^{3,4)}$ 에 記載된 鹿茸의 効能中 生精充髓益氣強志老人精衰 生齒不老 腰膝無力 久服不老 等 記載로 히루어 보건대 鹿茸이 人體老化現象抑制에 關與할 것이다는 推論下에 老化現象의 一因으로 生覺되는 動脈硬化症이 生體內에 Cholesterol이 過剩蓄積되어 招來되려 $^{5,6)}$ 血中 cholesterol mental stress에 關係하여야 한다. 함으로 $^{7)}$ 鹿茸投與가 過量의 Cholesterol을 投與한 家兎의 血清中 Cholesterol에 미치는 影響을 檢討크저하였다. 體內 Cholesterol量을 低下시키는 物質에 開한 研究로는 이미 Lecithin $^{8)}$, Nicotinic acid $^{9)}$, Lino-oleic acid와 β-sitosterol $^{10)}$ 等이 報告되었으나 著者와 같은 着想과 關係되는 報告는 發見치 못하였으로 本實驗을 實施하여 얻은 結果와 一方 本實驗에서 觀察된 體重의 變化를 兼하여 報告크저 하는 바이다."
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.138,
+    0.784,
+    0.248,
+    0.8
+   ],
+   "word_count": 3,
+   "text": "II. 實 驗"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.11,
+    0.811,
+    0.219,
+    0.826
+   ],
+   "word_count": 5,
+   "text": "1. 實 驗 動 物"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.08,
+    0.829,
+    0.476,
+    0.863
+   ],
+   "word_count": 30,
+   "text": "本實驗에서 使用한 動物은 健康한 家兎를 選擇하였으며 實驗群7頭 對照群7頭로 하였다."
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.11,
+    0.865,
+    0.218,
+    0.879
+   ],
+   "word_count": 3,
+   "text": "2. 飼 料"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.884,
+    0.476,
+    0.903
+   ],
+   "word_count": 16,
+   "text": "一頭當 一日量 비지 170g, 쌀겨 10g, 野菜(主로 꾸"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.093,
+    0.909,
+    0.294,
+    0.925
+   ],
+   "word_count": 11,
+   "text": "*淑明女子大學校 藥學大學"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.421,
+    0.921,
+    0.457
+   ],
+   "word_count": 30,
+   "text": "일) 20g으로 하고 비지와 쌀겨를 混合하여 1日 3回로 分配投與하고 野菜는 낮에 1回 別途로 投與하였다."
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.548,
+    0.463,
+    0.658,
+    0.479
+   ],
+   "word_count": 5,
+   "text": "3. 試 薬 與 試 料"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.484,
+    0.807,
+    0.502
+   ],
+   "word_count": 7,
+   "text": "(i) Cholesterol 標準溶液(1mg/ml)"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.516,
+    0.502,
+    0.918,
+    0.536
+   ],
+   "word_count": 11,
+   "text": "純 Cholesterol(U.S.P). 100mg을 96% Glacial-acid (Merck製) 100ml중에 溶解하였다."
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.538,
+    0.744,
+    0.553
+   ],
+   "word_count": 4,
+   "text": "(ii) Iron stock solution"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.556,
+    0.916,
+    0.589
+   ],
+   "word_count": 8,
+   "text": "FeCl3·6H2O 25g을 87% H3PO4(U.S.P) 100ml에 溶解하였다."
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.592,
+    0.656,
+    0.607
+   ],
+   "word_count": 5,
+   "text": "(iii) 呈色試 藥"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.61,
+    0.914,
+    0.644
+   ],
+   "word_count": 11,
+   "text": "Iron stock solution 8.0ml에 98% H2SO4(Merck製) 을 加하여 100ml로 하였다."
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.647,
+    0.652,
+    0.662
+   ],
+   "word_count": 3,
+   "text": "(iv) 試 料"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.665,
+    0.642,
+    0.68
+   ],
+   "word_count": 3,
+   "text": "a) 鹿 茸"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.685,
+    0.914,
+    0.774
+   ],
+   "word_count": 71,
+   "text": "鹿茸은 서울特別市内에서 上帶 中帶의 上品을 購入하여 使用하였으며 이를 粉末로하여 混合한다음 1頭當 0.7g씩 7頭分 約 5g(1日量)을 常水 200ml로 數回 浸出 한 液을 混合하고 1頭當 約2ml가 되도록 濃縮한 液을 飼料에 混合投與 하였다."
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.776,
+    0.657,
+    0.791
+   ],
+   "word_count": 2,
+   "text": "b) Cholesterol"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.794,
+    0.911,
+    0.845
+   ],
+   "word_count": 29,
+   "text": "Cholesterol(U.S.P)을 家兎體重 1kg當 1g씩(1日量) 每頭에 1日 3回로 分配하여 飼料에 混合 14日間 投與 하였다."
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.541,
+    0.853,
+    0.65,
+    0.868
+   ],
+   "word_count": 3,
+   "text": "4. 器 具"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.876,
+    0.914,
+    0.909
+   ],
+   "word_count": 7,
+   "text": "(i) Coleman Junior Speidro Photometer Model. 6A"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.541,
+    0.914,
+    0.825,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "5. a) 實 驗 動 物 前 處 理 及 血 清 의 分 離"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.811,
+    0.942,
+    0.894,
+    0.957
+   ],
+   "word_count": 4,
+   "text": "( 1 ) 7"
+  },
+  {
+   "id": 34,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.079,
+    0.073,
+    0.148,
+    0.09
+   ],
+   "word_count": 1,
+   "text": "2-514"
+  },
+  {
+   "id": 35,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.098,
+    0.124,
+    0.21,
+    0.14
+   ],
+   "word_count": 6,
+   "text": "(i) 動物前處理"
+  },
+  {
+   "id": 36,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.144,
+    0.484,
+    0.274
+   ],
+   "word_count": 102,
+   "text": "前記飼料를 午前6時 30分에 70g 午後 1時 30分에 40g과 別途로 野菜(主로 두잎) 20g 午後 6時 30分에 70g 씩을 每頭當 投與하고 體重은 每日아침 飼料投與前 科量할과 同時 各動物의 飼料攝取狀態, 糞尿의 排泄狀態 등을 觀察하여 健康異常 有無를 調查한 다음 이를 體重의 依하여 7頭씩 二區分하여 實驗群과 對照群으로 하였다."
+  },
+  {
+   "id": 37,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.1,
+    0.281,
+    0.226,
+    0.297
+   ],
+   "word_count": 6,
+   "text": "(ii) 血清의 分離"
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.084,
+    0.301,
+    0.484,
+    0.371
+   ],
+   "word_count": 66,
+   "text": "前處理한 家兎의 耳靜脈에서 虛液 約 3ml를 遠心分離管(15ml容積)에 採血하여 15℃以下에서 4時間 放置後 遠心分離器(r.p.m. 3,000)로 遠心分離하여 血清을 有栓試驗管에 옮기어 冷藏庫에 保管하였다."
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.102,
+    0.378,
+    0.403,
+    0.394
+   ],
+   "word_count": 9,
+   "text": "b) 血清中 Total cholestero의 定量法"
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.4,
+    0.484,
+    0.436
+   ],
+   "word_count": 16,
+   "text": "Zlatkis法 $^{11)}$ 과 Rosenthalol法 $^{12)}$ 을 折衷한 方法을 使用하였다."
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.103,
+    0.442,
+    0.255,
+    0.458
+   ],
+   "word_count": 8,
+   "text": "(i) 標準曲線の 作成"
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "caption",
+   "bbox": [
+    0.109,
+    0.466,
+    0.46,
+    0.518
+   ],
+   "word_count": 11,
+   "text": "Table 1. Transmittance of the various concentration of Standard cholesterol solution."
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.092,
+    0.523,
+    0.484,
+    0.664
+   ],
+   "word_count": 16,
+   "text": "| Cholesterol soln. (100r/ml.) | T.(%) |\n| --- | --- |\n| 0.5 | 69.0 |\n| 1.0 | 44.0 |\n| 1.2 | 39.0 |\n| 1.5 | 28.0 |\n| 1.7 | 24.0 |\n| 2.0 | 18.0 |\n"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.667,
+    0.49,
+    0.702
+   ],
+   "word_count": 8,
+   "text": "To obtain the data spectrophotermeter set at 560mμ."
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.711,
+    0.493,
+    0.933
+   ],
+   "word_count": 124,
+   "text": "Cholesterol 100mg을 96% Glacial acetic acid에 녹히고 Glacial acetic acid로 全量이 100ml가 되게하여 그中에서 10ml를 取하여 全量을 100ml로 하여 100r/ml의 標準溶液으로 하였으며 30ml Cuvett에 上記 標準溶液을 各各 0.5ml, 1.0ml, 1.2m, 1.5ml, 1.7ml 2.0ml씩을 取하고 여기에 96% Glacial acetic acid을 各各 加하여 全量이 5.1ml가 되도록 稀釋하고 呈色試液 4ml씩을 各 Cuvett의 器壁을 따라 加한 다음 室温에서 冷却시키고 Coleman spectro photermeter用 cuvett을 使用하여 標準溶液의 透過度를 波長 560mμ 28℃에서 測定하였다. 測定透過度は Table 1과 같으며 그 標準曲線은 fig 1과 같다."
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "caption",
+   "bbox": [
+    0.537,
+    0.117,
+    0.888,
+    0.171
+   ],
+   "word_count": 16,
+   "text": "Table 2. Serum cholesterol level in the rabbit treated with cholesterol deer horn and single cholesterol"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.515,
+    0.174,
+    0.915,
+    0.417
+   ],
+   "word_count": 53,
+   "text": "| Duration | Animals trest. with cholesterol-deer horn | Animals treat. with single cholesterol |\n| --- | --- | --- |\n| day | r/o. 1ml. | r/o. 1ml. |\n| 0 | 143 | 166 |\n| 7 | 761 | 700 |\n| 14 | 1407 | 1741 |\n| 17 | 1440* | 1805* |\n|  | Treat. with deer horn only | Normal diet |\n| 21 | 1430 | 1660 |\n| 28 | 905 | 1077 |\n| 35 | 544 | 621 |\n| 42 | 466 | 467 |\n| 49 | 390 | 375 |\n| 56 | 143 | 144 |\n"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "footnote",
+   "bbox": [
+    0.539,
+    0.419,
+    0.895,
+    0.449
+   ],
+   "word_count": 12,
+   "text": "*Statistically significant deference. 7 animals each in the test and control group"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.535,
+    0.453,
+    0.786,
+    0.469
+   ],
+   "word_count": 5,
+   "text": "(ii) Total Cholesterol의 定量"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.471,
+    0.92,
+    0.633
+   ],
+   "word_count": 124,
+   "text": "血清 0.1ml를 1ml 리렛트로 30ml Cuvett에 取하고 96% Glacial acetic acid 5ml를 加하여 稀釋하고 器壁을 따라 色試液 4ml를 加한다음 흔들어주고 室温에서 冷却시킨 다음 標準溶液의 透過度測定과 同一한 條件에서 그 透過度를 測定하고 標準曲線으로부터 cholesterol의 濃度를 求하였다. 鹿茸과 cholesterol을 投與前의 家兎血清中 cholesterol의 平均測定値와 鹿茸을 投與한 實驗群과 非投與의 對照群의 血清中 Total Cholesterol의 每 7日마다의 測定値는 Table 2과 같다."
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.578,
+    0.651,
+    0.724,
+    0.668
+   ],
+   "word_count": 6,
+   "text": "Ⅲ. 結論 및 考察"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.68,
+    0.92,
+    0.715
+   ],
+   "word_count": 28,
+   "text": "實驗群과 對照群의 血清 Total Cholesterol量의 增減率은 Table 4. Fig II 에 表示한 바와 같으러"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "caption",
+   "bbox": [
+    0.542,
+    0.723,
+    0.898,
+    0.756
+   ],
+   "word_count": 12,
+   "text": "Table 3. Increasing and decreasing ratio for total cholesterol level in serum"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.524,
+    0.761,
+    0.925,
+    0.923
+   ],
+   "word_count": 39,
+   "text": "| Duration | Increasing ratio* | Increasing ratio* | Duration | Decreasing ratio.* | Decreasing ratio.* |\n| --- | --- | --- | --- | --- | --- |\n| day | exp | cont. | day. | exp. | cont. |\n| 7 | 5.32 | 4.22 | 21 | 0.99 | 0.92 |\n|  |  |  | 28 | 0.63 | 0.60 |\n|  |  |  | 35 | 0.38 | 0.34 |\n| 14 | 9.84 | 10.48 |  |  |  |\n|  |  |  | 42 | 0.32 | 0.26 |\n|  |  |  | 49 | 0.25 | 0.20 |\n| 17 | 10.16 | 10.87 | 56 | 0.09 | 0.07 |\n"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.11,
+    0.943,
+    0.192,
+    0.959
+   ],
+   "word_count": 4,
+   "text": "8 ( 2 )"
+  },
+  {
+   "id": 56,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.856,
+    0.076,
+    0.923,
+    0.092
+   ],
+   "word_count": 1,
+   "text": "2-515"
+  },
+  {
+   "id": 57,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.119,
+    0.471,
+    0.177
+   ],
+   "word_count": 21,
+   "text": "*Increasing ratio was standarzid by mean value of before experimental feeding and decreasing ratio also by maximum cholesterol level in serum."
+  },
+  {
+   "id": 58,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.188,
+    0.507,
+    0.517
+   ],
+   "word_count": 235,
+   "text": "増加率は Cholesterol 投與前 測定値를 基準으로 하였고 減少率は 血清 Total Cholesterol量이 最高値인 때를 基準으로 하였다. Cholesterol投與 第7日에서 4~5倍의 血清 Total Cholesterol의 增加率을 보였고 第14日에서는 約 7~9倍의 增加率을 보였으며 Cholesterol 投與 中止後 第3日은 兩群의 最高血清 Cholesterol量의 增加를 보이고 Cholesterol 投與 中止後 42 日에 이르러 原狀으로 復歸하였다. 實驗群과 對照群의 血清 Total Cholesterol量의 變化量差異의 有意性檢討에 依하면 Cholesterol 投與 中止後 第3日에서만 兩群間의 有意性을 (p<0.05) 認定할 수 있었으며 그 以外에서는 有意性을 認定치 못하였다. 本實驗結果에 依하면 鹿茸은 家兎에 對하여 血清 Cholesterol量이 最高로 蓄積에만 그 量을 低下시킬 수 있는 結果를 招來하는 것이라고 思料하며 實驗中 兩群의 體重變化는 Table 4과 Fig Ⅱ와 같고 兩群間의 體重差異에는 有意性을 認定치 못하였음으로 體重變化에는 아무 影響을 招來치 않는다고 思料하는 바이다."
+  },
+  {
+   "id": 59,
+   "page": 3,
+   "category": "caption",
+   "bbox": [
+    0.107,
+    0.52,
+    0.493,
+    0.571
+   ],
+   "word_count": 18,
+   "text": "Table 4. Growth rate of rabbit dieted with cholesterol deer horn and maintained on diets containing single cholesterol"
+  },
+  {
+   "id": 60,
+   "page": 3,
+   "category": "table",
+   "bbox": [
+    0.1,
+    0.576,
+    0.498,
+    0.814
+   ],
+   "word_count": 51,
+   "text": "| Duration day | Exp treat with* cholesterol-deer horn | control treat with* cholesterol |\n| --- | --- | --- |\n|  | kg. | kg. |\n| 0 | 1.43 | 1.41 |\n| 7 | 1.58 | 1.53 |\n| 14 | 1.58 | 1.57 |\n| 17 | 1.64 | 1.64 |\n|  | Treat with deer horn only | Treat Normal diet |\n| 21 | 1.68 | 1.68 |\n| 28 | 1.69 | 1.68 |\n| 35 | 1.76 | 1.75 |\n| 42 | 1.78 | 1.76 |\n| 49 | 1.79 | 1.79 |\n| 54 | 1.82 | 1.78 |\n"
+  },
+  {
+   "id": 61,
+   "page": 3,
+   "category": "footnote",
+   "bbox": [
+    0.108,
+    0.815,
+    0.466,
+    0.874
+   ],
+   "word_count": 21,
+   "text": "*7 animals each in the test and control group\nNon-significant in deference of growth rate between experimental animals and coresponding control."
+  },
+  {
+   "id": 62,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.877,
+    0.493,
+    0.93
+   ],
+   "word_count": 51,
+   "text": "끝으로 本研究에 있어서 指導하여 주신 서울大學校 生藥研究所長 禹麟根教授님 物心兩面으로 協助하여 주신 東洋醫藥大學 藥學科長 梁忠鎬教授님께 深深한 謝"
+  },
+  {
+   "id": 63,
+   "page": 3,
+   "category": "caption",
+   "bbox": [
+    0.542,
+    0.121,
+    0.693,
+    0.136
+   ],
+   "word_count": 5,
+   "text": "意를 表하는 바이다."
+  },
+  {
+   "id": 64,
+   "page": 3,
+   "category": "figure",
+   "bbox": [
+    0.546,
+    0.137,
+    0.941,
+    0.36
+   ],
+   "word_count": 32,
+   "text": "![image](/image/placeholder)\n- Figure Type: line\n- 혈청 콜레스테롤 수준(r/10ml)을 시간(일)에 따라 실험군(실선)과 대조군(점선)으로 비교한 선 그래프. 두 군 모두 0일에서 시작해 14~21일 사이에 정점을 찍은 뒤 감소한다. 대조군은 14일경 최고치에 도달한 후 실험군보다 높은 수준을 유지하다가 56일째 두 군 모두 최저치로 수렴한다. 최고치는 실험군의 정점, 최저치는 56일 시점의 두 군의 수렴을 의미한다.\n- Blood Cholesterol Level(r/10ml)\n1800\n1500\n1000\n500\nExp Group\nControl Group\n0 7 14 21 28 35 42 49 56\nTime in days\n| Time in days | Exp Group | Control Group |\n| --- | --- | --- |\n| 0 | 200 | 200 |\n| 7 | 700 | 700 |\n| 14 | 1200 | 1650 |\n| 17 | 1250 | 1800 |\n| 21 | 1200 | 1700 |\n| 28 | 900 | 1000 |\n| 35 | 500 | 600 |\n| 42 | 400 | 400 |\n| 49 | 300 | 300 |\n| 56 | 200 | 200 |\n"
+  },
+  {
+   "id": 65,
+   "page": 3,
+   "category": "caption",
+   "bbox": [
+    0.533,
+    0.365,
+    0.938,
+    0.454
+   ],
+   "word_count": 30,
+   "text": "Fig II. Response of blood cholesterol following administration of chlesterol-deer-horn for days and then administration of deer horn only during experiments Control were dieded with cholesterol for days under same conditions."
+  },
+  {
+   "id": 66,
+   "page": 3,
+   "category": "figure",
+   "bbox": [
+    0.526,
+    0.456,
+    0.9,
+    0.695
+   ],
+   "word_count": 24,
+   "text": "![image](/image/placeholder)\n- Figure Type: line\n- 시간(일)에 따른 두 그룹의 체중(kg) 변화를 나타내는 꺾은선 그래프이다. 실선은 실험군, 점선은 대조군이다. 두 선 모두 0일에서 7일 사이 급격히 상승한 뒤 14일 이후 완만하게 증가하며, 실험군이 대체로 대조군보다 약간 높은 체중을 유지한다. 두 선은 0일에서 약 1.4kg 부근에서 시작해 49일경 약 1.8kg까지 상승한다. 세로축은 1.4~2.0kg, 가로축은 0~56일을 나타낸다.\n- Exp Group\nControl Group\n2.0\n1.9\n1.8\n1.7\n1.6\n1.5\n1.4\nkg\n0 7 14 21 28 35 42 49 56\nTime in days\n| Time in days | Exp Group (kg) | Control Group (kg) |\n| --- | --- | --- |\n| 0 | 1.43 | 1.41 |\n| 7 | 1.58 | 1.53 |\n| 14 | 1.58 | 1.57 |\n| 21 | 1.68 | 1.68 |\n| 28 | 1.69 | 1.68 |\n| 35 | 1.76 | 1.75 |\n| 42 | 1.78 | 1.76 |\n| 49 | 1.79 | 1.79 |\n"
+  },
+  {
+   "id": 67,
+   "page": 3,
+   "category": "caption",
+   "bbox": [
+    0.527,
+    0.696,
+    0.931,
+    0.784
+   ],
+   "word_count": 37,
+   "text": "Fig III. The prot of growth rate versus times. Experimental group was treated with cholesterol deer hron for days and then with deer horn only during experiments, while con-triol was treated with chole sterol for 14 days."
+  },
+  {
+   "id": 68,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.582,
+    0.798,
+    0.678,
+    0.814
+   ],
+   "word_count": 2,
+   "text": "文 献"
+  },
+  {
+   "id": 69,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.824,
+    0.775,
+    0.839
+   ],
+   "word_count": 10,
+   "text": "1) 龍在益, 本誌 5, 1. (1960)"
+  },
+  {
+   "id": 70,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.842,
+    0.775,
+    0.857
+   ],
+   "word_count": 9,
+   "text": "2) 龍在益, 本誌 5, 1. (1960)"
+  },
+  {
+   "id": 71,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.861,
+    0.87,
+    0.876
+   ],
+   "word_count": 13,
+   "text": "3) 鈴木眞海, “國譯本草網目”12, 289(1936)"
+  },
+  {
+   "id": 72,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.88,
+    0.845,
+    0.894
+   ],
+   "word_count": 14,
+   "text": "4) 李泰浩, “東洋醫學大辭典”792(1954)"
+  },
+  {
+   "id": 73,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.557,
+    0.898,
+    0.924,
+    0.931
+   ],
+   "word_count": 7,
+   "text": "5) L. Katz, J. Stamler, “Exp Arteriosclerosis”, 258(1953)"
+  },
+  {
+   "id": 74,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.824,
+    0.943,
+    0.907,
+    0.958
+   ],
+   "word_count": 4,
+   "text": "( 3 ) 9"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "2-513\n\n# 鹿茸에 關 結 研究 (第 3 報)\n\n## Cholesterol 投與家兎의 血清中 Cholesterol에 미치는 鹿茸의 影響\n\n龍 在 益\n\n**Jai Ik Yong : Studies on Deer Horn (Ⅲ)**\n\n*Effect of Deer Horn on Serum Cholesterol Level in Cholesterol fed Rabbits*\n\n*(Dept. of Pharmacy Tong Yang Medical College)*\n\nInfluence of deer horn on serum cholesterol level as well as growth rate of experimental cholesterol-fed rabbit were observed The cholesterol Level rose progressively in all cholesterol-fed rabbit and only after 17th day of experiment, cholesterol-level in animal treated with deer horn significantly increased at much lower rate than control group.\n\nAbove results suggested that deer iron might decrease the abnormally elevated serum cholesterol.\n\n### I. 緒 論\n\n著者は 第1報 $^{1)}$ 에서 鹿茸水浸液中의 遊離 Amino acid에 開하여 調査報告하였고 第2報 $^{2)}$ 에서는 鹿茸의 Trace element에 開하여 報告하였으며 本報에서는 漢方成書 $^{3,4)}$ 에 記載된 鹿茸의 効能中 生精充髓益氣強志老人精衰 生齒不老 腰膝無力 久服不老 等 記載로 히루어 보건대 鹿茸이 人體老化現象抑制에 關與할 것이다는 推論下에 老化現象의 一因으로 生覺되는 動脈硬化症이 生體內에 Cholesterol이 過剩蓄積되어 招來되려 $^{5,6)}$ 血中 cholesterol mental stress에 關係하여야 한다. 함으로 $^{7)}$ 鹿茸投與가 過量의 Cholesterol을 投與한 家兎의 血清中 Cholesterol에 미치는 影響을 檢討크저하였다. 體內 Cholesterol量을 低下시키는 物質에 開한 研究로는 이미 Lecithin $^{8)}$, Nicotinic acid $^{9)}$, Lino-oleic acid와 β-sitosterol $^{10)}$ 等이 報告되었으나 著者와 같은 着想과 關係되는 報告는 發見치 못하였으로 本實驗을 實施하여 얻은 結果와 一方 本實驗에서 觀察된 體重의 變化를 兼하여 報告크저 하는 바이다.\n\n### II. 實 驗\n\n#### 1. 實 驗 動 物\n\n本實驗에서 使用한 動物은 健康한 家兎를 選擇하였으며 實驗群7頭 對照群7頭로 하였다.\n\n#### 2. 飼 料\n\n一頭當 一日量 비지 170g, 쌀겨 10g, 野菜(主로 꾸\n\n*淑明女子大學校 藥學大學\n\n일) 20g으로 하고 비지와 쌀겨를 混合하여 1日 3回로 分配投與하고 野菜는 낮에 1回 別途로 投與하였다.\n\n#### 3. 試 薬 與 試 料\n\n(i) Cholesterol 標準溶液(1mg/ml)\n\n純 Cholesterol(U.S.P). 100mg을 96% Glacial-acid (Merck製) 100ml중에 溶解하였다.\n\n(ii) Iron stock solution\n\nFeCl3·6H2O 25g을 87% H3PO4(U.S.P) 100ml에 溶解하였다.\n\n(iii) 呈色試 藥\n\nIron stock solution 8.0ml에 98% H2SO4(Merck製) 을 加하여 100ml로 하였다.\n\n(iv) 試 料\n\na) 鹿 茸\n\n鹿茸은 서울特別市内에서 上帶 中帶의 上品을 購入하여 使用하였으며 이를 粉末로하여 混合한다음 1頭當 0.7g씩 7頭分 約 5g(1日量)을 常水 200ml로 數回 浸出 한 液을 混合하고 1頭當 約2ml가 되도록 濃縮한 液을 飼料에 混合投與 하였다.\n\nb) Cholesterol\n\nCholesterol(U.S.P)을 家兎體重 1kg當 1g씩(1日量) 每頭에 1日 3回로 分配하여 飼料에 混合 14日間 投與 하였다.\n\n#### 4. 器 具\n\n(i) Coleman Junior Speidro Photometer Model. 6A\n\n#### 5. a) 實 驗 動 物 前 處 理 及 血 清 의 分 離\n\n( 1 ) 7\n\n**2-514**\n\n### (i) 動物前處理\n\n前記飼料를 午前6時 30分에 70g 午後 1時 30分에 40g과 別途로 野菜(主로 두잎) 20g 午後 6時 30分에 70g 씩을 每頭當 投與하고 體重은 每日아침 飼料投與前 科量할과 同時 各動物의 飼料攝取狀態, 糞尿의 排泄狀態 등을 觀察하여 健康異常 有無를 調查한 다음 이를 體重의 依하여 7頭씩 二區分하여 實驗群과 對照群으로 하였다.\n\n### (ii) 血清의 分離\n\n前處理한 家兎의 耳靜脈에서 虛液 約 3ml를 遠心分離管(15ml容積)에 採血하여 15℃以下에서 4時間 放置後 遠心分離器(r.p.m. 3,000)로 遠心分離하여 血清을 有栓試驗管에 옮기어 冷藏庫에 保管하였다.\n\n### b) 血清中 Total cholestero의 定量法\n\nZlatkis法 $^{11)}$ 과 Rosenthalol法 $^{12)}$ 을 折衷한 方法을 使用하였다.\n\n### (i) 標準曲線の 作成\n\nTable 1. Transmittance of the various concentration of Standard cholesterol solution.\n\n| Cholesterol soln. (100r/ml.) | T.(%) |\n| --- | --- |\n| 0.5 | 69.0 |\n| 1.0 | 44.0 |\n| 1.2 | 39.0 |\n| 1.5 | 28.0 |\n| 1.7 | 24.0 |\n| 2.0 | 18.0 |\n\n\nTo obtain the data spectrophotermeter set at 560mμ.\n\nCholesterol 100mg을 96% Glacial acetic acid에 녹히고 Glacial acetic acid로 全量이 100ml가 되게하여 그中에서 10ml를 取하여 全量을 100ml로 하여 100r/ml의 標準溶液으로 하였으며 30ml Cuvett에 上記 標準溶液을 各各 0.5ml, 1.0ml, 1.2m, 1.5ml, 1.7ml 2.0ml씩을 取하고 여기에 96% Glacial acetic acid을 各各 加하여 全量이 5.1ml가 되도록 稀釋하고 呈色試液 4ml씩을 各 Cuvett의 器壁을 따라 加한 다음 室温에서 冷却시키고 Coleman spectro photermeter用 cuvett을 使用하여 標準溶液의 透過度를 波長 560mμ 28℃에서 測定하였다. 測定透過度は Table 1과 같으며 그 標準曲線은 fig 1과 같다.\n\nTable 2. Serum cholesterol level in the rabbit treated with cholesterol deer horn and single cholesterol\n\n| Duration | Animals trest. with cholesterol-deer horn | Animals treat. with single cholesterol |\n| --- | --- | --- |\n| day | r/o. 1ml. | r/o. 1ml. |\n| 0 | 143 | 166 |\n| 7 | 761 | 700 |\n| 14 | 1407 | 1741 |\n| 17 | 1440* | 1805* |\n|  | Treat. with deer horn only | Normal diet |\n| 21 | 1430 | 1660 |\n| 28 | 905 | 1077 |\n| 35 | 544 | 621 |\n| 42 | 466 | 467 |\n| 49 | 390 | 375 |\n| 56 | 143 | 144 |\n\n\n*Statistically significant deference. 7 animals each in the test and control group\n\n### (ii) Total Cholesterol의 定量\n\n血清 0.1ml를 1ml 리렛트로 30ml Cuvett에 取하고 96% Glacial acetic acid 5ml를 加하여 稀釋하고 器壁을 따라 色試液 4ml를 加한다음 흔들어주고 室温에서 冷却시킨 다음 標準溶液의 透過度測定과 同一한 條件에서 그 透過度를 測定하고 標準曲線으로부터 cholesterol의 濃度를 求하였다. 鹿茸과 cholesterol을 投與前의 家兎血清中 cholesterol의 平均測定値와 鹿茸을 投與한 實驗群과 非投與의 對照群의 血清中 Total Cholesterol의 每 7日마다의 測定値는 Table 2과 같다.\n\n### Ⅲ. 結論 및 考察\n\n實驗群과 對照群의 血清 Total Cholesterol量의 增減率은 Table 4. Fig II 에 表示한 바와 같으러\n\nTable 3. Increasing and decreasing ratio for total cholesterol level in serum\n\n| Duration | Increasing ratio* | Increasing ratio* | Duration | Decreasing ratio.* | Decreasing ratio.* |\n| --- | --- | --- | --- | --- | --- |\n| day | exp | cont. | day. | exp. | cont. |\n| 7 | 5.32 | 4.22 | 21 | 0.99 | 0.92 |\n|  |  |  | 28 | 0.63 | 0.60 |\n|  |  |  | 35 | 0.38 | 0.34 |\n| 14 | 9.84 | 10.48 |  |  |  |\n|  |  |  | 42 | 0.32 | 0.26 |\n|  |  |  | 49 | 0.25 | 0.20 |\n| 17 | 10.16 | 10.87 | 56 | 0.09 | 0.07 |\n\n\n**8 ( 2 )**\n\n**2-515**\n\n*Increasing ratio was standarzid by mean value of before experimental feeding and decreasing ratio also by maximum cholesterol level in serum.\n\n増加率は Cholesterol 投與前 測定値를 基準으로 하였고 減少率は 血清 Total Cholesterol量이 最高値인 때를 基準으로 하였다. Cholesterol投與 第7日에서 4~5倍의 血清 Total Cholesterol의 增加率을 보였고 第14日에서는 約 7~9倍의 增加率을 보였으며 Cholesterol 投與 中止後 第3日은 兩群의 最高血清 Cholesterol量의 增加를 보이고 Cholesterol 投與 中止後 42 日에 이르러 原狀으로 復歸하였다. 實驗群과 對照群의 血清 Total Cholesterol量의 變化量差異의 有意性檢討에 依하면 Cholesterol 投與 中止後 第3日에서만 兩群間의 有意性을 (p<0.05) 認定할 수 있었으며 그 以外에서는 有意性을 認定치 못하였다. 本實驗結果에 依하면 鹿茸은 家兎에 對하여 血清 Cholesterol量이 最高로 蓄積에만 그 量을 低下시킬 수 있는 結果를 招來하는 것이라고 思料하며 實驗中 兩群의 體重變化는 Table 4과 Fig Ⅱ와 같고 兩群間의 體重差異에는 有意性을 認定치 못하였음으로 體重變化에는 아무 影響을 招來치 않는다고 思料하는 바이다.\n\nTable 4. Growth rate of rabbit dieted with cholesterol deer horn and maintained on diets containing single cholesterol\n\n| Duration day | Exp treat with* cholesterol-deer horn | control treat with* cholesterol |\n| --- | --- | --- |\n|  | kg. | kg. |\n| 0 | 1.43 | 1.41 |\n| 7 | 1.58 | 1.53 |\n| 14 | 1.58 | 1.57 |\n| 17 | 1.64 | 1.64 |\n|  | Treat with deer horn only | Treat Normal diet |\n| 21 | 1.68 | 1.68 |\n| 28 | 1.69 | 1.68 |\n| 35 | 1.76 | 1.75 |\n| 42 | 1.78 | 1.76 |\n| 49 | 1.79 | 1.79 |\n| 54 | 1.82 | 1.78 |\n\n\n*7 animals each in the test and control group\nNon-significant in deference of growth rate between experimental animals and coresponding control.\n\n끝으로 本研究에 있어서 指導하여 주신 서울大學校 生藥研究所長 禹麟根教授님 物心兩面으로 協助하여 주신 東洋醫藥大學 藥學科長 梁忠鎬教授님께 深深한 謝\n\n意를 表하는 바이다.\n\n![image](/image/placeholder)\n- Figure Type: line\n- 혈청 콜레스테롤 수준(r/10ml)을 시간(일)에 따라 실험군(실선)과 대조군(점선)으로 비교한 선 그래프. 두 군 모두 0일에서 시작해 14~21일 사이에 정점을 찍은 뒤 감소한다. 대조군은 14일경 최고치에 도달한 후 실험군보다 높은 수준을 유지하다가 56일째 두 군 모두 최저치로 수렴한다. 최고치는 실험군의 정점, 최저치는 56일 시점의 두 군의 수렴을 의미한다.\n- Blood Cholesterol Level(r/10ml)\n1800\n1500\n1000\n500\nExp Group\nControl Group\n0 7 14 21 28 35 42 49 56\nTime in days\n| Time in days | Exp Group | Control Group |\n| --- | --- | --- |\n| 0 | 200 | 200 |\n| 7 | 700 | 700 |\n| 14 | 1200 | 1650 |\n| 17 | 1250 | 1800 |\n| 21 | 1200 | 1700 |\n| 28 | 900 | 1000 |\n| 35 | 500 | 600 |\n| 42 | 400 | 400 |\n| 49 | 300 | 300 |\n| 56 | 200 | 200 |\n\n\n**Fig II.** Response of blood cholesterol following administration of chlesterol-deer-horn for days and then administration of deer horn only during experiments Control were dieded with cholesterol for days under same conditions.\n\n![image](/image/placeholder)\n- Figure Type: line\n- 시간(일)에 따른 두 그룹의 체중(kg) 변화를 나타내는 꺾은선 그래프이다. 실선은 실험군, 점선은 대조군이다. 두 선 모두 0일에서 7일 사이 급격히 상승한 뒤 14일 이후 완만하게 증가하며, 실험군이 대체로 대조군보다 약간 높은 체중을 유지한다. 두 선은 0일에서 약 1.4kg 부근에서 시작해 49일경 약 1.8kg까지 상승한다. 세로축은 1.4~2.0kg, 가로축은 0~56일을 나타낸다.\n- Exp Group\nControl Group\n2.0\n1.9\n1.8\n1.7\n1.6\n1.5\n1.4\nkg\n0 7 14 21 28 35 42 49 56\nTime in days\n| Time in days | Exp Group (kg) | Control Group (kg) |\n| --- | --- | --- |\n| 0 | 1.43 | 1.41 |\n| 7 | 1.58 | 1.53 |\n| 14 | 1.58 | 1.57 |\n| 21 | 1.68 | 1.68 |\n| 28 | 1.69 | 1.68 |\n| 35 | 1.76 | 1.75 |\n| 42 | 1.78 | 1.76 |\n| 49 | 1.79 | 1.79 |\n\n\n**Fig III.** The prot of growth rate versus times. Experimental group was treated with cholesterol deer hron for days and then with deer horn only during experiments, while con-triol was treated with chole sterol for 14 days.\n\n### 文 献\n\n1) 龍在益, 本誌 5, 1. (1960)\n\n2) 龍在益, 本誌 5, 1. (1960)\n\n3) 鈴木眞海, “國譯本草網目”12, 289(1936)\n\n4) 李泰浩, “東洋醫學大辭典”792(1954)\n\n5) L. Katz, J. Stamler, “Exp Arteriosclerosis”, 258(1953)\n\n**( 3 ) 9**",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 2-513\n鹿茸에 關 結 研究 (第 3 報)\nCholesterol 投與家兎의 血清中 Cholesterol에 미치는 鹿茸의 影響\n龍 在 益\nJai Ik Yong : Studies on Deer Horn (Ⅲ)\nEffect of Deer Horn on Serum Cholesterol Level in Cholesterol fed Rabbits\n(Dept. of Pharmacy Tong Yang Medical College)\nInfluence of deer horn on serum cholesterol level as well as growth rate of experimental cholesterol-fed rabbit were observed The cholesterol Level rose progressively in all cholesterol-fed rabbit and only after 17th day of experiment, cholesterol-level in animal treated with deer horn significantly increased at much lower rate than control group.\nAbove results suggested that deer iron might decrease the abnormally elevated serum cholesterol.\n일) 20g으로 하고 비지와 쌀겨를 混合하여 1日 3回로 分配投與하고 野菜는 낮에 1回 別途로 投與하였다.\nI. 緒 論\n3. 試 薬 與 試 料\n著者は 第1報 $^{1)}$ 에서 鹿茸水浸液中의 遊離 Amino acid에 開하여 調査報告하였고 第2報 $^{2)}$ 에서는 鹿茸의 Trace element에 開하여 報告하였으며 本報에서는 漢方成書 $^{3,4)}$ 에 記載된 鹿茸의 効能中 生精充髓益氣強志老人精衰 生齒不老 腰膝無力 久服不老 等 記載로 히루어 보건대 鹿茸이 人體老化現象抑制에 關與할 것이다는 推論下에 老化現象의 一因으로 生覺되는 動脈硬化症이 生體內에 Cholesterol이 過剩蓄積되어 招來되려 $^{5,6)}$ 血中 cholesterol mental stress에 關係하여야 한다. 함으로 $^{7)}$ 鹿茸投與가 過量의 Cholesterol을 投與한 家兎의 血清中 Cholesterol에 미치는 影響을 檢討크저하였다. 體內 Cholesterol量을 低下시키는 物質에 開한 研究로는 이미 Lecithin $^{8)}$, Nicotinic acid $^{9)}$, Lino-oleic acid와 β-sitosterol $^{10)}$ 等이 報告되었으나 著者와 같은 着想과 關係되는 報告는 發見치 못하였으로 本實驗을 實施하여 얻은 結果와 一方 本實驗에서 觀察된 體重의 變化를 兼하여 報告크저 하는 바이다.\n(i) Cholesterol 標準溶液(1mg/ml)\n純 Cholesterol(U.S.P). 100mg을 96% Glacial-acid (Merck製) 100ml중에 溶解하였다.\n(ii) Iron stock solution\nFeCl3·6H2O 25g을 87% H3PO4(U.S.P) 100ml에 溶解하였다.\n(iii) 呈色試 藥\nIron stock solution 8.0ml에 98% H2SO4(Merck製) 을 加하여 100ml로 하였다.\n(iv) 試 料\na) 鹿 茸\n鹿茸은 서울特別市内에서 上帶 中帶의 上品을 購入하여 使用하였으며 이를 粉末로하여 混合한다음 1頭當 0.7g씩 7頭分 約 5g(1日量)을 常水 200ml로 數回 浸出 한 液을 混合하고 1頭當 約2ml가 되도록 濃縮한 液을 飼料에 混合投與 하였다.\nb) Cholesterol\nII. 實 驗\nCholesterol(U.S.P)을 家兎體重 1kg當 1g씩(1日量) 每頭에 1日 3回로 分配하여 飼料에 混合 14日間 投與 하였다.\n1. 實 驗 動 物\n本實驗에서 使用한 動物은 健康한 家兎를 選擇하였으며 實驗群7頭 對照群7頭로 하였다.\n4. 器 具\n2. 飼 料\n(i) Coleman Junior Speidro Photometer Model. 6A\n一頭當 一日量 비지 170g, 쌀겨 10g, 野菜(主로 꾸\n*淑明女子大學校 藥學大學\n5. a) 實 驗 動 物 前 處 理 及 血 清 의 分 離\n[FOOTER] ( 1 ) 7\n\n=== page 2 ===\n[HEADER] 2-514\nTable 2. Serum cholesterol level in the rabbit treated with cholesterol deer horn and single cholesterol\n(i) 動物前處理\n前記飼料를 午前6時 30分에 70g 午後 1時 30分에 40g과 別途로 野菜(主로 두잎) 20g 午後 6時 30分에 70g 씩을 每頭當 投與하고 體重은 每日아침 飼料投與前 科量할과 同時 各動物의 飼料攝取狀態, 糞尿의 排泄狀態 등을 觀察하여 健康異常 有無를 調查한 다음 이를 體重의 依하여 7頭씩 二區分하여 實驗群과 對照群으로 하였다.\n| Duration | Animals trest. with cholesterol-deer horn | Animals treat. with single cholesterol |\n| --- | --- | --- |\n| day | r/o. 1ml. | r/o. 1ml. |\n| 0 | 143 | 166 |\n| 7 | 761 | 700 |\n| 14 | 1407 | 1741 |\n| 17 | 1440* | 1805* |\n|  | Treat. with deer horn only | Normal diet |\n| 21 | 1430 | 1660 |\n| 28 | 905 | 1077 |\n| 35 | 544 | 621 |\n| 42 | 466 | 467 |\n| 49 | 390 | 375 |\n| 56 | 143 | 144 |\n(ii) 血清의 分離\n前處理한 家兎의 耳靜脈에서 虛液 約 3ml를 遠心分離管(15ml容積)에 採血하여 15℃以下에서 4時間 放置後 遠心分離器(r.p.m. 3,000)로 遠心分離하여 血清을 有栓試驗管에 옮기어 冷藏庫에 保管하였다.\nb) 血清中 Total cholestero의 定量法\nZlatkis法 $^{11)}$ 과 Rosenthalol法 $^{12)}$ 을 折衷한 方法을 使用하였다.\n*Statistically significant deference. 7 animals each in the test and control group\n(i) 標準曲線の 作成\n(ii) Total Cholesterol의 定量\nTable 1. Transmittance of the various concentration of Standard cholesterol solution.\n血清 0.1ml를 1ml 리렛트로 30ml Cuvett에 取하고 96% Glacial acetic acid 5ml를 加하여 稀釋하고 器壁을 따라 色試液 4ml를 加한다음 흔들어주고 室温에서 冷却시킨 다음 標準溶液의 透過度測定과 同一한 條件에서 그 透過度를 測定하고 標準曲線으로부터 cholesterol의 濃度를 求하였다. 鹿茸과 cholesterol을 投與前의 家兎血清中 cholesterol의 平均測定値와 鹿茸을 投與한 實驗群과 非投與의 對照群의 血清中 Total Cholesterol의 每 7日마다의 測定値는 Table 2과 같다.\n| Cholesterol soln. (100r/ml.) | T.(%) |\n| --- | --- |\n| 0.5 | 69.0 |\n| 1.0 | 44.0 |\n| 1.2 | 39.0 |\n| 1.5 | 28.0 |\n| 1.7 | 24.0 |\n| 2.0 | 18.0 |\nⅢ. 結論 및 考察\nTo obtain the data spectrophotermeter set at 560mμ.\n實驗群과 對照群의 血清 Total Cholesterol量의 增減率은 Table 4. Fig II 에 表示한 바와 같으러\nCholesterol 100mg을 96% Glacial acetic acid에 녹히고 Glacial acetic acid로 全量이 100ml가 되게하여 그中에서 10ml를 取하여 全量을 100ml로 하여 100r/ml의 標準溶液으로 하였으며 30ml Cuvett에 上記 標準溶液을 各各 0.5ml, 1.0ml, 1.2m, 1.5ml, 1.7ml 2.0ml씩을 取하고 여기에 96% Glacial acetic acid을 各各 加하여 全量이 5.1ml가 되도록 稀釋하고 呈色試液 4ml씩을 各 Cuvett의 器壁을 따라 加한 다음 室温에서 冷却시키고 Coleman spectro photermeter用 cuvett을 使用하여 標準溶液의 透過度를 波長 560mμ 28℃에서 測定하였다. 測定透過度は Table 1과 같으며 그 標準曲線은 fig 1과 같다.\nTable 3. Increasing and decreasing ratio for total cholesterol level in serum\n| Duration | Increasing ratio* | Increasing ratio* | Duration | Decreasing ratio.* | Decreasing ratio.* |\n| --- | --- | --- | --- | --- | --- |\n| day | exp | cont. | day. | exp. | cont. |\n| 7 | 5.32 | 4.22 | 21 | 0.99 | 0.92 |\n|  |  |  | 28 | 0.63 | 0.60 |\n|  |  |  | 35 | 0.38 | 0.34 |\n| 14 | 9.84 | 10.48 |  |  |  |\n|  |  |  | 42 | 0.32 | 0.26 |\n|  |  |  | 49 | 0.25 | 0.20 |\n| 17 | 10.16 | 10.87 | 56 | 0.09 | 0.07 |\n[FOOTER] 8 ( 2 )\n\n=== page 3 ===\n[HEADER] 2-515\n*Increasing ratio was standarzid by mean value of before experimental feeding and decreasing ratio also by maximum cholesterol level in serum.\n意를 表하는 바이다.\n![image](/image/placeholder)\n- Figure Type: line\n- 혈청 콜레스테롤 수준(r/10ml)을 시간(일)에 따라 실험군(실선)과 대조군(점선)으로 비교한 선 그래프. 두 군 모두 0일에서 시작해 14~21일 사이에 정점을 찍은 뒤 감소한다. 대조군은 14일경 최고치에 도달한 후 실험군보다 높은 수준을 유지하다가 56일째 두 군 모두 최저치로 수렴한다. 최고치는 실험군의 정점, 최저치는 56일 시점의 두 군의 수렴을 의미한다.\n- Blood Cholesterol Level(r/10ml)\n1800\n1500\n1000\n500\nExp Group\nControl Group\n0 7 14 21 28 35 42 49 56\nTime in days\n| Time in days | Exp Group | Control Group |\n| --- | --- | --- |\n| 0 | 200 | 200 |\n| 7 | 700 | 700 |\n| 14 | 1200 | 1650 |\n| 17 | 1250 | 1800 |\n| 21 | 1200 | 1700 |\n| 28 | 900 | 1000 |\n| 35 | 500 | 600 |\n| 42 | 400 | 400 |\n| 49 | 300 | 300 |\n| 56 | 200 | 200 |\n増加率は Cholesterol 投與前 測定値를 基準으로 하였고 減少率は 血清 Total Cholesterol量이 最高値인 때를 基準으로 하였다. Cholesterol投與 第7日에서 4~5倍의 血清 Total Cholesterol의 增加率을 보였고 第14日에서는 約 7~9倍의 增加率을 보였으며 Cholesterol 投與 中止後 第3日은 兩群의 最高血清 Cholesterol量의 增加를 보이고 Cholesterol 投與 中止後 42 日에 이르러 原狀으로 復歸하였다. 實驗群과 對照群의 血清 Total Cholesterol量의 變化量差異의 有意性檢討에 依하면 Cholesterol 投與 中止後 第3日에서만 兩群間의 有意性을 (p<0.05) 認定할 수 있었으며 그 以外에서는 有意性을 認定치 못하였다. 本實驗結果에 依하면 鹿茸은 家兎에 對하여 血清 Cholesterol量이 最高로 蓄積에만 그 量을 低下시킬 수 있는 結果를 招來하는 것이라고 思料하며 實驗中 兩群의 體重變化는 Table 4과 Fig Ⅱ와 같고 兩群間의 體重差異에는 有意性을 認定치 못하였음으로 體重變化에는 아무 影響을 招來치 않는다고 思料하는 바이다.\nFig II. Response of blood cholesterol following administration of chlesterol-deer-horn for days and then administration of deer horn only during experiments Control were dieded with cholesterol for days under same conditions.\n![image](/image/placeholder)\n- Figure Type: line\n- 시간(일)에 따른 두 그룹의 체중(kg) 변화를 나타내는 꺾은선 그래프이다. 실선은 실험군, 점선은 대조군이다. 두 선 모두 0일에서 7일 사이 급격히 상승한 뒤 14일 이후 완만하게 증가하며, 실험군이 대체로 대조군보다 약간 높은 체중을 유지한다. 두 선은 0일에서 약 1.4kg 부근에서 시작해 49일경 약 1.8kg까지 상승한다. 세로축은 1.4~2.0kg, 가로축은 0~56일을 나타낸다.\n- Exp Group\nControl Group\n2.0\n1.9\n1.8\n1.7\n1.6\n1.5\n1.4\nkg\n0 7 14 21 28 35 42 49 56\nTime in days\n| Time in days | Exp Group (kg) | Control Group (kg) |\n| --- | --- | --- |\n| 0 | 1.43 | 1.41 |\n| 7 | 1.58 | 1.53 |\n| 14 | 1.58 | 1.57 |\n| 21 | 1.68 | 1.68 |\n| 28 | 1.69 | 1.68 |\n| 35 | 1.76 | 1.75 |\n| 42 | 1.78 | 1.76 |\n| 49 | 1.79 | 1.79 |\nTable 4. Growth rate of rabbit dieted with cholesterol deer horn and maintained on diets containing single cholesterol\n| Duration day | Exp treat with* cholesterol-deer horn | control treat with* cholesterol |\n| --- | --- | --- |\n|  | kg. | kg. |\n| 0 | 1.43 | 1.41 |\n| 7 | 1.58 | 1.53 |\n| 14 | 1.58 | 1.57 |\n| 17 | 1.64 | 1.64 |\n|  | Treat with deer horn only | Treat Normal diet |\n| 21 | 1.68 | 1.68 |\n| 28 | 1.69 | 1.68 |\n| 35 | 1.76 | 1.75 |\n| 42 | 1.78 | 1.76 |\n| 49 | 1.79 | 1.79 |\n| 54 | 1.82 | 1.78 |\nFig III. The prot of growth rate versus times. Experimental group was treated with cholesterol deer hron for days and then with deer horn only during experiments, while con-triol was treated with chole sterol for 14 days.\n文 献\n*7 animals each in the test and control group\nNon-significant in deference of growth rate between experimental animals and coresponding control.\n1) 龍在益, 本誌 5, 1. (1960)\n2) 龍在益, 本誌 5, 1. (1960)\n3) 鈴木眞海, “國譯本草網目”12, 289(1936)\n끝으로 本研究에 있어서 指導하여 주신 서울大學校 生藥研究所長 禹麟根教授님 物心兩面으로 協助하여 주신 東洋醫藥大學 藥學科長 梁忠鎬教授님께 深深한 謝\n4) 李泰浩, “東洋醫學大辭典”792(1954)\n5) L. Katz, J. Stamler, “Exp Arteriosclerosis”, 258(1953)\n[FOOTER] ( 3 ) 9",
+  "restored_original": "鹿茸에 關한 研究 (第 3 報)\nCholesterol 投與家兎의 血清中 Cholesterol에 미치는 鹿茸의 影響\n龍 在 益\nJai Ik Yong : Studies on Deer Horn (Ⅲ)\nEffect of Deer Horn on Serum Cholesterol Level in Cholesterol fed Rabbits\n(Dept. of Pharmacy Tong Yang Medical College)\nInfluence of deer horn on serum cholesterol level as well as growth rate of experimental cholesterol-fed rabbit were observed. The cholesterol Level rose progressively in all cholesterol-fed rabbit and only after 17th day of experiment, cholesterol-level in animal treated with deer horn significantly increased at much lower rate than control group.\nAbove results suggested that deer horn might decrease the abnormally elevated serum cholesterol.\n일) 20g으로 하고 비지와 쌀겨를 混合하여 1日 3回로 分配投與하고 野菜는 낮에 1回 別途로 投與하였다.\nI. 緒 論\n3. 試 藥 與 試 料\n著者は 第1報 $^{1)}$ 에서 鹿茸水浸液中의 遊離 Amino acid에 關하여 調査報告하였고 第2報 $^{2)}$ 에서는 鹿茸의 Trace element에 關하여 報告하였으며 本報에서는 漢方成書 $^{3,4)}$ 에 記載된 鹿茸의 効能中 生精充髓益氣強志老人精衰 生齒不老 腰膝無力 久服不老 等 記載로 미루어 보건대 鹿茸이 人體老化現象抑制에 關與할 것이다는 推論下에 老化現象의 一因으로 思われる 動脈硬化症이 生體內에 Cholesterol이 過剩蓄積되어 招來되므로 $^{5,6)}$ 血中 cholesterol은 mental stress에 關係하여야 한다. 함으로 $^{7)}$ 鹿茸投與가 過量의 Cholesterol을 投與한 家兎의 血清中 Cholesterol에 미치는 影響을 檢討코저하였다. 體內 Cholesterol量을 低下시키는 物質에 關한 研究로는 이미 Lecithin $^{8)}$, Nicotinic acid $^{9)}$, Lino-oleic acid와 β-sitosterol $^{10)}$ 等이 報告되었으나 著者와 같은 着想과 關係되는 報告는 發見치 못하였으로 本實驗을 實施하여 얻은 結果와 一方 本實驗에서 觀察된 體重의 變化를 兼하여 報告코저 하는 바이다.\n(i) Cholesterol 標準溶液(1mg/ml)\n純 Cholesterol(U.S.P). 100mg을 96% Glacial-acid (Merck製) 100ml중에 溶解하였다.\n(ii) Iron stock solution\nFeCl3·6H2O 25g을 87% H3PO4(U.S.P) 100ml에 溶解하였다.\n(iii) 呈色試 藥\nIron stock solution 8.0ml에 98% H2SO4(Merck製) 을 加하여 100ml로 하였다.\n(iv) 試 料\na) 鹿 茸\n鹿茸은 서울特別市内에서 上帶 中帶의 上品을 購入하여 使用하였으며 이를 粉末로하여 混合한다음 1頭當 0.7g씩 7頭分 約 5g(1日量)을 常水 200ml로 數回 浸出 한 液을 混合하고 1頭當 約2ml가 되도록 濃縮한 液을 飼料에 混合投與 하였다.\nb) Cholesterol\nII. 實 驗\nCholesterol(U.S.P)을 家兎體重 1kg當 1g씩(1日量) 每頭에 1日 3回로 分配하여 飼料에 混合 14日間 投與 하였다.\n1. 實 驗 動 物\n本實驗에서 使用한 動物은 健康한 家兎를 選擇하였으며 實驗群7頭 對照群7頭로 하였다.\n4. 器 具\n(i) Coleman Junior Spectro Photometer Model. 6A\n一頭當 一日量 비지 170g, 쌀겨 10g, 野菜(主로 꾸\n*淑明女子大學校 藥學大學\n5. a) 實 驗 動 物 前 處 理 及 血 清 의 分 離\n\nTable 2. Serum cholesterol level in the rabbit treated with cholesterol deer horn and single cholesterol\n(i) 動物前處理\n前記飼料를 午前6時 30分에 70g 午後 1時 30分에 40g과 別途로 野菜(主로 두잎) 20g 午後 6時 30分에 70g 씩을 每頭當 投與하고 體重은 每日아침 飼料投與前 秤量할과 同時 各動物의 飼料攝取狀態, 糞尿의 排泄狀態 등을 觀察하여 健康異常 有無를 調査한 다음 이를 體重의 依하여 7頭씩 二區分하여 實驗群과 對照群으로 하였다.\n| Duration | Animals trest. with cholesterol-deer horn | Animals treat. with single cholesterol |\n| --- | --- | --- |\n| day | r/o. 1ml. | r/o. 1ml. |\n| 0 | 143 | 166 |\n| 7 | 761 | 700 |\n| 14 | 1407 | 1741 |\n| 17 | 1440* | 1805* |\n|  | Treat. with deer horn only | Normal diet |\n| 21 | 1430 | 1660 |\n| 28 | 905 | 1077 |\n| 35 | 544 | 621 |\n| 42 | 466 | 467 |\n| 49 | 390 | 375 |\n| 56 | 143 | 144 |\n(ii) 血清의 分離\n前處理한 家兎의 耳靜脈에서 血清 約 3ml를 遠心分離管(15ml容積)에 採血하여 15℃以下에서 4時間 放置後 遠心分離器(r.p.m. 3,000)로 遠心分離하여 血清을 有栓試驗管에 옮기어 冷藏庫에 保管하였다.\nb) 血清中 Total cholesterol의 定量法\nZlatkis法 $^{11)}$ 과 Rosenthal法 $^{12)}$ 을 折衷한 方法을 使用하였다.\n*Statistically significant deference. 7 animals each in the test and control group\n(i) 標準曲線의 作成\n(ii) Total Cholesterol의 定量\nTable 1. Transmittance of the various concentration of Standard cholesterol solution.\n血清 0.1ml를 1ml 피펫으로 30ml Cuvette에 取하고 96% Glacial acetic acid 5ml를 加하여 稀釋하고 器壁을 따라 色試液 4ml를 加한 다음 흔들어주고 室温에서 冷却시킨 다음 標準溶液의 透過度測定과 同一한 條件에서 그 透過度를 測定하고 標準曲線으로부터 cholesterol의 濃度를 求하였다. 鹿茸과 cholesterol을 投與前의 家兎血清中 cholesterol의 平均測定値와 鹿茸을 投與한 實驗群과 非投與의 對照群의 血清中 Total Cholesterol의 每 7日마다의 測定値는 Table 2와 같다.\n| Cholesterol soln. (100r/ml.) | T.(%) |\n| --- | --- |\n| 0.5 | 69.0 |\n| 1.0 | 44.0 |\n| 1.2 | 39.0 |\n| 1.5 | 28.0 |\n| 1.7 | 24.0 |\n| 2.0 | 18.0 |\nⅢ. 結論 및 考察\nTo obtain the data spectrophotermeter set at 560mμ.\n實驗群과 對照群의 血清 Total Cholesterol量의 增減率은 Table 4. Fig II 에 表示한 바와 같으며\nCholesterol 100mg을 96% Glacial acetic acid에 녹이고 Glacial acetic acid로 全量이 100ml가 되게하여 그中에서 10ml를 取하여 全量을 100ml로 하여 100r/ml의 標準溶液으로 하였으며 30ml Cuvette에 上記 標準溶液을 各各 0.5ml, 1.0ml, 1.2ml, 1.5ml, 1.7ml, 2.0ml씩을 取하고 여기에 96% Glacial acetic acid를 各各 加하여 全量이 5.1ml가 되도록 稀釋하고 呈色試液 4ml씩을 各 Cuvette의 器壁을 따라 加한 다음 室温에서 冷却시키고 Coleman spectro photometer用 cuvette을 使用하여 標準溶液의 透過度를 波長 560mμ 28℃에서 測定하였다. 測定透過度는 Table 1과 같으며 그 標準曲線은 fig 1과 같다.\nTable 3. Increasing and decreasing ratio for total cholesterol level in serum\n| Duration | Increasing ratio* | Increasing ratio* | Duration | Decreasing ratio.* | Decreasing ratio.* |\n| --- | --- | --- | --- | --- | --- |\n\n| day | exp | cont. | day. | exp. | cont. |\n| 7 | 5.32 | 4.22 | 21 | 0.99 | 0.92 |\n|  |  |  | 28 | 0.63 | 0.60 |\n|  |  |  | 35 | 0.38 | 0.34 |\n| 14 | 9.84 | 10.48 |  |  |  |\n|  |  |  | 42 | 0.32 | 0.26 |\n|  |  |  | 49 | 0.25 | 0.20 |\n| 17 | 10.16 | 10.87 | 56 | 0.09 | 0.07 |\n\n*Increasing ratio was standarzid by mean value of before experimental feeding and decreasing ratio also by maximum cholesterol level in serum.\n意를 表하는 바이다.\n![image](/image/placeholder)\n- Figure Type: line\n- 혈청 콜레스테롤 수준(r/10ml)을 시간(일)에 따라 실험군(실선)과 대조군(점선)으로 비교한 선 그래프. 두 군 모두 0일에서 시작해 14~21일 사이에 정점을 찍은 뒤 감소한다. 대조군은 14일경 최고치에 도달한 후 실험군보다 높은 수준을 유지하다가 56일째 두 군 모두 최저치로 수렴한다. 최고치는 실험군의 정점, 최저치는 56일 시점의 두 군의 수렴을 의미한다.\n- Blood Cholesterol Level(r/10ml)\n1800\n1500\n1000\n500\nExp Group\nControl Group\n0 7 14 21 28 35 42 49 56\nTime in days\n| Time in days | Exp Group | Control Group |\n| --- | --- | --- |\n| 0 | 200 | 200 |\n| 7 | 700 | 700 |\n| 14 | 1200 | 1650 |\n| 17 | 1250 | 1800 |\n| 21 | 1200 | 1700 |\n| 28 | 900 | 1000 |\n| 35 | 500 | 600 |\n| 42 | 400 | 400 |\n| 49 | 300 | 300 |\n| 56 | 200 | 200 |\n增加率は Cholesterol 投與前 測定値를 基準으로 하였고 減少率は 血清 Total Cholesterol量이 最高値인 때를 基準으로 하였다. Cholesterol投與 第7日에서 4~5倍의 血清 Total Cholesterol의 增加率을 보였고 第14日에서는 約 7~9倍의 增加率을 보였으며 Cholesterol 投與 中止後 第3日은 兩群의 最高血清 Cholesterol量의 增加를 보이고 Cholesterol 投與 中止後 42 日에 이르러 原狀으로 復歸하였다. 實驗群과 對照群의 血清 Total Cholesterol量의 變化量差異의 有意性檢討에 依하면 Cholesterol 投與 中止後 第3日에서만 兩群間의 有意性을 (p<0.05) 認定할 수 있었으며 그 以外에서는 有意性을 認定치 못하였다. 本實驗結果에 依하면 鹿茸은 家兎에 對하여 血清 Cholesterol量이 最高로 蓄積에만 그 量을 低下시킬 수 있는 結果를 招來하는 것이라고 思料하며 實驗中 兩群의 體重變化는 Table 4과 Fig Ⅱ와 같고 兩群間의 體重差異에는 有意性을 認定치 못하였음으로 體重變化에는 아무 影響을 招來치 않는다고 思料하는 바이다.\nFig II. Response of blood cholesterol following administration of chlesterol-deer-horn for days and then administration of deer horn only during experiments Control were dieded with cholesterol for days under same conditions.\n![image](/image/placeholder)\n- Figure Type: line\n- 시간(일)에 따른 두 그룹의 체중(kg) 변화를 나타내는 꺾은선 그래프이다. 실선은 실험군, 점선은 대조군이다. 두 선 모두 0일에서 7일 사이 급격히 상승한 뒤 14일 이후 완만하게 증가하며, 실험군이 대체로 대조군보다 약간 높은 체중을 유지한다. 두 선은 0일에서 약 1.4kg 부근에서 시작해 49일경 약 1.8kg까지 상승한다. 세로축은 1.4~2.0kg, 가로축은 0~56일을 나타낸다.\n- Exp Group\nControl Group\n2.0\n1.9\n1.8\n1.7\n1.6\n1.5\n1.4\nkg\n0 7 14 21 28 35 42 49 56\nTime in days\n| Time in days | Exp Group (kg) | Control Group (kg) |\n| --- | --- | --- |\n| 0 | 1.43 | 1.41 |\n| 7 | 1.58 | 1.53 |\n| 14 | 1.58 | 1.57 |\n| 21 | 1.68 | 1.68 |\n| 28 | 1.69 | 1.68 |\n| 35 | 1.76 | 1.75 |\n| 42 | 1.78 | 1.76 |\n| 49 | 1.79 | 1.79 |\nTable 4. Growth rate of rabbit dieted with cholesterol deer horn and maintained on diets containing single cholesterol\n\n| Duration day | Exp treat with* cholesterol-deer horn | control treat with* cholesterol |\n| --- | --- | --- |\n|  | kg. | kg. |\n| 0 | 1.43 | 1.41 |\n| 7 | 1.58 | 1.53 |\n| 14 | 1.58 | 1.57 |\n| 17 | 1.64 | 1.64 |\n|  | Treat with deer horn only | Treat Normal diet |\n| 21 | 1.68 | 1.68 |\n| 28 | 1.69 | 1.68 |\n| 35 | 1.76 | 1.75 |\n| 42 | 1.78 | 1.76 |\n| 49 | 1.79 | 1.79 |\n| 54 | 1.82 | 1.78 |\nFig III. The prot of growth rate versus times. Experimental group was treated with cholesterol deer hron for days and then with deer horn only during experiments, while con-triol was treated with chole sterol for 14 days.\n文 獻\n*7 animals each in the test and control group\nNon-significant in deference of growth rate between experimental animals and coresponding control.\n1) 龍在益, 本誌 5, 1. (1960)\n2) 龍在益, 本誌 5, 1. (1960)\n3) 鈴木眞海, “國譯本草網目”12, 289(1936)\n끝으로 本研究에 있어서 指導하여 주신 서울大學校 生藥研究所長 禹麟根教授님 物心兩面으로 協助하여 주신 東洋醫藥大學 藥學科長 梁忠鎬教授님께 深深한 謝\n4) 李泰浩, “東洋醫學大辭典”792(1954)\n5) L. Katz, J. Stamler, “Exp Arteriosclerosis”, 258(1953)",
+  "modern_translation": "녹용에 관한 연구 (제3보)\n콜레스테롤을 투여한 집토끼의 혈청 콜레스테롤에 미치는 녹용의 영향\n용재익\nJai Ik Yong : Studies on Deer Horn (Ⅲ)\nEffect of Deer Horn on Serum Cholesterol Level in Cholesterol fed Rabbits\n(동양 의과대학 약학과)\n\n콜레스테롤을 투여한 실험 집토끼의 혈청 콜레스테롤 수치와 성장률에 대한 녹용의 영향을 관찰하였다. 모든 콜레스테롤 투여 집토끼에서 콜레스테롤 수치는 점진적으로 상승하였으며, 실험 17일째 이후에만 녹용을 투여한 동물의 콜레스테롤 수치가 대조군에 비해 훨씬 낮은 비율로 유의하게 증가하였다.\n위의 결과는 녹용이 비정상적으로 상승한 혈청 콜레스테롤을 감소시킬 수 있음을 시사한다.\n\n1. 사료는 20g으로 하고 비지와 쌀겨를 혼합하여 1일 3회 나누어 투여하였으며, 채소는 낮에 1회 별도로 투여하였다.\n\nI. 서론\n3. 시약 및 시료\n저자는 제1보에서 녹용 수침액 중의 유리 아미노산에 관하여 조사 보고하였고, 제2보에서는 녹용의 미량 원소에 관하여 보고하였으며, 본보에서는 한방 성서에 기재된 녹용의 효능 중 정력을 돋우고 골수를 채우며 기운을 북돋우고 의지를 강하게 하며 노인의 정력 쇠퇴, 치아 생성과 노화 방지, 허리와 무릎의 무력증, 오래 복용하면 늙지 않는다는 등의 기재로 미루어 보건대 녹용이 인체 노화 현상 억제에 관여할 것이라는 추론 하에, 노화 현상의 한 원인으로 생각되는 동맥경화증이 생체 내에 콜레스테롤이 과잉 축적되어 초래되므로, 혈중 콜레스테롤은 정신적 스트레스와 관계되어야 한다. 따라서 녹용 투여가 과량의 콜레스테롤을 투여한 집토끼의 혈청 콜레스테롤에 미치는 영향을 검토하고자 하였다. 체내 콜레스테롤 양을 저하시키는 물질에 관한 연구로는 이미 레시틴, 니코틴산, 리놀레산과 베타-시토스테롤 등이 보고되었으나, 저자와 같은 착상과 관계되는 보고는 발견하지 못하였으므로 본 실험을 실시하여 얻은 결과와 한편 본 실험에서 관찰된 체중의 변화를 겸하여 보고하고자 하는 바이다.\n\n(i) 콜레스테롤 표준 용액 (1mg/ml)\n순수 콜레스테롤(U.S.P) 100mg을 96% 빙초산(Merck製) 100ml 중에 용해하였다.\n(ii) 철 표준 용액\nFeCl3·6H2O 25g을 87% 인산(U.S.P) 100ml에 용해하였다.\n(iii) 발색 시약\n철 표준 용액 8.0ml에 98% 황산(Merck製)을 가하여 100ml로 하였다.\n(iv) 시료\na) 녹용\n녹용은 서울특별시 내에서 상대, 중대의 상품을 구입하여 사용하였으며, 이를 분말로 하여 혼합한 다음 1두당 0.7g씩 7두분 약 5g(1일량)을 상수 200ml로 수차례 침출한 액을 혼합하고 1두당 약 2ml가 되도록 농축한 액을 사료에 혼합 투여하였다.\nb) 콜레스테롤\n\nII. 실험\n콜레스테롤(U.S.P)을 집토끼 체중 1kg당 1g씩(1일량) 매두에 1일 3회로 분배하여 사료에 혼합, 14일간 투여하였다.\n\n1. 실험 동물\n본 실험에서 사용한 동물은 건강한 집토끼를 선택하였으며, 실험군 7두, 대조군 7두로 하였다.\n\n4. 기구\n(i) Coleman Junior Spectrophotometer Model 6A\n1두당 1일량 비지 170g, 쌀겨 10g, 채소(주로 꾸잎)\n*숙명여자대학교 약학대학\n\n5. a) 실험 동물 전처리 및 혈청의 분리\n\nTable 2. 콜레스테롤-녹용 투여 및 단일 콜레스테롤 투여 집토끼의 혈청 콜레스테롤 수치\n(i) 동물 전처리\n상기 사료를 오전 6시 30분에 70g, 오후 1시 30분에 40g과 별도로 채소(주로 두잎) 20g, 오후 6시 30분에 70g씩을 매두당 투여하고, 체중은 매일 아침 사료 투여 전 칭량과 동시에 각 동물의 사료 섭취 상태, 분뇨의 배설 상태 등을 관찰하여 건강 이상 유무를 조사한 다음, 이를 체중에 의하여 7두씩 두 구간으로 나누어 실험군과 대조군으로 하였다.\n\n| 기간(일) | 콜레스테롤-녹용 투여 동물 (r/o. 1ml) | 단일 콜레스테롤 투여 동물 (r/o. 1ml) |\n| --- | --- | --- |\n| 0 | 143 | 166 |\n| 7 | 761 | 700 |\n| 14 | 1407 | 1741 |\n| 17 | 1440* | 1805* |\n| | 녹용만 투여 | 정상 식이 |\n| 21 | 1430 | 1660 |\n| 28 | 905 | 1077 |\n| 35 | 544 | 621 |\n| 42 | 466 | 467 |\n| 49 | 390 | 375 |\n| 56 | 143 | 144 |\n\n(ii) 혈청의 분리\n전처리한 집토끼의 귀정맥에서 혈청 약 3ml를 원심분리관(15ml 용적)에 채혈하여 15℃ 이하에서 4시간 방치 후 원심분리기(r.p.m. 3,000)로 원심분리하여 혈청을 유봉 시험관에 옮겨 냉장고에 보관하였다.\n\nb) 혈청 중 총 콜레스테롤 정량법\n즐라트키스법과 로젠탈법을 절충한 방법을 사용하였다.\n\n*통계적으로 유의한 차이. 실험군과 대조군 각 7마리\n\n(i) 표준 곡선의 작성\n(ii) 총 콜레스테롤의 정량\n\nTable 1. 표준 콜레스테롤 용액의 다양한 농도에 대한 투과율\n\n혈청 0.1ml를 1ml 피펫으로 30ml 큐벳에 취하고 96% 빙초산 5ml를 가하여 희석하고, 용기 벽을 따라 색시약 4ml를 가한 다음 흔들어주고 실온에서 냉각시킨 다음, 표준 용액의 투과율 측정과 동일한 조건에서 그 투과율을 측정하고 표준 곡선으로부터 콜레스테롤의 농도를 구하였다. 녹용과 콜레스테롤을 투여 전의 집토끼 혈청 콜레스테롤 평균 측정치와 녹용을 투여한 실험군과 비투여 대조군의 혈청 총 콜레스테롤의 매 7일마다의 측정치는 Table 2와 같다.\n\n| 콜레스테롤 용액 (100r/ml) | 투과율 T.(%) |\n| --- | --- |\n| 0.5 | 69.0 |\n| 1.0 | 44.0 |\n| 1.2 | 39.0 |\n| 1.5 | 28.0 |\n| 1.7 | 24.0 |\n| 2.0 | 18.0 |\n\nⅢ. 결론 및 고찰\n분광광도계를 560mμ로 설정하여 데이터를 얻었다.\n실험군과 대조군의 혈청 총 콜레스테롤량의 증감률은 Table 4, Fig II에 표시한 바와 같으며,\n\n콜레스테롤 100mg을 96% 빙초산에 녹이고 빙초산으로 전량이 100ml가 되게 하여 그 중에서 10ml를 취하여 전량을 100ml로 하여 100r/ml의 표준 용액으로 하였으며, 30ml 큐벳에 상기 표준 용액을 각각 0.5ml, 1.0ml, 1.2ml, 1.5ml, 1.7ml, 2.0ml씩을 취하고 여기에 96% 빙초산을 각각 가하여 전량이 5.1ml가 되도록 희석하고 발색 시약 4ml씩을 각 큐벳의 용기 벽을 따라 가한 다음 실온에서 냉각시키고 Coleman 분광광도계용 큐벳을 사용하여 표준 용액의 투과율을 파장 560mμ, 28℃에서 측정하였다. 측정 투과율은 Table 1과 같으며 그 표준 곡선은 Fig 1과 같다.\n\nTable 3. 혈청 총 콜레스테롤 수치의 증가 및 감소 비율\n\n| 기간(일) | 증가 비율* | 증가 비율* | 기간(일) | 감소 비율* | 감소 비율* |\n| --- | --- | --- | --- | --- | --- |\n| | 실험군 | 대조군 | | 실험군 | 대조군 |\n| 7 | 5.32 | 4.22 | 21 | 0.99 | 0.92 |\n| | | | 28 | 0.63 | 0.60 |\n| | | | 35 | 0.38 | 0.34 |\n| 14 | 9.84 | 10.48 | | | |\n| | | | 42 | 0.32 | 0.26 |\n| | | | 49 | 0.25 | 0.20 |\n| 17 | 10.16 | 10.87 | 56 | 0.09 | 0.07 |\n\n*증가 비율은 실험 전 급여 평균치를 기준으로 하였고, 감소 비율도 혈청 총 콜레스테롤량이 최고치일 때를 기준으로 하였다.\n\n뜻을 표하는 바이다.\n\nFig II. 콜레스테롤-녹용 투여 후 실험 기간 동안 녹용만 투여한 경우의 혈중 콜레스테롤 반응. 대조군은 동일한 조건에서 14일간 콜레스테롤을 투여받았다.\n\n증가율은 콜레스테롤 투여 전 측정값을 기준으로 하였고, 감소율은 혈청 총 콜레스테롤량이 최고치일 때를 기준으로 하였다. 콜레스테롤 투여 제7일에서 4~5배의 혈청 총 콜레스테롤 증가율을 보였고, 제14일에서는 약 7~9배의 증가율을 보였으며, 콜레스테롤 투여 중지 후 제3일은 양군의 최고 혈청 콜레스테롤량의 증가를 보이고, 콜레스테롤 투여 중지 후 42일에 이르러 원상태로 복귀하였다. 실험군과 대조군의 혈청 총 콜레스테롤량의 변화량 차이의 유의성 검토에 의하면, 콜레스테롤 투여 중지 후 제3일에서만 양군 간의 유의성(p<0.05)을 인정할 수 있었으며, 그 이외에는 유의성을 인정하지 못하였다. 본 실험 결과에 의하면 녹용은 집토끼에 대하여 혈청 콜레스테롤량이 최고로 축적된 때에만 그 양을 저하시킬 수 있는 결과를 초래하는 것이라고 사료하며, 실험 중 양군의 체중 변화는 Table 4와 Fig II와 같고, 양군 간의 체중 차이에는 유의성을 인정하지 못하였으므로 체중 변화에는 아무 영향을 초래하지 않는다고 사료하는 바이다.\n\nFig III. 시간에 따른 성장률 곡선. 실험군은 14일간 콜레스테롤-녹용을 투여한 후 실험 기간 동안 녹용만 투여하였고, 대조군은 14일간 콜레스테롤을 투여받았다.\n\n문헌\n\n1) 용재익, 본誌 5, 1. (1960)\n2) 용재익, 본誌 5, 1. (1960)\n3) 스즈키 마사미, \"국역본초강목\" 12, 289 (1936)\n\n끝으로 본 연구에 있어서 지도하여 주신 서울대학교 생약연구소장 우인근 교수님, 물심양면으로 협조하여 주신 동양 의과대학 약학과장 양충호 교수님께 깊은 사의를 표하는 바이다.\n\n4) 이태호, \"동양의학대사전\" 792 (1954)\n5) L. Katz, J. Stamler, \"Exp Arteriosclerosis\", 258 (1953)\n\n*실험군과 대조군 각 7마리\n실험 동물과 해당 대조군 간의 성장률 차이는 유의하지 않음."
+ },
+ "summary": "본 연구는 콜레스테롤을 과다 투여한 집토끼를 대상으로 녹용 투여가 혈청 콜레스테롤 수치와 체중 변화에 미치는 영향을 조사한 제3보 실험 보고서이다. 실험군(녹용+콜레스테롤)과 대조군(단일 콜레스테롤) 각 7마리를 14일간 콜레스테롤을 투여한 후, 이후 녹용만 단독 투여하며 56일까지 혈청 콜레스테롤과 체중을 측정하였다. 그 결과, 모든 군에서 콜레스테롤 투여 기간 동안 혈청 콜레스테롤이 급격히 상승하였고, 투여 중지 후 점차 감소하여 42일경 원래 수준으로 회복되었다. 특히 투여 중지 후 3일째(17일)에 실험군의 콜레스테롤 수치가 대조군보다 유의하게 낮은 증가율을 보여(p<0.05), 녹용이 과도하게 상승한 콜레스테롤을 낮추는 데 일부 기여할 가능성을 시사하였다. 다만 그 외의 시점에서는 군 간 유의한 차이가 없었으며, 체중 변화에서도 두 군 간 유의성은 관찰되지 않아 녹용이 성장이나 체중에는 영향을 주지 않는 것으로 판단되었다. 결론적으로 녹용은 비정상적으로 높아진 혈청 콜레스테롤을 감소시키는 데 도움이 될 수 있으나, 그 효과는 콜레스테롤이 최고치로 축적된 시기에 한정적으로 나타나는 것으로 해석되었다.",
+ "scripts": {
+  "podcast_title": "1967년 한의학회지 구논문 소개",
+  "narration": "1967년 대한한의학회지에 실린 녹용 연구 세 번째 보고서입니다. 이 실험은 콜레스테롤을 많이 먹인 집토끼를 대상으로 녹용이 혈중 콜레스테롤 수치에 어떤 영향을 주는지 살폈습니다. 실험군과 대조군 각 일곱 마리에게 십사 일 동안 콜레스테롤을 먹인 뒤, 이후에는 녹용만 따로 주며 오십육 일까지 혈청과 체중을 측정했습니다. 그 결과, 콜레스테롤을 먹이는 동안에는 모든 토끼의 혈중 콜레스테롤이 급격히 올랐고, 먹이는 것을 멈춘 뒤에는 서서히 내려가 사십이 일쯤 원래 수준으로 돌아왔습니다. 특히 먹이는 것을 멈춘 뒤 사흘째, 즉 실험 십칠 일째에 녹용을 준 토끼의 콜레스테롤 상승 폭이 대조군보다 유의하게 낮았습니다. 통계적으로도 의미 있는 차이였습니다. 다만 그 외의 시점에서는 두 군 사이에 뚜렷한 차이가 없었고, 체중 변화에서도 차이가 나타나지 않아 녹용이 성장이나 몸무게에는 영향을 주지 않는 것으로 보았습니다. 연구자는 녹용이 비정상적으로 높아진 혈중 콜레스테롤을 낮추는 데 도움이 될 수 있지만, 그 효과는 콜레스테롤이 최고치로 쌓인 시기에 한정적으로 나타난다고 해석했습니다. 이 연구는 한방에서 전해 내려오는 녹용의 효능을 현대 실험으로 살펴보려 한 초기 시도라는 점에서 의미가 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1967년 대한한의학회지에 실린 녹용 연구 세 번째 보고를 함께 살펴보려고 합니다. 이 논문은 콜레스테롤을 많이 먹인 집토끼에게 녹용을 주면 혈중 콜레스테롤이 어떻게 변하는지 관찰한 실험인데요, 먼저 이 연구를 왜 시작했는지부터 들어볼까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 연구자는 앞서 녹용의 아미노산과 미량 원소를 보고한 데 이어, 이번에는 한방 성서에 적힌 녹용의 효능에 주목했습니다. 정력을 돋우고 골수를 채우며 기운을 북돋고 의지를 강하게 한다는 기록, 또 허리와 무릎이 무력한 증상이나 노화 방지에 쓰인다는 기재를 바탕으로, 녹용이 인체 노화 억제에 관여할 가능성을 추론했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "실험 설계도 궁금한데, 토끼는 몇 마리를 어떤 방식으로 나눴나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "건강한 집토끼를 실험군 일곱 마리와 대조군 일곱 마리로 나눴습니다. 두 군 모두 체중 1킬로그램당 1그램의 콜레스테롤을 하루 세 번으로 나누어 사료에 섞어 십사 일 동안 먹였습니다. 이후 실험군에는 녹용만 따로 주고, 대조군은 같은 조건에서 콜레스테롤 투여만 받은 상태로 오십육 일까지 관찰했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "혈중 콜레스테롤은 어떻게 쟀는지도 궁금합니다. 측정 방법이 복잡해 보이던데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "귀정맥에서 혈청을 약 3밀리리터 채취해 15도 이하에서 네 시간 방치한 뒤 원심분리기로 분리했습니다. 혈청 속 총 콜레스테롤은 즐라트키스법과 로젠탈법을 절충한 방법을 썼고, 분광광도계를 560나노미터로 설정해 투과율을 재서 표준 곡선으로부터 농도를 구했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그럼 결과는 어땠나요? 콜레스테롤 수치가 실제로 달라졌나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "콜레스테롤을 먹이는 동안에는 모든 토끼의 혈청 콜레스테롤이 급격히 올랐습니다. 먹이기 전 대비 일곱째 날에는 네 배에서 다섯 배 정도, 열넷째 날에는 약 일곱 배에서 아홉 배까지 올랐습니다. 먹이는 것을 멈춘 뒤에는 점차 내려가 사십이 일쯤에는 원래 수준으로 돌아왔습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "녹용을 준 실험군과 대조군은 어디서 차이가 났나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "투여를 멈춘 뒤 사흘째, 즉 실험 십칠 일째에 실험군의 콜레스테롤 상승 비율이 대조군보다 유의하게 낮았습니다. 통계적으로 p값이 0.05 미만으로 의미 있는 차이였습니다. 다만 그 외의 시점에서는 두 군 사이에 유의한 차이를 인정하지 못했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 이야기 잘 들었습니다. 1967년 당시 연구자가 한방 기록을 바탕으로 녹용과 콜레스테롤의 관계를 실험으로 풀려 했던 점이 인상적이네요. 다음 시간에도 옛 논문 속 이야기를 차분히 풀어보겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1967년 대한한의학회지에 실린 녹용 연구 세 번째 보고를 함께 살펴보려고 합니다. 이 논문은 콜레스테롤을 많이 먹인 집토끼에게 녹용을 주면 혈중 콜레스테롤이 어떻게 변하는지 관찰한 실험인데요, 먼저 이 연구를 왜 시작했는지부터 들어볼까요?\n\n전문가: 네, 연구자는 앞서 녹용의 아미노산과 미량 원소를 보고한 데 이어, 이번에는 한방 성서에 적힌 녹용의 효능에 주목했습니다. 정력을 돋우고 골수를 채우며 기운을 북돋고 의지를 강하게 한다는 기록, 또 허리와 무릎이 무력한 증상이나 노화 방지에 쓰인다는 기재를 바탕으로, 녹용이 인체 노화 억제에 관여할 가능성을 추론했습니다.\n\n진행자: 실험 설계도 궁금한데, 토끼는 몇 마리를 어떤 방식으로 나눴나요?\n\n전문가: 건강한 집토끼를 실험군 일곱 마리와 대조군 일곱 마리로 나눴습니다. 두 군 모두 체중 1킬로그램당 1그램의 콜레스테롤을 하루 세 번으로 나누어 사료에 섞어 십사 일 동안 먹였습니다. 이후 실험군에는 녹용만 따로 주고, 대조군은 같은 조건에서 콜레스테롤 투여만 받은 상태로 오십육 일까지 관찰했습니다.\n\n진행자: 혈중 콜레스테롤은 어떻게 쟀는지도 궁금합니다. 측정 방법이 복잡해 보이던데요.\n\n전문가: 귀정맥에서 혈청을 약 3밀리리터 채취해 15도 이하에서 네 시간 방치한 뒤 원심분리기로 분리했습니다. 혈청 속 총 콜레스테롤은 즐라트키스법과 로젠탈법을 절충한 방법을 썼고, 분광광도계를 560나노미터로 설정해 투과율을 재서 표준 곡선으로부터 농도를 구했습니다.\n\n진행자: 그럼 결과는 어땠나요? 콜레스테롤 수치가 실제로 달라졌나요?\n\n전문가: 콜레스테롤을 먹이는 동안에는 모든 토끼의 혈청 콜레스테롤이 급격히 올랐습니다. 먹이기 전 대비 일곱째 날에는 네 배에서 다섯 배 정도, 열넷째 날에는 약 일곱 배에서 아홉 배까지 올랐습니다. 먹이는 것을 멈춘 뒤에는 점차 내려가 사십이 일쯤에는 원래 수준으로 돌아왔습니다.\n\n진행자: 녹용을 준 실험군과 대조군은 어디서 차이가 났나요?\n\n전문가: 투여를 멈춘 뒤 사흘째, 즉 실험 십칠 일째에 실험군의 콜레스테롤 상승 비율이 대조군보다 유의하게 낮았습니다. 통계적으로 p값이 0.05 미만으로 의미 있는 차이였습니다. 다만 그 외의 시점에서는 두 군 사이에 유의한 차이를 인정하지 못했습니다.\n\n진행자: 오늘 이야기 잘 들었습니다. 1967년 당시 연구자가 한방 기록을 바탕으로 녹용과 콜레스테롤의 관계를 실험으로 풀려 했던 점이 인상적이네요. 다음 시간에도 옛 논문 속 이야기를 차분히 풀어보겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1967_5_1_430_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 85.34,
+   "bytes": 512301,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1967_5_1_430_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 11,
+   "gap_sec": 0.35,
+   "duration_sec": 177.36,
+   "bytes": 1064397,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "關 結",
+   "corrected": "關한",
+   "reason": "문맥상 '關한'의 오독"
+  },
+  {
+   "ocr": "鹿茸의 影響",
+   "corrected": "鹿茸의 影響",
+   "reason": "원문 유지(영향 표기 확인)"
+  },
+  {
+   "ocr": "鹿茸이",
+   "corrected": "鹿茸이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "히루어",
+   "corrected": "미루어",
+   "reason": "문맥상 '미루어'의 오독"
+  },
+  {
+   "ocr": "生覺되는",
+   "corrected": "思われる",
+   "reason": "일본어 혼용 문맥상 '思われる'로 판독"
+  },
+  {
+   "ocr": "招來되려",
+   "corrected": "招來되므로",
+   "reason": "문맥상 '招來되므로'의 오독"
+  },
+  {
+   "ocr": "關係하여야 한다. 함으로",
+   "corrected": "關係하여야 한다. 함으로",
+   "reason": "원문 유지(판독 불명 구간 보존)"
+  },
+  {
+   "ocr": "檢討크저하였다",
+   "corrected": "檢討코저하였다",
+   "reason": "'코저'의 오기"
+  },
+  {
+   "ocr": "報告크저",
+   "corrected": "報告코저",
+   "reason": "'코저'의 오기"
+  },
+  {
+   "ocr": "Glacial-acid",
+   "corrected": "Glacial-acid",
+   "reason": "원문 유지(표기 확인)"
+  },
+  {
+   "ocr": "呈色試 藥",
+   "corrected": "呈色試 藥",
+   "reason": "원문 유지(공백 확인)"
+  },
+  {
+   "ocr": "混合한다음",
+   "corrected": "混合한다음",
+   "reason": "원문 유지(띄어쓰기 확인)"
+  },
+  {
+   "ocr": "常水",
+   "corrected": "常水",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "浸出 한",
+   "corrected": "浸出 한",
+   "reason": "원문 유지(공백 확인)"
+  },
+  {
+   "ocr": "混合投與",
+   "corrected": "混合投與",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "分配하여",
+   "corrected": "分配하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "實 驗 動 物",
+   "corrected": "實 驗 動 物",
+   "reason": "원문 유지(공백 확인)"
+  },
+  {
+   "ocr": "對照群",
+   "corrected": "對照群",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "Speidro",
+   "corrected": "Spectro",
+   "reason": "기기명 'Spectro'의 오독"
+  },
+  {
+   "ocr": "Photometer",
+   "corrected": "Photometer",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "野菜(主로 꾸",
+   "corrected": "野菜(主로 꾸",
+   "reason": "원문 유지(절단 구간 보존)"
+  },
+  {
+   "ocr": "藥學大學",
+   "corrected": "藥學大學",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "血 清 의 分 離",
+   "corrected": "血 清 의 分 離",
+   "reason": "원문 유지(공백 확인)"
+  },
+  {
+   "ocr": "科量",
+   "corrected": "秤量",
+   "reason": "체중 측정 문맥상 '秤量(저울로 달다)'이 타당"
+  },
+  {
+   "ocr": "調查",
+   "corrected": "調査",
+   "reason": "조사(調査)의 오기"
+  },
+  {
+   "ocr": "虛液",
+   "corrected": "血清",
+   "reason": "혈청 분리 문맥상 '血清'이 타당"
+  },
+  {
+   "ocr": "Rosenthalol",
+   "corrected": "Rosenthal",
+   "reason": "인용 표기 Rosenthal의 오기로 판단"
+  },
+  {
+   "ocr": "리렛트",
+   "corrected": "피펫",
+   "reason": "1ml 용량 채취 도구로 '피펫'이 타당"
+  },
+  {
+   "ocr": "Cuvett",
+   "corrected": "Cuvette",
+   "reason": "큐벳(cuvette) 표기 통일"
+  },
+  {
+   "ocr": "加한다음",
+   "corrected": "加한 다음",
+   "reason": "띄어쓰기 및 연결 교정"
+  },
+  {
+   "ocr": "Table 2과",
+   "corrected": "Table 2와",
+   "reason": "외래어+와 조사 호응 교정"
+  },
+  {
+   "ocr": "1.2m",
+   "corrected": "1.2ml",
+   "reason": "단위 누락, ml로 교정"
+  },
+  {
+   "ocr": "녹히고",
+   "corrected": "녹이고",
+   "reason": "녹이다의 활용형 교정"
+  },
+  {
+   "ocr": "spectrophotermeter",
+   "corrected": "spectrophotometer",
+   "reason": "철자 교정"
+  },
+  {
+   "ocr": "spectro photermeter",
+   "corrected": "spectrophotometer",
+   "reason": "철자 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "같으며",
+   "corrected": "같으며",
+   "reason": "원문 '같으러'는 문맥상 '같으며'로 교정"
+  },
+  {
+   "ocr": "acetic acid을",
+   "corrected": "acetic acid를",
+   "reason": "외래어 목적격 조사 호응 교정"
+  },
+  {
+   "ocr": "2.0ml씩을",
+   "corrected": "2.0ml, 1.7ml, 2.0ml씩을",
+   "reason": "목록 누락 보완(문맥상 2.0ml 재기재)"
+  },
+  {
+   "ocr": "day.",
+   "corrected": "day",
+   "reason": "표 머리에서 'day'와 'day.'가 혼용되어 있으나, 동일 열 머리이므로 'day'로 통일하는 것이 자연스럽다."
+  },
+  {
+   "ocr": "standarzid",
+   "corrected": "standardized",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "chlesterol-deer-horn",
+   "corrected": "cholesterol-deer-horn",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "dieded",
+   "corrected": "died",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "Table 4과",
+   "corrected": "Table 4와",
+   "reason": "조사 오탈자 교정"
+  },
+  {
+   "ocr": "最高로 蓄積에만",
+   "corrected": "最高로 蓄積된 경우에만",
+   "reason": "문맥상 의미 보완(판독 불확실)"
+  },
+  {
+   "ocr": "prot",
+   "corrected": "plot",
+   "reason": "Fig III. 문맥상 growth rate 그래프 그림이므로 plot이 타당"
+  },
+  {
+   "ocr": "hron",
+   "corrected": "horn",
+   "reason": "deer horn의 오타로 판단"
+  },
+  {
+   "ocr": "con-triol",
+   "corrected": "control",
+   "reason": "control의 하이픈 오식/판독 오류로 판단"
+  },
+  {
+   "ocr": "chole sterol",
+   "corrected": "cholesterol",
+   "reason": "띄어쓰기 오류로 판단"
+  },
+  {
+   "ocr": "deference",
+   "corrected": "difference",
+   "reason": "문맥상 difference가 타당"
+  },
+  {
+   "ocr": "coresponding",
+   "corrected": "corresponding",
+   "reason": "철자 오류로 판단"
+  },
+  {
+   "ocr": "文 獻",
+   "corrected": "文獻",
+   "reason": "불필요한 공백 제거"
+  },
+  {
+   "ocr": "本誌 5, 1.",
+   "corrected": "本誌 5, 1.",
+   "reason": "인용 표기 유지(판독 불명확 가능성 있음)"
+  },
+  {
+   "ocr": "國譯本草網目”,12, 289",
+   "corrected": "國譯本草網目” 12, 289",
+   "reason": "인용 페이지 표기 공백 보정"
+  },
+  {
+   "ocr": "東洋醫學大辭典”792",
+   "corrected": "東洋醫學大辭典” 792",
+   "reason": "인용 페이지 표기 공백 보정"
+  },
+  {
+   "ocr": "Exp Arteriosclerosis”, 258",
+   "corrected": "Exp Arteriosclerosis”, 258",
+   "reason": "인용 페이지 표기 유지"
+  },
+  {
+   "ocr": "謝",
+   "corrected": "謝[絶/意?]",
+   "reason": "문장이 미완으로 끝나 종결어 판독 불명확"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목부 영문 초록",
+   "issue": "'deer iron might decrease'는 'deer horn'의 오식 가능성 높음, 원문 대조 필요",
+   "detail": "영문 초록 마지막 문장 'deer iron' 표기 확인"
+  },
+  {
+   "location": "緒論 첫 문단",
+   "issue": "'血中 cholesterol mental stress에 關係하여야 한다. 함으로' 구간 문장 연결이 부자연스러움",
+   "detail": "원문 행간/판독 오류로 인한 누락 가능성, 일본어 혼용 문맥 확인 필요"
+  },
+  {
+   "location": "緒論 첫 문단",
+   "issue": "'生覺되는'을 일본어 '思われる'로 교정했으나 원문 표기 확인 필요",
+   "detail": "국한문 혼용 및 일본어 표기 혼재 가능성"
+  },
+  {
+   "location": "試藥 (i)",
+   "issue": "'96% Glacial-acid' 표기의 'acid' 철자 및 농도 표기 확인",
+   "detail": "Glacial acetic acid 등 시약명 원문 대조"
+  },
+  {
+   "location": "試藥 (ii)",
+   "issue": "'87% H3PO4' 농도 표기 및 'FeCl3·6H2O' 수화물 표기 확인",
+   "detail": "시약 농도·화학식 원문 대조"
+  },
+  {
+   "location": "試藥 (iii)",
+   "issue": "'呈色試 藥' 공백 및 '98% H2SO4' 농도 표기 확인",
+   "detail": "시약 조제법 원문 대조"
+  },
+  {
+   "location": "試料 a) 鹿茸",
+   "issue": "'上帶 中帶의 上品' 표현 및 '1頭當 0.7g씩 7頭分 約 5g' 수치 정합성 확인",
+   "detail": "7×0.7=4.9g이나 '約 5g' 표기 확인"
+  },
+  {
+   "location": "試料 a) 鹿茸",
+   "issue": "'常水 200ml로 數回 浸出 한 液을 混合하고 1頭當 約2ml가 되도록 濃縮' 과정 정합성 확인",
+   "detail": "농축 배수 및 투여량 계산 확인"
+  },
+  {
+   "location": "實驗 2. 飼料",
+   "issue": "'一頭當 一日量 비지 170g, 쌀겨 10g, 野菜(主로 꾸' 문장이 절단되어 뒷부분 누락 가능성",
+   "detail": "다음 청크와의 연결 및 채소 종류 확인 필요"
+  },
+  {
+   "location": "實驗 4. 器具 (i)",
+   "issue": "'Coleman Junior Speidro Photometer Model. 6A'에서 'Speidro'는 'Spectro' 오식 가능성",
+   "detail": "기기 정식 명칭 원문 대조"
+  },
+  {
+   "location": "본문 중간",
+   "issue": "'一) 20g으로 하고…' 문장이 앞부분(사료 배합 기준)과 단절되어 있음",
+   "detail": "앞 청크의 사료 조성(예: 비지/쌀겨 비율 등) 확인 필요"
+  },
+  {
+   "location": "각주/소속 표시",
+   "issue": "'*淑明女子大學校 藥學大學' 표기가 저자 소속과 배치되는지 확인",
+   "detail": "저자 소속( Tong Yang Medical College)과의 관계 확인"
+  },
+  {
+   "location": "참고문헌 표기",
+   "issue": "'$^{1)}$ ~ $^{10)}$' 각주 번호가 본문 내 인용과 실제 각주 목록이 일치하는지 확인",
+   "detail": "원문 각주란 대조 필요"
+  },
+  {
+   "location": "머리말/헤더",
+   "issue": "'2-513' 및 '[HEADER]/[FOOTER]' 등 OCR 구조 표시가 본문에 혼입되지 않도록 처리했는지 확인",
+   "detail": "메타데이터와 본문 경계 확인"
+  },
+  {
+   "location": "전체",
+   "issue": "세로쓰기·국한문 혼용 원문의 행 단위 절단으로 인한 어구 분할 오류 가능성",
+   "detail": "청크 경계부 문장 연속성 검토 필요"
+  },
+  {
+   "location": "Table 2 헤더 'cholesterol deer horn'",
+   "issue": "표제 영문 표기 어색, 'cholesterol-deer horn' 또는 'deer horn' 구분 확인 필요",
+   "detail": "원문 띄어쓰기/하이픈 여부 확인"
+  },
+  {
+   "location": "Table 2 열 제목 'Animals trest.'",
+   "issue": "trest는 treated의 오기로 보이나 원문 확인 필요",
+   "detail": "OCR 판독 오류 가능성"
+  },
+  {
+   "location": "Table 2 열 제목 'r/o. 1ml.'",
+   "issue": "r/o의 의미 불명, 단위/기호 확인 필요",
+   "detail": "원문 기호 재확인"
+  },
+  {
+   "location": "Table 2 17일·21일 행 빈 셀",
+   "issue": "Treat. with deer horn only/Normal diet 행 구분 및 셀 배치 확인 필요",
+   "detail": "표 구조상 병합/누락 여부 검토"
+  },
+  {
+   "location": "(ii) 血清의 分離 '有栓試驗管'",
+   "issue": "'有栓' 표기 의미 불명, 마개/마개 있는 시험관 등 확인 필요",
+   "detail": "원문 한자/용어 확인"
+  },
+  {
+   "location": "b) 定量法 Rosenthalol法 $^{12)}$",
+   "issue": "Rosenthalol 표기 및 인용번호 11)·12) 원문 대조 필요",
+   "detail": "참고문헌 목록과 대조"
+  },
+  {
+   "location": "Table 1 헤더 '100r/ml.'",
+   "issue": "r이 mg 또는 다른 단위인지 확인 필요",
+   "detail": "농도 단위 원문 확인"
+  },
+  {
+   "location": "Table 1 농도값 '1.2'",
+   "issue": "1.2ml/농도 대응 및 표 정렬 확인 필요",
+   "detail": "표준용액 농도 표기 일관성 검토"
+  },
+  {
+   "location": "Ⅲ. 結論 및 考察 첫 문장 영문",
+   "issue": "영문 문장이 표/그림 참조와 섞여 있어 원문 배치 확인 필요",
+   "detail": "페이지 내 위치 재확인"
+  },
+  {
+   "location": "Table 3 열 제목 중복 'Increasing ratio*' 2회, 'Decreasing ratio.*' 마침표",
+   "issue": "표 머리글 중복 및 기호 불일치 확인 필요",
+   "detail": "원문 표 서식 확인"
+  },
+  {
+   "location": "Table 3 본문 데이터 행 부재",
+   "issue": "표 제목만 있고 수치 행이 보이지 않음, 다음 청크 포함 여부 확인 필요",
+   "detail": "표 완성 여부 검토"
+  },
+  {
+   "location": "'100r/ml의 標準溶液'",
+   "issue": "앞서 Table 1의 100r/ml와 동일 단위인지, r의 의미 확인 필요",
+   "detail": "단위 표기 일관성 검토"
+  },
+  {
+   "location": "'5.1ml가 되도록'",
+   "issue": "희석 후 전량 5.1ml 산출 근거 확인 필요",
+   "detail": "0.5~2.0ml + acid 5ml + 색시액 4ml 합산 검토"
+  },
+  {
+   "location": "'Coleman spectro photermeter用 cuvett'",
+   "issue": "장비명 및 cuvette 표기 원문 확인 필요",
+   "detail": "고유명사/상표 표기 확인"
+  },
+  {
+   "location": "각주 '*Statistically significant deference.'",
+   "issue": "deference는 difference의 오기로 보이나 원문 확인 필요",
+   "detail": "별표 각주 원문 대조"
+  },
+  {
+   "location": "표 머리 'day.'",
+   "issue": "'day'와 'day.'의 점 유무가 혼재되어 있어, 원문 표기인지 OCR 오류인지 확인 필요",
+   "detail": "같은 표의 왼쪽 머리에는 'day', 오른쪽 머리에는 'day.'로 표기되어 있어 일관성 확인 필요"
+  },
+  {
+   "location": "Figure 설명문",
+   "issue": "그래프 설명의 '최고치는 실험군의 정점, 최저치는 56일 시점의 두 군의 수렴'이 본문 수치와 일치하는지 확인 필요",
+   "detail": "실험군 정점과 대조군 정점 시점/수치 대조 필요"
+  },
+  {
+   "location": "Table 4 제목",
+   "issue": "영문 제목 'Growth rate of rabbit dieted with cholesterol deer horn and maintained on diets containing single cholesterol'의 문법 및 의미 확인",
+   "detail": "원문 그대로 보존했으나 표현 검토 필요"
+  },
+  {
+   "location": "Fig II 캡션",
+   "issue": "'chlesterol-deer-horn', 'dieded' 등 영문 오탈자의 원문 확정 여부",
+   "detail": "OCR 오류 가능성 높음, 원문 대조 필요"
+  },
+  {
+   "location": "본문 '最高로 蓄積에만'",
+   "issue": "판독 불명 구간, '蓄積된 경우에만' 등 교정 근거 약함",
+   "detail": "원문 이미지 확인 필요"
+  },
+  {
+   "location": "본문 'Table 4과'",
+   "issue": "조사 '과/와' 혼용 가능성, 원문 표기 확인",
+   "detail": "국한문 혼용 원문 특성상 원문 확인 권장"
+  },
+  {
+   "location": "Figure 수치 표",
+   "issue": "17일 행(1250/1800)의 실험군·대조군 수치가 그래프 설명과 정합하는지 확인",
+   "detail": "14일·21일 사이 보간값 여부 검토"
+  },
+  {
+   "location": "Fig III caption",
+   "issue": "The prot of growth rate versus times — prot가 plot인지, proportion 등 다른 단어인지 확인 필요",
+   "detail": "OCR상 prot로 판독됨"
+  },
+  {
+   "location": "Fig III caption",
+   "issue": "cholesterol deer hron — hron이 horn의 오타인지, 다른 표기인지 확인 필요",
+   "detail": "deer horn 맥락"
+  },
+  {
+   "location": "Fig III caption",
+   "issue": "con-triol / chole sterol — control, cholesterol의 하이픈·띄어쓰기 오류 가능성",
+   "detail": "실험군/대조군 서술부"
+  },
+  {
+   "location": "Table header",
+   "issue": "Exp treat with* cholesterol-deer horn / control treat with* cholesterol — 별표(*) 및 하이픈 표기 의미 확인 필요",
+   "detail": "투여 조건 표기"
+  },
+  {
+   "location": "Table 중간 행",
+   "issue": "Treat with deer horn only / Treat Normal diet — Treat 뒤 목적어/구문 구조 불일치 가능성",
+   "detail": "대조군 열 표제"
+  },
+  {
+   "location": "Table 수치",
+   "issue": "kg. 단위 표기와 체중 증가 추이 수치의 정합성 확인 필요",
+   "detail": "0~54일 체중값"
+  },
+  {
+   "location": "참고문헌 1), 2)",
+   "issue": "둘 다 龍在益, 本誌 5, 1. (1960)으로 동일 — 실제 인용 문헌이 중복인지, 권/호/쪽 등 상세 확인 필요",
+   "detail": "인용 출처"
+  },
+  {
+   "location": "참고문헌 3)",
+   "issue": "鈴木眞海, “國譯本草網目”12, 289(1936) — 저자명 및 서명 표기 확인 필요",
+   "detail": "서명 판독"
+  },
+  {
+   "location": "감사의 글",
+   "issue": "深深한 謝 이후 문장 미완 — 謝絶/謝意 등 종결어 및 뒷부분 누락 여부 확인 필요",
+   "detail": "지면 절단 가능성"
+  },
+  {
+   "location": "참고문헌 4)",
+   "issue": "李泰浩, “東洋醫學大辭典”792(1954) — 쪽수 표기 및 출판정보 확인 필요",
+   "detail": "인용 출처"
+  },
+  {
+   "location": "참고문헌 5)",
+   "issue": "L. Katz, J. Stamler, “Exp Arteriosclerosis”, 258(1953) — 서명 및 쪽수 확인 필요",
+   "detail": "인용 출처"
+  },
+  {
+   "location": "[FOOTER]",
+   "issue": "( 3 ) 9 — 페이지/지면 번호 표기 의미 확인 필요",
+   "detail": "하단 표기"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 11.72,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T09:13:35.713888+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 49.34,
+   "usage": {
+    "prompt_tokens": 6898,
+    "completion_tokens": 8651,
+    "total_tokens": 15549
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 17.77,
+   "usage": {
+    "prompt_tokens": 4383,
+    "completion_tokens": 2711,
+    "total_tokens": 7094,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 13.18,
+   "usage": {
+    "prompt_tokens": 3279,
+    "completion_tokens": 1375,
+    "total_tokens": 4654,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 41.37,
+   "dialogue_elapsed_sec": 25.11
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 1678,
+    "2": 2034,
+    "3": 2604
+   },
+   "ocr_page_chars": {
+    "1": 1677,
+    "2": 2033,
+    "3": 2603
+   },
+   "min_page_chars": 1678,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 49,
+   "audio": {
+    "narration": {
+     "duration_sec": 85.34,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 512301
+    },
+    "dialogue": {
+     "duration_sec": 177.36,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1064397
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T09:16:18+09:00"
+ }
+}
