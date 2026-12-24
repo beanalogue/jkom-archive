@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-24T21:35:56+09:00",
+ "updated_at_kst": "2026-12-24T23:31:58+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -451,7 +451,7 @@
    "issue": 1,
    "month": "Dec 1978",
    "status": "in_progress",
-   "articles_done": 6,
+   "articles_done": 15,
    "articles_total": 22
   },
   {
@@ -14180,6 +14180,437 @@
    },
    "review_candidates_count": 50,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_635",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "635",
+   "title": "東醫寶鑑에 나타난 辛味가 肺機能에 미치는 影響",
+   "authors": "朴聖福,  金完熙",
+   "kind": "article",
+   "pdf_filename": "15_1_16.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_16.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:43:32+09:00",
+   "archive_json": "data/articles/1978_15_1_635.json",
+   "audio": {
+    "narration_sec": 62.14,
+    "dialogue_sec": 237.12
+   },
+   "review_candidates_count": 41,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_636",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "636",
+   "title": "心臟과 苦味와의 相關性에 對한 文獻的 考察",
+   "authors": "陳松根,  申玟圭,  金完熙",
+   "kind": "article",
+   "pdf_filename": "15_1_15.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_15.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:48:17+09:00",
+   "archive_json": "data/articles/1978_15_1_636.json",
+   "audio": {
+    "narration_sec": 72.6,
+    "dialogue_sec": 199.18
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_637",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "637",
+   "title": "諸家脈診論 比較硏究",
+   "authors": "禹 基 田",
+   "kind": "article",
+   "pdf_filename": "15_1_14.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_14.pdf",
+   "status": "needs_check",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T21:54:11+09:00",
+   "archive_json": "data/articles/1978_15_1_637.json",
+   "audio": {
+    "narration_sec": 106.34,
+    "dialogue_sec": 197.9
+   },
+   "review_candidates_count": 45,
+   "quarantined_at_kst": "2026-12-24T21:54:11+09:00",
+   "quarantine_reasons": [
+    "page_chars_below_min: p4=208 < 250"
+   ],
+   "quarantine_warnings": [],
+   "quality_verdict": "needs_check"
+  },
+  {
+   "id": "1978_15_1_638",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "638",
+   "title": "痰嗽에 使用하는 貝甘散의 作法에 對한 文驗的 考察",
+   "authors": "李 珩 九",
+   "kind": "article",
+   "pdf_filename": "15_1_13.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_13.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T22:04:02+09:00",
+   "archive_json": "data/articles/1978_15_1_638.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T22:04:02+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1978_15_1_639",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "639",
+   "title": "牽牛子가 肝 機能低下 成熟家兎의 血淸 Lactate Dehydrogenase및 蛋白質量에 미치는 硏究",
+   "authors": "金性洙,  柳基遠",
+   "kind": "article",
+   "pdf_filename": "15_1_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_12.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T22:13:58+09:00",
+   "archive_json": "data/articles/1978_15_1_639.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T22:13:58+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1978_15_1_640",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "640",
+   "title": "內經을 中心으로 본 脾臟病",
+   "authors": "李相日,  李文宰",
+   "kind": "article",
+   "pdf_filename": "15_1_11.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_11.pdf",
+   "status": "needs_check",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T22:22:52+09:00",
+   "archive_json": "data/articles/1978_15_1_640.json",
+   "audio": {
+    "narration_sec": 139.25,
+    "dialogue_sec": 217.42
+   },
+   "review_candidates_count": 89,
+   "quarantined_at_kst": "2026-12-24T22:22:52+09:00",
+   "quarantine_reasons": [
+    "page_chars_below_min: p5=120 < 250"
+   ],
+   "quarantine_warnings": [
+    "review_candidates_high: 89 > 80"
+   ],
+   "quality_verdict": "needs_check"
+  },
+  {
+   "id": "1978_15_1_641",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "641",
+   "title": "交會穴의 文獻的 考察",
+   "authors": "朴英培,  崔容泰",
+   "kind": "article",
+   "pdf_filename": "15_1_10.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_10.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T22:32:42+09:00",
+   "archive_json": "data/articles/1978_15_1_641.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T22:32:42+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1978_15_1_642",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "642",
+   "title": "圓光大 漢醫科大學附屬 光州漢方病院 來院患者 實態調査",
+   "authors": "李起男,  朴鎬湜",
+   "kind": "article",
+   "pdf_filename": "15_1_9.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_9.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done"
+   },
+   "updated_at_kst": "2026-12-24T22:41:45+09:00",
+   "archive_json": "data/articles/1978_15_1_642.json",
+   "batch_failure": {
+    "phase": "restore",
+    "returncode": 1,
+    "ts": "2026-12-24T22:41:45+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1978_15_1_643",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "643",
+   "title": "膈下逐瘀湯의 治療效能에 關한 文獻的 考察",
+   "authors": "田賢哲,  文濬典",
+   "kind": "article",
+   "pdf_filename": "15_1_8.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_8.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T22:46:44+09:00",
+   "archive_json": "data/articles/1978_15_1_643.json",
+   "audio": {
+    "narration_sec": 79.37,
+    "dialogue_sec": 187.1
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_644",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "644",
+   "title": "?脹의 病理에 關한 文獻的 考察",
+   "authors": "柳錦龍,  文濬典",
+   "kind": "article",
+   "pdf_filename": "15_1_7.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_7.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T22:55:16+09:00",
+   "archive_json": "data/articles/1978_15_1_644.json",
+   "audio": {
+    "narration_sec": 140.64,
+    "dialogue_sec": 202.18
+   },
+   "review_candidates_count": 54,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_646",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "646",
+   "title": "胸膜炎 治驗小考",
+   "authors": "孟 華 燮",
+   "kind": "article",
+   "pdf_filename": "15_1_5.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_5.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T23:03:26+09:00",
+   "archive_json": "data/articles/1978_15_1_646.json",
+   "audio": {
+    "narration_sec": 96.82,
+    "dialogue_sec": 186.86
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_647",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "647",
+   "title": "微分變換器에 依한 大動脈脈波速度側定方法에 關한 硏究",
+   "authors": "李鳳敎,  金定濟",
+   "kind": "article",
+   "pdf_filename": "15_1_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_4.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T23:09:39+09:00",
+   "archive_json": "data/articles/1978_15_1_647.json",
+   "audio": {
+    "narration_sec": 88.34,
+    "dialogue_sec": 150.48
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_648",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "648",
+   "title": "熱人血室症과 그의 誤治에 依해 發生한 血結胸症 治驗例",
+   "authors": "金 周 烈",
+   "kind": "article",
+   "pdf_filename": "15_1_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T23:17:13+09:00",
+   "archive_json": "data/articles/1978_15_1_648.json",
+   "audio": {
+    "narration_sec": 105.38,
+    "dialogue_sec": 199.66
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_649",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "649",
+   "title": "鹿茸이 人體에 미치는 醫學的인 效能에 關한 硏究",
+   "authors": "金敬彬,  李尙仁",
+   "kind": "article",
+   "pdf_filename": "15_1_2.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_2.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T23:24:16+09:00",
+   "archive_json": "data/articles/1978_15_1_649.json",
+   "audio": {
+    "narration_sec": 78.94,
+    "dialogue_sec": 143.18
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_650",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "650",
+   "title": "咳嗽病因의 臟腑論的 考察",
+   "authors": "廉 泰 煥",
+   "kind": "article",
+   "pdf_filename": "15_1_1.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_1.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-24T23:31:58+09:00",
+   "archive_json": "data/articles/1978_15_1_650.json",
+   "audio": {
+    "narration_sec": 95.16,
+    "dialogue_sec": 198.14
+   },
+   "review_candidates_count": 77,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
@@ -14187,10 +14618,10 @@
   "issues_done": 12,
   "issues_in_progress": 27,
   "issues_todo": 162,
-  "articles_done": 390,
+  "articles_done": 399,
   "articles_text_only": 2,
-  "articles_in_progress": 28,
-  "articles_needs_check": 2,
-  "articles_total": 420
+  "articles_in_progress": 32,
+  "articles_needs_check": 4,
+  "articles_total": 433
  }
 }
