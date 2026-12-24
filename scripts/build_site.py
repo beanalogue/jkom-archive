@@ -207,6 +207,7 @@ def build(verbose: bool = False) -> dict:
             "pdf_url": art.get("pdf_url", ""),
             "article_url": art.get("article_url", ""),
             "status": pa.get("status", arch.get("status", "done")),
+            "verdict": (arch.get("quality_gate") or {}).get("verdict"),
             "has_audio": has_audio,
             "audio": {
                 "narration_sec": (arch.get("audio", {}).get("narration") or {}).get("duration_sec"),
@@ -248,6 +249,11 @@ def build(verbose: bool = False) -> dict:
             "articles_total": stats.get("articles_total", 0),
         },
         "quarantined_count": len(skipped_quarantined),
+        "verdict_summary": {
+            "pass": sum(1 for c in cards if c.get("verdict") == "PASS"),
+            "needs_check": sum(1 for c in cards if c.get("verdict") == "needs_check"),
+            "none": sum(1 for c in cards if not c.get("verdict")),
+        },
         "articles": cards,
         "issues": [
             {"id": i["id"], "year": i["year"], "volume": i["volume"], "issue": i["issue"],
