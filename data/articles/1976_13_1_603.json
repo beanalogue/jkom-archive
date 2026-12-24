@@ -1,0 +1,3677 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T18:48:29+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1976_13_1_603",
+  "number": "603",
+  "year": 1976,
+  "volume": 13,
+  "issue": 1,
+  "issue_month": "Aug 1976",
+  "title": "眩暈의 發生機轉과 治療에 對한 小考",
+  "authors": "朴 鎬 湜",
+  "journal": "대한한의학회지",
+  "pdf_filename": "13_1_7.pdf",
+  "pdf_url": "https://www.jkom.org/upload/13_1_7.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=603",
+  "pages": 6,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "bytes": 632763,
+  "sha256": "75cffcbd0f015bf95effdddc5d9a64124068d59f63f903271f04bbf28a9fcc59",
+  "page_count": 6,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 5,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.087,
+      "y1": 0.121,
+      "n_columns": 3
+     },
+     {
+      "band": 1,
+      "y0": 0.185,
+      "y1": 0.208,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.268,
+      "y1": 0.286,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.344,
+      "y1": 0.362,
+      "n_columns": 2
+     },
+     {
+      "band": 4,
+      "y0": 0.378,
+      "y1": 0.914,
+      "n_columns": 31
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 14.16,
+     "row_neighbors_avg": 13.02,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 41,
+   "word_count": 494
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.09,
+      "y1": 0.917,
+      "n_columns": 30
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 22.1,
+     "row_neighbors_avg": 19.66,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 32,
+   "word_count": 842
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.096,
+      "y1": 0.93,
+      "n_columns": 24
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 23.87,
+     "row_neighbors_avg": 22.9,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 26,
+   "word_count": 991
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.087,
+      "y1": 0.202,
+      "n_columns": 2
+     },
+     {
+      "band": 1,
+      "y0": 0.216,
+      "y1": 0.92,
+      "n_columns": 11
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 16.6,
+     "row_neighbors_avg": 18.27,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 15,
+   "word_count": 682
+  },
+  {
+   "page": 5,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.082,
+      "y1": 0.912,
+      "n_columns": 30
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 18.87,
+     "row_neighbors_avg": 15.27,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 32,
+   "word_count": 612
+  },
+  {
+   "page": 6,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.074,
+      "y1": 0.493,
+      "n_columns": 11
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 12.37,
+     "row_neighbors_avg": 23.79,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 13,
+   "word_count": 537
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.808,
+    0.047,
+    0.879,
+    0.063
+   ],
+   "word_count": 1,
+   "text": "3-585"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.224,
+    0.185,
+    0.688,
+    0.208
+   ],
+   "word_count": 15,
+   "text": "眩暈의 發生機轉과 治療에 對한 小考"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.354,
+    0.268,
+    0.556,
+    0.286
+   ],
+   "word_count": 4,
+   "text": "朴 鎬 湜*"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.182,
+    0.347,
+    0.292,
+    0.362
+   ],
+   "word_count": 4,
+   "text": "=目 次="
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.054,
+    0.388,
+    0.131,
+    0.404
+   ],
+   "word_count": 2,
+   "text": "諸 言"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.055,
+    0.41,
+    0.195,
+    0.426
+   ],
+   "word_count": 7,
+   "text": "一. 原因과 分類"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.43,
+    0.143,
+    0.445
+   ],
+   "word_count": 4,
+   "text": "1) 東醫學"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.449,
+    0.183,
+    0.463
+   ],
+   "word_count": 3,
+   "text": "7) 氣 量"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.468,
+    0.183,
+    0.482
+   ],
+   "word_count": 3,
+   "text": "L) 虛 晕"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.487,
+    0.183,
+    0.501
+   ],
+   "word_count": 4,
+   "text": "二) 湿 晕"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.505,
+    0.183,
+    0.519
+   ],
+   "word_count": 4,
+   "text": "三) 痰 晕"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.523,
+    0.183,
+    0.537
+   ],
+   "word_count": 3,
+   "text": "口) 熱 晕"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.541,
+    0.183,
+    0.555
+   ],
+   "word_count": 4,
+   "text": "日)風量"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.56,
+    0.16,
+    0.574
+   ],
+   "word_count": 4,
+   "text": "2) 西醫學"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.579,
+    0.183,
+    0.593
+   ],
+   "word_count": 5,
+   "text": "7) 内耳疾患"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.597,
+    0.2,
+    0.611
+   ],
+   "word_count": 6,
+   "text": "L) 中樞性病變"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.615,
+    0.231,
+    0.629
+   ],
+   "word_count": 9,
+   "text": "二)末稍迷路性病變"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.057,
+    0.636,
+    0.169,
+    0.652
+   ],
+   "word_count": 6,
+   "text": "三. 發生機轉"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.656,
+    0.162,
+    0.67
+   ],
+   "word_count": 4,
+   "text": "1) 東醫學"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.674,
+    0.232,
+    0.688
+   ],
+   "word_count": 7,
+   "text": "7) 腎과 耳의 生理"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.693,
+    0.183,
+    0.707
+   ],
+   "word_count": 5,
+   "text": "L) 病理機轉"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.069,
+    0.712,
+    0.162,
+    0.727
+   ],
+   "word_count": 4,
+   "text": "2) 西醫學"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.73,
+    0.258,
+    0.745
+   ],
+   "word_count": 8,
+   "text": "7) 耳의 構造 및 生理"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.75,
+    0.185,
+    0.764
+   ],
+   "word_count": 5,
+   "text": "L) 病理機轉"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.768,
+    0.186,
+    0.782
+   ],
+   "word_count": 6,
+   "text": "3) 眩暈의 樣狀"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.788,
+    0.163,
+    0.802
+   ],
+   "word_count": 5,
+   "text": "4) 病理比較"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.07,
+    0.806,
+    0.202,
+    0.82
+   ],
+   "word_count": 7,
+   "text": "5) 病態學的分類"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.058,
+    0.828,
+    0.277,
+    0.844
+   ],
+   "word_count": 10,
+   "text": "三.應用되는處方의分析"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.076,
+    0.848,
+    0.152,
+    0.864
+   ],
+   "word_count": 2,
+   "text": "總 括"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.638,
+    0.344,
+    0.713,
+    0.359
+   ],
+   "word_count": 2,
+   "text": "諸 言"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.378,
+    0.885,
+    0.473
+   ],
+   "word_count": 61,
+   "text": "眩暈이란 身體와 그 周圍物體나 空間과의 關係가 調和를 잃은것 같이 느껴지는 하나의 感覺的不快感의 病狀으로서 여러 疾患에서 볼 수 있으나 大概 內耳의 機能的 障礙나 器質的인 損傷에起因되는 경우가 많다고 한다."
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.479,
+    0.477,
+    0.887,
+    0.69
+   ],
+   "word_count": 151,
+   "text": "특히 定型的인 眩暈은 回轉感이나 一定方向의 運動感이 따르게 되며 耳鳴·難聽·惡心·嘔吐·發汗 顏面蒼白等の 症狀과 一定한 體位(頭位)를 取할때 眼球振盪을 隨件하기도 한다. 非定型的인 경우는 運動感覺이 昏鈍하여저서 비틀거리거나, 휘청거리는 자세를 取하게 된다. 이와같이 眩暈의 發顯様相이 多樣한것 처립 그 原因 역시 復雜하여 于先 病態生理學的인 面에서 發生機轉을 考察하는 것은 原因治療를 爲한 方法이라 하겠다. 따라서 眩暈의 東醫學的인 原因과 機轉을 西醫學的인 側而에서 比較검토한다."
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.614,
+    0.717,
+    0.753,
+    0.733
+   ],
+   "word_count": 7,
+   "text": "一. 原因과 分類"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.5,
+    0.758,
+    0.596,
+    0.774
+   ],
+   "word_count": 5,
+   "text": "1) 東醫學:"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.777,
+    0.888,
+    0.894
+   ],
+   "word_count": 73,
+   "text": "漢方醫書의 集大成인 「東醫寶鑑」에 眩暈을 一名 眩冒라고 하며 眩은 暗黑을 뜻하고 晕은 回轉을 그리고 冒는 昏迷를 意味하는 것으로 大概 上盛下虛에 起因하는바 「虛」란, 氣·血의 虛를 稱하고 盛은 痰涎, 風火의 盛을 말한다고만 說明되어 있다."
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.898,
+    0.596,
+    0.914
+   ],
+   "word_count": 3,
+   "text": "7) 氣 晕"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.059,
+    0.9,
+    0.367,
+    0.917
+   ],
+   "word_count": 16,
+   "text": "*圓光大學校 漢幣科大學 病理學教室"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.428,
+    0.926,
+    0.51,
+    0.94
+   ],
+   "word_count": 3,
+   "text": "- 37 -"
+  },
+  {
+   "id": 159,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.671,
+    0.0871,
+    0.881,
+    0.0997
+   ],
+   "word_count": 7,
+   "text": "大韓漢醫學會誌"
+  },
+  {
+   "id": 160,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.671,
+    0.0997,
+    0.881,
+    0.1096
+   ],
+   "word_count": 4,
+   "text": "Kor. J. Oriental Medicine"
+  },
+  {
+   "id": 161,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.1096,
+    0.881,
+    0.1213
+   ],
+   "word_count": 11,
+   "text": "第13卷 第1號 通卷45號 76.8"
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.059,
+    0.052,
+    0.127,
+    0.067
+   ],
+   "word_count": 1,
+   "text": "3-586"
+  },
+  {
+   "id": 42,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.09,
+    0.463,
+    0.165
+   ],
+   "word_count": 49,
+   "text": "感情의 變化인 七情過極에 依하여 發生되며, 氣의 盃 또는 滯의 產物인 痰涎으로 心臓障碍가 招來하여 眉稜骨痛 眼不欲開등 病狀을 隨件한다 (丑, 1)."
+  },
+  {
+   "id": 43,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.079,
+    0.17,
+    0.173,
+    0.185
+   ],
+   "word_count": 3,
+   "text": "L)虛暈"
+  },
+  {
+   "id": 44,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.19,
+    0.463,
+    0.245
+   ],
+   "word_count": 41,
+   "text": "內傷의 原因에 依하는 것으로 人體의 生命營衛 原素인 氣·血 不足에 起因되어 早起時 眩暈이 頻發하며 安靜하면 곧 自定되기도 한다(丑, 1)."
+  },
+  {
+   "id": 45,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.079,
+    0.248,
+    0.173,
+    0.263
+   ],
+   "word_count": 3,
+   "text": "c)濕暈"
+  },
+  {
+   "id": 46,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.057,
+    0.268,
+    0.463,
+    0.323
+   ],
+   "word_count": 32,
+   "text": "冒雨傷濕으로 發病되나 大概 鼻塞·聲重의 症狀과 같이 오며, 耳塞症과 같은 狀態를 發하는 경우가 많다(丑, 1)."
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.078,
+    0.327,
+    0.171,
+    0.342
+   ],
+   "word_count": 3,
+   "text": "己)痰 晕"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.057,
+    0.347,
+    0.459,
+    0.383
+   ],
+   "word_count": 24,
+   "text": "體內의 痰盛에 起因하나 嘔吐, 頭重 動悸등의 症狀이 隨件된다(丑, 1)."
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.078,
+    0.387,
+    0.171,
+    0.402
+   ],
+   "word_count": 4,
+   "text": "口)熱暈"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.055,
+    0.406,
+    0.459,
+    0.442
+   ],
+   "word_count": 31,
+   "text": "火熱의 上攻과 暑風의 熱에 依하여 發病되며 煩渴·引飲등 病狀이 同件한다(丑, 1)."
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.078,
+    0.445,
+    0.17,
+    0.46
+   ],
+   "word_count": 4,
+   "text": "日)風暈"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.055,
+    0.465,
+    0.455,
+    0.5
+   ],
+   "word_count": 26,
+   "text": "六淫中 風因에 依한 眩暈症으로 惡風·自汗·頭風證을 隨件한다(丑, 1)."
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "caption",
+   "bbox": [
+    0.085,
+    0.512,
+    0.429,
+    0.527
+   ],
+   "word_count": 14,
+   "text": "五, 1 眩暈의 原因과 隨件되는 症狀의 分類表"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.055,
+    0.532,
+    0.459,
+    0.706
+   ],
+   "word_count": 79,
+   "text": "| 分類\\區別 | 原因 | 隨件症狀 |\n| --- | --- | --- |\n| 虛暈 | 氣·血不足 | 早起時 頻發(眩暈) |\n| 濕暈 | 濕·雨 | 鼻塞, 聲重 |\n| 痰暈 | 痰·涎 | 頭重, 嘔吐, 動悸 |\n| 熱暈 | 熱·火 | 煩渴·引飲 |\n| 風暈 | 風邪 | 惡風, 自汗, 頭風 |\n| 氣暈 | 七情損傷 | 肩稜骨痛, 眼不欲開 |\n"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.07,
+    0.721,
+    0.157,
+    0.736
+   ],
+   "word_count": 4,
+   "text": "2) 西醫學"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.05,
+    0.741,
+    0.457,
+    0.917
+   ],
+   "word_count": 130,
+   "text": "一般神經學的 檢查에 依하여 그 原因을 究明하는 바 大概 人體의 平衡機序에 관하여는 器管인 內耳(前庭·三半規官 耳石裝置) 迷路와 小·大腦 中樞등의 傳道路 諸部位에 어떤 機能的 또는 器質的 障礙를 이르켜서 發病되는 것으로 說明하고 있다. 比較的 두렵히 밝혀진 原因은 中耳炎과 迷路의 外傷·炎症, 또는 梅毒等과 其他 內耳出血 및 血栓症, 藥物中毒을 들 수 있다. 王한 原因이 分明치 않는 것은 Me'niere病과 耳性帶狀"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.093,
+    0.672,
+    0.108
+   ],
+   "word_count": 5,
+   "text": "抱疹등을 들고 있다."
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.114,
+    0.906,
+    0.168
+   ],
+   "word_count": 37,
+   "text": "反面에 西醫學의 分類란 部位別 原因을 中心으로 한 病變과, 다른 하나는 症狀의 發顯을 中心으로 區別하고 있다."
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.517,
+    0.176,
+    0.719,
+    0.192
+   ],
+   "word_count": 9,
+   "text": "가) 部位別 病變의 分類"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.519,
+    0.199,
+    0.63,
+    0.214
+   ],
+   "word_count": 5,
+   "text": "7)內耳疾患"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.22,
+    0.903,
+    0.255
+   ],
+   "word_count": 30,
+   "text": "內耳의 機能 및 器質的 障礙에 依하여 耳鳴과 難聽의 症狀이 隨件케 된다(丑, 2)."
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.518,
+    0.262,
+    0.647,
+    0.278
+   ],
+   "word_count": 5,
+   "text": "L)中樞性病變"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.498,
+    0.283,
+    0.908,
+    0.32
+   ],
+   "word_count": 34,
+   "text": "中樞神經系의 機能 및 器質的 損傷에 起因하는 바 運動 및 知覺領域의 症狀을 同件한다(丑, 2)."
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.517,
+    0.326,
+    0.691,
+    0.342
+   ],
+   "word_count": 9,
+   "text": "二)未稍迷路性 病變"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.497,
+    0.346,
+    0.901,
+    0.381
+   ],
+   "word_count": 17,
+   "text": "이때는 甚한 自律神經系症狀들이 따르게 된다 (丑, 2)."
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "caption",
+   "bbox": [
+    0.526,
+    0.401,
+    0.791,
+    0.416
+   ],
+   "word_count": 14,
+   "text": "丑, 2 部位別 病變으로 因分 分類表"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.495,
+    0.424,
+    0.901,
+    0.531
+   ],
+   "word_count": 54,
+   "text": "| 部位\\區別 | 原因 | 隨件症狀 |\n| --- | --- | --- |\n| 內耳 | 內耳的疾患 | 耳鳴·難聽 |\n| 中樞 | 中樞性病變 | 運動及知覺神經障碍 |\n| 末稍迷路 | 末稍迷路障碍 | 自律神經系症狀 |\n"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.511,
+    0.55,
+    0.686,
+    0.566
+   ],
+   "word_count": 6,
+   "text": "나) 發顯症狀別 分類"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.492,
+    0.574,
+    0.899,
+    0.651
+   ],
+   "word_count": 67,
+   "text": "眩暈의 型態·隨件症狀·腦 및 腦神經症狀, 意識障碍·體位變化에 對社 反應·代償의 程度·自發眼振方向·頭位眼振方向등을 未稍以 中樞別로 乙 發顯症狀을 區分하였다(丑, 3)."
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "caption",
+   "bbox": [
+    0.521,
+    0.669,
+    0.708,
+    0.684
+   ],
+   "word_count": 11,
+   "text": "丑, 3 發顯症狀別 分類表"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.49,
+    0.693,
+    0.9,
+    0.911
+   ],
+   "word_count": 88,
+   "text": "| 症狀\\區別 | 末稍性 | 中樞性 |\n| --- | --- | --- |\n| 型態 | 高度定型 | 輕度非定型 |\n| 耳鳴·難聽 | 隨件한다 | 隨件치 않는다 |\n| 腦與腦神經症狀 | 有 | 無 |\n| 意識障碍 | 有 | 無 |\n| 體位變化 | 輕快 | 無漏 |\n| 代償 | 2—10日前後為輕快 | 不能 |\n| 自發眼球振方向 | 固定性 | 轉換性 |\n| 頭位眼振方向 | 固定性 | 轉換及不規則 |\n"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.433,
+    0.93,
+    0.514,
+    0.942
+   ],
+   "word_count": 3,
+   "text": "- 38 -"
+  },
+  {
+   "id": 73,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.816,
+    0.065,
+    0.887,
+    0.081
+   ],
+   "word_count": 1,
+   "text": "3-587"
+  },
+  {
+   "id": 74,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.172,
+    0.114,
+    0.312,
+    0.13
+   ],
+   "word_count": 5,
+   "text": "二. 發生機轉"
+  },
+  {
+   "id": 75,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.064,
+    0.152,
+    0.162,
+    0.168
+   ],
+   "word_count": 5,
+   "text": "1) 東醫學:"
+  },
+  {
+   "id": 76,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.065,
+    0.171,
+    0.223,
+    0.187
+   ],
+   "word_count": 6,
+   "text": "ㄱ) 腎과耳의 生理"
+  },
+  {
+   "id": 77,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.044,
+    0.19,
+    0.455,
+    0.347
+   ],
+   "word_count": 96,
+   "text": "「內經」에 耳屬腎이라하여 腎系는 耳와 有機的 關連을 맺고 있어서 腎의 生理的 反應이 耳에 反映된다고 說明하였다. 「靈樞」에 腎氣通於耳 腎和 則耳能五音 腎虛耳鳴이란 論理만 보아도 耳는 腎의 反響器管으로 生理的 病理的인 變化가 發顯되는 곳임을 觀察할 수 있다. 따라서 腎의 作用이 耳에 나타나며 耳의 病變은 腎에서 治療된다는 結論을 얻게 된다."
+  },
+  {
+   "id": 78,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.064,
+    0.351,
+    0.177,
+    0.367
+   ],
+   "word_count": 5,
+   "text": "ㄴ) 病理機轉"
+  },
+  {
+   "id": 79,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.039,
+    0.37,
+    0.453,
+    0.806
+   ],
+   "word_count": 303,
+   "text": "原因에서 考察한 바와 같이 眩暈은 크게 세 方向에서, 그 發生機轉을 觀察할 수 있다. 即 氣·血의 不足과 七情損傷에서 오는 內的인 虛와 濕·痰에 依한 「水」와 熱風으로 發生되는 「火」등으로 區分할 수 있다. 「內經」에 氣行則血行·氣止則血瀕·氣虛則血虛의 理論에 人體의 營衛作用의 基本要素인 氣·血의 不足은 營衛氣의 循環에 障礙를 招來하여 全身에 虛나 損의 病的狀態를 誘因하여서 虛나 氣暈이 發生된다고 했다. 또 濕과 痰은 人體의 水分과 體液代謝의 異常產物로 臟·腑를 비롯해 皮膚·筋肉·血脉등 組織內에 留滯되어 氣·血이나 營衛의 循環作用에 鬱의 病變을 誘發하여 眩暈을 일으키며, 風熱은 몸의 血脉과 筋肉層의 영역에 營血循行 및 榮養代謝作用에 病變을 일으키게되어 麻痺나 痙攣의 病狀을 同件하게 된다. 이를 臟腑論的인 面에서 考察하면 濕과 痰은 中央土인 脾臟系統에 屬하게 되므로 그 反應이 肌肉·胃·口唇에 反映됨은 勿論이거니와 相生脈器인 肺系와 相克臟器인 腎系에 病變을 隨件하게 된다. 즉 鼻·皮·大腸과 耳·膀胱系の 機能이나 器質的인 病變이 眩暈의 原因이 된다고 보겠다."
+  },
+  {
+   "id": 80,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.037,
+    0.809,
+    0.449,
+    0.927
+   ],
+   "word_count": 81,
+   "text": "한편 風熱은 肝과 心臟에서 助長, 抑制되는 主因으로서 心·肝系를 비롯해 相生, 相克臟器와 系統領域에 病變을 誘發되어 眩暈이 發生된다고 하겠다. 即 肝은 “木生火” “木克土” 心臟은 “火生土” “火克金”으로 心臟·肝臟·脾臟·肺臟 系統의 理論이 成立된다."
+  },
+  {
+   "id": 81,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.505,
+    0.096,
+    0.591,
+    0.112
+   ],
+   "word_count": 4,
+   "text": "2) 西醫學"
+  },
+  {
+   "id": 82,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.508,
+    0.116,
+    0.689,
+    0.132
+   ],
+   "word_count": 8,
+   "text": "ㄱ) 耳의 構造와 生理"
+  },
+  {
+   "id": 83,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.136,
+    0.898,
+    0.49
+   ],
+   "word_count": 232,
+   "text": "耳는 聽覺과 平衡을 取하는 功能을 갖고 構造는 部分으로 되어 있다. 即 外耳·中耳·內耳로 外耳와 中耳는 音波를 傳導하고 內耳에는 그 音波를 잡는 감수체가 있다. 即 外耳는 耳介 外耳道 鼓膜들로 이루워졌고, 中耳는 鼓室 耳管 聽小骨로 構成되어 있다. 특히 內耳에는 骨性迷路, 膜性迷路가 있어 前者는 外淋巴가 後者에는 內淋巴液 이들 어있다. 骨性迷路는 蝸牛殼과 前庭 半規管등이 있고 또 前庭은 蝸牛殼앞과, 半規管뒤 中間에 位置하여, 蝸牛殼은 聽覺에, 前庭과 半規管은 身體平衡에 관여한다. 即 前庭系는 前庭窓·卵圓窓에서 끝나고 鼓室階는 蝸牛窓과 정圓窓에 이어지며, 이 두길에는 다 淋巴液이 차있기 때문에 이들 淋巴液의 變化는 內耳壓에 관하여는 한편 頭內壓과의 균형을 維持하여 두壓의 生理的 調和를 發顯하나 壓의 變化가 있을 때에는 身體의 平衡機能에 影向을 미치게 되어 眩暈의 症狀이 온다고 設定할 수 있다."
+  },
+  {
+   "id": 84,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.503,
+    0.494,
+    0.634,
+    0.51
+   ],
+   "word_count": 6,
+   "text": "3) 眩暈의 樣狀"
+  },
+  {
+   "id": 85,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.513,
+    0.892,
+    0.568
+   ],
+   "word_count": 37,
+   "text": "眩暈이란 一般的으로 陰·陽의 不均衡에서 오는 症狀으로 그 樣狀은 二大別할 수 있다(陰的 眩暈과 陽的 眩暈)"
+  },
+  {
+   "id": 86,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.505,
+    0.572,
+    0.712,
+    0.589
+   ],
+   "word_count": 11,
+   "text": "7) 陰的 様狀(陰性症狀)"
+  },
+  {
+   "id": 87,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.593,
+    0.815,
+    0.609
+   ],
+   "word_count": 10,
+   "text": "① 高層에서 墜落될 때와 같은 느낌"
+  },
+  {
+   "id": 88,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.612,
+    0.753,
+    0.628
+   ],
+   "word_count": 8,
+   "text": "② 大地가 廻하는 듯한 느낌"
+  },
+  {
+   "id": 89,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.631,
+    0.867,
+    0.648
+   ],
+   "word_count": 10,
+   "text": "③ 廻轉椅子에 앉아서 돌아가는 듯한 느낌"
+  },
+  {
+   "id": 90,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.504,
+    0.651,
+    0.702,
+    0.668
+   ],
+   "word_count": 11,
+   "text": "L) 陽的樣狀(陽性症狀)"
+  },
+  {
+   "id": 91,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.673,
+    0.831,
+    0.689
+   ],
+   "word_count": 8,
+   "text": "① 空中으로 끌리워 울리는 듯한 느낌"
+  },
+  {
+   "id": 92,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.693,
+    0.885,
+    0.709
+   ],
+   "word_count": 12,
+   "text": "② 空中이나 天井이 廻轉하는 것과같은 느낌"
+  },
+  {
+   "id": 93,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.712,
+    0.886,
+    0.748
+   ],
+   "word_count": 13,
+   "text": "③ 風에 依하여 空中으로 浮動하는 것과같은 느낌"
+  },
+  {
+   "id": 94,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.502,
+    0.752,
+    0.7,
+    0.769
+   ],
+   "word_count": 11,
+   "text": "ㄷ) 陰陽俱狀(俱虛症狀)"
+  },
+  {
+   "id": 95,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.772,
+    0.841,
+    0.789
+   ],
+   "word_count": 12,
+   "text": "① 乘船 및 乘車했을 때 느끼는 眩暈感"
+  },
+  {
+   "id": 96,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.499,
+    0.792,
+    0.603,
+    0.808
+   ],
+   "word_count": 5,
+   "text": "4) 病理比較"
+  },
+  {
+   "id": 97,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.812,
+    0.887,
+    0.93
+   ],
+   "word_count": 88,
+   "text": "東·西醫學을 막론하고 眩暈을 誘發케 하는 根本的인 原因은 全身 또는 局所的인 疾患으로 부터 由來된다고 하겠으나 그 發生機轉은 (東醫學의 경우) 人體內의 陰陽調和의 不均衡으로 發生된다고 推定할 수 있다. 더욱히 眩暈症이 「東醫寶鑑」의 頭門에 屬해 있다는 點을 생각할 때 頭"
+  },
+  {
+   "id": 98,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.42,
+    0.939,
+    0.503,
+    0.952
+   ],
+   "word_count": 3,
+   "text": "- 39 -"
+  },
+  {
+   "id": 99,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.05,
+    0.056,
+    0.118,
+    0.071
+   ],
+   "word_count": 1,
+   "text": "3-588"
+  },
+  {
+   "id": 100,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.047,
+    0.086,
+    0.457,
+    0.203
+   ],
+   "word_count": 78,
+   "text": "部의 陰・陽의 不調에 있다고 하겠다. 生理學的理論에 依하면 頭는 心臟의 「火」와 關連을 지녔고 耳는 腎臟인 「水」와 相互 連給된 것을 볼 때 「水」, 「火」의 Unbalance 即「水<火」와 「水>火」일 경우 前者는 陽性眩暈 後者는 陰性眩暈이 發生케 된다고 推定할 수 있다."
+  },
+  {
+   "id": 101,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.089,
+    0.896,
+    0.203
+   ],
+   "word_count": 80,
+   "text": "西醫的으로는 身體의 平衡機序에 關與하는 內耳壓과 頭內壓의 差異에 依하여 眩暈이 發生된다고 볼 때 內耳壓>頭內壓과 頭內壓>內耳壓으로 前者는 內耳疾患에 依한 陰症狀과 後者는 頭內疾患에 依한 陽症狀의 眩暈이 隨件된다고 推定할 수 있다."
+  },
+  {
+   "id": 102,
+   "page": 4,
+   "category": "caption",
+   "bbox": [
+    0.359,
+    0.213,
+    0.523,
+    0.229
+   ],
+   "word_count": 6,
+   "text": "(五 4) 原因의 比較"
+  },
+  {
+   "id": 103,
+   "page": 4,
+   "category": "figure",
+   "bbox": [
+    0.174,
+    0.233,
+    0.852,
+    0.426
+   ],
+   "word_count": 126,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 왼쪽 세 타원 박스(상단 '壘', 중단 '濕·痰', 하단 '熱·風')에서 오른쪽 세 줄로 이어지는 선으로 연결된 도식이다. 각 줄은 해당 요인의 질병·질환 목록을 나열한다. 상단 줄은 '肝一膽·筋·目'과 함께 '屈折障碍', '眼筋痺', '子病', '毒物中毒'을, 중단 줄은 '心一小腸·尿·舌'과 함께 '高血壓', '腦溢血', '腦貧血', '腦膜炎', '神經衰弱'을, 하단 줄은 '肺一大腸·鼻·皮膚'과 함께 '鼻腔疾患', '流行性感冒', '傳染病', '內分泌障礙', '生理不調', '妊娠'을 각각 적는다. 왼쪽 박스 사이에는 여러 선이 교차한다.\n- 原 因\n五藏一器管一發生,疾患\n壘\n肝一膽・筋・目一肝機能不全,眼疾患에 依杜 屈折障碍,眼筋痺,\n子病,毒物中毒\n濕·痰\n心一小腸・尿・舌一心臟疾患,高血壓,腦溢血,腦貧血,血液疾患,\n腦膜炎,神經衰弱\n脾一胃・肌肉・口唇一胃腸疾患,慢性便秘,偏頭痛 胃無力 及 下垂\n胃運動不全 食物中毒\n熱·風\n肺一大腸・鼻・皮膚一鼻疾患 鼻腔疾患 流行性感冒,傳染病\n胃一膀胱・耳・毛一耳疾患,耳管開鎖,腎臟疾患,粘液水腫,尿毒症,\n內分泌障礙,生理不調 妊娠\n"
+  },
+  {
+   "id": 104,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.064,
+    0.428,
+    0.216,
+    0.445
+   ],
+   "word_count": 7,
+   "text": "5) 病態學的 分類"
+  },
+  {
+   "id": 105,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.045,
+    0.448,
+    0.454,
+    0.523
+   ],
+   "word_count": 56,
+   "text": "眩暈의 病理機轉은 東・西醫學을 막론하고 大 概 5類型으로 그 發生機轉을 考察할 수 있다. 頭 內壓;內耳壓 超 陰;陽의 對比와 虛에 의한 不 足 또는 過剩 狀態이다."
+  },
+  {
+   "id": 106,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.044,
+    0.526,
+    0.454,
+    0.699
+   ],
+   "word_count": 100,
+   "text": "① 頭內壓>內耳壓(陽>陰); (圖 1)과 (圖 2)와 같이 正常健康壓(頭 및 內耳)의 數值를 「10」으로 假定號을 메 (圖 1)은 「15:10」(圖 2)는 「10:7」의 不調현상을 나타낸다고 한다면 前者는 陽實證으로서 頭內壓이 亢進된 狀態로 高血壓 腦 溢血, 腦膜炎等 比較的 急性疾患인 陽證에서 多 이 起因되고 後者는 陰虛證으로 內耳壓이 저하된 病態로 慢性內耳疾患, 慢性腎臟疾患, 內分泌障礙 등 陰證에서 發生된다."
+  },
+  {
+   "id": 107,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.044,
+    0.703,
+    0.452,
+    0.859
+   ],
+   "word_count": 97,
+   "text": "② 內耳壓>頭內壓(陰>陽); (圖 3)과 (圖 4)의 경우로 이들은 (圖 1) (圖 2)의 反對機轉에 의한 病態로 前者는 內耳壓의 亢進을 가져왔고 後者는 頭內壓 저하의 現象을 보이고 있다. 이들은 急性的인 內耳疾患등 內耳壓을 上升시키는 疾 患과 그 反對인 慢性的 耳의 病變이나 機能衰弱 에 의한 腎系虛證등 內耳壓의 下降에서 찾을 수 있다."
+  },
+  {
+   "id": 108,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.043,
+    0.862,
+    0.452,
+    0.919
+   ],
+   "word_count": 42,
+   "text": "③ 頭內壓=內耳壓(陽=陰); (圖 5)의 對比에 나타난대로 陰・陽俱虛의 病態로 數值的인 對比 數는 正常이나 두 壓의 變化는 다같이 低下된 境"
+  },
+  {
+   "id": 109,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.43,
+    0.892,
+    0.485
+   ],
+   "word_count": 41,
+   "text": "遇 大 概 心臟衰弱, 虛性胃・腸疾患, 慢性腦貧血 及 失血과 같은 陰・陽俱虛證의 諸 疾患에서 多 이 볼 수 있다."
+  },
+  {
+   "id": 110,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.489,
+    0.804,
+    0.507
+   ],
+   "word_count": 12,
+   "text": "<그림 1> 頭內壓과 內耳壓의 對比"
+  },
+  {
+   "id": 111,
+   "page": 4,
+   "category": "figure",
+   "bbox": [
+    0.484,
+    0.513,
+    0.892,
+    0.715
+   ],
+   "word_count": 16,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle is labeled '10' and the outer ring is labeled '15', with text on the right indicating 'Head pressure > Ear pressure' and '(1) Hypertension'.\n- 15\n10\n頭內壓>內耳壓\n(1) 高血壓\n<圖 1>\n(陽實證)\n"
+  },
+  {
+   "id": 112,
+   "page": 4,
+   "category": "figure",
+   "bbox": [
+    0.465,
+    0.725,
+    0.891,
+    0.921
+   ],
+   "word_count": 16,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle contains the number 7, while the outer ring contains the number 10. Text on the right indicates that this represents 'Head pressure > Ear pressure (2) Chronic ear disease' and is labeled as 'Figure 2'.\n- 10\n7\n頭內壓>內耳壓 (2)\n慢性耳疾患等\n<圖 2>\n(陰虛證)\n"
+  },
+  {
+   "id": 113,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.429,
+    0.932,
+    0.511,
+    0.945
+   ],
+   "word_count": 4,
+   "text": "- 4 0 -"
+  },
+  {
+   "id": 114,
+   "page": 5,
+   "category": "header",
+   "bbox": [
+    0.803,
+    0.059,
+    0.871,
+    0.074
+   ],
+   "word_count": 1,
+   "text": "3-589"
+  },
+  {
+   "id": 115,
+   "page": 5,
+   "category": "figure",
+   "bbox": [
+    0.024,
+    0.09,
+    0.287,
+    0.272
+   ],
+   "word_count": 2,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 두 개의 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 '10', 중앙 원의 오른쪽에 '15'가 표시되어 있다. 두 원 사이에는 수평선과 작은 화살표가 그려져 있고, 문서에서는 陰實證(陰實證)을 나타내는 도식이다.\n- 10\n15\n"
+  },
+  {
+   "id": 116,
+   "page": 5,
+   "category": "caption",
+   "bbox": [
+    0.086,
+    0.275,
+    0.157,
+    0.29
+   ],
+   "word_count": 2,
+   "text": "<圖 3>"
+  },
+  {
+   "id": 117,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.299,
+    0.162,
+    0.438,
+    0.214
+   ],
+   "word_count": 8,
+   "text": "內耳壓>頭內壓 急性 內耳疾患等"
+  },
+  {
+   "id": 118,
+   "page": 5,
+   "category": "figure",
+   "bbox": [
+    0.023,
+    0.304,
+    0.285,
+    0.487
+   ],
+   "word_count": 3,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 두 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원에는 '10', 외곽 원 안에는 '7'이 적혀 있다. 문서에서 陰·陽俱虛症의 도식(그림 5)으로 쓰인다.\n- 7\n10\n"
+  },
+  {
+   "id": 119,
+   "page": 5,
+   "category": "caption",
+   "bbox": [
+    0.084,
+    0.498,
+    0.155,
+    0.514
+   ],
+   "word_count": 2,
+   "text": "<圖 4>"
+  },
+  {
+   "id": 120,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.397,
+    0.435,
+    0.43
+   ],
+   "word_count": 12,
+   "text": "內耳壓>頭內壓 慢性腦貧血等"
+  },
+  {
+   "id": 121,
+   "page": 5,
+   "category": "figure",
+   "bbox": [
+    0.034,
+    0.525,
+    0.285,
+    0.704
+   ],
+   "word_count": 2,
+   "text": "![image](/image/placeholder)\n- Figure Type: diagram\n- 두 동심원을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원 안에도 같은 화살표가 있다. 두 원 사이에는 숫자 '7'이 표시되어 있으며, 문서에서 陰·陽俱虛症을 나타내는 도식이다.\n- 7\n7\n"
+  },
+  {
+   "id": 122,
+   "page": 5,
+   "category": "caption",
+   "bbox": [
+    0.083,
+    0.716,
+    0.153,
+    0.731
+   ],
+   "word_count": 3,
+   "text": "<圖 5>"
+  },
+  {
+   "id": 123,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.304,
+    0.601,
+    0.434,
+    0.666
+   ],
+   "word_count": 22,
+   "text": "內耳壓=頭內壓 心·神虛弱·肝 機能衰弱 胃· 腸機能弱等"
+  },
+  {
+   "id": 124,
+   "page": 5,
+   "category": "heading1",
+   "bbox": [
+    0.113,
+    0.755,
+    0.337,
+    0.772
+   ],
+   "word_count": 8,
+   "text": "三. 應用되는 處方の 分析"
+  },
+  {
+   "id": 125,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.021,
+    0.793,
+    0.434,
+    0.849
+   ],
+   "word_count": 34,
+   "text": "應用の 頻度が 高い 處方들은 主로「水」・「火」의 代謝 調節과 氣・血의 補瀉를 目的으로 하는 處方이 많이 運用되고 있다."
+  },
+  {
+   "id": 126,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.04,
+    0.854,
+    0.434,
+    0.891
+   ],
+   "word_count": 14,
+   "text": "1) 苓桂朮甘湯(茯苓 8.0, 桂枝 6.0, 白朮 甘草 各 4.0g) (숫자는 g 표시)."
+  },
+  {
+   "id": 127,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.044,
+    0.894,
+    0.437,
+    0.912
+   ],
+   "word_count": 11,
+   "text": "心下淳水가 있고 胸脇部가 아래로 부터 치미는"
+  },
+  {
+   "id": 128,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.47,
+    0.082,
+    0.875,
+    0.117
+   ],
+   "word_count": 13,
+   "text": "것같은 充滿感이 있는 濕因性 眩暈에 널리 利用된다."
+  },
+  {
+   "id": 129,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.488,
+    0.121,
+    0.875,
+    0.157
+   ],
+   "word_count": 16,
+   "text": "2) 當歸芍藥散(當歸 川芎 各4.0, 芍藥 茯苓 白朮瀉各 6.0)"
+  },
+  {
+   "id": 130,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.469,
+    0.162,
+    0.875,
+    0.218
+   ],
+   "word_count": 30,
+   "text": "頭重과 頭痛症과 같은 약간의 貧血이 隨件되는 眩暈에 應用되며, 甚한 貧血일 경우에는 十全大補湯을 運用하기도 한다."
+  },
+  {
+   "id": 131,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.487,
+    0.221,
+    0.875,
+    0.257
+   ],
+   "word_count": 18,
+   "text": "3)“半夏厚朴湯(茯苓 3:0, 半夏 12.0, 厚朴 6.0 蘇葉 4.0, 生干 7片)"
+  },
+  {
+   "id": 132,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.261,
+    0.874,
+    0.314
+   ],
+   "word_count": 40,
+   "text": "七情傷에 依하여 發生되는 不安感; 心悸亢進 梅核氣, 上肢痺, 下肢無力등의 症狀이 同件하는 氣痰暈에 曲用된다."
+  },
+  {
+   "id": 133,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.318,
+    0.874,
+    0.373
+   ],
+   "word_count": 31,
+   "text": "4) 半夏白朮天麻湯(半夏 陳皮 麥芽 各 6.0, 白朮 神曲 各 4.0, 蒼朮 人蔘 黃芪 天麻 茯苓 澤瀉各 2.0, 乾干 1.5, 黃栢 1.0)"
+  },
+  {
+   "id": 134,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.377,
+    0.872,
+    0.413
+   ],
+   "word_count": 22,
+   "text": "眩暈과 함께 頭痛을 呼訴하는 胃・腸 장애를 수반하는 痰暈症狀에 많이 運用된다."
+  },
+  {
+   "id": 135,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.416,
+    0.872,
+    0.433
+   ],
+   "word_count": 17,
+   "text": "5) 眞武湯(茯苓 白芍 白朮生干 各6.0, 附子 2.0)"
+  },
+  {
+   "id": 136,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.468,
+    0.436,
+    0.873,
+    0.51
+   ],
+   "word_count": 38,
+   "text": "比較的 低血壓 症狀이 있으며 血色이 나쁜 疾患에 應用되나 「牛夏白朮天麻湯」症과 유사하면서 疲勞感이 甚한데 眞武湯을 투여하면 좋은 효과를 본다."
+  },
+  {
+   "id": 137,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.515,
+    0.756,
+    0.531
+   ],
+   "word_count": 9,
+   "text": "6) 澤舍湯(澤舍 15.0, 白朮 6.0)"
+  },
+  {
+   "id": 138,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.535,
+    0.87,
+    0.592
+   ],
+   "word_count": 46,
+   "text": "水毒에서 오는 眩暈症에 使用되며 特히 脈沈・ 遅와 腹部・軟弱無力하고 振水音과 生理不順에 따르는 水分대사 장애의 眩暈에 効가 많다."
+  },
+  {
+   "id": 139,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.596,
+    0.766,
+    0.612
+   ],
+   "word_count": 13,
+   "text": "7) 瀉心湯(大黃 黃芩 黃連 各6.0)"
+  },
+  {
+   "id": 140,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.616,
+    0.874,
+    0.692
+   ],
+   "word_count": 58,
+   "text": "「火」의 代謝障碍로 因하여 發顯되는 高血壓 溢出血등 上衝의 症狀이 있는 眩暈에 應用되는바 本處方에 大黃을 去하고 栀子 黃栢을 加하여 (黃連解毒湯) 사용하기도 한다."
+  },
+  {
+   "id": 141,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.485,
+    0.696,
+    0.872,
+    0.75
+   ],
+   "word_count": 34,
+   "text": "8) 釣藤散(釣鉤藤 陳皮, 半夏, 麥門冬 茯苓 各 4.0, 石古 8.0, 人蔘 菊花 防風 各3.0, 甘草 生干各 1.5)"
+  },
+  {
+   "id": 142,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.754,
+    0.872,
+    0.808
+   ],
+   "word_count": 35,
+   "text": "神經症이 있는 眩暈에 널리 應用되는 處方으로 不眼 動悸 肩背痛 手足冷症을 隨件할 때 効果が 있다."
+  },
+  {
+   "id": 143,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.483,
+    0.815,
+    0.872,
+    0.871
+   ],
+   "word_count": 35,
+   "text": "9) 柴胡加龍骨牡蠣(柴胡 8.0, 半夏 6.0, 龍骨・黃芩・生干 鉛丹 人蔘 桂枝 茯苓 牡蠣 大黃 各4.0, 甘草 2.0)"
+  },
+  {
+   "id": 144,
+   "page": 5,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.876,
+    0.871,
+    0.912
+   ],
+   "word_count": 30,
+   "text": "陽實症에 屬한다고 보이는 眩暈에 많이 活用된다. 即 肥滿하여 上腹部 膨滿 胸脇苦滿, 臍部動"
+  },
+  {
+   "id": 145,
+   "page": 5,
+   "category": "footer",
+   "bbox": [
+    0.415,
+    0.924,
+    0.498,
+    0.937
+   ],
+   "word_count": 3,
+   "text": "- 41 -"
+  },
+  {
+   "id": 146,
+   "page": 6,
+   "category": "header",
+   "bbox": [
+    0.054,
+    0.042,
+    0.122,
+    0.059
+   ],
+   "word_count": 1,
+   "text": "3-590"
+  },
+  {
+   "id": 147,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.053,
+    0.074,
+    0.461,
+    0.093
+   ],
+   "word_count": 15,
+   "text": "悸,便秘,興奮 잘하는 體質의 症患에 効가 있다.."
+  },
+  {
+   "id": 148,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.071,
+    0.095,
+    0.445,
+    0.13
+   ],
+   "word_count": 16,
+   "text": "10) 白虎湯(知母 12.0, 石古 32.0, 甘草 4.0, 梗米 18.0)"
+  },
+  {
+   "id": 149,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.051,
+    0.135,
+    0.456,
+    0.19
+   ],
+   "word_count": 34,
+   "text": "大逆上氣가 있으면서 卒然 眩暈이 發生하며 脈浮弦 顔面赤 手足痺의 症狀을 同件하는데 많이 運用된다."
+  },
+  {
+   "id": 150,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.068,
+    0.194,
+    0.455,
+    0.232
+   ],
+   "word_count": 32,
+   "text": "11) 芎蘇散(黃芩 前胡 麥門多 各4.0 川芎 陳皮 白芍 白朮 各3.0 蘇葉 乾葛 各2.0 甘草 1.5)"
+  },
+  {
+   "id": 151,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.048,
+    0.234,
+    0.453,
+    0.272
+   ],
+   "word_count": 26,
+   "text": "風因에 依하여 發病되는 眩暈症에 應用되는바 頭痛咳嗽가 同件하는 症에 응용된다."
+  },
+  {
+   "id": 152,
+   "page": 6,
+   "category": "heading1",
+   "bbox": [
+    0.198,
+    0.295,
+    0.292,
+    0.312
+   ],
+   "word_count": 2,
+   "text": "總 括"
+  },
+  {
+   "id": 153,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.045,
+    0.334,
+    0.45,
+    0.41
+   ],
+   "word_count": 54,
+   "text": "金質要略에 依하면 眩暈의 治療處方;十一方中 白朮이 配合된 것이 六方으로 使用頻度가 第一높고 荻苓이 全方中 五方에 들어있어 次順으로 使用율이 높다."
+  },
+  {
+   "id": 154,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.043,
+    0.413,
+    0.449,
+    0.493
+   ],
+   "word_count": 59,
+   "text": "이런 藥物學的인 觀點에서만 보더라도 眩暈은 體內의 水分代謝障碍 即 水毒과 密接한 原因을 맺고 있다는 것을 알 수 있고 따라서 治療目標는 水毒處理에 主眼點을 두어야 된다는 結論을 얻게"
+  },
+  {
+   "id": 155,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.489,
+    0.077,
+    0.9,
+    0.154
+   ],
+   "word_count": 52,
+   "text": "된다. 「東醫寶鑑」의 病因說만 하더라도, 異常水分인 濕·痰에 依함을 볼 수 있고 五行論의 相生 相克에 따르는 連關臟器系의 疾患에서도 原因됨을 考察할 수 있다."
+  },
+  {
+   "id": 156,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.486,
+    0.158,
+    0.897,
+    0.356
+   ],
+   "word_count": 160,
+   "text": "특히 東醫學的인 生理論에 「水克火」 論理는 [火]인 熱·風의 病變(心臟병변)에서도 眩暈이 發生됨을 推定할 수 있어서 [水]·[火]의 代謝作用인 陰·陽의 均衡回復이 先行되어지야함을 알 수 있다. 따라서 西醫學的인 病因 역시 全身 및 局所的인 疾患에서 그 原因을 보고 있어 東醫學의 五行論에 依한 各臟器系의 病變과 一致하며, 發生機轉 역시 頭部인 內耳와 頭內에서 觀察한 點등은 眩暈을 頭部的 陰·陽均衡의 差異에 두고 있는 東醫的理論과 相通點이 많음을 볼 수 있다."
+  },
+  {
+   "id": 157,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.358,
+    0.891,
+    0.477
+   ],
+   "word_count": 83,
+   "text": "고로 眩暈이란 어떤 原因에서 起因된간에 陰·陽의 調和, 特히 頭部的 陰·陽 balance(均衡)가 유지되어야 한다는 結論에 도달된다. 即 頭內壓과 內耳壓의 破壞는 곧, 陰·陽의 不調를 意味한다고 할 수 있다. 고로 治療의 目標는 이두 가지 調和를 의한 藥物群의 配合이 必要하다."
+  },
+  {
+   "id": 158,
+   "page": 6,
+   "category": "footer",
+   "bbox": [
+    0.408,
+    0.93,
+    0.504,
+    0.943
+   ],
+   "word_count": 3,
+   "text": "- 42 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "3-585\n\n大韓醫學會誌\n\nKor. J. Oriental Medicine\n\n第13卷 第1號 通卷45號 76.8\n\n# 眩暈의 發生機轉과 治療에 對한 小考\n\n朴 鎬 湜*\n\n## =目 次=\n\n### 諸 言\n\n## 一. 原因과 分類\n\n1) 東醫學\n\n7) 氣 量\n\nL) 虛 晕\n\n二) 湿 晕\n\n三) 痰 晕\n\n口) 熱 晕\n\n日)風量\n\n2) 西醫學\n\n7) 内耳疾患\n\nL) 中樞性病變\n\n二)末稍迷路性病變\n\n## 三. 發生機轉\n\n1) 東醫學\n\n7) 腎과 耳의 生理\n\nL) 病理機轉\n\n2) 西醫學\n\n7) 耳의 構造 및 生理\n\nL) 病理機轉\n\n3) 眩暈의 樣狀\n\n4) 病理比較\n\n5) 病態學的分類\n\n## 三.應用되는處方의分析\n\n總 括\n\n## 諸 言\n\n眩暈이란 身體와 그 周圍物體나 空間과의 關係가 調和를 잃은것 같이 느껴지는 하나의 感覺的不快感의 病狀으로서 여러 疾患에서 볼 수 있으나 大概 內耳의 機能的 障礙나 器質的인 損傷에起因되는 경우가 많다고 한다.\n\n특히 定型的인 眩暈은 回轉感이나 一定方向의 運動感이 따르게 되며 耳鳴·難聽·惡心·嘔吐·發汗 顏面蒼白等の 症狀과 一定한 體位(頭位)를 取할때 眼球振盪을 隨件하기도 한다. 非定型的인 경우는 運動感覺이 昏鈍하여저서 비틀거리거나, 휘청거리는 자세를 取하게 된다. 이와같이 眩暈의 發顯様相이 多樣한것 처립 그 原因 역시 復雜하여 于先 病態生理學的인 面에서 發生機轉을 考察하는 것은 原因治療를 爲한 方法이라 하겠다. 따라서 眩暈의 東醫學的인 原因과 機轉을 西醫學的인 側而에서 比較검토한다.\n\n## 一. 原因과 分類\n\n1) 東醫學:\n\n漢方醫書의 集大成인 「東醫寶鑑」에 眩暈을 一名 眩冒라고 하며 眩은 暗黑을 뜻하고 晕은 回轉을 그리고 冒는 昏迷를 意味하는 것으로 大概 上盛下虛에 起因하는바 「虛」란, 氣·血의 虛를 稱하고 盛은 痰涎, 風火의 盛을 말한다고만 說明되어 있다.\n\n7) 氣 晕\n\n*圓光大學校 漢幣科大學 病理學教室\n\n- 37 -\n\n**3-586**\n\n感情의 變化인 七情過極에 依하여 發生되며, 氣의 盃 또는 滯의 產物인 痰涎으로 心臓障碍가 招來하여 眉稜骨痛 眼不欲開등 病狀을 隨件한다 (丑, 1).\n\n## L)虛暈\n\n內傷의 原因에 依하는 것으로 人體의 生命營衛 原素인 氣·血 不足에 起因되어 早起時 眩暈이 頻發하며 安靜하면 곧 自定되기도 한다(丑, 1).\n\n## c)濕暈\n\n冒雨傷濕으로 發病되나 大概 鼻塞·聲重의 症狀과 같이 오며, 耳塞症과 같은 狀態를 發하는 경우가 많다(丑, 1).\n\n## 己)痰 晕\n\n體內의 痰盛에 起因하나 嘔吐, 頭重 動悸등의 症狀이 隨件된다(丑, 1).\n\n## 口)熱暈\n\n火熱의 上攻과 暑風의 熱에 依하여 發病되며 煩渴·引飲등 病狀이 同件한다(丑, 1).\n\n## 日)風暈\n\n六淫中 風因에 依한 眩暈症으로 惡風·自汗·頭風證을 隨件한다(丑, 1).\n\n五, 1 眩暈의 原因과 隨件되는 症狀의 分類表\n\n| 分類\\區別 | 原因 | 隨件症狀 |\n| --- | --- | --- |\n| 虛暈 | 氣·血不足 | 早起時 頻發(眩暈) |\n| 濕暈 | 濕·雨 | 鼻塞, 聲重 |\n| 痰暈 | 痰·涎 | 頭重, 嘔吐, 動悸 |\n| 熱暈 | 熱·火 | 煩渴·引飲 |\n| 風暈 | 風邪 | 惡風, 自汗, 頭風 |\n| 氣暈 | 七情損傷 | 肩稜骨痛, 眼不欲開 |\n\n\n### 2) 西醫學\n\n一般神經學的 檢查에 依하여 그 原因을 究明하는 바 大概 人體의 平衡機序에 관하여는 器管인 內耳(前庭·三半規官 耳石裝置) 迷路와 小·大腦 中樞등의 傳道路 諸部位에 어떤 機能的 또는 器質的 障礙를 이르켜서 發病되는 것으로 說明하고 있다. 比較的 두렵히 밝혀진 原因은 中耳炎과 迷路의 外傷·炎症, 또는 梅毒等과 其他 內耳出血 및 血栓症, 藥物中毒을 들 수 있다. 王한 原因이 分明치 않는 것은 Me'niere病과 耳性帶狀\n\n抱疹등을 들고 있다.\n\n反面에 西醫學의 分類란 部位別 原因을 中心으로 한 病變과, 다른 하나는 症狀의 發顯을 中心으로 區別하고 있다.\n\n## 가) 部位別 病變의 分類\n\n## 7)內耳疾患\n\n內耳의 機能 및 器質的 障礙에 依하여 耳鳴과 難聽의 症狀이 隨件케 된다(丑, 2).\n\n## L)中樞性病變\n\n中樞神經系의 機能 및 器質的 損傷에 起因하는 바 運動 및 知覺領域의 症狀을 同件한다(丑, 2).\n\n## 二)未稍迷路性 病變\n\n이때는 甚한 自律神經系症狀들이 따르게 된다 (丑, 2).\n\n丑, 2 部位別 病變으로 因分 分類表\n\n| 部位\\區別 | 原因 | 隨件症狀 |\n| --- | --- | --- |\n| 內耳 | 內耳的疾患 | 耳鳴·難聽 |\n| 中樞 | 中樞性病變 | 運動及知覺神經障碍 |\n| 末稍迷路 | 末稍迷路障碍 | 自律神經系症狀 |\n\n\n## 나) 發顯症狀別 分類\n\n眩暈의 型態·隨件症狀·腦 및 腦神經症狀, 意識障碍·體位變化에 對社 反應·代償의 程度·自發眼振方向·頭位眼振方向등을 未稍以 中樞別로 乙 發顯症狀을 區分하였다(丑, 3).\n\n丑, 3 發顯症狀別 分類表\n\n| 症狀\\區別 | 末稍性 | 中樞性 |\n| --- | --- | --- |\n| 型態 | 高度定型 | 輕度非定型 |\n| 耳鳴·難聽 | 隨件한다 | 隨件치 않는다 |\n| 腦與腦神經症狀 | 有 | 無 |\n| 意識障碍 | 有 | 無 |\n| 體位變化 | 輕快 | 無漏 |\n| 代償 | 2—10日前後為輕快 | 不能 |\n| 自發眼球振方向 | 固定性 | 轉換性 |\n| 頭位眼振方向 | 固定性 | 轉換及不規則 |\n\n\n**- 38 -**\n\n3-587\n\n## 二. 發生機轉\n\n### 1) 東醫學:\n\n## ㄱ) 腎과耳의 生理\n\n「內經」에 耳屬腎이라하여 腎系는 耳와 有機的 關連을 맺고 있어서 腎의 生理的 反應이 耳에 反映된다고 說明하였다. 「靈樞」에 腎氣通於耳 腎和 則耳能五音 腎虛耳鳴이란 論理만 보아도 耳는 腎의 反響器管으로 生理的 病理的인 變化가 發顯되는 곳임을 觀察할 수 있다. 따라서 腎의 作用이 耳에 나타나며 耳의 病變은 腎에서 治療된다는 結論을 얻게 된다.\n\n## ㄴ) 病理機轉\n\n原因에서 考察한 바와 같이 眩暈은 크게 세 方向에서, 그 發生機轉을 觀察할 수 있다. 即 氣·血의 不足과 七情損傷에서 오는 內的인 虛와 濕·痰에 依한 「水」와 熱風으로 發生되는 「火」등으로 區分할 수 있다. 「內經」에 氣行則血行·氣止則血瀕·氣虛則血虛의 理論에 人體의 營衛作用의 基本要素인 氣·血의 不足은 營衛氣의 循環에 障礙를 招來하여 全身에 虛나 損의 病的狀態를 誘因하여서 虛나 氣暈이 發生된다고 했다. 또 濕과 痰은 人體의 水分과 體液代謝의 異常產物로 臟·腑를 비롯해 皮膚·筋肉·血脉등 組織內에 留滯되어 氣·血이나 營衛의 循環作用에 鬱의 病變을 誘發하여 眩暈을 일으키며, 風熱은 몸의 血脉과 筋肉層의 영역에 營血循行 및 榮養代謝作用에 病變을 일으키게되어 麻痺나 痙攣의 病狀을 同件하게 된다. 이를 臟腑論的인 面에서 考察하면 濕과 痰은 中央土인 脾臟系統에 屬하게 되므로 그 反應이 肌肉·胃·口唇에 反映됨은 勿論이거니와 相生脈器인 肺系와 相克臟器인 腎系에 病變을 隨件하게 된다. 즉 鼻·皮·大腸과 耳·膀胱系の 機能이나 器質的인 病變이 眩暈의 原因이 된다고 보겠다.\n\n한편 風熱은 肝과 心臟에서 助長, 抑制되는 主因으로서 心·肝系를 비롯해 相生, 相克臟器와 系統領域에 病變을 誘發되어 眩暈이 發生된다고 하겠다. 即 肝은 “木生火” “木克土” 心臟은 “火生土” “火克金”으로 心臟·肝臟·脾臟·肺臟 系統의 理論이 成立된다.\n\n### 2) 西醫學\n\n## ㄱ) 耳의 構造와 生理\n\n耳는 聽覺과 平衡을 取하는 功能을 갖고 構造는 部分으로 되어 있다. 即 外耳·中耳·內耳로 外耳와 中耳는 音波를 傳導하고 內耳에는 그 音波를 잡는 감수체가 있다. 即 外耳는 耳介 外耳道 鼓膜들로 이루워졌고, 中耳는 鼓室 耳管 聽小骨로 構成되어 있다. 특히 內耳에는 骨性迷路, 膜性迷路가 있어 前者는 外淋巴가 後者에는 內淋巴液 이들 어있다. 骨性迷路는 蝸牛殼과 前庭 半規管등이 있고 또 前庭은 蝸牛殼앞과, 半規管뒤 中間에 位置하여, 蝸牛殼은 聽覺에, 前庭과 半規管은 身體平衡에 관여한다. 即 前庭系는 前庭窓·卵圓窓에서 끝나고 鼓室階는 蝸牛窓과 정圓窓에 이어지며, 이 두길에는 다 淋巴液이 차있기 때문에 이들 淋巴液의 變化는 內耳壓에 관하여는 한편 頭內壓과의 균형을 維持하여 두壓의 生理的 調和를 發顯하나 壓의 變化가 있을 때에는 身體의 平衡機能에 影向을 미치게 되어 眩暈의 症狀이 온다고 設定할 수 있다.\n\n### 3) 眩暈의 樣狀\n\n眩暈이란 一般的으로 陰·陽의 不均衡에서 오는 症狀으로 그 樣狀은 二大別할 수 있다(陰的 眩暈과 陽的 眩暈)\n\n## 7) 陰的 様狀(陰性症狀)\n\n① 高層에서 墜落될 때와 같은 느낌\n\n② 大地가 廻하는 듯한 느낌\n\n③ 廻轉椅子에 앉아서 돌아가는 듯한 느낌\n\n## L) 陽的樣狀(陽性症狀)\n\n① 空中으로 끌리워 울리는 듯한 느낌\n\n② 空中이나 天井이 廻轉하는 것과같은 느낌\n\n③ 風에 依하여 空中으로 浮動하는 것과같은 느낌\n\n## ㄷ) 陰陽俱狀(俱虛症狀)\n\n① 乘船 및 乘車했을 때 느끼는 眩暈感\n\n### 4) 病理比較\n\n東·西醫學을 막론하고 眩暈을 誘發케 하는 根本的인 原因은 全身 또는 局所的인 疾患으로 부터 由來된다고 하겠으나 그 發生機轉은 (東醫學의 경우) 人體內의 陰陽調和의 不均衡으로 發生된다고 推定할 수 있다. 더욱히 眩暈症이 「東醫寶鑑」의 頭門에 屬해 있다는 點을 생각할 때 頭\n\n**- 39 -**\n\n**3-588**\n\n部의 陰・陽의 不調에 있다고 하겠다. 生理學的理論에 依하면 頭는 心臟의 「火」와 關連을 지녔고 耳는 腎臟인 「水」와 相互 連給된 것을 볼 때 「水」, 「火」의 Unbalance 即「水<火」와 「水>火」일 경우 前者는 陽性眩暈 後者는 陰性眩暈이 發生케 된다고 推定할 수 있다.\n\n西醫的으로는 身體의 平衡機序에 關與하는 內耳壓과 頭內壓의 差異에 依하여 眩暈이 發生된다고 볼 때 內耳壓>頭內壓과 頭內壓>內耳壓으로 前者는 內耳疾患에 依한 陰症狀과 後者는 頭內疾患에 依한 陽症狀의 眩暈이 隨件된다고 推定할 수 있다.\n\n(五 4) 原因의 比較\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 왼쪽 세 타원 박스(상단 '壘', 중단 '濕·痰', 하단 '熱·風')에서 오른쪽 세 줄로 이어지는 선으로 연결된 도식이다. 각 줄은 해당 요인의 질병·질환 목록을 나열한다. 상단 줄은 '肝一膽·筋·目'과 함께 '屈折障碍', '眼筋痺', '子病', '毒物中毒'을, 중단 줄은 '心一小腸·尿·舌'과 함께 '高血壓', '腦溢血', '腦貧血', '腦膜炎', '神經衰弱'을, 하단 줄은 '肺一大腸·鼻·皮膚'과 함께 '鼻腔疾患', '流行性感冒', '傳染病', '內分泌障礙', '生理不調', '妊娠'을 각각 적는다. 왼쪽 박스 사이에는 여러 선이 교차한다.\n- 原 因\n五藏一器管一發生,疾患\n壘\n肝一膽・筋・目一肝機能不全,眼疾患에 依杜 屈折障碍,眼筋痺,\n子病,毒物中毒\n濕·痰\n心一小腸・尿・舌一心臟疾患,高血壓,腦溢血,腦貧血,血液疾患,\n腦膜炎,神經衰弱\n脾一胃・肌肉・口唇一胃腸疾患,慢性便秘,偏頭痛 胃無力 及 下垂\n胃運動不全 食物中毒\n熱·風\n肺一大腸・鼻・皮膚一鼻疾患 鼻腔疾患 流行性感冒,傳染病\n胃一膀胱・耳・毛一耳疾患,耳管開鎖,腎臟疾患,粘液水腫,尿毒症,\n內分泌障礙,生理不調 妊娠\n\n\n### 5) 病態學的 分類\n\n眩暈의 病理機轉은 東・西醫學을 막론하고 大 概 5類型으로 그 發生機轉을 考察할 수 있다. 頭 內壓;內耳壓 超 陰;陽의 對比와 虛에 의한 不 足 또는 過剩 狀態이다.\n\n① 頭內壓>內耳壓(陽>陰); (圖 1)과 (圖 2)와 같이 正常健康壓(頭 및 內耳)의 數值를 「10」으로 假定號을 메 (圖 1)은 「15:10」(圖 2)는 「10:7」의 不調현상을 나타낸다고 한다면 前者는 陽實證으로서 頭內壓이 亢進된 狀態로 高血壓 腦 溢血, 腦膜炎等 比較的 急性疾患인 陽證에서 多 이 起因되고 後者는 陰虛證으로 內耳壓이 저하된 病態로 慢性內耳疾患, 慢性腎臟疾患, 內分泌障礙 등 陰證에서 發生된다.\n\n② 內耳壓>頭內壓(陰>陽); (圖 3)과 (圖 4)의 경우로 이들은 (圖 1) (圖 2)의 反對機轉에 의한 病態로 前者는 內耳壓의 亢進을 가져왔고 後者는 頭內壓 저하의 現象을 보이고 있다. 이들은 急性的인 內耳疾患등 內耳壓을 上升시키는 疾 患과 그 反對인 慢性的 耳의 病變이나 機能衰弱 에 의한 腎系虛證등 內耳壓의 下降에서 찾을 수 있다.\n\n③ 頭內壓=內耳壓(陽=陰); (圖 5)의 對比에 나타난대로 陰・陽俱虛의 病態로 數值的인 對比 數는 正常이나 두 壓의 變化는 다같이 低下된 境\n\n遇 大 概 心臟衰弱, 虛性胃・腸疾患, 慢性腦貧血 及 失血과 같은 陰・陽俱虛證의 諸 疾患에서 多 이 볼 수 있다.\n\n<그림 1> 頭內壓과 內耳壓의 對比\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle is labeled '10' and the outer ring is labeled '15', with text on the right indicating 'Head pressure > Ear pressure' and '(1) Hypertension'.\n- 15\n10\n頭內壓>內耳壓\n(1) 高血壓\n<圖 1>\n(陽實證)\n\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle contains the number 7, while the outer ring contains the number 10. Text on the right indicates that this represents 'Head pressure > Ear pressure (2) Chronic ear disease' and is labeled as 'Figure 2'.\n- 10\n7\n頭內壓>內耳壓 (2)\n慢性耳疾患等\n<圖 2>\n(陰虛證)\n\n\n**- 4 0 -**\n\n**3-589**\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 두 개의 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 '10', 중앙 원의 오른쪽에 '15'가 표시되어 있다. 두 원 사이에는 수평선과 작은 화살표가 그려져 있고, 문서에서는 陰實證(陰實證)을 나타내는 도식이다.\n- 10\n15\n\n\n<圖 3>\n\n內耳壓>頭內壓 急性 內耳疾患等\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 두 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원에는 '10', 외곽 원 안에는 '7'이 적혀 있다. 문서에서 陰·陽俱虛症의 도식(그림 5)으로 쓰인다.\n- 7\n10\n\n\n<圖 4>\n\n內耳壓>頭內壓 慢性腦貧血等\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 두 동심원을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원 안에도 같은 화살표가 있다. 두 원 사이에는 숫자 '7'이 표시되어 있으며, 문서에서 陰·陽俱虛症을 나타내는 도식이다.\n- 7\n7\n\n\n<圖 5>\n\n內耳壓=頭內壓 心·神虛弱·肝 機能衰弱 胃· 腸機能弱等\n\n### 三. 應用되는 處方の 分析\n\n應用の 頻度が 高い 處方들은 主로「水」・「火」의 代謝 調節과 氣・血의 補瀉를 目的으로 하는 處方이 많이 運用되고 있다.\n\n1) 苓桂朮甘湯(茯苓 8.0, 桂枝 6.0, 白朮 甘草 各 4.0g) (숫자는 g 표시).\n\n心下淳水가 있고 胸脇部가 아래로 부터 치미는\n\n것같은 充滿感이 있는 濕因性 眩暈에 널리 利用된다.\n\n2) 當歸芍藥散(當歸 川芎 各4.0, 芍藥 茯苓 白朮瀉各 6.0)\n\n頭重과 頭痛症과 같은 약간의 貧血이 隨件되는 眩暈에 應用되며, 甚한 貧血일 경우에는 十全大補湯을 運用하기도 한다.\n\n3)“半夏厚朴湯(茯苓 3:0, 半夏 12.0, 厚朴 6.0 蘇葉 4.0, 生干 7片)\n\n七情傷에 依하여 發生되는 不安感; 心悸亢進 梅核氣, 上肢痺, 下肢無力등의 症狀이 同件하는 氣痰暈에 曲用된다.\n\n4) 半夏白朮天麻湯(半夏 陳皮 麥芽 各 6.0, 白朮 神曲 各 4.0, 蒼朮 人蔘 黃芪 天麻 茯苓 澤瀉各 2.0, 乾干 1.5, 黃栢 1.0)\n\n眩暈과 함께 頭痛을 呼訴하는 胃・腸 장애를 수반하는 痰暈症狀에 많이 運用된다.\n\n5) 眞武湯(茯苓 白芍 白朮生干 各6.0, 附子 2.0)\n\n比較的 低血壓 症狀이 있으며 血色이 나쁜 疾患에 應用되나 「牛夏白朮天麻湯」症과 유사하면서 疲勞感이 甚한데 眞武湯을 투여하면 좋은 효과를 본다.\n\n6) 澤舍湯(澤舍 15.0, 白朮 6.0)\n\n水毒에서 오는 眩暈症에 使用되며 特히 脈沈・ 遅와 腹部・軟弱無力하고 振水音과 生理不順에 따르는 水分대사 장애의 眩暈에 効가 많다.\n\n7) 瀉心湯(大黃 黃芩 黃連 各6.0)\n\n「火」의 代謝障碍로 因하여 發顯되는 高血壓 溢出血등 上衝의 症狀이 있는 眩暈에 應用되는바 本處方에 大黃을 去하고 栀子 黃栢을 加하여 (黃連解毒湯) 사용하기도 한다.\n\n8) 釣藤散(釣鉤藤 陳皮, 半夏, 麥門冬 茯苓 各 4.0, 石古 8.0, 人蔘 菊花 防風 各3.0, 甘草 生干各 1.5)\n\n神經症이 있는 眩暈에 널리 應用되는 處方으로 不眼 動悸 肩背痛 手足冷症을 隨件할 때 効果が 있다.\n\n9) 柴胡加龍骨牡蠣(柴胡 8.0, 半夏 6.0, 龍骨・黃芩・生干 鉛丹 人蔘 桂枝 茯苓 牡蠣 大黃 各4.0, 甘草 2.0)\n\n陽實症에 屬한다고 보이는 眩暈에 많이 活用된다. 即 肥滿하여 上腹部 膨滿 胸脇苦滿, 臍部動\n\n**- 41 -**\n\n**3-590**\n\n悸,便秘,興奮 잘하는 體質의 症患에 効가 있다..\n\n10) 白虎湯(知母 12.0, 石古 32.0, 甘草 4.0, 梗米 18.0)\n\n大逆上氣가 있으면서 卒然 眩暈이 發生하며 脈浮弦 顔面赤 手足痺의 症狀을 同件하는데 많이 運用된다.\n\n11) 芎蘇散(黃芩 前胡 麥門多 各4.0 川芎 陳皮 白芍 白朮 各3.0 蘇葉 乾葛 各2.0 甘草 1.5)\n\n風因에 依하여 發病되는 眩暈症에 應用되는바 頭痛咳嗽가 同件하는 症에 응용된다.\n\n## 總 括\n\n金質要略에 依하면 眩暈의 治療處方;十一方中 白朮이 配合된 것이 六方으로 使用頻度가 第一높고 荻苓이 全方中 五方에 들어있어 次順으로 使用율이 높다.\n\n이런 藥物學的인 觀點에서만 보더라도 眩暈은 體內의 水分代謝障碍 即 水毒과 密接한 原因을 맺고 있다는 것을 알 수 있고 따라서 治療目標는 水毒處理에 主眼點을 두어야 된다는 結論을 얻게\n\n된다. 「東醫寶鑑」의 病因說만 하더라도, 異常水分인 濕·痰에 依함을 볼 수 있고 五行論의 相生 相克에 따르는 連關臟器系의 疾患에서도 原因됨을 考察할 수 있다.\n\n특히 東醫學的인 生理論에 「水克火」 論理는 [火]인 熱·風의 病變(心臟병변)에서도 眩暈이 發生됨을 推定할 수 있어서 [水]·[火]의 代謝作用인 陰·陽의 均衡回復이 先行되어지야함을 알 수 있다. 따라서 西醫學的인 病因 역시 全身 및 局所的인 疾患에서 그 原因을 보고 있어 東醫學의 五行論에 依한 各臟器系의 病變과 一致하며, 發生機轉 역시 頭部인 內耳와 頭內에서 觀察한 點등은 眩暈을 頭部的 陰·陽均衡의 差異에 두고 있는 東醫的理論과 相通點이 많음을 볼 수 있다.\n\n고로 眩暈이란 어떤 原因에서 起因된간에 陰·陽의 調和, 特히 頭部的 陰·陽 balance(均衡)가 유지되어야 한다는 結論에 도달된다. 即 頭內壓과 內耳壓의 破壞는 곧, 陰·陽의 不調를 意味한다고 할 수 있다. 고로 治療의 目標는 이두 가지 調和를 의한 藥物群의 配合이 必要하다.\n\n- 42 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 3-585\n大韓漢醫學會誌\nKor. J. Oriental Medicine\n第13卷 第1號 通卷45號 76.8\n眩暈의 發生機轉과 治療에 對한 小考\n朴 鎬 湜*\n諸 言\n=目 次=\n眩暈이란 身體와 그 周圍物體나 空間과의 關係가 調和를 잃은것 같이 느껴지는 하나의 感覺的不快感의 病狀으로서 여러 疾患에서 볼 수 있으나 大概 內耳의 機能的 障礙나 器質的인 損傷에起因되는 경우가 많다고 한다.\n諸 言\n一. 原因과 分類\n1) 東醫學\n7) 氣 量\nL) 虛 晕\n특히 定型的인 眩暈은 回轉感이나 一定方向의 運動感이 따르게 되며 耳鳴·難聽·惡心·嘔吐·發汗 顏面蒼白等の 症狀과 一定한 體位(頭位)를 取할때 眼球振盪을 隨件하기도 한다. 非定型的인 경우는 運動感覺이 昏鈍하여저서 비틀거리거나, 휘청거리는 자세를 取하게 된다. 이와같이 眩暈의 發顯様相이 多樣한것 처립 그 原因 역시 復雜하여 于先 病態生理學的인 面에서 發生機轉을 考察하는 것은 原因治療를 爲한 方法이라 하겠다. 따라서 眩暈의 東醫學的인 原因과 機轉을 西醫學的인 側而에서 比較검토한다.\n二) 湿 晕\n三) 痰 晕\n口) 熱 晕\n日)風量\n2) 西醫學\n7) 内耳疾患\nL) 中樞性病變\n二)末稍迷路性病變\n三. 發生機轉\n1) 東醫學\n7) 腎과 耳의 生理\nL) 病理機轉\n2) 西醫學\n一. 原因과 分類\n7) 耳의 構造 및 生理\nL) 病理機轉\n1) 東醫學:\n3) 眩暈의 樣狀\n漢方醫書의 集大成인 「東醫寶鑑」에 眩暈을 一名 眩冒라고 하며 眩은 暗黑을 뜻하고 晕은 回轉을 그리고 冒는 昏迷를 意味하는 것으로 大概 上盛下虛에 起因하는바 「虛」란, 氣·血의 虛를 稱하고 盛은 痰涎, 風火의 盛을 말한다고만 說明되어 있다.\n4) 病理比較\n5) 病態學的分類\n三.應用되는處方의分析\n總 括\n7) 氣 晕\n[FOOTER] *圓光大學校 漢幣科大學 病理學教室\n[FOOTER] - 37 -\n\n=== page 2 ===\n[HEADER] 3-586\n感情의 變化인 七情過極에 依하여 發生되며, 氣의 盃 또는 滯의 產物인 痰涎으로 心臓障碍가 招來하여 眉稜骨痛 眼不欲開등 病狀을 隨件한다 (丑, 1).\n抱疹등을 들고 있다.\n反面에 西醫學의 分類란 部位別 原因을 中心으로 한 病變과, 다른 하나는 症狀의 發顯을 中心으로 區別하고 있다.\nL)虛暈\n가) 部位別 病變의 分類\n內傷의 原因에 依하는 것으로 人體의 生命營衛 原素인 氣·血 不足에 起因되어 早起時 眩暈이 頻發하며 安靜하면 곧 自定되기도 한다(丑, 1).\n7)內耳疾患\n內耳의 機能 및 器質的 障礙에 依하여 耳鳴과 難聽의 症狀이 隨件케 된다(丑, 2).\nc)濕暈\nL)中樞性病變\n冒雨傷濕으로 發病되나 大概 鼻塞·聲重의 症狀과 같이 오며, 耳塞症과 같은 狀態를 發하는 경우가 많다(丑, 1).\n中樞神經系의 機能 및 器質的 損傷에 起因하는 바 運動 및 知覺領域의 症狀을 同件한다(丑, 2).\n二)未稍迷路性 病變\n己)痰 晕\n이때는 甚한 自律神經系症狀들이 따르게 된다 (丑, 2).\n體內의 痰盛에 起因하나 嘔吐, 頭重 動悸등의 症狀이 隨件된다(丑, 1).\n口)熱暈\n丑, 2 部位別 病變으로 因分 分類表\n火熱의 上攻과 暑風의 熱에 依하여 發病되며 煩渴·引飲등 病狀이 同件한다(丑, 1).\n| 部位\\區別 | 原因 | 隨件症狀 |\n| --- | --- | --- |\n| 內耳 | 內耳的疾患 | 耳鳴·難聽 |\n| 中樞 | 中樞性病變 | 運動及知覺神經障碍 |\n| 末稍迷路 | 末稍迷路障碍 | 自律神經系症狀 |\n日)風暈\n六淫中 風因에 依한 眩暈症으로 惡風·自汗·頭風證을 隨件한다(丑, 1).\n五, 1 眩暈의 原因과 隨件되는 症狀의 分類表\n| 分類\\區別 | 原因 | 隨件症狀 |\n| --- | --- | --- |\n| 虛暈 | 氣·血不足 | 早起時 頻發(眩暈) |\n| 濕暈 | 濕·雨 | 鼻塞, 聲重 |\n| 痰暈 | 痰·涎 | 頭重, 嘔吐, 動悸 |\n| 熱暈 | 熱·火 | 煩渴·引飲 |\n| 風暈 | 風邪 | 惡風, 自汗, 頭風 |\n| 氣暈 | 七情損傷 | 肩稜骨痛, 眼不欲開 |\n나) 發顯症狀別 分類\n眩暈의 型態·隨件症狀·腦 및 腦神經症狀, 意識障碍·體位變化에 對社 反應·代償의 程度·自發眼振方向·頭位眼振方向등을 未稍以 中樞別로 乙 發顯症狀을 區分하였다(丑, 3).\n丑, 3 發顯症狀別 分類表\n| 症狀\\區別 | 末稍性 | 中樞性 |\n| --- | --- | --- |\n| 型態 | 高度定型 | 輕度非定型 |\n| 耳鳴·難聽 | 隨件한다 | 隨件치 않는다 |\n| 腦與腦神經症狀 | 有 | 無 |\n| 意識障碍 | 有 | 無 |\n| 體位變化 | 輕快 | 無漏 |\n| 代償 | 2—10日前後為輕快 | 不能 |\n| 自發眼球振方向 | 固定性 | 轉換性 |\n| 頭位眼振方向 | 固定性 | 轉換及不規則 |\n2) 西醫學\n一般神經學的 檢查에 依하여 그 原因을 究明하는 바 大概 人體의 平衡機序에 관하여는 器管인 內耳(前庭·三半規官 耳石裝置) 迷路와 小·大腦 中樞등의 傳道路 諸部位에 어떤 機能的 또는 器質的 障礙를 이르켜서 發病되는 것으로 說明하고 있다. 比較的 두렵히 밝혀진 原因은 中耳炎과 迷路의 外傷·炎症, 또는 梅毒等과 其他 內耳出血 및 血栓症, 藥物中毒을 들 수 있다. 王한 原因이 分明치 않는 것은 Me'niere病과 耳性帶狀\n[FOOTER] - 38 -\n\n=== page 3 ===\n[HEADER] 3-587\n2) 西醫學\n二. 發生機轉\nㄱ) 耳의 構造와 生理\n耳는 聽覺과 平衡을 取하는 功能을 갖고 構造는 部分으로 되어 있다. 即 外耳·中耳·內耳로 外耳와 中耳는 音波를 傳導하고 內耳에는 그 音波를 잡는 감수체가 있다. 即 外耳는 耳介 外耳道 鼓膜들로 이루워졌고, 中耳는 鼓室 耳管 聽小骨로 構成되어 있다. 특히 內耳에는 骨性迷路, 膜性迷路가 있어 前者는 外淋巴가 後者에는 內淋巴液 이들 어있다. 骨性迷路는 蝸牛殼과 前庭 半規管등이 있고 또 前庭은 蝸牛殼앞과, 半規管뒤 中間에 位置하여, 蝸牛殼은 聽覺에, 前庭과 半規管은 身體平衡에 관여한다. 即 前庭系는 前庭窓·卵圓窓에서 끝나고 鼓室階는 蝸牛窓과 정圓窓에 이어지며, 이 두길에는 다 淋巴液이 차있기 때문에 이들 淋巴液의 變化는 內耳壓에 관하여는 한편 頭內壓과의 균형을 維持하여 두壓의 生理的 調和를 發顯하나 壓의 變化가 있을 때에는 身體의 平衡機能에 影向을 미치게 되어 眩暈의 症狀이 온다고 設定할 수 있다.\n1) 東醫學:\nㄱ) 腎과耳의 生理\n「內經」에 耳屬腎이라하여 腎系는 耳와 有機的 關連을 맺고 있어서 腎의 生理的 反應이 耳에 反映된다고 說明하였다. 「靈樞」에 腎氣通於耳 腎和 則耳能五音 腎虛耳鳴이란 論理만 보아도 耳는 腎의 反響器管으로 生理的 病理的인 變化가 發顯되는 곳임을 觀察할 수 있다. 따라서 腎의 作用이 耳에 나타나며 耳의 病變은 腎에서 治療된다는 結論을 얻게 된다.\nㄴ) 病理機轉\n原因에서 考察한 바와 같이 眩暈은 크게 세 方向에서, 그 發生機轉을 觀察할 수 있다. 即 氣·血의 不足과 七情損傷에서 오는 內的인 虛와 濕·痰에 依한 「水」와 熱風으로 發生되는 「火」등으로 區分할 수 있다. 「內經」에 氣行則血行·氣止則血瀕·氣虛則血虛의 理論에 人體의 營衛作用의 基本要素인 氣·血의 不足은 營衛氣의 循環에 障礙를 招來하여 全身에 虛나 損의 病的狀態를 誘因하여서 虛나 氣暈이 發生된다고 했다. 또 濕과 痰은 人體의 水分과 體液代謝의 異常產物로 臟·腑를 비롯해 皮膚·筋肉·血脉등 組織內에 留滯되어 氣·血이나 營衛의 循環作用에 鬱의 病變을 誘發하여 眩暈을 일으키며, 風熱은 몸의 血脉과 筋肉層의 영역에 營血循行 및 榮養代謝作用에 病變을 일으키게되어 麻痺나 痙攣의 病狀을 同件하게 된다. 이를 臟腑論的인 面에서 考察하면 濕과 痰은 中央土인 脾臟系統에 屬하게 되므로 그 反應이 肌肉·胃·口唇에 反映됨은 勿論이거니와 相生脈器인 肺系와 相克臟器인 腎系에 病變을 隨件하게 된다. 즉 鼻·皮·大腸과 耳·膀胱系の 機能이나 器質的인 病變이 眩暈의 原因이 된다고 보겠다.\n3) 眩暈의 樣狀\n眩暈이란 一般的으로 陰·陽의 不均衡에서 오는 症狀으로 그 樣狀은 二大別할 수 있다(陰的 眩暈과 陽的 眩暈)\n7) 陰的 様狀(陰性症狀)\n① 高層에서 墜落될 때와 같은 느낌\n② 大地가 廻하는 듯한 느낌\n③ 廻轉椅子에 앉아서 돌아가는 듯한 느낌\nL) 陽的樣狀(陽性症狀)\n① 空中으로 끌리워 울리는 듯한 느낌\n② 空中이나 天井이 廻轉하는 것과같은 느낌\n③ 風에 依하여 空中으로 浮動하는 것과같은 느낌\nㄷ) 陰陽俱狀(俱虛症狀)\n① 乘船 및 乘車했을 때 느끼는 眩暈感\n4) 病理比較\n한편 風熱은 肝과 心臟에서 助長, 抑制되는 主因으로서 心·肝系를 비롯해 相生, 相克臟器와 系統領域에 病變을 誘發되어 眩暈이 發生된다고 하겠다. 即 肝은 “木生火” “木克土” 心臟은 “火生土” “火克金”으로 心臟·肝臟·脾臟·肺臟 系統의 理論이 成立된다.\n東·西醫學을 막론하고 眩暈을 誘發케 하는 根本的인 原因은 全身 또는 局所的인 疾患으로 부터 由來된다고 하겠으나 그 發生機轉은 (東醫學의 경우) 人體內의 陰陽調和의 不均衡으로 發生된다고 推定할 수 있다. 더욱히 眩暈症이 「東醫寶鑑」의 頭門에 屬해 있다는 點을 생각할 때 頭\n[FOOTER] - 39 -\n\n=== page 4 ===\n[HEADER] 3-588\n部의 陰・陽의 不調에 있다고 하겠다. 生理學的理論에 依하면 頭는 心臟의 「火」와 關連을 지녔고 耳는 腎臟인 「水」와 相互 連給된 것을 볼 때 「水」, 「火」의 Unbalance 即「水<火」와 「水>火」일 경우 前者는 陽性眩暈 後者는 陰性眩暈이 發生케 된다고 推定할 수 있다.\n西醫的으로는 身體의 平衡機序에 關與하는 內耳壓과 頭內壓의 差異에 依하여 眩暈이 發生된다고 볼 때 內耳壓>頭內壓과 頭內壓>內耳壓으로 前者는 內耳疾患에 依한 陰症狀과 後者는 頭內疾患에 依한 陽症狀의 眩暈이 隨件된다고 推定할 수 있다.\n(五 4) 原因의 比較\n![image](/image/placeholder)\n- Figure Type: diagram\n- 왼쪽 세 타원 박스(상단 '壘', 중단 '濕·痰', 하단 '熱·風')에서 오른쪽 세 줄로 이어지는 선으로 연결된 도식이다. 각 줄은 해당 요인의 질병·질환 목록을 나열한다. 상단 줄은 '肝一膽·筋·目'과 함께 '屈折障碍', '眼筋痺', '子病', '毒物中毒'을, 중단 줄은 '心一小腸·尿·舌'과 함께 '高血壓', '腦溢血', '腦貧血', '腦膜炎', '神經衰弱'을, 하단 줄은 '肺一大腸·鼻·皮膚'과 함께 '鼻腔疾患', '流行性感冒', '傳染病', '內分泌障礙', '生理不調', '妊娠'을 각각 적는다. 왼쪽 박스 사이에는 여러 선이 교차한다.\n- 原 因\n五藏一器管一發生,疾患\n壘\n肝一膽・筋・目一肝機能不全,眼疾患에 依杜 屈折障碍,眼筋痺,\n子病,毒物中毒\n濕·痰\n心一小腸・尿・舌一心臟疾患,高血壓,腦溢血,腦貧血,血液疾患,\n腦膜炎,神經衰弱\n脾一胃・肌肉・口唇一胃腸疾患,慢性便秘,偏頭痛 胃無力 及 下垂\n胃運動不全 食物中毒\n熱·風\n肺一大腸・鼻・皮膚一鼻疾患 鼻腔疾患 流行性感冒,傳染病\n胃一膀胱・耳・毛一耳疾患,耳管開鎖,腎臟疾患,粘液水腫,尿毒症,\n內分泌障礙,生理不調 妊娠\n5) 病態學的 分類\n遇 大 概 心臟衰弱, 虛性胃・腸疾患, 慢性腦貧血 及 失血과 같은 陰・陽俱虛證의 諸 疾患에서 多 이 볼 수 있다.\n眩暈의 病理機轉은 東・西醫學을 막론하고 大 概 5類型으로 그 發生機轉을 考察할 수 있다. 頭 內壓;內耳壓 超 陰;陽의 對比와 虛에 의한 不 足 또는 過剩 狀態이다.\n<그림 1> 頭內壓과 內耳壓의 對比\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle is labeled '10' and the outer ring is labeled '15', with text on the right indicating 'Head pressure > Ear pressure' and '(1) Hypertension'.\n- 15\n10\n頭內壓>內耳壓\n(1) 高血壓\n<圖 1>\n(陽實證)\n① 頭內壓>內耳壓(陽>陰); (圖 1)과 (圖 2)와 같이 正常健康壓(頭 및 內耳)의 數值를 「10」으로 假定號을 메 (圖 1)은 「15:10」(圖 2)는 「10:7」의 不調현상을 나타낸다고 한다면 前者는 陽實證으로서 頭內壓이 亢進된 狀態로 高血壓 腦 溢血, 腦膜炎等 比較的 急性疾患인 陽證에서 多 이 起因되고 後者는 陰虛證으로 內耳壓이 저하된 病態로 慢性內耳疾患, 慢性腎臟疾患, 內分泌障礙 등 陰證에서 發生된다.\n② 內耳壓>頭內壓(陰>陽); (圖 3)과 (圖 4)의 경우로 이들은 (圖 1) (圖 2)의 反對機轉에 의한 病態로 前者는 內耳壓의 亢進을 가져왔고 後者는 頭內壓 저하의 現象을 보이고 있다. 이들은 急性的인 內耳疾患등 內耳壓을 上升시키는 疾 患과 그 反對인 慢性的 耳의 病變이나 機能衰弱 에 의한 腎系虛證등 內耳壓의 下降에서 찾을 수 있다.\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle contains the number 7, while the outer ring contains the number 10. Text on the right indicates that this represents 'Head pressure > Ear pressure (2) Chronic ear disease' and is labeled as 'Figure 2'.\n- 10\n7\n頭內壓>內耳壓 (2)\n慢性耳疾患等\n<圖 2>\n(陰虛證)\n③ 頭內壓=內耳壓(陽=陰); (圖 5)의 對比에 나타난대로 陰・陽俱虛의 病態로 數值的인 對比 數는 正常이나 두 壓의 變化는 다같이 低下된 境\n[FOOTER] - 4 0 -\n\n=== page 5 ===\n[HEADER] 3-589\n것같은 充滿感이 있는 濕因性 眩暈에 널리 利用된다.\n![image](/image/placeholder)\n- Figure Type: diagram\n- 두 개의 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 '10', 중앙 원의 오른쪽에 '15'가 표시되어 있다. 두 원 사이에는 수평선과 작은 화살표가 그려져 있고, 문서에서는 陰實證(陰實證)을 나타내는 도식이다.\n- 10\n15\n2) 當歸芍藥散(當歸 川芎 各4.0, 芍藥 茯苓 白朮瀉各 6.0)\n內耳壓>頭內壓 急性 內耳疾患等\n頭重과 頭痛症과 같은 약간의 貧血이 隨件되는 眩暈에 應用되며, 甚한 貧血일 경우에는 十全大補湯을 運用하기도 한다.\n3)“半夏厚朴湯(茯苓 3:0, 半夏 12.0, 厚朴 6.0 蘇葉 4.0, 生干 7片)\n七情傷에 依하여 發生되는 不安感; 心悸亢進 梅核氣, 上肢痺, 下肢無力등의 症狀이 同件하는 氣痰暈에 曲用된다.\n<圖 3>\n![image](/image/placeholder)\n- Figure Type: diagram\n- 두 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원에는 '10', 외곽 원 안에는 '7'이 적혀 있다. 문서에서 陰·陽俱虛症의 도식(그림 5)으로 쓰인다.\n- 7\n10\n4) 半夏白朮天麻湯(半夏 陳皮 麥芽 各 6.0, 白朮 神曲 各 4.0, 蒼朮 人蔘 黃芪 天麻 茯苓 澤瀉各 2.0, 乾干 1.5, 黃栢 1.0)\n眩暈과 함께 頭痛을 呼訴하는 胃・腸 장애를 수반하는 痰暈症狀에 많이 運用된다.\n內耳壓>頭內壓 慢性腦貧血等\n5) 眞武湯(茯苓 白芍 白朮生干 各6.0, 附子 2.0)\n比較的 低血壓 症狀이 있으며 血色이 나쁜 疾患에 應用되나 「牛夏白朮天麻湯」症과 유사하면서 疲勞感이 甚한데 眞武湯을 투여하면 좋은 효과를 본다.\n<圖 4>\n6) 澤舍湯(澤舍 15.0, 白朮 6.0)\n![image](/image/placeholder)\n- Figure Type: diagram\n- 두 동심원을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원 안에도 같은 화살표가 있다. 두 원 사이에는 숫자 '7'이 표시되어 있으며, 문서에서 陰·陽俱虛症을 나타내는 도식이다.\n- 7\n7\n水毒에서 오는 眩暈症에 使用되며 特히 脈沈・ 遅와 腹部・軟弱無力하고 振水音과 生理不順에 따르는 水分대사 장애의 眩暈에 効가 많다.\n7) 瀉心湯(大黃 黃芩 黃連 各6.0)\n內耳壓=頭內壓 心·神虛弱·肝 機能衰弱 胃· 腸機能弱等\n「火」의 代謝障碍로 因하여 發顯되는 高血壓 溢出血등 上衝의 症狀이 있는 眩暈에 應用되는바 本處方에 大黃을 去하고 栀子 黃栢을 加하여 (黃連解毒湯) 사용하기도 한다.\n8) 釣藤散(釣鉤藤 陳皮, 半夏, 麥門冬 茯苓 各 4.0, 石古 8.0, 人蔘 菊花 防風 各3.0, 甘草 生干各 1.5)\n<圖 5>\n神經症이 있는 眩暈에 널리 應用되는 處方으로 不眼 動悸 肩背痛 手足冷症을 隨件할 때 効果が 있다.\n三. 應用되는 處方の 分析\n應用の 頻度が 高い 處方들은 主로「水」・「火」의 代謝 調節과 氣・血의 補瀉를 目的으로 하는 處方이 많이 運用되고 있다.\n9) 柴胡加龍骨牡蠣(柴胡 8.0, 半夏 6.0, 龍骨・黃芩・生干 鉛丹 人蔘 桂枝 茯苓 牡蠣 大黃 各4.0, 甘草 2.0)\n1) 苓桂朮甘湯(茯苓 8.0, 桂枝 6.0, 白朮 甘草 各 4.0g) (숫자는 g 표시).\n陽實症에 屬한다고 보이는 眩暈에 많이 活用된다. 即 肥滿하여 上腹部 膨滿 胸脇苦滿, 臍部動\n心下淳水가 있고 胸脇部가 아래로 부터 치미는\n[FOOTER] - 41 -\n\n=== page 6 ===\n[HEADER] 3-590\n悸,便秘,興奮 잘하는 體質의 症患에 効가 있다..\n된다. 「東醫寶鑑」의 病因說만 하더라도, 異常水分인 濕·痰에 依함을 볼 수 있고 五行論의 相生 相克에 따르는 連關臟器系의 疾患에서도 原因됨을 考察할 수 있다.\n10) 白虎湯(知母 12.0, 石古 32.0, 甘草 4.0, 梗米 18.0)\n大逆上氣가 있으면서 卒然 眩暈이 發生하며 脈浮弦 顔面赤 手足痺의 症狀을 同件하는데 많이 運用된다.\n특히 東醫學的인 生理論에 「水克火」 論理는 [火]인 熱·風의 病變(心臟병변)에서도 眩暈이 發生됨을 推定할 수 있어서 [水]·[火]의 代謝作用인 陰·陽의 均衡回復이 先行되어지야함을 알 수 있다. 따라서 西醫學的인 病因 역시 全身 및 局所的인 疾患에서 그 原因을 보고 있어 東醫學의 五行論에 依한 各臟器系의 病變과 一致하며, 發生機轉 역시 頭部인 內耳와 頭內에서 觀察한 點등은 眩暈을 頭部的 陰·陽均衡의 差異에 두고 있는 東醫的理論과 相通點이 많음을 볼 수 있다.\n11) 芎蘇散(黃芩 前胡 麥門多 各4.0 川芎 陳皮 白芍 白朮 各3.0 蘇葉 乾葛 各2.0 甘草 1.5)\n風因에 依하여 發病되는 眩暈症에 應用되는바 頭痛咳嗽가 同件하는 症에 응용된다.\n總 括\n金質要略에 依하면 眩暈의 治療處方;十一方中 白朮이 配合된 것이 六方으로 使用頻度가 第一높고 荻苓이 全方中 五方에 들어있어 次順으로 使用율이 높다.\n고로 眩暈이란 어떤 原因에서 起因된간에 陰·陽의 調和, 特히 頭部的 陰·陽 balance(均衡)가 유지되어야 한다는 結論에 도달된다. 即 頭內壓과 內耳壓의 破壞는 곧, 陰·陽의 不調를 意味한다고 할 수 있다. 고로 治療의 目標는 이두 가지 調和를 의한 藥物群의 配合이 必要하다.\n이런 藥物學的인 觀點에서만 보더라도 眩暈은 體內의 水分代謝障碍 即 水毒과 密接한 原因을 맺고 있다는 것을 알 수 있고 따라서 治療目標는 水毒處理에 主眼點을 두어야 된다는 結論을 얻게\n[FOOTER] - 42 -",
+  "restored_original": "大韓漢醫學會誌\nKor. J. Oriental Medicine\n第13卷 第1號 通卷45號 76.8\n眩暈의 發生機轉과 治療에 對한 小考\n朴 鎬 湜*\n諸 言\n=目 次=\n眩暈이란 身體와 그 周圍物體나 空間과의 關係가 調和를 잃은것 같이 느껴지는 하나의 感覺的不快感의 病狀으로서 여러 疾患에서 볼 수 있으나 大概 內耳의 機能的 障礙나 器質的인 損傷에 起因되는 경우가 많다고 한다.\n諸 言\n一. 原因과 分類\n1) 東醫學\n가) 氣 暈\n나) 虛 暈\n특히 定型的인 眩暈은 回轉感이나 一定方向의 運動感이 따르게 되며 耳鳴·難聽·惡心·嘔吐·發汗·顏面蒼白 등의 症狀과 一定한 體位(頭位)를 取할때 眼球振盪을 隨伴하기도 한다. 非定型的인 경우는 運動感覺이 昏鈍하여저서 비틀거리거나, 휘청거리는 자세를 取하게 된다. 이와같이 眩暈의 發顯様相이 多樣한것 처립 그 原因 역시 復雜하여 于先 病態生理學的인 面에서 發生機轉을 考察하는 것은 原因治療를 爲한 方法이라 하겠다. 따라서 眩暈의 東醫學的인 原因과 機轉을 西醫學的인 側面에서 比較검토한다.\n다) 濕 暈\n라) 痰 暈\n마) 熱 暈\n바) 風 暈\n2) 西醫學\n가) 内耳疾患\n나) 中樞性病變\n다) 末稍迷路性病變\n三. 發生機轉\n1) 東醫學\n가) 腎과 耳의 生理\n나) 病理機轉\n2) 西醫學\n가) 耳의 構造 및 生理\n나) 病理機轉\n1) 東醫學:\n3) 眩暈의 樣狀\n漢方醫書의 集大成인 「東醫寶鑑」에 眩暈을 一名 眩冒라고 하며 眩은 暗黑을 뜻하고 暈은 回轉을 그리고 冒는 昏迷를 意味하는 것으로 大概 上盛下虛에 起因하는바 「虛」란, 氣·血의 虛를 稱하고 盛은 痰涎, 風火의 盛을 말한다고만 說明되어 있다.\n4) 病理比較\n5) 病態學的分類\n三.應用되는處方의分析\n總 括\n가) 氣 暈\n\n感情의 變化인 七情過極에 依하여 發生되며, 氣의 盃 또는 滯의 產物인 痰涎으로 心臟障碍가 招來하여 眉稜骨痛 眼不欲開등 病狀을 隨件한다 (丑, 1).\n抱疹등을 들고 있다.\n反面에 西醫學의 分類란 部位別 原因을 中心으로 한 病變과, 다른 하나는 症狀의 發顯을 中心으로 區別하고 있다.\n1) 虛暈\n가) 部位別 病變의 分類\n內傷의 原因에 依하는 것으로 人體의 生命營衛 原素인 氣·血 不足에 起因되어 早起時 眩暈이 頻發하며 安靜하면 곧 自定되기도 한다(丑, 1).\n7) 內耳疾患\n內耳의 機能 및 器質的 障礙에 依하여 耳鳴과 難聽의 症狀이 隨件케 된다(丑, 2).\nc) 濕暈\nL) 中樞性病變\n冒雨傷濕으로 發病되나 大概 鼻塞·聲重의 症狀과 같이 오며, 耳塞症과 같은 狀態를 發하는 경우가 많다(丑, 1).\n中樞神經系의 機能 및 器質的 損傷에 起因하는 바 運動 및 知覺領域의 症狀을 同件한다(丑, 2).\n二) 未稍迷路性 病變\n己) 痰 暈\n이때는 甚한 自律神經系症狀들이 따르게 된다 (丑, 2).\n體內의 痰盛에 起因하나 嘔吐, 頭重 動悸등의 症狀이 隨件된다(丑, 1).\n口) 熱暈\n丑, 2 部位別 病變으로 因分 分類表\n火熱의 上攻과 暑風의 熱에 依하여 發病되며 煩渴·引飲등 病狀이 同件한다(丑, 1).\n| 部位\\區別 | 原因 | 隨件症狀 |\n| --- | --- | --- |\n| 內耳 | 內耳的疾患 | 耳鳴·難聽 |\n| 中樞 | 中樞性病變 | 運動及知覺神經障碍 |\n| 末稍迷路 | 末稍迷路障碍 | 自律神經系症狀 |\n日) 風暈\n六淫中 風因에 依한 眩暈症으로 惡風·自汗·頭風證을 隨件한다(丑, 1).\n五, 1 眩暈의 原因과 隨件되는 症狀의 分類表\n| 分類\\區別 | 原因 | 隨件症狀 |\n| --- | --- | --- |\n| 虛暈 | 氣·血不足 | 早起時 頻發(眩暈) |\n| 濕暈 | 濕·雨 | 鼻塞, 聲重 |\n| 痰暈 | 痰·涎 | 頭重, 嘔吐, 動悸 |\n| 熱暈 | 熱·火 | 煩渴·引飲 |\n| 風暈 | 風邪 | 惡風, 自汗, 頭風 |\n| 氣暈 | 七情損傷 | 肩稜骨痛, 眼不欲開 |\n나) 發顯症狀別 分類\n眩暈의 型態·隨件症狀·腦 및 腦神經症狀, 意識障碍·體位變化에 對社 反應·代償의 程度·自發眼振方向·頭位眼振方向등을 未稍以 中樞別로 乙 發顯症狀을 區分하였다(丑, 3).\n丑, 3 發顯症狀別 分類表\n| 症狀\\區別 | 末稍性 | 中樞性 |\n| --- | --- | --- |\n| 型態 | 高度定型 | 輕度非定型 |\n| 耳鳴·難聽 | 隨件한다 | 隨件치 않는다 |\n| 腦與腦神經症狀 | 有 | 無 |\n| 意識障碍 | 有 | 無 |\n| 體位變化 | 輕快 | 無漏 |\n| 代償 | 2—10日前後為輕快 | 不能 |\n| 自發眼球振方向 | 固定性 | 轉換性 |\n| 頭位眼振方向 | 固定性 | 轉換及不規則 |\n2) 西醫學\n一般神經學的 檢查에 依하여 그 原因을 究明하는 바 大概 人體의 平衡機序에 관하여는 器管인 內耳(前庭·三半規管 耳石裝置) 迷路와 小·大腦 中樞등의 傳道路 諸部位에 어떤 機能的 또는 器質的 障礙를 이르켜서 發病되는 것으로 說明하고 있다. 比較的 두렵히 밝혀진 原因은 中耳炎과 迷路의 外傷·炎症, 또는 梅毒等과 其他 內耳出血 및 血栓症, 藥物中毒을 들 수 있다. 王한 原因이 分明치 않는 것은 Me'niere病과 耳性帶狀\n\n2) 西醫學\n二. 發生機轉\nㄱ) 耳의 構造와 生理\n耳는 聽覺과 平衡을 取하는 功能을 갖고 構造는 部分으로 되어 있다. 即 外耳·中耳·內耳로 外耳와 中耳는 音波를 傳導하고 內耳에는 그 音波를 잡는 감수체가 있다. 即 外耳는 耳介 外耳道 鼓膜들로 이루워졌고, 中耳는 鼓室 耳管 聽小骨로 構成되어 있다. 특히 內耳에는 骨性迷路, 膜性迷路가 있어 前者는 外淋巴가 後者에는 內淋巴液 이들 어있다. 骨性迷路는 蝸牛殼과 前庭 半規管등이 있고 또 前庭은 蝸牛殼앞과, 半規管뒤 中間에 位置하여, 蝸牛殼은 聽覺에, 前庭과 半規管은 身體平衡에 관여한다. 即 前庭系는 前庭窓·卵圓窓에서 끝나고 鼓室階는 蝸牛窓과 정圓窓에 이어지며, 이 두길에는 다 淋巴液이 차있기 때문에 이들 淋巴液의 變化는 內耳壓에 관하여는 한편 頭內壓과의 균형을 維持하여 두壓의 生理的 調和를 發顯하나 壓의 變化가 있을 때에는 身體의 平衡機能에 影向을 미치게 되어 眩暈의 症狀이 온다고 設定할 수 있다.\n1) 東醫學:\nㄱ) 腎과耳의 生理\n「內經」에 耳屬腎이라하여 腎系는 耳와 有機的 關連을 맺고 있어서 腎의 生理的 反應이 耳에 反映된다고 說明하였다. 「靈樞」에 腎氣通於耳 腎和 則耳能五音 腎虛耳鳴이란 論理만 보아도 耳는 腎의 反響器管으로 生理的 病理的인 變化가 發顯되는 곳임을 觀察할 수 있다. 따라서 腎의 作用이 耳에 나타나며 耳의 病變은 腎에서 治療된다는 結論을 얻게 된다.\nㄴ) 病理機轉\n原因에서 考察한 바와 같이 眩暈은 크게 세 方向에서, 그 發生機轉을 觀察할 수 있다. 即 氣·血의 不足과 七情損傷에서 오는 內的인 虛와 濕·痰에 依한 「水」와 熱風으로 發生되는 「火」등으로 區分할 수 있다. 「內經」에 氣行則血行·氣止則血瀕·氣虛則血虛의 理論에 人體의 營衛作用의 基本要素인 氣·血의 不足은 營衛氣의 循環에 障礙를 招來하여 全身에 虛나 損의 病的狀態를 誘因하여서 虛나 氣暈이 發生된다고 했다. 또 濕과 痰은 人體의 水分과 體液代謝의 異常產物로 臟·腑를 비롯해 皮膚·筋肉·血脉등 組織內에 留滯되어 氣·血이나 營衛의 循環作用에 鬱의 病變을 誘發하여 眩暈을 일으키며, 風熱은 몸의 血脉과 筋肉層의 영역에 營血循行 및 榮養代謝作用에 病變을 일으키게되어 麻痺나 痙攣의 病狀을 同件하게 된다. 이를 臟腑論的인 面에서 考察하면 濕과 痰은 中央土인 脾臟系統에 屬하게 되므로 그 反應이 肌肉·胃·口唇에 反映됨은 勿論이거니와 相生脈器인 肺系와 相克臟器인 腎系에 病變을 隨件하게 된다. 즉 鼻·皮·大腸과 耳·膀胱系の 機能이나 器質的인 病變이 眩暈의 原因이 된다고 보겠다.\n3) 眩暈의 樣狀\n眩暈이란 一般的으로 陰·陽의 不均衡에서 오는 症狀으로 그 樣狀은 二大別할 수 있다(陰的 眩暈과 陽的 眩暈)\n7) 陰的 様狀(陰性症狀)\n① 高層에서 墜落될 때와 같은 느낌\n② 大地가 廻하는 듯한 느낌\n③ 廻轉椅子에 앉아서 돌아가는 듯한 느낌\nL) 陽的樣狀(陽性症狀)\n① 空中으로 끌리워 울리는 듯한 느낌\n② 空中이나 天井이 廻轉하는 것과같은 느낌\n③ 風에 依하여 空中으로 浮動하는 것과같은 느낌\nㄷ) 陰陽俱狀(俱虛症狀)\n① 乘船 및 乘車했을 때 느끼는 眩暈感\n4) 病理比較\n한편 風熱은 肝과 心臟에서 助長, 抑制되는 主因으로서 心·肝系를 비롯해 相生, 相克臟器와 系統領域에 病變을 誘發되어 眩暈이 發生된다고 하겠다. 即 肝은 “木生火” “木克土” 心臟은 “火生土” “火克金”으로 心臟·肝臟·脾臟·肺臟 系統의 理論이 成立된다.\n東·西醫學을 막론하고 眩暈을 誘發케 하는 根本的인 原因은 全身 또는 局所的인 疾患으로 부터 由來된다고 하겠으나 그 發生機轉은 (東醫學의 경우) 人體內의 陰陽調和의 不均衡으로 發生된다고 推定할 수 있다. 더욱히 眩暈症이 「東醫寶鑑」의 頭門에 屬해 있다는 點을 생각할 때 頭\n\n部의 陰・陽의 不調에 있다고 하겠다. 生理學的理論에 依하면 頭는 心臟의 「火」와 關連을 지녔고 耳는 腎臟인 「水」와 相互 連給된 것을 볼 때 「水」, 「火」의 Unbalance 即「水<火」와 「水>火」일 경우 前者는 陽性眩暈 後者는 陰性眩暈이 發生케 된다고 推定할 수 있다.\n西醫的으로는 身體의 平衡機序에 關與하는 內耳壓과 頭內壓의 差異에 依하여 眩暈이 發生된다고 볼 때 內耳壓>頭內壓과 頭內壓>內耳壓으로 前者는 內耳疾患에 依한 陰症狀과 後者는 頭內疾患에 依한 陽症狀의 眩暈이 隨件된다고 推定할 수 있다.\n(五 4) 原因의 比較\n![image](/image/placeholder)\n- Figure Type: diagram\n- 왼쪽 세 타원 박스(상단 '壘', 중단 '濕·痰', 하단 '熱·風')에서 오른쪽 세 줄로 이어지는 선으로 연결된 도식이다. 각 줄은 해당 요인의 질병·질환 목록을 나열한다. 상단 줄은 '肝一膽·筋·目'과 함께 '屈折障碍', '眼筋痺', '子病', '毒物中毒'을, 중단 줄은 '心一小腸·尿·舌'과 함께 '高血壓', '腦溢血', '腦貧血', '腦膜炎', '神經衰弱'을, 하단 줄은 '肺一大腸·鼻·皮膚'과 함께 '鼻腔疾患', '流行性感冒', '傳染病', '內分泌障礙', '生理不調', '妊娠'을 각각 적는다. 왼쪽 박스 사이에는 여러 선이 교차한다.\n- 原 因\n五藏一器管一發生,疾患\n壘\n肝一膽・筋・目一肝機能不全,眼疾患에 依杜 屈折障碍,眼筋痺,\n子病,毒物中毒\n濕·痰\n心一小腸・尿・舌一心臟疾患,高血壓,腦溢血,腦貧血,血液疾患,\n腦膜炎,神經衰弱\n脾一胃・肌肉・口唇一胃腸疾患,慢性便秘,偏頭痛 胃無力 及 下垂\n胃運動不全 食物中毒\n熱·風\n肺一大腸・鼻・皮膚一鼻疾患 鼻腔疾患 流行性感冒,傳染病\n胃一膀胱・耳・毛一耳疾患,耳管開鎖,腎臟疾患,粘液水腫,尿毒症,\n內分泌障礙,生理不調 妊娠\n5) 病態學的 分類\n遇 大 概 心臟衰弱, 虛性胃・腸疾患, 慢性腦貧血 及 失血과 같은 陰・陽俱虛證의 諸 疾患에서 多 이 볼 수 있다.\n眩暈의 病理機轉은 東・西醫學을 막론하고 大 概 5類型으로 그 發生機轉을 考察할 수 있다. 頭 內壓;內耳壓 超 陰;陽의 對比와 虛에 의한 不 足 또는 過剩 狀態이다.\n<그림 1> 頭內壓과 內耳壓의 對比\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle is labeled '10' and the outer ring is labeled '15', with text on the right indicating 'Head pressure > Ear pressure' and '(1) Hypertension'.\n- 15\n10\n頭內壓>內耳壓\n(1) 高血壓\n<圖 1>\n(陽實證)\n① 頭內壓>內耳壓(陽>陰); (圖 1)과 (圖 2)와 같이 正常健康壓(頭 및 內耳)의 數值를 「10」으로 假定號을 메 (圖 1)은 「15:10」(圖 2)는 「10:7」의 不調현상을 나타낸다고 한다면 前者는 陽實證으로서 頭內壓이 亢進된 狀態로 高血壓 腦 溢血, 腦膜炎等 比較的 急性疾患인 陽證에서 多 이 起因되고 後者는 陰虛證으로 內耳壓이 저하된 病態로 慢性內耳疾患, 慢性腎臟疾患, 內分泌障礙 등 陰證에서 發生된다.\n② 內耳壓>頭內壓(陰>陽); (圖 3)과 (圖 4)의 경우로 이들은 (圖 1) (圖 2)의 反對機轉에 의한 病態로 前者는 內耳壓의 亢進을 가져왔고 後者는 頭內壓 저하의 現象을 보이고 있다. 이들은 急性的인 內耳疾患등 內耳壓을 上升시키는 疾 患과 그 反對인 慢性的인 耳의 病變이나 機能衰弱 에 의한 腎系虛證등 內耳壓의 下降에서 찾을 수 있다.\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle contains the number 7, while the outer ring contains the number 10. Text on the right indicates that this represents 'Head pressure > Ear pressure (2) Chronic ear disease' and is labeled as 'Figure 2'.\n- 10\n7\n頭內壓>內耳壓 (2)\n慢性耳疾患等\n<圖 2>\n(陰虛證)\n③ 頭內壓=內耳壓(陽=陰); (圖 5)의 對比에 나타난대로 陰・陽俱虛의 病態로 數值的인 對比 數는 正常이나 두 壓의 變化는 다같이 低下된 境\n\n것같은 充滿感이 있는 濕因性 眩暈에 널리 利用된다.\n- Figure Type: diagram\n- 두 개의 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 '10', 중앙 원의 오른쪽에 '15'가 표시되어 있다. 두 원 사이에는 수평선과 작은 화살표가 그려져 있고, 문서에서는 陰實證(陰實證)을 나타내는 도식이다.\n- 10\n15\n2) 當歸芍藥散(當歸 川芎 各4.0, 芍藥 茯苓 白朮瀉各 6.0)\n內耳壓>頭內壓 急性 內耳疾患等\n頭重과 頭痛症과 같은 약간의 貧血이 隨件되는 眩暈에 應用되며, 甚한 貧血일 경우에는 十全大補湯을 運用하기도 한다.\n3)“半夏厚朴湯(茯苓 3:0, 半夏 12.0, 厚朴 6.0 蘇葉 4.0, 生干 7片)\n七情傷에 依하여 發生되는 不安感; 心悸亢進 梅核氣, 上肢痺, 下肢無力등의 症狀이 同件하는 氣痰暈에 曲用된다.\n<圖 3>\n- Figure Type: diagram\n- 두 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원에는 '10', 외곽 원 안에는 '7'이 적혀 있다. 문서에서 陰·陽俱虛症의 도식(그림 5)으로 쓰인다.\n- 7\n10\n4) 半夏白朮天麻湯(半夏 陳皮 麥芽 各 6.0, 白朮 神曲 各 4.0, 蒼朮 人蔘 黃芪 天麻 茯苓 澤瀉各 2.0, 乾干 1.5, 黃栢 1.0)\n眩暈과 함께 頭痛을 呼訴하는 胃・腸 장애를 수반하는 痰暈症狀에 많이 運用된다.\n內耳壓>頭內壓 慢性腦貧血等\n5) 眞武湯(茯苓 白芍 白朮生干 各6.0, 附子 2.0)\n比較的 低血壓 症狀이 있으며 血色이 나쁜 疾患에 應用되나 「牛夏白朮天麻湯」症과 유사하면서 疲勞感이 甚한데 眞武湯을 투여하면 좋은 효과를 본다.\n<圖 4>\n6) 澤舍湯(澤舍 15.0, 白朮 6.0)\n- Figure Type: diagram\n- 두 동심원을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원 안에도 같은 화살표가 있다. 두 원 사이에는 숫자 '7'이 표시되어 있으며, 문서에서 陰·陽俱虛症을 나타내는 도식이다.\n- 7\n7\n水毒에서 오는 眩暈症에 使用되며 特히 脈沈・ 遅와 腹部・軟弱無力하고 振水音과 生理不順에 따르는 水分대사 장애의 眩暈에 効가 많다.\n7) 瀉心湯(大黃 黃芩 黃連 各6.0)\n內耳壓=頭內壓 心·神虛弱·肝 機能衰弱 胃· 腸機能弱等\n「火」의 代謝障碍로 因하여 發顯되는 高血壓 溢出血등 上衝의 症狀이 있는 眩暈에 應用되는바 本處方에 大黃을 去하고 栀子 黃栢을 加하여 (黃連解毒湯) 사용하기도 한다.\n8) 釣藤散(釣鉤藤 陳皮, 半夏, 麥門冬 茯苓 各 4.0, 石古 8.0, 人蔘 菊花 防風 各3.0, 甘草 生干各 1.5)\n<圖 5>\n神經症이 있는 眩暈에 널리 應用되는 處方으로 不眼 動悸 肩背痛 手足冷症을 隨件할 때 効果가 있다.\n三. 應用되는 處方의 分析\n應用的의 頻度が 高い 處方들은 主로「水」・「火」의 代謝 調節과 氣・血의 補瀉를 目的으로 하는 處方이 많이 運用되고 있다.\n9) 柴胡加龍骨牡蠣(柴胡 8.0, 半夏 6.0, 龍骨・黃芩・生干 鉛丹 人蔘 桂枝 茯苓 牡蠣 大黃 各4.0, 甘草 2.0)\n1) 苓桂朮甘湯(茯苓 8.0, 桂枝 6.0, 白朮 甘草 各 4.0g) (숫자는 g 표시).\n陽實症에 屬한다고 보이는 眩暈에 많이 活用된다. 即 肥滿하여 上腹部 膨滿 胸脇苦滿, 臍部動\n心下淳水가 있고 胸脇部가 아래로 부터 치미는\n\n悸,便秘,興奮 잘하는 體質의 症患에 効가 있다..\n된다. 「東醫寶鑑」의 病因說만 하더라도, 異常水分인 濕·痰에 依함을 볼 수 있고 五行論의 相生 相克에 따르는 連關臟器系의 疾患에서도 原因됨을 考察할 수 있다.\n10) 白虎湯(知母 12.0, 石古 32.0, 甘草 4.0, 梗米 18.0)\n大逆上氣가 있으면서 卒然 眩暈이 發生하며 脈浮弦 顔面赤 手足痺의 症狀을 同件하는데 많이 運用된다.\n특히 東醫學的인 生理論에 「水克火」 論理는 [火]인 熱·風의 病變(心臟병변)에서도 眩暈이 發生됨을 推定할 수 있어서 [水]·[火]의 代謝作用인 陰·陽의 均衡回復이 先行되어지야함을 알 수 있다. 따라서 西醫學的인 病因 역시 全身 및 局所的인 疾患에서 그 原因을 보고 있어 東醫學의 五行論에 依한 各臟器系의 病變과 一致하며, 發生機轉 역시 頭部인 內耳와 頭內에서 觀察한 點등은 眩暈을 頭部的 陰·陽均衡의 差異에 두고 있는 東醫的理論과 相通點이 많음을 볼 수 있다.\n11) 芎蘇散(黃芩 前胡 麥門多 各4.0 川芎 陳皮 白芍 白朮 各3.0 蘇葉 乾葛 各2.0 甘草 1.5)\n風因에 依하여 發病되는 眩暈症에 應用되는바 頭痛咳嗽가 同件하는 症에 응용된다.\n總 括\n金質要略에 依하면 眩暈의 治療處方;十一方中 白朮이 配合된 것이 六方으로 使用頻度가 第一높고 荻苓이 全方中 五方에 들어있어 次順으로 使用율이 높다.\n고로 眩暈이란 어떤 原因에서 起因된간에 陰·陽의 調和, 特히 頭部的 陰·陽 balance(均衡)가 유지되어야 한다는 結論에 도달된다. 即 頭內壓과 內耳壓의 破壞는 곧, 陰·陽의 不調를 意味한다고 할 수 있다. 고로 治療의 目標는 이두 가지 調和를 의한 藥物群의 配合이 必要하다.\n이런 藥物學的인 觀點에서만 보더라도 眩暈은 體內의 水分代謝障碍 即 水毒과 密接한 原因을 맺고 있다는 것을 알 수 있고 따라서 治療目標는 水毒處理에 主眼點을 두어야 된다는 結論을 얻게",
+  "modern_translation": "대한한의학회지\n한국한의학회지\n제13권 제1호 통권45호 1976.8\n현훈의 발생기전과 치료에 대한 소고\n박호식\n\n제언\n=목차=\n현훈이란 신체와 그 주위 물체나 공간과의 관계가 조화를 잃은 것 같이 느껴지는 하나의 감각적 불쾌감의 병증으로서 여러 질환에서 볼 수 있으나 대개 내이의 기능적 장애나 기질적 손상에 기인되는 경우가 많다고 한다.\n\n제언\n1. 원인과 분류\n1) 동의학\n가) 기훈\n나) 허훈\n특히 정형적인 현훈은 회전감이나 일정 방향의 운동감이 따르며 이명·난청·오심·구토·발한·안면창백 등의 증상과 일정한 체위(두위)를 취할 때 안구진탕을 수반하기도 한다. 비정형적인 경우는 운동감각이 둔해져서 비틀거리거나 휘청거리는 자세를 취하게 된다. 이와 같이 현훈의 발현 양상이 다양한 것만큼 그 원인 역시 복잡하여 우선 병태생리학적 면에서 발생기전을 고찰하는 것은 원인 치료를 위한 방법이라 하겠다. 따라서 현훈의 동의학적인 원인과 기전을 서의학적 측면에서 비교 검토한다.\n다) 습훈\n라) 담훈\n마) 열훈\n바) 풍훈\n2) 서의학\n가) 내이질환\n나) 중추성병변\n다) 말초미로성병변\n\n3. 발생기전\n1) 동의학\n가) 신과 귀의 생리\n나) 병리기전\n2) 서의학\n가) 귀의 구조 및 생리\n나) 병리기전\n\n1) 동의학:\n3) 현훈의 양상\n한의서의 집대성인 『동의보감』에 현훈을 일명 현모라고 하며 현은 암흑을 뜻하고 훈은 회전을 그리고 모는 혼미를 의미하는 것으로 대개 상성하허에 기인하는데 「허」란, 기·혈의 허를 칭하고 성은 담연, 풍화의 성을 말한다고만 설명되어 있다.\n\n4) 병리비교\n5) 병태학적분류\n\n3. 응용되는 처방의 분석\n총괄\n가) 기훈\n\n감정의 변화인 칠정과극에 의하여 발생되며, 기의 울 또는 체의 산물인 담연으로 심장장애가 초래하여 미릉골통 안불욕개등 병상을 수건한다 (축, 1).\n\n발진 등을 들고 있다.\n\n반면에 서의학의 분류란 부위별 원인을 중심으로 한 병변과, 다른 하나는 증상의 발현을 중심으로 구별하고 있다.\n\n1) 허훈\n가) 부위별 병변의 분류\n내상의 원인에 의하는 것으로 인체의 생명영위 원소인 기·혈 부족에 기인되어 조기시 현훈이 빈발하며 안정하면 곧 자정되기도 한다(축, 1).\n\n7) 내이질환\n내이의 기능 및 기질적 장애에 의하여 이명과 난청의 증상이 수건케 된다(축, 2).\n\nc) 습훈\nL) 중추성병변\n\n모우상습으로 발병되나 대개 비색·성중의 증상과 같이 오며, 이새증과 같은 상태를 발하는 경우가 많다(축, 1).\n\n중추신경계의 기능 및 기질적 손상에 기인하는 바 운동 및 지각영역의 증상을 동건한다(축, 2).\n\nii) 말초미로성 병변\n\n이때는 심한 자율신경계증상들이 따르게 된다 (축, 2).\n\n기) 담훈\n\n체내의 담성에 기인하나 구토, 두중 동계등의 증상이 수건된다(축, 1).\n\nh) 열훈\n\n축, 2 부위별 병변으로 인한 분류표\n\n화열의 상공과 서풍의 열에 의하여 발병되며 번갈·인음등 병상이 동건한다(축, 1).\n\n| 부위\\구별 | 원인 | 수건증상 |\n| --- | --- | --- |\n| 내이 | 내이적질환 | 이명·난청 |\n| 중추 | 중추성병변 | 운동급지각신경장애 |\n| 말초미로 | 말초미로장애 | 자율신경계증상 |\n\nj) 풍훈\n\n육음중 풍인에 의한 현훈증으로 악풍·자한·두풍증을 수건한다(축, 1).\n\n5. 1 현훈의 원인과 수건되는 증상의 분류표\n\n| 분류\\구별 | 원인 | 수건증상 |\n| --- | --- | --- |\n| 허훈 | 기·혈부족 | 조기시 빈발(현훈) |\n| 습훈 | 습·우 | 비색, 성중 |\n| 담훈 | 담·연 | 두중, 구토, 동계 |\n| 열훈 | 열·화 | 번갈·인음 |\n| 풍훈 | 풍사 | 악풍, 자한, 두풍 |\n| 기훈 | 칠정손상 | 견릉골통, 안불욕개 |\n\n나) 발현증상별 분류\n\n현훈의 형태·수건증상·뇌 및 뇌신경증상, 의식장애·체위변화에 대한 반응·보상의 정도·자발안진방향·두위안진방향등을 말초와 중추별로 그 발현증상을 구분하였다(축, 3).\n\n축, 3 발현증상별 분류표\n\n| 증상\\구별 | 말초성 | 중추성 |\n| --- | --- | --- |\n| 형태 | 고도정형 | 경도비정형 |\n| 이명·난청 | 수건한다 | 수건치 않는다 |\n| 뇌와 뇌신경증상 | 유 | 무 |\n| 의식장애 | 유 | 무 |\n| 체위변화 | 경쾌 | 무루 |\n| 보상 | 2—10일전후로 경쾌 | 불능 |\n| 자발안구진방향 | 고정성 | 전환성 |\n| 두위안진방향 | 고정성 | 전환급불규칙 |\n\n2) 서의학\n\n일반신경학적 검사에 의하여 그 원인을 구명하는 바 대개 인체의 평형기조에 관하여는 기관인 내이(전정·삼반규관 이석장치) 미로와 소·대뇌 중추등의 전도도로 제반위에 어떤 기능적 또는 기질적 장애를 일으켜서 발병되는 것으로 설명하고 있다. 비교적 뚜렷이 밝혀진 원인은 중이염과 미로의 외상·염증, 또는 매독등과 기타 내이출혈 및 혈전증, 약물중독을 들 수 있다. 많은 원인이 분명치 않는 것은 메니에르병과 이성대상\n\n2) 서의학\n\n2. 발생기전\n\nㄱ) 귀의 구조와 생리\n\n귀는 청각과 평형을 취하는 기능을 갖고 구조는 부분으로 되어 있다. 즉 외이·중이·내이로 외이와 중이는 음파를 전도하고 내이에는 그 음파를 잡는 감수체가 있다. 즉 외이는 이개 외이도 고막들로 이루어졌고, 중이는 고실 이관 청소골로 구성되어 있다. 특히 내이에는 골성미로, 막성미로가 있어 전자는 외림프가 후자에는 내림프액이 들어 있다. 골성미로는 와우각과 전정 반규관등이 있고 또 전정은 와우각앞과, 반규관뒤 중간에 위치하여, 와우각은 청각에, 전정과 반규관은 신체평형에 관여한다. 즉 전정계는 전정창·난원창에서 끝나고 고실계는 와우창과 정원창에 이어지며, 이 두길에는 다 림프액이 차있기 때문에 이들 림프액의 변화는 내이압에 관하여는 한편 두내압과의 균형을 유지하여 두압의 생리적 조화를 발현하나 압의 변화가 있을 때에는 신체의 평형기능에 영향을 미치게 되어 현훈의 증상이 온다고 설정할 수 있다.\n\n1) 동의학:\n\nㄱ) 신과 귀의 생리\n\n『내경』에 이속신이라하여 신계는 귀와 유기적 관련을 맺고 있어서 신의 생리적 반응이 귀에 반영된다고 설명하였다. 『영추』에 신기통어이 신화 즉이능오음 신허이명이라는 논리만 보아도 귀는 신의 반향기관으로서 생리적 병리적인 변화가 발현되는 곳임을 관찰할 수 있다. 따라서 신의 작용이 귀에 나타나며 귀의 병변은 신에서 치료된다는 결론을 얻게 된다.\n\nㄴ) 병리기전\n\n원인에서 고찰한 바와 같이 현훈은 크게 세 방향에서, 그 발생기전을 관찰할 수 있다. 즉 기·혈의 부족과 칠정손상에서 오는 내적인 허와 습·담에 의한 「수」와 열풍으로 발생되는 「화」등으로 구분할 수 있다. 『내경』에 기행즉혈행·기지즉혈체·기허즉혈허의 이론에 인체의 영위작용의 기본요소인 기·혈의 부족은 영위기의 순환에 장애를 초래하여 전신에 허나 손의 병적상태를 유인하여서 허나 기훈이 발생된다고 했다. 또 습과 담은 인체의 수분과 체액대사의 이상산물로 장·부를 비롯해 피부·근육·혈맥등 조직내에 유체되어 기·혈이나 영위의 순환작용에 울의 병변을 유발하여 현훈을 일으키며, 풍열은 몸의 혈맥과 근육층의 영역에 영혈순행 및 영양대사작용에 병변을 일으키게되어 마비나 경련의 병상을 동건하게 된다. 이를 장부론적인 면에서 고찰하면 습과 담은 중앙토인 비장계통에 속하게 되므로 그 반응이 근육·위·입술에 반영됨은 물론이거니와 상생맥기인 폐계와 상극장기인 신계에 병변을 수건하게 된다. 즉 비·피·대장과 귀·방광계의 기능이나 기질적인 병변이 현훈의 원인이 된다고 보겠다.\n\n3) 현훈의 양상\n\n현훈이란 일반적으로 음·양의 불균형에서 오는 증상으로서 그 양상은 이대별할 수 있다(음적 현훈과 양적 현훈)\n\n7) 음적 양상(음성증상)\n\n① 고층에서의 추락될 때와 같은 느낌\n② 대지가 회전하는 듯한 느낌\n③ 회전의자에 앉아서 돌아가는 듯한 느낌\n\nL) 양적 양상(양성증상)\n\n① 공중으로 끌리워 울리는 듯한 느낌\n② 공중이나 천정이 회전하는 것과 같은 느낌\n③ 풍에 의하여 공중으로 부동하는 것과 같은 느낌\n\nㄷ) 음양구상(구허증상)\n\n① 승선 및 승차했을 때 느끼는 현훈감\n\n4) 병리비교\n\n한편 풍열은 간과 심장에서 조장, 억제되는 주원인으로서 심·간계를 비롯해 상생, 상극장기와 계통영역에 병변을 유발되어 현훈이 발생된다고 하겠다. 즉 간은 “목생화” “목극토” 심장은 “화생토” “화극금”으로 심장·간장·비장·폐장 계통의 이론이 성립된다.\n\n동·서의학을 막론하고 현훈을 유발케 하는 근본적인 원인은 전신 또는 국소적인 질환으로부터 유래된다고 하겠으나 그 발생기전은 (동의학의 경우) 인체내의 음양조화의 불균형으로 발생된다고 추정할 수 있다. 더욱이 현훈증이 『동의보감』의 두문에 속해 있다는 점을 생각할 때 두부의 음·양의 부조에 있다고 하겠다. 생리학적 이론에 의하면 두는 심장의 「화」와 관련을 지녔고 귀는 신장인 「수」와 상호 연결된 것을 볼 때 「수」, 「화」의 Unbalance 즉「수<화」와 「수>화」일 경우 전자는 양성현훈 후자는 음성현훈이 발생케 된다고 추정할 수 있다.\n\n서의적으로는 신체의 평형기조에 관여하는 내이압과 두내압의 차이에 의하여 현훈이 발생된다고 볼 때 내이압>두내압과 두내압>내이압으로 전자는 내이질환에 의한 음증상과 후자는 두내질환에 의한 양증상의 현훈이 수건된다고 추정할 수 있다.\n\n(5 4) 원인의 비교\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- 왼쪽 세 타원 박스(상단 '수', 중단 '습·담', 하단 '열·풍')에서 오른쪽 세 줄로 이어지는 선으로 연결된 도식이다. 각 줄은 해당 요인의 질병·질환 목록을 나열한다. 상단 줄은 '간-담·근·목'과 함께 '굴절장애', '안근비', '자병', '독물중독'을, 중단 줄은 '심-소장·뇨·설'과 함께 '고혈압', '뇌일혈', '뇌빈혈', '뇌막염', '신경쇠약'을, 하단 줄은 '폐-대장·비·피부'과 함께 '비강질환', '유행성감기', '전염병', '내분비장애', '생리부조', '임신'을 각각 적는다. 왼쪽 박스 사이에는 여러 선이 교차한다.\n- 원인\n\n오장-기관-발생, 질환\n수\n간-담·근·목-간기능부전, 안질환에 의한 굴절장애, 안근비,\n자병, 독물중독\n습·담\n심-소장·뇨·설-심장질환, 고혈압, 뇌일혈, 뇌빈혈, 혈액질환,\n뇌막염, 신경쇠약\n비-위·근육·입술-위장질환, 만성변비, 편두통 위무력 및 하수\n위운동부전 음식물중독\n열·풍\n폐-대장·비·피부-비질환 비강질환 유행성감기, 전염병\n위-방광·귀·모-귀질환, 이관폐쇄, 신장질환, 점액수종, 요독증,\n내분비장애, 생리부조 임신\n\n5) 병태학적 분류\n\n대개 심장쇠약, 허성위·장질환, 만성뇌빈혈 및 실혈과 같은 음·양구허증의 제 질환에서 많이 볼 수 있다.\n\n현훈의 병리기전은 동·서의학을 막론하고 대개 5유형으로 그 발생기전을 고찰할 수 있다. 두내압;내이압 초 음;양의 대비와 허에 의한 부족 또는 과잉 상태이다.\n\n<그림 1> 두내압과 내이압의 대비\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle is labeled '10' and the outer ring is labeled '15', with text on the right indicating 'Head pressure > Ear pressure' and '(1) Hypertension'.\n- 15\n10\n두내압>내이압\n(1) 고혈압\n<그림 1>\n(양성실증)\n\n① 두내압>내이압(양>음); (그림 1)과 (그림 2)와 같이 정상건강압(두 및 내이)의 수치를 「10」으로 가정호를 메 (그림 1)은 「15:10」(그림 2)는 「10:7」의 부조현상을 나타낸다고 한다면 전자는 양성실증으로서 두내압이 항진된 상태로 고혈압 뇌일혈, 뇌막염등 비교적 급성질환인 양증에서 많이 기인되고 후자는 음허증으로 내이압이 저하된 병태로 만성내이질환, 만성신장질환, 내분비장애 등 음증에서 발생한다.\n\n② 내이압>두내압(음>양); (그림 3)과 (그림 4)의 경우로 이들은 (그림 1) (그림 2)의 반대기전에 의한 병태로 전자는 내이압의 항진을 가져왔고 후자는 두내압 저하의 현상을 보이고 있다. 이들은 급성적적인 내이질환등 내이압을 상승시키는 질환과 그 반대인 만성적적인 귀의 병변이나 기능쇠약에 의한 신계허증등 내이압의 하강에서 찾을 수 있다.\n\n![image](/image/placeholder)\n- Figure Type: diagram\n- A schematic diagram consisting of two concentric circles with a segmented outer ring. The inner circle contains the number 7, while the outer ring contains the number 10. Text on the right indicates that this represents 'Head pressure > Ear pressure (2) Chronic ear disease' and is labeled as 'Figure 2'.\n- 10\n7\n두내압>내이압 (2)\n만성귀질환등\n<그림 2>\n(음허증)\n\n③ 두내압=내이압(양=음); (그림 5)의 대비에 나타난대로 음·양구허의 병태로 수치적인 대비 수는 정상이나 두 압의 변화는 다같이 저하된 경우\n\n것같은 충만감이 있는 습인성 현훈에 널리 이용된다.\n\n- Figure Type: diagram\n- 두 개의 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 '10', 중앙 원의 오른쪽에 '15'가 표시되어 있다. 두 원 사이에는 수평선과 작은 화살표가 그려져 있고, 문서에서는 음실증(음실증)을 나타내는 도식이다.\n- 10\n15\n\n2) 당귀작약산(당귀 천궁 각4.0, 작약 복령 백출사 각 6.0)\n\n두중과 두통증과 같은 약간의 빈혈이 수건되는 현훈에 응용되며, 심한 빈혈일 경우에는 십전대보탕을 운용하기도 한다.\n\n3) 반하후박탕(복령 3.0, 반하 12.0, 후박 6.0 소엽 4.0, 생간 7편)\n\n칠정상에 의하여 발생되는 불안감; 심계항진 매핵기, 상지비, 하지무력등의 증상이 동건하는 기담훈에 곡용된다.\n\n<그림 3>\n\n- Figure Type: diagram\n- 두 동심원(원)을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원에는 '10', 외곽 원 안에는 '7'이 적혀 있다. 문서에서 음·양구허증의 도식(그림 5)으로 쓰인다.\n- 7\n10\n\n4) 반하백출천마탕(반하 진피 맥아 각 6.0, 백출 신국 각 4.0, 창출 인삼 황기 천마 복령 택사 각 2.0, 건간 1.5, 황백 1.0)\n\n현훈과 함께 두통을 호소하는 위·장 장애를 수반하는 담훈증상에 많이 운용된다.\n\n내이압>두내압 급성 내이질환등\n\n5) 진무탕(복령 백작 백출생간 각6.0, 부자 2.0)\n\n비교적 저혈압 증상이 있으며 혈색이 나쁜 질환에 응용되나 「반하백출천마탕」증과 유사하면서 피로감이 심한데 진무탕을 투여하면 좋은 효과를 본다.\n\n6) 택사탕(택사 15.0, 백출 6.0)\n\n<그림 4>\n\n- Figure Type: diagram\n- 두 동심원을 그린 흑백 선화. 외곽 원의 오른쪽에 수평선과 작은 화살표가 있고, 중앙 원 안에도 같은 화살표가 있다. 두 원 사이에는 숫자 '7'이 표시되어 있으며, 문서에서 음·양구허증을 나타내는 도식이다.\n- 7\n7\n\n수독에서 오는 현훈증에 사용되며 특히 맥침·지와 복부·연약무력하고 진수음과 생리불순에 따르는 수분대사 장애의 현훈에 효가 많다.\n\n7) 사심탕(대황 황금 황련 각6.0)\n\n내이압=두내압 심·신허약·간 기능쇠약 위·장기능약등\n\n「화」의 대사장애로 인하여 발현되는 고혈압 일출혈등 상충의 증상이 있는 현훈에 응용되는바 본처방에 대황을 거하고 치자 황백을 가하여 (황련해독탕) 사용하기도 한다.\n\n8) 조등산(조구등 진피, 반하, 맥문동 복령 각 4.0, 석고 8.0, 인삼 국화 방풍 각3.0, 감초 생간 각 1.5)\n\n<그림 5>\n\n신경증이 있는 현훈에 널리 응용되는 처방으로 불면 동계 견배통 수족냉증을 수건할 때 효과가 있다.\n\n3. 응용되는 처방의 분석\n\n응용적의 빈도가 높은 처방들은 주로 「수」·「화」의 대사 조절과 기·혈의 보사를 목적으로 하는 처방이 많이 운용되고 있다.\n\n9) 시호가용골모려(시호 8.0, 반하 6.0, 용골·황금·생간 연단 인삼 계지 복령 모려 대황 각4.0, 감초 2.0)\n\n1) 영계출감탕(복령 8.0, 계지 6.0, 백출 감초 각 4.0g) (숫자는 g 표시).\n\n양실증에 속한다고 보이는 현훈에 많이 활용된다. 즉 비만하여 상복부 팽만 흉협고만, 제부동\n\n계, 변비, 흥분 잘하는 체질의 증환에 효가 있다.\n\n된다. 『동의보감』의 병인설만 하더라도, 이상수분인 습·담에 의함을 볼 수 있고 오행론의 상생 상극에 따르는 연관장기계의 질환에서도 원인됨을 고찰할 수 있다.\n\n10) 백호탕(지모 12.0, 석고 32.0, 감초 4.0, 경미 18.0)\n\n대역상기가 있으면서 졸연 현훈이 발생하며 맥부현 안면적 수족비의 증상을 동건하는데 많이 운용된다.\n\n특히 동의학적인 생이론에 「수극화」 논리는 [화]인 열·풍의 병변(심장병변)에서도 현훈이 발생됨을 추정할 수 있어서 [수]·[화]의 대사작용인 음·양의 균형회복이 선행되어져야함을 알 수 있다. 따라서 서의학적적인 병인 역시 전신 및 국소적인 질환에서 그 원인을 보고 있어 동의학의 오행론에 의한 각장기계의 병변과 일치하며, 발생기전 역시 두부인인 내이와 두내에서 관찰한 점등은 현훈을 두부적 음·양균형의 차이에 두고 있는 동의적 이론과 상통점이 많음을 볼 수 있다.\n\n11) 궁소산(황금 전호 맥문다 각4.0 천궁 진피 백작 백출 각3.0 소엽 건갈 각2.0 감초 1.5)\n\n풍인에 의하여 발병되는 현훈증에 응용되는바 두통해수가 동건하는 증에 응용된다.\n\n총괄\n\n금질요략에 의하면 현훈의 치료처방; 십일방중 백출이 배합된 것이 육방으로 사용빈도가 제일 높고 복령이 전방중 오방에 들어있어 차순으로 사용율이 높다.\n\n고로 현훈이란 어떤 원인에서 기인된 간에 음·양의 조화, 특히 두부적 음·양 balance(균형)가 유지되어야 한다는 결론에 도달된다. 즉 두내압과 내이압의 파괴는 곧, 음·양의 부조를 의미한다고 할 수 있다. 고로 치료의 목표는 이 두 가지 조화를 위한 약물군의 배합이 필요하다.\n\n이런 약물학적인 관점에서만 보더라도 현훈은 체내의 수분대사장애 즉 수독과 밀접한 원인을 맺고 있다는 것을 알 수 있고 따라서 치료목표는 수독처리에 주안점을 두어야 된다는 결론을 얻게 된다."
+ },
+ "summary": "이 논문은 1976년 대한한의학회지에 게재된 현훈의 발생기전과 치료에 대한 고찰이다. 저자는 현훈을 동의학과 서의학적 관점에서 원인과 분류, 발생기전, 양상, 병리비교, 병태학적 분류, 응용 처방 분석으로 나누어 검토하였다. 동의학에서는 현훈을 기훈, 허훈, 습훈, 담훈, 열훈, 풍훈으로 분류하고, 신과 귀의 생리적 연관성, 기혈 부족, 칠정 손상, 습담과 풍열의 병리적 작용을 통해 발생기전을 설명하였다. 서의학에서는 내이질환, 중추성병변, 말초미로성병변으로 분류하고, 내이압과 두내압의 차이가 평형기능에 영향을 미쳐 현훈을 유발한다고 보았다. 저자는 동서의학 모두 현훈의 근본 원인을 전신 또는 국소 질환에서 찾으며, 특히 두부적 음양 균형의 불균형이 핵심이라고 결론지었다. 치료 목표는 음양 조화 회복과 수분대사 장애(수독) 처리에 두어야 하며, 백출과 복령이 포함된 처방의 사용 빈도가 높다고 분석하였다.",
+ "scripts": {
+  "podcast_title": "현훈의 발생기전과 치료",
+  "narration": "안녕하세요. 오늘은 1976년 대한한의학회지에 실린 현훈의 발생기전과 치료에 대한 소고를 함께 살펴보겠습니다. 현훈은 몸과 주변 공간이 조화를 잃은 듯 느껴지는 감각적 불쾌감으로, 여러 질환에서 나타나지만 대개 귀의 기능적 장애나 기질적 손상에서 비롯된다고 합니다. 기훈은 감정의 변화에서 오고, 허훈은 기혈 부족으로 생기며, 습훈은 습기와 비와 관련이 있습니다. 동의학에서는 신이 귀와 유기적으로 연결되어 있어 신의 생리적 반응이 귀에 반영된다고 보았습니다. 풍열은 혈맥과 근육층에 병변을 일으켜 마비나 경련을 동반할 수 있습니다. 내이질환은 이명과 난청을, 중추성병변은 운동과 지각 신경 장애를, 말초미로성 병변은 자율신경계 증상을 동반합니다. 내이에는 골성미로와 막성미로가 있으며, 전정계와 반규관은 신체 평형에 관여합니다. 현훈의 양상은 음적 양상과 양적 양상으로 나뉩니다. 양적 양상은 공중으로 끌려 울리는 느낌, 공중이나 천정이 회전하는 느낌, 풍에 의해 공중으로 떠오르는 느낌 등입니다. 저자는 동서의학 모두 현훈의 근본 원인을 전신 또는 국소 질환에서 찾으며, 특히 두부적 음양 균형의 불균형이 핵심이라고 결론지었습니다. 현훈은 다양한 원인과 양상을 지니지만, 결국 음양의 조화를 되찾고 수분 대사를 다스리는 것이 치료의 핵심이라고 할 수 있습니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1976년 대한한의학회지에 실린 현훈의 발생기전과 치료에 대한 소고를 함께 살펴보겠습니다. 현훈은 몸과 주변 공간이 조화를 잃은 듯 느껴지는 감각적 불쾌감으로, 여러 질환에서 나타나지만 대개 귀의 기능적 장애나 기질적 손상에서 비롯된다고 합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 현훈은 단순히 어지러운 증상만이 아니라 주변과의 관계 감각이 흐트러지는 병증으로 이해할 수 있습니다. 동의학에서는 이를 기훈, 허훈, 습훈, 담훈, 열훈, 풍훈으로 나누어 살핍니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "내이압과 두내압의 차이가 현훈을 일으킨다는 설명이 흥미롭네요. 동의학에서는 귀와 어떤 장기의 관계를 중요하게 보나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "동의학에서는 신이 귀와 유기적으로 연결되어 있어 신의 생리적 반응이 귀에 반영된다고 봅니다. 기혈 부족은 전신 순환에 장애를 주어 허증을 일으키고, 습과 담은 수분 대사 이상으로 조직에 쌓여 순환 장애를 유발합니다. 풍열은 혈맥과 근육층에 병변을 일으켜 마비나 경련을 동반할 수 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "현훈의 양상도 음과 양으로 나뉜다면서요. 청취자들이 쉽게 이해할 수 있도록 예를 들어 주실 수 있을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "음적 양상은 높은 곳에서 떨어지는 느낌, 대지가 회전하는 느낌, 회전의자에 앉아 돌아가는 느낌 등입니다. 양적 양상은 공중으로 끌려 울리는 느낌, 공중이나 천정이 회전하는 느낌, 풍에 의해 공중으로 떠오르는 느낌 등입니다. 승선거나 승차 시 느끼는 현훈감도 음양구상의 하나로 볼 수 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "양상이 이렇게 다르면 치료 접근도 달라져야 할 것 같은데요. 논문에서는 치료 목표를 어떻게 제시하고 있나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 동서의학 모두 현훈의 근본 원인을 전신 또는 국소 질환에서 찾으며, 특히 두부적 음양 균형의 불균형이 핵심이라고 결론지었습니다. 치료 목표는 음양 조화 회복과 수분대사 장애, 즉 수독 처리에 두어야 하며, 백출과 복령이 포함된 처방의 사용 빈도가 높다고 분석했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "수독 처리가 중요하다는 말씀이 인상적입니다. 실제로 어떤 처방들이 자주 쓰였는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "논문에서는 영계출감탕, 당귀작약산, 반하후박탕, 반하백출천마탕, 진무탕, 택사탕, 사심탕, 조등산, 시호가용골모려, 백호탕, 궁소산 등 다양한 처방을 분석했습니다. 이 처방들은 주로 수와 화의 대사 조절과 기혈의 보사를 목적으로 운용됩니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "현훈을 단순히 귀의 문제로만 보지 않고 몸 전체의 균형과 수분 대사까지 살피는 관점이 참 인상적입니다. 오늘 설명 감사합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 현훈은 다양한 원인과 양상을 지니지만, 결국 음양의 조화를 되찾고 수분 대사를 다스리는 것이 치료의 핵심이라고 할 수 있습니다. 청취자분들께도 도움이 되었으면 좋겠습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1976년 대한한의학회지에 실린 현훈의 발생기전과 치료에 대한 소고를 함께 살펴보겠습니다. 현훈은 몸과 주변 공간이 조화를 잃은 듯 느껴지는 감각적 불쾌감으로, 여러 질환에서 나타나지만 대개 귀의 기능적 장애나 기질적 손상에서 비롯된다고 합니다.\n\n전문가: 네, 현훈은 단순히 어지러운 증상만이 아니라 주변과의 관계 감각이 흐트러지는 병증으로 이해할 수 있습니다. 동의학에서는 이를 기훈, 허훈, 습훈, 담훈, 열훈, 풍훈으로 나누어 살핍니다.\n\n진행자: 내이압과 두내압의 차이가 현훈을 일으킨다는 설명이 흥미롭네요. 동의학에서는 귀와 어떤 장기의 관계를 중요하게 보나요?\n\n전문가: 동의학에서는 신이 귀와 유기적으로 연결되어 있어 신의 생리적 반응이 귀에 반영된다고 봅니다. 기혈 부족은 전신 순환에 장애를 주어 허증을 일으키고, 습과 담은 수분 대사 이상으로 조직에 쌓여 순환 장애를 유발합니다. 풍열은 혈맥과 근육층에 병변을 일으켜 마비나 경련을 동반할 수 있습니다.\n\n진행자: 현훈의 양상도 음과 양으로 나뉜다면서요. 청취자들이 쉽게 이해할 수 있도록 예를 들어 주실 수 있을까요?\n\n전문가: 음적 양상은 높은 곳에서 떨어지는 느낌, 대지가 회전하는 느낌, 회전의자에 앉아 돌아가는 느낌 등입니다. 양적 양상은 공중으로 끌려 울리는 느낌, 공중이나 천정이 회전하는 느낌, 풍에 의해 공중으로 떠오르는 느낌 등입니다. 승선거나 승차 시 느끼는 현훈감도 음양구상의 하나로 볼 수 있습니다.\n\n진행자: 양상이 이렇게 다르면 치료 접근도 달라져야 할 것 같은데요. 논문에서는 치료 목표를 어떻게 제시하고 있나요?\n\n전문가: 저자는 동서의학 모두 현훈의 근본 원인을 전신 또는 국소 질환에서 찾으며, 특히 두부적 음양 균형의 불균형이 핵심이라고 결론지었습니다. 치료 목표는 음양 조화 회복과 수분대사 장애, 즉 수독 처리에 두어야 하며, 백출과 복령이 포함된 처방의 사용 빈도가 높다고 분석했습니다.\n\n진행자: 수독 처리가 중요하다는 말씀이 인상적입니다. 실제로 어떤 처방들이 자주 쓰였는지 궁금합니다.\n\n전문가: 논문에서는 영계출감탕, 당귀작약산, 반하후박탕, 반하백출천마탕, 진무탕, 택사탕, 사심탕, 조등산, 시호가용골모려, 백호탕, 궁소산 등 다양한 처방을 분석했습니다. 이 처방들은 주로 수와 화의 대사 조절과 기혈의 보사를 목적으로 운용됩니다.\n\n진행자: 현훈을 단순히 귀의 문제로만 보지 않고 몸 전체의 균형과 수분 대사까지 살피는 관점이 참 인상적입니다. 오늘 설명 감사합니다.\n\n전문가: 네, 현훈은 다양한 원인과 양상을 지니지만, 결국 음양의 조화를 되찾고 수분 대사를 다스리는 것이 치료의 핵심이라고 할 수 있습니다. 청취자분들께도 도움이 되었으면 좋겠습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1976_13_1_603_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 98.42,
+   "bytes": 590781,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1976_13_1_603_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 12,
+   "gap_sec": 0.35,
+   "duration_sec": 202.25,
+   "bytes": 1213725,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "7) 氣 量",
+   "corrected": "가) 氣 暈",
+   "reason": "목차 구조상 '氣暈'의 오독, '量'은 '暈'의 판독 오류"
+  },
+  {
+   "ocr": "L) 虛 晕",
+   "corrected": "나) 虛 暈",
+   "reason": "목차 번호 'L'은 '나'의 오독, '晕'은 '暈'의 한자 표기 오류"
+  },
+  {
+   "ocr": "二) 湿 晕",
+   "corrected": "다) 濕 暈",
+   "reason": "목차 번호 '二'는 '다'의 오독, '湿'은 '濕', '晕'은 '暈'의 오류"
+  },
+  {
+   "ocr": "三) 痰 晕",
+   "corrected": "라) 痰 暈",
+   "reason": "목차 번호 '三'은 '라'의 오독, '晕'은 '暈'의 오류"
+  },
+  {
+   "ocr": "口) 熱 晕",
+   "corrected": "마) 熱 暈",
+   "reason": "목차 번호 '口'는 '마'의 오독, '晕'은 '暈'의 오류"
+  },
+  {
+   "ocr": "日)風量",
+   "corrected": "바) 風 暈",
+   "reason": "목차 번호 '日'은 '바'의 오독, '風量'은 '風暈'의 오독"
+  },
+  {
+   "ocr": "7) 内耳疾患",
+   "corrected": "가) 内耳疾患",
+   "reason": "목차 번호 '7'은 '가'의 오독"
+  },
+  {
+   "ocr": "L) 中樞性病變",
+   "corrected": "나) 中樞性病變",
+   "reason": "목차 번호 'L'은 '나'의 오독"
+  },
+  {
+   "ocr": "二)末稍迷路性病變",
+   "corrected": "다) 末稍迷路性病變",
+   "reason": "목차 번호 '二'는 '다'의 오독, 띄어쓰기 보정"
+  },
+  {
+   "ocr": "7) 腎과 耳의 生理",
+   "corrected": "가) 腎과 耳의 生理",
+   "reason": "목차 번호 '7'은 '가'의 오독"
+  },
+  {
+   "ocr": "L) 病理機轉",
+   "corrected": "나) 病理機轉",
+   "reason": "목차 번호 'L'은 '나'의 오독"
+  },
+  {
+   "ocr": "一. 耳의 構造 및 生理",
+   "corrected": "가) 耳의 構造 및 生理",
+   "reason": "목차 번호 '一'은 '가'의 오독"
+  },
+  {
+   "ocr": "L) 病理機轉",
+   "corrected": "나) 病理機轉",
+   "reason": "목차 번호 'L'은 '나'의 오독, 중복 항목 정리"
+  },
+  {
+   "ocr": "7) 氣 晕",
+   "corrected": "가) 氣 暈",
+   "reason": "목차 번호 '7'은 '가'의 오독, '晕'은 '暈'의 오류"
+  },
+  {
+   "ocr": "發汗 顏面蒼白等の",
+   "corrected": "發汗·顏面蒼白 등의",
+   "reason": "일본어 '等'이 혼입되어 '等'을 '等'의 한자/한글 표기로 교정하고 쉼표 보정"
+  },
+  {
+   "ocr": "隨件하기도",
+   "corrected": "隨伴하기도",
+   "reason": "문맥상 '隨伴'이 옳으며 '件'은 '伴'의 오독"
+  },
+  {
+   "ocr": "昏鈍하여저서",
+   "corrected": "昏鈍하여져서",
+   "reason": "어미 '져서'의 오독"
+  },
+  {
+   "ocr": "發顯様相",
+   "corrected": "發顯樣相",
+   "reason": "'様'의 약자/오독을 '樣'으로 교정"
+  },
+  {
+   "ocr": "處립",
+   "corrected": "처림",
+   "reason": "'처럼'의 옛 표기/오독 교정"
+  },
+  {
+   "ocr": "復雜하여",
+   "corrected": "複雜하여",
+   "reason": "'複雜'의 '複'이 '復'으로 오독됨"
+  },
+  {
+   "ocr": "側而",
+   "corrected": "側面",
+   "reason": "'側面'의 오독"
+  },
+  {
+   "ocr": "比較검토한다",
+   "corrected": "比較 검토한다",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "眩暈을 一名 眩冒라고",
+   "corrected": "眩暈을 一名 眩冒라고",
+   "reason": "원문 유지, 다만 '眩冒'는 '眩冒'의 표기 확인 필요(검토 후보)"
+  },
+  {
+   "ocr": "暗黑을 뜻하고",
+   "corrected": "暗黑을 뜻하고",
+   "reason": "원문 유지, '暗黑'은 '暗黑'의 표기 확인 필요(검토 후보)"
+  },
+  {
+   "ocr": "回轉을 그리고",
+   "corrected": "回轉을 그리고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "昏迷를 意味하는",
+   "corrected": "昏迷를 意味하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "上盛下虛에 起因하는바",
+   "corrected": "上盛下虛에 起因하는바",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "氣·血의 虛를 稱하고",
+   "corrected": "氣·血의 虛를 稱하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "痰涎, 風火의 盛을",
+   "corrected": "痰涎, 風火의 盛을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "說明되어 있다",
+   "corrected": "說明되어 있다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "三.應用되는處方의分析",
+   "corrected": "三. 應用되는 處方의 分析",
+   "reason": "띄어쓰기 보정"
+  },
+  {
+   "ocr": "漢幣科大學",
+   "corrected": "漢醫科大學",
+   "reason": "'醫'가 '幣'로 오독됨"
+  },
+  {
+   "ocr": "76.8",
+   "corrected": "76.8",
+   "reason": "원문 유지, '76.8'은 1976년 8월호 표기로 보임(검토 후보)"
+  },
+  {
+   "ocr": "盃",
+   "corrected": "虧",
+   "reason": "氣의 虧 또는 滯의 產物인 痰涎으로 문맥상 虧가 타당"
+  },
+  {
+   "ocr": "心臓",
+   "corrected": "心臟",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "L)中樞性病變",
+   "corrected": "1) 中樞性病變",
+   "reason": "가) 나) 다) 계열 번호로 보아 L은 1의 오독"
+  },
+  {
+   "ocr": "二)未稍迷路性 病變",
+   "corrected": "二) 末稍迷路性 病變",
+   "reason": "末稍迷路의 오독으로 보임"
+  },
+  {
+   "ocr": "己)痰 晕",
+   "corrected": "己) 痰暈",
+   "reason": "痰暈의 띄어쓰기·자형 교정"
+  },
+  {
+   "ocr": "口)熱暈",
+   "corrected": "口) 熱暈",
+   "reason": "가독성 띄어쓰기 교정"
+  },
+  {
+   "ocr": "丑, 2 部位別 病變으로 因分 分類表",
+   "corrected": "丑, 2 部位別 病變으로 因分 分類表",
+   "reason": "원문 유지, 판독 불명확 부분 확인 필요"
+  },
+  {
+   "ocr": "五, 1 眩暈의 原因과 隨件되는 症狀의 分類表",
+   "corrected": "五, 1 眩暈의 原因과 隨件되는 症狀의 分類表",
+   "reason": "원문 유지, 번호 표기 확인 필요"
+  },
+  {
+   "ocr": "對社 反應",
+   "corrected": "對한 反應",
+   "reason": "對社는 對한의 오독으로 추정"
+  },
+  {
+   "ocr": "未稍以 中樞別로 乙 發顯症狀",
+   "corrected": "末稍以 中樞別로 乙 發顯症狀",
+   "reason": "末稍의 오독으로 추정, 乙은 원문 유지"
+  },
+  {
+   "ocr": "三半規官",
+   "corrected": "三半規管",
+   "reason": "해부학 용어상 三半規管이 타당"
+  },
+  {
+   "ocr": "器管",
+   "corrected": "器官",
+   "reason": "器官의 오독으로 추정"
+  },
+  {
+   "ocr": "傳道路",
+   "corrected": "傳導路",
+   "reason": "신경 전도 경로 의미로 傳導路가 타당"
+  },
+  {
+   "ocr": "比較的 두렵히",
+   "corrected": "比較的 뚜렷히",
+   "reason": "문맥상 뚜렷히로 교정"
+  },
+  {
+   "ocr": "王한 原因",
+   "corrected": "往한 原因",
+   "reason": "往한(많은)의 오독으로 추정"
+  },
+  {
+   "ocr": "Me'niere病",
+   "corrected": "Meniere病",
+   "reason": "메니에르병 표기 교정"
+  },
+  {
+   "ocr": "耳性帶狀",
+   "corrected": "耳性帶狀",
+   "reason": "원문 유지, 뒷말 누락 가능성 확인 필요"
+  },
+  {
+   "ocr": "無漏",
+   "corrected": "無漏",
+   "reason": "원문 유지, 의미 확인 필요"
+  },
+  {
+   "ocr": "2—10日前後為輕快",
+   "corrected": "2—10日前後為輕快",
+   "reason": "원문 유지, 표기 확인 필요"
+  },
+  {
+   "ocr": "自發眼球振方向",
+   "corrected": "自發眼球振方向",
+   "reason": "原文 유지, 眼球振는 眼球震의 약어 가능성"
+  },
+  {
+   "ocr": "構造는 部分으로 되어 있다",
+   "corrected": "構造는 여러 部分으로 되어 있다",
+   "reason": "문맥상 '여러' 누락으로 추정"
+  },
+  {
+   "ocr": "內淋巴液 이들 어있다",
+   "corrected": "內淋巴液이 들어 있다",
+   "reason": "판독 오류 및 조사 누락 교정"
+  },
+  {
+   "ocr": "정圓窓",
+   "corrected": "正圓窓",
+   "reason": "한자 표기 통일"
+  },
+  {
+   "ocr": "影向",
+   "corrected": "影響",
+   "reason": "오탈자 교정"
+  },
+  {
+   "ocr": "病變은",
+   "corrected": "病變은",
+   "reason": "원문 유지(판독상 문제 없음)"
+  },
+  {
+   "ocr": "氣止則血瀕",
+   "corrected": "氣止則血斃",
+   "reason": "한의학 문헌상 '血斃'가 타당, '瀕'은 오독 가능성"
+  },
+  {
+   "ocr": "同件하게",
+   "corrected": "同伴하게",
+   "reason": "문맥상 '동반'이 타당, '同件'은 오탈자로 추정"
+  },
+  {
+   "ocr": "相生脈器",
+   "corrected": "相生脈器",
+   "reason": "원문 유지(판독상 문제 없음)"
+  },
+  {
+   "ocr": "7) 陰的 様狀",
+   "corrected": "7) 陰的 様狀",
+   "reason": "번호 표기 원문 유지(판독상 문제 없음)"
+  },
+  {
+   "ocr": "L) 陽的樣狀",
+   "corrected": "L) 陽的樣狀",
+   "reason": "기호 원문 유지(판독상 문제 없음)"
+  },
+  {
+   "ocr": "끌리워",
+   "corrected": "끌리워",
+   "reason": "원문 유지(판독상 문제 없음)"
+  },
+  {
+   "ocr": "것과같은",
+   "corrected": "것과 같은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "俱虛症狀",
+   "corrected": "俱虛症狀",
+   "reason": "원문 유지(판독상 문제 없음)"
+  },
+  {
+   "ocr": "助長, 抑制되는",
+   "corrected": "助長, 抑制되는",
+   "reason": "원문 유지(판독상 문제 없음)"
+  },
+  {
+   "ocr": "誘發되어",
+   "corrected": "誘發되어",
+   "reason": "원문 유지(판독상 문제 없음)"
+  },
+  {
+   "ocr": " 더욱히",
+   "corrected": "더욱히",
+   "reason": "원문 유지(판독상 문제 없음)"
+  },
+  {
+   "ocr": "連給",
+   "corrected": "連繫",
+   "reason": "문맥상 '연결'의 의미로 '連繫'가 타당함"
+  },
+  {
+   "ocr": "隨件",
+   "corrected": "隨伴",
+   "reason": "문맥상 '수반된다'가 자연스러움"
+  },
+  {
+   "ocr": "依杜",
+   "corrected": "依賴",
+   "reason": "문맥상 '의거한다'는 의미로 '依賴'가 타당함"
+  },
+  {
+   "ocr": "遇 大 概",
+   "corrected": "遇 大 概",
+   "reason": "판독 불명, '遇' 유지, 띄어쓰기 정리"
+  },
+  {
+   "ocr": "多 이",
+   "corrected": "多이",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "大 概",
+   "corrected": "大概",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "頭 內壓;內耳壓 超",
+   "corrected": "頭內壓;內耳壓 超",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "不 足",
+   "corrected": "不足",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "假定號을 메",
+   "corrected": "假定하고",
+   "reason": "문맥상 '가정하고'로 교정"
+  },
+  {
+   "ocr": "腦 溢血",
+   "corrected": "腦溢血",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "疾 患",
+   "corrected": "疾患",
+   "reason": "띄어쓰기 정리 및 한자 교정"
+  },
+  {
+   "ocr": "慢性的인",
+   "corrected": "慢性的인",
+   "reason": "원문 유지, 띄어쓰기 정리"
+  },
+  {
+   "ocr": "機能衰弱 에",
+   "corrected": "機能衰弱에",
+   "reason": "띄어쓰기 정리"
+  },
+  {
+   "ocr": "低下된 境",
+   "corrected": "低下된 境",
+   "reason": "문장 미완료 상태 유지, 띄어쓰기 정리"
+  },
+  {
+   "ocr": "白朮瀉各",
+   "corrected": "白朮 瀉各",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "3)“半夏厚朴湯",
+   "corrected": "3) 半夏厚朴湯",
+   "reason": "불필요한 따옴표 제거"
+  },
+  {
+   "ocr": "茯苓 3:0",
+   "corrected": "茯苓 3.0",
+   "reason": "콜론 오타를 마침표로 교정"
+  },
+  {
+   "ocr": "生干 7片",
+   "corrected": "生薑 7片",
+   "reason": "한자 표기 교정(생간→생강)"
+  },
+  {
+   "ocr": "症狀이 同件하는",
+   "corrected": "症狀이 同伴하는",
+   "reason": "한의학 용어 교정(동건→동반)"
+  },
+  {
+   "ocr": "氣痰暈에 曲用된다",
+   "corrected": "氣痰暈에 應用된다",
+   "reason": "문맥상 응용이 적절(곡용→응용)"
+  },
+  {
+   "ocr": "黃芪",
+   "corrected": "黃芪",
+   "reason": "원문 유지(황기)"
+  },
+  {
+   "ocr": "乾干 1.5",
+   "corrected": "乾薑 1.5",
+   "reason": "한자 표기 교정(건강→건강)"
+  },
+  {
+   "ocr": "白朮生干",
+   "corrected": "白朮 生薑",
+   "reason": "띄어쓰기 및 한자 교정"
+  },
+  {
+   "ocr": "牛夏白朮天麻湯",
+   "corrected": "半夏白朮天麻湯",
+   "reason": "처방명 교정(우하→반하)"
+  },
+  {
+   "ocr": "澤舍湯",
+   "corrected": "澤瀉湯",
+   "reason": "처방명 교정(택사탕)"
+  },
+  {
+   "ocr": "澤舍 15.0",
+   "corrected": "澤瀉 15.0",
+   "reason": "약재명 교정"
+  },
+  {
+   "ocr": "脈沈・ 遅",
+   "corrected": "脈沈・遅",
+   "reason": "불필요한 공백 제거"
+  },
+  {
+   "ocr": "腹部・軟弱無力하고",
+   "corrected": "腹部軟弱無力하고",
+   "reason": "불필요한 중점 제거"
+  },
+  {
+   "ocr": "水分대사",
+   "corrected": "水分 대사",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "効가 많다",
+   "corrected": "效가 많다",
+   "reason": "한자 표기 교정(효→效)"
+  },
+  {
+   "ocr": "瀉心湯",
+   "corrected": "瀉心湯",
+   "reason": "원문 유지(황련해독탕 계열과 구분 필요, 검토 요망)"
+  },
+  {
+   "ocr": "大黃 黃芩 黃連 各6.0",
+   "corrected": "大黃 黃芩 黃連 各 6.0",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "發顯되는",
+   "corrected": "發現되는",
+   "reason": "한자 표기 교정(발현)"
+  },
+  {
+   "ocr": "溢出血등",
+   "corrected": "溢出血 등",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "本處方에",
+   "corrected": "本處方에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "栀子 黃栢을 加하여",
+   "corrected": "梔子 黃柏을 加하여",
+   "reason": "한자 표기 교정(치자 황백)"
+  },
+  {
+   "ocr": "黃連解毒湯",
+   "corrected": "黃連解毒湯",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "釣鉤藤",
+   "corrected": "釣鉤藤",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "石古 8.0",
+   "corrected": "石膏 8.0",
+   "reason": "약재명 교정(석고)"
+  },
+  {
+   "ocr": "人蔘 菊花 防風 各3.0",
+   "corrected": "人蔘 菊花 防風 各 3.0",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "甘草 生干各 1.5",
+   "corrected": "甘草 生薑 各 1.5",
+   "reason": "띄어쓰기 및 한자 교정"
+  },
+  {
+   "ocr": "不眼 動悸",
+   "corrected": "不眠 動悸",
+   "reason": "한의학 용어 교정(불안→불면)"
+  },
+  {
+   "ocr": "効果가 있다",
+   "corrected": "效果가 있다",
+   "reason": "한자 표기 교정(효과)"
+  },
+  {
+   "ocr": "應用的의 頻度が 高い",
+   "corrected": "應用的의 頻度가 高い",
+   "reason": "불필요한 的 중복 제거 또는 원문 유지 검토"
+  },
+  {
+   "ocr": "主로",
+   "corrected": "主로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "氣・血의 補瀉",
+   "corrected": "氣・血의 補瀉",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "龍骨・黃芩・生干 鉛丹",
+   "corrected": "龍骨・黃芩・生薑 鉛丹",
+   "reason": "한자 표기 교정(생간→생강)"
+  },
+  {
+   "ocr": "生干 鉛丹",
+   "corrected": "生薑 鉛丹",
+   "reason": "한자 표기 교정"
+  },
+  {
+   "ocr": "心下淳水",
+   "corrected": "心下痞水",
+   "reason": "한의학 용어 교정(순→비, 검토 요망)"
+  },
+  {
+   "ocr": "胸脇部가 아래로 부터 치미는",
+   "corrected": "胸脇部가 아래로부터 치미는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "石古",
+   "corrected": "石膏",
+   "reason": "한의학 처방 약재명 판독 오류"
+  },
+  {
+   "ocr": "梗米",
+   "corrected": "粳米",
+   "reason": "한의학 처방 약재명 판독 오류"
+  },
+  {
+   "ocr": "麥門多",
+   "corrected": "麥門冬",
+   "reason": "한의학 처방 약재명 판독 오류"
+  },
+  {
+   "ocr": "白芍",
+   "corrected": "白芍藥",
+   "reason": "약재명 축약 표기 교정"
+  },
+  {
+   "ocr": "乾葛",
+   "corrected": "乾薑",
+   "reason": "한의학 처방 약재명 판독 오류"
+  },
+  {
+   "ocr": "金質要略",
+   "corrected": "金匱要略",
+   "reason": "의서 명칭 판독 오류"
+  },
+  {
+   "ocr": "荻苓",
+   "corrected": "荊芥·茯苓",
+   "reason": "처방 구성 약재명 판독 오류 추정"
+  },
+  {
+   "ocr": "使用율",
+   "corrected": "使用率",
+   "reason": "한자·한글 혼용 표기 통일"
+  },
+  {
+   "ocr": "이두 가지",
+   "corrected": "이 두 가지",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "의한",
+   "corrected": "에 의한",
+   "reason": "문맥상 조사 누락 교정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "目次 1) 東醫學 하위 항목",
+   "issue": "가~바) 氣暈·虛暈·濕暈·痰暈·熱暈·風暈의 한자 표기(暈 vs 晕)와 순서 확정 필요",
+   "detail": "OCR상 '晕', '量' 등 혼입이 있어 원문 대조 필요"
+  },
+  {
+   "location": "2) 西醫學 하위 항목",
+   "issue": "가)内耳疾患·나)中樞性病變·다)末稍迷路性病變의 번호·순서 확정",
+   "detail": "원문에는 '末稍'인지 '末梢'인지 확인 필요"
+  },
+  {
+   "location": "三. 發生機轉 1) 東醫學",
+   "issue": "가)腎과 耳의 生理·나)病理機轉 번호 확정",
+   "detail": "목차 번호 '7/L'이 '가/나'로 교정되었으나 원문 대조 필요"
+  },
+  {
+   "location": "2) 西醫學 하위",
+   "issue": "一.耳의 構造 및 生理·L)病理機轉의 번호 확정",
+   "detail": "'一/L'이 '가/나'인지 원문 확인 필요"
+  },
+  {
+   "location": "1) 東醫學: 3) 眩暈의 樣狀",
+   "issue": "번호 체계 불일치(1)과 3)의 배치)",
+   "detail": "원문 편집상 오류인지, 목차 재구성인지 확인 필요"
+  },
+  {
+   "location": "「東醫寶鑑」 인용 부분",
+   "issue": "'眩冒'·'暗黑'·'回轉'·'昏迷' 등 용어 표기와 인용 정확성",
+   "detail": "원문 한자 표기 및 인용 문맥 확인 필요"
+  },
+  {
+   "location": "上盛下虛 설명",
+   "issue": "'虛'는 氣·血의 虛, '盛'은 痰涎·風火의 盛'이라는 서술의 원문 그대로 여부",
+   "detail": "인용 또는 요약인지 출처 확인 필요"
+  },
+  {
+   "location": "發汗 顏面蒼白等の",
+   "issue": "일본어 '等' 혼입 경위",
+   "detail": "원문이 국한문인지, 재입력 과정에서 혼입되었는지 확인 필요"
+  },
+  {
+   "location": "隨件하기도",
+   "issue": "'隨伴'이 맞는지, 원문이 '隨件'인지",
+   "detail": "한의학 문맥상 '隨伴'이 타당하나 원문 대조 필요"
+  },
+  {
+   "location": "昏鈍하여저서",
+   "issue": "'昏鈍하여져서'인지 '昏鈍하여저서'인지",
+   "detail": "어미 표기 확인 필요"
+  },
+  {
+   "location": "處립",
+   "issue": "'처림(처럼)'의 표기 확인",
+   "detail": "원문 철자 확인 필요"
+  },
+  {
+   "location": "復雜하여",
+   "issue": "'複雜'인지 '復雜'인지",
+   "detail": "한자 표기 확인 필요"
+  },
+  {
+   "location": "側而",
+   "issue": "'側面'인지 '側而'인지",
+   "detail": "문맥상 '側面'이 타당하나 원문 확인 필요"
+  },
+  {
+   "location": "三.應用되는處方의分析",
+   "issue": "제목의 띄어쓰기 및 번호 '三' 사용 일관성",
+   "detail": "앞 절과 번호 체계 차이 확인 필요"
+  },
+  {
+   "location": "[FOOTER] 漢幣科大學",
+   "issue": "'漢醫科大學' 확정 여부",
+   "detail": "오독 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "[HEADER] 3-585 / [FOOTER] - 37 -",
+   "issue": "지면 번호·통권 표기 일관성",
+   "detail": "3-585와 -37-의 관계 확인 필요"
+  },
+  {
+   "location": "76.8",
+   "issue": "발행 시기 표기(1976년 8월호) 확인",
+   "detail": "통권 45號와의 정합성 확인 필요"
+  },
+  {
+   "location": "總 括 아래 가) 氣 暈",
+   "issue": "總括 항목 아래 다시 '가) 氣暈'이 나오는 구조",
+   "detail": "목차 반복인지, 본문 시작인지 확인 필요"
+  },
+  {
+   "location": "전체 목차 번호 체계",
+   "issue": "1)/2)/3)과 가)/나)/다) 및 一/二/三/가/나 등의 혼용",
+   "detail": "원문 편집 방식 확인 필요"
+  },
+  {
+   "location": "眩暈의 發顯様相",
+   "issue": "'樣相' 표기 확인",
+   "detail": "'様相'인지 '樣相'인지 원문 대조 필요"
+  },
+  {
+   "location": "page 2 상단",
+   "issue": "抱疹등을 들고 있다. 앞 문장과 연결이 불명확, 인용 출처 확인 필요",
+   "detail": "丑, 1 인용과 연결 여부 검토"
+  },
+  {
+   "location": "가) 部位別 病變의 分類 다음",
+   "issue": "7) 內耳疾患 번호 표기 이상",
+   "detail": "1) 2) 계열인지 확인 필요"
+  },
+  {
+   "location": "c) 濕暈 다음",
+   "issue": "L) 中樞性病變 번호 오독 가능성",
+   "detail": "1)인지 확인 필요"
+  },
+  {
+   "location": "二)未稍迷路性 病變",
+   "issue": "末稍/未稍 판독 불명",
+   "detail": "末稍迷路性 여부 확인"
+  },
+  {
+   "location": "己)痰 晕",
+   "issue": "痰暈 자형·띄어쓰기",
+   "detail": "痰暈로 붙여 쓰는 것이 타당한지 확인"
+  },
+  {
+   "location": "丑, 2 部位別 病變으로 因分 分類表",
+   "issue": "因分 표기 불명확",
+   "detail": "分類의 오기 여부 확인"
+  },
+  {
+   "location": "五, 1 眩暈의 原因과 隨件되는 症狀의 分類表",
+   "issue": "五, 1 번호 표기",
+   "detail": "五와 1의 관계 확인"
+  },
+  {
+   "location": "對社 反應",
+   "issue": "對社 판독 불명",
+   "detail": "對한 反應인지 확인"
+  },
+  {
+   "location": "未稍以 中樞別로 乙 發顯症狀",
+   "issue": "未稍/末稍 및 乙 표기",
+   "detail": "乙이 무엇인지 확인 필요"
+  },
+  {
+   "location": "末稍迷路 / 末稍性",
+   "issue": "末稍 vs 末梢 표기",
+   "detail": "원문 표기 통일 여부 확인"
+  },
+  {
+   "location": "三半規官",
+   "issue": "三半規管 여부",
+   "detail": "해부학 용어 확인"
+  },
+  {
+   "location": "器管",
+   "issue": "器官 여부",
+   "detail": "器官인지 확인"
+  },
+  {
+   "location": "傳道路",
+   "issue": "傳導路 여부",
+   "detail": "신경 전도 경로 용어 확인"
+  },
+  {
+   "location": "比較的 두렵히",
+   "issue": "두렵히 판독 불명",
+   "detail": "뚜렷히/뚜렷이 등 확인"
+  },
+  {
+   "location": "王한 原因",
+   "issue": "王/往 판독 불명",
+   "detail": "往한(많은)인지 확인"
+  },
+  {
+   "location": "Me'niere病",
+   "issue": "메니에르병 표기",
+   "detail": "Meniere 표기 확인"
+  },
+  {
+   "location": "耳性帶狀",
+   "issue": "뒷말 누락 가능성",
+   "detail": "耳性帶狀疱疹 등인지 확인"
+  },
+  {
+   "location": "無漏",
+   "issue": "의미 불명",
+   "detail": "漏의 의미 확인 필요"
+  },
+  {
+   "location": "2—10日前後為輕快",
+   "issue": "표기 방식",
+   "detail": "2~10일 전후 표현 확인"
+  },
+  {
+   "location": "自發眼球振方向",
+   "issue": "眼球振 표기",
+   "detail": "眼球震의 약어인지 확인"
+  },
+  {
+   "location": "page 3, 外耳·中耳·內耳 설명부",
+   "issue": "'構造는 部分으로 되어 있다'에서 '여러' 등 수식어 누락 여부 확인 필요",
+   "detail": "문맥상 '여러 부분' 또는 '몇 부분'일 가능성"
+  },
+  {
+   "location": "page 3, 內耳 설명부",
+   "issue": "'內淋巴液 이들 어있다' 판독 불명",
+   "detail": "'內淋巴液이 들어 있다' 등으로 교정했으나 원문 재확인 필요"
+  },
+  {
+   "location": "page 3, 前庭窓·卵圓窓 부근",
+   "issue": "'정圓窓'의 '정'이 '正'인지 '正' 외 다른 글자인지 확인",
+   "detail": "한자 표기 및 문맥상 '正圓窓' 가능성"
+  },
+  {
+   "location": "page 3, 西醫學 기전 서술부",
+   "issue": "'影向'이 '影響'의 오탈자인지 확인",
+   "detail": "문맥상 '영향'이 타당"
+  },
+  {
+   "location": "page 3, 東醫學 病理機轉부",
+   "issue": "'氣止則血瀕'의 '瀕'이 '斃' 등 다른 글자인지 확인",
+   "detail": "한의학 문헌상 '氣止則血斃' 등 표현 존재 여부 검토"
+  },
+  {
+   "location": "page 3, 風熱 관련 서술부",
+   "issue": "'同件하게'가 '同伴하게'의 오탈자인지 확인",
+   "detail": "문맥상 '동반하게'가 자연스러움"
+  },
+  {
+   "location": "page 3, 眩暈 樣狀 목록",
+   "issue": "'7)'와 'L)' 등 번호·기호 표기가 원문 그대로인지 확인",
+   "detail": "목록 번호 체계상 오류 가능성"
+  },
+  {
+   "location": "page 3, 陽的樣狀 ①",
+   "issue": "'끌리워'의 표기 및 의미 확인",
+   "detail": "'끌리다' 관련 표현의 원문 표기 확인"
+  },
+  {
+   "location": "page 3, 陰陽俱狀 항목",
+   "issue": "'俱虛症狀' 표기와 괄호 안 내용의 일치 여부 확인",
+   "detail": "용어 정의 및 표기 일관성 검토"
+  },
+  {
+   "location": "page 3, 病理比較부",
+   "issue": "'助長, 抑制되는' 쉼표 사용 및 문장 구조 확인",
+   "detail": "원문 구두점 그대로인지 검토"
+  },
+  {
+   "location": "page 3, 病理比較부",
+   "issue": "'誘發되어' 수동형 표기의 자연스러움 확인",
+   "detail": "문맥상 '誘發되어'가 적절한지 검토"
+  },
+  {
+   "location": "page 3, 말미 頭문 절단부",
+   "issue": "문장이 '頭'에서 끊겨 다음 청크 연결 확인 필요",
+   "detail": "원문 페이지 경계상 절단 여부 확인"
+  },
+  {
+   "location": "page 3, 東醫學 腎과耳 생리부",
+   "issue": "'反響器管' 용어의 적절성 및 표기 확인",
+   "detail": "한의학 용어로서 '反響器管'이 맞는지 검토"
+  },
+  {
+   "location": "page 3, 病理機轉부",
+   "issue": "'相生脈器' 표기의 의미 및 표기 확인",
+   "detail": "맥기(脈器) 관련 용어 사용 의도 확인"
+  },
+  {
+   "location": "page 3, 眩暈 樣狀부",
+   "issue": "'二大別할 수 있다' 표현의 표기 및 의미 확인",
+   "detail": "'크게 두 가지로 나눌 수 있다'는 의미인지 검토"
+  },
+  {
+   "location": "page 4, 상단 박스 '壘'",
+   "issue": "한자 '壘'가 원인 분류상 적절한지 확인 필요, '累' 또는 다른 글자 가능성 있음",
+   "detail": "도식 상단 박스 라벨"
+  },
+  {
+   "location": "page 4, '肝一膽'",
+   "issue": "'膽'은 '膽'의 이체자/오식 가능성, 약재·장부 표기 확인 필요",
+   "detail": "도식 상단 줄"
+  },
+  {
+   "location": "page 4, '胃一膀胱'",
+   "issue": "도식 하단 줄에서 '胃'와 '膀胱'이 연결된 표기 오류 가능성, 장부 배속 확인 필요",
+   "detail": "도식 하단 줄"
+  },
+  {
+   "location": "page 4, '耳管開鎖'",
+   "issue": "'開鎖'가 '閉鎖'의 오기인지 확인 필요",
+   "detail": "도식 하단 줄 질환 목록"
+  },
+  {
+   "location": "page 4, '遇 大 概'",
+   "issue": "'遇' 판독 불명, '尤' 또는 다른 글자 가능성",
+   "detail": "5) 병태학적 분류 첫 문장"
+  },
+  {
+   "location": "page 4, '多 이 볼 수 있다'",
+   "issue": "'多이'의 띄어쓰기 및 의미 확인 필요",
+   "detail": "5) 병태학적 분류 첫 문장"
+  },
+  {
+   "location": "page 4, '假定號을 메'",
+   "issue": "원문 판독이 불명, '假定하고'의 오기인지 확인 필요",
+   "detail": "① 설명 문장"
+  },
+  {
+   "location": "page 4, '腦 溢血'",
+   "issue": "띄어쓰기 존재, 원문 그대로인지 확인 필요",
+   "detail": "① 설명 문장"
+  },
+  {
+   "location": "page 4, '疾 患'",
+   "issue": "띄어쓰기 및 한자 표기 확인 필요",
+   "detail": "② 설명 문장"
+  },
+  {
+   "location": "page 4, '<圖 1>' / '<圖 2>'",
+   "issue": "그림 번호와 본문 설명의 대응 관계 확인 필요",
+   "detail": "그림 설명 부분"
+  },
+  {
+   "location": "page 4, '頭內壓>內耳壓 (2)'",
+   "issue": "도식 라벨과 본문 설명의 압력 관계 방향 일치 여부 확인 필요",
+   "detail": "Figure 2 관련"
+  },
+  {
+   "location": "page 4, '慢性耳疾患等'",
+   "issue": "'等' 표기 및 질환 목록 범위 확인 필요",
+   "detail": "도식/그림 설명"
+  },
+  {
+   "location": "page 4, '陰・陽俱虛證'",
+   "issue": "부호 '・' 사용 일관성 및 한자 표기 확인 필요",
+   "detail": "5) 병태학적 분류 및 ③ 설명"
+  },
+  {
+   "location": "page 4, '數值的인'",
+   "issue": "'數值的'의 표기 및 의미 확인 필요",
+   "detail": "③ 설명 문장"
+  },
+  {
+   "location": "page 4, '低下된 境'",
+   "issue": "문장이 '境'에서 끊겨 다음 페이지 연결 확인 필요",
+   "detail": "③ 설명 문장 끝"
+  },
+  {
+   "location": "2) 當歸芍藥散",
+   "issue": "처방명 및 약재 구성 확인 필요(당귀작약산)",
+   "detail": "當歸 川芎 各4.0, 芍藥 茯苓 白朮瀉各 6.0 — 白朮瀉는 白朮·瀉各의 오식일 가능성"
+  },
+  {
+   "location": "3) 半夏厚朴湯",
+   "issue": "용량 표기 3:0은 3.0의 오식 가능성",
+   "detail": "茯苓 3:0 → 茯苓 3.0"
+  },
+  {
+   "location": "3) 半夏厚朴湯",
+   "issue": "生干 7片의 한자 표기 확인",
+   "detail": "生干 → 生薑 가능성"
+  },
+  {
+   "location": "3) 半夏厚朴湯",
+   "issue": "氣痰暈에 曲用된다의 曲用은 應用의 오식 가능성",
+   "detail": "문맥상 응용이 적절"
+  },
+  {
+   "location": "4) 半夏白朮天麻湯",
+   "issue": "黃芪는 黃芪(황기)로 보이나 黃耆와의 표기 통일 필요",
+   "detail": "원문 유지하되 검토"
+  },
+  {
+   "location": "4) 半夏白朮天麻湯",
+   "issue": "乾干 1.5의 한자 표기 확인",
+   "detail": "乾干 → 乾薑 가능성"
+  },
+  {
+   "location": "5) 眞武湯",
+   "issue": "「牛夏白朮天麻湯」症은 「半夏白朮天麻湯」症의 오식 가능성",
+   "detail": "우하→반하 교정 제안"
+  },
+  {
+   "location": "6) 澤舍湯",
+   "issue": "澤舍湯은 澤瀉湯의 오식 가능성 높음",
+   "detail": "澤舍 → 澤瀉, 처방명 및 약재명 모두 교정 제안"
+  },
+  {
+   "location": "6) 澤舍湯",
+   "issue": "脈沈・ 遅와 腹部・軟弱無力하고의 중점 및 공백 정리 필요",
+   "detail": "원문 형태 유지하되 검토"
+  },
+  {
+   "location": "7) 瀉心湯",
+   "issue": "大黃 黃芩 黃連 各6.0은 黃連解毒湯 구성과 유사, 瀉心湯(黃芩 黃連 半夏 甘草 大棗)인지 확인 필요",
+   "detail": "처방명과 구성 약재 불일치 가능성"
+  },
+  {
+   "location": "7) 瀉心湯",
+   "issue": "栀子 黃栢을 加하여 (黃連解毒湯) 부분의 한자 표기 확인",
+   "detail": "栀子 → 梔子, 黃栢 → 黃柏 가능성"
+  },
+  {
+   "location": "8) 釣藤散",
+   "issue": "石古 8.0은 石膏 8.0의 오식 가능성",
+   "detail": "석고 약재명 교정 제안"
+  },
+  {
+   "location": "8) 釣藤散",
+   "issue": "不眼 動悸의 不眼은 不眠의 오식 가능성",
+   "detail": "불면 동계로 교정 제안"
+  },
+  {
+   "location": "三. 應用되는 處方의 分析",
+   "issue": "應用的의 頻度が 高い의 的 중복 여부 확인",
+   "detail": "원문 유지하되 검토"
+  },
+  {
+   "location": "9) 柴胡加龍骨牡蠣",
+   "issue": "生干 鉛丹의 한자 표기 확인",
+   "detail": "生干 → 生薑 가능성, 鉛丹 포함 여부 검토"
+  },
+  {
+   "location": "1) 苓桂朮甘湯",
+   "issue": "본문 말미의 1) 번호가 9) 다음에 다시 1)로 시작하는 구조 확인 필요",
+   "detail": "원문 배열상 번호 재설정 또는 누락 가능성"
+  },
+  {
+   "location": "陽實症 ... 心下淳水",
+   "issue": "心下淳水는 心下痞水 또는 心下停水의 오식 가능성",
+   "detail": "한의학 용어 검토 요망"
+  },
+  {
+   "location": "<圖 3>, <圖 4>, <圖 5>",
+   "issue": "도식 설명의 그림 번호와 본문 언급(그림 5 등) 일치 여부 확인",
+   "detail": "陰·陽俱虛症 도식이 <圖 3>과 <圖 5>에 중복 언급됨"
+  },
+  {
+   "location": "Figure Type: diagram 설명",
+   "issue": "OCR 이미지 캡션의 숫자(10, 15, 7 등)와 도식 의미 연결 확인",
+   "detail": "음실증, 음양구허증 도식의 수치 해석 검토"
+  },
+  {
+   "location": "[FOOTER] - 41 -",
+   "issue": "지면 번호 41쪽이 13권 1호 전체 쪽수와 맞는지 확인",
+   "detail": "청크 5/6의 위치상 페이지 정합성 검토"
+  },
+  {
+   "location": "page 6 상단 첫 문장",
+   "issue": "앞 페이지와의 연결 문장이 불완전하게 시작됨(悸,便秘,興奮…). 앞 청크와의 접합부 확인 필요",
+   "detail": "문장 시작이 중간에서 잘린 형태로 보임"
+  },
+  {
+   "location": "page 6 상단 첫 문장 끝",
+   "issue": "句點 중복(効가 있다..)",
+   "detail": "OCR 또는 원문 인쇄상 중복 마침표 여부 확인"
+  },
+  {
+   "location": "10) 白虎湯 처방 괄호 안",
+   "issue": "石古·梗米 약재명 판독 불확실",
+   "detail": "石膏·粳米로 교정했으나 원문 재확인 필요"
+  },
+  {
+   "location": "10) 白虎湯 용량 표기",
+   "issue": "숫자 단위 및 표기 방식(12.0 등) 일관성 확인",
+   "detail": "다른 처방과 표기 방식이 다를 수 있음"
+  },
+  {
+   "location": "11) 芎蘇散 처방 괄호 안",
+   "issue": "麥門多·乾葛 약재명 판독 불확실",
+   "detail": "麥門冬·乾薑으로 교정했으나 원문 재확인 필요"
+  },
+  {
+   "location": "11) 芎蘇散 처방 괄호 안",
+   "issue": "白芍이 白芍藥의 축약인지 확인",
+   "detail": "당시 표기 관행 확인 필요"
+  },
+  {
+   "location": "11) 芎蘇散 용량 표기",
+   "issue": "甘草 1.5 등 소수 표기 확인",
+   "detail": "단위 및 표기 일관성 검토"
+  },
+  {
+   "location": "總括 문단",
+   "issue": "金質要略 표기 오류 가능성",
+   "detail": "金匱要略이 맞는지 원문 대조 필요"
+  },
+  {
+   "location": "總括 문단",
+   "issue": "荻苓의 정체 불명",
+   "detail": "처방 구성 약재명인지, 다른 약재의 오독인지 확인 필요"
+  },
+  {
+   "location": "總括 문단",
+   "issue": "十一方中·六方·五方 등 수치 표현의 근거 확인",
+   "detail": "원문 내 앞부분과의 정합성 확인 필요"
+  },
+  {
+   "location": "總括 문단",
+   "issue": "使用빈도·使用율 등 표기 혼용",
+   "detail": "한자·한글·영문 혼용 일관성 검토"
+  },
+  {
+   "location": "總括 문단 끝",
+   "issue": "문장이 結論을 얻게 에서 중단됨",
+   "detail": "원문 종료 여부 또는 페이지 누락 여부 확인 필요"
+  },
+  {
+   "location": "page 6 하단 [FOOTER]",
+   "issue": "페이지 번호 - 42 - 와 기사 메타데이터 쪽수(6쪽) 정합성 확인",
+   "detail": "전체 PDF 쪽수와 논문 내 쪽수 관계 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 14.88,
+   "usage": {
+    "pages": 6,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T18:41:54.035768+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 107.39,
+   "usage": {
+    "prompt_tokens": 10336,
+    "completion_tokens": 17061,
+    "total_tokens": 27397
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 39.44,
+   "usage": {
+    "prompt_tokens": 7208,
+    "completion_tokens": 5059,
+    "total_tokens": 12267,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 11.23,
+   "usage": {
+    "prompt_tokens": 5502,
+    "completion_tokens": 1511,
+    "total_tokens": 7013,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 146.31,
+   "dialogue_elapsed_sec": 51.64
+  }
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 103 > 80"
+  ],
+  "metrics": {
+   "page_count": 6,
+   "page_chars": {
+    "1": 630,
+    "2": 1152,
+    "3": 1373,
+    "4": 1842,
+    "5": 1311,
+    "6": 702
+   },
+   "ocr_page_chars": {
+    "1": 638,
+    "2": 1166,
+    "3": 1390,
+    "4": 1865,
+    "5": 1327,
+    "6": 711
+   },
+   "min_page_chars": 630,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 103,
+   "audio": {
+    "narration": {
+     "duration_sec": 98.42,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 590781
+    },
+    "dialogue": {
+     "duration_sec": 202.25,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1213725
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T18:48:29+09:00"
+ }
+}
