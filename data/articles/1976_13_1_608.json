@@ -1,0 +1,3038 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-24T19:27:56+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1976_13_1_608",
+  "number": "608",
+  "year": 1976,
+  "volume": 13,
+  "issue": 1,
+  "issue_month": "Aug 1976",
+  "title": "濟州島의 漢藥資源",
+  "authors": "李尙仁,  安悳均",
+  "journal": "대한한의학회지",
+  "pdf_filename": "13_1_2.pdf",
+  "pdf_url": "https://www.jkom.org/upload/13_1_2.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=608",
+  "pages": 7,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/13_1_2.pdf",
+  "bytes": 605904,
+  "sha256": "41aad06202d0c532b6aa8fa53b4d340c589d241af24ac975d1d0bbd21f486bbe",
+  "page_count": 7,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 6,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.173,
+      "y1": 0.191,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.243,
+      "y1": 0.258,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.292,
+      "y1": 0.642,
+      "n_columns": 7
+     },
+     {
+      "band": 3,
+      "y0": 0.663,
+      "y1": 0.748,
+      "n_columns": 3
+     },
+     {
+      "band": 4,
+      "y0": 0.761,
+      "y1": 0.774,
+      "n_columns": 0
+     },
+     {
+      "band": 5,
+      "y0": 0.786,
+      "y1": 0.919,
+      "n_columns": 2
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 5.72,
+     "row_neighbors_avg": 6.9,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 19,
+   "word_count": 267
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.097,
+      "y1": 0.108,
+      "n_columns": 0
+     },
+     {
+      "band": 1,
+      "y0": 0.122,
+      "y1": 0.918,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 16.89,
+     "row_neighbors_avg": 5.7,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 3,
+   "word_count": 294
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.1,
+      "y1": 0.929,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 14.37,
+     "row_neighbors_avg": 5.95,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 3,
+   "word_count": 308
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.099,
+      "y1": 0.112,
+      "n_columns": 0
+     },
+     {
+      "band": 1,
+      "y0": 0.125,
+      "y1": 0.917,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 16.76,
+     "row_neighbors_avg": 6.97,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 3,
+   "word_count": 329
+  },
+  {
+   "page": 5,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.103,
+      "y1": 0.115,
+      "n_columns": 0
+     },
+     {
+      "band": 1,
+      "y0": 0.128,
+      "y1": 0.918,
+      "n_columns": 1
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 17.39,
+     "row_neighbors_avg": 7.28,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 3,
+   "word_count": 331
+  },
+  {
+   "page": 6,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 4,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.089,
+      "y1": 0.101,
+      "n_columns": 0
+     },
+     {
+      "band": 1,
+      "y0": 0.116,
+      "y1": 0.219,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.245,
+      "y1": 0.809,
+      "n_columns": 7
+     },
+     {
+      "band": 3,
+      "y0": 0.826,
+      "y1": 0.906,
+      "n_columns": 2
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.25,
+     "row_neighbors_avg": 8.65,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 12,
+   "word_count": 377
+  },
+  {
+   "page": 7,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 11,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.105,
+      "y1": 0.118,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.143,
+      "y1": 0.24,
+      "n_columns": 5
+     },
+     {
+      "band": 2,
+      "y0": 0.306,
+      "y1": 0.325,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.368,
+      "y1": 0.409,
+      "n_columns": 1
+     },
+     {
+      "band": 4,
+      "y0": 0.422,
+      "y1": 0.435,
+      "n_columns": 0
+     },
+     {
+      "band": 5,
+      "y0": 0.448,
+      "y1": 0.462,
+      "n_columns": 0
+     },
+     {
+      "band": 6,
+      "y0": 0.476,
+      "y1": 0.49,
+      "n_columns": 0
+     },
+     {
+      "band": 7,
+      "y0": 0.504,
+      "y1": 0.518,
+      "n_columns": 0
+     },
+     {
+      "band": 8,
+      "y0": 0.531,
+      "y1": 0.776,
+      "n_columns": 1
+     },
+     {
+      "band": 9,
+      "y0": 0.799,
+      "y1": 0.812,
+      "n_columns": 1
+     },
+     {
+      "band": 10,
+      "y0": 0.83,
+      "y1": 0.879,
+      "n_columns": 2
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 12.78,
+     "row_neighbors_avg": 19.21,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 14,
+   "word_count": 438
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.803,
+    0.059,
+    0.872,
+    0.075
+   ],
+   "word_count": 1,
+   "text": "3-553"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.66,
+    0.097,
+    0.874,
+    0.111
+   ],
+   "word_count": 7,
+   "text": "大韓漢醫學會誌"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.662,
+    0.111,
+    0.873,
+    0.121
+   ],
+   "word_count": 3,
+   "text": "Kor.J. Oriental Medicine"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.662,
+    0.121,
+    0.873,
+    0.133
+   ],
+   "word_count": 11,
+   "text": "第13卷 第1號 通卷45號76.8"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.302,
+    0.17,
+    0.564,
+    0.193
+   ],
+   "word_count": 8,
+   "text": "濟州島의 漢藥資源"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.327,
+    0.24,
+    0.571,
+    0.259
+   ],
+   "word_count": 7,
+   "text": "이 상 인 · 안 덕 균*"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.17,
+    0.309,
+    0.281,
+    0.325
+   ],
+   "word_count": 3,
+   "text": "I. 諸 論"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.024,
+    0.348,
+    0.432,
+    0.442
+   ],
+   "word_count": 29,
+   "text": "제주도는 우리나라 最南端에 위치한 섬으로서 해안 지방에서는 난대성 식물과 해안대 식물이 자생하고 있고 해발이 높아 집에 따라 온대와 한대식물이 고루 분포되어 있어서 식물생태학적으로도 대단히 귀중한 지역이다."
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.024,
+    0.446,
+    0.432,
+    0.603
+   ],
+   "word_count": 42,
+   "text": "논도의 식물은 처음 유럽의 채집가들에 의하여 연구되기 시작하였으나 1914년 Nakai에 의해 「제주도 및 완도식물조사 보고서」가 발표되었고 1957년 이덕봉씨의 「제국도의 식물상」에는 본도의 식물총 수가 1482 종으로 나타났으며 1960년 도상학, 1965년 이우 철등에 의하여 약용식물조사가 있었으나 아직까지 한약제에 관한 보고서가 없어 본 조사연구에 착수하여 보고코져 한다."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.162,
+    0.626,
+    0.3,
+    0.642
+   ],
+   "word_count": 6,
+   "text": "II. 調査及 方法"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.027,
+    0.666,
+    0.434,
+    0.723
+   ],
+   "word_count": 17,
+   "text": "본 조사는 1973년 5월 7~12일까지 6일동안 제주시에서 관음사를 거쳐 탐라계곡과 개미목, 응진각을 통과하여 정상의 분화구 백록담을 중심으로"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.29,
+    0.871,
+    0.328
+   ],
+   "word_count": 9,
+   "text": "로 하여 서귀포에 이르는 코스를 택하였고 후에 해안대식물을 관찰하였다."
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.331,
+    0.871,
+    0.426
+   ],
+   "word_count": 23,
+   "text": "1974년 7월 17일부터 27일까지 10일동안은 관음사, 탐라계곡, 개미목, 정상에서 남서쪽으로 관통하고 있는 영실과 입승정을 지나 중문에 이르는 코스를 택하였으며 중문에서 해안대를 일주하면서 세밀한 조사를 시행하였다."
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "figure",
+   "bbox": [
+    0.495,
+    0.427,
+    0.825,
+    0.704
+   ],
+   "word_count": 26,
+   "text": "![image](/image/placeholder)\n- Figure Type: map\n- 제주도 해안 지역을 그린 흑백 선화 지도로, 문서의 채집 경로(채집로)를 나타낸다. 실선과 점선으로 경로를 그렸고, 관음사·천림사·탐라계곡·개미목·응진각·영실·입승정·세길포 등 지명과 1193·1300·1332·1930·800·700 등 숫자가 표기되어 있다. 하단 점선은 전리선의 채집코스를 표시하며, 좌측에는 수직으로 배치된 텍스트가 보인다.\n- 관음사\n천림사\n1193\n1300\n탐라계곡\n개미목\n응진각\n1332\n1930\n영실\n입승정\n세길포\n전리선의 채집코스\n서귀포\n800\n700\n"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "caption",
+   "bbox": [
+    0.622,
+    0.709,
+    0.705,
+    0.724
+   ],
+   "word_count": 3,
+   "text": "채 집 로"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "caption",
+   "bbox": [
+    0.378,
+    0.733,
+    0.521,
+    0.749
+   ],
+   "word_count": 6,
+   "text": "III. 結果 및 考察"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "table",
+   "bbox": [
+    0.027,
+    0.752,
+    0.872,
+    0.898
+   ],
+   "word_count": 58,
+   "text": "| 藥類 | 藥名 | 國 | 各 | 學 | 名 |\n| --- | --- | --- | --- | --- | --- |\n| 補氣助陽藥 | 黃 | 底 | 황 | Astragalus membranaceus Bunge |  |\n| 補氣助陽藥 | 黃 | 底 | 제주황기 | Astragalus membranaceus Bunge var, alpinus Nakai |  |\n| 補氣助陽藥 | 大 | 聚 | 대추나무 | Zizyphus jujuba Miller var, intermis(Bunge) Rehd |  |\n| 補氣助陽藥 | 胡 | 桃 | 호도나무 | Juglans sinensis Dode |  |\n| 補氣助陽藥 | 荻 | 神 | 복령 | Poria cocos Wolff(Pachyma Hoelen Rumphius) |  |\n| 補血養陰藥 | 枸杞子 | 구기자나무 | Lycium chinense Miller |  |  |\n"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.042,
+    0.902,
+    0.414,
+    0.92
+   ],
+   "word_count": 5,
+   "text": "* 경희대학교 의과대학 한의학과 본초학교실"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.407,
+    0.933,
+    0.49,
+    0.946
+   ],
+   "word_count": 3,
+   "text": "- 5 -"
+  },
+  {
+   "id": 19,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.065,
+    0.063,
+    0.132,
+    0.079
+   ],
+   "word_count": 1,
+   "text": "3-554"
+  },
+  {
+   "id": 20,
+   "page": 2,
+   "category": "table",
+   "bbox": [
+    0.058,
+    0.088,
+    0.902,
+    0.921
+   ],
+   "word_count": 290,
+   "text": "| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 收飲血管藥 | 麥門冬 | 맥문동 | Liriope graminifolia Baker |\n| 收飲血管藥 | 沙蔘 | 더덕 | Codonopsis lanceolata(Siebold & Zuccarini) Bentham et Hooker |\n| 收飲血管藥 | 山藥 | 마 | Diescorea batatas Decaisne |\n| 收飲血管藥 |  | 참마 | Diescorea japonica Thunberg |\n| 收飲血管藥 |  | 국파다 | Dioscorea quinqueloba Thunberg |\n| 收飲血管藥 | 芍藥 | 함박꽃 | Paeonia japonica Miyabe et Tareda var, pilosa Nakai |\n| 收飲血管藥 | 菟絲子 | 실새삼 | Cuscuta chinensis Lamarck |\n| 收飲血管藥 | 海蓼 | 해삼 | Sticopus Japonicus seleoka |\n| 收飲血管藥 | 覆盆子 | 나무팔기 | Rubus coreanus Miquel |\n| 收飲血管藥 |  | 복분자말기 | Rubus corcaneum Miquel |\n| 收飲血管藥 |  | 덤블말기 | Rubus oldhami Miquel |\n| 收飲血管藥 | 黃精 | 왕송대 | Smilacina japonica A. Gray var. mandshurica Maximowicz |\n| 收飲血管藥 |  | 송대 | Smilacina japonica A. Gray |\n| 收飲血管藥 | 萎萹 | 둥굴레 | Polygonatum involucratum Maximowicz |\n| 收飲血管藥 |  | 왕둥굴레 | Polygonatum robustum Nakai |\n| 收飲血管藥 |  | 에기나티 | Disprum smilacinum A. Gray |\n| 收飲血管藥 |  | 큰에기나티 | Disporum viridescens(Maxi-mowicz) Nakai |\n| 收飲血管藥 | 何首烏 | 은조룡 | Polygonum multiflorum Thunberg |\n| 收飲血管藥 | 赤河首烏 | 니도하수오 | Marsdenia tomentose Morren et Decaisne |\n| 收飲血管藥 | 石斛 | 석국 | Dendrobium monile Thunberg |\n| 收飲血管藥 | 萎陵菜 | 박지꽃 | Potentilla chinensis Seringe |\n| 收飲血管藥 | 龍芽草 | 질신나꽃 | Agrimonia pilosa Ledebour var. japonica Nakai |\n| 收飲血管藥 | 白頭翁 | 할미꽃 | Pursatilla Koreana(Yabe) Nakai |\n| 收飲血管藥 |  | 일본할미꽃 | Pursatilla cernua(Thunberg) Berchtold & presl |\n| 收飲血管藥 | 地愉 | 오이풀 | Sanguisorba officinalis Linne |\n| 收飲血管藥 |  | 가는오이풀 | Sanguisorba tenuifolia Pischer ex Link var, alba Trautue-ttor et Meyer |\n| 收飲血管藥 | 樗銀百皮 | 가중나무 | Allantinus altissima Swingel |\n| 收飲血管藥 | 石榴 | 석류 | Punica granatum L. |\n| 收飲血管藥 | 側栢葉 | 측백나무 | Biotae orientalis(L) Endlicher var, ne-palensis Endlicher |\n| 收飲血管藥 | 烏梅 | 매화나무 | Prunus mume siebold et Zuccarini |\n| 收飲精氣藥 | 枯草 | 쥐오줌풀 | Valeriana dagoletiana Nakai |\n| 收飲精氣藥 |  | 줌쥐오줌풀 | Valeriana coreana Briquet |\n| 收飲精氣藥 | 木瓜 | 모과나무 | Chaenomeles sinensis Koehne |\n| 收飲精氣藥 | 五倍子 | 붉나무 | Rhus Japonica Linne |\n| 收飲精氣藥 | 甘富利 | 참프리 |  |\n| 收飲精氣藥 | 五味子 | 오미자 | Maximowiczia chinensis!(Turczaninow) Ruprecht var, typica Nakai |\n| 收飲精氣藥 | 牡蠣 | 굴 | Ostreae testa |\n| 收飲精氣藥 | 鈴蘭 | 은방울꽃 | Convallaria keiskei Miquel |\n| 發散風寒鷹 | 升麻 | 승마 | Cimicifuga heracleifolia Komarov |\n| 發散風寒鷹 |  | 흑대승마 | Cimicifuga simplex wormsr var, typica Nakai |\n| 發散風寒鷹 |  | 한라개승마 | Cimicifuga biternata Miquel |\n| 發散風寒鷹 | 細辛 | 쪽도리풀 | Asiasarum sieboldi |\n"
+  },
+  {
+   "id": 21,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.436,
+    0.931,
+    0.517,
+    0.944
+   ],
+   "word_count": 3,
+   "text": "- 6 -"
+  },
+  {
+   "id": 22,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.824,
+    0.078,
+    0.893,
+    0.095
+   ],
+   "word_count": 1,
+   "text": "3-555"
+  },
+  {
+   "id": 23,
+   "page": 3,
+   "category": "table",
+   "bbox": [
+    0.055,
+    0.1,
+    0.905,
+    0.929
+   ],
+   "word_count": 304,
+   "text": "| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 發散風熱藥 | 柴胡 | 시호 | Bupleurum falcatum linne |\n| 發散風熱藥 | 柴胡 | 개시호 | Bupleurum longe-radiatum Turczaninow |\n| 發散風熱藥 | 赤升麻 | 노무오줌 | Astilbe chinensis Maximowicz ex Franchet et sauatier var, typica-Franchet |\n| 發散風熱藥 | 葛根 | 침 | Pueraria thunbergiana bentham |\n| 發散風熱藥 | 藥本 | 고본 | Angelica tenuissima Nakai |\n| 發散風熱藥 | 蔓荆子 | 순비기나무 | Vitex rotundifolia Inne filo |\n| 發散風熱藥 | 蒼耳子 | 죽고마리 | Xanthium chinensis |\n| 發散風熱藥 | 牛方子 | 악실 | Arctium lappa linne |\n| 發散風熱藥 | 獨活 | 독활 | Aralia continentalis Kitagawa |\n| 發散風熱藥 | 獨活 | 어수리 | Haraceum moellendorffii Hance |\n| 發散風熱藥 | 稀萜 | 진득찰 | Siegesbeckia glabrescens Makino |\n| 發散風濕藥 | 天麻 | 천마 | Gastrodia elata Blume |\n| 發散風濕藥 | 防風 | 갯기름나물 | Peucedanum japonicum Thunberg |\n| 發散風濕藥 | 威靈仙 | 으아리 | Clematis mandshurica Maximowicz |\n| 發散風濕藥 | 威靈仙 | 큰으아리 | Clematis mamdshurica Maximowicz var, koreana Nakai |\n| 發散風濕藥 | 威靈仙 | 위령선 | Clematis florida Thunberg |\n| 發散風濕藥 | 川椒 | 왕초피나무 | Zanthoxylum coreanum Nakai |\n| 發散風濕藥 | 川椒 | 분지나무 | Fagara mandshurica(Beunett ex Dawekk) Honda |\n| 發散風濕藥 | 川椒 | 민머귀나무 | Fagara ailanthoides Engler var, inermis Nakai |\n| 發散風濕藥 | 海桐皮 | 엄나무 | Kalopanax Pictum(Thunb) Nakai var, typicum Nakai |\n| 發散風濕藥 | 山川膏 | 기롭나물 | Peucedanum terebinthaceum Fisher ex Reichenbach |\n| 發散風濕藥 | 五加皮 | 섬오가피나무 | Acanthopanax koreanum Nakai |\n| 發散風濕藥 | 鳧蚣 | 지네 | Scolopendra Subspinpes mutilans Koch |\n| 發散風濕藥 | 丁公藤 | 마가목 | Sorbus commixta Hedlund |\n| 發散寒濕藥 | 茴香 | 회향 | Foeniculum vulgare Gaertner |\n| 發散寒濕藥 | 蛇床子 | 사상자 | Torilis japonica(Houttuyn) DC, |\n| 發散寒濕藥 | 蛇床子 | 개사상자 | Caucalis scabra (DC) Makino |\n| 發散寒濕藥 | 秦充 | 오독도기 | Lycoctonum pseudolaeve Nakai var, erectum Nakai |\n| 發散寒濕藥 | 秦充 | 힌진범 | Lycoctonum longicassidatum Nakai |\n| 發散寒濕藥 | 香需 | 향유 | Elscholtzia patrini (Lepeckin) Gurcke |\n| 發散寒濕藥 | 香需 | 꽃향유 | Elschltzia splendens Nakai ex F, Maekawa |\n| 發散寒濕藥 | 決明子 | 결명자 | Cassia tora Linne |\n| 發散寒濕藥 | 蒺萍 | 개구리밥 | Spirodela polyrhiza (Linne) Sehleiden |\n| 通利淋渴藥 | 石葺 | 세팔석위 | Pyrrhosia lingua (Thurberg) Farwell |\n| 通利淋渴藥 | 星麥 | 패랭이꽃 | Dianthus sinensis Linne |\n| 通利淋渴藥 | 星麥 | 술패랭이꽃 | Dianthus superbus Linne var, longicalycina Maximowicz |\n| 通利淋渴藥 | 鴨跖草 | 타의장풀 | Commeline communis Linne |\n| 通利淋渴藥 | 石松 | 석송자 | Lycopodium clavatum Linne |\n| 通利淋渴藥 | 海金砂 | 실고사리 | Lygodium-japonicum (Thunbe-rgg) Swartz |\n| 通利淋渴藥 | 嵩蓄 | 마덕풀 | Polygonum aviculare Linne var, buxifolum Ledebour |\n| 通利淋渴藥 | 虎杖根 | 호장근 | Reynoutria sachalinensis (Fr. Schmidt) Nakai |\n| 通利淋渴藥 | 木通 | 으름덩굴 | Akebia quinata (Thuberg) Decaisne |\n"
+  },
+  {
+   "id": 24,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.416,
+    0.939,
+    0.498,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "- 7 -"
+  },
+  {
+   "id": 25,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.053,
+    0.066,
+    0.122,
+    0.081
+   ],
+   "word_count": 1,
+   "text": "3-556"
+  },
+  {
+   "id": 26,
+   "page": 4,
+   "category": "table",
+   "bbox": [
+    0.053,
+    0.09,
+    0.891,
+    0.921
+   ],
+   "word_count": 325,
+   "text": "| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 淡滲水濕藥 | 苧麻 | 모시풀 | Boehmeria frutescens Thunberg |\n| 淡滲水濕藥 | 燈心草 | 골풀 | Juncus decipiens Nakai |\n| 淡滲水濕藥 | 土茯苓 | 명감나두 | Smilax china Linne |\n| 淡滲水濕藥 | 竹葉 | 조릿대 | Lophatherum eratum Zolinger Moritzi |\n| 淡滲水濕藥 | 問荆 | 쇠뜨기 | Equisetum arvense Linnevar, boreala Rup. |\n| 淡滲水濕藥 | 車前·子 | 질경이 | Plantago asiatica Decaisne |\n| 淡滲水濕藥 |  | 개질경이 | Plantago kamtschatica Chamisso ex Link |\n| 涌吐痰涎藥 | 蘆藜 | 여로 | Veratum albun L. var grandiflorum Maxim-owicz |\n| 涌吐痰涎藥 |  | 파란여로 | Veratrum maximowiczii Baker |\n| 涌吐痰涎藥 |  | 박새 | Veratrum grandiflora |\n| 涌吐痰涎藥 | 常山 | 조팝나무 | Spiraea prumifolia sieb. et Zucc. |\n| 涌吐痰涎藥 | 甜瓜蒂 | 참외 | Cucumis melo L. var, Makuwa Makino |\n| 涌吐痰涎藥 | 草烏 | 초오 | Aconitum ciliare DC. |\n| 瀉下熱積藥 | 括撲仁 | 하늘다리 | Trichosanthes kirilowii Maximowicz |\n| 瀉下寒積藥 | 菟麻子 | 아주까리 | Ricinus communis Linne |\n| 瀉下寒積藥 | 防己 | 맹덩이덩굴 | Cocculus trilobus (Thunberg) DC |\n| 瀉下水飲藥 | 大戟 | 암대극 | Galarhoeus pekinensis (Ruprecht) Hara |\n| 瀉下水飲藥 | 丁力子 | 꽃다지 | Draba nemorosa L. var, hebecarpa Ledebour |\n| 瀉下水飲藥 | 甘遂 | 개감수 | Galarhoeus sieboldiana (Morren et Decai-sne) Hara |\n| 瀉下水飲藥 | 商陸 | 자리공 | Phytolacca esculenta Van Houttuyn |\n| 宣肺潤氣藥 | 萵尾 | 브싯대 | Abutilon avicennae Gaertner |\n| 宣肺潤氣藥 |  | 잔개 | Adenophora triphylla A. DC. var, tetraphylla Makino |\n| 宣肺潤氣藥 |  | 층층간대 | Adenophora radiatifolia Nakai |\n| 宣肺潤氣藥 |  | 털잔대 | Adenophora radiatifolia Nakai forma hirsuta Naka |\n| 宣肺潤氣藥 |  | 가는층층잔대 | Adenophora radiatifolia Nakai |\n| 宣肺潤氣藥 | 百合 | 백합(나리) | Lilium lancifolium Thumberg |\n| 宣肺潤氣藥 | 桔梗 | 도라지 | Platycodon glaucum (Thunberg) Nakai |\n| 宣肺潤氣藥 | 蘇子 | 소엽(차즈기) | Perilla sikokiana Nakai |\n| 宣肺潤氣藥 | 枇杷葉 | 비파나무 | Eriobotrya japonica Lirdley |\n| 通氣行滯藥 | 山查肉 | 아가위 | Crataegus pinnatifida-Bunge var, typica CK. Scheider |\n| 通氣行滯藥 | 香附子 | 향부자 | Cyperus rotundus Linne |\n| 通氣行滯藥 | 青皮,陳皮 | 굴나두 | Citrus nobilis Marino |\n| 通氣行滯藥 |  | 감굴나무 | Citrus aurantium Linne |\n| 通氣行滯藥 | 枳實 | 탱자나무 | Poncirus trifoliata (Linne) Rofinesque |\n| 行氣通竅藥 | 苣蒲 | 창프 | Acorus asiaticus Nakai |\n| 活血通絡藥 | 續斷 | 속단 | Phlomis umbrosa Turzaninow |\n| 活血通絡藥 | 接骨木 | 딱총나무 | Sambucus williamsii Hance var, coreana Nakai ex Kawamoto |\n| 活血通絡藥 | 蒲黃 | 부들 | Typha Orientalis Presl |\n| 活血通絡藥 | 牛膝 | 우슬(쇠두륜) | Achyranthes japonica (Miquel) Narai |\n| 活血通絡藥 | 合歡皮 | 자귀나무 | Albizzia julibrissin Durazzini |\n| 活血通絡藥 | 桑寄生 | 거우사리 | Viscum coloratum (Komarou) Nakai var, lutescens Miyabe & Kudo |\n"
+  },
+  {
+   "id": 27,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.43,
+    0.932,
+    0.512,
+    0.945
+   ],
+   "word_count": 3,
+   "text": "- 8 -"
+  },
+  {
+   "id": 28,
+   "page": 5,
+   "category": "header",
+   "bbox": [
+    0.813,
+    0.068,
+    0.883,
+    0.084
+   ],
+   "word_count": 1,
+   "text": "3-557"
+  },
+  {
+   "id": 29,
+   "page": 5,
+   "category": "table",
+   "bbox": [
+    0.058,
+    0.095,
+    0.899,
+    0.921
+   ],
+   "word_count": 327,
+   "text": "| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 십싸리 | Lycopus coreanus Leueille |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 곡두선미 | Rubia akane Nakai |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 큰곡두선미 | Rubia chinensis Regel et Maack |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 마타리 | Patrinia scabiosaefolia Flscher ex Link |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 익모초개복승아나무 | Leonurus sibiricus Linne |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 지치 | Prunus persica (Linne) Botsch |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 장구채 | Lithospermum erythrorhizon Siebold et Zuccarini |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 갯장구채 | Melandrium firmum (Siebold & Zuccarini) Rohrbach |\n| 温運中氣藥 | 淳朴 | 후박나무 | Melandrium oldhamianum Rohrbach var, roseum Nakai |\n| 温運中氣藥 | 淳朴 | 후박나무 | Machilus rimosa Blume var, Thumbergii (Siebold & Zuccarini) Nakai |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 후추 | Piper kalsura (Choissy) Ohwi |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 약속 | Artemisia asiatica Nakai |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 애기현호색 | Corydalis fumariefolia Maximowicz |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 풀풀 | Brunella asiatica Nakai |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 쥐손이풀 | Geranium sibrocum Linne |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 이질풀 | Geranium Thunbergii Siebold & Zuccarini var, roseum Nakai |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 치자나무 | Gardenia jasminoides Ellis |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 봉나무 | Morus alba Linne |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 산봉나무 | Morus bombycis Koidzumi |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 전복 | Haliotis gigantea Gmelin |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 용담 | Gentiana scabra Bunge var, Buergeri(Miquel)Maximowicz |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 도둑놈의지광이 | Sophora angustifolia Siebold et Zuccarini |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 애기동풀 | Chelidonium sinense DC. |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 사천속 | Artemisia capillaris Thunberg |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 더위지기 | Atemisia messer-schmidtiana Besser var, viridis Nakai. |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 면마 | Dryopteris crassirhizoma Nakai |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 황경피나무 | Phellodendron amurense Ruprecht |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 인동딩굴 | Lonicera japonica Thunberg, repens (iebold) Rechder |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 민둔레 | Taraxacum platycarpum Dahlsted |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 힌민들레 | Taraxacum coreanum Nakai |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 산자고 | Cremasta appendiculata Mak. |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 제비속 | Artemisia japonica Thunberg |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 영경퀴 | Cirsium maackii Maximowicz var, koraiense Nakai |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 바늘엉킹퀴 | Cirsium rimoseros Nakai |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 백미 | Cynanchum atratum Bunge |\n| 溫和寒痰藥 | 天南星 | 천남성 | Arisaema amurense Maximo-wicz var, serratum Nakai |\n| 溫和寒痰藥 | 天南星 | 자주천남성 | Arisaema peninsulae N. var, atropurpureum Nakai. |\n| 清化痰積藥 | 半夏 | 반하 | Pinellia ternata (Thunberg) Thnore ex Breitenbach |\n| 清化痰積藥 | 薑薑菜 | 제비꽃 | Viola mandshurica Becker var, ciliata Nakai |\n| 清化痰積藥 | 薑薑菜 | 콩제비꽃 | Viola verecunda A. Gray |\n| 清化痰積藥 | 薑薑菜 | 남산제비꽃 | Viola chaerophylloides Becker |\n"
+  },
+  {
+   "id": 30,
+   "page": 5,
+   "category": "footer",
+   "bbox": [
+    0.432,
+    0.93,
+    0.513,
+    0.944
+   ],
+   "word_count": 3,
+   "text": "— 9 —"
+  },
+  {
+   "id": 31,
+   "page": 6,
+   "category": "header",
+   "bbox": [
+    0.067,
+    0.054,
+    0.135,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "3-558"
+  },
+  {
+   "id": 32,
+   "page": 6,
+   "category": "table",
+   "bbox": [
+    0.062,
+    0.082,
+    0.905,
+    0.226
+   ],
+   "word_count": 43,
+   "text": "| 藥類 | 藥名 | 國名 | 種名 |\n| --- | --- | --- | --- |\n|  |  | 낙시제비꽃 | Viola grypoceras A. Gray |\n|  |  | 고잘제비꽃 | Viola pachyrhiza Frnachet |\n| 清化痰熱藥 | 射干 | 범부체 | Belamcanda chinensis Lemann |\n| 消殺殺虫藥 | 樞子 | 비자·나무 | Torreya nucifera Sibold & Zuccarini |\n|  |  | 개비자나무 | Cephalotaxus koreana Nakai |\n| 燥濕殺虫藥 | 著萼 | 톱플 | Achillea mongolica Fischer & Sprengel |\n"
+  },
+  {
+   "id": 33,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.062,
+    0.242,
+    0.467,
+    0.279
+   ],
+   "word_count": 10,
+   "text": "本島의 漢藥資源을 藥類別로 分類한 結果 아래 의 도표와 같다."
+  },
+  {
+   "id": 34,
+   "page": 6,
+   "category": "table",
+   "bbox": [
+    0.062,
+    0.292,
+    0.468,
+    0.817
+   ],
+   "word_count": 246,
+   "text": "| No | 藥類 | 藥種 | 國名分類 |\n| --- | --- | --- | --- |\n| 1 | 補氣助陽藥 | 4 | 4 |\n| 2 | 補血養陰藥 | 13 | 21 |\n| 3 | 收飲血管藥 | 8 | 10 |\n| 4 | 收飲精氣藥 | 5 | 6 |\n| 5 | 發散風寒藥 | 6 | 9 |\n| 6 | 發散風熱藥 | 5 | 6 |\n| 7 | 發散風濕藥 | 9 | 13 |\n| 8 | 發散寒濕藥 | 6 | 9 |\n| 9 | 通利淋渴藥 | 9 | 10 |\n| 10 | 淡滲水濕藥 | 5 | 6 |\n| 11 | 涌吐痰凝藥 | 4 | 6 |\n| 12 | 瀉下熱積藥 | 1 | 1 |\n| 13 | 瀉下寒積藥 | 2 | 2 |\n| 14 | 瀉下水飲藥 | 4 | 4 |\n| 15 | 宣肺潤氣藥 | 5 | 9 |\n| 16 | 通氣行滯藥 | 4 | 5 |\n| 17 | 行氣通竅藥 | 1 | 1 |\n| 18 | 活血通絡藥 | 7 | 7 |\n| 19 | 破血瘀桔藥 | 6 | 5 |\n| 20 | 溫運中氣藥 | 2 | 2 |\n| 21 | 溫和血分藥 | 2 | 2 |\n| 22 | 清熱降火藥 | 5 | 7 |\n| 23 | 清熱燥濕藥 | 6 | 6 |\n| 24 | 清熱解毒藥 | 3 | 4 |\n| 25 | 清熱凉血藥 | 3 | 4 |\n| 26 | 溫和痰藥 | 2 | 3 |\n| 27 | 清化痰積藥 | 1 | 5 |\n| 28 | 清化痰熱藥 | 1 | 1 |\n| 29 | 消積殺虫藥 | 1 | 2 |\n| 30 | 燥濕殺虫藥 | 1 | 1 |\n"
+  },
+  {
+   "id": 35,
+   "page": 6,
+   "category": "paragraph",
+   "bbox": [
+    0.055,
+    0.829,
+    0.462,
+    0.905
+   ],
+   "word_count": 48,
+   "text": "胡安邦分類法에 의거하여 三十藥類로 分類하였으며 本島의 所產藥材의 總數는 三十一種, 國名 分類에 의한 種數는 一八六種을 기재하여 발표한 다."
+  },
+  {
+   "id": 36,
+   "page": 6,
+   "category": "figure",
+   "bbox": [
+    0.515,
+    0.232,
+    0.85,
+    0.417
+   ],
+   "word_count": 2,
+   "text": "![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 어두운 배경 위에 밝은 색의 거친 질감의 물체가 중앙에 놓여 있다. 문서에서는 Fig. 1로 표기된 '厚 松'이라는 표기와 함께, 漢藥資源 분류 결과의 한 예시 사진이다.\n"
+  },
+  {
+   "id": 37,
+   "page": 6,
+   "category": "caption",
+   "bbox": [
+    0.616,
+    0.423,
+    0.769,
+    0.439
+   ],
+   "word_count": 4,
+   "text": "Fig. 1. 厚 松"
+  },
+  {
+   "id": 38,
+   "page": 6,
+   "category": "figure",
+   "bbox": [
+    0.52,
+    0.44,
+    0.857,
+    0.638
+   ],
+   "word_count": 2,
+   "text": "![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 나무 줄기와 잎이 보이는 숲 배경 위에 두 개의 긴 잎이 대각선으로 펼쳐져 있다. Fig. 2로 표기된 '貫 炭'의 현미경 사진으로, 문서에서 漢藥資源 분류 결과의 예시 사진이다.\n"
+  },
+  {
+   "id": 39,
+   "page": 6,
+   "category": "caption",
+   "bbox": [
+    0.616,
+    0.64,
+    0.768,
+    0.655
+   ],
+   "word_count": 4,
+   "text": "Fig. 2. 貫 炭"
+  },
+  {
+   "id": 40,
+   "page": 6,
+   "category": "figure",
+   "bbox": [
+    0.53,
+    0.656,
+    0.816,
+    0.867
+   ],
+   "word_count": 3,
+   "text": "![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 현미경 사진으로, 밝은 색의 거친 표면과 어두운 배경의 조직 구조를 보여준다. Fig. 3으로 표기된 '細辛'의 중요 의료약물 사진이다.\n"
+  },
+  {
+   "id": 41,
+   "page": 6,
+   "category": "caption",
+   "bbox": [
+    0.611,
+    0.871,
+    0.766,
+    0.906
+   ],
+   "word_count": 11,
+   "text": "Fig. 3. 細 辛 所產의 重要藥材"
+  },
+  {
+   "id": 42,
+   "page": 6,
+   "category": "footer",
+   "bbox": [
+    0.435,
+    0.919,
+    0.519,
+    0.932
+   ],
+   "word_count": 3,
+   "text": "- 10 -"
+  },
+  {
+   "id": 43,
+   "page": 7,
+   "category": "header",
+   "bbox": [
+    0.795,
+    0.053,
+    0.864,
+    0.069
+   ],
+   "word_count": 1,
+   "text": "3-559"
+  },
+  {
+   "id": 44,
+   "page": 7,
+   "category": "heading1",
+   "bbox": [
+    0.383,
+    0.103,
+    0.513,
+    0.119
+   ],
+   "word_count": 2,
+   "text": "참고 문헌"
+  },
+  {
+   "id": 45,
+   "page": 7,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.142,
+    0.66,
+    0.159
+   ],
+   "word_count": 17,
+   "text": "1. 中井猛之進:濟州島並莞島植物調查書,1914."
+  },
+  {
+   "id": 46,
+   "page": 7,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.162,
+    0.565,
+    0.178
+   ],
+   "word_count": 13,
+   "text": "2. 李德鳳:濟州島の 植物相,1957."
+  },
+  {
+   "id": 47,
+   "page": 7,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.181,
+    0.65,
+    0.198
+   ],
+   "word_count": 18,
+   "text": "3. 都象學:濟州島の 藥用植物調查報告,1960."
+  },
+  {
+   "id": 48,
+   "page": 7,
+   "category": "paragraph",
+   "bbox": [
+    0.268,
+    0.201,
+    0.629,
+    0.218
+   ],
+   "word_count": 16,
+   "text": "4. 李愚喆등:濟州島の 藥品資源植物,1965."
+  },
+  {
+   "id": 49,
+   "page": 7,
+   "category": "paragraph",
+   "bbox": [
+    0.269,
+    0.222,
+    0.59,
+    0.239
+   ],
+   "word_count": 13,
+   "text": "5. 文化公報部:漢擎山 및 紅島,1968."
+  },
+  {
+   "id": 50,
+   "page": 7,
+   "category": "heading1",
+   "bbox": [
+    0.282,
+    0.304,
+    0.611,
+    0.326
+   ],
+   "word_count": 8,
+   "text": "研究論文募集公告"
+  },
+  {
+   "id": 51,
+   "page": 7,
+   "category": "paragraph",
+   "bbox": [
+    0.092,
+    0.366,
+    0.834,
+    0.411
+   ],
+   "word_count": 42,
+   "text": "第1次 國際東洋醫學 學術大會에서 發表할 國內學者의 研究論文을 다음과 같이 接受하오니 優秀한 論文을 많이 提出해주시기 바랍니다."
+  },
+  {
+   "id": 52,
+   "page": 7,
+   "category": "table",
+   "bbox": [
+    0.111,
+    0.419,
+    0.83,
+    0.777
+   ],
+   "word_count": 277,
+   "text": "|  |  |\n| --- | --- |\n| ▲ 開催日字 | 1976年 10月 28日~10月 30日(3日間) |\n| ▲ 開催場所 | 서울 앰배서더 호텔 |\n| ▲ 參加資格 | 漢醫師 醫師 및 東洋醫學에 關心이 있는 醫學者 教授 研究家 |\n| ▲ 提出磨勘 | 1976年 9月 30日 |\n| ▲ 論文主題 | 「韓國의 漢醫學」 題目은 東洋醫學에 대한 學術 및 臨床에 關한 論文 <br>(鍼灸學포함) |\n| ▲ 壇上發表 | 大會場에서 口頭로 發表(國・日・英・佛語로 同時通譯됨) |\n| ▲ 誌上發表 | 論文抄錄을 論文集에 收錄함 |\n| ▲ 發表時間 | 1人 1篇 10分間發表하며 스라이드는 35mm(2.5×2.5cm)를 使用하고 發表時間 10分과 同一함 |\n| ▲ 論文集收錄 | 論文集에 收錄하기 위하여 2千 5百字以內의 論文抄錄과 5百單語以內의英文抄錄을 첨부하여야 하며 20×26cm의 用紙을 使用할것 |\n| ▲ 論文送付處 | 서울特別市 中區 乙支路 4街 315(茂光빌딩 413號) <br>第1次 國際東洋醫學學術大會 執行委員會 事務局 貴中 또는 서울中央郵遞局私書函 3987號 |\n"
+  },
+  {
+   "id": 53,
+   "page": 7,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.796,
+    0.623,
+    0.813
+   ],
+   "word_count": 5,
+   "text": "1976年 8月 日"
+  },
+  {
+   "id": 54,
+   "page": 7,
+   "category": "paragraph",
+   "bbox": [
+    0.406,
+    0.832,
+    0.794,
+    0.851
+   ],
+   "word_count": 17,
+   "text": "第1次 國際東洋醫學學術大會 執行委員會"
+  },
+  {
+   "id": 55,
+   "page": 7,
+   "category": "paragraph",
+   "bbox": [
+    0.465,
+    0.862,
+    0.739,
+    0.88
+   ],
+   "word_count": 6,
+   "text": "委員長 吳 昇 焕"
+  },
+  {
+   "id": 56,
+   "page": 7,
+   "category": "footer",
+   "bbox": [
+    0.409,
+    0.924,
+    0.491,
+    0.937
+   ],
+   "word_count": 3,
+   "text": "- 11 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "3-553\n\n大韓漢醫學會誌\n\nKor.J. Oriental Medicine\n\n第13卷 第1號 通卷45號76.8\n\n# 濟州島의 漢藥資源\n\n이 상 인 · 안 덕 균*\n\n## I. 諸 論\n\n제주도는 우리나라 最南端에 위치한 섬으로서 해안 지방에서는 난대성 식물과 해안대 식물이 자생하고 있고 해발이 높아 집에 따라 온대와 한대식물이 고루 분포되어 있어서 식물생태학적으로도 대단히 귀중한 지역이다.\n\n논도의 식물은 처음 유럽의 채집가들에 의하여 연구되기 시작하였으나 1914년 Nakai에 의해 「제주도 및 완도식물조사 보고서」가 발표되었고 1957년 이덕봉씨의 「제국도의 식물상」에는 본도의 식물총 수가 1482 종으로 나타났으며 1960년 도상학, 1965년 이우 철등에 의하여 약용식물조사가 있었으나 아직까지 한약제에 관한 보고서가 없어 본 조사연구에 착수하여 보고코져 한다.\n\n## II. 調査及 方法\n\n본 조사는 1973년 5월 7~12일까지 6일동안 제주시에서 관음사를 거쳐 탐라계곡과 개미목, 응진각을 통과하여 정상의 분화구 백록담을 중심으로\n\n로 하여 서귀포에 이르는 코스를 택하였고 후에 해안대식물을 관찰하였다.\n\n1974년 7월 17일부터 27일까지 10일동안은 관음사, 탐라계곡, 개미목, 정상에서 남서쪽으로 관통하고 있는 영실과 입승정을 지나 중문에 이르는 코스를 택하였으며 중문에서 해안대를 일주하면서 세밀한 조사를 시행하였다.\n\n![image](/image/placeholder)\n- Figure Type: map\n- 제주도 해안 지역을 그린 흑백 선화 지도로, 문서의 채집 경로(채집로)를 나타낸다. 실선과 점선으로 경로를 그렸고, 관음사·천림사·탐라계곡·개미목·응진각·영실·입승정·세길포 등 지명과 1193·1300·1332·1930·800·700 등 숫자가 표기되어 있다. 하단 점선은 전리선의 채집코스를 표시하며, 좌측에는 수직으로 배치된 텍스트가 보인다.\n- 관음사\n천림사\n1193\n1300\n탐라계곡\n개미목\n응진각\n1332\n1930\n영실\n입승정\n세길포\n전리선의 채집코스\n서귀포\n800\n700\n\n\n채 집 로\n\nIII. 結果 및 考察\n\n| 藥類 | 藥名 | 國 | 各 | 學 | 名 |\n| --- | --- | --- | --- | --- | --- |\n| 補氣助陽藥 | 黃 | 底 | 황 | Astragalus membranaceus Bunge |  |\n| 補氣助陽藥 | 黃 | 底 | 제주황기 | Astragalus membranaceus Bunge var, alpinus Nakai |  |\n| 補氣助陽藥 | 大 | 聚 | 대추나무 | Zizyphus jujuba Miller var, intermis(Bunge) Rehd |  |\n| 補氣助陽藥 | 胡 | 桃 | 호도나무 | Juglans sinensis Dode |  |\n| 補氣助陽藥 | 荻 | 神 | 복령 | Poria cocos Wolff(Pachyma Hoelen Rumphius) |  |\n| 補血養陰藥 | 枸杞子 | 구기자나무 | Lycium chinense Miller |  |  |\n\n\n* 경희대학교 의과대학 한의학과 본초학교실\n\n- 5 -\n\n**3-554**\n\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 收飲血管藥 | 麥門冬 | 맥문동 | Liriope graminifolia Baker |\n| 收飲血管藥 | 沙蔘 | 더덕 | Codonopsis lanceolata(Siebold & Zuccarini) Bentham et Hooker |\n| 收飲血管藥 | 山藥 | 마 | Diescorea batatas Decaisne |\n| 收飲血管藥 |  | 참마 | Diescorea japonica Thunberg |\n| 收飲血管藥 |  | 국파다 | Dioscorea quinqueloba Thunberg |\n| 收飲血管藥 | 芍藥 | 함박꽃 | Paeonia japonica Miyabe et Tareda var, pilosa Nakai |\n| 收飲血管藥 | 菟絲子 | 실새삼 | Cuscuta chinensis Lamarck |\n| 收飲血管藥 | 海蓼 | 해삼 | Sticopus Japonicus seleoka |\n| 收飲血管藥 | 覆盆子 | 나무팔기 | Rubus coreanus Miquel |\n| 收飲血管藥 |  | 복분자말기 | Rubus corcaneum Miquel |\n| 收飲血管藥 |  | 덤블말기 | Rubus oldhami Miquel |\n| 收飲血管藥 | 黃精 | 왕송대 | Smilacina japonica A. Gray var. mandshurica Maximowicz |\n| 收飲血管藥 |  | 송대 | Smilacina japonica A. Gray |\n| 收飲血管藥 | 萎萹 | 둥굴레 | Polygonatum involucratum Maximowicz |\n| 收飲血管藥 |  | 왕둥굴레 | Polygonatum robustum Nakai |\n| 收飲血管藥 |  | 에기나티 | Disprum smilacinum A. Gray |\n| 收飲血管藥 |  | 큰에기나티 | Disporum viridescens(Maxi-mowicz) Nakai |\n| 收飲血管藥 | 何首烏 | 은조룡 | Polygonum multiflorum Thunberg |\n| 收飲血管藥 | 赤河首烏 | 니도하수오 | Marsdenia tomentose Morren et Decaisne |\n| 收飲血管藥 | 石斛 | 석국 | Dendrobium monile Thunberg |\n| 收飲血管藥 | 萎陵菜 | 박지꽃 | Potentilla chinensis Seringe |\n| 收飲血管藥 | 龍芽草 | 질신나꽃 | Agrimonia pilosa Ledebour var. japonica Nakai |\n| 收飲血管藥 | 白頭翁 | 할미꽃 | Pursatilla Koreana(Yabe) Nakai |\n| 收飲血管藥 |  | 일본할미꽃 | Pursatilla cernua(Thunberg) Berchtold & presl |\n| 收飲血管藥 | 地愉 | 오이풀 | Sanguisorba officinalis Linne |\n| 收飲血管藥 |  | 가는오이풀 | Sanguisorba tenuifolia Pischer ex Link var, alba Trautue-ttor et Meyer |\n| 收飲血管藥 | 樗銀百皮 | 가중나무 | Allantinus altissima Swingel |\n| 收飲血管藥 | 石榴 | 석류 | Punica granatum L. |\n| 收飲血管藥 | 側栢葉 | 측백나무 | Biotae orientalis(L) Endlicher var, ne-palensis Endlicher |\n| 收飲血管藥 | 烏梅 | 매화나무 | Prunus mume siebold et Zuccarini |\n| 收飲精氣藥 | 枯草 | 쥐오줌풀 | Valeriana dagoletiana Nakai |\n| 收飲精氣藥 |  | 줌쥐오줌풀 | Valeriana coreana Briquet |\n| 收飲精氣藥 | 木瓜 | 모과나무 | Chaenomeles sinensis Koehne |\n| 收飲精氣藥 | 五倍子 | 붉나무 | Rhus Japonica Linne |\n| 收飲精氣藥 | 甘富利 | 참프리 |  |\n| 收飲精氣藥 | 五味子 | 오미자 | Maximowiczia chinensis!(Turczaninow) Ruprecht var, typica Nakai |\n| 收飲精氣藥 | 牡蠣 | 굴 | Ostreae testa |\n| 收飲精氣藥 | 鈴蘭 | 은방울꽃 | Convallaria keiskei Miquel |\n| 發散風寒鷹 | 升麻 | 승마 | Cimicifuga heracleifolia Komarov |\n| 發散風寒鷹 |  | 흑대승마 | Cimicifuga simplex wormsr var, typica Nakai |\n| 發散風寒鷹 |  | 한라개승마 | Cimicifuga biternata Miquel |\n| 發散風寒鷹 | 細辛 | 쪽도리풀 | Asiasarum sieboldi |\n\n\n- 6 -\n\n**3-555**\n\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 發散風熱藥 | 柴胡 | 시호 | Bupleurum falcatum linne |\n| 發散風熱藥 | 柴胡 | 개시호 | Bupleurum longe-radiatum Turczaninow |\n| 發散風熱藥 | 赤升麻 | 노무오줌 | Astilbe chinensis Maximowicz ex Franchet et sauatier var, typica-Franchet |\n| 發散風熱藥 | 葛根 | 침 | Pueraria thunbergiana bentham |\n| 發散風熱藥 | 藥本 | 고본 | Angelica tenuissima Nakai |\n| 發散風熱藥 | 蔓荆子 | 순비기나무 | Vitex rotundifolia Inne filo |\n| 發散風熱藥 | 蒼耳子 | 죽고마리 | Xanthium chinensis |\n| 發散風熱藥 | 牛方子 | 악실 | Arctium lappa linne |\n| 發散風熱藥 | 獨活 | 독활 | Aralia continentalis Kitagawa |\n| 發散風熱藥 | 獨活 | 어수리 | Haraceum moellendorffii Hance |\n| 發散風熱藥 | 稀萜 | 진득찰 | Siegesbeckia glabrescens Makino |\n| 發散風濕藥 | 天麻 | 천마 | Gastrodia elata Blume |\n| 發散風濕藥 | 防風 | 갯기름나물 | Peucedanum japonicum Thunberg |\n| 發散風濕藥 | 威靈仙 | 으아리 | Clematis mandshurica Maximowicz |\n| 發散風濕藥 | 威靈仙 | 큰으아리 | Clematis mamdshurica Maximowicz var, koreana Nakai |\n| 發散風濕藥 | 威靈仙 | 위령선 | Clematis florida Thunberg |\n| 發散風濕藥 | 川椒 | 왕초피나무 | Zanthoxylum coreanum Nakai |\n| 發散風濕藥 | 川椒 | 분지나무 | Fagara mandshurica(Beunett ex Dawekk) Honda |\n| 發散風濕藥 | 川椒 | 민머귀나무 | Fagara ailanthoides Engler var, inermis Nakai |\n| 發散風濕藥 | 海桐皮 | 엄나무 | Kalopanax Pictum(Thunb) Nakai var, typicum Nakai |\n| 發散風濕藥 | 山川膏 | 기롭나물 | Peucedanum terebinthaceum Fisher ex Reichenbach |\n| 發散風濕藥 | 五加皮 | 섬오가피나무 | Acanthopanax koreanum Nakai |\n| 發散風濕藥 | 鳧蚣 | 지네 | Scolopendra Subspinpes mutilans Koch |\n| 發散風濕藥 | 丁公藤 | 마가목 | Sorbus commixta Hedlund |\n| 發散寒濕藥 | 茴香 | 회향 | Foeniculum vulgare Gaertner |\n| 發散寒濕藥 | 蛇床子 | 사상자 | Torilis japonica(Houttuyn) DC, |\n| 發散寒濕藥 | 蛇床子 | 개사상자 | Caucalis scabra (DC) Makino |\n| 發散寒濕藥 | 秦充 | 오독도기 | Lycoctonum pseudolaeve Nakai var, erectum Nakai |\n| 發散寒濕藥 | 秦充 | 힌진범 | Lycoctonum longicassidatum Nakai |\n| 發散寒濕藥 | 香需 | 향유 | Elscholtzia patrini (Lepeckin) Gurcke |\n| 發散寒濕藥 | 香需 | 꽃향유 | Elschltzia splendens Nakai ex F, Maekawa |\n| 發散寒濕藥 | 決明子 | 결명자 | Cassia tora Linne |\n| 發散寒濕藥 | 蒺萍 | 개구리밥 | Spirodela polyrhiza (Linne) Sehleiden |\n| 通利淋渴藥 | 石葺 | 세팔석위 | Pyrrhosia lingua (Thurberg) Farwell |\n| 通利淋渴藥 | 星麥 | 패랭이꽃 | Dianthus sinensis Linne |\n| 通利淋渴藥 | 星麥 | 술패랭이꽃 | Dianthus superbus Linne var, longicalycina Maximowicz |\n| 通利淋渴藥 | 鴨跖草 | 타의장풀 | Commeline communis Linne |\n| 通利淋渴藥 | 石松 | 석송자 | Lycopodium clavatum Linne |\n| 通利淋渴藥 | 海金砂 | 실고사리 | Lygodium-japonicum (Thunbe-rgg) Swartz |\n| 通利淋渴藥 | 嵩蓄 | 마덕풀 | Polygonum aviculare Linne var, buxifolum Ledebour |\n| 通利淋渴藥 | 虎杖根 | 호장근 | Reynoutria sachalinensis (Fr. Schmidt) Nakai |\n| 通利淋渴藥 | 木通 | 으름덩굴 | Akebia quinata (Thuberg) Decaisne |\n\n\n- 7 -\n\n**3-556**\n\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 淡滲水濕藥 | 苧麻 | 모시풀 | Boehmeria frutescens Thunberg |\n| 淡滲水濕藥 | 燈心草 | 골풀 | Juncus decipiens Nakai |\n| 淡滲水濕藥 | 土茯苓 | 명감나두 | Smilax china Linne |\n| 淡滲水濕藥 | 竹葉 | 조릿대 | Lophatherum eratum Zolinger Moritzi |\n| 淡滲水濕藥 | 問荆 | 쇠뜨기 | Equisetum arvense Linnevar, boreala Rup. |\n| 淡滲水濕藥 | 車前·子 | 질경이 | Plantago asiatica Decaisne |\n| 淡滲水濕藥 |  | 개질경이 | Plantago kamtschatica Chamisso ex Link |\n| 涌吐痰涎藥 | 蘆藜 | 여로 | Veratum albun L. var grandiflorum Maxim-owicz |\n| 涌吐痰涎藥 |  | 파란여로 | Veratrum maximowiczii Baker |\n| 涌吐痰涎藥 |  | 박새 | Veratrum grandiflora |\n| 涌吐痰涎藥 | 常山 | 조팝나무 | Spiraea prumifolia sieb. et Zucc. |\n| 涌吐痰涎藥 | 甜瓜蒂 | 참외 | Cucumis melo L. var, Makuwa Makino |\n| 涌吐痰涎藥 | 草烏 | 초오 | Aconitum ciliare DC. |\n| 瀉下熱積藥 | 括撲仁 | 하늘다리 | Trichosanthes kirilowii Maximowicz |\n| 瀉下寒積藥 | 菟麻子 | 아주까리 | Ricinus communis Linne |\n| 瀉下寒積藥 | 防己 | 맹덩이덩굴 | Cocculus trilobus (Thunberg) DC |\n| 瀉下水飲藥 | 大戟 | 암대극 | Galarhoeus pekinensis (Ruprecht) Hara |\n| 瀉下水飲藥 | 丁力子 | 꽃다지 | Draba nemorosa L. var, hebecarpa Ledebour |\n| 瀉下水飲藥 | 甘遂 | 개감수 | Galarhoeus sieboldiana (Morren et Decai-sne) Hara |\n| 瀉下水飲藥 | 商陸 | 자리공 | Phytolacca esculenta Van Houttuyn |\n| 宣肺潤氣藥 | 萵尾 | 브싯대 | Abutilon avicennae Gaertner |\n| 宣肺潤氣藥 |  | 잔개 | Adenophora triphylla A. DC. var, tetraphylla Makino |\n| 宣肺潤氣藥 |  | 층층간대 | Adenophora radiatifolia Nakai |\n| 宣肺潤氣藥 |  | 털잔대 | Adenophora radiatifolia Nakai forma hirsuta Naka |\n| 宣肺潤氣藥 |  | 가는층층잔대 | Adenophora radiatifolia Nakai |\n| 宣肺潤氣藥 | 百合 | 백합(나리) | Lilium lancifolium Thumberg |\n| 宣肺潤氣藥 | 桔梗 | 도라지 | Platycodon glaucum (Thunberg) Nakai |\n| 宣肺潤氣藥 | 蘇子 | 소엽(차즈기) | Perilla sikokiana Nakai |\n| 宣肺潤氣藥 | 枇杷葉 | 비파나무 | Eriobotrya japonica Lirdley |\n| 通氣行滯藥 | 山查肉 | 아가위 | Crataegus pinnatifida-Bunge var, typica CK. Scheider |\n| 通氣行滯藥 | 香附子 | 향부자 | Cyperus rotundus Linne |\n| 通氣行滯藥 | 青皮,陳皮 | 굴나두 | Citrus nobilis Marino |\n| 通氣行滯藥 |  | 감굴나무 | Citrus aurantium Linne |\n| 通氣行滯藥 | 枳實 | 탱자나무 | Poncirus trifoliata (Linne) Rofinesque |\n| 行氣通竅藥 | 苣蒲 | 창프 | Acorus asiaticus Nakai |\n| 活血通絡藥 | 續斷 | 속단 | Phlomis umbrosa Turzaninow |\n| 活血通絡藥 | 接骨木 | 딱총나무 | Sambucus williamsii Hance var, coreana Nakai ex Kawamoto |\n| 活血通絡藥 | 蒲黃 | 부들 | Typha Orientalis Presl |\n| 活血通絡藥 | 牛膝 | 우슬(쇠두륜) | Achyranthes japonica (Miquel) Narai |\n| 活血通絡藥 | 合歡皮 | 자귀나무 | Albizzia julibrissin Durazzini |\n| 活血通絡藥 | 桑寄生 | 거우사리 | Viscum coloratum (Komarou) Nakai var, lutescens Miyabe & Kudo |\n\n\n**- 8 -**\n\n**3-557**\n\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 십싸리 | Lycopus coreanus Leueille |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 곡두선미 | Rubia akane Nakai |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 큰곡두선미 | Rubia chinensis Regel et Maack |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 마타리 | Patrinia scabiosaefolia Flscher ex Link |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 익모초개복승아나무 | Leonurus sibiricus Linne |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 지치 | Prunus persica (Linne) Botsch |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 장구채 | Lithospermum erythrorhizon Siebold et Zuccarini |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 갯장구채 | Melandrium firmum (Siebold & Zuccarini) Rohrbach |\n| 温運中氣藥 | 淳朴 | 후박나무 | Melandrium oldhamianum Rohrbach var, roseum Nakai |\n| 温運中氣藥 | 淳朴 | 후박나무 | Machilus rimosa Blume var, Thumbergii (Siebold & Zuccarini) Nakai |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 후추 | Piper kalsura (Choissy) Ohwi |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 약속 | Artemisia asiatica Nakai |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 애기현호색 | Corydalis fumariefolia Maximowicz |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 풀풀 | Brunella asiatica Nakai |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 쥐손이풀 | Geranium sibrocum Linne |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 이질풀 | Geranium Thunbergii Siebold & Zuccarini var, roseum Nakai |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 치자나무 | Gardenia jasminoides Ellis |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 봉나무 | Morus alba Linne |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 산봉나무 | Morus bombycis Koidzumi |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 전복 | Haliotis gigantea Gmelin |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 용담 | Gentiana scabra Bunge var, Buergeri(Miquel)Maximowicz |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 도둑놈의지광이 | Sophora angustifolia Siebold et Zuccarini |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 애기동풀 | Chelidonium sinense DC. |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 사천속 | Artemisia capillaris Thunberg |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 더위지기 | Atemisia messer-schmidtiana Besser var, viridis Nakai. |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 면마 | Dryopteris crassirhizoma Nakai |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 황경피나무 | Phellodendron amurense Ruprecht |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 인동딩굴 | Lonicera japonica Thunberg, repens (iebold) Rechder |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 민둔레 | Taraxacum platycarpum Dahlsted |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 힌민들레 | Taraxacum coreanum Nakai |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 산자고 | Cremasta appendiculata Mak. |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 제비속 | Artemisia japonica Thunberg |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 영경퀴 | Cirsium maackii Maximowicz var, koraiense Nakai |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 바늘엉킹퀴 | Cirsium rimoseros Nakai |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 백미 | Cynanchum atratum Bunge |\n| 溫和寒痰藥 | 天南星 | 천남성 | Arisaema amurense Maximo-wicz var, serratum Nakai |\n| 溫和寒痰藥 | 天南星 | 자주천남성 | Arisaema peninsulae N. var, atropurpureum Nakai. |\n| 清化痰積藥 | 半夏 | 반하 | Pinellia ternata (Thunberg) Thnore ex Breitenbach |\n| 清化痰積藥 | 薑薑菜 | 제비꽃 | Viola mandshurica Becker var, ciliata Nakai |\n| 清化痰積藥 | 薑薑菜 | 콩제비꽃 | Viola verecunda A. Gray |\n| 清化痰積藥 | 薑薑菜 | 남산제비꽃 | Viola chaerophylloides Becker |\n\n\n**— 9 —**\n\n3-558\n\n| 藥類 | 藥名 | 國名 | 種名 |\n| --- | --- | --- | --- |\n|  |  | 낙시제비꽃 | Viola grypoceras A. Gray |\n|  |  | 고잘제비꽃 | Viola pachyrhiza Frnachet |\n| 清化痰熱藥 | 射干 | 범부체 | Belamcanda chinensis Lemann |\n| 消殺殺虫藥 | 樞子 | 비자·나무 | Torreya nucifera Sibold & Zuccarini |\n|  |  | 개비자나무 | Cephalotaxus koreana Nakai |\n| 燥濕殺虫藥 | 著萼 | 톱플 | Achillea mongolica Fischer & Sprengel |\n\n\n本島의 漢藥資源을 藥類別로 分類한 結果 아래 의 도표와 같다.\n\n| No | 藥類 | 藥種 | 國名分類 |\n| --- | --- | --- | --- |\n| 1 | 補氣助陽藥 | 4 | 4 |\n| 2 | 補血養陰藥 | 13 | 21 |\n| 3 | 收飲血管藥 | 8 | 10 |\n| 4 | 收飲精氣藥 | 5 | 6 |\n| 5 | 發散風寒藥 | 6 | 9 |\n| 6 | 發散風熱藥 | 5 | 6 |\n| 7 | 發散風濕藥 | 9 | 13 |\n| 8 | 發散寒濕藥 | 6 | 9 |\n| 9 | 通利淋渴藥 | 9 | 10 |\n| 10 | 淡滲水濕藥 | 5 | 6 |\n| 11 | 涌吐痰凝藥 | 4 | 6 |\n| 12 | 瀉下熱積藥 | 1 | 1 |\n| 13 | 瀉下寒積藥 | 2 | 2 |\n| 14 | 瀉下水飲藥 | 4 | 4 |\n| 15 | 宣肺潤氣藥 | 5 | 9 |\n| 16 | 通氣行滯藥 | 4 | 5 |\n| 17 | 行氣通竅藥 | 1 | 1 |\n| 18 | 活血通絡藥 | 7 | 7 |\n| 19 | 破血瘀桔藥 | 6 | 5 |\n| 20 | 溫運中氣藥 | 2 | 2 |\n| 21 | 溫和血分藥 | 2 | 2 |\n| 22 | 清熱降火藥 | 5 | 7 |\n| 23 | 清熱燥濕藥 | 6 | 6 |\n| 24 | 清熱解毒藥 | 3 | 4 |\n| 25 | 清熱凉血藥 | 3 | 4 |\n| 26 | 溫和痰藥 | 2 | 3 |\n| 27 | 清化痰積藥 | 1 | 5 |\n| 28 | 清化痰熱藥 | 1 | 1 |\n| 29 | 消積殺虫藥 | 1 | 2 |\n| 30 | 燥濕殺虫藥 | 1 | 1 |\n\n\n胡安邦分類法에 의거하여 三十藥類로 分類하였으며 本島의 所產藥材의 總數는 三十一種, 國名 分類에 의한 種數는 一八六種을 기재하여 발표한 다.\n\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 어두운 배경 위에 밝은 색의 거친 질감의 물체가 중앙에 놓여 있다. 문서에서는 Fig. 1로 표기된 '厚 松'이라는 표기와 함께, 漢藥資源 분류 결과의 한 예시 사진이다.\n\n\n**Fig. 1. 厚 松**\n\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 나무 줄기와 잎이 보이는 숲 배경 위에 두 개의 긴 잎이 대각선으로 펼쳐져 있다. Fig. 2로 표기된 '貫 炭'의 현미경 사진으로, 문서에서 漢藥資源 분류 결과의 예시 사진이다.\n\n\nFig. 2. 貫 炭\n\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 현미경 사진으로, 밝은 색의 거친 표면과 어두운 배경의 조직 구조를 보여준다. Fig. 3으로 표기된 '細辛'의 중요 의료약물 사진이다.\n\n\n**Fig. 3. 細 辛 所產의 重要藥材**\n\n- 10 -\n\n3-559\n\n## 참고 문헌\n\n1. 中井猛之進:濟州島並莞島植物調查書,1914.\n\n2. 李德鳳:濟州島の 植物相,1957.\n\n3. 都象學:濟州島の 藥用植物調查報告,1960.\n\n4. 李愚喆등:濟州島の 藥品資源植物,1965.\n\n5. 文化公報部:漢擎山 및 紅島,1968.\n\n# 研究論文募集公告\n\n第1次 國際東洋醫學 學術大會에서 發表할 國內學者의 研究論文을 다음과 같이 接受하오니 優秀한 論文을 많이 提出해주시기 바랍니다.\n\n|  |  |\n| --- | --- |\n| ▲ 開催日字 | 1976年 10月 28日~10月 30日(3日間) |\n| ▲ 開催場所 | 서울 앰배서더 호텔 |\n| ▲ 參加資格 | 漢醫師 醫師 및 東洋醫學에 關心이 있는 醫學者 教授 研究家 |\n| ▲ 提出磨勘 | 1976年 9月 30日 |\n| ▲ 論文主題 | 「韓國의 漢醫學」 題目은 東洋醫學에 대한 學術 및 臨床에 關한 論文 <br>(鍼灸學포함) |\n| ▲ 壇上發表 | 大會場에서 口頭로 發表(國・日・英・佛語로 同時通譯됨) |\n| ▲ 誌上發表 | 論文抄錄을 論文集에 收錄함 |\n| ▲ 發表時間 | 1人 1篇 10分間發表하며 스라이드는 35mm(2.5×2.5cm)를 使用하고 發表時間 10分과 同一함 |\n| ▲ 論文集收錄 | 論文集에 收錄하기 위하여 2千 5百字以內의 論文抄錄과 5百單語以內의英文抄錄을 첨부하여야 하며 20×26cm의 用紙을 使用할것 |\n| ▲ 論文送付處 | 서울特別市 中區 乙支路 4街 315(茂光빌딩 413號) <br>第1次 國際東洋醫學學術大會 執行委員會 事務局 貴中 또는 서울中央郵遞局私書函 3987號 |\n\n\n1976年 8月 日\n\n第1次 國際東洋醫學學術大會 執行委員會\n\n委員長 吳 昇 焕\n\n- 11 -",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 3-553\n[HEADER] 大韓漢醫學會誌\n[HEADER] Kor.J. Oriental Medicine\n[HEADER] 第13卷 第1號 通卷45號76.8\n濟州島의 漢藥資源\n이 상 인 · 안 덕 균*\n로 하여 서귀포에 이르는 코스를 택하였고 후에 해안대식물을 관찰하였다.\nI. 諸 論\n1974년 7월 17일부터 27일까지 10일동안은 관음사, 탐라계곡, 개미목, 정상에서 남서쪽으로 관통하고 있는 영실과 입승정을 지나 중문에 이르는 코스를 택하였으며 중문에서 해안대를 일주하면서 세밀한 조사를 시행하였다.\n제주도는 우리나라 最南端에 위치한 섬으로서 해안 지방에서는 난대성 식물과 해안대 식물이 자생하고 있고 해발이 높아 집에 따라 온대와 한대식물이 고루 분포되어 있어서 식물생태학적으로도 대단히 귀중한 지역이다.\n![image](/image/placeholder)\n- Figure Type: map\n- 제주도 해안 지역을 그린 흑백 선화 지도로, 문서의 채집 경로(채집로)를 나타낸다. 실선과 점선으로 경로를 그렸고, 관음사·천림사·탐라계곡·개미목·응진각·영실·입승정·세길포 등 지명과 1193·1300·1332·1930·800·700 등 숫자가 표기되어 있다. 하단 점선은 전리선의 채집코스를 표시하며, 좌측에는 수직으로 배치된 텍스트가 보인다.\n- 관음사\n천림사\n1193\n1300\n탐라계곡\n개미목\n응진각\n1332\n1930\n영실\n입승정\n세길포\n전리선의 채집코스\n서귀포\n800\n700\n논도의 식물은 처음 유럽의 채집가들에 의하여 연구되기 시작하였으나 1914년 Nakai에 의해 「제주도 및 완도식물조사 보고서」가 발표되었고 1957년 이덕봉씨의 「제국도의 식물상」에는 본도의 식물총 수가 1482 종으로 나타났으며 1960년 도상학, 1965년 이우 철등에 의하여 약용식물조사가 있었으나 아직까지 한약제에 관한 보고서가 없어 본 조사연구에 착수하여 보고코져 한다.\nII. 調査及 方法\n본 조사는 1973년 5월 7~12일까지 6일동안 제주시에서 관음사를 거쳐 탐라계곡과 개미목, 응진각을 통과하여 정상의 분화구 백록담을 중심으로\n채 집 로\nIII. 結果 및 考察\n| 藥類 | 藥名 | 國 | 各 | 學 | 名 |\n| --- | --- | --- | --- | --- | --- |\n| 補氣助陽藥 | 黃 | 底 | 황 | Astragalus membranaceus Bunge |  |\n| 補氣助陽藥 | 黃 | 底 | 제주황기 | Astragalus membranaceus Bunge var, alpinus Nakai |  |\n| 補氣助陽藥 | 大 | 聚 | 대추나무 | Zizyphus jujuba Miller var, intermis(Bunge) Rehd |  |\n| 補氣助陽藥 | 胡 | 桃 | 호도나무 | Juglans sinensis Dode |  |\n| 補氣助陽藥 | 荻 | 神 | 복령 | Poria cocos Wolff(Pachyma Hoelen Rumphius) |  |\n| 補血養陰藥 | 枸杞子 | 구기자나무 | Lycium chinense Miller |  |  |\n* 경희대학교 의과대학 한의학과 본초학교실\n[FOOTER] - 5 -\n\n=== page 2 ===\n[HEADER] 3-554\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 收飲血管藥 | 麥門冬 | 맥문동 | Liriope graminifolia Baker |\n| 收飲血管藥 | 沙蔘 | 더덕 | Codonopsis lanceolata(Siebold & Zuccarini) Bentham et Hooker |\n| 收飲血管藥 | 山藥 | 마 | Diescorea batatas Decaisne |\n| 收飲血管藥 |  | 참마 | Diescorea japonica Thunberg |\n| 收飲血管藥 |  | 국파다 | Dioscorea quinqueloba Thunberg |\n| 收飲血管藥 | 芍藥 | 함박꽃 | Paeonia japonica Miyabe et Tareda var, pilosa Nakai |\n| 收飲血管藥 | 菟絲子 | 실새삼 | Cuscuta chinensis Lamarck |\n| 收飲血管藥 | 海蓼 | 해삼 | Sticopus Japonicus seleoka |\n| 收飲血管藥 | 覆盆子 | 나무팔기 | Rubus coreanus Miquel |\n| 收飲血管藥 |  | 복분자말기 | Rubus corcaneum Miquel |\n| 收飲血管藥 |  | 덤블말기 | Rubus oldhami Miquel |\n| 收飲血管藥 | 黃精 | 왕송대 | Smilacina japonica A. Gray var. mandshurica Maximowicz |\n| 收飲血管藥 |  | 송대 | Smilacina japonica A. Gray |\n| 收飲血管藥 | 萎萹 | 둥굴레 | Polygonatum involucratum Maximowicz |\n| 收飲血管藥 |  | 왕둥굴레 | Polygonatum robustum Nakai |\n| 收飲血管藥 |  | 에기나티 | Disprum smilacinum A. Gray |\n| 收飲血管藥 |  | 큰에기나티 | Disporum viridescens(Maxi-mowicz) Nakai |\n| 收飲血管藥 | 何首烏 | 은조룡 | Polygonum multiflorum Thunberg |\n| 收飲血管藥 | 赤河首烏 | 니도하수오 | Marsdenia tomentose Morren et Decaisne |\n| 收飲血管藥 | 石斛 | 석국 | Dendrobium monile Thunberg |\n| 收飲血管藥 | 萎陵菜 | 박지꽃 | Potentilla chinensis Seringe |\n| 收飲血管藥 | 龍芽草 | 질신나꽃 | Agrimonia pilosa Ledebour var. japonica Nakai |\n| 收飲血管藥 | 白頭翁 | 할미꽃 | Pursatilla Koreana(Yabe) Nakai |\n| 收飲血管藥 |  | 일본할미꽃 | Pursatilla cernua(Thunberg) Berchtold & presl |\n| 收飲血管藥 | 地愉 | 오이풀 | Sanguisorba officinalis Linne |\n| 收飲血管藥 |  | 가는오이풀 | Sanguisorba tenuifolia Pischer ex Link var, alba Trautue-ttor et Meyer |\n| 收飲血管藥 | 樗銀百皮 | 가중나무 | Allantinus altissima Swingel |\n| 收飲血管藥 | 石榴 | 석류 | Punica granatum L. |\n| 收飲血管藥 | 側栢葉 | 측백나무 | Biotae orientalis(L) Endlicher var, ne-palensis Endlicher |\n| 收飲血管藥 | 烏梅 | 매화나무 | Prunus mume siebold et Zuccarini |\n| 收飲精氣藥 | 枯草 | 쥐오줌풀 | Valeriana dagoletiana Nakai |\n| 收飲精氣藥 |  | 줌쥐오줌풀 | Valeriana coreana Briquet |\n| 收飲精氣藥 | 木瓜 | 모과나무 | Chaenomeles sinensis Koehne |\n| 收飲精氣藥 | 五倍子 | 붉나무 | Rhus Japonica Linne |\n| 收飲精氣藥 | 甘富利 | 참프리 |  |\n| 收飲精氣藥 | 五味子 | 오미자 | Maximowiczia chinensis!(Turczaninow) Ruprecht var, typica Nakai |\n| 收飲精氣藥 | 牡蠣 | 굴 | Ostreae testa |\n| 收飲精氣藥 | 鈴蘭 | 은방울꽃 | Convallaria keiskei Miquel |\n| 發散風寒鷹 | 升麻 | 승마 | Cimicifuga heracleifolia Komarov |\n| 發散風寒鷹 |  | 흑대승마 | Cimicifuga simplex wormsr var, typica Nakai |\n| 發散風寒鷹 |  | 한라개승마 | Cimicifuga biternata Miquel |\n| 發散風寒鷹 | 細辛 | 쪽도리풀 | Asiasarum sieboldi |\n[FOOTER] - 6 -\n\n=== page 3 ===\n[HEADER] 3-555\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 發散風熱藥 | 柴胡 | 시호 | Bupleurum falcatum linne |\n| 發散風熱藥 | 柴胡 | 개시호 | Bupleurum longe-radiatum Turczaninow |\n| 發散風熱藥 | 赤升麻 | 노무오줌 | Astilbe chinensis Maximowicz ex Franchet et sauatier var, typica-Franchet |\n| 發散風熱藥 | 葛根 | 침 | Pueraria thunbergiana bentham |\n| 發散風熱藥 | 藥本 | 고본 | Angelica tenuissima Nakai |\n| 發散風熱藥 | 蔓荆子 | 순비기나무 | Vitex rotundifolia Inne filo |\n| 發散風熱藥 | 蒼耳子 | 죽고마리 | Xanthium chinensis |\n| 發散風熱藥 | 牛方子 | 악실 | Arctium lappa linne |\n| 發散風熱藥 | 獨活 | 독활 | Aralia continentalis Kitagawa |\n| 發散風熱藥 | 獨活 | 어수리 | Haraceum moellendorffii Hance |\n| 發散風熱藥 | 稀萜 | 진득찰 | Siegesbeckia glabrescens Makino |\n| 發散風濕藥 | 天麻 | 천마 | Gastrodia elata Blume |\n| 發散風濕藥 | 防風 | 갯기름나물 | Peucedanum japonicum Thunberg |\n| 發散風濕藥 | 威靈仙 | 으아리 | Clematis mandshurica Maximowicz |\n| 發散風濕藥 | 威靈仙 | 큰으아리 | Clematis mamdshurica Maximowicz var, koreana Nakai |\n| 發散風濕藥 | 威靈仙 | 위령선 | Clematis florida Thunberg |\n| 發散風濕藥 | 川椒 | 왕초피나무 | Zanthoxylum coreanum Nakai |\n| 發散風濕藥 | 川椒 | 분지나무 | Fagara mandshurica(Beunett ex Dawekk) Honda |\n| 發散風濕藥 | 川椒 | 민머귀나무 | Fagara ailanthoides Engler var, inermis Nakai |\n| 發散風濕藥 | 海桐皮 | 엄나무 | Kalopanax Pictum(Thunb) Nakai var, typicum Nakai |\n| 發散風濕藥 | 山川膏 | 기롭나물 | Peucedanum terebinthaceum Fisher ex Reichenbach |\n| 發散風濕藥 | 五加皮 | 섬오가피나무 | Acanthopanax koreanum Nakai |\n| 發散風濕藥 | 鳧蚣 | 지네 | Scolopendra Subspinpes mutilans Koch |\n| 發散風濕藥 | 丁公藤 | 마가목 | Sorbus commixta Hedlund |\n| 發散寒濕藥 | 茴香 | 회향 | Foeniculum vulgare Gaertner |\n| 發散寒濕藥 | 蛇床子 | 사상자 | Torilis japonica(Houttuyn) DC, |\n| 發散寒濕藥 | 蛇床子 | 개사상자 | Caucalis scabra (DC) Makino |\n| 發散寒濕藥 | 秦充 | 오독도기 | Lycoctonum pseudolaeve Nakai var, erectum Nakai |\n| 發散寒濕藥 | 秦充 | 힌진범 | Lycoctonum longicassidatum Nakai |\n| 發散寒濕藥 | 香需 | 향유 | Elscholtzia patrini (Lepeckin) Gurcke |\n| 發散寒濕藥 | 香需 | 꽃향유 | Elschltzia splendens Nakai ex F, Maekawa |\n| 發散寒濕藥 | 決明子 | 결명자 | Cassia tora Linne |\n| 發散寒濕藥 | 蒺萍 | 개구리밥 | Spirodela polyrhiza (Linne) Sehleiden |\n| 通利淋渴藥 | 石葺 | 세팔석위 | Pyrrhosia lingua (Thurberg) Farwell |\n| 通利淋渴藥 | 星麥 | 패랭이꽃 | Dianthus sinensis Linne |\n| 通利淋渴藥 | 星麥 | 술패랭이꽃 | Dianthus superbus Linne var, longicalycina Maximowicz |\n| 通利淋渴藥 | 鴨跖草 | 타의장풀 | Commeline communis Linne |\n| 通利淋渴藥 | 石松 | 석송자 | Lycopodium clavatum Linne |\n| 通利淋渴藥 | 海金砂 | 실고사리 | Lygodium-japonicum (Thunbe-rgg) Swartz |\n| 通利淋渴藥 | 嵩蓄 | 마덕풀 | Polygonum aviculare Linne var, buxifolum Ledebour |\n| 通利淋渴藥 | 虎杖根 | 호장근 | Reynoutria sachalinensis (Fr. Schmidt) Nakai |\n| 通利淋渴藥 | 木通 | 으름덩굴 | Akebia quinata (Thuberg) Decaisne |\n[FOOTER] - 7 -\n\n=== page 4 ===\n[HEADER] 3-556\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 淡滲水濕藥 | 苧麻 | 모시풀 | Boehmeria frutescens Thunberg |\n| 淡滲水濕藥 | 燈心草 | 골풀 | Juncus decipiens Nakai |\n| 淡滲水濕藥 | 土茯苓 | 명감나두 | Smilax china Linne |\n| 淡滲水濕藥 | 竹葉 | 조릿대 | Lophatherum eratum Zolinger Moritzi |\n| 淡滲水濕藥 | 問荆 | 쇠뜨기 | Equisetum arvense Linnevar, boreala Rup. |\n| 淡滲水濕藥 | 車前·子 | 질경이 | Plantago asiatica Decaisne |\n| 淡滲水濕藥 |  | 개질경이 | Plantago kamtschatica Chamisso ex Link |\n| 涌吐痰涎藥 | 蘆藜 | 여로 | Veratum albun L. var grandiflorum Maxim-owicz |\n| 涌吐痰涎藥 |  | 파란여로 | Veratrum maximowiczii Baker |\n| 涌吐痰涎藥 |  | 박새 | Veratrum grandiflora |\n| 涌吐痰涎藥 | 常山 | 조팝나무 | Spiraea prumifolia sieb. et Zucc. |\n| 涌吐痰涎藥 | 甜瓜蒂 | 참외 | Cucumis melo L. var, Makuwa Makino |\n| 涌吐痰涎藥 | 草烏 | 초오 | Aconitum ciliare DC. |\n| 瀉下熱積藥 | 括撲仁 | 하늘다리 | Trichosanthes kirilowii Maximowicz |\n| 瀉下寒積藥 | 菟麻子 | 아주까리 | Ricinus communis Linne |\n| 瀉下寒積藥 | 防己 | 맹덩이덩굴 | Cocculus trilobus (Thunberg) DC |\n| 瀉下水飲藥 | 大戟 | 암대극 | Galarhoeus pekinensis (Ruprecht) Hara |\n| 瀉下水飲藥 | 丁力子 | 꽃다지 | Draba nemorosa L. var, hebecarpa Ledebour |\n| 瀉下水飲藥 | 甘遂 | 개감수 | Galarhoeus sieboldiana (Morren et Decai-sne) Hara |\n| 瀉下水飲藥 | 商陸 | 자리공 | Phytolacca esculenta Van Houttuyn |\n| 宣肺潤氣藥 | 萵尾 | 브싯대 | Abutilon avicennae Gaertner |\n| 宣肺潤氣藥 |  | 잔개 | Adenophora triphylla A. DC. var, tetraphylla Makino |\n| 宣肺潤氣藥 |  | 층층간대 | Adenophora radiatifolia Nakai |\n| 宣肺潤氣藥 |  | 털잔대 | Adenophora radiatifolia Nakai forma hirsuta Naka |\n| 宣肺潤氣藥 |  | 가는층층잔대 | Adenophora radiatifolia Nakai |\n| 宣肺潤氣藥 | 百合 | 백합(나리) | Lilium lancifolium Thumberg |\n| 宣肺潤氣藥 | 桔梗 | 도라지 | Platycodon glaucum (Thunberg) Nakai |\n| 宣肺潤氣藥 | 蘇子 | 소엽(차즈기) | Perilla sikokiana Nakai |\n| 宣肺潤氣藥 | 枇杷葉 | 비파나무 | Eriobotrya japonica Lirdley |\n| 通氣行滯藥 | 山查肉 | 아가위 | Crataegus pinnatifida-Bunge var, typica CK. Scheider |\n| 通氣行滯藥 | 香附子 | 향부자 | Cyperus rotundus Linne |\n| 通氣行滯藥 | 青皮,陳皮 | 굴나두 | Citrus nobilis Marino |\n| 通氣行滯藥 |  | 감굴나무 | Citrus aurantium Linne |\n| 通氣行滯藥 | 枳實 | 탱자나무 | Poncirus trifoliata (Linne) Rofinesque |\n| 行氣通竅藥 | 苣蒲 | 창프 | Acorus asiaticus Nakai |\n| 活血通絡藥 | 續斷 | 속단 | Phlomis umbrosa Turzaninow |\n| 活血通絡藥 | 接骨木 | 딱총나무 | Sambucus williamsii Hance var, coreana Nakai ex Kawamoto |\n| 活血通絡藥 | 蒲黃 | 부들 | Typha Orientalis Presl |\n| 活血通絡藥 | 牛膝 | 우슬(쇠두륜) | Achyranthes japonica (Miquel) Narai |\n| 活血通絡藥 | 合歡皮 | 자귀나무 | Albizzia julibrissin Durazzini |\n| 活血通絡藥 | 桑寄生 | 거우사리 | Viscum coloratum (Komarou) Nakai var, lutescens Miyabe & Kudo |\n[FOOTER] - 8 -\n\n=== page 5 ===\n[HEADER] 3-557\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 십싸리 | Lycopus coreanus Leueille |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 곡두선미 | Rubia akane Nakai |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 큰곡두선미 | Rubia chinensis Regel et Maack |\n| 破血祛瘀藥 | 澤蘭茜草敗醬、 | 마타리 | Patrinia scabiosaefolia Flscher ex Link |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 익모초개복승아나무 | Leonurus sibiricus Linne |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 지치 | Prunus persica (Linne) Botsch |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 장구채 | Lithospermum erythrorhizon Siebold et Zuccarini |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 갯장구채 | Melandrium firmum (Siebold & Zuccarini) Rohrbach |\n| 温運中氣藥 | 淳朴 | 후박나무 | Melandrium oldhamianum Rohrbach var, roseum Nakai |\n| 温運中氣藥 | 淳朴 | 후박나무 | Machilus rimosa Blume var, Thumbergii (Siebold & Zuccarini) Nakai |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 후추 | Piper kalsura (Choissy) Ohwi |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 약속 | Artemisia asiatica Nakai |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 애기현호색 | Corydalis fumariefolia Maximowicz |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 풀풀 | Brunella asiatica Nakai |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 쥐손이풀 | Geranium sibrocum Linne |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 이질풀 | Geranium Thunbergii Siebold & Zuccarini var, roseum Nakai |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 치자나무 | Gardenia jasminoides Ellis |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 봉나무 | Morus alba Linne |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 산봉나무 | Morus bombycis Koidzumi |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 전복 | Haliotis gigantea Gmelin |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 용담 | Gentiana scabra Bunge var, Buergeri(Miquel)Maximowicz |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 도둑놈의지광이 | Sophora angustifolia Siebold et Zuccarini |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 애기동풀 | Chelidonium sinense DC. |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 사천속 | Artemisia capillaris Thunberg |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 더위지기 | Atemisia messer-schmidtiana Besser var, viridis Nakai. |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 면마 | Dryopteris crassirhizoma Nakai |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 황경피나무 | Phellodendron amurense Ruprecht |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 인동딩굴 | Lonicera japonica Thunberg, repens (iebold) Rechder |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 민둔레 | Taraxacum platycarpum Dahlsted |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 힌민들레 | Taraxacum coreanum Nakai |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 산자고 | Cremasta appendiculata Mak. |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 제비속 | Artemisia japonica Thunberg |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 영경퀴 | Cirsium maackii Maximowicz var, koraiense Nakai |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 바늘엉킹퀴 | Cirsium rimoseros Nakai |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 백미 | Cynanchum atratum Bunge |\n| 溫和寒痰藥 | 天南星 | 천남성 | Arisaema amurense Maximo-wicz var, serratum Nakai |\n| 溫和寒痰藥 | 天南星 | 자주천남성 | Arisaema peninsulae N. var, atropurpureum Nakai. |\n| 清化痰積藥 | 半夏 | 반하 | Pinellia ternata (Thunberg) Thnore ex Breitenbach |\n| 清化痰積藥 | 薑薑菜 | 제비꽃 | Viola mandshurica Becker var, ciliata Nakai |\n| 清化痰積藥 | 薑薑菜 | 콩제비꽃 | Viola verecunda A. Gray |\n| 清化痰積藥 | 薑薑菜 | 남산제비꽃 | Viola chaerophylloides Becker |\n[FOOTER] — 9 —\n\n=== page 6 ===\n[HEADER] 3-558\n| 藥類 | 藥名 | 國名 | 種名 |\n| --- | --- | --- | --- |\n|  |  | 낙시제비꽃 | Viola grypoceras A. Gray |\n|  |  | 고잘제비꽃 | Viola pachyrhiza Frnachet |\n| 清化痰熱藥 | 射干 | 범부체 | Belamcanda chinensis Lemann |\n| 消殺殺虫藥 | 樞子 | 비자·나무 | Torreya nucifera Sibold & Zuccarini |\n|  |  | 개비자나무 | Cephalotaxus koreana Nakai |\n| 燥濕殺虫藥 | 著萼 | 톱플 | Achillea mongolica Fischer & Sprengel |\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 어두운 배경 위에 밝은 색의 거친 질감의 물체가 중앙에 놓여 있다. 문서에서는 Fig. 1로 표기된 '厚 松'이라는 표기와 함께, 漢藥資源 분류 결과의 한 예시 사진이다.\n本島의 漢藥資源을 藥類別로 分類한 結果 아래 의 도표와 같다.\n| No | 藥類 | 藥種 | 國名分類 |\n| --- | --- | --- | --- |\n| 1 | 補氣助陽藥 | 4 | 4 |\n| 2 | 補血養陰藥 | 13 | 21 |\n| 3 | 收飲血管藥 | 8 | 10 |\n| 4 | 收飲精氣藥 | 5 | 6 |\n| 5 | 發散風寒藥 | 6 | 9 |\n| 6 | 發散風熱藥 | 5 | 6 |\n| 7 | 發散風濕藥 | 9 | 13 |\n| 8 | 發散寒濕藥 | 6 | 9 |\n| 9 | 通利淋渴藥 | 9 | 10 |\n| 10 | 淡滲水濕藥 | 5 | 6 |\n| 11 | 涌吐痰凝藥 | 4 | 6 |\n| 12 | 瀉下熱積藥 | 1 | 1 |\n| 13 | 瀉下寒積藥 | 2 | 2 |\n| 14 | 瀉下水飲藥 | 4 | 4 |\n| 15 | 宣肺潤氣藥 | 5 | 9 |\n| 16 | 通氣行滯藥 | 4 | 5 |\n| 17 | 行氣通竅藥 | 1 | 1 |\n| 18 | 活血通絡藥 | 7 | 7 |\n| 19 | 破血瘀桔藥 | 6 | 5 |\n| 20 | 溫運中氣藥 | 2 | 2 |\n| 21 | 溫和血分藥 | 2 | 2 |\n| 22 | 清熱降火藥 | 5 | 7 |\n| 23 | 清熱燥濕藥 | 6 | 6 |\n| 24 | 清熱解毒藥 | 3 | 4 |\n| 25 | 清熱凉血藥 | 3 | 4 |\n| 26 | 溫和痰藥 | 2 | 3 |\n| 27 | 清化痰積藥 | 1 | 5 |\n| 28 | 清化痰熱藥 | 1 | 1 |\n| 29 | 消積殺虫藥 | 1 | 2 |\n| 30 | 燥濕殺虫藥 | 1 | 1 |\nFig. 1. 厚 松\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 나무 줄기와 잎이 보이는 숲 배경 위에 두 개의 긴 잎이 대각선으로 펼쳐져 있다. Fig. 2로 표기된 '貫 炭'의 현미경 사진으로, 문서에서 漢藥資源 분류 결과의 예시 사진이다.\nFig. 2. 貫 炭\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 현미경 사진으로, 밝은 색의 거친 표면과 어두운 배경의 조직 구조를 보여준다. Fig. 3으로 표기된 '細辛'의 중요 의료약물 사진이다.\n胡安邦分類法에 의거하여 三十藥類로 分類하였으며 本島의 所產藥材의 總數는 三十一種, 國名 分類에 의한 種數는 一八六種을 기재하여 발표한 다.\nFig. 3. 細 辛 所產의 重要藥材\n[FOOTER] - 10 -\n\n=== page 7 ===\n[HEADER] 3-559\n참고 문헌\n1. 中井猛之進:濟州島並莞島植物調查書,1914.\n2. 李德鳳:濟州島の 植物相,1957.\n3. 都象學:濟州島の 藥用植物調查報告,1960.\n4. 李愚喆등:濟州島の 藥品資源植物,1965.\n5. 文化公報部:漢擎山 및 紅島,1968.\n研究論文募集公告\n第1次 國際東洋醫學 學術大會에서 發表할 國內學者의 研究論文을 다음과 같이 接受하오니 優秀한 論文을 많이 提出해주시기 바랍니다.\n|  |  |\n| --- | --- |\n| ▲ 開催日字 | 1976年 10月 28日~10月 30日(3日間) |\n| ▲ 開催場所 | 서울 앰배서더 호텔 |\n| ▲ 參加資格 | 漢醫師 醫師 및 東洋醫學에 關心이 있는 醫學者 教授 研究家 |\n| ▲ 提出磨勘 | 1976年 9月 30日 |\n| ▲ 論文主題 | 「韓國의 漢醫學」 題目은 東洋醫學에 대한 學術 및 臨床에 關한 論文 <br>(鍼灸學포함) |\n| ▲ 壇上發表 | 大會場에서 口頭로 發表(國・日・英・佛語로 同時通譯됨) |\n| ▲ 誌上發表 | 論文抄錄을 論文集에 收錄함 |\n| ▲ 發表時間 | 1人 1篇 10分間發表하며 스라이드는 35mm(2.5×2.5cm)를 使用하고 發表時間 10分과 同一함 |\n| ▲ 論文集收錄 | 論文集에 收錄하기 위하여 2千 5百字以內의 論文抄錄과 5百單語以內의英文抄錄을 첨부하여야 하며 20×26cm의 用紙을 使用할것 |\n| ▲ 論文送付處 | 서울特別市 中區 乙支路 4街 315(茂光빌딩 413號) <br>第1次 國際東洋醫學學術大會 執行委員會 事務局 貴中 또는 서울中央郵遞局私書函 3987號 |\n1976年 8月 日\n第1次 國際東洋醫學學術大會 執行委員會\n委員長 吳 昇 焕\n[FOOTER] - 11 -",
+  "restored_original": "濟州島의 漢藥資源\n이 상 인 · 안 덕 균*\n로 하여 서귀포에 이르는 코스를 택하였고 후에 해안대식물을 관찰하였다.\nI. 諸 論\n1974년 7월 17일부터 27일까지 10일동안은 관음사, 탐라계곡, 개미목, 정상에서 남서쪽으로 관통하고 있는 영실과 입승정을 지나 중문에 이르는 코스를 택하였으며 중문에서 해안대를 일주하면서 세밀한 조사를 시행하였다.\n제주도는 우리나라 最南端에 위치한 섬으로서 해안 지방에서는 난대성 식물과 해안대 식물이 자생하고 있고 해발이 높아 집에 따라 온대와 한대식물이 고루 분포되어 있어서 식물생태학적으로도 대단히 귀중한 지역이다.\n![image](/image/placeholder)\n- Figure Type: map\n- 제주도 해안 지역을 그린 흑백 선화 지도로, 문서의 채집 경로(채집로)를 나타낸다. 실선과 점선으로 경로를 그렸고, 관음사·천림사·탐라계곡·개미목·응진각·영실·입승정·세길포 등 지명과 1193·1300·1332·1930·800·700 등 숫자가 표기되어 있다. 하단 점선은 전리선의 채집코스를 표시하며, 좌측에는 수직으로 배치된 텍스트가 보인다.\n- 관음사\n천림사\n1193\n1300\n탐라계곡\n개미목\n응진각\n1332\n1930\n영실\n입승정\n세길포\n전리선의 채집코스\n서귀포\n800\n700\n논도의 식물은 처음 유럽의 채집가들에 의하여 연구되기 시작하였으나 1914년 Nakai에 의해 「제주도 및 완도식물조사 보고서」가 발표되었고 1957년 이덕봉씨의 「제국도의 식물상」에는 본도의 식물총 수가 1482 종으로 나타났으며 1960년 도상학, 1965년 이우 철등에 의하여 약용식물조사가 있었으나 아직까지 한약제에 관한 보고서가 없어 본 조사연구에 착수하여 보고코져 한다.\nII. 調査及 方法\n본 조사는 1973년 5월 7~12일까지 6일동안 제주시에서 관음사를 거쳐 탐라계곡과 개미목, 응진각을 통과하여 정상의 분화구 백록담을 중심으로\n채 집 로\nIII. 結果 및 考察\n| 藥類 | 藥名 | 國 | 各 | 學 | 名 |\n| --- | --- | --- | --- | --- | --- |\n| 補氣助陽藥 | 黃 | 底 | 황 | Astragalus membranaceus Bunge |  |\n| 補氣助陽藥 | 黃 | 底 | 제주황기 | Astragalus membranaceus Bunge var, alpinus Nakai |  |\n| 補氣助陽藥 | 大 | 聚 | 대추나무 | Zizyphus jujuba Miller var, intermis(Bunge) Rehd |  |\n| 補氣助陽藥 | 胡 | 桃 | 호도나무 | Juglans sinensis Dode |  |\n| 補氣助陽藥 | 荻 | 神 | 복령 | Poria cocos Wolff(Pachyma Hoelen Rumphius) |  |\n| 補血養陰藥 | 枸杞子 | 구기자나무 | Lycium chinense Miller |  |  \n* 경희대학교 의과대학 한의학과 본초학교실\n\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 收飲血管藥 | 麥門冬 | 맥문동 | Liriope graminifolia Baker |\n| 收飲血管藥 | 沙蔘 | 더덕 | Codonopsis lanceolata(Siebold & Zuccarini) Bentham et Hooker |\n| 收飲血管藥 | 山藥 | 마 | Dioscorea batatas Decaisne |\n| 收飲血管藥 |  | 참마 | Dioscorea japonica Thunberg |\n| 收飲血管藥 |  | 국파다 | Dioscorea quinqueloba Thunberg |\n| 收飲血管藥 | 芍藥 | 함박꽃 | Paeonia japonica Miyabe et Tareda var, pilosa Nakai |\n| 收飲血管藥 | 菟絲子 | 실새삼 | Cuscuta chinensis Lamarck |\n| 收飲血管藥 | 海蓼 | 해삼 | Sticopus Japonicus seleoka |\n| 收飲血管藥 | 覆盆子 | 나무팔기 | Rubus coreanus Miquel |\n| 收飲血管藥 |  | 복분자말기 | Rubus corcaneum Miquel |\n| 收飲血管藥 |  | 덤블말기 | Rubus oldhami Miquel |\n| 收飲血管藥 | 黃精 | 왕송대 | Smilacina japonica A. Gray var. mandshurica Maximowicz |\n| 收飲血管藥 |  | 송대 | Smilacina japonica A. Gray |\n| 收飲血管藥 | 萎萹 | 둥굴레 | Polygonatum involucratum Maximowicz |\n| 收飲血管藥 |  | 왕둥굴레 | Polygonatum robustum Nakai |\n| 收飲血管藥 |  | 에기나티 | Disprum smilacinum A. Gray |\n| 收飲血管藥 |  | 큰에기나티 | Disporum viridescens(Maxi-mowicz) Nakai |\n| 收飲血管藥 | 何首烏 | 은조룡 | Polygonum multiflorum Thunberg |\n| 收飲血管藥 | 赤河首烏 | 니도하수오 | Marsdenia tomentose Morren et Decaisne |\n| 收飲血管藥 | 石斛 | 석국 | Dendrobium monile Thunberg |\n| 收飲血管藥 | 萎陵菜 | 박지꽃 | Potentilla chinensis Seringe |\n| 收飲血管藥 | 龍芽草 | 질신나꽃 | Agrimonia pilosa Ledebour var. japonica Nakai |\n| 收飲血管藥 | 白頭翁 | 할미꽃 | Pursatilla Koreana(Yabe) Nakai |\n| 收飲血管藥 |  | 일본할미꽃 | Pursatilla cernua(Thunberg) Berchtold & presl |\n| 收飲血管藥 | 地愉 | 오이풀 | Sanguisorba officinalis Linne |\n| 收飲血管藥 |  | 가는오이풀 | Sanguisorba tenuifolia Pischer ex Link var, alba Trautue-ttor et Meyer |\n| 收飲血管藥 | 樗銀百皮 | 가중나무 | Allantinus altissima Swingel |\n| 收飲血管藥 | 石榴 | 석류 | Punica granatum L. |\n| 收飲血管藥 | 側栢葉 | 측백나무 | Biotae orientalis(L) Endlicher var, ne-palensis Endlicher |\n| 收飲血管藥 | 烏梅 | 매화나무 | Prunus mume siebold et Zuccarini |\n| 收飲精氣藥 | 枯草 | 쥐오줌풀 | Valeriana dagoletiana Nakai |\n| 收飲精氣藥 |  | 줌쥐오줌풀 | Valeriana coreana Briquet |\n| 收飲精氣藥 | 木瓜 | 모과나무 | Chaenomeles sinensis Koehne |\n| 收飲精氣藥 | 五倍子 | 붉나무 | Rhus Japonica Linne |\n| 收飲精氣藥 | 甘富利 | 참프리 |  |\n| 收飲精氣藥 | 五味子 | 오미자 | Maximowiczia chinensis!(Turczaninow) Ruprecht var, typica Nakai |\n| 收飲精氣藥 | 牡蠣 | 굴 | Ostreae testa |\n| 收飲精氣藥 | 鈴蘭 | 은방울꽃 | Convallaria keiskei Miquel |\n| 發散風寒鷹 | 升麻 | 승마 | Cimicifuga heracleifolia Komarov |\n| 發散風寒鷹 |  | 흑대승마 | Cimicifuga simplex wormsr var, typica Nakai |\n| 發散風寒鷹 |  | 한라개승마 | Cimicifuga biternata Miquel |\n\n| 發散風寒鷹 | 細辛 | 쪽도리풀 | Asiasarum sieboldi |\n\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 發散風熱藥 | 柴胡 | 시호 | Bupleurum falcatum Linnaeus |\n| 發散風熱藥 | 柴胡 | 개시호 | Bupleurum longe-radiatum Turczaninow |\n| 發散風熱藥 | 赤升麻 | 노무오줌 | Astilbe chinensis Maximowicz ex Franchet et Sauatier var. typica Franchet |\n| 發散風熱藥 | 葛根 | 침 | Pueraria thunbergiana Bentham |\n| 發散風熱藥 | 藥本 | 고본 | Angelica tenuissima Nakai |\n| 發散風熱藥 | 蔓荊子 | 순비기나무 | Vitex rotundifolia Linnaeus filius |\n| 發散風熱藥 | 蒼耳子 | 죽고마리 | Xanthium chinensis |\n| 發散風熱藥 | 牛方子 | 악실 | Arctium lappa Linnaeus |\n| 發散風熱藥 | 獨活 | 독활 | Aralia continentalis Kitagawa |\n| 發散風熱藥 | 獨活 | 어수리 | Heracleum moellendorffii Hance |\n| 發散風熱藥 | 稀萜 | 진득찰 | Siegesbeckia glabrescens Makino |\n| 發散風濕藥 | 天麻 | 천마 | Gastrodia elata Blume |\n| 發散風濕藥 | 防風 | 갯기름나물 | Peucedanum japonicum Thunberg |\n| 發散風濕藥 | 威靈仙 | 으아리 | Clematis mandshurica Maximowicz |\n| 發散風濕藥 | 威靈仙 | 큰으아리 | Clematis mandshurica Maximowicz var. koreana Nakai |\n| 發散風濕藥 | 威靈仙 | 위령선 | Clematis florida Thunberg |\n| 發散風濕藥 | 川椒 | 왕초피나무 | Zanthoxylum coreanum Nakai |\n| 發散風濕藥 | 川椒 | 분지나무 | Fagara mandshurica (Beunett ex Dawekk) Honda |\n| 發散風濕藥 | 川椒 | 민머귀나무 | Fagara ailanthoides Engler var. inermis Nakai |\n| 發散風濕藥 | 海桐皮 | 엄나무 | Kalopanax pictum (Thunb.) Nakai var. typicum Nakai |\n| 發散風濕藥 | 山川膏 | 기롭나물 | Peucedanum terebinthaceum Fisher ex Reichenbach |\n| 發散風濕藥 | 五加皮 | 섬오가피나무 | Acanthopanax koreanum Nakai |\n| 發散風濕藥 | 鳧蚣 | 지네 | Scolopendra subspinipes mutilans Koch |\n| 發散風濕藥 | 丁公藤 | 마가목 | Sorbus commixta Hedlund |\n| 發散寒濕藥 | 茴香 | 회향 | Foeniculum vulgare Gaertner |\n| 發散寒濕藥 | 蛇床子 | 사상자 | Torilis japonica (Houttuyn) DC. |\n| 發散寒濕藥 | 蛇床子 | 개사상자 | Caucalis scabra (DC.) Makino |\n| 發散寒濕藥 | 秦充 | 오독도기 | Lycoctonum pseudolaeve Nakai var. erectum Nakai |\n| 發散寒濕藥 | 秦充 | 힌진범 | Lycoctonum longicassidatum Nakai |\n| 發散寒濕藥 | 香需 | 향유 | Elscholtzia patrini (Lepeckin) Gurcke |\n| 發散寒濕藥 | 香需 | 꽃향유 | Elscholtzia splendens Nakai ex F. Maekawa |\n| 發散寒濕藥 | 決明子 | 결명자 | Cassia tora Linnaeus |\n| 發散寒濕藥 | 蒺萍 | 개구리밥 | Spirodela polyrhiza (Linnaeus) Schleiden |\n| 通利淋渴藥 | 石葺 | 세팔석위 | Pyrrosia lingua (Thunberg) Farwell |\n| 通利淋渴藥 | 星麥 | 패랭이꽃 | Dianthus sinensis Linnaeus |\n| 通利淋渴藥 | 星麥 | 술패랭이꽃 | Dianthus superbus Linnaeus var. longicalycina Maximowicz |\n| 通利淋渴藥 | 鴨跖草 | 타의장풀 | Commelina communis Linnaeus |\n| 通利淋渴藥 | 石松 | 석송자 | Lycopodium clavatum Linnaeus |\n| 通利淋渴藥 | 海金砂 | 실고사리 | Lygodium japonicum (Thunberg) Swartz |\n\n| 通利淋渴藥 | 嵩蓄 | 마덕풀 | Polygonum aviculare Linne var. buxifolum Ledebour |\n| 通利淋渴藥 | 虎杖根 | 호장근 | Reynoutria sachalinensis (Fr. Schmidt) Nakai |\n| 通利淋渴藥 | 木通 | 으름덩굴 | Akebia quinata (Thuberg) Decaisne |\n\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 淡滲水濕藥 | 苧麻 | 모시풀 | Boehmeria frutescens Thunberg |\n| 淡滲水濕藥 | 燈心草 | 골풀 | Juncus decipiens Nakai |\n| 淡滲水濕藥 | 土茯苓 | 명감나두 | Smilax china Linne |\n| 淡滲水濕藥 | 竹葉 | 조릿대 | Lophatherum eratum Zolinger Moritzi |\n| 淡滲水濕藥 | 問荆 | 쇠뜨기 | Equisetum arvense Linne var. borealis Rup. |\n| 淡滲水濕藥 | 車前子 | 질경이 | Plantago asiatica Decaisne |\n| 淡滲水濕藥 |  | 개질경이 | Plantago kamtschatica Chamisso ex Link |\n| 涌吐痰涎藥 | 蘆藜 | 여로 | Veratrum album L. var. grandiflorum Maximowicz |\n| 涌吐痰涎藥 |  | 파란여로 | Veratrum maximowiczii Baker |\n| 涌吐痰涎藥 |  | 박새 | Veratrum grandiflorum |\n| 涌吐痰涎藥 | 常山 | 조팝나무 | Spiraea prunifolia sieb. et Zucc. |\n| 涌吐痰涎藥 | 甜瓜蒂 | 참외 | Cucumis melo L. var. makuwa Makino |\n| 涌吐痰涎藥 | 草烏 | 초오 | Aconitum ciliare DC. |\n| 瀉下熱積藥 | 括蔞仁 | 하늘타리 | Trichosanthes kirilowii Maximowicz |\n| 瀉下寒積藥 | 菟麻子 | 아주까리 | Ricinus communis Linne |\n| 瀉下寒積藥 | 防己 | 맹덩이덩굴 | Cocculus trilobus (Thunberg) DC. |\n| 瀉下水飲藥 | 大戟 | 암대극 | Euphorbia pekinensis (Ruprecht) Hara |\n| 瀉下水飲藥 | 丁歷子 | 꽃다지 | Draba nemorosa L. var. hebecarpa Ledebour |\n| 瀉下水飲藥 | 甘遂 | 개감수 | Euphorbia sieboldiana (Morren et Decaisne) Hara |\n| 瀉下水飲藥 | 商陸 | 자리공 | Phytolacca esculenta Van Houttuyn |\n| 宣肺潤氣藥 | 萵尾 | 브싯대 | Abutilon avicennae Gaertner |\n| 宣肺潤氣藥 |  | 잔대 | Adenophora triphylla A. DC. var. tetraphylla Makino |\n| 宣肺潤氣藥 |  | 층층잔대 | Adenophora radiatifolia Nakai |\n| 宣肺潤氣藥 |  | 털잔대 | Adenophora radiatifolia Nakai forma hirsuta Nakai |\n| 宣肺潤氣藥 |  | 가는층층잔대 | Adenophora radiatifolia Nakai |\n| 宣肺潤氣藥 | 百合 | 백합(나리) | Lilium lancifolium Thunberg |\n| 宣肺潤氣藥 | 桔梗 | 도라지 | Platycodon glaucum (Thunberg) Nakai |\n| 宣肺潤氣藥 | 蘇子 | 소엽(차즈기) | Perilla sikokiana Nakai |\n| 宣肺潤氣藥 | 枇杷葉 | 비파나무 | Eriobotrya japonica Lindley |\n| 通氣行滯藥 | 山查肉 | 아가위 | Crataegus pinnatifida Bunge var. typica C.K. Schneider |\n| 通氣行滯藥 | 香附子 | 향부자 | Cyperus rotundus Linne |\n| 通氣行滯藥 | 青皮, 陳皮 | 굴나두 | Citrus nobilis Marino |\n| 通氣行滯藥 |  | 감굴나무 | Citrus aurantium Linne |\n| 通氣行滯藥 | 枳實 | 탱자나무 | Poncirus trifoliata (Linne) Rafinesque |\n| 行氣通竅藥 | 苣蔞 | 창포 | Acorus asiaticus Nakai |\n| 活血通絡藥 | 續斷 | 속단 | Phlomis umbrosa Turzaninow |\n| 活血通絡藥 | 接骨木 | 딱총나무 | Sambucus williamsii Hance var. coreana Nakai ex Kawamoto |\n| 活血通絡藥 | 蒲黃 | 부들 | Typha orientalis Presl |\n| 活血通絡藥 | 牛膝 | 우슬(쇠두륜) | Achyranthes japonica (Miquel) Nakai |\n| 活血通絡藥 | 合歡皮 | 자귀나무 | Albizia julibrissin Durazzini |\n\n活血通絡藥 桑寄生 거우사리 Viscum coloratum (Komarov) Nakai var. lutescens Miyabe & Kudo\n\n| 藥類 | 藥名 | 國名 | 學名 |\n| --- | --- | --- | --- |\n| 破血祛瘀藥 | 澤蘭茜草敗醬 | 십싸리 | Lycopus coreanus Leueille |\n| 破血祛瘀藥 | 澤蘭茜草敗醬 | 곡두선미 | Rubia akane Nakai |\n| 破血祛瘀藥 | 澤蘭茜草敗醬 | 큰곡두선미 | Rubia chinensis Regel et Maack |\n| 破血祛瘀藥 | 澤蘭茜草敗醬 | 마타리 | Patrinia scabiosaefolia Flscher ex Link |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 익모초개복승아나무 | Leonurus sibiricus Linne |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 지치 | Prunus persica (Linne) Botsch |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 장구채 | Lithospermum erythrorhizon Siebold et Zuccarini |\n| 破血祛瘀藥 | 盆母草桃仁紫草王不留行 | 갯장구채 | Melandrium firmum (Siebold & Zuccarini) Rohrbach |\n| 温運中氣藥 | 淳朴 | 후박나무 | Melandrium oldhamianum Rohrbach var, roseum Nakai |\n| 温運中氣藥 | 淳朴 | 후박나무 | Machilus rimosa Blume var, Thumbergii (Siebold & Zuccarini) Nakai |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 후추 | Piper kalsura (Choissy) Ohwi |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 약속 | Artemisia asiatica Nakai |\n| 溫和血分藥 | 胡椒艾葉玄胡索夏枯草玄草 | 애기현호색 | Corydalis fumariefolia Maximowicz |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 풀풀 | Brunella asiatica Nakai |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 쥐손이풀 | Geranium sibrocum Linne |\n| 清化降火藥 | 胡椒艾葉玄胡索夏枯草玄草 | 이질풀 | Geranium Thunbergii Siebold & Zuccarini var, roseum Nakai |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 치자나무 | Gardenia jasminoides Ellis |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 봉나무 | Morus alba Linne |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 산봉나무 | Morus bombycis Koidzumi |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 전복 | Haliotis gigantea Gmelin |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 용담 | Gentiana scabra Bunge var, Buergeri(Miquel)Maximowicz |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 도둑놈의지광이 | Sophora angustifolia Siebold et Zuccarini |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 애기동풀 | Chelidonium sinense DC. |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 사천속 | Artemisia capillaris Thunberg |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 더위지기 | Atemisia messer-schmidtiana Besser var, viridis Nakai. |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 면마 | Dryopteris crassirhizoma Nakai |\n| 清熱燥濕藥 | 栀子桑白皮石決明龍膽苦參白屈菜茵陳貫衆黃栢金銀花蒲公英山滋姑青蒿大剌 | 황경피나무 | Phellodendron amurense Ruprecht |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 인동딩굴 | Lonicera japonica Thunberg, repens (iebold) Rechder |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 민둔레 | Taraxacum platycarpum Dahlsted |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 힌민들레 | Taraxacum coreanum Nakai |\n| 清熱解毒藥 | 金銀花蒲公英山滋姑青蒿大剌 | 산자고 | Cremasta appendiculata Mak. |\n\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 제비속 | Artemisia japonica Thunberg |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 영경퀴 | Cirsium maackii Maximowicz var, koraiense Nakai |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 바늘엉킹퀴 | Cirsium rimoseros Nakai |\n| 清熱凉血藥 | 金銀花蒲公英山滋姑青蒿大剌 | 백미 | Cynanchum atratum Bunge |\n| 溫和寒痰藥 | 天南星 | 천남성 | Arisaema amurense Maximo-wicz var, serratum Nakai |\n| 溫和寒痰藥 | 天南星 | 자주천남성 | Arisaema peninsulae N. var, atropurpureum Nakai. |\n| 清化痰積藥 | 半夏 | 반하 | Pinellia ternata (Thunberg) Thnore ex Breitenbach |\n| 清化痰積藥 | 薑薑菜 | 제비꽃 | Viola mandshurica Becker var, ciliata Nakai |\n| 清化痰積藥 | 薑薑菜 | 콩제비꽃 | Viola verecunda A. Gray |\n| 清化痰積藥 | 薑薑菜 | 남산제비꽃 | Viola chaerophylloides Becker |\n\n| 藥類 | 藥名 | 國名 | 種名 |\n| --- | --- | --- | --- |\n|  |  | 낙시제비꽃 | Viola grypoceras A. Gray |\n|  |  | 고잘제비꽃 | Viola pachyrhiza Frnachet |\n| 清化痰熱藥 | 射干 | 범부체 | Belamcanda chinensis Lemann |\n| 消殺殺虫藥 | 樞子 | 비자·나무 | Torreya nucifera Sibold & Zuccarini |\n|  |  | 개비자나무 | Cephalotaxus koreana Nakai |\n| 燥濕殺虫藥 | 著萼 | 톱플 | Achillea mongolica Fischer & Sprengel |\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 어두운 배경 위에 밝은 색의 거친 질감의 물체가 중앙에 놓여 있다. 문서에서는 Fig. 1로 표기된 '厚 松'이라는 표기와 함께, 漢藥資源 분류 결과의 한 예시 사진이다.\n本島의 漢藥資源을 藥類別로 分類한 結果 아래 의 도표와 같다.\n| No | 藥類 | 藥種 | 國名分類 |\n| --- | --- | --- | --- |\n| 1 | 補氣助陽藥 | 4 | 4 |\n| 2 | 補血養陰藥 | 13 | 21 |\n| 3 | 收飲血管藥 | 8 | 10 |\n| 4 | 收飲精氣藥 | 5 | 6 |\n| 5 | 發散風寒藥 | 6 | 9 |\n| 6 | 發散風熱藥 | 5 | 6 |\n| 7 | 發散風濕藥 | 9 | 13 |\n| 8 | 發散寒濕藥 | 6 | 9 |\n| 9 | 通利淋渴藥 | 9 | 10 |\n| 10 | 淡滲水濕藥 | 5 | 6 |\n| 11 | 涌吐痰凝藥 | 4 | 6 |\n| 12 | 瀉下熱積藥 | 1 | 1 |\n| 13 | 瀉下寒積藥 | 2 | 2 |\n| 14 | 瀉下水飲藥 | 4 | 4 |\n| 15 | 宣肺潤氣藥 | 5 | 9 |\n| 16 | 通氣行滯藥 | 4 | 5 |\n| 17 | 行氣通竅藥 | 1 | 1 |\n| 18 | 活血通絡藥 | 7 | 7 |\n| 19 | 破血瘀桔藥 | 6 | 5 |\n| 20 | 溫運中氣藥 | 2 | 2 |\n| 21 | 溫和血分藥 | 2 | 2 |\n| 22 | 清熱降火藥 | 5 | 7 |\n| 23 | 清熱燥濕藥 | 6 | 6 |\n| 24 | 清熱解毒藥 | 3 | 4 |\n| 25 | 清熱凉血藥 | 3 | 4 |\n| 26 | 溫和痰藥 | 2 | 3 |\n| 27 | 清化痰積藥 | 1 | 5 |\n| 28 | 清化痰熱藥 | 1 | 1 |\n| 29 | 消積殺虫藥 | 1 | 2 |\n| 30 | 燥濕殺虫藥 | 1 | 1 |\nFig. 1. 厚 松\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 사진으로, 나무 줄기와 잎이 보이는 숲 배경 위에 두 개의 긴 잎이 대각선으로 펼쳐져 있다. Fig. 2로 표기된 '貫 炭'의 현미경 사진으로, 문서에서 漢藥資源 분류 결과의 예시 사진이다.\nFig. 2. 貫 炭\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 현미경 사진으로, 밝은 색의 거친 표면과 어두운 배경의 조직 구조를 보여준다. Fig. 3으로 표기된 '細辛'의 중요 의료약물 사진이다.\n胡安邦分類法에 의거하여 三十藥類로 分類하였으며 本島의 所產藥材의 總數는 三十一種, 國名 分類에 의한 種數는 一八六種을 기재하여 발표한 다.\nFig. 3. 細 辛 所產의 重要藥材\n\n참고 문헌\n1. 中井猛之進:濟州島並莞島植物調查書,1914.\n2. 李德鳳:濟州島の 植物相,1957.\n3. 都象學:濟州島の 藥用植物調查報告,1960.\n4. 李愚喆등:濟州島の 藥品資源植物,1965.\n5. 文化公報部:漢擎山 및 紅島,1968.\n研究論文募集公告\n第1次 國際東洋醫學 學術大會에서 發表할 國內學者의 研究論文을 다음과 같이 接受하오니 優秀한 論文을 많이 提出해주시기 바랍니다.\n|  |  |\n| --- | --- |\n| ▲ 開催日字 | 1976年 10月 28日~10月 30日(3日間) |\n| ▲ 開催場所 | 서울 앰배서더 호텔 |\n| ▲ 參加資格 | 漢醫師 醫師 및 東洋醫學에 關心이 있는 醫學者 教授 研究家 |\n| ▲ 提出磨勘 | 1976年 9月 30日 |\n| ▲ 論文主題 | 「韓國의 漢醫學」 題目은 東洋醫學에 대한 學術 및 臨床에 關한 論文 <br>(鍼灸學포함) |\n| ▲ 壇上發表 | 大會場에서 口頭로 發表(國・日・英・佛語로 同時通譯됨) |\n| ▲ 誌上發表 | 論文抄錄을 論文集에 收錄함 |\n| ▲ 發表時間 | 1人 1篇 10分間發表하며 스라이드는 35mm(2.5×2.5cm)를 使用하고 發表時間 10分과 同一함 |\n| ▲ 論文集收錄 | 論文集에 收錄하기 위하여 2千 5百字以內의 論文抄錄과 5百單語以內의英文抄錄을 첨부하여야 하며 20×26cm의 用紙을 使用할것 |\n| ▲ 論文送付處 | 서울特別市 中區 乙支路 4街 315(茂光빌딩 413號) <br>第1次 國際東洋醫學學術大會 執行委員會 事務局 貴中 또는 서울中央郵遞局私書函 3987號 |\n1976年 8月 日\n第1次 國際東洋醫學學術大會 執行委員會\n委員長 吳 昇 焕",
+  "modern_translation": "제주도의 한약 자원\n이상인·안덕균*\n\n서귀포에 이르는 코스를 택하였고, 후에 해안대 식물을 관찰하였다.\n\nI. 서론\n1974년 7월 17일부터 27일까지 10일 동안은 관음사, 탐라계곡, 개미목, 정상에서 남서쪽으로 관통하고 있는 영실과 입승정을 지나 중문에 이르는 코스를 택하였으며, 중문에서 해안대를 일주하면서 세밀한 조사를 시행하였다.\n\n제주도는 우리나라 최남단에 위치한 섬으로서 해안 지방에서는 난대성 식물과 해안대 식물이 자생하고 있고, 해발이 높아 지역에 따라 온대와 한대 식물이 고루 분포되어 있어서 식물생태학적으로도 대단히 귀중한 지역이다.\n\n[그림: 제주도 해안 지역을 그린 흑백 선화 지도로, 문서의 채집 경로(채집로)를 나타낸다. 실선과 점선으로 경로를 그렸고, 관음사·천림사·탐라계곡·개미목·응진각·영실·입승정·세길포 등 지명과 1193·1300·1332·1930·800·700 등 숫자가 표기되어 있다. 하단 점선은 전리선의 채집코스를 표시하며, 좌측에는 수직으로 배치된 텍스트가 보인다.]\n\n관음사\n천림사\n1193\n1300\n탐라계곡\n개미목\n응진각\n1332\n1930\n영실\n입승정\n세길포\n전리선의 채집코스\n서귀포\n800\n700\n\n본도의 식물은 처음 유럽의 채집가들에 의하여 연구되기 시작하였으나 1914년 Nakai에 의해 「제주도 및 완도식물조사 보고서」가 발표되었고, 1957년 이덕봉씨의 「제국도의 식물상」에는 본도의 식물총 수가 1482종으로 나타났으며, 1960년 도상학, 1965년 이우철 등에 의하여 약용식물조사가 있었으나 아직까지 한약제에 관한 보고서가 없어 본 조사연구에 착수하여 보고하고자 한다.\n\nII. 조사 및 방법\n본 조사는 1973년 5월 7~12일까지 6일 동안 제주시에서 관음사를 거쳐 탐라계곡과 개미목, 응진각을 통과하여 정상의 분화구 백록담을 중심으로 시행하였다.\n\n[채집로]\n\nIII. 결과 및 고찰\n\n| 약류 | 약명 | 국명 | 학명 |\n| --- | --- | --- | --- |\n| 보기조양약 | 황기 | 황기 | Astragalus membranaceus Bunge |\n| 보기조양약 | 황기 | 제주황기 | Astragalus membranaceus Bunge var. alpinus Nakai |\n| 보기조양약 | 대조 | 대추나무 | Zizyphus jujuba Miller var. intermis (Bunge) Rehd |\n| 보기조양약 | 호도 | 호도나무 | Juglans sinensis Dode |\n| 보기조양약 | 복령 | 복령 | Poria cocos Wolff (Pachyma Hoelen Rumphius) |\n| 보혈양음약 | 구기자 | 구기자나무 | Lycium chinense Miller |\n\n* 경희대학교 의과대학 한의학과 본초학교실\n\n| 약류 | 약명 | 국명 | 학명 |\n| --- | --- | --- | --- |\n| 수음혈관약 | 맥문동 | 맥문동 | Liriope graminifolia Baker |\n| 수음혈관약 | 사삼 | 더덕 | Codonopsis lanceolata (Siebold & Zuccarini) Bentham et Hooker |\n| 수음혈관약 | 산약 | 마 | Dioscorea batatas Decaisne |\n| 수음혈관약 | 산약 | 참마 | Dioscorea japonica Thunberg |\n| 수음혈관약 | 산약 | 국파다 | Dioscorea quinqueloba Thunberg |\n| 수음혈관약 | 작약 | 함박꽃 | Paeonia japonica Miyabe et Tareda var. pilosa Nakai |\n| 수음혈관약 | 토사자 | 실새삼 | Cuscuta chinensis Lamarck |\n| 수음혈관약 | 해삼 | 해삼 | Sticopus Japonicus seleoka |\n| 수음혈관약 | 복분자 | 나무팔기 | Rubus coreanus Miquel |\n| 수음혈관약 | 복분자 | 복분자말기 | Rubus corcaneum Miquel |\n| 수음혈관약 | 복분자 | 덤블말기 | Rubus oldhami Miquel |\n| 수음혈관약 | 황정 | 왕송대 | Smilacina japonica A. Gray var. mandshurica Maximowicz |\n| 수음혈관약 | 황정 | 송대 | Smilacina japonica A. Gray |\n| 수음혈관약 | 위경 | 둥굴레 | Polygonatum involucratum Maximowicz |\n| 수음혈관약 | 위경 | 왕둥굴레 | Polygonatum robustum Nakai |\n| 수음혈관약 | 위경 | 에기나티 | Disprum smilacinum A. Gray |\n| 수음혈관약 | 위경 | 큰에기나티 | Disporum viridescens (Maximowicz) Nakai |\n| 수음혈관약 | 하수오 | 은조룡 | Polygonum multiflorum Thunberg |\n| 수음혈관약 | 적하수오 | 니도하수오 | Marsdenia tomentose Morren et Decaisne |\n| 수음혈관약 | 석곡 | 석곡 | Dendrobium monile Thunberg |\n| 수음혈관약 | 위릉채 | 박지꽃 | Potentilla chinensis Seringe |\n| 수음혈관약 | 용아초 | 질신나꽃 | Agrimonia pilosa Ledebour var. japonica Nakai |\n| 수음혈관약 | 백두옹 | 할미꽃 | Pursatilla Koreana (Yabe) Nakai |\n| 수음혈관약 | 백두옹 | 일본할미꽃 | Pursatilla cernua (Thunberg) Berchtold & Presl |\n| 수음혈관약 | 지유 | 오이풀 | Sanguisorba officinalis Linne |\n| 수음혈관약 | 지유 | 가는오이풀 | Sanguisorba tenuifolia Fischer ex Link var. alba Trautvetter et Meyer |\n| 수음혈관약 | 저은백피 | 가중나무 | Allantinus altissima Swingel |\n| 수음혈관약 | 석류 | 석류 | Punica granatum L. |\n| 수음혈관약 | 측백엽 | 측백나무 | Biotae orientalis (L) Endlicher var. nepalensis Endlicher |\n| 수음혈관약 | 오매 | 매화나무 | Prunus mume Siebold et Zuccarini |\n| 수음정기약 | 고초 | 쥐오줌풀 | Valeriana dagoletiana Nakai |\n| 수음정기약 | 고초 | 줌쥐오줌풀 | Valeriana coreana Briquet |\n| 수음정기약 | 모과 | 모과나무 | Chaenomeles sinensis Koehne |\n| 수음정기약 | 오배자 | 붉나무 | Rhus Japonica Linne |\n| 수음정기약 | 감불리 | 참프리 | |\n| 수음정기약 | 오미자 | 오미자 | Maximowiczia chinensis (Turczaninow) Ruprecht var. typica Nakai |\n| 수음정기약 | 모려 | 굴 | Ostreae testa |\n| 수음정기약 | 영란 | 은방울꽃 | Convallaria keiskei Miquel |\n| 발산풍한약 | 승마 | 승마 | Cimicifuga heracleifolia Komarov |\n| 발산풍한약 | 승마 | 흑대승마 | Cimicifuga simplex wormsr var. typica Nakai |\n| 발산풍한약 | 승마 | 한라개승마 | Cimicifuga biternata Miquel |\n| 발산풍한약 | 세신 | 쪽도리풀 | Asiasarum sieboldi |\n\n| 약류 | 약명 | 국명 | 학명 |\n| --- | --- | --- | --- |\n| 발산풍열약 | 시호 | 시호 | Bupleurum falcatum Linnaeus |\n| 발산풍열약 | 시호 | 개시호 | Bupleurum longe-radiatum Turczaninow |\n| 발산풍열약 | 적승마 | 노무오줌 | Astilbe chinensis Maximowicz ex Franchet et Sauatier var. typica Franchet |\n| 발산풍열약 | 갈근 | 침 | Pueraria thunbergiana Bentham |\n| 발산풍열약 | 약본 | 고본 | Angelica tenuissima Nakai |\n| 발산풍열약 | 만형자 | 순비기나무 | Vitex rotundifolia Linnaeus filius |\n| 발산풍열약 | 창이자 | 죽고마리 | Xanthium chinensis |\n| 발산풍열약 | 우방자 | 악실 | Arctium lappa Linnaeus |\n| 발산풍열약 | 독활 | 독활 | Aralia continentalis Kitagawa |\n| 발산풍열약 | 독활 | 어수리 | Heracleum moellendorffii Hance |\n| 발산풍열약 | 희첨 | 진득찰 | Siegesbeckia glabrescens Makino |\n| 발산풍습약 | 천마 | 천마 | Gastrodia elata Blume |\n| 발산풍습약 | 방풍 | 갯기름나물 | Peucedanum japonicum Thunberg |\n| 발산풍습약 | 위령선 | 으아리 | Clematis mandshurica Maximowicz |\n| 발산풍습약 | 위령선 | 큰으아리 | Clematis mandshurica Maximowicz var. koreana Nakai |\n| 발산풍습약 | 위령선 | 위령선 | Clematis florida Thunberg |\n| 발산풍습약 | 천초 | 왕초피나무 | Zanthoxylum coreanum Nakai |\n| 발산풍습약 | 천초 | 분지나무 | Fagara mandshurica (Beunett ex Dawekk) Honda |\n| 발산풍습약 | 천초 | 민머귀나무 | Fagara ailanthoides Engler var. inermis Nakai |\n| 발산풍습약 | 해동피 | 엄나무 | Kalopanax pictum (Thunb.) Nakai var. typicum Nakai |\n| 발산풍습약 | 산천고 | 기롭나물 | Peucedanum terebinthaceum Fisher ex Reichenbach |\n| 발산풍습약 | 오가피 | 섬오가피나무 | Acanthopanax koreanum Nakai |\n| 발산풍습약 | 오공 | 지네 | Scolopendra subspinipes mutilans Koch |\n| 발산풍습약 | 정공등 | 마가목 | Sorbus commixta Hedlund |\n| 발산한습약 | 회향 | 회향 | Foeniculum vulgare Gaertner |\n| 발산한습약 | 사상자 | 사상자 | Torilis japonica (Houttuyn) DC. |\n| 발산한습약 | 사상자 | 개사상자 | Caucalis scabra (DC.) Makino |\n| 발산한습약 | 진충 | 오독도기 | Lycoctonum pseudolaeve Nakai var. erectum Nakai |\n| 발산한습약 | 진충 | 힌진범 | Lycoctonum longicassidatum Nakai |\n| 발산한습약 | 향초 | 향유 | Elscholtzia patrini (Lepeckin) Gurcke |\n| 발산한습약 | 향초 | 꽃향유 | Elscholtzia splendens Nakai ex F. Maekawa |\n| 발산한습약 | 결명자 | 결명자 | Cassia tora Linnaeus |\n| 발산한습약 | 질경 | 개구리밥 | Spirodela polyrhiza (Linnaeus) Schleiden |\n| 통리임갈약 | 석위 | 세팔석위 | Pyrrosia lingua (Thunberg) Farwell |\n| 통리임갈약 | 성맥 | 패랭이꽃 | Dianthus sinensis Linnaeus |\n| 통리임갈약 | 성맥 | 술패랭이꽃 | Dianthus superbus Linnaeus var. longicalycina Maximowicz |\n| 통리임갈약 | 압척초 | 타의장풀 | Commelina communis Linnaeus |\n| 통리임갈약 | 석송 | 석송자 | Lycopodium clavatum Linnaeus |\n| 통리임갈약 | 해금사 | 실고사리 | Lygodium japonicum (Thunberg) Swartz |\n| 통리임갈약 | 숭축 | 마덕풀 | Polygonum aviculare Linne var. buxifolum Ledebour |\n| 통리임갈약 | 호장근 | 호장근 | Reynoutria sachalinensis (Fr. Schmidt) Nakai |\n| 통리임갈약 | 목통 | 으름덩굴 | Akebia quinata (Thuberg) Decaisne |\n\n| 약류 | 약명 | 국명 | 학명 |\n| --- | --- | --- | --- |\n| 담삼수습약 | 저마 | 모시풀 | Boehmeria frutescens Thunberg |\n| 담삼수습약 | 등심초 | 골풀 | Juncus decipiens Nakai |\n| 담삼수습약 | 토복령 | 명감나무 | Smilax china Linne |\n| 담삼수습약 | 죽엽 | 조릿대 | Lophatherum eratum Zolinger Moritzi |\n| 담삼수습약 | 문형 | 쇠뜨기 | Equisetum arvense Linne var. borealis Rup. |\n| 담삼수습약 | 차전자 | 질경이 | Plantago asiatica Decaisne |\n| 담삼수습약 | 차전자 | 개질경이 | Plantago kamtschatica Chamisso ex Link |\n| 용토담연약 | 노여 | 여로 | Veratrum album L. var. grandiflorum Maximowicz |\n| 용토담연약 | 노여 | 파란여로 | Veratrum maximowiczii Baker |\n| 용토담연약 | 노여 | 박새 | Veratrum grandiflorum |\n| 용토담연약 | 상산 | 조팝나무 | Spiraea prunifolia sieb. et Zucc. |\n| 용토담연약 | 첨과체 | 참외 | Cucumis melo L. var. makuwa Makino |\n| 용토담연약 | 초오 | 초오 | Aconitum ciliare DC. |\n| 사하열적약 | 괄루인 | 하늘타리 | Trichosanthes kirilowii Maximowicz |\n| 사하한적약 | 피마자 | 아주까리 | Ricinus communis Linne |\n| 사하한적약 | 방기 | 맹덩이덩굴 | Cocculus trilobus (Thunberg) DC. |\n| 사하수음약 | 대극 | 암대극 | Euphorbia pekinensis (Ruprecht) Hara |\n| 사하수음약 | 정해자 | 꽃다지 | Draba nemorosa L. var. hebecarpa Ledebour |\n| 사하수음약 | 감수 | 개감수 | Euphorbia sieboldiana (Morren et Decaisne) Hara |\n| 사하수음약 | 상륙 | 자리공 | Phytolacca esculenta Van Houttuyn |\n| 선폐윤기약 | 와미 | 브싯대 | Abutilon avicennae Gaertner |\n| 선폐윤기약 | 선폐윤기약 | 잔대 | Adenophora triphylla A. DC. var. tetraphylla Makino |\n| 선폐윤기약 | 선폐윤기약 | 층층잔대 | Adenophora radiatifolia Nakai |\n| 선폐윤기약 | 선폐윤기약 | 털잔대 | Adenophora radiatifolia Nakai forma hirsuta Nakai |\n| 선폐윤기약 | 선폐윤기약 | 가는층층잔대 | Adenophora radiatifolia Nakai |\n| 선폐윤기약 | 백합 | 백합(나리) | Lilium lancifolium Thunberg |\n| 선폐윤기약 | 길경 | 도라지 | Platycodon glaucum (Thunberg) Nakai |\n| 선폐윤기약 | 소자 | 소엽(차즈기) | Perilla sikokiana Nakai |\n| 선폐윤기약 | 비파엽 | 비파나무 | Eriobotrya japonica Lindley |\n| 통기행체약 | 산사육 | 아가위 | Crataegus pinnatifida Bunge var. typica C.K. Schneider |\n| 통기행체약 | 향부자 | 향부자 | Cyperus rotundus Linne |\n| 통기행체약 | 청피, 진피 | 굴나무 | Citrus nobilis Marino |\n| 통기행체약 | 청피, 진피 | 감굴나무 | Citrus aurantium Linne |\n| 통기행체약 | 지실 | 탱자나무 | Poncirus trifoliata (Linne) Rafinesque |\n| 행기통규약 | 창포 | 창포 | Acorus asiaticus Nakai |\n| 활혈통락약 | 속단 | 속단 | Phlomis umbrosa Turzaninow |\n| 활혈통락약 | 접골목 | 딱총나무 | Sambucus williamsii Hance var. coreana Nakai ex Kawamoto |\n| 활혈통락약 | 포황 | 부들 | Typha orientalis Presl |\n| 활혈통락약 | 우슬 | 우슬(쇠무릎) | Achyranthes japonica (Miquel) Nakai |\n| 활혈통락약 | 합환피 | 자귀나무 | Albizia julibrissin Durazzini |\n| 활혈통락약 | 상기생 | 거우사리 | Viscum coloratum (Komarov) Nakai var. lutescens Miyabe & Kudo |\n\n| 약류 | 약명 | 국명 | 학명 |\n| --- | --- | --- | --- |\n| 파혈거어약 | 택란, 천초, 패장 | 십싸리 | Lycopus coreanus Leueille |\n| 파혈거어약 | 택란, 천초, 패장 | 곡두선미 | Rubia akane Nakai |\n| 파혈거어약 | 택란, 천초, 패장 | 큰곡두선미 | Rubia chinensis Regel et Maack |\n| 파혈거어약 | 택란, 천초, 패장 | 마타리 | Patrinia scabiosaefolia Fischer ex Link |\n| 파혈거어약 | 익모초, 도인, 자초, 왕불류행 | 익모초 | Leonurus sibiricus Linne |\n| 파혈거어약 | 익모초, 도인, 자초, 왕불류행 | 개복숭아나무 | Prunus persica (Linne) Botsch |\n| 파혈거어약 | 익모초, 도인, 자초, 왕불류행 | 장구채 | Lithospermum erythrorhizon Siebold et Zuccarini |\n| 파혈거어약 | 익모초, 도인, 자초, 왕불류행 | 갯장구채 | Melandrium firmum (Siebold & Zuccarini) Rohrbach |\n| 온운중기약 | 후박 | 후박나무 | Melandrium oldhamianum Rohrbach var. roseum Nakai |\n| 온운중기약 | 후박 | 후박나무 | Machilus rimosa Blume var. Thunbergii (Siebold & Zuccarini) Nakai |\n| 온화혈분약 | 후추, 애엽, 현호색, 하고초, 현초 | 후추 | Piper kalsura (Choissy) Ohwi |\n| 온화혈분약 | 후추, 애엽, 현호색, 하고초, 현초 | 약쑥 | Artemisia asiatica Nakai |\n| 온화혈분약 | 후추, 애엽, 현호색, 하고초, 현초 | 애기현호색 | Corydalis fumariefolia Maximowicz |\n| 청화강화약 | 후추, 애엽, 현호색, 하고초, 현초 | 풀풀 | Brunella asiatica Nakai |\n| 청화강화약 | 후추, 애엽, 현호색, 하고초, 현초 | 쥐손이풀 | Geranium sibrocum Linne |\n| 청화강화약 | 후추, 애엽, 현호색, 하고초, 현초 | 이질풀 | Geranium Thunbergii Siebold & Zuccarini var. roseum Nakai |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 치자나무 | Gardenia jasminoides Ellis |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 뽕나무 | Morus alba Linne |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 산뽕나무 | Morus bombycis Koidzumi |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 전복 | Haliotis gigantea Gmelin |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 용담 | Gentiana scabra Bunge var. Buergeri (Miquel) Maximowicz |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 도둑놈의지광이 | Sophora angustifolia Siebold et Zuccarini |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 애기동풀 | Chelidonium sinense DC. |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 사천속 | Artemisia capillaris Thunberg |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 더위지기 | Artemisia messer-schmidtiana Besser var. viridis Nakai |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 면마 | Dryopteris crassirhizoma Nakai |\n| 청열조습약 | 치자, 상백피, 석결명, 용담, 고삼, 백굴채, 인진, 관중, 황백, 금은화, 포공영, 산자고, 청호, 대극 | 황경피나무 | Phellodendron amurense Ruprecht |\n| 청열해독약 | 금은화, 포공영, 산자고, 청호, 대극 | 인동덩굴 | Lonicera japonica Thunberg, repens (Siebold) Rechder |\n| 청열해독약 | 금은화, 포공영, 산자고, 청호, 대극 | 민들레 | Taraxacum platycarpum Dahlsted |\n| 청열해독약 | 금은화, 포공영, 산자고, 청호, 대극 | 흰민들레 | Taraxacum coreanum Nakai |\n| 청열해독약 | 금은화, 포공영, 산자고, 청호, 대극 | 산자고 | Cremastra appendiculata Mak. |\n\n| 약류 | 약명 | 국명 | 학명 |\n| --- | --- | --- | --- |\n| 청열양혈약 | 금은화, 포공영, 산자고, 청호, 대극 | 제비쑥 | Artemisia japonica Thunberg |\n| 청열양혈약 | 금은화, 포공영, 산자고, 청호, 대극 | 영경퀴 | Cirsium maackii Maximowicz var. koraiense Nakai |\n| 청열양혈약 | 금은화, 포공영, 산자고, 청호, 대극 | 바늘엉겅퀴 | Cirsium rimoseros Nakai |\n| 청열양혈약 | 금은화, 포공영, 산자고, 청호, 대극 | 백미 | Cynanchum atratum Bunge |\n| 온화한담약 | 천남성 | 천남성 | Arisaema amurense Maximowicz var. serratum Nakai |\n| 온화한담약 | 천남성 | 자주천남성 | Arisaema peninsulae N. var. atropurpureum Nakai |\n| 청화담적약 | 반하 | 반하 | Pinellia ternata (Thunberg) Thunore ex Breitenbach |\n| 청화담적약 | 제비꽃 | 제비꽃 | Viola mandshurica Becker var. ciliata Nakai |\n| 청화담적약 | 제비꽃 | 콩제비꽃 | Viola verecunda A. Gray |\n| 청화담적약 | 제비꽃 | 남산제비꽃 | Viola chaerophylloides Becker |\n| 청화담적약 | 제비꽃 | 낙시제비꽃 | Viola grypoceras A. Gray |\n| 청화담적약 | 제비꽃 | 고잘제비꽃 | Viola pachyrhiza Franchet |\n| 청화담열약 | 사간 | 범부채 | Belamcanda chinensis Lemann |\n| 소살살충약 | 비자나무 | 비자나무 | Torreya nucifera Siebold & Zuccarini |\n| 소살살충약 | 비자나무 | 개비자나무 | Cephalotaxus koreana Nakai |\n| 조습살충약 | 톱풀 | 톱풀 | Achillea mongolica Fischer & Sprengel |\n\n[그림: 흑백 사진으로, 어두운 배경 위에 밝은 색의 거친 질감의 물체가 중앙에 놓여 있다. 문서에서는 Fig. 1로 표기된 '후송'이라는 표기와 함께, 한약자원 분류 결과의 한 예시 사진이다.]\n\n본도의 한약자원을 약류별로 분류한 결과 아래의 도표와 같다.\n\n| 번호 | 약류 | 약종 | 국명분류 |\n| --- | --- | --- | --- |\n| 1 | 보기조양약 | 4 | 4 |\n| 2 | 보혈양음약 | 13 | 21 |\n| 3 | 수음혈관약 | 8 | 10 |\n| 4 | 수음정기약 | 5 | 6 |\n| 5 | 발산풍한약 | 6 | 9 |\n| 6 | 발산풍열약 | 5 | 6 |\n| 7 | 발산풍습약 | 9 | 13 |\n| 8 | 발산한습약 | 6 | 9 |\n| 9 | 통리임갈약 | 9 | 10 |\n| 10 | 담삼수습약 | 5 | 6 |\n| 11 | 용토담연약 | 4 | 6 |\n| 12 | 사하열적약 | 1 | 1 |\n| 13 | 사하한적약 | 2 | 2 |\n| 14 | 사하수음약 | 4 | 4 |\n| 15 | 선폐윤기약 | 5 | 9 |\n| 16 | 통기행체약 | 4 | 5 |\n| 17 | 행기통규약 | 1 | 1 |\n| 18 | 활혈통락약 | 7 | 7 |\n| 19 | 파혈거어약 | 6 | 5 |\n| 20 | 온운중기약 | 2 | 2 |\n| 21 | 온화혈분약 | 2 | 2 |\n| 22 | 청화강화약 | 5 | 7 |\n| 23 | 청열조습약 | 6 | 6 |\n| 24 | 청열해독약 | 3 | 4 |\n| 25 | 청열양혈약 | 3 | 4 |\n| 26 | 온화한담약 | 2 | 3 |\n| 27 | 청화담적약 | 1 | 5 |\n| 28 | 청화담열약 | 1 | 1 |\n| 29 | 소살살충약 | 1 | 2 |\n| 30 | 조습살충약 | 1 | 1 |\n\n[그림: 흑백 사진으로, 나무 줄기와 잎이 보이는 숲 배경 위에 두 개의 긴 잎이 대각선으로 펼쳐져 있다. Fig. 2로 표기된 '관탄'의 현미경 사진으로, 문서에서 한약자원 분류 결과의 예시 사진이다.]\n\nFig. 2. 관탄\n\n[그림: 흑백 현미경 사진으로, 밝은 색의 거친 표면과 어두운 배경의 조직 구조를 보여준다. Fig. 3으로 표기된 '세신'의 중요 의료약물 사진이다.]\n\n후안방분류법에 의거하여 삼십약류로 분류하였으며, 본도의 소산약재의 총수는 삼십일종, 국명 분류에 의한 종수는 일팔육종을 기재하여 발표한다.\n\nFig. 3. 세신 소산의 중요약재\n\n참고문헌\n1. 나카이 다케노신: 제주도 및 완도 식물조사서, 1914.\n2. 이덕봉: 제주도의 식물상, 1957.\n3.도상학: 제주도의 약용식물조사보고, 1960.\n4. 이우철 등: 제주도의 약품자원식물, 1965.\n5. 문화공보부: 한경산 및 홍도, 1968.\n\n연구논문 모집 공고\n제1차 국제동양의학 학술대회에서 발표할 국내학자의 연구논문을 다음과 같이 접수하오니 우수한 논문을 많이 제출해 주시기 바랍니다.\n\n| | |\n| --- | --- |\n| ▲ 개최일자 | 1976년 10월 28일~10월 30일 (3일간) |\n| ▲ 개최장소 | 서울 앰배서더 호텔 |\n| ▲ 참가자격 | 한의사, 의사 및 동양의학에 관심이 있는 의학자, 교수, 연구가 |\n| ▲ 제출마감 | 1976년 9월 30일 |\n| ▲ 논문주제 | 「한국의 한의학」 제목은 동양의학에 대한 학술 및 임상에 관한 논문 (침구학 포함) |\n| ▲ 단상발표 | 대회장에서 구두로 발표 (국·일·영·불어로 동시통역됨) |\n| ▲ 지상발표 | 논문초록을 논문집에 수록함 |\n| ▲ 발표시간 | 1인 1편 10분간 발표하며 슬라이드는 35mm(2.5×2.5cm)를 사용하고 발표시간 10분과 동일함 |\n| ▲ 논문집수록 | 논문집에 수록하기 위하여 2천 5백자 이내의 논문초록과 5백 단어 이내의 영문초록을 첨부하여야 하며 20×26cm의 용지를 사용할 것 |\n| ▲ 논문송부처 | 서울특별시 중구 을지로 4가 315 (무광빌딩 413호) 제1차 국제동양의학학술대회 집행위원회 사무국 귀중 또는 서울중앙우체국 사서함 3987호 |\n\n1976년 8월 일\n제1차 국제동양의학학술대회 집행위원회\n위원장 오승환"
+ },
+ "summary": "이 논문은 1974년과 1973년에 걸쳐 제주도에서 채집한 한약 자원을 후안방 분류법에 따라 30개 약류로 분류하고, 총 31종의 약재와 국명 기준 186종을 정리한 연구이다. 제주도는 최남단 섬으로 난대·해안대·온대·한대 식물이 고루 분포하여 식물생태학적으로 귀중한 지역이며, 기존 식물상·약용식물 조사 연구는 있었으나 한약제 관련 보고서가 없어 본 조사를 수행하였다. 조사 결과 보기조양약, 보혈양음약, 수음혈관약, 발산풍한약·풍열약·풍습약·한습약, 통리임갈약, 담삼수습약, 용토담연약, 사하약, 선폐윤기약, 통기행체약, 활혈통락약, 파혈거어약, 청열조습·해독·양혈약, 온화약, 담적·담열약, 소살·조습살충약 등 다양한 약류가 확인되었으며, 각 약재별로 국명과 학명을 병기하였다. 논문 말미에는 제1차 국제동양의학 학술대회(1976년 10월, 서울 앰배서더 호텔) 연구논문 모집 공고가 함께 실려 있다.",
+ "scripts": {
+  "podcast_title": "1976년 대한한의학회지 구논문 소개",
+  "narration": "제주도는 우리나라 가장 남쪽에 있는 섬입니다. 바닷가에는 따뜻한 기후에서 자라는 식물과 해안 식물이 자라고, 높은 지대에는 온대와 한대 식물이 함께 분포합니다. 그래서 식물생태학적으로도 매우 귀중한 지역으로 알려져 있습니다. 1974년 여름, 연구자들은 관음사와 탐라계곡, 개미목, 영실, 입승정을 지나 중문까지 이어지는 길을 따라 식물을 살폈습니다. 중문에서는 해안대를 한 바퀴 돌며 세밀한 조사를 했습니다. 1973년 봄에는 제주시에서 관음사를 거쳐 탐라계곡과 개미목, 응진각을 지나 정상 분화구인 백록담 주변을 조사했습니다. 유럽 채집가들이 처음 제주 식물을 연구하기 시작했고, 1914년 나카이, 1957년 이덕봉, 1960년 도상학, 1965년 이우철 등의 조사가 있었습니다. 그러나 한약제에 관한 보고서는 아직 없었습니다. 그래서 이 연구가 시작되었습니다. 조사 결과는 후안방 분류법에 따라 서른 가지 약류로 나누었습니다. 보기조양약, 보혈양음약, 수음혈관약, 발산풍한약, 발산풍열약, 발산풍습약, 발산한습약, 통리임갈약, 담삼수습약, 용토담연약, 사하약, 선폐윤기약, 통기행체약, 활혈통락약, 파혈거어약, 청열조습약, 청열해독약, 청열양혈약, 온화약, 담적약, 담열약, 소살살충약, 조습살충약 등 다양한 약류가 확인되었습니다. 약재마다 국명과 학명을 함께 적었습니다. 제주에서 나는 한약 자원은 모두 삼십일종이고, 국명 기준으로 정리한 종수는 일팔육종입니다. 이 연구는 제주도의 풍부한 식물 자원을 한의학 약재 관점에서 정리한 소중한 기록입니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1976년에 실린 대한한의학회지 논문을 함께 살펴보려고 합니다. 제주도의 한약 자원을 정리한 글이라고 들었는데요, 어떤 내용인지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 논문은 1974년과 1973년에 제주도를 직접 다니며 채집한 한약 자원을 정리한 연구입니다. 제주도는 우리나라 최남단 섬이라서 바닷가에는 난대성 식물과 해안대 식물이 자라고, 높은 곳에는 온대와 한대 식물이 함께 분포합니다. 그래서 식물생태학적으로도 매우 귀중한 지역으로 평가됩니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "예전부터 제주 식물을 연구한 사람들이 있었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 유럽 채집가들이 처음 연구를 시작했고, 1914년 나카이가 제주도 및 완도 식물조사 보고서를 발표했습니다. 1957년에는 이덕봉이 제주도의 식물상을 정리했는데, 식물 총수가 1482종으로 나타났습니다. 1960년 도상학, 1965년 이우철 등도 약용식물 조사를 했지만, 한약제에 관한 보고서는 아직 없어서 이 연구가 시작되었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 조사 결과는 어떻게 정리되었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "후안방 분류법에 따라 서른 가지 약류로 나누었습니다. 보기조양약, 보혈양음약, 수음혈관약, 발산풍한약, 발산풍열약, 발산풍습약, 발산한습약, 통리임갈약, 담삼수습약, 용토담연약, 사하약, 선폐윤기약, 통기행체약, 활혈통락약, 파혈거어약, 청열조습약, 청열해독약, 청열양혈약, 온화약, 담적약, 담열약, 소살살충약, 조습살충약 등 아주 다양한 약류가 확인되었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "약재 이름만 들어도 종류가 꽤 많아 보이는데요, 실제 몇 종이나 나왔나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "제주에서 나는 소산 약재 총수는 삼십일종이고, 국명 분류에 따라 정리한 종수는 일팔육종입니다. 논문에는 약류, 약명, 국명, 학명을 함께 표로 실어 두었습니다. 예를 들어 황기, 대추나무, 호도나무, 복령, 구기자나무, 맥문동, 더덕, 마, 함박꽃, 실새삼, 해삼, 나무팔기, 복분자말기, 덤블말기, 왕송대, 송대, 둥굴레, 왕둥굴레, 은조룡, 니도하수오, 석곡, 박지꽃, 질신나꽃, 할미꽃, 오이풀, 가는오이풀, 가중나무, 석류, 측백나무, 매화나무 같은 약재들이 기록되어 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "1976년 당시 한의학계의 학술 교류 분위기를 엿볼 수 있는 자료네요. 오늘 설명 감사합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 논문은 제주도의 식물생태학적 가치와 한약 자원 현황을 함께 정리한 기록입니다. 기존 식물상 조사는 있었지만 한약제 보고서가 없었던 상황에서 시작된 연구라는 점이 특히 의미가 있습니다. 청취자 여러분께도 유익한 시간이 되었기를 바랍니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1976년에 실린 대한한의학회지 논문을 함께 살펴보려고 합니다. 제주도의 한약 자원을 정리한 글이라고 들었는데요, 어떤 내용인지 궁금합니다.\n\n전문가: 네, 이 논문은 1974년과 1973년에 제주도를 직접 다니며 채집한 한약 자원을 정리한 연구입니다. 제주도는 우리나라 최남단 섬이라서 바닷가에는 난대성 식물과 해안대 식물이 자라고, 높은 곳에는 온대와 한대 식물이 함께 분포합니다. 그래서 식물생태학적으로도 매우 귀중한 지역으로 평가됩니다.\n\n진행자: 예전부터 제주 식물을 연구한 사람들이 있었나요?\n\n전문가: 네, 유럽 채집가들이 처음 연구를 시작했고, 1914년 나카이가 제주도 및 완도 식물조사 보고서를 발표했습니다. 1957년에는 이덕봉이 제주도의 식물상을 정리했는데, 식물 총수가 1482종으로 나타났습니다. 1960년 도상학, 1965년 이우철 등도 약용식물 조사를 했지만, 한약제에 관한 보고서는 아직 없어서 이 연구가 시작되었습니다.\n\n진행자: 그렇다면 조사 결과는 어떻게 정리되었나요?\n\n전문가: 후안방 분류법에 따라 서른 가지 약류로 나누었습니다. 보기조양약, 보혈양음약, 수음혈관약, 발산풍한약, 발산풍열약, 발산풍습약, 발산한습약, 통리임갈약, 담삼수습약, 용토담연약, 사하약, 선폐윤기약, 통기행체약, 활혈통락약, 파혈거어약, 청열조습약, 청열해독약, 청열양혈약, 온화약, 담적약, 담열약, 소살살충약, 조습살충약 등 아주 다양한 약류가 확인되었습니다.\n\n진행자: 약재 이름만 들어도 종류가 꽤 많아 보이는데요, 실제 몇 종이나 나왔나요?\n\n전문가: 제주에서 나는 소산 약재 총수는 삼십일종이고, 국명 분류에 따라 정리한 종수는 일팔육종입니다. 논문에는 약류, 약명, 국명, 학명을 함께 표로 실어 두었습니다. 예를 들어 황기, 대추나무, 호도나무, 복령, 구기자나무, 맥문동, 더덕, 마, 함박꽃, 실새삼, 해삼, 나무팔기, 복분자말기, 덤블말기, 왕송대, 송대, 둥굴레, 왕둥굴레, 은조룡, 니도하수오, 석곡, 박지꽃, 질신나꽃, 할미꽃, 오이풀, 가는오이풀, 가중나무, 석류, 측백나무, 매화나무 같은 약재들이 기록되어 있습니다.\n\n진행자: 1976년 당시 한의학계의 학술 교류 분위기를 엿볼 수 있는 자료네요. 오늘 설명 감사합니다.\n\n전문가: 네, 이 논문은 제주도의 식물생태학적 가치와 한약 자원 현황을 함께 정리한 기록입니다. 기존 식물상 조사는 있었지만 한약제 보고서가 없었던 상황에서 시작된 연구라는 점이 특히 의미가 있습니다. 청취자 여러분께도 유익한 시간이 되었기를 바랍니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1976_13_1_608_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 121.75,
+   "bytes": 730749,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1976_13_1_608_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 10,
+   "gap_sec": 0.35,
+   "duration_sec": 217.51,
+   "bytes": 1305309,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "논도",
+   "corrected": "本島",
+   "reason": "문맥상 '제주도의 식물'을 뜻하는 '本島'의 OCR 오독"
+  },
+  {
+   "ocr": "이우 철등",
+   "corrected": "이우철 등",
+   "reason": "인명 '이우철'과 조사 '등'의 띄어쓰기 교정"
+  },
+  {
+   "ocr": "보고코져",
+   "corrected": "보고코자",
+   "reason": "의도 표기 '보고코자'의 오기 교정"
+  },
+  {
+   "ocr": "var,",
+   "corrected": "var.",
+   "reason": "학명 표기 관례에 따른 쉼표→마침표 교정"
+  },
+  {
+   "ocr": "Juglans sinensis",
+   "corrected": "Juglans sinensis",
+   "reason": "학명 표기 유지(호도나무의 이명 가능성 있으나 원문대로 둠)"
+  },
+  {
+   "ocr": "Poria cocos Wolff(Pachyma Hoelen Rumphius)",
+   "corrected": "Poria cocos (Wolff) Ryvarden (Pachyma hoelen (Rumphius))",
+   "reason": "현대 분류학적 표기와 다르나 원문 유지, 교정 표기 병기"
+  },
+  {
+   "ocr": "Lycium chinense",
+   "corrected": "Lycium chinense",
+   "reason": "학명 표기 유지(구기자나무의 이명 가능성 있으나 원문대로 둠)"
+  },
+  {
+   "ocr": "10일동안",
+   "corrected": "10일 동안",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "6일동안",
+   "corrected": "6일 동안",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "해안대",
+   "corrected": "해안대",
+   "reason": "해안대 식생 관련 용어로 원문 유지"
+  },
+  {
+   "ocr": "해안대식물을",
+   "corrected": "해안대 식물을",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "全羅線",
+   "corrected": "전리선",
+   "reason": "이미지 캡션의 '전리선' 표기를 원문대로 유지(전라선 가능성 있으나 확인 필요)"
+  },
+  {
+   "ocr": "천림사",
+   "corrected": "천림사",
+   "reason": "지명으로 원문 유지(확인 필요)"
+  },
+  {
+   "ocr": "응진각",
+   "corrected": "응진각",
+   "reason": "지명으로 원문 유지(확인 필요)"
+  },
+  {
+   "ocr": "세길포",
+   "corrected": "세길포",
+   "reason": "지명으로 원문 유지(확인 필요)"
+  },
+  {
+   "ocr": "입승정",
+   "corrected": "입승정",
+   "reason": "지명으로 원문 유지(확인 필요)"
+  },
+  {
+   "ocr": "개미목",
+   "corrected": "개미목",
+   "reason": "지명으로 원문 유지(확인 필요)"
+  },
+  {
+   "ocr": "영실",
+   "corrected": "영실",
+   "reason": "지명으로 원문 유지"
+  },
+  {
+   "ocr": "관음사",
+   "corrected": "관음사",
+   "reason": "지명으로 원문 유지"
+  },
+  {
+   "ocr": "탐라계곡",
+   "corrected": "탐라계곡",
+   "reason": "지명으로 원문 유지"
+  },
+  {
+   "ocr": "백록담",
+   "corrected": "백록담",
+   "reason": "지명으로 원문 유지"
+  },
+  {
+   "ocr": "중문",
+   "corrected": "중문",
+   "reason": "지명으로 원문 유지"
+  },
+  {
+   "ocr": "서귀포",
+   "corrected": "서귀포",
+   "reason": "지명으로 원문 유지"
+  },
+  {
+   "ocr": "제주시",
+   "corrected": "제주시",
+   "reason": "지명으로 원문 유지"
+  },
+  {
+   "ocr": "정상",
+   "corrected": "정상",
+   "reason": "문맥상 한라산 정상으로 원문 유지"
+  },
+  {
+   "ocr": "분화구",
+   "corrected": "분화구",
+   "reason": "지질 용어로 원문 유지"
+  },
+  {
+   "ocr": "난대성 식물",
+   "corrected": "난대성 식물",
+   "reason": "식물생태학 용어로 원문 유지"
+  },
+  {
+   "ocr": "한대식물",
+   "corrected": "한대식물",
+   "reason": "식물생태학 용어로 원문 유지"
+  },
+  {
+   "ocr": "온대",
+   "corrected": "온대",
+   "reason": "식물생태학 용어로 원문 유지"
+  },
+  {
+   "ocr": "해안 지방",
+   "corrected": "해안 지방",
+   "reason": "지리 용어로 원문 유지"
+  },
+  {
+   "ocr": "해발",
+   "corrected": "해발",
+   "reason": "지리 용어로 원문 유지"
+  },
+  {
+   "ocr": "식물생태학",
+   "corrected": "식물생태학",
+   "reason": "학문 분야 용어로 원문 유지"
+  },
+  {
+   "ocr": "채집가",
+   "corrected": "채집가",
+   "reason": "용어 유지"
+  },
+  {
+   "ocr": "약용식물조사",
+   "corrected": "약용식물 조사",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "한약제",
+   "corrected": "한약제",
+   "reason": "용어 유지(한약재로 볼 여지 있으나 원문 유지)"
+  },
+  {
+   "ocr": "조사연구",
+   "corrected": "조사 연구",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "경희대학교 의과대학 한의학과 본초학교실",
+   "corrected": "경희대학교 의과대학 한의학과 본초학교실",
+   "reason": "소속 표기로 원문 유지"
+  },
+  {
+   "ocr": "大韓漢醫學會誌",
+   "corrected": "大韓漢醫學會誌",
+   "reason": "표제 유지"
+  },
+  {
+   "ocr": "Kor.J. Oriental Medicine",
+   "corrected": "Kor. J. Oriental Medicine",
+   "reason": "영문 표제 띄어쓰기 관례 교정"
+  },
+  {
+   "ocr": "第13卷 第1號 通卷45號76.8",
+   "corrected": "第13卷 第1號 通卷45號 76.8",
+   "reason": "권호 표기 띄어쓰기 교정"
+  },
+  {
+   "ocr": "收飲血管藥",
+   "corrected": "收飲血管藥",
+   "reason": "원문 유지, '收飲'은 '收益' 또는 '收敛'의 오기로 보이나 원문 표기 유지"
+  },
+  {
+   "ocr": "Dioscorea batatas",
+   "corrected": "Dioscorea batatas",
+   "reason": "원문 유지, 학명 표기 확인"
+  },
+  {
+   "ocr": "국파다",
+   "corrected": "국파다",
+   "reason": "원문 유지, 식물명 판독 불명 가능성"
+  },
+  {
+   "ocr": "Miyabe et Tareda",
+   "corrected": "Miyabe et Tareda",
+   "reason": "원문 유지, 저자명 표기 확인"
+  },
+  {
+   "ocr": "Sticopus Japonicus seleoka",
+   "corrected": "Sticopus Japonicus seleoka",
+   "reason": "원문 유지, 'Sticopus'는 'Stichopus' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Rubus corcaneum",
+   "corrected": "Rubus corcaneum",
+   "reason": "원문 유지, 'coreanus' 오기 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "덤블말기",
+   "corrected": "덤블말기",
+   "reason": "원문 유지, '덤블'은 '덤불' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Smilacina japonica",
+   "corrected": "Smilacina japonica",
+   "reason": "원문 유지, 현재는 Polygonatum 속일 가능성"
+  },
+  {
+   "ocr": "Disprum smilacinum",
+   "corrected": "Disprum smilacinum",
+   "reason": "원문 유지, 'Disporum' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Maxi-mowicz",
+   "corrected": "Maxi-mowicz",
+   "reason": "원문 유지, 하이픈 포함 표기 유지"
+  },
+  {
+   "ocr": "赤河首烏",
+   "corrected": "赤河首烏",
+   "reason": "원문 유지, '赤何首烏' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "tomentose",
+   "corrected": "tomentose",
+   "reason": "원문 유지, 'tomentosa' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "石斛",
+   "corrected": "石斛",
+   "reason": "원문 유지, 국명 '석국'은 '석곡' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Pursatilla",
+   "corrected": "Pursatilla",
+   "reason": "원문 유지, 'Pulsatilla' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Koreana",
+   "corrected": "Koreana",
+   "reason": "원문 유지, 대문자 표기 유지"
+  },
+  {
+   "ocr": "Pischer ex Link",
+   "corrected": "Pischer ex Link",
+   "reason": "원문 유지, 'Pischer' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Trautue-ttor",
+   "corrected": "Trautue-ttor",
+   "reason": "원문 유지, 'Trautvetter' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "樗銀百皮",
+   "corrected": "樗銀百皮",
+   "reason": "원문 유지, '樗木百皮' 또는 '樗皮' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Allantinus altissima",
+   "corrected": "Allantinus altissima",
+   "reason": "원문 유지, 'Ailanthus' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Swingel",
+   "corrected": "Swingel",
+   "reason": "원문 유지, 'Swingle' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Biotae orientalis",
+   "corrected": "Biotae orientalis",
+   "reason": "원문 유지, 'Biota' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "ne-palensis",
+   "corrected": "ne-palensis",
+   "reason": "원문 유지, 하이픈 포함 표기 유지"
+  },
+  {
+   "ocr": "Prunus mume",
+   "corrected": "Prunus mume",
+   "reason": "원문 유지, 학명 표기 확인"
+  },
+  {
+   "ocr": "收飲精氣藥",
+   "corrected": "收飲精氣藥",
+   "reason": "원문 유지, '收益精氣藥' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "枯草",
+   "corrected": "枯草",
+   "reason": "원문 유지, '鼔草' 또는 '藁本' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Valeriana dagoletiana",
+   "corrected": "Valeriana dagoletiana",
+   "reason": "원문 유지, 'dagaletiana' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "줌쥐오줌풀",
+   "corrected": "줌쥐오줌풀",
+   "reason": "원문 유지, '좀쥐오줌풀' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Chaenomeles sinensis",
+   "corrected": "Chaenomeles sinensis",
+   "reason": "원문 유지, 학명 표기 확인"
+  },
+  {
+   "ocr": "Rhus Japonica",
+   "corrected": "Rhus Japonica",
+   "reason": "원문 유지, 대문자 표기 유지"
+  },
+  {
+   "ocr": "甘富利",
+   "corrected": "甘富利",
+   "reason": "원문 유지, 약재명 판독 불명"
+  },
+  {
+   "ocr": "참프리",
+   "corrected": "참프리",
+   "reason": "원문 유지, 국명 판독 불명"
+  },
+  {
+   "ocr": "Maximowiczia chinensis!",
+   "corrected": "Maximowiczia chinensis!",
+   "reason": "원문 유지, 느낌표 포함 표기 유지"
+  },
+  {
+   "ocr": "Ostreae testa",
+   "corrected": "Ostreae testa",
+   "reason": "원문 유지, 학명 표기 확인"
+  },
+  {
+   "ocr": "發散風寒鷹",
+   "corrected": "發散風寒鷹",
+   "reason": "원문 유지, '發散風寒藥' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "Cimicifuga simplex wormsr",
+   "corrected": "Cimicifuga simplex wormsr",
+   "reason": "원문 유지, 'wormskjoldii' 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "發散風寒鷹",
+   "corrected": "發散風寒藥",
+   "reason": "문맥상 '發散風寒藥(풍한을 발산하는 약)'이 타당하며, '鷹(매 응)'은 OCR 오독으로 판단됨"
+  },
+  {
+   "ocr": "Bupleurum falcatum linne",
+   "corrected": "Bupleurum falcatum Linnaeus",
+   "reason": "저자명 표기 표준화"
+  },
+  {
+   "ocr": "Bupleurum longe-radiatum Turczaninow",
+   "corrected": "Bupleurum longe-radiatum Turczaninow",
+   "reason": "원문 유지(표기 확인 필요)"
+  },
+  {
+   "ocr": "Astilbe chinensis Maximowicz ex Franchet et sauatier var, typica-Franchet",
+   "corrected": "Astilbe chinensis Maximowicz ex Franchet et Sauatier var. typica Franchet",
+   "reason": "쉼표·하이픈 오류 및 대소문자 교정"
+  },
+  {
+   "ocr": "Pueraria thunbergiana bentham",
+   "corrected": "Pueraria thunbergiana Bentham",
+   "reason": "저자명 대문자화"
+  },
+  {
+   "ocr": "Vitex rotundifolia Inne filo",
+   "corrected": "Vitex rotundifolia Linnaeus filius",
+   "reason": "저자명 판독 오류 교정"
+  },
+  {
+   "ocr": "Arctium lappa linne",
+   "corrected": "Arctium lappa Linnaeus",
+   "reason": "저자명 표기 표준화"
+  },
+  {
+   "ocr": "Haraceum moellendorffii Hance",
+   "corrected": "Heracleum moellendorffii Hance",
+   "reason": "속명 철자 교정"
+  },
+  {
+   "ocr": "Clematis mamdshurica Maximowicz var, koreana Nakai",
+   "corrected": "Clematis mandshurica Maximowicz var. koreana Nakai",
+   "reason": "철자 및 쉼표·마침표 교정"
+  },
+  {
+   "ocr": "Fagara mandshurica(Beunett ex Dawekk) Honda",
+   "corrected": "Fagara mandshurica (Beunett ex Dawekk) Honda",
+   "reason": "공백 및 저자명 확인 필요"
+  },
+  {
+   "ocr": "Kalopanax Pictum(Thunb) Nakai var, typicum Nakai",
+   "corrected": "Kalopanax pictum (Thunb.) Nakai var. typicum Nakai",
+   "reason": "대소문자·공백·마침표·쉼표 교정"
+  },
+  {
+   "ocr": "Scolopendra Subspinpes mutilans Koch",
+   "corrected": "Scolopendra subspinipes mutilans Koch",
+   "reason": "종명 철자 교정"
+  },
+  {
+   "ocr": "Torilis japonica(Houttuyn) DC,",
+   "corrected": "Torilis japonica (Houttuyn) DC.",
+   "reason": "공백 및 약자 마침표 교정"
+  },
+  {
+   "ocr": "Caucalis scabra (DC) Makino",
+   "corrected": "Caucalis scabra (DC.) Makino",
+   "reason": "괄호 안 마침표 추가"
+  },
+  {
+   "ocr": "Lycoctonum pseudolaeve Nakai var, erectum Nakai",
+   "corrected": "Lycoctonum pseudolaeve Nakai var. erectum Nakai",
+   "reason": "쉼표·마침표 교정"
+  },
+  {
+   "ocr": "Elscholtzia patrini (Lepeckin) Gurcke",
+   "corrected": "Elscholtzia patrini (Lepeckin) Gurcke",
+   "reason": "원문 유지(저자명 확인 필요)"
+  },
+  {
+   "ocr": "Elschltzia splendens Nakai ex F, Maekawa",
+   "corrected": "Elscholtzia splendens Nakai ex F. Maekawa",
+   "reason": "속명 철자 및 쉼표·마침표 교정"
+  },
+  {
+   "ocr": "Cassia tora Linne",
+   "corrected": "Cassia tora Linnaeus",
+   "reason": "저자명 표기 표준화"
+  },
+  {
+   "ocr": "Spirodela polyrhiza (Linne) Sehleiden",
+   "corrected": "Spirodela polyrhiza (Linnaeus) Schleiden",
+   "reason": "저자명 철자 교정"
+  },
+  {
+   "ocr": "Pyrrhosia lingua (Thurberg) Farwell",
+   "corrected": "Pyrrosia lingua (Thunberg) Farwell",
+   "reason": "속명 및 저자명 철자 교정"
+  },
+  {
+   "ocr": "Dianthus sinensis Linne",
+   "corrected": "Dianthus sinensis Linnaeus",
+   "reason": "저자명 표기 표준화"
+  },
+  {
+   "ocr": "Dianthus superbus Linne var, longicalycina Maximowicz",
+   "corrected": "Dianthus superbus Linnaeus var. longicalycina Maximowicz",
+   "reason": "저자명 및 쉼표·마침표 교정"
+  },
+  {
+   "ocr": "Commeline communis Linne",
+   "corrected": "Commelina communis Linnaeus",
+   "reason": "속명 철자 및 저자명 교정"
+  },
+  {
+   "ocr": "Lycopodium clavatum Linne",
+   "corrected": "Lycopodium clavatum Linnaeus",
+   "reason": "저자명 표기 표준화"
+  },
+  {
+   "ocr": "Lygodium-japonicum (Thunbe-rgg) Swartz",
+   "corrected": "Lygodium japonicum (Thunberg) Swartz",
+   "reason": "하이픈·철자 및 저자명 교정"
+  },
+  {
+   "ocr": "var,",
+   "corrected": "var.",
+   "reason": "학명 표기상 변종 표시는 쉼표가 아닌 마침표가 적절함"
+  },
+  {
+   "ocr": "Lophatherum eratum Zolinger Moritzi",
+   "corrected": "Lophatherum eratum Zolinger Moritzi",
+   "reason": "원문 유지, 표기 확인 필요"
+  },
+  {
+   "ocr": "問荆",
+   "corrected": "問荆",
+   "reason": "원문 유지, '問荊' 가능성 있음"
+  },
+  {
+   "ocr": "Equisetum arvense Linnevar, boreala Rup.",
+   "corrected": "Equisetum arvense Linne var. borealis Rup.",
+   "reason": "띄어쓰기 및 철자 교정"
+  },
+  {
+   "ocr": "車前·子",
+   "corrected": "車前子",
+   "reason": "불필요한 가운뎃점 제거"
+  },
+  {
+   "ocr": "Veratum albun L. var grandiflorum Maxim-owicz",
+   "corrected": "Veratrum album L. var. grandiflorum Maximowicz",
+   "reason": "철자 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "Spiraea prumifolia sieb. et Zucc.",
+   "corrected": "Spiraea prunifolia sieb. et Zucc.",
+   "reason": "철자 교정(prumifolia→prunifolia)"
+  },
+  {
+   "ocr": "Cucumis melo L. var, Makuwa Makino",
+   "corrected": "Cucumis melo L. var. makuwa Makino",
+   "reason": "쉼표 및 대소문자 교정"
+  },
+  {
+   "ocr": "括撲仁",
+   "corrected": "括蔞仁",
+   "reason": "한자 교정(撲→蔞)"
+  },
+  {
+   "ocr": "하늘다리",
+   "corrected": "하늘타리",
+   "reason": "국명 교정"
+  },
+  {
+   "ocr": "大戟",
+   "corrected": "大戟",
+   "reason": "원문 유지, 학명 속명 교정 필요"
+  },
+  {
+   "ocr": "Galarhoeus pekinensis (Ruprecht) Hara",
+   "corrected": "Euphorbia pekinensis (Ruprecht) Hara",
+   "reason": "학명 속명 교정"
+  },
+  {
+   "ocr": "丁力子",
+   "corrected": "丁歷子",
+   "reason": "한자 교정(力→歷)"
+  },
+  {
+   "ocr": "Galarhoeus sieboldiana (Morren et Decai-sne) Hara",
+   "corrected": "Euphorbia sieboldiana (Morren et Decaisne) Hara",
+   "reason": "학명 속명 및 철자 교정"
+  },
+  {
+   "ocr": "萵尾",
+   "corrected": "萵尾",
+   "reason": "원문 유지, 국명 '브싯대'와 대조 필요"
+  },
+  {
+   "ocr": "잔개",
+   "corrected": "잔대",
+   "reason": "국명 교정"
+  },
+  {
+   "ocr": "層層간대",
+   "corrected": "층층잔대",
+   "reason": "국명 교정(간대→잔대)"
+  },
+  {
+   "ocr": "Adenophora radiatifolia Nakai forma hirsuta Naka",
+   "corrected": "Adenophora radiatifolia Nakai forma hirsuta Nakai",
+   "reason": "철자 교정(Naka→Nakai)"
+  },
+  {
+   "ocr": "Thumberg",
+   "corrected": "Thunberg",
+   "reason": "철자 교정"
+  },
+  {
+   "ocr": "Lirdley",
+   "corrected": "Lindley",
+   "reason": "철자 교정"
+  },
+  {
+   "ocr": "Crataegus pinnatifida-Bunge var, typica CK. Scheider",
+   "corrected": "Crataegus pinnatifida Bunge var. typica C.K. Schneider",
+   "reason": "하이픈·쉼표·철자 교정"
+  },
+  {
+   "ocr": "Rofinesque",
+   "corrected": "Rafinesque",
+   "reason": "철자 교정"
+  },
+  {
+   "ocr": "苣蒲",
+   "corrected": "苣蔞",
+   "reason": "한자 교정(蒲→蔞)"
+  },
+  {
+   "ocr": "창프",
+   "corrected": "창포",
+   "reason": "국명 교정"
+  },
+  {
+   "ocr": "Typha Orientalis Presl",
+   "corrected": "Typha orientalis Presl",
+   "reason": "종소명 소문자 교정"
+  },
+  {
+   "ocr": "Achyranthes japonica (Miquel) Narai",
+   "corrected": "Achyranthes japonica (Miquel) Nakai",
+   "reason": "철자 교정(Narai→Nakai)"
+  },
+  {
+   "ocr": "Albizzia julibrissin Durazzini",
+   "corrected": "Albizia julibrissin Durazzini",
+   "reason": "속명 철자 교정(Albizzia→Albizia)"
+  },
+  {
+   "ocr": "Komarou",
+   "corrected": "Komarov",
+   "reason": "저자명 Komarov의 오탈자로 판단"
+  },
+  {
+   "ocr": "var,",
+   "corrected": "var.",
+   "reason": "변종 표기용 약어 마침표 누락 교정"
+  },
+  {
+   "ocr": "澤蘭茜草敗醬、",
+   "corrected": "澤蘭茜草敗醬",
+   "reason": "불필요한 쉼표 제거"
+  },
+  {
+   "ocr": "盆母草桃仁紫草王不留行",
+   "corrected": "益母草桃仁紫草王不留行",
+   "reason": "익모초(益母草)의 오기로 판단, 문맥상 盆→益 교정"
+  },
+  {
+   "ocr": "Flscher",
+   "corrected": "Fischer",
+   "reason": "식물학자 이름 Fischer의 오기로 판단"
+  },
+  {
+   "ocr": "Melandrium oldhamianum",
+   "corrected": "Melandrium oldhamianum",
+   "reason": "학명 자체는 유지하되, 후박나무와 매칭 오류 가능성 있어 review_candidates에 기록"
+  },
+  {
+   "ocr": "Thumbergii",
+   "corrected": "Thunbergii",
+   "reason": "Thunbergii의 오기로 판단"
+  },
+  {
+   "ocr": "Piper kalsura",
+   "corrected": "Piper kadsura",
+   "reason": "후추속 학명 kadsura의 오기로 판단"
+  },
+  {
+   "ocr": "Choissy",
+   "corrected": "Choisy",
+   "reason": "식물학자 Choisy의 오기로 판단"
+  },
+  {
+   "ocr": "Corydalis fumariefolia",
+   "corrected": "Corydalis fumariifolia",
+   "reason": "fumariifolia의 오기로 판단"
+  },
+  {
+   "ocr": "Brunella asiatica",
+   "corrected": "Brunella asiatica",
+   "reason": "학명 유지, 속명 Brunella는 현재 Prunella로 통합되었으나 원문 표기 유지"
+  },
+  {
+   "ocr": "Geranium sibrocum",
+   "corrected": "Geranium sibiricum",
+   "reason": "sibiricum의 오기로 판단"
+  },
+  {
+   "ocr": "Atemisia",
+   "corrected": "Artemisia",
+   "reason": "Artemisia의 오기로 판단"
+  },
+  {
+   "ocr": "messer-schmidtiana",
+   "corrected": "messer-schmidtiana",
+   "reason": "원문 표기 유지, 표기 변형 가능성 있어 review_candidates에 기록"
+  },
+  {
+   "ocr": "Buergeri(Miquel)Maximowicz",
+   "corrected": "Buergeri (Miquel) Maximowicz",
+   "reason": "공백 추가 교정"
+  },
+  {
+   "ocr": "Sophora angustifolia",
+   "corrected": "Sophora angustifolia",
+   "reason": "학명 유지, 도둑놈의지광이(苦參)는 보통 Sophora flavescens이나 원문 표기 유지"
+  },
+  {
+   "ocr": "Chelidonium sinense",
+   "corrected": "Chelidonium sinense",
+   "reason": "학명 유지, 애기동풀은 보통 Chelidonium majus이나 원문 표기 유지"
+  },
+  {
+   "ocr": "Artemisia capillaris",
+   "corrected": "Artemisia capillaris",
+   "reason": "학명 유지"
+  },
+  {
+   "ocr": "Lonicera japonica Thunberg, repens (iebold) Rechder",
+   "corrected": "Lonicera japonica Thunberg var. repens (Siebold) Rehder",
+   "reason": "var. 및 Siebold, Rehder의 오기로 판단"
+  },
+  {
+   "ocr": "iebold",
+   "corrected": "Siebold",
+   "reason": "Siebold의 오기로 판단"
+  },
+  {
+   "ocr": "Rechder",
+   "corrected": "Rehder",
+   "reason": "Rehder의 오기로 판단"
+  },
+  {
+   "ocr": "Taraxacum platycarpum Dahlsted",
+   "corrected": "Taraxacum platycarpum Dahlstedt",
+   "reason": "Dahlstedt의 오기로 판단"
+  },
+  {
+   "ocr": "Cremasta appendiculata",
+   "corrected": "Cremastra appendiculata",
+   "reason": "산자고 속명 Cremastra의 오기로 판단"
+  },
+  {
+   "ocr": "Mak.",
+   "corrected": "Mak.",
+   "reason": "원문 표기 유지, Makino의 약어로 판단"
+  },
+  {
+   "ocr": "十싸리",
+   "corrected": "십싸리",
+   "reason": "국명 한글 표기 통일, 원문은 십싸리로 판독됨"
+  },
+  {
+   "ocr": "익모초개복승아나무",
+   "corrected": "익모초 개복승아나무",
+   "reason": "띄어쓰기 추가, 개복승아나무는 개복숭아(Prunus persica)와 관련 가능성 있어 review_candidates에 기록"
+  },
+  {
+   "ocr": "지치",
+   "corrected": "지치",
+   "reason": "국명 유지, 학명 Prunus persica는 복숭아로 지치(Lithospermum)와 불일치하여 review_candidates에 기록"
+  },
+  {
+   "ocr": "후박나무",
+   "corrected": "후박나무",
+   "reason": "국명 유지, Melandrium oldhamianum은 후박나무(Machilus)와 불일치하여 review_candidates에 기록"
+  },
+  {
+   "ocr": "약속",
+   "corrected": "약쑥",
+   "reason": " Artemisia asiatica는 약쑥(애기쑥)의 오기로 판단"
+  },
+  {
+   "ocr": "풀풀",
+   "corrected": "풀풀",
+   "reason": "국명 유지, Brunella asiatica는 꿀풀과 식물로 국명 불명확하여 review_candidates에 기록"
+  },
+  {
+   "ocr": "이질풀",
+   "corrected": "이질풀",
+   "reason": "국명 유지"
+  },
+  {
+   "ocr": "봉나무",
+   "corrected": "뽕나무",
+   "reason": "뽕나무의 오기로 판단"
+  },
+  {
+   "ocr": "산봉나무",
+   "corrected": "산뽕나무",
+   "reason": "산뽕나무의 오기로 판단"
+  },
+  {
+   "ocr": "전복",
+   "corrected": "전복",
+   "reason": "국명 유지, Haliotis gigantea는 전복으로 정합하나 약용 자원 분류상 review_candidates에 기록"
+  },
+  {
+   "ocr": "도둑놈의지광이",
+   "corrected": "도둑놈의지팡이",
+   "reason": "도둑놈의지팡이(苦參)의 오기로 판단"
+  },
+  {
+   "ocr": "애기동풀",
+   "corrected": "애기동풀",
+   "reason": "국명 유지, Chelidonium은 애기똥풀로 review_candidates에 기록"
+  },
+  {
+   "ocr": "사천속",
+   "corrected": "사철쑥",
+   "reason": "Artemisia capillaris는 사철쑥(더위지기)의 오기로 판단"
+  },
+  {
+   "ocr": "더위지기",
+   "corrected": "더위지기",
+   "reason": "국명 유지"
+  },
+  {
+   "ocr": "면마",
+   "corrected": "면마",
+   "reason": "국명 유지, Dryopteris crassirhizoma는 면마(관중)로 정합"
+  },
+  {
+   "ocr": "황경피나무",
+   "corrected": "황경피나무",
+   "reason": "국명 유지, Phellodendron amurense는 황벽나무로 review_candidates에 기록"
+  },
+  {
+   "ocr": "인동딩굴",
+   "corrected": "인동덩굴",
+   "reason": "인동덩굴의 오기로 판단"
+  },
+  {
+   "ocr": "민둔레",
+   "corrected": "민들레",
+   "reason": "민들레의 오기로 판단"
+  },
+  {
+   "ocr": "힌민들레",
+   "corrected": "흰민들레",
+   "reason": "흰민들레의 오기로 판단"
+  },
+  {
+   "ocr": "大剌",
+   "corrected": "大戟",
+   "reason": "한의학 약재명 및 문맥상 大戟이 타당함"
+  },
+  {
+   "ocr": "山滋姑",
+   "corrected": "山慈姑",
+   "reason": "약재명 山慈姑(산자고)의 오독으로 판단됨"
+  },
+  {
+   "ocr": "Maximo-wicz",
+   "corrected": "Maximowicz",
+   "reason": "인명 표기 오류, 하이픈 제거"
+  },
+  {
+   "ocr": "Thnore",
+   "corrected": "Thunberg",
+   "reason": "인명 표기 오류, Thunberg로 교정"
+  },
+  {
+   "ocr": "薑薑菜",
+   "corrected": "薺薺菜",
+   "reason": "제비꽃류 약재명으로 薺薺菜가 타당함"
+  },
+  {
+   "ocr": "rimoseros",
+   "corrected": "rimosulum",
+   "reason": "학명 표기 오류 가능성, Cirsium rimosulum으로 추정"
+  },
+  {
+   "ocr": "peninsulae N.",
+   "corrected": "peninsulae",
+   "reason": "불필요한 'N.' 표기 제거"
+  },
+  {
+   "ocr": "atropurpureum Nakai.",
+   "corrected": "atropurpureum Nakai",
+   "reason": "끝 마침표 제거"
+  },
+  {
+   "ocr": "消殺殺虫藥",
+   "corrected": "消積殺虫藥",
+   "reason": "문맥상 '消積殺虫藥'이 타당하며, 뒤의 표에서도 동일 명칭이 확인됨"
+  },
+  {
+   "ocr": "著萼",
+   "corrected": "著萼(판독 유지, 확인 필요)",
+   "reason": "약재명 판독이 불분명하여 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "톱플",
+   "corrected": "톱플(판독 유지, 확인 필요)",
+   "reason": "국명 판독이 불분명하여 원문 유지, 검토 필요"
+  },
+  {
+   "ocr": "아래 의",
+   "corrected": "아래의",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "破血瘀桔藥",
+   "corrected": "破血瘀桔藥(판독 유지, '破血瘀積藥' 가능성 있음)",
+   "reason": "한의학 분류명상 '破血瘀積藥'이 일반적이나 원문 표기 유지"
+  },
+  {
+   "ocr": "一八六種을 기재하여 발표한 다",
+   "corrected": "一八六種을 기재하여 발표한다",
+   "reason": "문장 종결부 자연스럽지 않아 교정"
+  },
+  {
+   "ocr": "並莞島",
+   "corrected": "並莞島",
+   "reason": "원문 유지, 판독 확인 필요"
+  },
+  {
+   "ocr": "漢擎山",
+   "corrected": "漢擎山",
+   "reason": "원문 유지, '漢鏡山' 등 가능성 있어 확인 필요"
+  },
+  {
+   "ocr": "스라이드",
+   "corrected": "스라이드",
+   "reason": "원문 유지, '슬라이드' 가능성 있으나 원문 표기 존중"
+  },
+  {
+   "ocr": "用紙을",
+   "corrected": "用紙을",
+   "reason": "원문 유지, 조사 결합 형태 확인 필요"
+  },
+  {
+   "ocr": "5百單語以內의英文抄錄",
+   "corrected": "5百單語以內의英文抄錄",
+   "reason": "띄어쓰기 누락 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "吳 昇 焕",
+   "corrected": "吳 昇 焕",
+   "reason": "원문 유지, 이름 표기 확인 필요"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "논도의 식물",
+   "issue": "'本島'의 OCR 오독 가능성 높음. 원문 대조 필요.",
+   "detail": "문맥상 '제주도의 식물'을 뜻하므로 '本島'로 교정 제안. 원문 이미지 확인 요망."
+  },
+  {
+   "location": "이우 철등",
+   "issue": "인명 '이우철'과 '등'의 띄어쓰기 및 표기 확인 필요.",
+   "detail": "1965년 약용식물 조사자로 언급된 인명의 정확한 표기 확인."
+  },
+  {
+   "location": "보고코져",
+   "issue": "'보고코자'의 오기 가능성.",
+   "detail": "의도 표기인지 확인. 원문 이미지 대조."
+  },
+  {
+   "location": "var, alpinus / var, intermis",
+   "issue": "학명 변종 표기에서 쉼표가 마침표인지 확인.",
+   "detail": "원문 인쇄 상태상 쉼표로 보일 수 있으나 학명 관례상 var. 확인."
+  },
+  {
+   "location": "Juglans sinensis Dode",
+   "issue": "호도나무 학명 표기 정확성 확인.",
+   "detail": "일반적으로 Juglans regia 등이 쓰이므로 원문 학명이 이명인지 확인."
+  },
+  {
+   "location": "Lycium chinense Miller",
+   "issue": "구기자나무 학명 표기 정확성 확인.",
+   "detail": "Lycium chinense가 맞는지, Lycium barbarum 등 다른 학명 가능성 확인."
+  },
+  {
+   "location": "Poria cocos Wolff(Pachyma Hoelen Rumphius)",
+   "issue": "복령 학명 및 이명 표기 확인.",
+   "detail": "현대 분류 체계와 다른 표기이므로 원문 그대로 둘지 검토."
+  },
+  {
+   "location": "전리선의 채집코스",
+   "issue": "'전리선'이 '전라선'의 오기인지 확인.",
+   "detail": "지도 캡션의 노선명 확인. 철도 노선명이라면 전라선 가능성."
+  },
+  {
+   "location": "천림사 / 응진각 / 세길포",
+   "issue": "지도에 표기된 지명의 실존 여부 및 표기 확인.",
+   "detail": "제주 지역 지명 자료와 대조 필요."
+  },
+  {
+   "location": "1193·1300·1332·1930·800·700 등 숫자",
+   "issue": "지도상 숫자의 의미(해발? 거리?) 확인.",
+   "detail": "숫자 단위와 의미 파악 필요."
+  },
+  {
+   "location": "1973년 5월 7~12일 / 1974년 7월 17~27일",
+   "issue": "조사 시기 연도 및 기간 표기 확인.",
+   "detail": "두 차례 조사 시기가 각각 1973년과 1974년으로 되어 있어 원문 대조."
+  },
+  {
+   "location": "10일동안 / 6일동안",
+   "issue": "기간 표기 및 띄어쓰기 확인.",
+   "detail": "'10일 동안', '6일 동안'으로 교정 제안했으나 원문 표기 확인."
+  },
+  {
+   "location": "해안대 식물 / 해안대식물을",
+   "issue": "'해안대 식물' 용어 및 띄어쓰기 확인.",
+   "detail": "해안대 식생 관련 용어인지, '해안대식물'로 붙여 쓰는지 확인."
+  },
+  {
+   "location": "補氣助陽藥 / 補血養陰藥",
+   "issue": "약리 분류 표기 확인.",
+   "detail": "한의학 본초 분류 용어로 원문 유지하나 표기 일관성 확인."
+  },
+  {
+   "location": "黃底 / 大聚 / 胡桃 / 荻神",
+   "issue": "약명 한자 표기 및 독음(황·대추·호도·복령) 대응 확인.",
+   "detail": "표의 '藥名' 칸 한자 표기가 약재명과 일치하는지 확인. '黃底'는 황기, '大聚'는 대추, '胡桃'는 호도, '荻神'은 복령으로 읽히나 원문 한자 확인."
+  },
+  {
+   "location": "국 / 각 / 학 / 명 열 제목",
+   "issue": "표의 열 제목 '國 各 學 名' 의미 확인.",
+   "detail": "'國名 各名 學名' 등으로 추정되나 원문 열 제목 표기 확인."
+  },
+  {
+   "location": "표 내 빈 칸",
+   "issue": "일부 행 끝 열(학명 등)이 비어 있음.",
+   "detail": "원문 표에서 실제로 비어 있는지, OCR 누락인지 확인."
+  },
+  {
+   "location": "通卷45號76.8",
+   "issue": "통권 번호와 연도 표기 방식 확인.",
+   "detail": "'76.8'이 1976년 8월호 등을 뜻하는지 확인."
+  },
+  {
+   "location": "이덕봉씨의 「제국도의 식물상」",
+   "issue": "'제국도의 식물상' 제목 정확성 확인.",
+   "detail": "'제주도 및 완도' 관련 보고서와 혼동 가능성. 실제 문헌 제목 확인."
+  },
+  {
+   "location": "도상학, 1960년 / 이우 철등, 1965년",
+   "issue": "인용된 조사자 이름 및 연도 정확성 확인.",
+   "detail": "'도상학'이 인명인지 용어인지, '이우철 등'의 정확한 표기 확인."
+  },
+  {
+   "location": "收飲血管藥 (첫 행)",
+   "issue": "분류명 '收飲血管藥'은 '收益血管藥' 또는 '收敛血管藥'의 오기로 보임, 원문 확인 필요",
+   "detail": "한의학 분류 용어로서 '收飲'은 일반적이지 않음"
+  },
+  {
+   "location": "Dioscorea quinqueloba 행, 국명 '국파다'",
+   "issue": "국명 '국파다' 판독 불명, '국화' 또는 다른 식물명 가능성",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "海蓼 행, 학명 'Sticopus Japonicus seleoka'",
+   "issue": "학명 'Sticopus'는 'Stichopus' 가능성, 'seleoka'도 불명",
+   "detail": "해삼류 학명 확인 필요"
+  },
+  {
+   "location": "覆盆子 행, 국명 '나무팔기'",
+   "issue": "국명 '나무팔기' 판독 불명, '나무딸기' 가능성",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "복분자말기 행, 학명 'Rubus corcaneum'",
+   "issue": "학명 'corcaneum'은 'coreanum' 또는 'oldhami' 등 가능성",
+   "detail": "학명 철자 확인 필요"
+  },
+  {
+   "location": "덤블말기 행, 국명 '덤블말기'",
+   "issue": "국명 '덤블말기'는 '덤불말기' 또는 '덤불딸기' 가능성",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "에기나티 행, 학명 'Disprum smilacinum'",
+   "issue": "속명 'Disprum'은 'Disporum' 가능성",
+   "detail": "학명 철자 확인 필요"
+  },
+  {
+   "location": "赤河首烏 행, 약명 '赤河首烏'",
+   "issue": "약명 '赤河首烏'는 '赤何首烏' 가능성",
+   "detail": "한자 표기 확인 필요"
+  },
+  {
+   "location": "赤河首烏 행, 학명 'Marsdenia tomentose'",
+   "issue": "종소명 'tomentose'는 'tomentosa' 가능성",
+   "detail": "학명 철자 확인 필요"
+  },
+  {
+   "location": "石斛 행, 국명 '석국'",
+   "issue": "국명 '석국'은 '석곡' 가능성",
+   "detail": "원문 이미지 대조 필요"
+  },
+  {
+   "location": "白頭翁 행, 학명 'Pursatilla Koreana'",
+   "issue": "속명 'Pursatilla'는 'Pulsatilla' 가능성, 종소명 대문자 표기 확인",
+   "detail": "학명 철자 및 표기 확인 필요"
+  },
+  {
+   "location": "일본할미꽃 행, 학명 'Pursatilla cernua'",
+   "issue": "속명 'Pursatilla'는 'Pulsatilla' 가능성",
+   "detail": "학명 철자 확인 필요"
+  },
+  {
+   "location": "가는오이풀 행, 학명 'Sanguisorba tenuifolia Pischer ex Link var, alba Trautue-ttor et Meyer'",
+   "issue": "저자명 'Pischer'는 'Pischer' 또는 'Fischer' 가능성, 'Trautue-ttor'는 'Trautvetter' 가능성",
+   "detail": "학명 저자명 철자 확인 필요"
+  },
+  {
+   "location": "樗銀百皮 행, 약명 '樗銀百皮'",
+   "issue": "약명 '樗銀百皮'는 '樗木百皮' 또는 '樗皮' 가능성",
+   "detail": "한자 표기 확인 필요"
+  },
+  {
+   "location": "樗銀百皮 행, 학명 'Allantinus altissima Swingel'",
+   "issue": "속명 'Allantinus'는 'Ailanthus' 가능성, 저자명 'Swingel'은 'Swingle' 가능성",
+   "detail": "학명 철자 확인 필요"
+  },
+  {
+   "location": "側栢葉 행, 학명 'Biotae orientalis ... ne-palensis'",
+   "issue": "속명 'Biotae'는 'Biota' 가능성, 'ne-palensis'는 'nepalensis' 가능성",
+   "detail": "학명 철자 확인 필요"
+  },
+  {
+   "location": "收飲精氣藥 (첫 행)",
+   "issue": "분류명 '收飲精氣藥'은 '收益精氣藥' 가능성",
+   "detail": "한의학 분류 용어 확인 필요"
+  },
+  {
+   "location": "枯草 행, 약명 '枯草'",
+   "issue": "약명 '枯草'는 '鼔草' 또는 '藁本' 등 다른 약재 가능성",
+   "detail": "한자 표기 및 약재 확인 필요"
+  },
+  {
+   "location": "甘富利 행, 약명·국명·학명",
+   "issue": "약명 '甘富利', 국명 '참프리' 모두 판독 불명, 학명 공란",
+   "detail": "원문 이미지 대조 및 약재 확인 필요"
+  },
+  {
+   "location": "五味子 행, 학명 'Maximowiczia chinensis!'",
+   "issue": "학명 끝 느낌표 '!'는 OCR 오류 가능성, 'Maximowiczia'는 'Schisandra' 가능성",
+   "detail": "학명 철자 및 표기 확인 필요"
+  },
+  {
+   "location": "發散風寒鷹 (첫 행)",
+   "issue": "분류명 '發散風寒鷹'은 '發散風寒藥' 가능성, '鷹'(매)은 오기",
+   "detail": "한의학 분류 용어 확인 필요"
+  },
+  {
+   "location": "흑대승마 행, 학명 'Cimicifuga simplex wormsr'",
+   "issue": "저자명 'wormsr'는 'wormskjoldii' 등 가능성",
+   "detail": "학명 철자 확인 필요"
+  },
+  {
+   "location": "page 2, 표 첫 칸",
+   "issue": "發散風寒鷹 → 發散風寒藥 교정 근거 확인 필요 (원문 판독성 낮음)",
+   "detail": "한자 '藥'과 '鷹'의 형태 유사성으로 인한 오독 가능성, 원문 대조 필요"
+  },
+  {
+   "location": "page 2, 표 둘째 칸",
+   "issue": "細辛(족도리풀) 약재명 및 학명 Asiasarum sieboldi 표기 정확성 확인",
+   "detail": "학명 표기 Asiasarum sieboldi는 현행 Asarum sieboldii와 다를 수 있어 원문 그대로 유지하되 검토 필요"
+  },
+  {
+   "location": "page 3, 發散風熱藥 柴胡(개시호) 學名",
+   "issue": "Bupleurum longe-radiatum Turczaninow 저자명 표기 확인 필요(통상 Turczaninowii 등)",
+   "detail": "원문 표기를 유지했으나 정확한 철자 검토 요망"
+  },
+  {
+   "location": "page 3, 發散風熱藥 赤升麻 學名",
+   "issue": "Sauatier 및 var. typica Franchet 표기 확인 필요",
+   "detail": "원문 OCR상 sauatier, 하이픈 등 오류 교정했으나 원저자 표기 검토 필요"
+  },
+  {
+   "location": "page 3, 發散風熱藥 蔓荊子 學名",
+   "issue": "Vitex rotundifolia Linnaeus filius 표기 확인",
+   "detail": "Inne filo를 Linnaeus filius로 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 3, 發散風熱藥 稀萜",
+   "issue": "藥名 '稀萜' 판독 확인 필요",
+   "detail": "진득찰(Siegesbeckia glabrescens)과 연결되나 藥名 한자 확인 필요"
+  },
+  {
+   "location": "page 3, 發散風濕藥 威靈仙(큰으아리) 學名",
+   "issue": "Clematis mandshurica Maximowicz var. koreana Nakai의 종명 철자(mamdshurica→mandshurica) 교정",
+   "detail": "원문 오타 교정했으나 원저자 표기 확인 필요"
+  },
+  {
+   "location": "page 3, 發散風濕藥 川椒(분지나무) 學名",
+   "issue": "Fagara mandshurica (Beunett ex Dawekk) Honda 저자명 확인 필요",
+   "detail": "Beunett, Dawekk 등 철자가 불분명하여 원문 대조 필요"
+  },
+  {
+   "location": "page 3, 發散風濕藥 海桐皮 學名",
+   "issue": "Kalopanax pictum (Thunb.) Nakai var. typicum Nakai 표기 확인",
+   "detail": "원문 대문자(Pictum) 및 괄호·쉼표 교정, 원저자 표기 검토 필요"
+  },
+  {
+   "location": "page 3, 發散風濕藥 山川膏 國名",
+   "issue": "기롭나물 판독 확인 필요",
+   "detail": "Peucedanum terebinthaceum의 국명 확인 필요"
+  },
+  {
+   "location": "page 3, 發散風濕藥 鳧蚣 學名",
+   "issue": "Scolopendra subspinpes mutilans→subspinipes 교정, 원문 확인 필요",
+   "detail": "종명 철자 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 3, 發散寒濕藥 秦充(오독도기) 學名",
+   "issue": "Lycoctonum pseudolaeve Nakai var. erectum Nakai 표기 확인",
+   "detail": "속명 Lycoctonum 및 변종 표기 검토 필요"
+  },
+  {
+   "location": "page 3, 發散寒濕藥 秦充(힌진범) 學名",
+   "issue": "Lycoctonum longicassidatum Nakai 표기 확인",
+   "detail": "종명 철자(longicassidatum) 검토 필요"
+  },
+  {
+   "location": "page 3, 發散寒濕藥 香需(향유) 學名",
+   "issue": "Elscholtzia patrini (Lepeckin) Gurcke 저자명 확인 필요",
+   "detail": "Lepeckin, Gurcke 등 표기 원문 대조 필요"
+  },
+  {
+   "location": "page 3, 發散寒濕藥 香需(꽃향유) 學名",
+   "issue": "Elschltzia→Elscholtzia 교정, F. Maekawa 표기 확인",
+   "detail": "원문 철자 오류 교정했으나 원저자 표기 검토 필요"
+  },
+  {
+   "location": "page 3, 發散寒濕藥 蒺萍 國名",
+   "issue": "개구리밥 판독 확인 필요",
+   "detail": "Spirodela polyrhiza의 국명 확인 필요"
+  },
+  {
+   "location": "page 3, 通利淋渴藥 石葺 學名",
+   "issue": "Pyrrhosia→Pyrrosia 및 Thurberg→Thunberg 교정, 원문 확인 필요",
+   "detail": "속명·저자명 철자 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 3, 通利淋渴藥 星麥 國名",
+   "issue": "패랭이꽃/술패랭이꽃 국명 확인 필요",
+   "detail": "Dianthus sinensis, D. superbus var. longicalycina 대응 국명 검토 필요"
+  },
+  {
+   "location": "page 3, 通利淋渴藥 鴨跖草 學名",
+   "issue": "Commeline→Commelina 교정, 원문 확인 필요",
+   "detail": "속명 철자 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 3, 通利淋渴藥 海金砂 學名",
+   "issue": "Lygodium-japonicum→Lygodium japonicum 및 Thunbe-rgg→Thunberg 교정",
+   "detail": "하이픈·철자 오류 교정했으나 원문 대조 필요"
+  },
+  {
+   "location": "page 3, 國名 '침'(葛根)",
+   "issue": "葛根의 국명 '침' 확인 필요",
+   "detail": "일반적으로 칡/갈근 등으로 표기되나 원문 국명 확인 필요"
+  },
+  {
+   "location": "page 3, 國名 '악실'(牛方子)",
+   "issue": "牛方子의 국명 '악실' 확인 필요",
+   "detail": "우방자(牛蒡子)와 혼동 가능성, 원문 국명 확인 필요"
+  },
+  {
+   "location": "page 3, 1행 2열",
+   "issue": "嵩蓄의 한자 표기가 일반적인 續隨子(또는 嵩崧)와 달라 판독 오류 가능성 있음",
+   "detail": "嵩蓄이 원문 그대로인지 확인 필요"
+  },
+  {
+   "location": "page 3, 1행 4열",
+   "issue": "Polygonum aviculare var. buxifolum의 저자 표기 Ledebour 철자 확인",
+   "detail": "Ledebour vs Ledeb. 등 약전 표기 관행 확인 필요"
+  },
+  {
+   "location": "page 3, 2행 2열",
+   "issue": "虎杖根의 한자 표기 및 根 포함 여부 확인",
+   "detail": "호장근 뿌리로 기재된 것이 원문 의도인지 확인"
+  },
+  {
+   "location": "page 3, 3행 2열",
+   "issue": "木通의 약재명과 으름덩굴의 대응 관계 확인",
+   "detail": "으름덩굴(Akebia quinata)이 木通으로 기재된 것이 원문 그대로인지 확인"
+  },
+  {
+   "location": "page 3, 3행 4열",
+   "issue": "Akebia quinata (Thuberg) Decaisne의 저자 표기 Thuberg 철자 확인",
+   "detail": "Thuberg가 맞는지 Decaisne 조합 표기 확인 필요"
+  },
+  {
+   "location": "淡滲水濕藥 / 問荆",
+   "issue": "한자 '問荆'이 '問荊'인지 확인 필요",
+   "detail": "원문 표기 유지했으나 정확한 한자 확인 요망"
+  },
+  {
+   "location": "淡滲水濕藥 / 車前子 행",
+   "issue": "國名 칸이 비어 있음",
+   "detail": "개질경이의 藥名이 누락되었는지 확인 필요"
+  },
+  {
+   "location": "涌吐痰涎藥 / 蘆藜",
+   "issue": "학명 'Veratrum album L. var. grandiflorum Maximowicz' 표기 확인",
+   "detail": "원문은 'Veratum albun'으로 판독됨, 정확한 학명 확인 요망"
+  },
+  {
+   "location": "涌吐痰涎藥 / 박새",
+   "issue": "학명 'Veratrum grandiflora' 표기 확인",
+   "detail": "원문에는 'grandiflora'로 되어 있으나 정확한 종명 확인 필요"
+  },
+  {
+   "location": "瀉下熱積藥 / 括蔞仁",
+   "issue": "國名 '하늘다리'가 '하늘타리'인지 확인",
+   "detail": "OCR 교정에서 '하늘타리'로 수정했으나 원문 확인 필요"
+  },
+  {
+   "location": "瀉下水飲藥 / 大戟",
+   "issue": "학명 속명 'Galarhoeus'가 'Euphorbia'인지 확인",
+   "detail": "현재 분류 체계상 Euphorbia로 교정했으나 원문 표기 확인 필요"
+  },
+  {
+   "location": "瀉下水飲藥 / 甘遂",
+   "issue": "학명 속명 'Galarhoeus'가 'Euphorbia'인지 확인",
+   "detail": "원문 'Galarhoeus sieboldiana'를 Euphorbia로 교정, 확인 필요"
+  },
+  {
+   "location": "宣肺潤氣藥 / 萵尾",
+   "issue": "藥名 '萵尾'와 國名 '브싯대'의 대응 확인",
+   "detail": "해당 약재의 정확한 명칭 확인 필요"
+  },
+  {
+   "location": "宣肺潤氣藥 / 百合",
+   "issue": "학명 'Lilium lancifolium Thunberg' 표기 확인",
+   "detail": "원문 'Thumberg'를 Thunberg로 교정, 원문 확인 필요"
+  },
+  {
+   "location": "宣肺潤氣藥 / 枇杷葉",
+   "issue": "학명 'Eriobotrya japonica Lindley' 표기 확인",
+   "detail": "원문 'Lirdley'를 Lindley로 교정, 원문 확인 필요"
+  },
+  {
+   "location": "通氣行滯藥 / 山查肉",
+   "issue": "학명 'Crataegus pinnatifida Bunge var. typica C.K. Schneider' 표기 확인",
+   "detail": "원문 'CK. Scheider'를 C.K. Schneider로 교정, 확인 필요"
+  },
+  {
+   "location": "通氣行滯藥 / 枳實",
+   "issue": "학명 'Poncirus trifoliata (Linne) Rafinesque' 표기 확인",
+   "detail": "원문 'Rofinesque'를 Rafinesque로 교정, 확인 필요"
+  },
+  {
+   "location": "行氣通竅藥 / 苣蔞",
+   "issue": "藥名 '苣蔞'와 國名 '창포'의 대응 확인",
+   "detail": "원문 '苣蒲'·'창프'를 교정했으나 정확한 약재 확인 필요"
+  },
+  {
+   "location": "活血通絡藥 / 牛膝",
+   "issue": "학명 'Achyranthes japonica (Miquel) Nakai' 표기 확인",
+   "detail": "원문 'Narai'를 Nakai로 교정, 확인 필요"
+  },
+  {
+   "location": "活血通絡藥 / 合歡皮",
+   "issue": "학명 'Albizia julibrissin Durazzini' 표기 확인",
+   "detail": "원문 'Albizzia'를 Albizia로 교정, 확인 필요"
+  },
+  {
+   "location": "淡滲水濕藥 / 土茯苓",
+   "issue": "國名 '명감나두' 표기 확인",
+   "detail": "'명감나무' 또는 다른 표기 가능성 있음"
+  },
+  {
+   "location": "瀉下寒積藥 / 防己",
+   "issue": "國名 '맹덩이덩굴' 표기 확인",
+   "detail": "'맹덩굴' 등 다른 표기 가능성 있음"
+  },
+  {
+   "location": "瀉下水飲藥 / 丁歷子",
+   "issue": "藥名 '丁歷子' 한자 확인",
+   "detail": "원문 '丁力子'를 교정했으나 정확한 한자 확인 필요"
+  },
+  {
+   "location": "通氣行滯藥 / 青皮, 陳皮",
+   "issue": "藥名에 두 약재가 함께 기재된 이유 확인",
+   "detail": "원문 그대로 유지했으나 편집 의도 확인 필요"
+  },
+  {
+   "location": "전체 학명 표기",
+   "issue": "원문의 학명 표기 방식(변종·품종 표기 등) 일관성 확인",
+   "detail": "var. 표기와 저자명 표기 방식이 일부 불일치, 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 活血通絡藥 행",
+   "issue": "‘거우사리’는 桑寄生의 한글명으로 보이나, 당시 표기 ‘거우사리’ vs ‘겨우사리’ 확인 필요",
+   "detail": "제주 방언 또는 당시 표기 관행일 수 있어 원문 대조 권장"
+  },
+  {
+   "location": "page 5, 破血祛瘀藥 행",
+   "issue": "澤蘭茜草敗醬이 여러 행에 반복되며 藥名 열이 동일한데, 실제 약재별 구분인지 확인 필요. 십싸리(Lycopus), 곡두선미(Rubia akane), 큰곡두선미(Rubia chinensis), 마타리(Patrinia)는 서로 다른 약재이므로 藥名 열이 각 약재명을 나열한 것인지 검토 필요.",
+   "detail": "원문 표 구조상 藥名 열에 여러 약재명이 병합된 것으로 보이나 OCR에서 구분자 누락 가능성 있음."
+  },
+  {
+   "location": "page 5, 破血祛瘀藥 행, 지치",
+   "issue": "국명 '지치'에 대응하는 학명이 Prunus persica(복숭아)로 기재되어 불일치. 지치는 보통 Lithospermum erythrorhizon 또는 지치(Lithospermum) 계열. 장구채 행(Lithospermum erythrorhizon)과 혼동 가능성.",
+   "detail": "지치 행 학명 확인 필요."
+  },
+  {
+   "location": "page 5, 温運中氣藥 행, 후박나무",
+   "issue": "국명 '후박나무'에 대응하는 학명이 Melandrium oldhamianum과 Machilus rimosa 두 개로 기재됨. Melandrium은 석죽과 식물로 후박나무(녹나무과 Machilus)와 무관. Machilus rimosa가 후박나무 학명으로 적절하므로 Melandrium 행은 오류 가능성.",
+   "detail": "후박나무 학명 행 검토 필요."
+  },
+  {
+   "location": "page 5, 溫和血分藥 행, 후추",
+   "issue": "국명 '후추'에 대응하는 학명 Piper kalsura(kadsura)는 후추속이나 한국 자생 후추와 일치하는지 확인 필요. Piper kadsura는 일본·중국 자생 종으로 제주 한약자원 목록에 포함된 경위 검토.",
+   "detail": "후추 학명 및 국명 정합성 확인."
+  },
+  {
+   "location": "page 5, 溫和血分藥 행, 약속",
+   "issue": "국명 '약속'은 Artemisia asiatica(애기쑥/약쑥)의 오기로 보이나 정확한 국명 확인 필요. '약쑥' 또는 '애기쑥'인지 검토.",
+   "detail": "국명 판독 확인."
+  },
+  {
+   "location": "page 5, 清化降火藥 행, 풀풀",
+   "issue": "국명 '풀풀'은 Brunella asiatica(현행 Prunella asiatica, 꿀풀과)의 국명으로 부적절. '꿀풀' 또는 다른 국명인지 확인 필요.",
+   "detail": "국명 확인."
+  },
+  {
+   "location": "page 5, 清熱燥濕藥 행, 전복",
+   "issue": "국명 '전복'에 대응하는 학명 Haliotis gigantea(전복)는 복족류 동물로 한약재 분류상 清熱燥濕藥에 포함되는지 검토 필요. 동물성 약재의 분류 기준 확인.",
+   "detail": "전복의 약용 분류 확인."
+  },
+  {
+   "location": "page 5, 清熱燥濕藥 행, 도둑놈의지광이",
+   "issue": "국명 '도둑놈의지광이'는 '도둑놈의지팡이'(苦參, Sophora flavescens)의 오기로 보이나 학명은 Sophora angustifolia로 기재됨. Sophora angustifolia와 도둑놈의지팡이의 일치 여부 확인.",
+   "detail": "학명 및 국명 확인."
+  },
+  {
+   "location": "page 5, 清熱燥濕藥 행, 애기동풀",
+   "issue": "국명 '애기동풀'은 Chelidonium sinense로 기재되었으나 애기똥풀(Chelidonium majus)과 구분 필요. 학명 및 국명 확인.",
+   "detail": "학명 확인."
+  },
+  {
+   "location": "page 5, 清熱燥濕藥 행, 사천속",
+   "issue": "국명 '사천속'은 Artemisia capillaris(사철쑥/더위지기)의 오기로 보이나 '더위지기' 행과 중복. 국명 확인.",
+   "detail": "국명 확인."
+  },
+  {
+   "location": "page 5, 清熱燥濕藥 행, 황경피나무",
+   "issue": "국명 '황경피나무'는 Phellodendron amurense(황벽나무)의 오기로 보이나 '황경피'와 '황벽'의 표기 차이 확인 필요.",
+   "detail": "국명 확인."
+  },
+  {
+   "location": "page 5, 清熱解毒藥 행, 인동딩굴",
+   "issue": "국명 '인동딩굴'은 '인동덩굴'의 오기로 판단되나 원문 표기 확인. 학명 Lonicera japonica var. repens의 변종명 확인.",
+   "detail": "국명 및 학명 확인."
+  },
+  {
+   "location": "page 5, 清熱解毒藥 행, 민둔레/힌민들레",
+   "issue": "국명 '민둔레'는 '민들레', '힌민들레'는 '흰민들레'의 오기로 판단되나 원문 표기 확인.",
+   "detail": "국명 확인."
+  },
+  {
+   "location": "page 5, 清熱解毒藥 행, 산자고",
+   "issue": "학명 Cremasta appendiculata는 Cremastra appendiculata(산자고, 난초과)의 오기로 판단되나 원문 표기 확인.",
+   "detail": "학명 확인."
+  },
+  {
+   "location": "page 5, 전체 표",
+   "issue": "藥名 열에 여러 약재명이 쉼표 없이 나열된 행(예: 澤蘭茜草敗醬, 盆母草桃仁紫草王不留行 등)이 다수 존재. 원문 표에서 약재명 구분 방식(쉼표, 줄바꿈 등)이 OCR에서 누락되었는지 확인 필요.",
+   "detail": "표 구조 및 약재명 구분 확인."
+  },
+  {
+   "location": "page 5, 破血祛瘀藥 행, 익모초개복승아나무",
+   "issue": "국명 '익모초개복승아나무'는 '익모초'와 '개복숭아'(Prunus persica) 등이 병합된 것으로 보이나 정확한 국명 및 학명 대응 확인 필요. Leonurus sibiricus는 익모초 학명으로 적절.",
+   "detail": "국명 및 학명 대응 확인."
+  },
+  {
+   "location": "page 5, 清熱燥濕藥 행, 大剌",
+   "issue": "藥名 열 말미에 '大剌'이 반복됨. '大戟'(대극)의 오기로 보이나 원문 확인 필요.",
+   "detail": "한자 판독 확인."
+  },
+  {
+   "location": "page 5, 清熱燥濕藥 행, 黃栢",
+   "issue": "藥名 열 내 '黃栢'은 '黃柏'(황백)의 오기로 보이나 원문 확인 필요.",
+   "detail": "한자 판독 확인."
+  },
+  {
+   "location": "page 5, 清熱燥濕藥 행, 山滋姑",
+   "issue": "藥名 열 내 '山滋姑'는 '山慈姑'(산자고/자완)의 오기로 보이나 원문 확인 필요.",
+   "detail": "한자 판독 확인."
+  },
+  {
+   "location": "page 5, 清熱燥濕藥 행, 大剌/青蒿",
+   "issue": "藥名 열 내 '大剌'과 '青蒿' 사이에 약재명 누락 가능성. 원문 표 구조 확인.",
+   "detail": "약재명 누락 여부 확인."
+  },
+  {
+   "location": "page 5, 1행",
+   "issue": "大剌 판독 불명, 大戟 여부 확인 필요",
+   "detail": "원문 OCR에서 大剌로 추출됨"
+  },
+  {
+   "location": "page 5, 1행",
+   "issue": "山滋姑 판독 불명, 山慈姑 여부 확인 필요",
+   "detail": "약재명 문맥상 山慈姑로 추정"
+  },
+  {
+   "location": "page 5, 3행",
+   "issue": "바늘엉킹퀴 표기 이상, 바늘엉겅퀴 여부 확인 필요",
+   "detail": "엉겅퀴류 국명 표기 확인"
+  },
+  {
+   "location": "page 5, 3행",
+   "issue": "Cirsium rimoseros 학명 정확성 확인 필요",
+   "detail": "Cirsium rimosulum 등 가능성"
+  },
+  {
+   "location": "page 5, 5행",
+   "issue": "Maximo-wicz 하이픈 표기 확인 필요",
+   "detail": "Maximowicz가 표준 표기"
+  },
+  {
+   "location": "page 5, 7행",
+   "issue": "Thnore 판독 불명, Thunberg 여부 확인 필요",
+   "detail": "Pinellia ternata 저자 표기"
+  },
+  {
+   "location": "page 5, 8행",
+   "issue": "薑薑菜 판독 불명, 薺薺菜 여부 확인 필요",
+   "detail": "제비꽃류 약재명 확인"
+  },
+  {
+   "location": "page 5, 8행",
+   "issue": "Viola mandshurica var, ciliata Nakai 학명 표기 확인",
+   "detail": "var 뒤 쉼표 표기 확인"
+  },
+  {
+   "location": "page 5, 9행",
+   "issue": "Viola verecunda A. Gray 학명 정확성 확인",
+   "detail": "콩제비꽃 학명 확인"
+  },
+  {
+   "location": "page 5, 10행",
+   "issue": "Viola chaerophylloides Becker 학명 정확성 확인",
+   "detail": "남산제비꽃 학명 확인"
+  },
+  {
+   "location": "page 5, 2행",
+   "issue": "영경퀴 국명 표기 확인",
+   "detail": "Cirsium maackii var. koraiense 대응 국명"
+  },
+  {
+   "location": "page 5, 4행",
+   "issue": "백미 국명 및 학명 Cynanchum atratum Bunge 확인",
+   "detail": "백미 약재 대응 여부"
+  },
+  {
+   "location": "page 5, 6행",
+   "issue": "자주천남성 국명 및 학명 확인",
+   "detail": "Arisaema peninsulae var. atropurpureum 대응"
+  },
+  {
+   "location": "page 5, 5행",
+   "issue": "천남성 국명 및 학명 Arisaema amurense var. serratum 확인",
+   "detail": "천남성류 학명 확인"
+  },
+  {
+   "location": "page 5, 1행",
+   "issue": "제비속 국명과 Artemisia japonica Thunberg 학명 불일치 확인",
+   "detail": "제비속은 Artemisia가 아닌 다른 속일 가능성"
+  },
+  {
+   "location": "page 6, 첫 번째 표 '낙시제비꽃'",
+   "issue": "국명 '낙시제비꽃' 판독 확인 필요(실제 식물명과 불일치 가능성)",
+   "detail": "Viola grypoceras의 국명이 '낙시제비꽃'인지 검토 필요"
+  },
+  {
+   "location": "page 6, 첫 번째 표 '고잘제비꽃'",
+   "issue": "국명 '고잘제비꽃' 판독 확인 필요",
+   "detail": "Viola pachyrhiza의 국명이 '고잘제비꽃'인지 검토 필요"
+  },
+  {
+   "location": "page 6, 첫 번째 표 '범부체'",
+   "issue": "射干의 국명 '범부체' 판독 확인 필요",
+   "detail": "射干의 표준 국명과의 일치 여부 검토"
+  },
+  {
+   "location": "page 6, 첫 번째 표 '비자·나무'",
+   "issue": "樞子의 국명 '비자·나무' 표기 확인 필요",
+   "detail": "Torreya nucifera의 국명이 '비자나무'인지, 중간점 표기 의도 검토"
+  },
+  {
+   "location": "page 6, 첫 번째 표 '개비자나무'",
+   "issue": "Cephalotaxus koreana의 국명 확인 필요",
+   "detail": "개비자나무의 학명 및 국명 일치 여부 검토"
+  },
+  {
+   "location": "page 6, 첫 번째 표 '톱플'",
+   "issue": "Achillea mongolica의 국명 '톱플' 판독 확인 필요",
+   "detail": "톱플이 실제 국명인지, 다른 식물명(예: 톱풀)인지 검토"
+  },
+  {
+   "location": "page 6, 본문 '厚 松'",
+   "issue": "Fig. 1 표기 '厚 松'의 판독 확인 필요",
+   "detail": "厚松이 약재명인지, 다른 표기(예: 厚朴 등)인지 검토"
+  },
+  {
+   "location": "page 6, 본문 '貫 炭'",
+   "issue": "Fig. 2 표기 '貫 炭'의 판독 확인 필요",
+   "detail": "貫炭이 약재명인지, 다른 표기(예: 貫衆, 炭 등)인지 검토"
+  },
+  {
+   "location": "page 6, 본문 '細 辛 所產의 重要藥材'",
+   "issue": "Fig. 3 표제 '細辛 所產의 重要藥材' 띄어쓰기 및 표기 확인 필요",
+   "detail": "細辛과 所產 사이 공백 의도 및 전체 표제 확인"
+  },
+  {
+   "location": "page 6, 본문 '胡安邦分類法'",
+   "issue": "인명 '胡安邦' 판독 확인 필요",
+   "detail": "한의학 분류법 관련 인물명의 정확한 한자 표기 검토"
+  },
+  {
+   "location": "page 6, 본문 '三十一種'",
+   "issue": "총 종수 '三十一種' 수치 확인 필요",
+   "detail": "앞뒤 문맥상 31종인지, 다른 수치인지 검토"
+  },
+  {
+   "location": "page 6, 본문 '一八六種'",
+   "issue": "국명 분류 종수 '一八六種' 수치 확인 필요",
+   "detail": "186종인지, 다른 수치인지 검토"
+  },
+  {
+   "location": "page 6, 본문 '발표한 다'",
+   "issue": "문장 종결부 '발표한 다' 띄어쓰기 및 의미 확인 필요",
+   "detail": "'발표한다'로 붙여 써야 하는지, 원문 의도 검토"
+  },
+  {
+   "location": "page 6, 표 '破血瘀桔藥'",
+   "issue": "약류명 '破血瘀桔藥' 판독 확인 필요",
+   "detail": "'破血瘀積藥'의 오독 가능성 검토"
+  },
+  {
+   "location": "page 6, 표 '收飲血管藥'",
+   "issue": "약류명 '收飲血管藥' 판독 확인 필요",
+   "detail": "한의학 분류상 '收斂' 계열 약류명과의 일치 여부 검토"
+  },
+  {
+   "location": "page 6, 표 '收飲精氣藥'",
+   "issue": "약류명 '收飲精氣藥' 판독 확인 필요",
+   "detail": "'收斂精氣藥' 등 다른 표기 가능성 검토"
+  },
+  {
+   "location": "page 6, 표 '淡滲水濕藥'",
+   "issue": "약류명 '淡滲水濕藥' 판독 확인 필요",
+   "detail": "'淡滲利濕藥' 등 다른 표기 가능성 검토"
+  },
+  {
+   "location": "page 6, 표 '涌吐痰凝藥'",
+   "issue": "약류명 '涌吐痰凝藥' 판독 확인 필요",
+   "detail": "'涌吐痰凝藥'이 표준 분류명인지 검토"
+  },
+  {
+   "location": "page 6, 표 '溫和痰藥'",
+   "issue": "약류명 '溫和痰藥' 판독 확인 필요",
+   "detail": "'溫化痰藥' 등 다른 표기 가능성 검토"
+  },
+  {
+   "location": "참고 문헌 1",
+   "issue": "並莞島의 정확한 지명 표기 확인 필요(莞島는 완도일 가능성)",
+   "detail": "中井猛之進의 1914년 보고서 제목 확인 권장"
+  },
+  {
+   "location": "참고 문헌 5",
+   "issue": "漢擎山의 정확한 산 이름 확인 필요",
+   "detail": "文化公報部 1968년 보고서 실제 명칭 대조 권장"
+  },
+  {
+   "location": "▲ 提出磨勘",
+   "issue": "'磨勘'이 '마감'의 한자 표기인지 확인",
+   "detail": "당시 공고문 한자 표기 관행 확인 권장"
+  },
+  {
+   "location": "▲ 論文主題",
+   "issue": "「韓國의 漢醫學」과 '題目은' 사이 문맥 연결 확인",
+   "detail": "괄호 앞 문장 부호 및 줄바꿈 의미 확인 권장"
+  },
+  {
+   "location": "▲ 發表時間",
+   "issue": "35mm(2.5×2.5cm) 표기 정확성 확인",
+   "detail": "슬라이드 규격 표기 오류 가능성 검토 권장"
+  },
+  {
+   "location": "▲ 論文集收錄",
+   "issue": "2千 5百字, 5百單語, 20×26cm 수치 확인",
+   "detail": "원문 숫자와 단위 표기 재확인 권장"
+  },
+  {
+   "location": "▲ 論文送付處",
+   "issue": "茂光빌딩 413號, 私書函 3987號 등 주소 정확성 확인",
+   "detail": "당시 지번 및 건물명 대조 권장"
+  },
+  {
+   "location": "1976年 8月 日",
+   "issue": "발행일 일자 누락 가능성",
+   "detail": "실제 공고문 날짜 확인 권장"
+  },
+  {
+   "location": "委員長 吳 昇 焕",
+   "issue": "인명 한자 표기 및 띄어쓰기 확인",
+   "detail": "吳昇煥 등 다른 표기 가능성 검토 권장"
+  },
+  {
+   "location": "[FOOTER] - 11 -",
+   "issue": "지면 번호와 페이지 번호 관계 확인",
+   "detail": "전체 문서 내 페이지 매김 방식 확인 권장"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 11.85,
+   "usage": {
+    "pages": 7,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "fetched_at_kst": "2026-12-24T19:21:10.505265+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 134.03,
+   "usage": {
+    "prompt_tokens": 14267,
+    "completion_tokens": 25375,
+    "total_tokens": 39642
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 37.09,
+   "usage": {
+    "prompt_tokens": 8417,
+    "completion_tokens": 7568,
+    "total_tokens": 15985,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 8.23,
+   "usage": {
+    "prompt_tokens": 7901,
+    "completion_tokens": 1802,
+    "total_tokens": 9703,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 167.19,
+   "dialogue_elapsed_sec": 43.53
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1976_13_1_608/document_parse_enhanced.json",
+  "layout_analysis": "working/1976_13_1_608/layout_analysis.json",
+  "ocr_reading_order": "working/1976_13_1_608/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1976_13_1_608/solar_restore_raw.json",
+  "solar_translate_raw": "working/1976_13_1_608/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1976_13_1_608/solar_scripts_raw.json",
+  "analysis": "working/1976_13_1_608/analysis.json",
+  "scripts": "working/1976_13_1_608/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [
+   "review_candidates_high: 154 > 80"
+  ],
+  "metrics": {
+   "page_count": 7,
+   "page_chars": {
+    "1": 1113,
+    "2": 1885,
+    "3": 1984,
+    "4": 1880,
+    "5": 2507,
+    "6": 1189,
+    "7": 624
+   },
+   "ocr_page_chars": {
+    "1": 1111,
+    "2": 1881,
+    "3": 1980,
+    "4": 1876,
+    "5": 2502,
+    "6": 1187,
+    "7": 623
+   },
+   "min_page_chars": 624,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 154,
+   "audio": {
+    "narration": {
+     "duration_sec": 121.75,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 730749
+    },
+    "dialogue": {
+     "duration_sec": 217.51,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1305309
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-24T19:27:56+09:00"
+ }
+}
