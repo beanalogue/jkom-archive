@@ -1,0 +1,5027 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-25T11:17:33+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_2_270",
+  "number": "270",
+  "year": 1965,
+  "volume": 3,
+  "issue": 2,
+  "issue_month": "Mar 1965",
+  "title": "중풍에 대한 나의 소견",
+  "authors": "왕희필",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba65009.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba65009.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=270",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba65009.pdf",
+  "bytes": 336483,
+  "sha256": "1771e0d862591f82718083b519b08f37ab5c125f1e4d995a619da6ab2d01e92e",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.084,
+      "y1": 0.642,
+      "n_columns": 39
+     },
+     {
+      "band": 1,
+      "y0": 0.659,
+      "y1": 0.93,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.58,
+     "row_neighbors_avg": 18.47,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 67,
+   "word_count": 868
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.094,
+      "y1": 0.366,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.382,
+      "y1": 0.652,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.669,
+      "y1": 0.942,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 37.69,
+     "row_neighbors_avg": 21.4,
+     "element_tall_ratio": 0.988
+    }
+   },
+   "element_count": 87,
+   "word_count": 1100
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.086,
+      "y1": 0.35,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.373,
+      "y1": 0.636,
+      "n_columns": 2
+     },
+     {
+      "band": 2,
+      "y0": 0.658,
+      "y1": 0.923,
+      "n_columns": 10
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 18.09,
+     "row_neighbors_avg": 15.01,
+     "element_tall_ratio": 0.846
+    }
+   },
+   "element_count": 15,
+   "word_count": 465
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.072,
+      "y1": 0.897,
+      "n_columns": 61
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 26.86,
+     "row_neighbors_avg": 17.52,
+     "element_tall_ratio": 0.984
+    }
+   },
+   "element_count": 63,
+   "word_count": 883
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.801,
+    0.136,
+    0.848,
+    0.481
+   ],
+   "word_count": 7,
+   "text": "中風에 대한 나의所見"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.397,
+    0.732,
+    0.552
+   ],
+   "word_count": 3,
+   "text": "王 熙 弼"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.648,
+    0.111,
+    0.671,
+    0.194
+   ],
+   "word_count": 4,
+   "text": "一、緒言"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.604,
+    0.101,
+    0.628,
+    0.355
+   ],
+   "word_count": 14,
+   "text": "漢醫學은 深奧하고 玄妙하여 初學者가 알기"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.578,
+    0.089,
+    0.601,
+    0.355
+   ],
+   "word_count": 14,
+   "text": "어려운點이 많고 또 原文이 漢字로 되여 漢學"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.088,
+    0.572,
+    0.355
+   ],
+   "word_count": 15,
+   "text": "에 能通치 못하면 緊切한 眞味를 鉤玄해 낼수"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.088,
+    0.544,
+    0.355
+   ],
+   "word_count": 9,
+   "text": "없다 더구나 四千年 긴 세월을 나려오는 동안"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.493,
+    0.088,
+    0.516,
+    0.355
+   ],
+   "word_count": 15,
+   "text": "에 詭傳誤解가 많고 解剖學上 符合 되지 아니"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.464,
+    0.088,
+    0.487,
+    0.355
+   ],
+   "word_count": 13,
+   "text": "하는 病理도 있다 爲先 俗稱 中風이라고 하는"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.437,
+    0.088,
+    0.46,
+    0.355
+   ],
+   "word_count": 14,
+   "text": "病名에 對하여 研究해 불가 한다 이 主論은"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.41,
+    0.088,
+    0.433,
+    0.355
+   ],
+   "word_count": 13,
+   "text": "筆者創始的異論이 아니고近代人누구나다"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.383,
+    0.088,
+    0.406,
+    0.355
+   ],
+   "word_count": 13,
+   "text": "아는 病理이며 또 將來 學者가 나더라도 이意"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.356,
+    0.088,
+    0.379,
+    0.328
+   ],
+   "word_count": 13,
+   "text": "見에 反對없이 論理가 統一될 줄 믿는다。"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.321,
+    0.105,
+    0.345,
+    0.316
+   ],
+   "word_count": 10,
+   "text": "二、 먼저 文字의 意義를 밝힌다"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.294,
+    0.126,
+    0.316,
+    0.221
+   ],
+   "word_count": 6,
+   "text": "(一) 中字的 뜻"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.267,
+    0.101,
+    0.288,
+    0.353
+   ],
+   "word_count": 16,
+   "text": "中은 心也며 内也며 裡也니 確實히 內라는"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.237,
+    0.088,
+    0.259,
+    0.353
+   ],
+   "word_count": 15,
+   "text": "뜻(平聲)인데 或外物所着曰 中(去聲)이라하여"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.087,
+    0.23,
+    0.353
+   ],
+   "word_count": 9,
+   "text": "화살이 貫여을 맞추는 뜻、目標를 맞춘다는"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.087,
+    0.201,
+    0.353
+   ],
+   "word_count": 11,
+   "text": "뜻이된다 平聲은 중이라 平易하게 읽고 去聲"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.087,
+    0.174,
+    0.352
+   ],
+   "word_count": 11,
+   "text": "은 중 10 이라고 衷而遠하고 促하게 읽는다"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.084,
+    0.143,
+    0.351
+   ],
+   "word_count": 18,
+   "text": "唐宋間學者中 中風之中은 平聲이 可하다 主唱"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.649,
+    0.377,
+    0.671,
+    0.424
+   ],
+   "word_count": 1,
+   "text": "하였다。"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.621,
+    0.416,
+    0.643,
+    0.511
+   ],
+   "word_count": 7,
+   "text": "(二) 風字의 뜻"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.39,
+    0.615,
+    0.642
+   ],
+   "word_count": 15,
+   "text": "莊子曰 大塊噫氣하니 其名이爲風이라 하였"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.564,
+    0.377,
+    0.587,
+    0.642
+   ],
+   "word_count": 13,
+   "text": "다 요새 말로 알기 쉽게 解釋하면 地球(大塊"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.377,
+    0.558,
+    0.642
+   ],
+   "word_count": 17,
+   "text": "也)를 包圍한 空氣의 壓力이 高低의 塊差에"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.508,
+    0.377,
+    0.53,
+    0.642
+   ],
+   "word_count": 10,
+   "text": "依하여 갈려 나오는 氣운이 即 바람인데 時速"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.379,
+    0.502,
+    0.642
+   ],
+   "word_count": 18,
+   "text": "一秩時に 一、五米乃至二九米の風勢까지 있"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.377,
+    0.474,
+    0.642
+   ],
+   "word_count": 16,
+   "text": "다 時速幾何에 따라 軟風和風疾風強風烈"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.423,
+    0.377,
+    0.445,
+    0.642
+   ],
+   "word_count": 14,
+   "text": "風颶風의區別이 있고 風力이 너무甚하면"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.395,
+    0.377,
+    0.418,
+    0.642
+   ],
+   "word_count": 17,
+   "text": "拔木揚沙도 하고 砧人氣骨도 하며 風齣曉散도"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.368,
+    0.377,
+    0.39,
+    0.642
+   ],
+   "word_count": 12,
+   "text": "될 수 있다 그리고 內經에 八風이라고 한 것"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.34,
+    0.377,
+    0.362,
+    0.642
+   ],
+   "word_count": 15,
+   "text": "은 方向에 依하여 區別한 것인데 淮南子가長"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.312,
+    0.375,
+    0.334,
+    0.642
+   ],
+   "word_count": 13,
+   "text": "荒한註説을 붙여 놓았다 佛書大藏經에서는"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.285,
+    0.375,
+    0.308,
+    0.642
+   ],
+   "word_count": 13,
+   "text": "世間的 人心을 煽惑하는 꼰을 風이라고 했다"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.258,
+    0.375,
+    0.28,
+    0.642
+   ],
+   "word_count": 11,
+   "text": "大體風이라는 것은 사람에 그리有益치 못한"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.204,
+    0.413,
+    0.226,
+    0.533
+   ],
+   "word_count": 8,
+   "text": "(三) 中風二字의 뜻"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.386,
+    0.198,
+    0.64
+   ],
+   "word_count": 14,
+   "text": "字源에 依하면 中風은 病名인데 腦出血을"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.373,
+    0.17,
+    0.64
+   ],
+   "word_count": 15,
+   "text": "稱한다 血이 腦를 迫하면 破裂되어 猝然失神"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.659,
+    0.14,
+    0.919
+   ],
+   "word_count": 17,
+   "text": "落潤或三化湯이오 臟腑俱中者는 防風通聖教、"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.907,
+    0.667,
+    0.927,
+    0.701
+   ],
+   "word_count": 1,
+   "text": "였다。"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.863,
+    0.685,
+    0.888,
+    0.93
+   ],
+   "word_count": 12,
+   "text": "三、從來中風에 대한 認識이 어떠하였"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.679,
+    0.818,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "風이 人體에 害된다는 것은 風寒暑濕中 第"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.767,
+    0.67,
+    0.79,
+    0.93
+   ],
+   "word_count": 16,
+   "text": "一位의 害物이다 傷寒은 寒에 傷한 것이 오 傷"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.739,
+    0.666,
+    0.762,
+    0.93
+   ],
+   "word_count": 14,
+   "text": "風은 風에 傷한것이다 中國말로「着了風、着"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.709,
+    0.666,
+    0.732,
+    0.928
+   ],
+   "word_count": 14,
+   "text": "了涼」이라고 日本語에는「風邪ニ引キマシ"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.666,
+    0.703,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "夕」하여 風邪는 百病之源이라하여 古聖도 避"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.665,
+    0.675,
+    0.929
+   ],
+   "word_count": 10,
+   "text": "風如矢石이라고 까지 戒하였다 그러나 이런"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.623,
+    0.665,
+    0.645,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "따위의 風은 傷寒門에서 取扱될 것이고 所謂"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.665,
+    0.616,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "中風이라는 病名에 對하여 研究코자한 것이다"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.664,
+    0.588,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "自來 中風이라는 病症을 보면 心肝의 血이 너"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.664,
+    0.56,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "무 많이 위로 치밀어 血管을 壓迫或 破壞하여"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.664,
+    0.532,
+    0.929
+   ],
+   "word_count": 20,
+   "text": "昏冒 不省人事、口噤、背反、四肢不用等等의"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.664,
+    0.504,
+    0.929
+   ],
+   "word_count": 13,
+   "text": "症候를 일으키는 것이니 前腦인가 後腦、延壽"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.453,
+    0.663,
+    0.477,
+    0.929
+   ],
+   "word_count": 15,
+   "text": "或知覺、行動、反射 어느部分인가에 따라 神"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.425,
+    0.663,
+    0.448,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "經인지 行動인지 上體인지 下體인지의 故障이"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.398,
+    0.663,
+    0.421,
+    0.929
+   ],
+   "word_count": 11,
+   "text": "區別될것이다 그러함에도 不拘하고 甲乙經에"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.37,
+    0.663,
+    0.393,
+    0.929
+   ],
+   "word_count": 19,
+   "text": "서 擊사、偏枯、暴死等證은 偏中(去聲)邪風"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.663,
+    0.365,
+    0.929
+   ],
+   "word_count": 14,
+   "text": "이라하였고 金匱中風篇에서는 喝僻、不遂、身"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.315,
+    0.663,
+    0.338,
+    0.929
+   ],
+   "word_count": 20,
+   "text": "重不仁、昏不識人、舌强吐涎等は 賊邪(風)가"
+  },
+  {
+   "id": 60,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.287,
+    0.663,
+    0.31,
+    0.929
+   ],
+   "word_count": 16,
+   "text": "在經在絡하고 入腑入臟한 탓이라 中腑卽四肢"
+  },
+  {
+   "id": 61,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.663,
+    0.281,
+    0.929
+   ],
+   "word_count": 17,
+   "text": "着하여 手足拘急不仁하고 中臟則 九竅塞、唇"
+  },
+  {
+   "id": 62,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.662,
+    0.254,
+    0.929
+   ],
+   "word_count": 17,
+   "text": "緩失音、耳聾、鼻塞、目瞼、二便閉가되고中"
+  },
+  {
+   "id": 63,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.203,
+    0.662,
+    0.226,
+    0.929
+   ],
+   "word_count": 21,
+   "text": "血脈則便無溺變而、肢不能舉、口不能言、眼歪"
+  },
+  {
+   "id": 64,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.175,
+    0.662,
+    0.198,
+    0.929
+   ],
+   "word_count": 12,
+   "text": "或半身不遂가 된다 하였다 이렇게 認定하여"
+  },
+  {
+   "id": 65,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.147,
+    0.662,
+    0.169,
+    0.929
+   ],
+   "word_count": 19,
+   "text": "中腑者는 依例小續命湯或排風湯이오 中臟者는"
+  },
+  {
+   "id": 66,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.481,
+    0.943,
+    0.564,
+    0.956
+   ],
+   "word_count": 3,
+   "text": "- 3 -"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.814,
+    0.07,
+    0.879,
+    0.088
+   ],
+   "word_count": 1,
+   "text": "1-548"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.863,
+    0.102,
+    0.89,
+    0.366
+   ],
+   "word_count": 13,
+   "text": "愈風湯이 오、中血脈者는 大棗芩湯或養榮湯이"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.835,
+    0.102,
+    0.861,
+    0.366
+   ],
+   "word_count": 13,
+   "text": "오、中經絡者는 祛風湯牽正散等 말하자면 逐"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.809,
+    0.102,
+    0.834,
+    0.366
+   ],
+   "word_count": 14,
+   "text": "風治痛藥을 用한다 하였다 殺濫하고 罪凍하나"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.781,
+    0.102,
+    0.805,
+    0.366
+   ],
+   "word_count": 14,
+   "text": "在來中風이라고認定하여小續命湯을 단골약"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.102,
+    0.777,
+    0.366
+   ],
+   "word_count": 12,
+   "text": "으로 써 왔으나 小續命湯으로만 中風을 고친"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.725,
+    0.102,
+    0.749,
+    0.366
+   ],
+   "word_count": 14,
+   "text": "例가 있었든가 吾未之聞也라 中國革命初張壽"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.102,
+    0.723,
+    0.366
+   ],
+   "word_count": 16,
+   "text": "願라는 中風權威者는 말하되 三千年以來 中風"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.102,
+    0.694,
+    0.366
+   ],
+   "word_count": 13,
+   "text": "症死者는 病的惡化된것이 아니라 庸醫들의"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.643,
+    0.102,
+    0.667,
+    0.366
+   ],
+   "word_count": 13,
+   "text": "誤殺이라고 까지 酷評하였다 章初에서 陳述한"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.102,
+    0.639,
+    0.366
+   ],
+   "word_count": 9,
+   "text": "風邪、感風程度の 病은 있겠지만,만,바람,맞어"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.588,
+    0.102,
+    0.611,
+    0.366
+   ],
+   "word_count": 11,
+   "text": "腦沖血이 된다는 것은 참風며는 말이요現代"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.102,
+    0.583,
+    0.366
+   ],
+   "word_count": 9,
+   "text": "人으로서는納得되지않는다사람은萬物之癒"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.102,
+    0.555,
+    0.366
+   ],
+   "word_count": 13,
+   "text": "이다外來敵邪를排除防禦한만한裝備와"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.102,
+    0.526,
+    0.366
+   ],
+   "word_count": 7,
+   "text": "質을 가지고 있다 바람이 그렇게 무섭다하면"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.102,
+    0.498,
+    0.366
+   ],
+   "word_count": 13,
+   "text": "烈風많은 西伯利 별판行人은 다 | 죽었을 것"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.45,
+    0.102,
+    0.472,
+    0.366
+   ],
+   "word_count": 13,
+   "text": "이오 또濟州島多風한곳에 사는島民은 죄다"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.422,
+    0.102,
+    0.445,
+    0.366
+   ],
+   "word_count": 10,
+   "text": "바람 맞아 中風患者뿐 일것이 아니인가?筆"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.102,
+    0.415,
+    0.28
+   ],
+   "word_count": 8,
+   "text": "者は 도무지 肯定이 아니 된다。"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.352,
+    0.111,
+    0.376,
+    0.362
+   ],
+   "word_count": 11,
+   "text": "四、他國에서는 中風을 正解하는 氣"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.321,
+    0.139,
+    0.345,
+    0.236
+   ],
+   "word_count": 3,
+   "text": "運이 생기었다"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.282,
+    0.108,
+    0.305,
+    0.361
+   ],
+   "word_count": 9,
+   "text": "中風이란 바람 맞었다는 말이 아니오 內因"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.254,
+    0.098,
+    0.277,
+    0.322
+   ],
+   "word_count": 9,
+   "text": "으로 되는 것이니 決로 外因이 아니다。"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.108,
+    0.246,
+    0.361
+   ],
+   "word_count": 12,
+   "text": "이腦沖血의 證相은 우리 醫藥의 鼻祖이시며"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.197,
+    0.094,
+    0.219,
+    0.311
+   ],
+   "word_count": 10,
+   "text": "醫神이신 黃帝께서 唱導하신 바있다。"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.108,
+    0.19,
+    0.36
+   ],
+   "word_count": 18,
+   "text": "①素間調經論에 四血與氣 并走於上(腦衝血)"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.094,
+    0.161,
+    0.36
+   ],
+   "word_count": 18,
+   "text": "則爲大厥計나니 厥則暴死(큰血管破裂時)라 하"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.094,
+    0.133,
+    0.36
+   ],
+   "word_count": 16,
+   "text": "고氣復迄則生(小血管壓塞或疾塞時)이라 하였"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.094,
+    0.102,
+    0.122
+   ],
+   "word_count": 1,
+   "text": "으며"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.865,
+    0.399,
+    0.89,
+    0.652
+   ],
+   "word_count": 17,
+   "text": "②生氣通天論曰 血菟於上則 使人薄厥(此"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.838,
+    0.386,
+    0.861,
+    0.652
+   ],
+   "word_count": 15,
+   "text": "巔疾이니 西醫所謂腦沖血)이라 하였다 此外血"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.811,
+    0.386,
+    0.834,
+    0.652
+   ],
+   "word_count": 18,
+   "text": "與氣逆上則中風(俗名)症이 된다는 說이 間問"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.386,
+    0.805,
+    0.445
+   ],
+   "word_count": 3,
+   "text": "有之하다。"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.75,
+    0.401,
+    0.773,
+    0.652
+   ],
+   "word_count": 10,
+   "text": "그런데 이러한 훌륭한 正當한 主唱은 度"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.723,
+    0.386,
+    0.746,
+    0.652
+   ],
+   "word_count": 16,
+   "text": "外視하고 다만 甲乙經所載 偏中 邪風之說이던"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.695,
+    0.386,
+    0.718,
+    0.652
+   ],
+   "word_count": 18,
+   "text": "지 金既中風篇에 賊邪가 在經在絡하며 入賄入"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.386,
+    0.691,
+    0.652
+   ],
+   "word_count": 13,
+   "text": "臓이라는 說에 置重하여 誤解 能傳하여 내려"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.641,
+    0.386,
+    0.664,
+    0.652
+   ],
+   "word_count": 15,
+   "text": "오던 醫學者가 種種 疑問을 품고 中風說을"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.386,
+    0.637,
+    0.652
+   ],
+   "word_count": 13,
+   "text": "較正할려고 하였으나 古聖의 創導한 名稱이라"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.587,
+    0.386,
+    0.61,
+    0.652
+   ],
+   "word_count": 17,
+   "text": "直接反迫할 수 없어 踉蹌中 張仲景의 太陽中"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.386,
+    0.582,
+    0.652
+   ],
+   "word_count": 14,
+   "text": "風說이 나자 改革論이 또一時停顛되었다 그리"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.386,
+    0.555,
+    0.652
+   ],
+   "word_count": 16,
+   "text": "나 無現가 正常化되고 不正이 永存하는 法은"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.386,
+    0.526,
+    0.652
+   ],
+   "word_count": 19,
+   "text": "없다 唐宋及金元以來諸先生이 勇斷的「中風은"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.386,
+    0.498,
+    0.652
+   ],
+   "word_count": 12,
+   "text": "外風이 아니고 內因이라 하는 說을 唱道하였"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.386,
+    0.471,
+    0.652
+   ],
+   "word_count": 18,
+   "text": "다 이어서 河間先生은 風病은 熟盛所致(主火)"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.421,
+    0.386,
+    0.443,
+    0.652
+   ],
+   "word_count": 15,
+   "text": "라하고 東頃先生은 中風은 外來風邪가 아니오"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.386,
+    0.415,
+    0.652
+   ],
+   "word_count": 14,
+   "text": "氣虛에 根因한 것이라(主氣)하였고 丹溪先生"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.365,
+    0.386,
+    0.387,
+    0.652
+   ],
+   "word_count": 15,
+   "text": "은 西北은 氣寒하니 或風中이니 있으나 東南地"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.386,
+    0.356,
+    0.652
+   ],
+   "word_count": 17,
+   "text": "方은 濕하여 濕生痰、 痰生熱、 熱生風(主濕)이"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.306,
+    0.386,
+    0.328,
+    0.652
+   ],
+   "word_count": 14,
+   "text": "라하여 漸漸前非舊惡을 評論하기始作되었는"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.386,
+    0.3,
+    0.652
+   ],
+   "word_count": 17,
+   "text": "대 其後 張景岳先生이 大膽이 聲名하여 田中"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.25,
+    0.386,
+    0.272,
+    0.652
+   ],
+   "word_count": 13,
+   "text": "風이라고 할은 病名 부터 過誤이다 平聲之中"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.223,
+    0.386,
+    0.245,
+    0.652
+   ],
+   "word_count": 10,
+   "text": "이라 하더라도 名稱이 나쁘니 반듯이 類風이"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.196,
+    0.386,
+    0.218,
+    0.44
+   ],
+   "word_count": 2,
+   "text": "라고 한다"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.394,
+    0.19,
+    0.646
+   ],
+   "word_count": 10,
+   "text": "又曰屬風이라고하자! 그래 보아도 風字가"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.382,
+    0.161,
+    0.646
+   ],
+   "word_count": 11,
+   "text": "들어서 俗醫들의 誤解를 풀기 여러우니 順이"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.382,
+    0.133,
+    0.646
+   ],
+   "word_count": 13,
+   "text": "다니인 非風이라고 命名하였다 非音先生の快"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.382,
+    0.105,
+    0.646
+   ],
+   "word_count": 17,
+   "text": "刀芡草的 痛術이 發表되자 雨後竹筍式 | 百"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.865,
+    0.677,
+    0.887,
+    0.942
+   ],
+   "word_count": 16,
+   "text": "因非風說이 簇出 되었다 孫氏千金 王氏外臺"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.836,
+    0.676,
+    0.859,
+    0.942
+   ],
+   "word_count": 19,
+   "text": "其他多數의 著書와 南宋徐嗣伯 許仁則 齋齋衆"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.808,
+    0.676,
+    0.829,
+    0.942
+   ],
+   "word_count": 16,
+   "text": "士들이 如出一口로 内因非風說을 말하여 外風"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.781,
+    0.676,
+    0.803,
+    0.942
+   ],
+   "word_count": 12,
+   "text": "之中이라는 觀念이 없어졌다 우리 나라許彧所"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.752,
+    0.676,
+    0.774,
+    0.942
+   ],
+   "word_count": 18,
+   "text": "著東醫寶鑑風篇에曰「非外中於風이라、將息"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.723,
+    0.676,
+    0.746,
+    0.942
+   ],
+   "word_count": 18,
+   "text": "失宜而心火暴盛함에腎水가虚衰하여不能制之"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.695,
+    0.676,
+    0.718,
+    0.942
+   ],
+   "word_count": 17,
+   "text": "故로陰虛陽實하야熱氣佛壽하여神昏乃至卒"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.668,
+    0.676,
+    0.69,
+    0.942
+   ],
+   "word_count": 14,
+   "text": "倒之云하였다 如斯한 正論이 分明히 있음에"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.641,
+    0.676,
+    0.663,
+    0.942
+   ],
+   "word_count": 8,
+   "text": "不拘하고 어찌하여 中風을 바람 맞인병이라고"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.676,
+    0.636,
+    0.942
+   ],
+   "word_count": 14,
+   "text": "하여 逐風發表藥을 써 왔나? 만일多年間習"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.676,
+    0.608,
+    0.942
+   ],
+   "word_count": 13,
+   "text": "慣이 되어 突然適當히 改稱할 수 없다하면"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.676,
+    0.579,
+    0.942
+   ],
+   "word_count": 13,
+   "text": "우리 醫師界에서나 腦沖血이 中風이 아니고"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.531,
+    0.676,
+    0.553,
+    0.942
+   ],
+   "word_count": 16,
+   "text": "内因或沖血關係라고 알고 世間에 널리 誤解를"
+  },
+  {
+   "id": 138,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.676,
+    0.521,
+    0.942
+   ],
+   "word_count": 10,
+   "text": "풀게 하여야만 될일이다 中風이 外風에 맞인"
+  },
+  {
+   "id": 139,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.676,
+    0.494,
+    0.942
+   ],
+   "word_count": 12,
+   "text": "것이 아니고 內因이며 血衝이라 하면 그治方"
+  },
+  {
+   "id": 140,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.441,
+    0.676,
+    0.463,
+    0.942
+   ],
+   "word_count": 13,
+   "text": "은 어찌 할 것이냐에 對答코자 左記 그原因、"
+  },
+  {
+   "id": 141,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.414,
+    0.676,
+    0.436,
+    0.811
+   ],
+   "word_count": 9,
+   "text": "證候、治法을略舉한다。"
+  },
+  {
+   "id": 142,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.386,
+    0.683,
+    0.408,
+    0.936
+   ],
+   "word_count": 14,
+   "text": "但古來治風藥을全癢하자는意見이 아니오"
+  },
+  {
+   "id": 143,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.358,
+    0.676,
+    0.38,
+    0.936
+   ],
+   "word_count": 18,
+   "text": "古方巾에도 內因風證과 氣血痰上昇을 防禦하"
+  },
+  {
+   "id": 144,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.33,
+    0.676,
+    0.352,
+    0.823
+   ],
+   "word_count": 9,
+   "text": "는 方文은 仍用할 수 있음"
+  },
+  {
+   "id": 145,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.285,
+    0.685,
+    0.31,
+    0.827
+   ],
+   "word_count": 9,
+   "text": "五、原因、證候、治法"
+  },
+  {
+   "id": 146,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.248,
+    0.707,
+    0.269,
+    0.785
+   ],
+   "word_count": 3,
+   "text": "1、原 因"
+  },
+  {
+   "id": 147,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.22,
+    0.682,
+    0.242,
+    0.936
+   ],
+   "word_count": 11,
+   "text": "血壓이 높아서 미리로 을라가 血管이 押着"
+  },
+  {
+   "id": 148,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.669,
+    0.214,
+    0.936
+   ],
+   "word_count": 16,
+   "text": "或은 破裂하여 昏倒乃至致死하니 그대 檢查해"
+  },
+  {
+   "id": 149,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.669,
+    0.187,
+    0.936
+   ],
+   "word_count": 13,
+   "text": "보면 血壓이 二四〇 九三二七이나 을론것도"
+  },
+  {
+   "id": 150,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.669,
+    0.16,
+    0.936
+   ],
+   "word_count": 12,
+   "text": "잘일수 있고 沖血된 頭部에 피를 檢查해보면"
+  },
+  {
+   "id": 151,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.669,
+    0.133,
+    0.936
+   ],
+   "word_count": 15,
+   "text": "残十二로가 더 多의라서 血營을 押背或은 破"
+  },
+  {
+   "id": 152,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.669,
+    0.103,
+    0.936
+   ],
+   "word_count": 14,
+   "text": "裂했다 또 前腦、後腦、延髓、脊髄 어느 部位"
+  },
+  {
+   "id": 153,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.44,
+    0.951,
+    0.523,
+    0.962
+   ],
+   "word_count": 3,
+   "text": "- 4 -"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.128,
+    0.045,
+    0.195,
+    0.062
+   ],
+   "word_count": 1,
+   "text": "1-549"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.081,
+    0.926,
+    0.637
+   ],
+   "word_count": 78,
+   "text": "을犯하였으니 不語 不動 昏瞼 어느症이 나타날 것인지가明白히 알수있다 이런것은 科學 診察이 明確한 것을 고맙게 여기며 信憑할만 하나 그러나 그患者가 왜 高血壓이 되나? 왜 피가 올라가는 것인가? 또 百二十의 血壓人 도 腦沖血이 되고 二百가까운人도 無事하니 이것이 다 무슨原因이며 무슨理由인가를質問할 것 같으면 西醫로서는 詳細한 答이 있지 못하니 이것은 遺憾이고 西醫學의 短處이다。"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.37,
+    0.928,
+    0.922
+   ],
+   "word_count": 41,
+   "text": "으로 되었다든지 肝이 木質이라 든지는 아니 다 近代人的 漢方이 甲子乙丑 陰陽五行을 巫 黨占장이 같다고 惡評하는 일은 漢醫書 長處 를 보지 않고 一部缺点만 말하는 까닭이다。"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.252,
+    0.409,
+    0.275,
+    0.488
+   ],
+   "word_count": 3,
+   "text": "3、治 法"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.657,
+    0.174,
+    0.922
+   ],
+   "word_count": 10,
+   "text": "脫症에 開泄痰涎의 手段을 쓰면 惡化難求될 것이다。"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.178,
+    0.657,
+    0.255,
+    0.922
+   ],
+   "word_count": 33,
+   "text": "蔘阿膠 鶏子等の 滋養物이던지 龍蠟 亀板 繁 甲等의 潜鎮之品을 煎湯하여 자조 자조 흘려 떠넣으면 蘇生된다。"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.657,
+    0.343,
+    0.922
+   ],
+   "word_count": 52,
+   "text": "例目合口開手不握固聲嘶氣促舌短面靭或 多冷汗手足厥冷脈伏不見二便自遺等候者 眞元이虛脫한症이니攝內護元の目的으로人"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.346,
+    0.695,
+    0.368,
+    0.792
+   ],
+   "word_count": 5,
+   "text": "(L) 脱症 宜固"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.372,
+    0.657,
+    0.455,
+    0.922
+   ],
+   "word_count": 33,
+   "text": "③이리하여 急證을 洗回한後 潜陽 鎮逆 化 痰等藥을 쓰되 牛黃 腦蔚와 같은 辛香之材를 쓰면 도리어 害된다。"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.457,
+    0.657,
+    0.512,
+    0.922
+   ],
+   "word_count": 19,
+   "text": "②牙關不開者は眞烏梅肉을 같이 口唇에塗 擦한다。"
+  },
+  {
+   "id": 164,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.657,
+    0.651,
+    0.922
+   ],
+   "word_count": 77,
+   "text": "眞陰之虛에 閉脫의別이 있으니 閉證은 ①目蹠口呆、牙關緊閉、喉中成鋸、鼻廚氣粗 二便不通而或自利等은 閉證의 實證이니 細辛 岂角을 炒炭爲末하여 吹鼻하면 知覺을 挽回한 다 西醫亦有吹鼻之法"
+  },
+  {
+   "id": 165,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.653,
+    0.695,
+    0.676,
+    0.792
+   ],
+   "word_count": 5,
+   "text": "(7) 閉證 宜開"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.68,
+    0.657,
+    0.766,
+    0.922
+   ],
+   "word_count": 32,
+   "text": "그런데 壽頤는陰虛 火發 氣昇에 各各 閉開 說因의 區別이 있어 混同 換誤하면 絕對 不可 라한다。"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.768,
+    0.657,
+    0.932,
+    0.922
+   ],
+   "word_count": 73,
+   "text": "그러나 理一而症干이라 漠然히 潜陽、鎮逆、 攝納의 總則을 내 세웠 땄자 模糊 曖昧 하여 어는 證에、어느약이 可할가가 問題이다 이 것은 오직 여러先生에 老鍊經驗方에 말기고 近來內風이라고 主唱한 壽頤先生の 正方을 概略紹介한다。"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.483,
+    0.936,
+    0.568,
+    0.948
+   ],
+   "word_count": 3,
+   "text": "- 5 -"
+  },
+  {
+   "id": 169,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.816,
+    0.039,
+    0.882,
+    0.054
+   ],
+   "word_count": 1,
+   "text": "1-550"
+  },
+  {
+   "id": 170,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.878,
+    0.109,
+    0.901,
+    0.218
+   ],
+   "word_count": 7,
+   "text": "(乙) 肝陽宜潜鎮"
+  },
+  {
+   "id": 171,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.832,
+    0.072,
+    0.88,
+    0.338
+   ],
+   "word_count": 16,
+   "text": "肝陽이 猝暴昏사의 症에도 閉脫을 區別하여 投藥해야 하니"
+  },
+  {
+   "id": 172,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.072,
+    0.832,
+    0.338
+   ],
+   "word_count": 30,
+   "text": "① 脫症에는 介類가 責다 眞珠末 石決明 牡 蟻貝齒 龜板 鱉甲等 潜陽之第一종은 藥일 것"
+  },
+  {
+   "id": 173,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.072,
+    0.785,
+    0.105
+   ],
+   "word_count": 1,
+   "text": "이다。"
+  },
+  {
+   "id": 174,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.74,
+    0.086,
+    0.762,
+    0.338
+   ],
+   "word_count": 17,
+   "text": "② 閉證通於實 逆上하는 氣勢를 潜降鎮定케"
+  },
+  {
+   "id": 175,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.717,
+    0.072,
+    0.739,
+    0.338
+   ],
+   "word_count": 14,
+   "text": "하고 同時劫痰材를 쓰는 것도 可하다 青銅鎏"
+  },
+  {
+   "id": 176,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.693,
+    0.072,
+    0.714,
+    0.338
+   ],
+   "word_count": 16,
+   "text": "落等으로써 鎮定할것이 오 古方에 龍脣瀉肝湯、"
+  },
+  {
+   "id": 177,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.072,
+    0.691,
+    0.314
+   ],
+   "word_count": 15,
+   "text": "當歸龍薈丸 柳青丸等を 依用함도 可하다。"
+  },
+  {
+   "id": 178,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.648,
+    0.111,
+    0.668,
+    0.138
+   ],
+   "word_count": 2,
+   "text": "(己)"
+  },
+  {
+   "id": 179,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.623,
+    0.084,
+    0.645,
+    0.34
+   ],
+   "word_count": 15,
+   "text": "腦溢血은 흘몬 不足이 큰原因이 된다 以上"
+  },
+  {
+   "id": 180,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.072,
+    0.621,
+    0.34
+   ],
+   "word_count": 15,
+   "text": "說明한바와 같이 腎水足則 能養肝木하여 肝風"
+  },
+  {
+   "id": 181,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.478,
+    0.35,
+    0.515,
+    0.484
+   ],
+   "word_count": 18,
+   "text": "(西紀一九六五年三月二日) 第十回理事會制定"
+  },
+  {
+   "id": 182,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.459,
+    0.156,
+    0.48,
+    0.258
+   ],
+   "word_count": 5,
+   "text": "第一章 總 則"
+  },
+  {
+   "id": 183,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.438,
+    0.09,
+    0.46,
+    0.303
+   ],
+   "word_count": 12,
+   "text": "第一條 本會는 大韓漢醫學會參下에 둔다"
+  },
+  {
+   "id": 184,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.09,
+    0.438,
+    0.337
+   ],
+   "word_count": 15,
+   "text": "第二條 本會는 大韓漢醫學會○○學會라 稱한다"
+  },
+  {
+   "id": 185,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.396,
+    0.091,
+    0.415,
+    0.441
+   ],
+   "word_count": 22,
+   "text": "第三條 本會는 本部를 서울特別市에 두며 各道에 文部를 둘 수 있다"
+  },
+  {
+   "id": 186,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.375,
+    0.091,
+    0.396,
+    0.484
+   ],
+   "word_count": 27,
+   "text": "第四條 本會는 漢醫師의 教育과 人格의 陶冶 二리고 親睦을 圖謀하며 ○○醫"
+  },
+  {
+   "id": 187,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.355,
+    0.136,
+    0.374,
+    0.359
+   ],
+   "word_count": 14,
+   "text": "學的 進步向上에 寄與할것을 目的으로 한다"
+  },
+  {
+   "id": 188,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.091,
+    0.355,
+    0.484
+   ],
+   "word_count": 27,
+   "text": "第五條 本會的會員은 本規約에 賛同하는 大韓民國 漢醫師로서 組織하되 入"
+  },
+  {
+   "id": 189,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.293,
+    0.091,
+    0.314,
+    0.277
+   ],
+   "word_count": 11,
+   "text": "第六條 本會的 任員은 다음과 같다"
+  },
+  {
+   "id": 190,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.138,
+    0.292,
+    0.281
+   ],
+   "word_count": 11,
+   "text": "1 會長一名(自動的評議員)"
+  },
+  {
+   "id": 191,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.138,
+    0.262,
+    0.291
+   ],
+   "word_count": 5,
+   "text": "2 副會長 二名(“)"
+  },
+  {
+   "id": 192,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.138,
+    0.242,
+    0.239
+   ],
+   "word_count": 5,
+   "text": "4 執行委員若干名"
+  },
+  {
+   "id": 193,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.188,
+    0.138,
+    0.209,
+    0.311
+   ],
+   "word_count": 12,
+   "text": "6 事務職員若干名을 둘 수 있다"
+  },
+  {
+   "id": 194,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.167,
+    0.092,
+    0.188,
+    0.316
+   ],
+   "word_count": 14,
+   "text": "第七條 本會的 任員の 任務는 다 음과 같다"
+  },
+  {
+   "id": 195,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.138,
+    0.166,
+    0.366
+   ],
+   "word_count": 16,
+   "text": "1 會長은 本會를 代表하고 會務를 統轄한다"
+  },
+  {
+   "id": 196,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.124,
+    0.156,
+    0.144,
+    0.456
+   ],
+   "word_count": 21,
+   "text": "副會長은 會長을 補佐하고 會長이 有故時에 此를 代理한다"
+  },
+  {
+   "id": 197,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.138,
+    0.124,
+    0.486
+   ],
+   "word_count": 27,
+   "text": "2 評議員은 大韓漢醫學會○○學會의 運營에 關한 重要事項을 議決"
+  },
+  {
+   "id": 198,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.551,
+    0.116,
+    0.871
+   ],
+   "word_count": 20,
+   "text": "本規約은 大韓漢醫學會 理車會에서 通過된 날로부터 施行한다"
+  },
+  {
+   "id": 199,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.876,
+    0.361,
+    0.9,
+    0.627
+   ],
+   "word_count": 16,
+   "text": "暴動之慮가 없으나 腦溢血症이 發生된後에는"
+  },
+  {
+   "id": 200,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.855,
+    0.361,
+    0.876,
+    0.627
+   ],
+   "word_count": 18,
+   "text": "時已晚矣라 立齊景岳之四物六味로는 不及而"
+  },
+  {
+   "id": 201,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.831,
+    0.361,
+    0.852,
+    0.627
+   ],
+   "word_count": 16,
+   "text": "反有害하니 爲先 肝風을 鎖蹌해 놓은後 徐徐"
+  },
+  {
+   "id": 202,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.807,
+    0.362,
+    0.828,
+    0.533
+   ],
+   "word_count": 10,
+   "text": "히 滋補之材를 服用할 것이다"
+  },
+  {
+   "id": 203,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.785,
+    0.399,
+    0.806,
+    0.59
+   ],
+   "word_count": 12,
+   "text": "(口) 通經宜絡에 過誤가 없기를"
+  },
+  {
+   "id": 204,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.761,
+    0.375,
+    0.782,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "以上 말해온 猝暴瀉 手足不仁及半身不遂가"
+  },
+  {
+   "id": 205,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.738,
+    0.364,
+    0.759,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "모두 血沖腦 神經故障인데 氣上時 疾亦隨上하"
+  },
+  {
+   "id": 206,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.714,
+    0.364,
+    0.735,
+    0.628
+   ],
+   "word_count": 17,
+   "text": "여 痰塞經絡도 事實이나 逐風藥 治痰材 燥氣"
+  },
+  {
+   "id": 207,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.363,
+    0.712,
+    0.628
+   ],
+   "word_count": 13,
+   "text": "等藥을 써서 經絡을 宣通코자 하변 도리혀 上"
+  },
+  {
+   "id": 208,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.669,
+    0.364,
+    0.69,
+    0.628
+   ],
+   "word_count": 16,
+   "text": "勢를 煽動하여 助傑爲虐이 되니 絕對 風藥을"
+  },
+  {
+   "id": 209,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.364,
+    0.668,
+    0.628
+   ],
+   "word_count": 15,
+   "text": "쓰지 말고 爲先 潜其陽 降其氣하면 氣平火息"
+  },
+  {
+   "id": 210,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.622,
+    0.364,
+    0.643,
+    0.628
+   ],
+   "word_count": 14,
+   "text": "하여 經絡이 自然宣通 되는 法이오 且三〇日"
+  },
+  {
+   "id": 211,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.598,
+    0.364,
+    0.62,
+    0.61
+   ],
+   "word_count": 10,
+   "text": "以內 速治하지 못하면 絕望일는지 모른다。"
+  },
+  {
+   "id": 212,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.587,
+    0.762,
+    0.608,
+    0.897
+   ],
+   "word_count": 12,
+   "text": "八筆者 || 東仁堂漢醫院長 √"
+  },
+  {
+   "id": 213,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.546,
+    0.524,
+    0.897
+   ],
+   "word_count": 15,
+   "text": "3 執行委員은 評議員會에서 議決된 事項을 會長의 命에 依하여 執"
+  },
+  {
+   "id": 214,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.546,
+    0.495,
+    0.731
+   ],
+   "word_count": 10,
+   "text": "木會的 任員選出方法은 다음과 같다"
+  },
+  {
+   "id": 215,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.547,
+    0.475,
+    0.771
+   ],
+   "word_count": 15,
+   "text": "1 會長과 副會長은 評議員會에서 選出한다"
+  },
+  {
+   "id": 216,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.431,
+    0.547,
+    0.452,
+    0.871
+   ],
+   "word_count": 23,
+   "text": "2 評議員은 會員五名 單位로 選出된 執行委員會에서 選出한다"
+  },
+  {
+   "id": 217,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.411,
+    0.564,
+    0.431,
+    0.897
+   ],
+   "word_count": 24,
+   "text": "表가된다 3 執行委員은 五名單位로된 會員中에서 一名을選出하여 四名의代"
+  },
+  {
+   "id": 218,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.564,
+    0.411,
+    0.897
+   ],
+   "word_count": 12,
+   "text": "但創立當時의執行委員은會員五名으로構成하여選出할때까지"
+  },
+  {
+   "id": 219,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.547,
+    0.389,
+    0.671
+   ],
+   "word_count": 8,
+   "text": "4 顧問은 會長이 推戴한다"
+  },
+  {
+   "id": 220,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.502,
+    0.365,
+    0.538
+   ],
+   "word_count": 3,
+   "text": "第九條"
+  },
+  {
+   "id": 221,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.326,
+    0.547,
+    0.346,
+    0.897
+   ],
+   "word_count": 24,
+   "text": "評議員은 滿期二十日前에 會長 副會長은 滿期 十日前에 各各 選出"
+  },
+  {
+   "id": 222,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.294,
+    0.503,
+    0.314,
+    0.538
+   ],
+   "word_count": 3,
+   "text": "第十條"
+  },
+  {
+   "id": 223,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.272,
+    0.547,
+    0.292,
+    0.897
+   ],
+   "word_count": 26,
+   "text": "但 評議員會에서 議決된 重要事項은 大韓漢醫學會 理事長에게 報告"
+  },
+  {
+   "id": 224,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.242,
+    0.504,
+    0.261,
+    0.54
+   ],
+   "word_count": 3,
+   "text": "第十條"
+  },
+  {
+   "id": 225,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.221,
+    0.548,
+    0.242,
+    0.897
+   ],
+   "word_count": 20,
+   "text": "議員의 過半數贊成으로 議決하되 同數일대에는 議長이 決定한다"
+  },
+  {
+   "id": 226,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.19,
+    0.548,
+    0.211,
+    0.897
+   ],
+   "word_count": 5,
+   "text": "金으르써 充當한다"
+  },
+  {
+   "id": 227,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.168,
+    0.504,
+    0.188,
+    0.54
+   ],
+   "word_count": 4,
+   "text": "第十三條"
+  },
+  {
+   "id": 228,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.548,
+    0.166,
+    0.897
+   ],
+   "word_count": 14,
+   "text": "變는四月一日부터翌年三月三十一일까지로한다"
+  },
+  {
+   "id": 229,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.124,
+    0.548,
+    0.144,
+    0.812
+   ],
+   "word_count": 19,
+   "text": "本會的 賞罰에 關한 規定은 評議員會에서 制定한다"
+  },
+  {
+   "id": 230,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.096,
+    0.552,
+    0.116,
+    0.871
+   ],
+   "word_count": 21,
+   "text": "本規約은 大韓漢醫學會 理車會에서 通過된 날로부터 施行한다"
+  },
+  {
+   "id": 231,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.434,
+    0.937,
+    0.519,
+    0.949
+   ],
+   "word_count": 2,
+   "text": "- 6 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "# 中風에 대한 나의所見\n\n**王 熙 弼**\n\n## 一、緒言\n\n漢醫學은 深奧하고 玄妙하여 初學者가 알기\n\n어려운點이 많고 또 原文이 漢字로 되여 漢學\n\n에 能通치 못하면 緊切한 眞味를 鉤玄해 낼수\n\n없다 더구나 四千年 긴 세월을 나려오는 동안\n\n에 詭傳誤解가 많고 解剖學上 符合 되지 아니\n\n하는 病理도 있다 爲先 俗稱 中風이라고 하는\n\n病名에 對하여 研究해 불가 한다 이 主論은\n\n筆者創始的異論이 아니고近代人누구나다\n\n아는 病理이며 또 將來 學者가 나더라도 이意\n\n見에 反對없이 論理가 統一될 줄 믿는다。\n\n## 二、 먼저 文字의 意義를 밝힌다\n\n### (一) 中字的 뜻\n\n中은 心也며 内也며 裡也니 確實히 內라는\n\n뜻(平聲)인데 或外物所着曰 中(去聲)이라하여\n\n화살이 貫여을 맞추는 뜻、目標를 맞춘다는\n\n뜻이된다 平聲은 중이라 平易하게 읽고 去聲\n\n은 중 10 이라고 衷而遠하고 促하게 읽는다\n\n唐宋間學者中 中風之中은 平聲이 可하다 主唱\n\n하였다。\n\n### (二) 風字의 뜻\n\n莊子曰 大塊噫氣하니 其名이爲風이라 하였\n\n다 요새 말로 알기 쉽게 解釋하면 地球(大塊\n\n也)를 包圍한 空氣의 壓力이 高低의 塊差에\n\n依하여 갈려 나오는 氣운이 即 바람인데 時速\n\n一秩時に 一、五米乃至二九米の風勢까지 있\n\n다 時速幾何에 따라 軟風和風疾風強風烈\n\n風颶風의區別이 있고 風力이 너무甚하면\n\n拔木揚沙도 하고 砧人氣骨도 하며 風齣曉散도\n\n될 수 있다 그리고 內經에 八風이라고 한 것\n\n은 方向에 依하여 區別한 것인데 淮南子가長\n\n荒한註説을 붙여 놓았다 佛書大藏經에서는\n\n世間的 人心을 煽惑하는 꼰을 風이라고 했다\n\n大體風이라는 것은 사람에 그리有益치 못한\n\n### (三) 中風二字의 뜻\n\n字源에 依하면 中風은 病名인데 腦出血을\n\n稱한다 血이 腦를 迫하면 破裂되어 猝然失神\n\n落潤或三化湯이오 臟腑俱中者는 防風通聖教、\n\n였다。\n\n## 三、從來中風에 대한 認識이 어떠하였\n\n風이 人體에 害된다는 것은 風寒暑濕中 第\n\n一位의 害物이다 傷寒은 寒에 傷한 것이 오 傷\n\n風은 風에 傷한것이다 中國말로「着了風、着\n\n了涼」이라고 日本語에는「風邪ニ引キマシ\n\n夕」하여 風邪는 百病之源이라하여 古聖도 避\n\n風如矢石이라고 까지 戒하였다 그러나 이런\n\n따위의 風은 傷寒門에서 取扱될 것이고 所謂\n\n中風이라는 病名에 對하여 研究코자한 것이다\n\n自來 中風이라는 病症을 보면 心肝의 血이 너\n\n무 많이 위로 치밀어 血管을 壓迫或 破壞하여\n\n昏冒 不省人事、口噤、背反、四肢不用等等의\n\n症候를 일으키는 것이니 前腦인가 後腦、延壽\n\n或知覺、行動、反射 어느部分인가에 따라 神\n\n經인지 行動인지 上體인지 下體인지의 故障이\n\n區別될것이다 그러함에도 不拘하고 甲乙經에\n\n서 擊사、偏枯、暴死等證은 偏中(去聲)邪風\n\n이라하였고 金匱中風篇에서는 喝僻、不遂、身\n\n重不仁、昏不識人、舌强吐涎等は 賊邪(風)가\n\n在經在絡하고 入腑入臟한 탓이라 中腑卽四肢\n\n着하여 手足拘急不仁하고 中臟則 九竅塞、唇\n\n緩失音、耳聾、鼻塞、目瞼、二便閉가되고中\n\n血脈則便無溺變而、肢不能舉、口不能言、眼歪\n\n或半身不遂가 된다 하였다 이렇게 認定하여\n\n中腑者는 依例小續命湯或排風湯이오 中臟者는\n\n- 3 -\n\n1-548\n\n愈風湯이 오、中血脈者는 大棗芩湯或養榮湯이\n\n오、中經絡者는 祛風湯牽正散等 말하자면 逐\n\n風治痛藥을 用한다 하였다 殺濫하고 罪凍하나\n\n在來中風이라고認定하여小續命湯을 단골약\n\n으로 써 왔으나 小續命湯으로만 中風을 고친\n\n例가 있었든가 吾未之聞也라 中國革命初張壽\n\n願라는 中風權威者는 말하되 三千年以來 中風\n\n症死者는 病的惡化된것이 아니라 庸醫들의\n\n誤殺이라고 까지 酷評하였다 章初에서 陳述한\n\n風邪、感風程度の 病은 있겠지만,만,바람,맞어\n\n腦沖血이 된다는 것은 참風며는 말이요現代\n\n人으로서는納得되지않는다사람은萬物之癒\n\n이다外來敵邪를排除防禦한만한裝備와\n\n質을 가지고 있다 바람이 그렇게 무섭다하면\n\n烈風많은 西伯利 별판行人은 다 | 죽었을 것\n\n이오 또濟州島多風한곳에 사는島民은 죄다\n\n바람 맞아 中風患者뿐 일것이 아니인가?筆\n\n者は 도무지 肯定이 아니 된다。\n\n## 四、他國에서는 中風을 正解하는 氣\n\n## 運이 생기었다\n\n中風이란 바람 맞었다는 말이 아니오 內因\n\n으로 되는 것이니 決로 外因이 아니다。\n\n이腦沖血의 證相은 우리 醫藥의 鼻祖이시며\n\n醫神이신 黃帝께서 唱導하신 바있다。\n\n①素間調經論에 四血與氣 并走於上(腦衝血)\n\n則爲大厥計나니 厥則暴死(큰血管破裂時)라 하\n\n고氣復迄則生(小血管壓塞或疾塞時)이라 하였\n\n으며\n\n②生氣通天論曰 血菟於上則 使人薄厥(此\n\n巔疾이니 西醫所謂腦沖血)이라 하였다 此外血\n\n與氣逆上則中風(俗名)症이 된다는 說이 間問\n\n有之하다。\n\n그런데 이러한 훌륭한 正當한 主唱은 度\n\n外視하고 다만 甲乙經所載 偏中 邪風之說이던\n\n지 金既中風篇에 賊邪가 在經在絡하며 入賄入\n\n臓이라는 說에 置重하여 誤解 能傳하여 내려\n\n오던 醫學者가 種種 疑問을 품고 中風說을\n\n較正할려고 하였으나 古聖의 創導한 名稱이라\n\n直接反迫할 수 없어 踉蹌中 張仲景의 太陽中\n\n風說이 나자 改革論이 또一時停顛되었다 그리\n\n나 無現가 正常化되고 不正이 永存하는 法은\n\n없다 唐宋及金元以來諸先生이 勇斷的「中風은\n\n外風이 아니고 內因이라 하는 說을 唱道하였\n\n다 이어서 河間先生은 風病은 熟盛所致(主火)\n\n라하고 東頃先生은 中風은 外來風邪가 아니오\n\n氣虛에 根因한 것이라(主氣)하였고 丹溪先生\n\n은 西北은 氣寒하니 或風中이니 있으나 東南地\n\n方은 濕하여 濕生痰、 痰生熱、 熱生風(主濕)이\n\n라하여 漸漸前非舊惡을 評論하기始作되었는\n\n대 其後 張景岳先生이 大膽이 聲名하여 田中\n\n風이라고 할은 病名 부터 過誤이다 平聲之中\n\n이라 하더라도 名稱이 나쁘니 반듯이 類風이\n\n라고 한다\n\n又曰屬風이라고하자! 그래 보아도 風字가\n\n들어서 俗醫들의 誤解를 풀기 여러우니 順이\n\n다니인 非風이라고 命名하였다 非音先生の快\n\n刀芡草的 痛術이 發表되자 雨後竹筍式 | 百\n\n因非風說이 簇出 되었다 孫氏千金 王氏外臺\n\n其他多數의 著書와 南宋徐嗣伯 許仁則 齋齋衆\n\n士들이 如出一口로 内因非風說을 말하여 外風\n\n之中이라는 觀念이 없어졌다 우리 나라許彧所\n\n著東醫寶鑑風篇에曰「非外中於風이라、將息\n\n失宜而心火暴盛함에腎水가虚衰하여不能制之\n\n故로陰虛陽實하야熱氣佛壽하여神昏乃至卒\n\n倒之云하였다 如斯한 正論이 分明히 있음에\n\n不拘하고 어찌하여 中風을 바람 맞인병이라고\n\n하여 逐風發表藥을 써 왔나? 만일多年間習\n\n慣이 되어 突然適當히 改稱할 수 없다하면\n\n우리 醫師界에서나 腦沖血이 中風이 아니고\n\n内因或沖血關係라고 알고 世間에 널리 誤解를\n\n풀게 하여야만 될일이다 中風이 外風에 맞인\n\n것이 아니고 內因이며 血衝이라 하면 그治方\n\n은 어찌 할 것이냐에 對答코자 左記 그原因、\n\n證候、治法을略舉한다。\n\n但古來治風藥을全癢하자는意見이 아니오\n\n古方巾에도 內因風證과 氣血痰上昇을 防禦하\n\n는 方文은 仍用할 수 있음\n\n## 五、原因、證候、治法\n\n## 1、原 因\n\n血壓이 높아서 미리로 을라가 血管이 押着\n\n或은 破裂하여 昏倒乃至致死하니 그대 檢查해\n\n보면 血壓이 二四〇 九三二七이나 을론것도\n\n잘일수 있고 沖血된 頭部에 피를 檢查해보면\n\n残十二로가 더 多의라서 血營을 押背或은 破\n\n裂했다 또 前腦、後腦、延髓、脊髄 어느 部位\n\n- 4 -\n\n**1-549**\n\n을犯하였으니 不語 不動 昏瞼 어느症이 나타날 것인지가明白히 알수있다 이런것은 科學 診察이 明確한 것을 고맙게 여기며 信憑할만 하나 그러나 그患者가 왜 高血壓이 되나? 왜 피가 올라가는 것인가? 또 百二十의 血壓人 도 腦沖血이 되고 二百가까운人도 無事하니 이것이 다 무슨原因이며 무슨理由인가를質問할 것 같으면 西醫로서는 詳細한 答이 있지 못하니 이것은 遺憾이고 西醫學의 短處이다。\n\n으로 되었다든지 肝이 木質이라 든지는 아니 다 近代人的 漢方이 甲子乙丑 陰陽五行을 巫 黨占장이 같다고 惡評하는 일은 漢醫書 長處 를 보지 않고 一部缺点만 말하는 까닭이다。\n\n### 3、治 法\n\n脫症에 開泄痰涎의 手段을 쓰면 惡化難求될 것이다。\n\n蔘阿膠 鶏子等の 滋養物이던지 龍蠟 亀板 繁 甲等의 潜鎮之品을 煎湯하여 자조 자조 흘려 떠넣으면 蘇生된다。\n\n例目合口開手不握固聲嘶氣促舌短面靭或 多冷汗手足厥冷脈伏不見二便自遺等候者 眞元이虛脫한症이니攝內護元の目的으로人\n\n## (L) 脱症 宜固\n\n③이리하여 急證을 洗回한後 潜陽 鎮逆 化 痰等藥을 쓰되 牛黃 腦蔚와 같은 辛香之材를 쓰면 도리어 害된다。\n\n②牙關不開者は眞烏梅肉을 같이 口唇에塗 擦한다。\n\n眞陰之虛에 閉脫의別이 있으니 閉證은 ①目蹠口呆、牙關緊閉、喉中成鋸、鼻廚氣粗 二便不通而或自利等은 閉證의 實證이니 細辛 岂角을 炒炭爲末하여 吹鼻하면 知覺을 挽回한 다 西醫亦有吹鼻之法\n\n## (7) 閉證 宜開\n\n그런데 壽頤는陰虛 火發 氣昇에 各各 閉開 說因의 區別이 있어 混同 換誤하면 絕對 不可 라한다。\n\n그러나 理一而症干이라 漠然히 潜陽、鎮逆、 攝納의 總則을 내 세웠 땄자 模糊 曖昧 하여 어는 證에、어느약이 可할가가 問題이다 이 것은 오직 여러先生에 老鍊經驗方에 말기고 近來內風이라고 主唱한 壽頤先生の 正方을 概略紹介한다。\n\n- 5 -\n\n1-550\n\n## (乙) 肝陽宜潜鎮\n\n肝陽이 猝暴昏사의 症에도 閉脫을 區別하여 投藥해야 하니\n\n① 脫症에는 介類가 責다 眞珠末 石決明 牡 蟻貝齒 龜板 鱉甲等 潜陽之第一종은 藥일 것\n\n이다。\n\n② 閉證通於實 逆上하는 氣勢를 潜降鎮定케\n\n하고 同時劫痰材를 쓰는 것도 可하다 青銅鎏\n\n落等으로써 鎮定할것이 오 古方에 龍脣瀉肝湯、\n\n當歸龍薈丸 柳青丸等を 依用함도 可하다。\n\n(己)\n\n腦溢血은 흘몬 不足이 큰原因이 된다 以上\n\n說明한바와 같이 腎水足則 能養肝木하여 肝風\n\n(西紀一九六五年三月二日) 第十回理事會制定\n\n第一章 總 則\n\n第一條 本會는 大韓漢醫學會參下에 둔다\n\n第二條 本會는 大韓漢醫學會○○學會라 稱한다\n\n第三條 本會는 本部를 서울特別市에 두며 各道에 文部를 둘 수 있다\n\n第四條 本會는 漢醫師의 教育과 人格의 陶冶 二리고 親睦을 圖謀하며 ○○醫\n\n學的 進步向上에 寄與할것을 目的으로 한다\n\n第五條 本會的會員은 本規約에 賛同하는 大韓民國 漢醫師로서 組織하되 入\n\n第六條 本會的 任員은 다음과 같다\n\n1 會長一名(自動的評議員)\n\n2 副會長 二名(“)\n\n4 執行委員若干名\n\n6 事務職員若干名을 둘 수 있다\n\n第七條 本會的 任員の 任務는 다 음과 같다\n\n1 會長은 本會를 代表하고 會務를 統轄한다\n\n副會長은 會長을 補佐하고 會長이 有故時에 此를 代理한다\n\n2 評議員은 大韓漢醫學會○○學會의 運營에 關한 重要事項을 議決\n\n本規約은 大韓漢醫學會 理車會에서 通過된 날로부터 施行한다\n\n暴動之慮가 없으나 腦溢血症이 發生된後에는\n\n時已晚矣라 立齊景岳之四物六味로는 不及而\n\n反有害하니 爲先 肝風을 鎖蹌해 놓은後 徐徐\n\n히 滋補之材를 服用할 것이다\n\n(口) 通經宜絡에 過誤가 없기를\n\n以上 말해온 猝暴瀉 手足不仁及半身不遂가\n\n모두 血沖腦 神經故障인데 氣上時 疾亦隨上하\n\n여 痰塞經絡도 事實이나 逐風藥 治痰材 燥氣\n\n等藥을 써서 經絡을 宣通코자 하변 도리혀 上\n\n勢를 煽動하여 助傑爲虐이 되니 絕對 風藥을\n\n쓰지 말고 爲先 潜其陽 降其氣하면 氣平火息\n\n하여 經絡이 自然宣通 되는 法이오 且三〇日\n\n以內 速治하지 못하면 絕望일는지 모른다。\n\n八筆者 || 東仁堂漢醫院長 √\n\n3 執行委員은 評議員會에서 議決된 事項을 會長의 命에 依하여 執\n\n木會的 任員選出方法은 다음과 같다\n\n1 會長과 副會長은 評議員會에서 選出한다\n\n2 評議員은 會員五名 單位로 選出된 執行委員會에서 選出한다\n\n表가된다 3 執行委員은 五名單位로된 會員中에서 一名을選出하여 四名의代\n\n但創立當時의執行委員은會員五名으로構成하여選出할때까지\n\n4 顧問은 會長이 推戴한다\n\n第九條\n\n評議員은 滿期二十日前에 會長 副會長은 滿期 十日前에 各各 選出\n\n第十條\n\n但 評議員會에서 議決된 重要事項은 大韓漢醫學會 理事長에게 報告\n\n第十條\n\n議員의 過半數贊成으로 議決하되 同數일대에는 議長이 決定한다\n\n金으르써 充當한다\n\n第十三條\n\n變는四月一日부터翌年三月三十一일까지로한다\n\n本會的 賞罰에 關한 規定은 評議員會에서 制定한다\n\n本規約은 大韓漢醫學會 理車會에서 通過된 날로부터 施行한다\n\n- 6 -",
+  "ocr_reading_order": "=== page 1 ===\n中風에 대한 나의所見\n王 熙 弼\n一、緒言\n하였다。\n(二) 風字의 뜻\n漢醫學은 深奧하고 玄妙하여 初學者가 알기\n莊子曰 大塊噫氣하니 其名이爲風이라 하였\n어려운點이 많고 또 原文이 漢字로 되여 漢學\n다 요새 말로 알기 쉽게 解釋하면 地球(大塊\n에 能通치 못하면 緊切한 眞味를 鉤玄해 낼수\n也)를 包圍한 空氣의 壓力이 高低의 塊差에\n없다 더구나 四千年 긴 세월을 나려오는 동안\n依하여 갈려 나오는 氣운이 即 바람인데 時速\n에 詭傳誤解가 많고 解剖學上 符合 되지 아니\n一秩時に 一、五米乃至二九米の風勢까지 있\n하는 病理도 있다 爲先 俗稱 中風이라고 하는\n다 時速幾何에 따라 軟風和風疾風強風烈\n病名에 對하여 研究해 불가 한다 이 主論은\n風颶風의區別이 있고 風力이 너무甚하면\n筆者創始的異論이 아니고近代人누구나다\n拔木揚沙도 하고 砧人氣骨도 하며 風齣曉散도\n아는 病理이며 또 將來 學者가 나더라도 이意\n될 수 있다 그리고 內經에 八風이라고 한 것\n見에 反對없이 論理가 統一될 줄 믿는다。\n은 方向에 依하여 區別한 것인데 淮南子가長\n二、 먼저 文字의 意義를 밝힌다\n荒한註説을 붙여 놓았다 佛書大藏經에서는\n(一) 中字的 뜻\n世間的 人心을 煽惑하는 꼰을 風이라고 했다\n中은 心也며 内也며 裡也니 確實히 內라는\n大體風이라는 것은 사람에 그리有益치 못한\n뜻(平聲)인데 或外物所着曰 中(去聲)이라하여\n화살이 貫여을 맞추는 뜻、目標를 맞춘다는\n(三) 中風二字의 뜻\n뜻이된다 平聲은 중이라 平易하게 읽고 去聲\n字源에 依하면 中風은 病名인데 腦出血을\n은 중 10 이라고 衷而遠하고 促하게 읽는다\n稱한다 血이 腦를 迫하면 破裂되어 猝然失神\n唐宋間學者中 中風之中은 平聲이 可하다 主唱\n였다。\n三、從來中風에 대한 認識이 어떠하였\n風이 人體에 害된다는 것은 風寒暑濕中 第\n一位의 害物이다 傷寒은 寒에 傷한 것이 오 傷\n風은 風에 傷한것이다 中國말로「着了風、着\n了涼」이라고 日本語에는「風邪ニ引キマシ\n夕」하여 風邪는 百病之源이라하여 古聖도 避\n風如矢石이라고 까지 戒하였다 그러나 이런\n따위의 風은 傷寒門에서 取扱될 것이고 所謂\n中風이라는 病名에 對하여 研究코자한 것이다\n自來 中風이라는 病症을 보면 心肝의 血이 너\n무 많이 위로 치밀어 血管을 壓迫或 破壞하여\n昏冒 不省人事、口噤、背反、四肢不用等等의\n症候를 일으키는 것이니 前腦인가 後腦、延壽\n或知覺、行動、反射 어느部分인가에 따라 神\n經인지 行動인지 上體인지 下體인지의 故障이\n區別될것이다 그러함에도 不拘하고 甲乙經에\n서 擊사、偏枯、暴死等證은 偏中(去聲)邪風\n이라하였고 金匱中風篇에서는 喝僻、不遂、身\n重不仁、昏不識人、舌强吐涎等は 賊邪(風)가\n在經在絡하고 入腑入臟한 탓이라 中腑卽四肢\n着하여 手足拘急不仁하고 中臟則 九竅塞、唇\n緩失音、耳聾、鼻塞、目瞼、二便閉가되고中\n血脈則便無溺變而、肢不能舉、口不能言、眼歪\n或半身不遂가 된다 하였다 이렇게 認定하여\n中腑者는 依例小續命湯或排風湯이오 中臟者는\n落潤或三化湯이오 臟腑俱中者는 防風通聖教、\n[FOOTER] - 3 -\n\n=== page 2 ===\n[HEADER] 1-548\n愈風湯이 오、中血脈者는 大棗芩湯或養榮湯이\n오、中經絡者는 祛風湯牽正散等 말하자면 逐\n風治痛藥을 用한다 하였다 殺濫하고 罪凍하나\n在來中風이라고認定하여小續命湯을 단골약\n으로 써 왔으나 小續命湯으로만 中風을 고친\n例가 있었든가 吾未之聞也라 中國革命初張壽\n願라는 中風權威者는 말하되 三千年以來 中風\n症死者는 病的惡化된것이 아니라 庸醫들의\n誤殺이라고 까지 酷評하였다 章初에서 陳述한\n風邪、感風程度の 病은 있겠지만,만,바람,맞어\n腦沖血이 된다는 것은 참風며는 말이요現代\n人으로서는納得되지않는다사람은萬物之癒\n이다外來敵邪를排除防禦한만한裝備와\n質을 가지고 있다 바람이 그렇게 무섭다하면\n烈風많은 西伯利 별판行人은 다 | 죽었을 것\n이오 또濟州島多風한곳에 사는島民은 죄다\n바람 맞아 中風患者뿐 일것이 아니인가?筆\n者は 도무지 肯定이 아니 된다。\n四、他國에서는 中風을 正解하는 氣\n運이 생기었다\n中風이란 바람 맞었다는 말이 아니오 內因\n으로 되는 것이니 決로 外因이 아니다。\n이腦沖血의 證相은 우리 醫藥의 鼻祖이시며\n醫神이신 黃帝께서 唱導하신 바있다。\n①素間調經論에 四血與氣 并走於上(腦衝血)\n則爲大厥計나니 厥則暴死(큰血管破裂時)라 하\n고氣復迄則生(小血管壓塞或疾塞時)이라 하였\n으며\n②生氣通天論曰 血菟於上則 使人薄厥(此\n巔疾이니 西醫所謂腦沖血)이라 하였다 此外血\n與氣逆上則中風(俗名)症이 된다는 說이 間問\n有之하다。\n그런데 이러한 훌륭한 正當한 主唱은 度\n外視하고 다만 甲乙經所載 偏中 邪風之說이던\n지 金既中風篇에 賊邪가 在經在絡하며 入賄入\n臓이라는 說에 置重하여 誤解 能傳하여 내려\n오던 醫學者가 種種 疑問을 품고 中風說을\n較正할려고 하였으나 古聖의 創導한 名稱이라\n直接反迫할 수 없어 踉蹌中 張仲景의 太陽中\n風說이 나자 改革論이 또一時停顛되었다 그리\n나 無現가 正常化되고 不正이 永存하는 法은\n없다 唐宋及金元以來諸先生이 勇斷的「中風은\n外風이 아니고 內因이라 하는 說을 唱道하였\n다 이어서 河間先生은 風病은 熟盛所致(主火)\n라하고 東頃先生은 中風은 外來風邪가 아니오\n氣虛에 根因한 것이라(主氣)하였고 丹溪先生\n은 西北은 氣寒하니 或風中이니 있으나 東南地\n方은 濕하여 濕生痰、 痰生熱、 熱生風(主濕)이\n라하여 漸漸前非舊惡을 評論하기始作되었는\n대 其後 張景岳先生이 大膽이 聲名하여 田中\n風이라고 할은 病名 부터 過誤이다 平聲之中\n이라 하더라도 名稱이 나쁘니 반듯이 類風이\n라고 한다\n又曰屬風이라고하자! 그래 보아도 風字가\n들어서 俗醫들의 誤解를 풀기 여러우니 順이\n다니인 非風이라고 命名하였다 非音先生の快\n刀芡草的 痛術이 發表되자 雨後竹筍式 | 百\n因非風說이 簇出 되었다 孫氏千金 王氏外臺\n其他多數의 著書와 南宋徐嗣伯 許仁則 齋齋衆\n士들이 如出一口로 内因非風說을 말하여 外風\n之中이라는 觀念이 없어졌다 우리 나라許彧所\n著東醫寶鑑風篇에曰「非外中於風이라、將息\n失宜而心火暴盛함에腎水가虚衰하여不能制之\n故로陰虛陽實하야熱氣佛壽하여神昏乃至卒\n倒之云하였다 如斯한 正論이 分明히 있음에\n不拘하고 어찌하여 中風을 바람 맞인병이라고\n하여 逐風發表藥을 써 왔나? 만일多年間習\n慣이 되어 突然適當히 改稱할 수 없다하면\n우리 醫師界에서나 腦沖血이 中風이 아니고\n内因或沖血關係라고 알고 世間에 널리 誤解를\n풀게 하여야만 될일이다 中風이 外風에 맞인\n것이 아니고 內因이며 血衝이라 하면 그治方\n은 어찌 할 것이냐에 對答코자 左記 그原因、\n證候、治法을略舉한다。\n但古來治風藥을全癢하자는意見이 아니오\n古方巾에도 內因風證과 氣血痰上昇을 防禦하\n는 方文은 仍用할 수 있음\n五、原因、證候、治法\n1、原 因\n血壓이 높아서 미리로 을라가 血管이 押着\n或은 破裂하여 昏倒乃至致死하니 그대 檢查해\n보면 血壓이 二四〇 九三二七이나 을론것도\n잘일수 있고 沖血된 頭部에 피를 檢查해보면\n残十二로가 더 多의라서 血營을 押背或은 破\n裂했다 또 前腦、後腦、延髓、脊髄 어느 部位\n[FOOTER] - 4 -\n\n=== page 3 ===\n[HEADER] 1-549\n을犯하였으니 不語 不動 昏瞼 어느症이 나타날 것인지가明白히 알수있다 이런것은 科學 診察이 明確한 것을 고맙게 여기며 信憑할만 하나 그러나 그患者가 왜 高血壓이 되나? 왜 피가 올라가는 것인가? 또 百二十의 血壓人 도 腦沖血이 되고 二百가까운人도 無事하니 이것이 다 무슨原因이며 무슨理由인가를質問할 것 같으면 西醫로서는 詳細한 答이 있지 못하니 이것은 遺憾이고 西醫學의 短處이다。\n으로 되었다든지 肝이 木質이라 든지는 아니 다 近代人的 漢方이 甲子乙丑 陰陽五行을 巫 黨占장이 같다고 惡評하는 일은 漢醫書 長處 를 보지 않고 一部缺点만 말하는 까닭이다。\n3、治 法\n그러나 理一而症干이라 漠然히 潜陽、鎮逆、 攝納의 總則을 내 세웠 땄자 模糊 曖昧 하여 어는 證에、어느약이 可할가가 問題이다 이 것은 오직 여러先生에 老鍊經驗方에 말기고 近來內風이라고 主唱한 壽頤先生の 正方을 概略紹介한다。\n그런데 壽頤는陰虛 火發 氣昇에 各各 閉開 說因의 區別이 있어 混同 換誤하면 絕對 不可 라한다。\n(7) 閉證 宜開\n眞陰之虛에 閉脫의別이 있으니 閉證은 ①目蹠口呆、牙關緊閉、喉中成鋸、鼻廚氣粗 二便不通而或自利等은 閉證의 實證이니 細辛 岂角을 炒炭爲末하여 吹鼻하면 知覺을 挽回한 다 西醫亦有吹鼻之法\n②牙關不開者は眞烏梅肉을 같이 口唇에塗 擦한다。\n③이리하여 急證을 洗回한後 潜陽 鎮逆 化 痰等藥을 쓰되 牛黃 腦蔚와 같은 辛香之材를 쓰면 도리어 害된다。\n(L) 脱症 宜固\n例目合口開手不握固聲嘶氣促舌短面靭或 多冷汗手足厥冷脈伏不見二便自遺等候者 眞元이虛脫한症이니攝內護元の目的으로人\n蔘阿膠 鶏子等の 滋養物이던지 龍蠟 亀板 繁 甲等의 潜鎮之品을 煎湯하여 자조 자조 흘려 떠넣으면 蘇生된다。\n脫症에 開泄痰涎의 手段을 쓰면 惡化難求될 것이다。\n[FOOTER] - 5 -\n\n=== page 4 ===\n[HEADER] 1-550\n(乙) 肝陽宜潜鎮\n暴動之慮가 없으나 腦溢血症이 發生된後에는\n肝陽이 猝暴昏사의 症에도 閉脫을 區別하여 投藥해야 하니\n時已晚矣라 立齊景岳之四物六味로는 不及而\n反有害하니 爲先 肝風을 鎖蹌해 놓은後 徐徐\n① 脫症에는 介類가 責다 眞珠末 石決明 牡 蟻貝齒 龜板 鱉甲等 潜陽之第一종은 藥일 것\n히 滋補之材를 服用할 것이다\n(口) 通經宜絡에 過誤가 없기를\n이다。\n以上 말해온 猝暴瀉 手足不仁及半身不遂가\n② 閉證通於實 逆上하는 氣勢를 潜降鎮定케\n모두 血沖腦 神經故障인데 氣上時 疾亦隨上하\n하고 同時劫痰材를 쓰는 것도 可하다 青銅鎏\n여 痰塞經絡도 事實이나 逐風藥 治痰材 燥氣\n落等으로써 鎮定할것이 오 古方에 龍脣瀉肝湯、\n等藥을 써서 經絡을 宣通코자 하변 도리혀 上\n當歸龍薈丸 柳青丸等を 依用함도 可하다。\n勢를 煽動하여 助傑爲虐이 되니 絕對 風藥을\n(己)\n쓰지 말고 爲先 潜其陽 降其氣하면 氣平火息\n腦溢血은 흘몬 不足이 큰原因이 된다 以上\n하여 經絡이 自然宣通 되는 法이오 且三〇日\n說明한바와 같이 腎水足則 能養肝木하여 肝風\n以內 速治하지 못하면 絕望일는지 모른다。\n八筆者 || 東仁堂漢醫院長 √\n3 執行委員은 評議員會에서 議決된 事項을 會長의 命에 依하여 執\n(西紀一九六五年三月二日) 第十回理事會制定\n木會的 任員選出方法은 다음과 같다\n第一章 總 則\n1 會長과 副會長은 評議員會에서 選出한다\n第一條 本會는 大韓漢醫學會參下에 둔다\n2 評議員은 會員五名 單位로 選出된 執行委員會에서 選出한다\n第二條 本會는 大韓漢醫學會○○學會라 稱한다\n表가된다 3 執行委員은 五名單位로된 會員中에서 一名을選出하여 四名의代\n第三條 本會는 本部를 서울特別市에 두며 各道에 文部를 둘 수 있다\n但創立當時의執行委員은會員五名으로構成하여選出할때까지\n第四條 本會는 漢醫師의 教育과 人格의 陶冶 二리고 親睦을 圖謀하며 ○○醫\n4 顧問은 會長이 推戴한다\n學的 進步向上에 寄與할것을 目的으로 한다\n第九條\n第五條 本會的會員은 本規約에 賛同하는 大韓民國 漢醫師로서 組織하되 入\n評議員은 滿期二十日前에 會長 副會長은 滿期 十日前에 各各 選出\n第六條 本會的 任員은 다음과 같다\n第十條\n1 會長一名(自動的評議員)\n但 評議員會에서 議決된 重要事項은 大韓漢醫學會 理事長에게 報告\n2 副會長 二名(“)\n第十條\n4 執行委員若干名\n議員의 過半數贊成으로 議決하되 同數일대에는 議長이 決定한다\n金으르써 充當한다\n6 事務職員若干名을 둘 수 있다\n第七條 本會的 任員の 任務는 다 음과 같다\n第十三條\n1 會長은 本會를 代表하고 會務를 統轄한다\n變는四月一日부터翌年三月三十一일까지로한다\n副會長은 會長을 補佐하고 會長이 有故時에 此를 代理한다\n本會的 賞罰에 關한 規定은 評議員會에서 制定한다\n2 評議員은 大韓漢醫學會○○學會의 運營에 關한 重要事項을 議決\n本規約은 大韓漢醫學會 理車會에서 通過된 날로부터 施行한다\n本規約은 大韓漢醫學會 理車會에서 通過된 날로부터 施行한다\n[FOOTER] - 6 -",
+  "restored_original": "中風에 대한 나의所見\n王 熙 弼\n一、緒言\n하였다。\n(二) 風字의 뜻\n漢醫學은 深奧하고 玄妙하여 初學者가 알기\n莊子曰 大塊噫氣하니 其名이爲風이라 하였\n어려운點이 많고 또 原文이 漢字로 되여 漢學\n다 요새 말로 알기 쉽게 解釋하면 地球(大塊\n에 能通치 못하면 緊切한 眞味를 鉤玄해 낼수\n也)를 包圍한 空氣의 壓力이 高低의 塊差에\n없다 더구나 四千年 긴 세월을 나려오는 동안\n依하여 갈려 나오는 氣운이 即 바람인데 時速\n에 詭傳誤解가 많고 解剖學上 符合 되지 아니\n一秩時に 一、五米乃至二九米の風勢까지 있\n하는 病理도 있다 爲先 俗稱 中風이라고 하는\n다 時速幾何에 따라 軟風和風疾風強風烈\n病名에 對하여 研究해 불가 한다 이 主論은\n風颶風의區別이 있고 風力이 너무甚하면\n筆者創始的異論이 아니고近代人누구나다\n拔木揚沙도 하고 砧人氣骨도 하며 風齣曉散도\n아는 病理이며 또 將來 學者가 나더라도 이意\n될 수 있다 그리고 內經에 八風이라고 한 것\n見에 反對없이 論理가 統一될 줄 믿는다。\n은 方向에 依하여 區別한 것인데 淮南子가長\n二、 먼저 文字의 意義를 밝힌다\n荒한註説을 붙여 놓았다 佛書大藏經에서는\n(一) 中字的 뜻\n世間的 人心을 煽惑하는 꼰을 風이라고 했다\n中은 心也며 内也며 裡也니 確實히 內라는\n大體風이라는 것은 사람에 그리有益치 못한\n뜻(平聲)인데 或外物所着曰 中(去聲)이라하여\n화살이 貫여을 맞추는 뜻、目標를 맞춘다는\n(三) 中風二字의 뜻\n뜻이된다 平聲은 중이라 平易하게 읽고 去聲\n字源에 依하면 中風은 病名인데 腦出血을\n은 중 10 이라고 衷而遠하고 促하게 읽는다\n稱한다 血이 腦를 迫하면 破裂되어 猝然失神\n唐宋間學者中 中風之中은 平聲이 可하다 主唱\n였다。\n三、從來中風에 대한 認識이 어떠하였\n風이 人體에 害된다는 것은 風寒暑濕中 第\n一位의 害物이다 傷寒은 寒에 傷한 것이 오 傷\n風은 風에 傷한것이다 中國말로「着了風、着\n了涼」이라고 日本語에는「風邪ニ引キマシ\n夕」하여 風邪는 百病之源이라하여 古聖도 避\n風如矢石이라고 까지 戒하였다 그러나 이런\n따위의 風은 傷寒門에서 取扱될 것이고 所謂\n中風이라는 病名에 對하여 研究코자한 것이다\n自來 中風이라는 病症을 보면 心肝의 血이 너\n무 많이 위로 치밀어 血管을 壓迫或 破壞하여\n昏冒 不省人事、口噤、背反、四肢不用等等의\n症候를 일으키는 것이니 前腦인가 後腦、延壽\n或知覺、行動、反射 어느部分인가에 따라 神\n經인지 行動인지 上體인지 下體인지의 故障이\n區別될것이다 그러함에도 不拘하고 甲乙經에\n서 擊사、偏枯、暴死等證은 偏中(去聲)邪風\n이라하였고 金匱中風篇에서는 喝僻、不遂、身\n重不仁、昏不識人、舌強吐涎등은 賊邪(風)가\n在經在絡하고 入腑入臟한 탓이라 中腑卽四肢\n着하여 手足拘急不仁하고 中臟則 九竅塞、唇\n緩失音、耳聾、鼻塞、目瞼、二便閉가되고中\n血脈則便無溺變而、肢不能舉、口不能言、眼歪\n或半身不遂가 된다 하였다 이렇게 認定하여\n中腑者는 依例小續命湯或排風湯이오 中臟者는\n落潤或三化湯이오 臟腑俱中者는 防風通聖教、\n\n愈風湯이 오、中血脈者는 大棗芩湯或養榮湯이\n오、中經絡者는 祛風湯牽正散等 말하자면 逐\n風治痛藥을 用한다 하였다 殺濫하고 罪凍하나\n在來中風이라고認定하여小續命湯을 단골약\n으로 써 왔으나 小續命湯으로만 中風을 고친\n例가 있었든가 吾未之聞也라 中國革命初張壽\n願라는 中風權威者는 말하되 三千年以來 中風\n症死者는 病的惡化된것이 아니라 庸醫들의\n誤殺이라고 까지 酷評하였다 章初에서 陳述한\n風邪、感風程度의 病은 있겠지만,만,바람,맞어\n腦沖血이 된다는 것은 참風며는 말이요現代\n人으로서는納得되지않는다사람은萬物之癒\n이다外來敵邪를排除防禦한만한裝備와\n質을 가지고 있다 바람이 그렇게 무섭다하면\n烈風많은 西伯利 별판行人은 다 | 죽었을 것\n이오 또濟州島多風한곳에 사는島民은 죄다\n바람 맞아 中風患者뿐 일것이 아니인가?筆\n자는 도무지 肯定이 아니 된다。\n四、他國에서는 中風을 正解하는 氣\n運이 생기었다\n中風이란 바람 맞었다는 말이 아니오 內因\n으로 되는 것이니 決로 外因이 아니다。\n이腦沖血의 證相은 우리 醫藥의 鼻祖이시며\n醫神이신 黃帝께서 唱導하신 바있다。\n①素間調經論에 四血與氣 并走於上(腦衝血)\n則爲大厥計나니 厥則暴死(큰血管破裂時)라 하\n고氣復迄則生(小血管壓塞或疾塞時)이라 하였\n으며\n②生氣通天論曰 血菟於上則 使人薄厥(此\n巔疾이니 西醫所謂腦沖血)이라 하였다 此外血\n與氣逆上則中風(俗名)症이 된다는 說이 間問\n有之하다。\n그런데 이러한 훌륭한 正當한 主唱은 度\n外視하고 다만 甲乙經所載 偏中 邪風之說이던\n지 金既中風篇에 賊邪가 在經在絡하며 入賄入\n臓이라는 說에 置重하여 誤解 能傳하여 내려\n오던 醫學者가 種種 疑問을 품고 中風說을\n較正할려고 하였으나 古聖의 創導한 名稱이라\n直接反迫할 수 없어 踉蹌中 張仲景의 太陽中\n風說이 나자 改革論이 또一時停顛되었다 그리\n나 無現가 正常化되고 不正이 永存하는 法은\n없다 唐宋及金元以來諸先生이 勇斷的「中風은\n外風이 아니고 內因이라 하는 說을 唱道하였\n다 이어서 河間先生은 風病은 熟盛所致(主火)\n라하고 東頃先生은 中風은 外來風邪가 아니오\n氣虛에 根因한 것이라(主氣)하였고 丹溪先生\n은 西北은 氣寒하니 或風中이니 있으나 東南地\n方은 濕하여 濕生痰、 痰生熱、 熱生風(主濕)이\n라하여 漸漸前非舊惡을 評論하기始作되었는\n대 其後 張景岳先生이 大膽이 聲名하여 田中\n風이라고 할은 病名 부터 過誤이다 平聲之中\n이라 하더라도 名稱이 나쁘니 반듯이 類風이\n라고 한다\n又曰屬風이라고하자! 그래 보아도 風字가\n들어서 俗醫들의 誤解를 풀기 여러우니 順이\n다니인 非風이라고 命名하였다 非音先生の快\n刀芡草的 痛術이 發表되자 雨後竹筍式 | 百\n因非風說이 簇出 되었다 孫氏千金 王氏外臺\n其他多數의 著書와 南宋徐嗣伯 許仁則 齋齋衆\n士들이 如出一口로 内因非風說을 말하여 外風\n之中이라는 觀念이 없어졌다 우리 나라許彧所\n著東醫寶鑑風篇에曰「非外中於風이라、將息\n失宜而心火暴盛함에腎水가虚衰하여不能制之\n故로陰虛陽實하야熱氣佛壽하여神昏乃至卒\n倒之云하였다 如斯한 正論이 分明히 있음에\n不拘하고 어찌하여 中風을 바람 맞인병이라고\n하여 逐風發表藥을 써 왔나? 만일多年間習\n慣이 되어 突然適當히 改稱할 수 없다하면\n우리 醫師界에서나 腦沖血이 中風이 아니고\n内因或沖血關係라고 알고 世間에 널리 誤解를\n풀게 하여야만 될일이다 中風이 外風에 맞인\n것이 아니고 內因이며 血衝이라 하면 그治方\n은 어찌 할 것이냐에 對答코자 左記 그原因、\n證候、治法을略舉한다。\n但古來治風藥을全癢하자는意見이 아니오\n古方巾에도 內因風證과 氣血痰上昇을 防禦하\n는 方文은 仍用할 수 있음\n五、原因、證候、治法\n1、原 因\n血壓이 높아서 미리로 을라가 血管이 押着\n或은 破裂하여 昏倒乃至致死하니 그대 檢查해\n보면 血壓이 二四〇 九三二七이나 을론것도\n잘일수 있고 沖血된 頭部에 피를 檢查해보면\n残十二로가 더 多의라서 血營을 押背或은 破\n裂했다 또 前腦、後腦、延髓、脊髄 어느 部位\n\n을 犯하였으니 不語 不動 昏瞼 어느 症이 나타날 것인지가 明白히 알 수 있다 이런 것은 科學 診察이 明確한 것을 고맙게 여기며 信憑할만 하나 그러나 그 患者가 왜 高血壓이 되나? 왜 피가 올라가는 것인가? 또 百二十의 血壓人 도 腦沖血이 되고 二百 가까운 人도 無事하니 이것이 다 무슨 原因이며 무슨 理由인가를 質問할 것 같으면 西醫로서는 詳細한 答이 있지 못하니 이것은 遺憾이고 西醫學의 短處이다。\n으로 되었다든지 肝이 木質이라 든지는 아니 다 近代人的 漢方이 甲子乙丑 陰陽五行을 巫 黨占장이 같다고 惡評하는 일은 漢醫書 長處 를 보지 않고 一部 缺点만 말하는 까닭이다。\n3、治 法\n그러나 理一而症干이라 漠然히 潜陽、鎮逆、 攝納의 總則을 내 세웠 땄자 模糊 曖昧 하여 어는 證에、어느 약이 可할가가 問題이다 이 것은 오직 여러 先生에 老鍊經驗方에 말기고 近來 內風이라고 主唱한 壽頤先生の 正方을 概略 紹介한다。\n그런데 壽頤는 陰虛 火發 氣昇에 各各 閉開 說因의 區別이 있어 混同 換誤하면 絕對 不可 라 한다。\n(7) 閉證 宜開\n眞陰之虛에 閉脫의 別이 있으니 閉證은 ① 目蹠口呆、牙關緊閉、喉中成鋸、鼻廚氣粗 二便不通而或自利等은 閉證의 實證이니 細辛 岂角을 炒炭爲末하여 吹鼻하면 知覺을 挽回한다 西醫亦有吹鼻之法\n② 牙關不開者는 眞烏梅肉을 같이 口唇에 塗 擦한다。\n③ 이리하여 急證을 洗回한 後 潜陽 鎮逆 化 痰等藥을 쓰되 牛黃 腦蔚와 같은 辛香之材를 쓰면 도리어 害된다。\n(L) 脱症 宜固\n例目合口開手不握固聲嘶氣促舌短面靭或 多冷汗手足厥冷脈伏不見二便自遺等候者 眞元이 虛脫한 症이니 攝內護元의 目的으로 人蔘阿膠 鶏子等의 滋養物이던지 龍蠟 亀板 繁 甲等의 潜鎮之品을 煎湯하여 자조 자조 흘려 떠넣으면 蘇生된다。\n脫症에 開泄痰涎의 手段을 쓰면 惡化難求될 것이다。\n\n(乙) 肝陽宜潜鎮\n暴動之慮가 없으나 腦溢血症이 發生된 後에는\n肝陽이 猝暴昏사의 症에도 閉脫을 區別하여 投藥해야 하니\n時已晚矣라 立齊景岳之四物六味로는 不及而\n反有害하니 爲先 肝風을 鎖蹌해 놓은 後 徐徐\n① 脫症에는 介類가 責다 眞珠末 石決明 牡 蟻貝齒 龜板 鱉甲等 潜陽之第一종은 藥일 것\n히 滋補之材를 服用할 것이다\n(口) 通經宜絡에 過誤가 없기를\n이다。\n以上 말해온 猝暴瀉 手足不仁及半身不遂가\n② 閉證通於實 逆上하는 氣勢를 潜降鎮定케\n모두 血沖腦 神經故障인데 氣上時 疾亦隨上하\n하고 同時劫痰材를 쓰는 것도 可하다 青銅鎏\n여 痰塞經絡도 事實이나 逐風藥 治痰材 燥氣\n落等으로써 鎮定할것이 오 古方에 龍脣瀉肝湯、\n等藥을 써서 經絡을 宣通코자 하변 도리혀 上\n當歸龍薈丸 柳青丸等を 依用함도 可하다。\n勢를 煽動하여 助傑爲虐이 되니 絕對 風藥을\n(己)\n쓰지 말고 爲先 潜其陽 降其氣하면 氣平火息\n腦溢血은 흘몬 不足이 큰原因이 된다 以上\n하여 經絡이 自然宣通 되는 法이오 且三〇日\n說明한바와 같이 腎水足則 能養肝木하여 肝風\n八筆者 || 東仁堂漢醫院長 √\n3 執行委員은 評議員會에서 議決된 事項을 會長의 命에 依하여 執\n(西紀一九六五年三月二日) 第十回理事會制定\n木會的 任員選出方法은 다음과 같다\n第一章 總 則\n1 會長과 副會長은 評議員會에서 選出한다\n第一條 本會는 大韓漢醫學會參下에 둔다\n2 評議員은 會員五名 單位로 選出된 執行委員會에서 選出한다\n第二條 本會는 大韓漢醫學會○○學會라 稱한다\n表가된다 3 執行委員은 五名單位로된 會員中에서 一名을選出하여 四名의代\n第三條 本會는 本部를 서울特別市에 두며 各道에 文部를 둘 수 있다\n但創立當時의執行委員은會員五名으로構成하여選出할때까지\n第四條 本會는 漢醫師의 教育과 人格의 陶冶 二리고 親睦을 圖謀하며 ○○醫\n4 顧問은 會長이 推戴한다\n學的 進步向上에 寄與할것을 目的으로 한다\n第九條\n第五條 本會的會員은 本規約에 賛同하는 大韓民國 漢醫師로서 組織하되 入\n評議員은 滿期二十日前에 會長 副會長은 滿期 十日前에 各各 選出\n第六條 本會的 任員은 다음과 같다\n第十條\n1 會長一名(自動的評議員)\n但 評議員會에서 議決된 重要事項은 大韓漢醫學會 理事長에게 報告\n2 副會長 二名(“)\n第十條\n4 執行委員若干名\n金으르써 充當한다\n6 事務職員若干名을 둘 수 있다\n第七條 本會的 任員의 任務는 다 음과 같다\n第十三條\n1 會長은 本會를 代表하고 會務를 統轄한다\n變는四月一日부터翌年三月三十一일까지로한다\n副會長은 會長을 補佐하고 會長이 有故時에 此를 代理한다\n本會的 賞罰에 關한 規定은 評議員會에서 制定한다\n2 評議員은 大韓漢醫學會○○學會의 運營에 關한 重要事項을 議決\n本規約은 大韓漢醫學會 理車會에서 通過된 날로부터 施行한다\n本規約은 大韓漢醫學會 理車會에서 通過된 날로부터 施行한다",
+  "modern_translation": "중풍에 대한 나의 소견\n왕희필\n\n1. 서론\n한의학은 심오하고 현묘하여 초보자가 알기 어려운 점이 많고, 또 원문이 한자로 되어 있어 한학에 능통하지 못하면 긴절(緊切)한 참맛을 끌어내어 밝혀낼 수 없다. 더구나 사천 년 긴 세월을 내려오는 동안에 거짓 전함과 잘못된 해석이 많고, 해부학상 부합하지 아니하는 병리도 있다. 우선 속칭 중풍이라고 하는 병명에 대하여 연구해 보아야 한다. 이 주론(主論)은 필자가 창시한 새로운 이론이 아니고, 근대인이라면 누구나 다 아는 병리이며, 또 장래에 학자가 나오더라도 이 견해에 반대 없이 논리가 통일될 줄 믿는다.\n\n2. 먼저 문자의 의의를 밝힌다\n(1) 중(中)자의 뜻\n중은 마음(心)이며, 안(內)이며, 속(裡)이니, 확실히 ‘안’이라는 뜻이다(평성). 혹은 외물이 닿은 것을 ‘중’이라 하여(거성), 화살이 꿰뚫어 맞추는 뜻, 목표를 맞춘다는 뜻이 된다. 평성은 ‘중’이라 평이하게 읽고, 거성은 ‘중’이라 충이원(衷而遠)하고 촉하게 읽는다. 당송(唐宋) 사이의 학자들은 중풍의 ‘중’은 평성이 옳다고 주창하였다.\n\n(2) 풍(風)자의 뜻\n한의학은 심오하고 현묘하여 초보자가 알기 어려운 점이 많고 또 원문이 한자로 되어 한학에 능통치 못하면 긴절한 참맛을 끌어내어 밝혀낼 수 없다. 더구나 사천 년 긴 세월을 내려오는 동안에 거짓 전함과 잘못된 해석이 많고 해부학상 부합하지 아니하는 병리도 있다. 우선 속칭 중풍이라고 하는 병명에 대하여 연구해 보아야 한다. 이 주론은 필자가 창시한 새로운 이론이 아니고 근대인이라면 누구나 다 아는 병리이며 또 장래에 학자가 나더라도 이 견해에 반대 없이 논리가 통일될 줄 믿는다.\n장자(莊子)가 말하기를 ‘대괴(大塊, 지구)가 휴기(噫氣, 숨을 내쉼)하니 그 이름을 바람이라 한다’ 하였다. 요새 말로 알기 쉽게 해석하면 지구(대괴)를 둘러싼 공기의 압력이 고저의 차이로 말미암아 갈려 나오는 기운이 곧 바람인데, 시속(時速) 몇에 따라 연풍(軟風), 화풍(和風), 질풍(疾風), 강풍(強風), 열풍(烈風), 구풍(颶風)의 구별이 있고, 풍력이 너무 심하면 뽑고 나무를 날리며 모래를 날리고 사람의 기골(氣骨)을 치며, 바람이 갑자기 흩어지는 일도 될 수 있다. 그리고 내경(內經)에 팔풍(八風)이라고 한 것은 방향에 의하여 구별한 것인데, 회남자(淮南子)가 장황한 주석을 붙여 놓았다. 불서(佛書) 대장경에서는 세간의 인심을 선동하는 것을 바람이라 했다. 대체로 바람이라는 것은 사람에게 그리 유익하지 못한 것이다.\n\n(3) 중풍(中風) 두 글자의 뜻\n자원에 의하면 중풍은 병명인데 뇌출혈을 칭한다. 혈이 뇌를 압박하면 파열되어 갑자기 정신을 잃는다.\n\n3. 종래 중풍에 대한 인식이 어떠하였는가\n바람이 인체에 해롭다는 것은 풍(風), 한(寒), 서(暑), 습(濕) 중 제1위의 해물(害物)이다. 상한(傷寒)은 한에 상한 것이고, 상풍(傷風)은 바람에 상한 것이다. 중국말로 ‘착료풍(着了風), 착료량(着了涼)’이라 하고, 일본어로는 ‘풍사니 히키 마시타(風邪ニ引キマシタ)’라 하여, 풍사는 백병지원(百病之源)이라 하여 옛 성인도 바람을 화살과 돌처럼 피하라고까지 경계하였다. 그러나 이런 따위의 바람은 상한문(傷寒門)에서 취급될 것이고, 소위 중풍이라는 병명에 대하여 연구하고자 한 것이다.\n\n예로부터 중풍이라는 병증을 보면 심간(心肝)의 혈이 너무 많이 위로 치밀어 혈관을 압박하거나 파괴하여, 혼미(昏冒), 불성인사(不省人事), 입을 다묾(口噤), 등을 뒤로 젖힘(背反), 사지불용(四肢不用) 등의 증후를 일으키는 것이니, 전뇌(前腦)인가 후뇌(後腦), 연수(延髓) 혹은 지각(知覺), 행동(行動), 반사(反射) 어느 부분인가에 따라 신경인지 행동인지, 상체인지 하체인지의 고장이 구별될 것이다. 그러함에도 불구하고 갑을경(甲乙經)에서는 격사(擊?), 편고(偏枯), 폭사(暴死) 등의 증은 편중(偏中, 거성) 사풍(邪風)이라 하였고, 금궤(金匱) 중풍편에서는 갈벽(喝僻), 불수(不遂), 신중불인(身重不仁), 혼불식인(昏不識人), 설강토연(舌強吐涎) 등은 적사(賊邪, 바람)가 경(經)과 낙(絡)에 있고, 부(腑)에 들어가고 장(臟)에 들어간 탓이라 하여, 중부(中腑) 즉 사지에 착하여 수족이 급박하고 불인(不仁)하며, 중장(中臟) 즉 구규(九竅)가 막히고, 입술이 느슨해지고 소리가 없으며, 귀가 먹고 코가 막히며, 눈이 감기고 두 변(二便)이 막히게 되고, 중혈맥(中血脈) 즉 변(便)에 오줌의 변화가 없고, 지(肢)가 들리지 않으며, 입이 말하지 못하고, 눈이 비뚤어지거나 반신불수(半身不遂)가 된다고 하였다. 이렇게 인정하여 중부자는 의례 소속명탕(小續命湯) 혹은 배풍탕(排風湯)이고, 중장자는 낙윤(落潤) 혹은 삼화탕(三化湯)이며, 장부구중(臟腑俱中)자는 방풍통성교(防風通聖?), 유풍탕(愈風湯)이고, 중혈맥자는 대조금탕(大棗芩湯) 혹은 양영탕(養榮湯)이며, 중경락자는 거풍탕(祛風湯), 견정산(牽正散) 등 말하자면 바람을 몰아내고 통증을 다스리는 약을 쓴다고 하였다. 함부로 죽이고 얼게 하는 죄를 지으나, 종래 중풍이라고 인정하여 소속명탕을 단골 약으로 써 왔으나, 소속명탕만으로 중풍을 고친 예가 있었는가, 나는 듣지 못하였다. 중국 혁명 초기 장수원(張壽?)이라는 중풍 권위자는 말하기를 ‘삼천 년 이래 중풍증으로 죽은 자는 병이 악화된 것이 아니라, 용의(庸醫)들의 잘못 죽인 것’이라고까지 혹평하였다. 장초(章初)에서 진술한 풍사, 감풍(感風) 정도의 병은 있겠지만, 바람을 맞아 뇌충혈(腦沖血)이 된다는 것은 참 바람이 맞은 말이요, 현대인으로서는 납득되지 않는다. 사람은 만물지류(萬物之類)이다. 외래의 적사(敵邪)를 배제하고 방어할 만한 장비와 질을 가지고 있다. 바람이 그렇게 무섭다 하면, 열풍이 많은 시베리아 벌판 행인은 다 죽었을 것이오, 또 제주도의 바람이 많은 곳에 사는 도민(島民)은 죄다 바람을 맞아 중풍 환자뿐일 것이 아니겠는가? 필자는 도무지 긍정이 되지 않는다.\n\n4. 다른 나라에서는 중풍을 바로 해석하는 기운이 생겼다\n중풍이란 바람을 맞았다는 말이 아니고, 내인(內因)으로 되는 것이니 결코 외인(外因)이 아니다. 이 뇌충혈의 증상은 우리 의약의 비조(鼻祖)이시며 의신(醫神)이신 황제(黃帝)께서 창도(唱導)하신 바 있다.\n① 소문(素問) 조경론(調經論)에 ‘사혈(四血)과 기(氣)가 함께 위로 달리면(뇌충혈) 큰 궐(厥)이 되니, 궐하면 갑자기 죽는다(큰 혈관이 파열될 때)’ 하고, ‘기가 회복되면 산다(작은 혈관이 압박되거나 막힐 때)’ 하였으며,\n② 생기통천론(生氣通天論)에 ‘혈이 위에 뭉치면 사람으로 하여금 박궐(薄厥)하게 한다(이것은 전질(巔疾)이니, 서의(西醫)가 말하는 뇌충혈이다)’ 하였다. 이 밖에 혈과 기가 위로 거슬리면 중풍(속명)증이 된다는 설이 간혹 있다.\n\n그런데 이러한 훌륭한 정당한 주창은 도외시하고, 다만 갑을경에 실린 편중 사풍설이라든지, 금궤 중풍편에 적사가 경과 낙에 있으며 부와 장에 들어간다는 설에 치중하여, 오해와 능전(能傳)이 내려오던 의학자가 종종의 의문을 품고 중풍설을 교정하려 하였으나, 옛 성인의 창도한 명칭이라 직접 반박할 수 없어, 주춤거리는 중에 장중경(張仲景)의 태양중풍설(太陽中風說)이 나오자 개혁론이 또 한때 정지되었다. 그러나 무현(無現)이 정상화되고 부정(不正)이 영존(永存)하는 법은 없다. 당송 및 금원(金元) 이래 제 선생이 용단적으로 ‘중풍은 외풍이 아니고 내인이라’는 설을 창도하였다. 이어서 하간선생(河間先生)은 풍병은 숙성(熟盛) 소치(주로 화)라 하고, 동경우선생(東頃先生)은 중풍은 외래 풍사가 아니고 기허(氣虛)에 근인한 것이라(주로 기) 하였고, 단계선생(丹溪先生)은 서북은 기한(氣寒)하니 혹 풍중(風中)이 있으나, 동남지방은 습하여 습이 담을 낳고, 담이 열을 낳고, 열이 바람을 낳는다(주로 습)라 하여, 점점 앞의 잘못과 옛 악습을 평론하기 시작되었는데, 그 후 장경악선생(張景岳先生)이 대담하게 성명하여 ‘중풍이라 할 것은 병명부터가 잘못이다. 평성의 중이라 하더라도 명칭이 나쁘니 반드시 유풍(類風)이라 한다. 또 속풍(屬風)이라 하자! 그래 보아도 풍자가 들어서 속의들의 오해를 풀기 어려우니, 순이(順而) 다니인 비풍(非風)이라 명명하였다. 비음선생(比音先生)의 쾌도검초(快刀芡草)적 통증술이 발표되자, 우후죽순식으로 백인의 비풍설이 속출되었다. 손씨(孫氏) 천금(千金), 왕씨(王氏) 외대(外臺) 기타 다수의 저서와 남송(南宋) 서사백(徐嗣伯), 허인칙(許仁則), 재재중사(齋齋衆士)들이 여출일구(如出一口)로 내인 비풍설을 말하여, 외풍의 중이라는 관념이 없어졌다. 우리나라 허준(許?)이 저술한 동의보감(東醫寶鑑) 풍편에 이르기를 ‘외부에서 바람을 맞은 것이 아니라, 장식과 휴식이 마땅함을 잃어 심화가 갑자기 성하여 신수(腎水)가 허쇠하여 능히 제어하지 못하므로, 음허양실(陰虛陽實)하여 열기가 불쑥 솟아 신이 혼미하고 마침내 졸도한다’고 하였다. 이와 같은 정론이 분명히 있음에 불구하고, 어찌하여 중풍을 바람 맞은 병이라 하여 바람을 몰아내는 발표약을 써 왔는가? 만일 다년간 습관이 되어 갑자기 적당히 개칭할 수 없다 하면, 우리 의사계에서나 뇌충혈이 중풍이 아니고 내인 혹은 충혈 관계라고 알고, 세간에 널리 오해를 풀게 하여야만 될 일이다. 중풍이 외풍을 맞은 것이 아니고 내인이며 혈충(血衝)이라 하면 그 치방(治方)은 어찌 할 것이냐에 대답하고자 좌기(左記) 그 원인, 증후, 치법을 약거(略擧)한다.\n\n다만 고래(古來) 치풍약을 완전히 버리자는 의견이 아니고, 고방(古方) 가운데에도 내인 풍증과 기혈담(氣血痰) 상승을 방어하는 방문(方文)은 그대로 쓸 수 있음.\n\n5. 원인, 증후, 치법\n1. 원인\n혈압이 높아서 미리 위로 올라가 혈관이 압박 혹은 파열되어 혼도(昏倒) 내지 치사(致死)하니, 그때 검사해 보면 혈압이 240, 93, 27이나 올라간 것도 잘 알 수 있고, 충혈된 두부의 피를 검사해 보면 잔(殘) 12로가 더 많아서 혈영(血營)을 압박 혹은 파열했다. 또 전뇌, 후뇌, 연수, 척수 어느 부위를 범하였으니, 불어(不語), 부동(不動), 혼미(昏?) 어느 증이 나타날 것인지가 명백히 알 수 있다. 이런 것은 과학 진찰이 명확한 것을 고맙게 여기며 신빙할 만하나, 그러나 그 환자가 왜 고혈압이 되나? 왜 피가 올라가는 것인가? 또 120의 혈압인 사람도 뇌충혈이 되고 200 가까운 사람도 무사하니, 이것이 다 무슨 원인이며 무슨 이유인가를 질문할 것 같으면, 서의(西醫)로서는 상세한 답이 있지 못하니, 이것은 유감이고 서의학의 단점이다.\n\n(2) 증후\n간(肝)이 목질(木質)이라든지, 신(腎)이 수(水)라든지, 폐(肺)가 금(金)이라든지, 비(脾)가 토(土)라든지, 심(心)이 화(火)라든지, 또 오장(五臟)이 육부(六腑)와 배합되어 상생상극(相生相剋)한다든지, 음양오행(陰陽五行)이 서로 관계되어 병이 된다든지, 간이 목질이라든지 하는 것은 아니다. 근대인의 한방이 갑자을축(甲子乙丑), 음양오행을 무당 점장이 같다고 악평하는 일은 한의서의 장점을 보지 않고 일부 결점만 말하는 까닭이다.\n\n3. 치법\n그러나 이(理)는 하나이나 증(症)은 달라서, 막연히 잠양(潛陽), 진역(鎮逆), 섭납(攝納)의 총칙을 내세웠댔자 모호하고 애매하여 어느 증에 어느 약이 가할가가 문제이다. 이것은 오직 여러 선생의 노련(老鍊)한 경험방에 맡기고, 근래 내풍(內風)이라 주창한 수이선생(壽頤先生)의 정방(正方)을 개략 소개한다.\n\n그런데 수이(壽頤)는 음허(陰虛), 화발(火發), 기승(氣昇)에 각각 폐(閉)와 개(開)의 설(說)로 인(因)의 구별이 있어, 혼동하고 잘못 바꾸면 절대로 불가하다고 한다.\n\n(갑) 폐증(閉證) 의개(宜開)\n진음(眞陰)의 허에 폐와 탈(脫)의 구별이 있으니, 폐증은 ① 목척구매(目蹠口呆), 아관긴폐(牙關緊閉), 후중성거(喉中成鋸), 비주기조(鼻廚氣粗), 이변불통(二便不通) 혹은 자리(自利) 등은 폐증의 실증(實證)이니, 세신(細辛), 계각(岂角)을 초탄(炒炭)하여 가루 내어 코에 불어넣으면 지각을 만회한다. 서의도 또한 코에 불어넣는 법이 있다.\n② 아관불개(牙關不開)자는 진오매육(眞烏梅肉)을 같이 입술에 도포(塗擦)한다.\n③ 이리하여 급증(急證)을 회복한 후 잠양, 진역, 화담(化痰) 등의 약을 쓰되, 우황(牛黃), 뇌환(腦蔚)과 같은 신향(辛香)의 재료를 쓰면 도리어 해롭다.\n\n(을) 탈증(脫症) 의고(宜固)\n예컨대 눈을 감고 입을 열며, 손을 쥐지 못하고, 목소리가 쉬고 숨이 촉박하며, 혀가 짧고 얼굴이 검으며, 혹은 많은 냉한(冷汗), 손발이 궐랭(厥冷)하고 맥이 숨어 나타나지 않으며, 이변이 저절로 나오는 등의 증후는 진원(眞元)이 허탈한 증이니, 안으로 섭(攝)하고 원(元)을 보호하는 목적으로 인삼(人蔘), 아교(阿膠), 계자(鷄子) 등의 자양물이던지, 용납(龍蠟), 귀판(龜板), 별갑(鱉甲) 등의 잠진(潛鎮)하는 품을 달인 탕을 자주자주 흘려 떠넣으면 소생된다. 탈증에 개설(開泄)하고 담연(痰涎)을 다루는 수단을 쓰면 악화되어 구하기 어려울 것이다.\n\n(병) 간양(肝陽) 의잠진(宜潛鎮)\n폭동(暴動)의 염려는 없으나, 뇌일혈증이 발생된 후에는 간양이 갑자기 폭하여 혼사(昏死)의 증에도 폐와 탈을 구별하여 투약해야 하니, 때가 이미 늦었다. 장경악(張景岳)의 사물육미(四物六味)로는 미치지 못하고 도리어 해로우니, 우선 간풍(肝風)을 쇄약(鎖?)해 놓은 후 서서히\n① 탈증에는 개류(介類)가 더하다. 진주말(眞珠末), 석결명(石決明), 모려(牡蠣), 패치(貝齒), 귀판(龜板), 별갑(鱉甲) 등은 잠양(潛陽)의 제일종 약일 것이다.\n② 폐증은 실(實)에 통하니, 역상(逆上)하는 기세를 잠강(潛降)하고 진정(鎮定)케 하고 동시에 겁담(劫痰)하는 재료를 쓰는 것도 가하다. 청동류(靑銅?), 낙등(落等)으로써 진정할 것이오, 고방(古方)에 용문사간탕(龍門瀉肝湯), 당귀용회환(當歸龍薈丸), 유청환(柳青丸) 등을 의용함도 가하다.\n\n(정) 통경(通經) 의락(宜絡)에 과오가 없기를\n이상 말해온 졸폭사(猝暴瀉), 수족불인(手足不仁) 및 반신불수(半身不遂)가 모두 혈충뇌(血沖腦) 신경 고장인데, 기가 올라갈 때 담도 따라 올라가 담이 경락을 막는 것도 사실이나, 축풍약(逐風藥), 치담재(治痰材), 조기(燥氣) 등 약을 써서 경락을 선통(宣通)코자 하면 도리어 상세를 선동하여 조학(助虐)이 되니, 절대로 풍약을 쓰지 말고, 우선 그 양을 잠(潛)하고 그 기를 내리면, 기가 평하고 화가 쉬어 경락이 자연히 선통되는 법이오, 또 30일\n② 폐증은 실에 통하니, 역상하는 기세를 잠강진정케 하고 동시에 겁담재를 쓰는 것도 가하다. 청동류, 낙등으로써 진정할 것이오, 고방에 용문사간탕, 당귀용회환, 유청환 등을 의용함도 가하다.\n\n(무) 뇌일혈은 호르몬 부족이 큰 원인이 된다. 이상 설명한 바와 같이 신수(腎水)가 족하면 능히 간목(肝木)을 길러 간풍을\n\n3. 집행위원은 평의원회에서 의결된 사항을 회장의 명에 의하여 집행한다.\n(서기 1965년 3월 2일) 제10회 이사회 제정\n목회의 임원 선출 방법은 다음과 같다.\n제1장 총칙\n1. 회장과 부회장은 평의원회에서 선출한다.\n제1조 본회는 대한한의사학회 산하에 둔다.\n2. 평의원은 회원 5명 단위로 선출된 집행위원회에서 선출한다.\n제2조 본회는 대한한의사학회 ○○학회라 칭한다.\n3. 집행위원은 5명 단위로 된 회원 중에서 1명을 선출하여 4명의 대표\n제3조 본회는 본부를 서울특별시 특별시에 두며 각 도에 문부(文部)를 둘 수 있다.\n단 창립 당시의 집행위원은 회원 5명으로 구성하여 선출할 때까지\n4. 고문은 회장이 추대한다.\n제4조 본회는 한의사의 교육과 인격의 도야 및 친목을 도모하며 ○○의학적 진보 향상에 기여할 것을 목적으로 한다.\n제5조 본회의 회원은 본 규약에 찬동하는 대한민국 한의사로서 조직하되 입\n제6조 본회의 임원은 다음과 같다.\n1. 회장 1명 (자동적 평의원)\n2. 부회장 2명\n4. 집행위원 약간 명\n6. 사무직원 약간 명을 둘 수 있다.\n제7조 본회의 임원의 임무는 다음과 같다.\n1. 회장은 본회를 대표하고 회무를 통할한다.\n부회장은 회장을 보좌하고 회장이 유고 시에 이를 대리한다.\n2. 평의원은 대한한의사학회 ○○학회의 운영에 관한 중요 사항을 의결\n제9조\n평의원은 만기 20일 전에, 회장은 만기 10일 전에 각각 선출\n제10조\n중요한 사항은 대한한의사학회 이사장에게 보고\n제10조\n금으로 충당한다.\n제13조\n본회의 상벌에 관한 규정은 평의원회에서 제정한다.\n본회는 4월 1일부터 익년 3월 31일까지로 한다.\n본 규약은 대한한의사학회 이사회에서 통과된 날로부터 시행한다.\n본 규약은 대한한의사학회 이사회에서 통과된 날로부터 시행한다."
+ },
+ "summary": "왕희필은 1965년 대한한의학회지 기고문에서 중풍을 외풍(外風)이 아닌 내인(內因)에 의한 뇌충혈로 보아야 한다고 주장한다. 그는 중풍이라는 명칭이 오해를 불러일으키며, 소속명탕 등 풍을 몰아내는 약만으로는 치료되지 않았다고 비판한다. 저자는 황제 내경의 혈과 기가 위로 치미는 병리, 그리고 후대 의가들의 내인 비풍설을 근거로 제시하며, 중풍의 원인을 고혈압과 혈관 파열로 설명한다. 치법으로는 폐증에는 개규(開竅), 탈증에는 고섭(固攝), 간양에는 잠진(潛鎮), 경락 소통에는 양잠강기(潛陽降氣)를 강조하며, 풍약을 함부로 쓰지 말고 음허와 화발을 다스려야 한다고 역설한다. 끝으로 학회 규약 일부가 부록처럼 실려 있다.",
+ "scripts": {
+  "podcast_title": "1965년 한의학회지 구논문 소개",
+  "narration": "1965년 대한한의학회지에 실린 왕희필의 중풍에 대한 소견을 소개합니다. 저자는 중풍을 바람을 맞은 병으로 보는 옛 관념을 비판하며, 이는 외풍이 아니라 몸 안에서 일어나는 뇌충혈이라고 주장합니다. 중풍이라는 이름 자체가 오해를 불러일으키고, 바람을 몰아내는 약만으로는 환자를 살리지 못했다고 지적합니다. 황제내경에서 혈과 기가 위로 치밀어 오르는 병리를 근거로 들고, 후대 의가들이 내인 비풍설을 주장한 흐름도 함께 언급합니다. 원인을 고혈압과 혈관 파열로 설명하면서, 폐증에는 코를 열어 주는 방법, 탈증에는 진원을 지키는 약, 간양에는 양을 가라앉히는 약을 써야 한다고 말합니다. 경락을 통하게 하려 할 때도 풍약을 함부로 쓰지 말고 양을 잠재우고 기를 내려야 한다고 강조합니다. 결국 중풍은 바람을 맞은 병이 아니라 몸 안의 균형이 무너져 생긴 문제라는 점을 분명히 전합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘은 1965년 대한한의학회지에 실린 왕희필의 중풍에 대한 소견을 함께 살펴보려고 합니다. 먼저 이 글이 어떤 문제의식에서 시작되었는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 중풍이라는 병명 자체가 오해를 부른다고 보았습니다. 바람을 맞아서 생긴 병처럼 들리지만, 실제로는 몸 안에서 혈과 기가 위로 치밀어 오르는 뇌충혈에 가깝다고 주장합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 예전에는 중풍을 어떻게 이해했나요? 한의학에서는 바람을 백병지원이라고 불렀다는 이야기도 들었는데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "맞습니다. 풍한서습 가운데 바람이 가장 해로운 존재로 여겨졌고, 옛 성인조차 바람을 화살처럼 피하라고 경계했습니다. 하지만 저자는 그런 외풍의 문제와 중풍이라는 병명을 구분해야 한다고 말합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "예전부터 중풍을 치료할 때 소속명탕 같은 약을 많이 썼다고 들었는데, 저자는 그 점을 어떻게 보았나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 바람을 몰아내는 약만으로는 중풍을 고친 예가 없다고 비판합니다. 심지어 삼천 년 동안 중풍으로 죽은 사람은 병이 악화돼서가 아니라 용의의 잘못이라는 말까지 인용하며, 낡은 치료 관행을 강하게 문제 삼습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "그렇다면 저자는 중풍의 원인을 어디에서 찾았나요? 고혈압과도 관련이 있다고 보나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 혈압이 높아져 혈관이 압박되거나 파열되면서 혼도나 치사에 이른다고 설명합니다. 다만 혈압이 높은 사람만 뇌충혈이 오는 것은 아니어서, 왜 혈압이 오르는지까지 서의학이 충분히 답하지 못한다고 지적합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "치료 방법도 궁금한데, 폐증과 탈증을 나누어 설명했다고요. 이 두 가지는 어떻게 다른가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "폐증은 눈이 고정되고 입이 다물리며 변비가 생기는 실증에 가깝습니다. 이때는 세신이나 계각을 코에 불어넣어 지각이 돌아오게 돕고, 급증을 넘긴 뒤에는 잠양과 화담의 약을 씁니다. 탈증은 반대로 진원이 허탈한 상태라서 인삼이나 아교처럼 안을 지키는 약을 써야 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "간양이나 경락 소통에 대해서도 말이 나오는데, 이때도 풍약을 쓰면 안 된다는 뜻인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "그렇습니다. 저자는 반신불수 같은 증상이 혈충뇌와 신경 고장에서 비롯된다고 보고, 풍약이나 조기를 써서 경락을 억지로 뚫으려 하면 오히려 상세를 부추길 수 있다고 말합니다. 먼저 양을 잠재우고 기를 내린 뒤에 경락이 자연스럽게 통하도록 해야 한다는 입장입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘 설명을 들으니 중풍을 둘러싼 오래된 오해가 꽤 깊었다는 생각이 듭니다. 마지막으로 이 글이 전하는 핵심을 한 문장으로 정리해 주시겠어요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "중풍은 바람을 맞은 병이 아니라 몸 안의 음허와 화발, 기승이 얽혀 생기는 내인의 문제이며, 따라서 풍약을 앞세우기보다 폐증과 탈증을 가려서 양을 잠재우고 기를 다스리는 쪽으로 치료해야 한다는 것이 핵심입니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘은 1965년 대한한의학회지에 실린 왕희필의 중풍에 대한 소견을 함께 살펴보려고 합니다. 먼저 이 글이 어떤 문제의식에서 시작되었는지 궁금합니다.\n\n전문가: 저자는 중풍이라는 병명 자체가 오해를 부른다고 보았습니다. 바람을 맞아서 생긴 병처럼 들리지만, 실제로는 몸 안에서 혈과 기가 위로 치밀어 오르는 뇌충혈에 가깝다고 주장합니다.\n\n진행자: 그렇다면 예전에는 중풍을 어떻게 이해했나요? 한의학에서는 바람을 백병지원이라고 불렀다는 이야기도 들었는데요.\n\n전문가: 맞습니다. 풍한서습 가운데 바람이 가장 해로운 존재로 여겨졌고, 옛 성인조차 바람을 화살처럼 피하라고 경계했습니다. 하지만 저자는 그런 외풍의 문제와 중풍이라는 병명을 구분해야 한다고 말합니다.\n\n진행자: 예전부터 중풍을 치료할 때 소속명탕 같은 약을 많이 썼다고 들었는데, 저자는 그 점을 어떻게 보았나요?\n\n전문가: 저자는 바람을 몰아내는 약만으로는 중풍을 고친 예가 없다고 비판합니다. 심지어 삼천 년 동안 중풍으로 죽은 사람은 병이 악화돼서가 아니라 용의의 잘못이라는 말까지 인용하며, 낡은 치료 관행을 강하게 문제 삼습니다.\n\n진행자: 그렇다면 저자는 중풍의 원인을 어디에서 찾았나요? 고혈압과도 관련이 있다고 보나요?\n\n전문가: 네, 혈압이 높아져 혈관이 압박되거나 파열되면서 혼도나 치사에 이른다고 설명합니다. 다만 혈압이 높은 사람만 뇌충혈이 오는 것은 아니어서, 왜 혈압이 오르는지까지 서의학이 충분히 답하지 못한다고 지적합니다.\n\n진행자: 치료 방법도 궁금한데, 폐증과 탈증을 나누어 설명했다고요. 이 두 가지는 어떻게 다른가요?\n\n전문가: 폐증은 눈이 고정되고 입이 다물리며 변비가 생기는 실증에 가깝습니다. 이때는 세신이나 계각을 코에 불어넣어 지각이 돌아오게 돕고, 급증을 넘긴 뒤에는 잠양과 화담의 약을 씁니다. 탈증은 반대로 진원이 허탈한 상태라서 인삼이나 아교처럼 안을 지키는 약을 써야 합니다.\n\n진행자: 간양이나 경락 소통에 대해서도 말이 나오는데, 이때도 풍약을 쓰면 안 된다는 뜻인가요?\n\n전문가: 그렇습니다. 저자는 반신불수 같은 증상이 혈충뇌와 신경 고장에서 비롯된다고 보고, 풍약이나 조기를 써서 경락을 억지로 뚫으려 하면 오히려 상세를 부추길 수 있다고 말합니다. 먼저 양을 잠재우고 기를 내린 뒤에 경락이 자연스럽게 통하도록 해야 한다는 입장입니다.\n\n진행자: 오늘 설명을 들으니 중풍을 둘러싼 오래된 오해가 꽤 깊었다는 생각이 듭니다. 마지막으로 이 글이 전하는 핵심을 한 문장으로 정리해 주시겠어요?\n\n전문가: 중풍은 바람을 맞은 병이 아니라 몸 안의 음허와 화발, 기승이 얽혀 생기는 내인의 문제이며, 따라서 풍약을 앞세우기보다 폐증과 탈증을 가려서 양을 잠재우고 기를 다스리는 쪽으로 치료해야 한다는 것이 핵심입니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_2_270_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 62.83,
+   "bytes": 377229,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_2_270_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 14,
+   "gap_sec": 0.35,
+   "duration_sec": 193.78,
+   "bytes": 1162893,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "하였다。",
+   "corrected": "하였다。",
+   "reason": "원문 유지, 문맥상 어색하나 판독 그대로 둠"
+  },
+  {
+   "ocr": "一秩時に",
+   "corrected": "一時間에",
+   "reason": "일본어 혼입 오독으로 보임, 문맥상 '시간'으로 교정"
+  },
+  {
+   "ocr": "一、五米乃至二九米の風勢",
+   "corrected": "一、五米乃至二九米의 風勢",
+   "reason": "일본어 조사 'の'를 한자어 '의'로 교정"
+  },
+  {
+   "ocr": "軟風和風疾風強風烈",
+   "corrected": "軟風和風疾風強風烈風",
+   "reason": "뒤에 '風'이 누락된 것으로 보여 보충"
+  },
+  {
+   "ocr": "砧人氣骨",
+   "corrected": "砧人氣骨",
+   "reason": "판독 불명확, 원문 유지( review_candidates 참조)"
+  },
+  {
+   "ocr": "風齣曉散",
+   "corrected": "風齣曉散",
+   "reason": "판독 불명확, 원문 유지( review_candidates 참조)"
+  },
+  {
+   "ocr": "長荒한註説",
+   "corrected": "長荒한註説",
+   "reason": "원문 유지, '長'과 '荒' 사이 띄움/연결 불명확"
+  },
+  {
+   "ocr": "꼰을",
+   "corrected": "꼰을",
+   "reason": "판독 불명확, 원문 유지( review_candidates 참조)"
+  },
+  {
+   "ocr": "貫여을",
+   "corrected": "貫여을",
+   "reason": "오탈자 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "中 10 이라고",
+   "corrected": "中 10 이라고",
+   "reason": "숫자 '10' 판독 불명, 원문 유지( review_candidates 참조)"
+  },
+  {
+   "ocr": "衷而遠",
+   "corrected": "衷而遠",
+   "reason": "원문 유지, 한자 표기 확인 필요"
+  },
+  {
+   "ocr": "主唱",
+   "corrected": "主唱",
+   "reason": "원문 유지, 문맥상 '主唱' 또는 '主張' 가능성"
+  },
+  {
+   "ocr": "傷寒은 寒에 傷한 것이 오 傷",
+   "corrected": "傷寒은 寒에 傷한 것이 오 傷",
+   "reason": "줄바꿈 위치 유지, '오'는 원문대로 둠"
+  },
+  {
+   "ocr": "風邪ニ引キマシ夕",
+   "corrected": "風邪ニ引キマシ夕",
+   "reason": "일본어 가타카나/한자 혼용 오독 가능성, 원문 유지( review_candidates 참조)"
+  },
+  {
+   "ocr": "擊사",
+   "corrected": "擊사",
+   "reason": "한자·한글 혼용 오독, 원문 유지( review_candidates 참조)"
+  },
+  {
+   "ocr": "喝僻",
+   "corrected": "喝僻",
+   "reason": "원문 유지, '嘖僻' 등 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "舌強吐涎등은",
+   "corrected": "舌強吐涎등은",
+   "reason": "원문 유지, '舌強'은 '舌強' 또는 '舌癖' 가능성"
+  },
+  {
+   "ocr": "着하여",
+   "corrected": "着하여",
+   "reason": "원문 유지, 문맥상 '着' 또는 '著' 가능성"
+  },
+  {
+   "ocr": "中血脈則便無溺變而、",
+   "corrected": "中血脈則便無溺變而、",
+   "reason": "원문 유지, '無溺變而' 표기 확인 필요"
+  },
+  {
+   "ocr": "防風通聖教、",
+   "corrected": "防風通聖教、",
+   "reason": "원문 유지, '防風通聖散' 등 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "愈風湯이 오",
+   "corrected": "愈風湯이 오",
+   "reason": "원문 유지, 문맥상 '오'는 접속 조사로 보임"
+  },
+  {
+   "ocr": "大棗芩湯",
+   "corrected": "大棗芩湯",
+   "reason": "원문 유지, 약재명 판독 유지"
+  },
+  {
+   "ocr": "殺濫하고 罪凍하나",
+   "corrected": "殺濫하고 罪凍하나",
+   "reason": "원문 유지, 의미 불명이나 판독 유지"
+  },
+  {
+   "ocr": "在來中風이라고認定하여",
+   "corrected": "在來中風이라고 認定하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "小續命湯을 단골약",
+   "corrected": "小續命湯을 단골 약",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "中國革命初張壽願라는",
+   "corrected": "中國革命初 張壽願라는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "風邪、感風程度의 病은 있겠지만,만,바람,맞어",
+   "corrected": "風邪、感風程度의 病은 있겠지만, 만, 바람, 맞어",
+   "reason": "쉼표·띄어쓰기 교정"
+  },
+  {
+   "ocr": "참風며는 말이요",
+   "corrected": "참風며는 말이요",
+   "reason": "원문 유지, '참風며는'은 판독 불명 가능"
+  },
+  {
+   "ocr": "納得되지않는다사람은",
+   "corrected": "納得되지않는다 사람은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "萬物之癒이다",
+   "corrected": "萬物之癒이다",
+   "reason": "원문 유지, '癒'는 '癒(병 나을 유)'로 추정"
+  },
+  {
+   "ocr": "外來敵邪를排除防禦한만한裝備와",
+   "corrected": "外來敵邪를 排除防禦한 만한 裝備와",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "烈風많은 西伯利 별판行人은",
+   "corrected": "烈風 많은 西伯利 별판 行人은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "다 | 죽었을 것",
+   "corrected": "다 | 죽었을 것",
+   "reason": "원문 유지, '|'는 OCR 구분 기호 가능성"
+  },
+  {
+   "ocr": "濟州島多風한곳에",
+   "corrected": "濟州島 多風한 곳에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "中風患者뿐 일것이",
+   "corrected": "中風患者뿐 일 것이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "筆자는",
+   "corrected": "筆者는",
+   "reason": "한자 교정"
+  },
+  {
+   "ocr": "四、他國에서는 中風을 正解하는 氣",
+   "corrected": "四、他國에서는 中風을 正解하는 氣",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "決로 外因이 아니다。",
+   "corrected": "決코 外因이 아니다。",
+   "reason": "문맥상 '決로'는 '決코'로 교정"
+  },
+  {
+   "ocr": "이腦沖血의 證相은",
+   "corrected": "이 腦沖血의 證相은",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "醫神이신 黃帝께서",
+   "corrected": "醫神이신 黃帝께서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "唱導하신 바있다。",
+   "corrected": "唱導하신 바 있다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "①素間調經論에",
+   "corrected": "①素問調經論에",
+   "reason": "문맥상 '素間'은 '素問'의 오기로 추정"
+  },
+  {
+   "ocr": "四血與氣 并走於上",
+   "corrected": "四血與氣 并走於上",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "則爲大厥計나니",
+   "corrected": "則爲大厥計나니",
+   "reason": "원문 유지, '計'는 '矣' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "厥則暴死(큰血管破裂時)라 하",
+   "corrected": "厥則暴死(큰 血管破裂時)라 하",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "氣復迄則生(小血管壓塞或疾塞時)이라 하였",
+   "corrected": "氣復迄則生(小 血管壓塞或疾塞時)이라 하였",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "②生氣通天論曰 血菟於上則",
+   "corrected": "②生氣通天論曰 血聚於上則",
+   "reason": "문맥상 '血菟'는 '血聚'의 오기로 추정"
+  },
+  {
+   "ocr": "使人薄厥(此巔疾이니",
+   "corrected": "使人薄厥(此巔疾이니",
+   "reason": "원문 유지, '巔疾'은 '巔疾(머리끝 병)'로 추정"
+  },
+  {
+   "ocr": "西醫所謂腦沖血)이라 하였다",
+   "corrected": "西醫所謂 腦沖血)이라 하였다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "此外血與氣逆上則中風(俗名)症이",
+   "corrected": "此外 血與氣逆上則中風(俗名)症이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "間問有之하다。",
+   "corrected": "間問有之하다。",
+   "reason": "원문 유지, '間問'은 '間或' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "度外視하고",
+   "corrected": "度外視하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "甲乙經所載 偏中 邪風之說이던",
+   "corrected": "甲乙經所載 偏中 邪風之說이던",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "金既中風篇에 賊邪가 在經在絡하며 入賄入臓이라는",
+   "corrected": "金匱中風篇에 賊邪가 在經在絡하며 入脈入臓이라는",
+   "reason": "'金既'는 '金匱', '入賄'는 '入脈'의 오기로 추정"
+  },
+  {
+   "ocr": "誤解 能傳하여",
+   "corrected": "誤解 能傳하여",
+   "reason": "원문 유지, '能傳'은 '蔓傳' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "較正할려고",
+   "corrected": "矯正할려고",
+   "reason": "문맥상 '較正'은 '矯正'의 오기로 추정"
+  },
+  {
+   "ocr": "古聖의 創導한 名稱이라",
+   "corrected": "古聖의 創導한 名稱이라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "直接反迫할 수 없어",
+   "corrected": "直接反駁할 수 없어",
+   "reason": "문맥상 '反迫'은 '反駁'의 오기로 추정"
+  },
+  {
+   "ocr": "踉蹌中 張仲景의",
+   "corrected": "踉蹌中 張仲景의",
+   "reason": "원문 유지, '踉蹌'은 판독 불명 가능"
+  },
+  {
+   "ocr": "太陽中風說이 나자",
+   "corrected": "太陽中風說이 나자",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "改革論이 또一時停顛되었다",
+   "corrected": "改革論이 또 一時停顛되었다",
+   "reason": "띄어쓰기 교정, '停顛'은 '停滯' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "無現가 正常化되고",
+   "corrected": "無現가 正常化되고",
+   "reason": "원문 유지, '無現'은 '無原則' 등 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "不正이 永存하는 法은 없다",
+   "corrected": "不正이 永存하는 法은 없다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "唐宋及金元以來諸先生이",
+   "corrected": "唐宋及金元以來 諸先生이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "勇斷的「中風은",
+   "corrected": "勇斷的「中風은",
+   "reason": "원문 유지, '的'은 '的'으로 유지"
+  },
+  {
+   "ocr": "外風이 아니고 內因이라 하는 說을 唱道하였",
+   "corrected": "外風이 아니고 內因이라 하는 說을 唱道하였",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "河間先生은 風病은 熟盛所致(主火)",
+   "corrected": "河間先生은 風病은 熟盛所致(主火)",
+   "reason": "원문 유지, '熟盛'은 '燥盛' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "라하고 東頃先生은",
+   "corrected": "라 하고 東頃先生은",
+   "reason": "띄어쓰기 교정, '東頃'은 '東垣' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "氣虛에 根因한 것이라(主氣)하였고",
+   "corrected": "氣虛에 根因한 것이라(主氣)하였고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "丹溪先生은 西北은 氣寒하니",
+   "corrected": "丹溪先生은 西北은 氣寒하니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "或風中이니 있으나",
+   "corrected": "或風中이니 있으나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "東南地方은 濕하여",
+   "corrected": "東南地方은 濕하여",
+   "reason": "'地方'은 '地方'의 오기로 추정"
+  },
+  {
+   "ocr": "濕生痰、 痰生熱、 熱生風(主濕)이",
+   "corrected": "濕生痰、痰生熱、熱生風(主濕)이",
+   "reason": "불필요 공백 제거"
+  },
+  {
+   "ocr": "漸漸前非舊惡을 評論하기始作되었는",
+   "corrected": "漸漸前非舊惡을 評論하기 始作되었는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "대 其後 張景岳先生이",
+   "corrected": "대 其後 張景岳先生이",
+   "reason": "원문 유지, '대'는 '때'의 국한문 표기 가능성"
+  },
+  {
+   "ocr": "大膽이 聲名하여",
+   "corrected": "大膽이 聲名하여",
+   "reason": "원문 유지, '大膽'은 '大膽(대담)'으로 유지"
+  },
+  {
+   "ocr": "田中風이라고 할은 病名 부터 過誤이다",
+   "corrected": "田中風이라고 할은 病名 부터 過誤이다",
+   "reason": "원문 유지, '田中風'은 '田中風' 표기 유지"
+  },
+  {
+   "ocr": "平聲之中이라 하더라도",
+   "corrected": "平聲之中이라 하더라도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "名稱이 나쁘니 반듯이 類風이",
+   "corrected": "名稱이 나쁘니 반듯이 類風이",
+   "reason": "원문 유지, '반듯이'는 '반드시'의 국한문 표기 가능성"
+  },
+  {
+   "ocr": "라고 한다",
+   "corrected": "라고 한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "又曰屬風이라고하자!",
+   "corrected": "又曰屬風이라고 하자!",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "그래 보아도 風字가",
+   "corrected": "그래 보아도 風字가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "들어서 俗醫들의 誤解를 풀기 여러우니",
+   "corrected": "들어서 俗醫들의 誤解를 풀기 여러우니",
+   "reason": "원문 유지, '여러우니'는 '어려우니' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "順이 다니인 非風이라고",
+   "corrected": "順이 다니인 非風이라고",
+   "reason": "원문 유지, '다니인'은 판독 불명 가능"
+  },
+  {
+   "ocr": "命名하였다 非音先生の快刀芡草的 痛術이",
+   "corrected": "命名하였다 非音先生의 快刀芡草的 痛術이",
+   "reason": "'の'는 '의'의 오기로 추정, '非音'은 판독 불명 가능"
+  },
+  {
+   "ocr": "發表되자 雨後竹筍式 | 百",
+   "corrected": "發表되자 雨後竹筍式 | 百",
+   "reason": "원문 유지, '|'는 OCR 구분 기호 가능성"
+  },
+  {
+   "ocr": "因非風說이 簇出 되었다",
+   "corrected": "因非風說이 簇出 되었다",
+   "reason": "원문 유지, '簇出'은 '叢出' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "孫氏千金 王氏外臺",
+   "corrected": "孫氏千金 王氏外臺",
+   "reason": "원문 유지, '千金', '外臺'는 서명 일부로 추정"
+  },
+  {
+   "ocr": "其他多數의 著書와",
+   "corrected": "其他 多數의 著書와",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "南宋徐嗣伯 許仁則 齋齋衆士들이",
+   "corrected": "南宋 徐嗣伯 許仁則 齋齋衆士들이",
+   "reason": "띄어쓰기 교정, '齋齋衆士'는 판독 불명 가능"
+  },
+  {
+   "ocr": "如出一口로 内因非風說을 말하여",
+   "corrected": "如出一口로 内因非風說을 말하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "外風之中이라는 觀念이 없어졌다",
+   "corrected": "外風之中이라는 觀念이 없어졌다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "우리 나라許彧所著東醫寶鑑風篇에曰",
+   "corrected": "우리 나라 許彧所著 東醫寶鑑 風篇에 曰",
+   "reason": "띄어쓰기 교정, '許彧'은 '許浚' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "「非外中於風이라、將息失宜而心火暴盛함에",
+   "corrected": "「非外中於風이라、將息失宜而心火暴盛함에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腎水가虚衰하여不能制之故로",
+   "corrected": "腎水가 虚衰하여 不能制之故로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "陰虛陽實하야熱氣佛壽하여",
+   "corrected": "陰虛陽實하야 熱氣佛壽하여",
+   "reason": "띄어쓰기 교정, '佛壽'는 '升騰' 등 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "神昏乃至卒倒之云하였다",
+   "corrected": "神昏乃至卒倒之云하였다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "如斯한 正論이 分明히 있음에",
+   "corrected": "如斯한 正論이 分明히 있음에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "不拘하고",
+   "corrected": "不拘하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "바람 맞인병이라고",
+   "corrected": "바람 맞인 병이라고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "逐風發表藥을 써 왔나?",
+   "corrected": "逐風發表藥을 써 왔나?",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "만일多年間習慣이 되어",
+   "corrected": "만일 多年間 習慣이 되어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "突然適當히 改稱할 수 없다하면",
+   "corrected": "突然 適當히 改稱할 수 없다 하면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "우리 醫師界에서나",
+   "corrected": "우리 醫師界에서나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腦沖血이 中風이 아니고",
+   "corrected": "腦沖血이 中風이 아니고",
+   "reason": "'血'은 '血이'로 표기된 원문을 '血이'로 통일 교정"
+  },
+  {
+   "ocr": "内因或沖血關係라고",
+   "corrected": "内因 或 沖血關係라고",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "世間에 널리 誤解를 풀게 하여야만 될일이다",
+   "corrected": "世間에 널리 誤解를 풀게 하여야만 될 일이다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "中風이 外風에 맞인 것이 아니고",
+   "corrected": "中風이 外風에 맞인 것이 아니고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "內因이며 血衝이라 하면",
+   "corrected": "內因이며 血衝이라 하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그治方은 어찌 할 것이냐에",
+   "corrected": "그 治方은 어찌 할 것이냐에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "對答코자 左記 그原因、",
+   "corrected": "對答코자 左記 그 原因、",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "證候、治法을略舉한다。",
+   "corrected": "證候、治法을 略舉한다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "但古來治風藥을全癢하자는意見이 아니오",
+   "corrected": "但古來治風藥을 全癒하자는 意見이 아니오",
+   "reason": "띄어쓰기 교정, '全癢'은 '全癒'의 오기로 추정"
+  },
+  {
+   "ocr": "古方巾에도 內因風證과",
+   "corrected": "古方巾에도 內因風證과",
+   "reason": "원문 유지, '巾'은 '中' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "氣血痰上昇을 防禦하는",
+   "corrected": "氣血痰上昇을 防禦하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "方文은 仍用할 수 있음",
+   "corrected": "方文은 仍用할 수 있음",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "五、原因、證候、治法",
+   "corrected": "五、原因、證候、治法",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "1、原 因",
+   "corrected": "1、原 因",
+   "reason": "원문 유지, 띄어쓰기 유지"
+  },
+  {
+   "ocr": "血壓이 높아서 미리로 을라가",
+   "corrected": "血壓이 높아서 미리로 을라가",
+   "reason": "원문 유지, '을라가'는 '올라가가' 가능성 있으나 판독 유지"
+  },
+  {
+   "ocr": "血管이 押着或은 破裂하여",
+   "corrected": "血管이 押着 或은 破裂하여",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "昏倒乃至致死하니",
+   "corrected": "昏倒乃至致死하니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그대 檢查해 보면",
+   "corrected": "그대 檢查해 보면",
+   "reason": "원문 유지, '그대'는 '그대' 표기 유지"
+  },
+  {
+   "ocr": "血壓이 二四〇 九三二七이나",
+   "corrected": "血壓이 二四〇 九三二七이나",
+   "reason": "원문 유지, 수치는 판독 유지"
+  },
+  {
+   "ocr": "을론것도 잘일수 있고",
+   "corrected": "을론것도 잘 일수 있고",
+   "reason": "띄어쓰기 교정, '을론것'은 판독 불명 가능"
+  },
+  {
+   "ocr": "沖血된 頭部에 피를 檢查해보면",
+   "corrected": "沖血된 頭部에 피를 檢查해 보면",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "残十二로가 더 多의라서",
+   "corrected": "残十二로가 더 多의라서",
+   "reason": "원문 유지, '残十二로'는 판독 불명 가능, '多의라서'도 판독 불명"
+  },
+  {
+   "ocr": "血營을 押背或은 破裂했다",
+   "corrected": "血營을 押背 或은 破裂했다",
+   "reason": "띄어쓰기 교정, '血營'은 '血瘀' 가능성 있으나 판독 유지, '押背'도 판독 불명"
+  },
+  {
+   "ocr": "또 前腦、後腦、延髓、脊髄 어느 部位",
+   "corrected": "또 前腦、後腦、延髓、脊髄 어느 部位",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "을犯하였으니",
+   "corrected": "을 犯하였으니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "不語 不動 昏瞼",
+   "corrected": "不語 不動 昏瞼",
+   "reason": "원문 유지(昏瞼은 昏迷/昏倒 가능성 있으나 원문대로 둠)"
+  },
+  {
+   "ocr": "明白히",
+   "corrected": "明白히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "알수있다",
+   "corrected": "알 수 있다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "信憑할만",
+   "corrected": "信憑할만",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "百二十의 血壓人 도",
+   "corrected": "百二十의 血壓人 도",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "二百가까운人도",
+   "corrected": "二百 가까운 人도",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "質問할",
+   "corrected": "質問할",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "詳細한 答이",
+   "corrected": "詳細한 答이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "西醫學의 短處이다。",
+   "corrected": "西醫學의 短處이다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "으로 되었다든지",
+   "corrected": "으로 되었다든지",
+   "reason": "원문 유지(문맥상 앞 문장 연결부)"
+  },
+  {
+   "ocr": "肝이 木質이라 든지는",
+   "corrected": "肝이 木質이라 든지는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "아니 다",
+   "corrected": "아니 다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "近代人的 漢方이",
+   "corrected": "近代人的 漢方이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "甲子乙丑 陰陽五行을",
+   "corrected": "甲子乙丑 陰陽五行을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "巫 黨占장이",
+   "corrected": "巫 黨占장이",
+   "reason": "원문 유지(巫黨 점장이로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "惡評하는",
+   "corrected": "惡評하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "漢醫書 長處 를",
+   "corrected": "漢醫書 長處 를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一部缺点만",
+   "corrected": "一部 缺点만",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "3、治 法",
+   "corrected": "3、治 法",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "理一而症干이라",
+   "corrected": "理一而症干이라",
+   "reason": "원문 유지(症干은 症狀/證狀 가능성)"
+  },
+  {
+   "ocr": "漠然히",
+   "corrected": "漠然히",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "潜陽、鎮逆、 攝納의",
+   "corrected": "潜陽、鎮逆、 攝納의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "總則을 내 세웠 땄자",
+   "corrected": "總則을 내 세웠 땄자",
+   "reason": "원문 유지(판독 불명 구간, 땄자는 [?] 검토 필요)"
+  },
+  {
+   "ocr": "模糊 曖昧 하여",
+   "corrected": "模糊 曖昧 하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "어는 證에、어느약이",
+   "corrected": "어는 證에、어느 약이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "可할가가",
+   "corrected": "可할가가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "老鍊經驗方에",
+   "corrected": "老鍊經驗方에",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "壽頤先生の",
+   "corrected": "壽頤先生の",
+   "reason": "원문 유지(일본식 の 혼입, 원문 유지)"
+  },
+  {
+   "ocr": "概略紹介한다。",
+   "corrected": "概略 紹介한다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "閉開 說因의",
+   "corrected": "閉開 說因의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "混同 換誤하면",
+   "corrected": "混同 換誤하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "絕對 不可 라한다。",
+   "corrected": "絕對 不可 라 한다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "目蹠口呆",
+   "corrected": "目蹠口呆",
+   "reason": "원문 유지(目瞳/口呆 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "喉中成鋸",
+   "corrected": "喉中成鋸",
+   "reason": "원문 유지(喉中成渣/聲嘶 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "鼻廚氣粗",
+   "corrected": "鼻廚氣粗",
+   "reason": "원문 유지(鼻竅氣粗 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "細辛 岂角을",
+   "corrected": "細辛 岂角을",
+   "reason": "원문 유지(岂角은 羌角/川烏 등 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "炒炭爲末하여",
+   "corrected": "炒炭爲末하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "知覺을 挽回한 다",
+   "corrected": "知覺을 挽回한다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "西醫亦有吹鼻之法",
+   "corrected": "西醫亦有吹鼻之法",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "牙關不開者는",
+   "corrected": "牙關不開者는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "眞烏梅肉을 같이",
+   "corrected": "眞烏梅肉을 같이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "口唇에塗 擦한다。",
+   "corrected": "口唇에 塗 擦한다。",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "急證을 洗回한後",
+   "corrected": "急證을 洗回한 後",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "牛黃 腦蔚와",
+   "corrected": "牛黃 腦蔚와",
+   "reason": "원문 유지(腦蔚은 腦元/安宮牛黃 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "辛香之材를",
+   "corrected": "辛香之材를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(L) 脱症 宜固",
+   "corrected": "(L) 脱症 宜固",
+   "reason": "원문 유지(L은 脫/脫症 표기 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "例目合口開手不握固聲嘶氣促舌短面靭或",
+   "corrected": "例目合口開手不握固聲嘶氣促舌短面靭或",
+   "reason": "원문 유지(판독 밀집 구간, 원문 유지)"
+  },
+  {
+   "ocr": "多冷汗手足厥冷脈伏不見二便自遺等候者",
+   "corrected": "多冷汗手足厥冷脈伏不見二便自遺等候者",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "眞元이虛脫한症이니",
+   "corrected": "眞元이 虛脫한 症이니",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "攝內護元의目的으로",
+   "corrected": "攝內護元의 目的으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "人蔘阿膠 鶏子等의",
+   "corrected": "人蔘阿膠 鶏子等의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "龍蠟 亀板 繁 甲等의",
+   "corrected": "龍蠟 亀板 繁 甲等의",
+   "reason": "원문 유지(繁甲은 鱉甲/龜板 중복 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "潜鎮之品을",
+   "corrected": "潜鎮之品을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "煎湯하여 자조 자조",
+   "corrected": "煎湯하여 자조 자조",
+   "reason": "원문 유지(자조는 자주/조금 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "흘려 떠넣으면",
+   "corrected": "흘려 떠넣으면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "蘇生된다。",
+   "corrected": "蘇生된다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "脫症에 開泄痰涎의",
+   "corrected": "脫症에 開泄痰涎의",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "惡化難求될 것이다。",
+   "corrected": "惡化難求될 것이다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(乙) 肝陽宜潜鎮",
+   "corrected": "(乙) 肝陽宜潜鎮",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "暴動之慮가 없으나",
+   "corrected": "暴動之慮가 없으나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腦溢血症이 發生된後에는",
+   "corrected": "腦溢血症이 發生된 後에는",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "肝陽이 猝暴昏사의",
+   "corrected": "肝陽이 猝暴昏사의",
+   "reason": "원문 유지(昏사의는 昏死/昏迷 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "閉脫을 區別하여 投藥해야 하니",
+   "corrected": "閉脫을 區別하여 投藥해야 하니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "時已晚矣라",
+   "corrected": "時已晚矣라",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "立齊景岳之四物六味로는",
+   "corrected": "立齊景岳之四物六味로는",
+   "reason": "원문 유지(立齊는 立齋/張景岳 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "不及而",
+   "corrected": "不及而",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "反有害하니",
+   "corrected": "反有害하니",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "爲先 肝風을 鎖蹌해",
+   "corrected": "爲先 肝風을 鎖蹌해",
+   "reason": "원문 유지(鎖蹌은 鎖絡/鎖住 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "놓은 後 徐徐",
+   "corrected": "놓은 後 徐徐",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "① 脫症에는 介類가 責다",
+   "corrected": "① 脫症에는 介類가 責다",
+   "reason": "원문 유지(責다는 敗/損 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "眞珠末 石決明 牡 蟻貝齒",
+   "corrected": "眞珠末 石決明 牡 蟻貝齒",
+   "reason": "원문 유지(牡蟻貝齒는 牡蠣/貝齒 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "龜板 鱉甲等 潜陽之第一종은",
+   "corrected": "龜板 鱉甲等 潜陽之第一종은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "藥일 것",
+   "corrected": "藥일 것",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "히 滋補之材를 服用할 것이다",
+   "corrected": "히 滋補之材를 服用할 것이다",
+   "reason": "원문 유지(앞 줄 연결부)"
+  },
+  {
+   "ocr": "(口) 通經宜絡에",
+   "corrected": "(口) 通經宜絡에",
+   "reason": "원문 유지(口는 口訣/項目 표기 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "過誤가 없기를",
+   "corrected": "過誤가 없기를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이다。",
+   "corrected": "이다。",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "以上 말해온 猝暴瀉",
+   "corrected": "以上 말해온 猝暴瀉",
+   "reason": "원문 유지(猝暴瀉는 猝暴死/暴瀉 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "手足不仁及半身不遂가",
+   "corrected": "手足不仁及半身不遂가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "모두 血沖腦 神經故障인데",
+   "corrected": "모두 血沖腦 神經故障인데",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "氣上時 疾亦隨上하",
+   "corrected": "氣上時 疾亦隨上하",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "여 痰塞經絡도 事實이나",
+   "corrected": "여 痰塞經絡도 事實이나",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "逐風藥 治痰材 燥氣",
+   "corrected": "逐風藥 治痰材 燥氣",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "等藥을 써서 經絡을 宣通코자 하변",
+   "corrected": "等藥을 써서 經絡을 宣通코자 하변",
+   "reason": "원문 유지(하변은 하면/하면의 오기 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "도리혀 上",
+   "corrected": "도리혀 上",
+   "reason": "원문 유지(도리혀는 도리어, 원문 유지)"
+  },
+  {
+   "ocr": "勢를 煽動하여 助傑爲虐이 되니",
+   "corrected": "勢를 煽動하여 助傑爲虐이 되니",
+   "reason": "원문 유지(助傑은 助虐/助火 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "絕對 風藥을",
+   "corrected": "絕對 風藥을",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "(己)",
+   "corrected": "(己)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "쓰지 말고 爲先 潜其陽 降其氣하면",
+   "corrected": "쓰지 말고 爲先 潜其陽 降其氣하면",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "氣平火息",
+   "corrected": "氣平火息",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腦溢血은 흘몬 不足이 큰原因이 된다",
+   "corrected": "腦溢血은 흘몬 不足이 큰 原因이 된다",
+   "reason": "띄어쓰기 교정(흘몬은 호르몬 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "以上 說明한바와 같이",
+   "corrected": "以上 說明한바와 같이",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "腎水足則 能養肝木하여",
+   "corrected": "腎水足則 能養肝木하여",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "肝風",
+   "corrected": "肝風",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "八筆者 || 東仁堂漢醫院長 √",
+   "corrected": "八筆者 || 東仁堂漢醫院長 √",
+   "reason": "원문 유지(八筆者는 筆者/著者 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "3 執行委員은 評議員會에서",
+   "corrected": "3 執行委員은 評議員會에서",
+   "reason": "원문 유지(앞 번호 3은 항목 번호 가능성)"
+  },
+  {
+   "ocr": "議決된 事項을 會長의 命에 依하여 執",
+   "corrected": "議決된 事項을 會長의 命에 依하여 執",
+   "reason": "원문 유지(執은 執行/執行委員 연결부)"
+  },
+  {
+   "ocr": "(西紀一九六五年三月二日)",
+   "corrected": "(西紀一九六五年三月二日)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "第十回理事會制定",
+   "corrected": "第十回理事會制定",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "木會的 任員選出方法은",
+   "corrected": "木會的 任員選出方法은",
+   "reason": "원문 유지(木會는 學會/本會 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "第一章 總 則",
+   "corrected": "第一章 總 則",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "1 會長과 副會長은 評議員會에서 選出한다",
+   "corrected": "1 會長과 副會長은 評議員會에서 選出한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "第一條 本會는 大韓漢醫學會參下에 둔다",
+   "corrected": "第一條 本會는 大韓漢醫學會參下에 둔다",
+   "reason": "원문 유지(參下는 傘下 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "第二條 本會는 大韓漢醫學會○○學會라 稱한다",
+   "corrected": "第二條 本會는 大韓漢醫學會○○學會라 稱한다",
+   "reason": "원문 유지(○○는 판독 불명)"
+  },
+  {
+   "ocr": "表가된다 3 執行委員은",
+   "corrected": "表가된다 3 執行委員은",
+   "reason": "원문 유지(앞 문장 연결부)"
+  },
+  {
+   "ocr": "五名單位로된 會員中에서",
+   "corrected": "五名單位로된 會員中에서",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "一名을選出하여 四名의代",
+   "corrected": "一名을選出하여 四名의代",
+   "reason": "원문 유지(代는 代議員 가능성)"
+  },
+  {
+   "ocr": "第三條 本會는 本部를 서울特別市에 두며",
+   "corrected": "第三條 本會는 本部를 서울特別市에 두며",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "各道에 文部를 둘 수 있다",
+   "corrected": "各道에 文部를 둘 수 있다",
+   "reason": "원문 유지(文部는 分部 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "但創立當時의執行委員은會員五名으로構成하여選出할때까지",
+   "corrected": "但創立當時의 執行委員은 會員五名으로 構成하여 選出할 때까지",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "第四條 本會는 漢醫師의 教育과 人格의 陶冶 二리고",
+   "corrected": "第四條 本會는 漢醫師의 教育과 人格의 陶冶 二리고",
+   "reason": "원문 유지(二리고는 그리고/아울러 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "親睦을 圖謀하며 ○○醫",
+   "corrected": "親睦을 圖謀하며 ○○醫",
+   "reason": "원문 유지(○○는 판독 불명)"
+  },
+  {
+   "ocr": "學的 進步向上에 寄與할것을 目的으로 한다",
+   "corrected": "學的 進步向上에 寄與할것을 目的으로 한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "第五條 本會的會員은 本規約에 賛同하는",
+   "corrected": "第五條 本會的會員은 本規約에 賛同하는",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "大韓民國 漢醫師로서 組織하되 入",
+   "corrected": "大韓民國 漢醫師로서 組織하되 入",
+   "reason": "원문 유지(입은 入會 가능성)"
+  },
+  {
+   "ocr": "第六條 本會的 任員은 다음과 같다",
+   "corrected": "第六條 本會的 任員은 다음과 같다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "1 會長一名(自動的評議員)",
+   "corrected": "1 會長一名(自動的評議員)",
+   "reason": "원문 유지(自動的은 自動的/當然的 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "2 副會長 二名(“)",
+   "corrected": "2 副會長 二名(“)",
+   "reason": "원문 유지(“는 同/參酌 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "4 執行委員若干名",
+   "corrected": "4 執行委員若干名",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "金으르써 充當한다",
+   "corrected": "金으르써 充當한다",
+   "reason": "원문 유지(으르써는 으로써 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "6 事務職員若干名을 둘 수 있다",
+   "corrected": "6 事務職員若干名을 둘 수 있다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "第七條 本會的 任員의 任務는 다 음과 같다",
+   "corrected": "第七條 本會的 任員의 任務는 다 음과 같다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "1 會長은 本會를 代表하고 會務를 統轄한다",
+   "corrected": "1 會長은 本會를 代表하고 會務를 統轄한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "副會長은 會長을 補佐하고",
+   "corrected": "副會長은 會長을 補佐하고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "會長이 有故時에 此를 代理한다",
+   "corrected": "會長이 有故時에 此를 代理한다",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "2 評議員은 大韓漢醫學會○○學會의 運營에",
+   "corrected": "2 評議員은 大韓漢醫學會○○學會의 運營에",
+   "reason": "원문 유지(○○는 판독 불명)"
+  },
+  {
+   "ocr": "關한 重要事項을 議決",
+   "corrected": "關한 重要事項을 議決",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "本規約은 大韓漢醫學會 理車會에서",
+   "corrected": "本規約은 大韓漢醫學會 理車會에서",
+   "reason": "원문 유지(理車會는 理事會/理事會 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "通過된 날로부터 施行한다",
+   "corrected": "通過된 날로부터 施行한다",
+   "reason": "원문 유지(반복 문장 원문 유지)"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 '一、緒言' 직후",
+   "issue": "'하였다。' 단독 문장의 의미 불명, 앞부분 누락 또는 오식 가능성",
+   "detail": "원문 그대로이나 문맥상 불완전"
+  },
+  {
+   "location": "page 1 '一秩時に 一、五米乃至二九米の風勢'",
+   "issue": "일본어 표기 혼입('一秩時に', 'の'), OCR 오독 가능성",
+   "detail": "'一時間에', '의' 등으로 교정 검토 필요"
+  },
+  {
+   "location": "page 1 '軟風和風疾風強風烈風'",
+   "issue": "'烈' 뒤 '風' 누락 여부",
+   "detail": "원문에 '風'이 있는지 확인 필요"
+  },
+  {
+   "location": "page 1 '砧人氣骨'",
+   "issue": "한자 표기 불명, '砧'이 적절한지 검토",
+   "detail": "'砧人氣骨' 또는 다른 자형 가능성"
+  },
+  {
+   "location": "page 1 '風齣曉散'",
+   "issue": "'齣' 자형 및 용어 불명",
+   "detail": "'風齣曉散'이 실제 용어인지 확인 필요"
+  },
+  {
+   "location": "page 1 '長荒한註説'",
+   "issue": "'長荒'의 의미 및 띄움/연결 불명",
+   "detail": "'長荒한' 또는 '長荒한' 표기 확인"
+  },
+  {
+   "location": "page 1 '꼰을 風이라고'",
+   "issue": "'꼰'의 의미 불명, 오탈자 가능성",
+   "detail": "'꼰'이 '꼴' 등 다른 표기인지 확인"
+  },
+  {
+   "location": "page 1 '貫여을 맞추는 뜻'",
+   "issue": "'貫여을'의 표기 불명",
+   "detail": "'貫여을' 또는 '관여을' 등 판독 검토"
+  },
+  {
+   "location": "page 1 '中 10 이라고'",
+   "issue": "'10'의 의미 불명, 숫자 오독 가능성",
+   "detail": "'十' 또는 다른 숫자인지 확인"
+  },
+  {
+   "location": "page 1 '衷而遠'",
+   "issue": "한자 표기 및 의미 불명",
+   "detail": "'衷而遠'이 적절한 표현인지 확인"
+  },
+  {
+   "location": "page 1 '主唱'",
+   "issue": "'主唱'이 문맥상 적절한지 검토",
+   "detail": "'主張' 등 다른 글자 가능성"
+  },
+  {
+   "location": "page 1 '風邪ニ引キマシ夕'",
+   "issue": "일본어 표기 오독 가능성, '夕' 자형 확인",
+   "detail": "'風邪ニ引キマシタ' 등 가능성 검토"
+  },
+  {
+   "location": "page 1 '擊사'",
+   "issue": "한자·한글 혼용 오독, '擊사' 표기 불명",
+   "detail": "'擊邪' 또는 다른 표기 가능성"
+  },
+  {
+   "location": "page 1 '喝僻'",
+   "issue": "'喝僻' 표기 불명, '嘖僻' 등 가능성",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 1 '舌強吐涎등은'",
+   "issue": "'舌強' 표기 불명, '舌強' 또는 '舌癖' 가능성",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 1 '着하여'",
+   "issue": "'着' 자형 및 의미 확인",
+   "detail": "'著' 등 다른 글자 가능성"
+  },
+  {
+   "location": "page 1 '中血脈則便無溺變而、'",
+   "issue": "'無溺變而' 표기 및 구두점 확인",
+   "detail": "원문 그대로이나 의미 검토 필요"
+  },
+  {
+   "location": "page 1 '防風通聖教、'",
+   "issue": "'防風通聖教' 표기 불명, 처방명 가능성",
+   "detail": "'防風通聖散' 등 가능성 검토"
+  },
+  {
+   "location": "page 1 하단 [FOOTER] '- 3 -'",
+   "issue": "지면 번호와 권호·쪽수 정합성 확인",
+   "detail": "3권 2호 게재번호 270의 실제 면수 확인 필요"
+  },
+  {
+   "location": "page 1 전체",
+   "issue": "세로쓰기·국한문 혼용 원문의 줄바꿈·어순 복원 정확도",
+   "detail": "OCR 좌표 기반 읽기순서 복원 결과 재검토 필요"
+  },
+  {
+   "location": "page 2 상단, '愈風湯이 오'",
+   "issue": "'오'가 접속 조사인지 판독 불명, 문맥 확인 필요",
+   "detail": "원문 유지했으나 '오'의 정확한 의미 확인 필요"
+  },
+  {
+   "location": "page 2, '大棗芩湯'",
+   "issue": "약재명 판독 불명, '大棗芩湯'인지 확인 필요",
+   "detail": "한의학 처방명 대조 필요"
+  },
+  {
+   "location": "page 2, '殺濫하고 罪凍하나'",
+   "issue": "의미 불명, 오탈자 가능성",
+   "detail": "문맥상 의미 파악 어려움, 원문 확인 필요"
+  },
+  {
+   "location": "page 2, '中國革命初張壽願라는'",
+   "issue": "인명 '張壽願' 판독 불명, 실제 인물명 확인 필요",
+   "detail": "중국 중풍 권위자 관련 인물 확인 필요"
+  },
+  {
+   "location": "page 2, '참風며는 말이요'",
+   "issue": "'참風며는' 판독 불명",
+   "detail": "원문 확인 필요, '참風'은 '참풍' 가능성"
+  },
+  {
+   "location": "page 2, '萬物之癒'",
+   "issue": "'癒' 자 판독 불명, '癒(병 나을 유)'인지 확인 필요",
+   "detail": "한자 확인 필요"
+  },
+  {
+   "location": "page 2, '西伯利 별판行人'",
+   "issue": "'별판' 판독 불명, '시베리아 벌판' 의미인지 확인 필요",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2, '素間調經論'",
+   "issue": "'素間'은 '素問'의 오기로 추정되나 원문 확인 필요",
+   "detail": "황제내경 소문 관련 확인 필요"
+  },
+  {
+   "location": "page 2, '則爲大厥計나니'",
+   "issue": "'計' 자 판독 불명, '矣' 가능성",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2, '血菟於上則'",
+   "issue": "'血菟'는 '血聚'의 오기로 추정, 원문 확인 필요",
+   "detail": "생기통천론 원문 대조 필요"
+  },
+  {
+   "location": "page 2, '間問有之하다'",
+   "issue": "'間問'은 '間或' 가능성, 원문 확인 필요",
+   "detail": "문맥상 빈도 부사 확인 필요"
+  },
+  {
+   "location": "page 2, '金既中風篇'",
+   "issue": "'金既'는 '金匱'의 오기로 추정, 원문 확인 필요",
+   "detail": "금궤요략 중풍편 확인 필요"
+  },
+  {
+   "location": "page 2, '入賄入臓'",
+   "issue": "'入賄'는 '入脈'의 오기로 추정, 원문 확인 필요",
+   "detail": "금궤요략 원문 대조 필요"
+  },
+  {
+   "location": "page 2, '較正할려고'",
+   "issue": "'較正'은 '矯正'의 오기로 추정, 원문 확인 필요",
+   "detail": "문맥상 교정 의미 확인 필요"
+  },
+  {
+   "location": "page 2, '直接反迫할 수 없어'",
+   "issue": "'反迫'은 '反駁'의 오기로 추정, 원문 확인 필요",
+   "detail": "문맥상 반박 의미 확인 필요"
+  },
+  {
+   "location": "page 2, '踉蹌中'",
+   "issue": "'踉蹌' 판독 불명, 의미 파악 어려움",
+   "detail": "원문 확인 필요, '踉蹌'은 '낭창' 가능성"
+  },
+  {
+   "location": "page 2, '一時停顛되었다'",
+   "issue": "'停顛'은 '停滯' 가능성, 원문 확인 필요",
+   "detail": "문맥상 정지 의미 확인 필요"
+  },
+  {
+   "location": "page 2, '無現가 正常化되고'",
+   "issue": "'無現' 판독 불명, 의미 파악 어려움",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 2, '東頃先生'",
+   "issue": "'東頃'은 '東垣' 가능성, 원문 확인 필요",
+   "detail": "이동원(李東垣) 관련 확인 필요"
+  },
+  {
+   "location": "page 2, '許彧所著東醫寶鑑'",
+   "issue": "'許彧'은 '許浚'의 오기로 추정, 원문 확인 필요",
+   "detail": "동의보감 저자 허준 확인 필요"
+  },
+  {
+   "location": "page 3, 總則을 내 세웠 땄자",
+   "issue": "'땄자' 판독 불명, 문맥상 연결어미로 보이나 확인 필요",
+   "detail": "원문 OCR 밀집 구간, [?] 처리 검토"
+  },
+  {
+   "location": "page 3, 目蹠口呆",
+   "issue": "'目蹠'은 目瞳/眼睛 가능성, 口呆는 口噤/牙關緊閉와 연결",
+   "detail": "한의학 증상 용어 확인 필요"
+  },
+  {
+   "location": "page 3, 喉中成鋸",
+   "issue": "'成鋸'는 聲嘶/成渣 가능성, 鋸(자귀 거) 판독 의심",
+   "detail": "증상 묘사 문맥 검토"
+  },
+  {
+   "location": "page 3, 鼻廚氣粗",
+   "issue": "'鼻廚'는 鼻竅 가능성, 廚(부엌 주) 판독 의심",
+   "detail": "鼻症 용어 확인"
+  },
+  {
+   "location": "page 3, 細辛 岂角",
+   "issue": "'岂角'은 羌角/川烏/草烏 등 가능성, 岂(어찌 기) 판독 의심",
+   "detail": "閉證 實證에 쓰는 開竅藥 확인"
+  },
+  {
+   "location": "page 3, 牛黃 腦蔚",
+   "issue": "'腦蔚'는 腦元/安宮牛黃/牛黃丸 관련 가능성",
+   "detail": "辛香之材로 쓰면 害된다는 문맥 확인"
+  },
+  {
+   "location": "page 3, (L) 脱症 宜固",
+   "issue": "괄호 안 'L'은 脫/脫症의 변형 표기 가능성",
+   "detail": "앞 (7) 閉證과 대응 표기인지 확인"
+  },
+  {
+   "location": "page 3, 龍蠟 亀板 繁 甲等",
+   "issue": "'繁 甲'은 鱉甲/龜板 중복 가능성, 繁(많을 번) 판독 의심",
+   "detail": "潛鎮之品 목록 확인"
+  },
+  {
+   "location": "page 3, 자조 자조",
+   "issue": "'자조 자조'는 '자주' 또는 '조금'의 오기 가능성",
+   "detail": "煎湯하여 흘려 떠넣는 방식 표현 확인"
+  },
+  {
+   "location": "page 4, 猝暴昏사의",
+   "issue": "'昏사의'는 昏死/昏迷/昏倒 가능성, '사의' 판독 불명",
+   "detail": "肝陽 猝暴 증상 표현 확인"
+  },
+  {
+   "location": "page 4, 立齊景岳",
+   "issue": "'立齊'는 張景岳(張介賓) 관련 立齋 가능성, 齊/齋 판독 의심",
+   "detail": "景岳全書 인용 여부 확인"
+  },
+  {
+   "location": "page 4, 鎖蹌해",
+   "issue": "'鎖蹌'은 鎖絡/鎖住/鎖定 가능성, 蹌(넘어질 창) 판독 의심",
+   "detail": "肝風 鎖住 표현 확인"
+  },
+  {
+   "location": "page 4, 介類가 責다",
+   "issue": "'責다'는 敗/損/脫 가능성, 介類(介殼類) 문맥 확인",
+   "detail": "脫症에 介類 사용 의미 확인"
+  },
+  {
+   "location": "page 4, 牡 蟻貝齒",
+   "issue": "'牡 蟻貝齒'는 牡蠣/貝齒/龜板 계열 가능성, 蟻(개미 의) 판독 의심",
+   "detail": "潛陽之第一종 약재 목록 확인"
+  },
+  {
+   "location": "page 4, 龍脣瀉肝湯",
+   "issue": "'龍脣瀉肝湯'은 龍膽瀉肝湯 가능성, 脣(입술 순) 판독 의심",
+   "detail": "古方 명칭 확인"
+  },
+  {
+   "location": "page 4, 助傑爲虐",
+   "issue": "'助傑'은 助虐/助火/助陽 가능성, 傑(뛰어날 걸) 판독 의심",
+   "detail": "風藥 煽動 문맥 확인"
+  },
+  {
+   "location": "page 4, 흘몬 不足",
+   "issue": "'흘몬'은 호르몬(hormone) 음차로 보이나 원문 표기 확인",
+   "detail": "腦溢血 원인 설명 부분"
+  },
+  {
+   "location": "page 4, 八筆者 || 東仁堂漢醫院長",
+   "issue": "'八筆者'는 筆者/著者/本筆者 가능성, '八' 판독 의심",
+   "detail": "저자 표기 확인"
+  },
+  {
+   "location": "page 4, 大韓漢醫學會○○學會",
+   "issue": "'○○' 두 글자 판독 불명, 傘下/支部/分會 등 가능성",
+   "detail": "학회 명칭 확인 필요"
+  },
+  {
+   "location": "page 4, 理車會",
+   "issue": "'理車會'는 理事會/理事會 가능성, 車(수레 차) 판독 의심",
+   "detail": "規約 通過 기관 명칭 확인"
+  },
+  {
+   "location": "page 4, 自動的評議員",
+   "issue": "'自動的'은 當然的/自動的 가능성, 문맥상 會長 자격 표현",
+   "detail": "任員 구성 규정 확인"
+  },
+  {
+   "location": "page 4, 會員五名 單位로 選出된 執行委員會",
+   "issue": "選出 주체·절차 서술이 중복·혼재, 원문 배열 확인 필요",
+   "detail": "規約 조문 순서 검토"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 18.06,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T20:38:43.969576+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 101.72,
+   "usage": {
+    "prompt_tokens": 5963,
+    "completion_tokens": 18727,
+    "total_tokens": 24690
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 37.45,
+   "usage": {
+    "prompt_tokens": 4576,
+    "completion_tokens": 4742,
+    "total_tokens": 9318,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 12.78,
+   "usage": {
+    "prompt_tokens": 5301,
+    "completion_tokens": 977,
+    "total_tokens": 6278,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 78.88,
+   "dialogue_elapsed_sec": 49.55
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_2_270/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_2_270/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_2_270/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_2_270/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_2_270/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_2_270/solar_scripts_raw.json",
+  "analysis": "working/1965_3_2_270/analysis.json",
+  "scripts": "working/1965_3_2_270/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1098,
+    "2": 1459,
+    "3": 653,
+    "4": 1079
+   },
+   "ocr_page_chars": {
+    "1": 1110,
+    "2": 1474,
+    "3": 660,
+    "4": 1090
+   },
+   "min_page_chars": 653,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 62,
+   "audio": {
+    "narration": {
+     "duration_sec": 62.83,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 377229
+    },
+    "dialogue": {
+     "duration_sec": 193.78,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1162893
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-25T11:17:34+09:00"
+ }
+}

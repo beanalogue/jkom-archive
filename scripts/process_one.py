@@ -1242,7 +1242,28 @@ def step_tts(workdir: Path, log) -> dict:
     dial = scripts["dialogue_script"]
 
     if tts_engine.has_hanja(narr_text) or any(tts_engine.has_hanja(t["text"]) for t in dial):
-        raise RuntimeError("스크립트에 한자가 남아 있어 TTS 전 한글 변환이 필요합니다")
+        # 한자 감지 → Solar로 한글 변환 후 진행 (기존: raise → 큐 복구 없이 반복 실패 방지)
+        log.info("[C-pre] step_tts 단계에서 한자 감지 → 한글 전용 대본으로 보정 호출")
+        fix_user = (
+            "다음 오디오 대본에서 한자·기호를 모두 읽는 소리대로 한글로 바꿔 지정된 JSON 스키마로 "
+            "출력하십시오. 문장 내용은 바꾸지 마십시오.\n\n"
+            "[내레이션]\n" + narr_text + "\n\n[대담]\n" + json.dumps(dial, ensure_ascii=False))
+        rf = upstage_client.solar_json(
+            SCRIPTS_SYSTEM + " 추가 규칙: 입력에 한자가 있으면 모두 소리 나는 한글로만 바꿔 출력하십시오.",
+            fix_user, HANGUL_FIX_SCHEMA, "jkom_scripts_hangul_fix",
+            workdir / "solar_tts_hangul_fix_raw.json", max_tokens=8000, temperature=0.1,
+            timeout=ANALYZE_TIMEOUT_SEC)
+        scripts["narration_script"] = rf["parsed"]["narration_script"]
+        scripts["dialogue_script"] = rf["parsed"]["dialogue_script"]
+        scripts["tts_hangul_fix"] = rf["meta"]
+        save_json(workdir / "scripts.json", scripts)
+        append_api_log({"at": now_kst(), "article_dir": workdir.name, "step": "tts.hangul_fix",
+                        "model": "solar-pro4", "response_model": rf["meta"].get("response_model"),
+                        "elapsed_sec": rf["meta"].get("elapsed_sec"),
+                        "usage": rf["meta"].get("usage"),
+                        "finish_reason": rf["meta"].get("finish_reason")})
+        narr_text = scripts["narration_script"]
+        dial = scripts["dialogue_script"]
 
     narr_mp3 = workdir / "narration.mp3"
     narr_meta_path = workdir / "narration_meta.json"

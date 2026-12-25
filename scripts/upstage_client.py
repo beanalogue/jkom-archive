@@ -23,7 +23,7 @@ DOC_PARSE_URL = "https://api.upstage.ai/v1/document-digitization"
 CHAT_URL = "https://api.upstage.ai/v1/chat/completions"
 
 # --- 재시도 정책 ---------------------------------------------------------------
-SOLAR_MAX_RETRIES = 3          # 첫 호출 후 재시도 최대 3회 (총 최대 4회 시도)
+SOLAR_MAX_RETRIES = 4          # 첫 호출 후 재시도 최대 4회 (총 최대 5회 시도; SolarParseError 1회 보강)
 SOLAR_RETRY_BACKOFF_BASE = 5.0  # 지수 백오프: 5s → 15s → 45s
 DOC_PARSE_MAX_RETRIES = 2      # document-parse 재시도 최대 2회
 DOC_PARSE_RETRY_BACKOFF_BASE = 10.0  # 10s → 30s
@@ -56,11 +56,46 @@ def _backoff_sleep(attempt: int, base: float) -> None:
     time.sleep(base * (3 ** attempt))
 
 
+def _repair_truncated_json(c: str) -> str | None:
+    """미완성 JSON 문자열을 닫힌 형태로 복구 시도.
+
+    Unterminated string / 열린 괄호 등 절단 케이스 한정.
+    복구 불필요(이미 유효) 또는 복구 불가 시 None 반환.
+    """
+    stack: list[str] = []
+    in_string = False
+    escape = False
+    for ch in c:
+        if escape:
+            escape = False
+            continue
+        if ch == "\\" and in_string:
+            escape = True
+            continue
+        if ch == '"':
+            in_string = not in_string
+        elif not in_string:
+            if ch in "{[":
+                stack.append("}" if ch == "{" else "]")
+            elif ch in "}]":
+                if stack:
+                    stack.pop()
+    if not in_string and not stack:
+        return None  # 이미 구조적으로 완성됨
+    repaired = c
+    if in_string:
+        repaired += '"'
+    for closer in reversed(stack):
+        repaired += closer
+    return repaired
+
+
 def parse_json_content(content: str):
     """모델 응답 문자열 → JSON 객체.
 
     1) 그대로 json.loads → 2) 앞뒤 공백/BOM 제거 → 3) ```json 코드펜스 제거 →
-    4) 제어문자(리터럴 줄바꿈 등) 허용 파싱 → 5) 첫 '{' ~ 마지막 '}' 구간만 추출.
+    4) 제어문자(리터럴 줄바꿈 등) 허용 파싱 → 5) 첫 '{' ~ 마지막 '}' 구간만 추출 →
+    6) 절단된 JSON 복구(Unterminated string 대응).
     """
     if content is None or not str(content).strip():
         raise ValueError("empty content")
@@ -72,6 +107,10 @@ def parse_json_content(content: str):
     i, j = c.find("{"), c.rfind("}")
     if i != -1 and j > i:
         candidates.append(c[i:j + 1])
+    # 6) 절단 복구 후보 추가
+    repaired = _repair_truncated_json(c)
+    if repaired and repaired not in candidates:
+        candidates.append(repaired)
     last_exc: Exception | None = None
     for cand in candidates:
         for strict in (True, False):

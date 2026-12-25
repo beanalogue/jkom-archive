@@ -1,0 +1,4786 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-25T11:15:06+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1965_3_1_264",
+  "number": "264",
+  "year": 1965,
+  "volume": 3,
+  "issue": 1,
+  "issue_month": "Jan 1965",
+  "title": "통풍계통질환의 임상의고(상)",
+  "authors": "이주연",
+  "journal": "대한한의학회지",
+  "pdf_filename": "ba65003.pdf",
+  "pdf_url": "https://www.jkom.org/upload/ba65003.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=264",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/ba65003.pdf",
+  "bytes": 344642,
+  "sha256": "d0a00f7cc5cb221ae6c5d9ac03f0c4e0fab5cabddc72f8efadffef7078af3dc5",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 2,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.071,
+      "y1": 0.625,
+      "n_columns": 39
+     },
+     {
+      "band": 1,
+      "y0": 0.651,
+      "y1": 0.92,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 27.28,
+     "row_neighbors_avg": 16.15,
+     "element_tall_ratio": 0.97
+    }
+   },
+   "element_count": 67,
+   "word_count": 706
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.079,
+      "y1": 0.347,
+      "n_columns": 29
+     },
+     {
+      "band": 1,
+      "y0": 0.365,
+      "y1": 0.631,
+      "n_columns": 29
+     },
+     {
+      "band": 2,
+      "y0": 0.655,
+      "y1": 0.926,
+      "n_columns": 28
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 37.44,
+     "row_neighbors_avg": 21.89,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 88,
+   "word_count": 1138
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.073,
+      "y1": 0.346,
+      "n_columns": 4
+     },
+     {
+      "band": 1,
+      "y0": 0.362,
+      "y1": 0.632,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.656,
+      "y1": 0.924,
+      "n_columns": 0
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 28.58,
+     "row_neighbors_avg": 18.38,
+     "element_tall_ratio": 0.4
+    }
+   },
+   "element_count": 7,
+   "word_count": 896
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "vertical",
+    "reading_direction": "right-to-left",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.073,
+      "y1": 0.342,
+      "n_columns": 28
+     },
+     {
+      "band": 1,
+      "y0": 0.367,
+      "y1": 0.632,
+      "n_columns": 24
+     },
+     {
+      "band": 2,
+      "y0": 0.655,
+      "y1": 0.924,
+      "n_columns": 27
+     }
+    ],
+    "model_order_matches_coordinate_order": true,
+    "coordinate_reorder_applied": false,
+    "orientation_evidence": {
+     "col_neighbors_avg": 25.48,
+     "row_neighbors_avg": 18.26,
+     "element_tall_ratio": 1.0
+    }
+   },
+   "element_count": 81,
+   "word_count": 976
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.834,
+    0.109,
+    0.88,
+    0.497
+   ],
+   "word_count": 11,
+   "text": "痛風系統疾患의 臨床醫考 (上)"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.233,
+    0.784,
+    0.481
+   ],
+   "word_count": 9,
+   "text": "古方을 中心으로\n李 柱 璉"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.071,
+    0.65,
+    0.339
+   ],
+   "word_count": 37,
+   "text": "神經痛、關節炎、麻痺等に 대하여筆者의 治驗을土臺로 몇가지를重點的으로考察하여 보리고한다。以上疾患들은漢方治療面에 있"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.071,
+    0.562,
+    0.339
+   ],
+   "word_count": 12,
+   "text": "어서共通되는點이 많기 때문에一括하여痛"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.071,
+    0.531,
+    0.339
+   ],
+   "word_count": 13,
+   "text": "風系統疾患이라題하여論하려하니그點了解"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.474,
+    0.071,
+    0.501,
+    0.339
+   ],
+   "word_count": 10,
+   "text": "하기바란다。이系統疾患이우리臨床醫들이"
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.071,
+    0.474,
+    0.339
+   ],
+   "word_count": 13,
+   "text": "흔이取扱하는疾患이면서治療가 그리容易"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.071,
+    0.445,
+    0.339
+   ],
+   "word_count": 11,
+   "text": "하지않은것 같다。漢方治療로서는外傷의癥"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.393,
+    0.071,
+    0.418,
+    0.339
+   ],
+   "word_count": 14,
+   "text": "痕에依한末稍神経의壓迫에起因한것또는"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.366,
+    0.071,
+    0.391,
+    0.339
+   ],
+   "word_count": 15,
+   "text": "腫瘍으로因한神經痛은一時의으로輕快할수"
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.071,
+    0.36,
+    0.339
+   ],
+   "word_count": 6,
+   "text": "는있어도完治는바랄수없더라는것과關即"
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.071,
+    0.331,
+    0.339
+   ],
+   "word_count": 15,
+   "text": "炎에있어서도淋梅毒性、畸型性等은一時的"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.071,
+    0.302,
+    0.339
+   ],
+   "word_count": 12,
+   "text": "對症治療밖에 되지못하더라는點等を前提한"
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.248,
+    0.071,
+    0.274,
+    0.339
+   ],
+   "word_count": 11,
+   "text": "다。그러나麻痺에있어서는比較的治愈成績"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.219,
+    0.071,
+    0.244,
+    0.339
+   ],
+   "word_count": 16,
+   "text": "이良好한便이라生覺된다。漢方診療의基本"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.189,
+    0.071,
+    0.214,
+    0.339
+   ],
+   "word_count": 8,
+   "text": "原理가그러하듯이이系統疾患에있어서도寒"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.161,
+    0.071,
+    0.186,
+    0.339
+   ],
+   "word_count": 16,
+   "text": "熱虛實과氣血水を基本으로하여治療方針을"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.132,
+    0.071,
+    0.157,
+    0.339
+   ],
+   "word_count": 13,
+   "text": "考慮하지 않으면所期의目的을達成할수없"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.071,
+    0.129,
+    0.339
+   ],
+   "word_count": 6,
+   "text": "다。그러므로治驗例에서坐骨神經痛에八味"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.873,
+    0.677,
+    0.906,
+    0.859
+   ],
+   "word_count": 7,
+   "text": "八味地黃丸(湯)證"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.832,
+    0.679,
+    0.858,
+    0.797
+   ],
+   "word_count": 5,
+   "text": "※治驗例(1)"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.795,
+    0.769,
+    0.822,
+    0.873
+   ],
+   "word_count": 5,
+   "text": "坐骨神經痛"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.76,
+    0.662,
+    0.788,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "西紀一九六一年十一月五日 시발택시 玄闢"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.732,
+    0.651,
+    0.758,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "앞에 닿았다。壯年的神士가婦人승同伴하고"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.706,
+    0.651,
+    0.731,
+    0.92
+   ],
+   "word_count": 11,
+   "text": "택시에서 내리면서 한青年에 업혀筆者의診"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.651,
+    0.704,
+    0.919
+   ],
+   "word_count": 12,
+   "text": "療室에 들어왔다。仁川市에서 왔다는 四十一"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.651,
+    0.676,
+    0.92
+   ],
+   "word_count": 10,
+   "text": "歲의 이紳士는 흡다결서 따뜻한 溫突房에"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.651,
+    0.649,
+    0.92
+   ],
+   "word_count": 10,
+   "text": "게 하여달라는要求이다。따뜻한 溫突病室에"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.593,
+    0.651,
+    0.62,
+    0.92
+   ],
+   "word_count": 16,
+   "text": "案内하고暫時後에察證하였다。約四十五日前"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.567,
+    0.651,
+    0.592,
+    0.92
+   ],
+   "word_count": 12,
+   "text": "에發病하여 처음에는漢方醫를 찾아鍼治와"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.535,
+    0.651,
+    0.561,
+    0.92
+   ],
+   "word_count": 15,
+   "text": "服藥을併行하였으나漸漸惡化되여某綜合病"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.506,
+    0.651,
+    0.531,
+    0.92
+   ],
+   "word_count": 9,
+   "text": "院의診察을받고X「레이」를짐어診斷한結"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.651,
+    0.501,
+    0.92
+   ],
+   "word_count": 15,
+   "text": "果明가神経을壓迫하기때문에疼痛이發生한"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.651,
+    0.474,
+    0.92
+   ],
+   "word_count": 7,
+   "text": "것이라고하더라는것이다。筆者의生覺으로"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.651,
+    0.444,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "는후間板脫出症으로診断한 것으로思惟된"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.651,
+    0.416,
+    0.92
+   ],
+   "word_count": 14,
+   "text": "다。初期에는右側坐骨部位만疼痛을이르키"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.362,
+    0.651,
+    0.387,
+    0.92
+   ],
+   "word_count": 6,
+   "text": "더니次次右側다리로내려가면서발끝까지"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.334,
+    0.651,
+    0.36,
+    0.92
+   ],
+   "word_count": 8,
+   "text": "계리고아프다는것이다。察證結果를要約하"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.651,
+    0.331,
+    0.92
+   ],
+   "word_count": 16,
+   "text": "면①右側坐骨及脚痺痛(甚함)②口渴引飲(特"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.277,
+    0.651,
+    0.302,
+    0.92
+   ],
+   "word_count": 12,
+   "text": "히받이면더甚하다)小便頻數不利③少腹不"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.248,
+    0.651,
+    0.274,
+    0.92
+   ],
+   "word_count": 18,
+   "text": "仁(知覺鈍麻)陰囊濕 ④脉弦弱 ⑤右側脚部"
+  },
+  {
+   "id": 41,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.22,
+    0.651,
+    0.244,
+    0.92
+   ],
+   "word_count": 11,
+   "text": "寒冷感等이다。觸診에있어서少腹不仁(下腹"
+  },
+  {
+   "id": 42,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.192,
+    0.651,
+    0.217,
+    0.92
+   ],
+   "word_count": 15,
+   "text": "部の知覺麻痺)은患者의腹部를按壓한즉"
+  },
+  {
+   "id": 43,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.164,
+    0.651,
+    0.189,
+    0.92
+   ],
+   "word_count": 15,
+   "text": "上部와臍下部가緊張度に差異가있어臍"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.651,
+    0.161,
+    0.92
+   ],
+   "word_count": 9,
+   "text": "部는軟弱하여 솜(綿)을만지는듯하고 또臍"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.651,
+    0.133,
+    0.92
+   ],
+   "word_count": 10,
+   "text": "上部와臍下部를鉛筆끝같은것으로문질러보"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.471,
+    0.934,
+    0.555,
+    0.947
+   ],
+   "word_count": 3,
+   "text": "- 23 -"
+  },
+  {
+   "id": 224,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.5082,
+    0.712,
+    0.5277
+   ],
+   "word_count": 1,
+   "text": "璉"
+  },
+  {
+   "id": 225,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.462,
+    0.65,
+    0.625
+   ],
+   "word_count": 10,
+   "text": "한 式의 治療는 容納되지 않"
+  },
+  {
+   "id": 226,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.599,
+    0.4999,
+    0.62,
+    0.625
+   ],
+   "word_count": 10,
+   "text": "한다。 漢方診療의 基本原理"
+  },
+  {
+   "id": 227,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.572,
+    0.462,
+    0.592,
+    0.625
+   ],
+   "word_count": 7,
+   "text": "가? 實證인가? 寒證인가?"
+  },
+  {
+   "id": 228,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.462,
+    0.568,
+    0.625
+   ],
+   "word_count": 8,
+   "text": "血水는 어떠한 容態에 있는"
+  },
+  {
+   "id": 229,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.462,
+    0.535,
+    0.625
+   ],
+   "word_count": 6,
+   "text": "에야 처음으로 法과方이 나"
+  },
+  {
+   "id": 230,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.482,
+    0.462,
+    0.507,
+    0.625
+   ],
+   "word_count": 9,
+   "text": "이 相對되어야만 所期의 目的"
+  },
+  {
+   "id": 231,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.462,
+    0.478,
+    0.625
+   ],
+   "word_count": 8,
+   "text": "『나는 坐骨神経痛인데 무"
+  },
+  {
+   "id": 232,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.427,
+    0.462,
+    0.45,
+    0.625
+   ],
+   "word_count": 7,
+   "text": "없습니까? 『하는式의 問議를"
+  },
+  {
+   "id": 233,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.462,
+    0.421,
+    0.625
+   ],
+   "word_count": 4,
+   "text": "다。 매우 답답한 노릇이다。"
+  },
+  {
+   "id": 234,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.369,
+    0.462,
+    0.393,
+    0.625
+   ],
+   "word_count": 4,
+   "text": "『錠』「구레랑」『사리든』等等"
+  },
+  {
+   "id": 235,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.337,
+    0.462,
+    0.361,
+    0.625
+   ],
+   "word_count": 7,
+   "text": "與할수 있는 藥이 있으면 좋"
+  },
+  {
+   "id": 236,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.309,
+    0.462,
+    0.333,
+    0.625
+   ],
+   "word_count": 9,
+   "text": "기에는 漢方處方에는 遺憾스"
+  },
+  {
+   "id": 237,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.281,
+    0.462,
+    0.304,
+    0.625
+   ],
+   "word_count": 8,
+   "text": "의 處方은 別로 없는것 같다"
+  },
+  {
+   "id": 238,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.252,
+    0.462,
+    0.276,
+    0.625
+   ],
+   "word_count": 10,
+   "text": "에는 『對症治療』의 藥은 거의"
+  },
+  {
+   "id": 239,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.224,
+    0.462,
+    0.248,
+    0.625
+   ],
+   "word_count": 9,
+   "text": "對證治療』를 加하지 않으면 안"
+  },
+  {
+   "id": 240,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.195,
+    0.462,
+    0.218,
+    0.625
+   ],
+   "word_count": 9,
+   "text": "음 더 具體的으로 말하면 坐骨"
+  },
+  {
+   "id": 241,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.167,
+    0.462,
+    0.189,
+    0.625
+   ],
+   "word_count": 9,
+   "text": "보다 坐骨神經痛中에서 어"
+  },
+  {
+   "id": 242,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.135,
+    0.462,
+    0.158,
+    0.625
+   ],
+   "word_count": 9,
+   "text": "되는 容態)인가 가 問題의 焦"
+  },
+  {
+   "id": 243,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.462,
+    0.129,
+    0.4765
+   ],
+   "word_count": 1,
+   "text": "다。"
+  },
+  {
+   "id": 47,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.823,
+    0.052,
+    0.89,
+    0.07
+   ],
+   "word_count": 1,
+   "text": "1-520"
+  },
+  {
+   "id": 48,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.084,
+    0.896,
+    0.347
+   ],
+   "word_count": 5,
+   "text": "변 臍下部는 남의 날 만지는것같이 느껴진다"
+  },
+  {
+   "id": 49,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.845,
+    0.084,
+    0.87,
+    0.347
+   ],
+   "word_count": 9,
+   "text": "고 患者가 呼訴하는 知覺異常을 말하는 것이"
+  },
+  {
+   "id": 50,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.817,
+    0.083,
+    0.842,
+    0.347
+   ],
+   "word_count": 7,
+   "text": "다。筆者는 八味地黃丸證임을 確認하고 證에"
+  },
+  {
+   "id": 51,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.081,
+    0.814,
+    0.347
+   ],
+   "word_count": 15,
+   "text": "對한 若干의 談明을 患者에게 한然後에 貼藥"
+  },
+  {
+   "id": 52,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.082,
+    0.787,
+    0.347
+   ],
+   "word_count": 7,
+   "text": "으로 五日分(十貼)을 投與하였다。患者는 仁"
+  },
+  {
+   "id": 53,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.08,
+    0.758,
+    0.347
+   ],
+   "word_count": 10,
+   "text": "川으로 돌아가지않고 隣近의 親知집에서 留宿"
+  },
+  {
+   "id": 54,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.708,
+    0.08,
+    0.731,
+    0.346
+   ],
+   "word_count": 9,
+   "text": "하면서 五日分 服藥하고 그시 來院하였을 때"
+  },
+  {
+   "id": 55,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.681,
+    0.08,
+    0.704,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "는 滿面喜色이다。筆者는 證方이 相對의였음"
+  },
+  {
+   "id": 56,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.08,
+    0.675,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "을 알고 間한즉 疼痛은 勿論이고 口渴도 덜하"
+  },
+  {
+   "id": 57,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.08,
+    0.647,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "여지고 小便도 氣分종계 브이고 體면것도 대"
+  },
+  {
+   "id": 58,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.079,
+    0.619,
+    0.346
+   ],
+   "word_count": 8,
+   "text": "우便하여졌다 한다。이번에는十日分(二十"
+  },
+  {
+   "id": 59,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.079,
+    0.591,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "貼)을 가지고 仁川으로 돌아갔다。十日後 患"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.079,
+    0.563,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "者は べ스를 타고 自己 발로 절어서 다시 來院"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.079,
+    0.534,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "하였다。若干 不便한 氣色이 남아 있으니 五"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.483,
+    0.079,
+    0.506,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "日分만 더藥을 달라는 要求이다。約五箇月後"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.455,
+    0.079,
+    0.478,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "에 患者한분을 紹介하면서 德分에 完治되어"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.428,
+    0.079,
+    0.451,
+    0.346
+   ],
+   "word_count": 12,
+   "text": "健康한 몸으로 職場에 出勤하고 있다는 事緣"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.079,
+    0.421,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "의 便紙를 보내왔다。이 患者에게 八味地黃"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.079,
+    0.394,
+    0.346
+   ],
+   "word_count": 19,
+   "text": "丸을 投與한 根據は 金階要略에 「虛勞腰痛少"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.079,
+    0.365,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "腹拘急 小便不利者 八味地黃丸主之[] 指示也"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.079,
+    0.337,
+    0.346
+   ],
+   "word_count": 17,
+   "text": "「崔氏八味丸 治脚氣上人 少腹不仁」란 指示也"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.079,
+    0.311,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "依한 것이다。八味地黃丸은相當히廣廣國하"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.079,
+    0.282,
+    0.346
+   ],
+   "word_count": 13,
+   "text": "계 運用할수있는 處方인데 이 患者의 容態로서"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.079,
+    0.254,
+    0.346
+   ],
+   "word_count": 15,
+   "text": "는 上記한 두가지 容態이다。 少腹不仁 小便不"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.079,
+    0.227,
+    0.346
+   ],
+   "word_count": 14,
+   "text": "利、口渇等은 매우重要한 所見으로서 下虛에"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.079,
+    0.199,
+    0.346
+   ],
+   "word_count": 16,
+   "text": "依한 循環障害의 水分의 代爾障害로서자 나타"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.079,
+    0.173,
+    0.346
+   ],
+   "word_count": 11,
+   "text": "나는 所見인 것이다。下腹(胃虛)로도 할수있"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.079,
+    0.145,
+    0.346
+   ],
+   "word_count": 17,
+   "text": "승) 寸함은 腰仙碰斷區의 無力無識로서 下腹部"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.079,
+    0.117,
+    0.346
+   ],
+   "word_count": 18,
+   "text": "筋肉의緊張이나泌尿生殖器의緊張이弛緩되"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.365,
+    0.896,
+    0.631
+   ],
+   "word_count": 17,
+   "text": "여 下腹部 또는 下肢에 短覺麻痺 或은 運動麻"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.844,
+    0.365,
+    0.868,
+    0.631
+   ],
+   "word_count": 13,
+   "text": "痺를 이르커서 小便이 脫漏的으로 多尿로 될"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.816,
+    0.365,
+    0.84,
+    0.631
+   ],
+   "word_count": 15,
+   "text": "수도 있고 그과 反對로 假性緊張(實地는 無力"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.788,
+    0.365,
+    0.811,
+    0.631
+   ],
+   "word_count": 13,
+   "text": "性이면서 現象의 上 下腹部가 緊張한다)하기"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.759,
+    0.365,
+    0.782,
+    0.631
+   ],
+   "word_count": 11,
+   "text": "도하여 小便이 不利하고 腰痛을 이르기기도한"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.731,
+    0.365,
+    0.754,
+    0.631
+   ],
+   "word_count": 13,
+   "text": "다。이患者의 境遇에 있어서 口渴은 熱이나"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.702,
+    0.365,
+    0.725,
+    0.631
+   ],
+   "word_count": 14,
+   "text": "其他原因에 依한것이 아니라 下虛로 因한 水"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.674,
+    0.365,
+    0.697,
+    0.631
+   ],
+   "word_count": 10,
+   "text": "分代謝障害에起因한것임을 알수있다。우리들"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.646,
+    0.365,
+    0.669,
+    0.631
+   ],
+   "word_count": 11,
+   "text": "이 흔히 臨床에서 불수있듯이 五苓散證이나"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.62,
+    0.365,
+    0.644,
+    0.631
+   ],
+   "word_count": 14,
+   "text": "茯苓澤瀉湯證같은것도 水分代謝障害로"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.594,
+    0.365,
+    0.617,
+    0.631
+   ],
+   "word_count": 15,
+   "text": "因한 口渴이다。處方에 있어서 水分代謝障害"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.566,
+    0.365,
+    0.589,
+    0.631
+   ],
+   "word_count": 15,
+   "text": "를調節하고循環障害에對해서는熱地黃과"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.365,
+    0.561,
+    0.631
+   ],
+   "word_count": 14,
+   "text": "牧丹皮가作用하고山藥、山茱萸、附子下"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.509,
+    0.365,
+    0.532,
+    0.631
+   ],
+   "word_count": 15,
+   "text": "虚量 湿補하고桂枝는 茯苓과 더불어 氣動을"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.481,
+    0.365,
+    0.504,
+    0.631
+   ],
+   "word_count": 12,
+   "text": "調節한다고 불수있음으로 八味地黃丸은 下虛"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.452,
+    0.365,
+    0.475,
+    0.631
+   ],
+   "word_count": 15,
+   "text": "(腎虛者三三 할수있음)에 依한 循環障害와 水"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.423,
+    0.365,
+    0.446,
+    0.631
+   ],
+   "word_count": 14,
+   "text": "分代謝障害를 湿補調節하드트지 이러한 容態"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.399,
+    0.365,
+    0.422,
+    0.631
+   ],
+   "word_count": 13,
+   "text": "로起因한 여러가지疾患에 病리 投與할수있"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.371,
+    0.365,
+    0.394,
+    0.631
+   ],
+   "word_count": 13,
+   "text": "는處方임을 알수있다。金階要略의 指示에"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.342,
+    0.365,
+    0.365,
+    0.631
+   ],
+   "word_count": 19,
+   "text": "「虛勞腰痛 少腹拘急 小便不利者 八味丸主之」"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.314,
+    0.365,
+    0.337,
+    0.631
+   ],
+   "word_count": 18,
+   "text": "도「男子浴湯 小便反多以飲一斗 小便一斗八"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.288,
+    0.365,
+    0.311,
+    0.631
+   ],
+   "word_count": 14,
+   "text": "味丸主之이라 하였으니 한指示는 小便不利"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.259,
+    0.365,
+    0.282,
+    0.631
+   ],
+   "word_count": 16,
+   "text": "(尿量減少)인데 反하여 다룬 指示는 小便反多"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.231,
+    0.365,
+    0.254,
+    0.631
+   ],
+   "word_count": 11,
+   "text": "(多尿)라 하였습으로 一見矛盾된것같이 生覺"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.204,
+    0.365,
+    0.227,
+    0.631
+   ],
+   "word_count": 11,
+   "text": "할수 있으나 無力性이기 때문에 脫漏되어 多"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.176,
+    0.365,
+    0.199,
+    0.631
+   ],
+   "word_count": 12,
+   "text": "尿도 들수있고 無力性이기때문에 排尿力이 弱"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.365,
+    0.173,
+    0.631
+   ],
+   "word_count": 7,
+   "text": "化의역 不利된다고도 불수있다。그러기 때문에"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.365,
+    0.145,
+    0.631
+   ],
+   "word_count": 17,
+   "text": "에漢方處方은 工作用을 一方的으로만 生覺할"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.365,
+    0.117,
+    0.631
+   ],
+   "word_count": 11,
+   "text": "것이 아니라 調節的 可逆의이라고 生覺하는"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.871,
+    0.659,
+    0.896,
+    0.926
+   ],
+   "word_count": 14,
+   "text": "것이 安當할것이다。小柴胡湯이 濕性(滲出性)"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.841,
+    0.659,
+    0.865,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "助膜炎에도 乾性助膜炎에도 證에 따라 運用할"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.812,
+    0.659,
+    0.836,
+    0.926
+   ],
+   "word_count": 4,
+   "text": "수있는것 같은것은 그중은例라 하겠다。이렇"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.783,
+    0.659,
+    0.806,
+    0.926
+   ],
+   "word_count": 17,
+   "text": "제 論하고 보면 이患者의 證(症候群)과 方(處"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.755,
+    0.659,
+    0.778,
+    0.926
+   ],
+   "word_count": 11,
+   "text": "方)의 舉能이 相對되었음을 確認할수가있다。"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.726,
+    0.659,
+    0.749,
+    0.926
+   ],
+   "word_count": 17,
+   "text": "八味地黃丸은 運用範圍가 매우 넓은處方의 하"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.699,
+    0.659,
+    0.722,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "나로서 指示證반 發見되면 各種 新陳代謝病을"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.671,
+    0.659,
+    0.694,
+    0.926
+   ],
+   "word_count": 16,
+   "text": "비롯하여 肪胱炎 高血壓 生殖器疾患等等에 投"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.642,
+    0.659,
+    0.665,
+    0.926
+   ],
+   "word_count": 13,
+   "text": "與할수있다。再三言及하거나와 指示證이 發現"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.614,
+    0.659,
+    0.637,
+    0.926
+   ],
+   "word_count": 12,
+   "text": "되여야만 所則의 目的을 達成할수 있다는 것"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.587,
+    0.659,
+    0.61,
+    0.926
+   ],
+   "word_count": 4,
+   "text": "을 잊지 말어야 할것이다。"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.56,
+    0.681,
+    0.582,
+    0.811
+   ],
+   "word_count": 9,
+   "text": "◇金隅要略의 指示를보면"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.532,
+    0.659,
+    0.556,
+    0.867
+   ],
+   "word_count": 16,
+   "text": "①崔氏八味丸 治脚氣上入 少腹不仁。"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.504,
+    0.659,
+    0.527,
+    0.926
+   ],
+   "word_count": 19,
+   "text": "②虛勞腰痛 少腹拘急 小便不利者 八味丸主之"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.476,
+    0.659,
+    0.5,
+    0.926
+   ],
+   "word_count": 19,
+   "text": "③夫短氣有微飲 當從便去之 苓桂朮甘湯主之"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.449,
+    0.669,
+    0.471,
+    0.735
+   ],
+   "word_count": 5,
+   "text": "腎氣丸主之"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.419,
+    0.659,
+    0.442,
+    0.926
+   ],
+   "word_count": 19,
+   "text": "④男子消渴 小便反多 以飲一斗 小便亦一斗八"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.391,
+    0.669,
+    0.414,
+    0.721
+   ],
+   "word_count": 4,
+   "text": "味丸主之"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.364,
+    0.659,
+    0.387,
+    0.926
+   ],
+   "word_count": 19,
+   "text": "⑤問曰婦人病飲食如故煩熱不得臥而反倚息"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.338,
+    0.669,
+    0.361,
+    0.926
+   ],
+   "word_count": 17,
+   "text": "者何也師曰此名轉胞不得溺也以胞系了"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.311,
+    0.669,
+    0.334,
+    0.884
+   ],
+   "word_count": 16,
+   "text": "戻故致此病 但利小便則愈宜腎氣丸。"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.283,
+    0.669,
+    0.306,
+    0.926
+   ],
+   "word_count": 21,
+   "text": "◇處方◇熱地黃一五G山藥 山茱萸各八G收丹皮"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.255,
+    0.678,
+    0.278,
+    0.868
+   ],
+   "word_count": 16,
+   "text": "澤瀉茯苓各六G桂枝付子各三·五G"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.216,
+    0.684,
+    0.24,
+    0.796
+   ],
+   "word_count": 5,
+   "text": "※治驗例(2)"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.178,
+    0.772,
+    0.204,
+    0.876
+   ],
+   "word_count": 5,
+   "text": "坐骨神經痛"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.669,
+    0.17,
+    0.921
+   ],
+   "word_count": 19,
+   "text": "四六歲위男子一九六二年五月十日初診二箇"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.116,
+    0.655,
+    0.14,
+    0.921
+   ],
+   "word_count": 11,
+   "text": "月前부터腰痛(所謂 잔허리라고 불리우는 部"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.655,
+    0.111,
+    0.921
+   ],
+   "word_count": 16,
+   "text": "位)이始作하여職場의醫務室에서注射와服"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "footer",
+   "bbox": [
+    0.445,
+    0.937,
+    0.528,
+    0.951
+   ],
+   "word_count": 3,
+   "text": "— 24 —"
+  },
+  {
+   "id": 135,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.145,
+    0.046,
+    0.209,
+    0.062
+   ],
+   "word_count": 1,
+   "text": "1-521"
+  },
+  {
+   "id": 136,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.134,
+    0.072,
+    0.945,
+    0.347
+   ],
+   "word_count": 164,
+   "text": "藥으로治療を繼續하였으나寸無効이므로治療를求하여鍼이나 놓아달라는要求이다。察證한즉腰痛以外에①脈은弦弱하였고③口渴引飲③小便頻數(少量式 자주마렵다)及疲労等이고食慾도如常하고消化에도別異常없고大便도毎日通利한다는것이다。少腹不仁이나少腹拘急는認定하지못하였으나亦是八味地黃丸證으로斷定하고貼藥으로二日分을投與하였으니小便이若干氣分중게通利하고口渴도若干달할문腰痛은如前하다는것이다。그러나八味丸을貼藥으로再投與하여繼續十五日間服用시킨結果完全히腰痛을모르게됨과同時에口渴小便頻數도消散되고말있다。少腹不仁이나少腹拘急는없었다할지라도亦是八味地黃丸證이었다。이患者는附子一·七g式하여調製하였음"
+  },
+  {
+   "id": 137,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.438,
+    0.099,
+    0.471,
+    0.264
+   ],
+   "word_count": 7,
+   "text": "桂枝加朮附湯證"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.361,
+    0.184,
+    0.385,
+    0.298
+   ],
+   "word_count": 7,
+   "text": "四肢의運動麻痺"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.072,
+    0.941,
+    0.632
+   ],
+   "word_count": 215,
+   "text": "一九六一年 七月十八日初診 二六歳の男子患者 約十日前に 青年 数名으로부터 集団暴行을 當하여 頭部에 破裂傷을 입어 某醫院에 途中 路上에서 卒倒하여 周圍사람들이 運搬 歸家하여 意識은 回復되었으나 右手足의 運動 麻痺과 더불어 知覺障害까지 併發되었다는 것 이다。 당황한 患者에서는 數個處의 醫院의 門 을 두드렸고 筆者를 十八日도 其官立綜合病院에서 診察을 받은즉 輕微한 腦震蕩이라 診斷이 내려져 入院하라는 指示였다 한다。 筆者 察證한즉 體格은 筋骨質로서 健壯한 便이 고 ①右手足이 完全運動麻痺되었고 知覺도 障 害되어있었으며 ②脈象은 浮弱數(九〇至) ③頭痛 ④小便은 排尿力이 弱化되어 보기애 若 干힘들다 ⑤血壓은 左右共히 一二〇一六〇 腹 診에서는 別異常을 發見할수 없었고 大便도 每日 通利되고 食慾은 若干減退되었으나 消化 는 如常하다는 것이다。 麻痺된 手足은 甚한 痛症도 없다。"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.131,
+    0.362,
+    0.941,
+    0.924
+   ],
+   "word_count": 499,
+   "text": "桂枝加朮附湯證으로 斷定하고 為先 一週日 分을 投與하였다。 一週日後 往診하였을때는 上肢는 若干 運動이 可能할 程度로 好轉되어 있었음으로 桂枝加朮附湯證으로 確定하고 繼 續服用토록 指示하여 其後三週間 服藥하였을 때는 手指가 若干式움직일 程度에 이르렀다。 그제서야 患者에서는 漢方治療를 完全信頼하 고 매우 感謝하고 있었다。 그後約二個月 都合 三個月間 服藥을 꾸준히 繼續하여 諸症이 快 度가퇴어 一但 發療하였는 데 別異常없이 職場 에 出勤하게되어 今日에 이르기까지 健在하고 있다。 治療途中 上肢의 麻痺는 比較的 短時日 에 治愈되었는 데 下肢의 麻痺가 長時日의 服 藥을 要하였다。 本方을 投與함 根據로서는 傷 寒論에 『太陽病 發汗 滲漏不止 其人 惡風 小便 難 四肢 微急 難以屈伸者 桂枝加附子湯主之』란 指示에 依한것이다。 本患者의 경우에 있어서 發汗過多나 惡風症은 없었으나 小便難과 四肢 微急 難以屈伸이란 指示目標는 나타나있는 것 이다。 여기에서 浮弱數이란 脈象이 問題되는 데 浮弱은 表虛證으로서 發汗過多나 惡風을 이르킬수 있는 狀態를 表示하는 것으로서 臨 床의 으로 患者自身이 惡風을 自覺하지않는다 하더라도 表虛하여 있음을 暗示하고 있다。 證 의 轉用法으로 考察하면 運動神經의 麻痺 乃 至는 知覺障害에 運用할수 있음을 表現하고 있 다。 體溫을 測定한 바에는 水銀柱의 上昇은 없 있고 容態로 보아서도 熱證은 아니므로 脈象 의 數는 하나의 虛證으로서의 數脈인것이다。 그러므로 이患者의 脈浮弱數는 『太陽病 發汗 滲漏不止 其人 惡風』이란 指示를 暗示하는 指 標가 될것이 고 이러한 容態에 있기 때문에 『四 肢微急 難以屈伸』이란 結果를 招來할 수 있다 는 結論이 나오게 되는것이다。 이患者가 集団 暴行을 當하였다든가 卒倒한 原因으로해서 輕 微한 腦震蕩을 이르커 麻痺되었는지 與否는 筆者로서는 아직 모르고 있다。 本方은 桂枝加 附子湯에 蒼朮을 加味한 것으로서 傷寒論指示 와 같이 表虛한데다가 發汗過多하여 表의 水 가 欠乏되어 因하여 排尿에 힘이 들고 四肢의 屈伸이 不自由스러운데 運用할수있는 處方인 것이다。 上記한 容態에 있으면서 運動麻痺되었든가 또는 疼痛을 主訴로 神經痛을 發生 하였을때도 四肢微急 難以屈伸을 轉用해서 投"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "footer",
+   "bbox": [
+    0.492,
+    0.941,
+    0.575,
+    0.954
+   ],
+   "word_count": 3,
+   "text": "- 25 -"
+  },
+  {
+   "id": 142,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.796,
+    0.046,
+    0.862,
+    0.062
+   ],
+   "word_count": 1,
+   "text": "1-522"
+  },
+  {
+   "id": 143,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.848,
+    0.074,
+    0.87,
+    0.341
+   ],
+   "word_count": 11,
+   "text": "與할수있음은勿論이다。運動麻痺の運用에"
+  },
+  {
+   "id": 144,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.819,
+    0.075,
+    0.842,
+    0.342
+   ],
+   "word_count": 13,
+   "text": "있어서 瘻性癰痺나弛緩性癰痺에 다같이使用"
+  },
+  {
+   "id": 145,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.791,
+    0.077,
+    0.813,
+    0.342
+   ],
+   "word_count": 12,
+   "text": "할수 있겠으나 弛緩性癰痺에 運用할 境遇가"
+  },
+  {
+   "id": 146,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.764,
+    0.077,
+    0.787,
+    0.342
+   ],
+   "word_count": 11,
+   "text": "더 많으리라 思料된다。 또 그癰痺의 原因이"
+  },
+  {
+   "id": 147,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.735,
+    0.077,
+    0.758,
+    0.342
+   ],
+   "word_count": 14,
+   "text": "中樞神經性이건 末稍神經性이진 間에 共히 使"
+  },
+  {
+   "id": 148,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.708,
+    0.077,
+    0.731,
+    0.342
+   ],
+   "word_count": 14,
+   "text": "用할수있다。本方의 脉象은浮弱數、浮細、沈"
+  },
+  {
+   "id": 149,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.679,
+    0.077,
+    0.701,
+    0.342
+   ],
+   "word_count": 11,
+   "text": "弱、弦細、沈遲等으로서要컨내虛狀의脈이"
+  },
+  {
+   "id": 150,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.652,
+    0.077,
+    0.675,
+    0.342
+   ],
+   "word_count": 12,
+   "text": "다。證의轉用 또는擴大를妙하게運用하므"
+  },
+  {
+   "id": 151,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.624,
+    0.077,
+    0.647,
+    0.342
+   ],
+   "word_count": 15,
+   "text": "로직 運動癰痺는勿論知覺障害其他疼痛을"
+  },
+  {
+   "id": 152,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.596,
+    0.077,
+    0.62,
+    0.342
+   ],
+   "word_count": 9,
+   "text": "主訴로하는 神經痛 各種關節炎「류마지스」等"
+  },
+  {
+   "id": 153,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.077,
+    0.592,
+    0.342
+   ],
+   "word_count": 11,
+   "text": "等に 投與할수있는 處方이다。但 表虛證으로"
+  },
+  {
+   "id": 154,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.077,
+    0.565,
+    0.342
+   ],
+   "word_count": 9,
+   "text": "서 裡에는 아무런 病變이 없어야 한다는前提"
+  },
+  {
+   "id": 155,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.075,
+    0.537,
+    0.221
+   ],
+   "word_count": 4,
+   "text": "밑에서이다。(隨證治之)"
+  },
+  {
+   "id": 156,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.484,
+    0.088,
+    0.507,
+    0.342
+   ],
+   "word_count": 17,
+   "text": "◆處方◆桂枝芍藥生姜大棗各八g甘草"
+  },
+  {
+   "id": 157,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.458,
+    0.075,
+    0.48,
+    0.223
+   ],
+   "word_count": 9,
+   "text": "蒼朮各六g附子一·七g"
+  },
+  {
+   "id": 158,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.419,
+    0.104,
+    0.444,
+    0.221
+   ],
+   "word_count": 5,
+   "text": "※治驗例(2)"
+  },
+  {
+   "id": 159,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.381,
+    0.191,
+    0.405,
+    0.274
+   ],
+   "word_count": 4,
+   "text": "膝關節炎"
+  },
+  {
+   "id": 160,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.091,
+    0.371,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "一九六一年五月二日初診六四歳の婦人起"
+  },
+  {
+   "id": 161,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.321,
+    0.074,
+    0.344,
+    0.34
+   ],
+   "word_count": 14,
+   "text": "動不能으로往診을謂하므로往診하여察證한"
+  },
+  {
+   "id": 162,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.075,
+    0.317,
+    0.34
+   ],
+   "word_count": 13,
+   "text": "즉 左側膝關節이相當히 부은계다가輕한痛"
+  },
+  {
+   "id": 163,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.266,
+    0.075,
+    0.29,
+    0.34
+   ],
+   "word_count": 12,
+   "text": "症이 있고患側下肢가無力하여歩行을못하"
+  },
+  {
+   "id": 164,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.074,
+    0.26,
+    0.34
+   ],
+   "word_count": 14,
+   "text": "며脈象은沈弱惡風을自覚할뿐其外는이"
+  },
+  {
+   "id": 165,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.208,
+    0.074,
+    0.23,
+    0.339
+   ],
+   "word_count": 11,
+   "text": "렇다할症狀이 없다。桂枝加朮附湯을一週日"
+  },
+  {
+   "id": 166,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.179,
+    0.074,
+    0.201,
+    0.339
+   ],
+   "word_count": 10,
+   "text": "分投與하였드니 매우好轉되는 경향이므로繼"
+  },
+  {
+   "id": 167,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.073,
+    0.174,
+    0.339
+   ],
+   "word_count": 13,
+   "text": "續四週間服藥으로惡風氣도없어지고膝關節"
+  },
+  {
+   "id": 168,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.125,
+    0.073,
+    0.147,
+    0.339
+   ],
+   "word_count": 11,
+   "text": "의浮氣도 빠지면서下肢에힘이붙어歩行할"
+  },
+  {
+   "id": 169,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.094,
+    0.073,
+    0.116,
+    0.339
+   ],
+   "word_count": 10,
+   "text": "수있게되어 廃療하였다。이附子의量은四"
+  },
+  {
+   "id": 170,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.066,
+    0.074,
+    0.09,
+    0.163
+   ],
+   "word_count": 2,
+   "text": "g式 加하였다。"
+  },
+  {
+   "id": 171,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.825,
+    0.392,
+    0.858,
+    0.554
+   ],
+   "word_count": 8,
+   "text": "桂枝加苓朮附湯證"
+  },
+  {
+   "id": 172,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.783,
+    0.395,
+    0.808,
+    0.479
+   ],
+   "word_count": 2,
+   "text": "※治驗例"
+  },
+  {
+   "id": 173,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.746,
+    0.484,
+    0.77,
+    0.573
+   ],
+   "word_count": 6,
+   "text": "四肢運動麻痺"
+  },
+  {
+   "id": 174,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.719,
+    0.383,
+    0.741,
+    0.632
+   ],
+   "word_count": 17,
+   "text": "一九六三年 一月二九日初診 五五歳の男子"
+  },
+  {
+   "id": 175,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.691,
+    0.367,
+    0.713,
+    0.632
+   ],
+   "word_count": 17,
+   "text": "이患者는 本来愛酒家로서 約二個月前부터 禁"
+  },
+  {
+   "id": 176,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.663,
+    0.367,
+    0.685,
+    0.632
+   ],
+   "word_count": 15,
+   "text": "酒하고 있는中인데 數日前부터 左手足의 運動"
+  },
+  {
+   "id": 177,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.635,
+    0.367,
+    0.657,
+    0.632
+   ],
+   "word_count": 11,
+   "text": "이 不自由스럽게 되어 起動하지 못하니 難을"
+  },
+  {
+   "id": 178,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.607,
+    0.367,
+    0.629,
+    0.632
+   ],
+   "word_count": 9,
+   "text": "지어보내달라는要求이다。患者は 잘아는 處"
+  },
+  {
+   "id": 179,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.579,
+    0.367,
+    0.601,
+    0.632
+   ],
+   "word_count": 12,
+   "text": "地이나 察證도 하지않고 處方하기가困難하여"
+  },
+  {
+   "id": 180,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.551,
+    0.367,
+    0.573,
+    0.632
+   ],
+   "word_count": 14,
+   "text": "使者에게諸般症狀を問한즉左手足이힘이"
+  },
+  {
+   "id": 181,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.523,
+    0.367,
+    0.545,
+    0.632
+   ],
+   "word_count": 12,
+   "text": "없어 起動을 못한다는 것뿐 其以外는 잘 모르"
+  },
+  {
+   "id": 182,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.495,
+    0.367,
+    0.517,
+    0.632
+   ],
+   "word_count": 10,
+   "text": "짓다는 것이다。할수없이 補巾益氣湯을 加味"
+  },
+  {
+   "id": 183,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.467,
+    0.367,
+    0.488,
+    0.632
+   ],
+   "word_count": 12,
+   "text": "하여爲先五日分投與할수밖에 없었다。五日"
+  },
+  {
+   "id": 184,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.439,
+    0.367,
+    0.461,
+    0.632
+   ],
+   "word_count": 11,
+   "text": "後其藥을服用하여도아무効驗이없으니往"
+  },
+  {
+   "id": 185,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.409,
+    0.367,
+    0.431,
+    0.632
+   ],
+   "word_count": 11,
+   "text": "診하여달라고要請이기에往診하여察證한즉"
+  },
+  {
+   "id": 186,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.381,
+    0.367,
+    0.403,
+    0.632
+   ],
+   "word_count": 15,
+   "text": "①左手足이運動癱瘓되었고②惡風③頭眩"
+  },
+  {
+   "id": 187,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.352,
+    0.367,
+    0.374,
+    0.632
+   ],
+   "word_count": 15,
+   "text": "小便難⑤脈沉弱⑥食慾如常⑦複診에서는"
+  },
+  {
+   "id": 188,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.325,
+    0.367,
+    0.347,
+    0.632
+   ],
+   "word_count": 16,
+   "text": "別異常을發見할수없다。桂枝加苓朮附湯을投"
+  },
+  {
+   "id": 189,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.295,
+    0.367,
+    0.317,
+    0.632
+   ],
+   "word_count": 17,
+   "text": "與三週間服藥으로完快되어職場인美軍部隊"
+  },
+  {
+   "id": 190,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.267,
+    0.367,
+    0.29,
+    0.632
+   ],
+   "word_count": 15,
+   "text": "에 出動하여 現今까지 處在이다。桂枝加苓朮"
+  },
+  {
+   "id": 191,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.238,
+    0.367,
+    0.26,
+    0.632
+   ],
+   "word_count": 17,
+   "text": "附湯은 桂枝加朮附湯에 赤茯苓六 g을 加한 處"
+  },
+  {
+   "id": 192,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.164,
+    0.391,
+    0.194,
+    0.551
+   ],
+   "word_count": 7,
+   "text": "桂枝加附子湯證"
+  },
+  {
+   "id": 193,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.084,
+    0.479,
+    0.11,
+    0.585
+   ],
+   "word_count": 5,
+   "text": "肩胛神經痛"
+  },
+  {
+   "id": 194,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.058,
+    0.381,
+    0.081,
+    0.631
+   ],
+   "word_count": 19,
+   "text": "一九六一年十月二十五日初診 四九歳の婦人"
+  },
+  {
+   "id": 195,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.841,
+    0.658,
+    0.865,
+    0.919
+   ],
+   "word_count": 16,
+   "text": "右肩胛部의甚한疼痛을主訴로來院하였다。"
+  },
+  {
+   "id": 196,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.814,
+    0.657,
+    0.837,
+    0.924
+   ],
+   "word_count": 14,
+   "text": "其外 自覺症狀으로서는甚한 惡風症이 있을뿐"
+  },
+  {
+   "id": 197,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.786,
+    0.657,
+    0.809,
+    0.924
+   ],
+   "word_count": 16,
+   "text": "이다。脈象은 沈細 其他腹診에도 別無異常 桂"
+  },
+  {
+   "id": 198,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.758,
+    0.657,
+    0.781,
+    0.924
+   ],
+   "word_count": 15,
+   "text": "枝加附子湯一週日分服藥하고完快되었다。"
+  },
+  {
+   "id": 199,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.729,
+    0.657,
+    0.752,
+    0.924
+   ],
+   "word_count": 19,
+   "text": "婦人是一九六二年冬節에도 桂枝加附子湯證을"
+  },
+  {
+   "id": 200,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.701,
+    0.657,
+    0.724,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "發現하여 服藥하였다。(附子量二・〇g式 加하"
+  },
+  {
+   "id": 201,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.673,
+    0.657,
+    0.696,
+    0.695
+   ],
+   "word_count": 1,
+   "text": "였다。"
+  },
+  {
+   "id": 202,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.645,
+    0.68,
+    0.667,
+    0.862
+   ],
+   "word_count": 12,
+   "text": "桂枝加附子湯證 兩手的轉筋"
+  },
+  {
+   "id": 203,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.616,
+    0.671,
+    0.638,
+    0.923
+   ],
+   "word_count": 18,
+   "text": "一九六一年四月十二日初診 四四歳の婦人"
+  },
+  {
+   "id": 204,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.586,
+    0.655,
+    0.608,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "甚한 嘔吐와 泄瀉를 併發하여 苦生하였는데"
+  },
+  {
+   "id": 205,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.558,
+    0.655,
+    0.58,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "吐瀉は 治愈되었으나 手足이 제리고 兩手が"
+  },
+  {
+   "id": 206,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.655,
+    0.551,
+    0.923
+   ],
+   "word_count": 10,
+   "text": "轉筋되어 오므라늘어 手指를 되지못하고來院"
+  },
+  {
+   "id": 207,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.499,
+    0.655,
+    0.522,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "하였다。察證한즉上記한症狀外에手足이厥"
+  },
+  {
+   "id": 208,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.472,
+    0.655,
+    0.494,
+    0.923
+   ],
+   "word_count": 17,
+   "text": "冷하고脈象은 沈細遲하고腹證은 腸部全體가"
+  },
+  {
+   "id": 209,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.444,
+    0.655,
+    0.466,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "軟弱無力하다。桂枝加附子湯(附子二、Og)五"
+  },
+  {
+   "id": 210,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.417,
+    0.655,
+    0.439,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "日分服用으로完快되어 廢療하였다。 이患者"
+  },
+  {
+   "id": 211,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.388,
+    0.655,
+    0.41,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "의境遇에 있어서는 傷寒論指示에는 吐瀉 轉"
+  },
+  {
+   "id": 212,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.361,
+    0.655,
+    0.383,
+    0.923
+   ],
+   "word_count": 14,
+   "text": "筋手足厥冷等이 없으나 하나의 轉用法인 것"
+  },
+  {
+   "id": 213,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.333,
+    0.655,
+    0.355,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "이다。指示의「發汗遂漏不止는吐瀉」惡風은"
+  },
+  {
+   "id": 214,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.305,
+    0.655,
+    0.327,
+    0.923
+   ],
+   "word_count": 18,
+   "text": "手足厥冷「四肢微急難以屈伸은轉筋」에各各"
+  },
+  {
+   "id": 215,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.278,
+    0.655,
+    0.3,
+    0.923
+   ],
+   "word_count": 11,
+   "text": "轉用한 것이다。이러한轉用法을活用하려면"
+  },
+  {
+   "id": 216,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.25,
+    0.655,
+    0.272,
+    0.923
+   ],
+   "word_count": 15,
+   "text": "傷寒論指示가內包하고있는真理를檢討하고"
+  },
+  {
+   "id": 217,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.222,
+    0.655,
+    0.244,
+    0.923
+   ],
+   "word_count": 12,
+   "text": "吟味하고包括된容態를잘把握하여야할것"
+  },
+  {
+   "id": 218,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.194,
+    0.655,
+    0.216,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "이다。病因을考察할때發汗過多나甚한吐瀉"
+  },
+  {
+   "id": 219,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.165,
+    0.655,
+    0.187,
+    0.923
+   ],
+   "word_count": 16,
+   "text": "는結果的으로 四肢微急이나 轉筋을 招來할"
+  },
+  {
+   "id": 220,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.136,
+    0.655,
+    0.158,
+    0.77
+   ],
+   "word_count": 4,
+   "text": "수있다그考察된다。"
+  },
+  {
+   "id": 221,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.68,
+    0.13,
+    0.909
+   ],
+   "word_count": 15,
+   "text": "八筆者|서울永登浦區·甲子漢醫院長V"
+  },
+  {
+   "id": 222,
+   "page": 4,
+   "category": "footer",
+   "bbox": [
+    0.418,
+    0.936,
+    0.503,
+    0.949
+   ],
+   "word_count": 3,
+   "text": "- 26 -"
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "# 痛風系統疾患의 臨床醫考 (上)\n\n**古方을 中心으로**\n**李 柱 璉**\n\n神經痛、關節炎、麻痺等に 대하여筆者의 治驗을土臺로 몇가지를重點的으로考察하여 보리고한다。以上疾患들은漢方治療面에 있\n\n어서共通되는點이 많기 때문에一括하여痛\n\n風系統疾患이라題하여論하려하니그點了解\n\n하기바란다。이系統疾患이우리臨床醫들이\n\n흔이取扱하는疾患이면서治療가 그리容易\n\n하지않은것 같다。漢方治療로서는外傷의癥\n\n痕에依한末稍神経의壓迫에起因한것또는\n\n腫瘍으로因한神經痛은一時의으로輕快할수\n\n는있어도完治는바랄수없더라는것과關即\n\n炎에있어서도淋梅毒性、畸型性等은一時的\n\n對症治療밖에 되지못하더라는點等を前提한\n\n다。그러나麻痺에있어서는比較的治愈成績\n\n이良好한便이라生覺된다。漢方診療의基本\n\n原理가그러하듯이이系統疾患에있어서도寒\n\n熱虛實과氣血水を基本으로하여治療方針을\n\n考慮하지 않으면所期의目的을達成할수없\n\n다。그러므로治驗例에서坐骨神經痛에八味\n\n## 八味地黃丸(湯)證\n\n※治驗例(1)\n\n坐骨神經痛\n\n西紀一九六一年十一月五日 시발택시 玄闢\n\n앞에 닿았다。壯年的神士가婦人승同伴하고\n\n택시에서 내리면서 한青年에 업혀筆者의診\n\n療室에 들어왔다。仁川市에서 왔다는 四十一\n\n歲의 이紳士는 흡다결서 따뜻한 溫突房에\n\n게 하여달라는要求이다。따뜻한 溫突病室에\n\n案内하고暫時後에察證하였다。約四十五日前\n\n에發病하여 처음에는漢方醫를 찾아鍼治와\n\n服藥을併行하였으나漸漸惡化되여某綜合病\n\n院의診察을받고X「레이」를짐어診斷한結\n\n果明가神経을壓迫하기때문에疼痛이發生한\n\n것이라고하더라는것이다。筆者의生覺으로\n\n는후間板脫出症으로診断한 것으로思惟된\n\n다。初期에는右側坐骨部位만疼痛을이르키\n\n더니次次右側다리로내려가면서발끝까지\n\n계리고아프다는것이다。察證結果를要約하\n\n면①右側坐骨及脚痺痛(甚함)②口渴引飲(特\n\n히받이면더甚하다)小便頻數不利③少腹不\n\n仁(知覺鈍麻)陰囊濕 ④脉弦弱 ⑤右側脚部\n\n寒冷感等이다。觸診에있어서少腹不仁(下腹\n\n部の知覺麻痺)은患者의腹部를按壓한즉\n\n上部와臍下部가緊張度に差異가있어臍\n\n部는軟弱하여 솜(綿)을만지는듯하고 또臍\n\n上部와臍下部를鉛筆끝같은것으로문질러보\n\n- 23 -\n\n**1-520**\n\n변 臍下部는 남의 날 만지는것같이 느껴진다\n\n고 患者가 呼訴하는 知覺異常을 말하는 것이\n\n다。筆者는 八味地黃丸證임을 確認하고 證에\n\n對한 若干의 談明을 患者에게 한然後에 貼藥\n\n으로 五日分(十貼)을 投與하였다。患者는 仁\n\n川으로 돌아가지않고 隣近의 親知집에서 留宿\n\n하면서 五日分 服藥하고 그시 來院하였을 때\n\n는 滿面喜色이다。筆者는 證方이 相對의였음\n\n을 알고 間한즉 疼痛은 勿論이고 口渴도 덜하\n\n여지고 小便도 氣分종계 브이고 體면것도 대\n\n우便하여졌다 한다。이번에는十日分(二十\n\n貼)을 가지고 仁川으로 돌아갔다。十日後 患\n\n者は べ스를 타고 自己 발로 절어서 다시 來院\n\n하였다。若干 不便한 氣色이 남아 있으니 五\n\n日分만 더藥을 달라는 要求이다。約五箇月後\n\n에 患者한분을 紹介하면서 德分에 完治되어\n\n健康한 몸으로 職場에 出勤하고 있다는 事緣\n\n의 便紙를 보내왔다。이 患者에게 八味地黃\n\n丸을 投與한 根據は 金階要略에 「虛勞腰痛少\n\n腹拘急 小便不利者 八味地黃丸主之[] 指示也\n\n「崔氏八味丸 治脚氣上人 少腹不仁」란 指示也\n\n依한 것이다。八味地黃丸은相當히廣廣國하\n\n계 運用할수있는 處方인데 이 患者의 容態로서\n\n는 上記한 두가지 容態이다。 少腹不仁 小便不\n\n利、口渇等은 매우重要한 所見으로서 下虛에\n\n依한 循環障害의 水分의 代爾障害로서자 나타\n\n나는 所見인 것이다。下腹(胃虛)로도 할수있\n\n승) 寸함은 腰仙碰斷區의 無力無識로서 下腹部\n\n筋肉의緊張이나泌尿生殖器의緊張이弛緩되\n\n여 下腹部 또는 下肢에 短覺麻痺 或은 運動麻\n\n痺를 이르커서 小便이 脫漏的으로 多尿로 될\n\n수도 있고 그과 反對로 假性緊張(實地는 無力\n\n性이면서 現象의 上 下腹部가 緊張한다)하기\n\n도하여 小便이 不利하고 腰痛을 이르기기도한\n\n다。이患者의 境遇에 있어서 口渴은 熱이나\n\n其他原因에 依한것이 아니라 下虛로 因한 水\n\n分代謝障害에起因한것임을 알수있다。우리들\n\n이 흔히 臨床에서 불수있듯이 五苓散證이나\n\n茯苓澤瀉湯證같은것도 水分代謝障害로\n\n因한 口渴이다。處方에 있어서 水分代謝障害\n\n를調節하고循環障害에對해서는熱地黃과\n\n牧丹皮가作用하고山藥、山茱萸、附子下\n\n虚量 湿補하고桂枝는 茯苓과 더불어 氣動을\n\n調節한다고 불수있음으로 八味地黃丸은 下虛\n\n(腎虛者三三 할수있음)에 依한 循環障害와 水\n\n分代謝障害를 湿補調節하드트지 이러한 容態\n\n로起因한 여러가지疾患에 病리 投與할수있\n\n는處方임을 알수있다。金階要略의 指示에\n\n「虛勞腰痛 少腹拘急 小便不利者 八味丸主之」\n\n도「男子浴湯 小便反多以飲一斗 小便一斗八\n\n味丸主之이라 하였으니 한指示는 小便不利\n\n(尿量減少)인데 反하여 다룬 指示는 小便反多\n\n(多尿)라 하였습으로 一見矛盾된것같이 生覺\n\n할수 있으나 無力性이기 때문에 脫漏되어 多\n\n尿도 들수있고 無力性이기때문에 排尿力이 弱\n\n化의역 不利된다고도 불수있다。그러기 때문에\n\n에漢方處方은 工作用을 一方的으로만 生覺할\n\n것이 아니라 調節的 可逆의이라고 生覺하는\n\n것이 安當할것이다。小柴胡湯이 濕性(滲出性)\n\n助膜炎에도 乾性助膜炎에도 證에 따라 運用할\n\n수있는것 같은것은 그중은例라 하겠다。이렇\n\n제 論하고 보면 이患者의 證(症候群)과 方(處\n\n方)의 舉能이 相對되었음을 確認할수가있다。\n\n八味地黃丸은 運用範圍가 매우 넓은處方의 하\n\n나로서 指示證반 發見되면 各種 新陳代謝病을\n\n비롯하여 肪胱炎 高血壓 生殖器疾患等等에 投\n\n與할수있다。再三言及하거나와 指示證이 發現\n\n되여야만 所則의 目的을 達成할수 있다는 것\n\n을 잊지 말어야 할것이다。\n\n## ◇金隅要略의 指示를보면\n\n①崔氏八味丸 治脚氣上入 少腹不仁。\n\n②虛勞腰痛 少腹拘急 小便不利者 八味丸主之\n\n③夫短氣有微飲 當從便去之 苓桂朮甘湯主之\n\n腎氣丸主之\n\n④男子消渴 小便反多 以飲一斗 小便亦一斗八\n\n味丸主之\n\n⑤問曰婦人病飲食如故煩熱不得臥而反倚息\n\n者何也師曰此名轉胞不得溺也以胞系了\n\n戻故致此病 但利小便則愈宜腎氣丸。\n\n◇處方◇熱地黃一五G山藥 山茱萸各八G收丹皮\n\n澤瀉茯苓各六G桂枝付子各三·五G\n\n## ※治驗例(2)\n\n## 坐骨神經痛\n\n四六歲위男子一九六二年五月十日初診二箇\n\n月前부터腰痛(所謂 잔허리라고 불리우는 部\n\n位)이始作하여職場의醫務室에서注射와服\n\n**— 24 —**\n\n**1-521**\n\n藥으로治療を繼續하였으나寸無効이므로治療를求하여鍼이나 놓아달라는要求이다。察證한즉腰痛以外에①脈은弦弱하였고③口渴引飲③小便頻數(少量式 자주마렵다)及疲労等이고食慾도如常하고消化에도別異常없고大便도毎日通利한다는것이다。少腹不仁이나少腹拘急는認定하지못하였으나亦是八味地黃丸證으로斷定하고貼藥으로二日分을投與하였으니小便이若干氣分중게通利하고口渴도若干달할문腰痛은如前하다는것이다。그러나八味丸을貼藥으로再投與하여繼續十五日間服用시킨結果完全히腰痛을모르게됨과同時에口渴小便頻數도消散되고말있다。少腹不仁이나少腹拘急는없었다할지라도亦是八味地黃丸證이었다。이患者는附子一·七g式하여調製하였음\n\n# 桂枝加朮附湯證\n\n## 四肢의運動麻痺\n\n一九六一年 七月十八日初診 二六歳の男子患者 約十日前に 青年 数名으로부터 集団暴行을 當하여 頭部에 破裂傷을 입어 某醫院에 途中 路上에서 卒倒하여 周圍사람들이 運搬 歸家하여 意識은 回復되었으나 右手足의 運動 麻痺과 더불어 知覺障害까지 併發되었다는 것 이다。 당황한 患者에서는 數個處의 醫院의 門 을 두드렸고 筆者를 十八日도 其官立綜合病院에서 診察을 받은즉 輕微한 腦震蕩이라 診斷이 내려져 入院하라는 指示였다 한다。 筆者 察證한즉 體格은 筋骨質로서 健壯한 便이 고 ①右手足이 完全運動麻痺되었고 知覺도 障 害되어있었으며 ②脈象은 浮弱數(九〇至) ③頭痛 ④小便은 排尿力이 弱化되어 보기애 若 干힘들다 ⑤血壓은 左右共히 一二〇一六〇 腹 診에서는 別異常을 發見할수 없었고 大便도 每日 通利되고 食慾은 若干減退되었으나 消化 는 如常하다는 것이다。 麻痺된 手足은 甚한 痛症도 없다。\n\n桂枝加朮附湯證으로 斷定하고 為先 一週日 分을 投與하였다。 一週日後 往診하였을때는 上肢는 若干 運動이 可能할 程度로 好轉되어 있었음으로 桂枝加朮附湯證으로 確定하고 繼 續服用토록 指示하여 其後三週間 服藥하였을 때는 手指가 若干式움직일 程度에 이르렀다。 그제서야 患者에서는 漢方治療를 完全信頼하 고 매우 感謝하고 있었다。 그後約二個月 都合 三個月間 服藥을 꾸준히 繼續하여 諸症이 快 度가퇴어 一但 發療하였는 데 別異常없이 職場 에 出勤하게되어 今日에 이르기까지 健在하고 있다。 治療途中 上肢의 麻痺는 比較的 短時日 에 治愈되었는 데 下肢의 麻痺가 長時日의 服 藥을 要하였다。 本方을 投與함 根據로서는 傷 寒論에 『太陽病 發汗 滲漏不止 其人 惡風 小便 難 四肢 微急 難以屈伸者 桂枝加附子湯主之』란 指示에 依한것이다。 本患者의 경우에 있어서 發汗過多나 惡風症은 없었으나 小便難과 四肢 微急 難以屈伸이란 指示目標는 나타나있는 것 이다。 여기에서 浮弱數이란 脈象이 問題되는 데 浮弱은 表虛證으로서 發汗過多나 惡風을 이르킬수 있는 狀態를 表示하는 것으로서 臨 床의 으로 患者自身이 惡風을 自覺하지않는다 하더라도 表虛하여 있음을 暗示하고 있다。 證 의 轉用法으로 考察하면 運動神經의 麻痺 乃 至는 知覺障害에 運用할수 있음을 表現하고 있 다。 體溫을 測定한 바에는 水銀柱의 上昇은 없 있고 容態로 보아서도 熱證은 아니므로 脈象 의 數는 하나의 虛證으로서의 數脈인것이다。 그러므로 이患者의 脈浮弱數는 『太陽病 發汗 滲漏不止 其人 惡風』이란 指示를 暗示하는 指 標가 될것이 고 이러한 容態에 있기 때문에 『四 肢微急 難以屈伸』이란 結果를 招來할 수 있다 는 結論이 나오게 되는것이다。 이患者가 集団 暴行을 當하였다든가 卒倒한 原因으로해서 輕 微한 腦震蕩을 이르커 麻痺되었는지 與否는 筆者로서는 아직 모르고 있다。 本方은 桂枝加 附子湯에 蒼朮을 加味한 것으로서 傷寒論指示 와 같이 表虛한데다가 發汗過多하여 表의 水 가 欠乏되어 因하여 排尿에 힘이 들고 四肢의 屈伸이 不自由스러운데 運用할수있는 處方인 것이다。 上記한 容態에 있으면서 運動麻痺되었든가 또는 疼痛을 主訴로 神經痛을 發生 하였을때도 四肢微急 難以屈伸을 轉用해서 投\n\n- 25 -\n\n1-522\n\n與할수있음은勿論이다。運動麻痺の運用에\n\n있어서 瘻性癰痺나弛緩性癰痺에 다같이使用\n\n할수 있겠으나 弛緩性癰痺에 運用할 境遇가\n\n더 많으리라 思料된다。 또 그癰痺의 原因이\n\n中樞神經性이건 末稍神經性이진 間에 共히 使\n\n用할수있다。本方의 脉象은浮弱數、浮細、沈\n\n弱、弦細、沈遲等으로서要컨내虛狀의脈이\n\n다。證의轉用 또는擴大를妙하게運用하므\n\n로직 運動癰痺는勿論知覺障害其他疼痛을\n\n主訴로하는 神經痛 各種關節炎「류마지스」等\n\n等に 投與할수있는 處方이다。但 表虛證으로\n\n서 裡에는 아무런 病變이 없어야 한다는前提\n\n밑에서이다。(隨證治之)\n\n◆處方◆桂枝芍藥生姜大棗各八g甘草\n\n蒼朮各六g附子一·七g\n\n## ※治驗例(2)\n\n## 膝關節炎\n\n一九六一年五月二日初診六四歳の婦人起\n\n動不能으로往診을謂하므로往診하여察證한\n\n즉 左側膝關節이相當히 부은계다가輕한痛\n\n症이 있고患側下肢가無力하여歩行을못하\n\n며脈象은沈弱惡風을自覚할뿐其外는이\n\n렇다할症狀이 없다。桂枝加朮附湯을一週日\n\n分投與하였드니 매우好轉되는 경향이므로繼\n\n續四週間服藥으로惡風氣도없어지고膝關節\n\n의浮氣도 빠지면서下肢에힘이붙어歩行할\n\n수있게되어 廃療하였다。이附子의量은四\n\ng式 加하였다。\n\n## 桂枝加苓朮附湯證\n\n## ※治驗例\n\n## 四肢運動麻痺\n\n一九六三年 一月二九日初診 五五歳の男子\n\n이患者는 本来愛酒家로서 約二個月前부터 禁\n\n酒하고 있는中인데 數日前부터 左手足의 運動\n\n이 不自由스럽게 되어 起動하지 못하니 難을\n\n지어보내달라는要求이다。患者は 잘아는 處\n\n地이나 察證도 하지않고 處方하기가困難하여\n\n使者에게諸般症狀を問한즉左手足이힘이\n\n없어 起動을 못한다는 것뿐 其以外는 잘 모르\n\n짓다는 것이다。할수없이 補巾益氣湯을 加味\n\n하여爲先五日分投與할수밖에 없었다。五日\n\n後其藥을服用하여도아무効驗이없으니往\n\n診하여달라고要請이기에往診하여察證한즉\n\n①左手足이運動癱瘓되었고②惡風③頭眩\n\n小便難⑤脈沉弱⑥食慾如常⑦複診에서는\n\n別異常을發見할수없다。桂枝加苓朮附湯을投\n\n與三週間服藥으로完快되어職場인美軍部隊\n\n에 出動하여 現今까지 處在이다。桂枝加苓朮\n\n附湯은 桂枝加朮附湯에 赤茯苓六 g을 加한 處\n\n## 桂枝加附子湯證\n\n## 肩胛神經痛\n\n一九六一年十月二十五日初診 四九歳の婦人\n\n右肩胛部의甚한疼痛을主訴로來院하였다。\n\n其外 自覺症狀으로서는甚한 惡風症이 있을뿐\n\n이다。脈象은 沈細 其他腹診에도 別無異常 桂\n\n枝加附子湯一週日分服藥하고完快되었다。\n\n婦人是一九六二年冬節에도 桂枝加附子湯證을\n\n發現하여 服藥하였다。(附子量二・〇g式 加하\n\n였다。\n\n## 桂枝加附子湯證 兩手的轉筋\n\n一九六一年四月十二日初診 四四歳の婦人\n\n甚한 嘔吐와 泄瀉를 併發하여 苦生하였는데\n\n吐瀉は 治愈되었으나 手足이 제리고 兩手が\n\n轉筋되어 오므라늘어 手指를 되지못하고來院\n\n하였다。察證한즉上記한症狀外에手足이厥\n\n冷하고脈象은 沈細遲하고腹證은 腸部全體가\n\n軟弱無力하다。桂枝加附子湯(附子二、Og)五\n\n日分服用으로完快되어 廢療하였다。 이患者\n\n의境遇에 있어서는 傷寒論指示에는 吐瀉 轉\n\n筋手足厥冷等이 없으나 하나의 轉用法인 것\n\n이다。指示의「發汗遂漏不止는吐瀉」惡風은\n\n手足厥冷「四肢微急難以屈伸은轉筋」에各各\n\n轉用한 것이다。이러한轉用法을活用하려면\n\n傷寒論指示가內包하고있는真理를檢討하고\n\n吟味하고包括된容態를잘把握하여야할것\n\n이다。病因을考察할때發汗過多나甚한吐瀉\n\n는結果的으로 四肢微急이나 轉筋을 招來할\n\n수있다그考察된다。\n\n八筆者|서울永登浦區·甲子漢醫院長V\n\n- 26 -",
+  "ocr_reading_order": "=== page 1 ===\n痛風系統疾患의 臨床醫考 (上)\n古方을 中心으로\n李 柱 璉\n璉\n神經痛、關節炎、麻痺等に 대하여筆者의 治驗을土臺로 몇가지를重點的으로考察하여 보리고한다。以上疾患들은漢方治療面에 있\n한 式의 治療는 容納되지 않\n한다。 漢方診療의 基本原理\n가? 實證인가? 寒證인가?\n血水는 어떠한 容態에 있는\n어서共通되는點이 많기 때문에一括하여痛\n에야 처음으로 法과方이 나\n風系統疾患이라題하여論하려하니그點了解\n이 相對되어야만 所期의 目的\n하기바란다。이系統疾患이우리臨床醫들이\n『나는 坐骨神経痛인데 무\n흔이取扱하는疾患이면서治療가 그리容易\n없습니까? 『하는式의 問議를\n하지않은것 같다。漢方治療로서는外傷의癥\n다。 매우 답답한 노릇이다。\n痕에依한末稍神経의壓迫에起因한것또는\n『錠』「구레랑」『사리든』等等\n腫瘍으로因한神經痛은一時의으로輕快할수\n與할수 있는 藥이 있으면 좋\n는있어도完治는바랄수없더라는것과關即\n기에는 漢方處方에는 遺憾스\n炎에있어서도淋梅毒性、畸型性等은一時的\n의 處方은 別로 없는것 같다\n對症治療밖에 되지못하더라는點等を前提한\n에는 『對症治療』의 藥은 거의\n다。그러나麻痺에있어서는比較的治愈成績\n對證治療』를 加하지 않으면 안\n이良好한便이라生覺된다。漢方診療의基本\n음 더 具體的으로 말하면 坐骨\n原理가그러하듯이이系統疾患에있어서도寒\n보다 坐骨神經痛中에서 어\n熱虛實과氣血水を基本으로하여治療方針을\n되는 容態)인가 가 問題의 焦\n考慮하지 않으면所期의目的을達成할수없\n다。그러므로治驗例에서坐骨神經痛에八味\n다。\n八味地黃丸(湯)證\n※治驗例(1)\n坐骨神經痛\n西紀一九六一年十一月五日 시발택시 玄闢\n앞에 닿았다。壯年的神士가婦人승同伴하고\n택시에서 내리면서 한青年에 업혀筆者의診\n療室에 들어왔다。仁川市에서 왔다는 四十一\n歲의 이紳士는 흡다결서 따뜻한 溫突房에\n게 하여달라는要求이다。따뜻한 溫突病室에\n案内하고暫時後에察證하였다。約四十五日前\n에發病하여 처음에는漢方醫를 찾아鍼治와\n服藥을併行하였으나漸漸惡化되여某綜合病\n院의診察을받고X「레이」를짐어診斷한結\n果明가神経을壓迫하기때문에疼痛이發生한\n것이라고하더라는것이다。筆者의生覺으로\n는후間板脫出症으로診断한 것으로思惟된\n다。初期에는右側坐骨部位만疼痛을이르키\n더니次次右側다리로내려가면서발끝까지\n계리고아프다는것이다。察證結果를要約하\n면①右側坐骨及脚痺痛(甚함)②口渴引飲(特\n히받이면더甚하다)小便頻數不利③少腹不\n仁(知覺鈍麻)陰囊濕 ④脉弦弱 ⑤右側脚部\n寒冷感等이다。觸診에있어서少腹不仁(下腹\n部の知覺麻痺)은患者의腹部를按壓한즉\n上部와臍下部가緊張度に差異가있어臍\n部는軟弱하여 솜(綿)을만지는듯하고 또臍\n上部와臍下部를鉛筆끝같은것으로문질러보\n[FOOTER] - 23 -\n\n=== page 2 ===\n[HEADER] 1-520\n변 臍下部는 남의 날 만지는것같이 느껴진다\n고 患者가 呼訴하는 知覺異常을 말하는 것이\n다。筆者는 八味地黃丸證임을 確認하고 證에\n對한 若干의 談明을 患者에게 한然後에 貼藥\n으로 五日分(十貼)을 投與하였다。患者는 仁\n川으로 돌아가지않고 隣近의 親知집에서 留宿\n하면서 五日分 服藥하고 그시 來院하였을 때\n는 滿面喜色이다。筆者는 證方이 相對의였음\n을 알고 間한즉 疼痛은 勿論이고 口渴도 덜하\n여지고 小便도 氣分종계 브이고 體면것도 대\n우便하여졌다 한다。이번에는十日分(二十\n貼)을 가지고 仁川으로 돌아갔다。十日後 患\n者は べ스를 타고 自己 발로 절어서 다시 來院\n하였다。若干 不便한 氣色이 남아 있으니 五\n日分만 더藥을 달라는 要求이다。約五箇月後\n에 患者한분을 紹介하면서 德分에 完治되어\n健康한 몸으로 職場에 出勤하고 있다는 事緣\n의 便紙를 보내왔다。이 患者에게 八味地黃\n丸을 投與한 根據は 金階要略에 「虛勞腰痛少\n腹拘急 小便不利者 八味地黃丸主之[] 指示也\n「崔氏八味丸 治脚氣上人 少腹不仁」란 指示也\n依한 것이다。八味地黃丸은相當히廣廣國하\n계 運用할수있는 處方인데 이 患者의 容態로서\n는 上記한 두가지 容態이다。 少腹不仁 小便不\n利、口渇等은 매우重要한 所見으로서 下虛에\n依한 循環障害의 水分의 代爾障害로서자 나타\n나는 所見인 것이다。下腹(胃虛)로도 할수있\n승) 寸함은 腰仙碰斷區의 無力無識로서 下腹部\n筋肉의緊張이나泌尿生殖器의緊張이弛緩되\n여 下腹部 또는 下肢에 短覺麻痺 或은 運動麻\n痺를 이르커서 小便이 脫漏的으로 多尿로 될\n수도 있고 그과 反對로 假性緊張(實地는 無力\n性이면서 現象의 上 下腹部가 緊張한다)하기\n도하여 小便이 不利하고 腰痛을 이르기기도한\n다。이患者의 境遇에 있어서 口渴은 熱이나\n其他原因에 依한것이 아니라 下虛로 因한 水\n分代謝障害에起因한것임을 알수있다。우리들\n이 흔히 臨床에서 불수있듯이 五苓散證이나\n茯苓澤瀉湯證같은것도 水分代謝障害로\n因한 口渴이다。處方에 있어서 水分代謝障害\n를調節하고循環障害에對해서는熱地黃과\n牧丹皮가作用하고山藥、山茱萸、附子下\n虚量 湿補하고桂枝는 茯苓과 더불어 氣動을\n調節한다고 불수있음으로 八味地黃丸은 下虛\n(腎虛者三三 할수있음)에 依한 循環障害와 水\n分代謝障害를 湿補調節하드트지 이러한 容態\n로起因한 여러가지疾患에 病리 投與할수있\n는處方임을 알수있다。金階要略의 指示에\n「虛勞腰痛 少腹拘急 小便不利者 八味丸主之」\n도「男子浴湯 小便反多以飲一斗 小便一斗八\n味丸主之이라 하였으니 한指示는 小便不利\n(尿量減少)인데 反하여 다룬 指示는 小便反多\n(多尿)라 하였습으로 一見矛盾된것같이 生覺\n할수 있으나 無力性이기 때문에 脫漏되어 多\n尿도 들수있고 無力性이기때문에 排尿力이 弱\n化의역 不利된다고도 불수있다。그러기 때문에\n에漢方處方은 工作用을 一方的으로만 生覺할\n것이 아니라 調節的 可逆의이라고 生覺하는\n것이 安當할것이다。小柴胡湯이 濕性(滲出性)\n助膜炎에도 乾性助膜炎에도 證에 따라 運用할\n수있는것 같은것은 그중은例라 하겠다。이렇\n제 論하고 보면 이患者의 證(症候群)과 方(處\n方)의 舉能이 相對되었음을 確認할수가있다。\n八味地黃丸은 運用範圍가 매우 넓은處方의 하\n나로서 指示證반 發見되면 各種 新陳代謝病을\n비롯하여 肪胱炎 高血壓 生殖器疾患等等에 投\n與할수있다。再三言及하거나와 指示證이 發現\n되여야만 所則의 目的을 達成할수 있다는 것\n을 잊지 말어야 할것이다。\n◇金隅要略의 指示를보면\n①崔氏八味丸 治脚氣上入 少腹不仁。\n②虛勞腰痛 少腹拘急 小便不利者 八味丸主之\n③夫短氣有微飲 當從便去之 苓桂朮甘湯主之\n腎氣丸主之\n④男子消渴 小便反多 以飲一斗 小便亦一斗八\n味丸主之\n⑤問曰婦人病飲食如故煩熱不得臥而反倚息\n者何也師曰此名轉胞不得溺也以胞系了\n戻故致此病 但利小便則愈宜腎氣丸。\n◇處方◇熱地黃一五G山藥 山茱萸各八G收丹皮\n澤瀉茯苓各六G桂枝付子各三·五G\n※治驗例(2)\n坐骨神經痛\n四六歲위男子一九六二年五月十日初診二箇\n月前부터腰痛(所謂 잔허리라고 불리우는 部\n位)이始作하여職場의醫務室에서注射와服\n[FOOTER] — 24 —\n\n=== page 3 ===\n[HEADER] 1-521\n藥으로治療を繼續하였으나寸無効이므로治療를求하여鍼이나 놓아달라는要求이다。察證한즉腰痛以外에①脈은弦弱하였고③口渴引飲③小便頻數(少量式 자주마렵다)及疲労等이고食慾도如常하고消化에도別異常없고大便도毎日通利한다는것이다。少腹不仁이나少腹拘急는認定하지못하였으나亦是八味地黃丸證으로斷定하고貼藥으로二日分을投與하였으니小便이若干氣分중게通利하고口渴도若干달할문腰痛은如前하다는것이다。그러나八味丸을貼藥으로再投與하여繼續十五日間服用시킨結果完全히腰痛을모르게됨과同時에口渴小便頻數도消散되고말있다。少腹不仁이나少腹拘急는없었다할지라도亦是八味地黃丸證이었다。이患者는附子一·七g式하여調製하였음\n一九六一年 七月十八日初診 二六歳の男子患者 約十日前に 青年 数名으로부터 集団暴行을 當하여 頭部에 破裂傷을 입어 某醫院에 途中 路上에서 卒倒하여 周圍사람들이 運搬 歸家하여 意識은 回復되었으나 右手足의 運動 麻痺과 더불어 知覺障害까지 併發되었다는 것 이다。 당황한 患者에서는 數個處의 醫院의 門 을 두드렸고 筆者를 十八日도 其官立綜合病院에서 診察을 받은즉 輕微한 腦震蕩이라 診斷이 내려져 入院하라는 指示였다 한다。 筆者 察證한즉 體格은 筋骨質로서 健壯한 便이 고 ①右手足이 完全運動麻痺되었고 知覺도 障 害되어있었으며 ②脈象은 浮弱數(九〇至) ③頭痛 ④小便은 排尿力이 弱化되어 보기애 若 干힘들다 ⑤血壓은 左右共히 一二〇一六〇 腹 診에서는 別異常을 發見할수 없었고 大便도 每日 通利되고 食慾은 若干減退되었으나 消化 는 如常하다는 것이다。 麻痺된 手足은 甚한 痛症도 없다。\n桂枝加朮附湯證\n四肢의運動麻痺\n桂枝加朮附湯證으로 斷定하고 為先 一週日 分을 投與하였다。 一週日後 往診하였을때는 上肢는 若干 運動이 可能할 程度로 好轉되어 있었음으로 桂枝加朮附湯證으로 確定하고 繼 續服用토록 指示하여 其後三週間 服藥하였을 때는 手指가 若干式움직일 程度에 이르렀다。 그제서야 患者에서는 漢方治療를 完全信頼하 고 매우 感謝하고 있었다。 그後約二個月 都合 三個月間 服藥을 꾸준히 繼續하여 諸症이 快 度가퇴어 一但 發療하였는 데 別異常없이 職場 에 出勤하게되어 今日에 이르기까지 健在하고 있다。 治療途中 上肢의 麻痺는 比較的 短時日 에 治愈되었는 데 下肢의 麻痺가 長時日의 服 藥을 要하였다。 本方을 投與함 根據로서는 傷 寒論에 『太陽病 發汗 滲漏不止 其人 惡風 小便 難 四肢 微急 難以屈伸者 桂枝加附子湯主之』란 指示에 依한것이다。 本患者의 경우에 있어서 發汗過多나 惡風症은 없었으나 小便難과 四肢 微急 難以屈伸이란 指示目標는 나타나있는 것 이다。 여기에서 浮弱數이란 脈象이 問題되는 데 浮弱은 表虛證으로서 發汗過多나 惡風을 이르킬수 있는 狀態를 表示하는 것으로서 臨 床의 으로 患者自身이 惡風을 自覺하지않는다 하더라도 表虛하여 있음을 暗示하고 있다。 證 의 轉用法으로 考察하면 運動神經의 麻痺 乃 至는 知覺障害에 運用할수 있음을 表現하고 있 다。 體溫을 測定한 바에는 水銀柱의 上昇은 없 있고 容態로 보아서도 熱證은 아니므로 脈象 의 數는 하나의 虛證으로서의 數脈인것이다。 그러므로 이患者의 脈浮弱數는 『太陽病 發汗 滲漏不止 其人 惡風』이란 指示를 暗示하는 指 標가 될것이 고 이러한 容態에 있기 때문에 『四 肢微急 難以屈伸』이란 結果를 招來할 수 있다 는 結論이 나오게 되는것이다。 이患者가 集団 暴行을 當하였다든가 卒倒한 原因으로해서 輕 微한 腦震蕩을 이르커 麻痺되었는지 與否는 筆者로서는 아직 모르고 있다。 本方은 桂枝加 附子湯에 蒼朮을 加味한 것으로서 傷寒論指示 와 같이 表虛한데다가 發汗過多하여 表의 水 가 欠乏되어 因하여 排尿에 힘이 들고 四肢의 屈伸이 不自由스러운데 運用할수있는 處方인 것이다。 上記한 容態에 있으면서 運動麻痺되었든가 또는 疼痛을 主訴로 神經痛을 發生 하였을때도 四肢微急 難以屈伸을 轉用해서 投\n[FOOTER] - 25 -\n\n=== page 4 ===\n[HEADER] 1-522\n與할수있음은勿論이다。運動麻痺の運用에\n있어서 瘻性癰痺나弛緩性癰痺에 다같이使用\n할수 있겠으나 弛緩性癰痺에 運用할 境遇가\n더 많으리라 思料된다。 또 그癰痺의 原因이\n中樞神經性이건 末稍神經性이진 間에 共히 使\n用할수있다。本方의 脉象은浮弱數、浮細、沈\n弱、弦細、沈遲等으로서要컨내虛狀의脈이\n다。證의轉用 또는擴大를妙하게運用하므\n로직 運動癰痺는勿論知覺障害其他疼痛을\n主訴로하는 神經痛 各種關節炎「류마지스」等\n等に 投與할수있는 處方이다。但 表虛證으로\n서 裡에는 아무런 病變이 없어야 한다는前提\n밑에서이다。(隨證治之)\n◆處方◆桂枝芍藥生姜大棗各八g甘草\n蒼朮各六g附子一·七g\n※治驗例(2)\n膝關節炎\n一九六一年五月二日初診六四歳の婦人起\n動不能으로往診을謂하므로往診하여察證한\n즉 左側膝關節이相當히 부은계다가輕한痛\n症이 있고患側下肢가無力하여歩行을못하\n며脈象은沈弱惡風을自覚할뿐其外는이\n렇다할症狀이 없다。桂枝加朮附湯을一週日\n分投與하였드니 매우好轉되는 경향이므로繼\n續四週間服藥으로惡風氣도없어지고膝關節\n의浮氣도 빠지면서下肢에힘이붙어歩行할\n수있게되어 廃療하였다。이附子의量은四\ng式 加하였다。\n桂枝加苓朮附湯證\n※治驗例\n四肢運動麻痺\n一九六三年 一月二九日初診 五五歳の男子\n이患者는 本来愛酒家로서 約二個月前부터 禁\n酒하고 있는中인데 數日前부터 左手足의 運動\n이 不自由스럽게 되어 起動하지 못하니 難을\n지어보내달라는要求이다。患者は 잘아는 處\n地이나 察證도 하지않고 處方하기가困難하여\n使者에게諸般症狀を問한즉左手足이힘이\n없어 起動을 못한다는 것뿐 其以外는 잘 모르\n짓다는 것이다。할수없이 補巾益氣湯을 加味\n하여爲先五日分投與할수밖에 없었다。五日\n後其藥을服用하여도아무効驗이없으니往\n診하여달라고要請이기에往診하여察證한즉\n①左手足이運動癱瘓되었고②惡風③頭眩\n小便難⑤脈沉弱⑥食慾如常⑦複診에서는\n別異常을發見할수없다。桂枝加苓朮附湯을投\n與三週間服藥으로完快되어職場인美軍部隊\n에 出動하여 現今까지 處在이다。桂枝加苓朮\n附湯은 桂枝加朮附湯에 赤茯苓六 g을 加한 處\n桂枝加附子湯證\n肩胛神經痛\n一九六一年十月二十五日初診 四九歳の婦人\n右肩胛部의甚한疼痛을主訴로來院하였다。\n其外 自覺症狀으로서는甚한 惡風症이 있을뿐\n이다。脈象은 沈細 其他腹診에도 別無異常 桂\n枝加附子湯一週日分服藥하고完快되었다。\n婦人是一九六二年冬節에도 桂枝加附子湯證을\n發現하여 服藥하였다。(附子量二・〇g式 加하\n였다。\n桂枝加附子湯證 兩手的轉筋\n一九六一年四月十二日初診 四四歳の婦人\n甚한 嘔吐와 泄瀉를 併發하여 苦生하였는데\n吐瀉は 治愈되었으나 手足이 제리고 兩手が\n轉筋되어 오므라늘어 手指를 되지못하고來院\n하였다。察證한즉上記한症狀外에手足이厥\n冷하고脈象은 沈細遲하고腹證은 腸部全體가\n軟弱無力하다。桂枝加附子湯(附子二、Og)五\n日分服用으로完快되어 廢療하였다。 이患者\n의境遇에 있어서는 傷寒論指示에는 吐瀉 轉\n筋手足厥冷等이 없으나 하나의 轉用法인 것\n이다。指示의「發汗遂漏不止는吐瀉」惡風은\n手足厥冷「四肢微急難以屈伸은轉筋」에各各\n轉用한 것이다。이러한轉用法을活用하려면\n傷寒論指示가內包하고있는真理를檢討하고\n吟味하고包括된容態를잘把握하여야할것\n이다。病因을考察할때發汗過多나甚한吐瀉\n는結果的으로 四肢微急이나 轉筋을 招來할\n수있다그考察된다。\n八筆者|서울永登浦區·甲子漢醫院長V\n[FOOTER] - 26 -",
+  "restored_original": "痛風系統疾患의 臨床醫考 (上)\n古方을 中心으로\n李 柱 璉\n璉\n神經痛、關節炎、麻痺等에 대하여 筆者의 治驗을 土臺로 몇 가지를 重點的으로 考察하여 보리고 한다。以上 疾患들은 漢方治療面에 있어서 共通되는 點이 많기 때문에 一括하여 痛風系統疾患이라 題하여 論하려 하니 그 點 了解하기 바란다。이 系統疾患이 우리 臨床醫들이 흔히 取扱하는 疾患이면서 治療가 그리 容易하지 않은 것 같다。漢方治療로서는 外傷의 癥痕에 依한 末稍神經의 壓迫에 起因한 것 또는 腫瘍으로 因한 神經痛은 一時의 鍼治療로 輕快할 수 있는 것은 있어도 完治는 바랄 수 없더라는 것과 關節炎에 있어서도 淋梅毒性、畸型性等은 一時的 對症治療밖에 되지 못하더라는 點等을 前提한 것이다。그러나 麻痺에 있어서는 比較的 治愈成績이 良好한 便이라 生覺된다。漢方診療의 基本原理가 그러하듯이 이 系統疾患에 있어서도 寒熱虛實과 氣血水를 基本으로 하여 治療方針을 考慮하지 않으면 所期의 目的을 達成할 수 없다。그러므로 治驗例에서 坐骨神經痛에 八味地黃丸(湯)證을 提示하려 한다。\n※ 治驗例(1)\n坐骨神經痛\n西紀 一九六一年 十一月 五日 시발택시 玄闢 앞에 닿았다。壯年的 神士가 婦人을 同伴하고 택시에서 내리면서 한 靑年에 업혀 筆者의 診療室에 들어왔다。仁川市에서 왔다는 四十一歲의 이 紳士는 춥다면서 따뜻한 溫突房에 있게 하여 달라는 要求이다。따뜻한 溫突病室에 案內하고 暫時後에 察證하였다。約 四十五日 前에 發病하여 처음에는 漢方醫를 찾아 鍼治와 服藥을 併行하였으나 漸漸 惡化되어 某綜合病院의 診察을 받고 X「레이」를 찍어 診斷한 結果 明가 神經을 壓迫하기 때문에 疼痛이 發生한 것이라고 하더라는 것이다。筆者의 生覺으로는 椎間板 脫出症으로 診斷한 것으로 思惟된다。初期에는 右側 坐骨部位만 疼痛을 일으키더니 次次 右側 다리로 내려가 면서 발끝까지 찌리고 아프다는 것이다。察證 結果를 要約하면 ① 右側 坐骨及脚痺痛(甚함) ② 口渴引飮(特히 밤이면 더 甚하다) 小便頻數不利 ③ 少腹不仁(知覺鈍麻) 陰囊濕 ④ 脉弦弱 ⑤ 右側 脚部 寒冷感等이다。觸診에 있어서 少腹不仁(下腹部의 知覺麻痺)은 患者의 腹部를 按壓한즉 上部와 臍下部가 緊張度에 差異가 있어 臍部는 軟弱하여 솜(綿)을 만지는 듯하고 또 臍上部와 臍下部를 鉛筆끝 같은 것으로 문질러 보\n\n변 臍下部는 남의 날 만지는것같이 느껴진다\n고 患者가 呼訴하는 知覺異常을 말하는 것이\n다。筆者는 八味地黃丸證임을 確認하고 證에\n對한 若干의 談明을 患者에게 한然後에 貼藥\n으로 五日分(十貼)을 投與하였다。患者는 仁\n川으로 돌아가지않고 隣近의 親知집에서 留宿\n하면서 五日分 服藥하고 그시 來院하였을 때\n는 滿面喜色이다。筆者는 證方이 相對의였음\n을 알고 間한즉 疼痛은 勿論이고 口渴도 덜하\n여지고 小便도 氣分종계 브이고 體면것도 대\n우便하여졌다 한다。이번에는十日分(二十\n貼)을 가지고 仁川으로 돌아갔다。十日後 患\n者는 べ스를 타고 自己 발로 절어서 다시 來院\n하였다。若干 不便한 氣色이 남아 있으니 五\n日分만 더藥을 달라는 要求이다。約五箇月後\n에 患者한분을 紹介하면서 德分에 完治되어\n健康한 몸으로 職場에 出勤하고 있다는 事緣\n의 便紙를 보내왔다。이 患者에게 八味地黃\n丸을 投與한 根據は 金階要略에 「虛勞腰痛少\n腹拘急 小便不利者 八味地黃丸主之[] 指示也\n「崔氏八味丸 治脚氣上人 少腹不仁」란 指示也\n依한 것이다。八味地黃丸은相當히廣廣國하\n계 運用할수있는 處方인데 이 患者의 容態로서\n는 上記한 두가지 容態이다。 少腹不仁 小便不\n利、口渇等은 매우重要한 所見으로서 下虛에\n依한 循環障害의 水分의 代爾障害로서자 나타\n나는 所見인 것이다。下腹(胃虛)로도 할수있\n승) 寸함은 腰仙碰斷區의 無力無識로서 下腹部\n筋肉의緊張이나泌尿生殖器의緊張이弛緩되\n여 下腹部 또는 下肢에 短覺麻痺 或은 運動麻\n痺를 이르커서 小便이 脫漏的으로 多尿로 될\n수도 있고 그과 反對로 假性緊張(實地는 無力\n性이면서 現象의 上 下腹部가 緊張한다)하기\n도하여 小便이 不利하고 腰痛을 이르기기도한\n다。이患者의 境遇에 있어서 口渴은 熱이나\n其他原因에 依한것이 아니라 下虛로 因한 水\n分代謝障害에起因한것임을 알수있다。우리들\n이 흔히 臨床에서 불수있듯이 五苓散證이나\n茯苓澤瀉湯證같은것도 水分代謝障害로\n因한 口渴이다。處方에 있어서 水分代謝障害\n를調節하고循環障害에對해서는熱地黃과\n牧丹皮가作用하고山藥、山茱萸、附子下\n虚量 湿補하고桂枝는 茯苓과 더불어 氣動을\n調節한다고 불수있음으로 八味地黃丸은 下虛\n(腎虛者三三 할수있음)에 依한 循環障害와 水\n分代謝障害를 湿補調節하드트지 이러한 容態\n로起因한 여러가지疾患에 病리 投與할수있\n는處方임을 알수있다。金階要略의 指示에\n「虛勞腰痛 少腹拘急 小便不利者 八味丸主之」\n도「男子浴湯 小便反多以飲一斗 小便一斗八\n味丸主之이라 하였으니 한指示는 小便不利\n(尿量減少)인데 反하여 다룬 指示는 小便反多\n(多尿)라 하였습으로 一見矛盾된것같이 生覺\n할수 있으나 無力性이기 때문에 脫漏되어 多\n尿도 들수있고 無力性이기때문에 排尿力이 弱\n化의역 不利된다고도 불수있다。그러기 때문에\n에漢方處方은 工作用을 一方的으로만 生覺할\n것이 아니라 調節的 可逆의이라고 生覺하는\n것이 安當할것이다。小柴胡湯이 濕性(滲出性)\n助膜炎에도 乾性助膜炎에도 證에 따라 運用할\n수있는것 같은것은 그중은例라 하겠다。이렇\n제 論하고 보면 이患者의 證(症候群)과 方(處\n方)의 舉能이 相對되었음을 確認할수가있다。\n八味地黃丸은 運用範圍가 매우 넓은處方의 하\n나로서 指示證반 發見되면 各種 新陳代謝病을\n비롯하여 肪胱炎 高血壓 生殖器疾患等等에 投\n與할수있다。再三言及하거나와 指示證이 發現\n되여야만 所則의 目的을 達成할수 있다는 것\n을 잊지 말어야 할것이다。\n◇金隅要略의 指示를보면\n①崔氏八味丸 治脚氣上入 少腹不仁。\n②虛勞腰痛 少腹拘急 小便不利者 八味丸主之\n③夫短氣有微飲 當從便去之 苓桂朮甘湯主之\n腎氣丸主之\n④男子消渴 小便反多 以飲一斗 小便亦一斗八\n味丸主之\n⑤問曰婦人病飲食如故煩熱不得臥而反倚息\n者何也師曰此名轉胞不得溺也以胞系了\n戻故致此病 但利小便則愈宜腎氣丸。\n◇處方◇熱地黃一五G山藥 山茱萸各八G收丹皮\n澤瀉茯苓各六G桂枝付子各三·五G\n※治驗例(2)\n坐骨神經痛\n四六歲위男子一九六二年五月十日初診二箇\n月前부터腰痛(所謂 잔허리라고 불리우는 部\n位)이始作하여職場의醫務室에서注射와服\n\n藥으로治療를繼續하였으나寸無効이므로治療를求하여鍼이나 놓아달라는要求이다。察證한즉腰痛以外에①脈은弦弱하였고③口渴引飲③小便頻數(少量式 자주마렵다)及疲労等이고食慾도如常하고消化에도別異常없고大便도毎日通利한다는것이다。少腹不仁이나少腹拘急는認定하지못하였으나亦是八味地黃丸證으로斷定하고貼藥으로二日分을投與하였으니小便이若干氣分중게通利하고口渴도若干달할문腰痛은如前하다는것이다。그러나八味丸을貼藥으로再投與하여繼續十五日間服用시킨結果完全히腰痛을모르게됨과同時에口渴小便頻數도消散되고말있다。少腹不仁이나少腹拘急는없었다할지라도亦是八味地黃丸證이었다。이患者는附子一·七g式하여調製하였음\n一九六一年 七月十八日初診 二六歳の男子患者 約十日前に 青年 数名으로부터 集団暴行을 當하여 頭部에 破裂傷을 입어 某醫院에 途中 路上에서 卒倒하여 周圍사람들이 運搬 歸家하여 意識은 回復되었으나 右手足의 運動 麻痺과 더불어 知覺障害까지 併發되었다는 것 이다。 당황한 患者에서는 數個處의 醫院의 門 을 두드렸고 筆者를 十八日도 其官立綜合病院에서 診察을 받은즉 輕微한 腦震蕩이라 診斷이 내려져 入院하라는 指示였다 한다。 筆者 察證한즉 體格은 筋骨質로서 健壯한 便이 고 ①右手足이 完全運動麻痺되었고 知覺도 障 害되어있었으며 ②脈象은 浮弱數(九〇至) ③頭痛 ④小便은 排尿力이 弱化되어 보기애 若 干힘들다 ⑤血壓은 左右共히 一二〇一六〇 腹 診에서는 別異常을 發見할수 없었고 大便도 每日 通利되고 食慾은 若干減退되었으나 消化 는 如常하다는 것이다。 麻痺된 手足은 甚한 痛症도 없다。\n桂枝加朮附湯證\n四肢의運動麻痺\n桂枝加朮附湯證으로 斷定하고 為先 一週日 分을 投與하였다。 一週日後 往診하였을때는 上肢는 若干 運動이 可能할 程度로 好轉되어 있었음으로 桂枝加朮附湯證으로 確定하고 繼 續服用토록 指示하여 其後三週間 服藥하였을 때는 手指가 若干式움직일 程度에 이르렀다。 그제서야 患者에서는 漢方治療를 完全信頼하 고 매우 感謝하고 있었다。 그後約二個月 都合 三個月間 服藥을 꾸준히 繼續하여 諸症이 快 度가퇴어 一但 發療하였는 데 別異常없이 職場 에 出勤하게되어 今日에 이르기까지 健在하고 있다。 治療途中 上肢의 麻痺는 比較的 短時日 에 治愈되었는 데 下肢의 麻痺가 長時日의 服 藥을 要하였다。 本方을 投與함 根據로서는 傷 寒論에 『太陽病 發汗 滲漏不止 其人 惡風 小便 難 四肢 微急 難以屈伸者 桂枝加附子湯主之』란 指示에 依한것이다。 本患者의 경우에 있어서 發汗過多나 惡風症은 없었으나 小便難과 四肢 微急 難以屈伸이란 指示目標는 나타나있는 것 이다。 여기에서 浮弱數이란 脈象이 問題되는 데 浮弱은 表虛證으로서 發汗過多나 惡風을 이르킬수 있는 狀態를 表示하는 것으로서 臨 床의 으로 患者自身이 惡風을 自覺하지않는다 하더라도 表虛하여 있음을 暗示하고 있다。 證 의 轉用法으로 考察하면 運動神經의 麻痺 乃 至는 知覺障害에 運用할수 있음을 表現하고 있 다。 體溫을 測定한 바에는 水銀柱의 上昇은 없 있고 容態로 보아서도 熱證은 아니므로 脈象 의 數는 하나의 虛證으로서의 數脈인것이다。 그러므로 이患者의 脈浮弱數는 『太陽病 發汗 滲漏不止 其人 惡風』이란 指示를 暗示하는 指 標가 될것이 고 이러한 容態에 있기 때문에 『四 肢微急 難以屈伸』이란 結果를 招來할 수 있다 는 結論이 나오게 되는것이다。 이患者가 集団 暴行을 當하였다든가 卒倒한 原因으로해서 輕 微한 腦震蕩을 이르커 麻痺되었는지 與否는 筆者로서는 아직 모르고 있다。 本方은 桂枝加 附子湯에 蒼朮을 加味한 것으로서 傷寒論指示 와 같이 表虛한데다가 發汗過多하여 表의 水 가 欠乏되어 因하여 排尿에 힘이 들고 四肢의 屈伸이 不自由스러운데 運用할수있는 處方인 것이다。 上記한 容態에 있으면서 運動麻痺되었든가 또는 疼痛을 主訴로 神經痛을 發生 하였을때도 四肢微急 難以屈伸을 轉用해서 投\n\n與할수있음은勿論이다。運動麻痺の運用에\n있어서 瘻性癰痺나弛緩性癰痺에 다같이使用\n할수 있겠으나 弛緩性癰痺에 運用할 境遇가\n더 많으리라 思料된다。 또 그癰痺의 原因이\n中樞神經性이건 末稍神經性이진 間에 共히 使\n用할수있다。本方의 脉象은浮弱數、浮細、沈\n弱、弦細、沈遲等으로서要컨내虛狀의脈이\n다。證의轉用 또는擴大를妙하게運用하므\n로직 運動癰痺는勿論知覺障害其他疼痛을\n主訴로하는 神經痛 各種關節炎「류마지스」等\n等に 投與할수있는 處方이다。但 表虛證으로\n서 裡에는 아무런 病變이 없어야 한다는前提\n밑에서이다。(隨證治之)\n◆處方◆桂枝芍藥生姜大棗各八g甘草\n蒼朮各六g附子一·七g\n※治驗例(2)\n膝關節炎\n一九六一年五月二日初診六四歳の婦人起\n動不能으로往診을謂하므로往診하여察證한\n즉 左側膝關節이相當히 부은계다가輕한痛\n症이 있고患側下肢가無力하여歩行을못하\n며脈象은沈弱惡風을自覚할뿐其外는이\n렇다할症狀이 없다。桂枝加朮附湯을一週日\n分投與하였드니 매우好轉되는 경향이므로繼\n續四週間服藥으로惡風氣도없어지고膝關節\n의浮氣도 빠지면서下肢에힘이붙어歩行할\n수있게되어 廃療하였다。이附子의量은四\ng式 加하였다。\n桂枝加苓朮附湯證\n※治驗例\n四肢運動麻痺\n一九六三年 一月二九日初診 五五歳の男子\n이患者는 本来愛酒家로서 約二個月前부터 禁\n酒하고 있는中인데 數日前부터 左手足의 運動\n이 不自由스럽게 되어 起動하지 못하니 難을\n지어보내달라는要求이다。患者は 잘아는 處\n地이나 察證도 하지않고 處方하기가困難하여\n使者에게諸般症狀を問한즉左手足이힘이\n없어 起動을 못한다는 것뿐 其以外는 잘 모르\n짓다는 것이다。할수없이 補巾益氣湯을 加味\n하여爲先五日分投與할수밖에 없었다。五日\n後其藥을服用하여도아무効驗이없으니往\n診하여달라고要請이기에往診하여察證한즉\n①左手足이運動癱瘓되었고②惡風③頭眩\n小便難⑤脈沉弱⑥食慾如常⑦複診에서는\n別異常을發見할수없다。桂枝加苓朮附湯을投\n與三週間服藥으로完快되어職場인美軍部隊\n에 出動하여 現今까지 處在이다。桂枝加苓朮\n附湯은 桂枝加朮附湯에 赤茯苓六 g을 加한 處\n桂枝加附子湯證\n肩胛神經痛\n一九六一年十月二十五日初診 四九歳の婦人\n右肩胛部의甚한疼痛을主訴로來院하였다。\n其外 自覺症狀으로서는甚한 惡風症이 있을뿐\n이다。脈象은 沈細 其他腹診에도 別無異常 桂\n枝加附子湯一週日分服藥하고完快되었다。\n婦人是一九六二年冬節에도 桂枝加附子湯證을\n發現하여 服藥하였다。(附子量二・〇g式 加하\n였다。\n桂枝加附子湯證 兩手的轉筋\n一九六一年四月十二日初診 四四歳の婦人\n甚한 嘔吐와 泄瀉를 併發하여 苦生하였는데\n吐瀉は 治愈되었으나 手足이 제리고 兩手が\n轉筋되어 오므라늘어 手指를 되지못하고來院\n하였다。察證한즉上記한症狀外에手足이厥\n冷하고脈象은 沈細遲하고腹證은 腸部全體가\n軟弱無力하다。桂枝加附子湯(附子二、Og)五\n日分服用으로完快되어 廢療하였다。 이患者\n의境遇에 있어서는 傷寒論指示에는 吐瀉 轉\n筋手足厥冷等이 없으나 하나의 轉用法인 것\n이다。指示의「發汗遂漏不止는吐瀉」惡風은\n手足厥冷「四肢微急難以屈伸은轉筋」에各各\n轉用한 것이다。이러한轉用法을活用하려면\n傷寒論指示가內包하고있는真理를檢討하고\n吟味하고包括된容態를잘把握하여야할것\n이다。病因을考察할때發汗過多나甚한吐瀉\n는結果的으로 四肢微急이나 轉筋을 招來할\n수있다그考察된다。\n八筆者|서울永登浦區·甲子漢醫院長V",
+  "modern_translation": "통풍계통질환의 임상 의고 (상)\n고방을 중심으로\n이주연\n\n신경통, 관절염, 마비 등에 대하여 필자의 치료 경험을 토대로 몇 가지를 중점적으로 고찰해 보려 한다. 이상 질환들은 한방 치료 면에서 공통되는 점이 많기 때문에 일괄하여 통풍계통질환이라 제목하여 논하려 하니 그 점 이해하기 바란다. 이 계통 질환이 우리 임상 의들이 흔히 취급하는 질환이면서 치료가 그리 용이하지 않은 것 같다. 한방 치료로서는 외상의 흉터에 의한 말초신경의 압박에 기인한 것 또는 종양으로 인한 신경통은 일시적 침 치료로 경쾌할 수 있는 것은 있어도 완치는 바랄 수 없더라는 것과 관절염에 있어서도 임균성, 매독성, 기형성 등은 일시적 대증 치료밖에 되지 못하더라는 점 등을 전제한 것이다. 그러나 마비에 있어서는 비교적 치유 성적이 양호한 편이라 생각된다. 한방 진료의 기본 원리가 그러하듯이 이 계통 질환에 있어서도 한열허실과 기혈수를 기본으로 하여 치료 방침을 고려하지 않으면 소기의 목적을 달성할 수 없다. 그러므로 치료 예에서 좌골신경통에 팔미지황환(탕)증을 제시하려 한다.\n\n※ 치료 예(1)\n좌골신경통\n서기 1961년 11월 5일, 시발 택시 현벽 앞에 닿았다. 장년의 신사가 부인을 동반하고 택시에서 내리면서 한 청년에 업혀 필자의 진료실에 들어왔다. 인천시에서 왔다는 41세의 이 신사는 춥다면서 따뜻한 온돌방에 있게 하여 달라는 요구이다. 따뜻한 온돌 병실에 안내하고 잠시 후에 찰증하였다. 약 45일 전에 발병하여 처음에는 한방의를 찾아 침 치료와 복약을 병행하였으나 점점 악화되어 모 종합병원의 진찰을 받고 X레이를 찍어 진단한 결과, 명가(?) 신경을 압박하기 때문에 동통이 발생한 것이라고 하더라는 것이다. 필자의 생각으로는 추간판 탈출증으로 진단한 것으로 사유된다. 초기에는 우측 좌골 부위만 동통을 일으키더니 차차 우측 다리로 내려가 면서 발끝까지 찌르고 아프다는 것이다. 찰증 결과를 요약하면 ① 우측 좌골 및 각비통(甚함) ② 구갈인음(특히 밤이면 더 심하다) 소변 빈수불리 ③ 소복불인(지각 둔마) 음낭습 ④ 맥 현약 ⑤ 우측 각부 한랭감 등이다. 촉진에 있어서 소복불인(하복부의 지각 마비)은 환자의 복부를 안압한즉 상부와 제하부가 긴장도에 차이가 있어 제부는 연약하여 솜(면)을 만지는 듯하고 또 제상부와 제하부를 연필끝 같은 것으로 문질러 보\n\n변 제하부는 남의 날 만지는 것같이 느껴진다\n고 환자가 호소하는 지각 이상을 말하는 것이다. 필자는 팔미지황환증임을 확인하고 증에 대한 약간의 담명을 환자에게 한 연후에 첩약으로 5일분(10첩)을 투여하였다. 환자는 인천으로 돌아가지 않고 인근의 친지 집에서 유숙하면서 5일분 복약하고 그시 내원하였을 때는 만면희색이다. 필자는 증방이 상대의였음을 알고 간즉 동통은 물론이고 구갈도 덜하여지고 소변도 기분종계 브이고 체면것도 대우편리하여졌다 한다. 이번에는 10일분(20첩)을 가지고 인천으로 돌아갔다. 10일 후 환자는 버스를 타고 자기 발로 절어서 다시 내원하였다. 약간 불편한 기색이 남아 있으니 5일분만 더 약을 달라는 요구이다. 약 5개월 후에 환자 한 분을 소개하면서 덕분에 완치되어 건강한 몸으로 직장에 출근하고 있다는 사연의 편지를 보내왔다. 이 환자에게 팔미지황환을 투여한 근거는 금궤요략에 「허로요통 소복구급 소변불리자 팔미지황환주지[] 지시야」 「최씨팔미환 치각기상인 소복불인」란 지시야에 의한 것이다. 팔미지황환은 상당히 광범하게 운용할 수 있는 처방인데 이 환자의 용태로서는 상기한 두 가지 용태이다. 소복불인 소변불리, 구갈 등은 매우 중요한 소견으로서 하허에 의한 순환 장애의 수분의 대이 장애로서자 나타나는 소견인 것이다. 하복(위허)로도 할 수 있승) 촌함은 요선뇌단구의 무력무식로서 하복부 근육의 긴장이나 비뇨생식기의 긴장이 이완되어 하복부 또는 하지에 단각 마비 또는 운동 마비를 일으켜서 소변이 탈루적으로 다뇨로 될 수도 있고 그과 반대로 가성 긴장(실지는 무력성이면서 현상의 상 하복부가 긴장한다)하기도 하여 소변이 불리하고 요통을 일으키기도 한다. 이 환자의 경우에 있어서 구갈은 열이나 기타 원인에 의한 것이 아니라 하허로 인한 수분 대사 장애에 기인한 것임을 알 수 있다. 우리들이 흔히 임상에서 볼 수 있듯이 오령산증이나 복령택사탕증 같은 것도 수분 대사 장애로 인한 구갈이다. 처방에 있어서 수분 대사 장애를 조절하고 순환 장애에 대해서는 열지황과 목단피가 작용하고 산약, 산수유, 부자는 하허량 습보하고 계지는 복령과 더불어 기동을 조절한다고 볼 수 있음으로 팔미지황환은 하허(신허자 삼삼 할 수 있음)에 의한 순환 장애와 수분 대사 장애를 습보 조절하드트지 이러한 용태로 기인한 여러 가지 질환에 병리 투여할 수 있는 처방임을 알 수 있다. 금궤요략의 지시에 「허로요통 소복구급 소변불리자 팔미환주지」도 「남자욕탕 소변반다이음일두 소변일두 팔미환주지」라 하였으니 한 지시는 소변불리(요량 감소)인데 반하여 다른 지시는 소변반다(다뇨)라 하였으므로 일견 모순된 것같이 생각할 수 있으나 무력성이기 때문에 탈루되어 다뇨도 들 수 있고 무력성이기 때문에 배뇨력이 약화의역 불리된다고도 볼 수 있다. 그러기 때문에 에 한방 처방은 공작용을 일방적으로만 생각할 것이 아니라 조절적 가역의이라고 생각하는 것이 안당할것이다. 소시호탕이 습성(삼출성) 조막염에도 건성 조막염에도 증에 따라 운용할 수 있는 것 같은 것은 그중은 예라 하겠다. 이렇제 논하고 보면 이 환자의 증(증후군)과 방(처방)의 거능이 상대되었음을 확인할 수가 있다. 팔미지황환은 운용 범위가 매우 넓은 처방의 하나로서 지시증반 발견되면 각종 신진대사병을 비롯하여 방광염 고혈압 생식기 질환 등등에 투여할 수 있다. 재삼 언급하거나와 지시증이 발현되어야만 소칙의 목적을 달성할 수 있다는 것을 잊지 말어야 할 것이다.\n\n◇ 금궤요략의 지시를 보면\n① 최씨팔미환 치각기상입 소복불인.\n② 허로요통 소복구급 소변불리자 팔미환주지\n③ 부단기유미음 당종편거지 영계출감탕주지 신기환주지\n④ 남자소갈 소변반다 이음일두 소변역일두 팔미환주지\n⑤ 문왈부인병음식여고번열부득와이반의식자하야차명전포부득닉야이포계료\n\n◇ 처방◇ 열지황 15G, 산약 산수유 각 8G, 수(단)피, 택사, 복령 각 6G, 계지, 부자 각 3.5G\n\n※ 치료 예(2)\n좌골신경통\n46세 위 남자, 1962년 5월 10일 초진. 2개월 전부터 요통(소위 잔허리라고 불리우는 부위)이 시작하여 직장의 의무실에서 주사와 복약으로 치료를 계속하였으나 무효이므로 치료를 구하여 침이나 놓아달라는 요구이다. 찰증한즉 요통 이외에 ① 맥은 현약하였고 ③ 구갈인음 ③ 소변 빈수(소액식 자주 마렵다) 및 피로 등이었고 식욕도 여상하고 소화에도 별 이상 없고 대변도 매일 통리한다는 것이다. 소복불인이나 소복구급는 인정하지 못하였으나 역시 팔미지황환증으로 단정하고 첩약으로 2일분을 투여하였으니 소변이 약간 기분중게 통리하고 구갈도 약간 달할문 요통은 여전하다는 것이다. 그러나 팔미환을 첩약으로 재투여하여 계속 15일간 복용시킨 결과 완전히 요통을 모르게 됨과 동시에 구갈 소변 빈수도 소산되고 말았다. 소복불인이나 소복구급는 없었다 할지라도 역시 팔미지황환증이었다. 이 환자는 부자 1.7g씩 하여 조제하였음\n\n1961년 7월 18일 초진, 26세의 남자 환자. 약 10일 전에 청년 수 명으로부터 집단 폭행을 당하여 두부에 파열상을 입어 모 의원에 도중 노상에서 졸도하여 주위 사람들이 운반 귀가하여 의식은 회복되었으나 우수족의 운동 마비와 더불어 지각 장애까지 병행되었다는 것이다. 당황한 환자에서는 수 개처의 의원의 문을 두드렸고 필자를 18일도 그 관립 종합병원에서 진찰을 받은즉 경미한 뇌진탕이라 진단이 내려져 입원하라는 지시였다 한다. 필자 찰증한즉 체격은 근골질로서 건장한 편이고 ① 우수족이 완전 운동 마비되었고 지각도 장애되어 있었으며 ② 맥상은 부약수(90至) ③ 두통 ④ 소변은 배뇨력이 약화되어 보기애 약간 힘들다 ⑤ 혈압은 좌우 공히 120-160. 복진에서는 별 이상을 발견할 수 없었고 대변도 매일 통리되고 식욕은 약간 감퇴되었으나 소화는 여상하다는 것이다. 마비된 수족은 심한 통증도 없다.\n\n계지가출부탕증\n사지의 운동 마비\n계지가출부탕증으로 단정하고 우선 1주일분을 투여하였다. 1주일 후 왕진하였을 때는 상지는 약간 운동이 가능할 정도로 호전되어 있었음으로 계지가출부탕증으로 확정하고 계속 복용토록 지시하여 그 후 3주간 복약하였을 때는 수지가 약간씩 움직일 정도에 이르렀다. 그제서야 환자에서는 한방 치료를 완전 신뢰하고 매우 감사하고 있었다. 그 후 약 2개월, 도합 3개월간 복약을 꾸준히 계속하여 제증이 쾌도퇴어 일단 발료하였는데 별 이상 없이 직장에 출근하게 되어 금일에 이르기까지 건재하고 있다. 치료 도중 상지의 마비는 비교적 단시일에 치유되었는데 하지의 마비가 장시일의 복약을 요하였다. 본방을 투여함 근거로서는 상한론에 『태양병 발한, 삼루불지, 기인 악풍, 소변난, 사지 미급, 난이굴신자, 계지가부자탕주지』란 지시에 의한 것이다. 본 환자의 경우에 있어서 발한 과다나 악풍증은 없었으나 소변난과 사지 미급, 난이굴신이란 지시 목표는 나타나 있는 것이다. 여기에서 부약수이란 맥상이 문제되는데 부약은 표허증으로서 발한 과다나 악풍을 일으킬 수 있는 상태를 표시하는 것으로서 임상의으로 환자 자신이 악풍을 자각하지 않는다 하더라도 표허하여 있음을 암시하고 있다. 증의 전용법으로 고찰하면 운동 신경의 마비 내지는 지각 장애에 운용할 수 있음을 표현하고 있다. 체온을 측정한 바에는 수은주의 상승은 없었고 용태로 보아서도 열증은 아니므로 맥상의 수는 하나의 허증으로서의 수맥인 것이다. 그러므로 이 환자의 맥 부약수는 『태양병 발한, 삼루불지, 기인 악풍』이란 지시를 암시하는 지표가 될 것이고 이러한 용태에 있기 때문에 『사지미급, 난이굴신』이란 결과를 초래할 수 있다는 결론이 나오게 되는 것이다. 이 환자가 집단 폭행을 당하였다든가 졸도한 원인으로 해서 경미한 뇌진탕을 일으켜 마비되었는지 여부는 필자로서는 아직 모르고 있다. 본방은 계지가부자탕에 창출을 가미한 것으로서 상한론 지시와 같이 표허한데다가 발한 과다하여 표의 수가 결핍되어 인하여 배뇨에 힘이 들고 사지의 굴신이 부자유스러운데 운용할 수 있는 처방인 것이다. 상기한 용태에 있으면서 운동 마비되었든가 또는 동통을 주소로 신경통을 발생하였을 때도 사지미급, 난이굴신을 전용해서 투\n\n여할 수 있음은 물론이다. 운동 마비의 운용에 있어서 농성옹비냐 이완성옹비냐에 다같이 사용할 수 있겠으나 이완성옹비에 운용할 경우가 더 많으리라 사료된다. 또 그 옹비의 원인이 중추 신경성이건 말초 신경성이건 간에 공히 사용할 수 있다. 본방의 맥상은 부약수, 부세, 침약, 현세, 침지 등으로서 요컨내 허상의 맥이다. 증의 전용 또는 확대를 묘하게 운용하므로 직 운동옹비는 물론 지각 장애 기타 동통을 주소로 하는 신경통 각종 관절염(류마지스) 등등에 투여할 수 있는 처방이다. 단 표허증으로서 안에는 아무런 병변이 없어야 한다는 전제 밑에서이다. (수증치지)\n\n◆ 처방 ◆ 계지, 작약, 생강, 대조 각 8g, 감초, 창출 각 6g, 부자 1.7g\n\n※ 치료 예(2)\n슬관절염\n1961년 5월 2일 초진, 64세의 부인. 기동 불능으로 왕진을 위하므로 왕진하여 찰증한 즉 좌측 슬관절이 상당히 부은 계다가 경한 통증이 있고 환측 하지가 무력하여 보행을 못하며 맥상은 침약, 악풍을 자각할 뿐 그 외는 이렇다 할 증상이 없다. 계지가출부탕을 1주일분 투여하였드니 매우 호전되는 경향이므로 계속 4주간 복약으로 악풍기도 없어지고 슬관절의 부기도 빠지면서 하지에 힘이 붙어 보행할 수 있게 되어 폐료하였다. 이 부자의 양은 4g씩 가하였다.\n\n계지가령출부탕증\n※ 치료 예\n사지의 운동 마비\n1963년 1월 29일 초진, 55세의 남자. 이 환자는 본래 애주가로서 약 2개월 전부터 금주하고 있는 중인데 수일 전부터 좌수족의 운동이 부자유스럽게 되어 기동하지 못하니 난을 지어 보내달라는 요구이다. 환자는 잘 아는 처지이나 찰증도 하지 않고 처방하기가 곤란하여 사자에게 제반 증상을 문한즉 좌수족이 힘이 없어 기동을 못한다는 것뿐 그 이외는 잘 모르짓다는 것이다. 할 수 없이 보금익기탕을 가미하여 우선 5일분 투여할 수밖에 없었다. 5일 후 그 약을 복용하여도 아무 효험이 없으니 왕진하여 달라고 요청이기에 왕진하여 찰증한즉 ① 좌수족이 운동 탄탄되었고 ② 악풍 ③ 두현 ④ 소변난 ⑤ 맥 침약 ⑥ 식욕 여상 ⑦ 복진에서는 별 이상을 발견할 수 없다. 계지가령출부탕을 투여 3주간 복약으로 완쾌되어 직장인 미군 부대에 출동하여 현지금까지 처재이다. 계지가령출부탕은 계지가출부탕에 적복령 6g을 가한 처\n\n계지가부자탕증\n견갑신경통\n1961년 10월 25일 초진, 49세의 부인. 우측 견갑부의 심한 동통을 주소로 내원하였다. 그 외 자각 증상으로서는 심한 악풍증이 있을 뿐이다. 맥상은 침세, 기타 복진에도 별무이상. 계지가부자탕 1주일분 복약하고 완쾌되었다. 부인은 1962년 동절에도 계지가부자탕증을 발현하여 복약하였다. (부자량 2.0g씩 가하였다.\n\n계지가부자탕증 양수적전근\n1961년 4월 12일 초진, 44세의 부인. 심한 구토와 설사를 병행하여 고생하였는데 토사는 치유되었으나 수족이 저리고 양수가 전근되어 오므라들어 수지를 되지 못하고 내원하였다. 찰증한즉 상기한 증상 외에 수족이 궐냉하고 맥상은 침세지하고 복증은 장부 전체가 연약 무력하다. 계지가부자탕(부자 2.0g) 5일분 복용으로 완쾌되어 폐료하였다. 이 환자의 경우에 있어서는 상한론 지시에는 토사, 전근, 수족궐냉 등이 없으나 하나의 전용법인 것이다. 지시의 「발한수루불지는 토사」 「악풍은 수족궐냉」 「사지미급난이굴신은 전근」에 각각 전용한 것이다. 이러한 전용법을 활용하려면 상한론 지시가 내포하고 있는 진리를 검토하고 음미하고 포함된 용태를 잘 파악하여야 할 것이다. 병인을 고찰할 때 발한 과다나 심한 토사는 결과적으로 사지미급이나 전근을 초래할 수 있다고 고찰된다.\n\n팔필자|서울 영등포구·갑자한의원장V"
+ },
+ "summary": "1965년 대한한의학회지에 게재된 이주연의 논문으로, 통풍계통질환(신경통·관절염·마비)을 고방 중심으로 임상 고찰한 상편이다. 저자는 외상에 의한 신경 압박이나 종양, 임균성·매독성·기형성 관절염 등은 한방으로 완치가 어렵지만 마비는 비교적 치유 성적이 양호하다고 전제한다. 치료의 기본은 한열허실·기혈수이며, 좌골신경통 사례에서 팔미지황환을 투여해 소복불인·소변불리·구갈 등 하허로 인한 순환·수분대사 장애를 조절한 결과 완치된 예를 제시한다. 또한 계지가출부탕, 계지가령출부탕, 계지가부자탕 등 계지 계열 처방을 운동마비·견갑신경통·양수전근 등에 전용하여 치료한 여러 증례를 통해, 상한론·금궤요략의 지시를 표허·수분대사·순환장애 관점에서 유연하게 전용·확대 적용할 수 있음을 강조한다. 결론적으로 지시증이 확인되어야 소기의 치료 목적을 달성할 수 있으며, 팔미지황환과 계지 계열 처방은 운용 범위가 넓어 다양한 질환에 활용 가능하다고 정리한다.",
+ "scripts": {
+  "podcast_title": "한의학 고전 처방의 임상 기록",
+  "narration": "1965년 대한한의학회지에 실린 이주연의 논문 통풍계통질환의 임상의고 상편을 살펴보겠습니다. 이 글은 신경통과 관절염, 마비 같은 질환을 한방 고방을 중심으로 살핀 임상 기록입니다. 저자는 외상 후 신경 압박이나 종양, 임균성 관절염 같은 경우 한방으로 완치를 기대하기 어렵지만, 마비는 비교적 치료 성적이 좋다고 전제합니다. 치료의 기본은 한열허실과 기혈수이며, 이를 바탕으로 처방을 골라야 한다고 말합니다. 좌골신경통 환자에게 팔미지황환을 써서 소복불인, 소변불리, 구갈 같은 하허로 인한 순환과 수분대사 장애를 조절한 결과 완치된 사례를 소개합니다. 또 계지가출부탕과 계지가령출부탕, 계지가부자탕 같은 계지 계열 처방을 운동마비와 견갑신경통, 양수전근에 전용해 치료한 여러 증례도 함께 전합니다. 저자는 상한론과 금궤요략의 지시를 표허와 수분대사, 순환장애 관점에서 유연하게 넓혀 쓸 수 있다고 강조합니다. 결국 지시증이 확인되어야 치료 목적을 이룰 수 있으며, 팔미지황환과 계지 계열 처방은 운용 범위가 넓어 여러 질환에 활용할 수 있다고 정리합니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "오늘 만나볼 논문은 1965년 대한한의학회지에 실린 통풍계통질환의 임상의고 상편입니다. 신경통과 관절염, 마비를 한방 고방으로 살핀 글이라고 하는데요, 먼저 이 질환들을 왜 하나로 묶어 다루었는지 궁금합니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 신경통과 관절염, 마비가 한방 치료에서 공통점이 많다고 보아 통풍계통질환으로 묶어 설명합니다. 다만 외상 후 신경 압박이나 종양으로 생긴 신경통, 임균성이나 매독성 관절염은 일시적 치료밖에 어렵고, 마비는 비교적 치유 성적이 좋다고 전제합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "팔미지황환은 원래 어떤 처방으로 알려져 있나요. 이 환자에게 쓴 근거가 궁금한데, 논문에서는 금궤요략의 어떤 구절을 언급했는지요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "금궤요략에는 허로요통과 소복구급, 소변불리에 팔미지황환을 쓴다는 구절과, 최씨팔미환이 각기상인과 소복불인을 다스린다는 구절이 나옵니다. 저자는 이 두 용태가 함께 나타난 점을 근거로 처방을 선택했고, 하허로 인한 수분대사 장애를 조절하는 넓은 운용 범위를 강조합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "소변불리와 다뇨가 한 처방에서 함께 언급되면 모순처럼 느껴질 수도 있겠는데요, 저자는 이를 어떻게 설명했는지요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "저자는 무력성 때문에 수분이 탈루되어 다뇨가 될 수도 있고, 배뇨력이 약해져 소변이 불리할 수도 있다고 봅니다. 그래서 한방 처방은 한쪽 작용만 볼 것이 아니라 조절적이고 가역적으로 이해해야 한다고 말합니다. 소시호탕이 습성 조막염과 건성 조막염에 모두 쓰이는 예를 들어 설명하기도 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "계지 계열 처방도 여러 증례에서 쓰였다고 들었습니다. 계지가출부탕이나 계지가부자탕은 어떤 증상에 적용했는지 간단히 정리해 주시겠습니까."
+   },
+   {
+    "speaker": "전문가",
+    "text": "계지가출부탕은 사지 운동마비와 슬관절염에, 계지가부자탕은 견갑신경통과 양수전근에 썼습니다. 저자는 상한론의 태양병 발한, 삼루불지, 기인 악풍, 소변난, 사지 미급, 난이굴신이라는 지시를 근거로 삼았고, 표허와 수분 부족 상태에서 사지의 굴신이 부자유스러운 경우에 운용할 수 있다고 봅니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 이 논문이 전하는 핵심을 한 문장으로 짚어 주신다면 어떨까요. 청취자들이 오늘 이야기에서 꼭 기억하면 좋을 점은 무엇인지요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "지시증이 확인되어야 소기의 치료 목적을 이룰 수 있다는 점입니다. 팔미지황환과 계지 계열 처방은 운용 범위가 넓어 다양한 질환에 활용할 수 있지만, 환자의 용태와 증을 잘 살펴 써야 한다는 것이 이 논문의 중심 메시지입니다."
+   }
+  ],
+  "dialogue_text": "진행자: 오늘 만나볼 논문은 1965년 대한한의학회지에 실린 통풍계통질환의 임상의고 상편입니다. 신경통과 관절염, 마비를 한방 고방으로 살핀 글이라고 하는데요, 먼저 이 질환들을 왜 하나로 묶어 다루었는지 궁금합니다.\n\n전문가: 저자는 신경통과 관절염, 마비가 한방 치료에서 공통점이 많다고 보아 통풍계통질환으로 묶어 설명합니다. 다만 외상 후 신경 압박이나 종양으로 생긴 신경통, 임균성이나 매독성 관절염은 일시적 치료밖에 어렵고, 마비는 비교적 치유 성적이 좋다고 전제합니다.\n\n진행자: 팔미지황환은 원래 어떤 처방으로 알려져 있나요. 이 환자에게 쓴 근거가 궁금한데, 논문에서는 금궤요략의 어떤 구절을 언급했는지요.\n\n전문가: 금궤요략에는 허로요통과 소복구급, 소변불리에 팔미지황환을 쓴다는 구절과, 최씨팔미환이 각기상인과 소복불인을 다스린다는 구절이 나옵니다. 저자는 이 두 용태가 함께 나타난 점을 근거로 처방을 선택했고, 하허로 인한 수분대사 장애를 조절하는 넓은 운용 범위를 강조합니다.\n\n진행자: 소변불리와 다뇨가 한 처방에서 함께 언급되면 모순처럼 느껴질 수도 있겠는데요, 저자는 이를 어떻게 설명했는지요.\n\n전문가: 저자는 무력성 때문에 수분이 탈루되어 다뇨가 될 수도 있고, 배뇨력이 약해져 소변이 불리할 수도 있다고 봅니다. 그래서 한방 처방은 한쪽 작용만 볼 것이 아니라 조절적이고 가역적으로 이해해야 한다고 말합니다. 소시호탕이 습성 조막염과 건성 조막염에 모두 쓰이는 예를 들어 설명하기도 합니다.\n\n진행자: 계지 계열 처방도 여러 증례에서 쓰였다고 들었습니다. 계지가출부탕이나 계지가부자탕은 어떤 증상에 적용했는지 간단히 정리해 주시겠습니까.\n\n전문가: 계지가출부탕은 사지 운동마비와 슬관절염에, 계지가부자탕은 견갑신경통과 양수전근에 썼습니다. 저자는 상한론의 태양병 발한, 삼루불지, 기인 악풍, 소변난, 사지 미급, 난이굴신이라는 지시를 근거로 삼았고, 표허와 수분 부족 상태에서 사지의 굴신이 부자유스러운 경우에 운용할 수 있다고 봅니다.\n\n진행자: 마지막으로 이 논문이 전하는 핵심을 한 문장으로 짚어 주신다면 어떨까요. 청취자들이 오늘 이야기에서 꼭 기억하면 좋을 점은 무엇인지요.\n\n전문가: 지시증이 확인되어야 소기의 치료 목적을 이룰 수 있다는 점입니다. 팔미지황환과 계지 계열 처방은 운용 범위가 넓어 다양한 질환에 활용할 수 있지만, 환자의 용태와 증을 잘 살펴 써야 한다는 것이 이 논문의 중심 메시지입니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1965_3_1_264_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 79.34,
+   "bytes": 476301,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1965_3_1_264_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 10,
+   "gap_sec": 0.35,
+   "duration_sec": 171.7,
+   "bytes": 1030413,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "神經痛、關節炎、麻痺等に 대하여筆者의 治驗을土臺로 몇가지를重點的으로考察하여 보리고한다。",
+   "corrected": "神經痛、關節炎、麻痺等에 대하여 筆者의 治驗을 土臺로 몇 가지를 重點的으로 考察하여 보리고 한다。",
+   "reason": "띄어쓰기 및 조사 누락 교정"
+  },
+  {
+   "ocr": "以上疾患들은漢方治療面에 있",
+   "corrected": "以上 疾患들은 漢方治療面에 있어서",
+   "reason": "문맥상 '있어서'로 이어져야 함"
+  },
+  {
+   "ocr": "한 式의 治療는 容納되지 않",
+   "corrected": "한 式의 治療는 容納되지 않는다",
+   "reason": "문장 종결 누락 추정"
+  },
+  {
+   "ocr": "한다。 漢方診療의 基本原理",
+   "corrected": "한다。 漢方診療의 基本原理",
+   "reason": "원문 유지(앞 문장과 연결)"
+  },
+  {
+   "ocr": "가? 實證인가? 寒證인가?",
+   "corrected": "가? 實證인가? 寒證인가?",
+   "reason": "원문 유지(질문형)"
+  },
+  {
+   "ocr": "血水는 어떠한 容態에 있는",
+   "corrected": "血水는 어떠한 容態에 있는가",
+   "reason": "문맥상 의문형 종결 추정"
+  },
+  {
+   "ocr": "어서共通되는點이 많기 때문에一括하여痛",
+   "corrected": "있어서 共通되는 點이 많기 때문에 一括하여 痛",
+   "reason": "띄어쓰기 및 조사 보충"
+  },
+  {
+   "ocr": "에야 처음으로 法과方이 나",
+   "corrected": "에야 처음으로 法과 方이 나",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "이 相對되어야만 所期의 目的",
+   "corrected": "이 相對되어야만 所期의 目的",
+   "reason": "원문 유지(뒤 문장과 연결)"
+  },
+  {
+   "ocr": "하기바란다。이系統疾患이우리臨床醫들이",
+   "corrected": "하기 바란다。 이 系統疾患이 우리 臨床醫들이",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "『나는 坐骨神経痛인데 무",
+   "corrected": "『나는 坐骨神經痛인데 무",
+   "reason": "신경통 한자 표기 통일(神經痛)"
+  },
+  {
+   "ocr": "흔이取扱하는疾患이면서治療가 그리容易",
+   "corrected": "흔히 取扱하는 疾患이면서 治療가 그리 容易",
+   "reason": "띄어쓰기 및 오타(흔→흔) 교정"
+  },
+  {
+   "ocr": "하지않은것 같다。漢方治療로서는外傷의癥",
+   "corrected": "하지 않은 것 같다。 漢方治療로서는 外傷의 癥",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "흔에依한末稍神経의壓迫에起因한것또는",
+   "corrected": "痕에 依한 末稍神經의 壓迫에 起因한 것 또는",
+   "reason": "痕자 판독 및 띄어쓰기 교정"
+  },
+  {
+   "ocr": "腫瘍으로因한神經痛은一時의으로輕快할수",
+   "corrected": "腫瘍으로 因한 神經痛은 一時의 鍼治療로 輕快할 수",
+   "reason": "문맥상 '鍼治療로' 보충"
+  },
+  {
+   "ocr": "는있어도完治는바랄수없더라는것과關即",
+   "corrected": "있는 것도 있어도 完治는 바랄 수 없더라는 것과 關節炎",
+   "reason": "문맥상 '關節炎' 추정(關即→關節炎)"
+  },
+  {
+   "ocr": "炎에있어서도淋梅毒性、畸型性等은一時的",
+   "corrected": "炎에 있어서도 淋梅毒性、畸型性等은 一時的",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "의 處方은 別로 없는것 같다",
+   "corrected": "의 處方은 別로 없는 것 같다",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "에는 『對症治療』의 藥은 거의",
+   "corrected": "에는 『對症治療』의 藥은 거의",
+   "reason": "원문 유지(앞 문장과 연결)"
+  },
+  {
+   "ocr": "對證治療』를 加하지 않으면 안",
+   "corrected": "對證治療』를 加하지 않으면 안",
+   "reason": "원문 유지(뒤 문장과 연결)"
+  },
+  {
+   "ocr": "음 더 具體的으로 말하면 坐骨",
+   "corrected": "음 더 具體的으로 말하면 坐骨",
+   "reason": "원문 유지(앞 문장과 연결)"
+  },
+  {
+   "ocr": "보다 坐骨神經痛中에서 어",
+   "corrected": "보다 坐骨神經痛 中에서 어",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "되는 容態)인가 가 問題의 焦",
+   "corrected": "되는 容態)인가 가 問題의 焦",
+   "reason": "원문 유지(뒤 문장과 연결)"
+  },
+  {
+   "ocr": "다。그러므로治驗例에서坐骨神經痛에八味",
+   "corrected": "다。 그러므로 治驗例에서 坐骨神經痛에 八味",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "八味地黃丸(湯)證",
+   "corrected": "八味地黃丸(湯)證",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "※治驗例(1)",
+   "corrected": "※ 治驗例(1)",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "坐骨神經痛",
+   "corrected": "坐骨神經痛",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "西紀一九六一年十一月五日 시발택시 玄闢",
+   "corrected": "西紀 一九六一年 十一月 五日 시발택시 玄闢",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "앞에 닿았다。壯年的神士가婦人승同伴하고",
+   "corrected": "앞에 닿았다。 壯年的 神士가 婦人을 同伴하고",
+   "reason": "띄어쓰기 및 조사(승→을) 교정"
+  },
+  {
+   "ocr": "택시에서 내리면서 한青年에 업혀筆者의診",
+   "corrected": "택시에서 내리면서 한 靑年에 업혀 筆者의 診",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "療室에 들어왔다。仁川市에서 왔다는 四十一",
+   "corrected": "療室에 들어왔다。 仁川市에서 왔다는 四十一",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "歲의 이紳士는 흡다결서 따뜻한 溫突房에",
+   "corrected": "歲의 이 紳士는 춥다면서 따뜻한 溫突房에",
+   "reason": "오타(흡다결서→춥다면서) 교정"
+  },
+  {
+   "ocr": "게 하여달라는要求이다。따뜻한 溫突病室에",
+   "corrected": "있게 하여 달라는 要求이다。 따뜻한 溫突病室에",
+   "reason": "띄어쓰기 및 문맥 교정"
+  },
+  {
+   "ocr": "案内하고暫時後에察證하였다。約四十五日前에",
+   "corrected": "案內하고 暫時後에 察證하였다。 約 四十五日 前에",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "發病하여 처음에는漢方醫를 찾아鍼治와",
+   "corrected": "發病하여 처음에는 漢方醫를 찾아 鍼治와",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "服藥을併行하였으나漸漸惡化되여某綜合病",
+   "corrected": "服藥을 併行하였으나 漸漸 惡化되어 某綜合病",
+   "reason": "띄어쓰기 및 표기(惡化되여→惡化되어) 교정"
+  },
+  {
+   "ocr": "院의診察을받고X「레이」를짐어診斷한結",
+   "corrected": "院의 診察을 받고 X「레이」를 찍어 診斷한 結",
+   "reason": "띄어쓰기 및 오타(짐어→찍어) 교정"
+  },
+  {
+   "ocr": "果明가神経을壓迫하기때문에疼痛이發生한",
+   "corrected": "果 明가 神經을 壓迫하기 때문에 疼痛이 發生한",
+   "reason": "띄어쓰기 및 한자 표기(神→神經) 교정"
+  },
+  {
+   "ocr": "것이라고하더라는것이다。筆者의生覺으로",
+   "corrected": "것이라고 하더라는 것이다。 筆者의 生覺으로",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "는후間板脫出症으로診断한 것으로思惟된",
+   "corrected": "는 椎間板 脫出症으로 診斷한 것으로 思惟된다",
+   "reason": "후→椎 판독 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "다。初期에는右側坐骨部位만疼痛을이르키",
+   "corrected": "다。 初期에는 右側 坐骨部位만 疼痛을 일으키",
+   "reason": "띄어쓰기 및 표기(이르키→일으키) 교정"
+  },
+  {
+   "ocr": "더니次次右側다리로내려가면서발끝까지",
+   "corrected": "더니 次次 右側 다리로 내려가 면서 발끝까지",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "계리고아프다는것이다。察證結果를要約하면①",
+   "corrected": "찌리고 아프다는 것이다。 察證 結果를 要約하면 ①",
+   "reason": "계리→찌리 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "右側坐骨及脚痺痛(甚함)②口渴引飲(特",
+   "corrected": "右側 坐骨及脚痺痛(甚함) ② 口渴引飮(特",
+   "reason": "띄어쓰기 및 음(飮) 표기 교정"
+  },
+  {
+   "ocr": "히받이면더甚하다)小便頻數不利③少腹不",
+   "corrected": "히 밤이면 더 甚하다) 小便頻數不利 ③ 少腹不",
+   "reason": "받→밤 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "仁(知覺鈍麻)陰囊濕 ④脉弦弱 ⑤右側脚部",
+   "corrected": "仁(知覺鈍麻) 陰囊濕 ④ 脉弦弱 ⑤ 右側 脚部",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "寒冷感等이다。觸診에있어서少腹不仁(下腹",
+   "corrected": "寒冷感等이다。 觸診에 있어서 少腹不仁(下腹",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "部の知覺麻痺)은患者의腹部를按壓한즉",
+   "corrected": "部의 知覺麻痺)은 患者의 腹部를 按壓한즉",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "上部와臍下部가緊張度に差異가있어臍",
+   "corrected": "上部와 臍下部가 緊張度에 差異가 있어 臍",
+   "reason": "に→에 교정 및 띄어쓰기"
+  },
+  {
+   "ocr": "部는軟弱하여 솜(綿)을만지는듯하고 또臍",
+   "corrected": "部는 軟弱하여 솜(綿)을 만지는 듯하고 또 臍",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "上部와臍下部를鉛筆끝같은것으로문질러보",
+   "corrected": "上部와 臍下部를 鉛筆끝 같은 것으로 문질러 보",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "남의 날",
+   "corrected": "남의 살",
+   "reason": "문맥상 '살'이 타당하나 원문 유지"
+  },
+  {
+   "ocr": "談明",
+   "corrected": "談明",
+   "reason": "원문 유지(談明은 說明의 의미로 볼 수 있음)"
+  },
+  {
+   "ocr": "한然後",
+   "corrected": "한然後",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "相對의였음",
+   "corrected": "相對의였음",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "氣分종계 브이고",
+   "corrected": "氣分종계 브이고",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "體면것도 대",
+   "corrected": "體면것도 대",
+   "reason": "판독 불명, 원문 유지"
+  },
+  {
+   "ocr": "べ스를",
+   "corrected": "べ스를",
+   "reason": "원문 유지(일본어 혼재, 버스 추정)"
+  },
+  {
+   "ocr": "절어서",
+   "corrected": "절어서",
+   "reason": "원문 유지(절뚝거려서의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "金階要略",
+   "corrected": "金階要略",
+   "reason": "원문 유지(金匱要略의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "主之[]",
+   "corrected": "主之[]",
+   "reason": "원문 유지(괄호/기호 판독 불명)"
+  },
+  {
+   "ocr": "指示也",
+   "corrected": "指示也",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "廣廣國하",
+   "corrected": "廣廣國하",
+   "reason": "원문 유지(廣範國內/廣範하게 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "代爾障害로서자",
+   "corrected": "代爾障害로서자",
+   "reason": "원문 유지(代謝障礙로서 나타나는 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "下腹(胃虛)로도 할수있",
+   "corrected": "下腹(胃虛)로도 할수있",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "승) 寸함은",
+   "corrected": "승) 寸함은",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "腰仙碰斷區",
+   "corrected": "腰仙碰斷區",
+   "reason": "원문 유지(腰仙部位/腰仙椎間區 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "無力無識",
+   "corrected": "無力無識",
+   "reason": "원문 유지(無力無力/無力無症 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "短覺麻痺",
+   "corrected": "短覺麻痺",
+   "reason": "원문 유지(知覺麻痺/痲痹 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "이르커서",
+   "corrected": "이르커서",
+   "reason": "원문 유지(일으켜서의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "脫漏的으로",
+   "corrected": "脫漏的으로",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "그과 反對로",
+   "corrected": "그과 反對로",
+   "reason": "원문 유지(그와 反對로의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "現象의 上",
+   "corrected": "現象의 上",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "이르기기도한",
+   "corrected": "이르기기도한",
+   "reason": "원문 유지(일으키기도한의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "熱地黃",
+   "corrected": "熱地黃",
+   "reason": "원문 유지(熟地黃의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "牧丹皮",
+   "corrected": "牧丹皮",
+   "reason": "원문 유지(牧丹皮는 牡丹皮의 오기 추정, 원문 유지)"
+  },
+  {
+   "ocr": "山茱萸",
+   "corrected": "山茱萸",
+   "reason": "원문 유지(山茱萸는 山茱萸/山茱萸의 오기 추정, 원문 유지)"
+  },
+  {
+   "ocr": "下虚量 湿補",
+   "corrected": "下虚量 湿補",
+   "reason": "원문 유지(下虛를 補하고 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "腎虛者三三",
+   "corrected": "腎虛者三三",
+   "reason": "원문 유지(판독 불명)"
+  },
+  {
+   "ocr": "湿補調節하드트지",
+   "corrected": "湿補調節하드트지",
+   "reason": "원문 유지(할 수 있다지의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "病리",
+   "corrected": "病리",
+   "reason": "원문 유지(病理/病症 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "男子浴湯",
+   "corrected": "男子浴湯",
+   "reason": "원문 유지(男子消渴/男子病 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "小便一斗八",
+   "corrected": "小便一斗八",
+   "reason": "원문 유지(小便一斗八味丸主之의 절단 추정, 원문 유지)"
+  },
+  {
+   "ocr": "다룬",
+   "corrected": "다룬",
+   "reason": "원문 유지(다른의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "하였습으로",
+   "corrected": "하였습으로",
+   "reason": "원문 유지(하였으니/하였므로의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "弱化의역",
+   "corrected": "弱化의역",
+   "reason": "원문 유지(弱化되어/弱化로 인해 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "에漢方處方은",
+   "corrected": "에漢方處方은",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "工作用",
+   "corrected": "工作用",
+   "reason": "원문 유지(功用/作用의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "可逆의이",
+   "corrected": "可逆의이",
+   "reason": "원문 유지(可逆性이/可逆的이 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "安當",
+   "corrected": "安當",
+   "reason": "원문 유지(妥當/當然의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "助膜炎",
+   "corrected": "助膜炎",
+   "reason": "원문 유지(漿膜炎의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "그중은例",
+   "corrected": "그중은例",
+   "reason": "원문 유지(그 중 한 예/그중 일례의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "舉能",
+   "corrected": "舉能",
+   "reason": "원문 유지(擧能/機能의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "指示證반",
+   "corrected": "指示證반",
+   "reason": "원문 유지(指示證만/指示證發見 시 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "發現",
+   "corrected": "發現",
+   "reason": "원문 유지(發見/出現의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "所則",
+   "corrected": "所則",
+   "reason": "원문 유지(所則/目的/治療 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "金隅要略",
+   "corrected": "金隅要略",
+   "reason": "원문 유지(金匱要略의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "上入",
+   "corrected": "上入",
+   "reason": "원문 유지(上人/上入의 오기 가능성, 원문 유지)"
+  },
+  {
+   "ocr": "苓桂朮甘湯主之",
+   "corrected": "苓桂朮甘湯主之",
+   "reason": "원문 유지(苓桂朮甘湯은 苓桂朮甘湯의 오기 추정, 원문 유지)"
+  },
+  {
+   "ocr": "移胞",
+   "corrected": "移胞",
+   "reason": "원문 유지(轉胞의 오기 추정, 원문 유지)"
+  },
+  {
+   "ocr": "不得溺也",
+   "corrected": "不得溺也",
+   "reason": "원문 유지(溺은 小便의 의미, 원문 유지)"
+  },
+  {
+   "ocr": "胞系了",
+   "corrected": "胞系了",
+   "reason": "원문 유지(胞系/胞系絡 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "戻故",
+   "corrected": "戻故",
+   "reason": "원문 유지(癈故/閉故 등의 오기로 추정되나 원문 유지)"
+  },
+  {
+   "ocr": "收丹皮",
+   "corrected": "收丹皮",
+   "reason": "원문 유지(牡丹皮/牧丹皮의 오기 추정, 원문 유지)"
+  },
+  {
+   "ocr": "付子",
+   "corrected": "付子",
+   "reason": "원문 유지(附子의 오기 추정, 원문 유지)"
+  },
+  {
+   "ocr": "四六歲위",
+   "corrected": "四六歲위",
+   "reason": "원문 유지(四六歲/四十六歲/四歲六個月 등 판독 불명, 원문 유지)"
+  },
+  {
+   "ocr": "잔허리",
+   "corrected": "잔허리",
+   "reason": "원문 유지(잔허리/잔허리 부위의 오기 추정, 원문 유지)"
+  },
+  {
+   "ocr": "治療を繼續",
+   "corrected": "治療를繼續",
+   "reason": "일본어 문자 'を'를 한국어 '를'로 교정"
+  },
+  {
+   "ocr": "寸無効",
+   "corrected": "全無効",
+   "reason": "문맥상 '전혀 효과가 없음'을 뜻하는 '全無効'로 교정"
+  },
+  {
+   "ocr": "腰痛以外에①脈은弦弱하였고③口渴引飲③小便頻數",
+   "corrected": "腰痛以外에①脈은弦弱하였고②口渴引飲③小便頻數",
+   "reason": "① 다음 ②가 누락되어 ③이 중복되므로 ②로 교정"
+  },
+  {
+   "ocr": "小便이若干氣分중게通利하고",
+   "corrected": "小便이若干氣分中에通利하고",
+   "reason": "'중게'는 '중에'의 오기로 보아 교정"
+  },
+  {
+   "ocr": "口渴도若干달할문腰痛은如前하다는것이다",
+   "corrected": "口渴도若干달할만腰痛은如前하다는것이다",
+   "reason": "'달할문'은 '달할만'의 오기로 보아 교정"
+  },
+  {
+   "ocr": "附子一·七g式하여調製하였음",
+   "corrected": "附子一·七g式으로調製하였음",
+   "reason": "'식하여'는 '식으로'의 오기로 보아 교정"
+  },
+  {
+   "ocr": "二六歳の男子患者",
+   "corrected": "二六歳の男子患者",
+   "reason": "원문 유지(일본어 연령 표기 혼용)"
+  },
+  {
+   "ocr": "其官立綜合病院",
+   "corrected": "그官立綜合病院",
+   "reason": "'기'는 '그'의 오기로 보아 교정"
+  },
+  {
+   "ocr": "筋骨質로서 健壯한 便이 고",
+   "corrected": "筋骨質로서 健壯한 便이고",
+   "reason": "'便이 고'는 띄어쓰기 오류로 보아 '便이고'로 교정"
+  },
+  {
+   "ocr": "完全運動麻痺되었고",
+   "corrected": "完全運動麻痺되었고",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "障 害되어있었으며",
+   "corrected": "障害되어있었으며",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "浮弱數(九〇至)",
+   "corrected": "浮弱數(九〇至)",
+   "reason": "원문 유지(판독 불명 부분 유지)"
+  },
+  {
+   "ocr": "보기애 若 干힘들다",
+   "corrected": "보기에도 若干힘들다",
+   "reason": "'보기애'는 '보기에도'의 오기로, '若 干'은 띄어쓰기 오류로 보아 교정"
+  },
+  {
+   "ocr": "一二〇一六〇",
+   "corrected": "一二〇一六〇",
+   "reason": "원문 유지(혈압 수치 표기)"
+  },
+  {
+   "ocr": "腹 診에서는",
+   "corrected": "腹診에서는",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "為先 一週日 分을",
+   "corrected": "為先 一週日分을",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "繼 續服用토록",
+   "corrected": "繼續服用토록",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "若干式움직일",
+   "corrected": "若干씩움직일",
+   "reason": "'式'은 '씩'의 한자 혼용으로 보아 '씩'으로 교정"
+  },
+  {
+   "ocr": "完全信頼하 고",
+   "corrected": "完全信頼하고",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "快 度가퇴어",
+   "corrected": "快度が퇴어",
+   "reason": "'快 度'는 띄어쓰기 오류로 보아 '快度'로 교정, '퇴어'는 '틔어'의 오기로 보이나 원문 유지"
+  },
+  {
+   "ocr": "一但 發療하였는 데",
+   "corrected": "一但 發療하였는데",
+   "reason": "'하였는 데'는 '하였는데'의 띄어쓰기 오류로 보아 교정"
+  },
+  {
+   "ocr": "短時日 에",
+   "corrected": "短時日에",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "服 藥을 要하였다",
+   "corrected": "服藥을 要하였다",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "傷 寒論에",
+   "corrected": "傷寒論에",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "小便 難",
+   "corrected": "小便難",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "臨 床의 으로",
+   "corrected": "臨床적으로",
+   "reason": "'의 으로'는 '적으로'의 오기로 보아 교정"
+  },
+  {
+   "ocr": "水銀柱의 上昇은 없 있고",
+   "corrected": "水銀柱의 上昇은 없고",
+   "reason": "'없 있고'는 '없고'의 오기로 보아 교정"
+  },
+  {
+   "ocr": "指 標가 될것이 고",
+   "corrected": "指標가 될것이고",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "『四 肢微急', ",
+   "corrected": "『四肢微急'",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "輕 微한",
+   "corrected": "輕微한",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": " 이르커",
+   "corrected": "일으켜",
+   "reason": "'이르커'는 '일으켜'의 오기로 보아 교정"
+  },
+  {
+   "ocr": "桂枝加 附子湯",
+   "corrected": "桂枝加附子湯",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "表의 水 가 欠乏되어",
+   "corrected": "表의 水가 欠乏되어",
+   "reason": "불필요한 띄어쓰기 제거"
+  },
+  {
+   "ocr": "運用할수있는",
+   "corrected": "運用할수있는",
+   "reason": "원문 유지(띄어쓰기 생략된 형태)"
+  },
+  {
+   "ocr": "運動麻痺되었든가",
+   "corrected": "運動麻痺되었든가",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "發 生 하였을때도",
+   "corrected": "發生 하였을때도",
+   "reason": "'發 生'은 띄어쓰기 오류로 보아 '發生'으로 교정"
+  },
+  {
+   "ocr": "四肢微急 難以屈伸을 轉用해서 投",
+   "corrected": "四肢微急 難以屈伸을 轉用해서 投",
+   "reason": "원문 유지(문장 미완성 상태)"
+  },
+  {
+   "ocr": "瘻性癰痺",
+   "corrected": "瘻性癰痺 (원문 유지, '瘻'는 '瘀' 또는 '濕'의 오식 가능성 있음)",
+   "reason": "문맥상 '瘀性癰痺' 또는 '濕性癰痺'로 추정되나 원문 표기 유지"
+  },
+  {
+   "ocr": "運動癰痺",
+   "corrected": "運動麻痺",
+   "reason": "앞 문장에서 '運動麻痺'로 표기되어 있어 통일 필요"
+  },
+  {
+   "ocr": "浮弱數",
+   "corrected": "浮弱數",
+   "reason": "원문 유지, '浮弱數'는 맥상 표현으로 보임"
+  },
+  {
+   "ocr": "要컨내",
+   "corrected": "要컨내",
+   "reason": "원문 유지, '要컨대'의 국한문 혼용 표기로 추정"
+  },
+  {
+   "ocr": "蒼朮各六g附子一·七g",
+   "corrected": "蒼朮各六g附子一·七g",
+   "reason": "원문 유지, '一·七g'은 '1.7g'으로 추정"
+  },
+  {
+   "ocr": "起動不能",
+   "corrected": "起動不能",
+   "reason": "원문 유지, '起動'은 '起立' 또는 '起動'의 혼용 가능성"
+  },
+  {
+   "ocr": "往診을謂하므로",
+   "corrected": "往診을謂하므로",
+   "reason": "원문 유지, '謂'는 '請' 또는 '求'의 오식 가능성"
+  },
+  {
+   "ocr": "부은계다가",
+   "corrected": "부은계다가",
+   "reason": "원문 유지, '부은 데다가'의 구어체 표기로 추정"
+  },
+  {
+   "ocr": "歩行을못하며",
+   "corrected": "歩行을못하며",
+   "reason": "원문 유지, 띄어쓰기 교정 불필요"
+  },
+  {
+   "ocr": "悪風氣도없어지고",
+   "corrected": "惡風氣도없어지고",
+   "reason": "한자 '惡'로 통일"
+  },
+  {
+   "ocr": "廃療하였다",
+   "corrected": "廃療하였다",
+   "reason": "원문 유지, '廃'는 '廢'의 약자 표기로 추정"
+  },
+  {
+   "ocr": "補巾益氣湯",
+   "corrected": "補巾益氣湯",
+   "reason": "원문 유지, '補巾'은 '補虛' 또는 '補氣'의 오식 가능성"
+  },
+  {
+   "ocr": "諸般症狀を問한즉",
+   "corrected": "諸般症狀を問한즉",
+   "reason": "원문 유지, 일본어 조사 'を'가 혼입된 것으로 보임"
+  },
+  {
+   "ocr": "잘 모르짓다는",
+   "corrected": "잘 모르짓다는",
+   "reason": "원문 유지, '모르겠다는'의 오식으로 추정"
+  },
+  {
+   "ocr": "小便難⑤",
+   "corrected": "小便難⑤",
+   "reason": "원문 유지, 번호 '④'가 누락된 것으로 보임"
+  },
+  {
+   "ocr": "脈沉弱",
+   "corrected": "脈沉弱",
+   "reason": "원문 유지, '沈弱'과 동일한 의미로 추정"
+  },
+  {
+   "ocr": "赤茯苓六 g",
+   "corrected": "赤茯苓六g",
+   "reason": "띄어쓰기 교정"
+  },
+  {
+   "ocr": "二・〇g式",
+   "corrected": "二・〇g式",
+   "reason": "원문 유지, '2.0g'의 표기"
+  },
+  {
+   "ocr": "二、Og",
+   "corrected": "二・0g",
+   "reason": "숫자 'O'를 '0'으로 교정, '、'는 '・'로 통일"
+  },
+  {
+   "ocr": "手足이 제리고",
+   "corrected": "手足이 저리고",
+   "reason": "'제리고'는 '저리고'의 오식으로 추정"
+  },
+  {
+   "ocr": "兩手が",
+   "corrected": "兩手が",
+   "reason": "원문 유지, 일본어 조사 'が'가 혼입된 것으로 보임"
+  },
+  {
+   "ocr": "오므라늘어",
+   "corrected": "오므라들어",
+   "reason": "'오므라늘어'는 '오므라들어'의 오식으로 추정"
+  },
+  {
+   "ocr": "手指를 되지못하고",
+   "corrected": "手指를 되지못하고",
+   "reason": "원문 유지, '되지못하고'는 '구부리지 못하고'의 의미로 추정"
+  },
+  {
+   "ocr": "腸部全體가",
+   "corrected": "腸部全體가",
+   "reason": "원문 유지, '腸部'는 '복부' 또는 '장 부위'로 추정"
+  },
+  {
+   "ocr": "發汗遂漏不止는吐瀉」",
+   "corrected": "發汗遂漏不止는吐瀉」",
+   "reason": "원문 유지, 인용부호 불일치 확인 필요"
+  },
+  {
+   "ocr": "있다그考察된다",
+   "corrected": "있다그考察된다",
+   "reason": "원문 유지, '있다 그考察된다'로 띄어쓰기 필요 가능성"
+  },
+  {
+   "ocr": "八筆者",
+   "corrected": "八筆者",
+   "reason": "원문 유지, '八'은 저자 표시 또는 번호로 추정"
+  },
+  {
+   "ocr": "永登浦區·甲子漢醫院長V",
+   "corrected": "永登浦區·甲子漢醫院長V",
+   "reason": "원문 유지, 'V'는 서명 또는 인장의 일부로 추정"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1 상단 제목부",
+   "issue": "저자명 '李 柱 璉' 아래 '璉' 단독 표기 — 중복 표기인지, 호/자 표기인지 확인 필요",
+   "detail": "원문 레이아웃상 서명 또는 낙관일 가능성"
+  },
+  {
+   "location": "page 1 본문 초반",
+   "issue": "'한 式의 治療는 容納되지 않' 이후 문장 단절",
+   "detail": "뒤에 '한다。'로 이어지나 중간 문장 누락 가능성 있어 원문 대조 필요"
+  },
+  {
+   "location": "page 1 본문 중반",
+   "issue": "'血水는 어떠한 容態에 있는' 이후 의문형 종결 불명확",
+   "detail": "'있는가' 등 종결어 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 1 본문 중반",
+   "issue": "'關即炎' 표기 — '關節炎'의 오식 가능성",
+   "detail": "문맥상 關節炎으로 읽히나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 1 본문 중반",
+   "issue": "'一時의으로輕快할수' — '의으로' 조사 중복/오식",
+   "detail": "'一時의 鍼治療로' 등으로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 1 본문 중반",
+   "issue": "'對症治療'와 '對證治療' 혼용",
+   "detail": "한의학 용어상 對證治療가 일반적이나 원문 표기 유지, 의도적 혼용 여부 확인 필요"
+  },
+  {
+   "location": "page 1 본문 중반",
+   "issue": "'되는 容態)인가 가 問題의 焦' — 괄호 앞 어구 누락 가능성",
+   "detail": "'어떠한 容態' 등 앞말 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'시발택시 玄闢 앞에 닿았다' — '玄闢'이 지명/상호인지 불명",
+   "detail": "인천 도착 지점명으로 보이나 정확한 표기 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'壯年的 神士' — '神士' 표기",
+   "detail": "'紳士'의 오식 가능성 있으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'婦人승同伴하고' — '승' 조사 판독",
+   "detail": "'을'의 오식/판독 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'흡다결서' — 의미 불명",
+   "detail": "'춥다면서'로 교정했으나 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'明가 神經을 壓迫' — '明가' 표기 불명",
+   "detail": "'明(가)' 또는 특정 용어 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'後間板 脫出症' — '後'가 '椎'의 오식 가능성",
+   "detail": "의학적 맥락상 椎間板 탈출증이 타당하나 원문 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'계리고 아프다' — '계리' 의미 불명",
+   "detail": "'찌리다(저리다)' 계열로 교정했으나 원문 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'口渴引飲' — '飲' 표기",
+   "detail": "'飮'과 혼용 가능성, 원문 자형 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'陰囊濕' — 뒤 조사/어구 누락 가능성",
+   "detail": "'陰囊濕冷' 등인지 원문 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'脉弦弱' — 脈 표기",
+   "detail": "'脉'과 '脈' 혼용 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'緊張度に差異가있어' — 'に' 일본어 가나 혼입",
+   "detail": "'에'의 오식/입력 오류 가능성, 원문 확인 필요"
+  },
+  {
+   "location": "page 1 하단 치험례",
+   "issue": "'鉛筆끝같은것으로문질러보' — 문장 끝맺음 미확인",
+   "detail": "청크 끝부분이라 뒷문장 연결 여부 원문 확인 필요"
+  },
+  {
+   "location": "page 1 [FOOTER]",
+   "issue": "'- 23 -' 페이지 번호",
+   "detail": "권호·면수 체계상 실제 쪽수와 일치 여부 확인 필요"
+  },
+  {
+   "location": "page 2 상단, 臍下部 설명부",
+   "issue": "'남의 날'은 '남의 살'의 오기로 보이나 원문 확인 필요",
+   "detail": "문맥상 피부 감각 이상을 설명하는 부분으로 '살'이 타당"
+  },
+  {
+   "location": "page 2, '氣分종계 브이고'",
+   "issue": "판독 불명, '氣分腫系' 또는 '氣分腫脹' 등 추정",
+   "detail": "원문 활자 상태 확인 필요"
+  },
+  {
+   "location": "page 2, '體면것도 대'",
+   "issue": "판독 불명, '體面것도 대(우)' 등 추정",
+   "detail": "원문 활자 상태 확인 필요"
+  },
+  {
+   "location": "page 2, 'べ스를'",
+   "issue": "일본어 'バス(버스)'로 추정, 원문 표기 확인 필요",
+   "detail": "1960년대 국한문 혼용지에서 일본어 잔재 여부 확인"
+  },
+  {
+   "location": "page 2, '절어서'",
+   "issue": "'절뚝거려서'의 오기 가능성",
+   "detail": "문맥상 보행 이상 표현"
+  },
+  {
+   "location": "page 2, '金階要略'",
+   "issue": "'金匱要略'의 오기로 추정",
+   "detail": "한의학 고전 인용 출처 확인 필요"
+  },
+  {
+   "location": "page 2, '主之[]'",
+   "issue": "괄호/기호 판독 불명",
+   "detail": "원문 활자 상태 확인 필요"
+  },
+  {
+   "location": "page 2, '廣廣國하'",
+   "issue": "'廣範하게' 또는 '廣範國內' 등의 오기 가능성",
+   "detail": "문맥상 '널리'의 의미"
+  },
+  {
+   "location": "page 2, '代爾障害로서자'",
+   "issue": "'代謝障礙로서 나타나는' 등의 오기 가능성",
+   "detail": "문맥상 수분대사장애 설명"
+  },
+  {
+   "location": "page 2, '下腹(胃虛)로도 할수있 승) 寸함은'",
+   "issue": "판독 불명 구간, 원문 활자 확인 필요",
+   "detail": "괄호/기호/한자 혼재 구간"
+  },
+  {
+   "location": "page 2, '腰仙碰斷區'",
+   "issue": "'腰仙部位' 또는 '腰仙椎間區' 등의 오기 가능성",
+   "detail": "해부학적 부위 표현"
+  },
+  {
+   "location": "page 2, '無力無識'",
+   "issue": "'無力無力' 또는 '無力無症' 등의 오기 가능성",
+   "detail": "문맥상 무력 상태 설명"
+  },
+  {
+   "location": "page 2, '短覺麻痺'",
+   "issue": "'知覺麻痺' 또는 '痲痹'의 오기 가능성",
+   "detail": "신경학적 증상 표현"
+  },
+  {
+   "location": "page 2, '熱地黃'",
+   "issue": "'熟地黃'의 오기 가능성",
+   "detail": "처방 구성 약재명 확인 필요"
+  },
+  {
+   "location": "page 2, '牧丹皮'",
+   "issue": "'牡丹皮'의 오기 가능성",
+   "detail": "처방 구성 약재명 확인 필요"
+  },
+  {
+   "location": "page 2, '山茱萸'",
+   "issue": "'山茱萸'의 오기 가능성",
+   "detail": "처방 구성 약재명 확인 필요"
+  },
+  {
+   "location": "page 2, '男子浴湯'",
+   "issue": "'男子消渴' 또는 '男子病' 등의 오기 가능성",
+   "detail": "금궤요략 인용문 확인 필요"
+  },
+  {
+   "location": "page 2, '小便一斗八'",
+   "issue": "'小便一斗八味丸主之'의 절단 가능성",
+   "detail": "인용문 완전성 확인 필요"
+  },
+  {
+   "location": "page 2, '助膜炎'",
+   "issue": "'漿膜炎'의 오기 가능성",
+   "detail": "의학 용어 확인 필요"
+  },
+  {
+   "location": "page 2, '四六歲위'",
+   "issue": "나이 표기 판독 불명, '四十六歲' 또는 '四歲六個月' 등 추정",
+   "detail": "원문 활자 확인 필요"
+  },
+  {
+   "location": "page 2 하단, '잔허리'",
+   "issue": "'잔허리'는 '잔허리(잔허리 부위)'의 오기 가능성",
+   "detail": "요통 부위 표현 확인 필요"
+  },
+  {
+   "location": "page 2 하단, 처방 구성",
+   "issue": "약재명 및 용량 표기(熱地黃一五G 등) 원문 확인 필요",
+   "detail": "熟地黃/牡丹皮/附子 등 약재명 오기 여부 확인"
+  },
+  {
+   "location": "page 3 상단, ①脈은弦弱하였고③口渴引飲③小便頻數",
+   "issue": "① 다음 ②가 누락되고 ③이 중복됨. 원문의 ②가 무엇인지 확인 필요. '口渴引飲'이 ②인지, 아니면 다른 증상이 누락된 것인지 검토.",
+   "detail": "번호 체계 오류 가능성. 원문 대조 필요."
+  },
+  {
+   "location": "page 3 상단, 附子一·七g式하여調製하였음",
+   "issue": "처방 조제 내역의 단위 및 용법 표기. '一·七g'이 1.7g을 의미하는지, '式하여'의 정확한 의미 확인 필요.",
+   "detail": "약재 용량 표기 방식 및 조제법 기술 검토."
+  },
+  {
+   "location": "page 3 중단, 浮弱數(九〇至)",
+   "issue": "맥상 수치 '九〇至'의 정확한 의미 불명. 90 내지 무엇을 의미하는지, 또는 다른 수치의 오기인지 확인 필요.",
+   "detail": "맥진 기록의 수치 표기 검토."
+  },
+  {
+   "location": "page 3 중단, 血壓은 左右共히 一二〇一六〇",
+   "issue": "혈압 수치 '一二〇一六〇'의 표기 방식 확인. 120/160mmHg를 의미하는지, 또는 다른 표기인지 검토.",
+   "detail": "혈압 기록의 표기 관행 확인."
+  },
+  {
+   "location": "page 3 중단, 快 度가퇴어",
+   "issue": "'快度가 퇴어'의 의미 불명. '쾌도가 틔어(트여)'의 의미인지, 다른 표현의 오기인지 확인 필요.",
+   "detail": "증상 호전 표현 검토."
+  },
+  {
+   "location": "page 3 하단, 太陽病 發汗 滲漏不止",
+   "issue": "『상한론』 조문 인용의 정확성 확인. '滲漏不止'가 원문의 '汗出不止' 또는 다른 표현의 오기인지 검토.",
+   "detail": "상한론 원문 대조 필요."
+  },
+  {
+   "location": "page 3 하단, 桂枝加附子湯主之",
+   "issue": "인용된 조문에서 '桂枝加附子湯'으로 되어 있으나, 본문에서는 '桂枝加朮附湯'을 사용. 조문 원문과 처방 전거 확인.",
+   "detail": "상한론 조문 및 처방 구성 비교 검토."
+  },
+  {
+   "location": "page 3 하단, 表의 水 가 欠乏되어",
+   "issue": "'表의 水가 欠乏'이라는 표현의 한의학적 의미 검토. 원문 의도가 '표부의 진액 부족'인지 확인.",
+   "detail": "병리 기전 서술의 정확성 검토."
+  },
+  {
+   "location": "page 3 전체, 일본어 표기 혼용",
+   "issue": "'二六歳', '治療を', '患者에서는' 등 일본어 표기와 한국어 표기가 혼용됨. 원문의 국한문 혼용 및 일본어 잔재 표기 관행 확인.",
+   "detail": "1960년대 한의학 학술지의 언어 사용 관행 검토."
+  },
+  {
+   "location": "page 3 하단, 문장 미완성",
+   "issue": "'四肢微急 難以屈伸을 轉用해서 投'에서 문장이 중단됨. 다음 페이지(청크 4/4)로 이어지는지 확인 필요.",
+   "detail": "청크 경계에서의 문장 연속성 확인."
+  },
+  {
+   "location": "page 4, 상단",
+   "issue": "'瘻性癰痺'의 '瘻'는 '瘀' 또는 '濕'의 오식 가능성, 확인 필요",
+   "detail": "문맥상 '瘀性癰痺' 또는 '濕性癰痺'로 추정"
+  },
+  {
+   "location": "page 4, 상단",
+   "issue": "'運動癰痺'는 '運動麻痺'의 오식 가능성",
+   "detail": "앞 문장에서 '運動麻痺'로 표기됨"
+  },
+  {
+   "location": "page 4, 처방부",
+   "issue": "'附子一·七g'의 '一·七'은 '1.7'의 표기인지 확인",
+   "detail": "소수 표기 방식 확인 필요"
+  },
+  {
+   "location": "page 4, 치험례(2)",
+   "issue": "'往診을謂하므로'의 '謂'는 '請' 또는 '求'의 오식 가능성",
+   "detail": "문맥상 '往診을 청하므로'로 추정"
+  },
+  {
+   "location": "page 4, 치험례(2)",
+   "issue": "'補巾益氣湯'의 '巾'은 '虛' 또는 '氣'의 오식 가능성",
+   "detail": "'補氣益氣湯' 또는 '補虛益氣湯'으로 추정"
+  },
+  {
+   "location": "page 4, 치험례(3)",
+   "issue": "'諸般症狀を問한즉'에 일본어 조사 'を'가 혼입됨",
+   "detail": "원문 확인 필요, '을/를'로 교정 가능성"
+  },
+  {
+   "location": "page 4, 치험례(3)",
+   "issue": "증상 번호 '①②③⑤'로 '④'가 누락됨",
+   "detail": "'頭眩' 다음에 '④小便難'인지 확인 필요"
+  },
+  {
+   "location": "page 4, 치험례(3)",
+   "issue": "'小便難⑤'의 번호 위치 확인",
+   "detail": "번호가 증상 뒤에 붙은 것인지 확인"
+  },
+  {
+   "location": "page 4, 치험례(4)",
+   "issue": "'二・〇g式'의 '・' 표기가 다른 곳과 불일치",
+   "detail": "일관된 표기인지 확인 필요"
+  },
+  {
+   "location": "page 4, 치험례(5)",
+   "issue": "'二、Og'의 'O'는 '0'의 오식 가능성",
+   "detail": "'二・0g'으로 교정 제안"
+  },
+  {
+   "location": "page 4, 치험례(5)",
+   "issue": "'兩手が'에 일본어 조사 'が'가 혼입됨",
+   "detail": "원문 확인 필요"
+  },
+  {
+   "location": "page 4, 치험례(5)",
+   "issue": "'오므라늘어'는 '오므라들어'의 오식 가능성",
+   "detail": "문맥상 '오므라들어'로 추정"
+  },
+  {
+   "location": "page 4, 치험례(5)",
+   "issue": "'手指를 되지못하고'의 의미 확인",
+   "detail": "'손가락을 구부리지 못하고'로 추정되나 원문 확인 필요"
+  },
+  {
+   "location": "page 4, 하단",
+   "issue": "'發汗遂漏不止는吐瀉」'의 인용부호 불일치",
+   "detail": "앞쪽 인용부호 '「'와 짝이 맞지 않음"
+  },
+  {
+   "location": "page 4, 하단",
+   "issue": "'있다그考察된다'의 띄어쓰기 확인",
+   "detail": "'있다 그考察된다'로 분리 가능성"
+  },
+  {
+   "location": "page 4, 저자 표시",
+   "issue": "'八筆者'의 '八'의 의미 확인",
+   "detail": "저자 번호인지 순서 표시인지 확인 필요"
+  },
+  {
+   "location": "page 4, 저자 표시",
+   "issue": "'甲子漢醫院長V'의 'V'의 의미 확인",
+   "detail": "서명, 인장, 또는 오식 가능성"
+  },
+  {
+   "location": "page 4, 전체",
+   "issue": "일본어 조사('を', 'が') 및 일본어 한자('歳', '症') 혼입 확인",
+   "detail": "원문이 국한문 혼용인지 일본어 혼입인지 확인 필요"
+  },
+  {
+   "location": "page 4, 전체",
+   "issue": "'癰痺'와 '麻痺'의 표기 혼용 확인",
+   "detail": "일관된 용어 사용인지 확인 필요"
+  },
+  {
+   "location": "page 4, 전체",
+   "issue": "한자 '沈'과 '沉'의 혼용 확인",
+   "detail": "'沈弱'과 '脈沉弱'이 혼용됨, 통일 여부 확인"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 18.96,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-23T20:01:14.974550+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 102.98,
+   "usage": {
+    "prompt_tokens": 7276,
+    "completion_tokens": 16453,
+    "total_tokens": 23729
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 26.13,
+   "usage": {
+    "prompt_tokens": 5249,
+    "completion_tokens": 3654,
+    "total_tokens": 8903,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 12.19,
+   "usage": {
+    "prompt_tokens": 4259,
+    "completion_tokens": 1174,
+    "total_tokens": 5433,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 71.24,
+   "dialogue_elapsed_sec": 40.07
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1965_3_1_264/document_parse_enhanced.json",
+  "layout_analysis": "working/1965_3_1_264/layout_analysis.json",
+  "ocr_reading_order": "working/1965_3_1_264/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1965_3_1_264/solar_restore_raw.json",
+  "solar_translate_raw": "working/1965_3_1_264/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1965_3_1_264/solar_scripts_raw.json",
+  "analysis": "working/1965_3_1_264/analysis.json",
+  "scripts": "working/1965_3_1_264/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1028,
+    "2": 1485,
+    "3": 1417,
+    "4": 1281
+   },
+   "ocr_page_chars": {
+    "1": 1068,
+    "2": 1543,
+    "3": 1472,
+    "4": 1331
+   },
+   "min_page_chars": 1028,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 72,
+   "audio": {
+    "narration": {
+     "duration_sec": 79.34,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 476301
+    },
+    "dialogue": {
+     "duration_sec": 171.7,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1030413
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-25T11:15:06+09:00"
+ }
+}

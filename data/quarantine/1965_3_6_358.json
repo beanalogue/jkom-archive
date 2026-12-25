@@ -1,0 +1,70 @@
+{
+ "schema": "jkom-quarantine/v1",
+ "article_id": "1965_3_6_358",
+ "verdict": "needs_check",
+ "reasons": [
+  "page_chars_below_min: p1=240 < 250"
+ ],
+ "warnings": [],
+ "metrics": {
+  "page_count": 6,
+  "page_chars": {
+   "1": 240,
+   "2": 541,
+   "3": 593,
+   "4": 441,
+   "5": 509,
+   "6": 398
+  },
+  "ocr_page_chars": {
+   "1": 1113,
+   "2": 2512,
+   "3": 2753,
+   "4": 2048,
+   "5": 2362,
+   "6": 1847
+  },
+  "min_page_chars": 240,
+  "page_chars_threshold": 250,
+  "exception_applied": null,
+  "empty_pages": [],
+  "empty_page_ratio": 0.0,
+  "replacement_chars": 0,
+  "replacement_ratio": 0.0,
+  "review_candidates": 29,
+  "audio": {
+   "narration": {
+    "duration_sec": 102.74,
+    "decode_errors": 0,
+    "checks_passed": true,
+    "bytes": 616701
+   },
+   "dialogue": {
+    "duration_sec": 191.21,
+    "decode_errors": 0,
+    "checks_passed": true,
+    "bytes": 1147485
+   }
+  },
+  "audio_exempt_text_only": false
+ },
+ "title": "강원도 양양군 강현면 면민의 질병분포개황",
+ "authors": "김남주",
+ "year": 1965,
+ "volume": 3,
+ "issue": 6,
+ "number": "358",
+ "layout_signature": "h4+_ltr",
+ "archive_json": "data/articles/1965_3_6_358.json",
+ "audio_files": [
+  "data/audio/1965_3_6_358_narration.mp3",
+  "data/audio/1965_3_6_358_dialogue.mp3"
+ ],
+ "quarantined_at_kst": "2026-12-25T11:31:28+09:00",
+ "review_steps": [
+  "1) data/quarantine/1965_3_6_358.json 의 reasons·metrics 확인",
+  "2) 원본 대조: working/1965_3_6_358/layout_analysis.json · solar_restore.json · OCR 원문",
+  "3) 수정·재처리: python3 scripts/process_one.py --year Y --vol V --no N --article A --force",
+  "4) 승격(공개): data/quarantine/{id}.json 삭제 + progress.json status 를 done 으로 되돌린 뒤 python3 scripts/build_site.py && bash scripts/publish_site.sh"
+ ]
+}
