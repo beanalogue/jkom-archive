@@ -1,0 +1,3278 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-25T12:33:01+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1971_8_6_509",
+  "number": "509",
+  "year": 1971,
+  "volume": 8,
+  "issue": 6,
+  "issue_month": "Dec 1971",
+  "title": "당뇨(糖尿:消渴)의 본초학적(本草學的) 소고(小考)",
+  "authors": "임덕성",
+  "journal": "대한한의학회지",
+  "pdf_filename": "36_05.pdf",
+  "pdf_url": "https://www.jkom.org/upload/36_05.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=509",
+  "pages": 3,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/36_05.pdf",
+  "bytes": 108293,
+  "sha256": "f0262d0c78c14275161a6db2689d23c20665a1575e13102dfacf04e5dbaab002",
+  "page_count": 3,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 3,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.139,
+      "y1": 0.162,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.201,
+      "y1": 0.218,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.257,
+      "y1": 0.952,
+      "n_columns": 57
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 18.48,
+     "row_neighbors_avg": 19.39,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 61,
+   "word_count": 534
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.112,
+      "y1": 0.961,
+      "n_columns": 77
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 28.19,
+     "row_neighbors_avg": 13.17,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 78,
+   "word_count": 500
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.113,
+      "y1": 0.854,
+      "n_columns": 58
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 20.3,
+     "row_neighbors_avg": 16.74,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 60,
+   "word_count": 546
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.085,
+    0.056,
+    0.187,
+    0.092
+   ],
+   "word_count": 4,
+   "text": "3-108\n- 14 -"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.329,
+    0.139,
+    0.676,
+    0.162
+   ],
+   "word_count": 12,
+   "text": "糖尿(消渴)의 本草學的小考"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.615,
+    0.201,
+    0.857,
+    0.218
+   ],
+   "word_count": 4,
+   "text": "任 德 盛*"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.257,
+    0.484,
+    0.293
+   ],
+   "word_count": 24,
+   "text": "糖尿病的 治療劑의 本草(藥物)에 關涉 臨床的 參考를 발표하고자 한다."
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.297,
+    0.484,
+    0.333
+   ],
+   "word_count": 24,
+   "text": "특히 藥物의 使用法을 各 會員에게 活用토록 하기 위하여 本草學的 면을 설명하기로 한다."
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.336,
+    0.482,
+    0.373
+   ],
+   "word_count": 25,
+   "text": "消渴에 있어서 上消는 少食, 中消는 多食이며, 下消는 小便如油膏라 하였다."
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.378,
+    0.305,
+    0.393
+   ],
+   "word_count": 9,
+   "text": "外的症候는 别表와 같다."
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.398,
+    0.441,
+    0.413
+   ],
+   "word_count": 17,
+   "text": "上消者 心也 多飲少食 大便如常 溺多而頻"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.418,
+    0.441,
+    0.433
+   ],
+   "word_count": 17,
+   "text": "中消者 脾也 善渴善飢 能食而瘦 溺赤便閉"
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.083,
+    0.437,
+    0.486,
+    0.474
+   ],
+   "word_count": 25,
+   "text": "下消者 腎也 精枯髓竭 引水自救 隨即溺下稠濁 如膏(醫鑑)"
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.595,
+    0.309,
+    0.61
+   ],
+   "word_count": 11,
+   "text": "○ 王瓜子:食後嚼二三兩"
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.615,
+    0.186,
+    0.63
+   ],
+   "word_count": 4,
+   "text": "○ 王瓜根"
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.636,
+    0.238,
+    0.651
+   ],
+   "word_count": 7,
+   "text": "○ 生葛根:煮服"
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.656,
+    0.441,
+    0.671
+   ],
+   "word_count": 18,
+   "text": "○ 白芍藥:同甘草煎日服三 渴十年者亦癒"
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.676,
+    0.326,
+    0.691
+   ],
+   "word_count": 11,
+   "text": "○ 蘭葉:生津 止渴 除煩氣"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.695,
+    0.256,
+    0.71
+   ],
+   "word_count": 8,
+   "text": "○ 芭蕉根汁:日飲"
+  },
+  {
+   "id": 20,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.716,
+    0.186,
+    0.731
+   ],
+   "word_count": 4,
+   "text": "○ 牛蒡子"
+  },
+  {
+   "id": 21,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.735,
+    0.475,
+    0.75
+   ],
+   "word_count": 19,
+   "text": "○ 葵根:消渴 小便不利煎服 消中尿多 亦煎服"
+  },
+  {
+   "id": 22,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.755,
+    0.186,
+    0.77
+   ],
+   "word_count": 4,
+   "text": "○ 甘藤汁"
+  },
+  {
+   "id": 23,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.775,
+    0.202,
+    0.79
+   ],
+   "word_count": 5,
+   "text": "○ 大瓿藤汁"
+  },
+  {
+   "id": 24,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.12,
+    0.803,
+    0.196,
+    0.818
+   ],
+   "word_count": 2,
+   "text": "穀 菜"
+  },
+  {
+   "id": 25,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.829,
+    0.22,
+    0.845
+   ],
+   "word_count": 6,
+   "text": "○ 莰米:煮汁"
+  },
+  {
+   "id": 26,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.85,
+    0.186,
+    0.865
+   ],
+   "word_count": 4,
+   "text": "○ 青梁米"
+  },
+  {
+   "id": 27,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.87,
+    0.168,
+    0.884
+   ],
+   "word_count": 3,
+   "text": "○ 粟米"
+  },
+  {
+   "id": 28,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.89,
+    0.238,
+    0.905
+   ],
+   "word_count": 7,
+   "text": "○ 麻子仁:煮汁"
+  },
+  {
+   "id": 29,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.101,
+    0.91,
+    0.186,
+    0.925
+   ],
+   "word_count": 4,
+   "text": "○ 溫麻汁"
+  },
+  {
+   "id": 30,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.257,
+    0.921,
+    0.273
+   ],
+   "word_count": 21,
+   "text": "○ 波稜根:同鷄內金末米飲日服治日飲水一石者"
+  },
+  {
+   "id": 31,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.277,
+    0.886,
+    0.293
+   ],
+   "word_count": 19,
+   "text": "○ 出了子蘿蔔:杵汁,或爲末日服止渴潤燥"
+  },
+  {
+   "id": 32,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.297,
+    0.622,
+    0.313
+   ],
+   "word_count": 4,
+   "text": "○ 蔓菁根"
+  },
+  {
+   "id": 33,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.316,
+    0.604,
+    0.332
+   ],
+   "word_count": 3,
+   "text": "○ 竹筍"
+  },
+  {
+   "id": 34,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.336,
+    0.727,
+    0.352
+   ],
+   "word_count": 10,
+   "text": "○ 生薑:鯽魚膽和丸服"
+  },
+  {
+   "id": 35,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.557,
+    0.372,
+    0.632,
+    0.387
+   ],
+   "word_count": 2,
+   "text": "果 木"
+  },
+  {
+   "id": 36,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.399,
+    0.877,
+    0.415
+   ],
+   "word_count": 17,
+   "text": "○ 烏梅:止渴 生津 微研水煎 入豉再煎服"
+  },
+  {
+   "id": 37,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.419,
+    0.676,
+    0.435
+   ],
+   "word_count": 7,
+   "text": "○ 榅桲:止煩渴"
+  },
+  {
+   "id": 38,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.439,
+    0.623,
+    0.454
+   ],
+   "word_count": 4,
+   "text": "○ 君遷子"
+  },
+  {
+   "id": 39,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.459,
+    0.64,
+    0.474
+   ],
+   "word_count": 5,
+   "text": "○ 李根白皮"
+  },
+  {
+   "id": 40,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.479,
+    0.605,
+    0.494
+   ],
+   "word_count": 3,
+   "text": "○ 山礬"
+  },
+  {
+   "id": 44,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.582,
+    0.623,
+    0.597
+   ],
+   "word_count": 4,
+   "text": "○ 百藥煎"
+  },
+  {
+   "id": 45,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.601,
+    0.605,
+    0.616
+   ],
+   "word_count": 3,
+   "text": "○ 海蛤"
+  },
+  {
+   "id": 46,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.62,
+    0.605,
+    0.636
+   ],
+   "word_count": 3,
+   "text": "○ 魁合"
+  },
+  {
+   "id": 47,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.641,
+    0.605,
+    0.656
+   ],
+   "word_count": 3,
+   "text": "○ 蛤蚧"
+  },
+  {
+   "id": 48,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.661,
+    0.605,
+    0.676
+   ],
+   "word_count": 3,
+   "text": "○ 眞珠"
+  },
+  {
+   "id": 49,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.681,
+    0.797,
+    0.697
+   ],
+   "word_count": 14,
+   "text": "○ 牡蠣:煅研鯽魚湯二三服即止"
+  },
+  {
+   "id": 50,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.557,
+    0.717,
+    0.632,
+    0.732
+   ],
+   "word_count": 2,
+   "text": "禽 獸"
+  },
+  {
+   "id": 51,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.742,
+    0.764,
+    0.758
+   ],
+   "word_count": 12,
+   "text": "○ 燥雞湯:澄清飲不過三隻"
+  },
+  {
+   "id": 52,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.763,
+    0.711,
+    0.779
+   ],
+   "word_count": 9,
+   "text": "○ 燥猪湯:澄清日服"
+  },
+  {
+   "id": 53,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.783,
+    0.605,
+    0.799
+   ],
+   "word_count": 3,
+   "text": "○ 酥酪"
+  },
+  {
+   "id": 54,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.804,
+    0.622,
+    0.819
+   ],
+   "word_count": 4,
+   "text": "○ 牛羊乳"
+  },
+  {
+   "id": 55,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.824,
+    0.622,
+    0.839
+   ],
+   "word_count": 4,
+   "text": "○ 鹽馬乳"
+  },
+  {
+   "id": 56,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.545,
+    0.869,
+    0.648,
+    0.885
+   ],
+   "word_count": 4,
+   "text": "降火清金"
+  },
+  {
+   "id": 57,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.557,
+    0.908,
+    0.632,
+    0.923
+   ],
+   "word_count": 2,
+   "text": "草 部"
+  },
+  {
+   "id": 58,
+   "page": 1,
+   "category": "footer",
+   "bbox": [
+    0.082,
+    0.938,
+    0.385,
+    0.954
+   ],
+   "word_count": 13,
+   "text": "*서울·城東區 千戶洞 411-43 德盛漢醫院"
+  },
+  {
+   "id": 59,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.539,
+    0.936,
+    0.798,
+    0.952
+   ],
+   "word_count": 14,
+   "text": "○ 麥門冬:心肺有熱同黃連丸服"
+  },
+  {
+   "id": 198,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.108,
+    0.4981,
+    0.225,
+    0.513
+   ],
+   "word_count": 4,
+   "text": "生津 潤燥"
+  },
+  {
+   "id": 199,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.12,
+    0.53,
+    0.195,
+    0.544
+   ],
+   "word_count": 2,
+   "text": "草 部"
+  },
+  {
+   "id": 200,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.5565,
+    0.491,
+    0.5707
+   ],
+   "word_count": 21,
+   "text": "○ 栝樓根(天花粉):爲消渴要藥 煎作粉熬膏皆良"
+  },
+  {
+   "id": 201,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.577,
+    0.344,
+    0.5879
+   ],
+   "word_count": 13,
+   "text": "○ 黃栝樓:酒洗熬膏白礬丸服"
+  },
+  {
+   "id": 202,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.557,
+    0.5159,
+    0.632,
+    0.53
+   ],
+   "word_count": 2,
+   "text": "石 虫"
+  },
+  {
+   "id": 203,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.5435,
+    0.605,
+    0.5565
+   ],
+   "word_count": 3,
+   "text": "○ 礬石"
+  },
+  {
+   "id": 204,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.5636,
+    0.816,
+    0.577
+   ],
+   "word_count": 15,
+   "text": "○ 五倍子:生津止渴為末水服日二"
+  },
+  {
+   "id": 205,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.5828,
+    0.624,
+    0.5879
+   ],
+   "word_count": 4,
+   "text": "○ 石礬前"
+  },
+  {
+   "id": 60,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.821,
+    0.065,
+    0.921,
+    0.099
+   ],
+   "word_count": 4,
+   "text": "3-109\n- 15 -"
+  },
+  {
+   "id": 61,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.117,
+    0.186,
+    0.132
+   ],
+   "word_count": 4,
+   "text": "○ 天門冬"
+  },
+  {
+   "id": 62,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.137,
+    0.485,
+    0.174
+   ],
+   "word_count": 32,
+   "text": "○ 黃連:三消或酒煮 或猪肚蒸 或冬瓜汁浸為丸服 小便如油者同恬樓根丸服"
+  },
+  {
+   "id": 63,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.104,
+    0.177,
+    0.327,
+    0.194
+   ],
+   "word_count": 12,
+   "text": "○ 浮萍:搗汁服同恬樓丸服"
+  },
+  {
+   "id": 64,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.197,
+    0.293,
+    0.213
+   ],
+   "word_count": 10,
+   "text": "○ 葎草:虛熱渇杵汁服"
+  },
+  {
+   "id": 65,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.217,
+    0.31,
+    0.233
+   ],
+   "word_count": 11,
+   "text": "○ 紫葛:產後煩渇煎水服"
+  },
+  {
+   "id": 66,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.237,
+    0.241,
+    0.253
+   ],
+   "word_count": 7,
+   "text": "○ 凌霄化:水煎"
+  },
+  {
+   "id": 67,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.257,
+    0.17,
+    0.272
+   ],
+   "word_count": 3,
+   "text": "○ 澤瀉"
+  },
+  {
+   "id": 68,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.276,
+    0.17,
+    0.291
+   ],
+   "word_count": 3,
+   "text": "○ 菰根"
+  },
+  {
+   "id": 69,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.296,
+    0.17,
+    0.311
+   ],
+   "word_count": 3,
+   "text": "○ 白英"
+  },
+  {
+   "id": 70,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.316,
+    0.231,
+    0.333
+   ],
+   "word_count": 4,
+   "text": "○ 沙蔘 (더덕)"
+  },
+  {
+   "id": 71,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.337,
+    0.231,
+    0.354
+   ],
+   "word_count": 4,
+   "text": "○ 齊芑 (잔대)"
+  },
+  {
+   "id": 72,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.358,
+    0.223,
+    0.373
+   ],
+   "word_count": 6,
+   "text": "○ 茅根:水煎"
+  },
+  {
+   "id": 73,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.377,
+    0.17,
+    0.392
+   ],
+   "word_count": 3,
+   "text": "○ 茅針"
+  },
+  {
+   "id": 74,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.397,
+    0.17,
+    0.412
+   ],
+   "word_count": 3,
+   "text": "○ 蘆根"
+  },
+  {
+   "id": 75,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.416,
+    0.17,
+    0.431
+   ],
+   "word_count": 3,
+   "text": "○ 貝母"
+  },
+  {
+   "id": 76,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.436,
+    0.17,
+    0.451
+   ],
+   "word_count": 3,
+   "text": "○ 鳧葵"
+  },
+  {
+   "id": 77,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.456,
+    0.17,
+    0.471
+   ],
+   "word_count": 3,
+   "text": "○ 水蘋"
+  },
+  {
+   "id": 78,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.476,
+    0.17,
+    0.492
+   ],
+   "word_count": 3,
+   "text": "○ 水蕙"
+  },
+  {
+   "id": 79,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.497,
+    0.17,
+    0.512
+   ],
+   "word_count": 3,
+   "text": "○ 水藻"
+  },
+  {
+   "id": 80,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.516,
+    0.17,
+    0.532
+   ],
+   "word_count": 3,
+   "text": "○ 陟疊"
+  },
+  {
+   "id": 81,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.537,
+    0.17,
+    0.552
+   ],
+   "word_count": 3,
+   "text": "○ 猶草"
+  },
+  {
+   "id": 82,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.557,
+    0.188,
+    0.572
+   ],
+   "word_count": 4,
+   "text": "○ 燈心草"
+  },
+  {
+   "id": 83,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.576,
+    0.17,
+    0.591
+   ],
+   "word_count": 3,
+   "text": "○ 苧根"
+  },
+  {
+   "id": 84,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.596,
+    0.17,
+    0.611
+   ],
+   "word_count": 3,
+   "text": "○ 苦杖"
+  },
+  {
+   "id": 85,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.616,
+    0.17,
+    0.631
+   ],
+   "word_count": 3,
+   "text": "○ 紫菀"
+  },
+  {
+   "id": 86,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.636,
+    0.17,
+    0.651
+   ],
+   "word_count": 3,
+   "text": "○ 莊草"
+  },
+  {
+   "id": 87,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.656,
+    0.26,
+    0.671
+   ],
+   "word_count": 8,
+   "text": "○ 白芷:風邪久渇"
+  },
+  {
+   "id": 88,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.677,
+    0.285,
+    0.693
+   ],
+   "word_count": 9,
+   "text": "○ 欷冬花:消渇 喘息"
+  },
+  {
+   "id": 89,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.698,
+    0.488,
+    0.734
+   ],
+   "word_count": 25,
+   "text": "○ 蘇子:消渇變水同蘿蔔子末桑白皮湯日三服水 微小便出"
+  },
+  {
+   "id": 90,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.739,
+    0.383,
+    0.755
+   ],
+   "word_count": 15,
+   "text": "○ 燕蓁草:燒灰同牡蠣羊肺為末服"
+  },
+  {
+   "id": 91,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.125,
+    0.775,
+    0.2,
+    0.791
+   ],
+   "word_count": 2,
+   "text": "穀 菜"
+  },
+  {
+   "id": 92,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.802,
+    0.26,
+    0.818
+   ],
+   "word_count": 8,
+   "text": "○ 小麥:作粥飯食"
+  },
+  {
+   "id": 93,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.822,
+    0.242,
+    0.838
+   ],
+   "word_count": 7,
+   "text": "○ 麥麴:止煩渇"
+  },
+  {
+   "id": 94,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.842,
+    0.242,
+    0.858
+   ],
+   "word_count": 7,
+   "text": "○ 薏苡仁:煮汁"
+  },
+  {
+   "id": 95,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.863,
+    0.313,
+    0.879
+   ],
+   "word_count": 11,
+   "text": "○ 烏豆:置牛膽日日吞之"
+  },
+  {
+   "id": 96,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.883,
+    0.278,
+    0.898
+   ],
+   "word_count": 9,
+   "text": "○ 大豆苗:酥灸末服"
+  },
+  {
+   "id": 97,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.903,
+    0.242,
+    0.918
+   ],
+   "word_count": 7,
+   "text": "○ 赤小豆:煮汁"
+  },
+  {
+   "id": 98,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.923,
+    0.174,
+    0.938
+   ],
+   "word_count": 3,
+   "text": "○ 腐婢"
+  },
+  {
+   "id": 99,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.105,
+    0.943,
+    0.224,
+    0.959
+   ],
+   "word_count": 6,
+   "text": "○ 綠豆:煮汁"
+  },
+  {
+   "id": 100,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.112,
+    0.659,
+    0.128
+   ],
+   "word_count": 6,
+   "text": "○ 豌豆:淡煮"
+  },
+  {
+   "id": 101,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.132,
+    0.923,
+    0.167
+   ],
+   "word_count": 23,
+   "text": "○ 冬爪:利小便 止消渴 搗汁飲 果乾瓿煎汁 黃葉千具良"
+  },
+  {
+   "id": 102,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.172,
+    0.605,
+    0.188
+   ],
+   "word_count": 3,
+   "text": "○ 梨汁"
+  },
+  {
+   "id": 103,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.192,
+    0.676,
+    0.208
+   ],
+   "word_count": 7,
+   "text": "○ 菟羅果:疏飲"
+  },
+  {
+   "id": 104,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.212,
+    0.605,
+    0.227
+   ],
+   "word_count": 3,
+   "text": "○ 林檎"
+  },
+  {
+   "id": 105,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.232,
+    0.605,
+    0.248
+   ],
+   "word_count": 3,
+   "text": "○ 芡實"
+  },
+  {
+   "id": 106,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.253,
+    0.605,
+    0.268
+   ],
+   "word_count": 3,
+   "text": "○ 西爪"
+  },
+  {
+   "id": 107,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.273,
+    0.605,
+    0.288
+   ],
+   "word_count": 3,
+   "text": "○ 甘蔗"
+  },
+  {
+   "id": 108,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.293,
+    0.605,
+    0.309
+   ],
+   "word_count": 3,
+   "text": "○ 烏芋"
+  },
+  {
+   "id": 109,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.314,
+    0.827,
+    0.331
+   ],
+   "word_count": 14,
+   "text": "○ 黃蘖:此消渴 尿多 能食 煮汁服"
+  },
+  {
+   "id": 110,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.334,
+    0.676,
+    0.35
+   ],
+   "word_count": 7,
+   "text": "○ 桑白皮:煮汁"
+  },
+  {
+   "id": 111,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.355,
+    0.624,
+    0.37
+   ],
+   "word_count": 4,
+   "text": "○ 地骨皮"
+  },
+  {
+   "id": 112,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.375,
+    0.605,
+    0.39
+   ],
+   "word_count": 3,
+   "text": "○ 荊騐"
+  },
+  {
+   "id": 113,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.396,
+    0.605,
+    0.411
+   ],
+   "word_count": 3,
+   "text": "○ 竹瀝"
+  },
+  {
+   "id": 114,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.416,
+    0.605,
+    0.432
+   ],
+   "word_count": 3,
+   "text": "○ 竹葉"
+  },
+  {
+   "id": 115,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.436,
+    0.924,
+    0.472
+   ],
+   "word_count": 25,
+   "text": "○ 茯苓:主盛下虛火炎水涸消渴同黃連等分天花粉糊丸服"
+  },
+  {
+   "id": 116,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.477,
+    0.605,
+    0.493
+   ],
+   "word_count": 3,
+   "text": "○ 猪苓"
+  },
+  {
+   "id": 117,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.56,
+    0.512,
+    0.635,
+    0.528
+   ],
+   "word_count": 2,
+   "text": "衣 服"
+  },
+  {
+   "id": 118,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.539,
+    0.712,
+    0.555
+   ],
+   "word_count": 9,
+   "text": "○ 故麻鞋底:煮汁服"
+  },
+  {
+   "id": 119,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.559,
+    0.695,
+    0.574
+   ],
+   "word_count": 8,
+   "text": "○ 井索頭灰:水服"
+  },
+  {
+   "id": 120,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.579,
+    0.66,
+    0.594
+   ],
+   "word_count": 6,
+   "text": "○ 黃絹:煮汁"
+  },
+  {
+   "id": 121,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.56,
+    0.612,
+    0.635,
+    0.628
+   ],
+   "word_count": 2,
+   "text": "水 石"
+  },
+  {
+   "id": 122,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.644,
+    0.625,
+    0.659
+   ],
+   "word_count": 4,
+   "text": "○ 新汲水"
+  },
+  {
+   "id": 123,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.664,
+    0.625,
+    0.679
+   ],
+   "word_count": 4,
+   "text": "○ 臘雪水"
+  },
+  {
+   "id": 124,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.686,
+    0.609,
+    0.701
+   ],
+   "word_count": 3,
+   "text": "○ 夏冰"
+  },
+  {
+   "id": 125,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.706,
+    0.609,
+    0.721
+   ],
+   "word_count": 3,
+   "text": "○ 甘露"
+  },
+  {
+   "id": 126,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.726,
+    0.609,
+    0.741
+   ],
+   "word_count": 3,
+   "text": "○ 醴泉"
+  },
+  {
+   "id": 127,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.746,
+    0.625,
+    0.761
+   ],
+   "word_count": 4,
+   "text": "○ 烏古瓦"
+  },
+  {
+   "id": 128,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.766,
+    0.818,
+    0.782
+   ],
+   "word_count": 15,
+   "text": "○ 黑鉛:同水銀結如泥含豆許嚥汁"
+  },
+  {
+   "id": 129,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.786,
+    0.732,
+    0.801
+   ],
+   "word_count": 10,
+   "text": "○ 鈺白霜:同枯礬丸噫"
+  },
+  {
+   "id": 130,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.806,
+    0.715,
+    0.821
+   ],
+   "word_count": 9,
+   "text": "○ 黃丹:新水服一戈"
+  },
+  {
+   "id": 131,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.826,
+    0.732,
+    0.842
+   ],
+   "word_count": 10,
+   "text": "○ 蜜佗僧:同黃連丸服"
+  },
+  {
+   "id": 132,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.846,
+    0.732,
+    0.861
+   ],
+   "word_count": 10,
+   "text": "○ 錫惦脂:主三焦消渴"
+  },
+  {
+   "id": 133,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.866,
+    0.609,
+    0.881
+   ],
+   "word_count": 3,
+   "text": "○ 滑石"
+  },
+  {
+   "id": 134,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.886,
+    0.609,
+    0.901
+   ],
+   "word_count": 3,
+   "text": "○ 石膏"
+  },
+  {
+   "id": 135,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.906,
+    0.609,
+    0.921
+   ],
+   "word_count": 3,
+   "text": "○ 長石"
+  },
+  {
+   "id": 136,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.926,
+    0.628,
+    0.941
+   ],
+   "word_count": 4,
+   "text": "○ 無名異"
+  },
+  {
+   "id": 137,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.541,
+    0.946,
+    0.663,
+    0.961
+   ],
+   "word_count": 6,
+   "text": "○ 同黃連丸服"
+  },
+  {
+   "id": 138,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.087,
+    0.058,
+    0.154,
+    0.073
+   ],
+   "word_count": 1,
+   "text": "3-110"
+  },
+  {
+   "id": 139,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.105,
+    0.079,
+    0.189,
+    0.093
+   ],
+   "word_count": 3,
+   "text": "- 16 -"
+  },
+  {
+   "id": 140,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.115,
+    0.24,
+    0.13
+   ],
+   "word_count": 7,
+   "text": "○ 珠砂:消煩渴"
+  },
+  {
+   "id": 141,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.135,
+    0.186,
+    0.15
+   ],
+   "word_count": 4,
+   "text": "○ 凝水石"
+  },
+  {
+   "id": 142,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.155,
+    0.169,
+    0.17
+   ],
+   "word_count": 3,
+   "text": "○ 菌鹼"
+  },
+  {
+   "id": 143,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.173,
+    0.486,
+    0.209
+   ],
+   "word_count": 33,
+   "text": "○ 湯瓶鹼:粟米和丸人蓼湯每服二十九 同葛根 水萍煎日汁 同莪藟烏梅末煎服"
+  },
+  {
+   "id": 144,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.213,
+    0.486,
+    0.249
+   ],
+   "word_count": 25,
+   "text": "○ 浮石:煮汁服 同青薰麝香服 同蛤粉蟬蛻爲末 鰕魚膽調服"
+  },
+  {
+   "id": 145,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.12,
+    0.268,
+    0.196,
+    0.283
+   ],
+   "word_count": 2,
+   "text": "虫 獸"
+  },
+  {
+   "id": 146,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.294,
+    0.328,
+    0.31
+   ],
+   "word_count": 11,
+   "text": "○ 石燕:煮汁服治久患消渴"
+  },
+  {
+   "id": 147,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.314,
+    0.24,
+    0.329
+   ],
+   "word_count": 7,
+   "text": "○ 靈菌:煮汁飲"
+  },
+  {
+   "id": 148,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.334,
+    0.24,
+    0.349
+   ],
+   "word_count": 7,
+   "text": "○ 靈蛹:煎酒服"
+  },
+  {
+   "id": 149,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.353,
+    0.398,
+    0.368
+   ],
+   "word_count": 16,
+   "text": "○ 晚靈沙:焙研冷水服二戈不過數服"
+  },
+  {
+   "id": 150,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.372,
+    0.186,
+    0.388
+   ],
+   "word_count": 4,
+   "text": "○ 繰絲湯"
+  },
+  {
+   "id": 151,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.393,
+    0.169,
+    0.408
+   ],
+   "word_count": 3,
+   "text": "○ 雪靈"
+  },
+  {
+   "id": 152,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.413,
+    0.31,
+    0.428
+   ],
+   "word_count": 11,
+   "text": "○ 蝸牛:浸水食亦生研汁"
+  },
+  {
+   "id": 153,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.433,
+    0.24,
+    0.448
+   ],
+   "word_count": 7,
+   "text": "○ 田螺:浸水飲"
+  },
+  {
+   "id": 154,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.453,
+    0.169,
+    0.468
+   ],
+   "word_count": 3,
+   "text": "○ 蝸羧"
+  },
+  {
+   "id": 155,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.473,
+    0.222,
+    0.488
+   ],
+   "word_count": 6,
+   "text": "○ 蜆:浸水飲"
+  },
+  {
+   "id": 156,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.493,
+    0.166,
+    0.508
+   ],
+   "word_count": 3,
+   "text": "○ 海月"
+  },
+  {
+   "id": 157,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.513,
+    0.257,
+    0.528
+   ],
+   "word_count": 8,
+   "text": "○ 猪豚:燒研酒服"
+  },
+  {
+   "id": 158,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.533,
+    0.293,
+    0.548
+   ],
+   "word_count": 10,
+   "text": "○ 雄猪膽:同定粉丸服"
+  },
+  {
+   "id": 159,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.553,
+    0.275,
+    0.568
+   ],
+   "word_count": 9,
+   "text": "○ 牛膽:治心腹熱渴"
+  },
+  {
+   "id": 160,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.11,
+    0.592,
+    0.212,
+    0.608
+   ],
+   "word_count": 4,
+   "text": "補 虛 滋 陰"
+  },
+  {
+   "id": 161,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.12,
+    0.633,
+    0.196,
+    0.647
+   ],
+   "word_count": 2,
+   "text": "草 部"
+  },
+  {
+   "id": 162,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.659,
+    0.17,
+    0.674
+   ],
+   "word_count": 3,
+   "text": "○ 地黄"
+  },
+  {
+   "id": 163,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.678,
+    0.17,
+    0.692
+   ],
+   "word_count": 3,
+   "text": "○ 知母"
+  },
+  {
+   "id": 166,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.758,
+    0.486,
+    0.793
+   ],
+   "word_count": 22,
+   "text": "○ 黄芪:諸虛發狂生癰 或癰後作渴同粉草半生半灸末服"
+  },
+  {
+   "id": 167,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.796,
+    0.363,
+    0.812
+   ],
+   "word_count": 14,
+   "text": "○ 香附:消渴屡年同茯苓末日服"
+  },
+  {
+   "id": 168,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.817,
+    0.398,
+    0.832
+   ],
+   "word_count": 16,
+   "text": "○ 牛膝:不虚消渴地黄汁浸曝爲丸服"
+  },
+  {
+   "id": 169,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.838,
+    0.284,
+    0.854
+   ],
+   "word_count": 9,
+   "text": "○ 五味子:生津 補腎"
+  },
+  {
+   "id": 170,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.113,
+    0.676,
+    0.129
+   ],
+   "word_count": 7,
+   "text": "○ 兎絲子:煎飲"
+  },
+  {
+   "id": 171,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.133,
+    0.677,
+    0.149
+   ],
+   "word_count": 7,
+   "text": "○ 薔薇根:水煎"
+  },
+  {
+   "id": 172,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.153,
+    0.711,
+    0.169
+   ],
+   "word_count": 9,
+   "text": "○ 拔蓼:同烏梅煎服"
+  },
+  {
+   "id": 173,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.173,
+    0.623,
+    0.188
+   ],
+   "word_count": 4,
+   "text": "○ 覆盆子"
+  },
+  {
+   "id": 174,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.193,
+    0.623,
+    0.208
+   ],
+   "word_count": 4,
+   "text": "○ 懸鉤子"
+  },
+  {
+   "id": 175,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.559,
+    0.228,
+    0.642,
+    0.243
+   ],
+   "word_count": 4,
+   "text": "穀菜 果木"
+  },
+  {
+   "id": 176,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.255,
+    0.843,
+    0.271
+   ],
+   "word_count": 16,
+   "text": "○ 糯粉粉:作糜一斗食 或絞汁和蜜服"
+  },
+  {
+   "id": 177,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.275,
+    0.834,
+    0.29
+   ],
+   "word_count": 16,
+   "text": "○ 糯穀:炒取花同桑白皮煎飲治三消"
+  },
+  {
+   "id": 178,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.294,
+    0.711,
+    0.31
+   ],
+   "word_count": 9,
+   "text": "○ 稻懷心灰:浸汁服"
+  },
+  {
+   "id": 179,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.314,
+    0.746,
+    0.329
+   ],
+   "word_count": 11,
+   "text": "○ 白扁豆:栝樓根汁丸服"
+  },
+  {
+   "id": 180,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.334,
+    0.746,
+    0.349
+   ],
+   "word_count": 11,
+   "text": "○ 韭菜:溪者喫至十斤數"
+  },
+  {
+   "id": 181,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.353,
+    0.606,
+    0.368
+   ],
+   "word_count": 3,
+   "text": "○ 稠汁"
+  },
+  {
+   "id": 182,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.373,
+    0.623,
+    0.388
+   ],
+   "word_count": 4,
+   "text": "○ 椰子檠"
+  },
+  {
+   "id": 183,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.393,
+    0.676,
+    0.408
+   ],
+   "word_count": 7,
+   "text": "○ 栗殼:煮汁服"
+  },
+  {
+   "id": 184,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.413,
+    0.606,
+    0.428
+   ],
+   "word_count": 3,
+   "text": "○ 杓柱"
+  },
+  {
+   "id": 185,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.432,
+    0.657,
+    0.447
+   ],
+   "word_count": 6,
+   "text": "○ 桑薛:單食"
+  },
+  {
+   "id": 186,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.452,
+    0.606,
+    0.466
+   ],
+   "word_count": 3,
+   "text": "○ 松脂"
+  },
+  {
+   "id": 187,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.559,
+    0.485,
+    0.633,
+    0.5
+   ],
+   "word_count": 4,
+   "text": "石鱗禽獸"
+  },
+  {
+   "id": 188,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.512,
+    0.606,
+    0.527
+   ],
+   "word_count": 3,
+   "text": "○ 譽石"
+  },
+  {
+   "id": 189,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.532,
+    0.623,
+    0.547
+   ],
+   "word_count": 4,
+   "text": "○ 石鍾乳"
+  },
+  {
+   "id": 190,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.552,
+    0.606,
+    0.567
+   ],
+   "word_count": 3,
+   "text": "○ 蛤蚧"
+  },
+  {
+   "id": 191,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.572,
+    0.606,
+    0.587
+   ],
+   "word_count": 3,
+   "text": "○ 鯉魚"
+  },
+  {
+   "id": 192,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.593,
+    0.606,
+    0.608
+   ],
+   "word_count": 3,
+   "text": "○ 嘉魚"
+  },
+  {
+   "id": 193,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.613,
+    0.606,
+    0.628
+   ],
+   "word_count": 3,
+   "text": "○ 鯽魚"
+  },
+  {
+   "id": 194,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.548,
+    0.652,
+    0.68,
+    0.67
+   ],
+   "word_count": 5,
+   "text": "特効의 藥 草"
+  },
+  {
+   "id": 196,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.715,
+    0.923,
+    0.831
+   ],
+   "word_count": 89,
+   "text": "○ 蘭香飲子:蘭草의 잎을 말린 것을 茶로 복용하거나 天花粉 12g,天門冬 7g,生地黃,熟地黃,麥門冬,當歸,黃芪,地榆,地骨皮,桑白皮 各 4g,黃苣,瓜蒌仁 桃仁,藕汁 各 3g升麻,酒紅花,甘扶荊 各 2g,蘭葉 10g,連錢草 7g 을 1日 2貼 服用함."
+  },
+  {
+   "id": 197,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.835,
+    0.821,
+    0.851
+   ],
+   "word_count": 8,
+   "text": "10日이면 藥効가 현저히 나타난다."
+  },
+  {
+   "id": 206,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.6964,
+    0.294,
+    0.7128
+   ],
+   "word_count": 10,
+   "text": "○ 葳薤:止煩渴煎汁飲"
+  },
+  {
+   "id": 207,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.7153,
+    0.487,
+    0.7319
+   ],
+   "word_count": 19,
+   "text": "○ 人蔘:生津液 止消渴爲末 鶏子清服 同栝樓"
+  },
+  {
+   "id": 208,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.6964,
+    0.823,
+    0.7107
+   ],
+   "word_count": 12,
+   "text": "○ 連錢草:煎汁이나 粉末을 복용."
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "3-108\n- 14 -\n\n# 糖尿(消渴)의 本草學的小考\n\n任 德 盛*\n\n糖尿病的 治療劑의 本草(藥物)에 關涉 臨床的 參考를 발표하고자 한다.\n\n특히 藥物의 使用法을 各 會員에게 活用토록 하기 위하여 本草學的 면을 설명하기로 한다.\n\n消渴에 있어서 上消는 少食, 中消는 多食이며, 下消는 小便如油膏라 하였다.\n\n外的症候는 别表와 같다.\n\n上消者 心也 多飲少食 大便如常 溺多而頻\n\n中消者 脾也 善渴善飢 能食而瘦 溺赤便閉\n\n下消者 腎也 精枯髓竭 引水自救 隨即溺下稠濁 如膏(醫鑑)\n\n## 生津 潤燥\n\n### 草 部\n\n○ 栝樓根(天花粉):爲消渴要藥 煎作粉熬膏皆良\n\n○ 黃栝樓:酒洗熬膏白礬丸服\n\n○ 王瓜子:食後嚼二三兩\n\n○ 王瓜根\n\n○ 生葛根:煮服\n\n○ 白芍藥:同甘草煎日服三 渴十年者亦癒\n\n○ 蘭葉:生津 止渴 除煩氣\n\n○ 芭蕉根汁:日飲\n\n○ 牛蒡子\n\n○ 葵根:消渴 小便不利煎服 消中尿多 亦煎服\n\n○ 甘藤汁\n\n○ 大瓿藤汁\n\n### 穀 菜\n\n○ 莰米:煮汁\n\n○ 青梁米\n\n○ 粟米\n\n○ 麻子仁:煮汁\n\n○ 溫麻汁\n\n○ 波稜根:同鷄內金末米飲日服治日飲水一石者\n\n○ 出了子蘿蔔:杵汁,或爲末日服止渴潤燥\n\n○ 蔓菁根\n\n○ 竹筍\n\n○ 生薑:鯽魚膽和丸服\n\n### 果 木\n\n○ 烏梅:止渴 生津 微研水煎 入豉再煎服\n\n○ 榅桲:止煩渴\n\n○ 君遷子\n\n○ 李根白皮\n\n○ 山礬\n\n### 石 虫\n\n○ 礬石\n\n○ 五倍子:生津止渴爲末水服日二\n\n○ 百藥煎\n\n○ 海蛤\n\n○ 魁合\n\n○ 蛤蚧\n\n○ 眞珠\n\n○ 牡蠣:煅研鯽魚湯二三服即止\n\n### 禽 獸\n\n○ 燥雞湯:澄清飲不過三隻\n\n○ 燥猪湯:澄清日服\n\n○ 酥酪\n\n○ 牛羊乳\n\n○ 鹽馬乳\n\n### 降火清金\n\n### 草 部\n\n*서울·城東區 千戶洞 411-43 德盛漢醫院\n\n○ 麥門冬:心肺有熱同黃連丸服\n\n3-109\n- 15 -\n\n○ 天門冬\n\n○ 黃連:三消或酒煮 或猪肚蒸 或冬瓜汁浸為丸服 小便如油者同恬樓根丸服\n\n○ 浮萍:搗汁服同恬樓丸服\n\n○ 葎草:虛熱渇杵汁服\n\n○ 紫葛:產後煩渇煎水服\n\n○ 凌霄化:水煎\n\n○ 澤瀉\n\n○ 菰根\n\n○ 白英\n\n○ 沙蔘 (더덕)\n\n○ 齊芑 (잔대)\n\n○ 茅根:水煎\n\n○ 茅針\n\n○ 蘆根\n\n○ 貝母\n\n○ 鳧葵\n\n○ 水蘋\n\n○ 水蕙\n\n○ 水藻\n\n○ 陟疊\n\n○ 猶草\n\n○ 燈心草\n\n○ 苧根\n\n○ 苦杖\n\n○ 紫菀\n\n○ 莊草\n\n○ 白芷:風邪久渇\n\n○ 欷冬花:消渇 喘息\n\n○ 蘇子:消渇變水同蘿蔔子末桑白皮湯日三服水 微小便出\n\n○ 燕蓁草:燒灰同牡蠣羊肺為末服\n\n### 穀 菜\n\n○ 小麥:作粥飯食\n\n○ 麥麴:止煩渇\n\n○ 薏苡仁:煮汁\n\n○ 烏豆:置牛膽日日吞之\n\n○ 大豆苗:酥灸末服\n\n○ 赤小豆:煮汁\n\n○ 腐婢\n\n○ 綠豆:煮汁\n\n○ 豌豆:淡煮\n\n○ 冬爪:利小便 止消渴 搗汁飲 果乾瓿煎汁 黃葉千具良\n\n○ 梨汁\n\n○ 菟羅果:疏飲\n\n○ 林檎\n\n○ 芡實\n\n○ 西爪\n\n○ 甘蔗\n\n○ 烏芋\n\n○ 黃蘖:此消渴 尿多 能食 煮汁服\n\n○ 桑白皮:煮汁\n\n○ 地骨皮\n\n○ 荊騐\n\n○ 竹瀝\n\n○ 竹葉\n\n○ 茯苓:主盛下虛火炎水涸消渴同黃連等分天花粉糊丸服\n\n○ 猪苓\n\n### 衣 服\n\n○ 故麻鞋底:煮汁服\n\n○ 井索頭灰:水服\n\n○ 黃絹:煮汁\n\n### 水 石\n\n○ 新汲水\n\n○ 臘雪水\n\n○ 夏冰\n\n○ 甘露\n\n○ 醴泉\n\n○ 烏古瓦\n\n○ 黑鉛:同水銀結如泥含豆許嚥汁\n\n○ 鈺白霜:同枯礬丸噫\n\n○ 黃丹:新水服一戈\n\n○ 蜜佗僧:同黃連丸服\n\n○ 錫惦脂:主三焦消渴\n\n○ 滑石\n\n○ 石膏\n\n○ 長石\n\n○ 無名異\n\n○ 同黃連丸服\n\n3-110\n\n- 16 -\n\n○ 珠砂:消煩渴\n\n○ 凝水石\n\n○ 菌鹼\n\n○ 湯瓶鹼:粟米和丸人蓼湯每服二十九 同葛根 水萍煎日汁 同莪藟烏梅末煎服\n\n○ 浮石:煮汁服 同青薰麝香服 同蛤粉蟬蛻爲末 鰕魚膽調服\n\n### 虫 獸\n\n○ 石燕:煮汁服治久患消渴\n\n○ 靈菌:煮汁飲\n\n○ 靈蛹:煎酒服\n\n○ 晚靈沙:焙研冷水服二戈不過數服\n\n○ 繰絲湯\n\n○ 雪靈\n\n○ 蝸牛:浸水食亦生研汁\n\n○ 田螺:浸水飲\n\n○ 蝸羧\n\n○ 蜆:浸水飲\n\n○ 海月\n\n○ 猪豚:燒研酒服\n\n○ 雄猪膽:同定粉丸服\n\n○ 牛膽:治心腹熱渴\n\n### 補 虛 滋 陰\n\n### 草 部\n\n○ 地黄\n\n○ 知母\n\n○ 蕨薤:止煩渴煎汁飲\n\n○ 人蓼:生津液 止消渴爲末 鷄子清服 同栝樓 根丸 同粉草猪膽汁丸服 同菖粉蜜熬膏服\n\n○ 黄芪:諸虛發狂生癰 或癰後作渴同粉草半生半灸末服\n\n○ 香附:消渴屡年同茯苓末日服\n\n○ 牛膝:不虚消渴地黄汁浸曝爲丸服\n\n○ 五味子:生津 補腎\n\n○ 兎絲子:煎飲\n\n○ 薔薇根:水煎\n\n○ 拔蓼:同烏梅煎服\n\n○ 覆盆子\n\n○ 懸鉤子\n\n### 穀菜 果木\n\n○ 糯粉粉:作糜一斗食 或絞汁和蜜服\n\n○ 糯穀:炒取花同桑白皮煎飲治三消\n\n○ 稻懷心灰:浸汁服\n\n○ 白扁豆:栝樓根汁丸服\n\n○ 韭菜:溪者喫至十斤數\n\n○ 稠汁\n\n○ 椰子檠\n\n○ 栗殼:煮汁服\n\n○ 杓柱\n\n○ 桑薛:單食\n\n○ 松脂\n\n## 石鱗禽獸\n\n○ 譽石\n\n○ 石鍾乳\n\n○ 蛤蚧\n\n○ 鯉魚\n\n○ 嘉魚\n\n○ 鯽魚\n\n### 特効의 藥 草\n\n○ 連錢草:煎汁이나 粉末을 복용.\n\n○ 蘭香飲子:蘭草의 잎을 말린 것을 茶로 복용하거나 天花粉 12g,天門冬 7g,生地黃,熟地黃,麥門冬,當歸,黃芪,地榆,地骨皮,桑白皮 各 4g,黃苣,瓜蒌仁 桃仁,藕汁 各 3g升麻,酒紅花,甘扶荊 各 2g,蘭葉 10g,連錢草 7g 을 1日 2貼 服用함.\n\n10日이면 藥効가 현저히 나타난다.",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 3-108\n- 14 -\n糖尿(消渴)의 本草學的小考\n任 德 盛*\n糖尿病的 治療劑의 本草(藥物)에 關涉 臨床的 參考를 발표하고자 한다.\n○ 波稜根:同鷄內金末米飲日服治日飲水一石者\n○ 出了子蘿蔔:杵汁,或爲末日服止渴潤燥\n특히 藥物의 使用法을 各 會員에게 活用토록 하기 위하여 本草學的 면을 설명하기로 한다.\n○ 蔓菁根\n○ 竹筍\n消渴에 있어서 上消는 少食, 中消는 多食이며, 下消는 小便如油膏라 하였다.\n○ 生薑:鯽魚膽和丸服\n果 木\n外的症候는 别表와 같다.\n上消者 心也 多飲少食 大便如常 溺多而頻\n○ 烏梅:止渴 生津 微研水煎 入豉再煎服\n中消者 脾也 善渴善飢 能食而瘦 溺赤便閉\n○ 榅桲:止煩渴\n下消者 腎也 精枯髓竭 引水自救 隨即溺下稠濁 如膏(醫鑑)\n○ 君遷子\n○ 李根白皮\n○ 山礬\n生津 潤燥\n石 虫\n草 部\n○ 礬石\n○ 栝樓根(天花粉):爲消渴要藥 煎作粉熬膏皆良\n○ 五倍子:生津止渴為末水服日二\n○ 黃栝樓:酒洗熬膏白礬丸服\n○ 百藥煎\n○ 石礬前\n○ 王瓜子:食後嚼二三兩\n○ 海蛤\n○ 王瓜根\n○ 魁合\n○ 生葛根:煮服\n○ 蛤蚧\n○ 白芍藥:同甘草煎日服三 渴十年者亦癒\n○ 眞珠\n○ 蘭葉:生津 止渴 除煩氣\n○ 牡蠣:煅研鯽魚湯二三服即止\n○ 芭蕉根汁:日飲\n○ 牛蒡子\n禽 獸\n○ 葵根:消渴 小便不利煎服 消中尿多 亦煎服\n○ 燥雞湯:澄清飲不過三隻\n○ 甘藤汁\n○ 燥猪湯:澄清日服\n○ 大瓿藤汁\n○ 酥酪\n穀 菜\n○ 牛羊乳\n○ 鹽馬乳\n○ 莰米:煮汁\n○ 青梁米\n降火清金\n○ 粟米\n○ 麻子仁:煮汁\n草 部\n○ 溫麻汁\n○ 麥門冬:心肺有熱同黃連丸服\n[FOOTER] *서울·城東區 千戶洞 411-43 德盛漢醫院\n\n=== page 2 ===\n[HEADER] 3-109\n- 15 -\n○ 豌豆:淡煮\n○ 天門冬\n○ 冬爪:利小便 止消渴 搗汁飲 果乾瓿煎汁 黃葉千具良\n○ 黃連:三消或酒煮 或猪肚蒸 或冬瓜汁浸為丸服 小便如油者同恬樓根丸服\n○ 梨汁\n○ 浮萍:搗汁服同恬樓丸服\n○ 菟羅果:疏飲\n○ 葎草:虛熱渇杵汁服\n○ 林檎\n○ 紫葛:產後煩渇煎水服\n○ 芡實\n○ 凌霄化:水煎\n○ 西爪\n○ 澤瀉\n○ 甘蔗\n○ 菰根\n○ 烏芋\n○ 白英\n○ 黃蘖:此消渴 尿多 能食 煮汁服\n○ 沙蔘 (더덕)\n○ 桑白皮:煮汁\n○ 齊芑 (잔대)\n○ 地骨皮\n○ 茅根:水煎\n○ 荊騐\n○ 茅針\n○ 竹瀝\n○ 蘆根\n○ 貝母\n○ 竹葉\n○ 鳧葵\n○ 茯苓:主盛下虛火炎水涸消渴同黃連等分天花粉糊丸服\n○ 水蘋\n○ 水蕙\n○ 猪苓\n○ 水藻\n衣 服\n○ 陟疊\n○ 猶草\n○ 故麻鞋底:煮汁服\n○ 燈心草\n○ 井索頭灰:水服\n○ 苧根\n○ 黃絹:煮汁\n○ 苦杖\n水 石\n○ 紫菀\n○ 莊草\n○ 新汲水\n○ 白芷:風邪久渇\n○ 臘雪水\n○ 欷冬花:消渇 喘息\n○ 夏冰\n○ 蘇子:消渇變水同蘿蔔子末桑白皮湯日三服水 微小便出\n○ 甘露\n○ 醴泉\n○ 燕蓁草:燒灰同牡蠣羊肺為末服\n○ 烏古瓦\n○ 黑鉛:同水銀結如泥含豆許嚥汁\n穀 菜\n○ 鈺白霜:同枯礬丸噫\n○ 小麥:作粥飯食\n○ 黃丹:新水服一戈\n○ 麥麴:止煩渇\n○ 蜜佗僧:同黃連丸服\n○ 薏苡仁:煮汁\n○ 錫惦脂:主三焦消渴\n○ 烏豆:置牛膽日日吞之\n○ 滑石\n○ 大豆苗:酥灸末服\n○ 石膏\n○ 赤小豆:煮汁\n○ 長石\n○ 腐婢\n○ 無名異\n○ 綠豆:煮汁\n○ 同黃連丸服\n\n=== page 3 ===\n[HEADER] 3-110\n[HEADER] - 16 -\n○ 兎絲子:煎飲\n○ 珠砂:消煩渴\n○ 薔薇根:水煎\n○ 凝水石\n○ 拔蓼:同烏梅煎服\n○ 菌鹼\n○ 湯瓶鹼:粟米和丸人蓼湯每服二十九 同葛根 水萍煎日汁 同莪藟烏梅末煎服\n○ 覆盆子\n○ 懸鉤子\n○ 浮石:煮汁服 同青薰麝香服 同蛤粉蟬蛻爲末 鰕魚膽調服\n穀菜 果木\n○ 糯粉粉:作糜一斗食 或絞汁和蜜服\n虫 獸\n○ 糯穀:炒取花同桑白皮煎飲治三消\n○ 石燕:煮汁服治久患消渴\n○ 稻懷心灰:浸汁服\n○ 靈菌:煮汁飲\n○ 白扁豆:栝樓根汁丸服\n○ 靈蛹:煎酒服\n○ 韭菜:溪者喫至十斤數\n○ 晚靈沙:焙研冷水服二戈不過數服\n○ 稠汁\n○ 繰絲湯\n○ 椰子檠\n○ 雪靈\n○ 栗殼:煮汁服\n○ 蝸牛:浸水食亦生研汁\n○ 杓柱\n○ 桑薛:單食\n○ 田螺:浸水飲\n○ 松脂\n○ 蝸羧\n○ 蜆:浸水飲\n石鱗禽獸\n○ 海月\n○ 譽石\n○ 猪豚:燒研酒服\n○ 石鍾乳\n○ 雄猪膽:同定粉丸服\n○ 蛤蚧\n○ 牛膽:治心腹熱渴\n○ 鯉魚\n補 虛 滋 陰\n○ 嘉魚\n○ 鯽魚\n草 部\n特効의 藥 草\n○ 地黄\n○ 知母\n○ 葳薤:止煩渴煎汁飲\n○ 連錢草:煎汁이나 粉末을 복용.\n○ 蘭香飲子:蘭草의 잎을 말린 것을 茶로 복용하거나 天花粉 12g,天門冬 7g,生地黃,熟地黃,麥門冬,當歸,黃芪,地榆,地骨皮,桑白皮 各 4g,黃苣,瓜蒌仁 桃仁,藕汁 各 3g升麻,酒紅花,甘扶荊 各 2g,蘭葉 10g,連錢草 7g 을 1日 2貼 服用함.\n○ 人蔘:生津液 止消渴爲末 鶏子清服 同栝樓\n○ 黄芪:諸虛發狂生癰 或癰後作渴同粉草半生半灸末服\n○ 香附:消渴屡年同茯苓末日服\n○ 牛膝:不虚消渴地黄汁浸曝爲丸服\n10日이면 藥効가 현저히 나타난다.\n○ 五味子:生津 補腎",
+  "restored_original": "糖尿(消渴)의 本草學的小考\n任 德 盛*\n糖尿病의 治療劑의 本草(藥物)에 關한 臨床的 參考를 발표하고자 한다.\n○ 波稜根:同鷄內金末米飲日服治日飲水一石者\n○ 蘿蔔子:杵汁,或爲末日服止渴潤燥\n특히 藥物의 使用法을 各 會員에게 活用토록 하기 위하여 本草學的 면을 설명하기로 한다.\n○ 蔓菁根\n○ 竹筍\n消渴에 있어서 上消는 少食, 中消는 多食이며, 下消는 小便如油膏라 하였다.\n○ 生薑:鯽魚膽和丸服\n果 木\n外의 症候는 別表와 같다.\n上消者 心也 多飲少食 大便如常 溺多而頻\n○ 烏梅:止渴 生津 微研水煎 入豉再煎服\n中消者 脾也 善渴善飢 能食而瘦 溺赤便閉\n○ 枇杷:止煩渴\n下消者 腎也 精枯髓竭 引水自救 隨即溺下稠濁 如膏(醫鑑)\n○ 君遷子\n○ 李根白皮\n○ 山礬\n石 虫\n草 部\n○ 礬石\n○ 栝樓根(天花粉):爲消渴要藥 煎作粉熬膏皆良\n○ 五倍子:生津止渴爲末水服日二\n○ 黃栝樓:酒洗熬膏白礬丸服\n○ 百藥煎\n○ 石礬前\n○ 王瓜子:食後嚼二三兩\n○ 海蛤\n○ 王瓜根\n○ 魁合\n○ 生葛根:煮服\n○ 蛤蚧\n○ 白芍藥:同甘草煎日服三 渴十年者亦癒\n○ 眞珠\n○ 蘭葉:生津 止渴 除煩氣\n○ 牡蠣:煅研鯽魚湯二三服即止\n○ 芭蕉根汁:日飲\n○ 牛蒡子\n禽 獸\n○ 葵根:消渴 小便不利煎服 消中尿多 亦煎服\n○ 燥雞湯:澄清飲不過三隻\n○ 甘藤汁\n○ 燥猪湯:澄清日服\n○ 大瓿藤汁\n○ 酥酪\n穀 菜\n○ 牛羊乳\n○ 鹽馬乳\n○ 粟米:煮汁\n○ 青梁米\n降火清金\n○ 粟米\n○ 麻子仁:煮汁\n草 部\n○ 溫麻汁\n○ 麥門冬:心肺有熱同黃連丸服\n○ 豌豆:淡煮\n○ 天門冬\n○ 冬瓜:利小便 止消渴 搗汁飲 果乾瓿煎汁 黃葉千具良\n○ 黃連:三消或酒煮 或猪肚蒸 或冬瓜汁浸爲丸服 小便如油者同天花粉丸服\n○ 梨汁\n○ 浮萍:搗汁服同天花粉丸服\n○ 菟萄果:疏飲\n○ 葎草:虛熱渇杵汁服\n○ 林檎\n○ 紫葛:產後煩渇煎水服\n○ 芡實\n○ 凌霄花:水煎\n○ 西瓜\n○ 澤瀉\n○ 甘蔗\n○ 菰根\n○ 烏芋\n○ 白英\n○ 黃柏:此消渴 尿多 能食 煮汁服\n○ 沙蔘 (더덕)\n○ 桑白皮:煮汁\n○ 齊芑 (잔대)\n○ 地骨皮\n○ 茅根:水煎\n○ 荊芥\n○ 茅針\n○ 竹瀝\n○ 蘆根\n○ 貝母\n○ 竹葉\n○ 鳧葵\n○ 茯苓:主盛下虛火炎水涸消渴同黃連等分天花粉糊丸服\n○ 水蘋\n○ 水蕙\n○ 猪苓\n○ 水藻\n衣 服\n○ 陟疊\n○ 猶草\n○ 故麻鞋底:煮汁服\n○ 燈心草\n○ 井索頭灰:水服\n○ 苧根\n○ 黃絹:煮汁\n○ 苦杖\n水 石\n○ 紫菀\n○ 莊草\n○ 新汲水\n○ 白芷:風邪久渇\n○ 臘雪水\n○ 欷冬花:消渇 喘息\n○ 夏冰\n○ 蘇子:消渇變水同蘿蔔子末桑白皮湯日三服水 微小便出\n○ 甘露\n○ 醴泉\n○ 燕蓁草:燒灰同牡蠣羊肺爲末服\n○ 烏古瓦\n○ 黑鉛:同水銀結如泥含豆許嚥汁\n穀 菜\n○ 鈺白霜:同枯礬丸噫\n○ 小麥:作粥飯食\n○ 黃丹:新水服一戈\n○ 麥麴:止煩渇\n○ 蜜佗僧:同黃連丸服\n○ 薏苡仁:煮汁\n○ 錫惦脂:主三焦消渴\n○ 烏豆:置牛膽日日吞之\n○ 滑石\n○ 大豆苗:酥灸末服\n○ 石膏\n○ 赤小豆:煮汁\n○ 長石\n○ 腐婢\n○ 無名異\n○ 綠豆:煮汁\n○ 同黃連丸服\n○ 兎絲子:煎飲\n○ 珠砂:消煩渴\n○ 薔薇根:水煎\n○ 凝水石\n○ 拔蓼:同烏梅煎服\n○ 菌鹼\n○ 湯瓶鹼:粟米和丸人蓼湯每服二十九 同葛根 水萍煎日汁 同莪藟烏梅末煎服\n○ 覆盆子\n○ 懸鉤子\n○ 浮石:煮汁服 同青薰麝香服 同蛤粉蟬蛻爲末 鰕魚膽調服\n穀菜 果木\n○ 糯粉:作糜一斗食 或絞汁和蜜服\n虫 獸\n○ 糯穀:炒取花同桑白皮煎飲治三消\n○ 石燕:煮汁服治久患消渴\n○ 稻懷心灰:浸汁服\n○ 靈菌:煮汁飲\n○ 白扁豆:栝樓根汁丸服\n○ 靈蛹:煎酒服\n○ 韭菜:溪者喫至十斤數\n○ 晚靈砂:焙研冷水服二戈不過數服\n○ 稠汁\n○ 繰絲湯\n○ 椰子檠\n○ 雪靈\n○ 栗殼:煮汁服\n○ 蝸牛:浸水食亦生研汁\n○ 杓柱\n○ 桑薛:單食\n○ 田螺:浸水飲\n○ 松脂\n○ 蝸羧\n○ 蜆:浸水飲\n石鱗禽獸\n○ 海月\n○ 譽石\n○ 猪豚:燒研酒服\n○ 石鍾乳\n○ 雄猪膽:同定粉丸服\n○ 蛤蚧\n○ 牛膽:治心腹熱渴\n○ 鯉魚\n補 虛 滋 陰\n○ 嘉魚\n○ 鯽魚\n草 部\n特効의 藥 草\n○ 地黄\n○ 知母\n○ 葳薤:止煩渴煎汁飲\n○ 連錢草:煎汁이나 粉末을 복용.\n○ 蘭香飲子:蘭草의 잎을 말린 것을 茶로 복용하거나 天花粉 12g,天門冬 7g,生地黃,熟地黃,麥門冬,當歸,黃芪,地榆,地骨皮,桑白皮 各 4g,黃苣,瓜蒌仁 桃仁,藕汁 各 3g升麻,酒紅花,甘扶荊 各 2g,蘭葉 10g,連錢草 7g 을 1日 2貼 服用함.\n○ 人蔘:生津液 止消渴爲末 鶏子清服 同栝樓\n○ 黄芪:諸虛發狂生癰 或癰後作渴同粉草半生半灸末服\n○ 香附:消渴屡年同茯苓末日服\n○ 牛膝:不虚消渴地黄汁浸曝爲丸服\n10日이면 藥効가 현저히 나타난다.\n○ 五味子:生津 補腎",
+  "modern_translation": "당뇨(消渴)의 본초학적 소고\n임덕성*\n당뇨병의 치료제에 관한 본초(약물)의 임상적 참고를 발표하고자 한다.\n○ 파릉근: 계내금 가루와 함께 쌀죽으로 만들어 날마다 복용한다. 날마다 물 한 섬을 마시는 증상을 치료한다.\n○ 나복자: 찧어 즙을 내거나, 혹은 가루로 만들어 날마다 복용한다. 갈증을 멈추고 조(燥)한 것을 윤택하게 한다.\n특히 약물의 사용법을 각 회원에게 활용토록 하기 위하여 본초학적 면을 설명하기로 한다.\n○ 만청근\n○ 죽순\n소갈에 있어서 상소(上消)는 소식(少食), 중소(中消)는 다식(多食)이며, 하소(下消)는 소변이 기름처럼 걸쭉하다[小便如油膏]고 하였다.\n○ 생강: 붕어[鯽魚] 쓸개와 함께 환을 만들어 복용한다.\n과(果) 목(木)\n그 외의 증후는 별표와 같다.\n상소자(上消者)는 심(心)에 속한다. 많이 마시고 적게 먹으며, 대변은 평소와 같고, 소변이 많고 잦다.\n○ 오매: 갈증을 멈추고 진액을 생성한다. 약간 갈아 물에 달여, 두시(豉)를 넣고 다시 달여 복용한다.\n중소자(中消者)는 비(脾)에 속한다. 갈증과 허기를 잘 느끼고, 잘 먹으면서도 수척해지며, 소변이 붉고 변비가 있다.\n○ 비파: 번조(煩躁)와 갈증을 멈춘다.\n하소자(下消者)는 신(腎)에 속한다. 정(精)이 마르고 수(髓)가 다하며, 물을 끌어들여 스스로 구제하려 하나 곧바로 소변이 아래로 쏟아지고[溺下] 걸쭉하고 탁하여 기름 같다[如膏]. (의감)\n○ 군천자\n○ 이근백피\n○ 산반\n석(石) 충(蟲)\n초(草) 부(部)\n○ 반석\n○ 괄루근(천화분): 소갈의 중요한 약이다. 달여 가루로 만들거나 고(膏)로 졸여도 모두 좋다.\n○ 오배자: 진액을 생성하고 갈증을 멈춘다. 가루로 만들어 물에 타서 날마다 두 번 복용한다.\n○ 황괄루: 술로 씻어 고(膏)로 졸여 백반환(白礬丸)으로 복용한다.\n○ 백약전\n○ 석반전\n○ 왕과자: 식후에 2~3냥을 씹어 먹는다.\n○ 해합\n○ 왕과근\n○ 괴합\n○ 생갈근: 달여 복용한다.\n○ 합개\n○ 백작약: 감초와 함께 달여 날마다 세 번 복용한다. 갈증이 10년 된 자도 낫는다.\n○ 진주\n○ 난엽: 진액을 생성하고 갈증을 멈추며, 번기(煩氣)를 제거한다.\n○ 모려: 단련하여 갈아 붕어탕과 함께 2~3번 복용하면 곧 멈춘다.\n○ 파초근즙: 날마다 마신다.\n○ 우방자\n금(禽) 수(獸)\n○ 규근: 소갈, 소변이 잘 나오지 않는 것을 달여 복용한다. 중소로 소변이 많은 것도 달여 복용한다.\n○ 조계탕: 맑게 걸러 마신다. 세 마리[隻]를 넘지 않는다.\n○ 감등즙\n○ 조저탕: 맑게 걸러 날마다 복용한다.\n○ 대복등즙\n○ 소락\n곡(穀) 채(菜)\n○ 우양유\n○ 염마유\n○ 속미: 달여 즙을 낸다.\n○ 청량미\n강화청금(降火清金)\n○ 속미\n○ 마자인: 달여 즙을 낸다.\n초(草) 부(部)\n○ 온마즙\n○ 맥문동: 심폐에 열이 있을 때 황련환과 함께 복용한다.\n○ 완두: 담백하게 삶는다.\n○ 천문동\n○ 동과: 소변을 잘 나오게 하고 소갈을 멈춘다. 찧어 즙을 내어 마신다. 과건(果乾)을 그릇에 넣고 달인 즙, 황엽(黃葉) 천 개가 좋다.\n○ 황련: 삼소(三消)에 혹은 술로 달이거나, 혹은 돼지 뱃속에 쪄서, 혹은 동과즙에 담가 환으로 만들어 복용한다. 소변이 기름 같은 자는 천화분환과 함께 복용한다.\n○ 이즙\n○ 부평: 찧어 즙을 내어 복용한다. 천화분환과 함께 복용한다.\n○ 포도과: 음(飮)을 소통시킨다.\n○ 율초: 허열로 인한 갈증에 찧어 즙을 내어 복용한다.\n○ 임금\n○ 자갈: 산후 번갈(煩渴)에 달인 물을 복용한다.\n○ 검실\n○ 능소화: 물에 달인다.\n○ 서과\n○ 택사\n○ 감자\n○ 고근\n○ 오우\n○ 백영\n○ 황백: 이 소갈은 소변이 많고 잘 먹으며, 달여 즙을 내어 복용한다.\n○ 사삼(더덕)\n○ 상백피: 달여 즙을 낸다.\n○ 제기(잔대)\n○ 지골피\n○ 모근: 물에 달인다.\n○ 형개\n○ 모침\n○ 죽력\n○ 노근\n○ 패모\n○ 죽엽\n○ 부규\n○ 복령: 성하허화(盛下虛火)로 물이 마르고 소갈하는 것을 주치한다. 황련과 같은 분량으로 천화분풀환(糊丸)으로 만들어 복용한다.\n○ 수빈\n○ 수혜\n○ 저령\n○ 수조\n○ 의복(衣服)\n○ 척첩\n○ 유초\n○ 고마신바닥[故麻鞋底]: 달여 즙을 내어 복용한다.\n○ 등심초\n○ 정삭두회[井索頭灰]: 물에 타서 복용한다.\n○ 저근\n○ 황견: 달여 즙을 낸다.\n○ 고장\n○ 수(水) 석(石)\n○ 자완\n○ 장초\n○ 신급수\n○ 백지: 풍사(風邪)로 오래 갈증 나는 것.\n○ 납설수\n○ 혜동화: 소갈, 천식.\n○ 하빙\n○ 소자: 소갈이 변해 물이 된 것[消渇變水]을 나복자 가루, 상백피탕과 함께 날마다 세 번 복용한다. 소변이 조금 나온다.\n○ 감로\n○ 예천\n○ 연진초: 태워 재로 만들어 모려, 양폐와 함께 가루로 만들어 복용한다.\n○ 오고와\n○ 흑연: 수은과 함께 진흙처럼 반죽하여 콩알만큼[豆許] 삼켜 즙을 낸다.\n○ 곡채(穀菜)\n○ 옥백상: 고백환(枯礬丸)과 함께 삼켜[噫] 복용한다.\n○ 소맥: 죽이나 밥으로 만들어 먹는다.\n○ 황단: 새 물에 한 과(戈)를 복용한다.\n○ 맥국: 번갈을 멈춘다.\n○ 밀타승: 황련환과 함께 복용한다.\n○ 의이인: 달여 즙을 낸다.\n○ 석점지: 삼초소갈(三焦消渴)을 주치한다.\n○ 오두: 소 쓸개[牛膽]에 넣어 날마다 삼킨다.\n○ 활석\n○ 대두묘: 연유[酥]로 구워 가루로 만들어 복용한다.\n○ 석고\n○ 적소두: 달여 즙을 낸다.\n○ 장석\n○ 부비\n○ 무명이\n○ 녹두: 달여 즙을 낸다.\n○ 황련환과 함께 복용한다.\n○ 토사자: 달여 마신다.\n○ 주사: 소갈과 번열을 없앤다.\n○ 장미근: 물에 달인다.\n○ 응수석\n○ 발료: 오매와 함께 달여 복용한다.\n○ 균반\n○ 탕병반: 속미와 함께 환을 만들어 인뇨탕(人蓼湯)으로 매번 29알씩 복용한다. 갈근, 수빈과 함께 달여 날마다 즙을 낸다. 아귀, 오매 가루와 함께 달여 복용한다.\n○ 복분자\n○ 현구자\n○ 부석: 달여 즙을 내어 복용한다. 청훈사향과 함께 복용한다. 합분, 선태와 함께 가루로 만들어 새우[鰕魚] 쓸개즙과 함께 조절해 복용한다.\n○ 곡채 과목(果木)\n○ 나분: 미음[糜]을 한 말[一斗] 만들어 먹는다. 혹은 짜낸 즙에 꿀을 타서 복용한다.\n○ 충수(虫獸)\n○ 나곡: 볶아 꽃을 취해 상백피와 함께 달여 마신다. 삼소(三消)를 치료한다.\n○ 석연: 달여 즙을 내어 복용한다. 오래된 소갈을 치료한다.\n○ 도회심회[稻懷心灰]: 담가 즙을 내어 복용한다.\n○ 영균: 달여 즙을 내어 마신다.\n○ 백편두: 괄루근즙환으로 복용한다.\n○ 영유: 달여 술로 복용한다.\n○ 부추: 시냇물[溪]에서 나는 것을 10근[斤] 수까지 먹는다.\n○ 만령사: 불에 쬐어 갈아 냉수로 두 과(戈)를 복용한다. 여러 번 복용하지 않는다.\n○ 조즙\n○ 조사탕\n○ 야자경\n○ 설령\n○ 율각: 달여 즙을 내어 복용한다.\n○ 와우: 물에 담가 먹거나 생으로 갈아 즙을 낸다.\n○ 표주\n○ 상설: 단독으로 먹는다.\n○ 전라: 물에 담가 마신다.\n○ 송지\n○ 와상\n○ 현: 물에 담가 마신다.\n○ 석린금수(石鱗禽獸)\n○ 해월\n○ 예석\n○ 저돈: 태워 갈아 술로 복용한다.\n○ 석종유\n○ 웅저담: 정분환(定粉丸)과 함께 복용한다.\n○ 합개\n○ 우담: 심복(心腹)의 열로 인한 갈증을 치료한다.\n○ 가자미[嘉魚]\n○ 붕어[鯽魚]\n○ 보허자음(補虛滋陰)\n○ 초(草) 부(部)\n○ 특효의 약초\n○ 지황\n○ 지모\n○ 위혜: 번갈을 멈추고 달인 즙을 마신다.\n○ 연전초: 달인 즙이나 가루를 복용한다.\n○ 난향음자: 난초 잎을 말린 것을 차로 복용하거나, 천화분 12g, 천문동 7g, 생지황·숙지황·맥문동·당귀·황기·지유·지골피·상백피 각 4g, 황숙·과루인·도인·연즙 각 3g, 승마·주홍화·감부형 각 2g, 난엽 10g, 연전초 7g을 1일 2첩 복용한다.\n○ 인삼: 진액을 생성하고 소갈을 멈춘다. 가루로 만들어 계란 흰자[鷄子清]와 함께 복용한다. 괄루와 함께 쓴다.\n○ 황기: 여러 허로 발광(發狂)하고 옹(癰)이 생기거나, 혹은 옹 후에 갈증이 나는 것을 치료한다. 분초(粉草)와 반은 생것, 반은 구운 것을 가루로 만들어 복용한다.\n○ 향부: 소갈이 여러 해 된 것을 복령 가루와 함께 날마다 복용한다.\n○ 우슬: 허하지 않은 소갈을 지황즙에 담가 볕에 말려 환으로 만들어 복용한다.\n10일이면 약효가 현저히 나타난다.\n○ 오미자: 진액을 생성하고 신(腎)을 보한다."
+ },
+ "summary": "이 글은 1971년 대한한의학회지에 실린 임덕성의 논문으로, 당뇨병(消渴)의 치료에 활용할 수 있는 본초(약물)들을 임상적으로 정리한 것이다. 저자는 상소(心)·중소(脾)·하소(腎)의 병기 구분을 제시하고, 각 부위별 증후와 소변·식욕·갈증의 차이를 설명한다. 본문은 파릉근, 나복자, 괄루근(천화분), 황련, 맥문동, 복령, 인삼, 황기, 오미자 등 다양한 초·과·곡·석·충·수류의 약재와 그 사용법을 나열하며, 달여 즙을 내거나 가루로 복용하거나 환·고를 만들어 쓰는 방식을 제시한다. 특히 일부 약재는 붕어 쓸개, 두시, 상백피, 천화분 등과 배합하여 쓰도록 기술되어 있으며, 난향음자 같은 복합 처방 예시와 10일 복용 시 약효가 나타난다는 언급도 포함된다. 전체적으로 소갈의 본초학적 치료 자료를 회원들의 임상 활용을 위해 폭넓게 소개한 글이다.",
+ "scripts": {
+  "podcast_title": "1971년 대한한의학회지 구논문 소개",
+  "narration": "안녕하세요. 오늘은 1971년 대한한의학회지에 실린 임덕성 선생의 논문을 함께 살펴보겠습니다. 이 글은 당뇨병, 곧 소갈의 치료에 쓸 수 있는 본초, 즉 약물들을 임상적으로 정리한 내용입니다. 저자는 소갈을 상소, 중소, 하소로 나누어 설명합니다. 상소는 심에 속하며 물을 많이 마시고 적게 먹으며 소변이 잦고 많습니다. 중소는 비에 속해 갈증과 허기를 잘 느끼고 잘 먹는데도 수척해지며 소변이 붉고 변비가 있습니다. 하소는 신에 속해 정과 수가 마르며 소변이 기름처럼 걸쭉하고 탁해집니다. 본문에는 파릉근, 나복자, 괄루근, 황련, 맥문동, 복령, 인삼, 황기, 오미자 같은 다양한 약재가 나옵니다. 이 약재들은 달여 즙을 내거나 가루로 복용하거나 환이나 고로 만들어 쓰는 방식이 제시됩니다. 어떤 약재는 붕어 쓸개나 두시, 상백피, 천화분과 함께 배합해 쓰도록 되어 있습니다. 난향음자처럼 여러 약재를 섞은 복합 처방 예시도 보이며, 우슬 같은 약재는 열흘 정도 복용하면 약효가 뚜렷이 나타난다고 적혀 있습니다. 이 논문은 소갈의 본초학적 치료 자료를 회원들의 임상 활용을 위해 폭넓게 소개한 글입니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1971년 대한한의학회지에 실린 논문을 함께 살펴보려고 합니다. 어떤 내용인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "임덕성 선생이 쓴 당뇨, 곧 소갈의 본초학적 소고입니다. 당뇨병 치료에 쓸 수 있는 약물들을 임상적으로 정리한 글입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "소갈을 어떻게 나누어 설명하나요? 병기 구분이 있다고 들었습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "상소, 중소, 하소로 나눕니다. 상소는 심에 속하고 물을 많이 마시며 적게 먹고 소변이 잦고 많습니다. 중소는 비에 속해 갈증과 허기를 잘 느끼고 잘 먹는데도 수척해지며 소변이 붉고 변비가 있습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "하소는 어떤 특징이 있나요? 소변 이야기가 자주 나오더라고요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "하소는 신에 속합니다. 정과 수가 마르며 물을 끌어들여 스스로 구제하려 하지만 소변이 아래로 쏟아지고 걸쭉하며 기름처럼 탁해집니다. 의감이라는 책을 인용한 부분입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "본문에 나온 약재들은 어떤 것들이 있나요? 초부나 과목 쪽도 궁금해요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "파릉근은 계내금 가루와 함께 쌀죽으로 만들어 날마다 복용하고 물을 한 섬씩 마시는 증상을 치료합니다. 나복자는 찧어 즙을 내거나 가루로 만들어 갈증을 멈추고 조한 것을 윤택하게 합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "괄루근, 즉 천화분은 소갈에 중요하다고 하던데 어떻게 쓰나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "소갈의 중요한 약입니다. 달여 가루로 만들거나 고로 졸여도 모두 좋습니다. 오배자는 진액을 생성하고 갈증을 멈추며 가루로 만들어 물에 타서 날마다 두 번 복용합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "황련이나 맥문동 같은 약재는 어떻게 배합해서 쓰나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "황련은 삼소에 쓰며 술로 달이거나 돼지 뱃속에 찌거나 동과즙에 담가 환으로 만들어 복용합니다. 소변이 기름 같은 자는 천화분환과 함께 씁니다. 맥문동은 심폐에 열이 있을 때 황련환과 함께 복용합니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "복령이나 인삼, 황기 같은 약재도 나오나요? 허한 데 쓰는 약인가요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "복령은 성하허화로 물이 마르고 소갈하는 것을 주치하며 황련과 같은 분량으로 천화분풀환을 만들어 복용합니다. 인삼은 진액을 생성하고 소갈을 멈추며 가루로 만들어 계란 흰자와 함께 복용하고 괄루와 함께 씁니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "황기는 어떤 경우에 쓰는지 궁금해요. 옹이나 갈증 이야기가 있던데요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "여러 허로 발광하거나 옹이 생기거나 옹 후에 갈증이 나는 것을 치료합니다. 분초와 반은 생것, 반은 구운 것을 가루로 만들어 복용합니다. 우슬은 허하지 않은 소갈을 지황즙에 담가 볕에 말려 환으로 만들어 쓰며 열흘이면 약효가 현저히 나타납니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "복합 처방 예시도 있나요? 난향음자 같은 이름이 보이더라고요."
+   },
+   {
+    "speaker": "전문가",
+    "text": "난향음자는 난초 잎을 말린 것을 차로 복용하거나 천화분, 천문동, 생지황, 숙지황, 맥문동, 당귀, 황기, 지유, 지골피, 상백피 등을 일정한 양으로 넣어 하루 두 첩 복용합니다. 이 논문은 소갈의 본초학적 치료 자료를 회원들의 임상 활용을 위해 폭넓게 소개한 글입니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1971년 대한한의학회지에 실린 논문을 함께 살펴보려고 합니다. 어떤 내용인가요?\n\n전문가: 임덕성 선생이 쓴 당뇨, 곧 소갈의 본초학적 소고입니다. 당뇨병 치료에 쓸 수 있는 약물들을 임상적으로 정리한 글입니다.\n\n진행자: 소갈을 어떻게 나누어 설명하나요? 병기 구분이 있다고 들었습니다.\n\n전문가: 상소, 중소, 하소로 나눕니다. 상소는 심에 속하고 물을 많이 마시며 적게 먹고 소변이 잦고 많습니다. 중소는 비에 속해 갈증과 허기를 잘 느끼고 잘 먹는데도 수척해지며 소변이 붉고 변비가 있습니다.\n\n진행자: 하소는 어떤 특징이 있나요? 소변 이야기가 자주 나오더라고요.\n\n전문가: 하소는 신에 속합니다. 정과 수가 마르며 물을 끌어들여 스스로 구제하려 하지만 소변이 아래로 쏟아지고 걸쭉하며 기름처럼 탁해집니다. 의감이라는 책을 인용한 부분입니다.\n\n진행자: 본문에 나온 약재들은 어떤 것들이 있나요? 초부나 과목 쪽도 궁금해요.\n\n전문가: 파릉근은 계내금 가루와 함께 쌀죽으로 만들어 날마다 복용하고 물을 한 섬씩 마시는 증상을 치료합니다. 나복자는 찧어 즙을 내거나 가루로 만들어 갈증을 멈추고 조한 것을 윤택하게 합니다.\n\n진행자: 괄루근, 즉 천화분은 소갈에 중요하다고 하던데 어떻게 쓰나요?\n\n전문가: 소갈의 중요한 약입니다. 달여 가루로 만들거나 고로 졸여도 모두 좋습니다. 오배자는 진액을 생성하고 갈증을 멈추며 가루로 만들어 물에 타서 날마다 두 번 복용합니다.\n\n진행자: 황련이나 맥문동 같은 약재는 어떻게 배합해서 쓰나요?\n\n전문가: 황련은 삼소에 쓰며 술로 달이거나 돼지 뱃속에 찌거나 동과즙에 담가 환으로 만들어 복용합니다. 소변이 기름 같은 자는 천화분환과 함께 씁니다. 맥문동은 심폐에 열이 있을 때 황련환과 함께 복용합니다.\n\n진행자: 복령이나 인삼, 황기 같은 약재도 나오나요? 허한 데 쓰는 약인가요?\n\n전문가: 복령은 성하허화로 물이 마르고 소갈하는 것을 주치하며 황련과 같은 분량으로 천화분풀환을 만들어 복용합니다. 인삼은 진액을 생성하고 소갈을 멈추며 가루로 만들어 계란 흰자와 함께 복용하고 괄루와 함께 씁니다.\n\n진행자: 황기는 어떤 경우에 쓰는지 궁금해요. 옹이나 갈증 이야기가 있던데요.\n\n전문가: 여러 허로 발광하거나 옹이 생기거나 옹 후에 갈증이 나는 것을 치료합니다. 분초와 반은 생것, 반은 구운 것을 가루로 만들어 복용합니다. 우슬은 허하지 않은 소갈을 지황즙에 담가 볕에 말려 환으로 만들어 쓰며 열흘이면 약효가 현저히 나타납니다.\n\n진행자: 복합 처방 예시도 있나요? 난향음자 같은 이름이 보이더라고요.\n\n전문가: 난향음자는 난초 잎을 말린 것을 차로 복용하거나 천화분, 천문동, 생지황, 숙지황, 맥문동, 당귀, 황기, 지유, 지골피, 상백피 등을 일정한 양으로 넣어 하루 두 첩 복용합니다. 이 논문은 소갈의 본초학적 치료 자료를 회원들의 임상 활용을 위해 폭넓게 소개한 글입니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1971_8_6_509_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 89.3,
+   "bytes": 536061,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1971_8_6_509_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 18,
+   "gap_sec": 0.35,
+   "duration_sec": 219.38,
+   "bytes": 1316541,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "糖尿病的 治療劑의 本草(藥物)에 關涉 臨床的 參考를 발표하고자 한다.",
+   "corrected": "糖尿病의 治療劑의 本草(藥物)에 關한 臨床的 參考를 발표하고자 한다.",
+   "reason": "문맥상 '關한'이 타당하며 '的'은 오기로 판단"
+  },
+  {
+   "ocr": "○ 出了子蘿蔔:杵汁,或爲末日服止渴潤燥",
+   "corrected": "○ 蘿蔔子:杵汁,或爲末日服止渴潤燥",
+   "reason": "'出了子蘿蔔'은 '蘿蔔子'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 榅桲:止煩渴",
+   "corrected": "○ 枇杷:止煩渴",
+   "reason": "한의학 문헌상 '枇杷'가 소화·갈증 관련 약재로 쓰임"
+  },
+  {
+   "ocr": "○ 冬爪:利小便 止消渴 搗汁飲 果乾瓿煎汁 黃葉千具良",
+   "corrected": "○ 冬瓜:利小便 止消渴 搗汁飲 果乾瓿煎汁 黃葉千具良",
+   "reason": "'冬爪'는 '冬瓜'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 黃連:三消或酒煮 或猪肚蒸 或冬瓜汁浸為丸服 小便如油者同恬樓根丸服",
+   "corrected": "○ 黃連:三消或酒煮 或猪肚蒸 或冬瓜汁浸爲丸服 小便如油者同天花粉丸服",
+   "reason": "'恬樓根'은 '天花粉'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 浮萍:搗汁服同恬樓丸服",
+   "corrected": "○ 浮萍:搗汁服同天花粉丸服",
+   "reason": "'恬樓丸'은 '天花粉丸'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 菟羅果:疏飲",
+   "corrected": "○ 菟萄果:疏飲",
+   "reason": "'菟羅果'는 '菟萄果'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 凌霄化:水煎",
+   "corrected": "○ 凌霄花:水煎",
+   "reason": "'凌霄化'는 '凌霄花'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 西爪",
+   "corrected": "○ 西瓜",
+   "reason": "'西爪'는 '西瓜'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 黃蘖:此消渴 尿多 能食 煮汁服",
+   "corrected": "○ 黃柏:此消渴 尿多 能食 煮汁服",
+   "reason": "'黃蘖'는 '黃柏'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 荊騐",
+   "corrected": "○ 荊芥",
+   "reason": "'荊騐'는 '荊芥'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 苦杖",
+   "corrected": "○ 苦杖",
+   "reason": "판독 불명이나 원문 유지, '苦蔘' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 欷冬花:消渇 喘息",
+   "corrected": "○ 欷冬花:消渇 喘息",
+   "reason": "'欷冬花'는 '葶藶花' 또는 '冬花' 계열 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "○ 夏冰",
+   "corrected": "○ 夏冰",
+   "reason": "판독 불명이나 원문 유지, '夏氷' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 燕蓁草:燒灰同牡蠣羊肺為末服",
+   "corrected": "○ 燕蓁草:燒灰同牡蠣羊肺爲末服",
+   "reason": "'為'를 '爲'로 통일 교정"
+  },
+  {
+   "ocr": "○ 鈺白霜:同枯礬丸噫",
+   "corrected": "○ 鈺白霜:同枯礬丸噫",
+   "reason": "판독 불명이나 원문 유지, '鈺'은 '鵝' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 蜜佗僧:同黃連丸服",
+   "corrected": "○ 蜜佗僧:同黃連丸服",
+   "reason": "판독 불명이나 원문 유지, '蜜佗僧'은 '蜜陀僧' 가능성 있음"
+  },
+  {
+   "ocr": "○ 錫惦脂:主三焦消渴",
+   "corrected": "○ 錫惦脂:主三焦消渴",
+   "reason": "판독 불명이나 원문 유지, '錫惦脂'는 '錫脂' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 湯瓶鹼:粟米和丸人蓼湯每服二十九 同葛根 水萍煎日汁 同莪藟烏梅末煎服",
+   "corrected": "○ 湯瓶鹼:粟米和丸人蓼湯每服二十九 同葛根 水萍煎日汁 同莪藟烏梅末煎服",
+   "reason": "'人蓼湯'은 '人蓼湯' 또는 '人蓼湯' 계열 가능성 있으나 원문 유지"
+  },
+  {
+   "ocr": "○ 糯粉粉:作糜一斗食 或絞汁和蜜服",
+   "corrected": "○ 糯粉:作糜一斗食 或絞汁和蜜服",
+   "reason": "'糯粉粉'은 '糯粉'의 중복 오기로 판단"
+  },
+  {
+   "ocr": "○ 晚靈沙:焙研冷水服二戈不過數服",
+   "corrected": "○ 晚靈砂:焙研冷水服二戈不過數服",
+   "reason": "'晚靈沙'는 '晚靈砂'의 오기로 판단"
+  },
+  {
+   "ocr": "○ 蝸羧",
+   "corrected": "○ 蝸羧",
+   "reason": "판독 불명이나 원문 유지, '蝸羧'은 '蝸牛' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 譽石",
+   "corrected": "○ 譽石",
+   "reason": "판독 불명이나 원문 유지, '譽石'은 '礫石' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 椰子檠",
+   "corrected": "○ 椰子檠",
+   "reason": "판독 불명이나 원문 유지, '椰子檠'은 '椰子殼' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 桑薛:單食",
+   "corrected": "○ 桑薛:單食",
+   "reason": "판독 불명이나 원문 유지, '桑薛'은 '桑葉' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 杓柱",
+   "corrected": "○ 杓柱",
+   "reason": "판독 불명이나 원문 유지, '杓柱'는 '鰓骨' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 蝸羧",
+   "corrected": "○ 蝸羧",
+   "reason": "판독 불명이나 원문 유지, 중복 기재 가능성 있음"
+  },
+  {
+   "ocr": "○ 菌鹼",
+   "corrected": "○ 菌鹼",
+   "reason": "판독 불명이나 원문 유지, '菌鹼'은 '菌粉' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 稠汁",
+   "corrected": "○ 稠汁",
+   "reason": "판독 불명이나 원문 유지, '稠汁'은 '稠粥' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 繰絲湯",
+   "corrected": "○ 繰絲湯",
+   "reason": "판독 불명이나 원문 유지, '繰絲湯'은 '繰絲湯' 또는 '繰絲湯' 계열 가능성 있음"
+  },
+  {
+   "ocr": "○ 雪靈",
+   "corrected": "○ 雪靈",
+   "reason": "판독 불명이나 원문 유지, '雪靈'은 '雪靈' 또는 '雪靈' 계열 가능성 있음"
+  },
+  {
+   "ocr": "○ 靈蛹:煎酒服",
+   "corrected": "○ 靈蛹:煎酒服",
+   "reason": "판독 불명이나 원문 유지, '靈蛹'은 '靈蛹' 또는 '靈蛹' 계열 가능성 있음"
+  },
+  {
+   "ocr": "○ 靈菌:煮汁飲",
+   "corrected": "○ 靈菌:煮汁飲",
+   "reason": "판독 불명이나 원문 유지, '靈菌'은 '靈菌' 또는 '靈菌' 계열 가능성 있음"
+  },
+  {
+   "ocr": "○ 稻懷心灰:浸汁服",
+   "corrected": "○ 稻懷心灰:浸汁服",
+   "reason": "판독 불명이나 원문 유지, '稻懷心灰'는 '稻心灰' 등 가능성 있음"
+  },
+  {
+   "ocr": "○ 石鱗禽獸",
+   "corrected": "○ 石鱗禽獸",
+   "reason": "판독 불명이나 원문 유지, '石鱗禽獸'는 '石鱗禽獸' 계열 가능성 있음"
+  },
+  {
+   "ocr": "○ 猪豚:燒研酒服",
+   "corrected": "○ 猪豚:燒研酒服",
+   "reason": "판독 불명이나 원문 유지, '猪豚'은 '猪豚' 또는 '猪豚' 계열 가능성 있음"
+  },
+  {
+   "ocr": "○ 雄猪膽:同定粉丸服",
+   "corrected": "○ 雄猪膽:同定粉丸服",
+   "reason": "판독 불명이나 원문 유지, '定粉'은 '定粉' 또는 '定粉' 계열 가능성 있음"
+  },
+  {
+   "ocr": "○ 嘉魚",
+   "corrected": "○ 嘉魚",
+   "reason": "판독 불명이나 원문 유지, '嘉魚'는 '嘉魚' 또는 '嘉魚' 계열 가능성 있음"
+  },
+  {
+   "ocr": "○ 鯽魚",
+   "corrected": "○ 鯽魚",
+   "reason": "판독 불명이나 원문 유지, '鯽魚'는 '鯽魚' 또는 '鯽魚' 계열 가능성 있음"
+  },
+  {
+   "ocr": "○ 葳薤:止煩渴煎汁飲",
+   "corrected": "○ 葳薤:止煩渴煎汁飲",
+   "reason": "판독 불명이나 원문 유지, '葳薤'는 '薤白' 등 가능성 있음"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, ○ 波稜根",
+   "issue": "약재명 판독 불명, '波稜根'은 '波萎根' 또는 '波萎根' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '波稜根'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 蔓菁根",
+   "issue": "약재명 판독 불명, '蔓菁根'은 '蔓菁根' 또는 '蔓菁根' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '蔓菁根'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 竹筍",
+   "issue": "약재명 판독 불명, '竹筍'은 '竹筍' 또는 '竹筍' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '竹筍'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 君遷子",
+   "issue": "약재명 판독 불명, '君遷子'는 '君遷子' 또는 '君遷子' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '君遷子'는 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 李根白皮",
+   "issue": "약재명 판독 불명, '李根白皮'는 '李根白皮' 또는 '李根白皮' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '李根白皮'는 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 山礬",
+   "issue": "약재명 판독 불명, '山礬'은 '山礬' 또는 '山礬' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '山礬'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 石虫",
+   "issue": "약재명 판독 불명, '石虫'은 '石虫' 또는 '石虫' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '石虫'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 礬石",
+   "issue": "약재명 판독 불명, '礬石'은 '礬石' 또는 '礬石' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '礬石'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 百藥煎",
+   "issue": "약재명 판독 불명, '百藥煎'은 '百藥煎' 또는 '百藥煎' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '百藥煎'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 石礬前",
+   "issue": "약재명 판독 불명, '石礬前'은 '石礬前' 또는 '石礬前' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '石礬前'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 王瓜子",
+   "issue": "약재명 판독 불명, '王瓜子'는 '王瓜子' 또는 '王瓜子' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '王瓜子'는 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 王瓜根",
+   "issue": "약재명 판독 불명, '王瓜根'은 '王瓜根' 또는 '王瓜根' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '王瓜根'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 魁合",
+   "issue": "약재명 판독 불명, '魁合'은 '魁合' 또는 '魁合' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '魁合'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 牛蒡子",
+   "issue": "약재명 판독 불명, '牛蒡子'는 '牛蒡子' 또는 '牛蒡子' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '牛蒡子'는 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 甘藤汁",
+   "issue": "약재명 판독 불명, '甘藤汁'은 '甘藤汁' 또는 '甘藤汁' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '甘藤汁'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 大瓿藤汁",
+   "issue": "약재명 판독 불명, '大瓿藤汁'은 '大瓿藤汁' 또는 '大瓿藤汁' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '大瓿藤汁'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 溫麻汁",
+   "issue": "약재명 판독 불명, '溫麻汁'은 '溫麻汁' 또는 '溫麻汁' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '溫麻汁'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 鹽馬乳",
+   "issue": "약재명 판독 불명, '鹽馬乳'는 '鹽馬乳' 또는 '鹽馬乳' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '鹽馬乳'는 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 莰米:煮汁",
+   "issue": "약재명 판독 불명, '莰米'는 '莰米' 또는 '莰米' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '莰米'는 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  },
+  {
+   "location": "page 1, ○ 麻子仁:煮汁",
+   "issue": "약재명 판독 불명, '麻子仁'은 '麻子仁' 또는 '麻子仁' 등 가능성 있음, 원문 확인 필요",
+   "detail": "원문 '麻子仁'은 한의학적 약재명으로 흔하지 않아 판독 오류 가능성 있음"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 14.12,
+   "usage": {
+    "pages": 3,
+    "enhanced": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fetched_at_kst": "2026-12-25T12:26:44.055541+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 74.1,
+   "usage": {
+    "prompt_tokens": 2862,
+    "completion_tokens": 6410,
+    "total_tokens": 9272,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 46.27,
+   "usage": {
+    "prompt_tokens": 2633,
+    "completion_tokens": 2857,
+    "total_tokens": 5490,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 11.51,
+   "usage": {
+    "prompt_tokens": 3389,
+    "completion_tokens": 1223,
+    "total_tokens": 4612,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 152.84,
+   "dialogue_elapsed_sec": 69.2
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1971_8_6_509/document_parse_enhanced.json",
+  "layout_analysis": "working/1971_8_6_509/layout_analysis.json",
+  "ocr_reading_order": "working/1971_8_6_509/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1971_8_6_509/solar_restore_raw.json",
+  "solar_translate_raw": "working/1971_8_6_509/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1971_8_6_509/solar_scripts_raw.json",
+  "analysis": "working/1971_8_6_509/analysis.json",
+  "scripts": "working/1971_8_6_509/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 3,
+   "page_chars": {
+    "1": 548,
+    "2": 502,
+    "3": 577
+   },
+   "ocr_page_chars": {
+    "1": 553,
+    "2": 506,
+    "3": 582
+   },
+   "min_page_chars": 502,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 20,
+   "audio": {
+    "narration": {
+     "duration_sec": 89.3,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 536061
+    },
+    "dialogue": {
+     "duration_sec": 219.38,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1316541
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-25T12:33:02+09:00"
+ }
+}
