@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-25T12:46:10+09:00",
+ "updated_at_kst": "2026-12-25T14:10:07+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -371,7 +371,7 @@
    "issue": 1,
    "month": "Jan 1972",
    "status": "in_progress",
-   "articles_done": 2,
+   "articles_done": 3,
    "articles_total": 4
   },
   {
@@ -380,8 +380,8 @@
    "volume": 20,
    "issue": 2,
    "month": "Mar 1972",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 8,
    "articles_total": 9
   },
   {
@@ -400,8 +400,8 @@
    "volume": 11,
    "issue": 1,
    "month": "Sep 1974",
-   "status": "todo",
-   "articles_done": 0,
+   "status": "in_progress",
+   "articles_done": 1,
    "articles_total": 16
   },
   {
@@ -14516,17 +14516,359 @@
    },
    "review_candidates_count": 18,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1972_10_1_510",
+   "year": 1972,
+   "volume": 10,
+   "issue": 1,
+   "number": "510",
+   "title": "帶下治療에 있어서의 蜀葵의 臨床的 效果(Ⅲ)",
+   "authors": "趙 世 衡",
+   "kind": "article",
+   "pdf_filename": "10_1_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_1_4.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done"
+   },
+   "updated_at_kst": "2026-12-25T12:52:01+09:00",
+   "archive_json": "data/articles/1972_10_1_510.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-25T12:52:01+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1972_10_1_511",
+   "year": 1972,
+   "volume": 10,
+   "issue": 1,
+   "number": "511",
+   "title": "利用實態에 關한 調査硏究(Ⅱ)",
+   "authors": "李 秀 鎬",
+   "kind": "article",
+   "pdf_filename": "10_1_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_1_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:00:38+09:00",
+   "archive_json": "data/articles/1972_10_1_511.json",
+   "audio": {
+    "narration_sec": 91.37,
+    "dialogue_sec": 225.12
+   },
+   "review_candidates_count": 81,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1972_20_2_514",
+   "year": 1972,
+   "volume": 20,
+   "issue": 2,
+   "number": "514",
+   "title": "利用實態에 關한 調査硏究 (Ⅲ)",
+   "authors": "李 秀 鎬",
+   "kind": "article",
+   "pdf_filename": "10_2_9.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_2_9.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:03:22+09:00",
+   "archive_json": "data/articles/1972_20_2_514.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-25T13:03:22+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1972_20_2_515",
+   "year": 1972,
+   "volume": 20,
+   "issue": 2,
+   "number": "515",
+   "title": "症例報告",
+   "authors": "柳 基 遠",
+   "kind": "article",
+   "pdf_filename": "10_2_8.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_2_8.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:11:10+09:00",
+   "archive_json": "data/articles/1972_20_2_515.json",
+   "audio": {
+    "narration_sec": 89.69,
+    "dialogue_sec": 185.16
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1972_20_2_516",
+   "year": 1972,
+   "volume": 20,
+   "issue": 2,
+   "number": "516",
+   "title": "再生不良性貧血의 漢方療法",
+   "authors": "任 德 盛",
+   "kind": "article",
+   "pdf_filename": "10_2_7.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_2_7.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:17:47+09:00",
+   "archive_json": "data/articles/1972_20_2_516.json",
+   "audio": {
+    "narration_sec": 114.24,
+    "dialogue_sec": 210.82
+   },
+   "review_candidates_count": 38,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1972_20_2_517",
+   "year": 1972,
+   "volume": 20,
+   "issue": 2,
+   "number": "517",
+   "title": "腰痛 = 坐骨神經痛 = 디스크(Disk)의 考察과 治驗例",
+   "authors": "高 秉 雄",
+   "kind": "article",
+   "pdf_filename": "10_2_6.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_2_6.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:23:04+09:00",
+   "archive_json": "data/articles/1972_20_2_517.json",
+   "audio": {
+    "narration_sec": 62.57,
+    "dialogue_sec": 222.79
+   },
+   "review_candidates_count": 39,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1972_20_2_518",
+   "year": 1972,
+   "volume": 20,
+   "issue": 2,
+   "number": "518",
+   "title": "鍼炙學術大會 日本 · 中國",
+   "authors": "金 秉 雲",
+   "kind": "article",
+   "pdf_filename": "10_2_5.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_2_5.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:31:28+09:00",
+   "archive_json": "data/articles/1972_20_2_518.json",
+   "audio": {
+    "narration_sec": 93.12,
+    "dialogue_sec": 209.45
+   },
+   "review_candidates_count": 110,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1972_20_2_519",
+   "year": 1972,
+   "volume": 20,
+   "issue": 2,
+   "number": "519",
+   "title": "새로운 心身 醫學의擡頭",
+   "authors": "金 相 孝",
+   "kind": "article",
+   "pdf_filename": "10_2_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_2_4.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:36:49+09:00",
+   "archive_json": "data/articles/1972_20_2_519.json",
+   "audio": {
+    "narration_sec": 91.73,
+    "dialogue_sec": 161.64
+   },
+   "review_candidates_count": 67,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1972_20_2_520",
+   "year": 1972,
+   "volume": 20,
+   "issue": 2,
+   "number": "520",
+   "title": "舌診의 槪要",
+   "authors": "洪 淳 用",
+   "kind": "article",
+   "pdf_filename": "10_2_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_2_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:47:22+09:00",
+   "archive_json": "data/articles/1972_20_2_520.json",
+   "audio": {
+    "narration_sec": 95.02,
+    "dialogue_sec": 212.52
+   },
+   "review_candidates_count": 97,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1972_20_2_521",
+   "year": 1972,
+   "volume": 20,
+   "issue": 2,
+   "number": "521",
+   "title": "女漢醫師의 辯",
+   "authors": "양,  정,  옥",
+   "kind": "article",
+   "pdf_filename": "10_2_2.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_2_2.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:51:40+09:00",
+   "archive_json": "data/articles/1972_20_2_521.json",
+   "audio": {
+    "narration_sec": 86.76,
+    "dialogue_sec": 184.66
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1972_20_2_522",
+   "year": 1972,
+   "volume": 20,
+   "issue": 2,
+   "number": "522",
+   "title": "高血壓으로 오는 卒倒證에 대한 漢方的考察",
+   "authors": "채,  인,  식",
+   "kind": "article",
+   "pdf_filename": "10_2_1.pdf",
+   "pdf_url": "https://www.jkom.org/upload/10_2_1.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T13:58:59+09:00",
+   "archive_json": "data/articles/1972_20_2_522.json",
+   "audio": {
+    "narration_sec": 116.35,
+    "dialogue_sec": 200.88
+   },
+   "review_candidates_count": 60,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1974_11_1_547",
+   "year": 1974,
+   "volume": 11,
+   "issue": 1,
+   "number": "547",
+   "title": "婦人科處方(特輯)",
+   "authors": "編 輯 室",
+   "kind": "article",
+   "pdf_filename": "1_16.pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_16.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T14:10:07+09:00",
+   "archive_json": "data/articles/1974_11_1_547.json",
+   "audio": {
+    "narration_sec": 84.84,
+    "dialogue_sec": 221.47
+   },
+   "review_candidates_count": 221,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
   "issues_done": 22,
-  "issues_in_progress": 18,
-  "issues_todo": 161,
-  "articles_done": 419,
+  "issues_in_progress": 20,
+  "issues_todo": 159,
+  "articles_done": 429,
   "articles_text_only": 2,
-  "articles_in_progress": 5,
+  "articles_in_progress": 7,
   "articles_needs_check": 5,
-  "articles_total": 426
+  "articles_total": 438
  }
 }
