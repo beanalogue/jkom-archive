@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-25T16:49:24+09:00",
+ "updated_at_kst": "2026-12-25T17:28:54+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -411,7 +411,7 @@
    "issue": 1,
    "month": "Mar 1975",
    "status": "in_progress",
-   "articles_done": 15,
+   "articles_done": 17,
    "articles_total": 18
   },
   {
@@ -421,7 +421,7 @@
    "issue": 2,
    "month": "Jul 1975",
    "status": "in_progress",
-   "articles_done": 9,
+   "articles_done": 10,
    "articles_total": 12
   },
   {
@@ -431,7 +431,7 @@
    "issue": 1,
    "month": "Aug 1976",
    "status": "in_progress",
-   "articles_done": 15,
+   "articles_done": 16,
    "articles_total": 17
   },
   {
@@ -451,7 +451,7 @@
    "issue": 1,
    "month": "Dec 1978",
    "status": "in_progress",
-   "articles_done": 15,
+   "articles_done": 16,
    "articles_total": 22
   },
   {
@@ -15490,6 +15490,281 @@
    },
    "review_candidates_count": 41,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_570",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "570",
+   "title": "中風症에 對한鍼 硏究",
+   "authors": "嚴 漢 光",
+   "kind": "article",
+   "pdf_filename": "12_1_11.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_11.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T16:58:40+09:00",
+   "archive_json": "data/articles/1975_12_1_570.json",
+   "audio": {
+    "narration_sec": 95.09,
+    "dialogue_sec": 193.46
+   },
+   "review_candidates_count": 83,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_579",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "579",
+   "title": "東西醫學比較에 있어 漢醫學의 優秀性",
+   "authors": "崔 錫 瑾",
+   "kind": "article",
+   "pdf_filename": "12_1_2.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_2.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T17:01:13+09:00",
+   "archive_json": "data/articles/1975_12_1_579.json",
+   "audio": {
+    "narration_sec": 64.9,
+    "dialogue_sec": 215.62
+   },
+   "review_candidates_count": 63,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_583",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "583",
+   "title": "金粒子 埋沒療法에 依한 關節疾患에 關하여",
+   "authors": "鞠 明 雄",
+   "kind": "article",
+   "pdf_filename": "12_2_10.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_10.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done"
+   },
+   "updated_at_kst": "2026-12-25T17:02:42+09:00",
+   "archive_json": "data/articles/1975_12_2_583.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-25T17:02:42+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1975_12_2_590",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "590",
+   "title": "舍岩陰陽 五行針灸 施術을 通하여 본 湯證이 硏究",
+   "authors": "金 東 匹",
+   "kind": "article",
+   "pdf_filename": "12_2_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T17:06:23+09:00",
+   "archive_json": "data/articles/1975_12_2_590.json",
+   "audio": {
+    "narration_sec": 79.01,
+    "dialogue_sec": 197.95
+   },
+   "review_candidates_count": 50,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1976_13_1_607",
+   "year": 1976,
+   "volume": 13,
+   "issue": 1,
+   "number": "607",
+   "title": "十宣穴 刺出血이 家兎 體溫에 미치는影響",
+   "authors": "孟 雄 在",
+   "kind": "article",
+   "pdf_filename": "13_1_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/13_1_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T17:10:58+09:00",
+   "archive_json": "data/articles/1976_13_1_607.json",
+   "audio": {
+    "narration_sec": 77.47,
+    "dialogue_sec": 145.61
+   },
+   "review_candidates_count": 84,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1977_14_1_625",
+   "year": 1977,
+   "volume": 14,
+   "issue": 1,
+   "number": "625",
+   "title": "家兎의 鍼刺出血과 柴胡의 倂用에 따른 解熱效果에 關한實驗的硏究",
+   "authors": "崔 容 泰",
+   "kind": "article",
+   "pdf_filename": "14_1_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/14_1_4.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done"
+   },
+   "updated_at_kst": "2026-12-25T17:16:32+09:00",
+   "archive_json": "data/articles/1977_14_1_625.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-25T17:16:32+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1978_15_1_638",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "638",
+   "title": "痰嗽에 使用하는 貝甘散의 作法에 對한 文驗的 考察",
+   "authors": "李 珩 九",
+   "kind": "article",
+   "pdf_filename": "15_1_13.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_13.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T17:23:24+09:00",
+   "archive_json": "data/articles/1978_15_1_638.json",
+   "audio": {
+    "narration_sec": 126.5,
+    "dialogue_sec": 204.38
+   },
+   "review_candidates_count": 80,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_639",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "639",
+   "title": "牽牛子가 肝 機能低下 成熟家兎의 血淸 Lactate Dehydrogenase및 蛋白質量에 미치는 硏究",
+   "authors": "金性洙,  柳基遠",
+   "kind": "article",
+   "pdf_filename": "15_1_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_12.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done"
+   },
+   "updated_at_kst": "2026-12-25T17:26:15+09:00",
+   "archive_json": "data/articles/1978_15_1_639.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-25T17:26:15+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1978_15_1_641",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "641",
+   "title": "交會穴의 文獻的 考察",
+   "authors": "朴英培,  崔容泰",
+   "kind": "article",
+   "pdf_filename": "15_1_10.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_10.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done"
+   },
+   "updated_at_kst": "2026-12-25T17:27:41+09:00",
+   "archive_json": "data/articles/1978_15_1_641.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-25T17:27:41+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1978_15_1_642",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "642",
+   "title": "圓光大 漢醫科大學附屬 光州漢方病院 來院患者 實態調査",
+   "authors": "李起男,  朴鎬湜",
+   "kind": "article",
+   "pdf_filename": "15_1_9.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_9.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done"
+   },
+   "updated_at_kst": "2026-12-25T17:28:54+09:00",
+   "archive_json": "data/articles/1978_15_1_642.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-25T17:28:54+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
   }
  ],
  "stats": {
@@ -15497,10 +15772,10 @@
   "issues_done": 22,
   "issues_in_progress": 20,
   "issues_todo": 159,
-  "articles_done": 449,
+  "articles_done": 454,
   "articles_text_only": 2,
-  "articles_in_progress": 9,
+  "articles_in_progress": 14,
   "articles_needs_check": 5,
-  "articles_total": 460
+  "articles_total": 470
  }
 }
