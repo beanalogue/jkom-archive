@@ -1,0 +1,574 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-25T16:02:40+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1974_11_1_562",
+  "number": "562",
+  "year": 1974,
+  "volume": 11,
+  "issue": 1,
+  "issue_month": "Sep 1974",
+  "title": "격 려 사",
+  "authors": "한,  요,  옥",
+  "journal": "대한한의학회지",
+  "pdf_filename": "1_1.pdf",
+  "pdf_url": "https://www.jkom.org/upload/1_1.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=562",
+  "pages": 1,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/1_1.pdf",
+  "bytes": 96188,
+  "sha256": "e8ddfa83058c090185b85b78cb6bf7099c57660a56e791e32ab4f7a2deb8fab6",
+  "page_count": 1,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "horizontal",
+    "reading_direction": "left-to-right",
+    "band_count": 18,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.13,
+      "y1": 0.15,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.176,
+      "y1": 0.191,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.211,
+      "y1": 0.227,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.265,
+      "y1": 0.289,
+      "n_columns": 1
+     },
+     {
+      "band": 4,
+      "y0": 0.312,
+      "y1": 0.33,
+      "n_columns": 0
+     },
+     {
+      "band": 5,
+      "y0": 0.356,
+      "y1": 0.374,
+      "n_columns": 1
+     },
+     {
+      "band": 6,
+      "y0": 0.398,
+      "y1": 0.415,
+      "n_columns": 1
+     },
+     {
+      "band": 7,
+      "y0": 0.441,
+      "y1": 0.459,
+      "n_columns": 0
+     },
+     {
+      "band": 8,
+      "y0": 0.487,
+      "y1": 0.501,
+      "n_columns": 0
+     },
+     {
+      "band": 9,
+      "y0": 0.526,
+      "y1": 0.544,
+      "n_columns": 1
+     },
+     {
+      "band": 10,
+      "y0": 0.568,
+      "y1": 0.587,
+      "n_columns": 0
+     },
+     {
+      "band": 11,
+      "y0": 0.611,
+      "y1": 0.63,
+      "n_columns": 0
+     },
+     {
+      "band": 12,
+      "y0": 0.654,
+      "y1": 0.675,
+      "n_columns": 1
+     },
+     {
+      "band": 13,
+      "y0": 0.703,
+      "y1": 0.718,
+      "n_columns": 0
+     },
+     {
+      "band": 14,
+      "y0": 0.74,
+      "y1": 0.762,
+      "n_columns": 0
+     },
+     {
+      "band": 15,
+      "y0": 0.781,
+      "y1": 0.805,
+      "n_columns": 1
+     },
+     {
+      "band": 16,
+      "y0": 0.823,
+      "y1": 0.845,
+      "n_columns": 0
+     },
+     {
+      "band": 17,
+      "y0": 0.873,
+      "y1": 0.888,
+      "n_columns": 0
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": 7.39,
+     "row_neighbors_avg": 20.29,
+     "element_tall_ratio": 0.0
+    }
+   },
+   "element_count": 10,
+   "word_count": 297
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.796,
+    0.048,
+    0.865,
+    0.065
+   ],
+   "word_count": 1,
+   "text": "3-329"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.354,
+    0.127,
+    0.548,
+    0.15
+   ],
+   "word_count": 3,
+   "text": "격 려 사"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.346,
+    0.174,
+    0.53,
+    0.191
+   ],
+   "word_count": 7,
+   "text": "大韓漢醫師協會"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.337,
+    0.209,
+    0.548,
+    0.227
+   ],
+   "word_count": 4,
+   "text": "회장 한 요 욱"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.081,
+    0.266,
+    0.533,
+    0.286
+   ],
+   "word_count": 15,
+   "text": "大韓漢醫學會誌의 續刊을 哀心으로 慶賀하는 바입니다."
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.048,
+    0.31,
+    0.55,
+    0.502
+   ],
+   "word_count": 68,
+   "text": "오늘날 漢醫學界는 近代化를 指向하고 있으며 各分野에서 새로운 研究로 均衡있는 發展을 이룩하고 있습니다. 이러한 의미에서 學會의 重要性을 깊이 認識하고 있으며 學會가 主導的인 努力을 다하고 있는 各種의 事業이 보다 圓活히 精進되어야 하겠읍니다."
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "figure",
+   "bbox": [
+    0.568,
+    0.248,
+    0.875,
+    0.468
+   ],
+   "word_count": 0,
+   "text": "![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 정면 초상 사진으로, 짧은 머리의 남성이 정장 차림으로 정면을 바라보고 있다. 문서에서는 한국학술지회 회장 한요욱의 초상으로 쓰이며, 격려사 본문 옆에 배치되어 있다.\n"
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.05,
+    0.524,
+    0.879,
+    0.586
+   ],
+   "word_count": 55,
+   "text": "따라서 우리 全體會員은 보다 올바른 姿勢로서 서로의 使命과 責務를 誠實히 하여 漢醫學의 中興에 啓導者가 되어야 하겠읍니다. 最近에 漢醫學界에도 學術專問紙의 種類가 불어나고 있습니다."
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.051,
+    0.61,
+    0.879,
+    0.718
+   ],
+   "word_count": 56,
+   "text": "이러한 現象은 學術紙가 지닌 特殊性과 영향력 때문에 數的인 增加를 보이고 있다고 생각할 수도 있겠으나 學術紙의 性格上 指導的 機能의 強調에서 現實的인 位置를 느낄수 있다는 理由에서도 비롯될수 있읍니다."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.051,
+    0.738,
+    0.884,
+    0.89
+   ],
+   "word_count": 88,
+   "text": "學術專問分野의 公器인 立場을 감안하여 自體의 公信力을 드높이는데 建設的인 助言과 忠告를 바라면서 더한층 大韓漢醫學會誌의 指導性을 期待하는 바며 學會誌의 使命과 責務는 莫重하다고 하겠읍니다. 會員 여러분의 아낌없는 指導로 學會誌가 크게 發展하고 成長할것을 굳게 믿으며 激勵해 마지 않읍니다."
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "3-329\n\n# 격 려 사\n\n大韓漢醫師協會\n\n회장 한 요 욱\n\n大韓漢醫學會誌의 續刊을 哀心으로 慶賀하는 바입니다.\n\n오늘날 漢醫學界는 近代化를 指向하고 있으며 各分野에서 새로운 研究로 均衡있는 發展을 이룩하고 있습니다. 이러한 의미에서 學會의 重要性을 깊이 認識하고 있으며 學會가 主導的인 努力을 다하고 있는 各種의 事業이 보다 圓活히 精進되어야 하겠읍니다.\n\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 정면 초상 사진으로, 짧은 머리의 남성이 정장 차림으로 정면을 바라보고 있다. 문서에서는 한국학술지회 회장 한요욱의 초상으로 쓰이며, 격려사 본문 옆에 배치되어 있다.\n\n\n따라서 우리 全體會員은 보다 올바른 姿勢로서 서로의 使命과 責務를 誠實히 하여 漢醫學의 中興에 啓導者가 되어야 하겠읍니다. 最近에 漢醫學界에도 學術專問紙의 種類가 불어나고 있습니다.\n\n이러한 現象은 學術紙가 지닌 特殊性과 영향력 때문에 數的인 增加를 보이고 있다고 생각할 수도 있겠으나 學術紙의 性格上 指導的 機能의 強調에서 現實的인 位置를 느낄수 있다는 理由에서도 비롯될수 있읍니다.\n\n學術專問分野의 公器인 立場을 감안하여 自體의 公信力을 드높이는데 建設的인 助言과 忠告를 바라면서 더한층 大韓漢醫學會誌의 指導性을 期待하는 바며 學會誌의 使命과 責務는 莫重하다고 하겠읍니다. 會員 여러분의 아낌없는 指導로 學會誌가 크게 發展하고 成長할것을 굳게 믿으며 激勵해 마지 않읍니다.",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 3-329\n격 려 사\n大韓漢醫師協會\n회장 한 요 욱\n大韓漢醫學會誌의 續刊을 哀心으로 慶賀하는 바입니다.\n![image](/image/placeholder)\n- Figure Type: photo\n- 흑백 정면 초상 사진으로, 짧은 머리의 남성이 정장 차림으로 정면을 바라보고 있다. 문서에서는 한국학술지회 회장 한요욱의 초상으로 쓰이며, 격려사 본문 옆에 배치되어 있다.\n오늘날 漢醫學界는 近代化를 指向하고 있으며 各分野에서 새로운 研究로 均衡있는 發展을 이룩하고 있습니다. 이러한 의미에서 學會의 重要性을 깊이 認識하고 있으며 學會가 主導的인 努力을 다하고 있는 各種의 事業이 보다 圓活히 精進되어야 하겠읍니다.\n따라서 우리 全體會員은 보다 올바른 姿勢로서 서로의 使命과 責務를 誠實히 하여 漢醫學의 中興에 啓導者가 되어야 하겠읍니다. 最近에 漢醫學界에도 學術專問紙의 種類가 불어나고 있습니다.\n이러한 現象은 學術紙가 지닌 特殊性과 영향력 때문에 數的인 增加를 보이고 있다고 생각할 수도 있겠으나 學術紙의 性格上 指導的 機能의 強調에서 現實的인 位置를 느낄수 있다는 理由에서도 비롯될수 있읍니다.\n學術專問分野의 公器인 立場을 감안하여 自體의 公信力을 드높이는데 建設的인 助言과 忠告를 바라면서 더한층 大韓漢醫學會誌의 指導性을 期待하는 바며 學會誌의 使命과 責務는 莫重하다고 하겠읍니다. 會員 여러분의 아낌없는 指導로 學會誌가 크게 發展하고 成長할것을 굳게 믿으며 激勵해 마지 않읍니다.",
+  "restored_original": "격 려 사\n大韓漢醫師協會\n회장 한 요 욱\n大韓漢醫學會誌의 續刊을 哀心으로 慶賀하는 바입니다.\n오늘날 漢醫學界는 近代化를 指向하고 있으며 各分野에서 새로운 研究로 均衡있는 發展을 이룩하고 있습니다. 이러한 의미에서 學會의 重要性을 깊이 認識하고 있으며 學會가 主導的인 努力을 다하고 있는 各種의 事業이 보다 圓滑히 精進되어야 하겠읍니다.\n따라서 우리 全體會員은 보다 올바른 姿勢로서 서로의 使命과 責務를 誠實히 하여 漢醫學의 中興에 啓導者가 되어야 하겠읍니다. 最近에 漢醫學界에도 學術專問紙의 種類가 불어나고 있습니다.\n이러한 現象은 學術紙가 지닌 特殊性과 영향력 때문에 數的인 增加를 보이고 있다고 생각할 수도 있겠으나 學術紙의 性格上 指導的 機能의 強調에서 現實的인 位置를 느낄수 있다는 理由에서도 비롯될수 있읍니다.\n學術專問分野의 公器인 立場을 감안하여 自體의 公信力을 드높이는데 建設的인 助言과 忠告를 바라면서 더한층 大韓漢醫學會誌의 指導性을 期待하는 바며 學會誌의 使命과 責務는 莫重하다고 하겠읍니다. 會員 여러분의 아낌없는 指導로 學會誌가 크게 發展하고 成長할것을 굳게 믿으며 激勵해 마지 않읍니다.",
+  "modern_translation": "격려사\n대한한의사협회\n회장 한요욱\n대한한의학회지 속간을 진심으로 축하드립니다.\n오늘날 한의학계는 근대화를 지향하고 있으며 각 분야에서 새로운 연구로 균형 있는 발전을 이룩하고 있습니다. 이러한 의미에서 학회의 중요성을 깊이 인식하고 있으며 학회가 주도적인 노력을 다하고 있는 각종 사업이 보다 원활히 정진되어야 하겠습니다.\n따라서 우리 전체 회원은 보다 올바른 자세로 서로의 사명과 책무를 성실히 하여 한의학의 중흥에 계도자가 되어야 하겠습니다. 최근에 한의학계에도 학술전문지의 종류가 늘어나고 있습니다.\n이러한 현상은 학술지가 지닌 특수성과 영향력 때문에 수적인 증가를 보이고 있다고 생각할 수도 있겠으나 학술지의 성격상 지도적 기능의 강조에서 현실적인 위치를 느낄 수 있다는 이유에서도 비롯될 수 있습니다.\n학술전문분야의 공적인 입장을 감안하여 자체의 공신력을 높이는 데 건설적인 조언과 충고를 바라면서 한층 더 대한한의학회지의 지도성을 기대하는 바이며 학회지의 사명과 책무는 막중하다고 하겠습니다. 회원 여러분의 아낌없는 지도로 학회지가 크게 발전하고 성장할 것을 굳게 믿으며 격려해 마지않습니다."
+ },
+ "summary": "대한한의사협회 회장 한요욱이 1974년 대한한의학회지 속간을 축하하며 게재한 격려사이다. 저자는 한의학계가 근대화를 지향하며 각 분야에서 균형 있는 발전을 이루고 있음을 언급하고, 학회의 중요성과 주도적 사업의 원활한 추진을 강조한다. 전체 회원은 올바른 자세로 사명과 책무를 다해 한의학의 중흥에 계도자가 되어야 한다고 당부한다. 최근 학술전문지 종류가 늘어나는 현상을 학술지의 특수성·영향력 및 지도적 기능 강조에 따른 현실적 위치에서 비롯된 것으로 해석한다. 학회지가 공적 입장에서 공신력을 높일 수 있도록 건설적 조언과 충고를 바라며, 학회지의 지도성과 막중한 사명·책무를 기대한다. 회원들의 아낌없는 지도를 통해 학회지가 크게 발전·성장할 것을 굳게 믿으며 격려하는 내용으로 마무리된다.",
+ "scripts": {
+  "podcast_title": "1974년 대한한의학회지 격려사",
+  "narration": "1974년 대한한의학회지가 다시 발행되었습니다. 대한한의사협회 회장 한요욱이 이 속간을 진심으로 축하하며 격려사를 남겼습니다. 당시 한의학계는 근대화를 향해 나아가고 있었고, 여러 분야에서 새로운 연구가 이루어지며 균형 있는 발전을 이루고 있었습니다. 회장은 학회의 중요성을 깊이 인식하고, 학회가 주도하는 각종 사업이 더 원활하게 추진되어야 한다고 강조했습니다. 전체 회원은 올바른 자세로 서로의 사명과 책무를 성실히 수행하여, 한의학의 중흥을 이끄는 계도자가 되어야 한다고 당부했습니다. 최근 학술전문지의 종류가 늘어나는 현상에 대해, 그는 학술지가 지닌 특수성과 영향력 때문에 수가 늘어난다고 볼 수도 있지만, 학술지의 지도적 기능이 강조되면서 현실적인 위치를 느끼게 된 데에도 이유가 있다고 해석했습니다. 학회지가 공적인 입장에서 공신력을 높일 수 있도록 건설적인 조언과 충고를 바라며, 학회지의 지도성과 막중한 사명, 책무를 기대한다고 밝혔습니다. 회원들의 아낌없는 지도로 학회지가 크게 발전하고 성장할 것을 굳게 믿으며 격려하는 내용으로 마무리됩니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 1974년 대한한의학회지에 실린 격려사를 함께 살펴보려고 합니다. 당시 어떤 이야기가 담겨 있었는지 전문가와 함께 들어보겠습니다."
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 이 격려사는 대한한의사협회 회장 한요욱이 학회지 속간을 축하하며 쓴 글입니다. 1974년 당시 한의학계의 분위기와 기대를 잘 보여줍니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "당시 한의학계는 어떤 방향으로 나아가고 있었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "회장은 한의학계가 근대화를 지향하고 있다고 말했습니다. 각 분야에서 새로운 연구가 이루어지며 균형 있는 발전을 이룩하고 있다는 점을 강조했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "학회와 그 사업에 대해서도 언급이 있었나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네, 학회의 중요성을 깊이 인식하고 있으며, 학회가 주도하는 각종 사업이 더 원활하게 추진되어야 한다고 밝혔습니다. 학회의 역할이 그만큼 중요하다고 본 것입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "회원들에게 당부한 내용도 있었을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "전체 회원이 올바른 자세로 서로의 사명과 책무를 성실히 수행하여, 한의학의 중흥을 이끄는 계도자가 되어야 한다고 당부했습니다. 회원 한 사람 한 사람의 역할을 강조한 셈입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "당시 학술전문지가 늘어나는 현상도 언급되었다고요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "그렇습니다. 학술전문지의 종류가 늘어나는 현상을 두고, 학술지가 지닌 특수성과 영향력 때문에 수가 늘어난다고 볼 수도 있다고 말했습니다. 동시에 학술지의 지도적 기능이 강조되면서 현실적인 위치를 느끼게 된 데에도 이유가 있다고 해석했습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "학회지에 대해서는 어떤 기대와 바람을 밝혔나요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "학회지가 공적인 입장에서 공신력을 높일 수 있도록 건설적인 조언과 충고를 바란다고 했습니다. 아울러 학회지의 지도성과 막중한 사명, 책무를 기대한다고 밝혔습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "마지막으로 회원들에게 전한 메시지도 있었을까요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "회원들의 아낌없는 지도로 학회지가 크게 발전하고 성장할 것을 굳게 믿으며 격려한다고 마무리했습니다. 학회지를 향한 신뢰와 응원이 담긴 격려사였습니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 1974년 대한한의학회지에 실린 격려사를 함께 살펴보려고 합니다. 당시 어떤 이야기가 담겨 있었는지 전문가와 함께 들어보겠습니다.\n\n전문가: 네, 이 격려사는 대한한의사협회 회장 한요욱이 학회지 속간을 축하하며 쓴 글입니다. 1974년 당시 한의학계의 분위기와 기대를 잘 보여줍니다.\n\n진행자: 당시 한의학계는 어떤 방향으로 나아가고 있었나요?\n\n전문가: 회장은 한의학계가 근대화를 지향하고 있다고 말했습니다. 각 분야에서 새로운 연구가 이루어지며 균형 있는 발전을 이룩하고 있다는 점을 강조했습니다.\n\n진행자: 학회와 그 사업에 대해서도 언급이 있었나요?\n\n전문가: 네, 학회의 중요성을 깊이 인식하고 있으며, 학회가 주도하는 각종 사업이 더 원활하게 추진되어야 한다고 밝혔습니다. 학회의 역할이 그만큼 중요하다고 본 것입니다.\n\n진행자: 회원들에게 당부한 내용도 있었을까요?\n\n전문가: 전체 회원이 올바른 자세로 서로의 사명과 책무를 성실히 수행하여, 한의학의 중흥을 이끄는 계도자가 되어야 한다고 당부했습니다. 회원 한 사람 한 사람의 역할을 강조한 셈입니다.\n\n진행자: 당시 학술전문지가 늘어나는 현상도 언급되었다고요?\n\n전문가: 그렇습니다. 학술전문지의 종류가 늘어나는 현상을 두고, 학술지가 지닌 특수성과 영향력 때문에 수가 늘어난다고 볼 수도 있다고 말했습니다. 동시에 학술지의 지도적 기능이 강조되면서 현실적인 위치를 느끼게 된 데에도 이유가 있다고 해석했습니다.\n\n진행자: 학회지에 대해서는 어떤 기대와 바람을 밝혔나요?\n\n전문가: 학회지가 공적인 입장에서 공신력을 높일 수 있도록 건설적인 조언과 충고를 바란다고 했습니다. 아울러 학회지의 지도성과 막중한 사명, 책무를 기대한다고 밝혔습니다.\n\n진행자: 마지막으로 회원들에게 전한 메시지도 있었을까요?\n\n전문가: 회원들의 아낌없는 지도로 학회지가 크게 발전하고 성장할 것을 굳게 믿으며 격려한다고 마무리했습니다. 학회지를 향한 신뢰와 응원이 담긴 격려사였습니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1974_11_1_562_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 76.92,
+   "bytes": 461757,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1974_11_1_562_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 14,
+   "gap_sec": 0.35,
+   "duration_sec": 143.09,
+   "bytes": 858765,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": false,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "圓活",
+   "corrected": "圓滑",
+   "reason": "문맥상 '원활히'가 자연스러움"
+  },
+  {
+   "ocr": "哀心",
+   "corrected": "哀心",
+   "reason": "원문 유지, '애심'은 축하·경의의 뜻으로 볼 수 있으나 판독 확인 필요"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "제목 아래 저자명",
+   "issue": "저자 표기 '한,  요,  옥'이 OCR에서 '한 요 욱'으로 복원되었으나 원문 띄어쓰기·구분 확인 필요",
+   "detail": "게재번호 메타데이터 저자란과 본문 회장 직함 표기 일치 여부 검토"
+  },
+  {
+   "location": "첫 문단",
+   "issue": "‘哀心으로 慶賀’ 표현의 정확한 한자 판독 및 의미 확인",
+   "detail": "‘哀心’이 축하 문맥에 적합한지, 다른 한자(예: 愛心 등) 가능성 검토"
+  },
+  {
+   "location": "둘째 문단 중간",
+   "issue": "‘圓活’ 판독이 ‘圓滑’인지 확인",
+   "detail": "한자 서체·판독 상태에 따라 ‘活/滑’ 혼동 가능"
+  },
+  {
+   "location": "둘째 문단 후반",
+   "issue": "‘指導的 機能의 強調에서 現實的인 位置를 느낄수 있다’ 문장 구조 모호",
+   "detail": "조사·접속 관계 및 의미상 자연스러움 검토"
+  },
+  {
+   "location": "마지막 문장",
+   "issue": "‘激勵해 마지 않읍니다’ 종결 표현 확인",
+   "detail": "‘마지 않읍니다’ 표기 및 문말 어미 적절성 검토"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 5.84,
+   "usage": {
+    "pages": 1,
+    "enhanced": [
+     1
+    ]
+   },
+   "fetched_at_kst": "2026-12-25T15:59:28.027463+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 7.15,
+   "usage": {
+    "prompt_tokens": 836,
+    "completion_tokens": 728,
+    "total_tokens": 1564,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 4.92,
+   "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 379,
+    "total_tokens": 1022,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 18.76,
+   "usage": {
+    "prompt_tokens": 1019,
+    "completion_tokens": 792,
+    "total_tokens": 1811,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 113.03,
+   "dialogue_elapsed_sec": 39.28
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1974_11_1_562/document_parse_enhanced.json",
+  "layout_analysis": "working/1974_11_1_562/layout_analysis.json",
+  "ocr_reading_order": "working/1974_11_1_562/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1974_11_1_562/solar_restore_raw.json",
+  "solar_translate_raw": "working/1974_11_1_562/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1974_11_1_562/solar_scripts_raw.json",
+  "analysis": "working/1974_11_1_562/analysis.json",
+  "scripts": "working/1974_11_1_562/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 1,
+   "page_chars": {
+    "1": 440
+   },
+   "ocr_page_chars": {
+    "1": 560
+   },
+   "min_page_chars": 440,
+   "page_chars_threshold": 120,
+   "exception_applied": "single_page>=120",
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 5,
+   "audio": {
+    "narration": {
+     "duration_sec": 76.92,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 461757
+    },
+    "dialogue": {
+     "duration_sec": 143.09,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 858765
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-25T16:02:40+09:00"
+ }
+}

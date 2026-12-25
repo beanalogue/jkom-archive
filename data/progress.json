@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-25T15:38:11+09:00",
+ "updated_at_kst": "2026-12-25T16:49:24+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -401,7 +401,7 @@
    "issue": 1,
    "month": "Sep 1974",
    "status": "in_progress",
-   "articles_done": 11,
+   "articles_done": 14,
    "articles_total": 16
   },
   {
@@ -411,7 +411,7 @@
    "issue": 1,
    "month": "Mar 1975",
    "status": "in_progress",
-   "articles_done": 8,
+   "articles_done": 15,
    "articles_total": 18
   },
   {
@@ -15174,6 +15174,322 @@
    },
    "review_candidates_count": 40,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1974_11_1_559",
+   "year": 1974,
+   "volume": 11,
+   "issue": 1,
+   "number": "559",
+   "title": "새 價値觀의 確立을 爲하여",
+   "authors": "尹 四 源",
+   "kind": "article",
+   "pdf_filename": "1_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_4.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T15:46:11+09:00",
+   "archive_json": "data/articles/1974_11_1_559.json",
+   "audio": {
+    "narration_sec": 127.08,
+    "dialogue_sec": 184.3
+   },
+   "review_candidates_count": 14,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1974_11_1_560",
+   "year": 1974,
+   "volume": 11,
+   "issue": 1,
+   "number": "560",
+   "title": "漢藥의 修治炒에 關한 문헌硏究",
+   "authors": "柳 根 哲",
+   "kind": "article",
+   "pdf_filename": "1_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_3.pdf",
+   "status": "in_progress",
+   "steps": {
+    "parse": "done",
+    "restore": "done"
+   },
+   "updated_at_kst": "2026-12-25T15:55:29+09:00",
+   "archive_json": "data/articles/1974_11_1_560.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-25T15:55:29+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   }
+  },
+  {
+   "id": "1974_11_1_561",
+   "year": 1974,
+   "volume": 11,
+   "issue": 1,
+   "number": "561",
+   "title": "漢醫學의 世界化",
+   "authors": "李 種 馨",
+   "kind": "article",
+   "pdf_filename": "1_2.pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_2.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T15:59:24+09:00",
+   "archive_json": "data/articles/1974_11_1_561.json",
+   "audio": {
+    "narration_sec": 106.25,
+    "dialogue_sec": 192.48
+   },
+   "review_candidates_count": 15,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1974_11_1_562",
+   "year": 1974,
+   "volume": 11,
+   "issue": 1,
+   "number": "562",
+   "title": "격 려 사",
+   "authors": "한,  요,  옥",
+   "kind": "article",
+   "pdf_filename": "1_1.pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_1.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T16:02:40+09:00",
+   "archive_json": "data/articles/1974_11_1_562.json",
+   "audio": {
+    "narration_sec": 76.92,
+    "dialogue_sec": 143.09
+   },
+   "review_candidates_count": 5,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_563",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "563",
+   "title": "東醫寶鑑上에 나타난 合谷穴의 臨床的 分類硏究",
+   "authors": "林 鍾 國",
+   "kind": "article",
+   "pdf_filename": "12_1_18.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_18.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T16:12:06+09:00",
+   "archive_json": "data/articles/1975_12_1_563.json",
+   "audio": {
+    "narration_sec": 78.12,
+    "dialogue_sec": 183.82
+   },
+   "review_candidates_count": 114,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_564",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "564",
+   "title": "傷寒論과 腸窒扶斯의 證에 對하여",
+   "authors": "洪 雲 喜",
+   "kind": "article",
+   "pdf_filename": "12_1_17.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_17.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T16:20:30+09:00",
+   "archive_json": "data/articles/1975_12_1_564.json",
+   "audio": {
+    "narration_sec": 83.3,
+    "dialogue_sec": 179.5
+   },
+   "review_candidates_count": 124,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_565",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "565",
+   "title": "東洋醫學의 診斷 및 炳理生理의 原理",
+   "authors": "姜 鎭 春",
+   "kind": "article",
+   "pdf_filename": "12_1_16.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_16.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T16:26:57+09:00",
+   "archive_json": "data/articles/1975_12_1_565.json",
+   "audio": {
+    "narration_sec": 97.27,
+    "dialogue_sec": 183.62
+   },
+   "review_candidates_count": 65,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_566",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "566",
+   "title": "침술에 依한 頭痛治療의 定石",
+   "authors": "成 樂 箕",
+   "kind": "article",
+   "pdf_filename": "12_1_15.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_15.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T16:31:52+09:00",
+   "archive_json": "data/articles/1975_12_1_566.json",
+   "audio": {
+    "narration_sec": 74.06,
+    "dialogue_sec": 192.98
+   },
+   "review_candidates_count": 44,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_567",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "567",
+   "title": "나의 鍼灸 治療의 基本方針과 高血壓症治療",
+   "authors": "崔 周 若",
+   "kind": "article",
+   "pdf_filename": "12_1_14.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_14.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T16:38:11+09:00",
+   "archive_json": "data/articles/1975_12_1_567.json",
+   "audio": {
+    "narration_sec": 92.93,
+    "dialogue_sec": 207.36
+   },
+   "review_candidates_count": 35,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_568",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "568",
+   "title": "乳蛾와 鍼術治療의 優秀性",
+   "authors": "黃 奎 植",
+   "kind": "article",
+   "pdf_filename": "12_1_13.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_13.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T16:43:01+09:00",
+   "archive_json": "data/articles/1975_12_1_568.json",
+   "audio": {
+    "narration_sec": 90.74,
+    "dialogue_sec": 207.74
+   },
+   "review_candidates_count": 29,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_1_569",
+   "year": 1975,
+   "volume": 12,
+   "issue": 1,
+   "number": "569",
+   "title": "舍巖鍼治療法에 依한 中風(PALSY)에 對한 治療硏究",
+   "authors": "朴 燿 翰",
+   "kind": "article",
+   "pdf_filename": "12_1_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_1_12.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-25T16:49:24+09:00",
+   "archive_json": "data/articles/1975_12_1_569.json",
+   "audio": {
+    "narration_sec": 108.02,
+    "dialogue_sec": 245.28
+   },
+   "review_candidates_count": 41,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
@@ -15181,10 +15497,10 @@
   "issues_done": 22,
   "issues_in_progress": 20,
   "issues_todo": 159,
-  "articles_done": 439,
+  "articles_done": 449,
   "articles_text_only": 2,
-  "articles_in_progress": 8,
+  "articles_in_progress": 9,
   "articles_needs_check": 5,
-  "articles_total": 449
+  "articles_total": 460
  }
 }
