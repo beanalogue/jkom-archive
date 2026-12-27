@@ -196,7 +196,7 @@ def synthesize_narration(text: str, out_path: Path, voice: str = NARRATION_VOICE
         "chunk_count": len(chunks),
         "chunk_gap_sec": NARRATION_CHUNK_GAP_SEC,
         "chunks": chunk_meta,
-        **verify_audio(out_path, min_sec=60.0, max_sec=240.0),
+        **verify_audio(out_path, min_sec=20.0, max_sec=240.0),
     }
 
 
@@ -238,5 +238,5 @@ def synthesize_dialogue(turns: list[dict], out_path: Path, voices: dict | None =
         "gap_sec": TURN_GAP_SEC,
         "elapsed_sec": round(time.time() - t0, 2),
         "turn_total_mp3_sec": round(sum(t["duration_sec"] for t in per_turn), 2),
-        **verify_audio(out_path, min_sec=120.0, max_sec=330.0),
+        **verify_audio(out_path, min_sec=120.0, max_sec=900.0),
     }

@@ -1,0 +1,3351 @@
+{
+ "schema": "old-paper-archive/v1",
+ "schema_extension": "jkom-archive/v1 (audio·scripts 추가)",
+ "generator": "work/jkom-archive/scripts/process_one.py",
+ "generated_at_kst": "2026-12-27T16:27:06+09:00",
+ "review_notice": "원문 판독·번역·음성은 AI 초안으로 검수 전입니다.",
+ "article": {
+  "id": "1970_0_0_454",
+  "number": "454",
+  "year": 1970,
+  "volume": 0,
+  "issue": 0,
+  "issue_month": "Mar 1970",
+  "title": "이조시대의 의료행정고(醫療行政考)",
+  "authors": "최규만",
+  "journal": "대한한의학회지",
+  "pdf_filename": "30_05.pdf",
+  "pdf_url": "https://www.jkom.org/upload/30_05.pdf",
+  "article_url": "https://www.jkom.org/journal/view.php?number=454",
+  "pages": 4,
+  "kind": "article"
+ },
+ "source_pdf": {
+  "file": "cache/pdfs/30_05.pdf",
+  "bytes": 310189,
+  "sha256": "7692bb60c1d5f177851ebd884eca2c815354be14115eba10ad5c08ca33fe6a3c",
+  "page_count": 4,
+  "public_rehost": false,
+  "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공."
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": {
+    "script": "unknown",
+    "reading_direction": "left-to-right",
+    "band_count": 5,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.121,
+      "y1": 0.155,
+      "n_columns": 1
+     },
+     {
+      "band": 1,
+      "y0": 0.188,
+      "y1": 0.211,
+      "n_columns": 1
+     },
+     {
+      "band": 2,
+      "y0": 0.248,
+      "y1": 0.264,
+      "n_columns": 1
+     },
+     {
+      "band": 3,
+      "y0": 0.306,
+      "y1": 0.326,
+      "n_columns": 2
+     },
+     {
+      "band": 4,
+      "y0": 0.343,
+      "y1": 0.952,
+      "n_columns": 14
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": null,
+     "row_neighbors_avg": null,
+     "element_tall_ratio": null
+    }
+   },
+   "element_count": 20,
+   "word_count": 0
+  },
+  {
+   "page": 2,
+   "layout": {
+    "script": "unknown",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.119,
+      "y1": 0.951,
+      "n_columns": 21
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": null,
+     "row_neighbors_avg": null,
+     "element_tall_ratio": null
+    }
+   },
+   "element_count": 22,
+   "word_count": 0
+  },
+  {
+   "page": 3,
+   "layout": {
+    "script": "unknown",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.119,
+      "y1": 0.952,
+      "n_columns": 43
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": null,
+     "row_neighbors_avg": null,
+     "element_tall_ratio": null
+    }
+   },
+   "element_count": 44,
+   "word_count": 0
+  },
+  {
+   "page": 4,
+   "layout": {
+    "script": "unknown",
+    "reading_direction": "left-to-right",
+    "band_count": 1,
+    "bands": [
+     {
+      "band": 0,
+      "y0": 0.128,
+      "y1": 0.954,
+      "n_columns": 93
+     }
+    ],
+    "model_order_matches_coordinate_order": false,
+    "coordinate_reorder_applied": true,
+    "orientation_evidence": {
+     "col_neighbors_avg": null,
+     "row_neighbors_avg": null,
+     "element_tall_ratio": null
+    }
+   },
+   "element_count": 94,
+   "word_count": 0
+  }
+ ],
+ "elements": [
+  {
+   "id": 0,
+   "page": 1,
+   "category": "header",
+   "bbox": [
+    0.81,
+    0.063,
+    0.903,
+    0.092
+   ],
+   "word_count": 0,
+   "text": "2-663\n( 2 7 )"
+  },
+  {
+   "id": 1,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.129,
+    0.121,
+    0.298,
+    0.155
+   ],
+   "word_count": 0,
+   "text": "醫史學"
+  },
+  {
+   "id": 2,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.347,
+    0.188,
+    0.648,
+    0.211
+   ],
+   "word_count": 0,
+   "text": "李朝時代의 醫療行政考"
+  },
+  {
+   "id": 3,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.387,
+    0.248,
+    0.623,
+    0.264
+   ],
+   "word_count": 0,
+   "text": "崔 奎 晚"
+  },
+  {
+   "id": 4,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.229,
+    0.306,
+    0.34,
+    0.322
+   ],
+   "word_count": 0,
+   "text": "緒 論"
+  },
+  {
+   "id": 5,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.086,
+    0.348,
+    0.484,
+    0.486
+   ],
+   "word_count": 0,
+   "text": "現在 우리나라의 醫療行政은 1962年 3月 20日 法律第1035 號로 公布된 醫療法에 依해서 施行되고 있으나 그보다 앞서는 大韓民國政府樹立初創期에 制定된 國民醫療法(1951. 9. 25)에 依했고, 日政下에는 朝鮮醫療令(1944. 日本昭和19年)에 依存했다."
+  },
+  {
+   "id": 6,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.087,
+    0.489,
+    0.484,
+    0.604
+   ],
+   "word_count": 0,
+   "text": "西洋醫學이 우리나라에 들어온 것은 距令80年前 舊韓國時代에 基督人의 등에 엎혀들어와서 高宗21年 甲申政變 다음해인 1885년에 濟染院이란 官立醫療院의 設立을 보았으며 韓日合邦(1910)後에는 洋醫學이 漢醫學의 優位로 制度化되어 新設되는 各官公立病院에서는 洋醫診療만 했다."
+  },
+  {
+   "id": 7,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.606,
+    0.484,
+    0.691
+   ],
+   "word_count": 0,
+   "text": "다만 傳染病患者收容所인 順化病院에서는 漢方도 併設한 事實이 있다. 擔當漢醫 李乙雨氏 李王職(舊王室 典醫長도 洋醫(宮眼科醫 安相浩氏)로 任命하였으나 한편 漢醫도 在職시켰다(典醫長 徐丙孝氏)"
+  },
+  {
+   "id": 8,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.695,
+    0.484,
+    0.809
+   ],
+   "word_count": 0,
+   "text": "이와같이 急激하게 밀려들어온 西歐新文化와 함께 輸入된 洋醫學이 法制化되기 以前 漢方醫療에란 依存되었던 時節을 더듬어 李朝時代(1392—1910) 5百年間의 醫療行政의 面貌를 遡考해보는 것도 漢醫學의 歷程을 史的으로 研究하는데 多少 도움이 될까하여 略記해 본다."
+  },
+  {
+   "id": 9,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.812,
+    0.482,
+    0.868
+   ],
+   "word_count": 0,
+   "text": "李朝時代에는 醫師 또는 醫療職公務員을 通稱해서 醫員이라 불렀으니 員이란 官員이라는 뜻으로 解釋된다."
+  },
+  {
+   "id": 10,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.872,
+    0.482,
+    0.952
+   ],
+   "word_count": 0,
+   "text": "醫員은 科學(國家試驗)에 依해서 選抜되는 것이고 合格된 者는 國家公務員으로서 一生을 마치었고 開業醫는 別로 없었다. 따라서 醫와藥이 完全 區分되었던 것으로 보여진다."
+  },
+  {
+   "id": 11,
+   "page": 1,
+   "category": "heading1",
+   "bbox": [
+    0.548,
+    0.31,
+    0.73,
+    0.326
+   ],
+   "word_count": 0,
+   "text": "1. 醫員의 社會的位置"
+  },
+  {
+   "id": 12,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.343,
+    0.905,
+    0.417
+   ],
+   "word_count": 0,
+   "text": "1. 李朝時代에는 官僚民俸思想이 強화된 만큼 官民間의 階級意識은 年齡의 差에 拘碍를 받지 있었으니 朝廷은 莫如爵이요, 鄉黨은 莫如齒라는 말이 있다."
+  },
+  {
+   "id": 13,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.421,
+    0.905,
+    0.458
+   ],
+   "word_count": 0,
+   "text": "官中에서도 文官이 首位요, 武官이 다음 技術官은 그 다음으로 대우를 받았다."
+  },
+  {
+   "id": 14,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.462,
+    0.906,
+    0.538
+   ],
+   "word_count": 0,
+   "text": "2. 國家公務員을 通稱해서 官吏라고 부르나 官과吏에도 等分이 있으니 末端實務職을 맡은吏는 民에屬했고, 中央官署의 責任者級이나 地方廳의 長만을 官이라 했다."
+  },
+  {
+   "id": 15,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.542,
+    0.905,
+    0.597
+   ],
+   "word_count": 0,
+   "text": "官 | 內閣에서 任命, 所屬長官(判書)의 副署, 任命狀을 任官되는 것을 「벼슬」이라 하고 俸級을 祿이라한다. 教旨라 함."
+  },
+  {
+   "id": 16,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.511,
+    0.604,
+    0.905,
+    0.659
+   ],
+   "word_count": 0,
+   "text": "吏 | 所屬長 또는 地方長官이 任命하고, 官報에 나지 任命되는 것을 「구실」이라 하고 俸級은 料라한다 않는다."
+  },
+  {
+   "id": 17,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.51,
+    0.664,
+    0.907,
+    0.86
+   ],
+   "word_count": 0,
+   "text": "吏는 胥吏 또는 衙前이라 부르며 國家試驗없이 採用되는 職種이며, 아무리 勤務成績이 優秀해도 吏가 官으로 昇進되는 길은 없다. 吏가 官이 될 수 있는 機會(常民이 兩班될 수 있는 唯一한길)는 國家에 革命이 일어났을 時(例 仁祖反政이나 世祖의 革命等)이에 加擔해서 成功 되었을 때 例를들면 革命軍이 渡河入城 時 벳사공으로서 渡河에 協力을 했다면 靖難功臣이나 開國功臣 등의 褒賞을 받을 수 있고, 受勲者의 子孫에게는 官의 길이 열린다."
+  },
+  {
+   "id": 18,
+   "page": 1,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.863,
+    0.907,
+    0.88
+   ],
+   "word_count": 0,
+   "text": "學問을 專功하는 者를 선비(士)라했고 선비는"
+  },
+  {
+   "id": 19,
+   "page": 1,
+   "category": "footnote",
+   "bbox": [
+    0.515,
+    0.9,
+    0.761,
+    0.952
+   ],
+   "word_count": 0,
+   "text": "* 서울特別市 漢醫師會 名譽會長\n百中漢醫院\n서울鍾路 3街 9-3"
+  },
+  {
+   "id": 20,
+   "page": 2,
+   "category": "header",
+   "bbox": [
+    0.1,
+    0.059,
+    0.195,
+    0.089
+   ],
+   "word_count": 0,
+   "text": "2-664\n( 2 8 )"
+  },
+  {
+   "id": 21,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.119,
+    0.493,
+    0.353
+   ],
+   "word_count": 0,
+   "text": "科學에 合格해서 職業官이 되므로서 生計를 維持할 수 있는 것이니 科學(中央에서 施行하는 最高國家試驗)란 ‘선비의 唯一한 登龍門인 것이다. 科學에는 大別해서 大, 小, 雜의 3種이 있으니 大科(現代의 高等考試)에는 文武의 兩科가 있고, 小科 | 生進科라고도 함. 碩士나 學士資格考試 따위 | 에 合格되면 進士, 生員의 資格을 받음으로서 公務員은 아니나 官에 準하는 禮遇를 받는다. 雜科는 技術官登用考試로서 醫科, 譯科 | 日, 中, 豪等 外國語通譯官 | 命科 | 天文地理 算士(會計士) 計士(計理士) 律學(法律學) 等의 科別로 나뉘어져 있다."
+  },
+  {
+   "id": 22,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.091,
+    0.356,
+    0.49,
+    0.451
+   ],
+   "word_count": 0,
+   "text": "前記 3種의 科學를 치루지 않고도 官이 되는 길이 있으니 蔭官(俗稱南行)이라해서 名賢의 子孫 또는 名官의 後孫로서 學識과 德望이 높은者를 無試驗으로 要職에 持採任用하는 例도 있다. (註 1634, 仁祖12年 始定蔭官限年入任)"
+  },
+  {
+   "id": 23,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.127,
+    0.471,
+    0.285,
+    0.488
+   ],
+   "word_count": 0,
+   "text": "2. 醫員이 되는 길"
+  },
+  {
+   "id": 24,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.497,
+    0.489,
+    0.574
+   ],
+   "word_count": 0,
+   "text": "大概 世襲되어 왔으니 醫員의 子孫으로서 生後 2歲時 薦을 터야된다(書類審查에 依한 80薦制度 公薦을 받은 者라야 醫學을 專攻해서 醫科國家試驗인 科學에 應試할 수 있다."
+  },
+  {
+   "id": 25,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.578,
+    0.487,
+    0.732
+   ],
+   "word_count": 0,
+   "text": "公薦을 받지않은 者는 아무리 碩學이래도 醫科應試의 資格은 없으며 다만 講科 | 醫科에 屬한 國家試驗의 一種으로서 醫學書籍을 暗讀하는 試驗 | 만은 볼 수 있다 (應設資格에 制限없음) 講科에 合格되면 醫學教授(6品職)가 된다. 그러나 같은 典醫監職員이면서 6品職以上の 醫務官職에는 昇進될 수 없고, 다만 後進養成의 職務에 그치는 것이다."
+  },
+  {
+   "id": 26,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.089,
+    0.736,
+    0.486,
+    0.91
+   ],
+   "word_count": 0,
+   "text": "註. 公薦制度는 醫員에 限한 것은 아니다 壬辰 亂以後 極甚한 職業難과 四色黨爭으로 朝夕으로 變하는 政治生活에 加擔했다가 當하기 쉬운 慘變을 防止하기 為한 手段에서 나온 것으로 보여지며, 一般 行政官登用에도 職業難이 甚해서 李朝實錄에 보면 「朝廷除官十人에 走論이 居五요, 少論이 居三 南北이 各一하야 逐爲常例矣(1824年 純祖24年 甲申年條)라는 句節이 나타나 있다."
+  },
+  {
+   "id": 27,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.102,
+    0.913,
+    0.482,
+    0.951
+   ],
+   "word_count": 0,
+   "text": "따라서 一般公務員은 勿論 庶民의 商工分野에 이르기까지 職業戰線은 大概 世襲되어 오므로"
+  },
+  {
+   "id": 28,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.121,
+    0.918,
+    0.157
+   ],
+   "word_count": 0,
+   "text": "서 生計는 維持되었으나, 排他心이 誘發되지 않았나 한다."
+  },
+  {
+   "id": 29,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.558,
+    0.167,
+    0.804,
+    0.184
+   ],
+   "word_count": 0,
+   "text": "3. 醫務職과 一般職과의 交流"
+  },
+  {
+   "id": 30,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.195,
+    0.918,
+    0.273
+   ],
+   "word_count": 0,
+   "text": "醫務職公務員으로서 有功者는 正一品 崇祯大夫 또는 功臣이 되는 길이 있으니 一般行政官과 같고 地方行政官(三品以下 六品以上)인 察訪(縣長) 縣監, 縣令 郡守等に 轉補하기도 한다."
+  },
+  {
+   "id": 31,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.558,
+    0.284,
+    0.662,
+    0.3
+   ],
+   "word_count": 0,
+   "text": "4. 開業關係"
+  },
+  {
+   "id": 32,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.521,
+    0.311,
+    0.916,
+    0.385
+   ],
+   "word_count": 0,
+   "text": "李朝時代에는 開業醫를 蔑視한다. 그 理由는 寶藥行為는 商業으로 보기 때문에 (註, 商業은 士農工商中最下位) 醫員 出身은 薬局을 經營하지 않는 것이 原則이었다."
+  },
+  {
+   "id": 33,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.519,
+    0.389,
+    0.916,
+    0.485
+   ],
+   "word_count": 0,
+   "text": "退官後는 自宅에서 無報酬로 處方이나 發行할 뿐 前職者로서 尊敬을 받으며, 清貧하게 餘生을 마치는 것이 常例이나 個中에는 後繼子孫이 없어 生計가 如意치 못해 薬局을 開設하는 수도 있으니 一般國民은 이를 醫員薬局이라고 불렀다."
+  },
+  {
+   "id": 34,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.488,
+    0.915,
+    0.665
+   ],
+   "word_count": 0,
+   "text": "薬局이란 藥種商으로서 醫方活裏 (藥性歎 없는 方藥合編)나 또는 醫員의 處方에 依해서만 調劑하는 곳인데 個中에는 醫學常識이 있는 寒士들이 生計維持策으로 開局하는 例도 있으니 이것도 世稱 醫員薬局이라 불렸고 그 醫員(無免許醫)을 優持해서 主薄 (6品職에 該當하는 官職名) 라고 呼稱했다(主로 서울 以外 地方에 있다) 薬局中에는 都賣商이 있으니 ○○大藥房이라 表示했고 乾材를 다루었던 것이다."
+  },
+  {
+   "id": 35,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.534,
+    0.676,
+    0.648,
+    0.692
+   ],
+   "word_count": 0,
+   "text": "醫療關係官廳"
+  },
+  {
+   "id": 36,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.52,
+    0.697,
+    0.689,
+    0.713
+   ],
+   "word_count": 0,
+   "text": "7. 内醫院(掌和御藥)"
+  },
+  {
+   "id": 37,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.717,
+    0.796,
+    0.734
+   ],
+   "word_count": 0,
+   "text": "都提調, 提調, 副提調(承旨兼職)"
+  },
+  {
+   "id": 38,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.737,
+    0.91,
+    0.791
+   ],
+   "word_count": 0,
+   "text": "正(正3品) 兪正(從4品) 判官(從5品) 主薄(從6品) 直長(從7品) 奉事(從8品) 副奉事(從9品) 參奉(從9品)"
+  },
+  {
+   "id": 39,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.515,
+    0.795,
+    0.91,
+    0.91
+   ],
+   "word_count": 0,
+   "text": "註. 內醫院은 主로 君王의 保健을 管掌한 三品 衙門으로서 最高責任者は 三品官인 內醫院正으로 되어 있으나 實際進藥時は 提調의 監督을 받게 되는 것이니 都提調는 君王의 近親者 中高級官이 兼務하고, 提調는 判書(長官級)가 副提調는 秘書官이 兼務하게 된다."
+  },
+  {
+   "id": 40,
+   "page": 2,
+   "category": "heading1",
+   "bbox": [
+    0.516,
+    0.914,
+    0.767,
+    0.93
+   ],
+   "word_count": 0,
+   "text": "L. 典醫監(掌醫藥供內用及賜與)"
+  },
+  {
+   "id": 41,
+   "page": 2,
+   "category": "paragraph",
+   "bbox": [
+    0.529,
+    0.934,
+    0.907,
+    0.951
+   ],
+   "word_count": 0,
+   "text": "提調 2 正(正3品) 兪正(從4品) 判官(從5品) 主薄"
+  },
+  {
+   "id": 42,
+   "page": 3,
+   "category": "header",
+   "bbox": [
+    0.829,
+    0.065,
+    0.919,
+    0.095
+   ],
+   "word_count": 0,
+   "text": "2-665\n( 2 9 )"
+  },
+  {
+   "id": 43,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.119,
+    0.119,
+    0.495,
+    0.137
+   ],
+   "word_count": 0,
+   "text": "(從6品) 以上 并以出身者除授 醫學教授(從6品)"
+  },
+  {
+   "id": 44,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.118,
+    0.14,
+    0.495,
+    0.195
+   ],
+   "word_count": 0,
+   "text": "直長(從7品) 奉事 (正8品) 副奉事 (正9品) 醫學訓導(正9品) 恭奉(從9品) 習績官(30) 取才居次者差外任"
+  },
+  {
+   "id": 45,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.099,
+    0.199,
+    0.493,
+    0.275
+   ],
+   "word_count": 0,
+   "text": "註.典醫監은 宮中醫藥 밑 朝官을 對象으로 하는 三品衙門으로서 最高責任者인 正以下 主薄까지는 醫科出身者로서 任命되는 醫學教授 以下 恭奉까지는 一般人으로도 充員된다."
+  },
+  {
+   "id": 46,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.099,
+    0.278,
+    0.32,
+    0.294
+   ],
+   "word_count": 0,
+   "text": "二. 惠民署(掌醫藥救活民庶)"
+  },
+  {
+   "id": 47,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.114,
+    0.298,
+    0.49,
+    0.352
+   ],
+   "word_count": 0,
+   "text": "提調, 主薄(從6品) 醫學教授(從6品) 直長(從7品) 奉事(從8品) 醫學訓導(正9品) 恭奉 4 (從9品) 取才居差外任"
+  },
+  {
+   "id": 48,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.095,
+    0.357,
+    0.49,
+    0.414
+   ],
+   "word_count": 0,
+   "text": "註. 惠民署는 一般國民을 對象으로하는 醫藥救恤을 掌管한 六品衙門인 事業官廳으로서 最高責任者는 主薄로 되어 있다."
+  },
+  {
+   "id": 49,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.096,
+    0.418,
+    0.314,
+    0.434
+   ],
+   "word_count": 0,
+   "text": "己. 活人署(掌救活都城病人)"
+  },
+  {
+   "id": 50,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.111,
+    0.438,
+    0.269,
+    0.453
+   ],
+   "word_count": 0,
+   "text": "提調, 別提(從六品)"
+  },
+  {
+   "id": 51,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.458,
+    0.487,
+    0.494
+   ],
+   "word_count": 0,
+   "text": "註 活人署는 首都市民의 疾病을 救恤하는 六品 衙門인 事業官廳이다."
+  },
+  {
+   "id": 52,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.499,
+    0.487,
+    0.572
+   ],
+   "word_count": 0,
+   "text": "註(1). 前記職制中 提調라는 職位는 當該官廳의 職位가 아니고, 監督權만 行事할 수 있는 位置만 定해 놓고他上級官廳에서 兼職으로 發令되는 것임."
+  },
+  {
+   "id": 53,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.576,
+    0.487,
+    0.632
+   ],
+   "word_count": 0,
+   "text": "註(2) 典醫監督과 惠民署職制中 “取才居次者差外任”이라고 된것은 定員關係上 次點으로 合格된 者は 地方官으로 내보낸다는 뜻."
+  },
+  {
+   "id": 54,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.113,
+    0.639,
+    0.327,
+    0.656
+   ],
+   "word_count": 0,
+   "text": "2. 一般 官廳의 醫療行政"
+  },
+  {
+   "id": 55,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.094,
+    0.66,
+    0.262,
+    0.676
+   ],
+   "word_count": 0,
+   "text": "7. 禮曹(正二品衛門)"
+  },
+  {
+   "id": 56,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.679,
+    0.485,
+    0.734
+   ],
+   "word_count": 0,
+   "text": "掌禮樂, 祭祀, 宴享, 朝驥, 學校, 科學之政 判書(正二品) 恭判(從二品) 恭議(正三品) 正郎三(正五品) 佐郎3 (正六品)"
+  },
+  {
+   "id": 57,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.736,
+    0.298,
+    0.752
+   ],
+   "word_count": 0,
+   "text": "典享司(禮曹의 傘下機關)"
+  },
+  {
+   "id": 58,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.108,
+    0.755,
+    0.343,
+    0.772
+   ],
+   "word_count": 0,
+   "text": "掌醫享祭祀性豆飲膳醫藥等事"
+  },
+  {
+   "id": 59,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.775,
+    0.483,
+    0.869
+   ],
+   "word_count": 0,
+   "text": "註. 禮曹는 現代의 文教部와 비슷한 官廳으로서 外務部와 總務處 文教部의 一部事務를 掌管한 六曹(吏戶禮兵刑工)의 一로서 各種科學(國家試驗事務도 맡았고 醫藥行政도 掌管한 最高機關이다."
+  },
+  {
+   "id": 60,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.091,
+    0.873,
+    0.275,
+    0.89
+   ],
+   "word_count": 0,
+   "text": "L. 漢城府(서울特別市)"
+  },
+  {
+   "id": 61,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.103,
+    0.893,
+    0.482,
+    0.949
+   ],
+   "word_count": 0,
+   "text": "掌京都口帳, 市屬家舍, 田土四山 道路橋樑渠 連久負債關歐, 畫巡檢屍 車輛故失 牛馬烙契 等事"
+  },
+  {
+   "id": 62,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.122,
+    0.791,
+    0.139
+   ],
+   "word_count": 0,
+   "text": "判尹(正二品) (特別市長에 該当)"
+  },
+  {
+   "id": 63,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.142,
+    0.79,
+    0.159
+   ],
+   "word_count": 0,
+   "text": "左尹(從二品) (副市長 〃 )"
+  },
+  {
+   "id": 64,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.162,
+    0.789,
+    0.178
+   ],
+   "word_count": 0,
+   "text": "右尹(從二品) ( 〃 )"
+  },
+  {
+   "id": 65,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.182,
+    0.79,
+    0.198
+   ],
+   "word_count": 0,
+   "text": "庶尹(從四品) ( 〃 )"
+  },
+  {
+   "id": 66,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.202,
+    0.645,
+    0.218
+   ],
+   "word_count": 0,
+   "text": "判官(從五品)"
+  },
+  {
+   "id": 67,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.223,
+    0.646,
+    0.239
+   ],
+   "word_count": 0,
+   "text": "主薄(從六品)"
+  },
+  {
+   "id": 68,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.526,
+    0.243,
+    0.758,
+    0.259
+   ],
+   "word_count": 0,
+   "text": "七.五部(中,東,西,南,北)"
+  },
+  {
+   "id": 69,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.263,
+    0.788,
+    0.278
+   ],
+   "word_count": 0,
+   "text": "(서울特別市 各 區廳에 該当)"
+  },
+  {
+   "id": 70,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.282,
+    0.918,
+    0.318
+   ],
+   "word_count": 0,
+   "text": "掌管內坊里居人非法事及橋樑道路頌火禁里警守 家坐打量人屍檢驗等事"
+  },
+  {
+   "id": 71,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.54,
+    0.322,
+    0.751,
+    0.338
+   ],
+   "word_count": 0,
+   "text": "都事(從六品) 奉事(從八品)"
+  },
+  {
+   "id": 72,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.524,
+    0.342,
+    0.616,
+    0.358
+   ],
+   "word_count": 0,
+   "text": "己.京畿道"
+  },
+  {
+   "id": 73,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.536,
+    0.362,
+    0.916,
+    0.397
+   ],
+   "word_count": 0,
+   "text": "觀察使(從二品官으로서 兵馬水軍節度使 開城 江華 廣州 水原 留守를 兼務함)"
+  },
+  {
+   "id": 74,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.538,
+    0.401,
+    0.64,
+    0.416
+   ],
+   "word_count": 0,
+   "text": "都事(從五品)"
+  },
+  {
+   "id": 75,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.537,
+    0.42,
+    0.915,
+    0.458
+   ],
+   "word_count": 0,
+   "text": "府尹(一) 牧使(三) 府使(十) 郡守(九) 縣令 (四) 縣監(九) 察訪(六) 以外에 檢律, 審藥等"
+  },
+  {
+   "id": 76,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.518,
+    0.46,
+    0.914,
+    0.537
+   ],
+   "word_count": 0,
+   "text": "註(1) 各地方道에도 醫業關係公務員이 駐在하고 있으며, 咸鏡道나 慶尚道에는 檢律(法務官) 倭學訓導, 漢學訓導(通譯官) 外에 審藥이 道廳外에 傘下兵營에 까지 駐在했었다."
+  },
+  {
+   "id": 77,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.517,
+    0.539,
+    0.912,
+    0.575
+   ],
+   "word_count": 0,
+   "text": "註(2) 地方官廳駐在外에 外國 (日本)에 派遣되는 使臣行次에도 醫務官이 반듯이 隨行된다."
+  },
+  {
+   "id": 78,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.534,
+    0.583,
+    0.814,
+    0.599
+   ],
+   "word_count": 0,
+   "text": "3. 西班各衛門에 配屬되는 醫務官"
+  },
+  {
+   "id": 79,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.52,
+    0.601,
+    0.886,
+    0.617
+   ],
+   "word_count": 0,
+   "text": "7. 中樞府(正一品衛門 無所掌待文武之官無任者)"
+  },
+  {
+   "id": 80,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.62,
+    0.913,
+    0.657
+   ],
+   "word_count": 0,
+   "text": "知事(定員六名) 正二品, 老職, 資憲, 無論文蔭 武 未經四品 實職人勿付 醫譯30朔遞"
+  },
+  {
+   "id": 81,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.66,
+    0.884,
+    0.695
+   ],
+   "word_count": 0,
+   "text": "僉知事(定員八名) 正三品衛將遞兒 老職醫譯 上同"
+  },
+  {
+   "id": 82,
+   "page": 3,
+   "category": "heading1",
+   "bbox": [
+    0.518,
+    0.7,
+    0.912,
+    0.734
+   ],
+   "word_count": 0,
+   "text": "L. 五衛(正三品衛門) 前忠佐, 左龍慶, 右虎貴, 中義興, 後忠武"
+  },
+  {
+   "id": 83,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.534,
+    0.738,
+    0.91,
+    0.833
+   ],
+   "word_count": 0,
+   "text": "副護軍(定員76, 從四品) 親功臣(5) 承襲君(1) 功臣嫡長(2) 禁軍別將(1) 禁軍將(7) 立衛別將(3) 宣傳官(1) 訓哨(8) 禁哨(6) 鄉哨 (8) 摠哨(3) 守哨(5) 內醫(4) 寫字(1) 吏文學官(1) 捕校(5) 禁軍(13)"
+  },
+  {
+   "id": 84,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.533,
+    0.836,
+    0.91,
+    0.93
+   ],
+   "word_count": 0,
+   "text": "副司直(定員100, 從五品) 原祿遞兒(17) 承襲君 (3) 功臣嫡長(7) 宣傳官(1) 末縈家守令 (3) 訓哨(6) 軍兵(4) 禁哨(5) 內醫(5) 寫字官(1) 譯官(4) 述者(1) 捕校(12) 禁軍(31)"
+  },
+  {
+   "id": 85,
+   "page": 3,
+   "category": "paragraph",
+   "bbox": [
+    0.528,
+    0.935,
+    0.908,
+    0.952
+   ],
+   "word_count": 0,
+   "text": "副司果(定員177, 從六品) 原祿遞兒(35) 親功臣"
+  },
+  {
+   "id": 86,
+   "page": 4,
+   "category": "header",
+   "bbox": [
+    0.085,
+    0.069,
+    0.157,
+    0.099
+   ],
+   "word_count": 0,
+   "text": "2-666\n( 3 0 )"
+  },
+  {
+   "id": 87,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.138,
+    0.128,
+    0.46,
+    0.145
+   ],
+   "word_count": 0,
+   "text": "(5) 承襲君(2) 功臣嫡長(7) 宣傳官(1)"
+  },
+  {
+   "id": 88,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.146,
+    0.461,
+    0.161
+   ],
+   "word_count": 0,
+   "text": "都監軍兵(6) 禁衛軍兵(1) 內醫(1) 寫字"
+  },
+  {
+   "id": 89,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.139,
+    0.162,
+    0.461,
+    0.177
+   ],
+   "word_count": 0,
+   "text": "官(1)吏文學官(1)譯官(1)習讀(7)書"
+  },
+  {
+   "id": 90,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.178,
+    0.461,
+    0.193
+   ],
+   "word_count": 0,
+   "text": "員(2)典醫監督讀(1)惠民署聽敏(1)治"
+  },
+  {
+   "id": 91,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.194,
+    0.461,
+    0.209
+   ],
+   "word_count": 0,
+   "text": "腫(1)守門將(1)捕校(16)禁軍(82)忠"
+  },
+  {
+   "id": 92,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.14,
+    0.21,
+    0.326,
+    0.225
+   ],
+   "word_count": 0,
+   "text": "義術(2) 觀象監督讀(1)"
+  },
+  {
+   "id": 93,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.088,
+    0.226,
+    0.462,
+    0.24
+   ],
+   "word_count": 0,
+   "text": "副司正(定員249, 從七品) 原祿遞兒(32) 承襲君"
+  },
+  {
+   "id": 94,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.241,
+    0.464,
+    0.256
+   ],
+   "word_count": 0,
+   "text": "(1) 功臣嫡長(6) 宣傳官(1) 武薦(13) 訓"
+  },
+  {
+   "id": 95,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.257,
+    0.464,
+    0.273
+   ],
+   "word_count": 0,
+   "text": "局軍兵(6) 禁衛軍兵(1) 內醫(2) 吏文學"
+  },
+  {
+   "id": 96,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.274,
+    0.464,
+    0.289
+   ],
+   "word_count": 0,
+   "text": "官(1)譯官(2)觀象監督讀(3)權知參軍"
+  },
+  {
+   "id": 97,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.145,
+    0.29,
+    0.462,
+    0.305
+   ],
+   "word_count": 0,
+   "text": "(2) 奉事(38) 書員(1) 典醫監醫員(1)"
+  },
+  {
+   "id": 98,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.142,
+    0.306,
+    0.464,
+    0.321
+   ],
+   "word_count": 0,
+   "text": "守門將(3) 兼假引儀(6) 捕校(12) 禁軍"
+  },
+  {
+   "id": 99,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.322,
+    0.413,
+    0.337
+   ],
+   "word_count": 0,
+   "text": "(115) 禁漏官(1) 常在觀象監督讀"
+  },
+  {
+   "id": 100,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.09,
+    0.339,
+    0.466,
+    0.355
+   ],
+   "word_count": 0,
+   "text": "副司猛(定員213, 從八品) 原祿遞兒(27) 宣傳官"
+  },
+  {
+   "id": 101,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.146,
+    0.356,
+    0.466,
+    0.37
+   ],
+   "word_count": 0,
+   "text": "(6) 武兼(10) 未契家守令邊將(4) 吏文"
+  },
+  {
+   "id": 102,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.145,
+    0.371,
+    0.464,
+    0.386
+   ],
+   "word_count": 0,
+   "text": "學官(1)譯官(8)權知參軍(2)書員(1)"
+  },
+  {
+   "id": 103,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.145,
+    0.387,
+    0.466,
+    0.402
+   ],
+   "word_count": 0,
+   "text": "者老所藥房(1) 兼假引儀(6) 宗親府醫員"
+  },
+  {
+   "id": 104,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.403,
+    0.467,
+    0.417
+   ],
+   "word_count": 0,
+   "text": "(1) 兵曹醫員(1) 製述官(2) 觀象監督譯"
+  },
+  {
+   "id": 105,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.418,
+    0.468,
+    0.434
+   ],
+   "word_count": 0,
+   "text": "(2) 命課學教授(2) 禁漏官(1) 禁軍(132"
+  },
+  {
+   "id": 106,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.436,
+    0.226,
+    0.451
+   ],
+   "word_count": 0,
+   "text": "忠義術(3)"
+  },
+  {
+   "id": 107,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.093,
+    0.452,
+    0.469,
+    0.467
+   ],
+   "word_count": 0,
+   "text": "副司勇(定員581, 從九品) 原祿遞兒(105) 功臣嫡"
+  },
+  {
+   "id": 108,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.468,
+    0.469,
+    0.483
+   ],
+   "word_count": 0,
+   "text": "長(20) 宣傳官(9) 武兼(27) 未絮家守令"
+  },
+  {
+   "id": 109,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.484,
+    0.469,
+    0.499
+   ],
+   "word_count": 0,
+   "text": "邊長(21) 譯臣(17) 觀象監督讀(4) 習讀"
+  },
+  {
+   "id": 110,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.5,
+    0.468,
+    0.514
+   ],
+   "word_count": 0,
+   "text": "(22) 權知參軍(4) 寫字官(1) 唱準(4)"
+  },
+  {
+   "id": 111,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.515,
+    0.469,
+    0.53
+   ],
+   "word_count": 0,
+   "text": "治腫(1) 守門將(19) 宗親府醫員(1) 弓"
+  },
+  {
+   "id": 112,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.148,
+    0.531,
+    0.319,
+    0.547
+   ],
+   "word_count": 0,
+   "text": "房司鎬(2) 禁軍(324)"
+  },
+  {
+   "id": 113,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.076,
+    0.549,
+    0.366,
+    0.564
+   ],
+   "word_count": 0,
+   "text": "註. 西班—武班(文官을 東班이라 함)"
+  },
+  {
+   "id": 114,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.149,
+    0.565,
+    0.428,
+    0.579
+   ],
+   "word_count": 0,
+   "text": "衙門—行政官廳 또는 兵營의 通稱"
+  },
+  {
+   "id": 115,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.151,
+    0.582,
+    0.242,
+    0.596
+   ],
+   "word_count": 0,
+   "text": "知事一職名"
+  },
+  {
+   "id": 116,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.15,
+    0.6,
+    0.47,
+    0.616
+   ],
+   "word_count": 0,
+   "text": "老職一朝官 70歲 以上(宗親 60歲 以上)"
+  },
+  {
+   "id": 117,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.623,
+    0.31,
+    0.636
+   ],
+   "word_count": 0,
+   "text": "資憲一正二品의 階級"
+  },
+  {
+   "id": 118,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.152,
+    0.636,
+    0.35,
+    0.648
+   ],
+   "word_count": 0,
+   "text": "正憲大天,資憲大夫"
+  },
+  {
+   "id": 119,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.653,
+    0.431,
+    0.666
+   ],
+   "word_count": 0,
+   "text": "文蔭武一 文一文科出身,武一武科出身"
+  },
+  {
+   "id": 120,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.144,
+    0.666,
+    0.401,
+    0.678
+   ],
+   "word_count": 0,
+   "text": "文蔭武一 武一蔭官即 持採兒 官吏"
+  },
+  {
+   "id": 121,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.682,
+    0.474,
+    0.697
+   ],
+   "word_count": 0,
+   "text": "實職人勿付一補職없는 者에게만 該当"
+  },
+  {
+   "id": 122,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.153,
+    0.698,
+    0.359,
+    0.713
+   ],
+   "word_count": 0,
+   "text": "된다는뜻(名譽織이라는 뜻)"
+  },
+  {
+   "id": 123,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.154,
+    0.714,
+    0.473,
+    0.729
+   ],
+   "word_count": 0,
+   "text": "醫譯三十朔遞一醫科나 譯科出身者에게"
+  },
+  {
+   "id": 124,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.73,
+    0.332,
+    0.745
+   ],
+   "word_count": 0,
+   "text": "30個月마다 交替한다."
+  },
+  {
+   "id": 125,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.746,
+    0.476,
+    0.762
+   ],
+   "word_count": 0,
+   "text": "五衙一首都를 中心으로 守備하는 五個"
+  },
+  {
+   "id": 126,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.155,
+    0.763,
+    0.465,
+    0.778
+   ],
+   "word_count": 0,
+   "text": "의 軍營으로서 下와같은 職制가 있음."
+  },
+  {
+   "id": 127,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.78,
+    0.398,
+    0.794
+   ],
+   "word_count": 0,
+   "text": "五衙將(12) 正三品官, 文臣으로差"
+  },
+  {
+   "id": 128,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.121,
+    0.795,
+    0.372,
+    0.81
+   ],
+   "word_count": 0,
+   "text": "稱司僕將(2) 正三品,屬禁軍廳"
+  },
+  {
+   "id": 129,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.811,
+    0.264,
+    0.826
+   ],
+   "word_count": 0,
+   "text": "内禁衛將(3)"
+  },
+  {
+   "id": 130,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.122,
+    0.827,
+    0.264,
+    0.842
+   ],
+   "word_count": 0,
+   "text": "羽林衛將(2)"
+  },
+  {
+   "id": 131,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.123,
+    0.843,
+    0.479,
+    0.858
+   ],
+   "word_count": 0,
+   "text": "上護軍, 護軍, 副護軍, 司直, 副司直, 副司"
+  },
+  {
+   "id": 132,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.123,
+    0.86,
+    0.356,
+    0.875
+   ],
+   "word_count": 0,
+   "text": "果, 副司正, 副司猛, 副司勇"
+  },
+  {
+   "id": 133,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.876,
+    0.436,
+    0.891
+   ],
+   "word_count": 0,
+   "text": "治腫一腫醫라고도 부르며 外科醫에 該当"
+  },
+  {
+   "id": 134,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.892,
+    0.411,
+    0.907
+   ],
+   "word_count": 0,
+   "text": "守令一地方官中 郡守級以下職의 通稱"
+  },
+  {
+   "id": 135,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.107,
+    0.908,
+    0.481,
+    0.922
+   ],
+   "word_count": 0,
+   "text": "習讀一習讀官(見習 現代의 “인턴”過程을 밟는 者"
+  },
+  {
+   "id": 136,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.17,
+    0.925,
+    0.219,
+    0.938
+   ],
+   "word_count": 0,
+   "text": "와 同)"
+  },
+  {
+   "id": 137,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.106,
+    0.939,
+    0.419,
+    0.954
+   ],
+   "word_count": 0,
+   "text": "醫員一醫師 또는 醫療職公務員의 通稱"
+  },
+  {
+   "id": 138,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.512,
+    0.135,
+    0.603,
+    0.15
+   ],
+   "word_count": 0,
+   "text": "總敏一職名"
+  },
+  {
+   "id": 139,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.151,
+    0.692,
+    0.166
+   ],
+   "word_count": 0,
+   "text": "內醫一內醫院所屬醫官"
+  },
+  {
+   "id": 140,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.167,
+    0.658,
+    0.181
+   ],
+   "word_count": 0,
+   "text": "鍼醫一醫術專門醫"
+  },
+  {
+   "id": 141,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.513,
+    0.183,
+    0.887,
+    0.198
+   ],
+   "word_count": 0,
+   "text": "女醫一醫術을 習得社 醫療補助員 (殿堂 및 看護"
+  },
+  {
+   "id": 142,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.56,
+    0.199,
+    0.797,
+    0.213
+   ],
+   "word_count": 0,
+   "text": "員에 該當하며 宮中に 駐在한다)"
+  },
+  {
+   "id": 143,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.514,
+    0.216,
+    0.889,
+    0.232
+   ],
+   "word_count": 0,
+   "text": "기老所藥房一耆老所는 高級文官들의 社交俱樂部와 같은 正一品衙門으로서 文臣으로"
+  },
+  {
+   "id": 144,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.568,
+    0.235,
+    0.889,
+    0.251
+   ],
+   "word_count": 0,
+   "text": "部와 같은 正一品衙門으로서 文臣으로"
+  },
+  {
+   "id": 145,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.256,
+    0.889,
+    0.272
+   ],
+   "word_count": 0,
+   "text": "서 正二品實職者中 70歲 以上이 入所할"
+  },
+  {
+   "id": 146,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.569,
+    0.275,
+    0.889,
+    0.291
+   ],
+   "word_count": 0,
+   "text": "수 있으며, 宗親은 60歲 以上이면 된다"
+  },
+  {
+   "id": 147,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.57,
+    0.295,
+    0.891,
+    0.311
+   ],
+   "word_count": 0,
+   "text": "기老所에는 君王도 參加해서 政治以外"
+  },
+  {
+   "id": 148,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.57,
+    0.314,
+    0.891,
+    0.329
+   ],
+   "word_count": 0,
+   "text": "의 談笑를 즐길 수 있는 機關이며, 藥"
+  },
+  {
+   "id": 149,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.334,
+    0.889,
+    0.35
+   ],
+   "word_count": 0,
+   "text": "房이란 宮中に 設置되어 있는 機構로서"
+  },
+  {
+   "id": 150,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.354,
+    0.891,
+    0.369
+   ],
+   "word_count": 0,
+   "text": "藥房에도 提調(監督官)가 있으며 藥房"
+  },
+  {
+   "id": 151,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.372,
+    0.891,
+    0.388
+   ],
+   "word_count": 0,
+   "text": "에 所屬된 妓生은 鍼簡을 옷거름에 차"
+  },
+  {
+   "id": 152,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.573,
+    0.393,
+    0.893,
+    0.409
+   ],
+   "word_count": 0,
+   "text": "고 다녔으니 勿論針術을 習得하여 職"
+  },
+  {
+   "id": 153,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.573,
+    0.414,
+    0.894,
+    0.43
+   ],
+   "word_count": 0,
+   "text": "責도 宮中에서 看護職傷에 從事하였으"
+  },
+  {
+   "id": 154,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.573,
+    0.434,
+    0.893,
+    0.45
+   ],
+   "word_count": 0,
+   "text": "니 이 경우의 妓生이란 呼符(職名)은"
+  },
+  {
+   "id": 155,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.575,
+    0.455,
+    0.838,
+    0.47
+   ],
+   "word_count": 0,
+   "text": "花柳界의 그것과는 判異한 것임."
+  },
+  {
+   "id": 156,
+   "page": 4,
+   "category": "heading1",
+   "bbox": [
+    0.504,
+    0.476,
+    0.561,
+    0.491
+   ],
+   "word_count": 0,
+   "text": "付 言"
+  },
+  {
+   "id": 157,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.523,
+    0.494,
+    0.793,
+    0.51
+   ],
+   "word_count": 0,
+   "text": "① 1393(太祖2年2月) 設生員進士試"
+  },
+  {
+   "id": 158,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.514,
+    0.721,
+    0.529
+   ],
+   "word_count": 0,
+   "text": "1401(太宗元年) 政官制"
+  },
+  {
+   "id": 159,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.542,
+    0.533,
+    0.791,
+    0.549
+   ],
+   "word_count": 0,
+   "text": "1406(太宗六年) 置女醫於濟生院"
+  },
+  {
+   "id": 160,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.553,
+    0.845,
+    0.569
+   ],
+   "word_count": 0,
+   "text": "1407(太宗七年) 設文臣重試每10年一設"
+  },
+  {
+   "id": 161,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.574,
+    0.88,
+    0.589
+   ],
+   "word_count": 0,
+   "text": "1408(太宗八年) 始設武科以文武科訂虎榜"
+  },
+  {
+   "id": 162,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.543,
+    0.594,
+    0.722,
+    0.609
+   ],
+   "word_count": 0,
+   "text": "1451(文宗元年) 設五衛"
+  },
+  {
+   "id": 163,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.544,
+    0.614,
+    0.759,
+    0.629
+   ],
+   "word_count": 0,
+   "text": "1485(예宗16年) 設文科初試"
+  },
+  {
+   "id": 164,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.633,
+    0.811,
+    0.648
+   ],
+   "word_count": 0,
+   "text": "1634(仁祖12年) 始定陰官限年入仕"
+  },
+  {
+   "id": 165,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.653,
+    0.795,
+    0.669
+   ],
+   "word_count": 0,
+   "text": "1651(孝宗二年) 始置內醫院針醫"
+  },
+  {
+   "id": 166,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.545,
+    0.673,
+    0.744,
+    0.688
+   ],
+   "word_count": 0,
+   "text": "1885(高宗21年) 設濟衆院"
+  },
+  {
+   "id": 167,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.527,
+    0.693,
+    0.903,
+    0.71
+   ],
+   "word_count": 0,
+   "text": "② 옛날의 妓生은 一般花柳界에 從事하는 韵"
+  },
+  {
+   "id": 168,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.546,
+    0.714,
+    0.902,
+    0.73
+   ],
+   "word_count": 0,
+   "text": "婦外에 官妓라는 것이 있으니 即 官廳에 建"
+  },
+  {
+   "id": 169,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.547,
+    0.732,
+    0.901,
+    0.748
+   ],
+   "word_count": 0,
+   "text": "屬되어 例를 들면 各道나 郡에 配置되어 있"
+  },
+  {
+   "id": 170,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.548,
+    0.753,
+    0.903,
+    0.769
+   ],
+   "word_count": 0,
+   "text": "고 官妓의 職務는 宴會時 來賓接待인데 歌"
+  },
+  {
+   "id": 171,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.773,
+    0.903,
+    0.79
+   ],
+   "word_count": 0,
+   "text": "舞를 習得한 妓女도 있으나 逆敵(國家反亂罪"
+  },
+  {
+   "id": 172,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.549,
+    0.794,
+    0.904,
+    0.81
+   ],
+   "word_count": 0,
+   "text": "으로 몰린 官吏의 三族(自家, 妻家, 外家의三代"
+  },
+  {
+   "id": 173,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.55,
+    0.814,
+    0.904,
+    0.829
+   ],
+   "word_count": 0,
+   "text": "中 男子는 死刑에 處하고 女子는 終身刑으"
+  },
+  {
+   "id": 174,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.551,
+    0.833,
+    0.903,
+    0.849
+   ],
+   "word_count": 0,
+   "text": "르서 늙은이는 官妓로서 一生을 奉仕하게"
+  },
+  {
+   "id": 175,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.551,
+    0.854,
+    0.904,
+    0.87
+   ],
+   "word_count": 0,
+   "text": "되었으니 妓案(妓宿)에 登錄되면 離棄할 수"
+  },
+  {
+   "id": 176,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.876,
+    0.596,
+    0.892
+   ],
+   "word_count": 0,
+   "text": "없다."
+  },
+  {
+   "id": 177,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.552,
+    0.894,
+    0.906,
+    0.911
+   ],
+   "word_count": 0,
+   "text": "藥房妓生一宮中藥房에 勤務하는 醫療補助員"
+  },
+  {
+   "id": 178,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.914,
+    0.905,
+    0.929
+   ],
+   "word_count": 0,
+   "text": "으로서 地方의 官妓와는 그 類나 性格이"
+  },
+  {
+   "id": 179,
+   "page": 4,
+   "category": "paragraph",
+   "bbox": [
+    0.571,
+    0.933,
+    0.861,
+    0.949
+   ],
+   "word_count": 0,
+   "text": "같지 않음은 위에서 말한바와 같다."
+  }
+ ],
+ "texts": {
+  "ocr_markdown_raw": "2-663\n( 2 7 )\n\n## **醫史學**\n\n# 李朝時代의 醫療行政考\n\n崔 奎 晚\n\n## 緒 論\n\n現在 우리나라의 醫療行政은 1962年 3月 20日 法律第1035 號로 公布된 醫療法에 依해서 施行되고 있으나 그보다 앞서는 大韓民國政府樹立初創期에 制定된 國民醫療法(1951. 9. 25)에 依했고, 日政下에는 朝鮮醫療令(1944. 日本昭和19年)에 依存했다.\n\n西洋醫學이 우리나라에 들어온 것은 距令80年前 舊韓國時代에 基督人의 등에 엎혀들어와서 高宗21年 甲申政變 다음해인 1885년에 濟染院이란 官立醫療院의 設立을 보았으며 韓日合邦(1910)後에는 洋醫學이 漢醫學의 優位로 制度化되어 新設되는 各官公立病院에서는 洋醫診療만 했다.\n\n다만 傳染病患者收容所인 順化病院에서는 漢方도 併設한 事實이 있다. 擔當漢醫 李乙雨氏 李王職(舊王室 典醫長도 洋醫(宮眼科醫 安相浩氏)로 任命하였으나 한편 漢醫도 在職시켰다(典醫長 徐丙孝氏)\n\n이와같이 急激하게 밀려들어온 西歐新文化와 함께 輸入된 洋醫學이 法制化되기 以前 漢方醫療에란 依存되었던 時節을 더듬어 李朝時代(1392—1910) 5百年間의 醫療行政의 面貌를 遡考해보는 것도 漢醫學의 歷程을 史的으로 研究하는데 多少 도움이 될까하여 略記해 본다.\n\n李朝時代에는 醫師 또는 醫療職公務員을 通稱해서 醫員이라 불렀으니 員이란 官員이라는 뜻으로 解釋된다.\n\n醫員은 科學(國家試驗)에 依해서 選抜되는 것이고 合格된 者는 國家公務員으로서 一生을 마치었고 開業醫는 別로 없었다. 따라서 醫와藥이 完全 區分되었던 것으로 보여진다.\n\n## 1. 醫員의 社會的位置\n\n1. 李朝時代에는 官僚民俸思想이 強화된 만큼 官民間의 階級意識은 年齡의 差에 拘碍를 받지 있었으니 朝廷은 莫如爵이요, 鄉黨은 莫如齒라는 말이 있다.\n\n官中에서도 文官이 首位요, 武官이 다음 技術官은 그 다음으로 대우를 받았다.\n\n2. 國家公務員을 通稱해서 官吏라고 부르나 官과吏에도 等分이 있으니 末端實務職을 맡은吏는 民에屬했고, 中央官署의 責任者級이나 地方廳의 長만을 官이라 했다.\n\n官 | 內閣에서 任命, 所屬長官(判書)의 副署, 任命狀을 任官되는 것을 「벼슬」이라 하고 俸級을 祿이라한다. 教旨라 함.\n\n吏 | 所屬長 또는 地方長官이 任命하고, 官報에 나지 任命되는 것을 「구실」이라 하고 俸級은 料라한다 않는다.\n\n吏는 胥吏 또는 衙前이라 부르며 國家試驗없이 採用되는 職種이며, 아무리 勤務成績이 優秀해도 吏가 官으로 昇進되는 길은 없다. 吏가 官이 될 수 있는 機會(常民이 兩班될 수 있는 唯一한길)는 國家에 革命이 일어났을 時(例 仁祖反政이나 世祖의 革命等)이에 加擔해서 成功 되었을 때 例를들면 革命軍이 渡河入城 時 벳사공으로서 渡河에 協力을 했다면 靖難功臣이나 開國功臣 등의 褒賞을 받을 수 있고, 受勲者의 子孫에게는 官의 길이 열린다.\n\n學問을 專功하는 者를 선비(士)라했고 선비는\n\n* 서울特別市 漢醫師會 名譽會長\n百中漢醫院\n서울鍾路 3街 9-3\n\n**2-664**\n**( 2 8 )**\n\n科學에 合格해서 職業官이 되므로서 生計를 維持할 수 있는 것이니 科學(中央에서 施行하는 最高國家試驗)란 ‘선비의 唯一한 登龍門인 것이다. 科學에는 大別해서 大, 小, 雜의 3種이 있으니 大科(現代의 高等考試)에는 文武의 兩科가 있고, 小科 | 生進科라고도 함. 碩士나 學士資格考試 따위 | 에 合格되면 進士, 生員의 資格을 받음으로서 公務員은 아니나 官에 準하는 禮遇를 받는다. 雜科는 技術官登用考試로서 醫科, 譯科 | 日, 中, 豪等 外國語通譯官 | 命科 | 天文地理 算士(會計士) 計士(計理士) 律學(法律學) 等의 科別로 나뉘어져 있다.\n\n前記 3種의 科學를 치루지 않고도 官이 되는 길이 있으니 蔭官(俗稱南行)이라해서 名賢의 子孫 또는 名官의 後孫로서 學識과 德望이 높은者를 無試驗으로 要職에 持採任用하는 例도 있다. (註 1634, 仁祖12年 始定蔭官限年入任)\n\n## 2. 醫員이 되는 길\n\n大概 世襲되어 왔으니 醫員의 子孫으로서 生後 2歲時 薦을 터야된다(書類審查에 依한 80薦制度 公薦을 받은 者라야 醫學을 專攻해서 醫科國家試驗인 科學에 應試할 수 있다.\n\n公薦을 받지않은 者는 아무리 碩學이래도 醫科應試의 資格은 없으며 다만 講科 | 醫科에 屬한 國家試驗의 一種으로서 醫學書籍을 暗讀하는 試驗 | 만은 볼 수 있다 (應設資格에 制限없음) 講科에 合格되면 醫學教授(6品職)가 된다. 그러나 같은 典醫監職員이면서 6品職以上の 醫務官職에는 昇進될 수 없고, 다만 後進養成의 職務에 그치는 것이다.\n\n**註. 公薦制度는 醫員에 限한 것은 아니다 壬辰 亂以後 極甚한 職業難과 四色黨爭으로 朝夕으로 變하는 政治生活에 加擔했다가 當하기 쉬운 慘變을 防止하기 為한 手段에서 나온 것으로 보여지며, 一般 行政官登用에도 職業難이 甚해서 李朝實錄에 보면 「朝廷除官十人에 走論이 居五요, 少論이 居三 南北이 各一하야 逐爲常例矣(1824年 純祖24年 甲申年條)라는 句節이 나타나 있다.**\n\n따라서 一般公務員은 勿論 庶民의 商工分野에 이르기까지 職業戰線은 大概 世襲되어 오므로\n\n서 生計는 維持되었으나, 排他心이 誘發되지 않았나 한다.\n\n## 3. 醫務職과 一般職과의 交流\n\n醫務職公務員으로서 有功者는 正一品 崇祯大夫 또는 功臣이 되는 길이 있으니 一般行政官과 같고 地方行政官(三品以下 六品以上)인 察訪(縣長) 縣監, 縣令 郡守等に 轉補하기도 한다.\n\n## 4. 開業關係\n\n李朝時代에는 開業醫를 蔑視한다. 그 理由는 寶藥行為는 商業으로 보기 때문에 (註, 商業은 士農工商中最下位) 醫員 出身은 薬局을 經營하지 않는 것이 原則이었다.\n\n退官後는 自宅에서 無報酬로 處方이나 發行할 뿐 前職者로서 尊敬을 받으며, 清貧하게 餘生을 마치는 것이 常例이나 個中에는 後繼子孫이 없어 生計가 如意치 못해 薬局을 開設하는 수도 있으니 一般國民은 이를 醫員薬局이라고 불렀다.\n\n薬局이란 藥種商으로서 醫方活裏 (藥性歎 없는 方藥合編)나 또는 醫員의 處方에 依해서만 調劑하는 곳인데 個中에는 醫學常識이 있는 寒士들이 生計維持策으로 開局하는 例도 있으니 이것도 世稱 醫員薬局이라 불렸고 그 醫員(無免許醫)을 優持해서 主薄 (6品職에 該當하는 官職名) 라고 呼稱했다(主로 서울 以外 地方에 있다) 薬局中에는 都賣商이 있으니 ○○大藥房이라 表示했고 乾材를 다루었던 것이다.\n\n## 醫療關係官廳\n\n## 7. 内醫院(掌和御藥)\n\n都提調, 提調, 副提調(承旨兼職)\n\n正(正3品) 兪正(從4品) 判官(從5品) 主薄(從6品) 直長(從7品) 奉事(從8品) 副奉事(從9品) 參奉(從9品)\n\n**註. 內醫院은 主로 君王의 保健을 管掌한 三品 衙門으로서 最高責任者は 三品官인 內醫院正으로 되어 있으나 實際進藥時は 提調의 監督을 받게 되는 것이니 都提調는 君王의 近親者 中高級官이 兼務하고, 提調는 判書(長官級)가 副提調는 秘書官이 兼務하게 된다.**\n\n## L. 典醫監(掌醫藥供內用及賜與)\n\n提調 2 正(正3品) 兪正(從4品) 判官(從5品) 主薄\n\n2-665\n( 2 9 )\n\n(從6品) 以上 并以出身者除授 醫學教授(從6品)\n\n直長(從7品) 奉事 (正8品) 副奉事 (正9品) 醫學訓導(正9品) 恭奉(從9品) 習績官(30) 取才居次者差外任\n\n**註.典醫監은 宮中醫藥 밑 朝官을 對象으로 하는 三品衙門으로서 最高責任者인 正以下 主薄까지는 醫科出身者로서 任命되는 醫學教授 以下 恭奉까지는 一般人으로도 充員된다.**\n\n## 二. 惠民署(掌醫藥救活民庶)\n\n提調, 主薄(從6品) 醫學教授(從6品) 直長(從7品) 奉事(從8品) 醫學訓導(正9品) 恭奉 4 (從9品) 取才居差外任\n\n**註. 惠民署는 一般國民을 對象으로하는 醫藥救恤을 掌管한 六品衙門인 事業官廳으로서 最高責任者는 主薄로 되어 있다.**\n\n## 己. 活人署(掌救活都城病人)\n\n提調, 別提(從六品)\n\n**註 活人署는 首都市民의 疾病을 救恤하는 六品 衙門인 事業官廳이다.**\n\n**註(1). 前記職制中 提調라는 職位는 當該官廳의 職位가 아니고, 監督權만 行事할 수 있는 位置만 定해 놓고他上級官廳에서 兼職으로 發令되는 것임.**\n\n**註(2) 典醫監督과 惠民署職制中 “取才居次者差外任”이라고 된것은 定員關係上 次點으로 合格된 者は 地方官으로 내보낸다는 뜻.**\n\n## 2. 一般 官廳의 醫療行政\n\n## 7. 禮曹(正二品衛門)\n\n掌禮樂, 祭祀, 宴享, 朝驥, 學校, 科學之政 判書(正二品) 恭判(從二品) 恭議(正三品) 正郎三(正五品) 佐郎3 (正六品)\n\n典享司(禮曹의 傘下機關)\n\n掌醫享祭祀性豆飲膳醫藥等事\n\n**註. 禮曹는 現代의 文教部와 비슷한 官廳으로서 外務部와 總務處 文教部의 一部事務를 掌管한 六曹(吏戶禮兵刑工)의 一로서 各種科學(國家試驗事務도 맡았고 醫藥行政도 掌管한 最高機關이다.**\n\n## L. 漢城府(서울特別市)\n\n掌京都口帳, 市屬家舍, 田土四山 道路橋樑渠 連久負債關歐, 畫巡檢屍 車輛故失 牛馬烙契 等事\n\n判尹(正二品) (特別市長에 該当)\n\n左尹(從二品) (副市長 〃 )\n\n右尹(從二品) ( 〃 )\n\n庶尹(從四品) ( 〃 )\n\n判官(從五品)\n\n主薄(從六品)\n\n## 七.五部(中,東,西,南,北)\n\n(서울特別市 各 區廳에 該当)\n\n掌管內坊里居人非法事及橋樑道路頌火禁里警守 家坐打量人屍檢驗等事\n\n都事(從六品) 奉事(從八品)\n\n## 己.京畿道\n\n觀察使(從二品官으로서 兵馬水軍節度使 開城 江華 廣州 水原 留守를 兼務함)\n\n都事(從五品)\n\n府尹(一) 牧使(三) 府使(十) 郡守(九) 縣令 (四) 縣監(九) 察訪(六) 以外에 檢律, 審藥等\n\n**註(1) 各地方道에도 醫業關係公務員이 駐在하고 있으며, 咸鏡道나 慶尚道에는 檢律(法務官) 倭學訓導, 漢學訓導(通譯官) 外에 審藥이 道廳外에 傘下兵營에 까지 駐在했었다.**\n\n**註(2) 地方官廳駐在外에 外國 (日本)에 派遣되는 使臣行次에도 醫務官이 반듯이 隨行된다.**\n\n## 3. 西班各衛門에 配屬되는 醫務官\n\n## 7. 中樞府(正一品衛門 無所掌待文武之官無任者)\n\n知事(定員六名) 正二品, 老職, 資憲, 無論文蔭 武 未經四品 實職人勿付 醫譯30朔遞\n\n僉知事(定員八名) 正三品衛將遞兒 老職醫譯 上同\n\n## L. 五衛(正三品衛門) 前忠佐, 左龍慶, 右虎貴, 中義興, 後忠武\n\n副護軍(定員76, 從四品) 親功臣(5) 承襲君(1) 功臣嫡長(2) 禁軍別將(1) 禁軍將(7) 立衛別將(3) 宣傳官(1) 訓哨(8) 禁哨(6) 鄉哨 (8) 摠哨(3) 守哨(5) 內醫(4) 寫字(1) 吏文學官(1) 捕校(5) 禁軍(13)\n\n副司直(定員100, 從五品) 原祿遞兒(17) 承襲君 (3) 功臣嫡長(7) 宣傳官(1) 末縈家守令 (3) 訓哨(6) 軍兵(4) 禁哨(5) 內醫(5) 寫字官(1) 譯官(4) 述者(1) 捕校(12) 禁軍(31)\n\n副司果(定員177, 從六品) 原祿遞兒(35) 親功臣\n\n**2-666**\n**( 3 0 )**\n\n(5) 承襲君(2) 功臣嫡長(7) 宣傳官(1)\n\n都監軍兵(6) 禁衛軍兵(1) 內醫(1) 寫字\n\n官(1)吏文學官(1)譯官(1)習讀(7)書\n\n員(2)典醫監督讀(1)惠民署聽敏(1)治\n\n腫(1)守門將(1)捕校(16)禁軍(82)忠\n\n義術(2) 觀象監督讀(1)\n\n副司正(定員249, 從七品) 原祿遞兒(32) 承襲君\n\n(1) 功臣嫡長(6) 宣傳官(1) 武薦(13) 訓\n\n局軍兵(6) 禁衛軍兵(1) 內醫(2) 吏文學\n\n官(1)譯官(2)觀象監督讀(3)權知參軍\n\n(2) 奉事(38) 書員(1) 典醫監醫員(1)\n\n守門將(3) 兼假引儀(6) 捕校(12) 禁軍\n\n(115) 禁漏官(1) 常在觀象監督讀\n\n副司猛(定員213, 從八品) 原祿遞兒(27) 宣傳官\n\n(6) 武兼(10) 未契家守令邊將(4) 吏文\n\n學官(1)譯官(8)權知參軍(2)書員(1)\n\n者老所藥房(1) 兼假引儀(6) 宗親府醫員\n\n(1) 兵曹醫員(1) 製述官(2) 觀象監督譯\n\n(2) 命課學教授(2) 禁漏官(1) 禁軍(132\n\n忠義術(3)\n\n副司勇(定員581, 從九品) 原祿遞兒(105) 功臣嫡\n\n長(20) 宣傳官(9) 武兼(27) 未絮家守令\n\n邊長(21) 譯臣(17) 觀象監督讀(4) 習讀\n\n(22) 權知參軍(4) 寫字官(1) 唱準(4)\n\n治腫(1) 守門將(19) 宗親府醫員(1) 弓\n\n房司鎬(2) 禁軍(324)\n\n## 註. 西班—武班(文官을 東班이라 함)\n\n衙門—行政官廳 또는 兵營의 通稱\n\n知事一職名\n\n老職一朝官 70歲 以上(宗親 60歲 以上)\n\n資憲一正二品의 階級\n\n正憲大天,資憲大夫\n\n文蔭武一 文一文科出身,武一武科出身\n\n文蔭武一 武一蔭官即 持採兒 官吏\n\n實職人勿付一補職없는 者에게만 該当\n\n된다는뜻(名譽織이라는 뜻)\n\n醫譯三十朔遞一醫科나 譯科出身者에게\n\n30個月마다 交替한다.\n\n五衙一首都를 中心으로 守備하는 五個\n\n의 軍營으로서 下와같은 職制가 있음.\n\n五衙將(12) 正三品官, 文臣으로差\n\n稱司僕將(2) 正三品,屬禁軍廳\n\n内禁衛將(3)\n\n羽林衛將(2)\n\n上護軍, 護軍, 副護軍, 司直, 副司直, 副司\n\n果, 副司正, 副司猛, 副司勇\n\n治腫一腫醫라고도 부르며 外科醫에 該当\n\n守令一地方官中 郡守級以下職의 通稱\n\n習讀一習讀官(見習 現代의 “인턴”過程을 밟는 者\n\n와 同)\n\n醫員一醫師 또는 醫療職公務員의 通稱\n\n總敏一職名\n\n內醫一內醫院所屬醫官\n\n鍼醫一醫術專門醫\n\n女醫一醫術을 習得社 醫療補助員 (殿堂 및 看護\n\n員에 該當하며 宮中に 駐在한다)\n\n기老所藥房一耆老所는 高級文官들의 社交俱樂部와 같은 正一品衙門으로서 文臣으로\n\n部와 같은 正一品衙門으로서 文臣으로\n\n서 正二品實職者中 70歲 以上이 入所할\n\n수 있으며, 宗親은 60歲 以上이면 된다\n\n기老所에는 君王도 參加해서 政治以外\n\n의 談笑를 즐길 수 있는 機關이며, 藥\n\n房이란 宮中に 設置되어 있는 機構로서\n\n藥房에도 提調(監督官)가 있으며 藥房\n\n에 所屬된 妓生은 鍼簡을 옷거름에 차\n\n고 다녔으니 勿論針術을 習得하여 職\n\n責도 宮中에서 看護職傷에 從事하였으\n\n니 이 경우의 妓生이란 呼符(職名)은\n\n花柳界의 그것과는 判異한 것임.\n\n### 付 言\n\n① 1393(太祖2年2月) 設生員進士試\n\n1401(太宗元年) 政官制\n\n1406(太宗六年) 置女醫於濟生院\n\n1407(太宗七年) 設文臣重試每10年一設\n\n1408(太宗八年) 始設武科以文武科訂虎榜\n\n1451(文宗元年) 設五衛\n\n1485(예宗16年) 設文科初試\n\n1634(仁祖12年) 始定陰官限年入仕\n\n1651(孝宗二年) 始置內醫院針醫\n\n1885(高宗21年) 設濟衆院\n\n② 옛날의 妓生은 一般花柳界에 從事하는 韵\n\n婦外에 官妓라는 것이 있으니 即 官廳에 建\n\n屬되어 例를 들면 各道나 郡에 配置되어 있\n\n고 官妓의 職務는 宴會時 來賓接待인데 歌\n\n舞를 習得한 妓女도 있으나 逆敵(國家反亂罪\n\n으로 몰린 官吏의 三族(自家, 妻家, 外家의三代\n\n中 男子는 死刑에 處하고 女子는 終身刑으\n\n르서 늙은이는 官妓로서 一生을 奉仕하게\n\n되었으니 妓案(妓宿)에 登錄되면 離棄할 수\n\n없다.\n\n藥房妓生一宮中藥房에 勤務하는 醫療補助員\n\n으로서 地方의 官妓와는 그 類나 性格이\n\n같지 않음은 위에서 말한바와 같다.",
+  "ocr_reading_order": "=== page 1 ===\n[HEADER] 2-663\n( 2 7 )\n醫史學\n李朝時代의 醫療行政考\n崔 奎 晚\n緒 論\n1. 醫員의 社會的位置\n1. 李朝時代에는 官僚民俸思想이 強화된 만큼 官民間의 階級意識은 年齡의 差에 拘碍를 받지 있었으니 朝廷은 莫如爵이요, 鄉黨은 莫如齒라는 말이 있다.\n現在 우리나라의 醫療行政은 1962年 3月 20日 法律第1035 號로 公布된 醫療法에 依해서 施行되고 있으나 그보다 앞서는 大韓民國政府樹立初創期에 制定된 國民醫療法(1951. 9. 25)에 依했고, 日政下에는 朝鮮醫療令(1944. 日本昭和19年)에 依存했다.\n官中에서도 文官이 首位요, 武官이 다음 技術官은 그 다음으로 대우를 받았다.\n2. 國家公務員을 通稱해서 官吏라고 부르나 官과吏에도 等分이 있으니 末端實務職을 맡은吏는 民에屬했고, 中央官署의 責任者級이나 地方廳의 長만을 官이라 했다.\n西洋醫學이 우리나라에 들어온 것은 距令80年前 舊韓國時代에 基督人의 등에 엎혀들어와서 高宗21年 甲申政變 다음해인 1885년에 濟染院이란 官立醫療院의 設立을 보았으며 韓日合邦(1910)後에는 洋醫學이 漢醫學의 優位로 制度化되어 新設되는 各官公立病院에서는 洋醫診療만 했다.\n官 | 內閣에서 任命, 所屬長官(判書)의 副署, 任命狀을 任官되는 것을 「벼슬」이라 하고 俸級을 祿이라한다. 教旨라 함.\n吏 | 所屬長 또는 地方長官이 任命하고, 官報에 나지 任命되는 것을 「구실」이라 하고 俸級은 料라한다 않는다.\n다만 傳染病患者收容所인 順化病院에서는 漢方도 併設한 事實이 있다. 擔當漢醫 李乙雨氏 李王職(舊王室 典醫長도 洋醫(宮眼科醫 安相浩氏)로 任命하였으나 한편 漢醫도 在職시켰다(典醫長 徐丙孝氏)\n吏는 胥吏 또는 衙前이라 부르며 國家試驗없이 採用되는 職種이며, 아무리 勤務成績이 優秀해도 吏가 官으로 昇進되는 길은 없다. 吏가 官이 될 수 있는 機會(常民이 兩班될 수 있는 唯一한길)는 國家에 革命이 일어났을 時(例 仁祖反政이나 世祖의 革命等)이에 加擔해서 成功 되었을 때 例를들면 革命軍이 渡河入城 時 벳사공으로서 渡河에 協力을 했다면 靖難功臣이나 開國功臣 등의 褒賞을 받을 수 있고, 受勲者의 子孫에게는 官의 길이 열린다.\n이와같이 急激하게 밀려들어온 西歐新文化와 함께 輸入된 洋醫學이 法制化되기 以前 漢方醫療에란 依存되었던 時節을 더듬어 李朝時代(1392—1910) 5百年間의 醫療行政의 面貌를 遡考해보는 것도 漢醫學의 歷程을 史的으로 研究하는데 多少 도움이 될까하여 略記해 본다.\n李朝時代에는 醫師 또는 醫療職公務員을 通稱해서 醫員이라 불렀으니 員이란 官員이라는 뜻으로 解釋된다.\n學問을 專功하는 者를 선비(士)라했고 선비는\n醫員은 科學(國家試驗)에 依해서 選抜되는 것이고 合格된 者는 國家公務員으로서 一生을 마치었고 開業醫는 別로 없었다. 따라서 醫와藥이 完全 區分되었던 것으로 보여진다.\n* 서울特別市 漢醫師會 名譽會長\n百中漢醫院\n서울鍾路 3街 9-3\n\n=== page 2 ===\n[HEADER] 2-664\n( 2 8 )\n科學에 合格해서 職業官이 되므로서 生計를 維持할 수 있는 것이니 科學(中央에서 施行하는 最高國家試驗)란 ‘선비의 唯一한 登龍門인 것이다. 科學에는 大別해서 大, 小, 雜의 3種이 있으니 大科(現代의 高等考試)에는 文武의 兩科가 있고, 小科 | 生進科라고도 함. 碩士나 學士資格考試 따위 | 에 合格되면 進士, 生員의 資格을 받음으로서 公務員은 아니나 官에 準하는 禮遇를 받는다. 雜科는 技術官登用考試로서 醫科, 譯科 | 日, 中, 豪等 外國語通譯官 | 命科 | 天文地理 算士(會計士) 計士(計理士) 律學(法律學) 等의 科別로 나뉘어져 있다.\n서 生計는 維持되었으나, 排他心이 誘發되지 않았나 한다.\n3. 醫務職과 一般職과의 交流\n醫務職公務員으로서 有功者는 正一品 崇祯大夫 또는 功臣이 되는 길이 있으니 一般行政官과 같고 地方行政官(三品以下 六品以上)인 察訪(縣長) 縣監, 縣令 郡守等に 轉補하기도 한다.\n4. 開業關係\n李朝時代에는 開業醫를 蔑視한다. 그 理由는 寶藥行為는 商業으로 보기 때문에 (註, 商業은 士農工商中最下位) 醫員 出身은 薬局을 經營하지 않는 것이 原則이었다.\n前記 3種의 科學를 치루지 않고도 官이 되는 길이 있으니 蔭官(俗稱南行)이라해서 名賢의 子孫 또는 名官의 後孫로서 學識과 德望이 높은者를 無試驗으로 要職에 持採任用하는 例도 있다. (註 1634, 仁祖12年 始定蔭官限年入任)\n退官後는 自宅에서 無報酬로 處方이나 發行할 뿐 前職者로서 尊敬을 받으며, 清貧하게 餘生을 마치는 것이 常例이나 個中에는 後繼子孫이 없어 生計가 如意치 못해 薬局을 開設하는 수도 있으니 一般國民은 이를 醫員薬局이라고 불렀다.\n2. 醫員이 되는 길\n薬局이란 藥種商으로서 醫方活裏 (藥性歎 없는 方藥合編)나 또는 醫員의 處方에 依해서만 調劑하는 곳인데 個中에는 醫學常識이 있는 寒士들이 生計維持策으로 開局하는 例도 있으니 이것도 世稱 醫員薬局이라 불렸고 그 醫員(無免許醫)을 優持해서 主薄 (6品職에 該當하는 官職名) 라고 呼稱했다(主로 서울 以外 地方에 있다) 薬局中에는 都賣商이 있으니 ○○大藥房이라 表示했고 乾材를 다루었던 것이다.\n大概 世襲되어 왔으니 醫員의 子孫으로서 生後 2歲時 薦을 터야된다(書類審查에 依한 80薦制度 公薦을 받은 者라야 醫學을 專攻해서 醫科國家試驗인 科學에 應試할 수 있다.\n公薦을 받지않은 者는 아무리 碩學이래도 醫科應試의 資格은 없으며 다만 講科 | 醫科에 屬한 國家試驗의 一種으로서 醫學書籍을 暗讀하는 試驗 | 만은 볼 수 있다 (應設資格에 制限없음) 講科에 合格되면 醫學教授(6品職)가 된다. 그러나 같은 典醫監職員이면서 6品職以上の 醫務官職에는 昇進될 수 없고, 다만 後進養成의 職務에 그치는 것이다.\n醫療關係官廳\n7. 内醫院(掌和御藥)\n都提調, 提調, 副提調(承旨兼職)\n註. 公薦制度는 醫員에 限한 것은 아니다 壬辰 亂以後 極甚한 職業難과 四色黨爭으로 朝夕으로 變하는 政治生活에 加擔했다가 當하기 쉬운 慘變을 防止하기 為한 手段에서 나온 것으로 보여지며, 一般 行政官登用에도 職業難이 甚해서 李朝實錄에 보면 「朝廷除官十人에 走論이 居五요, 少論이 居三 南北이 各一하야 逐爲常例矣(1824年 純祖24年 甲申年條)라는 句節이 나타나 있다.\n正(正3品) 兪正(從4品) 判官(從5品) 主薄(從6品) 直長(從7品) 奉事(從8品) 副奉事(從9品) 參奉(從9品)\n註. 內醫院은 主로 君王의 保健을 管掌한 三品 衙門으로서 最高責任者は 三品官인 內醫院正으로 되어 있으나 實際進藥時は 提調의 監督을 받게 되는 것이니 都提調는 君王의 近親者 中高級官이 兼務하고, 提調는 判書(長官級)가 副提調는 秘書官이 兼務하게 된다.\n따라서 一般公務員은 勿論 庶民의 商工分野에 이르기까지 職業戰線은 大概 世襲되어 오므로\nL. 典醫監(掌醫藥供內用及賜與)\n提調 2 正(正3品) 兪正(從4品) 判官(從5品) 主薄\n\n=== page 3 ===\n[HEADER] 2-665\n( 2 9 )\n(從6品) 以上 并以出身者除授 醫學教授(從6品)\n判尹(正二品) (特別市長에 該当)\n直長(從7品) 奉事 (正8品) 副奉事 (正9品) 醫學訓導(正9品) 恭奉(從9品) 習績官(30) 取才居次者差外任\n左尹(從二品) (副市長 〃 )\n右尹(從二品) ( 〃 )\n庶尹(從四品) ( 〃 )\n註.典醫監은 宮中醫藥 밑 朝官을 對象으로 하는 三品衙門으로서 最高責任者인 正以下 主薄까지는 醫科出身者로서 任命되는 醫學教授 以下 恭奉까지는 一般人으로도 充員된다.\n判官(從五品)\n主薄(從六品)\n七.五部(中,東,西,南,北)\n(서울特別市 各 區廳에 該当)\n二. 惠民署(掌醫藥救活民庶)\n掌管內坊里居人非法事及橋樑道路頌火禁里警守 家坐打量人屍檢驗等事\n提調, 主薄(從6品) 醫學教授(從6品) 直長(從7品) 奉事(從8品) 醫學訓導(正9品) 恭奉 4 (從9品) 取才居差外任\n都事(從六品) 奉事(從八品)\n己.京畿道\n註. 惠民署는 一般國民을 對象으로하는 醫藥救恤을 掌管한 六品衙門인 事業官廳으로서 最高責任者는 主薄로 되어 있다.\n觀察使(從二品官으로서 兵馬水軍節度使 開城 江華 廣州 水原 留守를 兼務함)\n都事(從五品)\n己. 活人署(掌救活都城病人)\n府尹(一) 牧使(三) 府使(十) 郡守(九) 縣令 (四) 縣監(九) 察訪(六) 以外에 檢律, 審藥等\n提調, 別提(從六品)\n註 活人署는 首都市民의 疾病을 救恤하는 六品 衙門인 事業官廳이다.\n註(1) 各地方道에도 醫業關係公務員이 駐在하고 있으며, 咸鏡道나 慶尚道에는 檢律(法務官) 倭學訓導, 漢學訓導(通譯官) 外에 審藥이 道廳外에 傘下兵營에 까지 駐在했었다.\n註(1). 前記職制中 提調라는 職位는 當該官廳의 職位가 아니고, 監督權만 行事할 수 있는 位置만 定해 놓고他上級官廳에서 兼職으로 發令되는 것임.\n註(2) 地方官廳駐在外에 外國 (日本)에 派遣되는 使臣行次에도 醫務官이 반듯이 隨行된다.\n註(2) 典醫監督과 惠民署職制中 “取才居次者差外任”이라고 된것은 定員關係上 次點으로 合格된 者は 地方官으로 내보낸다는 뜻.\n3. 西班各衛門에 配屬되는 醫務官\n7. 中樞府(正一品衛門 無所掌待文武之官無任者)\n知事(定員六名) 正二品, 老職, 資憲, 無論文蔭 武 未經四品 實職人勿付 醫譯30朔遞\n2. 一般 官廳의 醫療行政\n7. 禮曹(正二品衛門)\n僉知事(定員八名) 正三品衛將遞兒 老職醫譯 上同\n掌禮樂, 祭祀, 宴享, 朝驥, 學校, 科學之政 判書(正二品) 恭判(從二品) 恭議(正三品) 正郎三(正五品) 佐郎3 (正六品)\nL. 五衛(正三品衛門) 前忠佐, 左龍慶, 右虎貴, 中義興, 後忠武\n典享司(禮曹의 傘下機關)\n副護軍(定員76, 從四品) 親功臣(5) 承襲君(1) 功臣嫡長(2) 禁軍別將(1) 禁軍將(7) 立衛別將(3) 宣傳官(1) 訓哨(8) 禁哨(6) 鄉哨 (8) 摠哨(3) 守哨(5) 內醫(4) 寫字(1) 吏文學官(1) 捕校(5) 禁軍(13)\n掌醫享祭祀性豆飲膳醫藥等事\n註. 禮曹는 現代의 文教部와 비슷한 官廳으로서 外務部와 總務處 文教部의 一部事務를 掌管한 六曹(吏戶禮兵刑工)의 一로서 各種科學(國家試驗事務도 맡았고 醫藥行政도 掌管한 最高機關이다.\n副司直(定員100, 從五品) 原祿遞兒(17) 承襲君 (3) 功臣嫡長(7) 宣傳官(1) 末縈家守令 (3) 訓哨(6) 軍兵(4) 禁哨(5) 內醫(5) 寫字官(1) 譯官(4) 述者(1) 捕校(12) 禁軍(31)\nL. 漢城府(서울特別市)\n掌京都口帳, 市屬家舍, 田土四山 道路橋樑渠 連久負債關歐, 畫巡檢屍 車輛故失 牛馬烙契 等事\n副司果(定員177, 從六品) 原祿遞兒(35) 親功臣\n\n=== page 4 ===\n[HEADER] 2-666\n( 3 0 )\n(5) 承襲君(2) 功臣嫡長(7) 宣傳官(1)\n總敏一職名\n都監軍兵(6) 禁衛軍兵(1) 內醫(1) 寫字\n內醫一內醫院所屬醫官\n官(1)吏文學官(1)譯官(1)習讀(7)書\n鍼醫一醫術專門醫\n員(2)典醫監督讀(1)惠民署聽敏(1)治\n女醫一醫術을 習得社 醫療補助員 (殿堂 및 看護\n腫(1)守門將(1)捕校(16)禁軍(82)忠\n員에 該當하며 宮中に 駐在한다)\n義術(2) 觀象監督讀(1)\n기老所藥房一耆老所는 高級文官들의 社交俱樂部와 같은 正一品衙門으로서 文臣으로\n副司正(定員249, 從七品) 原祿遞兒(32) 承襲君\n部와 같은 正一品衙門으로서 文臣으로\n(1) 功臣嫡長(6) 宣傳官(1) 武薦(13) 訓\n서 正二品實職者中 70歲 以上이 入所할\n局軍兵(6) 禁衛軍兵(1) 內醫(2) 吏文學\n官(1)譯官(2)觀象監督讀(3)權知參軍\n수 있으며, 宗親은 60歲 以上이면 된다\n(2) 奉事(38) 書員(1) 典醫監醫員(1)\n기老所에는 君王도 參加해서 政治以外\n守門將(3) 兼假引儀(6) 捕校(12) 禁軍\n의 談笑를 즐길 수 있는 機關이며, 藥\n(115) 禁漏官(1) 常在觀象監督讀\n房이란 宮中に 設置되어 있는 機構로서\n副司猛(定員213, 從八品) 原祿遞兒(27) 宣傳官\n藥房에도 提調(監督官)가 있으며 藥房\n(6) 武兼(10) 未契家守令邊將(4) 吏文\n學官(1)譯官(8)權知參軍(2)書員(1)\n에 所屬된 妓生은 鍼簡을 옷거름에 차\n者老所藥房(1) 兼假引儀(6) 宗親府醫員\n고 다녔으니 勿論針術을 習得하여 職\n(1) 兵曹醫員(1) 製述官(2) 觀象監督譯\n責도 宮中에서 看護職傷에 從事하였으\n(2) 命課學教授(2) 禁漏官(1) 禁軍(132\n니 이 경우의 妓生이란 呼符(職名)은\n忠義術(3)\n副司勇(定員581, 從九品) 原祿遞兒(105) 功臣嫡\n花柳界의 그것과는 判異한 것임.\n長(20) 宣傳官(9) 武兼(27) 未絮家守令\n付 言\n邊長(21) 譯臣(17) 觀象監督讀(4) 習讀\n① 1393(太祖2年2月) 設生員進士試\n(22) 權知參軍(4) 寫字官(1) 唱準(4)\n1401(太宗元年) 政官制\n治腫(1) 守門將(19) 宗親府醫員(1) 弓\n房司鎬(2) 禁軍(324)\n1406(太宗六年) 置女醫於濟生院\n註. 西班—武班(文官을 東班이라 함)\n1407(太宗七年) 設文臣重試每10年一設\n衙門—行政官廳 또는 兵營의 通稱\n1408(太宗八年) 始設武科以文武科訂虎榜\n知事一職名\n1451(文宗元年) 設五衛\n老職一朝官 70歲 以上(宗親 60歲 以上)\n1485(예宗16年) 設文科初試\n資憲一正二品의 階級\n1634(仁祖12年) 始定陰官限年入仕\n正憲大天,資憲大夫\n文蔭武一 文一文科出身,武一武科出身\n1651(孝宗二年) 始置內醫院針醫\n文蔭武一 武一蔭官即 持採兒 官吏\n1885(高宗21年) 設濟衆院\n實職人勿付一補職없는 者에게만 該当\n② 옛날의 妓生은 一般花柳界에 從事하는 韵\n된다는뜻(名譽織이라는 뜻)\n醫譯三十朔遞一醫科나 譯科出身者에게\n婦外에 官妓라는 것이 있으니 即 官廳에 建\n30個月마다 交替한다.\n屬되어 例를 들면 各道나 郡에 配置되어 있\n五衙一首都를 中心으로 守備하는 五個\n고 官妓의 職務는 宴會時 來賓接待인데 歌\n의 軍營으로서 下와같은 職制가 있음.\n舞를 習得한 妓女도 있으나 逆敵(國家反亂罪\n五衙將(12) 正三品官, 文臣으로差\n으로 몰린 官吏의 三族(自家, 妻家, 外家의三代\n稱司僕將(2) 正三品,屬禁軍廳\n内禁衛將(3)\n中 男子는 死刑에 處하고 女子는 終身刑으\n羽林衛將(2)\n르서 늙은이는 官妓로서 一生을 奉仕하게\n上護軍, 護軍, 副護軍, 司直, 副司直, 副司\n되었으니 妓案(妓宿)에 登錄되면 離棄할 수\n果, 副司正, 副司猛, 副司勇\n治腫一腫醫라고도 부르며 外科醫에 該当\n없다.\n守令一地方官中 郡守級以下職의 通稱\n藥房妓生一宮中藥房에 勤務하는 醫療補助員\n習讀一習讀官(見習 現代의 “인턴”過程을 밟는 者\n으로서 地方의 官妓와는 그 類나 性格이\n와 同)\n같지 않음은 위에서 말한바와 같다.\n醫員一醫師 또는 醫療職公務員의 通稱",
+  "restored_original": "( 2 7 )\n醫史學\n李朝時代의 醫療行政考\n崔 奎 晚\n緒 論\n1. 醫員의 社會的位置\n1. 李朝時代에는 官僚民俸思想이 強화된 만큼 官民間의 階級意識은 年齡의 差에 拘碍를 받지 않았으니 朝廷은 莫如爵이요, 鄉黨은 莫如齒라는 말이 있다.\n現在 우리나라의 醫療行政은 1962年 3月 20日 法律第1035號로 公布된 醫療法에 依해서 施行되고 있으나 그보다 앞서는 大韓民國政府樹立初創期에 制定된 國民醫療法(1951. 9. 25)에 依했고, 日政下에는 朝鮮醫療令(1944. 日本昭和19年)에 依存했다.\n官中에서도 文官이 首位요, 武官이 다음 技術官은 그 다음으로 대우를 받았다.\n2. 國家公務員을 通稱해서 官吏라고 부르나 官과吏에도 等分이 있으니 末端實務職을 맡은吏는 民에屬했고, 中央官署의 責任者級이나 地方廳의 長만을 官이라 했다.\n西洋醫學이 우리나라에 들어온 것은 距令80年前 舊韓國時代에 基督人의 등에 엎혀들어와서 高宗21年 甲申政變 다음해인 1885년에 濟染院이란 官立醫療院의 設立을 보았으며 韓日合邦(1910)後에는 洋醫學이 漢醫學의 優位로 制度化되어 新設되는 各官公立病院에서는 洋醫診療만 했다.\n官 | 內閣에서 任命, 所屬長官(判書)의 副署, 任命狀을 任官되는 것을 「벼슬」이라 하고 俸級을 祿이라한다. 教旨라 함.\n吏 | 所屬長 또는 地方長官이 任命하고, 官報에 나지 任命되는 것을 「구실」이라 하고 俸級은 料라한다 않는다.\n다만 傳染病患者收容所인 順化病院에서는 漢方도 併設한 事實이 있다. 擔當漢醫 李乙雨氏 李王職(舊王室 典醫長도 洋醫(宮眼科醫 安相浩氏)로 任命하였으나 한편 漢醫도 在職시켰다(典醫長 徐丙孝氏)\n吏는 胥吏 또는 衙前이라 부르며 國家試驗없이 採用되는 職種이며, 아무리 勤務成績이 優秀해도 吏가 官으로 昇進되는 길은 없다. 吏가 官이 될 수 있는 機會(常民이 兩班될 수 있는 唯一한길)는 國家에 革命이 일어났을 時(例 仁祖反政이나 世祖의 革命等)이에 加擔해서 成功 되었을 때 例를들면 革命軍이 渡河入城 時 벳사공으로서 渡河에 協力을 했다면 靖難功臣이나 開國功臣 등의 褒賞을 받을 수 있고, 受勲者의 子孫에게는 官의 길이 열린다.\n이와같이 急激하게 밀려들어온 西歐新文化와 함께 輸入된 洋醫學이 法制化되기 以前 漢方醫療에란 依存되었던 時節을 더듬어 李朝時代(1392—1910) 5百年間의 醫療行政의 面貌를 遡考해보는 것도 漢醫學의 歷程을 史的으로 研究하는데 多少 도움이 될까하여 略記해 본다.\n李朝時代에는 醫師 또는 醫療職公務員을 通稱해서 醫員이라 불렀으니 員이란 官員이라는 뜻으로 解釋된다.\n學問을 專功하는 者를 선비(士)라했고 선비는\n醫員은 科學(國家試驗)에 依해서 選抜되는 것이고 合格된 者는 國家公務員으로서 一生을 마치었고 開業醫는 別로 없었다. 따라서 醫와藥이 完全 區分되었던 것으로 보여진다.\n* 서울特別市 漢醫師會 名譽會長\n百中漢醫院\n서울鍾路 3街 9-3\n\n( 2 8 )\n科學에 合格해서 職業官이 되므로서 生計를 維持할 수 있는 것이니 科學(中央에서 施行하는 最高國家試驗)란 ‘선비의 唯一한 登龍門인 것이다. 科學에는 大別해서 大, 小, 雜의 3種이 있으니 大科(現代의 高等考試)에는 文武의 兩科가 있고, 小科 | 生進科라고도 함. 碩士나 學士資格考試 따위 | 에 合格되면 進士, 生員의 資格을 받음으로서 公務員은 아니나 官에 準하는 禮遇를 받는다. 雜科는 技術官登用考試로서 醫科, 譯科 | 日, 中, 豪等 外國語通譯官 | 命科 | 天文地理 算士(會計士) 計士(計理士) 律學(法律學) 等의 科別로 나뉘어져 있다.\n서 生計는 維持되었으나, 排他心이 誘發되지 않았나 한다.\n3. 醫務職과 一般職과의 交流\n醫務職公務員으로서 有功者는 正一品 崇祯大夫 또는 功臣이 되는 길이 있으니 一般行政官과 같고 地方行政官(三品以下 六品以上)인 察訪(縣長) 縣監, 縣令 郡守等に 轉補하기도 한다.\n4. 開業關係\n李朝時代에는 開業醫를 蔑視한다. 그 理由는 寶藥行為는 商業으로 보기 때문에 (註, 商業은 士農工商中最下位) 醫員 出身은 薬局을 經營하지 않는 것이 原則이었다.\n前記 3種의 科學를 치루지 않고도 官이 되는 길이 있으니 蔭官(俗稱南行)이라해서 名賢의 子孫 또는 名官의 後孫로서 學識과 德望이 높은者를 無試驗으로 要職에 持採任用하는 例도 있다. (註 1634, 仁祖12年 始定蔭官限年入任)\n退官後는 自宅에서 無報酬로 處方이나 發行할 뿐 前職者로서 尊敬을 받으며, 清貧하게 餘生을 마치는 것이 常例이나 個中에는 後繼子孫이 없어 生計가 如意치 못해 薬局을 開設하는 수도 있으니 一般國民은 이를 醫員薬局이라고 불렀다.\n2. 醫員이 되는 길\n薬局이란 藥種商으로서 醫方活裏 (藥性歎 없는 方藥合編)나 또는 醫員의 處方에 依해서만 調劑하는 곳인데 個中에는 醫學常識이 있는 寒士들이 生計維持策으로 開局하는 例도 있으니 이것도 世稱 醫員薬局이라 불렸고 그 醫員(無免許醫)을 優持해서 主薄 (6品職에 該當하는 官職名) 라고 呼稱했다(主로 서울 以外 地方에 있다) 薬局中에는 都賣商이 있으니 ○○大藥房이라 表示했고 乾材를 다루었던 것이다.\n大概 世襲되어 왔으니 醫員의 子孫으로서 生後 2歲時 薦을 터야된다(書類審查에 依한 80薦制度 公薦을 받은 者라야 醫學을 專攻해서 醫科國家試驗인 科學에 應試할 수 있다.\n公薦을 받지않은 者는 아무리 碩學이래도 醫科應試의 資格은 없으며 다만 講科 | 醫科에 屬한 國家試驗의 一種으로서 醫學書籍을 暗讀하는 試驗 | 만은 볼 수 있다 (應設資格에 制限없음) 講科에 合格되면 醫學教授(6品職)가 된다. 그러나 같은 典醫監職員이면서 6品職以上の 醫務官職에는 昇進될 수 없고, 다만 後進養成의 職務에 그치는 것이다.\n醫療關係官廳\n7. 内醫院(掌和御藥)\n都提調, 提調, 副提調(承旨兼職)\n註. 公薦制度는 醫員에 限한 것은 아니다 壬辰 亂以後 極甚한 職業難과 四色黨爭으로 朝夕으로 變하는 政治生活에 加擔했다가 當하기 쉬운 慘變을 防止하기 為한 手段에서 나온 것으로 보여지며, 一般 行政官登用에도 職業難이 甚해서 李朝實錄에 보면 「朝廷除官十人에 走論이 居五요, 少論이 居三 南北이 各一하야 逐爲常例矣(1824年 純祖24年 甲申年條)라는 句節이 나타나 있다.\n正(正3品) 兪正(從4品) 判官(從5品) 主薄(從6品) 直長(從7品) 奉事(從8品) 副奉事(從9品) 參奉(從9品)\n註. 內醫院은 主로 君王의 保健을 管掌한 三品 衙門으로서 最高責任者는 三品官인 內醫院正으로 되어 있으나 實際進藥時は 提調의 監督을 받게 되는 것이니 都提調는 君王의 近親者 中高級官이 兼務하고, 提調는 判書(長官級)가 副提調는 秘書官이 兼務하게 된다.\n따라서 一般公務員은 勿論 庶民의 商工分野에 이르기까지 職業戰線은 大概 世襲되어 오므로\nL. 典醫監(掌醫藥供內用及賜與)\n提調 2 正(正3品) 兪正(從4品) 判官(從5品) 主薄\n\n( 2 9 )\n(從6品) 以上 并以出身者除授 醫學教授(從6品)\n判尹(正二品) (特別市長에 該当)\n直長(從7品) 奉事 (正8品) 副奉事 (正9品) 醫學訓導(正9品) 恭奉(從9品) 習績官(30) 取才居次者差外任\n左尹(從二品) (副市長 〃 )\n右尹(從二品) ( 〃 )\n庶尹(從四品) ( 〃 )\n註.典醫監은 宮中醫藥 밑 朝官을 對象으로 하는 三品衙門으로서 最高責任者인 正以下 主薄까지는 醫科出身者로서 任命되는 醫學教授 以下 恭奉까지는 一般人으로도 充員된다.\n判官(從五品)\n主薄(從六品)\n七.五部(中,東,西,南,北)\n(서울特別市 各 區廳에 該当)\n二. 惠民署(掌醫藥救活民庶)\n掌管內坊里居人非法事及橋樑道路頌火禁里警守 家坐打量人屍檢驗等事\n提調, 主薄(從6品) 醫學教授(從6品) 直長(從7品) 奉事(從8品) 醫學訓導(正9品) 恭奉 4 (從9品) 取才居差外任\n都事(從六品) 奉事(從八品)\n己.京畿道\n註. 惠民署는 一般國民을 對象으로하는 醫藥救恤을 掌管한 六品衙門인 事業官廳으로서 最高責任者는 主薄로 되어 있다.\n觀察使(從二品官으로서 兵馬水軍節度使 開城 江華 廣州 水原 留守를 兼務함)\n都事(從五品)\n己. 活人署(掌救活都城病人)\n府尹(一) 牧使(三) 府使(十) 郡守(九) 縣令 (四) 縣監(九) 察訪(六) 以外에 檢律, 審藥等\n提調, 別提(從六品)\n註 活人署는 首都市民의 疾病을 救恤하는 六品 衙門인 事業官廳이다.\n註(1) 各地方道에도 醫業關係公務員이 駐在하고 있으며, 咸鏡道나 慶尚道에는 檢律(法務官) 倭學訓導, 漢學訓導(通譯官) 外에 審藥이 道廳外에 傘下兵營에 까지 駐在했었다.\n註(1). 前記職制中 提調라는 職位는 當該官廳의 職位가 아니고, 監督權만 行事할 수 있는 位置만 定해 놓고他上級官廳에서 兼職으로 發令되는 것임.\n註(2) 地方官廳駐在外에 外國 (日本)에 派遣되는 使臣行次에도 醫務官이 반듯이 隨行된다.\n註(2) 典醫監督과 惠民署職制中 “取才居次者差外任”이라고 된것은 定員關係上 次點으로 合格된 者は 地方官으로 내보낸다는 뜻.\n3. 西班各衛門에 配屬되는 醫務官\n7. 中樞府(正一品衛門 無所掌待文武之官無任者)\n知事(定員六名) 正二品, 老職, 資憲, 無論文蔭 武 未經四品 實職人勿付 醫譯30朔遞\n2. 一般 官廳의 醫療行政\n7. 禮曹(正二品衛門)\n僉知事(定員八名) 正三品衛將遞兒 老職醫譯 上同\n掌禮樂, 祭祀, 宴享, 朝驥, 學校, 科學之政 判書(正二品) 恭判(從二品) 恭議(正三品) 正郎三(正五品) 佐郎3 (正六品)\nL. 五衛(正三品衛門) 前忠佐, 左龍慶, 右虎貴, 中義興, 後忠武\n典享司(禮曹의 傘下機關)\n副護軍(定員76, 從四品) 親功臣(5) 承襲君(1) 功臣嫡長(2) 禁軍別將(1) 禁軍將(7) 立衛別將(3) 宣傳官(1) 訓哨(8) 禁哨(6) 鄉哨 (8) 摠哨(3) 守哨(5) 內醫(4) 寫字(1) 吏文學官(1) 捕校(5) 禁軍(13)\n掌醫享祭祀性豆飲膳醫藥等事\n註. 禮曹는 現代의 文教部와 비슷한 官廳으로서 外務部와 總務處 文教部의 一部事務를 掌管한 六曹(吏戶禮兵刑工)의 一로서 各種科學(國家試驗事務도 맡았고 醫藥行政도 掌管한 最高機關이다.\n副司直(定員100, 從五品) 原祿遞兒(17) 承襲君 (3) 功臣嫡長(7) 宣傳官(1) 末縈家守令 (3) 訓哨(6) 軍兵(4) 禁哨(5) 內醫(5) 寫字官(1) 譯官(4) 述者(1) 捕校(12) 禁軍(31)\nL. 漢城府(서울特別市)\n掌京都口帳, 市屬家舍, 田土四山 道路橋樑渠 連久負債關歐, 畫巡檢屍 車輛故失 牛馬烙契 等事\n副司果(定員177, 從六品) 原祿遞兒(35) 親功臣\n\n( 3 0 )\n(5) 承襲君(2) 功臣嫡長(7) 宣傳官(1)\n總敏一職名\n都監軍兵(6) 禁衛軍兵(1) 內醫(1) 寫字\n內醫一內醫院所屬醫官\n官(1)吏文學官(1)譯官(1)習讀(7)書\n鍼醫一醫術專門醫\n員(2)典醫監督讀(1)惠民署聽敏(1)治\n女醫一醫術을 習得社 醫療補助員 (殿堂 및 看護\n腫(1)守門將(1)捕校(16)禁軍(82)忠\n員에 該當하며 宮中에 駐在한다)\n義術(2) 觀象監督讀(1)\n기老所藥房一耆老所는 高級文官들의 社交俱樂部와 같은 正一品衙門으로서 文臣으로\n副司正(定員249, 從七品) 原祿遞兒(32) 承襲君\n部와 같은 正一品衙門으로서 文臣으로\n(1) 功臣嫡長(6) 宣傳官(1) 武薦(13) 訓\n서 正二品實職者中 70歲 以上이 入所할\n局軍兵(6) 禁衛軍兵(1) 內醫(2) 吏文學\n官(1)譯官(2)觀象監督讀(3)權知參軍\n수 있으며, 宗親은 60歲 以上이면 된다\n(2) 奉事(38) 書員(1) 典醫監醫員(1)\n기老所에는 君王도 參加해서 政治以外\n守門將(3) 兼假引儀(6) 捕校(12) 禁軍\n의 談笑를 즐길 수 있는 機關이며, 藥\n(115) 禁漏官(1) 常在觀象監督讀\n房이란 宮中에 設置되어 있는 機構로서\n副司猛(定員213, 從八品) 原祿遞兒(27) 宣傳官\n藥房에도 提調(監督官)가 있으며 藥房\n(6) 武兼(10) 未契家守令邊將(4) 吏文\n學官(1)譯官(8)權知參軍(2)書員(1)\n에 所屬된 妓生은 鍼簡을 옷거름에 차\n者老所藥房(1) 兼假引儀(6) 宗親府醫員\n고 다녔으니 勿論針術을 習得하여 職\n(1) 兵曹醫員(1) 製述官(2) 觀象監督譯\n責도 宮中에서 看護職傷에 從事하였으\n(2) 命課學教授(2) 禁漏官(1) 禁軍(132\n니 이 경우의 妓生이란 呼符(職名)은\n忠義術(3)\n副司勇(定員581, 從九品) 原祿遞兒(105) 功臣嫡\n花柳界의 그것과는 判異한 것임.\n長(20) 宣傳官(9) 武兼(27) 未絮家守令\n付 言\n邊長(21) 譯臣(17) 觀象監督讀(4) 習讀\n① 1393(太祖2年2月) 設生員進士試\n(22) 權知參軍(4) 寫字官(1) 唱準(4)\n1401(太宗元年) 政官制\n治腫(1) 守門將(19) 宗親府醫員(1) 弓\n1406(太宗六年) 置女醫於濟生院\n房司鎬(2) 禁軍(324)\n1407(太宗七年) 設文臣重試每10年一設\n註. 西班—武班(文官을 東班이라 함)\n1408(太宗八年) 始設武科以文武科訂虎榜\n衙門—行政官廳 또는 兵營의 通稱\n1451(文宗元年) 設五衛\n知事一職名\n1485(睿宗16年) 設文科初試\n老職一朝官 70歲 以上(宗親 60歲 以上)\n1634(仁祖12年) 始定蔭官限年入仕\n資憲一正二品의 階級\n1651(孝宗二年) 始置內醫院鍼醫\n正憲大夫, 資憲大夫\n1885(高宗21年) 設濟衆院\n文蔭武一 文一文科出身, 武一武科出身\n文蔭武一 武一蔭官即 持採兒 官吏\n實職人勿付一補職없는 者에게만 該當\n된다는뜻(名譽職이라는 뜻)\n② 옛날의 妓生은 一般花柳界에 從事하는 韻\n醫譯三十朔遞一醫科나 譯科出身者에게\n婦外에 官妓라는 것이 있으니 即 官廳에 建\n30個月마다 交替한다.\n屬되어 例를 들면 各道나 郡에 配置되어 있\n五衙一首都를 中心으로 守備하는 五個\n고 官妓의 職務는 宴會時 來賓接待인데 歌\n의 軍營으로서 下와같은 職制가 있음.\n舞를 習得한 妓女도 있으나 逆敵(國家反亂罪\n五衙將(12) 正三品官, 文臣으로差\n으로 몰린 官吏의 三族(自家, 妻家, 外家의三代\n稱司僕將(2) 正三品,屬禁軍廳\n內禁衛將(3)\n中 男子는 死刑에 處하고 女子는 終身刑으\n羽林衛將(2)\n르서 늙은이는 官妓로서 一生을 奉仕하게\n上護軍, 護軍, 副護軍, 司直, 副司直, 副司\n되었으니 妓案(妓宿)에 登錄되면 離棄할 수\n果, 副司正, 副司猛, 副司勇\n없다.\n治腫一腫醫라고도 부르며 外科醫에 該當\n守令一地方官中 郡守級以下職의 通稱\n藥房妓生一宮中藥房에 勤務하는 醫療補助員\n習讀一習讀官(見習 現代의 “인턴”過程을 밟는 者\n으로서 地方의 官妓와는 그 類나 性格이\n와 同)\n같지 않음은 위에서 말한바와 같다.\n醫員一醫師 또는 醫療職公務員의 通稱",
+  "modern_translation": "의료사학\n이조시대의 의료행정고\n최규만\n\n서론\n1. 의원의 사회적 위치\n1. 이조시대에는 관료민봉사상이 강화된 만큼 관민간의 계급의식은 연령의 차이에 구애를 받지 않았으니, 조정에서는 벼슬보다 높은 것이 없고, 향당에서는 나이보다 높은 것이 없다는 말이 있다.\n현재 우리나라의 의료행정은 1962년 3월 20일 법률 제1035호로 공포된 의료법에 의해 시행되고 있으나, 그 이전에는 대한민국 정부 수립 초창기에 제정된 국민의료법(1951. 9. 25)에 의했고, 일제시대에는 조선의료령(1944. 일본 소화 19년)에 의존했다.\n관중에서도 문관이 수위요, 무관이 다음, 기술관은 그 다음으로 대우를 받았다.\n2. 국가공무원을 통칭해서 관리라고 부르나, 관과 리에도 등분이 있으니, 말단실무직을 맡은 리는 민에 속했고, 중앙관서의 책임자급이나 지방청의 장만을 관이라 했다.\n서양의학이 우리나라에 들어온 것은 약 80년 전 구한국시대에 기독교인의 등에 업혀 들어와서 고종 21년 갑신정변 다음 해인 1885년에 제중원이라는 관립의료원의 설립을 보았으며, 한일합방(1910) 후에는 양의학이 한의학보다 우위를 점하여 제도화되어 신설되는 각 관공립병원에서는 양의 진료만 했다.\n관 | 내각에서 임명하고, 소속 장관(판서)의 부서와 임명장을 받아 관직에 임명되는 것을 ‘벼슬’이라 하고, 봉급을 ‘녹’이라 한다. 교지라 한다.\n리 | 소속장 또는 지방장관이 임명하고, 관보에 나지 않고 임명되는 것을 ‘구실’이라 하고, 봉급은 ‘료’라 한다.\n다만 전염병환자 수용소인 순화병원에서는 한방을 병설한 사실이 있다. 담당 한의 이을우씨, 이왕직(구 왕실 전의장도 양의(궁안과 의사 안상호씨)로 임명하였으나 한편 한의도 재직시켰다(전의장 서병효씨).\n리는 서리 또는 아전이라 부르며, 국가시험 없이 채용되는 직종이며, 아무리 근무성적이 우수해도 리가 관으로 승진되는 길은 없다. 리가 관이 될 수 있는 기회(상민이 양반이 될 수 있는 유일한 길)는 국가에 혁명이 일어났을 때(예: 인조반정이나 세조의 혁명 등)에 가담해서 성공되었을 때, 예를 들면 혁명군이 도하입성 시 뱃사공으로서 도하에 협력을 했다면 정난공신이나 개국공신 등의 포상을 받을 수 있고, 수훈자의 자손에게는 관의 길이 열린다.\n이와 같이 급격하게 밀려들어온 서구 신문화와 함께 수입된 양의학이 법제화되기 이전 한방의료에 의존되었던 시절을 더듬어 이조시대(1392—1910) 500년간의 의료행정의 면모를 소급해 보는 것도 한의학의 역정을 사적으로 연구하는 데 다소 도움이 될까 하여 약기해 본다.\n이조시대에는 의사 또는 의료직공무원을 통칭해서 의원이라 불렀으니, 원이란 관원이라는 뜻으로 해석된다.\n학문을 전공하는 자를 선비(사)라 했고, 선비는\n의원은 과거(국가시험)에 의해서 선발되는 것이고, 합격한 자는 국가공무원으로서 일생을 마치었고, 개업의는 따로 없었다. 따라서 의와 약이 완전히 구분되었던 것으로 보여진다.\n* 서울특별시 한의사회 명예회장\n백중한의원\n서울 종로 3가 9-3\n\n과거(科擧)에 합격해서 직업관이 됨으로써 생계를 유지할 수 있는 것이니, 과거(중앙에서 시행하는 최고 국가시험)란 ‘선비의 유일한 등용문인 것이다. 과거에는 대별해서 대, 소, 잡의 3종이 있으니, 대과(현대의 고등고시)에는 문무의 양과가 있고, 소과 | 생진과라고도 함. 석사나 학사 자격고시 따위 | 에 합격되면 진사, 생원의 자격을 받음으로써 공무원은 아니나 관에 준하는 예우를 받는다. 잡과는 기술관 등용고시로서 의과, 역과 | 일, 중, 호 등 외국어 통역관 | 명과 | 천문지리 산사(회계사) 계사(계리사) 율학(법학) 등의 과별로 나뉘어져 있다.\n서 생계가 유지되었으나, 배타심이 유발되지 않았나 한다.\n3. 의무직과 일반직과의 교류\n의무직공무원으로서 유공자는 정1품 숭정대부 또는 공신이 되는 길이 있으니 일반행정관과 같고, 지방행정관(삼품 이하 육품 이상)인 찰방(현장) 현감, 현령, 군수 등에 전보하기도 한다.\n4. 개업 관계\n이조시대에는 개업의를 멸시한다. 그 이유는 보약행위는 상업으로 보기 때문에 (주, 상업은 사농공상 중 최하위) 의원 출신은 약국을 경영하지 않는 것이 원칙이었다.\n상기 3종의 과거를 치르지 않고도 관이 되는 길이 있으니, 음관(속칭 남행)이라 해서 명현의 자손 또는 명관의 후손으로서 학식과 덕망이 높은 자를 무시험으로 요직에 지채임용하는 예도 있다. (주 1634, 인조 12년 시정음관한년입임)\n퇴관후는 자택에서 무보수로 처방이나 발행할 뿐, 전직자로서 존경을 받으며, 청빈하게 여생을 마치는 것이 상례이나, 개중에는 후계자손이 없어 생계가 여의치 못해 약국을 개설하는 수도 있으니, 일반국민은 이를 의원약국이라고 불렀다.\n2. 의원이 되는 길\n약국이란 약종상으로서 의방활투(약성탄 없는 방약합편)나 또는 의원의 처방에 의해서만 조제하는 곳인데, 개중에는 의학상식이 있는 한사들이 생계유지책으로 개축하는 예도 있으니, 이것도 세칭 의원약국이라 불렸고, 그 의원(무면허의)을 우대하여 주박(6품직에 해당하는 관직명)이라고 호칭했다(주로 서울 이외 지방에 있다). 약국 중에는 도매상이 있으니 ○○대약방이라 표시했고, 건재를 다루었던 것이다.\n대개 세습되어 왔으니, 의원의 자손으로서 생후 2세 때 천을 터야 된다(서류심사에 의한 80천 제도 공천을 받은 자라야 의학을 전공해서 의과 국가시험인 과거에 응시할 수 있다.\n공천을 받지 않은 자는 아무리 석학이라도 의과 응시의 자격은 없으며, 다만 강과 | 의과에 속한 국가시험의 일종으로서 의학서적을 암독하는 시험 | 만은 볼 수 있다(응설자격에 제한 없음). 강과에 합격되면 의학교수(6품직)가 된다. 그러나 같은 전의감 직원이면서 6품직 이상의 의무관직에는 승진될 수 없고, 다만 후진양성의 직무에 그치는 것이다.\n의료관계 관청\n7. 내의원(장과 어약)\n도제조, 제조, 부제조(승지겸직)\n주. 공천제도는 의원에 한한 것은 아니다. 임진왜란 이후 극심한 직업난과 사색당쟁으로 조석으로 변하는 정치생활에 가담했다가 당하기 쉬운 참변을 방지하기 위한 수단에서 나온 것으로 보여지며, 일반 행정관 등용에도 직업난이 심해서 이조실록에 보면 ‘조정제관십인에 주론이 거오요, 소론이 거삼 남북이 각일하야 축위상례의(1824년 순조 24년 갑신년조)’라는 구절이 나타나 있다.\n정(정3품) 유정의(종4품) 판관(종5품) 주박(종6품) 직장(종7품) 봉사(정8품) 부봉사(정9품) 참봉(종9품)\n주. 내의원은 주로 군왕의 보건을 관장한 삼품 아문으로서 최고책임자는 삼품관인 내의원정으로 되어 있으나, 실제 진약 시에는 제조의 감독을 받게 되는 것이니, 도제조는 군왕의 근친자 중 고급관이 겸직하고, 제조는 판서(장관급)가, 부제조는 비서관이 겸직하게 된다.\n따라서 일반공무원은 물론 서민의 상공 분야에 이르기까지 직업전선은 대개 세습되어 오므로\nL. 전의감(장의약공내용급사여)\n제조 2 정(정3품) 유정의(종4품) 판관(종5품) 주박\n\n(29쪽)\n(종6품) 이상 병이출신저수 의학교수(종6품)\n판윤(정2품) (특별시장에 해당)\n직장(종7품) 봉사(정8품) 부봉사(정9품) 의학훈도(정9품) 공봉(종9품) 습직관(30) 취재거차자차외임\n좌윤(종2품) (부시장 〃)\n우윤(종2품) ( 〃 )\n서윤(종4품) ( 〃 )\n주. 전의감은 궁중 의약 및 조관을 대상으로 하는 삼품 아문으로서 최고책임자인 정 이하 주박까지는 의과 출신자로서 임명되고, 의학교수 이하 공봉까지는 일반인으로도 충원된다.\n판관(종5품)\n주박(종6품)\n칠. 오부(중, 동, 서, 남, 북)\n(서울특별시 각 구청에 해당)\n이. 혜민서(장의약구활민서)\n장관내방리거인비법사급교량도로송화금리경수 가사타량인시검험등사\n제조, 주박(종6품) 의학교수(종6품) 직장(종7품) 봉사(종8품) 의학훈도(정9품) 공봉 4(종9품) 취재거차외임\n도사(종6품) 봉사(종8품)\n기. 경기도\n주. 혜민서는 일반국민을 대상으로 하는 의약구휼을 장관한 육품 아문인 사업관청으로서 최고책임자는 주박으로 되어 있다.\n관찰사(종2품관으로서 병마수군절도사 개성 강화 광주 수원 유수를 겸직함)\n도사(종5품)\n기. 활인서(장구활도성병인)\n부윤(1) 목사(3) 부사(10) 군수(9) 현령(4) 현감(9) 찰방(6) 이외에 검률, 심약 등\n제조, 별제(종6품)\n주 활인서는 수도시민의 질병을 구휼하는 육품 아문인 사업관청이다.\n주(1) 각 지방도에도 의업관계 공무원이 주재하고 있으며, 함경도나 경상도에는 검률(법무관) 왜학훈도, 한학훈도(통역관) 외에 심약이 도청 외에 산하 병영까지까지 주재했었다.\n주(1). 전기 직제 중 제조라는 직위는 당해 관청의 직위가 아니고, 감독권만 행사할 수 있는 위치만 정해 놓고 타 상급관청에서 겸직으로 발령되는 것임.\n주(2) 지방관청 주재 외에 외국(일본)에 파견되는 사신행차에도 의무관이 반드시 수행된다.\n주(2) 전의감독과 혜민서 직제 중 ‘취재거차자차외임’이라고 된 것은 정원관계상 차점으로 합격한 자는 지방관으로 내보낸다는 뜻.\n3. 서반 각 아문에 배속되는 의무관\n7. 중추부(정1품 아문, 무소장대문무지관무임자)\n지사(정원 6명) 정2품, 노직, 자헌, 무논문음무 미경사품 실직인물부 의역30삭체\n2. 일반 관청의 의료행정\n7. 예조(정2품 아문)\n첨지사(정원 8명) 정3품 위장체아 노직의역 상동\n장예악, 제사, 연향, 조기, 학교, 과거지정 판서(정2품) 공판(종2품) 공의(정3품) 정랑 3(정5품) 좌랑 3(정6품)\nL. 오위(정3품 아문) 전충좌, 좌용경, 우호귀, 중의흥, 후충무\n전향사(예조의 산하기관)\n부호군(정원 76, 종4품) 친공신(5) 승습군(1) 공신적장(2) 금군별장(1) 금군장(7) 입위별장(3) 선전관(1) 훈초(8) 금초(6) 향초(8) 총초(3) 수초(5) 내의(4) 사자(1) 이문학관(1) 포교(5) 금군(13)\n장의향제사성두음선의약등사\n주. 예조는 현대의 문교부와 비슷한 관청으로서 외무부와 총무처 문교부의 일부 사무를 장관한 육조(이호예병형공)의 하나로 각종 과거(국가시험 사무도 맡았고 의약행정도 장관한 최고기관이다.\n부사과(정원 100, 종5품) 원록체아(17) 승습군(3) 공신적장(7) 선전관(1) 말영가수령(3) 훈초(6) 군병(4) 금초(5) 내의(5) 사자관(1) 역관(4) 술자(1) 포교(12) 금군(31)\nL. 한성부(서울특별시)\n장경도구장, 시속가사, 전토사산 도로교량거 연구부채관구 화순검시 차량고실 우마낙계 등사\n부사과(정원 177, 종6품) 원록체아(35) 친공신\n\n(30쪽)\n(5) 승습군(2) 공신적장(7) 선전관(1)\n총민일직명\n도감군병(6) 금위군병(1) 내의(1) 사자\n내의일내의원소속의관\n관(1) 이문학관(1) 역관(1) 습독(7) 서\n침의일의술전문의\n원(2) 전의감독독(1) 혜민서청민(1) 치\n여의일의술을 습득사 의료보조원(전당 및 간호\n종(1) 수문장(1) 포교(16) 금군(82) 충\n원에 해당하며 궁중에 주재한다)\n의술(2) 관상감독독(1)\n기노소약방일기로소는 고급문관들의 사교구락부와 같은 정1품 아문으로서 문신으로\n부사과(정원 249, 종7품) 원록체아(32) 승습군\n부와 같은 정1품 아문으로서 문신으로\n(1) 공신적장(6) 선전관(1) 무천(13) 훈\n서 정2품 실직자 중 70세 이상이 입소할\n군병(6) 금위군병(1) 내의(2) 이문학\n수 있으며, 종친은 60세 이상이면 된다\n관(1) 역관(2) 관상감독독(3) 권지참군\n기로소에는 군왕도 참가해서 정치 이외의\n(2) 봉사(38) 서원(1) 전의감의원(1)\n담소를 즐길 수 있는 기관이며, 약\n수문장(3) 겸가인의(6) 포교(12) 금군\n방이란 궁중에 설치되어 있는 기구로서\n(115) 금루관(1) 상재관상감독독\n약방에도 제조(감독관)가 있으며 약방에\n부사과(정원 213, 종8품) 원록체아(27) 선전관\n소속된 기생은 침간을 옷고름에 차고\n(6) 무겸(10) 미계가수령변장(4) 이문학\n다녔으니 물론 침술을 습득하여 직책도\n관(1) 역관(8) 권지참군(2) 서원(1)\n궁중에서 간호직상에 종사하였으니 이 경우의\n기노소약방(1) 겸가인의(6) 종친부의원\n기생이란 호부(직명)는\n(1) 병조의원(1) 제술관(2) 관상감독역\n화류계의 그것과는 판이한 것임.\n(2) 명과학교수(2) 금루관(1) 금군(132\n부사과(정원 581, 종9품) 원록체아(105) 공신적\n충의술(3)\n장(20) 선전관(9) 무겸(27) 미서가수령\n부언\n변장(21) 역신(17) 관상감독독(4) 습독\n① 1393(태조 2년 2월) 설생원진사시\n(22) 권지참군(4) 사자관(1) 창준(4)\n1401(태종 원년) 정관제\n치종(1) 수문장(19) 종친부의원(1) 궁\n1406(태종 6년) 치여의어제생원\n방사호(2) 금군(324)\n1407(태종 7년) 설문신중시 매 10년 일설\n주. 서반—무반(문관을 동반이라 함)\n1408(태종 8년) 시설무과 이문무과정호방\n아문—행정관청 또는 병영의 통칭\n1451(문종 원년) 설오위\n지사일직명\n1485(예종 16년) 설문과초시\n노직일조관 70세 이상(종친 60세 이상)\n1634(인조 12년) 시정음관한년입사\n자헌일정2품의 계급\n1651(효종 2년) 시치내의원침의\n정헌대부, 자헌대부\n1885(고종 21년) 설제중원\n문음무일 문일문과출신, 무일무과출신\n문음무일 무일음관즉 지채아 관리\n실직인물부일 보직없는 자에게만 해당\n된다는 뜻(명예직이라는 뜻)\n② 옛날의 기생은 일반 화류계에 종사하는 운\n의역삼십삭체일 의과나 역과 출신자에게\n부 외에 관기라는 것이 있으니 즉 관청에 건\n30개월마다 교체한다.\n속되어 예를 들면 각 도나 군에 배치되어 있\n오아일수도을 중심으로 수비하는 오개의\n고 관기의 직무는 연회시 내빈접대인데 가\n군영으로서 아래와 같은 직제가 있음.\n무를 습득한 기녀도 있으나 역적(국가반란죄\n오아장(12) 정3품관, 문신으로 차\n으로 몰린 관리의 삼족(자가, 처가, 외가의 삼대\n칭사복장(2) 정3품, 속금군청\n내금위장(3)\n중 남자는 사형에 처하고 여자는 종신형으로서\n우림위장(2)\n늙은이는 관기로서 일생을 봉사하게\n상호군, 호군, 부호군, 사직, 부사직, 부사\n되었으니 기안(기숙)에 등록되면 이기지할 수\n정, 부사무, 부사용\n없다.\n치종일종의라고도 부르며 외과의에 해당\n수령일지방관 중 군수급 이하직의 통칭\n약방기생일궁중약방에 근무하는 의료보조원\n습독일습독관(견습 현대의 인턴 과정을 밟는 자\n으로서 지방의 관기와는 그 유나 성격이\n와 동)\n같지 않음은 위에서 말한 바와 같다.\n의원일의사 또는 의료직공무원의 통칭"
+ },
+ "summary": "이 글은 1970년 최규만이 발표한 이조시대 의료행정 고찰 논문이다. 저자는 현대 의료법 체계를 간략히 언급한 뒤, 이조 500년간 의원의 사회적 위치와 신분 구조를 분석한다. 의원은 국가시험인 과거(科擧) 중 잡과의 의과를 통해 선발되었고, 개업의를 상업으로 간주해 멸시했으며, 의원은 원칙적으로 약국을 경영하지 않았다. 음관 제도를 통해 무시험으로 관직에 오르는 길도 존재했다. 의료행정 기관으로는 내의원, 전의감, 혜민서, 활인서, 오부 등이 있었고, 각 기관의 관직 체계와 겸직 구조, 지방 관청 및 서반 각 아문에 배속된 의무관 배치 현황을 상세히 기술했다. 또한 침의, 여의, 약방 기생 등 특수 의료 인력의 역할과 관기 제도, 과거 및 관직 관련 연표도 함께 수록하여 이조시대 의료행정의 전체적 면모를 사적으로 조명하고자 했다.",
+ "scripts": {
+  "podcast_title": "이조시대 의료행정고",
+  "narration": "조선 오백 년 동안 의원을 어떻게 뽑고 배치했는지 살펴보는 시간입니다. 이조시대에는 의원을 국가시험인 과거로 뽑았습니다. 과거는 크게 문무 양과와 기술관 등용고시인 잡과로 나뉘었고, 잡과 안에 의과가 있었습니다. 의원은 원칙적으로 약국을 경영하지 않았습니다. 약 파는 일을 상업으로 보아 멸시했기 때문입니다. 다만 퇴임 뒤에는 집에서 무보수로 처방을 내기도 했고, 생계가 어려운 일부는 약국을 열기도 했습니다. 사람들은 이를 의원약국이라 불렀습니다. 의료 행정을 맡은 관청도 여러 곳이었습니다. 왕실의 보건을 맡은 내의원, 궁중 의약과 조관을 담당한 전의감, 일반 백성의 의약 구휼을 맡은 혜민서, 수도 시민의 질병을 돌본 활인서, 그리고 오부가 있었습니다. 각 관청에는 제조 같은 감독직을 다른 고위 관료가 겸직하는 구조가 많았습니다. 지방 관청에도 의무관이 배치되었고, 일본 파견 사신에도 의무관이 함께 갔습니다. 침을 전문으로 하는 침의, 의술을 익힌 여의, 궁중 약방에서 간호와 의료 보조를 맡은 약방 기생 같은 특수 인력도 있었습니다. 이 글은 이조시대 의료행정의 전체 모습을 사적으로 정리한 기록입니다.",
+  "dialogue": [
+   {
+    "speaker": "진행자",
+    "text": "안녕하세요. 오늘은 천구백칠십년 최규만 선생이 발표한 이조시대 의료행정고라는 논문을 함께 읽어보겠습니다. 먼저 이조시대에 의원을 어떻게 뽑았는지 궁금한데, 어떤 길이 있었습니까?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "이조시대에는 의원을 국가시험인 과거로 뽑았습니다. 과거는 크게 문무 양과와 기술관 등용고시인 잡과로 나뉘었고, 잡과 안에 의과가 있었습니다. 의과에 합격하면 국가공무원으로서 일생을 마쳤고, 따로 개업의를 두지 않았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "의원약국이라는 말이 흥미롭습니다. 의료 행정을 맡은 관청은 어떤 곳들이 있었습니까?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "왕실 보건을 맡은 내의원, 궁중 의약과 조관을 담당한 전의감, 일반 백성의 의약 구휼을 맡은 혜민서, 수도 시민의 질병을 돌본 활인서, 그리고 오부가 있었습니다. 각 관청에는 제조 같은 감독직을 다른 고위 관료가 겸직하는 구조가 많았습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "지방에도 의료 인력이 배치되었나요? 지방 관청이나 사신 행차에도 의무관이 있었는지요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "각 지방도에도 의업관계 공무원이 주재했고, 함경도와 경상도에는 검률, 왜학훈도, 한학훈도 외에 심약이 도청뿐 아니라 산하 병영까지 주재했습니다. 외국, 즉 일본에 파견되는 사신 행차에도 의무관이 반드시 수행되었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "침의나 여의 같은 특수 인력도 있었다고 들었습니다. 어떤 역할을 했습니까?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "침의는 침술을 전문으로 하는 의사였고, 여의는 의술을 익힌 의료 인력입니다. 궁중 약방에는 약방 기생이라는 의료보조원도 있었습니다. 이들은 궁중에서 간호직상에 종사했고, 침간을 옷고름에 차고 다녔습니다. 물론 화류계의 기생과는 성격이 달랐습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "오늘날 의료법과 비교하면 어떤 점이 눈에 띄나요? 논문에서 현대 의료법도 언급했지요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "현재 의료행정은 의료법에 따라 시행되지만, 그 이전에는 국민의료법, 일제시대에는 조선의료령에 의존했습니다. 서양의학은 고종 이십일년 갑신정변 다음 해인 팔오년에 제중원이라는 관립의료원으로 들어왔고, 한일합방 뒤에는 양의학이 한의학보다 우위를 점해 제도화되었습니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "순화병원에서는 한방을 병설한 사실도 있었다고요?"
+   },
+   {
+    "speaker": "전문가",
+    "text": "네. 전염병환자 수용소인 순화병원에서는 한방을 병설한 사실이 있습니다. 담당 한의 이을우씨, 이왕직 전의장에는 양의인 궁안과 의사 안상호씨를 임명하면서도 한의도 재직시켰습니다. 전의장 서병효씨가 그 예입니다."
+   },
+   {
+    "speaker": "진행자",
+    "text": "네. 오늘 함께 읽은 이조시대 의료행정고, 잘 들었습니다. 함께해 주셔서 감사합니다."
+   }
+  ],
+  "dialogue_text": "진행자: 안녕하세요. 오늘은 천구백칠십년 최규만 선생이 발표한 이조시대 의료행정고라는 논문을 함께 읽어보겠습니다. 먼저 이조시대에 의원을 어떻게 뽑았는지 궁금한데, 어떤 길이 있었습니까?\n\n전문가: 이조시대에는 의원을 국가시험인 과거로 뽑았습니다. 과거는 크게 문무 양과와 기술관 등용고시인 잡과로 나뉘었고, 잡과 안에 의과가 있었습니다. 의과에 합격하면 국가공무원으로서 일생을 마쳤고, 따로 개업의를 두지 않았습니다.\n\n진행자: 의원약국이라는 말이 흥미롭습니다. 의료 행정을 맡은 관청은 어떤 곳들이 있었습니까?\n\n전문가: 왕실 보건을 맡은 내의원, 궁중 의약과 조관을 담당한 전의감, 일반 백성의 의약 구휼을 맡은 혜민서, 수도 시민의 질병을 돌본 활인서, 그리고 오부가 있었습니다. 각 관청에는 제조 같은 감독직을 다른 고위 관료가 겸직하는 구조가 많았습니다.\n\n진행자: 지방에도 의료 인력이 배치되었나요? 지방 관청이나 사신 행차에도 의무관이 있었는지요?\n\n전문가: 각 지방도에도 의업관계 공무원이 주재했고, 함경도와 경상도에는 검률, 왜학훈도, 한학훈도 외에 심약이 도청뿐 아니라 산하 병영까지 주재했습니다. 외국, 즉 일본에 파견되는 사신 행차에도 의무관이 반드시 수행되었습니다.\n\n진행자: 침의나 여의 같은 특수 인력도 있었다고 들었습니다. 어떤 역할을 했습니까?\n\n전문가: 침의는 침술을 전문으로 하는 의사였고, 여의는 의술을 익힌 의료 인력입니다. 궁중 약방에는 약방 기생이라는 의료보조원도 있었습니다. 이들은 궁중에서 간호직상에 종사했고, 침간을 옷고름에 차고 다녔습니다. 물론 화류계의 기생과는 성격이 달랐습니다.\n\n진행자: 오늘날 의료법과 비교하면 어떤 점이 눈에 띄나요? 논문에서 현대 의료법도 언급했지요?\n\n전문가: 현재 의료행정은 의료법에 따라 시행되지만, 그 이전에는 국민의료법, 일제시대에는 조선의료령에 의존했습니다. 서양의학은 고종 이십일년 갑신정변 다음 해인 팔오년에 제중원이라는 관립의료원으로 들어왔고, 한일합방 뒤에는 양의학이 한의학보다 우위를 점해 제도화되었습니다.\n\n진행자: 순화병원에서는 한방을 병설한 사실도 있었다고요?\n\n전문가: 네. 전염병환자 수용소인 순화병원에서는 한방을 병설한 사실이 있습니다. 담당 한의 이을우씨, 이왕직 전의장에는 양의인 궁안과 의사 안상호씨를 임명하면서도 한의도 재직시켰습니다. 전의장 서병효씨가 그 예입니다.\n\n진행자: 네. 오늘 함께 읽은 이조시대 의료행정고, 잘 들었습니다. 함께해 주셔서 감사합니다."
+ },
+ "audio": {
+  "narration": {
+   "file": "audio/1970_0_0_454_narration.mp3",
+   "label": "1인 설명 나레이션",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "duration_sec": 85.01,
+   "bytes": 510285,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    85,
+    160
+   ]
+  },
+  "dialogue": {
+   "file": "audio/1970_0_0_454_dialogue.mp3",
+   "label": "2인 라디오 대담 팟캐스트",
+   "voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "turn_count": 13,
+   "gap_sec": 0.35,
+   "duration_sec": 188.02,
+   "bytes": 1128333,
+   "checks_passed": true,
+   "decode_errors": 0,
+   "long_silences_ge_2s": [],
+   "in_target_range": true,
+   "target_range_sec": [
+    145,
+    250
+   ]
+  }
+ },
+ "ocr_corrections": [
+  {
+   "ocr": "拘碍를 받지 있었으니",
+   "corrected": "拘碍를 받지 않았으니",
+   "reason": "문맥상 부정 표현 누락으로 교정"
+  },
+  {
+   "ocr": "基督人의 등에 엎혀들어와서",
+   "corrected": "基督人의 등에 업혀 들어와서",
+   "reason": "‘엎혀’는 ‘업혀’의 오기로 판단"
+  },
+  {
+   "ocr": "濟染院",
+   "corrected": "濟衆院",
+   "reason": "1885년 설립된 관립의료원은 제중원이므로 약재명/기관명 교정"
+  },
+  {
+   "ocr": "官 | 內閣에서 任命, 所屬長官(判書)의 副署, 任命狀을 任官되는 것을 「벼슬」이라 하고 俸級을 祿이라한다. 教旨라 함.",
+   "corrected": "官은 內閣에서 任命, 所屬長官(判書)의 副署, 任命狀을 任官되는 것을 「벼슬」이라 하고 俸級을 祿이라한다. 教旨라 함.",
+   "reason": "‘官 |’는 ‘官은’의 오기로 보이며 문장 연결을 위해 교정"
+  },
+  {
+   "ocr": "官報에 나지 任命되는 것을 「구실」이라 하고 俸級은 料라한다 않는다.",
+   "corrected": "官報에 나지 않고 任命되는 것을 「구실」이라 하고 俸級은 料라한다.",
+   "reason": "‘않는다’는 앞 문장과 중복·어긋나므로 삭제 교정"
+  },
+  {
+   "ocr": "李王職(舊王室 典醫長도 洋醫(宮眼科醫 安相浩氏)로 任命하였으나",
+   "corrected": "李王職(舊王室) 典醫長도 洋醫(宮眼科醫 安相浩氏)로 任命하였으나",
+   "reason": "괄호 위치·조사 보정으로 문장 구조 정리"
+  },
+  {
+   "ocr": "常民이 兩班될 수 있는 唯一한길",
+   "corrected": "常民이 兩班될 수 있는 唯一한 길",
+   "reason": "띄어쓰기 누락 교정"
+  },
+  {
+   "ocr": "이에 加擔해서",
+   "corrected": "이에 加擔해서",
+   "reason": "‘이에’는 문맥상 자연스러워 유지하되 띄어쓰기 정리"
+  },
+  {
+   "ocr": "벳사공으로서",
+   "corrected": "뱃사공으로서",
+   "reason": "‘벳’은 ‘뱃’의 오기로 판단"
+  },
+  {
+   "ocr": "漢方醫療에란 依存되었던",
+   "corrected": "漢方醫療에 依存되었던",
+   "reason": "‘에란’은 ‘에’의 구어적 표기로 보아 정리"
+  },
+  {
+   "ocr": "學問을 專功하는 者를 선비(士)라했고 선비는",
+   "corrected": "學問을 專功하는 者를 선비(士)라했고 선비는",
+   "reason": "원문 유지, 다음 문장과의 연결이 불완전하여 검토 후보로만 남김"
+  },
+  {
+   "ocr": "科學",
+   "corrected": "科擧",
+   "reason": "문맥상 과거시험을 의미하므로 '科擧'로 교정"
+  },
+  {
+   "ocr": "科學",
+   "corrected": "科擧",
+   "reason": "동일 문맥 반복, 과거시험 의미"
+  },
+  {
+   "ocr": "科學",
+   "corrected": "科擧",
+   "reason": "동일 문맥 반복, 과거시험 의미"
+  },
+  {
+   "ocr": "科學",
+   "corrected": "科擧",
+   "reason": "동일 문맥 반복, 과거시험"
+  },
+  {
+   "ocr": "習績官(30)",
+   "corrected": "習讀官(30)",
+   "reason": "한의학/조선 관직 용어상 '習讀官'이 타당하며 '績'은 판독 오류 가능성"
+  },
+  {
+   "ocr": "恭奉 4 (從9品)",
+   "corrected": "恭奉(從9品)",
+   "reason": "앞선 '恭奉(從9品)' 표기와 불일치, '4'는 오식 가능성"
+  },
+  {
+   "ocr": "取才居差外任",
+   "corrected": "取才居次者差外任",
+   "reason": "앞부분 '取才居次者差外任' 및 뒤 주석 표기와 일치시킴"
+  },
+  {
+   "ocr": "頌火禁里",
+   "corrected": "城火禁里",
+   "reason": "문맥상 '城火禁里(城內 火禁 관련)'가 자연스러움, '頌'은 판독 오류 가능성"
+  },
+  {
+   "ocr": "家坐打量",
+   "corrected": "家坐打量",
+   "reason": "원문 유지, 다만 '家坐'는 '家座'일 가능성도 있어 확인 필요"
+  },
+  {
+   "ocr": "主薄로",
+   "corrected": "主簿로",
+   "reason": "'主薄'는 '主簿'의 오식 가능성, 관직명 표기 관례상 '主簿'가 일반적"
+  },
+  {
+   "ocr": "末縈家守令",
+   "corrected": "末職家守令",
+   "reason": "'縈'은 '職'의 판독 오류 가능성, 문맥상 '末職家守令'이 자연스러움"
+  },
+  {
+   "ocr": "畫巡檢屍",
+   "corrected": "畫巡檢屍",
+   "reason": "원문 유지, 다만 '畫'는 '劃' 또는 '行'의 오식 가능성 있어 확인 필요"
+  },
+  {
+   "ocr": "連久負債關歐",
+   "corrected": "連久負債關歐",
+   "reason": "원문 유지, '關歐'는 '關涉/拘歐' 등일 가능성 있어 확인 필요"
+  },
+  {
+   "ocr": "朝驥",
+   "corrected": "朝儀",
+   "reason": "'驥(마필)'보다 '儀'가 '朝驥(조회/의례)' 문맥에 더 부합할 가능성"
+  },
+  {
+   "ocr": "科學之政",
+   "corrected": "科擧之政",
+   "reason": "'科學'은 근대어, 조선 시대 문맥상 '科擧'가 타당할 가능성"
+  },
+  {
+   "ocr": "醫譯30朔遞",
+   "corrected": "醫譯30朔遞",
+   "reason": "원문 유지, '醫譯'은 '醫員/譯官' 관련 표현일 가능성 있어 확인 필요"
+  },
+  {
+   "ocr": "衛將遞兒",
+   "corrected": "衛將遞兒",
+   "reason": "원문 유지, 다만 '衛將'은 '衛將' 또는 '將官' 관련 표기 확인 필요"
+  },
+  {
+   "ocr": "老職醫譯 上同",
+   "corrected": "老職醫譯 上同",
+   "reason": "원문 유지, '上同' 범위가 모호하여 확인 필요"
+  },
+  {
+   "ocr": "正郎三(正五品)",
+   "corrected": "正郎三(正五品)",
+   "reason": "원문 유지, '正郎三'은 '正郎 3인' 의미로 보이나 표기 확인 필요"
+  },
+  {
+   "ocr": "佐郎3 (正六品)",
+   "corrected": "佐郎3 (正六品)",
+   "reason": "원문 유지, '佐郎3' 표기 확인 필요"
+  },
+  {
+   "ocr": "前忠佐, 左龍慶, 右虎貴, 中義興, 後忠武",
+   "corrected": "前忠佐, 左龍慶, 右虎貴, 中義興, 後忠武",
+   "reason": "원문 유지, 오위(五衛) 명칭 표기 확인 필요"
+  },
+  {
+   "ocr": "掌醫享祭祀性豆飲膳醫藥等事",
+   "corrected": "掌醫享祭祀籩豆飲膳醫藥等事",
+   "reason": "'性豆'는 '籩豆'의 판독 오류 가능성, 제사 음식 문맥상 '籩豆'가 타당"
+  },
+  {
+   "ocr": "外務部와 總務處",
+   "corrected": "外務部와 總務處",
+   "reason": "원문 유지, 현대 부처명 비유가 시대 서술과 혼재되어 확인 필요"
+  },
+  {
+   "ocr": "各種科學(國家試驗事務도 맡았고",
+   "corrected": "各種科擧(國家試驗事務도 맡았고",
+   "reason": "'科學'은 '科擧'의 오식 가능성, 문맥상 과거/시험 사무와 연결됨"
+  },
+  {
+   "ocr": "總敏一職名",
+   "corrected": "總敏一職名 (판독 유지, 문맥상 '總敏'은 판독 불명 가능)",
+   "reason": "OCR 원문 유지, 문맥상 의미 불명"
+  },
+  {
+   "ocr": "惠民署聽敏(1)",
+   "corrected": "惠民署聽敏(1) (원문 유지, '聽敏'은 판독 불명 가능)",
+   "reason": "원문 유지, '聽敏' 의미 불명"
+  },
+  {
+   "ocr": "鍼醫一醫術專門醫",
+   "corrected": "鍼醫一醫術專門醫",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "鍼簡을 옷거름에 차",
+   "corrected": "鍼簡을 옷거름에 차",
+   "reason": "원문 유지, '옷거름' 의미 불명"
+  },
+  {
+   "ocr": "看護職傷에",
+   "corrected": "看護職傷에 (원문 유지, '職傷' 의미 불명)",
+   "reason": "원문 유지, '職傷' 의미 불명"
+  },
+  {
+   "ocr": "呼符(職名)은",
+   "corrected": "呼符(職名)은 (원문 유지, '呼符' 의미 불명)",
+   "reason": "원문 유지, '呼符' 의미 불명"
+  },
+  {
+   "ocr": "未契家守令邊將(4)",
+   "corrected": "未契家守令邊將(4) (원문 유지, '未契' 의미 불명)",
+   "reason": "원문 유지, '未契' 의미 불명"
+  },
+  {
+   "ocr": "者老所藥房(1)",
+   "corrected": "耆老所藥房(1)",
+   "reason": "앞부분 '기老所'와 통일, '者'는 '耆'의 오기로 판단"
+  },
+  {
+   "ocr": "觀象監督譯",
+   "corrected": "觀象監督譯(2)",
+   "reason": "숫자 누락 추정, 문맥상 (2) 보충"
+  },
+  {
+   "ocr": "命課學教授(2)",
+   "corrected": "命課學教授(2)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "未絮家守令",
+   "corrected": "未絮家守令 (원문 유지, '未絮' 의미 불명)",
+   "reason": "원문 유지, '未絮' 의미 불명"
+  },
+  {
+   "ocr": "邊長(21)",
+   "corrected": "邊將(21)",
+   "reason": "앞부분 '邊將'과 통일, '邊長'은 오기로 판단"
+  },
+  {
+   "ocr": "弓房司鎬(2)",
+   "corrected": "弓房司鎬(2) (원문 유지, '弓房司鎬' 의미 불명)",
+   "reason": "원문 유지, 의미 불명"
+  },
+  {
+   "ocr": "訂虎榜",
+   "corrected": "訂虎榜 (원문 유지, '訂虎榜' 의미 불명)",
+   "reason": "원문 유지, 의미 불명"
+  },
+  {
+   "ocr": "1485(例宗16年)",
+   "corrected": "1485(睿宗16年)",
+   "reason": "예종(睿宗) 오기, 한자 '例'는 '睿'의 오기로 판단"
+  },
+  {
+   "ocr": "正憲大天,資憲大夫",
+   "corrected": "正憲大夫, 資憲大夫",
+   "reason": "'大天'은 '大夫'의 오기로 판단"
+  },
+  {
+   "ocr": "文蔭武一 武一蔭官即 持採兒 官吏",
+   "corrected": "文蔭武一 武一蔭官即 蔭官 官吏",
+   "reason": "'持採兒'는 '蔭官'의 오기로 판단, 문맥상 '蔭官'이 적합"
+  },
+  {
+   "ocr": "된다는뜻(名譽織이라는 뜻)",
+   "corrected": "된다는뜻(名譽職이라는 뜻)",
+   "reason": "'名譽織'은 '名譽職'의 오기로 판단"
+  },
+  {
+   "ocr": "韵婦外에",
+   "corrected": "韻婦外에",
+   "reason": "'韵'은 '韻'의 이체자/오기로 판단, '韻婦'는 문맥상 '妓生' 관련 표현으로 추정"
+  },
+  {
+   "ocr": "建屬되어",
+   "corrected": "建屬되어 (원문 유지, '建屬' 의미 불명)",
+   "reason": "원문 유지, '建屬' 의미 불명"
+  },
+  {
+   "ocr": "五衙一首都를",
+   "corrected": "五衙一首都를",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "五衙將(12) 正三品官, 文臣으로差",
+   "corrected": "五衙將(12) 正三品官, 文臣으로差 (원문 유지, '差' 뒤 숫자 누락 가능)",
+   "reason": "원문 유지, '差' 뒤 숫자 누락 가능"
+  },
+  {
+   "ocr": "稱司僕將(2)",
+   "corrected": "稱司僕將(2) (원문 유지, '稱' 의미 불명)",
+   "reason": "원문 유지, '稱' 의미 불명"
+  },
+  {
+   "ocr": "內禁衛將(3)",
+   "corrected": "內禁衛將(3)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "羽林衛將(2)",
+   "corrected": "羽林衛將(2)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "副司果, 副司正, 副司猛, 副司勇",
+   "corrected": "副司果, 副司正, 副司猛, 副司勇",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "治腫一腫醫라고도 부르며 外科醫에 該當",
+   "corrected": "治腫一腫醫라고도 부르며 外科醫에 該當",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "守令一地方官中 郡守級以下職의 通稱",
+   "corrected": "守令一地方官中 郡守級以下職의 通稱",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "藥房妓生一宮中藥房에 勤務하는 醫療補助員",
+   "corrected": "藥房妓生一宮中藥房에 勤務하는 醫療補助員",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "習讀一習讀官(見習 現代의 “인턴”過程을 밟는 者",
+   "corrected": "習讀一習讀官(見習 現代의 “인턴”過程을 밟는 者",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "와 同)",
+   "corrected": "와 同)",
+   "reason": "원문 유지"
+  },
+  {
+   "ocr": "醫員一醫師 또는 醫療職公務員의 通稱",
+   "corrected": "醫員一醫師 또는 醫療職公務員의 通稱",
+   "reason": "원문 유지"
+  }
+ ],
+ "review_candidates": [
+  {
+   "location": "page 1, 1885년 기관명",
+   "issue": "‘濟染院’이 ‘濟衆院’의 OCR 오류인지 원문 확인 필요(약재명·기관명)",
+   "detail": "1885년 관립의료원은 제중원으로 알려져 있음"
+  },
+  {
+   "location": "page 1, 官/吏 구분 문단",
+   "issue": "‘官 |’ 표기와 ‘教旨라 함.’의 문장 연결이 어색하여 원문 대조 필요",
+   "detail": "‘官은’인지, 별도 표제인지 확인"
+  },
+  {
+   "location": "page 1, 吏 항목 문장",
+   "issue": "‘官報에 나지 任命되는 것’과 뒤 ‘않는다’의 관계가 불분명",
+   "detail": "원문 누락/중복 여부 확인"
+  },
+  {
+   "location": "page 1, 李王職 관련 문장",
+   "issue": "‘典醫長도 洋醫(宮眼科醫 安相浩氏)로 任命하였으나’의 괄호·주어 관계가 모호",
+   "detail": "인명·직책 표기 원문 확인"
+  },
+  {
+   "location": "page 1, 醫員 정의 문단",
+   "issue": "‘선비는’ 이후 문장이 끊겨 다음 문장과 연결이 불명확",
+   "detail": "원문 행 나눔/누락 확인"
+  },
+  {
+   "location": "page 1, 醫員 선발 문장",
+   "issue": "‘科學(國家試驗)’이 ‘科擧/科目’의 오기인지 검토 필요",
+   "detail": "조선시대 시험 용어 확인"
+  },
+  {
+   "location": "page 1, 1962년 법률 표기",
+   "issue": "‘法律第1035號’의 숫자·호 표기 정확성 확인",
+   "detail": "의료법 공포 번호 대조"
+  },
+  {
+   "location": "page 1, 日政下 연도 표기",
+   "issue": "‘1944. 日本昭和19年’ 표기가 원문 그대로인지 확인",
+   "detail": "연호·연도 병기 방식 확인"
+  },
+  {
+   "location": "page 1, 順化病院 관련",
+   "issue": "‘順化病院’의 한자 표기 및 ‘漢方 併設’ 사실 관계 확인",
+   "detail": "전염병 환자 수용소 명칭 확인"
+  },
+  {
+   "location": "page 1, 仁祖反政 표기",
+   "issue": "‘仁祖反政’이 ‘仁祖反正’의 오기인지 확인",
+   "detail": "역사적 사건명 대조"
+  },
+  {
+   "location": "page 1, 受勲者 표기",
+   "issue": "‘受勲者’의 ‘勲’이 ‘勳’의 이체/오탈자인지 확인",
+   "detail": "한자 표기 통일 여부 확인"
+  },
+  {
+   "location": "page 1, 5百年間 표기",
+   "issue": "‘5百年間’의 숫자·한자 혼용 표기 방식 원문 확인",
+   "detail": "출판 관행상 표기 확인"
+  },
+  {
+   "location": "page 1, 저자 표기",
+   "issue": "‘崔 奎 晚’의 한자 성명 표기 및 띄어쓰기 확인",
+   "detail": "저자명 원문 대조"
+  },
+  {
+   "location": "page 1, 하단 소속·병원 표기",
+   "issue": "‘百中漢醫院’, ‘서울鍾路 3街 9-3’의 주소·상호 표기 정확성 확인",
+   "detail": "광고/주최 표기 여부 확인"
+  },
+  {
+   "location": "page 1, 머리말 번호",
+   "issue": "‘( 2 7 )’ 및 ‘2-663’의 의미(면수/기사번호) 확인",
+   "detail": "헤더 정보 해석 필요"
+  },
+  {
+   "location": "page 3 상단 (從6品) 以上 并以出身者除授",
+   "issue": "'并以出身者除授' 문장 구조가 불완전해 보임, 원문 판독/탈자 여부 확인 필요",
+   "detail": "앞뒤 문맥과 연결하여 정확한 구문인지 검토"
+  },
+  {
+   "location": "page 3, 習績官(30)",
+   "issue": "'習績官'이 실제 조선 관직명인지 확인 필요",
+   "detail": "'習讀官' 등 유사 관직과 대조"
+  },
+  {
+   "location": "page 3, 恭奉 4 (從9品)",
+   "issue": "'4'의 의미(인원 수인지 오식인지) 확인 필요",
+   "detail": "동일 문서 내 다른 '恭奉' 표기와 비교"
+  },
+  {
+   "location": "page 3, 取才居次者差外任 / 取才居差外任",
+   "issue": "두 표기가 혼재되어 있어 원문 확정 필요",
+   "detail": "주석 (2) 설명과 함께 정본 여부 확인"
+  },
+  {
+   "location": "page 3, 頌火禁里",
+   "issue": "'頌' 자 판독이 맞는지 확인 필요",
+   "detail": "문맥상 '城/禁/火' 관련 어휘일 가능성"
+  },
+  {
+   "location": "page 3, 家坐打量",
+   "issue": "'家坐'가 '家座'인지 확인 필요",
+   "detail": "토지/가옥 측량 관련 용어 검토"
+  },
+  {
+   "location": "page 3, 主薄로 되어 있다",
+   "issue": "'主薄'가 '主簿'인지 확인 필요",
+   "detail": "관직명 표기 일관성 검토"
+  },
+  {
+   "location": "page 3, 末縈家守令",
+   "issue": "'縈' 자 판독 및 의미 확인 필요",
+   "detail": "'末職家守令' 등 가능성 검토"
+  },
+  {
+   "location": "page 3, 畫巡檢屍",
+   "issue": "'畫' 자 판독 확인 필요",
+   "detail": "'劃/行/畵' 등 가능성 검토"
+  },
+  {
+   "location": "page 3, 連久負債關歐",
+   "issue": "'關歐' 의미 및 판독 확인 필요",
+   "detail": "채무/소송 관련 용어 검토"
+  },
+  {
+   "location": "page 3, 朝驥",
+   "issue": "'朝驥'가 '朝儀'인지 확인 필요",
+   "detail": "예조 소관 사무 문맥 검토"
+  },
+  {
+   "location": "page 3, 科學之政 / 各種科學",
+   "issue": "'科學'이 '科擧'인지 확인 필요",
+   "detail": "조선 시대 문맥상 과거/시험 관련 용어 검토"
+  },
+  {
+   "location": "page 3, 醫譯30朔遞",
+   "issue": "'醫譯'의 정확한 의미 확인 필요",
+   "detail": "'醫員/譯官' 관련 표현인지 검토"
+  },
+  {
+   "location": "page 3, 衛將遞兒",
+   "issue": "'衛將' 표기 확인 필요",
+   "detail": "오위/군사 직제 용어 검토"
+  },
+  {
+   "location": "page 3, 老職醫譯 上同",
+   "issue": "'上同'의 지시 범위 확인 필요",
+   "detail": "앞선 규정과 동일한지 검토"
+  },
+  {
+   "location": "page 3, 正郎三 / 佐郎3",
+   "issue": "인원 표기 방식('三' vs '3') 및 의미 확인 필요",
+   "detail": "원문 표기 일관성 검토"
+  },
+  {
+   "location": "page 3, 五衛 명칭(전충좌 등)",
+   "issue": "오위 명칭 표기가 정확한지 확인 필요",
+   "detail": "조선 오위 편제 명칭과 대조"
+  },
+  {
+   "location": "page 3, 性豆",
+   "issue": "'性豆'가 '籩豆'인지 확인 필요",
+   "detail": "제사 기물 용어 검토"
+  },
+  {
+   "location": "page 3, 外務部와 總務處 文教部",
+   "issue": "현대 부처명 비유가 원문 그대로인지 확인 필요",
+   "detail": "저자의 현대 비유 표현인지, OCR 혼입인지 검토"
+  },
+  {
+   "location": "page 3, 漢城府 掌京都口帳 등",
+   "issue": "한자어 연속 구간의 판독 정확도 확인 필요",
+   "detail": "'京都口帳/市屬家舍/田土四山' 등 용어 검토"
+  },
+  {
+   "location": "page 4, 상단 (5) 항목",
+   "issue": "'總敏一職名'의 '總敏' 의미 불명, 판독 확인 필요",
+   "detail": "문맥상 직명 관련이나 의미 파악 어려움"
+  },
+  {
+   "location": "page 4, 內醫 아래 줄",
+   "issue": "'惠民署聽敏(1)'의 '聽敏' 의미 불명",
+   "detail": "혜민서 관련 직명으로 보이나 정확한 의미 확인 필요"
+  },
+  {
+   "location": "page 4, 鍼醫 항목",
+   "issue": "'鍼醫一醫術專門醫' 표현 확인",
+   "detail": "침의를 의술전문의로 설명한 부분, 문맥상 적합하나 표현 확인"
+  },
+  {
+   "location": "page 4, 妓生 관련",
+   "issue": "'鍼簡을 옷거름에 차'의 '옷거름' 의미 불명",
+   "detail": "침간을 옷거름에 찼다는 표현, '옷거름'이 무엇인지 확인 필요"
+  },
+  {
+   "location": "page 4, 妓生 관련",
+   "issue": "'看護職傷에'의 '職傷' 의미 불명",
+   "detail": "간호직상으로 읽히나 의미 파악 어려움"
+  },
+  {
+   "location": "page 4, 妓生 관련",
+   "issue": "'呼符(職名)은'의 '呼符' 의미 불명",
+   "detail": "호부라는 직명 관련 표현, 의미 확인 필요"
+  },
+  {
+   "location": "page 4, 未契家守令邊將(4)",
+   "issue": "'未契家' 의미 불명",
+   "detail": "미계가로 읽히나 의미 파악 어려움, 문맥상 '未契'는 '未定' 관련 가능성"
+  },
+  {
+   "location": "page 4, 者老所藥房(1)",
+   "issue": "'者老所'가 '耆老所'의 오기인지 확인",
+   "detail": "앞부분 '기老所'와 통일 필요, '者'는 '耆'의 오기로 추정"
+  },
+  {
+   "location": "page 4, 觀象監督譯(2)",
+   "issue": "숫자 (2) 누락 가능성, 원문 확인 필요",
+   "detail": "앞뒤 문맥상 (2)가 있어야 할 자리로 추정"
+  },
+  {
+   "location": "page 4, 未絮家守令",
+   "issue": "'未絮家' 의미 불명",
+   "detail": "미서가로 읽히나 의미 파악 어려움, '未絮'는 오기 가능성"
+  },
+  {
+   "location": "page 4, 邊長(21)",
+   "issue": "'邊長'이 '邊將'의 오기인지 확인",
+   "detail": "앞부분 '邊將'과 통일 필요"
+  },
+  {
+   "location": "page 4, 弓房司鎬(2)",
+   "issue": "'弓房司鎬' 의미 불명",
+   "detail": "궁방사호로 읽히나 의미 파악 어려움, 확인 필요"
+  },
+  {
+   "location": "page 4, 始設武科以文武科訂虎榜",
+   "issue": "'訂虎榜' 의미 불명",
+   "detail": "정호방으로 읽히나 의미 파악 어려움, 확인 필요"
+  },
+  {
+   "location": "page 4, 1485(例宗16年)",
+   "issue": "'例宗'이 '睿宗'의 오기인지 확인",
+   "detail": "예종(睿宗) 16년이 맞는지 확인, '例'는 '睿'의 오기로 추정"
+  },
+  {
+   "location": "page 4, 正憲大天,資憲大夫",
+   "issue": "'大天'이 '大夫'의 오기인지 확인",
+   "detail": "정헌대부, 자헌대부로 읽는 것이 타당, '大天'은 오기로 추정"
+  },
+  {
+   "location": "page 4, 持採兒 官吏",
+   "issue": "'持採兒'가 '蔭官'의 오기인지 확인",
+   "detail": "문맥상 '蔭官'이 적합, '持採兒'는 오기로 추정"
+  },
+  {
+   "location": "page 4, 名譽織이라는 뜻",
+   "issue": "'名譽織'이 '名譽職'의 오기인지 확인",
+   "detail": "명예직으로 읽는 것이 타당, '織'은 '職'의 오기로 추정"
+  },
+  {
+   "location": "page 4, 韵婦外에",
+   "issue": "'韵婦'의 의미 불명",
+   "detail": "운부로 읽히나 의미 파악 어려움, '韻婦' 가능성"
+  },
+  {
+   "location": "page 4, 建屬되어",
+   "issue": "'建屬'의 의미 불명",
+   "detail": "건속으로 읽히나 의미 파악 어려움, 확인 필요"
+  },
+  {
+   "location": "page 4, 五衙將(12) 正三品官, 文臣으로差",
+   "issue": "'差' 뒤 숫자 누락 가능성",
+   "detail": "문맥상 '差' 뒤에 숫자가 있어야 할 자리로 추정, 확인 필요"
+  }
+ ],
+ "processing": {
+  "document_parse_enhanced": {
+   "model": "document-parse-260930",
+   "mode": "enhanced",
+   "dpi": 300,
+   "elapsed_sec": 71.21,
+   "usage": {
+    "pages": 4,
+    "enhanced": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "fetched_at_kst": "2026-12-27T16:18:59.090659+09:00"
+  },
+  "solar_pro4_restore": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 130.17,
+   "usage": {
+    "prompt_tokens": 7767,
+    "completion_tokens": 11968,
+    "total_tokens": 19735
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_translate": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 80.06,
+   "usage": {
+    "prompt_tokens": 5900,
+    "completion_tokens": 4404,
+    "total_tokens": 10304,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "solar_pro4_scripts": {
+   "model": "solar-pro4-260806",
+   "elapsed_sec": 21.08,
+   "usage": {
+    "prompt_tokens": 4938,
+    "completion_tokens": 1355,
+    "total_tokens": 6293,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "max_tokens": 16000
+  },
+  "tts": {
+   "engine": "edge-tts",
+   "narration_voice": "ko-KR-HyunsuMultilingualNeural",
+   "dialogue_voices": {
+    "진행자": "ko-KR-SunHiNeural",
+    "전문가": "ko-KR-InJoonNeural"
+   },
+   "narration_elapsed_sec": 131.75,
+   "dialogue_elapsed_sec": 49.16
+  }
+ },
+ "files": {
+  "document_parse_raw": "working/1970_0_0_454/document_parse_enhanced.json",
+  "layout_analysis": "working/1970_0_0_454/layout_analysis.json",
+  "ocr_reading_order": "working/1970_0_0_454/ocr_reading_order.txt",
+  "solar_restore_raw": "working/1970_0_0_454/solar_restore_raw.json",
+  "solar_translate_raw": "working/1970_0_0_454/solar_translate_raw.json",
+  "solar_scripts_raw": "working/1970_0_0_454/solar_scripts_raw.json",
+  "analysis": "working/1970_0_0_454/analysis.json",
+  "scripts": "working/1970_0_0_454/scripts.json"
+ },
+ "quality_gate": {
+  "verdict": "PASS",
+  "reasons": [],
+  "warnings": [],
+  "metrics": {
+   "page_count": 4,
+   "page_chars": {
+    "1": 1102,
+    "2": 1467,
+    "3": 1394,
+    "4": 1558
+   },
+   "ocr_page_chars": {
+    "1": 1102,
+    "2": 1467,
+    "3": 1394,
+    "4": 1558
+   },
+   "min_page_chars": 1102,
+   "page_chars_threshold": 250,
+   "exception_applied": null,
+   "empty_pages": [],
+   "empty_page_ratio": 0.0,
+   "replacement_chars": 0,
+   "replacement_ratio": 0.0,
+   "review_candidates": 55,
+   "audio": {
+    "narration": {
+     "duration_sec": 85.01,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 510285
+    },
+    "dialogue": {
+     "duration_sec": 188.02,
+     "decode_errors": 0,
+     "checks_passed": true,
+     "bytes": 1128333
+    }
+   },
+   "audio_exempt_text_only": false
+  },
+  "checked_at_kst": "2026-12-27T16:27:06+09:00"
+ }
+}

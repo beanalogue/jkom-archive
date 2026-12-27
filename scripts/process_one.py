@@ -936,29 +936,94 @@ def step_restore(meta: dict, workdir: Path, log, page_count: int) -> dict:
     return restore
 
 
-def step_translate(meta: dict, workdir: Path, log, page_count: int) -> dict:
-    """solar-pro4: ② 현대어 번역·핵심 요약 (교정 원문 기준)."""
-    restore_pack = load_json(workdir / "solar_restore.json")
-    restore = restore_pack["analysis"]
-    log.info("[B-2] solar-pro4 현대어 번역·핵심 요약")
-    user_translate = (
+def _translate_one_chunk(text: str, label: str, meta: dict, page_count: int,
+                         workdir: Path, log) -> tuple[dict, dict]:
+    """단일 청크 translate 호출. 반환: (tr_dict, r_meta). 필수 필드 없으면 SolarParseError."""
+    cache_path = workdir / f"solar_translate_chunk_{label}.json"
+    if cache_path.exists():
+        try:
+            cached = load_json(cache_path)
+            if cached.get("analysis", {}).get("summary"):
+                log.info("    translate 청크 %s 캐시 재사용", label)
+                return cached["analysis"], cached["meta"]
+        except Exception:  # noqa: BLE001
+            pass
+    raw_path = workdir / f"solar_translate_raw_chunk_{label}.json"
+    user_prompt = (
         _meta_block(meta, page_count) + "\n\n"
-        "[교정 원문 — 국한문 원문]\n" + restore["original_corrected"] + "\n\n"
+        "[교정 원문 — 국한문 원문]\n" + text + "\n\n"
         "위 원문을 현대 한국어로 빠짐없이 번역하고 핵심 요약을 작성해 지정된 JSON 스키마에 맞는 "
         "JSON 객체 하나만 출력하십시오."
     )
-    r2 = upstage_client.solar_json(
-        TRANSLATE_SYSTEM, user_translate, TRANSLATE_SCHEMA, "jkom_translate",
-        workdir / "solar_translate_raw.json", max_tokens=16000, timeout=ANALYZE_TIMEOUT_SEC)
-    append_api_log({"at": now_kst(), "article_dir": workdir.name, "step": "analyze.translate",
-                    "model": "solar-pro4", "response_model": r2["meta"].get("response_model"),
-                    "elapsed_sec": r2["meta"].get("elapsed_sec"), "usage": r2["meta"].get("usage"),
-                    "finish_reason": r2["meta"].get("finish_reason")})
-    tr = r2["parsed"]
+    r = upstage_client.solar_json(
+        TRANSLATE_SYSTEM, user_prompt, TRANSLATE_SCHEMA, "jkom_translate",
+        raw_path, max_tokens=16000, timeout=ANALYZE_TIMEOUT_SEC)
+    tr = r["parsed"]
+    if "summary" not in tr or "modern_translation" not in tr:
+        raise upstage_client.SolarParseError(
+            f"translate 청크 {label} 필수 필드 누락: keys={list(tr.keys())}")
     tr["modern_translation"] = clean_page_markers(tr["modern_translation"])
-    log.info("    modern_translation %d자 · summary %d자 · %ss",
-             len(tr["modern_translation"]), len(tr["summary"]), r2["meta"]["elapsed_sec"])
-    save_json(workdir / "solar_translate.json", {"analysis": tr, "meta": r2["meta"]})
+    save_json(cache_path, {"analysis": tr, "meta": r["meta"]})
+    return tr, r["meta"]
+
+
+def step_translate(meta: dict, workdir: Path, log, page_count: int) -> dict:
+    """solar-pro4: ② 현대어 번역·핵심 요약 (교정 원문 기준).
+
+    finish_reason=length 또는 response JSON에 필수 필드(summary) 누락 시
+    원문을 단락 경계 기준 2분할하여 각각 번역 후 합산한다.
+    """
+    restore_pack = load_json(workdir / "solar_restore.json")
+    restore = restore_pack["analysis"]
+    full_text = restore["original_corrected"]
+    log.info("[B-2] solar-pro4 현대어 번역·핵심 요약")
+    user_translate = (
+        _meta_block(meta, page_count) + "\n\n"
+        "[교정 원문 — 국한문 원문]\n" + full_text + "\n\n"
+        "위 원문을 현대 한국어로 빠짐없이 번역하고 핵심 요약을 작성해 지정된 JSON 스키마에 맞는 "
+        "JSON 객체 하나만 출력하십시오."
+    )
+    translate_meta = {}
+    try:
+        r2 = upstage_client.solar_json(
+            TRANSLATE_SYSTEM, user_translate, TRANSLATE_SCHEMA, "jkom_translate",
+            workdir / "solar_translate_raw.json", max_tokens=16000, timeout=ANALYZE_TIMEOUT_SEC)
+        append_api_log({"at": now_kst(), "article_dir": workdir.name, "step": "analyze.translate",
+                        "model": "solar-pro4", "response_model": r2["meta"].get("response_model"),
+                        "elapsed_sec": r2["meta"].get("elapsed_sec"), "usage": r2["meta"].get("usage"),
+                        "finish_reason": r2["meta"].get("finish_reason")})
+        tr = r2["parsed"]
+        if "summary" not in tr or "modern_translation" not in tr:
+            raise upstage_client.SolarParseError(
+                f"translate 필수 필드 누락: keys={list(tr.keys())}")
+        tr["modern_translation"] = clean_page_markers(tr["modern_translation"])
+        translate_meta = r2["meta"]
+        log.info("    modern_translation %d자 · summary %d자 · %ss",
+                 len(tr["modern_translation"]), len(tr["summary"]), r2["meta"]["elapsed_sec"])
+        save_json(workdir / "solar_translate.json", {"analysis": tr, "meta": r2["meta"]})
+    except (upstage_client.SolarLengthExceeded, upstage_client.SolarParseError) as exc:
+        # 텍스트를 단락 경계 기준 2분할하여 각각 번역
+        log.warning("[B-2] 전체 번역 실패(%s, %d자) → 2분할 재시도",
+                    type(exc).__name__, len(full_text))
+        mid = len(full_text) // 2
+        split_pos = full_text.rfind("\n\n", len(full_text) // 4, mid * 3 // 2)
+        if split_pos == -1:
+            split_pos = full_text.rfind("\n", 0, mid) or mid
+        chunk1 = full_text[:split_pos].strip()
+        chunk2 = full_text[split_pos:].strip()
+        tr1, m1 = _translate_one_chunk(chunk1, "1-2", meta, page_count, workdir, log)
+        tr2, m2 = _translate_one_chunk(chunk2, "2-2", meta, page_count, workdir, log)
+        tr = {
+            "modern_translation": tr1["modern_translation"] + "\n\n" + tr2["modern_translation"],
+            "summary": tr2.get("summary") or tr1.get("summary", ""),
+        }
+        translate_meta = {"translate_method": "chunked_2", "chunk1_meta": m1, "chunk2_meta": m2}
+        append_api_log({"at": now_kst(), "article_dir": workdir.name,
+                        "step": "analyze.translate.chunk_split",
+                        "from_chars": len(full_text), "to_chunks": 2})
+        log.info("    2분할 번역 완료: modern_translation %d자 · summary %d자",
+                 len(tr["modern_translation"]), len(tr["summary"]))
+        save_json(workdir / "solar_translate.json", {"analysis": tr, "meta": translate_meta})
 
     analysis = {
         "original_corrected": restore["original_corrected"],
@@ -968,7 +1033,7 @@ def step_translate(meta: dict, workdir: Path, log, page_count: int) -> dict:
         "summary": tr["summary"],
     }
     save_json(workdir / "analysis.json", analysis)
-    save_json(workdir / "analysis_meta.json", {"restore": restore_pack["meta"], "translate": r2["meta"]})
+    save_json(workdir / "analysis_meta.json", {"restore": restore_pack["meta"], "translate": translate_meta})
     return analysis
 
 
@@ -1715,7 +1780,7 @@ def main():
         process_article(y, v, n, num, force=args.force, no_build=args.no_build, up_to=args.up_to)
         return
 
-    if not (args.vol and args.no and args.article):
+    if args.vol is None or args.no is None or args.article is None:
         ap.error("--vol --no --article 또는 --next 가 필요합니다")
     cand_issues = [i for i in progress["issues"]
                    if i["volume"] == args.vol and i["issue"] == args.no
