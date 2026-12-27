@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-27T21:48:01+09:00",
+ "updated_at_kst": "2026-12-27T23:09:45+09:00",
  "total_issues": 201,
  "issues": [
   {
@@ -390,8 +390,8 @@
    "volume": 0,
    "issue": 0,
    "month": "Feb 1973",
-   "status": "in_progress",
-   "articles_done": 1,
+   "status": "done",
+   "articles_done": 5,
    "articles_total": 5
   },
   {
@@ -400,8 +400,8 @@
    "volume": 11,
    "issue": 1,
    "month": "Sep 1974",
-   "status": "in_progress",
-   "articles_done": 14,
+   "status": "done",
+   "articles_done": 16,
    "articles_total": 16
   },
   {
@@ -420,8 +420,8 @@
    "volume": 12,
    "issue": 2,
    "month": "Jul 1975",
-   "status": "in_progress",
-   "articles_done": 10,
+   "status": "done",
+   "articles_done": 12,
    "articles_total": 12
   },
   {
@@ -441,7 +441,7 @@
    "issue": 1,
    "month": "Oct 1977",
    "status": "in_progress",
-   "articles_done": 14,
+   "articles_done": 15,
    "articles_total": 19
   },
   {
@@ -451,7 +451,7 @@
    "issue": 1,
    "month": "Dec 1978",
    "status": "in_progress",
-   "articles_done": 16,
+   "articles_done": 17,
    "articles_total": 22
   },
   {
@@ -16687,17 +16687,307 @@
    },
    "review_candidates_count": 244,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1973_0_0_543",
+   "year": 1973,
+   "volume": 0,
+   "issue": 0,
+   "number": "543",
+   "title": "頸椎디스크의 一例",
+   "authors": "金 秉 雲",
+   "kind": "article",
+   "pdf_filename": "1_4[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_4[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T21:56:20+09:00",
+   "archive_json": "data/articles/1973_0_0_543.json",
+   "audio": {
+    "narration_sec": 88.42,
+    "dialogue_sec": 129.02
+   },
+   "review_candidates_count": 90,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1973_0_0_544",
+   "year": 1973,
+   "volume": 0,
+   "issue": 0,
+   "number": "544",
+   "title": "人身의 火로 因한 氣管枝喘息의 診斷과 治ㄴ療에 對한 臨床的 觀察",
+   "authors": "白 炳 龜",
+   "kind": "article",
+   "pdf_filename": "1_3[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_3[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T22:09:39+09:00",
+   "archive_json": "data/articles/1973_0_0_544.json",
+   "audio": {
+    "narration_sec": 76.39,
+    "dialogue_sec": 170.02
+   },
+   "review_candidates_count": 103,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1973_0_0_545",
+   "year": 1973,
+   "volume": 0,
+   "issue": 0,
+   "number": "545",
+   "title": "腹部要穴의 臨床的 位置",
+   "authors": "成 樂箕",
+   "kind": "article",
+   "pdf_filename": "1_2[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_2[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T22:22:42+09:00",
+   "archive_json": "data/articles/1973_0_0_545.json",
+   "audio": {
+    "narration_sec": 70.78,
+    "dialogue_sec": 133.92
+   },
+   "review_candidates_count": 193,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1973_0_0_546",
+   "year": 1973,
+   "volume": 0,
+   "issue": 0,
+   "number": "546",
+   "title": "改正醫療法에 부처서",
+   "authors": "理事長 朴 憲 在",
+   "kind": "article",
+   "pdf_filename": "1_1[1].pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_1[1].pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T22:27:10+09:00",
+   "archive_json": "data/articles/1973_0_0_546.json",
+   "audio": {
+    "narration_sec": 105.29,
+    "dialogue_sec": 203.64
+   },
+   "review_candidates_count": 20,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1974_11_1_557",
+   "year": 1974,
+   "volume": 11,
+   "issue": 1,
+   "number": "557",
+   "title": "鍼刺麻醉에 對한 槪觀",
+   "authors": "李 秀 鎬",
+   "kind": "article",
+   "pdf_filename": "1_6.pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_6.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T22:36:28+09:00",
+   "archive_json": "data/articles/1974_11_1_557.json",
+   "audio": {
+    "narration_sec": 71.62,
+    "dialogue_sec": 176.88
+   },
+   "review_candidates_count": 343,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1974_11_1_560",
+   "year": 1974,
+   "volume": 11,
+   "issue": 1,
+   "number": "560",
+   "title": "漢藥의 修治炒에 關한 문헌硏究",
+   "authors": "柳 根 哲",
+   "kind": "article",
+   "pdf_filename": "1_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/1_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T22:42:56+09:00",
+   "archive_json": "data/articles/1974_11_1_560.json",
+   "audio": {
+    "narration_sec": 69.22,
+    "dialogue_sec": 168.86
+   },
+   "review_candidates_count": 235,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_581",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "581",
+   "title": "內科處方(特輯)",
+   "authors": "編 輯 室",
+   "kind": "article",
+   "pdf_filename": "12_2_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_12.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T22:54:19+09:00",
+   "archive_json": "data/articles/1975_12_2_581.json",
+   "audio": {
+    "narration_sec": 69.6,
+    "dialogue_sec": 174.6
+   },
+   "review_candidates_count": 344,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1975_12_2_583",
+   "year": 1975,
+   "volume": 12,
+   "issue": 2,
+   "number": "583",
+   "title": "金粒子 埋沒療法에 依한 關節疾患에 關하여",
+   "authors": "鞠 明 雄",
+   "kind": "article",
+   "pdf_filename": "12_2_10.pdf",
+   "pdf_url": "https://www.jkom.org/upload/12_2_10.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T22:59:23+09:00",
+   "archive_json": "data/articles/1975_12_2_583.json",
+   "audio": {
+    "narration_sec": 116.54,
+    "dialogue_sec": 190.7
+   },
+   "review_candidates_count": 58,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1977_14_1_625",
+   "year": 1977,
+   "volume": 14,
+   "issue": 1,
+   "number": "625",
+   "title": "家兎의 鍼刺出血과 柴胡의 倂用에 따른 解熱效果에 關한實驗的硏究",
+   "authors": "崔 容 泰",
+   "kind": "article",
+   "pdf_filename": "14_1_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/14_1_4.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T23:05:42+09:00",
+   "archive_json": "data/articles/1977_14_1_625.json",
+   "audio": {
+    "narration_sec": 106.58,
+    "dialogue_sec": 181.8
+   },
+   "review_candidates_count": 174,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_639",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "639",
+   "title": "牽牛子가 肝 機能低下 成熟家兎의 血淸 Lactate Dehydrogenase및 蛋白質量에 미치는 硏究",
+   "authors": "金性洙,  柳基遠",
+   "kind": "article",
+   "pdf_filename": "15_1_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_12.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T23:09:45+09:00",
+   "archive_json": "data/articles/1978_15_1_639.json",
+   "audio": {
+    "narration_sec": 82.54,
+    "dialogue_sec": 177.65
+   },
+   "review_candidates_count": 127,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
   "total_issues": 201,
-  "issues_done": 24,
-  "issues_in_progress": 21,
+  "issues_done": 27,
+  "issues_in_progress": 18,
   "issues_todo": 156,
-  "articles_done": 494,
+  "articles_done": 504,
   "articles_text_only": 2,
   "articles_in_progress": 5,
   "articles_needs_check": 5,
-  "articles_total": 501
+  "articles_total": 511
  }
 }
