@@ -598,6 +598,39 @@ def rescue_missing_bands(parse_data: dict, pdf_path: Path, workdir: Path, log) -
     return rescues
 
 
+def detect_pdf_type(pdf_path: Path, log) -> tuple[str, dict]:
+    """PDF 타입 판별 (텍스트레이어 vs 스캔본).
+
+    반환: ("text_layer", {meta}) | ("scan", {meta})
+    - 텍스트레이어: 첫 3페이지 평균 추출 가능 텍스트 >= 50자/페이지
+    - 스캔본: 추출 텍스트 < 50자/페이지 (OCR 필수)
+    """
+    import pymupdf as fitz
+    try:
+        doc = fitz.open(str(pdf_path))
+        total_chars = 0
+        sample_pages = min(3, doc.page_count)
+
+        for i in range(sample_pages):
+            text = doc[i].get_text()
+            total_chars += len(text)
+
+        avg_chars_per_page = total_chars // max(sample_pages, 1)
+        pdf_type = "text_layer" if avg_chars_per_page >= 50 else "scan"
+
+        meta = {
+            "sample_pages": sample_pages,
+            "total_chars_sampled": total_chars,
+            "avg_chars_per_page": avg_chars_per_page,
+            "pdf_type": pdf_type,
+        }
+        log.info("[PDF-type] %s: %s (%d자/페이지)", pdf_path.name, pdf_type, avg_chars_per_page)
+        return pdf_type, meta
+    except Exception as e:
+        log.warning("[PDF-type] 판별 실패 %s, 스캔본으로 간주: %s", pdf_path.name, e)
+        return "scan", {"error": str(e), "pdf_type": "scan"}
+
+
 def step_parse(pdf_path: Path, workdir: Path, log) -> dict:
     log.info("[A] document-parse enhanced(300dpi) 호출: %s", pdf_path.name)
     data = upstage_client.document_parse_enhanced(pdf_path, workdir)
@@ -883,6 +916,180 @@ def _restore_one_chunk(meta: dict, page_count: int, chunk_text: str, workdir: Pa
     return pack
 
 
+def step_text_layer_summarize(pdf_path: Path, workdir: Path, log) -> dict:
+    """텍스트레이어 PDF용 간단 처리: 원문 추출 + 요약 생성 (OCR/교정 생략).
+
+    - PyMuPDF로 모든 페이지 텍스트 추출
+    - solar-pro4로 요약만 생성 (원문 교정·번역 단계 생략)
+    - 반환: {"summary": str, "source": "text_layer"}
+    """
+    import pymupdf as fitz
+
+    log.info("[TEXT-LAYER] PDF에서 텍스트 추출: %s", pdf_path.name)
+    try:
+        doc = fitz.open(str(pdf_path))
+        full_text = ""
+        for page_num in range(len(doc)):
+            full_text += doc[page_num].get_text() + "\n"
+        doc.close()
+
+        full_text = full_text.strip()
+        if not full_text:
+            log.warning("[TEXT-LAYER] 추출 텍스트 없음, 빈 요약 반환")
+            return {"summary": "", "source": "text_layer", "extracted_chars": 0}
+
+        log.info("[TEXT-LAYER] 텍스트 추출 완료: %d자", len(full_text))
+
+        # solar-pro4로 요약 생성 (간단한 요약 프롬프트)
+        log.info("[TEXT-LAYER] solar-pro4 요약 생성 중 (입력 %d자)", len(full_text))
+        user_prompt = (
+            "[원문 — 국한문]\n" + full_text[:8000].strip() + "\n\n"
+            "위 내용을 300자 이내 한국어 요약으로 작성하세요."
+        )
+        # solar-pro4 API 직접 호출 (json_schema 없이 일반 텍스트 응답)
+        r = upstage_client._solar_text_simple(
+            system_prompt="전문 의학 논문 요약 전문가입니다.",
+            user_prompt=user_prompt,
+            response_path=workdir / "text_layer_summary_raw.txt",
+            max_tokens=800,
+            timeout=ANALYZE_TIMEOUT_SEC,
+        )
+        summary = r.get("response", "").strip()
+        if not summary:
+            summary = full_text[:300]
+
+        save_json(workdir / "text_layer_analysis.json", {
+            "summary": summary,
+            "extracted_chars": len(full_text),
+            "source": "text_layer",
+        })
+        log.info("    요약 완료: %d자", len(summary))
+        return {"summary": summary, "source": "text_layer", "extracted_chars": len(full_text)}
+
+    except Exception as e:
+        log.error("[TEXT-LAYER] 처리 실패: %s", e)
+        raise
+
+
+def _step_text_layer_parse(pdf_path: Path, workdir: Path, log) -> dict:
+    """텍스트레이어 PDF → document-parse 호출 없이 중간 산출물 생성.
+
+    ocr_reading_order.txt, layout_analysis.json, document_parse_merged.json(플레이스홀더) 생성.
+    반환: layout_result dict (layout_analysis.json 과 동일 구조)
+    """
+    import pymupdf as fitz
+
+    log.info("[A-TL] 텍스트레이어 직접 추출(PyMuPDF): %s", pdf_path.name)
+    doc = fitz.open(str(pdf_path))
+    page_count = doc.page_count
+
+    ocr_parts: list[str] = []
+    pages_out: list[dict] = []
+    for i in range(page_count):
+        page_text = doc[i].get_text()
+        ocr_parts.append(f"=== page {i + 1} ===\n{page_text}")
+        pages_out.append({
+            "page": i + 1,
+            "element_count": 0,
+            "word_count": len(page_text.split()),
+            "band_count": 1,
+            "bands": [{"band": 1, "y0": 0.0, "y1": 1.0, "element_ids": []}],
+            "orientation": {
+                "script": "horizontal",
+                "decision_basis": "text_layer",
+                "col_neighbors_avg": None,
+                "row_neighbors_avg": None,
+                "element_tall_ratio": None,
+            },
+            "model_order_matches_coordinate_order": True,
+        })
+    doc.close()
+
+    ocr_text = "\n".join(ocr_parts)
+    (workdir / "ocr_reading_order.txt").write_text(ocr_text, encoding="utf-8")
+
+    layout_result: dict = {
+        "schema": "jkom-layout-analysis/v1",
+        "source": "text_layer",
+        "pages": pages_out,
+        "elements": [],
+        "ocr_reading_order": ocr_text,
+        "ocr_markdown_raw": ocr_text,
+        "rescue": [],
+    }
+    save_json(workdir / "layout_analysis.json", layout_result)
+
+    # document_parse_merged.json 플레이스홀더 — parse_data._meta, parse_data.usage 를 읽는 코드와 호환
+    save_json(workdir / "document_parse_merged.json", {
+        "model": "text_layer",
+        "elements": [],
+        "_meta": {
+            "source": "text_layer",
+            "mode": "text_extraction",
+            "dpi": 0,
+            "elapsed_sec": 0.0,
+            "fetched_at_kst": now_kst(),
+            "requested_model": "text_layer",
+            "response_model": "text_layer",
+        },
+    })
+    log.info("[A-TL] 완료: %d페이지, ocr_text %d자", page_count, len(ocr_text))
+    return layout_result
+
+
+def _step_text_layer_restore(pdf_path: Path, workdir: Path, log) -> dict:
+    """텍스트레이어 PDF → solar_restore.json + analysis.json + analysis_meta.json 생성.
+
+    step_text_layer_summarize()로 요약(Solar API 1회)을 생성하고,
+    추출 텍스트를 original_corrected + modern_translation 으로 직접 사용한다.
+    text_layer_analysis.json 이 이미 존재하면 API 재호출을 생략한다.
+    반환: analysis dict
+    """
+    _page_re = re.compile(r"=== page \d+ ===\n?")
+
+    # parse 단계에서 생성된 ocr_reading_order.txt 에서 풀 텍스트 추출
+    ocr_text = (workdir / "ocr_reading_order.txt").read_text(encoding="utf-8")
+    full_text = _page_re.sub("", ocr_text).strip()
+
+    # text_layer_analysis.json 이 이미 있으면 API 재호출 생략
+    tl_path = workdir / "text_layer_analysis.json"
+    if tl_path.exists():
+        tl_data = load_json(tl_path)
+        summary = tl_data.get("summary", full_text[:300])
+        log.info("[B-1-TL] text_layer_analysis.json 캐시 재사용 (summary %d자)", len(summary))
+    else:
+        tl_result = step_text_layer_summarize(pdf_path, workdir, log)
+        summary = tl_result.get("summary", full_text[:300])
+
+    restore_analysis: dict = {
+        "original_corrected": full_text,
+        "ocr_corrections": [],
+        "review_candidates": [],
+    }
+    save_json(workdir / "solar_restore.json", {
+        "analysis": restore_analysis,
+        "meta": {"source": "text_layer", "elapsed_sec": 0.0,
+                 "response_model": None, "usage": None, "finish_reason": "text_layer"},
+        "source": "text_layer",
+    })
+
+    analysis: dict = {
+        "original_corrected": full_text,
+        "ocr_corrections": [],
+        "review_candidates": [],
+        "modern_translation": full_text,
+        "summary": summary,
+    }
+    save_json(workdir / "analysis.json", analysis)
+    save_json(workdir / "analysis_meta.json", {
+        "restore": {"source": "text_layer", "elapsed_sec": 0.0},
+        "translate": {"source": "text_layer", "elapsed_sec": 0.0},
+        "source": "text_layer",
+    })
+    log.info("[B-1,2-TL] 완료: original %d자 · summary %d자", len(full_text), len(summary))
+    return analysis
+
+
 def step_restore(meta: dict, workdir: Path, log, page_count: int) -> dict:
     """solar-pro4: ① 원문 교정안·검수 유의점 (긴 원문은 청크 분할 복구)."""
     ocr_text = (workdir / "ocr_reading_order.txt").read_text(encoding="utf-8")
@@ -959,9 +1166,13 @@ def _translate_one_chunk(text: str, label: str, meta: dict, page_count: int,
         TRANSLATE_SYSTEM, user_prompt, TRANSLATE_SCHEMA, "jkom_translate",
         raw_path, max_tokens=16000, timeout=ANALYZE_TIMEOUT_SEC)
     tr = r["parsed"]
-    if "summary" not in tr or "modern_translation" not in tr:
+    if "modern_translation" not in tr:
         raise upstage_client.SolarParseError(
-            f"translate 청크 {label} 필수 필드 누락: keys={list(tr.keys())}")
+            f"translate 청크 {label} modern_translation 누락: keys={list(tr.keys())}")
+    if "summary" not in tr:
+        # solar-pro4가 긴 번역 생성 중 토큰 한도로 summary를 출력하지 못한 경우 대체값 사용
+        log.warning("    translate 청크 %s summary 누락 → modern_translation[:300] 대체", label)
+        tr["summary"] = tr["modern_translation"][:300].strip()
     tr["modern_translation"] = clean_page_markers(tr["modern_translation"])
     save_json(cache_path, {"analysis": tr, "meta": r["meta"]})
     return tr, r["meta"]
@@ -993,36 +1204,61 @@ def step_translate(meta: dict, workdir: Path, log, page_count: int) -> dict:
                         "elapsed_sec": r2["meta"].get("elapsed_sec"), "usage": r2["meta"].get("usage"),
                         "finish_reason": r2["meta"].get("finish_reason")})
         tr = r2["parsed"]
-        if "summary" not in tr or "modern_translation" not in tr:
+        if "modern_translation" not in tr:
             raise upstage_client.SolarParseError(
-                f"translate 필수 필드 누락: keys={list(tr.keys())}")
+                f"translate modern_translation 누락: keys={list(tr.keys())}")
+        if "summary" not in tr:
+            # solar-pro4가 긴 번역 생성 중 토큰 한도로 summary를 출력하지 못한 경우 대체값 사용
+            log.warning("[B-2] translate summary 누락 → modern_translation[:300] 대체")
+            tr["summary"] = tr["modern_translation"][:300].strip()
         tr["modern_translation"] = clean_page_markers(tr["modern_translation"])
         translate_meta = r2["meta"]
         log.info("    modern_translation %d자 · summary %d자 · %ss",
                  len(tr["modern_translation"]), len(tr["summary"]), r2["meta"]["elapsed_sec"])
         save_json(workdir / "solar_translate.json", {"analysis": tr, "meta": r2["meta"]})
     except (upstage_client.SolarLengthExceeded, upstage_client.SolarParseError) as exc:
-        # 텍스트를 단락 경계 기준 2분할하여 각각 번역
-        log.warning("[B-2] 전체 번역 실패(%s, %d자) → 2분할 재시도",
-                    type(exc).__name__, len(full_text))
-        mid = len(full_text) // 2
-        split_pos = full_text.rfind("\n\n", len(full_text) // 4, mid * 3 // 2)
-        if split_pos == -1:
-            split_pos = full_text.rfind("\n", 0, mid) or mid
-        chunk1 = full_text[:split_pos].strip()
-        chunk2 = full_text[split_pos:].strip()
-        tr1, m1 = _translate_one_chunk(chunk1, "1-2", meta, page_count, workdir, log)
-        tr2, m2 = _translate_one_chunk(chunk2, "2-2", meta, page_count, workdir, log)
+        # 텍스트 길이에 따라 N분할 번역 (8,000자/청크 기준, 최대 8분할)
+        n = max(2, (len(full_text) + 7999) // 8000)
+        n = min(n, 8)
+        log.warning("[B-2] 전체 번역 실패(%s, %d자) → %d분할 재시도",
+                    type(exc).__name__, len(full_text), n)
+        # 단락 경계 기준으로 n등분
+        trs: list[dict] = []
+        metas_tr: list[dict] = []
+        pos = 0
+        chunk_size = len(full_text) // n
+        for i in range(n):
+            if i == n - 1:
+                end = len(full_text)
+            else:
+                target = pos + chunk_size
+                sp = full_text.rfind("\n\n", pos + chunk_size // 2,
+                                     min(target + 500, len(full_text)))
+                if sp == -1 or sp <= pos:
+                    sp = full_text.rfind("\n", pos + chunk_size // 2,
+                                        min(target + 100, len(full_text)))
+                end = sp if (sp != -1 and sp > pos) else target
+            chunk = full_text[pos:end].strip()
+            pos = end
+            if not chunk:
+                continue
+            label = f"{i + 1}-{n}"
+            tr_i, m_i = _translate_one_chunk(chunk, label, meta, page_count, workdir, log)
+            trs.append(tr_i)
+            metas_tr.append(m_i)
         tr = {
-            "modern_translation": tr1["modern_translation"] + "\n\n" + tr2["modern_translation"],
-            "summary": tr2.get("summary") or tr1.get("summary", ""),
+            "modern_translation": "\n\n".join(t["modern_translation"] for t in trs),
+            "summary": next((t.get("summary", "") for t in reversed(trs) if t.get("summary")), ""),
         }
-        translate_meta = {"translate_method": "chunked_2", "chunk1_meta": m1, "chunk2_meta": m2}
+        translate_meta = {
+            "translate_method": f"chunked_{len(trs)}",
+            "chunk_metas": metas_tr,
+        }
         append_api_log({"at": now_kst(), "article_dir": workdir.name,
                         "step": "analyze.translate.chunk_split",
-                        "from_chars": len(full_text), "to_chunks": 2})
-        log.info("    2분할 번역 완료: modern_translation %d자 · summary %d자",
-                 len(tr["modern_translation"]), len(tr["summary"]))
+                        "from_chars": len(full_text), "to_chunks": len(trs)})
+        log.info("    %d분할 번역 완료: modern_translation %d자 · summary %d자",
+                 len(trs), len(tr["modern_translation"]), len(tr["summary"]))
         save_json(workdir / "solar_translate.json", {"analysis": tr, "meta": translate_meta})
 
     analysis = {
@@ -1387,7 +1623,8 @@ def step_tts(workdir: Path, log) -> dict:
 
 def build_archive_json(article_id: str, meta: dict, issue: dict, workdir: Path,
                        pdf_path: Path, layout_result: dict, analysis: dict, scripts: dict,
-                       tts_meta: dict, parse_meta: dict, analysis_meta: dict, log) -> dict:
+                       tts_meta: dict, parse_meta: dict, analysis_meta: dict, log,
+                       pdf_type: str = "scan") -> dict:
     # 오디오를 data/audio/ 로 복사 (사이트 빌드가 site/data/audio/ 로 다시 복사)
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     narr_dst = AUDIO_DIR / f"{article_id}_narration.mp3"
@@ -1450,6 +1687,7 @@ def build_archive_json(article_id: str, meta: dict, issue: dict, workdir: Path,
             "bytes": pdf_path.stat().st_size,
             "sha256": sha256_file(pdf_path),
             "page_count": len(pages_out),
+            "pdf_type": pdf_type,
             "public_rehost": False,
             "rights_note": "원본 PDF 파일은 공개 저장소/사이트에 포함하지 않는다. jkom.org 원본 링크만 제공.",
         },
@@ -1606,6 +1844,16 @@ def process_article(year: int, vol: int, no: int, number: str,
         pdf_path.write_bytes(r.content)
         log.info("PDF 다운로드: %s (%d bytes)", pdf_path.name, pdf_path.stat().st_size)
 
+    # PDF 타입 판별 (텍스트레이어 vs 스캔본) — force 시 재판별
+    pdf_type_path = workdir / "pdf_type.json"
+    if pdf_type_path.exists() and not force:
+        pdf_type_info = load_json(pdf_type_path)
+        pdf_type = pdf_type_info.get("pdf_type", "scan")
+        log.info("[0] PDF 타입 (캐시): %s", pdf_type)
+    else:
+        pdf_type, pdf_type_meta = detect_pdf_type(pdf_path, log)
+        save_json(pdf_type_path, {"pdf_type": pdf_type, **pdf_type_meta})
+
     existing = next((a for a in progress["articles"] if a["id"] == article_id), None)
     preserved_done = bool(existing and existing.get("status") == "done")
     steps = dict(existing.get("steps", {})) if existing else {}
@@ -1629,6 +1877,9 @@ def process_article(year: int, vol: int, no: int, number: str,
             parse_data = load_json(merged_json_path if merged_json_path.exists() else raw_json_path)
             layout_result = load_json(layout_path)
             log.info("[A] 기존 document-parse 결과 재사용")
+        elif pdf_type == "text_layer":
+            layout_result = _step_text_layer_parse(pdf_path, workdir, log)
+            parse_data = load_json(workdir / "document_parse_merged.json")
         else:
             step_parse(pdf_path, workdir, log)
             parse_data = load_json(merged_json_path)
@@ -1643,6 +1894,8 @@ def process_article(year: int, vol: int, no: int, number: str,
         # ---------- Phase B-1: restore (원문 교정안·검수 유의점) ----------
         if (workdir / "solar_restore.json").exists() and not force:
             log.info("[B-1] 기존 원문 교정 결과 재사용")
+        elif pdf_type == "text_layer":
+            _step_text_layer_restore(pdf_path, workdir, log)
         else:
             step_restore(meta, workdir, log, page_count=len(layout_result["pages"]))
         steps["restore"] = "done"
@@ -1653,6 +1906,21 @@ def process_article(year: int, vol: int, no: int, number: str,
         # ---------- Phase B-2: translate (현대어 번역·핵심 요약) ----------
         if (workdir / "analysis.json").exists() and (workdir / "analysis_meta.json").exists() and not force:
             log.info("[B-2] 기존 현대어 번역 결과 재사용")
+        elif pdf_type == "text_layer":
+            # _step_text_layer_restore()에서 이미 analysis.json 생성 — 혹시 누락된 경우 보완
+            if not (workdir / "analysis.json").exists():
+                rp = load_json(workdir / "solar_restore.json")
+                r = rp["analysis"]
+                tl = workdir / "text_layer_analysis.json"
+                summ = load_json(tl)["summary"] if tl.exists() else r["original_corrected"][:300]
+                save_json(workdir / "analysis.json",
+                          {**r, "modern_translation": r["original_corrected"], "summary": summ})
+                save_json(workdir / "analysis_meta.json", {
+                    "restore": {"source": "text_layer", "elapsed_sec": 0.0},
+                    "translate": {"source": "text_layer", "elapsed_sec": 0.0},
+                    "source": "text_layer",
+                })
+            log.info("[B-2] 텍스트레이어 PDF — 번역 단계 건너뜀")
         else:
             step_translate(meta, workdir, log, page_count=len(layout_result["pages"]))
         steps["translate"] = "done"
@@ -1686,7 +1954,8 @@ def process_article(year: int, vol: int, no: int, number: str,
         analysis_meta = load_json(workdir / "analysis_meta.json")
         scripts = load_json(workdir / "scripts.json")
         archive = build_archive_json(article_id, meta, issue, workdir, pdf_path, layout_result,
-                                     analysis, scripts, tts_meta, parse_meta, analysis_meta, log)
+                                     analysis, scripts, tts_meta, parse_meta, analysis_meta, log,
+                                     pdf_type=pdf_type)
         save_json(ARTICLES_DIR / f"{article_id}.json", archive)
         steps["archive"] = "done"
         log.info("[D] data/articles/%s.json 저장 (%d KB)", article_id,

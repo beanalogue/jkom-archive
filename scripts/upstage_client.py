@@ -292,6 +292,85 @@ def solar_json(
         f"solar-pro4 retries exhausted ({attempts_made} attempts): {last_err}") from last_err
 
 
+def _solar_text_simple(
+    system_prompt: str,
+    user_prompt: str,
+    response_path: Path,
+    max_tokens: int = 800,
+    temperature: float = 0.3,
+    timeout: int = 300,
+    max_retries: int = SOLAR_MAX_RETRIES,
+) -> dict:
+    """solar-pro4 일반 텍스트 응답 (JSON 스키마 없음). 반환: {"response": str, "meta": {...}}."""
+    model = assert_model("solar-pro4")
+    now = assert_free_period()
+    api_key = get_api_key()
+
+    payload = {
+        "model": model,
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ],
+        "temperature": temperature,
+        "max_tokens": max_tokens,
+    }
+    response_path = Path(response_path)
+    response_path.parent.mkdir(parents=True, exist_ok=True)
+
+    last_err: Exception | None = None
+    attempts_made = 0
+    for attempt in range(max_retries + 1):
+        attempts_made = attempt + 1
+        t0 = time.time()
+        try:
+            resp = requests.post(
+                CHAT_URL,
+                headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
+                json=payload,
+                timeout=timeout,
+            )
+        except _TRANSIENT_EXC as exc:
+            last_err = exc
+            if attempt >= max_retries:
+                break
+            _backoff_sleep(attempt, SOLAR_RETRY_BACKOFF_BASE)
+            continue
+        elapsed = time.time() - t0
+        if resp.status_code != 200:
+            response_path.with_suffix(".error.txt").write_text(
+                f"HTTP {resp.status_code}\n{resp.text[:4000]}", encoding="utf-8")
+            if resp.status_code in RETRYABLE_HTTP and attempt < max_retries:
+                last_err = RuntimeError(f"solar-pro4 failed: HTTP {resp.status_code}")
+                _backoff_sleep(attempt, SOLAR_RETRY_BACKOFF_BASE)
+                continue
+            raise RuntimeError(f"solar-pro4 failed: HTTP {resp.status_code} {resp.text[:400]}")
+        data = resp.json()
+        response_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+        choice = data["choices"][0]
+        finish = choice.get("finish_reason")
+        content = choice["message"]["content"]
+        meta = {
+            "requested_model": model,
+            "response_model": data.get("model"),
+            "api_url": CHAT_URL,
+            "elapsed_sec": round(elapsed, 2),
+            "fetched_at_kst": now.isoformat(),
+            "finish_reason": finish,
+            "usage": data.get("usage"),
+            "max_tokens": max_tokens,
+            "attempts": attempts_made,
+        }
+        if finish not in ("stop", "length"):
+            raise RuntimeError(f"solar-pro4 truncated/failed: finish_reason={finish}")
+        return {"response": content.strip(), "meta": meta}
+
+    if last_err:
+        raise RuntimeError(f"solar-pro4 retries exhausted ({attempts_made} attempts): {last_err}") from last_err
+    raise RuntimeError(f"solar-pro4 retries exhausted ({attempts_made} attempts)")
+
+
 def document_parse_image_enhanced(image_path: Path, out_path: Path, timeout: int = 300,
                                   max_retries: int = DOC_PARSE_MAX_RETRIES) -> dict:
     """document-parse enhanced로 이미지(PNG 크롭) 재판독 — OCR 누락 띠 복구(rescue)용.

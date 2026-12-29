@@ -1039,6 +1039,15 @@ def run_batch(args, paths: dict | None = None, log=print) -> int:
                         time.sleep(args.sleep_sec)
                     continue
 
+                # ---- PDF 타입 확인 (pdf_type.json) ----
+                _pdf_type_path = Path(paths["working"]) / aid / "pdf_type.json"
+                _pdf_type = "scan"
+                if _pdf_type_path.exists():
+                    try:
+                        _pdf_type = load_json(_pdf_type_path).get("pdf_type", "scan")
+                    except Exception:  # noqa: BLE001
+                        pass
+
                 # ---- 아카이브 JSON 로드 · 레이아웃 지문 ----
                 archive_path = Path(paths["articles"]) / f"{aid}.json"
                 archive = load_json(archive_path)
@@ -1082,6 +1091,7 @@ def run_batch(args, paths: dict | None = None, log=print) -> int:
                         "year": t["year"], "volume": t["vol"], "issue": t["no"],
                         "number": t["number"], "layout_signature": sig_info["signature"],
                         "warnings": report["warnings"], "processed_at_kst": now_kst(),
+                        "pdf_type": _pdf_type,
                     }
                     state["pending_since_publish"] = int(state.get("pending_since_publish", 0)) + 1
                     verdict = "PASS"
@@ -1093,6 +1103,7 @@ def run_batch(args, paths: dict | None = None, log=print) -> int:
                 run_info["processed"].append({
                     "id": aid, "verdict": verdict, "layout_signature": sig_info["signature"],
                     "reasons": report["reasons"], "warnings": report["warnings"],
+                    "pdf_type": _pdf_type,
                 })
                 state["stopped_reason"] = None
                 state["last_run"] = run_info
