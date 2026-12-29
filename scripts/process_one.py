@@ -1844,15 +1844,34 @@ def process_article(year: int, vol: int, no: int, number: str,
         pdf_path.write_bytes(r.content)
         log.info("PDF 다운로드: %s (%d bytes)", pdf_path.name, pdf_path.stat().st_size)
 
-    # PDF 타입 판별 (텍스트레이어 vs 스캔본) — force 시 재판별
+    # PDF 타입 판별 — 호당 대표 1편만 detect_pdf_type() 호출, 나머지는 호 대표 캐시 재사용
+    # (force 시 편 캐시·호 대표 캐시 모두 무시하고 재판별)
+    issue_pdf_type_path = ISSUE_CACHE / f"{year}_{vol}_{no}_pdf_type.json"
     pdf_type_path = workdir / "pdf_type.json"
     if pdf_type_path.exists() and not force:
         pdf_type_info = load_json(pdf_type_path)
         pdf_type = pdf_type_info.get("pdf_type", "scan")
-        log.info("[0] PDF 타입 (캐시): %s", pdf_type)
+        log.info("[0] PDF 타입 (편 캐시): %s", pdf_type)
+    elif issue_pdf_type_path.exists() and not force:
+        issue_pdf_type_info = load_json(issue_pdf_type_path)
+        pdf_type = issue_pdf_type_info.get("pdf_type", "scan")
+        save_json(pdf_type_path, {
+            "pdf_type": pdf_type,
+            "source": "issue_representative",
+            "representative_article": issue_pdf_type_info.get("representative_article"),
+        })
+        log.info("[0] PDF 타입 (호 대표 캐시 재사용): %s → %s", issue_id, pdf_type)
     else:
         pdf_type, pdf_type_meta = detect_pdf_type(pdf_path, log)
         save_json(pdf_type_path, {"pdf_type": pdf_type, **pdf_type_meta})
+        if not issue_pdf_type_path.exists():
+            save_json(issue_pdf_type_path, {
+                "pdf_type": pdf_type,
+                "representative_article": article_id,
+                "detected_at_kst": now_kst(),
+                **pdf_type_meta,
+            })
+            log.info("[0] PDF 타입 호 대표 캐시 신규: %s → %s", issue_id, pdf_type)
 
     existing = next((a for a in progress["articles"] if a["id"] == article_id), None)
     preserved_done = bool(existing and existing.get("status") == "done")
