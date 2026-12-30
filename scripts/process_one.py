@@ -56,6 +56,7 @@ LOGS = BASE / "logs"
 
 ARCHIVE_INDEX_JSON = WORK / "ocr-voice-bot-src" / "repo" / "data" / "jkom_archive.json"
 CANDIDATES_JSON = WORK / "jkom-candidates" / "jkom_1960_1979_articles.json"
+CANDIDATES_JSON2 = DATA / "candidates" / "jkom_1979_1985_articles.json"
 PILOT_ARCHIVE_DIR = WORK / "old-paper-upstage-pilot" / "out" / "archive"
 
 JKOM_BASE = "https://www.jkom.org"
@@ -174,6 +175,13 @@ def ensure_issue_articles(year: int, vol: int, no: int, month: str = "",
             arts = cand[key]["articles"]
             src = "jkom_1960_1979_articles.json"
             month = cand[key].get("month", month)
+    if arts is None and CANDIDATES_JSON2.exists():
+        cand2 = load_json(CANDIDATES_JSON2)
+        key = f"{year}_{vol}_{no}"
+        if key in cand2 and cand2[key].get("articles"):
+            arts = cand2[key]["articles"]
+            src = CANDIDATES_JSON2.name
+            month = cand2[key].get("month", month)
     if arts is None and allow_fetch:
         arts = fetch_article_list_live(year, vol, no)
         src = "jkom.org live"

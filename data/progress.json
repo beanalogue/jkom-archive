@@ -1,8 +1,8 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-27T23:09:45+09:00",
- "total_issues": 201,
+ "updated_at_kst": "2026-12-30T15:23:54+09:00",
+ "total_issues": 202,
  "issues": [
   {
    "id": "1963_1_1",
@@ -171,7 +171,7 @@
    "issue": 4,
    "month": "Sep 1965",
    "status": "in_progress",
-   "articles_done": 11,
+   "articles_done": 12,
    "articles_total": 17
   },
   {
@@ -290,8 +290,8 @@
    "volume": 0,
    "issue": 0,
    "month": "Mar 1970",
-   "status": "in_progress",
-   "articles_done": 19,
+   "status": "done",
+   "articles_done": 20,
    "articles_total": 20
   },
   {
@@ -361,7 +361,7 @@
    "issue": 0,
    "month": "Nov 1972",
    "status": "in_progress",
-   "articles_done": 17,
+   "articles_done": 18,
    "articles_total": 19
   },
   {
@@ -370,8 +370,8 @@
    "volume": 10,
    "issue": 1,
    "month": "Jan 1972",
-   "status": "in_progress",
-   "articles_done": 3,
+   "status": "done",
+   "articles_done": 4,
    "articles_total": 4
   },
   {
@@ -380,8 +380,8 @@
    "volume": 20,
    "issue": 2,
    "month": "Mar 1972",
-   "status": "in_progress",
-   "articles_done": 8,
+   "status": "done",
+   "articles_done": 9,
    "articles_total": 9
   },
   {
@@ -451,7 +451,7 @@
    "issue": 1,
    "month": "Dec 1978",
    "status": "in_progress",
-   "articles_done": 17,
+   "articles_done": 18,
    "articles_total": 22
   },
   {
@@ -2013,6 +2013,18 @@
    "status": "todo",
    "articles_done": 0,
    "articles_total": null
+  },
+  {
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "month": "1",
+   "title": "[1979-16-1] 대한한의학회 학술지",
+   "url": "https://www.jkom.org/upload/",
+   "id": "1979_16_1",
+   "articles_done": 10,
+   "articles_total": 16,
+   "status": "in_progress"
   }
  ],
  "articles": [
@@ -15438,12 +15450,16 @@
    "kind": "article",
    "pdf_filename": "3_4_11.pdf",
    "pdf_url": "https://www.jkom.org/upload/3_4_11.pdf",
-   "status": "in_progress",
+   "status": "done",
    "steps": {
     "parse": "done",
-    "restore": "done"
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
    },
-   "updated_at_kst": "2026-12-27T15:42:55+09:00",
+   "updated_at_kst": "2026-12-28T13:31:39+09:00",
    "archive_json": "data/articles/1965_3_4_325.json",
    "batch_failure": {
     "phase": "translate",
@@ -15451,7 +15467,12 @@
     "ts": "2026-12-27T15:42:55+09:00",
     "attempts": 2,
     "status": "failed_retry"
-   }
+   },
+   "audio": {
+    "narration_sec": 96.31,
+    "dialogue_sec": 226.32
+   },
+   "review_candidates_count": 0
   },
   {
    "id": "1969_6_1_449",
@@ -15841,12 +15862,16 @@
    "kind": "article",
    "pdf_filename": "30_13.pdf",
    "pdf_url": "https://www.jkom.org/upload/30_13.pdf",
-   "status": "in_progress",
+   "status": "done",
    "steps": {
     "parse": "done",
-    "restore": "done"
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
    },
-   "updated_at_kst": "2026-12-27T17:38:51+09:00",
+   "updated_at_kst": "2026-12-28T13:32:41+09:00",
    "archive_json": "data/articles/1970_0_0_462.json",
    "batch_failure": {
     "phase": "translate",
@@ -15854,7 +15879,12 @@
     "ts": "2026-12-27T17:38:51+09:00",
     "attempts": 2,
     "status": "failed_retry"
-   }
+   },
+   "audio": {
+    "narration_sec": 72.6,
+    "dialogue_sec": 183.12
+   },
+   "review_candidates_count": 484
   },
   {
    "id": "1970_0_0_463",
@@ -16476,12 +16506,16 @@
    "kind": "article",
    "pdf_filename": "1_5[1].pdf",
    "pdf_url": "https://www.jkom.org/upload/1_5[1].pdf",
-   "status": "in_progress",
+   "status": "done",
    "steps": {
     "parse": "done",
-    "restore": "done"
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
    },
-   "updated_at_kst": "2026-12-27T20:54:41+09:00",
+   "updated_at_kst": "2026-12-28T13:46:53+09:00",
    "archive_json": "data/articles/1972_0_0_537.json",
    "batch_failure": {
     "phase": "translate",
@@ -16489,7 +16523,12 @@
     "ts": "2026-12-27T20:54:41+09:00",
     "attempts": 2,
     "status": "failed_retry"
-   }
+   },
+   "audio": {
+    "narration_sec": 97.61,
+    "dialogue_sec": 157.37
+   },
+   "review_candidates_count": 299
   },
   {
    "id": "1972_0_0_538",
@@ -16618,12 +16657,16 @@
    "kind": "article",
    "pdf_filename": "10_1_4.pdf",
    "pdf_url": "https://www.jkom.org/upload/10_1_4.pdf",
-   "status": "in_progress",
+   "status": "done",
    "steps": {
     "parse": "done",
-    "restore": "done"
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
    },
-   "updated_at_kst": "2026-12-27T21:29:25+09:00",
+   "updated_at_kst": "2026-12-28T13:50:51+09:00",
    "archive_json": "data/articles/1972_10_1_510.json",
    "batch_failure": {
     "phase": "translate",
@@ -16631,7 +16674,12 @@
     "ts": "2026-12-27T21:29:25+09:00",
     "attempts": 2,
     "status": "failed_retry"
-   }
+   },
+   "audio": {
+    "narration_sec": 106.44,
+    "dialogue_sec": 172.1
+   },
+   "review_candidates_count": 70
   },
   {
    "id": "1972_20_2_514",
@@ -16644,12 +16692,16 @@
    "kind": "article",
    "pdf_filename": "10_2_9.pdf",
    "pdf_url": "https://www.jkom.org/upload/10_2_9.pdf",
-   "status": "in_progress",
+   "status": "done",
    "steps": {
     "parse": "done",
-    "restore": "done"
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
    },
-   "updated_at_kst": "2026-12-27T21:30:36+09:00",
+   "updated_at_kst": "2026-12-28T13:54:24+09:00",
    "archive_json": "data/articles/1972_20_2_514.json",
    "batch_failure": {
     "phase": "translate",
@@ -16657,7 +16709,12 @@
     "ts": "2026-12-27T21:30:36+09:00",
     "attempts": 2,
     "status": "failed_retry"
-   }
+   },
+   "audio": {
+    "narration_sec": 100.92,
+    "dialogue_sec": 181.61
+   },
+   "review_candidates_count": 42
   },
   {
    "id": "1973_0_0_542",
@@ -16977,17 +17034,412 @@
    },
    "review_candidates_count": 127,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1978_15_1_641",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "641",
+   "title": "交會穴의 文獻的 考察",
+   "authors": "朴英培,  崔容泰",
+   "kind": "article",
+   "pdf_filename": "15_1_10.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_10.pdf",
+   "status": "needs_check",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-27T23:17:22+09:00",
+   "archive_json": "data/articles/1978_15_1_641.json",
+   "audio": {
+    "narration_sec": 80.66,
+    "dialogue_sec": 213.46
+   },
+   "review_candidates_count": 70,
+   "quarantined_at_kst": "2026-12-27T23:17:22+09:00",
+   "quarantine_reasons": [
+    "page_chars_below_min: p9=154 < 250"
+   ],
+   "quarantine_warnings": [],
+   "quality_verdict": "needs_check"
+  },
+  {
+   "id": "1978_15_1_642",
+   "year": 1978,
+   "volume": 15,
+   "issue": 1,
+   "number": "642",
+   "title": "圓光大 漢醫科大學附屬 光州漢方病院 來院患者 實態調査",
+   "authors": "李起男,  朴鎬湜",
+   "kind": "article",
+   "pdf_filename": "15_1_9.pdf",
+   "pdf_url": "https://www.jkom.org/upload/15_1_9.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-28T14:00:26+09:00",
+   "archive_json": "data/articles/1978_15_1_642.json",
+   "batch_failure": {
+    "phase": "translate",
+    "returncode": 1,
+    "ts": "2026-12-27T23:18:39+09:00",
+    "attempts": 2,
+    "status": "failed_retry"
+   },
+   "audio": {
+    "narration_sec": 133.15,
+    "dialogue_sec": 190.75
+   },
+   "review_candidates_count": 98
+  },
+  {
+   "id": "1979_16_1_1",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "1",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_1.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_1.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T14:46:21+09:00",
+   "archive_json": "data/articles/1979_16_1_1.json",
+   "audio": {
+    "narration_sec": 92.35,
+    "dialogue_sec": 188.18
+   },
+   "review_candidates_count": 12,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_2",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "2",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_2.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_2.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T14:48:31+09:00",
+   "archive_json": "data/articles/1979_16_1_2.json",
+   "audio": {
+    "narration_sec": 81.79,
+    "dialogue_sec": 177.67
+   },
+   "review_candidates_count": 15,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_3",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "3",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_3.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_3.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T14:51:31+09:00",
+   "archive_json": "data/articles/1979_16_1_3.json",
+   "audio": {
+    "narration_sec": 113.02,
+    "dialogue_sec": 197.26
+   },
+   "review_candidates_count": 50,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_4",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "4",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_4.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_4.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T14:54:43+09:00",
+   "archive_json": "data/articles/1979_16_1_4.json",
+   "audio": {
+    "narration_sec": 89.57,
+    "dialogue_sec": 147.82
+   },
+   "review_candidates_count": 67,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_5",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "5",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_5.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_5.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:00:17+09:00",
+   "archive_json": "data/articles/1979_16_1_5.json",
+   "audio": {
+    "narration_sec": 73.51,
+    "dialogue_sec": 178.39
+   },
+   "review_candidates_count": 194,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_6",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "6",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_6.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_6.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:04:13+09:00",
+   "archive_json": "data/articles/1979_16_1_6.json",
+   "audio": {
+    "narration_sec": 87.17,
+    "dialogue_sec": 227.26
+   },
+   "review_candidates_count": 117,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_7",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "7",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_7.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_7.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:09:33+09:00",
+   "archive_json": "data/articles/1979_16_1_7.json",
+   "audio": {
+    "narration_sec": 61.34,
+    "dialogue_sec": 176.86
+   },
+   "review_candidates_count": 140,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_8",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "8",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_8.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_8.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:13:38+09:00",
+   "archive_json": "data/articles/1979_16_1_8.json",
+   "audio": {
+    "narration_sec": 90.84,
+    "dialogue_sec": 198.05
+   },
+   "review_candidates_count": 118,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_9",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "9",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_9.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_9.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:16:21+09:00",
+   "archive_json": "data/articles/1979_16_1_9.json",
+   "audio": {
+    "narration_sec": 63.24,
+    "dialogue_sec": 186.55
+   },
+   "review_candidates_count": 54,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_10",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "10",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_10.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_10.pdf",
+   "status": "needs_check",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:20:32+09:00",
+   "archive_json": "data/articles/1979_16_1_10.json",
+   "audio": {
+    "narration_sec": 109.22,
+    "dialogue_sec": 219.82
+   },
+   "review_candidates_count": 99,
+   "quarantined_at_kst": "2026-12-30T15:20:32+09:00",
+   "quarantine_reasons": [
+    "page_chars_below_min: p6=176 < 250"
+   ],
+   "quarantine_warnings": [
+    "review_candidates_high: 99 > 80"
+   ],
+   "quality_verdict": "needs_check"
+  },
+  {
+   "id": "1979_16_1_11",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "11",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_11.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_11.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:23:54+09:00",
+   "archive_json": "data/articles/1979_16_1_11.json",
+   "audio": {
+    "narration_sec": 99.94,
+    "dialogue_sec": 176.71
+   },
+   "review_candidates_count": 40,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
-  "total_issues": 201,
-  "issues_done": 27,
-  "issues_in_progress": 18,
+  "total_issues": 202,
+  "issues_done": 30,
+  "issues_in_progress": 16,
   "issues_todo": 156,
-  "articles_done": 504,
+  "articles_done": 520,
   "articles_text_only": 2,
-  "articles_in_progress": 5,
-  "articles_needs_check": 5,
-  "articles_total": 511
+  "articles_in_progress": 0,
+  "articles_needs_check": 7,
+  "articles_total": 522
  }
 }

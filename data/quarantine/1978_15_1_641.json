@@ -1,0 +1,76 @@
+{
+ "schema": "jkom-quarantine/v1",
+ "article_id": "1978_15_1_641",
+ "verdict": "needs_check",
+ "reasons": [
+  "page_chars_below_min: p9=154 < 250"
+ ],
+ "warnings": [],
+ "metrics": {
+  "page_count": 9,
+  "page_chars": {
+   "1": 455,
+   "2": 757,
+   "3": 590,
+   "4": 712,
+   "5": 387,
+   "6": 532,
+   "7": 516,
+   "8": 713,
+   "9": 154
+  },
+  "ocr_page_chars": {
+   "1": 755,
+   "2": 1257,
+   "3": 980,
+   "4": 1182,
+   "5": 643,
+   "6": 884,
+   "7": 857,
+   "8": 1184,
+   "9": 256
+  },
+  "min_page_chars": 154,
+  "page_chars_threshold": 250,
+  "exception_applied": null,
+  "empty_pages": [],
+  "empty_page_ratio": 0.0,
+  "replacement_chars": 0,
+  "replacement_ratio": 0.0,
+  "review_candidates": 70,
+  "audio": {
+   "narration": {
+    "duration_sec": 80.66,
+    "decode_errors": 0,
+    "checks_passed": true,
+    "bytes": 484221
+   },
+   "dialogue": {
+    "duration_sec": 213.46,
+    "decode_errors": 0,
+    "checks_passed": true,
+    "bytes": 1280973
+   }
+  },
+  "audio_exempt_text_only": false
+ },
+ "title": "交會穴의 文獻的 考察",
+ "authors": "朴英培,  崔容泰",
+ "year": 1978,
+ "volume": 15,
+ "issue": 1,
+ "number": "641",
+ "layout_signature": "h4+_ltr",
+ "archive_json": "data/articles/1978_15_1_641.json",
+ "audio_files": [
+  "data/audio/1978_15_1_641_narration.mp3",
+  "data/audio/1978_15_1_641_dialogue.mp3"
+ ],
+ "quarantined_at_kst": "2026-12-27T23:17:22+09:00",
+ "review_steps": [
+  "1) data/quarantine/1978_15_1_641.json 의 reasons·metrics 확인",
+  "2) 원본 대조: working/1978_15_1_641/layout_analysis.json · solar_restore.json · OCR 원문",
+  "3) 수정·재처리: python3 scripts/process_one.py --year Y --vol V --no N --article A --force",
+  "4) 승격(공개): data/quarantine/{id}.json 삭제 + progress.json status 를 done 으로 되돌린 뒤 python3 scripts/build_site.py && bash scripts/publish_site.sh"
+ ]
+}
