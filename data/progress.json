@@ -1,7 +1,7 @@
 {
  "schema": "jkom-archive-progress/v1",
  "created_at_kst": "2026-12-22T22:04:18+09:00",
- "updated_at_kst": "2026-12-30T15:23:54+09:00",
+ "updated_at_kst": "2026-12-30T16:07:24+09:00",
  "total_issues": 202,
  "issues": [
   {
@@ -2022,7 +2022,7 @@
    "title": "[1979-16-1] 대한한의학회 학술지",
    "url": "https://www.jkom.org/upload/",
    "id": "1979_16_1",
-   "articles_done": 10,
+   "articles_done": 15,
    "articles_total": 16,
    "status": "in_progress"
   }
@@ -17429,6 +17429,151 @@
    },
    "review_candidates_count": 40,
    "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_12",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "12",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_12.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_12.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:31:04+09:00",
+   "archive_json": "data/articles/1979_16_1_12.json",
+   "audio": {
+    "narration_sec": 82.44,
+    "dialogue_sec": 225.62
+   },
+   "review_candidates_count": 59,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_13",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "13",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_13.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_13.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:36:59+09:00",
+   "archive_json": "data/articles/1979_16_1_13.json",
+   "audio": {
+    "narration_sec": 111.86,
+    "dialogue_sec": 198.55
+   },
+   "review_candidates_count": 115,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_14",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "14",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_14.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_14.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T15:58:49+09:00",
+   "archive_json": "data/articles/1979_16_1_14.json",
+   "audio": {
+    "narration_sec": 83.04,
+    "dialogue_sec": 231.67
+   },
+   "review_candidates_count": 287,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_15",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "15",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_15.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_15.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T16:04:13+09:00",
+   "archive_json": "data/articles/1979_16_1_15.json",
+   "audio": {
+    "narration_sec": 72.79,
+    "dialogue_sec": 181.66
+   },
+   "review_candidates_count": 100,
+   "quality_verdict": "PASS"
+  },
+  {
+   "id": "1979_16_1_16",
+   "year": 1979,
+   "volume": 16,
+   "issue": 1,
+   "number": "16",
+   "title": "",
+   "authors": "",
+   "kind": "article",
+   "pdf_filename": "16_1_16.pdf",
+   "pdf_url": "https://www.jkom.org/upload/16_1_16.pdf",
+   "status": "done",
+   "steps": {
+    "parse": "done",
+    "restore": "done",
+    "translate": "done",
+    "scripts": "done",
+    "tts": "done",
+    "archive": "done"
+   },
+   "updated_at_kst": "2026-12-30T16:07:24+09:00",
+   "archive_json": "data/articles/1979_16_1_16.json",
+   "audio": {
+    "narration_sec": 84.41,
+    "dialogue_sec": 191.81
+   },
+   "review_candidates_count": 28,
+   "quality_verdict": "PASS"
   }
  ],
  "stats": {
@@ -17436,10 +17581,10 @@
   "issues_done": 30,
   "issues_in_progress": 16,
   "issues_todo": 156,
-  "articles_done": 520,
+  "articles_done": 525,
   "articles_text_only": 2,
   "articles_in_progress": 0,
   "articles_needs_check": 7,
-  "articles_total": 522
+  "articles_total": 527
  }
 }
